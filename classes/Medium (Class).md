@@ -12,6 +12,331 @@ will: good
 skill-points: "4 + Int modifier"
 status: draft
 pi-review: 2026-11-17
+decks:
+  - id: medium-spellcasting-level
+    name: "Spellcasting"
+    capacity:
+      - tag: spellcasting/medium
+        value: 1
+cards:
+  - id: medium-spellcasting
+    name: "Medium Spellcasting"
+    tags: [spellcasting, spellcasting/medium, spellcasting-ability/charisma, unique, abstract]
+    effects:
+      - on: Medium Caster Level
+        type: levels
+        magnitude: 1
+      - override: query-medium-caster-level
+  - id: query-medium-caster-level
+    name: "Medium Caster Level"
+    tags: [query]
+    overrides: query-caster-level
+    steps:
+      - add-value: Medium Caster Level
+        sum-of: [levels, untyped]
+  - id: medium-spellcasting-1
+    base: medium-spellcasting
+    name: "Medium Spellcasting 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        minimum: 1
+    effects:
+      - on: Medium Spells Known (0)
+        type: base
+        magnitude: 2
+  - id: medium-spellcasting-2
+    base: medium-spellcasting
+    name: "Medium Spellcasting 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/medium
+        minimum: 1
+    effects:
+      - on: Medium Spells Known (0)
+        type: base
+        magnitude: 3
+  - id: medium-spellcasting-3
+    base: medium-spellcasting
+    name: "Medium Spellcasting 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/medium
+        minimum: 2
+    effects:
+      - on: Medium Spells Known (0)
+        type: base
+        magnitude: 4
+  - id: medium-spellcasting-4
+    base: medium-spellcasting
+    name: "Medium Spellcasting 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/medium
+        minimum: 3
+    effects:
+      - on: Medium Highest Spell Level
+        type: base
+        magnitude: 1
+      - on: Medium Spells per Day (1st)
+        type: base
+        magnitude: 1
+      - on: Medium Spells Known (1st)
+        type: base
+        magnitude: 2
+  - id: medium-spellcasting-5
+    base: medium-spellcasting
+    name: "Medium Spellcasting 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/medium
+        minimum: 4
+    effects:
+      - on: Medium Spells Known (0)
+        type: base
+        magnitude: 5
+      - on: Medium Spells Known (1st)
+        type: base
+        magnitude: 3
+  - id: medium-spellcasting-6
+    base: medium-spellcasting
+    name: "Medium Spellcasting 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/medium
+        minimum: 5
+    effects:
+      - on: Medium Spells Known (1st)
+        type: base
+        magnitude: 4
+  - id: medium-spellcasting-7
+    base: medium-spellcasting
+    name: "Medium Spellcasting 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/medium
+        minimum: 6
+    effects:
+      - on: Medium Highest Spell Level
+        type: base
+        magnitude: 2
+      - on: Medium Spells per Day (2nd)
+        type: base
+        magnitude: 1
+      - on: Medium Spells Known (0)
+        type: base
+        magnitude: 6
+      - on: Medium Spells Known (2nd)
+        type: base
+        magnitude: 2
+  - id: medium-spellcasting-8
+    base: medium-spellcasting
+    name: "Medium Spellcasting 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/medium
+        minimum: 7
+    effects:
+      - on: Medium Spells Known (2nd)
+        type: base
+        magnitude: 3
+  - id: medium-spellcasting-9
+    base: medium-spellcasting
+    name: "Medium Spellcasting 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/medium
+        minimum: 8
+    effects:
+      - on: Medium Spells per Day (1st)
+        type: base
+        magnitude: 2
+      - on: Medium Spells Known (1st)
+        type: base
+        magnitude: 5
+      - on: Medium Spells Known (2nd)
+        type: base
+        magnitude: 4
+  - id: medium-spellcasting-10
+    base: medium-spellcasting
+    name: "Medium Spellcasting 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/medium
+        minimum: 9
+    effects:
+      - on: Medium Highest Spell Level
+        type: base
+        magnitude: 3
+      - on: Medium Spells per Day (3rd)
+        type: base
+        magnitude: 1
+      - on: Medium Spells Known (3rd)
+        type: base
+        magnitude: 2
+  - id: medium-spellcasting-11
+    base: medium-spellcasting
+    name: "Medium Spellcasting 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/medium
+        minimum: 10
+    effects:
+      - on: Medium Spells Known (3rd)
+        type: base
+        magnitude: 3
+  - id: medium-spellcasting-12
+    base: medium-spellcasting
+    name: "Medium Spellcasting 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/medium
+        minimum: 11
+    effects:
+      - on: Medium Spells per Day (2nd)
+        type: base
+        magnitude: 2
+      - on: Medium Spells Known (1st)
+        type: base
+        magnitude: 6
+      - on: Medium Spells Known (2nd)
+        type: base
+        magnitude: 5
+      - on: Medium Spells Known (3rd)
+        type: base
+        magnitude: 4
+  - id: medium-spellcasting-13
+    base: medium-spellcasting
+    name: "Medium Spellcasting 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/medium
+        minimum: 12
+    effects:
+      - on: Medium Highest Spell Level
+        type: base
+        magnitude: 4
+      - on: Medium Spells per Day (1st)
+        type: base
+        magnitude: 3
+      - on: Medium Spells per Day (4th)
+        type: base
+        magnitude: 1
+      - on: Medium Spells Known (4th)
+        type: base
+        magnitude: 2
+  - id: medium-spellcasting-14
+    base: medium-spellcasting
+    name: "Medium Spellcasting 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/medium
+        minimum: 13
+    effects:
+      - on: Medium Spells Known (4th)
+        type: base
+        magnitude: 3
+  - id: medium-spellcasting-15
+    base: medium-spellcasting
+    name: "Medium Spellcasting 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/medium
+        minimum: 14
+    effects:
+      - on: Medium Spells per Day (3rd)
+        type: base
+        magnitude: 2
+      - on: Medium Spells Known (2nd)
+        type: base
+        magnitude: 6
+      - on: Medium Spells Known (3rd)
+        type: base
+        magnitude: 5
+      - on: Medium Spells Known (4th)
+        type: base
+        magnitude: 4
+  - id: medium-spellcasting-16
+    base: medium-spellcasting
+    name: "Medium Spellcasting 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/medium
+        minimum: 15
+    effects:
+      - on: Medium Spells per Day (2nd)
+        type: base
+        magnitude: 3
+  - id: medium-spellcasting-17
+    base: medium-spellcasting
+    name: "Medium Spellcasting 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/medium
+        minimum: 16
+    effects:
+      - on: Medium Spells per Day (1st)
+        type: base
+        magnitude: 4
+  - id: medium-spellcasting-18
+    base: medium-spellcasting
+    name: "Medium Spellcasting 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/medium
+        minimum: 17
+    effects:
+      - on: Medium Spells per Day (4th)
+        type: base
+        magnitude: 2
+      - on: Medium Spells Known (3rd)
+        type: base
+        magnitude: 6
+      - on: Medium Spells Known (4th)
+        type: base
+        magnitude: 5
+  - id: medium-spellcasting-19
+    base: medium-spellcasting
+    name: "Medium Spellcasting 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/medium
+        minimum: 18
+    effects:
+      - on: Medium Spells per Day (3rd)
+        type: base
+        magnitude: 3
+  - id: medium-spellcasting-20
+    base: medium-spellcasting
+    name: "Medium Spellcasting 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/medium
+        minimum: 19
+    effects:
+      - on: Medium Spells per Day (2nd)
+        type: base
+        magnitude: 4
 ---
 
 ## Character Classes

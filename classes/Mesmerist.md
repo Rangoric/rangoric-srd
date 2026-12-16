@@ -10,6 +10,409 @@ will: good
 skill-points: "6 + Int modifier"
 status: draft
 pi-review: 2026-11-17
+decks:
+  - id: mesmerist-spellcasting-level
+    name: "Spellcasting"
+    capacity:
+      - tag: spellcasting/mesmerist
+        value: 1
+cards:
+  - id: mesmerist-spellcasting
+    name: "Mesmerist Spellcasting"
+    tags: [spellcasting, spellcasting/mesmerist, spellcasting-ability/charisma, unique, abstract]
+    effects:
+      - on: Mesmerist Caster Level
+        type: levels
+        magnitude: 1
+      - override: query-mesmerist-caster-level
+  - id: query-mesmerist-caster-level
+    name: "Mesmerist Caster Level"
+    tags: [query]
+    overrides: query-caster-level
+    steps:
+      - add-value: Mesmerist Caster Level
+        sum-of: [levels, untyped]
+  - id: mesmerist-spellcasting-1
+    base: mesmerist-spellcasting
+    name: "Mesmerist Spellcasting 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        minimum: 1
+    effects:
+      - on: Mesmerist Highest Spell Level
+        type: base
+        magnitude: 1
+      - on: Mesmerist Spells per Day (1st)
+        type: base
+        magnitude: 1
+      - on: Mesmerist Spells Known (0)
+        type: base
+        magnitude: 4
+      - on: Mesmerist Spells Known (1st)
+        type: base
+        magnitude: 2
+  - id: mesmerist-spellcasting-2
+    base: mesmerist-spellcasting
+    name: "Mesmerist Spellcasting 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/mesmerist
+        minimum: 1
+    effects:
+      - on: Mesmerist Spells per Day (1st)
+        type: base
+        magnitude: 2
+      - on: Mesmerist Spells Known (0)
+        type: base
+        magnitude: 5
+      - on: Mesmerist Spells Known (1st)
+        type: base
+        magnitude: 3
+  - id: mesmerist-spellcasting-3
+    base: mesmerist-spellcasting
+    name: "Mesmerist Spellcasting 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/mesmerist
+        minimum: 2
+    effects:
+      - on: Mesmerist Spells per Day (1st)
+        type: base
+        magnitude: 3
+      - on: Mesmerist Spells Known (0)
+        type: base
+        magnitude: 6
+      - on: Mesmerist Spells Known (1st)
+        type: base
+        magnitude: 4
+  - id: mesmerist-spellcasting-4
+    base: mesmerist-spellcasting
+    name: "Mesmerist Spellcasting 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/mesmerist
+        minimum: 3
+    effects:
+      - on: Mesmerist Highest Spell Level
+        type: base
+        magnitude: 2
+      - on: Mesmerist Spells per Day (2nd)
+        type: base
+        magnitude: 1
+      - on: Mesmerist Spells Known (2nd)
+        type: base
+        magnitude: 2
+  - id: mesmerist-spellcasting-5
+    base: mesmerist-spellcasting
+    name: "Mesmerist Spellcasting 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/mesmerist
+        minimum: 4
+    effects:
+      - on: Mesmerist Spells per Day (1st)
+        type: base
+        magnitude: 4
+      - on: Mesmerist Spells per Day (2nd)
+        type: base
+        magnitude: 2
+      - on: Mesmerist Spells Known (2nd)
+        type: base
+        magnitude: 3
+  - id: mesmerist-spellcasting-6
+    base: mesmerist-spellcasting
+    name: "Mesmerist Spellcasting 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/mesmerist
+        minimum: 5
+    effects:
+      - on: Mesmerist Spells per Day (2nd)
+        type: base
+        magnitude: 3
+      - on: Mesmerist Spells Known (2nd)
+        type: base
+        magnitude: 4
+  - id: mesmerist-spellcasting-7
+    base: mesmerist-spellcasting
+    name: "Mesmerist Spellcasting 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/mesmerist
+        minimum: 6
+    effects:
+      - on: Mesmerist Highest Spell Level
+        type: base
+        magnitude: 3
+      - on: Mesmerist Spells per Day (3rd)
+        type: base
+        magnitude: 1
+      - on: Mesmerist Spells Known (1st)
+        type: base
+        magnitude: 5
+      - on: Mesmerist Spells Known (3rd)
+        type: base
+        magnitude: 2
+  - id: mesmerist-spellcasting-8
+    base: mesmerist-spellcasting
+    name: "Mesmerist Spellcasting 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/mesmerist
+        minimum: 7
+    effects:
+      - on: Mesmerist Spells per Day (2nd)
+        type: base
+        magnitude: 4
+      - on: Mesmerist Spells per Day (3rd)
+        type: base
+        magnitude: 2
+      - on: Mesmerist Spells Known (3rd)
+        type: base
+        magnitude: 3
+  - id: mesmerist-spellcasting-9
+    base: mesmerist-spellcasting
+    name: "Mesmerist Spellcasting 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/mesmerist
+        minimum: 8
+    effects:
+      - on: Mesmerist Spells per Day (1st)
+        type: base
+        magnitude: 5
+      - on: Mesmerist Spells per Day (3rd)
+        type: base
+        magnitude: 3
+      - on: Mesmerist Spells Known (3rd)
+        type: base
+        magnitude: 4
+  - id: mesmerist-spellcasting-10
+    base: mesmerist-spellcasting
+    name: "Mesmerist Spellcasting 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/mesmerist
+        minimum: 9
+    effects:
+      - on: Mesmerist Highest Spell Level
+        type: base
+        magnitude: 4
+      - on: Mesmerist Spells per Day (4th)
+        type: base
+        magnitude: 1
+      - on: Mesmerist Spells Known (2nd)
+        type: base
+        magnitude: 5
+      - on: Mesmerist Spells Known (4th)
+        type: base
+        magnitude: 2
+  - id: mesmerist-spellcasting-11
+    base: mesmerist-spellcasting
+    name: "Mesmerist Spellcasting 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/mesmerist
+        minimum: 10
+    effects:
+      - on: Mesmerist Spells per Day (3rd)
+        type: base
+        magnitude: 4
+      - on: Mesmerist Spells per Day (4th)
+        type: base
+        magnitude: 2
+      - on: Mesmerist Spells Known (1st)
+        type: base
+        magnitude: 6
+      - on: Mesmerist Spells Known (4th)
+        type: base
+        magnitude: 3
+  - id: mesmerist-spellcasting-12
+    base: mesmerist-spellcasting
+    name: "Mesmerist Spellcasting 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/mesmerist
+        minimum: 11
+    effects:
+      - on: Mesmerist Spells per Day (2nd)
+        type: base
+        magnitude: 5
+      - on: Mesmerist Spells per Day (4th)
+        type: base
+        magnitude: 3
+      - on: Mesmerist Spells Known (4th)
+        type: base
+        magnitude: 4
+  - id: mesmerist-spellcasting-13
+    base: mesmerist-spellcasting
+    name: "Mesmerist Spellcasting 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/mesmerist
+        minimum: 12
+    effects:
+      - on: Mesmerist Highest Spell Level
+        type: base
+        magnitude: 5
+      - on: Mesmerist Spells per Day (5th)
+        type: base
+        magnitude: 1
+      - on: Mesmerist Spells Known (3rd)
+        type: base
+        magnitude: 5
+      - on: Mesmerist Spells Known (5th)
+        type: base
+        magnitude: 2
+  - id: mesmerist-spellcasting-14
+    base: mesmerist-spellcasting
+    name: "Mesmerist Spellcasting 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/mesmerist
+        minimum: 13
+    effects:
+      - on: Mesmerist Spells per Day (4th)
+        type: base
+        magnitude: 4
+      - on: Mesmerist Spells per Day (5th)
+        type: base
+        magnitude: 2
+      - on: Mesmerist Spells Known (2nd)
+        type: base
+        magnitude: 6
+      - on: Mesmerist Spells Known (5th)
+        type: base
+        magnitude: 3
+  - id: mesmerist-spellcasting-15
+    base: mesmerist-spellcasting
+    name: "Mesmerist Spellcasting 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/mesmerist
+        minimum: 14
+    effects:
+      - on: Mesmerist Spells per Day (3rd)
+        type: base
+        magnitude: 5
+      - on: Mesmerist Spells per Day (5th)
+        type: base
+        magnitude: 3
+      - on: Mesmerist Spells Known (5th)
+        type: base
+        magnitude: 4
+  - id: mesmerist-spellcasting-16
+    base: mesmerist-spellcasting
+    name: "Mesmerist Spellcasting 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/mesmerist
+        minimum: 15
+    effects:
+      - on: Mesmerist Highest Spell Level
+        type: base
+        magnitude: 6
+      - on: Mesmerist Spells per Day (6th)
+        type: base
+        magnitude: 1
+      - on: Mesmerist Spells Known (4th)
+        type: base
+        magnitude: 5
+      - on: Mesmerist Spells Known (6th)
+        type: base
+        magnitude: 2
+  - id: mesmerist-spellcasting-17
+    base: mesmerist-spellcasting
+    name: "Mesmerist Spellcasting 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/mesmerist
+        minimum: 16
+    effects:
+      - on: Mesmerist Spells per Day (5th)
+        type: base
+        magnitude: 4
+      - on: Mesmerist Spells per Day (6th)
+        type: base
+        magnitude: 2
+      - on: Mesmerist Spells Known (3rd)
+        type: base
+        magnitude: 6
+      - on: Mesmerist Spells Known (6th)
+        type: base
+        magnitude: 3
+  - id: mesmerist-spellcasting-18
+    base: mesmerist-spellcasting
+    name: "Mesmerist Spellcasting 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/mesmerist
+        minimum: 17
+    effects:
+      - on: Mesmerist Spells per Day (4th)
+        type: base
+        magnitude: 5
+      - on: Mesmerist Spells per Day (6th)
+        type: base
+        magnitude: 3
+      - on: Mesmerist Spells Known (6th)
+        type: base
+        magnitude: 4
+  - id: mesmerist-spellcasting-19
+    base: mesmerist-spellcasting
+    name: "Mesmerist Spellcasting 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/mesmerist
+        minimum: 18
+    effects:
+      - on: Mesmerist Spells per Day (5th)
+        type: base
+        magnitude: 5
+      - on: Mesmerist Spells per Day (6th)
+        type: base
+        magnitude: 4
+      - on: Mesmerist Spells Known (5th)
+        type: base
+        magnitude: 5
+  - id: mesmerist-spellcasting-20
+    base: mesmerist-spellcasting
+    name: "Mesmerist Spellcasting 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/mesmerist
+        minimum: 19
+    effects:
+      - on: Mesmerist Spells per Day (6th)
+        type: base
+        magnitude: 5
+      - on: Mesmerist Spells Known (4th)
+        type: base
+        magnitude: 6
+      - on: Mesmerist Spells Known (6th)
+        type: base
+        magnitude: 5
 ---
 
 ## Character Classes

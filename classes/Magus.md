@@ -10,6 +10,325 @@ will: good
 skill-points: "2 + Int modifier"
 status: draft
 pi-review: 2026-11-10
+decks:
+  - id: magus-spellcasting-level
+    name: "Spellcasting"
+    capacity:
+      - tag: spellcasting/magus
+        value: 1
+cards:
+  - id: magus-spellcasting
+    name: "Magus Spellcasting"
+    tags: [spellcasting, spellcasting/magus, spellcasting-ability/intelligence, unique, abstract]
+    effects:
+      - on: Magus Caster Level
+        type: levels
+        magnitude: 1
+      - override: query-magus-caster-level
+  - id: query-magus-caster-level
+    name: "Magus Caster Level"
+    tags: [query]
+    overrides: query-caster-level
+    steps:
+      - add-value: Magus Caster Level
+        sum-of: [levels, untyped]
+  - id: magus-spellcasting-1
+    base: magus-spellcasting
+    name: "Magus Spellcasting 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        minimum: 1
+    effects:
+      - on: Magus Highest Spell Level
+        type: base
+        magnitude: 1
+      - on: Magus Spells per Day (0)
+        type: base
+        magnitude: 3
+      - on: Magus Spells per Day (1st)
+        type: base
+        magnitude: 1
+  - id: magus-spellcasting-2
+    base: magus-spellcasting
+    name: "Magus Spellcasting 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/magus
+        minimum: 1
+    effects:
+      - on: Magus Spells per Day (0)
+        type: base
+        magnitude: 4
+      - on: Magus Spells per Day (1st)
+        type: base
+        magnitude: 2
+  - id: magus-spellcasting-3
+    base: magus-spellcasting
+    name: "Magus Spellcasting 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/magus
+        minimum: 2
+    effects:
+      - on: Magus Spells per Day (1st)
+        type: base
+        magnitude: 3
+  - id: magus-spellcasting-4
+    base: magus-spellcasting
+    name: "Magus Spellcasting 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/magus
+        minimum: 3
+    effects:
+      - on: Magus Highest Spell Level
+        type: base
+        magnitude: 2
+      - on: Magus Spells per Day (2nd)
+        type: base
+        magnitude: 1
+  - id: magus-spellcasting-5
+    base: magus-spellcasting
+    name: "Magus Spellcasting 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/magus
+        minimum: 4
+    effects:
+      - on: Magus Spells per Day (1st)
+        type: base
+        magnitude: 4
+      - on: Magus Spells per Day (2nd)
+        type: base
+        magnitude: 2
+  - id: magus-spellcasting-6
+    base: magus-spellcasting
+    name: "Magus Spellcasting 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/magus
+        minimum: 5
+    effects:
+      - on: Magus Spells per Day (0)
+        type: base
+        magnitude: 5
+      - on: Magus Spells per Day (2nd)
+        type: base
+        magnitude: 3
+  - id: magus-spellcasting-7
+    base: magus-spellcasting
+    name: "Magus Spellcasting 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/magus
+        minimum: 6
+    effects:
+      - on: Magus Highest Spell Level
+        type: base
+        magnitude: 3
+      - on: Magus Spells per Day (3rd)
+        type: base
+        magnitude: 1
+  - id: magus-spellcasting-8
+    base: magus-spellcasting
+    name: "Magus Spellcasting 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/magus
+        minimum: 7
+    effects:
+      - on: Magus Spells per Day (2nd)
+        type: base
+        magnitude: 4
+      - on: Magus Spells per Day (3rd)
+        type: base
+        magnitude: 2
+  - id: magus-spellcasting-9
+    base: magus-spellcasting
+    name: "Magus Spellcasting 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/magus
+        minimum: 8
+    effects:
+      - on: Magus Spells per Day (1st)
+        type: base
+        magnitude: 5
+      - on: Magus Spells per Day (3rd)
+        type: base
+        magnitude: 3
+  - id: magus-spellcasting-10
+    base: magus-spellcasting
+    name: "Magus Spellcasting 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/magus
+        minimum: 9
+    effects:
+      - on: Magus Highest Spell Level
+        type: base
+        magnitude: 4
+      - on: Magus Spells per Day (4th)
+        type: base
+        magnitude: 1
+  - id: magus-spellcasting-11
+    base: magus-spellcasting
+    name: "Magus Spellcasting 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/magus
+        minimum: 10
+    effects:
+      - on: Magus Spells per Day (3rd)
+        type: base
+        magnitude: 4
+      - on: Magus Spells per Day (4th)
+        type: base
+        magnitude: 2
+  - id: magus-spellcasting-12
+    base: magus-spellcasting
+    name: "Magus Spellcasting 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/magus
+        minimum: 11
+    effects:
+      - on: Magus Spells per Day (2nd)
+        type: base
+        magnitude: 5
+      - on: Magus Spells per Day (4th)
+        type: base
+        magnitude: 3
+  - id: magus-spellcasting-13
+    base: magus-spellcasting
+    name: "Magus Spellcasting 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/magus
+        minimum: 12
+    effects:
+      - on: Magus Highest Spell Level
+        type: base
+        magnitude: 5
+      - on: Magus Spells per Day (5th)
+        type: base
+        magnitude: 1
+  - id: magus-spellcasting-14
+    base: magus-spellcasting
+    name: "Magus Spellcasting 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/magus
+        minimum: 13
+    effects:
+      - on: Magus Spells per Day (4th)
+        type: base
+        magnitude: 4
+      - on: Magus Spells per Day (5th)
+        type: base
+        magnitude: 2
+  - id: magus-spellcasting-15
+    base: magus-spellcasting
+    name: "Magus Spellcasting 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/magus
+        minimum: 14
+    effects:
+      - on: Magus Spells per Day (3rd)
+        type: base
+        magnitude: 5
+      - on: Magus Spells per Day (5th)
+        type: base
+        magnitude: 3
+  - id: magus-spellcasting-16
+    base: magus-spellcasting
+    name: "Magus Spellcasting 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/magus
+        minimum: 15
+    effects:
+      - on: Magus Highest Spell Level
+        type: base
+        magnitude: 6
+      - on: Magus Spells per Day (6th)
+        type: base
+        magnitude: 1
+  - id: magus-spellcasting-17
+    base: magus-spellcasting
+    name: "Magus Spellcasting 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/magus
+        minimum: 16
+    effects:
+      - on: Magus Spells per Day (5th)
+        type: base
+        magnitude: 4
+      - on: Magus Spells per Day (6th)
+        type: base
+        magnitude: 2
+  - id: magus-spellcasting-18
+    base: magus-spellcasting
+    name: "Magus Spellcasting 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/magus
+        minimum: 17
+    effects:
+      - on: Magus Spells per Day (4th)
+        type: base
+        magnitude: 5
+      - on: Magus Spells per Day (6th)
+        type: base
+        magnitude: 3
+  - id: magus-spellcasting-19
+    base: magus-spellcasting
+    name: "Magus Spellcasting 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/magus
+        minimum: 18
+    effects:
+      - on: Magus Spells per Day (5th)
+        type: base
+        magnitude: 5
+      - on: Magus Spells per Day (6th)
+        type: base
+        magnitude: 4
+  - id: magus-spellcasting-20
+    base: magus-spellcasting
+    name: "Magus Spellcasting 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/magus
+        minimum: 19
+    effects:
+      - on: Magus Spells per Day (6th)
+        type: base
+        magnitude: 5
 ---
 
 ## Character Classes

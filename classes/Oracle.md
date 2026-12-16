@@ -10,6 +10,457 @@ will: good
 skill-points: "4 + Int modifier"
 status: draft
 pi-review: 2026-11-10
+decks:
+  - id: oracle-spellcasting-level
+    name: "Spellcasting"
+    capacity:
+      - tag: spellcasting/oracle
+        value: 1
+cards:
+  - id: oracle-spellcasting
+    name: "Oracle Spellcasting"
+    tags: [spellcasting, spellcasting/oracle, spellcasting-ability/charisma, unique, abstract]
+    effects:
+      - on: Oracle Caster Level
+        type: levels
+        magnitude: 1
+      - override: query-oracle-caster-level
+  - id: query-oracle-caster-level
+    name: "Oracle Caster Level"
+    tags: [query]
+    overrides: query-caster-level
+    steps:
+      - add-value: Oracle Caster Level
+        sum-of: [levels, untyped]
+  - id: oracle-spellcasting-1
+    base: oracle-spellcasting
+    name: "Oracle Spellcasting 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        minimum: 1
+    effects:
+      - on: Oracle Highest Spell Level
+        type: base
+        magnitude: 1
+      - on: Oracle Spells per Day (1st)
+        type: base
+        magnitude: 3
+      - on: Oracle Spells Known (0)
+        type: base
+        magnitude: 4
+      - on: Oracle Spells Known (1st)
+        type: base
+        magnitude: 2
+  - id: oracle-spellcasting-2
+    base: oracle-spellcasting
+    name: "Oracle Spellcasting 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/oracle
+        minimum: 1
+    effects:
+      - on: Oracle Spells per Day (1st)
+        type: base
+        magnitude: 4
+      - on: Oracle Spells Known (0)
+        type: base
+        magnitude: 5
+  - id: oracle-spellcasting-3
+    base: oracle-spellcasting
+    name: "Oracle Spellcasting 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/oracle
+        minimum: 2
+    effects:
+      - on: Oracle Spells per Day (1st)
+        type: base
+        magnitude: 5
+      - on: Oracle Spells Known (1st)
+        type: base
+        magnitude: 3
+  - id: oracle-spellcasting-4
+    base: oracle-spellcasting
+    name: "Oracle Spellcasting 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/oracle
+        minimum: 3
+    effects:
+      - on: Oracle Highest Spell Level
+        type: base
+        magnitude: 2
+      - on: Oracle Spells per Day (1st)
+        type: base
+        magnitude: 6
+      - on: Oracle Spells per Day (2nd)
+        type: base
+        magnitude: 3
+      - on: Oracle Spells Known (0)
+        type: base
+        magnitude: 6
+      - on: Oracle Spells Known (2nd)
+        type: base
+        magnitude: 1
+  - id: oracle-spellcasting-5
+    base: oracle-spellcasting
+    name: "Oracle Spellcasting 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/oracle
+        minimum: 4
+    effects:
+      - on: Oracle Spells per Day (2nd)
+        type: base
+        magnitude: 4
+      - on: Oracle Spells Known (1st)
+        type: base
+        magnitude: 4
+      - on: Oracle Spells Known (2nd)
+        type: base
+        magnitude: 2
+  - id: oracle-spellcasting-6
+    base: oracle-spellcasting
+    name: "Oracle Spellcasting 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/oracle
+        minimum: 5
+    effects:
+      - on: Oracle Highest Spell Level
+        type: base
+        magnitude: 3
+      - on: Oracle Spells per Day (2nd)
+        type: base
+        magnitude: 5
+      - on: Oracle Spells per Day (3rd)
+        type: base
+        magnitude: 3
+      - on: Oracle Spells Known (0)
+        type: base
+        magnitude: 7
+      - on: Oracle Spells Known (3rd)
+        type: base
+        magnitude: 1
+  - id: oracle-spellcasting-7
+    base: oracle-spellcasting
+    name: "Oracle Spellcasting 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/oracle
+        minimum: 6
+    effects:
+      - on: Oracle Spells per Day (2nd)
+        type: base
+        magnitude: 6
+      - on: Oracle Spells per Day (3rd)
+        type: base
+        magnitude: 4
+      - on: Oracle Spells Known (1st)
+        type: base
+        magnitude: 5
+      - on: Oracle Spells Known (2nd)
+        type: base
+        magnitude: 3
+      - on: Oracle Spells Known (3rd)
+        type: base
+        magnitude: 2
+  - id: oracle-spellcasting-8
+    base: oracle-spellcasting
+    name: "Oracle Spellcasting 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/oracle
+        minimum: 7
+    effects:
+      - on: Oracle Highest Spell Level
+        type: base
+        magnitude: 4
+      - on: Oracle Spells per Day (3rd)
+        type: base
+        magnitude: 5
+      - on: Oracle Spells per Day (4th)
+        type: base
+        magnitude: 3
+      - on: Oracle Spells Known (0)
+        type: base
+        magnitude: 8
+      - on: Oracle Spells Known (4th)
+        type: base
+        magnitude: 1
+  - id: oracle-spellcasting-9
+    base: oracle-spellcasting
+    name: "Oracle Spellcasting 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/oracle
+        minimum: 8
+    effects:
+      - on: Oracle Spells per Day (3rd)
+        type: base
+        magnitude: 6
+      - on: Oracle Spells per Day (4th)
+        type: base
+        magnitude: 4
+      - on: Oracle Spells Known (2nd)
+        type: base
+        magnitude: 4
+      - on: Oracle Spells Known (3rd)
+        type: base
+        magnitude: 3
+      - on: Oracle Spells Known (4th)
+        type: base
+        magnitude: 2
+  - id: oracle-spellcasting-10
+    base: oracle-spellcasting
+    name: "Oracle Spellcasting 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/oracle
+        minimum: 9
+    effects:
+      - on: Oracle Highest Spell Level
+        type: base
+        magnitude: 5
+      - on: Oracle Spells per Day (4th)
+        type: base
+        magnitude: 5
+      - on: Oracle Spells per Day (5th)
+        type: base
+        magnitude: 3
+      - on: Oracle Spells Known (0)
+        type: base
+        magnitude: 9
+      - on: Oracle Spells Known (5th)
+        type: base
+        magnitude: 1
+  - id: oracle-spellcasting-11
+    base: oracle-spellcasting
+    name: "Oracle Spellcasting 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/oracle
+        minimum: 10
+    effects:
+      - on: Oracle Spells per Day (4th)
+        type: base
+        magnitude: 6
+      - on: Oracle Spells per Day (5th)
+        type: base
+        magnitude: 4
+      - on: Oracle Spells Known (2nd)
+        type: base
+        magnitude: 5
+      - on: Oracle Spells Known (3rd)
+        type: base
+        magnitude: 4
+      - on: Oracle Spells Known (4th)
+        type: base
+        magnitude: 3
+      - on: Oracle Spells Known (5th)
+        type: base
+        magnitude: 2
+  - id: oracle-spellcasting-12
+    base: oracle-spellcasting
+    name: "Oracle Spellcasting 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/oracle
+        minimum: 11
+    effects:
+      - on: Oracle Highest Spell Level
+        type: base
+        magnitude: 6
+      - on: Oracle Spells per Day (5th)
+        type: base
+        magnitude: 5
+      - on: Oracle Spells per Day (6th)
+        type: base
+        magnitude: 3
+      - on: Oracle Spells Known (6th)
+        type: base
+        magnitude: 1
+  - id: oracle-spellcasting-13
+    base: oracle-spellcasting
+    name: "Oracle Spellcasting 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/oracle
+        minimum: 12
+    effects:
+      - on: Oracle Spells per Day (5th)
+        type: base
+        magnitude: 6
+      - on: Oracle Spells per Day (6th)
+        type: base
+        magnitude: 4
+      - on: Oracle Spells Known (4th)
+        type: base
+        magnitude: 4
+      - on: Oracle Spells Known (5th)
+        type: base
+        magnitude: 3
+      - on: Oracle Spells Known (6th)
+        type: base
+        magnitude: 2
+  - id: oracle-spellcasting-14
+    base: oracle-spellcasting
+    name: "Oracle Spellcasting 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/oracle
+        minimum: 13
+    effects:
+      - on: Oracle Highest Spell Level
+        type: base
+        magnitude: 7
+      - on: Oracle Spells per Day (6th)
+        type: base
+        magnitude: 5
+      - on: Oracle Spells per Day (7th)
+        type: base
+        magnitude: 3
+      - on: Oracle Spells Known (7th)
+        type: base
+        magnitude: 1
+  - id: oracle-spellcasting-15
+    base: oracle-spellcasting
+    name: "Oracle Spellcasting 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/oracle
+        minimum: 14
+    effects:
+      - on: Oracle Spells per Day (6th)
+        type: base
+        magnitude: 6
+      - on: Oracle Spells per Day (7th)
+        type: base
+        magnitude: 4
+      - on: Oracle Spells Known (5th)
+        type: base
+        magnitude: 4
+      - on: Oracle Spells Known (6th)
+        type: base
+        magnitude: 3
+      - on: Oracle Spells Known (7th)
+        type: base
+        magnitude: 2
+  - id: oracle-spellcasting-16
+    base: oracle-spellcasting
+    name: "Oracle Spellcasting 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/oracle
+        minimum: 15
+    effects:
+      - on: Oracle Highest Spell Level
+        type: base
+        magnitude: 8
+      - on: Oracle Spells per Day (7th)
+        type: base
+        magnitude: 5
+      - on: Oracle Spells per Day (8th)
+        type: base
+        magnitude: 3
+      - on: Oracle Spells Known (8th)
+        type: base
+        magnitude: 1
+  - id: oracle-spellcasting-17
+    base: oracle-spellcasting
+    name: "Oracle Spellcasting 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/oracle
+        minimum: 16
+    effects:
+      - on: Oracle Spells per Day (7th)
+        type: base
+        magnitude: 6
+      - on: Oracle Spells per Day (8th)
+        type: base
+        magnitude: 4
+      - on: Oracle Spells Known (7th)
+        type: base
+        magnitude: 3
+      - on: Oracle Spells Known (8th)
+        type: base
+        magnitude: 2
+  - id: oracle-spellcasting-18
+    base: oracle-spellcasting
+    name: "Oracle Spellcasting 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/oracle
+        minimum: 17
+    effects:
+      - on: Oracle Highest Spell Level
+        type: base
+        magnitude: 9
+      - on: Oracle Spells per Day (8th)
+        type: base
+        magnitude: 5
+      - on: Oracle Spells per Day (9th)
+        type: base
+        magnitude: 3
+      - on: Oracle Spells Known (9th)
+        type: base
+        magnitude: 1
+  - id: oracle-spellcasting-19
+    base: oracle-spellcasting
+    name: "Oracle Spellcasting 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/oracle
+        minimum: 18
+    effects:
+      - on: Oracle Spells per Day (8th)
+        type: base
+        magnitude: 6
+      - on: Oracle Spells per Day (9th)
+        type: base
+        magnitude: 4
+      - on: Oracle Spells Known (8th)
+        type: base
+        magnitude: 3
+      - on: Oracle Spells Known (9th)
+        type: base
+        magnitude: 2
+  - id: oracle-spellcasting-20
+    base: oracle-spellcasting
+    name: "Oracle Spellcasting 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/oracle
+        minimum: 19
+    effects:
+      - on: Oracle Spells per Day (9th)
+        type: base
+        magnitude: 6
+      - on: Oracle Spells Known (9th)
+        type: base
+        magnitude: 3
 ---
 
 ## Character Classes

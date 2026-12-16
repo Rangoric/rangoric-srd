@@ -12,6 +12,457 @@ will: good
 skill-points: "2 + Int modifier"
 status: draft
 pi-review: 2026-11-17
+decks:
+  - id: psychic-spellcasting-level
+    name: "Spellcasting"
+    capacity:
+      - tag: spellcasting/psychic
+        value: 1
+cards:
+  - id: psychic-spellcasting
+    name: "Psychic Spellcasting"
+    tags: [spellcasting, spellcasting/psychic, spellcasting-ability/intelligence, unique, abstract]
+    effects:
+      - on: Psychic Caster Level
+        type: levels
+        magnitude: 1
+      - override: query-psychic-caster-level
+  - id: query-psychic-caster-level
+    name: "Psychic Caster Level"
+    tags: [query]
+    overrides: query-caster-level
+    steps:
+      - add-value: Psychic Caster Level
+        sum-of: [levels, untyped]
+  - id: psychic-spellcasting-1
+    base: psychic-spellcasting
+    name: "Psychic Spellcasting 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        minimum: 1
+    effects:
+      - on: Psychic Highest Spell Level
+        type: base
+        magnitude: 1
+      - on: Psychic Spells per Day (1st)
+        type: base
+        magnitude: 3
+      - on: Psychic Spells Known (0)
+        type: base
+        magnitude: 4
+      - on: Psychic Spells Known (1st)
+        type: base
+        magnitude: 2
+  - id: psychic-spellcasting-2
+    base: psychic-spellcasting
+    name: "Psychic Spellcasting 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/psychic
+        minimum: 1
+    effects:
+      - on: Psychic Spells per Day (1st)
+        type: base
+        magnitude: 4
+      - on: Psychic Spells Known (0)
+        type: base
+        magnitude: 5
+  - id: psychic-spellcasting-3
+    base: psychic-spellcasting
+    name: "Psychic Spellcasting 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/psychic
+        minimum: 2
+    effects:
+      - on: Psychic Spells per Day (1st)
+        type: base
+        magnitude: 5
+      - on: Psychic Spells Known (1st)
+        type: base
+        magnitude: 3
+  - id: psychic-spellcasting-4
+    base: psychic-spellcasting
+    name: "Psychic Spellcasting 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/psychic
+        minimum: 3
+    effects:
+      - on: Psychic Highest Spell Level
+        type: base
+        magnitude: 2
+      - on: Psychic Spells per Day (1st)
+        type: base
+        magnitude: 6
+      - on: Psychic Spells per Day (2nd)
+        type: base
+        magnitude: 3
+      - on: Psychic Spells Known (0)
+        type: base
+        magnitude: 6
+      - on: Psychic Spells Known (2nd)
+        type: base
+        magnitude: 1
+  - id: psychic-spellcasting-5
+    base: psychic-spellcasting
+    name: "Psychic Spellcasting 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/psychic
+        minimum: 4
+    effects:
+      - on: Psychic Spells per Day (2nd)
+        type: base
+        magnitude: 4
+      - on: Psychic Spells Known (1st)
+        type: base
+        magnitude: 4
+      - on: Psychic Spells Known (2nd)
+        type: base
+        magnitude: 2
+  - id: psychic-spellcasting-6
+    base: psychic-spellcasting
+    name: "Psychic Spellcasting 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/psychic
+        minimum: 5
+    effects:
+      - on: Psychic Highest Spell Level
+        type: base
+        magnitude: 3
+      - on: Psychic Spells per Day (2nd)
+        type: base
+        magnitude: 5
+      - on: Psychic Spells per Day (3rd)
+        type: base
+        magnitude: 3
+      - on: Psychic Spells Known (0)
+        type: base
+        magnitude: 7
+      - on: Psychic Spells Known (3rd)
+        type: base
+        magnitude: 1
+  - id: psychic-spellcasting-7
+    base: psychic-spellcasting
+    name: "Psychic Spellcasting 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/psychic
+        minimum: 6
+    effects:
+      - on: Psychic Spells per Day (2nd)
+        type: base
+        magnitude: 6
+      - on: Psychic Spells per Day (3rd)
+        type: base
+        magnitude: 4
+      - on: Psychic Spells Known (1st)
+        type: base
+        magnitude: 5
+      - on: Psychic Spells Known (2nd)
+        type: base
+        magnitude: 3
+      - on: Psychic Spells Known (3rd)
+        type: base
+        magnitude: 2
+  - id: psychic-spellcasting-8
+    base: psychic-spellcasting
+    name: "Psychic Spellcasting 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/psychic
+        minimum: 7
+    effects:
+      - on: Psychic Highest Spell Level
+        type: base
+        magnitude: 4
+      - on: Psychic Spells per Day (3rd)
+        type: base
+        magnitude: 5
+      - on: Psychic Spells per Day (4th)
+        type: base
+        magnitude: 3
+      - on: Psychic Spells Known (0)
+        type: base
+        magnitude: 8
+      - on: Psychic Spells Known (4th)
+        type: base
+        magnitude: 1
+  - id: psychic-spellcasting-9
+    base: psychic-spellcasting
+    name: "Psychic Spellcasting 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/psychic
+        minimum: 8
+    effects:
+      - on: Psychic Spells per Day (3rd)
+        type: base
+        magnitude: 6
+      - on: Psychic Spells per Day (4th)
+        type: base
+        magnitude: 4
+      - on: Psychic Spells Known (2nd)
+        type: base
+        magnitude: 4
+      - on: Psychic Spells Known (3rd)
+        type: base
+        magnitude: 3
+      - on: Psychic Spells Known (4th)
+        type: base
+        magnitude: 2
+  - id: psychic-spellcasting-10
+    base: psychic-spellcasting
+    name: "Psychic Spellcasting 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/psychic
+        minimum: 9
+    effects:
+      - on: Psychic Highest Spell Level
+        type: base
+        magnitude: 5
+      - on: Psychic Spells per Day (4th)
+        type: base
+        magnitude: 5
+      - on: Psychic Spells per Day (5th)
+        type: base
+        magnitude: 3
+      - on: Psychic Spells Known (0)
+        type: base
+        magnitude: 9
+      - on: Psychic Spells Known (5th)
+        type: base
+        magnitude: 1
+  - id: psychic-spellcasting-11
+    base: psychic-spellcasting
+    name: "Psychic Spellcasting 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/psychic
+        minimum: 10
+    effects:
+      - on: Psychic Spells per Day (4th)
+        type: base
+        magnitude: 6
+      - on: Psychic Spells per Day (5th)
+        type: base
+        magnitude: 4
+      - on: Psychic Spells Known (2nd)
+        type: base
+        magnitude: 5
+      - on: Psychic Spells Known (3rd)
+        type: base
+        magnitude: 4
+      - on: Psychic Spells Known (4th)
+        type: base
+        magnitude: 3
+      - on: Psychic Spells Known (5th)
+        type: base
+        magnitude: 2
+  - id: psychic-spellcasting-12
+    base: psychic-spellcasting
+    name: "Psychic Spellcasting 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/psychic
+        minimum: 11
+    effects:
+      - on: Psychic Highest Spell Level
+        type: base
+        magnitude: 6
+      - on: Psychic Spells per Day (5th)
+        type: base
+        magnitude: 5
+      - on: Psychic Spells per Day (6th)
+        type: base
+        magnitude: 3
+      - on: Psychic Spells Known (6th)
+        type: base
+        magnitude: 1
+  - id: psychic-spellcasting-13
+    base: psychic-spellcasting
+    name: "Psychic Spellcasting 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/psychic
+        minimum: 12
+    effects:
+      - on: Psychic Spells per Day (5th)
+        type: base
+        magnitude: 6
+      - on: Psychic Spells per Day (6th)
+        type: base
+        magnitude: 4
+      - on: Psychic Spells Known (4th)
+        type: base
+        magnitude: 4
+      - on: Psychic Spells Known (5th)
+        type: base
+        magnitude: 3
+      - on: Psychic Spells Known (6th)
+        type: base
+        magnitude: 2
+  - id: psychic-spellcasting-14
+    base: psychic-spellcasting
+    name: "Psychic Spellcasting 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/psychic
+        minimum: 13
+    effects:
+      - on: Psychic Highest Spell Level
+        type: base
+        magnitude: 7
+      - on: Psychic Spells per Day (6th)
+        type: base
+        magnitude: 5
+      - on: Psychic Spells per Day (7th)
+        type: base
+        magnitude: 3
+      - on: Psychic Spells Known (7th)
+        type: base
+        magnitude: 1
+  - id: psychic-spellcasting-15
+    base: psychic-spellcasting
+    name: "Psychic Spellcasting 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/psychic
+        minimum: 14
+    effects:
+      - on: Psychic Spells per Day (6th)
+        type: base
+        magnitude: 6
+      - on: Psychic Spells per Day (7th)
+        type: base
+        magnitude: 4
+      - on: Psychic Spells Known (5th)
+        type: base
+        magnitude: 4
+      - on: Psychic Spells Known (6th)
+        type: base
+        magnitude: 3
+      - on: Psychic Spells Known (7th)
+        type: base
+        magnitude: 2
+  - id: psychic-spellcasting-16
+    base: psychic-spellcasting
+    name: "Psychic Spellcasting 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/psychic
+        minimum: 15
+    effects:
+      - on: Psychic Highest Spell Level
+        type: base
+        magnitude: 8
+      - on: Psychic Spells per Day (7th)
+        type: base
+        magnitude: 5
+      - on: Psychic Spells per Day (8th)
+        type: base
+        magnitude: 3
+      - on: Psychic Spells Known (8th)
+        type: base
+        magnitude: 1
+  - id: psychic-spellcasting-17
+    base: psychic-spellcasting
+    name: "Psychic Spellcasting 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/psychic
+        minimum: 16
+    effects:
+      - on: Psychic Spells per Day (7th)
+        type: base
+        magnitude: 6
+      - on: Psychic Spells per Day (8th)
+        type: base
+        magnitude: 4
+      - on: Psychic Spells Known (7th)
+        type: base
+        magnitude: 3
+      - on: Psychic Spells Known (8th)
+        type: base
+        magnitude: 2
+  - id: psychic-spellcasting-18
+    base: psychic-spellcasting
+    name: "Psychic Spellcasting 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/psychic
+        minimum: 17
+    effects:
+      - on: Psychic Highest Spell Level
+        type: base
+        magnitude: 9
+      - on: Psychic Spells per Day (8th)
+        type: base
+        magnitude: 5
+      - on: Psychic Spells per Day (9th)
+        type: base
+        magnitude: 3
+      - on: Psychic Spells Known (9th)
+        type: base
+        magnitude: 1
+  - id: psychic-spellcasting-19
+    base: psychic-spellcasting
+    name: "Psychic Spellcasting 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/psychic
+        minimum: 18
+    effects:
+      - on: Psychic Spells per Day (8th)
+        type: base
+        magnitude: 6
+      - on: Psychic Spells per Day (9th)
+        type: base
+        magnitude: 4
+      - on: Psychic Spells Known (8th)
+        type: base
+        magnitude: 3
+      - on: Psychic Spells Known (9th)
+        type: base
+        magnitude: 2
+  - id: psychic-spellcasting-20
+    base: psychic-spellcasting
+    name: "Psychic Spellcasting 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/psychic
+        minimum: 19
+    effects:
+      - on: Psychic Spells per Day (9th)
+        type: base
+        magnitude: 6
+      - on: Psychic Spells Known (9th)
+        type: base
+        magnitude: 3
 ---
 
 ## Character Classes
