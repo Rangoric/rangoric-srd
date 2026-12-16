@@ -11,8 +11,57 @@ status: draft
 pi-review: 2026-11-08
 cards:
   - id: rogue-talent-ki-pool
+    base: ki-pool
     name: "Ki Pool"
     tags: [option-type/rogue-talent, unique]
+    effects:
+      - override: query-ki-ability-rogue-talent
+      - override: query-ki-bonus-points-rogue-talent
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [rogue-talent-ki-movement]
+  - id: rogue-talent-ki-movement
+    name: "Ki Movement"
+    tags: [action]
+    recoil:
+      - spend: ki-spent
+        of-tags: ki-pool
+      - add-card: rogue-talent-ki-movement-active
+        deck: buffs
+  - id: rogue-talent-ki-movement-active
+    name: "Ki Movement (+10 ft.)"
+    tags: [buff, unique]
+    on: Speed
+    type: untyped
+    magnitude: 10
+    scalars:
+      - id: duration-remaining
+        start: 1
+    each-round:
+      - count-down: duration-remaining
+  - id: query-ki-ability-rogue-talent
+    name: "Ki Pool Ability Modifier (Rogue Talent)"
+    tags: [query]
+    overrides: query-ki-ability-modifier
+    prerequisites:
+      - query: query-class-ki-pools
+        maximum: 0
+    steps:
+      - add-query: query-wisdom-modifier
+      - at-least: 1
+  - id: query-ki-bonus-points-rogue-talent
+    name: "Ki Bonus Points (Rogue Talent)"
+    tags: [query]
+    overrides: query-ki-bonus-points
+    prerequisites:
+      - query: query-class-ki-pools
+        minimum: 1
+    steps:
+      - add-query: query-wisdom-modifier
+      - at-least: 0
+      - divide: 2
+      - at-least: 1
 ---
 
 # Ki Pool
