@@ -1,0 +1,13 @@
+---
+srd-type: "tag"
+section: "Tags"
+status: draft
+pi-review: 2026-12-16
+used-as: [card tag]
+goes-on: [Skill Focus cards]
+home: ["[[rangoric-srd/feats/Skill Focus|Skill Focus]]"]
+---
+
+# skill-focus
+
+The [[rangoric-srd/feats/Skill Focus|Skill Focus]] feat's card. It picks the skill's rank card, one card per skill. A feature that grants Skill Focus in a skill of the player's choice has a slot that takes one card with this tag: [[rangoric-srd/feats/Signature Skill|Signature Skill]] and the half-elf's Adaptability. The card's bonus is a `skill-focus` bonus, the same name as the tag, and the skill counts only the best one, so it doesn't stack with another bonus of that type (Exotic Heritage's).
