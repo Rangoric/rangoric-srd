@@ -77,6 +77,9 @@ cards:
       - add-value: Nonlethal By Choice # Attack: Nonlethal Damage
         best-of: [base]
       - at-most: 1
+      - subtract-value: Lethal By Choice # Attack: Lethal Damage
+        best-of: [base]
+      - at-least: 0
   - id: query-weapon-nonlethal-allowed # 1 for an attack that can be used to deal nonlethal damage by choice
     name: "Can Deal Nonlethal Damage by Choice"
     tags: [query]
@@ -142,6 +145,10 @@ cards:
     base: action-attack
     name: "Attack: Lethal Damage"
     effects:
+      - on: Lethal By Choice # the attack deals lethal damage (query-weapon-nonlethal answers 0)
+        type: base
+        magnitude: 1
+        for: self
       - on: Attack # -4, unless something lifts it (query-weapon-lethal-choice-penalized)
         type: penalty
         magnitude: -4
