@@ -23,6 +23,19 @@ cards:
       - on: Armor Check Penalty
         type: shield
         magnitude: -2
+      - on: Attack # bows, crossbows and two-handed melee weapons
+        type: penalty
+        magnitude: -1
+        for-query: query-contoured-shield-arm-attack
+  - id: query-contoured-shield-arm-attack # 1 for a bow, a crossbow or a melee weapon held in two hands
+    name: "Contoured Shield Arm Attack"
+    tags: [query]
+    steps:
+      - count-subject-tags: melee
+      - multiply-query: query-weapon-held-two-handed
+      - count-subject-tags: weapon-group/bows
+      - count-subject-tags: weapon-group/crossbows
+      - at-most: 1
 ---
 
 # Contoured Shield

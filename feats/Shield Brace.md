@@ -21,6 +21,31 @@ cards:
         query-params:
           id: shield-proficiency
         count: 1
+  - id: query-shield-brace-shield # 1 with Shield Brace and a proficient light, heavy or tower shield held
+    name: "Shield Brace Shield"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: [shield, held]
+      - at-most: 1
+      - multiply-query: query-shield-mastery-shield
+      - multiply-query: query-card-by-id
+        query-params:
+          id: shield-brace
+  - id: query-weapon-shield-brace # 1 for a two-handed pole arm or spear made for the wielder, braced on the shield
+    name: "Shield Brace"
+    tags: [query]
+    steps:
+      - count-subject-tags: [two-handed, weapon-group/pole-arms]
+      - count-subject-tags: [two-handed, weapon-group/spears]
+      - at-most: 1
+      - multiply-query: query-weapon-made-for-wielder
+      - multiply-query: query-shield-brace-shield
+  - id: query-weapon-shield-brace-penalty # the shield's armor check penalty on a braced attack
+    name: "Shield Brace Penalty"
+    tags: [query]
+    steps:
+      - add-query: query-shield-check-penalty
+      - multiply-query: query-weapon-shield-brace
 ---
 
 # Shield Brace
