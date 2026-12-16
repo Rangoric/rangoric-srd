@@ -18,7 +18,7 @@ cards:
   - id: machete
     name: "Machete"
     tags: [item, weapon, held, simple, one-handed, weapon-group/light-blades, weapon-group/thrown]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 20
     cost: 500
     decks:

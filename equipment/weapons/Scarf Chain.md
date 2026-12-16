@@ -18,7 +18,7 @@ cards:
   - id: scarf-chain
     name: "Scarf Chain"
     tags: [item, weapon, held, exotic, one-handed, melee, trip, disarm, weapon-group/flails]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 10
     cost: 1000
     die-count: 1

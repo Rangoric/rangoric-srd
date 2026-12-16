@@ -17,7 +17,7 @@ cards:
   - id: basket-hilted-backsword
     name: "Basket-Hilted Backsword"
     tags: [item, weapon, held, martial, one-handed, melee, weapon-group/heavy-blades]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 60
     cost: 2000
     decks:

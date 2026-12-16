@@ -18,7 +18,7 @@ cards:
     name: "Bloodaxe"
     tags: [item, weapon, held, exotic, two-handed, melee, weapon-group/axes]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 200
     cost: 5000
     die-count: 2
@@ -27,6 +27,12 @@ cards:
     damage-types: [slashing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-two-handed-damage
+    effects:
+      - on: Familiar
+        type: base
+        magnitude: 1
+        for: self
+        for-query: query-weapon-larger-two-handed
   - id: weapon-proficiency-bloodaxe
     name: "Weapon Proficiency (Bloodaxe)"
     tags: [proficiency, weapon-proficiency/exotic]

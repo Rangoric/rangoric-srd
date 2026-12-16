@@ -17,7 +17,7 @@ cards:
   - id: heavy-mace
     name: "Heavy Mace"
     tags: [item, weapon, held, simple, one-handed, melee, weapon-group/hammers]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 80
     cost: 1200
     die-count: 1

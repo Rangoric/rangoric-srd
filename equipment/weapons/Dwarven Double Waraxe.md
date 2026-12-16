@@ -19,7 +19,7 @@ cards:
   - id: dwarven-double-waraxe
     name: "Dwarven Double Waraxe"
     tags: [item, weapon, held, exotic, one-handed, melee, weapon-familiarity/dwarven, weapon-group/axes]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 120
     cost: 6000
     die-count: 1

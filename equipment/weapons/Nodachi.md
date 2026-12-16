@@ -19,7 +19,7 @@ cards:
     name: "Nodachi"
     tags: [item, weapon, held, martial, two-handed, melee, brace, weapon-group/heavy-blades, weapon-group/pole-arms]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 80
     cost: 6000
     decks:

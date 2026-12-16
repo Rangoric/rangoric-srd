@@ -17,7 +17,7 @@ cards:
   - id: iron-comb
     name: "Iron Comb"
     tags: [item, weapon, held, simple, light-weapon, melee, weapon-group/close]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 10
     cost: 200
     die-count: 1

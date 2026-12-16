@@ -18,7 +18,7 @@ cards:
   - id: kama
     name: "Kama"
     tags: [item, weapon, held, exotic, light-weapon, melee, trip, monk, weapon-group/light-blades, weapon-group/monk]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 20
     cost: 200
     die-count: 1

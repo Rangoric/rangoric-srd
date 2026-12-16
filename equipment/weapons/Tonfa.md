@@ -18,7 +18,7 @@ cards:
   - id: tonfa
     name: "Tonfa"
     tags: [item, weapon, held, martial, light-weapon, melee, blocking, monk, weapon-group/close, weapon-group/monk]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 10
     cost: 100
     die-count: 1

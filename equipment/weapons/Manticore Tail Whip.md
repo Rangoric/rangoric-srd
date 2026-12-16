@@ -19,7 +19,7 @@ cards:
   - id: manticore-tail-whip
     name: "Manticore Tail Whip"
     tags: [item, weapon, held, exotic, one-handed, melee, reach, disarm, trip, weapon-group/flails]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 20
     cost: 5000
     die-count: 1

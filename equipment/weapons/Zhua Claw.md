@@ -18,7 +18,7 @@ cards:
     name: "Zhua Claw"
     tags: [item, weapon, held, martial, two-handed, melee, weapon-group/pole-arms]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 70
     cost: 1500
     die-count: 1

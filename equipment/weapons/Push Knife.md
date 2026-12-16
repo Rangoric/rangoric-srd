@@ -17,7 +17,7 @@ cards:
   - id: push-knife
     name: "Push Knife"
     tags: [item, weapon, held, simple, light-weapon, melee, weapon-group/close]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 5
     cost: 100
     die-count: 1

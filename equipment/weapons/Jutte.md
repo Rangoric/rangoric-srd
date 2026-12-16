@@ -18,7 +18,7 @@ cards:
   - id: jutte
     name: "Jutte"
     tags: [item, weapon, held, martial, light-weapon, melee, disarm, monk, weapon-group/monk]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 10
     cost: 800
     die-count: 1

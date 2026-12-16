@@ -19,7 +19,7 @@ cards:
     name: "Rhomphaia"
     tags: [item, weapon, held, martial, two-handed, melee, reach, weapon-group/pole-arms]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 100
     cost: 1500
     decks:

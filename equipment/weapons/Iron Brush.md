@@ -17,7 +17,7 @@ cards:
   - id: iron-brush
     name: "Iron Brush"
     tags: [item, weapon, held, martial, light-weapon, weapon-group/close, weapon-group/thrown]
-    settable-values: [size]
+    settable-values: [size, uses]
     cost: 200
     decks:
       - id: attacks

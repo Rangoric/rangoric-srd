@@ -19,7 +19,7 @@ cards:
     name: "Balled Chain"
     tags: [item, weapon, held, exotic, two-handed, melee, finesse, double, trip, disarm, weapon-group/double, weapon-group/flails]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 180
     cost: 2000
     decks:

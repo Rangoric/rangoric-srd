@@ -17,7 +17,7 @@ cards:
   - id: fencing-saber
     name: "Fencing Saber"
     tags: [item, weapon, held, martial, light-weapon, melee, finesse, weapon-group/light-blades]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 30
     cost: 2000
     die-count: 1

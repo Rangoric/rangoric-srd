@@ -18,7 +18,7 @@ cards:
   - id: flindbar
     name: "Flindbar"
     tags: [item, weapon, held, exotic, one-handed, melee, trip, disarm, weapon-group/flails]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 60
     cost: 900
     die-count: 1

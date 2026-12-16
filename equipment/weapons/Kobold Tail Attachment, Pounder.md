@@ -17,7 +17,7 @@ cards:
   - id: kobold-tail-attachment-pounder
     name: "Kobold Tail Attachment, Pounder"
     tags: [item, weapon, held, exotic, light-weapon, melee, weapon-group/kobold-tail-attachments]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 40
     cost: 100
     die-count: 1

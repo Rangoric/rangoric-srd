@@ -16,7 +16,7 @@ cards:
   - id: kerambit
     name: "Kerambit"
     tags: [item, weapon, held, martial, light-weapon, melee, weapon-group/light-blades]
-    settable-values: [size]
+    settable-values: [size, uses]
     cost: 200
     die-count: 1
     die-sides: 3

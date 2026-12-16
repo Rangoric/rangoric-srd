@@ -19,7 +19,7 @@ cards:
     name: "Longspear"
     tags: [item, weapon, held, simple, two-handed, melee, reach, brace, weapon-group/spears]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 90
     cost: 500
     die-count: 1

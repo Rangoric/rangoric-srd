@@ -17,7 +17,7 @@ cards:
   - id: longsword
     name: "Longsword"
     tags: [item, weapon, held, martial, one-handed, melee, weapon-group/heavy-blades]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 40
     cost: 1500
     die-count: 1

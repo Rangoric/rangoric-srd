@@ -18,7 +18,7 @@ cards:
   - id: wakizashi
     name: "Wakizashi"
     tags: [item, weapon, held, exotic, light-weapon, melee, deadly, weapon-group/light-blades]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 20
     cost: 3500
     decks:

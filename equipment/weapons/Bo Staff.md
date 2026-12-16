@@ -19,7 +19,7 @@ cards:
     name: "Bo Staff"
     tags: [item, weapon, held, exotic, two-handed, melee, blocking, double, monk, weapon-group/double, weapon-group/monk]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 30
     cost: 100
     decks:

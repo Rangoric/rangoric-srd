@@ -20,7 +20,7 @@ cards:
   - id: training-whip
     name: "Training Whip"
     tags: [item, weapon, held, exotic, one-handed, melee, disarm, nonlethal, reach, trip, weapon-group/flails]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 20
     cost: 500
     die-count: 1

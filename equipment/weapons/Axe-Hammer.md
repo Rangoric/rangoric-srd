@@ -18,7 +18,7 @@ cards:
     name: "Axe-Hammer"
     tags: [item, weapon, held, exotic, two-handed, melee, weapon-group/axes, weapon-group/hammers]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 80
     cost: 5500
     decks:

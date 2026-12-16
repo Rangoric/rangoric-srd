@@ -18,7 +18,7 @@ cards:
   - id: shortspear
     name: "Shortspear"
     tags: [item, weapon, held, simple, one-handed, weapon-group/spears, weapon-group/thrown]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 30
     cost: 100
     decks:
