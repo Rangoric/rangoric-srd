@@ -33,6 +33,7 @@ cards:
         sum-of: [untyped]
       - add-query: query-cmd-bonuses
       - add-query: query-dodge-in-light-or-no-armor
+      - add-query: query-monk-ac-bonus
 ---
 
 # Combat Maneuvers
