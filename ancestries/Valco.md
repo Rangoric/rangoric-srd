@@ -40,9 +40,6 @@ cards:
         cards: [valco-strength, valco-constitution, valco-dexterity, valco-charisma, low-light-vision, valco-natural-armor, valco-hardy]
       - id: languages
         name: "Languages"
-        capacity:
-          - tag: language
-            value: unlimited
         cards: [language-common, language-valco]
   - id: valco-strength
     name: "Valco Strength +2"

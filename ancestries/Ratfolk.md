@@ -56,9 +56,6 @@ cards:
         cards: [ratfolk-dexterity, ratfolk-intelligence, ratfolk-strength, darkvision, ratfolk-swarming, ratfolk-tinker, ratfolk-rodent-empathy]
       - id: languages
         name: "Languages"
-        capacity:
-          - tag: language
-            value: unlimited
         cards: [language-common]
   - id: ratfolk-dexterity
     name: "Ratfolk Dexterity +2"

@@ -36,9 +36,6 @@ cards:
         cards: [picker-dexterity, picker-intelligence, picker-constitution, picker-wisdom, low-light-vision, picker-skilled, picker-detect-magic, picker-enhanced-memory]
       - id: languages
         name: "Languages"
-        capacity:
-          - tag: language
-            value: unlimited
         cards: [language-common, language-draconic]
   - id: picker-dexterity
     name: "Picker Dexterity +2"

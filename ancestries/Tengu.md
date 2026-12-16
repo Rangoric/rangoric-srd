@@ -24,9 +24,6 @@ cards:
         cards: [tengu-dexterity, tengu-wisdom, tengu-constitution, low-light-vision, tengu-swordtrained, tengu-natural-weapon, tengu-sneaky, tengu-gifted-linguist]
       - id: languages
         name: "Languages"
-        capacity:
-          - tag: language
-            value: unlimited
         cards: [language-common, language-tengu]
   - id: tengu-dexterity
     name: "Tengu Dexterity +2"

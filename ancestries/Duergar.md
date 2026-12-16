@@ -45,9 +45,6 @@ cards:
         cards: [duergar-constitution, duergar-wisdom, duergar-charisma, darkvision, light-sensitivity, duergar-duergar-immunities, dwarf-stability, slow-and-steady, duergar-stealthy, duergar-spell-like-abilities]
       - id: languages
         name: "Languages"
-        capacity:
-          - tag: language
-            value: unlimited
         cards: [language-common, language-dwarven, language-undercommon]
   - id: duergar-constitution
     name: "Duergar Constitution +2"

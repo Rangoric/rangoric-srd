@@ -31,9 +31,6 @@ cards:
         cards: [sprite-dexterity, sprite-charisma, sprite-strength, sprite-intelligence, sprite-fly-speed, low-light-vision, sprite-fey-blood, sprite-magic-item-affinity, sprite-spell-like-abilities, sprite-ageless, sprite-faerie-traits]
       - id: languages
         name: "Languages"
-        capacity:
-          - tag: language
-            value: unlimited
         cards: [language-common, language-fae, language-sylvan]
   - id: sprite-dexterity
     name: "Sprite Dexterity +2"

@@ -57,9 +57,6 @@ cards:
         cards: [tiefling-dexterity, tiefling-intelligence, tiefling-charisma, darkvision, tiefling-fiendish-resistance, tiefling-skilled, tiefling-spell-like-ability, tiefling-fiendish-sorcery]
       - id: languages
         name: "Languages"
-        capacity:
-          - tag: language
-            value: unlimited
         cards: [language-common]
       - id: tiefling-language
         name: "Abyssal or Infernal"

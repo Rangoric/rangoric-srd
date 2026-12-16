@@ -57,9 +57,6 @@ cards:
         cards: [svirfneblin-dexterity, svirfneblin-wisdom, svirfneblin-strength, svirfneblin-charisma, darkvision, low-light-vision, svirfneblin-defensive-training, svirfneblin-fortunate, svirfneblin-spell-resistance, svirfneblin-hatred, svirfneblin-weapon-familiarity, svirfneblin-skilled, dwarf-stonecunning, svirfneblin-svirfneblin-magic]
       - id: languages
         name: "Languages"
-        capacity:
-          - tag: language
-            value: unlimited
         cards: [language-gnome, language-undercommon]
   - id: svirfneblin-dexterity
     name: "Svirfneblin Dexterity +2"

@@ -45,9 +45,6 @@ cards:
         cards: [gnome-constitution, gnome-charisma, gnome-strength, low-light-vision, defensive-training, gnome-illusion-resistance, gnome-hatred, gnome-weapon-familiarity, gnome-keen-senses, gnome-obsessive, gnome-gnome-magic]
       - id: languages
         name: "Languages"
-        capacity:
-          - tag: language
-            value: unlimited
         cards: [language-common, language-gnome, language-sylvan]
   - id: gnome-constitution
     name: "Gnome Constitution +2"

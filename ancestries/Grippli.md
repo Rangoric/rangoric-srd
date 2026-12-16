@@ -44,9 +44,6 @@ cards:
         cards: [grippli-dexterity, grippli-wisdom, grippli-strength, darkvision, grippli-weapon-familiarity, grippli-climb-speed, grippli-swamp-stride, grippli-camouflage]
       - id: languages
         name: "Languages"
-        capacity:
-          - tag: language
-            value: unlimited
         cards: [language-common, language-grippli]
   - id: grippli-dexterity
     name: "Grippli Dexterity +2"
