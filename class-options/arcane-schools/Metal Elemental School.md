@@ -7,6 +7,43 @@ school-type: "elemental"
 tags: [option-type/arcane-school]
 status: draft
 pi-review: 2026-11-23
+cards:
+  - id: metal-elemental-school
+    name: "Metal Elemental School"
+    tags: [option-type/arcane-school]
+    effects:
+      - on: Wizard School Slots
+        type: base
+        magnitude: 1
+    decks:
+      - id: metal-elemental-school-powers
+        name: "School Powers"
+        cards: [metal-metal-magic, metal-iron-skin]
+      - id: metal-elemental-school-opposition
+        name: "Opposition School"
+        cards: [opposition-school-fire]
+      - id: metal-elemental-school-power-8
+        name: "School Power"
+        capacity:
+          - tag: arcane-school-power/shrapnel-burst
+            value: query-wizard-school-power-8
+      - id: metal-elemental-school-power-20
+        name: "School Power"
+        capacity:
+          - tag: arcane-school-power/metal-rending
+            value: query-wizard-school-power-20
+  - id: metal-metal-magic
+    name: "Metal Magic"
+    tags: [arcane-school-power]
+  - id: metal-metal-rending
+    name: "Metal Rending"
+    tags: [arcane-school-power, arcane-school-power/metal-rending]
+  - id: metal-iron-skin
+    name: "Iron Skin"
+    tags: [arcane-school-power]
+  - id: metal-shrapnel-burst
+    name: "Shrapnel Burst"
+    tags: [arcane-school-power, arcane-school-power/shrapnel-burst]
 ---
 
 # Metal Elemental School

@@ -7,6 +7,35 @@ school-type: "elemental"
 tags: [option-type/arcane-school]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: fire-elemental-school
+    name: "Fire Elemental School"
+    tags: [option-type/arcane-school]
+    effects:
+      - on: Wizard School Slots
+        type: base
+        magnitude: 1
+    decks:
+      - id: fire-elemental-school-powers
+        name: "School Powers"
+        cards: [fire-fire-supremacy, fire-fire-jet]
+      - id: fire-elemental-school-opposition
+        name: "Opposition School"
+        cards: [opposition-school-water]
+      - id: fire-elemental-school-power-8
+        name: "School Power"
+        capacity:
+          - tag: arcane-school-power/dancing-flame
+            value: query-wizard-school-power-8
+  - id: fire-fire-supremacy
+    name: "Fire Supremacy"
+    tags: [arcane-school-power]
+  - id: fire-fire-jet
+    name: "Fire Jet"
+    tags: [arcane-school-power]
+  - id: fire-dancing-flame
+    name: "Dancing Flame"
+    tags: [arcane-school-power, arcane-school-power/dancing-flame]
 ---
 
 # Fire Elemental School

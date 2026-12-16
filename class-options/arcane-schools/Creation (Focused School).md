@@ -7,6 +7,36 @@ school-type: "focused"
 tags: [option-type/arcane-school]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: creation-focused-school
+    name: "Creation (Focused School)"
+    tags: [option-type/arcane-school]
+    effects:
+      - on: Wizard School Slots
+        type: base
+        magnitude: 1
+    decks:
+      - id: creation-focused-school-powers
+        name: "School Powers"
+        cards: [conjuration-summoners-charm, creation-create-gear]
+      - id: creation-focused-school-opposition
+        name: "Opposition Schools"
+        capacity:
+          - tag: opposition-school
+            value: 2
+          - tag: opposition-school/element
+            value: 0
+      - id: creation-focused-school-power-8
+        name: "School Power"
+        capacity:
+          - tag: arcane-school-power/creators-will
+            value: query-wizard-school-power-8
+  - id: creation-create-gear
+    name: "Create Gear"
+    tags: [arcane-school-power]
+  - id: creation-creators-will
+    name: "Creator's Will"
+    tags: [arcane-school-power, arcane-school-power/creators-will]
 ---
 
 # Creation (Focused School)

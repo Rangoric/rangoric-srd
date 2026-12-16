@@ -3,6 +3,25 @@ srd-type: "rule"
 section: "Star Magic"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: star-magic-school
+    name: "Star Magic School"
+    tags: [option-type/arcane-school]
+    effects:
+      - on: Wizard School Slots
+        type: base
+        magnitude: 1
+    decks:
+      - id: star-magic-school-opposition
+        name: "Opposition Schools"
+        cards: [opposition-school-necromancy]
+      - id: star-magic-school-opposition-choice
+        name: "Opposition School"
+        capacity:
+          - tag: opposition-school
+            value: 1
+          - tag: opposition-school/element
+            value: 0
 ---
 
 # Star Magic

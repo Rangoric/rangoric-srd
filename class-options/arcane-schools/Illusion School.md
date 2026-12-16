@@ -7,6 +7,39 @@ school-type: "core"
 tags: [option-type/arcane-school]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: illusion-school
+    name: "Illusion School"
+    tags: [option-type/arcane-school]
+    effects:
+      - on: Wizard School Slots
+        type: base
+        magnitude: 1
+    decks:
+      - id: illusion-school-powers
+        name: "School Powers"
+        cards: [illusion-extended-illusions, illusion-blinding-ray]
+      - id: illusion-school-opposition
+        name: "Opposition Schools"
+        capacity:
+          - tag: opposition-school
+            value: 2
+          - tag: opposition-school/element
+            value: 0
+      - id: illusion-school-power-8
+        name: "School Power"
+        capacity:
+          - tag: arcane-school-power/invisibility-field
+            value: query-wizard-school-power-8
+  - id: illusion-extended-illusions
+    name: "Extended Illusions"
+    tags: [arcane-school-power]
+  - id: illusion-blinding-ray
+    name: "Blinding Ray"
+    tags: [arcane-school-power]
+  - id: illusion-invisibility-field
+    name: "Invisibility Field"
+    tags: [arcane-school-power, arcane-school-power/invisibility-field]
 ---
 
 # Illusion School

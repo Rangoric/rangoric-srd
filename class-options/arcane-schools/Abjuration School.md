@@ -7,6 +7,39 @@ school-type: "core"
 tags: [option-type/arcane-school]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: abjuration-school
+    name: "Abjuration School"
+    tags: [option-type/arcane-school]
+    effects:
+      - on: Wizard School Slots
+        type: base
+        magnitude: 1
+    decks:
+      - id: abjuration-school-powers
+        name: "School Powers"
+        cards: [abjuration-resistance, abjuration-protective-ward]
+      - id: abjuration-school-opposition
+        name: "Opposition Schools"
+        capacity:
+          - tag: opposition-school
+            value: 2
+          - tag: opposition-school/element
+            value: 0
+      - id: abjuration-school-power-6
+        name: "School Power"
+        capacity:
+          - tag: arcane-school-power/energy-absorption
+            value: query-wizard-school-power-6
+  - id: abjuration-resistance
+    name: "Resistance"
+    tags: [arcane-school-power]
+  - id: abjuration-protective-ward
+    name: "Protective Ward"
+    tags: [arcane-school-power]
+  - id: abjuration-energy-absorption
+    name: "Energy Absorption"
+    tags: [arcane-school-power, arcane-school-power/energy-absorption]
 ---
 
 # Abjuration School

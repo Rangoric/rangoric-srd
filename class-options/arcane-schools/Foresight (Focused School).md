@@ -7,6 +7,36 @@ school-type: "focused"
 tags: [option-type/arcane-school]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: foresight-focused-school
+    name: "Foresight (Focused School)"
+    tags: [option-type/arcane-school]
+    effects:
+      - on: Wizard School Slots
+        type: base
+        magnitude: 1
+    decks:
+      - id: foresight-focused-school-powers
+        name: "School Powers"
+        cards: [divination-forewarned, foresight-prescience]
+      - id: foresight-focused-school-opposition
+        name: "Opposition Schools"
+        capacity:
+          - tag: opposition-school
+            value: 2
+          - tag: opposition-school/element
+            value: 0
+      - id: foresight-focused-school-power-8
+        name: "School Power"
+        capacity:
+          - tag: arcane-school-power/foretell
+            value: query-wizard-school-power-8
+  - id: foresight-prescience
+    name: "Prescience"
+    tags: [arcane-school-power]
+  - id: foresight-foretell
+    name: "Foretell"
+    tags: [arcane-school-power, arcane-school-power/foretell]
 ---
 
 # Foresight (Focused School)

@@ -7,6 +7,36 @@ school-type: "focused"
 tags: [option-type/arcane-school]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: enhancement-focused-school
+    name: "Enhancement (Focused School)"
+    tags: [option-type/arcane-school]
+    effects:
+      - on: Wizard School Slots
+        type: base
+        magnitude: 1
+    decks:
+      - id: enhancement-focused-school-powers
+        name: "School Powers"
+        cards: [transmutation-physical-enhancement, enhancement-augment]
+      - id: enhancement-focused-school-opposition
+        name: "Opposition Schools"
+        capacity:
+          - tag: opposition-school
+            value: 2
+          - tag: opposition-school/element
+            value: 0
+      - id: enhancement-focused-school-power-8
+        name: "School Power"
+        capacity:
+          - tag: arcane-school-power/perfection-of-self
+            value: query-wizard-school-power-8
+  - id: enhancement-augment
+    name: "Augment"
+    tags: [arcane-school-power]
+  - id: enhancement-perfection-of-self
+    name: "Perfection of Self"
+    tags: [arcane-school-power, arcane-school-power/perfection-of-self]
 ---
 
 # Enhancement (Focused School)

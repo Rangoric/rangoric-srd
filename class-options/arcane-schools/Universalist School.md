@@ -7,6 +7,25 @@ school-type: "universalist"
 tags: [option-type/arcane-school]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: universalist-school
+    name: "Universalist School"
+    tags: [option-type/arcane-school]
+    decks:
+      - id: universalist-school-powers
+        name: "School Powers"
+        cards: [universalist-hand-of-the-apprentice]
+      - id: universalist-school-power-8
+        name: "School Power"
+        capacity:
+          - tag: arcane-school-power/metamagic-mastery
+            value: query-wizard-school-power-8
+  - id: universalist-hand-of-the-apprentice
+    name: "Hand of the Apprentice"
+    tags: [arcane-school-power]
+  - id: universalist-metamagic-mastery
+    name: "Metamagic Mastery"
+    tags: [arcane-school-power, arcane-school-power/metamagic-mastery]
 ---
 
 # Universalist School

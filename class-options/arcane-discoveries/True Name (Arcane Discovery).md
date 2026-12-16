@@ -7,6 +7,13 @@ level: 11
 tags: [option-type/arcane-discovery]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: arcane-discovery-true-name
+    name: "True Name"
+    tags: [option-type/arcane-discovery, wizard-bonus, feat]
+    prerequisites:
+      - query: query-wizard-level
+        minimum: 11
 ---
 
 # True Name

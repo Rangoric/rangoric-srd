@@ -7,6 +7,13 @@ level: 1
 tags: [option-type/arcane-discovery]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: arcane-discovery-split-slot
+    name: "Split Slot"
+    tags: [option-type/arcane-discovery, wizard-bonus, feat]
+    prerequisites:
+      - query: query-wizard-level
+        minimum: 1
 ---
 
 # Split Slot

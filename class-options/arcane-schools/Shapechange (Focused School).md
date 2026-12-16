@@ -7,6 +7,33 @@ school-type: "focused"
 tags: [option-type/arcane-school]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: shapechange-focused-school
+    name: "Shapechange (Focused School)"
+    tags: [option-type/arcane-school]
+    effects:
+      - on: Wizard School Slots
+        type: base
+        magnitude: 1
+    decks:
+      - id: shapechange-focused-school-powers
+        name: "School Powers"
+        cards: [transmutation-physical-enhancement, shapechange-battleshaping]
+      - id: shapechange-focused-school-opposition
+        name: "Opposition Schools"
+        capacity:
+          - tag: opposition-school
+            value: 2
+          - tag: opposition-school/element
+            value: 0
+      - id: shapechange-focused-school-power-8
+        name: "School Power"
+        capacity:
+          - tag: arcane-school-power/change-shape
+            value: query-wizard-school-power-8
+  - id: shapechange-battleshaping
+    name: "Battleshaping"
+    tags: [arcane-school-power]
 ---
 
 # Shapechange (Focused School)

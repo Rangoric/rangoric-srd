@@ -16,6 +16,24 @@ decks:
     capacity:
       - tag: spellcasting/wizard
         value: 1
+  - id: wizard-features
+    name: "Class Features"
+    cards: [hit-die-d6, bab-weak, fortitude-poor, reflex-poor, will-good, skill-points-2, wizard-level-point]
+  - id: arcane-bond
+    name: "Arcane Bond"
+    capacity:
+      - tag: arcane-bond
+        value: 1
+  - id: wizard-arcane-school
+    name: "Arcane School"
+    capacity:
+      - tag: option-type/arcane-school
+        value: 1
+  - id: wizard-bonus-feat
+    name: "Wizard Bonus Feat"
+    capacity:
+      - tag: wizard-bonus
+        value: 1
 cards:
   - id: wizard-bonus-languages
     name: "Bonus Languages"
@@ -360,6 +378,505 @@ cards:
       - on: Wizard Spells per Day (9th)
         type: base
         magnitude: 4
+  - id: wizard-level-0
+    name: "Wizard"
+    tags: [class-level, class-level/wizard, level-slot, abstract, unique]
+    decks: [wizard-features, wizard-spellcasting-level]
+  - id: wizard-level-1
+    base: wizard-level-0
+    name: "Wizard 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: wizard-features
+        cards: [will-good-bonus, wizard-bonus-languages, wizard-cantrips, wizard-scribe-scroll, wizard-spellbooks]
+      - id: wizard-class-skills
+        name: "Class Skills"
+        cards: [class-skill-acrobatics, class-skill-alchemy, class-skill-engineering, class-skill-knowledge-all, class-skill-mysticism]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [weapon-proficiency-club, weapon-proficiency-dagger, weapon-proficiency-heavy-crossbow, weapon-proficiency-light-crossbow, weapon-proficiency-quarterstaff]
+      - arcane-bond
+      - wizard-arcane-school
+  - id: wizard-level-2
+    base: wizard-level-0
+    name: "Wizard 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        maximum: 1
+        as-of: levels
+  - id: wizard-level-3
+    base: wizard-level-0
+    name: "Wizard 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        maximum: 2
+        as-of: levels
+  - id: wizard-level-4
+    base: wizard-level-0
+    name: "Wizard 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        minimum: 3
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        maximum: 3
+        as-of: levels
+  - id: wizard-level-5
+    base: wizard-level-0
+    name: "Wizard 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        minimum: 4
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        maximum: 4
+        as-of: levels
+    decks:
+      - wizard-bonus-feat
+  - id: wizard-level-6
+    base: wizard-level-0
+    name: "Wizard 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        minimum: 5
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        maximum: 5
+        as-of: levels
+  - id: wizard-level-7
+    base: wizard-level-0
+    name: "Wizard 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        minimum: 6
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        maximum: 6
+        as-of: levels
+  - id: wizard-level-8
+    base: wizard-level-0
+    name: "Wizard 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        minimum: 7
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        maximum: 7
+        as-of: levels
+  - id: wizard-level-9
+    base: wizard-level-0
+    name: "Wizard 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        minimum: 8
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        maximum: 8
+        as-of: levels
+  - id: wizard-level-10
+    base: wizard-level-0
+    name: "Wizard 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        minimum: 9
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        maximum: 9
+        as-of: levels
+    decks:
+      - wizard-bonus-feat
+  - id: wizard-level-11
+    base: wizard-level-0
+    name: "Wizard 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        minimum: 10
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        maximum: 10
+        as-of: levels
+  - id: wizard-level-12
+    base: wizard-level-0
+    name: "Wizard 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        minimum: 11
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        maximum: 11
+        as-of: levels
+  - id: wizard-level-13
+    base: wizard-level-0
+    name: "Wizard 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        minimum: 12
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        maximum: 12
+        as-of: levels
+  - id: wizard-level-14
+    base: wizard-level-0
+    name: "Wizard 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        minimum: 13
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        maximum: 13
+        as-of: levels
+  - id: wizard-level-15
+    base: wizard-level-0
+    name: "Wizard 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        minimum: 14
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        maximum: 14
+        as-of: levels
+    decks:
+      - wizard-bonus-feat
+  - id: wizard-level-16
+    base: wizard-level-0
+    name: "Wizard 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        minimum: 15
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        maximum: 15
+        as-of: levels
+  - id: wizard-level-17
+    base: wizard-level-0
+    name: "Wizard 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        minimum: 16
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        maximum: 16
+        as-of: levels
+  - id: wizard-level-18
+    base: wizard-level-0
+    name: "Wizard 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        minimum: 17
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        maximum: 17
+        as-of: levels
+  - id: wizard-level-19
+    base: wizard-level-0
+    name: "Wizard 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        minimum: 18
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        maximum: 18
+        as-of: levels
+  - id: wizard-level-20
+    base: wizard-level-0
+    name: "Wizard 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        minimum: 19
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        maximum: 19
+        as-of: levels
+    decks:
+      - wizard-bonus-feat
+  - id: wizard-level-point
+    name: "Wizard Level +1"
+    on: Wizard Level
+    type: levels
+    magnitude: 1
+  - id: query-wizard-level
+    name: "Wizard Level"
+    tags: [query]
+    steps:
+      - add-value: Wizard Level
+        sum-of: [levels]
+  - id: wizard-cantrips
+    name: "Cantrips"
+  - id: wizard-scribe-scroll
+    name: "Scribe Scroll (Wizard)"
+  - id: wizard-spellbooks
+    name: "Spellbooks"
+  - id: arcane-bond-familiar
+    name: "Arcane Bond (Familiar)"
+    tags: [arcane-bond]
+  - id: arcane-bond-object
+    name: "Arcane Bond (Bonded Object)"
+    tags: [arcane-bond]
+  - id: opposition-school-abjuration
+    name: "Opposition School (Abjuration)"
+    tags: [opposition-school, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: abjuration-school
+        maximum: 0
+      - query: query-card-by-id
+        query-params:
+          id: banishment-focused-school
+        maximum: 0
+      - query: query-card-by-id
+        query-params:
+          id: counterspell-focused-school
+        maximum: 0
+  - id: opposition-school-conjuration
+    name: "Opposition School (Conjuration)"
+    tags: [opposition-school, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: conjuration-school
+        maximum: 0
+      - query: query-card-by-id
+        query-params:
+          id: creation-focused-school
+        maximum: 0
+      - query: query-card-by-id
+        query-params:
+          id: teleportation-focused-school
+        maximum: 0
+  - id: opposition-school-divination
+    name: "Opposition School (Divination)"
+    tags: [opposition-school, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: divination-school
+        maximum: 0
+      - query: query-card-by-id
+        query-params:
+          id: foresight-focused-school
+        maximum: 0
+      - query: query-card-by-id
+        query-params:
+          id: scryer-focused-school
+        maximum: 0
+  - id: opposition-school-enchantment
+    name: "Opposition School (Enchantment)"
+    tags: [opposition-school, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: enchantment-school
+        maximum: 0
+      - query: query-card-by-id
+        query-params:
+          id: controller-focused-school
+        maximum: 0
+      - query: query-card-by-id
+        query-params:
+          id: manipulator-focused-school
+        maximum: 0
+  - id: opposition-school-evocation
+    name: "Opposition School (Evocation)"
+    tags: [opposition-school, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: evocation-school
+        maximum: 0
+      - query: query-card-by-id
+        query-params:
+          id: admixture-focused-school
+        maximum: 0
+      - query: query-card-by-id
+        query-params:
+          id: generation-focused-school
+        maximum: 0
+  - id: opposition-school-illusion
+    name: "Opposition School (Illusion)"
+    tags: [opposition-school, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: illusion-school
+        maximum: 0
+      - query: query-card-by-id
+        query-params:
+          id: phantasm-focused-school
+        maximum: 0
+      - query: query-card-by-id
+        query-params:
+          id: shadow-focused-school
+        maximum: 0
+  - id: opposition-school-necromancy
+    name: "Opposition School (Necromancy)"
+    tags: [opposition-school, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: necromancy-school
+        maximum: 0
+      - query: query-card-by-id
+        query-params:
+          id: life-focused-school
+        maximum: 0
+      - query: query-card-by-id
+        query-params:
+          id: undead-focused-school
+        maximum: 0
+  - id: opposition-school-transmutation
+    name: "Opposition School (Transmutation)"
+    tags: [opposition-school, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: transmutation-school
+        maximum: 0
+      - query: query-card-by-id
+        query-params:
+          id: enhancement-focused-school
+        maximum: 0
+      - query: query-card-by-id
+        query-params:
+          id: shapechange-focused-school
+        maximum: 0
+  - id: opposition-school-air
+    name: "Opposition School (Air)"
+    tags: [opposition-school, opposition-school/element, unique]
+  - id: opposition-school-earth
+    name: "Opposition School (Earth)"
+    tags: [opposition-school, opposition-school/element, unique]
+  - id: opposition-school-fire
+    name: "Opposition School (Fire)"
+    tags: [opposition-school, opposition-school/element, unique]
+  - id: opposition-school-water
+    name: "Opposition School (Water)"
+    tags: [opposition-school, opposition-school/element, unique]
+  - id: opposition-school-metal
+    name: "Opposition School (Metal)"
+    tags: [opposition-school, opposition-school/element, unique]
+  - id: query-wizard-school-slots
+    name: "Wizard School Slots"
+    tags: [query]
+    params: [spell-level]
+    steps:
+      - add-value: Wizard School Slots
+        best-of: [base]
+      - multiply-query: query-bonus-spells-apply
+        query-params:
+          highest-spell-level: Wizard Highest Spell Level
+          spell-level: $spell-level
+  - id: query-wizard-school-power-6
+    name: "School Power from 6th Level"
+    tags: [query]
+    steps:
+      - add-query: query-wizard-level
+      - subtract: 5
+      - at-least: 0
+      - at-most: 1
+  - id: query-wizard-school-power-8
+    name: "School Power from 8th Level"
+    tags: [query]
+    steps:
+      - add-query: query-wizard-level
+      - subtract: 7
+      - at-least: 0
+      - at-most: 1
+  - id: query-wizard-school-power-20
+    name: "School Power from 20th Level"
+    tags: [query]
+    steps:
+      - add-query: query-wizard-level
+      - subtract: 19
+      - at-least: 0
+      - at-most: 1
 ---
 
 ## Character Classes

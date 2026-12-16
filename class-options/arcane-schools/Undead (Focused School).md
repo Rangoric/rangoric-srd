@@ -7,6 +7,33 @@ school-type: "focused"
 tags: [option-type/arcane-school]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: undead-focused-school
+    name: "Undead (Focused School)"
+    tags: [option-type/arcane-school]
+    effects:
+      - on: Wizard School Slots
+        type: base
+        magnitude: 1
+    decks:
+      - id: undead-focused-school-powers
+        name: "School Powers"
+        cards: [necromancy-power-over-undead, undead-bolster]
+      - id: undead-focused-school-opposition
+        name: "Opposition Schools"
+        capacity:
+          - tag: opposition-school
+            value: 2
+          - tag: opposition-school/element
+            value: 0
+      - id: undead-focused-school-power-8
+        name: "School Power"
+        capacity:
+          - tag: arcane-school-power/life-sight
+            value: query-wizard-school-power-8
+  - id: undead-bolster
+    name: "Bolster"
+    tags: [arcane-school-power]
 ---
 
 # Undead (Focused School)

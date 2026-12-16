@@ -7,6 +7,36 @@ school-type: "focused"
 tags: [option-type/arcane-school]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: controller-focused-school
+    name: "Controller (Focused School)"
+    tags: [option-type/arcane-school]
+    effects:
+      - on: Wizard School Slots
+        type: base
+        magnitude: 1
+    decks:
+      - id: controller-focused-school-powers
+        name: "School Powers"
+        cards: [enchantment-dazing-touch, controller-force-of-will]
+      - id: controller-focused-school-opposition
+        name: "Opposition Schools"
+        capacity:
+          - tag: opposition-school
+            value: 2
+          - tag: opposition-school/element
+            value: 0
+      - id: controller-focused-school-power-8
+        name: "School Power"
+        capacity:
+          - tag: arcane-school-power/irresistible-demand
+            value: query-wizard-school-power-8
+  - id: controller-force-of-will
+    name: "Force of Will"
+    tags: [arcane-school-power]
+  - id: controller-irresistible-demand
+    name: "Irresistible Demand"
+    tags: [arcane-school-power, arcane-school-power/irresistible-demand]
 ---
 
 # Controller (Focused School)
