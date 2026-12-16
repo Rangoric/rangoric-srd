@@ -546,6 +546,10 @@ cards:
         for-tags: [melee]
   - id: rogue-evasion
     name: "Evasion"
+    on: Evasion
+    type: base
+    magnitude: 1
+    conditional-when-query: query-light-or-no-armor
   - id: rogue-debilitating-injury
     name: "Debilitating Injury"
   - id: rogue-uncanny-dodge

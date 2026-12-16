@@ -7,9 +7,16 @@ aura: "Moderate transmutation"
 caster-level: 7
 prerequisites: "Forge Ring, jump"
 price: "25,000 gp"
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 tags: [item, ring]
+cards:
+  - id: ring-of-evasion
+    name: "Ring of Evasion"
+    tags: [item, magic-item, ring]
+    on: Evasion
+    type: base
+    magnitude: 1
 ---
 
 # Ring of Evasion
