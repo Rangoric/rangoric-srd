@@ -6,6 +6,20 @@ class: ["Ranger", "Slayer"]
 tags: [option-type/combat-style]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: thrown-weapon-combat-style
+    name: "Thrown Weapon Combat Style"
+    tags: [option-type/combat-style]
+    decks:
+      - id: thrown-weapon-combat-style-feats
+        name: "Combat Style Feats"
+        capacity:
+          - tag: combat-style/thrown-weapon
+            value: query-ranger-combat-style-feats
+          - tag: combat-style-level/thrown-weapon-6
+            value: query-ranger-combat-style-feats-from-6
+          - tag: combat-style-level/thrown-weapon-10
+            value: query-ranger-combat-style-feats-from-10
 ---
 
 # Thrown Weapon Combat Style

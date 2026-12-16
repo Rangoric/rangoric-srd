@@ -6,6 +6,20 @@ class: ["Ranger", "Slayer"]
 tags: [option-type/combat-style]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: weapon-and-shield-combat-style
+    name: "Weapon and Shield Combat Style"
+    tags: [option-type/combat-style]
+    decks:
+      - id: weapon-and-shield-combat-style-feats
+        name: "Combat Style Feats"
+        capacity:
+          - tag: combat-style/weapon-and-shield
+            value: query-ranger-combat-style-feats
+          - tag: combat-style-level/weapon-and-shield-6
+            value: query-ranger-combat-style-feats-from-6
+          - tag: combat-style-level/weapon-and-shield-10
+            value: query-ranger-combat-style-feats-from-10
 ---
 
 # Weapon and Shield Combat Style

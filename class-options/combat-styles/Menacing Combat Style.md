@@ -6,6 +6,20 @@ class: ["Ranger", "Slayer"]
 tags: [option-type/combat-style]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: menacing-combat-style
+    name: "Menacing Combat Style"
+    tags: [option-type/combat-style]
+    decks:
+      - id: menacing-combat-style-feats
+        name: "Combat Style Feats"
+        capacity:
+          - tag: combat-style/menacing
+            value: query-ranger-combat-style-feats
+          - tag: combat-style-level/menacing-6
+            value: query-ranger-combat-style-feats-from-6
+          - tag: combat-style-level/menacing-10
+            value: query-ranger-combat-style-feats-from-10
 ---
 
 # Menacing Combat Style

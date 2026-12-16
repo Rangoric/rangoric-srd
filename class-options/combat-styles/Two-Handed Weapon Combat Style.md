@@ -6,6 +6,20 @@ class: ["Ranger", "Slayer"]
 tags: [option-type/combat-style]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: two-handed-weapon-combat-style
+    name: "Two-Handed Weapon Combat Style"
+    tags: [option-type/combat-style]
+    decks:
+      - id: two-handed-weapon-combat-style-feats
+        name: "Combat Style Feats"
+        capacity:
+          - tag: combat-style/two-handed-weapon
+            value: query-ranger-combat-style-feats
+          - tag: combat-style-level/two-handed-weapon-6
+            value: query-ranger-combat-style-feats-from-6
+          - tag: combat-style-level/two-handed-weapon-10
+            value: query-ranger-combat-style-feats-from-10
 ---
 
 # Two-Handed Weapon Combat Style

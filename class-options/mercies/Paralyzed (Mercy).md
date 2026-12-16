@@ -7,6 +7,10 @@ level: 12
 tags: [option-type/mercy]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: mercy-paralyzed
+    name: "Paralyzed"
+    tags: [option-type/mercy, mercy-level/12, unique]
 ---
 
 # Paralyzed

@@ -6,6 +6,20 @@ class: ["Ranger", "Slayer"]
 tags: [option-type/combat-style]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: crossbow-combat-style
+    name: "Crossbow Combat Style"
+    tags: [option-type/combat-style]
+    decks:
+      - id: crossbow-combat-style-feats
+        name: "Combat Style Feats"
+        capacity:
+          - tag: combat-style/crossbow
+            value: query-ranger-combat-style-feats
+          - tag: combat-style-level/crossbow-6
+            value: query-ranger-combat-style-feats-from-6
+          - tag: combat-style-level/crossbow-10
+            value: query-ranger-combat-style-feats-from-10
 ---
 
 # Crossbow Combat Style

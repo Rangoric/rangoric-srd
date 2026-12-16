@@ -8,7 +8,7 @@ tags: [fighter-bonus]
 cards:
   - id: greater-shield-focus
     name: "Greater Shield Focus"
-    tags: [feat, fighter-bonus, unique]
+    tags: [combat-style-level/weapon-and-shield-10, combat-style-level/weapon-and-shield-6, combat-style/weapon-and-shield, feat, fighter-bonus, unique]
     prerequisites:
       - query: query-card-by-id # Shield Focus itself: not a shield mastery feat, so armor training doesn't stand in
         query-params:
