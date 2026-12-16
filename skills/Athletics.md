@@ -44,6 +44,100 @@ cards:
       - add-query: query-skill-athletics-class-bonus
       - add-query: query-armor-check-penalty
       - add-query: query-armor-check-penalty
+  - id: query-skill-athletics-climb
+    name: "Athletics to climb"
+    tags: [query]
+    steps:
+      - add-value: [Athletics, Athletics to climb]
+        best-of: [competence, enhancement, insight, skill-focus, trait]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-strength-modifier
+      - add-query: query-skill-athletics-class-bonus
+      - add-query: query-athletics-climb-jump-armor-check-penalty
+  - id: query-skill-athletics-jump
+    name: "Athletics to jump"
+    tags: [query]
+    steps:
+      - add-value: [Athletics, Athletics to jump]
+        best-of: [competence, enhancement, insight, skill-focus, trait]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-strength-modifier
+      - add-query: query-skill-athletics-class-bonus
+      - add-query: query-athletics-climb-jump-armor-check-penalty
+      - add-query: query-athletics-jump-speed-modifier
+  - id: query-skill-athletics-jump-running-start
+    name: "Athletics to jump after a running start"
+    tags: [query]
+    steps:
+      - add-value: [Athletics, Athletics to jump, Athletics to jump after a running start]
+        best-of: [competence, enhancement, insight, skill-focus, trait]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-strength-modifier
+      - add-query: query-skill-athletics-class-bonus
+      - add-query: query-athletics-climb-jump-armor-check-penalty
+      - add-query: query-athletics-jump-speed-modifier
+  - id: query-skill-athletics-swim
+    name: "Athletics to swim"
+    tags: [query]
+    steps:
+      - add-value: [Athletics, Athletics to swim]
+        best-of: [competence, enhancement, insight, skill-focus, trait]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-strength-modifier
+      - add-query: query-skill-athletics-class-bonus
+      - add-query: query-athletics-swim-armor-check-penalty
+  - id: query-athletics-climb-jump-armor-check-penalty
+    name: "Athletics Armor Check Penalty to Climb or Jump"
+    tags: [query]
+    steps:
+      - add-query: query-body-armor-check-penalty
+      - multiply: 2
+      - multiply-query: query-armor-keeps-climb-jump-penalty
+      - add-query: query-armor-climb-jump-penalty
+      - add-query: query-shield-check-penalty
+      - add-query: query-shield-check-penalty
+  - id: query-athletics-swim-armor-check-penalty
+    name: "Athletics Armor Check Penalty to Swim"
+    tags: [query]
+    steps:
+      - add-query: query-body-armor-check-penalty
+      - multiply: 2
+      - multiply-query: query-armor-keeps-swim-penalty
+      - add-query: query-shield-check-penalty
+      - add-query: query-shield-check-penalty
+  - id: query-athletics-jump-speed-tens-over
+    name: "Speed Over 30 ft. (Tens)"
+    tags: [query]
+    steps:
+      - add-query: query-speed
+      - subtract: 30
+      - at-least: 0
+      - divide: 10
+  - id: query-athletics-jump-speed-tens-under
+    name: "Speed Under 30 ft. (Tens)"
+    tags: [query]
+    steps:
+      - add: 30
+      - subtract-query: query-speed
+      - at-least: 0
+      - divide: 10
+  - id: query-athletics-jump-speed-modifier
+    name: "Jump Speed Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-athletics-jump-speed-tens-over
+      - multiply: 2
+      - subtract-query: query-athletics-jump-speed-tens-under
+      - subtract-query: query-athletics-jump-speed-tens-under
+      - subtract-query: query-athletics-jump-speed-tens-under
+      - multiply: 2
+  - id: query-athletics-always-running-start
+    name: "Always Running Start"
+    tags: [query]
+    steps:
+      - add-value: Always Running Start
+        best-of: [base]
+      - at-most: 1
   - id: class-skill-athletics
     name: "Class Skill: Athletics"
     tags: [class-skill]

@@ -9,6 +9,9 @@ cards:
   - id: trait-sea-souled
     name: "Sea-Souled"
     tags: [trait, trait-type/regional]
+    on: Athletics to swim
+    type: trait
+    magnitude: 1
 ---
 
 # Sea-Souled

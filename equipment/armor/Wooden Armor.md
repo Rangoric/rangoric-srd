@@ -31,6 +31,9 @@ cards:
       - on: Armor Check Penalty
         type: armor
         magnitude: -1
+      - on: Armor Replaces Swim Penalty
+        type: base
+        magnitude: 1
 ---
 
 # Wooden Armor

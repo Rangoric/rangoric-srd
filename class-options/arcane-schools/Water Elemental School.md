@@ -30,6 +30,32 @@ cards:
   - id: water-water-supremacy
     name: "Water Supremacy"
     tags: [arcane-school-power]
+    effects:
+      - on: Athletics to swim
+        type: enhancement
+        magnitude: 2
+        conditional-when-query: query-wizard-level
+        conditional-minimum: 1
+      - on: Athletics to swim
+        type: enhancement
+        magnitude: 3
+        conditional-when-query: query-wizard-level
+        conditional-minimum: 5
+      - on: Athletics to swim
+        type: enhancement
+        magnitude: 4
+        conditional-when-query: query-wizard-level
+        conditional-minimum: 10
+      - on: Athletics to swim
+        type: enhancement
+        magnitude: 5
+        conditional-when-query: query-wizard-level
+        conditional-minimum: 15
+      - on: Athletics to swim
+        type: enhancement
+        magnitude: 6
+        conditional-when-query: query-wizard-level
+        conditional-minimum: 20
   - id: water-cold-blast
     name: "Cold Blast"
     tags: [arcane-school-power]
