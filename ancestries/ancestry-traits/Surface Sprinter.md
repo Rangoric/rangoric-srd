@@ -5,6 +5,22 @@ ancestry: "[[rangoric-srd/ancestries/Ratfolk|Ratfolk]]"
 replaces: "darkvision and the base speed of 20 feet"
 status: draft
 pi-review: 2026-11-23
+cards:
+  - id: ratfolk-surface-sprinter
+    name: "Surface Sprinter"
+    tags: [ancestry-slot/ratfolk-base-speed, ancestry-slot/darkvision]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: ratfolk
+        minimum: 1
+    on: Speed
+    type: base
+    magnitude: 30
+    decks:
+      - id: ratfolk-surface-sprinter-low-light-vision
+        name: "Low-Light Vision"
+        cards: [low-light-vision]
 ---
 
 # Surface Sprinter

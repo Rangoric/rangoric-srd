@@ -12,9 +12,6 @@ cards:
     creature-type: humanoid
     creature-subtype: goblinoid
     effects:
-      - on: Speed
-        type: base
-        magnitude: 30
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -39,6 +36,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/hobgoblin-base-speed
+            value: 1
           - tag: ancestry-slot/hobgoblin-dexterity
             value: 1
           - tag: ancestry-slot/hobgoblin-constitution
@@ -47,10 +46,15 @@ cards:
             value: 1
           - tag: ancestry-slot/hobgoblin-sneaky
             value: 1
-        cards: [hobgoblin-dexterity, hobgoblin-constitution, darkvision, hobgoblin-sneaky]
-      - id: languages
-        name: "Languages"
-        cards: [language-common, language-goblin]
+          - tag: ancestry-slot/hobgoblin-languages
+            value: 1
+        cards: [hobgoblin-base-speed, hobgoblin-dexterity, hobgoblin-constitution, darkvision, hobgoblin-sneaky, hobgoblin-languages]
+  - id: hobgoblin-base-speed
+    name: "Base Speed 30 ft."
+    tags: [ancestry-slot/hobgoblin-base-speed]
+    on: Speed
+    type: base
+    magnitude: 30
   - id: hobgoblin-dexterity
     name: "Hobgoblin Dexterity +2"
     tags: [ancestry-slot/hobgoblin-dexterity]
@@ -69,6 +73,13 @@ cards:
     on: Stealth
     type: ancestry
     magnitude: 4
+  - id: hobgoblin-languages
+    name: "Languages"
+    tags: [ancestry-slot/hobgoblin-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-goblin]
 ---
 
 ## Hobgoblins

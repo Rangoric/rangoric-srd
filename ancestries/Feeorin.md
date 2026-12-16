@@ -10,9 +10,6 @@ cards:
     size: medium
     creature-type: fey
     effects:
-      - on: Speed
-        type: base
-        magnitude: 30
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -29,6 +26,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/feeorin-base-speed
+            value: 1
           - tag: ancestry-slot/feeorin-intelligence
             value: 1
           - tag: ancestry-slot/feeorin-charisma
@@ -47,10 +46,9 @@ cards:
             value: 1
           - tag: ancestry-slot/feeorin-faerie-traits
             value: 1
-        cards: [feeorin-intelligence, feeorin-charisma, feeorin-strength, low-light-vision, feeorin-fey-blood, feeorin-weapon-familiarity, feeorin-spell-like-abilities, feeorin-ageless, feeorin-faerie-traits]
-      - id: languages
-        name: "Languages"
-        cards: [language-common, language-fae, language-sylvan]
+          - tag: ancestry-slot/feeorin-languages
+            value: 1
+        cards: [feeorin-base-speed, feeorin-intelligence, feeorin-charisma, feeorin-strength, low-light-vision, feeorin-fey-blood, feeorin-weapon-familiarity, feeorin-spell-like-abilities, feeorin-ageless, feeorin-faerie-traits, feeorin-languages]
       - id: feeorin-weapon-familiarity
         name: "Weapon Familiarity"
         capacity:
@@ -58,6 +56,12 @@ cards:
             value: 1
           - tag: ancestry-choice/feeorin-bow
             value: 1
+  - id: feeorin-base-speed
+    name: "Base Speed 30 ft."
+    tags: [ancestry-slot/feeorin-base-speed]
+    on: Speed
+    type: base
+    magnitude: 30
   - id: feeorin-intelligence
     name: "Feeorin Intelligence +2"
     tags: [ancestry-slot/feeorin-intelligence]
@@ -133,6 +137,13 @@ cards:
   - id: feeorin-faerie-traits
     name: "Faerie Traits"
     tags: [ancestry-slot/feeorin-faerie-traits]
+  - id: feeorin-languages
+    name: "Languages"
+    tags: [ancestry-slot/feeorin-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-fae, language-sylvan]
 ---
 
 ## Feeorin

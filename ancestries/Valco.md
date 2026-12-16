@@ -11,9 +11,6 @@ cards:
     creature-type: humanoid
     creature-subtype: caprine
     effects:
-      - on: Speed
-        type: base
-        magnitude: 30
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -38,6 +35,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/valco-base-speed
+            value: 1
           - tag: ancestry-slot/valco-strength
             value: 1
           - tag: ancestry-slot/valco-constitution
@@ -52,10 +51,15 @@ cards:
             value: 1
           - tag: ancestry-slot/valco-hardy
             value: 1
-        cards: [valco-strength, valco-constitution, valco-dexterity, valco-charisma, low-light-vision, valco-natural-armor, valco-hardy]
-      - id: languages
-        name: "Languages"
-        cards: [language-common, language-valco]
+          - tag: ancestry-slot/valco-languages
+            value: 1
+        cards: [valco-base-speed, valco-strength, valco-constitution, valco-dexterity, valco-charisma, low-light-vision, valco-natural-armor, valco-hardy, valco-languages]
+  - id: valco-base-speed
+    name: "Base Speed 30 ft."
+    tags: [ancestry-slot/valco-base-speed]
+    on: Speed
+    type: base
+    magnitude: 30
   - id: valco-strength
     name: "Valco Strength +2"
     tags: [ancestry-slot/valco-strength]
@@ -89,6 +93,13 @@ cards:
   - id: valco-hardy
     name: "Hardy"
     tags: [ancestry-slot/valco-hardy]
+  - id: valco-languages
+    name: "Languages"
+    tags: [ancestry-slot/valco-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-valco]
 ---
 
 ## Valcos

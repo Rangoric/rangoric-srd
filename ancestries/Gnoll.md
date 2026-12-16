@@ -11,9 +11,6 @@ cards:
     creature-type: humanoid
     creature-subtype: gnoll
     effects:
-      - on: Speed
-        type: base
-        magnitude: 30
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -38,6 +35,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/gnoll-base-speed
+            value: 1
           - tag: ancestry-slot/gnoll-strength
             value: 1
           - tag: ancestry-slot/gnoll-constitution
@@ -46,10 +45,15 @@ cards:
             value: 1
           - tag: ancestry-slot/gnoll-natural-armor
             value: 1
-        cards: [gnoll-strength, gnoll-constitution, darkvision, gnoll-natural-armor]
-      - id: languages
-        name: "Languages"
-        cards: [language-gnoll]
+          - tag: ancestry-slot/gnoll-languages
+            value: 1
+        cards: [gnoll-base-speed, gnoll-strength, gnoll-constitution, darkvision, gnoll-natural-armor, gnoll-languages]
+  - id: gnoll-base-speed
+    name: "Base Speed 30 ft."
+    tags: [ancestry-slot/gnoll-base-speed]
+    on: Speed
+    type: base
+    magnitude: 30
   - id: gnoll-strength
     name: "Gnoll Strength +2"
     tags: [ancestry-slot/gnoll-strength]
@@ -68,6 +72,13 @@ cards:
     on: AC
     type: natural-armor
     magnitude: 1
+  - id: gnoll-languages
+    name: "Languages"
+    tags: [ancestry-slot/gnoll-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-gnoll]
 ---
 
 ## Gnolls

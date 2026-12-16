@@ -11,9 +11,6 @@ cards:
     creature-type: humanoid
     creature-subtype: [kitsune, shapechanger]
     effects:
-      - on: Speed
-        type: base
-        magnitude: 30
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -38,6 +35,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/kitsune-base-speed
+            value: 1
           - tag: ancestry-slot/kitsune-dexterity
             value: 1
           - tag: ancestry-slot/kitsune-charisma
@@ -54,10 +53,15 @@ cards:
             value: 1
           - tag: ancestry-slot/kitsune-kitsune-magic
             value: 1
-        cards: [kitsune-dexterity, kitsune-charisma, kitsune-strength, low-light-vision, kitsune-natural-weapon, kitsune-agile, kitsune-change-shape-su, kitsune-kitsune-magic]
-      - id: languages
-        name: "Languages"
-        cards: [language-common, language-sylvan]
+          - tag: ancestry-slot/kitsune-languages
+            value: 1
+        cards: [kitsune-base-speed, kitsune-dexterity, kitsune-charisma, kitsune-strength, low-light-vision, kitsune-natural-weapon, kitsune-agile, kitsune-change-shape-su, kitsune-kitsune-magic, kitsune-languages]
+  - id: kitsune-base-speed
+    name: "Base Speed 30 ft."
+    tags: [ancestry-slot/kitsune-base-speed]
+    on: Speed
+    type: base
+    magnitude: 30
   - id: kitsune-dexterity
     name: "Kitsune Dexterity +2"
     tags: [ancestry-slot/kitsune-dexterity]
@@ -91,6 +95,13 @@ cards:
   - id: kitsune-kitsune-magic
     name: "Kitsune Magic"
     tags: [ancestry-slot/kitsune-kitsune-magic]
+  - id: kitsune-languages
+    name: "Languages"
+    tags: [ancestry-slot/kitsune-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-sylvan]
 ---
 
 ## Kitsune

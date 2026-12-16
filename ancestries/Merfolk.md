@@ -11,9 +11,6 @@ cards:
     creature-type: humanoid
     creature-subtype: aquatic
     effects:
-      - on: Speed
-        type: base
-        magnitude: 5
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -56,10 +53,9 @@ cards:
             value: 1
           - tag: ancestry-slot/amphibious
             value: 1
-        cards: [merfolk-dexterity, merfolk-constitution, merfolk-charisma, merfolk-swim-speed, low-light-vision, merfolk-armor, merfolk-legless, merfolk-slow-speed, amphibious]
-      - id: languages
-        name: "Languages"
-        cards: [language-common, language-aquan]
+          - tag: ancestry-slot/merfolk-languages
+            value: 1
+        cards: [merfolk-dexterity, merfolk-constitution, merfolk-charisma, merfolk-swim-speed, low-light-vision, merfolk-armor, merfolk-legless, merfolk-slow-speed, amphibious, merfolk-languages]
   - id: merfolk-dexterity
     name: "Merfolk Dexterity +2"
     tags: [ancestry-slot/merfolk-dexterity]
@@ -93,6 +89,16 @@ cards:
   - id: merfolk-slow-speed
     name: "Slow Speed"
     tags: [ancestry-slot/merfolk-slow-speed]
+    on: Speed
+    type: base
+    magnitude: 5
+  - id: merfolk-languages
+    name: "Languages"
+    tags: [ancestry-slot/merfolk-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-aquan]
 ---
 
 ## Merfolk

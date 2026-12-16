@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Fetchling|Fetchling]]"
 replaces: "nothing (modifies spell-like abilities)"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: fetchling-gloom-shimmer
+    name: "Gloom Shimmer"
+    tags: [ancestry-slot/fetchling-shadow-walk]
 ---
 
 # Gloom Shimmer

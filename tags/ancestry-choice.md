@@ -21,3 +21,4 @@ Written `ancestry-choice/<choice>`. The values:
 - `ancestry-choice/tiefling-language`: the tiefling's Abyssal or Infernal
 - `ancestry-choice/human-heart`: the human's "Heart of the ..." ancestry trait, and Mixed Heritage's second one
 - `ancestry-choice/ancestral-heritage`: the ancestry Ancestral Heritage chooses
+- `ancestry-choice/halfling-polyglot-language`: the one other language of the halfling's Polyglot

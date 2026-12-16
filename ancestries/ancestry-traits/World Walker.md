@@ -5,6 +5,17 @@ ancestry: "[[rangoric-srd/ancestries/Fetchling|Fetchling]]"
 replaces: "nothing (modifies skilled)"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: fetchling-world-walker
+    name: "World Walker"
+    tags: [ancestry-slot/fetchling-skilled]
+    effects:
+      - on: Nature
+        type: ancestry
+        magnitude: 1
+      - on: Society
+        type: ancestry
+        magnitude: 1
 ---
 
 # World Walker

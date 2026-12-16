@@ -10,9 +10,6 @@ cards:
     size: medium
     creature-type: fey
     effects:
-      - on: Speed
-        type: base
-        magnitude: 30
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -29,6 +26,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/deep-fey-base-speed
+            value: 1
           - tag: ancestry-slot/deep-fey-dexterity
             value: 1
           - tag: ancestry-slot/deep-fey-wisdom
@@ -47,10 +46,15 @@ cards:
             value: 1
           - tag: ancestry-slot/deep-fey-spell-like-abilities
             value: 1
-        cards: [deep-fey-dexterity, deep-fey-wisdom, deep-fey-constitution, deep-fey-charisma, deep-fey-darkvision, deep-fey-light-sensitivity, deep-fey-spell-resistance, deep-fey-fey-blood, deep-fey-spell-like-abilities]
-      - id: languages
-        name: "Languages"
-        cards: [language-fae, language-sylvan, language-undercommon]
+          - tag: ancestry-slot/deep-fey-languages
+            value: 1
+        cards: [deep-fey-base-speed, deep-fey-dexterity, deep-fey-wisdom, deep-fey-constitution, deep-fey-charisma, deep-fey-darkvision, deep-fey-light-sensitivity, deep-fey-spell-resistance, deep-fey-fey-blood, deep-fey-spell-like-abilities, deep-fey-languages]
+  - id: deep-fey-base-speed
+    name: "Base Speed 30 ft."
+    tags: [ancestry-slot/deep-fey-base-speed]
+    on: Speed
+    type: base
+    magnitude: 30
   - id: deep-fey-dexterity
     name: "Deep Fey Dexterity +1"
     tags: [ancestry-slot/deep-fey-dexterity]
@@ -87,6 +91,13 @@ cards:
   - id: deep-fey-spell-like-abilities
     name: "Spell-Like Abilities"
     tags: [ancestry-slot/deep-fey-spell-like-abilities]
+  - id: deep-fey-languages
+    name: "Languages"
+    tags: [ancestry-slot/deep-fey-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-fae, language-sylvan, language-undercommon]
 ---
 
 ## Deep Fey

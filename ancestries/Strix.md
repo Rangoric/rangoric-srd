@@ -11,9 +11,6 @@ cards:
     creature-type: humanoid
     creature-subtype: strix
     effects:
-      - on: Speed
-        type: base
-        magnitude: 30
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -46,6 +43,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/strix-base-speed
+            value: 1
           - tag: ancestry-slot/strix-dexterity
             value: 1
           - tag: ancestry-slot/strix-charisma
@@ -62,10 +61,15 @@ cards:
             value: 1
           - tag: ancestry-slot/strix-nocturnal
             value: 1
-        cards: [strix-dexterity, strix-charisma, low-light-vision, darkvision, strix-suspicious, strix-hatred, strix-fly-speed, strix-nocturnal]
-      - id: languages
-        name: "Languages"
-        cards: [language-strix]
+          - tag: ancestry-slot/strix-languages
+            value: 1
+        cards: [strix-base-speed, strix-dexterity, strix-charisma, low-light-vision, darkvision, strix-suspicious, strix-hatred, strix-fly-speed, strix-nocturnal, strix-languages]
+  - id: strix-base-speed
+    name: "Base Speed 30 ft."
+    tags: [ancestry-slot/strix-base-speed]
+    on: Speed
+    type: base
+    magnitude: 30
   - id: strix-dexterity
     name: "Strix Dexterity +2"
     tags: [ancestry-slot/strix-dexterity]
@@ -90,6 +94,13 @@ cards:
   - id: strix-nocturnal
     name: "Nocturnal"
     tags: [ancestry-slot/strix-nocturnal]
+  - id: strix-languages
+    name: "Languages"
+    tags: [ancestry-slot/strix-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-strix]
 ---
 
 ## Strix

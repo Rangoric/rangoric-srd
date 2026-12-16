@@ -12,9 +12,6 @@ cards:
     creature-type: humanoid
     creature-subtype: [human, orc]
     effects:
-      - on: Speed
-        type: base
-        magnitude: 30
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -39,6 +36,10 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/half-orc-base-speed
+            value: 1
+          - tag: ancestry-slot/half-orc-ability-score
+            value: 1
           - tag: ancestry-slot/darkvision
             value: 1
           - tag: ancestry-slot/half-orc-orc-ferocity
@@ -49,10 +50,19 @@ cards:
             value: 1
           - tag: ancestry-slot/half-orc-orc-blood
             value: 1
-        cards: [darkvision, half-orc-orc-ferocity, half-orc-weapon-familiarity, half-orc-intimidating, half-orc-orc-blood]
-      - id: languages
-        name: "Languages"
-        cards: [language-common, language-orc]
+          - tag: ancestry-slot/half-orc-languages
+            value: 1
+        cards: [half-orc-base-speed, half-orc-ability-score, darkvision, half-orc-orc-ferocity, half-orc-weapon-familiarity, half-orc-intimidating, half-orc-orc-blood, half-orc-languages]
+  - id: half-orc-base-speed
+    name: "Base Speed 30 ft."
+    tags: [ancestry-slot/half-orc-base-speed]
+    on: Speed
+    type: base
+    magnitude: 30
+  - id: half-orc-ability-score
+    name: "+2 to One Ability Score"
+    tags: [ancestry-slot/half-orc-ability-score]
+    decks:
       - ancestry-ability-choice
   - id: half-orc-orc-ferocity
     name: "Orc Ferocity"
@@ -82,6 +92,13 @@ cards:
   - id: half-orc-orc-blood
     name: "Orc Blood"
     tags: [ancestry-slot/half-orc-orc-blood, counts-as-ancestry/human, counts-as-ancestry/orc]
+  - id: half-orc-languages
+    name: "Languages"
+    tags: [ancestry-slot/half-orc-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-orc]
   - id: query-ancestry-half-orc
     name: "Half-Orc Ancestry"
     tags: [query]
