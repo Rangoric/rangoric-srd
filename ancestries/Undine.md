@@ -11,9 +11,6 @@ cards:
     creature-type: outsider
     creature-subtype: native
     effects:
-      - on: Speed
-        type: base
-        magnitude: 30
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -46,6 +43,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/undine-base-speed
+            value: 1
           - tag: ancestry-slot/undine-dexterity
             value: 1
           - tag: ancestry-slot/undine-wisdom
@@ -62,10 +61,15 @@ cards:
             value: 1
           - tag: ancestry-slot/undine-water-affinity
             value: 1
-        cards: [undine-dexterity, undine-wisdom, undine-strength, darkvision, undine-energy-resistance, undine-swim-speed, undine-spell-like-ability, undine-water-affinity]
-      - id: languages
-        name: "Languages"
-        cards: [language-common, language-aquan]
+          - tag: ancestry-slot/undine-languages
+            value: 1
+        cards: [undine-base-speed, undine-dexterity, undine-wisdom, undine-strength, darkvision, undine-energy-resistance, undine-swim-speed, undine-spell-like-ability, undine-water-affinity, undine-languages]
+  - id: undine-base-speed
+    name: "Base Speed 30 ft."
+    tags: [ancestry-slot/undine-base-speed]
+    on: Speed
+    type: base
+    magnitude: 30
   - id: undine-dexterity
     name: "Undine Dexterity +2"
     tags: [ancestry-slot/undine-dexterity]
@@ -96,6 +100,13 @@ cards:
   - id: undine-water-affinity
     name: "Water Affinity"
     tags: [ancestry-slot/undine-water-affinity]
+  - id: undine-languages
+    name: "Languages"
+    tags: [ancestry-slot/undine-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-aquan]
 ---
 
 ## Undines

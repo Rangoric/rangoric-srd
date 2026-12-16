@@ -11,9 +11,6 @@ cards:
     creature-type: humanoid
     creature-subtype: [human, deep-one]
     effects:
-      - on: Speed
-        type: base
-        magnitude: 20
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -78,10 +75,9 @@ cards:
             value: 1
           - tag: ancestry-slot/deep-one-hybrid-sea-longing-ex
             value: 1
-        cards: [deep-one-hybrid-constitution, deep-one-hybrid-wisdom, deep-one-hybrid-dexterity, deep-one-hybrid-swim-speed, low-light-vision, deep-one-hybrid-natural-armor, deep-one-hybrid-slow, deep-one-hybrid-take-to-the-water-ex, deep-one-hybrid-final-change-su, deep-one-hybrid-sea-longing-ex]
-      - id: languages
-        name: "Languages"
-        cards: [language-common, language-aklo]
+          - tag: ancestry-slot/deep-one-hybrid-languages
+            value: 1
+        cards: [deep-one-hybrid-constitution, deep-one-hybrid-wisdom, deep-one-hybrid-dexterity, deep-one-hybrid-swim-speed, low-light-vision, deep-one-hybrid-natural-armor, deep-one-hybrid-slow, deep-one-hybrid-take-to-the-water-ex, deep-one-hybrid-final-change-su, deep-one-hybrid-sea-longing-ex, deep-one-hybrid-languages]
   - id: deep-one-hybrid-constitution
     name: "Deep One Hybrid Constitution +2"
     tags: [ancestry-slot/deep-one-hybrid-constitution]
@@ -112,6 +108,9 @@ cards:
   - id: deep-one-hybrid-slow
     name: "Slow"
     tags: [ancestry-slot/deep-one-hybrid-slow]
+    on: Speed
+    type: base
+    magnitude: 20
   - id: deep-one-hybrid-take-to-the-water-ex
     name: "Take to the Water (Ex)"
     tags: [ancestry-slot/deep-one-hybrid-take-to-the-water-ex]
@@ -121,6 +120,13 @@ cards:
   - id: deep-one-hybrid-sea-longing-ex
     name: "Sea Longing (Ex)"
     tags: [ancestry-slot/deep-one-hybrid-sea-longing-ex]
+  - id: deep-one-hybrid-languages
+    name: "Languages"
+    tags: [ancestry-slot/deep-one-hybrid-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-aklo]
 ---
 
 ## Deep One Hybrids

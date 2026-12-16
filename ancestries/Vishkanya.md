@@ -11,9 +11,6 @@ cards:
     creature-type: humanoid
     creature-subtype: vishkanya
     effects:
-      - on: Speed
-        type: base
-        magnitude: 30
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -42,6 +39,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/vishkanya-base-speed
+            value: 1
           - tag: ancestry-slot/vishkanya-dexterity
             value: 1
           - tag: ancestry-slot/vishkanya-charisma
@@ -62,10 +61,15 @@ cards:
             value: 1
           - tag: ancestry-slot/vishkanya-limber
             value: 1
-        cards: [vishkanya-dexterity, vishkanya-charisma, vishkanya-wisdom, low-light-vision, vishkanya-poison-resistance, poison-use, vishkanya-toxic, vishkanya-weapon-familiarity, vishkanya-keen-senses, vishkanya-limber]
-      - id: languages
-        name: "Languages"
-        cards: [language-common, language-vishkanya]
+          - tag: ancestry-slot/vishkanya-languages
+            value: 1
+        cards: [vishkanya-base-speed, vishkanya-dexterity, vishkanya-charisma, vishkanya-wisdom, low-light-vision, vishkanya-poison-resistance, poison-use, vishkanya-toxic, vishkanya-weapon-familiarity, vishkanya-keen-senses, vishkanya-limber, vishkanya-languages]
+  - id: vishkanya-base-speed
+    name: "Base Speed 30 ft."
+    tags: [ancestry-slot/vishkanya-base-speed]
+    on: Speed
+    type: base
+    magnitude: 30
   - id: vishkanya-dexterity
     name: "Vishkanya Dexterity +2"
     tags: [ancestry-slot/vishkanya-dexterity]
@@ -122,6 +126,13 @@ cards:
       - on: Stealth
         type: ancestry
         magnitude: 2
+  - id: vishkanya-languages
+    name: "Languages"
+    tags: [ancestry-slot/vishkanya-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-vishkanya]
 ---
 
 ## Vishkanyas

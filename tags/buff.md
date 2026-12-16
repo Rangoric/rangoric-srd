@@ -10,4 +10,4 @@ home: ["[[Card Frontmatter]]"]
 
 # buff
 
-A card for a spell or other effect that helps a character for a while, such as Bull's Strength.
+A card for a spell or other effect that helps a character for a while, such as Bull's Strength. New Character's Buffs deck takes only cards tagged `buff`.

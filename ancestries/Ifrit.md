@@ -11,9 +11,6 @@ cards:
     creature-type: outsider
     creature-subtype: native
     effects:
-      - on: Speed
-        type: base
-        magnitude: 30
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -46,6 +43,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/ifrit-base-speed
+            value: 1
           - tag: ancestry-slot/ifrit-dexterity
             value: 1
           - tag: ancestry-slot/ifrit-charisma
@@ -60,10 +59,15 @@ cards:
             value: 1
           - tag: ancestry-slot/ifrit-fire-affinity
             value: 1
-        cards: [ifrit-dexterity, ifrit-charisma, ifrit-wisdom, darkvision, ifrit-energy-resistance, ifrit-spell-like-ability, ifrit-fire-affinity]
-      - id: languages
-        name: "Languages"
-        cards: [language-common, language-ignan]
+          - tag: ancestry-slot/ifrit-languages
+            value: 1
+        cards: [ifrit-base-speed, ifrit-dexterity, ifrit-charisma, ifrit-wisdom, darkvision, ifrit-energy-resistance, ifrit-spell-like-ability, ifrit-fire-affinity, ifrit-languages]
+  - id: ifrit-base-speed
+    name: "Base Speed 30 ft."
+    tags: [ancestry-slot/ifrit-base-speed]
+    on: Speed
+    type: base
+    magnitude: 30
   - id: ifrit-dexterity
     name: "Ifrit Dexterity +2"
     tags: [ancestry-slot/ifrit-dexterity]
@@ -91,6 +95,13 @@ cards:
   - id: ifrit-fire-affinity
     name: "Fire Affinity"
     tags: [ancestry-slot/ifrit-fire-affinity]
+  - id: ifrit-languages
+    name: "Languages"
+    tags: [ancestry-slot/ifrit-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-ignan]
 ---
 
 ## Ifrits

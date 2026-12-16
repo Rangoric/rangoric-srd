@@ -8,13 +8,12 @@ cards:
     name: "Half-Fey"
     tags: [ancestry]
     size: medium
-    on: Speed
-    type: base
-    magnitude: 30
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/half-fey-base-speed
+            value: 1
           - tag: ancestry-slot/low-light-vision
             value: 1
           - tag: ancestry-slot/half-fey-fey-blood
@@ -23,10 +22,15 @@ cards:
             value: 1
           - tag: ancestry-slot/half-fey-ageless
             value: 1
-        cards: [low-light-vision, half-fey-fey-blood, half-fey-spell-like-ability, half-fey-ageless]
-      - id: languages
-        name: "Languages"
-        cards: [language-common]
+          - tag: ancestry-slot/half-fey-languages
+            value: 1
+        cards: [half-fey-base-speed, low-light-vision, half-fey-fey-blood, half-fey-spell-like-ability, half-fey-ageless, half-fey-languages]
+  - id: half-fey-base-speed
+    name: "Base Speed 30 ft."
+    tags: [ancestry-slot/half-fey-base-speed]
+    on: Speed
+    type: base
+    magnitude: 30
   - id: half-fey-fey-blood
     name: "Fey Blood"
     tags: [ancestry-slot/half-fey-fey-blood]
@@ -36,6 +40,13 @@ cards:
   - id: half-fey-ageless
     name: "Ageless"
     tags: [ancestry-slot/half-fey-ageless]
+  - id: half-fey-languages
+    name: "Languages"
+    tags: [ancestry-slot/half-fey-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-common]
 ---
 
 ## Half-Fey

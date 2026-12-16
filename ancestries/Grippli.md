@@ -11,9 +11,6 @@ cards:
     creature-type: humanoid
     creature-subtype: grippli
     effects:
-      - on: Speed
-        type: base
-        magnitude: 30
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -42,6 +39,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/grippli-base-speed
+            value: 1
           - tag: ancestry-slot/grippli-dexterity
             value: 1
           - tag: ancestry-slot/grippli-wisdom
@@ -58,10 +57,15 @@ cards:
             value: 1
           - tag: ancestry-slot/grippli-camouflage
             value: 1
-        cards: [grippli-dexterity, grippli-wisdom, grippli-strength, darkvision, grippli-weapon-familiarity, grippli-climb-speed, grippli-swamp-stride, grippli-camouflage]
-      - id: languages
-        name: "Languages"
-        cards: [language-common, language-grippli]
+          - tag: ancestry-slot/grippli-languages
+            value: 1
+        cards: [grippli-base-speed, grippli-dexterity, grippli-wisdom, grippli-strength, darkvision, grippli-weapon-familiarity, grippli-climb-speed, grippli-swamp-stride, grippli-camouflage, grippli-languages]
+  - id: grippli-base-speed
+    name: "Base Speed 30 ft."
+    tags: [ancestry-slot/grippli-base-speed]
+    on: Speed
+    type: base
+    magnitude: 30
   - id: grippli-dexterity
     name: "Grippli Dexterity +2"
     tags: [ancestry-slot/grippli-dexterity]
@@ -97,6 +101,13 @@ cards:
   - id: grippli-camouflage
     name: "Camouflage"
     tags: [ancestry-slot/grippli-camouflage]
+  - id: grippli-languages
+    name: "Languages"
+    tags: [ancestry-slot/grippli-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-grippli]
 ---
 
 ## Gripplis

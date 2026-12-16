@@ -12,9 +12,6 @@ cards:
     creature-type: humanoid
     creature-subtype: elf
     effects:
-      - on: Speed
-        type: base
-        magnitude: 30
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -47,6 +44,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/elf-base-speed
+            value: 1
           - tag: ancestry-slot/elf-dexterity
             value: 1
           - tag: ancestry-slot/elf-intelligence
@@ -63,10 +62,15 @@ cards:
             value: 1
           - tag: ancestry-slot/elf-elven-magic
             value: 1
-        cards: [elf-dexterity, elf-intelligence, elf-constitution, low-light-vision, elf-elven-immunities, elf-weapon-familiarity, elf-keen-senses, elf-elven-magic]
-      - id: languages
-        name: "Languages"
-        cards: [language-common, language-elven]
+          - tag: ancestry-slot/elf-languages
+            value: 1
+        cards: [elf-base-speed, elf-dexterity, elf-intelligence, elf-constitution, low-light-vision, elf-elven-immunities, elf-weapon-familiarity, elf-keen-senses, elf-elven-magic, elf-languages]
+  - id: elf-base-speed
+    name: "Base Speed 30 ft."
+    tags: [ancestry-slot/elf-base-speed]
+    on: Speed
+    type: base
+    magnitude: 30
   - id: elf-dexterity
     name: "Elf Dexterity +2"
     tags: [ancestry-slot/elf-dexterity]
@@ -133,6 +137,13 @@ cards:
   - id: elf-elven-magic
     name: "Elven Magic"
     tags: [ancestry-slot/elf-elven-magic]
+  - id: elf-languages
+    name: "Languages"
+    tags: [ancestry-slot/elf-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-elven]
   - id: query-ancestry-elf
     name: "Elf Ancestry"
     tags: [query]

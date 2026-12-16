@@ -12,9 +12,6 @@ cards:
     creature-type: humanoid
     creature-subtype: goblinoid
     effects:
-      - on: Speed
-        type: base
-        magnitude: 30
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -67,10 +64,9 @@ cards:
             value: 1
           - tag: ancestry-slot/goblin-skilled
             value: 1
-        cards: [goblin-dexterity, goblin-strength, goblin-charisma, darkvision, goblin-fast, goblin-skilled]
-      - id: languages
-        name: "Languages"
-        cards: [language-goblin]
+          - tag: ancestry-slot/goblin-languages
+            value: 1
+        cards: [goblin-dexterity, goblin-strength, goblin-charisma, darkvision, goblin-fast, goblin-skilled, goblin-languages]
   - id: goblin-dexterity
     name: "Goblin Dexterity +4"
     tags: [ancestry-slot/goblin-dexterity]
@@ -92,6 +88,9 @@ cards:
   - id: goblin-fast
     name: "Fast"
     tags: [ancestry-slot/goblin-fast]
+    on: Speed
+    type: base
+    magnitude: 30
   - id: goblin-skilled
     name: "Skilled"
     tags: [ancestry-slot/goblin-skilled]
@@ -102,6 +101,13 @@ cards:
       - on: Stealth
         type: ancestry
         magnitude: 4
+  - id: goblin-languages
+    name: "Languages"
+    tags: [ancestry-slot/goblin-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-goblin]
 ---
 
 ## Goblins

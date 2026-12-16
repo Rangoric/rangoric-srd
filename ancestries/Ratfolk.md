@@ -11,9 +11,6 @@ cards:
     creature-type: humanoid
     creature-subtype: ratfolk
     effects:
-      - on: Speed
-        type: base
-        magnitude: 20
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -54,6 +51,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/ratfolk-base-speed
+            value: 1
           - tag: ancestry-slot/ratfolk-dexterity
             value: 1
           - tag: ancestry-slot/ratfolk-intelligence
@@ -68,10 +67,15 @@ cards:
             value: 1
           - tag: ancestry-slot/ratfolk-rodent-empathy
             value: 1
-        cards: [ratfolk-dexterity, ratfolk-intelligence, ratfolk-strength, darkvision, ratfolk-swarming, ratfolk-tinker, ratfolk-rodent-empathy]
-      - id: languages
-        name: "Languages"
-        cards: [language-common]
+          - tag: ancestry-slot/ratfolk-languages
+            value: 1
+        cards: [ratfolk-base-speed, ratfolk-dexterity, ratfolk-intelligence, ratfolk-strength, darkvision, ratfolk-swarming, ratfolk-tinker, ratfolk-rodent-empathy, ratfolk-languages]
+  - id: ratfolk-base-speed
+    name: "Base Speed 20 ft."
+    tags: [ancestry-slot/ratfolk-base-speed]
+    on: Speed
+    type: base
+    magnitude: 20
   - id: ratfolk-dexterity
     name: "Ratfolk Dexterity +2"
     tags: [ancestry-slot/ratfolk-dexterity]
@@ -109,6 +113,13 @@ cards:
   - id: ratfolk-rodent-empathy
     name: "Rodent Empathy"
     tags: [ancestry-slot/ratfolk-rodent-empathy]
+  - id: ratfolk-languages
+    name: "Languages"
+    tags: [ancestry-slot/ratfolk-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-common]
 ---
 
 ## Ratfolk

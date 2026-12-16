@@ -11,9 +11,6 @@ cards:
     creature-type: outsider
     creature-subtype: native
     effects:
-      - on: Speed
-        type: base
-        magnitude: 30
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -46,6 +43,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/sylph-base-speed
+            value: 1
           - tag: ancestry-slot/sylph-dexterity
             value: 1
           - tag: ancestry-slot/sylph-intelligence
@@ -60,10 +59,15 @@ cards:
             value: 1
           - tag: ancestry-slot/sylph-air-affinity
             value: 1
-        cards: [sylph-dexterity, sylph-intelligence, sylph-constitution, darkvision, sylph-energy-resistance, sylph-spell-like-ability, sylph-air-affinity]
-      - id: languages
-        name: "Languages"
-        cards: [language-common, language-auran]
+          - tag: ancestry-slot/sylph-languages
+            value: 1
+        cards: [sylph-base-speed, sylph-dexterity, sylph-intelligence, sylph-constitution, darkvision, sylph-energy-resistance, sylph-spell-like-ability, sylph-air-affinity, sylph-languages]
+  - id: sylph-base-speed
+    name: "Base Speed 30 ft."
+    tags: [ancestry-slot/sylph-base-speed]
+    on: Speed
+    type: base
+    magnitude: 30
   - id: sylph-dexterity
     name: "Sylph Dexterity +2"
     tags: [ancestry-slot/sylph-dexterity]
@@ -91,6 +95,13 @@ cards:
   - id: sylph-air-affinity
     name: "Air Affinity"
     tags: [ancestry-slot/sylph-air-affinity]
+  - id: sylph-languages
+    name: "Languages"
+    tags: [ancestry-slot/sylph-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-auran]
 ---
 
 ## Sylphs

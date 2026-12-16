@@ -11,9 +11,6 @@ cards:
     creature-type: humanoid
     creature-subtype: catfolk
     effects:
-      - on: Speed
-        type: base
-        magnitude: 30
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -46,6 +43,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/catfolk-base-speed
+            value: 1
           - tag: ancestry-slot/catfolk-dexterity
             value: 1
           - tag: ancestry-slot/catfolk-charisma
@@ -60,10 +59,15 @@ cards:
             value: 1
           - tag: ancestry-slot/catfolk-natural-hunter
             value: 1
-        cards: [catfolk-dexterity, catfolk-charisma, catfolk-wisdom, low-light-vision, catfolk-cats-luck, sprinter, catfolk-natural-hunter]
-      - id: languages
-        name: "Languages"
-        cards: [language-common, language-catfolk]
+          - tag: ancestry-slot/catfolk-languages
+            value: 1
+        cards: [catfolk-base-speed, catfolk-dexterity, catfolk-charisma, catfolk-wisdom, low-light-vision, catfolk-cats-luck, sprinter, catfolk-natural-hunter, catfolk-languages]
+  - id: catfolk-base-speed
+    name: "Base Speed 30 ft."
+    tags: [ancestry-slot/catfolk-base-speed]
+    on: Speed
+    type: base
+    magnitude: 30
   - id: catfolk-dexterity
     name: "Catfolk Dexterity +2"
     tags: [ancestry-slot/catfolk-dexterity]
@@ -98,6 +102,13 @@ cards:
       - on: Fieldcraft
         type: ancestry
         magnitude: 2
+  - id: catfolk-languages
+    name: "Languages"
+    tags: [ancestry-slot/catfolk-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-catfolk]
 ---
 
 ## Catfolk

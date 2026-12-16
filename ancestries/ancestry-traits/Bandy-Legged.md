@@ -5,6 +5,13 @@ ancestry: "[[rangoric-srd/ancestries/Hobgoblin|Hobgoblin]]"
 replaces: "normal speed"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: hobgoblin-bandy-legged
+    name: "Bandy-Legged"
+    tags: [ancestry-slot/hobgoblin-base-speed]
+    on: Speed
+    type: base
+    magnitude: 20
 ---
 
 # Bandy-Legged

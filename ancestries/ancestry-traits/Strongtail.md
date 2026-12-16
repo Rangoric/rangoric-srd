@@ -5,6 +5,13 @@ ancestry: "[[rangoric-srd/ancestries/Merfolk|Merfolk]]"
 replaces: "slow speed"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: merfolk-strongtail
+    name: "Strongtail"
+    tags: [ancestry-slot/merfolk-swim-speed, ancestry-slot/merfolk-slow-speed]
+    on: Speed
+    type: base
+    magnitude: 15
 ---
 
 # Strongtail

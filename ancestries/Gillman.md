@@ -11,9 +11,6 @@ cards:
     creature-type: humanoid
     creature-subtype: aquatic
     effects:
-      - on: Speed
-        type: base
-        magnitude: 30
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -34,6 +31,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/gillman-base-speed
+            value: 1
           - tag: ancestry-slot/gillman-constitution
             value: 1
           - tag: ancestry-slot/gillman-charisma
@@ -48,10 +47,15 @@ cards:
             value: 1
           - tag: ancestry-slot/gillman-water-dependent
             value: 1
-        cards: [gillman-constitution, gillman-charisma, gillman-wisdom, gillman-enchantment-resistance, gillman-swim-speed, amphibious, gillman-water-dependent]
-      - id: languages
-        name: "Languages"
-        cards: [language-common, language-aboleth]
+          - tag: ancestry-slot/gillman-languages
+            value: 1
+        cards: [gillman-base-speed, gillman-constitution, gillman-charisma, gillman-wisdom, gillman-enchantment-resistance, gillman-swim-speed, amphibious, gillman-water-dependent, gillman-languages]
+  - id: gillman-base-speed
+    name: "Base Speed 30 ft."
+    tags: [ancestry-slot/gillman-base-speed]
+    on: Speed
+    type: base
+    magnitude: 30
   - id: gillman-constitution
     name: "Gillman Constitution +2"
     tags: [ancestry-slot/gillman-constitution]
@@ -79,6 +83,13 @@ cards:
   - id: gillman-water-dependent
     name: "Water Dependent"
     tags: [ancestry-slot/gillman-water-dependent]
+  - id: gillman-languages
+    name: "Languages"
+    tags: [ancestry-slot/gillman-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-aboleth]
 ---
 
 ## Gillmen

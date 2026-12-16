@@ -12,9 +12,6 @@ cards:
     creature-type: humanoid
     creature-subtype: dwarf
     effects:
-      - on: Speed
-        type: base
-        magnitude: 20
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -43,6 +40,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/duergar-base-speed
+            value: 1
           - tag: ancestry-slot/duergar-constitution
             value: 1
           - tag: ancestry-slot/duergar-wisdom
@@ -65,10 +64,15 @@ cards:
             value: 1
           - tag: ancestry-slot/duergar-invisibility
             value: 1
-        cards: [duergar-constitution, duergar-wisdom, duergar-charisma, darkvision, light-sensitivity, duergar-duergar-immunities, dwarf-stability, slow-and-steady, duergar-stealthy, duergar-enlarge-person, duergar-invisibility]
-      - id: languages
-        name: "Languages"
-        cards: [language-common, language-dwarven, language-undercommon]
+          - tag: ancestry-slot/duergar-languages
+            value: 1
+        cards: [duergar-base-speed, duergar-constitution, duergar-wisdom, duergar-charisma, darkvision, light-sensitivity, duergar-duergar-immunities, dwarf-stability, slow-and-steady, duergar-stealthy, duergar-enlarge-person, duergar-invisibility, duergar-languages]
+  - id: duergar-base-speed
+    name: "Base Speed 20 ft."
+    tags: [ancestry-slot/duergar-base-speed]
+    on: Speed
+    type: base
+    magnitude: 20
   - id: duergar-constitution
     name: "Duergar Constitution +2"
     tags: [ancestry-slot/duergar-constitution]
@@ -102,6 +106,13 @@ cards:
   - id: duergar-invisibility
     name: "Spell-Like Ability (Invisibility)"
     tags: [ancestry-slot/duergar-invisibility]
+  - id: duergar-languages
+    name: "Languages"
+    tags: [ancestry-slot/duergar-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-dwarven, language-undercommon]
 ---
 
 ## Duergar
