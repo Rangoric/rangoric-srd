@@ -12,4 +12,4 @@ home: ["[[rangoric-srd/feats/Feats Note Rules|Feats Note Rules]]", "[[rangoric-s
 
 A feat.
 
-A feat card, in the feats deck.
+A feat card, in a deck that counts feats: a Character Level's Feat, a class's or class option's bonus feat deck (by its own tag, such as `fighter-bonus`; Dares' Bonus Combat Feat and Vigilante's Combat Skill among them), the human's Bonus Feat or a rogue talent's Feat.
