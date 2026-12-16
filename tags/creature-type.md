@@ -3,14 +3,14 @@ srd-type: "tag"
 section: "Tags"
 status: draft
 pi-review: 2026-12-05
-used-as: [note tag]
+used-as: [note tag, card tag]
 goes-on: [monsters]
 home: ["[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^monster-tags|Monster Types, Subtypes, and Special Abilities]]"]
 ---
 
 # creature-type
 
-The creature type a monster has; the tag always matches the note's `creature-type:`.
+The creature type a monster has; the tag always matches the note's `creature-type:`. A monster's card carries it too, as a card tag: channel energy reads `creature-type/undead` and `creature-type/construct` to know which creatures it heals or harms ([[rangoric-srd/combat/Combat Special Attacks#^channel-energy|Combat Special Attacks]]).
 
 Written `creature-type/<value>`. The values:
 

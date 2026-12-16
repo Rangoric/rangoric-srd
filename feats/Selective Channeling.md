@@ -4,6 +4,15 @@ section: "Feats"
 prerequisites: "Cha 13, channel energy class feature."
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: selective-channeling
+    name: "Selective Channeling"
+    tags: [feat, unique]
+    prerequisites:
+      - query: query-charisma
+        minimum: 13
+      - query: query-channel-energy
+        minimum: 1
 ---
 
 # Selective Channeling
