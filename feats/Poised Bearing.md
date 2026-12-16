@@ -5,6 +5,23 @@ prerequisites: "Base attack bonus +6 or fighter level 4th, armor training class 
 status: draft
 pi-review: 2026-12-07
 tags: [fighter-bonus, armor-mastery]
+cards:
+  - id: poised-bearing
+    name: "Poised Bearing"
+    tags: [feat, fighter-bonus, armor-mastery, unique]
+    prerequisites:
+      - query: query-armor-mastery-attack-or-fighter-level
+        query-params:
+          attack: 6
+          fighter: 4
+        minimum: 1
+      - query: query-armor-mastery-training
+        minimum: 1
+      - query: query-either-card-by-id
+        query-params:
+          first: armor-proficiency-medium
+          second: armor-proficiency-heavy
+        minimum: 1
 ---
 
 # Poised Bearing

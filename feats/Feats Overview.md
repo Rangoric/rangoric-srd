@@ -4,6 +4,52 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 cards:
+  - id: query-armor-mastery-training # armor training, or any Armor Focus
+    name: "Armor Training or Armor Focus"
+    tags: [query]
+    steps:
+      - count-cards-by-template: fighter-armor-training-1
+      - count-cards-by-template: armor-focus
+      - at-most: 1
+  - id: query-armor-mastery-attack-bonus # base attack bonus, or character level with Improved Armor Focus
+    name: "Armor Mastery Base Attack Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-card-by-id
+        query-params:
+          id: improved-armor-focus
+      - at-most: 1 # one card per suit: a second must not double the level
+      - multiply-query: query-character-level
+      - subtract-query: query-base-attack-bonus
+      - at-least: 0
+      - add-query: query-base-attack-bonus # max(character level × held, base attack bonus)
+  - id: query-armor-mastery-attack-or-fighter-level # as query-shield-mastery-attack-or-fighter-level
+    name: "Armor Mastery Base Attack Bonus or Fighter Level"
+    tags: [query]
+    params: [attack, fighter]
+    steps:
+      - add-query: query-fighter-level
+      - subtract: $fighter
+      - subtract-query: query-armor-mastery-attack-bonus
+      - add: $attack
+      - at-least: 0
+      - add-query: query-armor-mastery-attack-bonus
+      - subtract: $attack
+      - add: 1
+  - id: query-armor-mastery-armor # 1 while armor mastery feats can be used in the suit worn
+    name: "Armor Mastery Armor"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: armor
+      - at-most: 1
+      - count-cards-by-template: fighter-armor-training-1
+      - subtract: 1
+      - at-least: 0 # 1 with armor training and a suit worn
+      - add-value: Armor Mastery Armor
+        best-of: [base] # 1 while a suit an Armor Focus picked is worn
+      - at-most: 1
+      - subtract-query: query-armor-nonproficient
+      - at-least: 0 # and proficient with it
   - id: query-shield-mastery-focus
     name: "Shield Focus or Armor Training"
     tags: [query]

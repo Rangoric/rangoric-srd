@@ -5,6 +5,27 @@ prerequisites: "Shield Focus, Shield Proficiency, base attack bonus +1, fighter 
 status: draft
 pi-review: 2026-11-02
 tags: [fighter-bonus]
+cards:
+  - id: greater-shield-focus
+    name: "Greater Shield Focus"
+    tags: [feat, fighter-bonus, unique]
+    prerequisites:
+      - query: query-card-by-id # Shield Focus itself: not a shield mastery feat, so armor training doesn't stand in
+        query-params:
+          id: shield-focus
+        count: 1
+      - query: query-card-by-id
+        query-params:
+          id: shield-proficiency
+        count: 1
+      - query: query-base-attack-bonus
+        minimum: 1
+      - query: query-fighter-level
+        minimum: 8
+    on: Shield
+    type: untyped
+    magnitude: 1
+    conditional-when-tags: shield
 ---
 
 # Greater Shield Focus
