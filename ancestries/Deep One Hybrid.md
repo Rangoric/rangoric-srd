@@ -60,9 +60,6 @@ cards:
         cards: [deep-one-hybrid-constitution, deep-one-hybrid-wisdom, deep-one-hybrid-dexterity, deep-one-hybrid-swim-speed, low-light-vision, deep-one-hybrid-natural-armor, deep-one-hybrid-slow, deep-one-hybrid-take-to-the-water-ex, deep-one-hybrid-final-change-su, deep-one-hybrid-sea-longing-ex]
       - id: languages
         name: "Languages"
-        capacity:
-          - tag: language
-            value: unlimited
         cards: [language-common, language-aklo]
   - id: deep-one-hybrid-constitution
     name: "Deep One Hybrid Constitution +2"

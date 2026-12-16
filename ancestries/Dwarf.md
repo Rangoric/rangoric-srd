@@ -45,9 +45,6 @@ cards:
         cards: [dwarf-constitution, dwarf-wisdom, dwarf-charisma, darkvision, defensive-training, dwarf-hardy, dwarf-stability, dwarf-hatred, dwarf-weapon-familiarity, slow-and-steady, dwarf-craftsman, dwarf-greed, dwarf-stonecunning]
       - id: languages
         name: "Languages"
-        capacity:
-          - tag: language
-            value: unlimited
         cards: [language-common, language-dwarven]
   - id: dwarf-constitution
     name: "Dwarf Constitution +2"

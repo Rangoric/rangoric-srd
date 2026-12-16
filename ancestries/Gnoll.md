@@ -40,9 +40,6 @@ cards:
         cards: [gnoll-strength, gnoll-constitution, darkvision, gnoll-natural-armor]
       - id: languages
         name: "Languages"
-        capacity:
-          - tag: language
-            value: unlimited
         cards: [language-gnoll]
   - id: gnoll-strength
     name: "Gnoll Strength +2"

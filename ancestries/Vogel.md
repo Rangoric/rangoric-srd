@@ -36,9 +36,6 @@ cards:
         cards: [vogel-dexterity, vogel-wisdom, vogel-constitution, vogel-natural-armor, vogel-fly-speed]
       - id: languages
         name: "Languages"
-        capacity:
-          - tag: language
-            value: unlimited
         cards: [language-common, language-vogel]
   - id: vogel-dexterity
     name: "Vogel Dexterity +2"

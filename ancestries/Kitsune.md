@@ -40,9 +40,6 @@ cards:
         cards: [kitsune-dexterity, kitsune-charisma, kitsune-strength, low-light-vision, kitsune-natural-weapon, kitsune-agile, kitsune-change-shape-su, kitsune-kitsune-magic]
       - id: languages
         name: "Languages"
-        capacity:
-          - tag: language
-            value: unlimited
         cards: [language-common, language-sylvan]
   - id: kitsune-dexterity
     name: "Kitsune Dexterity +2"

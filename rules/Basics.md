@@ -28,6 +28,7 @@ cards:
             value: 6
       - id: defenses
         name: "Defenses"
+        cards: [base-armor-class]
       - id: feats
         name: "Feats"
         capacity:

@@ -25,9 +25,6 @@ cards:
         cards: [human-bonus-feat, human-skilled]
       - id: languages
         name: "Languages"
-        capacity:
-          - tag: language
-            value: unlimited
         cards: [language-common]
       - ancestry-ability-choice
       - id: bonus-feat
