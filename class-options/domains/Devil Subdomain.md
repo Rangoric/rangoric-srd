@@ -7,6 +7,44 @@ domain: ["Evil", "Law"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: devil-subdomain-evil
+    name: "Devil Subdomain (Evil)"
+    tags: [option-type/subdomain, cleric-domain, domain/evil]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: devil-subdomain-law
+        maximum: 0
+    decks:
+      - id: devil-subdomain-evil-powers
+        name: "Granted Powers"
+        cards: [devil-subdomain-hells-corruption]
+      - id: devil-subdomain-evil-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/scythe-of-evil
+            value: query-domain-power-8
+  - id: devil-subdomain-law
+    name: "Devil Subdomain (Law)"
+    tags: [option-type/subdomain, cleric-domain, domain/law]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: devil-subdomain-evil
+        maximum: 0
+    decks:
+      - id: devil-subdomain-law-powers
+        name: "Granted Powers"
+        cards: [devil-subdomain-hells-corruption]
+      - id: devil-subdomain-law-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/staff-of-order
+            value: query-domain-power-8
+  - id: devil-subdomain-hells-corruption
+    name: "Hell's Corruption"
+    tags: [domain-power]
 ---
 
 # Devil Subdomain

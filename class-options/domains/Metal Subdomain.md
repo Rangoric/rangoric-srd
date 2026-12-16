@@ -7,6 +7,22 @@ domain: ["Earth"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: metal-subdomain
+    name: "Metal Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/earth]
+    decks:
+      - id: metal-subdomain-powers
+        name: "Granted Powers"
+        cards: [metal-subdomain-metal-fist]
+      - id: metal-subdomain-power-6
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/acid-resistance
+            value: query-domain-power-6
+  - id: metal-subdomain-metal-fist
+    name: "Metal Fist"
+    tags: [domain-power]
 ---
 
 # Metal Subdomain

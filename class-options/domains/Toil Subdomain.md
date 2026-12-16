@@ -7,6 +7,22 @@ domain: ["Artifice"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: toil-subdomain
+    name: "Toil Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/artifice]
+    decks:
+      - id: toil-subdomain-powers
+        name: "Granted Powers"
+        cards: [artifice-domain-artificers-touch]
+      - id: toil-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/aura-of-repetition
+            value: query-domain-power-8
+  - id: toil-subdomain-aura-of-repetition
+    name: "Aura of Repetition"
+    tags: [domain-power, domain-power/aura-of-repetition]
 ---
 
 # Toil Subdomain

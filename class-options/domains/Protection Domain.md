@@ -6,6 +6,28 @@ class: ["Cleric"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: protection-domain
+    name: "Protection Domain"
+    tags: [option-type/domain, cleric-domain, domain/protection]
+    decks:
+      - id: protection-domain-powers
+        name: "Granted Powers"
+        cards: [protection-domain-resistant-touch]
+      - id: protection-domain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/aura-of-protection
+            value: query-domain-power-8
+  - id: protection-domain-granted-power
+    name: "Protection Domain (Granted Power)"
+    tags: [option-type/domain, cleric-domain, domain/protection]
+  - id: protection-domain-resistant-touch
+    name: "Resistant Touch"
+    tags: [domain-power]
+  - id: protection-domain-aura-of-protection
+    name: "Aura of Protection"
+    tags: [domain-power, domain-power/aura-of-protection]
 ---
 
 # Protection Domain

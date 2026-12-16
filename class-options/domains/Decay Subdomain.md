@@ -7,6 +7,22 @@ domain: ["Plant"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: decay-subdomain
+    name: "Decay Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/plant]
+    decks:
+      - id: decay-subdomain-powers
+        name: "Granted Powers"
+        cards: [plant-domain-wooden-fist]
+      - id: decay-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/aura-of-decay
+            value: query-domain-power-8
+  - id: decay-subdomain-aura-of-decay
+    name: "Aura of Decay"
+    tags: [domain-power, domain-power/aura-of-decay]
 ---
 
 # Decay Subdomain

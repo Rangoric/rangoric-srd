@@ -7,6 +7,22 @@ domain: ["Travel"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: trade-subdomain
+    name: "Trade Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/travel]
+    decks:
+      - id: trade-subdomain-powers
+        name: "Granted Powers"
+        cards: [trade-subdomain-silver-tongued-haggler]
+      - id: trade-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/dimensional-hop
+            value: query-domain-power-8
+  - id: trade-subdomain-silver-tongued-haggler
+    name: "Silver-Tongued Haggler"
+    tags: [domain-power]
 ---
 
 # Trade Subdomain

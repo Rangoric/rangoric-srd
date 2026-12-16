@@ -7,6 +7,22 @@ domain: ["Rune"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: language-subdomain
+    name: "Language Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/rune]
+    decks:
+      - id: language-subdomain-powers
+        name: "Granted Powers"
+        cards: [rune-domain-blast-rune]
+      - id: language-subdomain-power-6
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/rune-shift
+            value: query-domain-power-6
+  - id: language-subdomain-rune-shift
+    name: "Rune Shift"
+    tags: [domain-power, domain-power/rune-shift]
 ---
 
 # Language Subdomain

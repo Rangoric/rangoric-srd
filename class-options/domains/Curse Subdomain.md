@@ -7,6 +7,22 @@ domain: ["Luck"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: curse-subdomain
+    name: "Curse Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/luck]
+    decks:
+      - id: curse-subdomain-powers
+        name: "Granted Powers"
+        cards: [curse-subdomain-malign-eye]
+      - id: curse-subdomain-power-6
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/good-fortune
+            value: query-domain-power-6
+  - id: curse-subdomain-malign-eye
+    name: "Malign Eye"
+    tags: [domain-power]
 ---
 
 # Curse Subdomain

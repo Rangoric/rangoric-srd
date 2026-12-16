@@ -7,6 +7,22 @@ domain: ["Water"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: ice-subdomain
+    name: "Ice Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/water]
+    decks:
+      - id: ice-subdomain-powers
+        name: "Granted Powers"
+        cards: [water-domain-icicle]
+      - id: ice-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/body-of-ice
+            value: query-domain-power-8
+  - id: ice-subdomain-body-of-ice
+    name: "Body of Ice"
+    tags: [domain-power, domain-power/body-of-ice]
 ---
 
 # Ice Subdomain

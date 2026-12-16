@@ -7,6 +7,22 @@ domain: ["Evil"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: daemon-subdomain
+    name: "Daemon Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/evil]
+    decks:
+      - id: daemon-subdomain-powers
+        name: "Granted Powers"
+        cards: [evil-domain-touch-of-evil]
+      - id: daemon-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/whispering-evil
+            value: query-domain-power-8
+  - id: daemon-subdomain-whispering-evil
+    name: "Whispering Evil"
+    tags: [domain-power, domain-power/whispering-evil]
 ---
 
 # Daemon Subdomain

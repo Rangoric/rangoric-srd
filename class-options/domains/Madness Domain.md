@@ -6,6 +6,107 @@ class: ["Cleric"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: madness-domain
+    name: "Madness Domain"
+    tags: [option-type/domain, cleric-domain, domain/madness]
+    decks:
+      - id: madness-domain-powers
+        name: "Granted Powers"
+        cards: [madness-domain-vision-of-madness]
+      - id: madness-domain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/aura-of-madness
+            value: query-domain-power-8
+  - id: madness-domain-granted-power
+    name: "Madness Domain (Granted Power)"
+    tags: [option-type/domain, cleric-domain, domain/madness]
+    effects:
+      - on: Wisdom
+        type: penalty
+        magnitude: -1
+        conditional-when-query: query-insanity
+        conditional-minimum: 1
+      - on: Wisdom
+        type: penalty
+        magnitude: -1
+        conditional-when-query: query-insanity
+        conditional-minimum: 2
+      - on: Wisdom
+        type: penalty
+        magnitude: -1
+        conditional-when-query: query-insanity
+        conditional-minimum: 3
+      - on: Wisdom
+        type: penalty
+        magnitude: -1
+        conditional-when-query: query-insanity
+        conditional-minimum: 4
+      - on: Wisdom
+        type: penalty
+        magnitude: -1
+        conditional-when-query: query-insanity
+        conditional-minimum: 5
+      - on: Wisdom
+        type: penalty
+        magnitude: -1
+        conditional-when-query: query-insanity
+        conditional-minimum: 6
+      - on: Wisdom
+        type: penalty
+        magnitude: -1
+        conditional-when-query: query-insanity
+        conditional-minimum: 7
+      - on: Wisdom
+        type: penalty
+        magnitude: -1
+        conditional-when-query: query-insanity
+        conditional-minimum: 8
+      - on: Wisdom
+        type: penalty
+        magnitude: -1
+        conditional-when-query: query-insanity
+        conditional-minimum: 9
+      - on: Wisdom
+        type: penalty
+        magnitude: -1
+        conditional-when-query: query-insanity
+        conditional-minimum: 10
+      - override: query-bonus-spells-wisdom-insanity
+  - id: madness-domain-vision-of-madness
+    name: "Vision of Madness"
+    tags: [domain-power]
+  - id: madness-domain-aura-of-madness
+    name: "Aura of Madness"
+    tags: [domain-power, domain-power/aura-of-madness]
+  - id: query-insanity
+    name: "Insanity"
+    tags: [query]
+    steps:
+      - count-cards-by-template: madness-domain-granted-power
+      - multiply-query: query-domain-level
+      - divide: 2
+  - id: query-wisdom-insanity-modifier
+    name: "Wisdom Modifier (Insanity)"
+    tags: [query]
+    steps:
+      - add-query: query-wisdom
+      - add-query: query-insanity
+      - add-query: query-insanity
+      - divide: 2
+      - subtract: 5
+  - id: query-bonus-spells-wisdom-insanity
+    name: "Bonus Spells (Wisdom, Insanity)"
+    tags: [query]
+    overrides: query-bonus-spells-wisdom
+    params: [spell-level]
+    steps:
+      - add-query: query-wisdom-insanity-modifier
+      - subtract: $spell-level
+      - add: 4
+      - at-least: 0
+      - divide: 4
 ---
 
 # Madness Domain

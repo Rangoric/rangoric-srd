@@ -7,6 +7,22 @@ domain: ["Death"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: murder-subdomain
+    name: "Murder Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/death]
+    decks:
+      - id: murder-subdomain-powers
+        name: "Granted Powers"
+        cards: [death-domain-bleeding-touch]
+      - id: murder-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/killing-blow
+            value: query-domain-power-8
+  - id: murder-subdomain-killing-blow
+    name: "Killing Blow"
+    tags: [domain-power, domain-power/killing-blow]
 ---
 
 # Murder Subdomain

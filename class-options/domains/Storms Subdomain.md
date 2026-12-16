@@ -7,6 +7,22 @@ domain: ["Weather"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: storms-subdomain
+    name: "Storms Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/weather]
+    decks:
+      - id: storms-subdomain-powers
+        name: "Granted Powers"
+        cards: [weather-domain-storm-burst]
+      - id: storms-subdomain-power-6
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/gale-aura
+            value: query-domain-power-6
+  - id: storms-subdomain-gale-aura
+    name: "Gale Aura"
+    tags: [domain-power, domain-power/gale-aura]
 ---
 
 # Storms Subdomain

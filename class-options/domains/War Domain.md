@@ -6,6 +6,28 @@ class: ["Cleric"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: war-domain
+    name: "War Domain"
+    tags: [option-type/domain, cleric-domain, domain/war]
+    decks:
+      - id: war-domain-powers
+        name: "Granted Powers"
+        cards: [war-domain-battle-rage]
+      - id: war-domain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/weapon-master
+            value: query-domain-power-8
+  - id: war-domain-granted-power
+    name: "War Domain (Granted Power)"
+    tags: [option-type/domain, cleric-domain, domain/war]
+  - id: war-domain-battle-rage
+    name: "Battle Rage"
+    tags: [domain-power]
+  - id: war-domain-weapon-master
+    name: "Weapon Master"
+    tags: [domain-power, domain-power/weapon-master]
 ---
 
 # War Domain

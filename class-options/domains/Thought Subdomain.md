@@ -7,6 +7,22 @@ domain: ["Knowledge"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: thought-subdomain
+    name: "Thought Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/knowledge]
+    decks:
+      - id: thought-subdomain-powers
+        name: "Granted Powers"
+        cards: [knowledge-domain-lore-keeper]
+      - id: thought-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/read-minds
+            value: query-domain-power-8
+  - id: thought-subdomain-read-minds
+    name: "Read Minds"
+    tags: [domain-power, domain-power/read-minds]
 ---
 
 # Thought Subdomain

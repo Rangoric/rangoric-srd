@@ -6,6 +6,28 @@ class: ["Cleric"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: magic-domain
+    name: "Magic Domain"
+    tags: [option-type/domain, cleric-domain, domain/magic]
+    decks:
+      - id: magic-domain-powers
+        name: "Granted Powers"
+        cards: [magic-domain-hand-of-the-acolyte]
+      - id: magic-domain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/dispelling-touch
+            value: query-domain-power-8
+  - id: magic-domain-granted-power
+    name: "Magic Domain (Granted Power)"
+    tags: [option-type/domain, cleric-domain, domain/magic]
+  - id: magic-domain-hand-of-the-acolyte
+    name: "Hand of the Acolyte"
+    tags: [domain-power]
+  - id: magic-domain-dispelling-touch
+    name: "Dispelling Touch"
+    tags: [domain-power, domain-power/dispelling-touch]
 ---
 
 # Magic Domain

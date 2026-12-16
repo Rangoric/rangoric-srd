@@ -7,6 +7,22 @@ domain: ["Trickery"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: deception-subdomain
+    name: "Deception Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/trickery]
+    decks:
+      - id: deception-subdomain-powers
+        name: "Granted Powers"
+        cards: [deception-subdomain-sudden-shift]
+      - id: deception-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/masters-illusion
+            value: query-domain-power-8
+  - id: deception-subdomain-sudden-shift
+    name: "Sudden Shift"
+    tags: [domain-power]
 ---
 
 # Deception Subdomain

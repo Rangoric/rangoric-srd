@@ -6,6 +6,28 @@ class: ["Cleric"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: healing-domain
+    name: "Healing Domain"
+    tags: [option-type/domain, cleric-domain, domain/healing]
+    decks:
+      - id: healing-domain-powers
+        name: "Granted Powers"
+        cards: [healing-domain-rebuke-death]
+      - id: healing-domain-power-6
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/healers-blessing
+            value: query-domain-power-6
+  - id: healing-domain-granted-power
+    name: "Healing Domain (Granted Power)"
+    tags: [option-type/domain, cleric-domain, domain/healing]
+  - id: healing-domain-rebuke-death
+    name: "Rebuke Death"
+    tags: [domain-power]
+  - id: healing-domain-healers-blessing
+    name: "Healer's Blessing"
+    tags: [domain-power, domain-power/healers-blessing]
 ---
 
 # Healing Domain

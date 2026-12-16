@@ -6,6 +6,28 @@ class: ["Cleric"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: darkness-domain
+    name: "Darkness Domain"
+    tags: [option-type/domain, cleric-domain, domain/darkness]
+    decks:
+      - id: darkness-domain-powers
+        name: "Granted Powers"
+        cards: [darkness-domain-touch-of-darkness]
+      - id: darkness-domain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/eyes-of-darkness
+            value: query-domain-power-8
+  - id: darkness-domain-granted-power
+    name: "Darkness Domain (Granted Power)"
+    tags: [option-type/domain, cleric-domain, domain/darkness]
+  - id: darkness-domain-touch-of-darkness
+    name: "Touch of Darkness"
+    tags: [domain-power]
+  - id: darkness-domain-eyes-of-darkness
+    name: "Eyes of Darkness"
+    tags: [domain-power, domain-power/eyes-of-darkness]
 ---
 
 # Darkness Domain

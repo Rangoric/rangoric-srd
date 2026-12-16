@@ -6,6 +6,28 @@ class: ["Cleric"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: charm-domain
+    name: "Charm Domain"
+    tags: [option-type/domain, cleric-domain, domain/charm]
+    decks:
+      - id: charm-domain-powers
+        name: "Granted Powers"
+        cards: [charm-domain-dazing-touch]
+      - id: charm-domain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/charming-smile
+            value: query-domain-power-8
+  - id: charm-domain-granted-power
+    name: "Charm Domain (Granted Power)"
+    tags: [option-type/domain, cleric-domain, domain/charm]
+  - id: charm-domain-dazing-touch
+    name: "Dazing Touch"
+    tags: [domain-power]
+  - id: charm-domain-charming-smile
+    name: "Charming Smile"
+    tags: [domain-power, domain-power/charming-smile]
 ---
 
 # Charm Domain

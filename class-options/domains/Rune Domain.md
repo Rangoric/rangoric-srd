@@ -6,6 +6,28 @@ class: ["Cleric"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: rune-domain
+    name: "Rune Domain"
+    tags: [option-type/domain, cleric-domain, domain/rune]
+    decks:
+      - id: rune-domain-powers
+        name: "Granted Powers"
+        cards: [rune-domain-blast-rune]
+      - id: rune-domain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/spell-rune
+            value: query-domain-power-8
+  - id: rune-domain-granted-power
+    name: "Rune Domain (Granted Power)"
+    tags: [option-type/domain, cleric-domain, domain/rune]
+  - id: rune-domain-blast-rune
+    name: "Blast Rune"
+    tags: [domain-power]
+  - id: rune-domain-spell-rune
+    name: "Spell Rune"
+    tags: [domain-power, domain-power/spell-rune]
 ---
 
 # Rune Domain

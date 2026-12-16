@@ -6,6 +6,28 @@ class: ["Cleric"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: death-domain
+    name: "Death Domain"
+    tags: [option-type/domain, cleric-domain, domain/death]
+    decks:
+      - id: death-domain-powers
+        name: "Granted Powers"
+        cards: [death-domain-bleeding-touch]
+      - id: death-domain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/deaths-embrace
+            value: query-domain-power-8
+  - id: death-domain-granted-power
+    name: "Death Domain (Granted Power)"
+    tags: [option-type/domain, cleric-domain, domain/death]
+  - id: death-domain-bleeding-touch
+    name: "Bleeding Touch"
+    tags: [domain-power]
+  - id: death-domain-deaths-embrace
+    name: "Death's Embrace"
+    tags: [domain-power, domain-power/deaths-embrace]
 ---
 
 # Death Domain

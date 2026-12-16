@@ -7,6 +7,22 @@ domain: ["Fire"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: smoke-subdomain
+    name: "Smoke Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/fire]
+    decks:
+      - id: smoke-subdomain-powers
+        name: "Granted Powers"
+        cards: [smoke-subdomain-cloud-of-smoke]
+      - id: smoke-subdomain-power-6
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/fire-resistance
+            value: query-domain-power-6
+  - id: smoke-subdomain-cloud-of-smoke
+    name: "Cloud of Smoke"
+    tags: [domain-power]
 ---
 
 # Smoke Subdomain

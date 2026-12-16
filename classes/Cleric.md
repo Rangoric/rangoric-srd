@@ -16,6 +16,94 @@ decks:
     capacity:
       - tag: spellcasting/cleric
         value: 1
+  - id: cleric-features
+    name: "Class Features"
+    cards: [hit-die-d8, bab-medium, fortitude-good, reflex-poor, will-good, skill-points-2, cleric-level-point]
+  - id: cleric-domains
+    name: "Domains"
+    capacity:
+      - tag: cleric-domain
+        value: 2
+      - tag: domain/air
+        value: 1
+      - tag: domain/animal
+        value: 1
+      - tag: domain/artifice
+        value: 1
+      - tag: domain/chaos
+        value: 1
+      - tag: domain/charm
+        value: 1
+      - tag: domain/community
+        value: 1
+      - tag: domain/creation
+        value: 1
+      - tag: domain/darkness
+        value: 1
+      - tag: domain/death
+        value: 1
+      - tag: domain/destruction
+        value: 1
+      - tag: domain/dream
+        value: 1
+      - tag: domain/earth
+        value: 1
+      - tag: domain/enchantment
+        value: 1
+      - tag: domain/evil
+        value: 1
+      - tag: domain/fey
+        value: 1
+      - tag: domain/fey-roads
+        value: 1
+      - tag: domain/fire
+        value: 1
+      - tag: domain/glory
+        value: 1
+      - tag: domain/good
+        value: 1
+      - tag: domain/healing
+        value: 1
+      - tag: domain/illusion
+        value: 1
+      - tag: domain/knowledge
+        value: 1
+      - tag: domain/law
+        value: 1
+      - tag: domain/liberation
+        value: 1
+      - tag: domain/luck
+        value: 1
+      - tag: domain/madness
+        value: 1
+      - tag: domain/magic
+        value: 1
+      - tag: domain/nobility
+        value: 1
+      - tag: domain/plant
+        value: 1
+      - tag: domain/protection
+        value: 1
+      - tag: domain/repose
+        value: 1
+      - tag: domain/rune
+        value: 1
+      - tag: domain/skalykind
+        value: 1
+      - tag: domain/strength
+        value: 1
+      - tag: domain/sun
+        value: 1
+      - tag: domain/travel
+        value: 1
+      - tag: domain/trickery
+        value: 1
+      - tag: domain/war
+        value: 1
+      - tag: domain/water
+        value: 1
+      - tag: domain/weather
+        value: 1
 cards:
   - id: cleric-bonus-languages
     name: "Bonus Languages"
@@ -389,6 +477,336 @@ cards:
       - on: Cleric Spells per Day (9th)
         type: base
         magnitude: 4
+  - id: cleric-level-0
+    name: "Cleric"
+    tags: [class-level, class-level/cleric, level-slot, abstract, unique]
+    decks: [cleric-features, cleric-spellcasting-level]
+  - id: cleric-level-1
+    base: cleric-level-0
+    name: "Cleric 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: cleric-features
+        cards: [fortitude-good-bonus, will-good-bonus, cleric-bonus-languages, cleric-aura, cleric-channel-energy, cleric-domain-spells, cleric-orisons, cleric-spontaneous-casting]
+      - id: cleric-class-skills
+        name: "Class Skills"
+        cards: [class-skill-arcana, class-skill-fieldcraft, class-skill-medicine, class-skill-mysticism, class-skill-persuasion, class-skill-sense-motive, class-skill-society, class-skill-theology]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, armor-proficiency-light, armor-proficiency-medium, armor-proficiency-heavy, shield-proficiency]
+      - cleric-domains
+  - id: cleric-level-2
+    base: cleric-level-0
+    name: "Cleric 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        maximum: 1
+        as-of: levels
+  - id: cleric-level-3
+    base: cleric-level-0
+    name: "Cleric 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        maximum: 2
+        as-of: levels
+  - id: cleric-level-4
+    base: cleric-level-0
+    name: "Cleric 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        minimum: 3
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        maximum: 3
+        as-of: levels
+  - id: cleric-level-5
+    base: cleric-level-0
+    name: "Cleric 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        minimum: 4
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        maximum: 4
+        as-of: levels
+  - id: cleric-level-6
+    base: cleric-level-0
+    name: "Cleric 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        minimum: 5
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        maximum: 5
+        as-of: levels
+  - id: cleric-level-7
+    base: cleric-level-0
+    name: "Cleric 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        minimum: 6
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        maximum: 6
+        as-of: levels
+  - id: cleric-level-8
+    base: cleric-level-0
+    name: "Cleric 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        minimum: 7
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        maximum: 7
+        as-of: levels
+  - id: cleric-level-9
+    base: cleric-level-0
+    name: "Cleric 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        minimum: 8
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        maximum: 8
+        as-of: levels
+  - id: cleric-level-10
+    base: cleric-level-0
+    name: "Cleric 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        minimum: 9
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        maximum: 9
+        as-of: levels
+  - id: cleric-level-11
+    base: cleric-level-0
+    name: "Cleric 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        minimum: 10
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        maximum: 10
+        as-of: levels
+  - id: cleric-level-12
+    base: cleric-level-0
+    name: "Cleric 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        minimum: 11
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        maximum: 11
+        as-of: levels
+  - id: cleric-level-13
+    base: cleric-level-0
+    name: "Cleric 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        minimum: 12
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        maximum: 12
+        as-of: levels
+  - id: cleric-level-14
+    base: cleric-level-0
+    name: "Cleric 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        minimum: 13
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        maximum: 13
+        as-of: levels
+  - id: cleric-level-15
+    base: cleric-level-0
+    name: "Cleric 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        minimum: 14
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        maximum: 14
+        as-of: levels
+  - id: cleric-level-16
+    base: cleric-level-0
+    name: "Cleric 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        minimum: 15
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        maximum: 15
+        as-of: levels
+  - id: cleric-level-17
+    base: cleric-level-0
+    name: "Cleric 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        minimum: 16
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        maximum: 16
+        as-of: levels
+  - id: cleric-level-18
+    base: cleric-level-0
+    name: "Cleric 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        minimum: 17
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        maximum: 17
+        as-of: levels
+  - id: cleric-level-19
+    base: cleric-level-0
+    name: "Cleric 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        minimum: 18
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        maximum: 18
+        as-of: levels
+  - id: cleric-level-20
+    base: cleric-level-0
+    name: "Cleric 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        minimum: 19
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        maximum: 19
+        as-of: levels
+  - id: cleric-level-point
+    name: "Cleric Level +1"
+    on: Cleric Level
+    type: levels
+    magnitude: 1
+  - id: query-cleric-level
+    name: "Cleric Level"
+    tags: [query]
+    steps:
+      - add-value: Cleric Level
+        sum-of: [levels]
+  - id: query-cleric-domain-slots
+    name: "Cleric Domain Slots"
+    tags: [query]
+    params: [spell-level]
+    steps:
+      - add-value: Cleric Domain Slots
+        best-of: [base]
+      - multiply-query: query-bonus-spells-apply
+        query-params:
+          highest-spell-level: Cleric Highest Spell Level
+          spell-level: $spell-level
+  - id: cleric-aura
+    name: "Aura"
+  - id: cleric-channel-energy
+    name: "Channel Energy"
+    decks:
+      - id: cleric-channel-energy-kind
+        name: "Energy"
+        capacity:
+          - tag: channel-energy-kind
+            value: 1
+  - id: cleric-domain-spells
+    name: "Domain Spells"
+    on: Cleric Domain Slots
+    type: base
+    magnitude: 1
+  - id: cleric-orisons
+    name: "Orisons"
+  - id: cleric-spontaneous-casting
+    name: "Spontaneous Casting"
 ---
 
 ## Character Classes
