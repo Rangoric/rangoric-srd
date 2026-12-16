@@ -17,7 +17,7 @@ cards:
   - id: fanged-blade
     name: "Fanged Blade"
     tags: [item, weapon, held, martial, one-handed, melee, weapon-group/heavy-blades]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 30
     cost: 45000
     die-count: 1

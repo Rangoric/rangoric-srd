@@ -18,7 +18,7 @@ cards:
     name: "Lashing Staff"
     tags: [item, weapon, held, simple, two-handed, melee, weapon-group/hammers]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 50
     cost: 300
     die-count: 1

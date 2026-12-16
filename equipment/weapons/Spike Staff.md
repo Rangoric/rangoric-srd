@@ -19,7 +19,7 @@ cards:
     name: "Spike Staff"
     tags: [item, weapon, held, simple, two-handed, melee, double, weapon-group/double, weapon-group/hammers]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     counts-as: quarterstaff
     weight: 60
     cost: 2000

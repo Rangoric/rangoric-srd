@@ -19,7 +19,7 @@ cards:
     name: "Glaive-Guisarme"
     tags: [item, weapon, held, martial, two-handed, melee, brace, reach, weapon-group/pole-arms]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 100
     cost: 1200
     die-count: 1

@@ -21,7 +21,7 @@ cards:
     name: "Double Walking Stick Katana"
     tags: [item, weapon, held, exotic, two-handed, melee, double, weapon-group/heavy-blades, weapon-group/double]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 60
     cost: 5000
     decks:

@@ -6,6 +6,11 @@ pi-review: 2026-11-10
 cards:
   - id: defensive-training
     name: "Defensive Training"
+  - id: query-size-steps
+    name: "Size (steps from Medium)"
+    tags: [query]
+    steps:
+      - count-size-by-tags: ancestry
 ---
 
 ## Ancestries

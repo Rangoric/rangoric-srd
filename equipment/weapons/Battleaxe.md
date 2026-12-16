@@ -17,7 +17,7 @@ cards:
   - id: battleaxe
     name: "Battleaxe"
     tags: [item, weapon, held, martial, one-handed, melee, weapon-group/axes]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 60
     cost: 1000
     die-count: 1

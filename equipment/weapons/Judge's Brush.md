@@ -18,7 +18,7 @@ cards:
   - id: judges-brush
     name: "Judge's Brush"
     tags: [item, weapon, held, exotic, light-weapon, finesse, weapon-group/light-blades, weapon-group/thrown]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 5
     cost: 200
     decks:

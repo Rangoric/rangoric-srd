@@ -19,7 +19,7 @@ cards:
     name: "Halberd"
     tags: [item, weapon, held, martial, two-handed, melee, trip, brace, weapon-group/pole-arms]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 120
     cost: 1000
     decks:

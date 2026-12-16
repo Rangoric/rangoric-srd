@@ -17,7 +17,7 @@ cards:
   - id: snake-ring
     name: "Snake Ring"
     tags: [item, weapon, held, exotic, one-handed, melee, weapon-group/light-blades]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 20
     cost: 1400
     decks:

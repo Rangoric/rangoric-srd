@@ -19,7 +19,7 @@ cards:
     name: "Bec de Corbin"
     tags: [item, weapon, held, martial, two-handed, melee, brace, reach, weapon-group/pole-arms]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 120
     cost: 1500
     decks:

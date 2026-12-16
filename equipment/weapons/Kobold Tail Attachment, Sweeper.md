@@ -20,7 +20,7 @@ cards:
   - id: kobold-tail-attachment-sweeper
     name: "Kobold Tail Attachment, Sweeper"
     tags: [item, weapon, held, exotic, light-weapon, melee, trip, weapon-group/kobold-tail-attachments]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 30
     cost: 700
     die-count: 1

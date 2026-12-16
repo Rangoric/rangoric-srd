@@ -18,7 +18,7 @@ cards:
     name: "Executioner's Sword"
     tags: [item, weapon, held, exotic, two-handed, melee, weapon-group/heavy-blades]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 180
     cost: 7500
     die-count: 1

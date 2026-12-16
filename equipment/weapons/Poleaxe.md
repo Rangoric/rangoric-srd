@@ -18,7 +18,7 @@ cards:
     name: "Poleaxe"
     tags: [item, weapon, held, martial, two-handed, melee, weapon-group/pole-arms]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 120
     cost: 2000
     decks:

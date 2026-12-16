@@ -19,7 +19,7 @@ cards:
   - id: aklys
     name: "Aklys"
     tags: [item, weapon, held, exotic, light-weapon, performance-weapon, trip, weapon-group/hammers, weapon-group/thrown]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 20
     cost: 500
     decks:

@@ -18,7 +18,7 @@ cards:
   - id: elven-long-knife
     name: "Elven Long Knife"
     tags: [item, weapon, held, exotic, light-weapon, weapon-familiarity/elven, weapon-group/light-blades, weapon-group/thrown]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 20
     cost: 4000
     decks:

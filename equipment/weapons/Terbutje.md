@@ -17,7 +17,7 @@ cards:
   - id: terbutje
     name: "Terbutje"
     tags: [item, weapon, held, martial, one-handed, melee, weapon-group/heavy-blades]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 20
     cost: 500
     die-count: 1

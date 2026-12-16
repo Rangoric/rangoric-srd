@@ -19,7 +19,7 @@ cards:
   - id: sibat
     name: "Sibat"
     tags: [item, weapon, held, martial, one-handed, grapple, weapon-group/spears, weapon-group/thrown]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 20
     cost: 200
     decks:

@@ -18,7 +18,7 @@ cards:
   - id: gladius
     name: "Gladius"
     tags: [item, weapon, held, martial, light-weapon, melee, performance-weapon, weapon-group/light-blades]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 30
     cost: 1500
     decks:

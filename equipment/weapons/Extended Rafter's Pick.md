@@ -19,7 +19,7 @@ cards:
     name: "Extended Rafter's Pick"
     tags: [item, weapon, held, martial, two-handed, melee, reach, weapon-group/axes, weapon-group/pole-arms]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 80
     cost: 25000
     die-count: 1

@@ -19,7 +19,7 @@ cards:
     name: "Hook Flail"
     tags: [item, weapon, held, exotic, two-handed, melee, trip, disarm, weapon-group/flails]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 200
     cost: 1500
     decks:

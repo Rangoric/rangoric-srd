@@ -18,7 +18,7 @@ cards:
   - id: tiger-hook-sword
     name: "Tiger Hook Sword"
     tags: [item, weapon, held, exotic, one-handed, melee, trip, disarm, weapon-group/heavy-blades]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 30
     cost: 1500
     decks:

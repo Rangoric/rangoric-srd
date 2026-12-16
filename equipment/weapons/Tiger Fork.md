@@ -20,7 +20,7 @@ cards:
     name: "Tiger Fork"
     tags: [item, weapon, held, martial, two-handed, brace, monk, weapon-group/monk, weapon-group/pole-arms, weapon-group/spears, weapon-group/thrown]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 150
     cost: 1500
     decks:

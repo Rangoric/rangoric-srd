@@ -19,7 +19,7 @@ cards:
   - id: trident
     name: "Trident"
     tags: [item, weapon, held, martial, one-handed, brace, weapon-group/spears, weapon-group/thrown]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 40
     cost: 1500
     decks:
