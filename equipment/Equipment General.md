@@ -39,8 +39,9 @@ cards:
     name: "Items in Hands"
     tags: [query]
     steps:
-      - count-cards-by-tags: held
+      - count-uses-by-tags: held
       - count-cards-by-tags: [shield, arms]
+      - subtract-query: query-free-buckler-hand
 ---
 
 ## Equipment

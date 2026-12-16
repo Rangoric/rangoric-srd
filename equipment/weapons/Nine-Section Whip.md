@@ -27,6 +27,7 @@ cards:
           - id: nine-section-whip-one-handed
             name: "One-handed"
             tags: [one-handed]
+            uses: 1
             die-count: 1
             die-sides: 8
             threat: 2
@@ -36,6 +37,7 @@ cards:
           - id: nine-section-whip-two-handed
             name: "Two-handed"
             tags: [two-handed]
+            uses: 2
             die-count: 1
             die-sides: 8
             threat: 2
