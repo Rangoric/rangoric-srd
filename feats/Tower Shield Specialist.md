@@ -5,6 +5,75 @@ prerequisites: "Shield Focus, Tower Shield Proficiency, base attack bonus +11 or
 status: draft
 pi-review: 2026-11-02
 tags: [fighter-bonus, shield-mastery]
+cards:
+  - id: tower-shield-specialist
+    name: "Tower Shield Specialist"
+    tags: [feat, fighter-bonus, shield-mastery, unique]
+    prerequisites:
+      - query: query-shield-mastery-focus
+        minimum: 1
+      - query: query-card-by-id
+        query-params:
+          id: tower-shield-proficiency
+        count: 1
+      - query: query-shield-mastery-attack-or-fighter-level
+        query-params:
+          attack: 11
+          fighter: 8
+        minimum: 1
+    effects:
+      - on: Armor Check Penalty
+        type: shield-reduction
+        magnitude: 3
+        conditional-when-tags: tower-shield
+      - on: Armor Check Penalty
+        type: shield-reduction
+        magnitude: 1
+        conditional-when-tags: tower-shield
+        conditional-when-query: query-fighter-armor-training
+        conditional-minimum: 1
+      - on: Armor Check Penalty
+        type: shield-reduction
+        magnitude: 1
+        conditional-when-tags: tower-shield
+        conditional-when-query: query-fighter-armor-training
+        conditional-minimum: 2
+      - on: Armor Check Penalty
+        type: shield-reduction
+        magnitude: 1
+        conditional-when-tags: tower-shield
+        conditional-when-query: query-fighter-armor-training
+        conditional-minimum: 3
+      - on: Armor Check Penalty
+        type: shield-reduction
+        magnitude: 1
+        conditional-when-tags: tower-shield
+        conditional-when-query: query-fighter-armor-training
+        conditional-minimum: 4
+      - on: AC
+        limit: query-dexterity-modifier
+        raise: 1
+        raise-tags: [tower-shield]
+        conditional-when-query: query-fighter-armor-training
+        conditional-minimum: 1
+      - on: AC
+        limit: query-dexterity-modifier
+        raise: 1
+        raise-tags: [tower-shield]
+        conditional-when-query: query-fighter-armor-training
+        conditional-minimum: 2
+      - on: AC
+        limit: query-dexterity-modifier
+        raise: 1
+        raise-tags: [tower-shield]
+        conditional-when-query: query-fighter-armor-training
+        conditional-minimum: 3
+      - on: AC
+        limit: query-dexterity-modifier
+        raise: 1
+        raise-tags: [tower-shield]
+        conditional-when-query: query-fighter-armor-training
+        conditional-minimum: 4
 ---
 
 # Tower Shield Specialist

@@ -392,6 +392,14 @@ cards:
       - add-query: query-base-attack-bonus
       - subtract: $attack
       - add: 1
+  - id: query-fighter-armor-training # armor training steps held, 0 to 4
+    name: "Armor Training"
+    tags: [query]
+    steps:
+      - count-cards-by-template: fighter-armor-training-1
+      - count-cards-by-template: fighter-armor-training-2
+      - count-cards-by-template: fighter-armor-training-3
+      - count-cards-by-template: fighter-armor-training-4
   - id: query-weapon-training
     name: "Weapon Training"
     tags: [query]
