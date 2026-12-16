@@ -10,6 +10,21 @@ cards:
   - id: vigilante-talent-armor-skin
     name: "Armor Skin"
     tags: [option-type/vigilante-talent, unique]
+    effects:
+      - on: Acrobatics Armor Check Penalty Ignored # light and medium armor
+        type: base
+        magnitude: 2
+      - on: Escape Artist Armor Check Penalty Ignored
+        type: base
+        magnitude: 2
+      - on: Stealth Armor Check Penalty Ignored
+        type: base
+        magnitude: 2
+      - on: Normal Speed In Armor # full speed in medium armor
+        type: base
+        magnitude: 1
+        conditional-when-query: query-vigilante-level
+        conditional-minimum: 8 # "At 8th level"
 ---
 
 # Armor Skin

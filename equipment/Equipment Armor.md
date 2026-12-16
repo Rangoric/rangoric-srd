@@ -24,6 +24,31 @@ cards:
       - add-value: Armor Check Penalty
         sum-of: [shield, shield-reduction]
       - at-most: 0
+  - id: query-skill-armor-check-penalty # the penalty one skill takes
+    name: "Skill Armor Check Penalty"
+    tags: [query]
+    params: [ignored] # the skill's "<Skill> Armor Check Penalty Ignored" value
+    steps:
+      - add-query: query-body-armor-check-penalty
+      - multiply-query: query-body-armor-check-penalty-applies
+        query-params:
+          ignored: $ignored
+      - add-query: query-shield-check-penalty # a shield's penalty always applies
+  - id: query-body-armor-check-penalty-applies # 1 while the worn armor is heavier than the skill ignores, else 0
+    name: "Body Armor Check Penalty Applies"
+    tags: [query]
+    params: [ignored]
+    steps:
+      - count-cards-by-tags: light-armor # light 1, medium 2, heavy 3, as query-armor-nonproficient
+      - count-cards-by-tags: medium-armor
+      - count-cards-by-tags: medium-armor
+      - count-cards-by-tags: heavy-armor
+      - count-cards-by-tags: heavy-armor
+      - count-cards-by-tags: heavy-armor
+      - subtract-value: $ignored
+        best-of: [base]
+      - at-least: 0
+      - at-most: 1
   - id: query-armor-nonproficient
     name: "Nonproficient with Armor"
     tags: [query]

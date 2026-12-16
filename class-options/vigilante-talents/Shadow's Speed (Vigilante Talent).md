@@ -10,6 +10,15 @@ cards:
   - id: vigilante-talent-shadows-speed
     name: "Shadow's Speed"
     tags: [option-type/vigilante-talent, unique]
+    effects:
+      - on: Speed
+        type: untyped
+        magnitude: 10
+      - on: Speed # "At 10th level, it increases by an additional 10 feet"
+        type: untyped
+        magnitude: 10
+        conditional-when-query: query-vigilante-level
+        conditional-minimum: 10
 ---
 
 # Shadow's Speed
