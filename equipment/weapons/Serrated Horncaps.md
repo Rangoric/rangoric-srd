@@ -17,6 +17,7 @@ cards:
   - id: serrated-horncaps
     name: "Serrated Horncaps"
     tags: [item, weapon, held, exotic, light-weapon, melee, weapon-group/natural]
+    settable-values: [size]
     weight: 50
     cost: 7500
     die-count: 1

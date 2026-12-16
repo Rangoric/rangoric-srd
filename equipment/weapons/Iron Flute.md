@@ -17,6 +17,7 @@ cards:
   - id: iron-flute
     name: "Iron Flute"
     tags: [item, weapon, held, simple, one-handed, melee, weapon-group/hammers]
+    settable-values: [size]
     weight: 10
     cost: 500
     die-count: 1

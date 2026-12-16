@@ -18,6 +18,7 @@ cards:
   - id: taiaha
     name: "Taiaha"
     tags: [item, weapon, held, one-handed, melee, weapon-group/double, weapon-group/hammers]
+    settable-values: [size]
     weight: 80
     cost: 1000
     decks:

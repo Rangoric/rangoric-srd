@@ -17,6 +17,7 @@ cards:
   - id: battle-gauntlet
     name: "Battle Gauntlet"
     tags: [item, weapon, held, exotic, one-handed, melee, weapon-group/close]
+    settable-values: [size]
     weight: 50
     cost: 2500
     die-count: 1

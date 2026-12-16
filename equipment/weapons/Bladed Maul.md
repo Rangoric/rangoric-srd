@@ -18,6 +18,7 @@ cards:
     name: "Bladed Maul"
     tags: [item, weapon, held, martial, two-handed, melee, weapon-group/hammers]
     uses: 2
+    settable-values: [size]
     weight: 100
     cost: 900
     decks:

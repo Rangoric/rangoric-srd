@@ -18,6 +18,7 @@ cards:
   - id: sling
     name: "Sling"
     tags: [item, weapon, held, simple, ranged, projectile, weapon-group/thrown]
+    settable-values: [size]
     weight: 0
     die-count: 1
     die-sides: 4

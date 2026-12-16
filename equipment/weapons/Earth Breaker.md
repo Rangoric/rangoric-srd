@@ -18,6 +18,7 @@ cards:
     name: "Earth Breaker"
     tags: [item, weapon, held, martial, two-handed, melee, weapon-group/hammers]
     uses: 2
+    settable-values: [size]
     weight: 140
     cost: 4000
     die-count: 2

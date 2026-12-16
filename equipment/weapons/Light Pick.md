@@ -17,6 +17,7 @@ cards:
   - id: light-pick
     name: "Light Pick"
     tags: [item, weapon, held, martial, light-weapon, melee, weapon-group/axes]
+    settable-values: [size]
     weight: 30
     cost: 400
     die-count: 1

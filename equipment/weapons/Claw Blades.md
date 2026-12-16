@@ -17,6 +17,7 @@ cards:
   - id: claw-blades
     name: "Claw Blades"
     tags: [item, weapon, held, exotic, light-weapon, melee, weapon-group/light-blades]
+    settable-values: [size]
     weight: 20
     cost: 30500
     die-count: 1

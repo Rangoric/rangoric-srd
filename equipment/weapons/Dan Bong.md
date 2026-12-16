@@ -18,6 +18,7 @@ cards:
   - id: dan-bong
     name: "Dan Bong"
     tags: [item, weapon, held, exotic, light-weapon, blocking, monk, weapon-group/close, weapon-group/monk, weapon-group/thrown]
+    settable-values: [size]
     cost: 10
     decks:
       - id: attacks

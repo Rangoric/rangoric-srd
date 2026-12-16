@@ -17,6 +17,7 @@ cards:
   - id: bushknife
     name: "Bushknife"
     tags: [item, weapon, held, martial, light-weapon, melee, weapon-group/light-blades]
+    settable-values: [size]
     weight: 40
     cost: 1000
     die-count: 1

@@ -19,6 +19,7 @@ cards:
     name: "Boar Spear"
     tags: [item, weapon, held, simple, two-handed, melee, brace, weapon-group/spears]
     uses: 2
+    settable-values: [size]
     weight: 80
     cost: 500
     die-count: 1

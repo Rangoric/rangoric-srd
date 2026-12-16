@@ -17,6 +17,7 @@ cards:
   - id: kobold-tail-attachment-spiked
     name: "Kobold Tail Attachment, Spiked"
     tags: [item, weapon, held, exotic, light-weapon, melee, weapon-group/kobold-tail-attachments]
+    settable-values: [size]
     weight: 20
     cost: 300
     die-count: 1

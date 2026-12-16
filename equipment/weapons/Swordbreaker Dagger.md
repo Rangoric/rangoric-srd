@@ -18,6 +18,7 @@ cards:
   - id: swordbreaker-dagger
     name: "Swordbreaker Dagger"
     tags: [item, weapon, held, exotic, light-weapon, melee, disarm, weapon-group/light-blades]
+    settable-values: [size]
     weight: 30
     cost: 1000
     die-count: 1

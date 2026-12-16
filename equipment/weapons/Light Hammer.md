@@ -18,6 +18,7 @@ cards:
   - id: light-hammer
     name: "Light Hammer"
     tags: [item, weapon, held, martial, light-weapon, weapon-group/hammers, weapon-group/thrown]
+    settable-values: [size]
     weight: 20
     cost: 100
     decks:

@@ -19,6 +19,7 @@ cards:
     name: "Nine Teeth Hook"
     tags: [item, weapon, held, exotic, two-handed, melee, trip, disarm, weapon-group/pole-arms]
     uses: 2
+    settable-values: [size]
     weight: 30
     cost: 1800
     decks:

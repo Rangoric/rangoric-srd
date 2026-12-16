@@ -18,6 +18,7 @@ cards:
   - id: butterfly-sword
     name: "Butterfly Sword"
     tags: [item, weapon, held, martial, light-weapon, melee, monk, weapon-group/light-blades, weapon-group/monk]
+    settable-values: [size]
     weight: 10
     cost: 2000
     die-count: 1

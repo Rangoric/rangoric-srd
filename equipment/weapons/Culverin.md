@@ -24,6 +24,7 @@ cards:
     name: "Culverin"
     tags: [item, weapon, held, exotic, two-handed, ranged, projectile, scatter, weapon-group/firearms]
     uses: 2
+    settable-values: [size]
     weight: 400
     cost: 400000
     decks:

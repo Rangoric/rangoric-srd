@@ -18,6 +18,7 @@ cards:
   - id: katana
     name: "Katana"
     tags: [item, weapon, held, melee, deadly, weapon-group/heavy-blades]
+    settable-values: [size, uses]
     weight: 60
     cost: 5000
     decks:

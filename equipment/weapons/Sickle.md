@@ -18,6 +18,7 @@ cards:
   - id: sickle
     name: "Sickle"
     tags: [item, weapon, held, simple, light-weapon, melee, trip, weapon-group/light-blades]
+    settable-values: [size]
     weight: 20
     cost: 600
     die-count: 1

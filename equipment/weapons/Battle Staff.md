@@ -18,6 +18,7 @@ cards:
     name: "Battle Staff"
     tags: [item, weapon, held, martial, two-handed, melee, weapon-group/hammers]
     uses: 2
+    settable-values: [size]
     weight: 150
     cost: 1000
     decks:

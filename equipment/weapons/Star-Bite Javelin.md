@@ -18,6 +18,7 @@ cards:
   - id: star-bite-javelin
     name: "Star-Bite Javelin"
     tags: [item, weapon, held, simple, ranged, thrown, weapon-group/spears]
+    settable-values: [size]
     weight: 30
     cost: 31000
     die-count: 2

@@ -20,6 +20,7 @@ cards:
     name: "Light Crossbow"
     tags: [item, weapon, held, simple, ranged, projectile, weapon-group/crossbows]
     uses: 2
+    settable-values: [size]
     weight: 40
     cost: 3500
     die-count: 1

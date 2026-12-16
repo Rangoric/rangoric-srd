@@ -19,6 +19,7 @@ cards:
   - id: bolas
     name: "Bolas"
     tags: [item, weapon, held, exotic, ranged, thrown, nonlethal, trip, weapon-group/thrown]
+    settable-values: [size]
     weight: 20
     cost: 500
     die-count: 1

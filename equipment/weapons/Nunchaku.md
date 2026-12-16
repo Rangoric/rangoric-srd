@@ -18,6 +18,7 @@ cards:
   - id: nunchaku
     name: "Nunchaku"
     tags: [item, weapon, held, exotic, light-weapon, melee, disarm, monk, weapon-group/flails, weapon-group/monk]
+    settable-values: [size]
     weight: 20
     cost: 200
     die-count: 1

@@ -18,6 +18,7 @@ cards:
   - id: flail
     name: "Flail"
     tags: [item, weapon, held, martial, one-handed, melee, disarm, trip, weapon-group/flails]
+    settable-values: [size]
     weight: 50
     cost: 800
     die-count: 1

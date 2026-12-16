@@ -17,6 +17,7 @@ cards:
   - id: wind-and-fire-wheel
     name: "Wind and Fire Wheel"
     tags: [item, weapon, held, exotic, one-handed, melee, weapon-group/light-blades]
+    settable-values: [size]
     weight: 20
     cost: 1600
     die-count: 1

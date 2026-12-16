@@ -21,6 +21,7 @@ cards:
     name: "Halfling Sling Staff"
     tags: [item, weapon, held, weapon-familiarity/halfling, weapon-group/thrown]
     uses: 2
+    settable-values: [size]
     weight: 30
     cost: 2000
     decks:

@@ -19,6 +19,7 @@ cards:
     name: "Dwarven Urgrosh"
     tags: [item, weapon, held, exotic, two-handed, melee, double, brace, weapon-familiarity/dwarven, weapon-group/double]
     uses: 2
+    settable-values: [size]
     weight: 120
     cost: 5000
     decks:

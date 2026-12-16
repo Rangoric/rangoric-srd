@@ -19,6 +19,7 @@ cards:
   - id: wahaika
     name: "Wahaika"
     tags: [item, weapon, held, exotic, one-handed, disarm, weapon-group/hammers, weapon-group/thrown]
+    settable-values: [size]
     weight: 30
     cost: 300
     decks:

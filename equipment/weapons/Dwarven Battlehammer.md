@@ -18,6 +18,7 @@ cards:
     name: "Dwarven Battlehammer"
     tags: [item, weapon, held, exotic, two-handed, melee, weapon-familiarity/dwarven, weapon-group/hammers]
     uses: 2
+    settable-values: [size]
     weight: 200
     cost: 4000
     die-count: 1

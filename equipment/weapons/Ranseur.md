@@ -19,6 +19,7 @@ cards:
     name: "Ranseur"
     tags: [item, weapon, held, martial, two-handed, melee, reach, disarm, weapon-group/pole-arms]
     uses: 2
+    settable-values: [size]
     weight: 120
     cost: 1000
     die-count: 2

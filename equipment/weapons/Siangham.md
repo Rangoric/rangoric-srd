@@ -18,6 +18,7 @@ cards:
   - id: siangham
     name: "Siangham"
     tags: [item, weapon, held, exotic, light-weapon, melee, monk, weapon-group/monk]
+    settable-values: [size]
     weight: 10
     cost: 300
     die-count: 1

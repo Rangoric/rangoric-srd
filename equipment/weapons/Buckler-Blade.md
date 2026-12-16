@@ -17,6 +17,7 @@ cards:
   - id: buckler-blade
     name: "Buckler-Blade"
     tags: [item, weapon, held, exotic, one-handed, melee, weapon-group/close]
+    settable-values: [size]
     weight: 60
     cost: 3000
     die-count: 1

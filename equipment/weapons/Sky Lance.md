@@ -18,6 +18,7 @@ cards:
     name: "Sky Lance"
     tags: [item, weapon, held, exotic, two-handed, melee, weapon-group/spears]
     uses: 2
+    settable-values: [size]
     weight: 100
     cost: 106000
     die-count: 1

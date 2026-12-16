@@ -17,6 +17,7 @@ cards:
   - id: duck-spade
     name: "Duck Spade"
     tags: [item, weapon, held, martial, light-weapon, melee, weapon-group/light-blades]
+    settable-values: [size]
     weight: 30
     cost: 1500
     die-count: 1

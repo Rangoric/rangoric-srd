@@ -18,6 +18,7 @@ cards:
     name: "Quarterstaff"
     tags: [item, weapon, held, simple, two-handed, melee, double, monk, weapon-group/double, weapon-group/monk]
     uses: 2
+    settable-values: [size]
     weight: 40
     decks:
       - id: attacks

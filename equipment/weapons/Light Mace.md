@@ -17,6 +17,7 @@ cards:
   - id: light-mace
     name: "Light Mace"
     tags: [item, weapon, held, simple, light-weapon, melee, weapon-group/hammers]
+    settable-values: [size]
     weight: 40
     cost: 500
     die-count: 1

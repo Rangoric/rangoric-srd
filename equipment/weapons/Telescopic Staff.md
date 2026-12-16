@@ -19,6 +19,7 @@ cards:
     name: "Telescopic Staff"
     tags: [item, weapon, held, simple, two-handed, melee, double, weapon-group/double, weapon-group/hammers]
     uses: 2
+    settable-values: [size]
     weight: 50
     cost: 8500
     decks:

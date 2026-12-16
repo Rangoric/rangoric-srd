@@ -18,6 +18,7 @@ cards:
   - id: madu-steel
     name: "Madu, Steel"
     tags: [item, weapon, held, exotic, light-weapon, melee, performance-weapon, weapon-group/close]
+    settable-values: [size]
     weight: 60
     cost: 5000
     die-count: 1

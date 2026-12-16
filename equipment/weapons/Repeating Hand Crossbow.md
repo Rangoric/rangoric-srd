@@ -19,6 +19,7 @@ cards:
   - id: repeating-hand-crossbow
     name: "Repeating Hand Crossbow"
     tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/crossbows]
+    settable-values: [size]
     weight: 40
     cost: 35000
     die-count: 1

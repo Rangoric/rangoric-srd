@@ -18,6 +18,7 @@ cards:
   - id: sap
     name: "Sap"
     tags: [item, weapon, held, martial, light-weapon, melee, nonlethal, weapon-group/close]
+    settable-values: [size]
     weight: 20
     cost: 100
     die-count: 1

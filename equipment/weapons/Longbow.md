@@ -20,6 +20,7 @@ cards:
     name: "Longbow"
     tags: [item, weapon, held, martial, ranged, projectile, weapon-group/bows]
     uses: 2
+    settable-values: [size]
     weight: 30
     cost: 7500
     die-count: 1

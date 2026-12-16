@@ -19,6 +19,7 @@ cards:
     name: "Double-Headed Spear"
     tags: [item, weapon, held, exotic, two-handed, double, weapon-group/spears, weapon-group/thrown]
     uses: 2
+    settable-values: [size]
     weight: 60
     cost: 500
     decks:
