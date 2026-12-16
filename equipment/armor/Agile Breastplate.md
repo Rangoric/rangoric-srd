@@ -29,6 +29,12 @@ cards:
       - on: Armor Check Penalty
         type: armor
         magnitude: -4
+      - on: Climb and Jump Armor Check Penalty
+        type: armor
+        magnitude: -1
+      - on: Armor Replaces Climb and Jump Penalty
+        type: base
+        magnitude: 1
 ---
 
 # Agile Breastplate

@@ -24,6 +24,31 @@ cards:
       - add-value: Armor Check Penalty
         sum-of: [shield, shield-reduction]
       - at-most: 0
+  - id: query-armor-keeps-climb-jump-penalty # 0 in a suit with its own climb and jump penalty, else 1
+    name: "Armor Keeps Climb and Jump Penalty"
+    tags: [query]
+    steps:
+      - add: 1
+      - subtract-value: Armor Replaces Climb and Jump Penalty
+        best-of: [base]
+      - at-least: 0
+  - id: query-armor-climb-jump-penalty # that suit's own penalty, after reductions; 0 in any other suit
+    name: "Armor Climb and Jump Penalty"
+    tags: [query]
+    steps:
+      - add-value: Climb and Jump Armor Check Penalty
+        sum-of: [armor]
+      - add-value: Armor Check Penalty
+        sum-of: [armor-reduction]
+      - at-most: 0
+  - id: query-armor-keeps-swim-penalty # 0 in a suit with no swim penalty, else 1
+    name: "Armor Keeps Swim Penalty"
+    tags: [query]
+    steps:
+      - add: 1
+      - subtract-value: Armor Replaces Swim Penalty
+        best-of: [base]
+      - at-least: 0
   - id: query-skill-armor-check-penalty # the penalty one skill takes
     name: "Skill Armor Check Penalty"
     tags: [query]

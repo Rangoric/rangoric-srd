@@ -11,6 +11,127 @@ cards:
   - id: rage-power-raging-climber
     name: "Raging Climber"
     tags: [option-type/rage-power, unique]
+    effects:
+      - on: Athletics to climb
+        type: enhancement
+        magnitude: 1
+        conditional-when-tags: raging
+        conditional-when-query: query-barbarian-level
+        conditional-minimum: 1
+      - on: Athletics to climb
+        type: enhancement
+        magnitude: 2
+        conditional-when-tags: raging
+        conditional-when-query: query-barbarian-level
+        conditional-minimum: 2
+      - on: Athletics to climb
+        type: enhancement
+        magnitude: 3
+        conditional-when-tags: raging
+        conditional-when-query: query-barbarian-level
+        conditional-minimum: 3
+      - on: Athletics to climb
+        type: enhancement
+        magnitude: 4
+        conditional-when-tags: raging
+        conditional-when-query: query-barbarian-level
+        conditional-minimum: 4
+      - on: Athletics to climb
+        type: enhancement
+        magnitude: 5
+        conditional-when-tags: raging
+        conditional-when-query: query-barbarian-level
+        conditional-minimum: 5
+      - on: Athletics to climb
+        type: enhancement
+        magnitude: 6
+        conditional-when-tags: raging
+        conditional-when-query: query-barbarian-level
+        conditional-minimum: 6
+      - on: Athletics to climb
+        type: enhancement
+        magnitude: 7
+        conditional-when-tags: raging
+        conditional-when-query: query-barbarian-level
+        conditional-minimum: 7
+      - on: Athletics to climb
+        type: enhancement
+        magnitude: 8
+        conditional-when-tags: raging
+        conditional-when-query: query-barbarian-level
+        conditional-minimum: 8
+      - on: Athletics to climb
+        type: enhancement
+        magnitude: 9
+        conditional-when-tags: raging
+        conditional-when-query: query-barbarian-level
+        conditional-minimum: 9
+      - on: Athletics to climb
+        type: enhancement
+        magnitude: 10
+        conditional-when-tags: raging
+        conditional-when-query: query-barbarian-level
+        conditional-minimum: 10
+      - on: Athletics to climb
+        type: enhancement
+        magnitude: 11
+        conditional-when-tags: raging
+        conditional-when-query: query-barbarian-level
+        conditional-minimum: 11
+      - on: Athletics to climb
+        type: enhancement
+        magnitude: 12
+        conditional-when-tags: raging
+        conditional-when-query: query-barbarian-level
+        conditional-minimum: 12
+      - on: Athletics to climb
+        type: enhancement
+        magnitude: 13
+        conditional-when-tags: raging
+        conditional-when-query: query-barbarian-level
+        conditional-minimum: 13
+      - on: Athletics to climb
+        type: enhancement
+        magnitude: 14
+        conditional-when-tags: raging
+        conditional-when-query: query-barbarian-level
+        conditional-minimum: 14
+      - on: Athletics to climb
+        type: enhancement
+        magnitude: 15
+        conditional-when-tags: raging
+        conditional-when-query: query-barbarian-level
+        conditional-minimum: 15
+      - on: Athletics to climb
+        type: enhancement
+        magnitude: 16
+        conditional-when-tags: raging
+        conditional-when-query: query-barbarian-level
+        conditional-minimum: 16
+      - on: Athletics to climb
+        type: enhancement
+        magnitude: 17
+        conditional-when-tags: raging
+        conditional-when-query: query-barbarian-level
+        conditional-minimum: 17
+      - on: Athletics to climb
+        type: enhancement
+        magnitude: 18
+        conditional-when-tags: raging
+        conditional-when-query: query-barbarian-level
+        conditional-minimum: 18
+      - on: Athletics to climb
+        type: enhancement
+        magnitude: 19
+        conditional-when-tags: raging
+        conditional-when-query: query-barbarian-level
+        conditional-minimum: 19
+      - on: Athletics to climb
+        type: enhancement
+        magnitude: 20
+        conditional-when-tags: raging
+        conditional-when-query: query-barbarian-level
+        conditional-minimum: 20
 ---
 
 # Raging Climber
