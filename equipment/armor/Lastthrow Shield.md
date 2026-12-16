@@ -14,6 +14,13 @@ tags: [item]
 cards:
   - id: lastthrow-shield
     tags: [item, shield, held]
+    settable-values: [size, spiked, cost, weight]
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - light-shield-bash
+          - light-spiked-shield-bash
     weight: 40
     cost: 9500
     effects:

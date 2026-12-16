@@ -17,6 +17,12 @@ tags: [item]
 cards:
   - id: chain-shirt
     tags: [item, armor, light-armor]
+    settable-values: [size, spiked, cost, weight]
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - spiked-armor-bash
     weight: 250
     cost: 10000
     effects:

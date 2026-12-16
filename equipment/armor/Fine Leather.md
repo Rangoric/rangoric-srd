@@ -19,6 +19,12 @@ tags: [item]
 cards:
   - id: fine-leather
     tags: [item, armor, light-armor]
+    settable-values: [size, spiked, cost, weight]
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - spiked-armor-bash
     weight: 50
     cost: 10000
     effects:

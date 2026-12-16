@@ -19,6 +19,12 @@ tags: [item]
 cards:
   - id: woodweave-coat
     tags: [item, armor, medium-armor]
+    settable-values: [size, spiked, cost, weight]
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - spiked-armor-bash
     weight: 150
     cost: 150000
     effects:

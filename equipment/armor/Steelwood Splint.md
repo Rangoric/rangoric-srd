@@ -19,6 +19,12 @@ tags: [item]
 cards:
   - id: steelwood-splint
     tags: [item, armor, heavy-armor]
+    settable-values: [size, spiked, cost, weight]
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - spiked-armor-bash
     weight: 400
     cost: 50000
     effects:

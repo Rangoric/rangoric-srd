@@ -23,6 +23,12 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+    effects:
+      - on: Attack Barred # only with spikes
+        type: base
+        magnitude: 1
+        for: self
+        for-query: query-weapon-unspiked
 ---
 
 # Light Spiked Shield

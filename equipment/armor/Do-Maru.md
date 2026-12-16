@@ -17,6 +17,12 @@ tags: [item]
 cards:
   - id: do-maru
     tags: [item, armor, medium-armor]
+    settable-values: [size, spiked, cost, weight]
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - spiked-armor-bash
     weight: 300
     cost: 20000
     effects:

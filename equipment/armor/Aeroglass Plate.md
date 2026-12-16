@@ -19,6 +19,12 @@ tags: [item]
 cards:
   - id: aeroglass-plate
     tags: [item, armor, medium-armor]
+    settable-values: [size, spiked, cost, weight]
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - spiked-armor-bash
     weight: 250
     cost: 100000
     effects:
