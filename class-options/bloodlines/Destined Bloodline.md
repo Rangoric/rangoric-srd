@@ -6,6 +6,59 @@ class: ["Sorcerer"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: destined-bloodline
+    name: "Destined Bloodline"
+    tags: [option-type/bloodline]
+    decks:
+      - id: destined-bloodline-class-skills
+        name: "Class Skills"
+        cards: [class-skill-society]
+      - id: destined-bloodline-features
+        name: "Bloodline Features"
+        cards: [destined-bloodline-arcana, destined-bloodline-touch-of-destiny]
+      - id: destined-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: sorcerer-bonus/destined
+            value: query-sorcerer-bloodline-feats
+  - id: destined-bloodline-arcana
+    name: "Destined Bloodline Arcana"
+  - id: destined-bloodline-touch-of-destiny
+    name: "Touch of Destiny"
+    tags: [sorcerer-bloodline-power/1]
+  - id: destined-bloodline-fated
+    name: "Fated"
+    tags: [sorcerer-bloodline-power/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: destined-bloodline
+        count: 1
+  - id: destined-bloodline-it-was-meant-to-be
+    name: "It Was Meant To Be"
+    tags: [sorcerer-bloodline-power/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: destined-bloodline
+        count: 1
+  - id: destined-bloodline-within-reach
+    name: "Within Reach"
+    tags: [sorcerer-bloodline-power/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: destined-bloodline
+        count: 1
+  - id: destined-bloodline-destiny-realized
+    name: "Destiny Realized"
+    tags: [sorcerer-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: destined-bloodline
+        count: 1
 ---
 
 # Destined Bloodline

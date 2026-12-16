@@ -6,6 +6,59 @@ class: ["Sorcerer"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: ghoul-bloodline
+    name: "Ghoul Bloodline"
+    tags: [option-type/bloodline]
+    decks:
+      - id: ghoul-bloodline-class-skills
+        name: "Class Skills"
+        cards: [class-skill-stealth]
+      - id: ghoul-bloodline-features
+        name: "Bloodline Features"
+        cards: [ghoul-bloodline-arcana, ghoul-bloodline-ghoulish-claws]
+      - id: ghoul-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: sorcerer-bonus/ghoul
+            value: query-sorcerer-bloodline-feats
+  - id: ghoul-bloodline-arcana
+    name: "Ghoul Bloodline Arcana"
+  - id: ghoul-bloodline-ghoulish-claws
+    name: "Ghoulish Claws"
+    tags: [sorcerer-bloodline-power/1]
+  - id: ghoul-bloodline-leathery-skin
+    name: "Leathery Skin"
+    tags: [sorcerer-bloodline-power/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: ghoul-bloodline
+        count: 1
+  - id: ghoul-bloodline-ravenous-frenzy
+    name: "Ravenous Frenzy"
+    tags: [sorcerer-bloodline-power/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: ghoul-bloodline
+        count: 1
+  - id: ghoul-bloodline-earth-crawler
+    name: "Earth Crawler"
+    tags: [sorcerer-bloodline-power/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: ghoul-bloodline
+        count: 1
+  - id: ghoul-bloodline-ghoulish-aspect
+    name: "Ghoulish Aspect"
+    tags: [sorcerer-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: ghoul-bloodline
+        count: 1
 ---
 
 # Ghoul Bloodline

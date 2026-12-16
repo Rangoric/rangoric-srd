@@ -6,6 +6,76 @@ class: ["Sorcerer"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: elemental-bloodline
+    name: "Elemental Bloodline"
+    tags: [option-type/bloodline]
+    decks:
+      - id: elemental-bloodline-class-skills
+        name: "Class Skills"
+        cards: [class-skill-theology]
+      - id: elemental-bloodline-features
+        name: "Bloodline Features"
+        cards: [elemental-bloodline-arcana, elemental-bloodline-elemental-ray]
+      - id: elemental-bloodline-element
+        name: "Element"
+        capacity:
+          - tag: sorcerer-bloodline-choice/element
+            value: 1
+      - id: elemental-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: sorcerer-bonus/elemental
+            value: query-sorcerer-bloodline-feats
+  - id: elemental-bloodline-arcana
+    name: "Elemental Bloodline Arcana"
+  - id: elemental-bloodline-elemental-ray
+    name: "Elemental Ray"
+    tags: [sorcerer-bloodline-power/1]
+  - id: elemental-bloodline-elemental-resistance
+    name: "Elemental Resistance"
+    tags: [sorcerer-bloodline-power/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: elemental-bloodline
+        count: 1
+  - id: elemental-bloodline-elemental-blast
+    name: "Elemental Blast"
+    tags: [sorcerer-bloodline-power/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: elemental-bloodline
+        count: 1
+  - id: elemental-bloodline-elemental-movement
+    name: "Elemental Movement"
+    tags: [sorcerer-bloodline-power/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: elemental-bloodline
+        count: 1
+  - id: elemental-bloodline-elemental-body
+    name: "Elemental Body"
+    tags: [sorcerer-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: elemental-bloodline
+        count: 1
+  - id: elemental-bloodline-air
+    name: "Element (Air)"
+    tags: [sorcerer-bloodline-choice/element]
+  - id: elemental-bloodline-earth
+    name: "Element (Earth)"
+    tags: [sorcerer-bloodline-choice/element]
+  - id: elemental-bloodline-fire
+    name: "Element (Fire)"
+    tags: [sorcerer-bloodline-choice/element]
+  - id: elemental-bloodline-water
+    name: "Element (Water)"
+    tags: [sorcerer-bloodline-choice/element]
 ---
 
 # Elemental Bloodline

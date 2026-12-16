@@ -6,6 +6,59 @@ class: ["Sorcerer"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: starsoul-bloodline
+    name: "Starsoul Bloodline"
+    tags: [option-type/bloodline]
+    decks:
+      - id: starsoul-bloodline-class-skills
+        name: "Class Skills"
+        cards: [class-skill-nature]
+      - id: starsoul-bloodline-features
+        name: "Bloodline Features"
+        cards: [starsoul-bloodline-arcana, starsoul-bloodline-minute-meteors]
+      - id: starsoul-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: sorcerer-bonus/starsoul
+            value: query-sorcerer-bloodline-feats
+  - id: starsoul-bloodline-arcana
+    name: "Starsoul Bloodline Arcana"
+  - id: starsoul-bloodline-minute-meteors
+    name: "Minute Meteors"
+    tags: [sorcerer-bloodline-power/1]
+  - id: starsoul-bloodline-voidwalker
+    name: "Voidwalker"
+    tags: [sorcerer-bloodline-power/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: starsoul-bloodline
+        count: 1
+  - id: starsoul-bloodline-aurora-borealis
+    name: "Aurora Borealis"
+    tags: [sorcerer-bloodline-power/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: starsoul-bloodline
+        count: 1
+  - id: starsoul-bloodline-breaching-the-gulf
+    name: "Breaching the Gulf"
+    tags: [sorcerer-bloodline-power/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: starsoul-bloodline
+        count: 1
+  - id: starsoul-bloodline-starborn
+    name: "Starborn"
+    tags: [sorcerer-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: starsoul-bloodline
+        count: 1
 ---
 
 # Starsoul Bloodline

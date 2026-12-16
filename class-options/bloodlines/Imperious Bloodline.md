@@ -7,6 +7,58 @@ ancestry: "[[rangoric-srd/ancestries/Human|humans]]"
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-15
+cards:
+  - id: imperious-bloodline
+    name: "Imperious Bloodline"
+    tags: [option-type/bloodline]
+    decks:
+      - id: imperious-bloodline-features
+        name: "Bloodline Features"
+        cards: [imperious-bloodline-performance-bonus, imperious-bloodline-arcana, imperious-bloodline-student-of-humanity]
+      - id: imperious-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: sorcerer-bonus/imperious
+            value: query-sorcerer-bloodline-feats
+  - id: imperious-bloodline-performance-bonus
+    name: "Performance Bonus (Oratory)"
+  - id: imperious-bloodline-arcana
+    name: "Imperious Bloodline Arcana"
+  - id: imperious-bloodline-student-of-humanity
+    name: "Student of Humanity"
+    tags: [sorcerer-bloodline-power/1]
+  - id: imperious-bloodline-heroic-echo
+    name: "Heroic Echo"
+    tags: [sorcerer-bloodline-power/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: imperious-bloodline
+        count: 1
+  - id: imperious-bloodline-take-your-best-shot
+    name: "Take Your Best Shot"
+    tags: [sorcerer-bloodline-power/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: imperious-bloodline
+        count: 1
+  - id: imperious-bloodline-heroic-legends
+    name: "Heroic Legends"
+    tags: [sorcerer-bloodline-power/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: imperious-bloodline
+        count: 1
+  - id: imperious-bloodline-immortal-legend
+    name: "Immortal Legend"
+    tags: [sorcerer-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: imperious-bloodline
+        count: 1
 ---
 
 # Imperious Bloodline

@@ -43,7 +43,7 @@ cards:
       - add-query: query-skill-nature-class-bonus
   - id: class-skill-nature
     name: "Class Skill: Nature"
-    tags: [class-skill]
+    tags: [class-skill, class-skill/knowledge]
     on: Nature Class Skill
     type: base
     magnitude: 1

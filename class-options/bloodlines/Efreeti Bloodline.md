@@ -6,6 +6,59 @@ class: ["Sorcerer"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: efreeti-bloodline
+    name: "Efreeti Bloodline"
+    tags: [option-type/bloodline]
+    decks:
+      - id: efreeti-bloodline-class-skills
+        name: "Class Skills"
+        cards: [class-skill-theology]
+      - id: efreeti-bloodline-features
+        name: "Bloodline Features"
+        cards: [efreeti-bloodline-arcana, efreeti-bloodline-fire-ray]
+      - id: efreeti-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: sorcerer-bonus/efreeti
+            value: query-sorcerer-bloodline-feats
+  - id: efreeti-bloodline-arcana
+    name: "Efreeti Bloodline Arcana"
+  - id: efreeti-bloodline-fire-ray
+    name: "Fire Ray"
+    tags: [sorcerer-bloodline-power/1]
+  - id: efreeti-bloodline-elemental-resistance
+    name: "Elemental Resistance"
+    tags: [sorcerer-bloodline-power/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: efreeti-bloodline
+        count: 1
+  - id: efreeti-bloodline-efreeti-form
+    name: "Efreeti Form"
+    tags: [sorcerer-bloodline-power/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: efreeti-bloodline
+        count: 1
+  - id: efreeti-bloodline-elemental-movement
+    name: "Elemental Movement"
+    tags: [sorcerer-bloodline-power/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: efreeti-bloodline
+        count: 1
+  - id: efreeti-bloodline-power-of-the-efreet
+    name: "Power of the Efreet"
+    tags: [sorcerer-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: efreeti-bloodline
+        count: 1
 ---
 
 # Efreeti Bloodline
