@@ -4,6 +4,18 @@ section: "Feats"
 prerequisites: "Channel energy class feature, or another ability to turn or command creatures."
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: extra-channel
+    name: "Extra Channel"
+    tags: [feat]
+    pick-tags: [channel-energy-kind]
+    prerequisites:
+      - query: query-channel-energy
+        minimum: 1
+    on: Channel Energy Uses
+    type: untyped
+    magnitude: 4
+    for: pick
 ---
 
 # Extra Channel

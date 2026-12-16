@@ -4,6 +4,13 @@ section: "Feats"
 prerequisites: "Channel positive energy class feature."
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: turn-undead
+    name: "Turn Undead"
+    tags: [feat, unique]
+    prerequisites:
+      - query: query-channel-positive-energy
+        minimum: 1
 ---
 
 # Turn Undead
