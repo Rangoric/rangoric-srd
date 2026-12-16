@@ -128,7 +128,9 @@
 - Tag names: every name a note uses has its note in tags/ (Tags Rework, TG 6, 2026-12-04; Tag Register): its
   `srd-type`, each of its `tags`, and in its `cards` and top-level `decks` every `tags`, capacity `tag`,
   `for-tags`, `pick-tags`, `count-cards-by-tags` and `count-subject-tags` value (TAG_KEYS), except a `$param`. A nested name is one its family's note
-  lists as a value (`weapon-group`'s note lists `weapon-group/axes`). Fails anywhere.
+  lists as a value (`weapon-group`'s note lists `weapon-group/axes`). A `for-tags` or `count-subject-tags` word may
+  instead be a damage type some card writes in `damage-types` (DAMAGE_TYPES): those match an attack's damage types
+  (Card Frontmatter, Weapons). Fails anywhere.
 - Marks: a note marked `sweep: failing` lists its problems in `sweep-issues`; a listed problem is a warning, one
   not listed still fails. A marked note with no problems left, or a listed issue that's gone, is a warning. A note
   added by the change (--added) can't be marked.
@@ -1242,6 +1244,27 @@ TAG_KEYS = ('tags', 'tag', 'for-tags', 'pick-tags', 'count-cards-by-tags', 'coun
 TAG_NOTES = {f[len('tags/'):-len('.md')] for f in files if f.startswith('tags/') and f.endswith('.md') and f.count('/') == 1}
 # a family's values are the `family/value` items its note lists ("- `weapon-group/axes`")
 FAMILY_VALUES = {v for n in TAG_NOTES for v in re.findall(r'(?m)^- `(' + re.escape(n) + r'/[^`]+)`', read(f'tags/{n}.md'))}
+# `for-tags` and `count-subject-tags` match an attack's damage types as tags: every word a card writes in `damage-types`
+SUBJECT_KEYS = ('for-tags', 'count-subject-tags')
+
+
+def damage_types():
+    found = set()
+    for f in files:
+        if not f.endswith('.md'):
+            continue
+        text = read(f)
+        head = text.split('\n---\n', 1)[0] if text.startswith('---\n') else ''
+        for value in re.findall(r'(?m)^[ \t-]*damage-types:[ \t]*(.+)$', head):
+            try:
+                items = yaml.safe_load(value)
+            except yaml.YAMLError:
+                continue
+            found.update(str(x) for x in (items if isinstance(items, list) else [items]) if isinstance(x, str))
+    return found
+
+
+DAMAGE_TYPES = damage_types()
 
 
 def card_tags(o):
@@ -1268,6 +1291,8 @@ def tag_names(data):
     for k, x in used:
         x = str(x)
         if x.startswith('$'):  # a query card's param (`count-cards-by-tags: $class`), filled in when it's asked
+            continue
+        if k.split(' ')[-1] in SUBJECT_KEYS and x in DAMAGE_TYPES:  # a damage type, matched as a tag
             continue
         if '/' in x and x not in FAMILY_VALUES:
             out.append(f"{k} {x} is not a value its family's note in tags/ lists (Tag Register)")
