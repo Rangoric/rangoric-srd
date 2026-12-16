@@ -7,6 +7,10 @@ level: 3
 tags: [option-type/mercy]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: mercy-fatigued
+    name: "Fatigued"
+    tags: [option-type/mercy, unique]
 ---
 
 # Fatigued

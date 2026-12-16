@@ -6,6 +6,20 @@ class: ["Ranger", "Slayer"]
 tags: [option-type/combat-style]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: underhanded-combat-style
+    name: "Underhanded Combat Style"
+    tags: [option-type/combat-style]
+    decks:
+      - id: underhanded-combat-style-feats
+        name: "Combat Style Feats"
+        capacity:
+          - tag: combat-style/underhanded
+            value: query-ranger-combat-style-feats
+          - tag: combat-style-level/underhanded-6
+            value: query-ranger-combat-style-feats-from-6
+          - tag: combat-style-level/underhanded-10
+            value: query-ranger-combat-style-feats-from-10
 ---
 
 # Underhanded Combat Style

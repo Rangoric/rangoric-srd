@@ -6,6 +6,20 @@ class: ["Ranger", "Slayer"]
 tags: [option-type/combat-style]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: mounted-combat-style
+    name: "Mounted Combat Style"
+    tags: [option-type/combat-style]
+    decks:
+      - id: mounted-combat-style-feats
+        name: "Combat Style Feats"
+        capacity:
+          - tag: combat-style/mounted
+            value: query-ranger-combat-style-feats
+          - tag: combat-style-level/mounted-6
+            value: query-ranger-combat-style-feats-from-6
+          - tag: combat-style-level/mounted-10
+            value: query-ranger-combat-style-feats-from-10
 ---
 
 # Mounted Combat Style

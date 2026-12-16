@@ -6,6 +6,20 @@ class: ["Ranger", "Slayer"]
 tags: [option-type/combat-style]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: archery-combat-style
+    name: "Archery Combat Style"
+    tags: [option-type/combat-style]
+    decks:
+      - id: archery-combat-style-feats
+        name: "Combat Style Feats"
+        capacity:
+          - tag: combat-style/archery
+            value: query-ranger-combat-style-feats
+          - tag: combat-style-level/archery-6
+            value: query-ranger-combat-style-feats-from-6
+          - tag: combat-style-level/archery-10
+            value: query-ranger-combat-style-feats-from-10
 ---
 
 # Archery Combat Style

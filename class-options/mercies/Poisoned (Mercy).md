@@ -7,6 +7,10 @@ level: 9
 tags: [option-type/mercy]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: mercy-poisoned
+    name: "Poisoned"
+    tags: [option-type/mercy, mercy-level/9, unique]
 ---
 
 # Poisoned

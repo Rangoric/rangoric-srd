@@ -8,7 +8,7 @@ tags: [fighter-bonus]
 cards:
   - id: power-attack
     name: "Power Attack"
-    tags: [feat, fighter-bonus, sorcerer-bonus/abyssal, sorcerer-bonus/boreal, sorcerer-bonus/djinni, sorcerer-bonus/draconic, sorcerer-bonus/efreeti, sorcerer-bonus/elemental, sorcerer-bonus/ghoul, sorcerer-bonus/marid, sorcerer-bonus/shaitan, unique]
+    tags: [combat-style/two-handed-weapon, feat, fighter-bonus, sorcerer-bonus/abyssal, sorcerer-bonus/boreal, sorcerer-bonus/djinni, sorcerer-bonus/draconic, sorcerer-bonus/efreeti, sorcerer-bonus/elemental, sorcerer-bonus/ghoul, sorcerer-bonus/marid, sorcerer-bonus/shaitan, unique]
     prerequisites:
       - query: query-strength
         minimum: 13
