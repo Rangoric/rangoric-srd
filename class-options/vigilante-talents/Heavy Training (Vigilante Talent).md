@@ -19,6 +19,32 @@ cards:
       - id: vigilante-talent-heavy-training-proficiencies
         name: "Proficiencies"
         cards: [armor-proficiency-heavy]
+    effects:
+      - on: Acrobatics Armor Check Penalty Ignored # armor skin's penalty half reaches heavy armor
+        type: base
+        magnitude: 3
+        conditional-when-query: query-heavy-training-armor-skin
+      - on: Escape Artist Armor Check Penalty Ignored
+        type: base
+        magnitude: 3
+        conditional-when-query: query-heavy-training-armor-skin
+      - on: Stealth Armor Check Penalty Ignored
+        type: base
+        magnitude: 3
+        conditional-when-query: query-heavy-training-armor-skin
+      - on: Normal Speed In Armor # full speed in heavy armor
+        type: base
+        magnitude: 2
+        conditional-when-query: query-heavy-training-armor-skin
+        conditional-minimum: 16 # "At 16th level, if the vigilante has the armor skin vigilante talent"
+  - id: query-heavy-training-armor-skin # the vigilante level while he holds Armor Skin, else 0
+    name: "Heavy Training with Armor Skin"
+    tags: [query]
+    steps:
+      - add-query: query-vigilante-level
+      - multiply-query: query-card-by-id
+        query-params:
+          id: vigilante-talent-armor-skin
 ---
 
 # Heavy Training
