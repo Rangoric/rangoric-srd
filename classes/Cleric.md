@@ -10,6 +10,12 @@ will: good
 skill-points: "2 + Int modifier"
 status: draft
 pi-review: 2026-11-07
+decks:
+  - id: cleric-spellcasting-level
+    name: "Spellcasting"
+    capacity:
+      - tag: spellcasting/cleric
+        value: 1
 cards:
   - id: cleric-bonus-languages
     name: "Bonus Languages"
@@ -26,6 +32,363 @@ cards:
         type: base
         magnitude: 1
         for: language-infernal
+  - id: cleric-spellcasting
+    name: "Cleric Spellcasting"
+    tags: [spellcasting, spellcasting/cleric, spellcasting-ability/wisdom, unique, abstract]
+    effects:
+      - on: Cleric Caster Level
+        type: levels
+        magnitude: 1
+      - override: query-cleric-caster-level
+  - id: query-cleric-caster-level
+    name: "Cleric Caster Level"
+    tags: [query]
+    overrides: query-caster-level
+    steps:
+      - add-value: Cleric Caster Level
+        sum-of: [levels, untyped]
+  - id: cleric-spellcasting-1
+    base: cleric-spellcasting
+    name: "Cleric Spellcasting 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/cleric
+        minimum: 1
+    effects:
+      - on: Cleric Highest Spell Level
+        type: base
+        magnitude: 1
+      - on: Cleric Spells per Day (0)
+        type: base
+        magnitude: 3
+      - on: Cleric Spells per Day (1st)
+        type: base
+        magnitude: 1
+  - id: cleric-spellcasting-2
+    base: cleric-spellcasting
+    name: "Cleric Spellcasting 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/cleric
+        minimum: 1
+    effects:
+      - on: Cleric Spells per Day (0)
+        type: base
+        magnitude: 4
+      - on: Cleric Spells per Day (1st)
+        type: base
+        magnitude: 2
+  - id: cleric-spellcasting-3
+    base: cleric-spellcasting
+    name: "Cleric Spellcasting 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/cleric
+        minimum: 2
+    effects:
+      - on: Cleric Highest Spell Level
+        type: base
+        magnitude: 2
+      - on: Cleric Spells per Day (2nd)
+        type: base
+        magnitude: 1
+  - id: cleric-spellcasting-4
+    base: cleric-spellcasting
+    name: "Cleric Spellcasting 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/cleric
+        minimum: 3
+    effects:
+      - on: Cleric Spells per Day (0)
+        type: base
+        magnitude: 5
+      - on: Cleric Spells per Day (1st)
+        type: base
+        magnitude: 3
+      - on: Cleric Spells per Day (2nd)
+        type: base
+        magnitude: 2
+  - id: cleric-spellcasting-5
+    base: cleric-spellcasting
+    name: "Cleric Spellcasting 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/cleric
+        minimum: 4
+    effects:
+      - on: Cleric Highest Spell Level
+        type: base
+        magnitude: 3
+      - on: Cleric Spells per Day (3rd)
+        type: base
+        magnitude: 1
+  - id: cleric-spellcasting-6
+    base: cleric-spellcasting
+    name: "Cleric Spellcasting 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/cleric
+        minimum: 5
+    effects:
+      - on: Cleric Spells per Day (2nd)
+        type: base
+        magnitude: 3
+      - on: Cleric Spells per Day (3rd)
+        type: base
+        magnitude: 2
+  - id: cleric-spellcasting-7
+    base: cleric-spellcasting
+    name: "Cleric Spellcasting 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/cleric
+        minimum: 6
+    effects:
+      - on: Cleric Highest Spell Level
+        type: base
+        magnitude: 4
+      - on: Cleric Spells per Day (0)
+        type: base
+        magnitude: 6
+      - on: Cleric Spells per Day (1st)
+        type: base
+        magnitude: 4
+      - on: Cleric Spells per Day (4th)
+        type: base
+        magnitude: 1
+  - id: cleric-spellcasting-8
+    base: cleric-spellcasting
+    name: "Cleric Spellcasting 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/cleric
+        minimum: 7
+    effects:
+      - on: Cleric Spells per Day (3rd)
+        type: base
+        magnitude: 3
+      - on: Cleric Spells per Day (4th)
+        type: base
+        magnitude: 2
+  - id: cleric-spellcasting-9
+    base: cleric-spellcasting
+    name: "Cleric Spellcasting 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/cleric
+        minimum: 8
+    effects:
+      - on: Cleric Highest Spell Level
+        type: base
+        magnitude: 5
+      - on: Cleric Spells per Day (2nd)
+        type: base
+        magnitude: 4
+      - on: Cleric Spells per Day (5th)
+        type: base
+        magnitude: 1
+  - id: cleric-spellcasting-10
+    base: cleric-spellcasting
+    name: "Cleric Spellcasting 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/cleric
+        minimum: 9
+    effects:
+      - on: Cleric Spells per Day (4th)
+        type: base
+        magnitude: 3
+      - on: Cleric Spells per Day (5th)
+        type: base
+        magnitude: 2
+  - id: cleric-spellcasting-11
+    base: cleric-spellcasting
+    name: "Cleric Spellcasting 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/cleric
+        minimum: 10
+    effects:
+      - on: Cleric Highest Spell Level
+        type: base
+        magnitude: 6
+      - on: Cleric Spells per Day (1st)
+        type: base
+        magnitude: 5
+      - on: Cleric Spells per Day (3rd)
+        type: base
+        magnitude: 4
+      - on: Cleric Spells per Day (6th)
+        type: base
+        magnitude: 1
+  - id: cleric-spellcasting-12
+    base: cleric-spellcasting
+    name: "Cleric Spellcasting 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/cleric
+        minimum: 11
+    effects:
+      - on: Cleric Spells per Day (5th)
+        type: base
+        magnitude: 3
+      - on: Cleric Spells per Day (6th)
+        type: base
+        magnitude: 2
+  - id: cleric-spellcasting-13
+    base: cleric-spellcasting
+    name: "Cleric Spellcasting 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/cleric
+        minimum: 12
+    effects:
+      - on: Cleric Highest Spell Level
+        type: base
+        magnitude: 7
+      - on: Cleric Spells per Day (2nd)
+        type: base
+        magnitude: 5
+      - on: Cleric Spells per Day (4th)
+        type: base
+        magnitude: 4
+      - on: Cleric Spells per Day (7th)
+        type: base
+        magnitude: 1
+  - id: cleric-spellcasting-14
+    base: cleric-spellcasting
+    name: "Cleric Spellcasting 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/cleric
+        minimum: 13
+    effects:
+      - on: Cleric Spells per Day (6th)
+        type: base
+        magnitude: 3
+      - on: Cleric Spells per Day (7th)
+        type: base
+        magnitude: 2
+  - id: cleric-spellcasting-15
+    base: cleric-spellcasting
+    name: "Cleric Spellcasting 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/cleric
+        minimum: 14
+    effects:
+      - on: Cleric Highest Spell Level
+        type: base
+        magnitude: 8
+      - on: Cleric Spells per Day (3rd)
+        type: base
+        magnitude: 5
+      - on: Cleric Spells per Day (5th)
+        type: base
+        magnitude: 4
+      - on: Cleric Spells per Day (8th)
+        type: base
+        magnitude: 1
+  - id: cleric-spellcasting-16
+    base: cleric-spellcasting
+    name: "Cleric Spellcasting 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/cleric
+        minimum: 15
+    effects:
+      - on: Cleric Spells per Day (7th)
+        type: base
+        magnitude: 3
+      - on: Cleric Spells per Day (8th)
+        type: base
+        magnitude: 2
+  - id: cleric-spellcasting-17
+    base: cleric-spellcasting
+    name: "Cleric Spellcasting 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/cleric
+        minimum: 16
+    effects:
+      - on: Cleric Highest Spell Level
+        type: base
+        magnitude: 9
+      - on: Cleric Spells per Day (4th)
+        type: base
+        magnitude: 5
+      - on: Cleric Spells per Day (6th)
+        type: base
+        magnitude: 4
+      - on: Cleric Spells per Day (9th)
+        type: base
+        magnitude: 1
+  - id: cleric-spellcasting-18
+    base: cleric-spellcasting
+    name: "Cleric Spellcasting 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/cleric
+        minimum: 17
+    effects:
+      - on: Cleric Spells per Day (8th)
+        type: base
+        magnitude: 3
+      - on: Cleric Spells per Day (9th)
+        type: base
+        magnitude: 2
+  - id: cleric-spellcasting-19
+    base: cleric-spellcasting
+    name: "Cleric Spellcasting 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/cleric
+        minimum: 18
+    effects:
+      - on: Cleric Spells per Day (5th)
+        type: base
+        magnitude: 5
+      - on: Cleric Spells per Day (7th)
+        type: base
+        magnitude: 4
+      - on: Cleric Spells per Day (9th)
+        type: base
+        magnitude: 3
+  - id: cleric-spellcasting-20
+    base: cleric-spellcasting
+    name: "Cleric Spellcasting 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/cleric
+        minimum: 19
+    effects:
+      - on: Cleric Spells per Day (8th)
+        type: base
+        magnitude: 4
+      - on: Cleric Spells per Day (9th)
+        type: base
+        magnitude: 4
 ---
 
 ## Character Classes

@@ -10,6 +10,12 @@ will: good
 skill-points: "2 + Int modifier"
 status: draft
 pi-review: 2026-11-10
+decks:
+  - id: warpriest-spellcasting-level
+    name: "Spellcasting"
+    capacity:
+      - tag: spellcasting/warpriest
+        value: 1
 cards:
   - id: warpriest-bonus-languages
     name: "Bonus Languages"
@@ -26,6 +32,318 @@ cards:
         type: base
         magnitude: 1
         for: language-infernal
+  - id: warpriest-spellcasting
+    name: "Warpriest Spellcasting"
+    tags: [spellcasting, spellcasting/warpriest, spellcasting-ability/wisdom, unique, abstract]
+    effects:
+      - on: Warpriest Caster Level
+        type: levels
+        magnitude: 1
+      - override: query-warpriest-caster-level
+  - id: query-warpriest-caster-level
+    name: "Warpriest Caster Level"
+    tags: [query]
+    overrides: query-caster-level
+    steps:
+      - add-value: Warpriest Caster Level
+        sum-of: [levels, untyped]
+  - id: warpriest-spellcasting-1
+    base: warpriest-spellcasting
+    name: "Warpriest Spellcasting 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        minimum: 1
+    effects:
+      - on: Warpriest Highest Spell Level
+        type: base
+        magnitude: 1
+      - on: Warpriest Spells per Day (0)
+        type: base
+        magnitude: 3
+      - on: Warpriest Spells per Day (1st)
+        type: base
+        magnitude: 1
+  - id: warpriest-spellcasting-2
+    base: warpriest-spellcasting
+    name: "Warpriest Spellcasting 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/warpriest
+        minimum: 1
+    effects:
+      - on: Warpriest Spells per Day (0)
+        type: base
+        magnitude: 4
+      - on: Warpriest Spells per Day (1st)
+        type: base
+        magnitude: 2
+  - id: warpriest-spellcasting-3
+    base: warpriest-spellcasting
+    name: "Warpriest Spellcasting 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/warpriest
+        minimum: 2
+    effects:
+      - on: Warpriest Spells per Day (1st)
+        type: base
+        magnitude: 3
+  - id: warpriest-spellcasting-4
+    base: warpriest-spellcasting
+    name: "Warpriest Spellcasting 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/warpriest
+        minimum: 3
+    effects:
+      - on: Warpriest Highest Spell Level
+        type: base
+        magnitude: 2
+      - on: Warpriest Spells per Day (2nd)
+        type: base
+        magnitude: 1
+  - id: warpriest-spellcasting-5
+    base: warpriest-spellcasting
+    name: "Warpriest Spellcasting 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/warpriest
+        minimum: 4
+    effects:
+      - on: Warpriest Spells per Day (1st)
+        type: base
+        magnitude: 4
+      - on: Warpriest Spells per Day (2nd)
+        type: base
+        magnitude: 2
+  - id: warpriest-spellcasting-6
+    base: warpriest-spellcasting
+    name: "Warpriest Spellcasting 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/warpriest
+        minimum: 5
+    effects:
+      - on: Warpriest Spells per Day (0)
+        type: base
+        magnitude: 5
+      - on: Warpriest Spells per Day (2nd)
+        type: base
+        magnitude: 3
+  - id: warpriest-spellcasting-7
+    base: warpriest-spellcasting
+    name: "Warpriest Spellcasting 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/warpriest
+        minimum: 6
+    effects:
+      - on: Warpriest Highest Spell Level
+        type: base
+        magnitude: 3
+      - on: Warpriest Spells per Day (3rd)
+        type: base
+        magnitude: 1
+  - id: warpriest-spellcasting-8
+    base: warpriest-spellcasting
+    name: "Warpriest Spellcasting 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/warpriest
+        minimum: 7
+    effects:
+      - on: Warpriest Spells per Day (2nd)
+        type: base
+        magnitude: 4
+      - on: Warpriest Spells per Day (3rd)
+        type: base
+        magnitude: 2
+  - id: warpriest-spellcasting-9
+    base: warpriest-spellcasting
+    name: "Warpriest Spellcasting 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/warpriest
+        minimum: 8
+    effects:
+      - on: Warpriest Spells per Day (1st)
+        type: base
+        magnitude: 5
+      - on: Warpriest Spells per Day (3rd)
+        type: base
+        magnitude: 3
+  - id: warpriest-spellcasting-10
+    base: warpriest-spellcasting
+    name: "Warpriest Spellcasting 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/warpriest
+        minimum: 9
+    effects:
+      - on: Warpriest Highest Spell Level
+        type: base
+        magnitude: 4
+      - on: Warpriest Spells per Day (4th)
+        type: base
+        magnitude: 1
+  - id: warpriest-spellcasting-11
+    base: warpriest-spellcasting
+    name: "Warpriest Spellcasting 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/warpriest
+        minimum: 10
+    effects:
+      - on: Warpriest Spells per Day (3rd)
+        type: base
+        magnitude: 4
+      - on: Warpriest Spells per Day (4th)
+        type: base
+        magnitude: 2
+  - id: warpriest-spellcasting-12
+    base: warpriest-spellcasting
+    name: "Warpriest Spellcasting 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/warpriest
+        minimum: 11
+    effects:
+      - on: Warpriest Spells per Day (2nd)
+        type: base
+        magnitude: 5
+      - on: Warpriest Spells per Day (4th)
+        type: base
+        magnitude: 3
+  - id: warpriest-spellcasting-13
+    base: warpriest-spellcasting
+    name: "Warpriest Spellcasting 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/warpriest
+        minimum: 12
+    effects:
+      - on: Warpriest Highest Spell Level
+        type: base
+        magnitude: 5
+      - on: Warpriest Spells per Day (5th)
+        type: base
+        magnitude: 1
+  - id: warpriest-spellcasting-14
+    base: warpriest-spellcasting
+    name: "Warpriest Spellcasting 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/warpriest
+        minimum: 13
+    effects:
+      - on: Warpriest Spells per Day (4th)
+        type: base
+        magnitude: 4
+      - on: Warpriest Spells per Day (5th)
+        type: base
+        magnitude: 2
+  - id: warpriest-spellcasting-15
+    base: warpriest-spellcasting
+    name: "Warpriest Spellcasting 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/warpriest
+        minimum: 14
+    effects:
+      - on: Warpriest Spells per Day (3rd)
+        type: base
+        magnitude: 5
+      - on: Warpriest Spells per Day (5th)
+        type: base
+        magnitude: 3
+  - id: warpriest-spellcasting-16
+    base: warpriest-spellcasting
+    name: "Warpriest Spellcasting 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/warpriest
+        minimum: 15
+    effects:
+      - on: Warpriest Highest Spell Level
+        type: base
+        magnitude: 6
+      - on: Warpriest Spells per Day (6th)
+        type: base
+        magnitude: 1
+  - id: warpriest-spellcasting-17
+    base: warpriest-spellcasting
+    name: "Warpriest Spellcasting 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/warpriest
+        minimum: 16
+    effects:
+      - on: Warpriest Spells per Day (5th)
+        type: base
+        magnitude: 4
+      - on: Warpriest Spells per Day (6th)
+        type: base
+        magnitude: 2
+  - id: warpriest-spellcasting-18
+    base: warpriest-spellcasting
+    name: "Warpriest Spellcasting 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/warpriest
+        minimum: 17
+    effects:
+      - on: Warpriest Spells per Day (4th)
+        type: base
+        magnitude: 5
+      - on: Warpriest Spells per Day (6th)
+        type: base
+        magnitude: 3
+  - id: warpriest-spellcasting-19
+    base: warpriest-spellcasting
+    name: "Warpriest Spellcasting 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/warpriest
+        minimum: 18
+    effects:
+      - on: Warpriest Spells per Day (5th)
+        type: base
+        magnitude: 5
+      - on: Warpriest Spells per Day (6th)
+        type: base
+        magnitude: 4
+  - id: warpriest-spellcasting-20
+    base: warpriest-spellcasting
+    name: "Warpriest Spellcasting 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/warpriest
+        minimum: 19
+    effects:
+      - on: Warpriest Spells per Day (6th)
+        type: base
+        magnitude: 5
 ---
 
 ## Character Classes

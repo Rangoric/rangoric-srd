@@ -25,9 +25,30 @@ cards:
   - id: effortless-armor
     name: "Effortless Armor"
     tags: [buff, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: effortless-armor
+        maximum: 0
+      - query: query-card-by-id
+        query-params:
+          id: effortless-armor-2
+        maximum: 0
+      - query: query-card-by-id
+        query-params:
+          id: effortless-armor-3
+        maximum: 0
+      - query: query-card-by-id
+        query-params:
+          id: effortless-armor-4
+        maximum: 0
+      - query: query-card-by-id
+        query-params:
+          id: effortless-armor-5
+        maximum: 0
     on: Armor Check Penalty
     type: armor-reduction
-    magnitude: 1 # set when added: 1 per 4 caster levels, at most 5, until caster levels are cards
+    magnitude: 1 # 1 + 1 per five caster levels, at most 5: one card per tier, held one at a time; a tier needs the character's best caster level (query-caster-level), not the casting class's
     decks:
       - id: bonuses
         cards:
@@ -36,6 +57,34 @@ cards:
             on: Normal Speed In Armor
             type: base
             magnitude: 2
+  - id: effortless-armor-2
+    base: effortless-armor
+    name: "Effortless Armor (caster level 5th)"
+    prerequisites:
+      - query: query-caster-level
+        minimum: 5
+    magnitude: 2
+  - id: effortless-armor-3
+    base: effortless-armor
+    name: "Effortless Armor (caster level 10th)"
+    prerequisites:
+      - query: query-caster-level
+        minimum: 10
+    magnitude: 3
+  - id: effortless-armor-4
+    base: effortless-armor
+    name: "Effortless Armor (caster level 15th)"
+    prerequisites:
+      - query: query-caster-level
+        minimum: 15
+    magnitude: 4
+  - id: effortless-armor-5
+    base: effortless-armor
+    name: "Effortless Armor (caster level 20th)"
+    prerequisites:
+      - query: query-caster-level
+        minimum: 20
+    magnitude: 5
 ---
 
 # Effortless Armor

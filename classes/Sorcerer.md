@@ -10,6 +10,457 @@ will: good
 skill-points: "2 + Int modifier"
 status: draft
 pi-review: 2026-11-02
+decks:
+  - id: sorcerer-spellcasting-level
+    name: "Spellcasting"
+    capacity:
+      - tag: spellcasting/sorcerer
+        value: 1
+cards:
+  - id: sorcerer-spellcasting
+    name: "Sorcerer Spellcasting"
+    tags: [spellcasting, spellcasting/sorcerer, spellcasting-ability/charisma, unique, abstract]
+    effects:
+      - on: Sorcerer Caster Level
+        type: levels
+        magnitude: 1
+      - override: query-sorcerer-caster-level
+  - id: query-sorcerer-caster-level
+    name: "Sorcerer Caster Level"
+    tags: [query]
+    overrides: query-caster-level
+    steps:
+      - add-value: Sorcerer Caster Level
+        sum-of: [levels, untyped]
+  - id: sorcerer-spellcasting-1
+    base: sorcerer-spellcasting
+    name: "Sorcerer Spellcasting 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        minimum: 1
+    effects:
+      - on: Sorcerer Highest Spell Level
+        type: base
+        magnitude: 1
+      - on: Sorcerer Spells per Day (1st)
+        type: base
+        magnitude: 3
+      - on: Sorcerer Spells Known (0)
+        type: base
+        magnitude: 4
+      - on: Sorcerer Spells Known (1st)
+        type: base
+        magnitude: 2
+  - id: sorcerer-spellcasting-2
+    base: sorcerer-spellcasting
+    name: "Sorcerer Spellcasting 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/sorcerer
+        minimum: 1
+    effects:
+      - on: Sorcerer Spells per Day (1st)
+        type: base
+        magnitude: 4
+      - on: Sorcerer Spells Known (0)
+        type: base
+        magnitude: 5
+  - id: sorcerer-spellcasting-3
+    base: sorcerer-spellcasting
+    name: "Sorcerer Spellcasting 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/sorcerer
+        minimum: 2
+    effects:
+      - on: Sorcerer Spells per Day (1st)
+        type: base
+        magnitude: 5
+      - on: Sorcerer Spells Known (1st)
+        type: base
+        magnitude: 3
+  - id: sorcerer-spellcasting-4
+    base: sorcerer-spellcasting
+    name: "Sorcerer Spellcasting 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/sorcerer
+        minimum: 3
+    effects:
+      - on: Sorcerer Highest Spell Level
+        type: base
+        magnitude: 2
+      - on: Sorcerer Spells per Day (1st)
+        type: base
+        magnitude: 6
+      - on: Sorcerer Spells per Day (2nd)
+        type: base
+        magnitude: 3
+      - on: Sorcerer Spells Known (0)
+        type: base
+        magnitude: 6
+      - on: Sorcerer Spells Known (2nd)
+        type: base
+        magnitude: 1
+  - id: sorcerer-spellcasting-5
+    base: sorcerer-spellcasting
+    name: "Sorcerer Spellcasting 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/sorcerer
+        minimum: 4
+    effects:
+      - on: Sorcerer Spells per Day (2nd)
+        type: base
+        magnitude: 4
+      - on: Sorcerer Spells Known (1st)
+        type: base
+        magnitude: 4
+      - on: Sorcerer Spells Known (2nd)
+        type: base
+        magnitude: 2
+  - id: sorcerer-spellcasting-6
+    base: sorcerer-spellcasting
+    name: "Sorcerer Spellcasting 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/sorcerer
+        minimum: 5
+    effects:
+      - on: Sorcerer Highest Spell Level
+        type: base
+        magnitude: 3
+      - on: Sorcerer Spells per Day (2nd)
+        type: base
+        magnitude: 5
+      - on: Sorcerer Spells per Day (3rd)
+        type: base
+        magnitude: 3
+      - on: Sorcerer Spells Known (0)
+        type: base
+        magnitude: 7
+      - on: Sorcerer Spells Known (3rd)
+        type: base
+        magnitude: 1
+  - id: sorcerer-spellcasting-7
+    base: sorcerer-spellcasting
+    name: "Sorcerer Spellcasting 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/sorcerer
+        minimum: 6
+    effects:
+      - on: Sorcerer Spells per Day (2nd)
+        type: base
+        magnitude: 6
+      - on: Sorcerer Spells per Day (3rd)
+        type: base
+        magnitude: 4
+      - on: Sorcerer Spells Known (1st)
+        type: base
+        magnitude: 5
+      - on: Sorcerer Spells Known (2nd)
+        type: base
+        magnitude: 3
+      - on: Sorcerer Spells Known (3rd)
+        type: base
+        magnitude: 2
+  - id: sorcerer-spellcasting-8
+    base: sorcerer-spellcasting
+    name: "Sorcerer Spellcasting 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/sorcerer
+        minimum: 7
+    effects:
+      - on: Sorcerer Highest Spell Level
+        type: base
+        magnitude: 4
+      - on: Sorcerer Spells per Day (3rd)
+        type: base
+        magnitude: 5
+      - on: Sorcerer Spells per Day (4th)
+        type: base
+        magnitude: 3
+      - on: Sorcerer Spells Known (0)
+        type: base
+        magnitude: 8
+      - on: Sorcerer Spells Known (4th)
+        type: base
+        magnitude: 1
+  - id: sorcerer-spellcasting-9
+    base: sorcerer-spellcasting
+    name: "Sorcerer Spellcasting 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/sorcerer
+        minimum: 8
+    effects:
+      - on: Sorcerer Spells per Day (3rd)
+        type: base
+        magnitude: 6
+      - on: Sorcerer Spells per Day (4th)
+        type: base
+        magnitude: 4
+      - on: Sorcerer Spells Known (2nd)
+        type: base
+        magnitude: 4
+      - on: Sorcerer Spells Known (3rd)
+        type: base
+        magnitude: 3
+      - on: Sorcerer Spells Known (4th)
+        type: base
+        magnitude: 2
+  - id: sorcerer-spellcasting-10
+    base: sorcerer-spellcasting
+    name: "Sorcerer Spellcasting 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/sorcerer
+        minimum: 9
+    effects:
+      - on: Sorcerer Highest Spell Level
+        type: base
+        magnitude: 5
+      - on: Sorcerer Spells per Day (4th)
+        type: base
+        magnitude: 5
+      - on: Sorcerer Spells per Day (5th)
+        type: base
+        magnitude: 3
+      - on: Sorcerer Spells Known (0)
+        type: base
+        magnitude: 9
+      - on: Sorcerer Spells Known (5th)
+        type: base
+        magnitude: 1
+  - id: sorcerer-spellcasting-11
+    base: sorcerer-spellcasting
+    name: "Sorcerer Spellcasting 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/sorcerer
+        minimum: 10
+    effects:
+      - on: Sorcerer Spells per Day (4th)
+        type: base
+        magnitude: 6
+      - on: Sorcerer Spells per Day (5th)
+        type: base
+        magnitude: 4
+      - on: Sorcerer Spells Known (2nd)
+        type: base
+        magnitude: 5
+      - on: Sorcerer Spells Known (3rd)
+        type: base
+        magnitude: 4
+      - on: Sorcerer Spells Known (4th)
+        type: base
+        magnitude: 3
+      - on: Sorcerer Spells Known (5th)
+        type: base
+        magnitude: 2
+  - id: sorcerer-spellcasting-12
+    base: sorcerer-spellcasting
+    name: "Sorcerer Spellcasting 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/sorcerer
+        minimum: 11
+    effects:
+      - on: Sorcerer Highest Spell Level
+        type: base
+        magnitude: 6
+      - on: Sorcerer Spells per Day (5th)
+        type: base
+        magnitude: 5
+      - on: Sorcerer Spells per Day (6th)
+        type: base
+        magnitude: 3
+      - on: Sorcerer Spells Known (6th)
+        type: base
+        magnitude: 1
+  - id: sorcerer-spellcasting-13
+    base: sorcerer-spellcasting
+    name: "Sorcerer Spellcasting 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/sorcerer
+        minimum: 12
+    effects:
+      - on: Sorcerer Spells per Day (5th)
+        type: base
+        magnitude: 6
+      - on: Sorcerer Spells per Day (6th)
+        type: base
+        magnitude: 4
+      - on: Sorcerer Spells Known (4th)
+        type: base
+        magnitude: 4
+      - on: Sorcerer Spells Known (5th)
+        type: base
+        magnitude: 3
+      - on: Sorcerer Spells Known (6th)
+        type: base
+        magnitude: 2
+  - id: sorcerer-spellcasting-14
+    base: sorcerer-spellcasting
+    name: "Sorcerer Spellcasting 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/sorcerer
+        minimum: 13
+    effects:
+      - on: Sorcerer Highest Spell Level
+        type: base
+        magnitude: 7
+      - on: Sorcerer Spells per Day (6th)
+        type: base
+        magnitude: 5
+      - on: Sorcerer Spells per Day (7th)
+        type: base
+        magnitude: 3
+      - on: Sorcerer Spells Known (7th)
+        type: base
+        magnitude: 1
+  - id: sorcerer-spellcasting-15
+    base: sorcerer-spellcasting
+    name: "Sorcerer Spellcasting 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/sorcerer
+        minimum: 14
+    effects:
+      - on: Sorcerer Spells per Day (6th)
+        type: base
+        magnitude: 6
+      - on: Sorcerer Spells per Day (7th)
+        type: base
+        magnitude: 4
+      - on: Sorcerer Spells Known (5th)
+        type: base
+        magnitude: 4
+      - on: Sorcerer Spells Known (6th)
+        type: base
+        magnitude: 3
+      - on: Sorcerer Spells Known (7th)
+        type: base
+        magnitude: 2
+  - id: sorcerer-spellcasting-16
+    base: sorcerer-spellcasting
+    name: "Sorcerer Spellcasting 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/sorcerer
+        minimum: 15
+    effects:
+      - on: Sorcerer Highest Spell Level
+        type: base
+        magnitude: 8
+      - on: Sorcerer Spells per Day (7th)
+        type: base
+        magnitude: 5
+      - on: Sorcerer Spells per Day (8th)
+        type: base
+        magnitude: 3
+      - on: Sorcerer Spells Known (8th)
+        type: base
+        magnitude: 1
+  - id: sorcerer-spellcasting-17
+    base: sorcerer-spellcasting
+    name: "Sorcerer Spellcasting 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/sorcerer
+        minimum: 16
+    effects:
+      - on: Sorcerer Spells per Day (7th)
+        type: base
+        magnitude: 6
+      - on: Sorcerer Spells per Day (8th)
+        type: base
+        magnitude: 4
+      - on: Sorcerer Spells Known (7th)
+        type: base
+        magnitude: 3
+      - on: Sorcerer Spells Known (8th)
+        type: base
+        magnitude: 2
+  - id: sorcerer-spellcasting-18
+    base: sorcerer-spellcasting
+    name: "Sorcerer Spellcasting 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/sorcerer
+        minimum: 17
+    effects:
+      - on: Sorcerer Highest Spell Level
+        type: base
+        magnitude: 9
+      - on: Sorcerer Spells per Day (8th)
+        type: base
+        magnitude: 5
+      - on: Sorcerer Spells per Day (9th)
+        type: base
+        magnitude: 3
+      - on: Sorcerer Spells Known (9th)
+        type: base
+        magnitude: 1
+  - id: sorcerer-spellcasting-19
+    base: sorcerer-spellcasting
+    name: "Sorcerer Spellcasting 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/sorcerer
+        minimum: 18
+    effects:
+      - on: Sorcerer Spells per Day (8th)
+        type: base
+        magnitude: 6
+      - on: Sorcerer Spells per Day (9th)
+        type: base
+        magnitude: 4
+      - on: Sorcerer Spells Known (8th)
+        type: base
+        magnitude: 3
+      - on: Sorcerer Spells Known (9th)
+        type: base
+        magnitude: 2
+  - id: sorcerer-spellcasting-20
+    base: sorcerer-spellcasting
+    name: "Sorcerer Spellcasting 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/sorcerer
+        minimum: 19
+    effects:
+      - on: Sorcerer Spells per Day (9th)
+        type: base
+        magnitude: 6
+      - on: Sorcerer Spells Known (9th)
+        type: base
+        magnitude: 3
 ---
 
 ## Character Classes

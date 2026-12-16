@@ -10,6 +10,234 @@ will: good
 skill-points: "2 + Int modifier"
 status: draft
 pi-review: 2026-11-08
+decks:
+  - id: antipaladin-spellcasting-level
+    name: "Spellcasting"
+    capacity:
+      - tag: spellcasting/antipaladin
+        value: 1
+cards:
+  - id: antipaladin-spellcasting
+    name: "Antipaladin Spellcasting"
+    tags: [spellcasting, spellcasting/antipaladin, spellcasting-ability/charisma, unique, abstract]
+    effects:
+      - on: Antipaladin Caster Level
+        type: levels
+        magnitude: 1
+      - override: query-antipaladin-caster-level
+  - id: query-antipaladin-caster-level
+    name: "Antipaladin Caster Level"
+    tags: [query]
+    overrides: query-caster-level
+    steps:
+      - add-value: Antipaladin Caster Level
+        sum-of: [levels, untyped]
+  - id: antipaladin-spellcasting-4
+    base: antipaladin-spellcasting
+    name: "Antipaladin Spellcasting 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        minimum: 4
+    effects:
+      - on: Antipaladin Highest Spell Level
+        type: base
+        magnitude: 1
+  - id: antipaladin-spellcasting-5
+    base: antipaladin-spellcasting
+    name: "Antipaladin Spellcasting 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/antipaladin
+        minimum: 1
+    effects:
+      - on: Antipaladin Spells per Day (1st)
+        type: base
+        magnitude: 1
+  - id: antipaladin-spellcasting-6
+    base: antipaladin-spellcasting
+    name: "Antipaladin Spellcasting 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/antipaladin
+        minimum: 2
+  - id: antipaladin-spellcasting-7
+    base: antipaladin-spellcasting
+    name: "Antipaladin Spellcasting 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/antipaladin
+        minimum: 3
+    effects:
+      - on: Antipaladin Highest Spell Level
+        type: base
+        magnitude: 2
+  - id: antipaladin-spellcasting-8
+    base: antipaladin-spellcasting
+    name: "Antipaladin Spellcasting 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/antipaladin
+        minimum: 4
+    effects:
+      - on: Antipaladin Spells per Day (2nd)
+        type: base
+        magnitude: 1
+  - id: antipaladin-spellcasting-9
+    base: antipaladin-spellcasting
+    name: "Antipaladin Spellcasting 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/antipaladin
+        minimum: 5
+    effects:
+      - on: Antipaladin Spells per Day (1st)
+        type: base
+        magnitude: 2
+  - id: antipaladin-spellcasting-10
+    base: antipaladin-spellcasting
+    name: "Antipaladin Spellcasting 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/antipaladin
+        minimum: 6
+    effects:
+      - on: Antipaladin Highest Spell Level
+        type: base
+        magnitude: 3
+  - id: antipaladin-spellcasting-11
+    base: antipaladin-spellcasting
+    name: "Antipaladin Spellcasting 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/antipaladin
+        minimum: 7
+    effects:
+      - on: Antipaladin Spells per Day (3rd)
+        type: base
+        magnitude: 1
+  - id: antipaladin-spellcasting-12
+    base: antipaladin-spellcasting
+    name: "Antipaladin Spellcasting 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/antipaladin
+        minimum: 8
+    effects:
+      - on: Antipaladin Spells per Day (2nd)
+        type: base
+        magnitude: 2
+  - id: antipaladin-spellcasting-13
+    base: antipaladin-spellcasting
+    name: "Antipaladin Spellcasting 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/antipaladin
+        minimum: 9
+    effects:
+      - on: Antipaladin Highest Spell Level
+        type: base
+        magnitude: 4
+      - on: Antipaladin Spells per Day (1st)
+        type: base
+        magnitude: 3
+  - id: antipaladin-spellcasting-14
+    base: antipaladin-spellcasting
+    name: "Antipaladin Spellcasting 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/antipaladin
+        minimum: 10
+    effects:
+      - on: Antipaladin Spells per Day (4th)
+        type: base
+        magnitude: 1
+  - id: antipaladin-spellcasting-15
+    base: antipaladin-spellcasting
+    name: "Antipaladin Spellcasting 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/antipaladin
+        minimum: 11
+    effects:
+      - on: Antipaladin Spells per Day (3rd)
+        type: base
+        magnitude: 2
+  - id: antipaladin-spellcasting-16
+    base: antipaladin-spellcasting
+    name: "Antipaladin Spellcasting 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/antipaladin
+        minimum: 12
+    effects:
+      - on: Antipaladin Spells per Day (2nd)
+        type: base
+        magnitude: 3
+  - id: antipaladin-spellcasting-17
+    base: antipaladin-spellcasting
+    name: "Antipaladin Spellcasting 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/antipaladin
+        minimum: 13
+    effects:
+      - on: Antipaladin Spells per Day (1st)
+        type: base
+        magnitude: 4
+  - id: antipaladin-spellcasting-18
+    base: antipaladin-spellcasting
+    name: "Antipaladin Spellcasting 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/antipaladin
+        minimum: 14
+    effects:
+      - on: Antipaladin Spells per Day (4th)
+        type: base
+        magnitude: 2
+  - id: antipaladin-spellcasting-19
+    base: antipaladin-spellcasting
+    name: "Antipaladin Spellcasting 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/antipaladin
+        minimum: 15
+    effects:
+      - on: Antipaladin Spells per Day (3rd)
+        type: base
+        magnitude: 3
+  - id: antipaladin-spellcasting-20
+    base: antipaladin-spellcasting
+    name: "Antipaladin Spellcasting 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/antipaladin
+        minimum: 16
+    effects:
+      - on: Antipaladin Spells per Day (2nd)
+        type: base
+        magnitude: 4
+      - on: Antipaladin Spells per Day (4th)
+        type: base
+        magnitude: 3
 ---
 
 ## Character Classes

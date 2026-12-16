@@ -10,6 +10,409 @@ will: good
 skill-points: "6 + Int modifier"
 status: draft
 pi-review: 2026-11-10
+decks:
+  - id: inquisitor-spellcasting-level
+    name: "Spellcasting"
+    capacity:
+      - tag: spellcasting/inquisitor
+        value: 1
+cards:
+  - id: inquisitor-spellcasting
+    name: "Inquisitor Spellcasting"
+    tags: [spellcasting, spellcasting/inquisitor, spellcasting-ability/wisdom, unique, abstract]
+    effects:
+      - on: Inquisitor Caster Level
+        type: levels
+        magnitude: 1
+      - override: query-inquisitor-caster-level
+  - id: query-inquisitor-caster-level
+    name: "Inquisitor Caster Level"
+    tags: [query]
+    overrides: query-caster-level
+    steps:
+      - add-value: Inquisitor Caster Level
+        sum-of: [levels, untyped]
+  - id: inquisitor-spellcasting-1
+    base: inquisitor-spellcasting
+    name: "Inquisitor Spellcasting 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        minimum: 1
+    effects:
+      - on: Inquisitor Highest Spell Level
+        type: base
+        magnitude: 1
+      - on: Inquisitor Spells per Day (1st)
+        type: base
+        magnitude: 1
+      - on: Inquisitor Spells Known (0)
+        type: base
+        magnitude: 4
+      - on: Inquisitor Spells Known (1st)
+        type: base
+        magnitude: 2
+  - id: inquisitor-spellcasting-2
+    base: inquisitor-spellcasting
+    name: "Inquisitor Spellcasting 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/inquisitor
+        minimum: 1
+    effects:
+      - on: Inquisitor Spells per Day (1st)
+        type: base
+        magnitude: 2
+      - on: Inquisitor Spells Known (0)
+        type: base
+        magnitude: 5
+      - on: Inquisitor Spells Known (1st)
+        type: base
+        magnitude: 3
+  - id: inquisitor-spellcasting-3
+    base: inquisitor-spellcasting
+    name: "Inquisitor Spellcasting 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/inquisitor
+        minimum: 2
+    effects:
+      - on: Inquisitor Spells per Day (1st)
+        type: base
+        magnitude: 3
+      - on: Inquisitor Spells Known (0)
+        type: base
+        magnitude: 6
+      - on: Inquisitor Spells Known (1st)
+        type: base
+        magnitude: 4
+  - id: inquisitor-spellcasting-4
+    base: inquisitor-spellcasting
+    name: "Inquisitor Spellcasting 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/inquisitor
+        minimum: 3
+    effects:
+      - on: Inquisitor Highest Spell Level
+        type: base
+        magnitude: 2
+      - on: Inquisitor Spells per Day (2nd)
+        type: base
+        magnitude: 1
+      - on: Inquisitor Spells Known (2nd)
+        type: base
+        magnitude: 2
+  - id: inquisitor-spellcasting-5
+    base: inquisitor-spellcasting
+    name: "Inquisitor Spellcasting 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/inquisitor
+        minimum: 4
+    effects:
+      - on: Inquisitor Spells per Day (1st)
+        type: base
+        magnitude: 4
+      - on: Inquisitor Spells per Day (2nd)
+        type: base
+        magnitude: 2
+      - on: Inquisitor Spells Known (2nd)
+        type: base
+        magnitude: 3
+  - id: inquisitor-spellcasting-6
+    base: inquisitor-spellcasting
+    name: "Inquisitor Spellcasting 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/inquisitor
+        minimum: 5
+    effects:
+      - on: Inquisitor Spells per Day (2nd)
+        type: base
+        magnitude: 3
+      - on: Inquisitor Spells Known (2nd)
+        type: base
+        magnitude: 4
+  - id: inquisitor-spellcasting-7
+    base: inquisitor-spellcasting
+    name: "Inquisitor Spellcasting 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/inquisitor
+        minimum: 6
+    effects:
+      - on: Inquisitor Highest Spell Level
+        type: base
+        magnitude: 3
+      - on: Inquisitor Spells per Day (3rd)
+        type: base
+        magnitude: 1
+      - on: Inquisitor Spells Known (1st)
+        type: base
+        magnitude: 5
+      - on: Inquisitor Spells Known (3rd)
+        type: base
+        magnitude: 2
+  - id: inquisitor-spellcasting-8
+    base: inquisitor-spellcasting
+    name: "Inquisitor Spellcasting 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/inquisitor
+        minimum: 7
+    effects:
+      - on: Inquisitor Spells per Day (2nd)
+        type: base
+        magnitude: 4
+      - on: Inquisitor Spells per Day (3rd)
+        type: base
+        magnitude: 2
+      - on: Inquisitor Spells Known (3rd)
+        type: base
+        magnitude: 3
+  - id: inquisitor-spellcasting-9
+    base: inquisitor-spellcasting
+    name: "Inquisitor Spellcasting 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/inquisitor
+        minimum: 8
+    effects:
+      - on: Inquisitor Spells per Day (1st)
+        type: base
+        magnitude: 5
+      - on: Inquisitor Spells per Day (3rd)
+        type: base
+        magnitude: 3
+      - on: Inquisitor Spells Known (3rd)
+        type: base
+        magnitude: 4
+  - id: inquisitor-spellcasting-10
+    base: inquisitor-spellcasting
+    name: "Inquisitor Spellcasting 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/inquisitor
+        minimum: 9
+    effects:
+      - on: Inquisitor Highest Spell Level
+        type: base
+        magnitude: 4
+      - on: Inquisitor Spells per Day (4th)
+        type: base
+        magnitude: 1
+      - on: Inquisitor Spells Known (2nd)
+        type: base
+        magnitude: 5
+      - on: Inquisitor Spells Known (4th)
+        type: base
+        magnitude: 2
+  - id: inquisitor-spellcasting-11
+    base: inquisitor-spellcasting
+    name: "Inquisitor Spellcasting 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/inquisitor
+        minimum: 10
+    effects:
+      - on: Inquisitor Spells per Day (3rd)
+        type: base
+        magnitude: 4
+      - on: Inquisitor Spells per Day (4th)
+        type: base
+        magnitude: 2
+      - on: Inquisitor Spells Known (1st)
+        type: base
+        magnitude: 6
+      - on: Inquisitor Spells Known (4th)
+        type: base
+        magnitude: 3
+  - id: inquisitor-spellcasting-12
+    base: inquisitor-spellcasting
+    name: "Inquisitor Spellcasting 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/inquisitor
+        minimum: 11
+    effects:
+      - on: Inquisitor Spells per Day (2nd)
+        type: base
+        magnitude: 5
+      - on: Inquisitor Spells per Day (4th)
+        type: base
+        magnitude: 3
+      - on: Inquisitor Spells Known (4th)
+        type: base
+        magnitude: 4
+  - id: inquisitor-spellcasting-13
+    base: inquisitor-spellcasting
+    name: "Inquisitor Spellcasting 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/inquisitor
+        minimum: 12
+    effects:
+      - on: Inquisitor Highest Spell Level
+        type: base
+        magnitude: 5
+      - on: Inquisitor Spells per Day (5th)
+        type: base
+        magnitude: 1
+      - on: Inquisitor Spells Known (3rd)
+        type: base
+        magnitude: 5
+      - on: Inquisitor Spells Known (5th)
+        type: base
+        magnitude: 2
+  - id: inquisitor-spellcasting-14
+    base: inquisitor-spellcasting
+    name: "Inquisitor Spellcasting 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/inquisitor
+        minimum: 13
+    effects:
+      - on: Inquisitor Spells per Day (4th)
+        type: base
+        magnitude: 4
+      - on: Inquisitor Spells per Day (5th)
+        type: base
+        magnitude: 2
+      - on: Inquisitor Spells Known (2nd)
+        type: base
+        magnitude: 6
+      - on: Inquisitor Spells Known (5th)
+        type: base
+        magnitude: 3
+  - id: inquisitor-spellcasting-15
+    base: inquisitor-spellcasting
+    name: "Inquisitor Spellcasting 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/inquisitor
+        minimum: 14
+    effects:
+      - on: Inquisitor Spells per Day (3rd)
+        type: base
+        magnitude: 5
+      - on: Inquisitor Spells per Day (5th)
+        type: base
+        magnitude: 3
+      - on: Inquisitor Spells Known (5th)
+        type: base
+        magnitude: 4
+  - id: inquisitor-spellcasting-16
+    base: inquisitor-spellcasting
+    name: "Inquisitor Spellcasting 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/inquisitor
+        minimum: 15
+    effects:
+      - on: Inquisitor Highest Spell Level
+        type: base
+        magnitude: 6
+      - on: Inquisitor Spells per Day (6th)
+        type: base
+        magnitude: 1
+      - on: Inquisitor Spells Known (4th)
+        type: base
+        magnitude: 5
+      - on: Inquisitor Spells Known (6th)
+        type: base
+        magnitude: 2
+  - id: inquisitor-spellcasting-17
+    base: inquisitor-spellcasting
+    name: "Inquisitor Spellcasting 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/inquisitor
+        minimum: 16
+    effects:
+      - on: Inquisitor Spells per Day (5th)
+        type: base
+        magnitude: 4
+      - on: Inquisitor Spells per Day (6th)
+        type: base
+        magnitude: 2
+      - on: Inquisitor Spells Known (3rd)
+        type: base
+        magnitude: 6
+      - on: Inquisitor Spells Known (6th)
+        type: base
+        magnitude: 3
+  - id: inquisitor-spellcasting-18
+    base: inquisitor-spellcasting
+    name: "Inquisitor Spellcasting 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/inquisitor
+        minimum: 17
+    effects:
+      - on: Inquisitor Spells per Day (4th)
+        type: base
+        magnitude: 5
+      - on: Inquisitor Spells per Day (6th)
+        type: base
+        magnitude: 3
+      - on: Inquisitor Spells Known (6th)
+        type: base
+        magnitude: 4
+  - id: inquisitor-spellcasting-19
+    base: inquisitor-spellcasting
+    name: "Inquisitor Spellcasting 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/inquisitor
+        minimum: 18
+    effects:
+      - on: Inquisitor Spells per Day (5th)
+        type: base
+        magnitude: 5
+      - on: Inquisitor Spells per Day (6th)
+        type: base
+        magnitude: 4
+      - on: Inquisitor Spells Known (5th)
+        type: base
+        magnitude: 5
+  - id: inquisitor-spellcasting-20
+    base: inquisitor-spellcasting
+    name: "Inquisitor Spellcasting 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/inquisitor
+        minimum: 19
+    effects:
+      - on: Inquisitor Spells per Day (6th)
+        type: base
+        magnitude: 5
+      - on: Inquisitor Spells Known (4th)
+        type: base
+        magnitude: 6
+      - on: Inquisitor Spells Known (6th)
+        type: base
+        magnitude: 5
 ---
 
 ## Character Classes
