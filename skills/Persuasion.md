@@ -47,6 +47,9 @@ cards:
     on: Persuasion Class Skill
     type: base
     magnitude: 1
+  - id: persuasion-unlocks
+    name: "Persuasion Unlocks"
+    tags: [skill-unlocks, unique]
 ---
 
 # Persuasion

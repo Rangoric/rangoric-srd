@@ -10,6 +10,10 @@ cards:
   - id: order-of-the-star
     name: "Order of the Star"
     tags: [option-type/order]
+    effects:
+      - on: Theology Untrained Use
+        type: base
+        magnitude: 1
     decks:
       - id: order-of-the-star-class-skills
         name: "Class Skills"

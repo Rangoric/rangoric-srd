@@ -8,7 +8,7 @@ tags: [core, knowledge]
 cards:
   - id: psionics-rank
     name: "Psionics Rank"
-    tags: [skill-rank]
+    tags: [skill-rank, knowledge]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -41,6 +41,14 @@ cards:
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-intelligence-modifier
       - add-query: query-skill-psionics-class-bonus
+  - id: query-skill-psionics-untrained-use
+    name: "Psionics Untrained Use"
+    tags: [query]
+    steps:
+      - add-query: query-skill-psionics-trained
+      - add-value: Psionics Untrained Use
+        best-of: [base]
+      - at-most: 1
   - id: class-skill-psionics
     name: "Class Skill: Psionics"
     tags: [class-skill, class-skill/knowledge]

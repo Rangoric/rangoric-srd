@@ -411,6 +411,57 @@ cards:
     name: "Studied Target +5"
   - id: slayer-track
     name: "Track"
+    effects:
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-slayer-level
+        conditional-minimum: 1
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-slayer-level
+        conditional-minimum: 4
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-slayer-level
+        conditional-minimum: 6
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-slayer-level
+        conditional-minimum: 8
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-slayer-level
+        conditional-minimum: 10
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-slayer-level
+        conditional-minimum: 12
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-slayer-level
+        conditional-minimum: 14
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-slayer-level
+        conditional-minimum: 16
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-slayer-level
+        conditional-minimum: 18
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-slayer-level
+        conditional-minimum: 20
   - id: slayer-stalker
     name: "Stalker"
   - id: slayer-swift-tracker

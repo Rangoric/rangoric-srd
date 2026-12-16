@@ -51,6 +51,9 @@ cards:
     on: Acrobatics Class Skill
     type: base
     magnitude: 1
+  - id: acrobatics-unlocks
+    name: "Acrobatics Unlocks"
+    tags: [skill-unlocks, unique]
 ---
 
 # Acrobatics

@@ -41,12 +41,24 @@ cards:
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-wisdom-modifier
       - add-query: query-skill-fieldcraft-class-bonus
+  - id: query-skill-fieldcraft-follow-tracks
+    name: "Fieldcraft to follow tracks"
+    tags: [query]
+    steps:
+      - add-value: [Fieldcraft, Fieldcraft to follow tracks]
+        best-of: [competence, insight, trait]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-wisdom-modifier
+      - add-query: query-skill-fieldcraft-class-bonus
   - id: class-skill-fieldcraft
     name: "Class Skill: Fieldcraft"
     tags: [class-skill]
     on: Fieldcraft Class Skill
     type: base
     magnitude: 1
+  - id: fieldcraft-unlocks
+    name: "Fieldcraft Unlocks"
+    tags: [skill-unlocks, unique]
 ---
 
 # Fieldcraft

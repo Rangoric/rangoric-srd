@@ -3,6 +3,16 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: 2026-10-31
+cards:
+  - id: signature-skill
+    name: "Signature Skill"
+    tags: [feat, unique]
+    decks:
+      - id: signature-skill-unlocks
+        name: "Signature Skill"
+        capacity:
+          - tag: skill-unlocks
+            value: 1
 ---
 
 # Signature Skill

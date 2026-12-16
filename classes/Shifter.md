@@ -400,6 +400,57 @@ cards:
     name: "Defensive Instinct (Wisdom)"
   - id: shifter-track
     name: "Track (Shifter)"
+    effects:
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-shifter-level
+        conditional-minimum: 1
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-shifter-level
+        conditional-minimum: 4
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-shifter-level
+        conditional-minimum: 6
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-shifter-level
+        conditional-minimum: 8
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-shifter-level
+        conditional-minimum: 10
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-shifter-level
+        conditional-minimum: 12
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-shifter-level
+        conditional-minimum: 14
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-shifter-level
+        conditional-minimum: 16
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-shifter-level
+        conditional-minimum: 18
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-shifter-level
+        conditional-minimum: 20
   - id: shifter-woodland-stride
     name: "Woodland Stride"
   - id: shifter-claws-cold-iron-magic-silver

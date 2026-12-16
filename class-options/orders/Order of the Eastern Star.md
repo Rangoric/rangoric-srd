@@ -10,6 +10,13 @@ cards:
   - id: order-of-the-eastern-star
     name: "Order of the Eastern Star"
     tags: [option-type/order]
+    effects:
+      - on: Arcana Untrained Use
+        type: base
+        magnitude: 1
+      - on: Theology Untrained Use
+        type: base
+        magnitude: 1
     decks:
       - id: order-of-the-eastern-star-class-skills
         name: "Class Skills"

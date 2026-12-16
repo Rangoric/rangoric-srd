@@ -47,6 +47,26 @@ cards:
     on: Intimidation Class Skill
     type: base
     magnitude: 1
+  - id: query-intimidate-dc
+    name: "DC to Intimidate"
+    tags: [query]
+    steps:
+      - add: 10
+      - add-query: query-character-level
+      - add-query: query-wisdom-modifier
+      - add-value: DC to Intimidate
+        sum-of: [untyped]
+  - id: query-demoralize-dc
+    name: "DC to Demoralize"
+    tags: [query]
+    steps:
+      - add-query: query-charisma-modifier
+      - multiply-value: Demoralize DC Adds Charisma
+        best-of: [base]
+      - add-query: query-intimidate-dc
+  - id: intimidation-unlocks
+    name: "Intimidation Unlocks"
+    tags: [skill-unlocks, unique]
 ---
 
 # Intimidation
