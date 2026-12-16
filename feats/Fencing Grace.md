@@ -5,6 +5,22 @@ prerequisites: "Dex 13, Weapon Finesse, Weapon Focus (rapier)."
 status: draft
 pi-review: 2026-11-06
 tags: [fighter-bonus]
+cards:
+  - id: fencing-grace
+    name: "Fencing Grace"
+    tags: [feat, fighter-bonus, unique]
+    prerequisites:
+      - query: query-dexterity
+        minimum: 13
+      - query: query-card-by-id
+        query-params:
+          id: weapon-finesse
+        count: 1
+      - query: query-weapon-focus
+        about: rapier
+        minimum: 1
+    override: query-weapon-dexterity-damage-hand-free
+    for: rapier
 ---
 
 # Fencing Grace

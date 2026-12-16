@@ -176,6 +176,15 @@ cards:
         best-of: [enhancement, weapon-specialization, greater-weapon-specialization]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
+  - id: query-weapon-dexterity-damage-hand-free
+    name: "Damage (Dexterity, other hand free)"
+    tags: [query]
+    overrides: query-weapon-strength-damage
+    prerequisites:
+      - query: query-items-in-hands
+        maximum: 1
+    steps:
+      - add-query: query-weapon-dexterity-damage
   - id: query-weapon-two-handed-damage
     name: "Two-Handed Damage"
     tags: [query]
