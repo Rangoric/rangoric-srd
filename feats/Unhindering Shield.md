@@ -12,7 +12,7 @@ cards:
     prerequisites:
       - query: query-shield-mastery-focus
         minimum: 1
-      - query: query-attack-bonus-or-fighter-level
+      - query: query-shield-mastery-attack-or-fighter-level
         query-params:
           attack: 6
           fighter: 4

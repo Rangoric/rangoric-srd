@@ -5,6 +5,21 @@ prerequisites: "Base attack bonus +1, proficiency with selected armor."
 status: draft
 pi-review: 2026-12-07
 tags: [fighter-bonus]
+cards:
+  - id: armor-focus
+    name: "Armor Focus"
+    tags: [feat, fighter-bonus, unique]
+    pick-tags: [armor]
+    prerequisites:
+      - query: query-armor-proficient
+        about: pick
+        minimum: 1
+      - query: query-base-attack-bonus
+        minimum: 1
+    on: Armor
+    type: untyped
+    magnitude: 1
+    conditional-when-card: pick
 ---
 
 # Armor Focus
