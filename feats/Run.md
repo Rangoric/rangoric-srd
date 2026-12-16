@@ -7,9 +7,13 @@ cards:
   - id: run
     name: "Run"
     tags: [feat, unique]
-    on: Run Multiplier
-    type: untyped
-    magnitude: 1
+    effects:
+      - on: Run Multiplier
+        type: untyped
+        magnitude: 1
+      - on: Athletics to jump after a running start
+        type: untyped
+        magnitude: 4
 ---
 
 # Run

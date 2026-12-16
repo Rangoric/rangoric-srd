@@ -30,6 +30,12 @@ cards:
       - on: Armor Check Penalty
         type: armor
         magnitude: -7
+      - on: Climb and Jump Armor Check Penalty
+        type: armor
+        magnitude: -4
+      - on: Armor Replaces Climb and Jump Penalty
+        type: base
+        magnitude: 1
       - on: Full Run In Heavy Armor
         type: base
         magnitude: 1

@@ -4,6 +4,13 @@ section: "Feats"
 prerequisites: "Cha 13, Skill Focus in a class skill of the bloodline selected for this feat (see below), character level 3rd."
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: query-skill-focus-eldritch-heritage
+    name: "Skill Focus (for Eldritch Heritage)"
+    tags: [query]
+    steps:
+      - add-value: [Skill Focus, Skill Focus for Eldritch Heritage]
+        best-of: [base]
 ---
 
 # Eldritch Heritage
