@@ -19,6 +19,12 @@ tags: [item]
 cards:
   - id: lamellar-stone
     tags: [item, armor, heavy-armor]
+    settable-values: [size, spiked, cost, weight]
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - spiked-armor-bash
     weight: 450
     cost: 50000
     effects:

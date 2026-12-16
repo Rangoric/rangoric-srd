@@ -14,6 +14,13 @@ tags: [item]
 cards:
   - id: heavy-steel-shield
     tags: [item, shield, held]
+    settable-values: [size, spiked, cost, weight]
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - heavy-shield-bash
+          - heavy-spiked-shield-bash
     weight: 150
     cost: 2000
     effects:

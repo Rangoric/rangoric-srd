@@ -14,6 +14,13 @@ tags: [item]
 cards:
   - id: mountain-kite-shield
     tags: [item, shield, held]
+    settable-values: [size, spiked, cost, weight]
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - heavy-shield-bash
+          - heavy-spiked-shield-bash
     weight: 200
     cost: 10000
     effects:

@@ -14,6 +14,13 @@ tags: [item]
 cards:
   - id: dust-shield
     tags: [item, shield, held]
+    settable-values: [size]
+    spiked: 1
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - heavy-spiked-shield-bash
     weight: 150
     cost: 2500
     effects:

@@ -19,6 +19,12 @@ tags: [item]
 cards:
   - id: bone-plate
     tags: [item, armor, medium-armor]
+    settable-values: [size, spiked, cost, weight]
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - spiked-armor-bash
     weight: 220
     cost: 1500
     effects:

@@ -18,6 +18,12 @@ tags: [item]
 cards:
   - id: fetish-armor
     tags: [item, armor, light-armor]
+    settable-values: [size, spiked, cost, weight]
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - spiked-armor-bash
     on: AC
     limit: query-dexterity-modifier
     to: 8

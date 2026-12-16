@@ -14,6 +14,13 @@ tags: [item]
 cards:
   - id: klar
     tags: [item, shield, held]
+    settable-values: [size]
+    spiked: 1
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - light-spiked-shield-bash
     weight: 60
     cost: 1200
     effects:

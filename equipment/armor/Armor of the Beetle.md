@@ -19,6 +19,12 @@ tags: [item]
 cards:
   - id: armor-of-the-beetle
     tags: [item, armor, heavy-armor]
+    settable-values: [size, spiked, cost, weight]
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - spiked-armor-bash
     weight: 600
     cost: 200000
     effects:
