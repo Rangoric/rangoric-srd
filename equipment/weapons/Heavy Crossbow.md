@@ -20,6 +20,7 @@ cards:
     name: "Heavy Crossbow"
     tags: [item, weapon, held, simple, ranged, projectile, weapon-group/crossbows]
     uses: 2
+    settable-values: [size]
     weight: 80
     cost: 5000
     die-count: 1

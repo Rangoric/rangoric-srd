@@ -18,6 +18,7 @@ cards:
   - id: emei-piercer
     name: "Emei Piercer"
     tags: [item, weapon, held, exotic, light-weapon, melee, finesse, monk, weapon-group/light-blades, weapon-group/monk]
+    settable-values: [size]
     weight: 5
     cost: 200
     die-count: 1

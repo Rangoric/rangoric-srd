@@ -18,6 +18,7 @@ cards:
   - id: throwing-knife
     name: "Throwing Knife"
     tags: [item, weapon, held, simple, ranged, thrown, weapon-group/light-blades]
+    settable-values: [size]
     weight: 5
     cost: 100
     die-count: 1

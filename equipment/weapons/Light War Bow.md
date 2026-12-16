@@ -20,6 +20,7 @@ cards:
     name: "Light War Bow"
     tags: [item, weapon, held, martial, ranged, projectile, weapon-group/bows]
     uses: 2
+    settable-values: [size]
     weight: 20
     cost: 4500
     die-count: 1

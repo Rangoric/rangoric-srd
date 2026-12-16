@@ -22,6 +22,7 @@ cards:
   - id: buckler-gun
     name: "Buckler Gun"
     tags: [item, weapon, held, exotic, one-handed, ranged, projectile, weapon-group/firearms]
+    settable-values: [size]
     weight: 60
     cost: 75000
     decks:

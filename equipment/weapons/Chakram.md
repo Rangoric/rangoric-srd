@@ -18,6 +18,7 @@ cards:
   - id: chakram
     name: "Chakram"
     tags: [item, weapon, held, martial, ranged, thrown, weapon-group/thrown]
+    settable-values: [size]
     weight: 10
     cost: 100
     die-count: 1

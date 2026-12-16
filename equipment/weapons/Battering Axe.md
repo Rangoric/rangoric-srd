@@ -17,6 +17,7 @@ cards:
     name: "Battering Axe"
     tags: [item, weapon, held, exotic, two-handed, melee, weapon-group/axes]
     uses: 2
+    settable-values: [size]
     weight: 400
     cost: 20000
     die-count: 3

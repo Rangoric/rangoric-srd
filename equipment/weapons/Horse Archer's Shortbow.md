@@ -20,6 +20,7 @@ cards:
     name: "Horse Archer's Shortbow"
     tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/bows]
     uses: 2
+    settable-values: [size]
     weight: 20
     cost: 9000
     die-count: 1

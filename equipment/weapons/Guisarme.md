@@ -19,6 +19,7 @@ cards:
     name: "Guisarme"
     tags: [item, weapon, held, martial, two-handed, melee, reach, trip, weapon-group/pole-arms]
     uses: 2
+    settable-values: [size]
     weight: 120
     cost: 900
     die-count: 2

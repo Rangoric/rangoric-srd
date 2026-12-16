@@ -20,6 +20,7 @@ cards:
     name: "Composite Greatbow"
     tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/bows]
     uses: 2
+    settable-values: [size, strength-rating, cost]
     counts-as: greatbow
     strength-rating: 0
     weight: 50

@@ -17,6 +17,7 @@ cards:
   - id: cinqueda
     name: "Cinqueda"
     tags: [item, weapon, held, martial, light-weapon, melee, weapon-group/light-blades]
+    settable-values: [size]
     weight: 30
     cost: 1500
     die-count: 2

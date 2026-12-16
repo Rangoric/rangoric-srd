@@ -18,6 +18,7 @@ cards:
   - id: dagger
     name: "Dagger"
     tags: [item, weapon, held, simple, light-weapon, weapon-group/light-blades, weapon-group/thrown]
+    settable-values: [size]
     weight: 10
     cost: 200
     decks:

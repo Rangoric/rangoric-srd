@@ -18,6 +18,7 @@ cards:
   - id: knuckle-axe
     name: "Knuckle Axe"
     tags: [item, weapon, held, exotic, light-weapon, melee, monk, performance-weapon, weapon-group/axes]
+    settable-values: [size]
     weight: 20
     cost: 900
     die-count: 1

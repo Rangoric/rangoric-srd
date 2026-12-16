@@ -18,6 +18,7 @@ cards:
     name: "War Maul"
     tags: [item, weapon, held, exotic, two-handed, melee, weapon-group/hammers]
     uses: 2
+    settable-values: [size]
     weight: 300
     cost: 7500
     die-count: 2

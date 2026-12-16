@@ -20,6 +20,7 @@ cards:
     name: "Heaven Lotus Phoenix Tail Polearm"
     tags: [item, weapon, held, exotic, two-handed, reach, double, weapon-group/double, weapon-group/pole-arms, weapon-group/thrown]
     uses: 2
+    settable-values: [size]
     weight: 110
     cost: 15000
     decks:

@@ -18,6 +18,7 @@ cards:
   - id: angon
     name: "Angon"
     tags: [item, weapon, held, simple, ranged, thrown, weapon-group/spears]
+    settable-values: [size]
     weight: 30
     cost: 200
     die-count: 2

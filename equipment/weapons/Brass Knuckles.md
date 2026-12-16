@@ -18,6 +18,7 @@ cards:
   - id: brass-knuckles
     name: "Brass Knuckles"
     tags: [item, weapon, held, simple, light-weapon, melee, finesse, monk, weapon-group/close, weapon-group/monk]
+    settable-values: [size]
     weight: 10
     cost: 100
     die-count: 1

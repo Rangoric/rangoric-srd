@@ -18,6 +18,7 @@ cards:
     name: "Mattock"
     tags: [item, weapon, held, martial, two-handed, melee, weapon-group/axes]
     uses: 2
+    settable-values: [size]
     weight: 120
     cost: 1200
     die-count: 2

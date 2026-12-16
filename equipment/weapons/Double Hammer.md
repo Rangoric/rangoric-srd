@@ -19,6 +19,7 @@ cards:
     name: "Double Hammer"
     tags: [item, weapon, held, martial, two-handed, melee, double, weapon-group/double, weapon-group/hammers]
     uses: 2
+    settable-values: [size]
     weight: 350
     cost: 15000
     decks:

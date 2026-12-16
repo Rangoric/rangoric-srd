@@ -17,6 +17,7 @@ cards:
   - id: sawtooth-sabre
     name: "Sawtooth Sabre"
     tags: [item, weapon, held, one-handed, melee, weapon-group/heavy-blades]
+    settable-values: [size]
     weight: 20
     cost: 3500
     decks:

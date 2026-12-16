@@ -18,6 +18,7 @@ cards:
     name: "Monk's Cudgel"
     tags: [item, weapon, held, martial, two-handed, melee, weapon-group/hammers, weapon-group/monk]
     uses: 2
+    settable-values: [size]
     weight: 130
     cost: 1200
     die-count: 2

@@ -19,6 +19,7 @@ cards:
   - id: tube-arrow-shooter
     name: "Tube Arrow Shooter"
     tags: [item, weapon, held, martial, ranged, projectile, weapon-group/crossbows]
+    settable-values: [size]
     weight: 5
     cost: 300
     die-count: 1

@@ -22,6 +22,7 @@ cards:
   - id: double-barreled-pistol
     name: "Double-Barreled Pistol"
     tags: [item, weapon, held, exotic, one-handed, ranged, projectile, weapon-group/firearms]
+    settable-values: [size]
     weight: 50
     cost: 175000
     decks:

@@ -18,6 +18,7 @@ cards:
     name: "Tetsubo"
     tags: [item, weapon, held, exotic, two-handed, melee, weapon-group/hammers]
     uses: 2
+    settable-values: [size]
     weight: 100
     cost: 2000
     die-count: 1

@@ -18,6 +18,7 @@ cards:
     name: "Elven Curve Blade"
     tags: [item, weapon, held, exotic, two-handed, melee, finesse, weapon-familiarity/elven, weapon-group/heavy-blades]
     uses: 2
+    settable-values: [size]
     weight: 70
     cost: 8000
     die-count: 1

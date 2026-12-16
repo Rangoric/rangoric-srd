@@ -18,6 +18,7 @@ cards:
   - id: chainblade
     name: "Chainblade"
     tags: [item, weapon, held, exotic, one-handed, melee, reach, weapon-group/heavy-blades]
+    settable-values: [size]
     weight: 60
     cost: 30000
     die-count: 1

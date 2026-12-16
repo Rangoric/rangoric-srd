@@ -18,6 +18,7 @@ cards:
     name: "Claymore"
     tags: [item, weapon, held, martial, two-handed, melee, weapon-group/heavy-blades]
     uses: 2
+    settable-values: [size]
     weight: 150
     cost: 6000
     die-count: 1

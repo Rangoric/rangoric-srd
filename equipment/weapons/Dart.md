@@ -18,6 +18,7 @@ cards:
   - id: dart
     name: "Dart"
     tags: [item, weapon, held, simple, ranged, thrown, weapon-group/thrown]
+    settable-values: [size]
     weight: 5
     cost: 50
     die-count: 1

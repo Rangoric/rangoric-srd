@@ -19,6 +19,7 @@ cards:
     name: "Hooked Axe"
     tags: [item, weapon, held, exotic, two-handed, melee, trip, weapon-group/axes]
     uses: 2
+    settable-values: [size]
     weight: 150
     cost: 3500
     die-count: 1

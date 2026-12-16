@@ -17,6 +17,7 @@ cards:
   - id: heavy-pick
     name: "Heavy Pick"
     tags: [item, weapon, held, martial, melee, weapon-group/axes]
+    settable-values: [size, uses]
     weight: 60
     cost: 800
     decks:

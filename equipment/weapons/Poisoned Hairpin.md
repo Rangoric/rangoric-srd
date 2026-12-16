@@ -17,6 +17,7 @@ cards:
   - id: poisoned-hairpin
     name: "Poisoned Hairpin"
     tags: [item, weapon, held, exotic, light-weapon, melee, weapon-group/light-blades]
+    settable-values: [size]
     weight: 1
     cost: 1500
     die-count: 1

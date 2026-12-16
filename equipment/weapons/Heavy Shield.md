@@ -17,6 +17,7 @@ cards:
   - id: heavy-shield-bash
     name: "Heavy Shield"
     tags: [weapon, martial, one-handed, melee, weapon-group/close]
+    settable-values: [size]
     die-count: 1
     die-sides: 4
     damage-types: [bludgeoning]

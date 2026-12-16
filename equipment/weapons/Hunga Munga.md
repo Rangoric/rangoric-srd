@@ -18,6 +18,7 @@ cards:
   - id: hunga-munga
     name: "Hunga Munga"
     tags: [item, weapon, held, martial, ranged, thrown, weapon-group/light-blades, weapon-group/thrown]
+    settable-values: [size]
     weight: 30
     cost: 400
     die-count: 1

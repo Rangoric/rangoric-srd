@@ -18,6 +18,7 @@ cards:
     name: "Jump Spear"
     tags: [item, weapon, held, melee, weapon-group/spears]
     uses: 2
+    settable-values: [size, uses]
     weight: 70
     cost: 800
     decks:

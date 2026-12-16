@@ -18,6 +18,7 @@ cards:
   - id: double-flying-claw
     name: "Double Flying Claw"
     tags: [item, weapon, held, exotic, one-handed, melee, disarm, trip, double, weapon-group/flails]
+    settable-values: [size]
     weight: 40
     cost: 1800
     die-count: 1

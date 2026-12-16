@@ -19,6 +19,7 @@ cards:
     name: "Gae Bolga"
     tags: [item, weapon, held, martial, two-handed, weapon-group/spears, weapon-group/thrown]
     uses: 2
+    settable-values: [size]
     weight: 100
     cost: 2000
     decks:

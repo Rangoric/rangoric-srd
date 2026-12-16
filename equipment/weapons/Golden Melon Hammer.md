@@ -18,6 +18,7 @@ cards:
     name: "Golden Melon Hammer"
     tags: [item, weapon, held, simple, two-handed, melee, weapon-group/hammers]
     uses: 2
+    settable-values: [size]
     weight: 140
     cost: 1500
     die-count: 1

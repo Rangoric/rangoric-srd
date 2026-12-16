@@ -17,6 +17,7 @@ cards:
   - id: heavy-spiked-shield-bash
     name: "Heavy Spiked Shield"
     tags: [weapon, martial, one-handed, melee, weapon-group/close]
+    settable-values: [size]
     die-count: 1
     die-sides: 6
     damage-types: [piercing]

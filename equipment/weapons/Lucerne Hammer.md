@@ -19,6 +19,7 @@ cards:
     name: "Lucerne Hammer"
     tags: [item, weapon, held, martial, two-handed, melee, brace, reach, weapon-group/pole-arms]
     uses: 2
+    settable-values: [size]
     weight: 120
     cost: 1500
     decks:

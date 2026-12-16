@@ -19,6 +19,7 @@ cards:
   - id: lungchuan-tamo
     name: "Lungchuan Tamo"
     tags: [item, weapon, held, martial, light-weapon, monk, weapon-group/monk, weapon-group/thrown]
+    settable-values: [size]
     weight: 10
     cost: 500
     decks:
