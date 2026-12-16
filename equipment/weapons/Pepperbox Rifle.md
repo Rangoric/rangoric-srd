@@ -23,6 +23,7 @@ cards:
     name: "Pepperbox Rifle"
     tags: [item, weapon, held, exotic, two-handed, ranged, projectile, weapon-group/firearms]
     uses: 2
+    settable-values: [size]
     weight: 150
     cost: 700000
     decks:

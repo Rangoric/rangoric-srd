@@ -19,6 +19,7 @@ cards:
   - id: hand-crossbow
     name: "Hand Crossbow"
     tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/crossbows]
+    settable-values: [size]
     weight: 20
     cost: 10000
     die-count: 1

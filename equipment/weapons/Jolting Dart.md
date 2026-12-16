@@ -18,6 +18,7 @@ cards:
   - id: jolting-dart
     name: "Jolting Dart"
     tags: [item, weapon, held, martial, ranged, thrown, weapon-group/thrown]
+    settable-values: [size]
     weight: 5
     cost: 10000
     die-count: 1

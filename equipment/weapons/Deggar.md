@@ -18,6 +18,7 @@ cards:
   - id: deggar
     name: "Deggar"
     tags: [item, weapon, held, exotic, light-weapon, melee, disarm, weapon-group/light-blades]
+    settable-values: [size]
     weight: 20
     cost: 400
     die-count: 1

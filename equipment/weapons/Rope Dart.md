@@ -18,6 +18,7 @@ cards:
   - id: rope-dart
     name: "Rope Dart"
     tags: [item, weapon, held, exotic, ranged, thrown, blocking, distracting, monk, weapon-group/monk, weapon-group/thrown]
+    settable-values: [size]
     cost: 100
     die-count: 1
     die-sides: 4

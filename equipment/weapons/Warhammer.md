@@ -17,6 +17,7 @@ cards:
   - id: warhammer
     name: "Warhammer"
     tags: [item, weapon, held, martial, one-handed, melee, weapon-group/hammers]
+    settable-values: [size]
     weight: 50
     cost: 1200
     die-count: 1

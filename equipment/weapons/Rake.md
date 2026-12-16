@@ -18,6 +18,7 @@ cards:
     name: "Rake"
     tags: [item, weapon, held, simple, two-handed, melee, weapon-group/monk, weapon-group/pole-arms]
     uses: 2
+    settable-values: [size]
     weight: 70
     cost: 1000
     decks:

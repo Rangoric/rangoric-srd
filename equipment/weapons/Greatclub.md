@@ -18,6 +18,7 @@ cards:
     name: "Greatclub"
     tags: [item, weapon, held, martial, two-handed, melee, weapon-group/hammers]
     uses: 2
+    settable-values: [size]
     weight: 80
     cost: 500
     die-count: 1

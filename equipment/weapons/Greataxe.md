@@ -18,6 +18,7 @@ cards:
     name: "Greataxe"
     tags: [item, weapon, held, martial, two-handed, melee, weapon-group/axes]
     uses: 2
+    settable-values: [size]
     weight: 120
     cost: 2000
     die-count: 1

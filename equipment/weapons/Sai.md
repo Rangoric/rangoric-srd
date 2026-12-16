@@ -19,6 +19,7 @@ cards:
   - id: sai
     name: "Sai"
     tags: [item, weapon, held, exotic, light-weapon, disarm, monk, weapon-group/monk]
+    settable-values: [size]
     weight: 10
     cost: 100
     decks:

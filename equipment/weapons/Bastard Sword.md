@@ -17,6 +17,7 @@ cards:
   - id: bastard-sword
     name: "Bastard Sword"
     tags: [item, weapon, held, melee, exotic-strength-13, weapon-group/heavy-blades]
+    settable-values: [size, uses]
     weight: 60
     cost: 3500
     decks:
@@ -26,6 +27,7 @@ cards:
           - id: bastard-sword-one-handed
             name: "One-handed"
             tags: [exotic, one-handed]
+            uses: 1
             die-count: 1
             die-sides: 10
             threat: 2
@@ -35,6 +37,7 @@ cards:
           - id: bastard-sword-two-handed
             name: "Two-handed"
             tags: [martial, two-handed]
+            uses: 2
             die-count: 1
             die-sides: 10
             threat: 2

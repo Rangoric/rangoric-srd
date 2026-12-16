@@ -18,6 +18,7 @@ cards:
   - id: cestus
     name: "Cestus"
     tags: [item, weapon, held, simple, light-weapon, melee, monk, weapon-group/close, weapon-group/monk]
+    settable-values: [size]
     weight: 10
     cost: 500
     decks:

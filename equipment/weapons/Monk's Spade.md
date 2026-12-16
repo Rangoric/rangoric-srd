@@ -19,6 +19,7 @@ cards:
     name: "Monk's Spade"
     tags: [item, weapon, held, exotic, two-handed, melee, double, monk, trip, disarm, weapon-group/double, weapon-group/monk, weapon-group/pole-arms]
     uses: 2
+    settable-values: [size]
     weight: 110
     cost: 3000
     decks:

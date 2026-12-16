@@ -19,6 +19,7 @@ cards:
   - id: razor-disk-launcher
     name: "Razor Disk Launcher"
     tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/thrown]
+    settable-values: [size]
     weight: 20
     cost: 100
     die-count: 1

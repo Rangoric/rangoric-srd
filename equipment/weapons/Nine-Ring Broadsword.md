@@ -20,6 +20,7 @@ cards:
   - id: nine-ring-broadsword
     name: "Nine-Ring Broadsword"
     tags: [item, weapon, held, martial, one-handed, melee, monk, weapon-group/heavy-blades, weapon-group/monk]
+    settable-values: [size]
     weight: 40
     cost: 1500
     die-count: 1

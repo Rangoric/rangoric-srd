@@ -22,6 +22,7 @@ cards:
   - id: sword-cane-pistol
     name: "Sword Cane Pistol"
     tags: [item, weapon, held, exotic, one-handed, ranged, projectile, weapon-group/firearms]
+    settable-values: [size]
     weight: 10
     cost: 77500
     decks:

@@ -23,6 +23,7 @@ cards:
     name: "Double Hackbut"
     tags: [item, weapon, held, exotic, two-handed, ranged, projectile, weapon-group/firearms]
     uses: 2
+    settable-values: [size]
     weight: 180
     cost: 400000
     decks:

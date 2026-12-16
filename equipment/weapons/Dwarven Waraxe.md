@@ -17,6 +17,7 @@ cards:
   - id: dwarven-waraxe
     name: "Dwarven Waraxe"
     tags: [item, weapon, held, melee, exotic-strength-13, weapon-familiarity/dwarven, weapon-group/axes]
+    settable-values: [size, uses]
     weight: 80
     cost: 3000
     decks:
@@ -26,6 +27,7 @@ cards:
           - id: dwarven-waraxe-one-handed
             name: "One-handed"
             tags: [exotic, one-handed]
+            uses: 1
             die-count: 1
             die-sides: 10
             multiplier: 3
@@ -35,6 +37,7 @@ cards:
           - id: dwarven-waraxe-two-handed
             name: "Two-handed"
             tags: [martial, two-handed]
+            uses: 2
             die-count: 1
             die-sides: 10
             multiplier: 3

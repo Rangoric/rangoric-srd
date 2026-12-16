@@ -17,6 +17,7 @@ cards:
   - id: sea-knife
     name: "Sea-Knife"
     tags: [item, weapon, held, martial, light-weapon, melee, weapon-group/light-blades]
+    settable-values: [size]
     weight: 10
     cost: 800
     die-count: 1

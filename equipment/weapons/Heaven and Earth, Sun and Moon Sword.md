@@ -19,6 +19,7 @@ cards:
     name: "Heaven and Earth, Sun and Moon Sword"
     tags: [item, weapon, held, exotic, two-handed, melee, double, weapon-group/heavy-blades, weapon-group/double]
     uses: 2
+    settable-values: [size]
     weight: 100
     cost: 12000
     decks:

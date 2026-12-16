@@ -18,6 +18,7 @@ cards:
     name: "Double-Bladed Sword"
     tags: [item, weapon, held, melee, weapon-group/heavy-blades]
     uses: 2
+    settable-values: [size, uses]
     weight: 80
     cost: 6000
     decks:
@@ -27,6 +28,7 @@ cards:
           - id: double-bladed-sword-one-handed
             name: "One-handed"
             tags: [exotic, one-handed]
+            uses: 1
             die-count: 1
             die-sides: 10
             threat: 2
@@ -36,6 +38,7 @@ cards:
           - id: double-bladed-sword-two-handed
             name: "Two-handed"
             tags: [martial, two-handed]
+            uses: 2
             die-count: 1
             die-sides: 10
             threat: 2

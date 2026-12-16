@@ -19,6 +19,7 @@ cards:
     name: "Meteor Hammer"
     tags: [item, weapon, held, exotic, two-handed, melee, finesse, double, reach, trip, weapon-group/double, weapon-group/flails]
     uses: 2
+    settable-values: [size]
     weight: 100
     cost: 1000
     die-count: 1

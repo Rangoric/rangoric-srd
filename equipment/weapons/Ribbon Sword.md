@@ -19,6 +19,7 @@ cards:
     name: "Ribbon Sword"
     tags: [item, weapon, held, exotic, two-handed, melee, trip, disarm, weapon-group/heavy-blades]
     uses: 2
+    settable-values: [size]
     weight: 30
     cost: 1500
     die-count: 1

@@ -19,6 +19,7 @@ cards:
     name: "Double Mace"
     tags: [item, weapon, held, exotic, two-handed, melee, double, weapon-group/double, weapon-group/hammers]
     uses: 2
+    settable-values: [size]
     weight: 220
     cost: 7000
     decks:

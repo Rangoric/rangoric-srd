@@ -21,6 +21,7 @@ cards:
     name: "Seven-Branched Sword"
     tags: [item, weapon, held, exotic, two-handed, melee, disarm, monk, weapon-group/heavy-blades, weapon-group/monk]
     uses: 2
+    settable-values: [size]
     weight: 70
     cost: 5000
     die-count: 1

@@ -17,6 +17,7 @@ cards:
   - id: fighting-claw
     name: "Fighting Claw"
     tags: [item, weapon, held, simple, one-handed, melee, weapon-group/close]
+    settable-values: [size]
     weight: 20
     cost: 500
     die-count: 1

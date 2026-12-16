@@ -17,6 +17,7 @@ cards:
   - id: rafters-pick
     name: "Rafter's Pick"
     tags: [item, weapon, held, martial, one-handed, melee, weapon-group/axes]
+    settable-values: [size]
     weight: 80
     cost: 25000
     die-count: 1

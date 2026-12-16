@@ -19,6 +19,7 @@ cards:
     name: "Tepoztopilli"
     tags: [item, weapon, held, martial, two-handed, melee, reach, weapon-group/pole-arms]
     uses: 2
+    settable-values: [size]
     weight: 80
     cost: 800
     decks:

@@ -20,6 +20,7 @@ cards:
     name: "Shortbow"
     tags: [item, weapon, held, martial, ranged, projectile, weapon-group/bows]
     uses: 2
+    settable-values: [size]
     weight: 20
     cost: 3000
     die-count: 1

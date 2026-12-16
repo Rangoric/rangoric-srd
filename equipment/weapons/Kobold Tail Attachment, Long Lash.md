@@ -18,6 +18,7 @@ cards:
   - id: kobold-tail-attachment-long-lash
     name: "Kobold Tail Attachment, Long Lash"
     tags: [item, weapon, held, exotic, light-weapon, melee, reach, weapon-group/kobold-tail-attachments]
+    settable-values: [size]
     weight: 10
     cost: 1500
     die-count: 1

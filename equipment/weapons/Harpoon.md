@@ -20,6 +20,7 @@ cards:
     name: "Harpoon"
     tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/crossbows]
     uses: 2
+    settable-values: [size]
     weight: 150
     cost: 10000
     die-count: 1

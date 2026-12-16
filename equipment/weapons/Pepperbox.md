@@ -22,6 +22,7 @@ cards:
   - id: pepperbox
     name: "Pepperbox"
     tags: [item, weapon, held, exotic, one-handed, ranged, projectile, weapon-group/firearms]
+    settable-values: [size]
     weight: 50
     cost: 300000
     decks:

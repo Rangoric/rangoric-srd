@@ -18,6 +18,7 @@ cards:
   - id: boomerang
     name: "Boomerang"
     tags: [item, weapon, held, exotic, ranged, thrown, weapon-group/thrown]
+    settable-values: [size]
     weight: 30
     cost: 300
     die-count: 1

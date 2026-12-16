@@ -17,6 +17,7 @@ cards:
   - id: dadao
     name: "Dadao"
     tags: [item, weapon, held, martial, one-handed, melee, weapon-group/heavy-blades]
+    settable-values: [size]
     weight: 50
     cost: 2500
     die-count: 1

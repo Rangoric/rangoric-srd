@@ -17,6 +17,7 @@ cards:
   - id: heavy-pick
     name: "Heavy Pick"
     tags: [item, weapon, held, martial, melee, weapon-group/axes]
+    settable-values: [size, uses]
     weight: 60
     cost: 800
     decks:
@@ -26,6 +27,7 @@ cards:
           - id: heavy-pick-one-handed
             name: "One-handed"
             tags: [one-handed]
+            uses: 1
             die-count: 1
             die-sides: 6
             multiplier: 4
@@ -35,6 +37,7 @@ cards:
           - id: heavy-pick-two-handed
             name: "Two-handed"
             tags: [two-handed]
+            uses: 2
             die-count: 1
             die-sides: 6
             multiplier: 4

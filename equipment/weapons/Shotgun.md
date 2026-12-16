@@ -24,6 +24,7 @@ cards:
     name: "Shotgun"
     tags: [item, weapon, held, exotic, two-handed, ranged, projectile, scatter, weapon-group/firearms]
     uses: 2
+    settable-values: [size]
     weight: 120
     cost: 500000
     decks:

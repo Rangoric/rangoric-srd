@@ -18,6 +18,7 @@ cards:
   - id: sica
     name: "Sica"
     tags: [item, weapon, held, exotic, light-weapon, melee, performance-weapon, weapon-group/light-blades]
+    settable-values: [size]
     weight: 20
     cost: 1000
     die-count: 1

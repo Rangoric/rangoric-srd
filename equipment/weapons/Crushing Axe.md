@@ -19,6 +19,7 @@ cards:
     name: "Crushing Axe"
     tags: [item, weapon, held, exotic, two-handed, melee, double, weapon-group/axes, weapon-group/double, weapon-group/hammers]
     uses: 2
+    settable-values: [size]
     weight: 250
     cost: 7500
     decks:

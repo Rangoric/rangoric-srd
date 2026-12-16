@@ -19,6 +19,7 @@ cards:
     name: "Mother and Son Hammer"
     tags: [item, weapon, held, exotic, two-handed, melee, reach, double, trip, disarm, weapon-group/double, weapon-group/flails]
     uses: 2
+    settable-values: [size]
     weight: 70
     cost: 700
     decks:

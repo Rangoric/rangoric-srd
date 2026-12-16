@@ -17,6 +17,7 @@ cards:
   - id: spiked-armor-bash
     name: "Spiked Armor"
     tags: [weapon, martial, light-weapon, melee, weapon-group/close]
+    settable-values: [size]
     die-count: 1
     die-sides: 6
     damage-types: [piercing]

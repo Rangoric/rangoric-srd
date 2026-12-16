@@ -24,6 +24,7 @@ cards:
     name: "Blunderbuss"
     tags: [item, weapon, held, exotic, two-handed, ranged, projectile, scatter, weapon-group/firearms]
     uses: 2
+    settable-values: [size]
     weight: 80
     cost: 200000
     decks:

@@ -20,6 +20,7 @@ cards:
     name: "Heavy Repeating Crossbow"
     tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/crossbows]
     uses: 2
+    settable-values: [size]
     weight: 120
     cost: 40000
     die-count: 1

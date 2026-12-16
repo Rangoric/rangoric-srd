@@ -18,6 +18,7 @@ cards:
   - id: khopesh
     name: "Khopesh"
     tags: [item, weapon, held, exotic, one-handed, melee, trip, weapon-group/heavy-blades]
+    settable-values: [size]
     weight: 80
     cost: 2000
     die-count: 1

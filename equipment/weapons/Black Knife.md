@@ -17,6 +17,7 @@ cards:
   - id: black-knife
     name: "Black Knife"
     tags: [item, weapon, held, simple, light-weapon, melee, weapon-group/light-blades]
+    settable-values: [size]
     weight: 5
     cost: 200
     die-count: 1

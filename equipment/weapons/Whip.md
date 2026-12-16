@@ -18,6 +18,7 @@ cards:
   - id: whip
     name: "Whip"
     tags: [item, weapon, held, exotic, one-handed, melee, finesse, reach, nonlethal, disarm, trip, weapon-group/flails]
+    settable-values: [size]
     weight: 20
     cost: 100
     die-count: 1

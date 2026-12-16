@@ -19,6 +19,7 @@ cards:
     name: "Glaive"
     tags: [item, weapon, held, martial, two-handed, melee, reach, weapon-group/pole-arms]
     uses: 2
+    settable-values: [size]
     weight: 100
     cost: 800
     die-count: 1

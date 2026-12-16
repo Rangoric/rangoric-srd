@@ -23,6 +23,7 @@ cards:
     name: "Axe Musket"
     tags: [item, weapon, held, exotic, two-handed, ranged, projectile, weapon-group/firearms]
     uses: 2
+    settable-values: [size]
     weight: 60
     cost: 160000
     decks:

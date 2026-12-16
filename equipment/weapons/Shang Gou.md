@@ -18,6 +18,7 @@ cards:
   - id: shang-gou
     name: "Shang Gou"
     tags: [item, weapon, held, martial, light-weapon, melee, disarm, trip, monk, weapon-group/monk]
+    settable-values: [size]
     weight: 10
     cost: 600
     die-count: 1

@@ -18,6 +18,7 @@ cards:
   - id: javelin
     name: "Javelin"
     tags: [item, weapon, held, simple, ranged, thrown, weapon-group/spears, weapon-group/thrown]
+    settable-values: [size]
     weight: 20
     cost: 100
     die-count: 1

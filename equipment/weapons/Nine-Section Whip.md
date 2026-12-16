@@ -18,6 +18,7 @@ cards:
   - id: nine-section-whip
     name: "Nine-Section Whip"
     tags: [item, weapon, held, exotic, melee, blocking, distracting, monk, trip, weapon-group/flails, weapon-group/monk]
+    settable-values: [size, uses]
     weight: 30
     cost: 800
     decks:
@@ -27,6 +28,7 @@ cards:
           - id: nine-section-whip-one-handed
             name: "One-handed"
             tags: [one-handed]
+            uses: 1
             die-count: 1
             die-sides: 8
             threat: 2
@@ -36,6 +38,7 @@ cards:
           - id: nine-section-whip-two-handed
             name: "Two-handed"
             tags: [two-handed]
+            uses: 2
             die-count: 1
             die-sides: 8
             threat: 2

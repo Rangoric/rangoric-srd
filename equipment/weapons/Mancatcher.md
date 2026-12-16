@@ -18,6 +18,7 @@ cards:
     name: "Mancatcher"
     tags: [item, weapon, held, exotic, two-handed, melee, reach, weapon-group/pole-arms]
     uses: 2
+    settable-values: [size]
     weight: 100
     cost: 1500
     die-count: 1

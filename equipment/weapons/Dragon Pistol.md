@@ -23,6 +23,7 @@ cards:
   - id: dragon-pistol
     name: "Dragon Pistol"
     tags: [item, weapon, held, exotic, one-handed, ranged, projectile, scatter, weapon-group/firearms]
+    settable-values: [size]
     weight: 30
     cost: 100000
     decks:

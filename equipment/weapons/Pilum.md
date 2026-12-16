@@ -18,6 +18,7 @@ cards:
   - id: pilum
     name: "Pilum"
     tags: [item, weapon, held, martial, ranged, thrown, weapon-group/spears, weapon-group/thrown]
+    settable-values: [size]
     weight: 40
     cost: 500
     die-count: 1

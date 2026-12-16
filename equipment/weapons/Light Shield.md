@@ -17,6 +17,7 @@ cards:
   - id: light-shield-bash
     name: "Light Shield"
     tags: [weapon, martial, light-weapon, melee, weapon-group/close]
+    settable-values: [size]
     die-count: 1
     die-sides: 3
     damage-types: [bludgeoning]

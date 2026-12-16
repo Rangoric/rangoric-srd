@@ -18,6 +18,7 @@ cards:
     name: "War Cleaver"
     tags: [item, weapon, held, melee, weapon-group/heavy-blades]
     uses: 2
+    settable-values: [size, uses]
     weight: 100
     cost: 5000
     decks:
@@ -27,6 +28,7 @@ cards:
           - id: war-cleaver-one-handed
             name: "One-handed"
             tags: [exotic, one-handed]
+            uses: 1
             die-count: 2
             die-sides: 4
             threat: 2
@@ -36,6 +38,7 @@ cards:
           - id: war-cleaver-two-handed
             name: "Two-handed"
             tags: [martial, two-handed]
+            uses: 2
             die-count: 2
             die-sides: 4
             threat: 2

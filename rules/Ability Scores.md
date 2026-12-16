@@ -7,36 +7,42 @@ cards:
   - id: strength
     name: "Strength"
     tags: [ability]
+    settable-values: [magnitude]
     of: Strength
     type: base
     magnitude: 10
   - id: dexterity
     name: "Dexterity"
     tags: [ability]
+    settable-values: [magnitude]
     of: Dexterity
     type: base
     magnitude: 10
   - id: constitution
     name: "Constitution"
     tags: [ability]
+    settable-values: [magnitude]
     of: Constitution
     type: base
     magnitude: 10
   - id: intelligence
     name: "Intelligence"
     tags: [ability]
+    settable-values: [magnitude]
     of: Intelligence
     type: base
     magnitude: 10
   - id: wisdom
     name: "Wisdom"
     tags: [ability]
+    settable-values: [magnitude]
     of: Wisdom
     type: base
     magnitude: 10
   - id: charisma
     name: "Charisma"
     tags: [ability]
+    settable-values: [magnitude]
     of: Charisma
     type: base
     magnitude: 10

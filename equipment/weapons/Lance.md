@@ -19,6 +19,7 @@ cards:
     name: "Lance"
     tags: [item, weapon, held, martial, two-handed, melee, reach, weapon-group/spears]
     uses: 2
+    settable-values: [size]
     weight: 100
     cost: 1000
     die-count: 1

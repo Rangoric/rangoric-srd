@@ -17,6 +17,7 @@ cards:
   - id: kobold-tail-attachment-razored
     name: "Kobold Tail Attachment, Razored"
     tags: [item, weapon, held, exotic, light-weapon, melee, weapon-group/kobold-tail-attachments]
+    settable-values: [size]
     weight: 20
     cost: 300
     die-count: 1

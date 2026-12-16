@@ -19,6 +19,7 @@ cards:
     name: "Underwater Light Crossbow"
     tags: [item, weapon, held, simple, ranged, projectile, weapon-group/crossbows]
     uses: 2
+    settable-values: [size]
     counts-as: light-crossbow
     weight: 40
     cost: 7000

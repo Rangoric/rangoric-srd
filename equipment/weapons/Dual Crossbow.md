@@ -20,6 +20,7 @@ cards:
     name: "Dual Crossbow"
     tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/crossbows]
     uses: 2
+    settable-values: [size]
     weight: 90
     cost: 15000
     die-count: 1

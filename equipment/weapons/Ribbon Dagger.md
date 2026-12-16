@@ -18,6 +18,7 @@ cards:
   - id: ribbon-dagger
     name: "Ribbon Dagger"
     tags: [item, weapon, held, exotic, light-weapon, weapon-group/light-blades, weapon-group/thrown]
+    settable-values: [size]
     weight: 20
     cost: 100
     decks:

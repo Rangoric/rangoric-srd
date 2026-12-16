@@ -18,6 +18,7 @@ cards:
   - id: rang-blade
     name: "Rang Blade"
     tags: [item, weapon, held, exotic, one-handed, weapon-group/heavy-blades, weapon-group/thrown]
+    settable-values: [size]
     weight: 20
     cost: 12000
     decks:
