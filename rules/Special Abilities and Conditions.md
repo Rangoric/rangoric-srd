@@ -6,6 +6,22 @@ pi-review: scanned 2026-10-15
 cards:
   - id: darkvision
     name: "Darkvision"
+  - id: query-evasion # 1 while the character has evasion (Evasion and Improved Evasion)
+    name: "Evasion"
+    tags: [query]
+    steps:
+      - add-value: Evasion
+        best-of: [base]
+      - at-least: 0
+      - at-most: 1
+  - id: query-improved-evasion # 1 while the character has improved evasion
+    name: "Improved Evasion"
+    tags: [query]
+    steps:
+      - add-value: Improved Evasion
+        best-of: [base]
+      - at-least: 0
+      - at-most: 1
   - id: exhausted
     name: "Exhausted"
     tags: [penalty, exhausted]

@@ -559,6 +559,10 @@ cards:
         for: brass-knuckles
   - id: monk-evasion
     name: "Evasion"
+    on: Evasion
+    type: base
+    magnitude: 1
+    conditional-when-query: query-light-or-no-armor
   - id: monk-fast-movement-10
     name: "Fast Movement +10 ft."
     on: Monk Fast Movement
@@ -622,6 +626,10 @@ cards:
     name: "Stunning Fist (Sickened)"
   - id: monk-improved-evasion
     name: "Improved Evasion"
+    on: Improved Evasion
+    type: base
+    magnitude: 1
+    conditional-when-query: query-light-or-no-armor
   - id: monk-fast-movement-30
     name: "Fast Movement +30 ft."
     on: Monk Fast Movement

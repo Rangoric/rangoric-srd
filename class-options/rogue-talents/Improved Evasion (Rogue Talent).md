@@ -13,6 +13,10 @@ cards:
   - id: rogue-talent-improved-evasion
     name: "Improved Evasion"
     tags: [option-type/rogue-talent, advanced-rogue-talent, unique]
+    on: Improved Evasion
+    type: base
+    magnitude: 1
+    conditional-when-query: query-light-or-no-armor
 ---
 
 # Improved Evasion
