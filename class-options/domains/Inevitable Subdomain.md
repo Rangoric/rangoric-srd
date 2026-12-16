@@ -7,6 +7,22 @@ domain: ["Law"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: inevitable-subdomain
+    name: "Inevitable Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/law]
+    decks:
+      - id: inevitable-subdomain-powers
+        name: "Granted Powers"
+        cards: [inevitable-subdomain-command]
+      - id: inevitable-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/staff-of-order
+            value: query-domain-power-8
+  - id: inevitable-subdomain-command
+    name: "Command"
+    tags: [domain-power]
 ---
 
 # Inevitable Subdomain

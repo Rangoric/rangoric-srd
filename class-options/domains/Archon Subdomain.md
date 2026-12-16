@@ -7,6 +7,44 @@ domain: ["Good", "Law"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: archon-subdomain-good
+    name: "Archon Subdomain (Good)"
+    tags: [option-type/subdomain, cleric-domain, domain/good]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: archon-subdomain-law
+        maximum: 0
+    decks:
+      - id: archon-subdomain-good-powers
+        name: "Granted Powers"
+        cards: [good-domain-touch-of-good]
+      - id: archon-subdomain-good-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/aura-of-menace
+            value: query-domain-power-8
+  - id: archon-subdomain-law
+    name: "Archon Subdomain (Law)"
+    tags: [option-type/subdomain, cleric-domain, domain/law]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: archon-subdomain-good
+        maximum: 0
+    decks:
+      - id: archon-subdomain-law-powers
+        name: "Granted Powers"
+        cards: [law-domain-touch-of-law]
+      - id: archon-subdomain-law-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/aura-of-menace
+            value: query-domain-power-8
+  - id: archon-subdomain-aura-of-menace
+    name: "Aura of Menace"
+    tags: [domain-power, domain-power/aura-of-menace]
 ---
 
 # Archon Subdomain

@@ -6,6 +6,28 @@ class: ["Cleric"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: travel-domain
+    name: "Travel Domain"
+    tags: [option-type/domain, cleric-domain, domain/travel]
+    decks:
+      - id: travel-domain-powers
+        name: "Granted Powers"
+        cards: [travel-domain-agile-feet]
+      - id: travel-domain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/dimensional-hop
+            value: query-domain-power-8
+  - id: travel-domain-granted-power
+    name: "Travel Domain (Granted Power)"
+    tags: [option-type/domain, cleric-domain, domain/travel]
+  - id: travel-domain-agile-feet
+    name: "Agile Feet"
+    tags: [domain-power]
+  - id: travel-domain-dimensional-hop
+    name: "Dimensional Hop"
+    tags: [domain-power, domain-power/dimensional-hop]
 ---
 
 # Travel Domain

@@ -6,6 +6,28 @@ class: ["Cleric"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: knowledge-domain
+    name: "Knowledge Domain"
+    tags: [option-type/domain, cleric-domain, domain/knowledge]
+    decks:
+      - id: knowledge-domain-powers
+        name: "Granted Powers"
+        cards: [knowledge-domain-lore-keeper]
+      - id: knowledge-domain-power-6
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/remote-viewing
+            value: query-domain-power-6
+  - id: knowledge-domain-granted-power
+    name: "Knowledge Domain (Granted Power)"
+    tags: [option-type/domain, cleric-domain, domain/knowledge]
+  - id: knowledge-domain-lore-keeper
+    name: "Lore Keeper"
+    tags: [domain-power]
+  - id: knowledge-domain-remote-viewing
+    name: "Remote Viewing"
+    tags: [domain-power, domain-power/remote-viewing]
 ---
 
 # Knowledge Domain

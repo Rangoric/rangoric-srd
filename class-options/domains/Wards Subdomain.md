@@ -7,6 +7,22 @@ domain: ["Rune"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: wards-subdomain
+    name: "Wards Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/rune]
+    decks:
+      - id: wards-subdomain-powers
+        name: "Granted Powers"
+        cards: [rune-domain-blast-rune]
+      - id: wards-subdomain-power-6
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/warding-rune
+            value: query-domain-power-6
+  - id: wards-subdomain-warding-rune
+    name: "Warding Rune"
+    tags: [domain-power, domain-power/warding-rune]
 ---
 
 # Wards Subdomain

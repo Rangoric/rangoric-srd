@@ -7,6 +7,22 @@ domain: ["Madness"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: nightmare-subdomain
+    name: "Nightmare Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/madness]
+    decks:
+      - id: nightmare-subdomain-powers
+        name: "Granted Powers"
+        cards: [nightmare-subdomain-fearful-touch]
+      - id: nightmare-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/aura-of-madness
+            value: query-domain-power-8
+  - id: nightmare-subdomain-fearful-touch
+    name: "Fearful Touch"
+    tags: [domain-power]
 ---
 
 # Nightmare Subdomain

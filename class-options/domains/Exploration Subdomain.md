@@ -7,6 +7,22 @@ domain: ["Travel"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: exploration-subdomain
+    name: "Exploration Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/travel]
+    decks:
+      - id: exploration-subdomain-powers
+        name: "Granted Powers"
+        cards: [exploration-subdomain-door-sight]
+      - id: exploration-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/dimensional-hop
+            value: query-domain-power-8
+  - id: exploration-subdomain-door-sight
+    name: "Door Sight"
+    tags: [domain-power]
 ---
 
 # Exploration Subdomain

@@ -7,6 +7,22 @@ domain: ["Glory"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: heroism-subdomain
+    name: "Heroism Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/glory]
+    decks:
+      - id: heroism-subdomain-powers
+        name: "Granted Powers"
+        cards: [glory-domain-touch-of-glory]
+      - id: heroism-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/aura-of-heroism
+            value: query-domain-power-8
+  - id: heroism-subdomain-aura-of-heroism
+    name: "Aura of Heroism"
+    tags: [domain-power, domain-power/aura-of-heroism]
 ---
 
 # Heroism Subdomain

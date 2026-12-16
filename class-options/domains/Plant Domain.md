@@ -6,6 +6,28 @@ class: ["Cleric", "Druid"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: plant-domain
+    name: "Plant Domain"
+    tags: [option-type/domain, cleric-domain, domain/plant]
+    decks:
+      - id: plant-domain-powers
+        name: "Granted Powers"
+        cards: [plant-domain-wooden-fist]
+      - id: plant-domain-power-6
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/bramble-armor
+            value: query-domain-power-6
+  - id: plant-domain-granted-power
+    name: "Plant Domain (Granted Power)"
+    tags: [option-type/domain, cleric-domain, domain/plant]
+  - id: plant-domain-wooden-fist
+    name: "Wooden Fist"
+    tags: [domain-power]
+  - id: plant-domain-bramble-armor
+    name: "Bramble Armor"
+    tags: [domain-power, domain-power/bramble-armor]
 ---
 
 # Plant Domain

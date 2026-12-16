@@ -7,6 +7,22 @@ domain: ["Destruction"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: rage-subdomain
+    name: "Rage Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/destruction]
+    decks:
+      - id: rage-subdomain-powers
+        name: "Granted Powers"
+        cards: [destruction-domain-destructive-smite]
+      - id: rage-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/rage
+            value: query-domain-power-8
+  - id: rage-subdomain-rage
+    name: "Rage"
+    tags: [domain-power, domain-power/rage]
 ---
 
 # Rage Subdomain

@@ -6,6 +6,28 @@ class: ["Cleric"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: sun-domain
+    name: "Sun Domain"
+    tags: [option-type/domain, cleric-domain, domain/sun]
+    decks:
+      - id: sun-domain-powers
+        name: "Granted Powers"
+        cards: [sun-domain-suns-blessing]
+      - id: sun-domain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/nimbus-of-light
+            value: query-domain-power-8
+  - id: sun-domain-granted-power
+    name: "Sun Domain (Granted Power)"
+    tags: [option-type/domain, cleric-domain, domain/sun]
+  - id: sun-domain-suns-blessing
+    name: "Sun's Blessing"
+    tags: [domain-power]
+  - id: sun-domain-nimbus-of-light
+    name: "Nimbus of Light"
+    tags: [domain-power, domain-power/nimbus-of-light]
 ---
 
 # Sun Domain

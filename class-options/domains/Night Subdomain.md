@@ -7,6 +7,22 @@ domain: ["Darkness"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: night-subdomain
+    name: "Night Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/darkness]
+    decks:
+      - id: night-subdomain-powers
+        name: "Granted Powers"
+        cards: [night-subdomain-night-hunter]
+      - id: night-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/eyes-of-darkness
+            value: query-domain-power-8
+  - id: night-subdomain-night-hunter
+    name: "Night Hunter"
+    tags: [domain-power]
 ---
 
 # Night Subdomain

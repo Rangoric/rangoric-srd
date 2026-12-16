@@ -7,6 +7,22 @@ domain: ["Luck"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: fate-subdomain
+    name: "Fate Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/luck]
+    decks:
+      - id: fate-subdomain-powers
+        name: "Granted Powers"
+        cards: [luck-domain-bit-of-luck]
+      - id: fate-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/tugging-strands
+            value: query-domain-power-8
+  - id: fate-subdomain-tugging-strands
+    name: "Tugging Strands"
+    tags: [domain-power, domain-power/tugging-strands]
 ---
 
 # Fate Subdomain

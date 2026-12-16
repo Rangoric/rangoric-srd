@@ -7,6 +7,22 @@ domain: ["Death"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: undead-subdomain
+    name: "Undead Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/death]
+    decks:
+      - id: undead-subdomain-powers
+        name: "Granted Powers"
+        cards: [undead-subdomain-deaths-kiss]
+      - id: undead-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/deaths-embrace
+            value: query-domain-power-8
+  - id: undead-subdomain-deaths-kiss
+    name: "Death's Kiss"
+    tags: [domain-power]
 ---
 
 # Undead Subdomain

@@ -7,6 +7,22 @@ domain: ["Strength"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: resolve-subdomain
+    name: "Resolve Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/strength]
+    decks:
+      - id: resolve-subdomain-powers
+        name: "Granted Powers"
+        cards: [strength-domain-strength-surge]
+      - id: resolve-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/bestow-resolve
+            value: query-domain-power-8
+  - id: resolve-subdomain-bestow-resolve
+    name: "Bestow Resolve"
+    tags: [domain-power, domain-power/bestow-resolve]
 ---
 
 # Resolve Subdomain

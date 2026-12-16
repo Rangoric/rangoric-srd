@@ -7,6 +7,22 @@ domain: ["Protection"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: defense-subdomain
+    name: "Defense Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/protection]
+    decks:
+      - id: defense-subdomain-powers
+        name: "Granted Powers"
+        cards: [defense-subdomain-deflection-aura]
+      - id: defense-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/aura-of-protection
+            value: query-domain-power-8
+  - id: defense-subdomain-deflection-aura
+    name: "Deflection Aura"
+    tags: [domain-power]
 ---
 
 # Defense Subdomain

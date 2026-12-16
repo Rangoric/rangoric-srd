@@ -6,6 +6,28 @@ class: ["Cleric"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: destruction-domain
+    name: "Destruction Domain"
+    tags: [option-type/domain, cleric-domain, domain/destruction]
+    decks:
+      - id: destruction-domain-powers
+        name: "Granted Powers"
+        cards: [destruction-domain-destructive-smite]
+      - id: destruction-domain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/destructive-aura
+            value: query-domain-power-8
+  - id: destruction-domain-granted-power
+    name: "Destruction Domain (Granted Power)"
+    tags: [option-type/domain, cleric-domain, domain/destruction]
+  - id: destruction-domain-destructive-smite
+    name: "Destructive Smite"
+    tags: [domain-power]
+  - id: destruction-domain-destructive-aura
+    name: "Destructive Aura"
+    tags: [domain-power, domain-power/destructive-aura]
 ---
 
 # Destruction Domain

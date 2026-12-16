@@ -7,6 +7,22 @@ domain: ["Sun"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: day-subdomain
+    name: "Day Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/sun]
+    decks:
+      - id: day-subdomain-powers
+        name: "Granted Powers"
+        cards: [sun-domain-suns-blessing]
+      - id: day-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/days-resurgence
+            value: query-domain-power-8
+  - id: day-subdomain-days-resurgence
+    name: "Day's Resurgence"
+    tags: [domain-power, domain-power/days-resurgence]
 ---
 
 # Day Subdomain

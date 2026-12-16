@@ -7,6 +7,22 @@ domain: ["Water"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: oceans-subdomain
+    name: "Oceans Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/water]
+    decks:
+      - id: oceans-subdomain-powers
+        name: "Granted Powers"
+        cards: [oceans-subdomain-surge]
+      - id: oceans-subdomain-power-6
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/cold-resistance
+            value: query-domain-power-6
+  - id: oceans-subdomain-surge
+    name: "Surge"
+    tags: [domain-power]
 ---
 
 # Oceans Subdomain

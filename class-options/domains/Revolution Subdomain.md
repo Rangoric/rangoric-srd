@@ -7,6 +7,22 @@ domain: ["Liberation"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: revolution-subdomain
+    name: "Revolution Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/liberation]
+    decks:
+      - id: revolution-subdomain-powers
+        name: "Granted Powers"
+        cards: [liberation-domain-liberation]
+      - id: revolution-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/powerful-persuader
+            value: query-domain-power-8
+  - id: revolution-subdomain-powerful-persuader
+    name: "Powerful Persuader"
+    tags: [domain-power, domain-power/powerful-persuader]
 ---
 
 # Revolution Subdomain

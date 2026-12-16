@@ -7,6 +7,22 @@ domain: ["Earth"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: caves-subdomain
+    name: "Caves Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/earth]
+    decks:
+      - id: caves-subdomain-powers
+        name: "Granted Powers"
+        cards: [earth-domain-acid-dart]
+      - id: caves-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/tunnel-runner
+            value: query-domain-power-8
+  - id: caves-subdomain-tunnel-runner
+    name: "Tunnel Runner"
+    tags: [domain-power, domain-power/tunnel-runner]
 ---
 
 # Caves Subdomain

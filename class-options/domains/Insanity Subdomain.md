@@ -7,6 +7,22 @@ domain: ["Madness"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: insanity-subdomain
+    name: "Insanity Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/madness]
+    decks:
+      - id: insanity-subdomain-powers
+        name: "Granted Powers"
+        cards: [insanity-subdomain-insane-focus]
+      - id: insanity-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/aura-of-madness
+            value: query-domain-power-8
+  - id: insanity-subdomain-insane-focus
+    name: "Insane Focus"
+    tags: [domain-power]
 ---
 
 # Insanity Subdomain

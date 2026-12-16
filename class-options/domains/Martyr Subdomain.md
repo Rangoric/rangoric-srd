@@ -7,6 +7,22 @@ domain: ["Nobility"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: martyr-subdomain
+    name: "Martyr Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/nobility]
+    decks:
+      - id: martyr-subdomain-powers
+        name: "Granted Powers"
+        cards: [nobility-domain-inspiring-word]
+      - id: martyr-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/sacrificial-bond
+            value: query-domain-power-8
+  - id: martyr-subdomain-sacrificial-bond
+    name: "Sacrificial Bond"
+    tags: [domain-power, domain-power/sacrificial-bond]
 ---
 
 # Martyr Subdomain

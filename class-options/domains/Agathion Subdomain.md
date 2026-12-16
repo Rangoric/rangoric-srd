@@ -7,6 +7,22 @@ domain: ["Good"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: agathion-subdomain
+    name: "Agathion Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/good]
+    decks:
+      - id: agathion-subdomain-powers
+        name: "Granted Powers"
+        cards: [good-domain-touch-of-good]
+      - id: agathion-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/protective-aura
+            value: query-domain-power-8
+  - id: agathion-subdomain-protective-aura
+    name: "Protective Aura"
+    tags: [domain-power, domain-power/protective-aura]
 ---
 
 # Agathion Subdomain
