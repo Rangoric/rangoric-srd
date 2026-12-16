@@ -23,6 +23,12 @@ cards:
     damage-types: [bludgeoning]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+    effects:
+      - on: Attack Barred # a spiked shield bashes with its spikes instead
+        type: base
+        magnitude: 1
+        for: self
+        for-query: query-weapon-spiked
 ---
 
 # Heavy Shield

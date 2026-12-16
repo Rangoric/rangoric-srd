@@ -19,6 +19,12 @@ tags: [item]
 cards:
   - id: scaled-brigandine
     tags: [item, armor, medium-armor]
+    settable-values: [size, spiked, cost, weight]
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - spiked-armor-bash
     weight: 300
     cost: 10000
     effects:

@@ -19,6 +19,12 @@ tags: [item]
 cards:
   - id: woven-cord-armor
     tags: [item, armor, light-armor]
+    settable-values: [size, spiked, cost, weight]
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - spiked-armor-bash
     weight: 100
     cost: 1000
     effects:

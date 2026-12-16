@@ -122,6 +122,19 @@ cards:
       - subtract: 1
       - at-least: 0
       - at-most: 1
+  - id: query-weapon-spiked # 1 while the attack's shield or armor has spikes
+    name: "Spiked"
+    tags: [query]
+    steps:
+      - add-subject: spiked
+      - at-least: 0
+      - at-most: 1
+  - id: query-weapon-unspiked
+    name: "Not Spiked"
+    tags: [query]
+    steps:
+      - add: 1
+      - subtract-query: query-weapon-spiked
   - id: query-weapon-light-or-one-handed
     name: "Light or One-Handed for the Wielder"
     tags: [query]

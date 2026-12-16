@@ -14,6 +14,13 @@ tags: [item]
 cards:
   - id: light-steel-quickdraw-shield
     tags: [item, shield, held]
+    settable-values: [size, spiked, cost, weight]
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - light-shield-bash
+          - light-spiked-shield-bash
     weight: 70
     cost: 5900
     effects:

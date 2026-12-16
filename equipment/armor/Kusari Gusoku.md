@@ -17,6 +17,12 @@ tags: [item]
 cards:
   - id: kusari-gusoku
     tags: [item, armor, heavy-armor]
+    settable-values: [size, spiked, cost, weight]
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - spiked-armor-bash
     weight: 450
     cost: 35000
     effects:

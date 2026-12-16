@@ -14,6 +14,13 @@ tags: [item]
 cards:
   - id: contoured-shield
     tags: [item, shield, arms]
+    settable-values: [size, spiked, cost, weight]
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - heavy-shield-bash
+          - heavy-spiked-shield-bash
     weight: 150
     cost: 7500
     effects:

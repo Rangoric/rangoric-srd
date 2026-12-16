@@ -19,6 +19,12 @@ tags: [item]
 cards:
   - id: travelers-plate
     tags: [item, armor, medium-armor]
+    settable-values: [size, spiked, cost, weight]
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - spiked-armor-bash
     weight: 250
     cost: 35000
     effects:
