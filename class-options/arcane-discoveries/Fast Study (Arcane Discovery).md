@@ -7,6 +7,13 @@ level: 5
 tags: [option-type/arcane-discovery]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: arcane-discovery-fast-study
+    name: "Fast Study"
+    tags: [option-type/arcane-discovery, wizard-bonus, feat, unique]
+    prerequisites:
+      - query: query-wizard-level
+        minimum: 5
 ---
 
 # Fast Study

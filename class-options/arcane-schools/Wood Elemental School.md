@@ -7,6 +7,38 @@ school-type: "elemental"
 tags: [option-type/arcane-school]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: wood-elemental-school
+    name: "Wood Elemental School"
+    tags: [option-type/arcane-school]
+    effects:
+      - on: Wizard School Slots
+        type: base
+        magnitude: 1
+    decks:
+      - id: wood-elemental-school-powers
+        name: "School Powers"
+        cards: [wood-wood-magic, wood-flexible-enhancement, wood-splintered-spear]
+      - id: wood-elemental-school-opposition
+        name: "Opposition School"
+        cards: [opposition-school-metal]
+      - id: wood-elemental-school-power-8
+        name: "School Power"
+        capacity:
+          - tag: arcane-school-power/cooperative-defense
+            value: query-wizard-school-power-8
+  - id: wood-wood-magic
+    name: "Wood Magic"
+    tags: [arcane-school-power]
+  - id: wood-flexible-enhancement
+    name: "Flexible Enhancement"
+    tags: [arcane-school-power]
+  - id: wood-splintered-spear
+    name: "Splintered Spear"
+    tags: [arcane-school-power]
+  - id: wood-cooperative-defense
+    name: "Cooperative Defense"
+    tags: [arcane-school-power, arcane-school-power/cooperative-defense]
 ---
 
 # Wood Elemental School

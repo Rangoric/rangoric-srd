@@ -32,6 +32,8 @@ cards:
         capacity:
           - tag: feat
             value: 1
+          - tag: option-type/arcane-discovery
+            value: 0
       - id: skilled
         name: "Skilled"
         capacity:

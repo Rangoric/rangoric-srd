@@ -7,6 +7,35 @@ school-type: "elemental"
 tags: [option-type/arcane-school]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: air-elemental-school
+    name: "Air Elemental School"
+    tags: [option-type/arcane-school]
+    effects:
+      - on: Wizard School Slots
+        type: base
+        magnitude: 1
+    decks:
+      - id: air-elemental-school-powers
+        name: "School Powers"
+        cards: [air-air-supremacy, air-lightning-flash]
+      - id: air-elemental-school-opposition
+        name: "Opposition School"
+        cards: [opposition-school-earth]
+      - id: air-elemental-school-power-8
+        name: "School Power"
+        capacity:
+          - tag: arcane-school-power/cyclone
+            value: query-wizard-school-power-8
+  - id: air-air-supremacy
+    name: "Air Supremacy"
+    tags: [arcane-school-power]
+  - id: air-lightning-flash
+    name: "Lightning Flash"
+    tags: [arcane-school-power]
+  - id: air-cyclone
+    name: "Cyclone"
+    tags: [arcane-school-power, arcane-school-power/cyclone]
 ---
 
 # Air Elemental School

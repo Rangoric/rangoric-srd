@@ -7,6 +7,39 @@ school-type: "core"
 tags: [option-type/arcane-school]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: divination-school
+    name: "Divination School"
+    tags: [option-type/arcane-school]
+    effects:
+      - on: Wizard School Slots
+        type: base
+        magnitude: 1
+    decks:
+      - id: divination-school-powers
+        name: "School Powers"
+        cards: [divination-forewarned, divination-diviners-fortune]
+      - id: divination-school-opposition
+        name: "Opposition Schools"
+        capacity:
+          - tag: opposition-school
+            value: 2
+          - tag: opposition-school/element
+            value: 0
+      - id: divination-school-power-8
+        name: "School Power"
+        capacity:
+          - tag: arcane-school-power/scrying-adept
+            value: query-wizard-school-power-8
+  - id: divination-forewarned
+    name: "Forewarned"
+    tags: [arcane-school-power]
+  - id: divination-diviners-fortune
+    name: "Diviner's Fortune"
+    tags: [arcane-school-power]
+  - id: divination-scrying-adept
+    name: "Scrying Adept"
+    tags: [arcane-school-power, arcane-school-power/scrying-adept]
 ---
 
 # Divination School

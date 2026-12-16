@@ -7,6 +7,36 @@ school-type: "focused"
 tags: [option-type/arcane-school]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: admixture-focused-school
+    name: "Admixture (Focused School)"
+    tags: [option-type/arcane-school]
+    effects:
+      - on: Wizard School Slots
+        type: base
+        magnitude: 1
+    decks:
+      - id: admixture-focused-school-powers
+        name: "School Powers"
+        cards: [evocation-intense-spells, admixture-versatile-evocation]
+      - id: admixture-focused-school-opposition
+        name: "Opposition Schools"
+        capacity:
+          - tag: opposition-school
+            value: 2
+          - tag: opposition-school/element
+            value: 0
+      - id: admixture-focused-school-power-8
+        name: "School Power"
+        capacity:
+          - tag: arcane-school-power/elemental-manipulation
+            value: query-wizard-school-power-8
+  - id: admixture-versatile-evocation
+    name: "Versatile Evocation"
+    tags: [arcane-school-power]
+  - id: admixture-elemental-manipulation
+    name: "Elemental Manipulation"
+    tags: [arcane-school-power, arcane-school-power/elemental-manipulation]
 ---
 
 # Admixture (Focused School)
