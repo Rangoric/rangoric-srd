@@ -43,7 +43,7 @@ cards:
       - add-query: query-skill-theology-class-bonus
   - id: class-skill-theology
     name: "Class Skill: Theology"
-    tags: [class-skill]
+    tags: [class-skill, class-skill/knowledge]
     on: Theology Class Skill
     type: base
     magnitude: 1

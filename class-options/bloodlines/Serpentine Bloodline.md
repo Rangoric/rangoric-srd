@@ -6,6 +6,59 @@ class: ["Sorcerer"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: serpentine-bloodline
+    name: "Serpentine Bloodline"
+    tags: [option-type/bloodline]
+    decks:
+      - id: serpentine-bloodline-class-skills
+        name: "Class Skills"
+        cards: [class-skill-persuasion]
+      - id: serpentine-bloodline-features
+        name: "Bloodline Features"
+        cards: [serpentine-bloodline-arcana, serpentine-bloodline-serpents-fang]
+      - id: serpentine-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: sorcerer-bonus/serpentine
+            value: query-sorcerer-bloodline-feats
+  - id: serpentine-bloodline-arcana
+    name: "Serpentine Bloodline Arcana"
+  - id: serpentine-bloodline-serpents-fang
+    name: "Serpent's Fang"
+    tags: [sorcerer-bloodline-power/1]
+  - id: serpentine-bloodline-serpentfriend
+    name: "Serpentfriend"
+    tags: [sorcerer-bloodline-power/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: serpentine-bloodline
+        count: 1
+  - id: serpentine-bloodline-snakeskin
+    name: "Snakeskin"
+    tags: [sorcerer-bloodline-power/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: serpentine-bloodline
+        count: 1
+  - id: serpentine-bloodline-den-of-vipers
+    name: "Den of Vipers"
+    tags: [sorcerer-bloodline-power/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: serpentine-bloodline
+        count: 1
+  - id: serpentine-bloodline-scaled-soul
+    name: "Scaled Soul"
+    tags: [sorcerer-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: serpentine-bloodline
+        count: 1
 ---
 
 # Serpentine Bloodline

@@ -6,6 +6,59 @@ class: ["Sorcerer"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: shaitan-bloodline
+    name: "Shaitan Bloodline"
+    tags: [option-type/bloodline]
+    decks:
+      - id: shaitan-bloodline-class-skills
+        name: "Class Skills"
+        cards: [class-skill-theology]
+      - id: shaitan-bloodline-features
+        name: "Bloodline Features"
+        cards: [shaitan-bloodline-arcana, shaitan-bloodline-acid-ray]
+      - id: shaitan-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: sorcerer-bonus/shaitan
+            value: query-sorcerer-bloodline-feats
+  - id: shaitan-bloodline-arcana
+    name: "Shaitan Bloodline Arcana"
+  - id: shaitan-bloodline-acid-ray
+    name: "Acid Ray"
+    tags: [sorcerer-bloodline-power/1]
+  - id: shaitan-bloodline-elemental-resistance
+    name: "Elemental Resistance"
+    tags: [sorcerer-bloodline-power/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: shaitan-bloodline
+        count: 1
+  - id: shaitan-bloodline-avalanche
+    name: "Avalanche"
+    tags: [sorcerer-bloodline-power/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: shaitan-bloodline
+        count: 1
+  - id: shaitan-bloodline-elemental-movement
+    name: "Elemental Movement"
+    tags: [sorcerer-bloodline-power/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: shaitan-bloodline
+        count: 1
+  - id: shaitan-bloodline-power-of-the-shaitan
+    name: "Power of the Shaitan"
+    tags: [sorcerer-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: shaitan-bloodline
+        count: 1
 ---
 
 # Shaitan Bloodline

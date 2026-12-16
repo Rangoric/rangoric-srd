@@ -6,6 +6,59 @@ class: ["Sorcerer"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: deep-earth-bloodline
+    name: "Deep Earth Bloodline"
+    tags: [option-type/bloodline]
+    decks:
+      - id: deep-earth-bloodline-class-skills
+        name: "Class Skills"
+        cards: [class-skill-dungeoneering]
+      - id: deep-earth-bloodline-features
+        name: "Bloodline Features"
+        cards: [deep-earth-bloodline-arcana, deep-earth-bloodline-tremor]
+      - id: deep-earth-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: sorcerer-bonus/deep-earth
+            value: query-sorcerer-bloodline-feats
+  - id: deep-earth-bloodline-arcana
+    name: "Deep Earth Bloodline Arcana"
+  - id: deep-earth-bloodline-tremor
+    name: "Tremor"
+    tags: [sorcerer-bloodline-power/1]
+  - id: deep-earth-bloodline-rockseer
+    name: "Rockseer"
+    tags: [sorcerer-bloodline-power/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: deep-earth-bloodline
+        count: 1
+  - id: deep-earth-bloodline-crystal-shard
+    name: "Crystal Shard"
+    tags: [sorcerer-bloodline-power/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: deep-earth-bloodline
+        count: 1
+  - id: deep-earth-bloodline-earth-glide
+    name: "Earth Glide"
+    tags: [sorcerer-bloodline-power/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: deep-earth-bloodline
+        count: 1
+  - id: deep-earth-bloodline-strength-of-stone
+    name: "Strength of Stone"
+    tags: [sorcerer-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: deep-earth-bloodline
+        count: 1
 ---
 
 # Deep Earth Bloodline

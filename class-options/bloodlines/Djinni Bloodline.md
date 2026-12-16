@@ -6,6 +6,59 @@ class: ["Sorcerer"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: djinni-bloodline
+    name: "Djinni Bloodline"
+    tags: [option-type/bloodline]
+    decks:
+      - id: djinni-bloodline-class-skills
+        name: "Class Skills"
+        cards: [class-skill-theology]
+      - id: djinni-bloodline-features
+        name: "Bloodline Features"
+        cards: [djinni-bloodline-arcana, djinni-bloodline-electricity-ray]
+      - id: djinni-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: sorcerer-bonus/djinni
+            value: query-sorcerer-bloodline-feats
+  - id: djinni-bloodline-arcana
+    name: "Djinni Bloodline Arcana"
+  - id: djinni-bloodline-electricity-ray
+    name: "Electricity Ray"
+    tags: [sorcerer-bloodline-power/1]
+  - id: djinni-bloodline-elemental-resistance
+    name: "Elemental Resistance"
+    tags: [sorcerer-bloodline-power/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: djinni-bloodline
+        count: 1
+  - id: djinni-bloodline-whirlwind
+    name: "Whirlwind"
+    tags: [sorcerer-bloodline-power/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: djinni-bloodline
+        count: 1
+  - id: djinni-bloodline-elemental-movement
+    name: "Elemental Movement"
+    tags: [sorcerer-bloodline-power/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: djinni-bloodline
+        count: 1
+  - id: djinni-bloodline-power-of-the-djinn
+    name: "Power of the Djinn"
+    tags: [sorcerer-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: djinni-bloodline
+        count: 1
 ---
 
 # Djinni Bloodline

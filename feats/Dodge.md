@@ -8,7 +8,7 @@ tags: [fighter-bonus]
 cards:
   - id: dodge
     name: "Dodge"
-    tags: [feat, fighter-bonus, monk-bonus, unique]
+    tags: [feat, fighter-bonus, monk-bonus, sorcerer-bonus/aquatic, sorcerer-bonus/celestial, sorcerer-bonus/djinni, sorcerer-bonus/ectoplasm, sorcerer-bonus/efreeti, sorcerer-bonus/elemental, sorcerer-bonus/fey, sorcerer-bonus/kobold, sorcerer-bonus/marid, sorcerer-bonus/shadow, sorcerer-bonus/shaitan, sorcerer-bonus/starsoul, sorcerer-bonus/stormborn, unique]
     prerequisites:
       - query: query-dexterity
         minimum: 13

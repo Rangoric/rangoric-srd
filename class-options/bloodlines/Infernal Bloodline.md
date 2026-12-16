@@ -6,6 +6,59 @@ class: ["Sorcerer"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: infernal-bloodline
+    name: "Infernal Bloodline"
+    tags: [option-type/bloodline]
+    decks:
+      - id: infernal-bloodline-class-skills
+        name: "Class Skills"
+        cards: [class-skill-persuasion]
+      - id: infernal-bloodline-features
+        name: "Bloodline Features"
+        cards: [infernal-bloodline-arcana, infernal-bloodline-corrupting-touch]
+      - id: infernal-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: sorcerer-bonus/infernal
+            value: query-sorcerer-bloodline-feats
+  - id: infernal-bloodline-arcana
+    name: "Infernal Bloodline Arcana"
+  - id: infernal-bloodline-corrupting-touch
+    name: "Corrupting Touch"
+    tags: [sorcerer-bloodline-power/1]
+  - id: infernal-bloodline-infernal-resistances
+    name: "Infernal Resistances"
+    tags: [sorcerer-bloodline-power/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: infernal-bloodline
+        count: 1
+  - id: infernal-bloodline-hellfire
+    name: "Hellfire"
+    tags: [sorcerer-bloodline-power/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: infernal-bloodline
+        count: 1
+  - id: infernal-bloodline-on-dark-wings
+    name: "On Dark Wings"
+    tags: [sorcerer-bloodline-power/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: infernal-bloodline
+        count: 1
+  - id: infernal-bloodline-power-of-the-pit
+    name: "Power of the Pit"
+    tags: [sorcerer-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: infernal-bloodline
+        count: 1
 ---
 
 # Infernal Bloodline

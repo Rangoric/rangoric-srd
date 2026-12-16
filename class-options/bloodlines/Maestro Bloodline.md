@@ -6,6 +6,58 @@ class: ["Sorcerer"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: maestro-bloodline
+    name: "Maestro Bloodline"
+    tags: [option-type/bloodline]
+    decks:
+      - id: maestro-bloodline-features
+        name: "Bloodline Features"
+        cards: [maestro-bloodline-performance-bonus, maestro-bloodline-arcana, maestro-bloodline-beguiling-voice]
+      - id: maestro-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: sorcerer-bonus/maestro
+            value: query-sorcerer-bloodline-feats
+  - id: maestro-bloodline-performance-bonus
+    name: "Performance Bonus"
+  - id: maestro-bloodline-arcana
+    name: "Maestro Bloodline Arcana"
+  - id: maestro-bloodline-beguiling-voice
+    name: "Beguiling Voice"
+    tags: [sorcerer-bloodline-power/1]
+  - id: maestro-bloodline-fascinate
+    name: "Fascinate"
+    tags: [sorcerer-bloodline-power/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: maestro-bloodline
+        count: 1
+  - id: maestro-bloodline-perfect-voice
+    name: "Perfect Voice"
+    tags: [sorcerer-bloodline-power/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: maestro-bloodline
+        count: 1
+  - id: maestro-bloodline-inspire
+    name: "Inspire"
+    tags: [sorcerer-bloodline-power/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: maestro-bloodline
+        count: 1
+  - id: maestro-bloodline-grand-maestro
+    name: "Grand Maestro"
+    tags: [sorcerer-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: maestro-bloodline
+        count: 1
 ---
 
 # Maestro Bloodline

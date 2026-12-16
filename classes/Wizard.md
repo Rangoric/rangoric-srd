@@ -696,9 +696,21 @@ cards:
   - id: arcane-bond-familiar
     name: "Arcane Bond (Familiar)"
     tags: [arcane-bond]
+    prerequisites:
+      - query: query-either-card-by-id
+        query-params:
+          first: arcane-bond-familiar
+          second: arcane-bond-object
+        maximum: 0
   - id: arcane-bond-object
     name: "Arcane Bond (Bonded Object)"
     tags: [arcane-bond]
+    prerequisites:
+      - query: query-either-card-by-id
+        query-params:
+          first: arcane-bond-familiar
+          second: arcane-bond-object
+        maximum: 0
   - id: opposition-school-abjuration
     name: "Opposition School (Abjuration)"
     tags: [opposition-school, unique]

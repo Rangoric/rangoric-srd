@@ -6,6 +6,59 @@ class: ["Sorcerer"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: aquatic-bloodline
+    name: "Aquatic Bloodline"
+    tags: [option-type/bloodline]
+    decks:
+      - id: aquatic-bloodline-class-skills
+        name: "Class Skills"
+        cards: [class-skill-athletics]
+      - id: aquatic-bloodline-features
+        name: "Bloodline Features"
+        cards: [aquatic-bloodline-arcana, aquatic-bloodline-dehydrating-touch]
+      - id: aquatic-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: sorcerer-bonus/aquatic
+            value: query-sorcerer-bloodline-feats
+  - id: aquatic-bloodline-arcana
+    name: "Aquatic Bloodline Arcana"
+  - id: aquatic-bloodline-dehydrating-touch
+    name: "Dehydrating Touch"
+    tags: [sorcerer-bloodline-power/1]
+  - id: aquatic-bloodline-aquatic-adaptation
+    name: "Aquatic Adaptation"
+    tags: [sorcerer-bloodline-power/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: aquatic-bloodline
+        count: 1
+  - id: aquatic-bloodline-aquatic-telepathy
+    name: "Aquatic Telepathy"
+    tags: [sorcerer-bloodline-power/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: aquatic-bloodline
+        count: 1
+  - id: aquatic-bloodline-raise-the-deep
+    name: "Raise the Deep"
+    tags: [sorcerer-bloodline-power/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: aquatic-bloodline
+        count: 1
+  - id: aquatic-bloodline-deep-one
+    name: "Deep One"
+    tags: [sorcerer-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: aquatic-bloodline
+        count: 1
 ---
 
 # Aquatic Bloodline

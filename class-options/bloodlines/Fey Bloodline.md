@@ -6,6 +6,59 @@ class: ["Sorcerer"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: fey-bloodline
+    name: "Fey Bloodline"
+    tags: [option-type/bloodline]
+    decks:
+      - id: fey-bloodline-class-skills
+        name: "Class Skills"
+        cards: [class-skill-nature]
+      - id: fey-bloodline-features
+        name: "Bloodline Features"
+        cards: [fey-bloodline-arcana, fey-bloodline-laughing-touch]
+      - id: fey-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: sorcerer-bonus/fey
+            value: query-sorcerer-bloodline-feats
+  - id: fey-bloodline-arcana
+    name: "Fey Bloodline Arcana"
+  - id: fey-bloodline-laughing-touch
+    name: "Laughing Touch"
+    tags: [sorcerer-bloodline-power/1]
+  - id: fey-bloodline-woodland-stride
+    name: "Woodland Stride"
+    tags: [sorcerer-bloodline-power/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: fey-bloodline
+        count: 1
+  - id: fey-bloodline-fleeting-glance
+    name: "Fleeting Glance"
+    tags: [sorcerer-bloodline-power/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: fey-bloodline
+        count: 1
+  - id: fey-bloodline-fey-magic
+    name: "Fey Magic"
+    tags: [sorcerer-bloodline-power/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: fey-bloodline
+        count: 1
+  - id: fey-bloodline-soul-of-the-fey
+    name: "Soul of the Fey"
+    tags: [sorcerer-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: fey-bloodline
+        count: 1
 ---
 
 # Fey Bloodline

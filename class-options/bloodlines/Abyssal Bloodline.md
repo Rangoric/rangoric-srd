@@ -6,6 +6,59 @@ class: ["Sorcerer"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: abyssal-bloodline
+    name: "Abyssal Bloodline"
+    tags: [option-type/bloodline]
+    decks:
+      - id: abyssal-bloodline-class-skills
+        name: "Class Skills"
+        cards: [class-skill-theology]
+      - id: abyssal-bloodline-features
+        name: "Bloodline Features"
+        cards: [abyssal-bloodline-arcana, abyssal-bloodline-claws]
+      - id: abyssal-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: sorcerer-bonus/abyssal
+            value: query-sorcerer-bloodline-feats
+  - id: abyssal-bloodline-arcana
+    name: "Abyssal Bloodline Arcana"
+  - id: abyssal-bloodline-claws
+    name: "Claws"
+    tags: [sorcerer-bloodline-power/1]
+  - id: abyssal-bloodline-demon-resistances
+    name: "Demon Resistances"
+    tags: [sorcerer-bloodline-power/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: abyssal-bloodline
+        count: 1
+  - id: abyssal-bloodline-strength-of-the-abyss
+    name: "Strength of the Abyss"
+    tags: [sorcerer-bloodline-power/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: abyssal-bloodline
+        count: 1
+  - id: abyssal-bloodline-added-summonings
+    name: "Added Summonings"
+    tags: [sorcerer-bloodline-power/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: abyssal-bloodline
+        count: 1
+  - id: abyssal-bloodline-demonic-might
+    name: "Demonic Might"
+    tags: [sorcerer-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: abyssal-bloodline
+        count: 1
 ---
 
 # Abyssal Bloodline

@@ -6,6 +6,59 @@ class: ["Sorcerer"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: ectoplasm-bloodline
+    name: "Ectoplasm Bloodline"
+    tags: [option-type/bloodline]
+    decks:
+      - id: ectoplasm-bloodline-class-skills
+        name: "Class Skills"
+        cards: [class-skill-stealth]
+      - id: ectoplasm-bloodline-features
+        name: "Bloodline Features"
+        cards: [ectoplasm-bloodline-arcana, ectoplasm-bloodline-entangling-ectoplasm]
+      - id: ectoplasm-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: sorcerer-bonus/ectoplasm
+            value: query-sorcerer-bloodline-feats
+  - id: ectoplasm-bloodline-arcana
+    name: "Ectoplasm Bloodline Arcana"
+  - id: ectoplasm-bloodline-entangling-ectoplasm
+    name: "Entangling Ectoplasm"
+    tags: [sorcerer-bloodline-power/1]
+  - id: ectoplasm-bloodline-ectoplasmic-reach
+    name: "Ectoplasmic Reach"
+    tags: [sorcerer-bloodline-power/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: ectoplasm-bloodline
+        count: 1
+  - id: ectoplasm-bloodline-ectoplasmic-form
+    name: "Ectoplasmic Form"
+    tags: [sorcerer-bloodline-power/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: ectoplasm-bloodline
+        count: 1
+  - id: ectoplasm-bloodline-malevolent-ectoplasm
+    name: "Malevolent Ectoplasm"
+    tags: [sorcerer-bloodline-power/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: ectoplasm-bloodline
+        count: 1
+  - id: ectoplasm-bloodline-ectoplasmic-body
+    name: "Ectoplasmic Body"
+    tags: [sorcerer-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: ectoplasm-bloodline
+        count: 1
 ---
 
 # Ectoplasm Bloodline

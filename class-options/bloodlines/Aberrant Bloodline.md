@@ -6,6 +6,59 @@ class: ["Sorcerer"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: aberrant-bloodline
+    name: "Aberrant Bloodline"
+    tags: [option-type/bloodline]
+    decks:
+      - id: aberrant-bloodline-class-skills
+        name: "Class Skills"
+        cards: [class-skill-dungeoneering]
+      - id: aberrant-bloodline-features
+        name: "Bloodline Features"
+        cards: [aberrant-bloodline-arcana, aberrant-bloodline-acidic-ray]
+      - id: aberrant-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: sorcerer-bonus/aberrant
+            value: query-sorcerer-bloodline-feats
+  - id: aberrant-bloodline-arcana
+    name: "Aberrant Bloodline Arcana"
+  - id: aberrant-bloodline-acidic-ray
+    name: "Acidic Ray"
+    tags: [sorcerer-bloodline-power/1]
+  - id: aberrant-bloodline-long-limbs
+    name: "Long Limbs"
+    tags: [sorcerer-bloodline-power/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: aberrant-bloodline
+        count: 1
+  - id: aberrant-bloodline-unusual-anatomy
+    name: "Unusual Anatomy"
+    tags: [sorcerer-bloodline-power/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: aberrant-bloodline
+        count: 1
+  - id: aberrant-bloodline-alien-resistance
+    name: "Alien Resistance"
+    tags: [sorcerer-bloodline-power/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: aberrant-bloodline
+        count: 1
+  - id: aberrant-bloodline-aberrant-form
+    name: "Aberrant Form"
+    tags: [sorcerer-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: aberrant-bloodline
+        count: 1
 ---
 
 # Aberrant Bloodline

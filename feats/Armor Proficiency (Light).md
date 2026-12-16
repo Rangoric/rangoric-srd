@@ -13,7 +13,7 @@ cards:
     magnitude: 1
   - id: armor-proficiency-light-feat
     name: "Armor Proficiency (Light)"
-    tags: [feat, fighter-bonus, unique]
+    tags: [feat, fighter-bonus, sorcerer-bonus/rakshasa, unique]
     decks:
       - id: proficiency
         cards: [armor-proficiency-light]

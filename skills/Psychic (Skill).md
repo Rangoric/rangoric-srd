@@ -43,7 +43,7 @@ cards:
       - add-query: query-skill-psychic-class-bonus
   - id: class-skill-psychic
     name: "Class Skill: Psychic"
-    tags: [class-skill]
+    tags: [class-skill, class-skill/knowledge]
     on: Psychic Class Skill
     type: base
     magnitude: 1

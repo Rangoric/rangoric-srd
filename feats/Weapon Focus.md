@@ -8,7 +8,7 @@ tags: [fighter-bonus]
 cards:
   - id: weapon-focus
     name: "Weapon Focus"
-    tags: [feat, fighter-bonus, unique]
+    tags: [feat, fighter-bonus, sorcerer-bonus/destined, unique]
     pick-tags: [weapon]
     prerequisites:
       - query: query-weapon-proficient

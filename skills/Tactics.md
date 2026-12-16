@@ -43,7 +43,7 @@ cards:
       - add-query: query-skill-tactics-class-bonus
   - id: class-skill-tactics
     name: "Class Skill: Tactics"
-    tags: [class-skill]
+    tags: [class-skill, class-skill/knowledge]
     on: Tactics Class Skill
     type: base
     magnitude: 1

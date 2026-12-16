@@ -7,6 +7,59 @@ ancestry: "[[rangoric-srd/ancestries/Kobold|kobolds]]"
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: kobold-bloodline
+    name: "Kobold Bloodline"
+    tags: [option-type/bloodline]
+    decks:
+      - id: kobold-bloodline-class-skills
+        name: "Class Skills"
+        cards: [class-skill-engineering]
+      - id: kobold-bloodline-features
+        name: "Bloodline Features"
+        cards: [kobold-bloodline-arcana, kobold-bloodline-trap-rune]
+      - id: kobold-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: sorcerer-bonus/kobold
+            value: query-sorcerer-bloodline-feats
+  - id: kobold-bloodline-arcana
+    name: "Kobold Bloodline Arcana"
+  - id: kobold-bloodline-trap-rune
+    name: "Trap Rune"
+    tags: [sorcerer-bloodline-power/1]
+  - id: kobold-bloodline-trap-sense
+    name: "Trap Sense"
+    tags: [sorcerer-bloodline-power/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: kobold-bloodline
+        count: 1
+  - id: kobold-bloodline-arcane-ambush
+    name: "Arcane Ambush"
+    tags: [sorcerer-bloodline-power/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: kobold-bloodline
+        count: 1
+  - id: kobold-bloodline-earth-glide
+    name: "Earth Glide"
+    tags: [sorcerer-bloodline-power/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: kobold-bloodline
+        count: 1
+  - id: kobold-bloodline-nimble-walker
+    name: "Nimble Walker"
+    tags: [sorcerer-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: kobold-bloodline
+        count: 1
 ---
 
 # Kobold Bloodline

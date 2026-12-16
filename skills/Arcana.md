@@ -43,7 +43,7 @@ cards:
       - add-query: query-skill-arcana-class-bonus
   - id: class-skill-arcana
     name: "Class Skill: Arcana"
-    tags: [class-skill]
+    tags: [class-skill, class-skill/knowledge]
     on: Arcana Class Skill
     type: base
     magnitude: 1

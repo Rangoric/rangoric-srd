@@ -6,6 +6,59 @@ class: ["Sorcerer"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: protean-bloodline
+    name: "Protean Bloodline"
+    tags: [option-type/bloodline]
+    decks:
+      - id: protean-bloodline-class-skills
+        name: "Class Skills"
+        cards: [class-skill-theology]
+      - id: protean-bloodline-features
+        name: "Bloodline Features"
+        cards: [protean-bloodline-arcana, protean-bloodline-protoplasm]
+      - id: protean-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: sorcerer-bonus/protean
+            value: query-sorcerer-bloodline-feats
+  - id: protean-bloodline-arcana
+    name: "Protean Bloodline Arcana"
+  - id: protean-bloodline-protoplasm
+    name: "Protoplasm"
+    tags: [sorcerer-bloodline-power/1]
+  - id: protean-bloodline-protean-resistances
+    name: "Protean Resistances"
+    tags: [sorcerer-bloodline-power/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: protean-bloodline
+        count: 1
+  - id: protean-bloodline-reality-wrinkle
+    name: "Reality Wrinkle"
+    tags: [sorcerer-bloodline-power/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: protean-bloodline
+        count: 1
+  - id: protean-bloodline-spatial-tear
+    name: "Spatial Tear"
+    tags: [sorcerer-bloodline-power/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: protean-bloodline
+        count: 1
+  - id: protean-bloodline-avatar-of-chaos
+    name: "Avatar of Chaos"
+    tags: [sorcerer-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: protean-bloodline
+        count: 1
 ---
 
 # Protean Bloodline

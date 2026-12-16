@@ -6,6 +6,59 @@ class: ["Sorcerer"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: rakshasa-bloodline
+    name: "Rakshasa Bloodline"
+    tags: [option-type/bloodline]
+    decks:
+      - id: rakshasa-bloodline-class-skills
+        name: "Class Skills"
+        cards: [class-skill-imitation]
+      - id: rakshasa-bloodline-features
+        name: "Bloodline Features"
+        cards: [rakshasa-bloodline-arcana, rakshasa-bloodline-silver-tongue]
+      - id: rakshasa-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: sorcerer-bonus/rakshasa
+            value: query-sorcerer-bloodline-feats
+  - id: rakshasa-bloodline-arcana
+    name: "Rakshasa Bloodline Arcana"
+  - id: rakshasa-bloodline-silver-tongue
+    name: "Silver Tongue"
+    tags: [sorcerer-bloodline-power/1]
+  - id: rakshasa-bloodline-mind-reader
+    name: "Mind Reader"
+    tags: [sorcerer-bloodline-power/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: rakshasa-bloodline
+        count: 1
+  - id: rakshasa-bloodline-hide-aura
+    name: "Hide Aura"
+    tags: [sorcerer-bloodline-power/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: rakshasa-bloodline
+        count: 1
+  - id: rakshasa-bloodline-alter-self
+    name: "Alter Self"
+    tags: [sorcerer-bloodline-power/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: rakshasa-bloodline
+        count: 1
+  - id: rakshasa-bloodline-outsider
+    name: "Outsider"
+    tags: [sorcerer-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: rakshasa-bloodline
+        count: 1
 ---
 
 # Rakshasa Bloodline

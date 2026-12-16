@@ -43,7 +43,7 @@ cards:
       - add-query: query-skill-society-class-bonus
   - id: class-skill-society
     name: "Class Skill: Society"
-    tags: [class-skill]
+    tags: [class-skill, class-skill/knowledge]
     on: Society Class Skill
     type: base
     magnitude: 1

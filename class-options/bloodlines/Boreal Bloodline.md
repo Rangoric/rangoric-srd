@@ -6,6 +6,59 @@ class: ["Sorcerer"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: boreal-bloodline
+    name: "Boreal Bloodline"
+    tags: [option-type/bloodline]
+    decks:
+      - id: boreal-bloodline-class-skills
+        name: "Class Skills"
+        cards: [class-skill-fieldcraft]
+      - id: boreal-bloodline-features
+        name: "Bloodline Features"
+        cards: [boreal-bloodline-arcana, boreal-bloodline-cold-steel]
+      - id: boreal-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: sorcerer-bonus/boreal
+            value: query-sorcerer-bloodline-feats
+  - id: boreal-bloodline-arcana
+    name: "Boreal Bloodline Arcana"
+  - id: boreal-bloodline-cold-steel
+    name: "Cold Steel"
+    tags: [sorcerer-bloodline-power/1]
+  - id: boreal-bloodline-icewalker
+    name: "Icewalker"
+    tags: [sorcerer-bloodline-power/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: boreal-bloodline
+        count: 1
+  - id: boreal-bloodline-snow-shroud
+    name: "Snow Shroud"
+    tags: [sorcerer-bloodline-power/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: boreal-bloodline
+        count: 1
+  - id: boreal-bloodline-blizzard
+    name: "Blizzard"
+    tags: [sorcerer-bloodline-power/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: boreal-bloodline
+        count: 1
+  - id: boreal-bloodline-child-of-ancient-winters
+    name: "Child of Ancient Winters"
+    tags: [sorcerer-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: boreal-bloodline
+        count: 1
 ---
 
 # Boreal Bloodline
