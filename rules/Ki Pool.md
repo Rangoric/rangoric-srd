@@ -34,9 +34,15 @@ cards:
         sum-of: [sixths]
       - divide: 6
       - add-query: query-ki-ability-modifier
+      - add-query: query-ki-bonus-points
       - add-value: Ki Points
         sum-of: [untyped]
       - at-least: 0
+  - id: query-ki-bonus-points
+    name: "Ki Bonus Points"
+    tags: [query]
+    steps:
+      - add: 0
   - id: query-ki-ability-modifier
     name: "Ki Pool Ability Modifier"
     tags: [query]
