@@ -11,9 +11,6 @@ cards:
     creature-type: humanoid
     creature-subtype: giant
     effects:
-      - on: Speed
-        type: base
-        magnitude: 30
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -38,6 +35,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/ogre-base-speed
+            value: 1
           - tag: ancestry-slot/ogre-strength
             value: 1
           - tag: ancestry-slot/ogre-constitution
@@ -54,10 +53,15 @@ cards:
             value: 1
           - tag: ancestry-slot/ogre-reach
             value: 1
-        cards: [ogre-strength, ogre-constitution, ogre-intelligence, ogre-charisma, darkvision, low-light-vision, ogre-natural-armor, ogre-reach]
-      - id: languages
-        name: "Languages"
-        cards: [language-giant]
+          - tag: ancestry-slot/ogre-languages
+            value: 1
+        cards: [ogre-base-speed, ogre-strength, ogre-constitution, ogre-intelligence, ogre-charisma, darkvision, low-light-vision, ogre-natural-armor, ogre-reach, ogre-languages]
+  - id: ogre-base-speed
+    name: "Base Speed 30 ft."
+    tags: [ancestry-slot/ogre-base-speed]
+    on: Speed
+    type: base
+    magnitude: 30
   - id: ogre-strength
     name: "Ogre Strength +4"
     tags: [ancestry-slot/ogre-strength]
@@ -91,6 +95,13 @@ cards:
   - id: ogre-reach
     name: "Reach"
     tags: [ancestry-slot/ogre-reach]
+  - id: ogre-languages
+    name: "Languages"
+    tags: [ancestry-slot/ogre-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-giant]
 ---
 
 ## Ogres

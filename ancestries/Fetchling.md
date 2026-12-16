@@ -11,9 +11,6 @@ cards:
     creature-type: outsider
     creature-subtype: native
     effects:
-      - on: Speed
-        type: base
-        magnitude: 30
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -42,6 +39,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/fetchling-base-speed
+            value: 1
           - tag: ancestry-slot/fetchling-dexterity
             value: 1
           - tag: ancestry-slot/fetchling-charisma
@@ -58,12 +57,23 @@ cards:
             value: 1
           - tag: ancestry-slot/fetchling-skilled
             value: 1
-          - tag: ancestry-slot/fetchling-spell-like-abilities
+          - tag: ancestry-slot/fetchling-skilled-stealth
             value: 1
-        cards: [fetchling-dexterity, fetchling-charisma, fetchling-wisdom, darkvision, low-light-vision, fetchling-shadow-blending, fetchling-shadowy-resistance, fetchling-skilled, fetchling-spell-like-abilities]
-      - id: languages
-        name: "Languages"
-        cards: [language-common]
+          - tag: ancestry-slot/fetchling-disguise-self
+            value: 1
+          - tag: ancestry-slot/fetchling-shadow-walk
+            value: 1
+          - tag: ancestry-slot/fetchling-plane-shift
+            value: 1
+          - tag: ancestry-slot/fetchling-languages
+            value: 1
+        cards: [fetchling-base-speed, fetchling-dexterity, fetchling-charisma, fetchling-wisdom, darkvision, low-light-vision, fetchling-shadow-blending, fetchling-shadowy-resistance, fetchling-skilled, fetchling-skilled-stealth, fetchling-disguise-self, fetchling-shadow-walk, fetchling-plane-shift, fetchling-languages]
+  - id: fetchling-base-speed
+    name: "Base Speed 30 ft."
+    tags: [ancestry-slot/fetchling-base-speed]
+    on: Speed
+    type: base
+    magnitude: 30
   - id: fetchling-dexterity
     name: "Fetchling Dexterity +2"
     tags: [ancestry-slot/fetchling-dexterity]
@@ -91,16 +101,31 @@ cards:
   - id: fetchling-skilled
     name: "Skilled"
     tags: [ancestry-slot/fetchling-skilled]
-    effects:
-      - on: Theology
-        type: ancestry
-        magnitude: 2
-      - on: Stealth
-        type: ancestry
-        magnitude: 2
-  - id: fetchling-spell-like-abilities
-    name: "Spell-Like Abilities"
-    tags: [ancestry-slot/fetchling-spell-like-abilities]
+    on: Theology
+    type: ancestry
+    magnitude: 2
+  - id: fetchling-skilled-stealth
+    name: "Skilled (Stealth)"
+    tags: [ancestry-slot/fetchling-skilled-stealth]
+    on: Stealth
+    type: ancestry
+    magnitude: 2
+  - id: fetchling-disguise-self
+    name: "Spell-Like Ability (Disguise Self)"
+    tags: [ancestry-slot/fetchling-disguise-self]
+  - id: fetchling-shadow-walk
+    name: "Spell-Like Ability (Shadow Walk)"
+    tags: [ancestry-slot/fetchling-shadow-walk]
+  - id: fetchling-plane-shift
+    name: "Spell-Like Ability (Plane Shift)"
+    tags: [ancestry-slot/fetchling-plane-shift]
+  - id: fetchling-languages
+    name: "Languages"
+    tags: [ancestry-slot/fetchling-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-common]
 ---
 
 ## Fetchlings

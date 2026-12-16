@@ -12,9 +12,6 @@ cards:
     creature-type: humanoid
     creature-subtype: gnome
     effects:
-      - on: Speed
-        type: base
-        magnitude: 20
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -43,6 +40,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/gnome-base-speed
+            value: 1
           - tag: ancestry-slot/gnome-constitution
             value: 1
           - tag: ancestry-slot/gnome-charisma
@@ -65,10 +64,15 @@ cards:
             value: 1
           - tag: ancestry-slot/gnome-gnome-magic
             value: 1
-        cards: [gnome-constitution, gnome-charisma, gnome-strength, low-light-vision, defensive-training, gnome-illusion-resistance, gnome-hatred, gnome-weapon-familiarity, gnome-keen-senses, gnome-obsessive, gnome-gnome-magic]
-      - id: languages
-        name: "Languages"
-        cards: [language-common, language-gnome, language-sylvan]
+          - tag: ancestry-slot/gnome-languages
+            value: 1
+        cards: [gnome-base-speed, gnome-constitution, gnome-charisma, gnome-strength, low-light-vision, defensive-training, gnome-illusion-resistance, gnome-hatred, gnome-weapon-familiarity, gnome-keen-senses, gnome-obsessive, gnome-gnome-magic, gnome-languages]
+  - id: gnome-base-speed
+    name: "Base Speed 20 ft."
+    tags: [ancestry-slot/gnome-base-speed]
+    on: Speed
+    type: base
+    magnitude: 20
   - id: gnome-constitution
     name: "Gnome Constitution +2"
     tags: [ancestry-slot/gnome-constitution]
@@ -113,6 +117,13 @@ cards:
   - id: gnome-gnome-magic
     name: "Gnome Magic"
     tags: [ancestry-slot/gnome-gnome-magic]
+  - id: gnome-languages
+    name: "Languages"
+    tags: [ancestry-slot/gnome-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-gnome, language-sylvan]
   - id: query-ancestry-gnome
     name: "Gnome Ancestry"
     tags: [query]

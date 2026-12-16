@@ -10,9 +10,6 @@ cards:
     size: small
     creature-type: fey
     effects:
-      - on: Speed
-        type: base
-        magnitude: 20
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -29,6 +26,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/bogie-base-speed
+            value: 1
           - tag: ancestry-slot/bogie-strength
             value: 1
           - tag: ancestry-slot/bogie-intelligence
@@ -47,10 +46,15 @@ cards:
             value: 1
           - tag: ancestry-slot/bogie-faerie-traits
             value: 1
-        cards: [bogie-strength, bogie-intelligence, bogie-dexterity, bogie-charisma, darkvision, bogie-fey-blood, bogie-spell-like-abilities, bogie-ageless, bogie-faerie-traits]
-      - id: languages
-        name: "Languages"
-        cards: [language-fae, language-shadow]
+          - tag: ancestry-slot/bogie-languages
+            value: 1
+        cards: [bogie-base-speed, bogie-strength, bogie-intelligence, bogie-dexterity, bogie-charisma, darkvision, bogie-fey-blood, bogie-spell-like-abilities, bogie-ageless, bogie-faerie-traits, bogie-languages]
+  - id: bogie-base-speed
+    name: "Base Speed 20 ft."
+    tags: [ancestry-slot/bogie-base-speed]
+    on: Speed
+    type: base
+    magnitude: 20
   - id: bogie-strength
     name: "Bogie Strength +2"
     tags: [ancestry-slot/bogie-strength]
@@ -87,6 +91,13 @@ cards:
   - id: bogie-faerie-traits
     name: "Faerie Traits"
     tags: [ancestry-slot/bogie-faerie-traits]
+  - id: bogie-languages
+    name: "Languages"
+    tags: [ancestry-slot/bogie-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-fae, language-shadow]
 ---
 
 ## Bogies

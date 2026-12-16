@@ -11,9 +11,6 @@ cards:
     creature-type: humanoid
     creature-subtype: dhampir
     effects:
-      - on: Speed
-        type: base
-        magnitude: 30
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -22,6 +19,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/dhampir-base-speed
+            value: 1
           - tag: ancestry-slot/dhampir-dexterity
             value: 1
           - tag: ancestry-slot/dhampir-charisma
@@ -44,10 +43,15 @@ cards:
             value: 1
           - tag: ancestry-slot/dhampir-spell-like-ability
             value: 1
-        cards: [dhampir-dexterity, dhampir-charisma, dhampir-constitution, low-light-vision, darkvision, light-sensitivity, dhampir-undead-resistance, negative-energy-affinity, dhampir-resist-level-drain, dhampir-manipulative, dhampir-spell-like-ability]
-      - id: languages
-        name: "Languages"
-        cards: [language-common]
+          - tag: ancestry-slot/dhampir-languages
+            value: 1
+        cards: [dhampir-base-speed, dhampir-dexterity, dhampir-charisma, dhampir-constitution, low-light-vision, darkvision, light-sensitivity, dhampir-undead-resistance, negative-energy-affinity, dhampir-resist-level-drain, dhampir-manipulative, dhampir-spell-like-ability, dhampir-languages]
+  - id: dhampir-base-speed
+    name: "Base Speed 30 ft."
+    tags: [ancestry-slot/dhampir-base-speed]
+    on: Speed
+    type: base
+    magnitude: 30
   - id: dhampir-dexterity
     name: "Dhampir Dexterity +2"
     tags: [ancestry-slot/dhampir-dexterity]
@@ -85,6 +89,13 @@ cards:
   - id: dhampir-spell-like-ability
     name: "Spell-Like Ability"
     tags: [ancestry-slot/dhampir-spell-like-ability]
+  - id: dhampir-languages
+    name: "Languages"
+    tags: [ancestry-slot/dhampir-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-common]
 ---
 
 ## Dhampirs

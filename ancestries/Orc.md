@@ -12,9 +12,6 @@ cards:
     creature-type: humanoid
     creature-subtype: orc
     effects:
-      - on: Speed
-        type: base
-        magnitude: 30
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -39,6 +36,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/orc-base-speed
+            value: 1
           - tag: ancestry-slot/orc-strength
             value: 1
           - tag: ancestry-slot/orc-intelligence
@@ -55,10 +54,15 @@ cards:
             value: 1
           - tag: ancestry-slot/orc-weapon-familiarity
             value: 1
-        cards: [orc-strength, orc-intelligence, orc-wisdom, orc-charisma, darkvision, light-sensitivity, orc-ferocity, orc-weapon-familiarity]
-      - id: languages
-        name: "Languages"
-        cards: [language-common, language-orc]
+          - tag: ancestry-slot/orc-languages
+            value: 1
+        cards: [orc-base-speed, orc-strength, orc-intelligence, orc-wisdom, orc-charisma, darkvision, light-sensitivity, orc-ferocity, orc-weapon-familiarity, orc-languages]
+  - id: orc-base-speed
+    name: "Base Speed 30 ft."
+    tags: [ancestry-slot/orc-base-speed]
+    on: Speed
+    type: base
+    magnitude: 30
   - id: orc-strength
     name: "Orc Strength +4"
     tags: [ancestry-slot/orc-strength]
@@ -102,6 +106,13 @@ cards:
         type: base
         magnitude: 1
         for: falchion
+  - id: orc-languages
+    name: "Languages"
+    tags: [ancestry-slot/orc-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-orc]
 ---
 
 ## Orcs

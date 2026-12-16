@@ -5,6 +5,14 @@ ancestry: "[[rangoric-srd/ancestries/Orc|Orc]]"
 replaces: "weapon familiarity and automatic languages"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: orc-feral
+    name: "Feral"
+    tags: [ancestry-slot/orc-weapon-familiarity, ancestry-slot/orc-languages]
+    decks:
+      - id: orc-feral-class-skills
+        name: "Class Skills"
+        cards: [class-skill-fieldcraft]
 ---
 
 # Feral

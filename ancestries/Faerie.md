@@ -10,9 +10,6 @@ cards:
     size: medium
     creature-type: fey
     effects:
-      - on: Speed
-        type: base
-        magnitude: 30
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -29,6 +26,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/faerie-base-speed
+            value: 1
           - tag: ancestry-slot/faerie-dexterity
             value: 1
           - tag: ancestry-slot/faerie-charisma
@@ -47,10 +46,15 @@ cards:
             value: 1
           - tag: ancestry-slot/faerie-faerie-traits
             value: 1
-        cards: [faerie-dexterity, faerie-charisma, faerie-wisdom, faerie-strength, low-light-vision, faerie-fey-blood, faerie-weapon-familiarity, faerie-ageless, faerie-faerie-traits]
-      - id: languages
-        name: "Languages"
-        cards: [language-common, language-fae, language-sylvan]
+          - tag: ancestry-slot/faerie-languages
+            value: 1
+        cards: [faerie-base-speed, faerie-dexterity, faerie-charisma, faerie-wisdom, faerie-strength, low-light-vision, faerie-fey-blood, faerie-weapon-familiarity, faerie-ageless, faerie-faerie-traits, faerie-languages]
+  - id: faerie-base-speed
+    name: "Base Speed 30 ft."
+    tags: [ancestry-slot/faerie-base-speed]
+    on: Speed
+    type: base
+    magnitude: 30
   - id: faerie-dexterity
     name: "Faerie Dexterity +2"
     tags: [ancestry-slot/faerie-dexterity]
@@ -96,6 +100,13 @@ cards:
   - id: faerie-faerie-traits
     name: "Faerie Traits"
     tags: [ancestry-slot/faerie-faerie-traits]
+  - id: faerie-languages
+    name: "Languages"
+    tags: [ancestry-slot/faerie-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-fae, language-sylvan]
 ---
 
 ## Faeries

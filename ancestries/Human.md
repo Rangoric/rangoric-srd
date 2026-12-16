@@ -12,9 +12,6 @@ cards:
     creature-type: humanoid
     creature-subtype: human
     effects:
-      - on: Speed
-        type: base
-        magnitude: 30
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -23,14 +20,27 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/human-base-speed
+            value: 1
+          - tag: ancestry-slot/human-ability-score
+            value: 1
           - tag: ancestry-slot/human-bonus-feat
             value: 1
           - tag: ancestry-slot/human-skilled
             value: 1
-        cards: [human-bonus-feat, human-skilled]
-      - id: languages
-        name: "Languages"
-        cards: [language-common]
+          - tag: ancestry-slot/human-languages
+            value: 1
+        cards: [human-base-speed, human-ability-score, human-bonus-feat, human-skilled, human-languages]
+  - id: human-base-speed
+    name: "Base Speed 30 ft."
+    tags: [ancestry-slot/human-base-speed]
+    on: Speed
+    type: base
+    magnitude: 30
+  - id: human-ability-score
+    name: "+2 to One Ability Score"
+    tags: [ancestry-slot/human-ability-score]
+    decks:
       - ancestry-ability-choice
   - id: human-bonus-feat
     name: "Bonus Feat"
@@ -52,39 +62,46 @@ cards:
         capacity:
           - tag: skill-rank
             value: query-character-level
+  - id: human-languages
+    name: "Languages"
+    tags: [ancestry-slot/human-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-common]
   - id: ancestry-choice-strength
     name: "Strength +2"
-    tags: [ancestry-choice/ability]
+    tags: [ancestry-choice/ability, unique]
     on: Strength
     type: ancestry
     magnitude: 2
   - id: ancestry-choice-dexterity
     name: "Dexterity +2"
-    tags: [ancestry-choice/ability]
+    tags: [ancestry-choice/ability, unique]
     on: Dexterity
     type: ancestry
     magnitude: 2
   - id: ancestry-choice-constitution
     name: "Constitution +2"
-    tags: [ancestry-choice/ability]
+    tags: [ancestry-choice/ability, unique]
     on: Constitution
     type: ancestry
     magnitude: 2
   - id: ancestry-choice-intelligence
     name: "Intelligence +2"
-    tags: [ancestry-choice/ability]
+    tags: [ancestry-choice/ability, unique]
     on: Intelligence
     type: ancestry
     magnitude: 2
   - id: ancestry-choice-wisdom
     name: "Wisdom +2"
-    tags: [ancestry-choice/ability]
+    tags: [ancestry-choice/ability, unique]
     on: Wisdom
     type: ancestry
     magnitude: 2
   - id: ancestry-choice-charisma
     name: "Charisma +2"
-    tags: [ancestry-choice/ability]
+    tags: [ancestry-choice/ability, unique]
     on: Charisma
     type: ancestry
     magnitude: 2

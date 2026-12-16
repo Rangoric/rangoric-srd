@@ -5,6 +5,17 @@ ancestry: "[[rangoric-srd/ancestries/Strix|Strix]]"
 replaces: "nothing (modifies the fly speed)"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: strix-wing-clipped
+    name: "Wing-Clipped"
+    tags: [ancestry-slot/strix-fly-speed]
+    effects:
+      - on: Deception
+        type: ancestry
+        magnitude: 2
+      - on: Persuasion
+        type: ancestry
+        magnitude: 2
 ---
 
 # Wing-Clipped

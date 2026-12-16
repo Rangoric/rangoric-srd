@@ -12,7 +12,7 @@ home: ["[[rangoric-srd/feats/Ancestral Heritage|Ancestral Heritage]]"]
 
 A card with the tag makes its holder count as that ancestry for any effects related to ancestry. Each `query-ancestry-<ancestry>` finds the ancestry's own card and every card with the tag.
 
-Written `counts-as-ancestry/<ancestry id>`. Elf Blood and Orc Blood carry it, since a half-elf is considered both an elf and a human and a half-orc both a human and an orc, and each choice of Ancestral Heritage carries the chosen ancestry's. The values:
+Written `counts-as-ancestry/<ancestry id>`. Elf Blood, Orc Blood and Scion of Humanity carry it, since a half-elf is considered both an elf and a human, a half-orc both a human and an orc, and an aasimar with Scion of Humanity a human, and each choice of Ancestral Heritage carries the chosen ancestry's. The values:
 
 - `counts-as-ancestry/catfolk`
 - `counts-as-ancestry/changeling`

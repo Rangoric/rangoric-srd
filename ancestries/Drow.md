@@ -12,9 +12,6 @@ cards:
     creature-type: humanoid
     creature-subtype: elf
     effects:
-      - on: Speed
-        type: base
-        magnitude: 30
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -51,6 +48,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/drow-base-speed
+            value: 1
           - tag: ancestry-slot/drow-dexterity
             value: 1
           - tag: ancestry-slot/drow-charisma
@@ -73,10 +72,15 @@ cards:
             value: 1
           - tag: ancestry-slot/drow-spell-like-abilities
             value: 1
-        cards: [drow-dexterity, drow-charisma, drow-constitution, darkvision, light-blindness, drow-drow-immunities, drow-spell-resistance, poison-use, drow-weapon-familiarity, drow-keen-senses, drow-spell-like-abilities]
-      - id: languages
-        name: "Languages"
-        cards: [language-elven, language-undercommon]
+          - tag: ancestry-slot/drow-languages
+            value: 1
+        cards: [drow-base-speed, drow-dexterity, drow-charisma, drow-constitution, darkvision, light-blindness, drow-drow-immunities, drow-spell-resistance, poison-use, drow-weapon-familiarity, drow-keen-senses, drow-spell-like-abilities, drow-languages]
+  - id: drow-base-speed
+    name: "Base Speed 30 ft."
+    tags: [ancestry-slot/drow-base-speed]
+    on: Speed
+    type: base
+    magnitude: 30
   - id: drow-dexterity
     name: "Drow Dexterity +2"
     tags: [ancestry-slot/drow-dexterity]
@@ -126,6 +130,13 @@ cards:
   - id: drow-spell-like-abilities
     name: "Spell-Like Abilities"
     tags: [ancestry-slot/drow-spell-like-abilities]
+  - id: drow-languages
+    name: "Languages"
+    tags: [ancestry-slot/drow-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-elven, language-undercommon]
 ---
 
 ## Drow

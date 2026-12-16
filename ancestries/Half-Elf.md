@@ -12,9 +12,6 @@ cards:
     creature-type: humanoid
     creature-subtype: [elf, human]
     effects:
-      - on: Speed
-        type: base
-        magnitude: 30
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -23,6 +20,10 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/half-elf-base-speed
+            value: 1
+          - tag: ancestry-slot/half-elf-ability-score
+            value: 1
           - tag: ancestry-slot/low-light-vision
             value: 1
           - tag: ancestry-slot/elf-elven-immunities
@@ -33,10 +34,19 @@ cards:
             value: 1
           - tag: ancestry-slot/half-elf-elf-blood
             value: 1
-        cards: [low-light-vision, elf-elven-immunities, half-elf-adaptability, half-elf-keen-senses, half-elf-elf-blood]
-      - id: languages
-        name: "Languages"
-        cards: [language-common, language-elven]
+          - tag: ancestry-slot/half-elf-languages
+            value: 1
+        cards: [half-elf-base-speed, half-elf-ability-score, low-light-vision, elf-elven-immunities, half-elf-adaptability, half-elf-keen-senses, half-elf-elf-blood, half-elf-languages]
+  - id: half-elf-base-speed
+    name: "Base Speed 30 ft."
+    tags: [ancestry-slot/half-elf-base-speed]
+    on: Speed
+    type: base
+    magnitude: 30
+  - id: half-elf-ability-score
+    name: "+2 to One Ability Score"
+    tags: [ancestry-slot/half-elf-ability-score]
+    decks:
       - ancestry-ability-choice
   - id: half-elf-adaptability
     name: "Adaptability"
@@ -60,6 +70,13 @@ cards:
   - id: half-elf-elf-blood
     name: "Elf Blood"
     tags: [ancestry-slot/half-elf-elf-blood, counts-as-ancestry/elf, counts-as-ancestry/human]
+  - id: half-elf-languages
+    name: "Languages"
+    tags: [ancestry-slot/half-elf-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-elven]
   - id: query-ancestry-half-elf
     name: "Half-Elf Ancestry"
     tags: [query]

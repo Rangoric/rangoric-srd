@@ -10,7 +10,7 @@ tags: [ancestry-trait/magical, ancestry-trait/standard]
 cards:
   - id: fetchling-shadow-magic
     name: "Shadow Magic"
-    tags: [ancestry-slot/fetchling-skilled]
+    tags: [ancestry-slot/fetchling-skilled, ancestry-slot/fetchling-skilled-stealth]
 ---
 
 # Shadow Magic
