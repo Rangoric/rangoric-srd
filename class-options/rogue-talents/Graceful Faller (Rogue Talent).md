@@ -14,6 +14,14 @@ cards:
   - id: rogue-talent-graceful-faller
     name: "Graceful Faller"
     tags: [option-type/rogue-talent, unique]
+    effects:
+      - on: Lands On Feet # lands on her feet even when she takes lethal damage from a fall
+        type: base
+        magnitude: 1
+      - on: Fall Distance # with nimble faller: as if the fall were 20 feet shorter
+        type: untyped
+        magnitude: -20
+        conditional-when-card: nimble-faller
 ---
 
 # Graceful Faller

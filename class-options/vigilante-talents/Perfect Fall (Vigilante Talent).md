@@ -18,6 +18,9 @@ cards:
       - on: Falling Halvings # otherwise only half damage
         type: untyped
         magnitude: 1
+      - on: Lands On Feet # lands on his feet
+        type: base
+        magnitude: 1
 ---
 
 # Perfect Fall

@@ -21,6 +21,17 @@ cards:
         hands-query: query-weapon-hands
     apply:
       - damage: hit
+  - id: action-stand-up
+    name: "Stand Up"
+    tags: [action]
+    recoil:
+      - remove-card: prone
+  - id: action-drop-prone
+    name: "Drop Prone"
+    tags: [action]
+    recoil:
+      - add-card: prone
+        deck: penalties
 ---
 
 ## Combat
