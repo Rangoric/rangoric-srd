@@ -38,7 +38,7 @@ cards:
     tags: [query]
     steps:
       - add-value: Sleight of Hand
-        best-of: [competence, insight, trait]
+        best-of: [competence, insight, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-dexterity-modifier
       - add-query: query-skill-sleight-of-hand-class-bonus

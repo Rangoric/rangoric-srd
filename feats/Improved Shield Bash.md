@@ -5,6 +5,15 @@ prerequisites: "Shield Proficiency."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+cards:
+  - id: improved-shield-bash
+    name: "Improved Shield Bash"
+    tags: [feat, fighter-bonus, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: shield-proficiency
+        count: 1
 ---
 
 # Improved Shield Bash

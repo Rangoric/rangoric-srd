@@ -5,6 +5,18 @@ prerequisites: "Armor training class feature, proficiency with medium or heavy a
 status: draft
 pi-review: 2026-12-07
 tags: [fighter-bonus, armor-mastery]
+cards:
+  - id: cushioning-armor
+    name: "Cushioning Armor"
+    tags: [feat, fighter-bonus, armor-mastery, unique]
+    prerequisites:
+      - query: query-armor-mastery-training
+        minimum: 1
+      - query: query-either-card-by-id
+        query-params:
+          first: armor-proficiency-medium
+          second: armor-proficiency-heavy
+        minimum: 1
 ---
 
 # Cushioning Armor

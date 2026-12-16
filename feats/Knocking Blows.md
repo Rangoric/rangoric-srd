@@ -5,6 +5,32 @@ prerequisites: "Str 13, Intense Blows, Power Attack, base attack bonus +11 or fi
 status: draft
 pi-review: 2026-12-07
 tags: [fighter-bonus, armor-mastery]
+cards:
+  - id: knocking-blows
+    name: "Knocking Blows"
+    tags: [feat, fighter-bonus, armor-mastery, unique]
+    prerequisites:
+      - query: query-strength
+        minimum: 13
+      - query: query-card-by-id
+        query-params:
+          id: intense-blows
+        count: 1
+      - query: query-card-by-id
+        query-params:
+          id: power-attack
+        count: 1
+      - query: query-armor-mastery-attack-or-fighter-level
+        query-params:
+          attack: 11
+          fighter: 8
+        minimum: 1
+      - query: query-armor-mastery-training
+        minimum: 1
+      - query: query-card-by-id
+        query-params:
+          id: armor-proficiency-heavy
+        count: 1
 ---
 
 # Knocking Blows

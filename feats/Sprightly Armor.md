@@ -5,6 +5,35 @@ prerequisites: "Dex 13, base attack bonus +11 or fighter level 8th, armor traini
 status: draft
 pi-review: 2026-12-07
 tags: [fighter-bonus, armor-mastery]
+cards:
+  - id: sprightly-armor
+    name: "Sprightly Armor"
+    tags: [feat, fighter-bonus, armor-mastery, unique]
+    prerequisites:
+      - query: query-dexterity
+        minimum: 13
+      - query: query-armor-mastery-attack-or-fighter-level
+        query-params:
+          attack: 11
+          fighter: 8
+        minimum: 1
+      - query: query-armor-mastery-training
+        minimum: 1
+      - query: query-card-by-id
+        query-params:
+          id: armor-proficiency-light
+        count: 1
+  - id: query-sprightly-armor-initiative # the armor's enhancement bonus, in light armor armor mastery can use
+    name: "Sprightly Armor"
+    tags: [query]
+    steps:
+      - add-value: Armor
+        best-of: [enhancement]
+      - multiply-query: query-light-or-no-armor
+      - multiply-query: query-armor-mastery-armor
+      - multiply-query: query-card-by-id
+        query-params:
+          id: sprightly-armor
 ---
 
 # Sprightly Armor

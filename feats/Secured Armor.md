@@ -5,6 +5,23 @@ prerequisites: "Base attack bonus +11 or fighter level 8th, armor training class
 status: draft
 pi-review: 2026-12-07
 tags: [fighter-bonus, armor-mastery]
+cards:
+  - id: secured-armor
+    name: "Secured Armor"
+    tags: [feat, fighter-bonus, armor-mastery, unique]
+    prerequisites:
+      - query: query-armor-mastery-attack-or-fighter-level
+        query-params:
+          attack: 11
+          fighter: 8
+        minimum: 1
+      - query: query-armor-mastery-training
+        minimum: 1
+      - query: query-either-card-by-id
+        query-params:
+          first: armor-proficiency-medium
+          second: armor-proficiency-heavy
+        minimum: 1
 ---
 
 # Secured Armor

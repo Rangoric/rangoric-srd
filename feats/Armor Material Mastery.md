@@ -5,6 +5,22 @@ prerequisites: "Armor Material Expertise, base attack bonus +11 or fighter level
 status: draft
 pi-review: 2026-12-07
 tags: [fighter-bonus, armor-mastery]
+cards:
+  - id: armor-material-mastery
+    name: "Armor Material Mastery"
+    tags: [feat, fighter-bonus, armor-mastery, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: armor-material-expertise
+        count: 1
+      - query: query-armor-mastery-attack-or-fighter-level
+        query-params:
+          attack: 11
+          fighter: 8
+        minimum: 1
+      - query: query-armor-mastery-training
+        minimum: 1
 ---
 
 # Armor Material Mastery

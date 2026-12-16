@@ -13,6 +13,11 @@ cards:
         capacity:
           - tag: skill-unlocks
             value: 1
+      - id: signature-skill-focus
+        name: "Skill Focus"
+        capacity:
+          - tag: skill-focus
+            value: 1
 ---
 
 # Signature Skill

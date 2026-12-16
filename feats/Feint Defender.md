@@ -5,6 +5,20 @@ prerequisites: "Shield Focus, base attack bonus +6 or fighter level 4th, Sense M
 status: draft
 pi-review: 2026-12-07
 tags: [fighter-bonus, shield-mastery]
+cards:
+  - id: feint-defender
+    name: "Feint Defender"
+    tags: [feat, fighter-bonus, shield-mastery, unique]
+    prerequisites:
+      - query: query-shield-mastery-focus
+        minimum: 1
+      - query: query-shield-mastery-attack-or-fighter-level
+        query-params:
+          attack: 6
+          fighter: 4
+        minimum: 1
+      - query: query-skill-sense-motive-trained
+        minimum: 1
 ---
 
 # Feint Defender
