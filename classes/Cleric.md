@@ -796,8 +796,123 @@ cards:
       - id: cleric-channel-energy-kind
         name: "Energy"
         capacity:
-          - tag: channel-energy-kind
+          - tag: channel-energy-kind/cleric
             value: 1
+  - id: cleric-channel-positive-energy
+    base: channel-positive-energy
+    name: "Channel Positive Energy"
+    tags: [channel-energy-kind/cleric]
+    scalars:
+      - id: uses-spent
+        max: query-cleric-channel-uses
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [cleric-channel-positive-energy-heal, cleric-channel-positive-energy-harm]
+  - id: cleric-channel-negative-energy
+    base: channel-negative-energy
+    name: "Channel Negative Energy"
+    tags: [channel-energy-kind/cleric]
+    scalars:
+      - id: uses-spent
+        max: query-cleric-channel-uses
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [cleric-channel-negative-energy-harm, cleric-channel-negative-energy-heal]
+  - id: cleric-channel-positive-energy-heal
+    name: "Channel Positive Energy: Heal the Living"
+    tags: [action]
+    target-prerequisites:
+      - query: query-channel-living
+        minimum: 1
+    do:
+      - id: dice
+        roll: query-cleric-channel-dice
+        die-sides: 6
+    apply:
+      - heal: dice
+    recoil:
+      - spend: uses-spent
+        of: cleric-channel-positive-energy
+  - id: cleric-channel-positive-energy-harm
+    name: "Channel Positive Energy: Harm Undead"
+    tags: [action]
+    target-prerequisites:
+      - query: query-channel-undead
+        minimum: 1
+    do:
+      - id: dice
+        roll: query-cleric-channel-dice
+        die-sides: 6
+      - id: will
+        attack-defense: query-will
+        attack-query: query-cleric-channel-attack
+    apply:
+      - damage: dice
+        half-on-miss: will
+    recoil:
+      - spend: uses-spent
+        of: cleric-channel-positive-energy
+  - id: cleric-channel-negative-energy-harm
+    name: "Channel Negative Energy: Harm the Living"
+    tags: [action]
+    target-prerequisites:
+      - query: query-channel-living
+        minimum: 1
+    do:
+      - id: dice
+        roll: query-cleric-channel-dice
+        die-sides: 6
+      - id: will
+        attack-defense: query-will
+        attack-query: query-cleric-channel-attack
+    apply:
+      - damage: dice
+        half-on-miss: will
+    recoil:
+      - spend: uses-spent
+        of: cleric-channel-negative-energy
+  - id: cleric-channel-negative-energy-heal
+    name: "Channel Negative Energy: Heal Undead"
+    tags: [action]
+    target-prerequisites:
+      - query: query-channel-undead
+        minimum: 1
+    do:
+      - id: dice
+        roll: query-cleric-channel-dice
+        die-sides: 6
+    apply:
+      - heal: dice
+    recoil:
+      - spend: uses-spent
+        of: cleric-channel-negative-energy
+  - id: query-cleric-channel-uses
+    name: "Cleric Channel Energy Uses"
+    tags: [query]
+    steps:
+      - add: 3
+      - add-query: query-charisma-modifier
+      - add-value: Channel Energy Uses
+        sum-of: [untyped]
+      - at-least: 0
+  - id: query-cleric-channel-dice
+    name: "Cleric Channel Energy Dice"
+    tags: [query]
+    steps:
+      - add-query: query-cleric-level
+      - add: 1
+      - divide: 2
+  - id: query-cleric-channel-attack
+    name: "Cleric Channel Energy Attack"
+    tags: [query]
+    steps:
+      - add-query: query-cleric-level
+      - divide: 2
+      - add-query: query-charisma-modifier
+      - add-value: Channel Energy Attack
+        sum-of: [untyped]
   - id: cleric-domain-spells
     name: "Domain Spells"
     on: Cleric Domain Slots

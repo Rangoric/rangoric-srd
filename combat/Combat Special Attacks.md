@@ -6,10 +6,45 @@ pi-review: scanned 2026-10-15
 cards:
   - id: channel-positive-energy
     name: "Channel Positive Energy"
-    tags: [channel-energy-kind]
+    tags: [channel-energy-kind, channel-energy-kind/positive, abstract]
+    scalars:
+      - id: uses-spent
   - id: channel-negative-energy
     name: "Channel Negative Energy"
-    tags: [channel-energy-kind]
+    tags: [channel-energy-kind, channel-energy-kind/negative, abstract]
+    scalars:
+      - id: uses-spent
+  - id: query-channel-energy
+    name: "Channel Energy"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: channel-energy-kind
+  - id: query-channel-positive-energy
+    name: "Channel Positive Energy"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: channel-energy-kind/positive
+  - id: query-channel-negative-energy
+    name: "Channel Negative Energy"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: channel-energy-kind/negative
+  - id: query-channel-undead
+    name: "Undead to Channeled Energy"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: creature-type/undead
+      - count-cards-by-template: negative-energy-affinity
+  - id: query-channel-living
+    name: "Living to Channeled Energy"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: creature-type/undead
+      - count-cards-by-template: negative-energy-affinity
+      - count-cards-by-tags: creature-type/construct
+      - multiply: -1
+      - add: 1
+      - at-least: 0
 ---
 
 ## Combat

@@ -4,6 +4,13 @@ section: "Feats"
 prerequisites: "Channel negative energy class feature."
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: command-undead-feat
+    name: "Command Undead"
+    tags: [feat, unique]
+    prerequisites:
+      - query: query-channel-negative-energy
+        minimum: 1
 ---
 
 # Command Undead (Feat)
