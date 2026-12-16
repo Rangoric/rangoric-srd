@@ -10,4 +10,4 @@ home: ["[[rangoric-srd/skills/Skills Overview|Skills Overview]]"]
 
 # skill-rank
 
-A skill rank card: one rank in a skill, in the skill ranks deck.
+A skill rank card: one rank in a skill, in a deck that counts ranks: a class's skill points card, the human's Skilled, or, for a Flavor skill, a Character Level's Flavor Skill Point.

@@ -29,20 +29,10 @@ cards:
       - id: defenses
         name: "Defenses"
         cards: [base-armor-class]
-      - id: feats
-        name: "Feats"
-        capacity:
-          - tag: feat
-            value: unlimited
       - id: gear
         name: "Gear"
         capacity:
           - tag: container
-            value: unlimited
-      - id: skills
-        name: "Skill Ranks"
-        capacity:
-          - tag: skill-rank
             value: unlimited
       - id: actions
         name: "Actions"
