@@ -37,6 +37,7 @@ cards:
         query-params:
           class: class-level/cavalier
         maximum: 0
+        as-of: levels
     decks:
       - id: cavalier-features
         cards: [fortitude-good-bonus, cavalier-challenge-1, cavalier-mount, cavalier-tactician]
@@ -56,10 +57,12 @@ cards:
         query-params:
           class: class-level/cavalier
         minimum: 1
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/cavalier
         maximum: 1
+        as-of: levels
     decks:
       - order-ability-2
   - id: cavalier-level-3
@@ -70,10 +73,12 @@ cards:
         query-params:
           class: class-level/cavalier
         minimum: 2
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/cavalier
         maximum: 2
+        as-of: levels
     decks:
       - id: cavalier-features
         cards: [cavalier-cavaliers-charge]
@@ -85,10 +90,12 @@ cards:
         query-params:
           class: class-level/cavalier
         minimum: 3
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/cavalier
         maximum: 3
+        as-of: levels
     decks:
       - id: cavalier-features
         cards: [cavalier-challenge-2, cavalier-expert-trainer]
@@ -100,10 +107,12 @@ cards:
         query-params:
           class: class-level/cavalier
         minimum: 4
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/cavalier
         maximum: 4
+        as-of: levels
     decks:
       - id: cavalier-features
         cards: [cavalier-banner]
@@ -115,10 +124,12 @@ cards:
         query-params:
           class: class-level/cavalier
         minimum: 5
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/cavalier
         maximum: 5
+        as-of: levels
     decks:
       - cavalier-bonus-feat
   - id: cavalier-level-7
@@ -129,10 +140,12 @@ cards:
         query-params:
           class: class-level/cavalier
         minimum: 6
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/cavalier
         maximum: 6
+        as-of: levels
     decks:
       - id: cavalier-features
         cards: [cavalier-challenge-3]
@@ -144,10 +157,12 @@ cards:
         query-params:
           class: class-level/cavalier
         minimum: 7
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/cavalier
         maximum: 7
+        as-of: levels
     decks:
       - order-ability-8
   - id: cavalier-level-9
@@ -158,10 +173,12 @@ cards:
         query-params:
           class: class-level/cavalier
         minimum: 8
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/cavalier
         maximum: 8
+        as-of: levels
     decks:
       - cavalier-tactician-feat
       - id: cavalier-features
@@ -174,10 +191,12 @@ cards:
         query-params:
           class: class-level/cavalier
         minimum: 9
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/cavalier
         maximum: 9
+        as-of: levels
     decks:
       - id: cavalier-features
         cards: [cavalier-challenge-4]
@@ -189,10 +208,12 @@ cards:
         query-params:
           class: class-level/cavalier
         minimum: 10
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/cavalier
         maximum: 10
+        as-of: levels
     decks:
       - id: cavalier-features
         cards: [cavalier-mighty-charge]
@@ -204,10 +225,12 @@ cards:
         query-params:
           class: class-level/cavalier
         minimum: 11
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/cavalier
         maximum: 11
+        as-of: levels
     decks:
       - cavalier-bonus-feat
       - id: cavalier-features
@@ -220,10 +243,12 @@ cards:
         query-params:
           class: class-level/cavalier
         minimum: 12
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/cavalier
         maximum: 12
+        as-of: levels
     decks:
       - id: cavalier-features
         cards: [cavalier-challenge-5]
@@ -235,10 +260,12 @@ cards:
         query-params:
           class: class-level/cavalier
         minimum: 13
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/cavalier
         maximum: 13
+        as-of: levels
     decks:
       - id: cavalier-features
         cards: [cavalier-greater-banner]
@@ -250,10 +277,12 @@ cards:
         query-params:
           class: class-level/cavalier
         minimum: 14
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/cavalier
         maximum: 14
+        as-of: levels
     decks:
       - order-ability-15
   - id: cavalier-level-16
@@ -264,10 +293,12 @@ cards:
         query-params:
           class: class-level/cavalier
         minimum: 15
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/cavalier
         maximum: 15
+        as-of: levels
     decks:
       - id: cavalier-features
         cards: [cavalier-challenge-6]
@@ -279,10 +310,12 @@ cards:
         query-params:
           class: class-level/cavalier
         minimum: 16
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/cavalier
         maximum: 16
+        as-of: levels
     decks:
       - cavalier-tactician-feat
       - id: cavalier-features
@@ -295,10 +328,12 @@ cards:
         query-params:
           class: class-level/cavalier
         minimum: 17
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/cavalier
         maximum: 17
+        as-of: levels
     decks:
       - cavalier-bonus-feat
   - id: cavalier-level-19
@@ -309,10 +344,12 @@ cards:
         query-params:
           class: class-level/cavalier
         minimum: 18
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/cavalier
         maximum: 18
+        as-of: levels
     decks:
       - id: cavalier-features
         cards: [cavalier-challenge-7]
@@ -324,10 +361,12 @@ cards:
         query-params:
           class: class-level/cavalier
         minimum: 19
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/cavalier
         maximum: 19
+        as-of: levels
     decks:
       - id: cavalier-features
         cards: [cavalier-supreme-charge]

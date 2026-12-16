@@ -48,6 +48,7 @@ cards:
         query-params:
           class: class-level/slayer
         maximum: 0
+        as-of: levels
     decks:
       - id: slayer-features
         cards: [fortitude-good-bonus, reflex-good-bonus, slayer-studied-target-1, slayer-track]
@@ -65,10 +66,12 @@ cards:
         query-params:
           class: class-level/slayer
         minimum: 1
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/slayer
         maximum: 1
+        as-of: levels
     decks:
       - slayer-talent-2
   - id: slayer-level-3
@@ -79,10 +82,12 @@ cards:
         query-params:
           class: class-level/slayer
         minimum: 2
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/slayer
         maximum: 2
+        as-of: levels
     decks:
       - id: slayer-features
         cards: [slayer-sneak-attack-die]
@@ -94,10 +99,12 @@ cards:
         query-params:
           class: class-level/slayer
         minimum: 3
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/slayer
         maximum: 3
+        as-of: levels
     decks:
       - slayer-talent
   - id: slayer-level-5
@@ -108,10 +115,12 @@ cards:
         query-params:
           class: class-level/slayer
         minimum: 4
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/slayer
         maximum: 4
+        as-of: levels
     decks:
       - id: slayer-features
         cards: [slayer-studied-target-2]
@@ -123,10 +132,12 @@ cards:
         query-params:
           class: class-level/slayer
         minimum: 5
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/slayer
         maximum: 5
+        as-of: levels
     decks:
       - slayer-talent
       - id: slayer-features
@@ -139,10 +150,12 @@ cards:
         query-params:
           class: class-level/slayer
         minimum: 6
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/slayer
         maximum: 6
+        as-of: levels
     decks:
       - id: slayer-features
         cards: [slayer-stalker]
@@ -154,10 +167,12 @@ cards:
         query-params:
           class: class-level/slayer
         minimum: 7
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/slayer
         maximum: 7
+        as-of: levels
     decks:
       - slayer-talent
   - id: slayer-level-9
@@ -168,10 +183,12 @@ cards:
         query-params:
           class: class-level/slayer
         minimum: 8
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/slayer
         maximum: 8
+        as-of: levels
     decks:
       - id: slayer-features
         cards: [slayer-sneak-attack-die]
@@ -183,10 +200,12 @@ cards:
         query-params:
           class: class-level/slayer
         minimum: 9
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/slayer
         maximum: 9
+        as-of: levels
     decks:
       - slayer-advanced-talent
       - id: slayer-features
@@ -199,10 +218,12 @@ cards:
         query-params:
           class: class-level/slayer
         minimum: 10
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/slayer
         maximum: 10
+        as-of: levels
     decks:
       - id: slayer-features
         cards: [slayer-swift-tracker]
@@ -214,10 +235,12 @@ cards:
         query-params:
           class: class-level/slayer
         minimum: 11
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/slayer
         maximum: 11
+        as-of: levels
     decks:
       - slayer-advanced-talent
       - id: slayer-features
@@ -230,10 +253,12 @@ cards:
         query-params:
           class: class-level/slayer
         minimum: 12
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/slayer
         maximum: 12
+        as-of: levels
     decks:
       - id: slayer-features
         cards: [slayer-advance-1]
@@ -245,10 +270,12 @@ cards:
         query-params:
           class: class-level/slayer
         minimum: 13
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/slayer
         maximum: 13
+        as-of: levels
     decks:
       - slayer-advanced-talent
       - id: slayer-features
@@ -261,10 +288,12 @@ cards:
         query-params:
           class: class-level/slayer
         minimum: 14
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/slayer
         maximum: 14
+        as-of: levels
     decks:
       - id: slayer-features
         cards: [slayer-sneak-attack-die, slayer-studied-target-4]
@@ -276,10 +305,12 @@ cards:
         query-params:
           class: class-level/slayer
         minimum: 15
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/slayer
         maximum: 15
+        as-of: levels
     decks:
       - slayer-advanced-talent
   - id: slayer-level-17
@@ -290,10 +321,12 @@ cards:
         query-params:
           class: class-level/slayer
         minimum: 16
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/slayer
         maximum: 16
+        as-of: levels
     decks:
       - id: slayer-features
         cards: [slayer-advance-2]
@@ -305,10 +338,12 @@ cards:
         query-params:
           class: class-level/slayer
         minimum: 17
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/slayer
         maximum: 17
+        as-of: levels
     decks:
       - slayer-advanced-talent
       - id: slayer-features
@@ -321,10 +356,12 @@ cards:
         query-params:
           class: class-level/slayer
         minimum: 18
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/slayer
         maximum: 18
+        as-of: levels
     decks:
       - id: slayer-features
         cards: [slayer-improved-quarry]
@@ -336,10 +373,12 @@ cards:
         query-params:
           class: class-level/slayer
         minimum: 19
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/slayer
         maximum: 19
+        as-of: levels
     decks:
       - slayer-advanced-talent
       - id: slayer-features

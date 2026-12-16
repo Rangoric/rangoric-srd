@@ -32,6 +32,7 @@ cards:
         query-params:
           class: class-level/gunslinger
         maximum: 0
+        as-of: levels
     decks:
       - id: gunslinger-features
         cards: [fortitude-good-bonus, reflex-good-bonus, gunslinger-deed-deadeye, gunslinger-deed-gunslingers-dodge, gunslinger-deed-quick-clear, gunslinger-grit, gunslinger-gunsmith, gunslinger-gunsmith-gunsmithing]
@@ -49,10 +50,12 @@ cards:
         query-params:
           class: class-level/gunslinger
         minimum: 1
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/gunslinger
         maximum: 1
+        as-of: levels
     decks:
       - id: gunslinger-features
         cards: [gunslinger-nimble-1]
@@ -64,10 +67,12 @@ cards:
         query-params:
           class: class-level/gunslinger
         minimum: 2
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/gunslinger
         maximum: 2
+        as-of: levels
     decks:
       - id: gunslinger-features
         cards: [gunslinger-deed-gunslinger-initiative, gunslinger-deed-pistol-whip, gunslinger-deed-utility-shot]
@@ -79,10 +84,12 @@ cards:
         query-params:
           class: class-level/gunslinger
         minimum: 3
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/gunslinger
         maximum: 3
+        as-of: levels
     decks:
       - gunslinger-bonus-feat
   - id: gunslinger-level-5
@@ -93,10 +100,12 @@ cards:
         query-params:
           class: class-level/gunslinger
         minimum: 4
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/gunslinger
         maximum: 4
+        as-of: levels
     decks:
       - id: gunslinger-features
         cards: [gunslinger-gun-training]
@@ -108,10 +117,12 @@ cards:
         query-params:
           class: class-level/gunslinger
         minimum: 5
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/gunslinger
         maximum: 5
+        as-of: levels
     decks:
       - id: gunslinger-features
         cards: [gunslinger-nimble-2]
@@ -123,10 +134,12 @@ cards:
         query-params:
           class: class-level/gunslinger
         minimum: 6
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/gunslinger
         maximum: 6
+        as-of: levels
     decks:
       - id: gunslinger-features
         cards: [gunslinger-deed-dead-shot, gunslinger-deed-startling-shot, gunslinger-deed-targeting]
@@ -138,10 +151,12 @@ cards:
         query-params:
           class: class-level/gunslinger
         minimum: 7
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/gunslinger
         maximum: 7
+        as-of: levels
     decks:
       - gunslinger-bonus-feat
   - id: gunslinger-level-9
@@ -152,10 +167,12 @@ cards:
         query-params:
           class: class-level/gunslinger
         minimum: 8
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/gunslinger
         maximum: 8
+        as-of: levels
     decks:
       - id: gunslinger-features
         cards: [gunslinger-gun-training]
@@ -167,10 +184,12 @@ cards:
         query-params:
           class: class-level/gunslinger
         minimum: 9
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/gunslinger
         maximum: 9
+        as-of: levels
     decks:
       - id: gunslinger-features
         cards: [gunslinger-nimble-3]
@@ -182,10 +201,12 @@ cards:
         query-params:
           class: class-level/gunslinger
         minimum: 10
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/gunslinger
         maximum: 10
+        as-of: levels
     decks:
       - id: gunslinger-features
         cards: [gunslinger-deed-bleeding-wound, gunslinger-deed-expert-loading, gunslinger-deed-lightning-reload]
@@ -197,10 +218,12 @@ cards:
         query-params:
           class: class-level/gunslinger
         minimum: 11
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/gunslinger
         maximum: 11
+        as-of: levels
     decks:
       - gunslinger-bonus-feat
   - id: gunslinger-level-13
@@ -211,10 +234,12 @@ cards:
         query-params:
           class: class-level/gunslinger
         minimum: 12
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/gunslinger
         maximum: 12
+        as-of: levels
     decks:
       - id: gunslinger-features
         cards: [gunslinger-gun-training]
@@ -226,10 +251,12 @@ cards:
         query-params:
           class: class-level/gunslinger
         minimum: 13
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/gunslinger
         maximum: 13
+        as-of: levels
     decks:
       - id: gunslinger-features
         cards: [gunslinger-nimble-4]
@@ -241,10 +268,12 @@ cards:
         query-params:
           class: class-level/gunslinger
         minimum: 14
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/gunslinger
         maximum: 14
+        as-of: levels
     decks:
       - id: gunslinger-features
         cards: [gunslinger-deed-evasive, gunslinger-deed-menacing-shot, gunslinger-deed-slingers-luck]
@@ -256,10 +285,12 @@ cards:
         query-params:
           class: class-level/gunslinger
         minimum: 15
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/gunslinger
         maximum: 15
+        as-of: levels
     decks:
       - gunslinger-bonus-feat
   - id: gunslinger-level-17
@@ -270,10 +301,12 @@ cards:
         query-params:
           class: class-level/gunslinger
         minimum: 16
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/gunslinger
         maximum: 16
+        as-of: levels
     decks:
       - id: gunslinger-features
         cards: [gunslinger-gun-training]
@@ -285,10 +318,12 @@ cards:
         query-params:
           class: class-level/gunslinger
         minimum: 17
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/gunslinger
         maximum: 17
+        as-of: levels
     decks:
       - id: gunslinger-features
         cards: [gunslinger-nimble-5]
@@ -300,10 +335,12 @@ cards:
         query-params:
           class: class-level/gunslinger
         minimum: 18
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/gunslinger
         maximum: 18
+        as-of: levels
     decks:
       - id: gunslinger-features
         cards: [gunslinger-deed-cheat-death, gunslinger-deed-deaths-shot, gunslinger-deed-stunning-shot]
@@ -315,10 +352,12 @@ cards:
         query-params:
           class: class-level/gunslinger
         minimum: 19
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/gunslinger
         maximum: 19
+        as-of: levels
     decks:
       - gunslinger-bonus-feat
       - id: gunslinger-features

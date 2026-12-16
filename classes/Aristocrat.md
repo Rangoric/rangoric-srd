@@ -26,6 +26,7 @@ cards:
         query-params:
           class: class-level/aristocrat
         maximum: 0
+        as-of: levels
     decks:
       - id: aristocrat-features
         cards: [will-good-bonus]
@@ -43,10 +44,12 @@ cards:
         query-params:
           class: class-level/aristocrat
         minimum: 1
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/aristocrat
         maximum: 1
+        as-of: levels
   - id: aristocrat-level-3
     base: aristocrat-level-0
     name: "Aristocrat 3"
@@ -55,10 +58,12 @@ cards:
         query-params:
           class: class-level/aristocrat
         minimum: 2
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/aristocrat
         maximum: 2
+        as-of: levels
   - id: aristocrat-level-4
     base: aristocrat-level-0
     name: "Aristocrat 4"
@@ -67,10 +72,12 @@ cards:
         query-params:
           class: class-level/aristocrat
         minimum: 3
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/aristocrat
         maximum: 3
+        as-of: levels
   - id: aristocrat-level-5
     base: aristocrat-level-0
     name: "Aristocrat 5"
@@ -79,10 +86,12 @@ cards:
         query-params:
           class: class-level/aristocrat
         minimum: 4
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/aristocrat
         maximum: 4
+        as-of: levels
   - id: aristocrat-level-6
     base: aristocrat-level-0
     name: "Aristocrat 6"
@@ -91,10 +100,12 @@ cards:
         query-params:
           class: class-level/aristocrat
         minimum: 5
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/aristocrat
         maximum: 5
+        as-of: levels
   - id: aristocrat-level-7
     base: aristocrat-level-0
     name: "Aristocrat 7"
@@ -103,10 +114,12 @@ cards:
         query-params:
           class: class-level/aristocrat
         minimum: 6
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/aristocrat
         maximum: 6
+        as-of: levels
   - id: aristocrat-level-8
     base: aristocrat-level-0
     name: "Aristocrat 8"
@@ -115,10 +128,12 @@ cards:
         query-params:
           class: class-level/aristocrat
         minimum: 7
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/aristocrat
         maximum: 7
+        as-of: levels
   - id: aristocrat-level-9
     base: aristocrat-level-0
     name: "Aristocrat 9"
@@ -127,10 +142,12 @@ cards:
         query-params:
           class: class-level/aristocrat
         minimum: 8
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/aristocrat
         maximum: 8
+        as-of: levels
   - id: aristocrat-level-10
     base: aristocrat-level-0
     name: "Aristocrat 10"
@@ -139,10 +156,12 @@ cards:
         query-params:
           class: class-level/aristocrat
         minimum: 9
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/aristocrat
         maximum: 9
+        as-of: levels
   - id: aristocrat-level-11
     base: aristocrat-level-0
     name: "Aristocrat 11"
@@ -151,10 +170,12 @@ cards:
         query-params:
           class: class-level/aristocrat
         minimum: 10
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/aristocrat
         maximum: 10
+        as-of: levels
   - id: aristocrat-level-12
     base: aristocrat-level-0
     name: "Aristocrat 12"
@@ -163,10 +184,12 @@ cards:
         query-params:
           class: class-level/aristocrat
         minimum: 11
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/aristocrat
         maximum: 11
+        as-of: levels
   - id: aristocrat-level-13
     base: aristocrat-level-0
     name: "Aristocrat 13"
@@ -175,10 +198,12 @@ cards:
         query-params:
           class: class-level/aristocrat
         minimum: 12
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/aristocrat
         maximum: 12
+        as-of: levels
   - id: aristocrat-level-14
     base: aristocrat-level-0
     name: "Aristocrat 14"
@@ -187,10 +212,12 @@ cards:
         query-params:
           class: class-level/aristocrat
         minimum: 13
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/aristocrat
         maximum: 13
+        as-of: levels
   - id: aristocrat-level-15
     base: aristocrat-level-0
     name: "Aristocrat 15"
@@ -199,10 +226,12 @@ cards:
         query-params:
           class: class-level/aristocrat
         minimum: 14
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/aristocrat
         maximum: 14
+        as-of: levels
   - id: aristocrat-level-16
     base: aristocrat-level-0
     name: "Aristocrat 16"
@@ -211,10 +240,12 @@ cards:
         query-params:
           class: class-level/aristocrat
         minimum: 15
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/aristocrat
         maximum: 15
+        as-of: levels
   - id: aristocrat-level-17
     base: aristocrat-level-0
     name: "Aristocrat 17"
@@ -223,10 +254,12 @@ cards:
         query-params:
           class: class-level/aristocrat
         minimum: 16
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/aristocrat
         maximum: 16
+        as-of: levels
   - id: aristocrat-level-18
     base: aristocrat-level-0
     name: "Aristocrat 18"
@@ -235,10 +268,12 @@ cards:
         query-params:
           class: class-level/aristocrat
         minimum: 17
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/aristocrat
         maximum: 17
+        as-of: levels
   - id: aristocrat-level-19
     base: aristocrat-level-0
     name: "Aristocrat 19"
@@ -247,10 +282,12 @@ cards:
         query-params:
           class: class-level/aristocrat
         minimum: 18
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/aristocrat
         maximum: 18
+        as-of: levels
   - id: aristocrat-level-20
     base: aristocrat-level-0
     name: "Aristocrat 20"
@@ -259,10 +296,12 @@ cards:
         query-params:
           class: class-level/aristocrat
         minimum: 19
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/aristocrat
         maximum: 19
+        as-of: levels
 ---
 
 # Aristocrat

@@ -32,6 +32,7 @@ cards:
         query-params:
           class: class-level/fighter
         maximum: 0
+        as-of: levels
     decks:
       - fighter-bonus-feat
       - id: fighter-features
@@ -50,10 +51,12 @@ cards:
         query-params:
           class: class-level/fighter
         minimum: 1
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/fighter
         maximum: 1
+        as-of: levels
     decks:
       - fighter-bonus-feat
       - id: fighter-features
@@ -66,10 +69,12 @@ cards:
         query-params:
           class: class-level/fighter
         minimum: 2
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/fighter
         maximum: 2
+        as-of: levels
     decks:
       - id: fighter-features
         cards: [fighter-armor-training-1]
@@ -81,10 +86,12 @@ cards:
         query-params:
           class: class-level/fighter
         minimum: 3
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/fighter
         maximum: 3
+        as-of: levels
     decks:
       - fighter-bonus-feat
   - id: fighter-level-5
@@ -95,10 +102,12 @@ cards:
         query-params:
           class: class-level/fighter
         minimum: 4
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/fighter
         maximum: 4
+        as-of: levels
     decks:
       - id: fighter-features
         cards: [fighter-weapon-training-1]
@@ -110,10 +119,12 @@ cards:
         query-params:
           class: class-level/fighter
         minimum: 5
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/fighter
         maximum: 5
+        as-of: levels
     decks:
       - fighter-bonus-feat
       - id: fighter-features
@@ -126,10 +137,12 @@ cards:
         query-params:
           class: class-level/fighter
         minimum: 6
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/fighter
         maximum: 6
+        as-of: levels
     decks:
       - id: fighter-features
         cards: [fighter-armor-training-2]
@@ -141,10 +154,12 @@ cards:
         query-params:
           class: class-level/fighter
         minimum: 7
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/fighter
         maximum: 7
+        as-of: levels
     decks:
       - fighter-bonus-feat
   - id: fighter-level-9
@@ -155,10 +170,12 @@ cards:
         query-params:
           class: class-level/fighter
         minimum: 8
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/fighter
         maximum: 8
+        as-of: levels
     decks:
       - id: fighter-features
         cards: [fighter-weapon-training-2]
@@ -170,10 +187,12 @@ cards:
         query-params:
           class: class-level/fighter
         minimum: 9
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/fighter
         maximum: 9
+        as-of: levels
     decks:
       - fighter-bonus-feat
       - id: fighter-features
@@ -186,10 +205,12 @@ cards:
         query-params:
           class: class-level/fighter
         minimum: 10
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/fighter
         maximum: 10
+        as-of: levels
     decks:
       - id: fighter-features
         cards: [fighter-armor-training-3]
@@ -201,10 +222,12 @@ cards:
         query-params:
           class: class-level/fighter
         minimum: 11
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/fighter
         maximum: 11
+        as-of: levels
     decks:
       - fighter-bonus-feat
   - id: fighter-level-13
@@ -215,10 +238,12 @@ cards:
         query-params:
           class: class-level/fighter
         minimum: 12
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/fighter
         maximum: 12
+        as-of: levels
     decks:
       - id: fighter-features
         cards: [fighter-weapon-training-3]
@@ -230,10 +255,12 @@ cards:
         query-params:
           class: class-level/fighter
         minimum: 13
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/fighter
         maximum: 13
+        as-of: levels
     decks:
       - fighter-bonus-feat
       - id: fighter-features
@@ -246,10 +273,12 @@ cards:
         query-params:
           class: class-level/fighter
         minimum: 14
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/fighter
         maximum: 14
+        as-of: levels
     decks:
       - id: fighter-features
         cards: [fighter-armor-training-4]
@@ -261,10 +290,12 @@ cards:
         query-params:
           class: class-level/fighter
         minimum: 15
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/fighter
         maximum: 15
+        as-of: levels
     decks:
       - fighter-bonus-feat
   - id: fighter-level-17
@@ -275,10 +306,12 @@ cards:
         query-params:
           class: class-level/fighter
         minimum: 16
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/fighter
         maximum: 16
+        as-of: levels
     decks:
       - id: fighter-features
         cards: [fighter-weapon-training-4]
@@ -290,10 +323,12 @@ cards:
         query-params:
           class: class-level/fighter
         minimum: 17
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/fighter
         maximum: 17
+        as-of: levels
     decks:
       - fighter-bonus-feat
       - id: fighter-features
@@ -306,10 +341,12 @@ cards:
         query-params:
           class: class-level/fighter
         minimum: 18
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/fighter
         maximum: 18
+        as-of: levels
     decks:
       - id: fighter-features
         cards: [fighter-armor-mastery]
@@ -321,10 +358,12 @@ cards:
         query-params:
           class: class-level/fighter
         minimum: 19
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/fighter
         maximum: 19
+        as-of: levels
     decks:
       - fighter-bonus-feat
       - id: fighter-features

@@ -26,6 +26,7 @@ cards:
         query-params:
           class: class-level/expert
         maximum: 0
+        as-of: levels
     decks:
       - id: expert-features
         cards: [will-good-bonus]
@@ -45,10 +46,12 @@ cards:
         query-params:
           class: class-level/expert
         minimum: 1
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/expert
         maximum: 1
+        as-of: levels
   - id: expert-level-3
     base: expert-level-0
     name: "Expert 3"
@@ -57,10 +60,12 @@ cards:
         query-params:
           class: class-level/expert
         minimum: 2
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/expert
         maximum: 2
+        as-of: levels
   - id: expert-level-4
     base: expert-level-0
     name: "Expert 4"
@@ -69,10 +74,12 @@ cards:
         query-params:
           class: class-level/expert
         minimum: 3
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/expert
         maximum: 3
+        as-of: levels
   - id: expert-level-5
     base: expert-level-0
     name: "Expert 5"
@@ -81,10 +88,12 @@ cards:
         query-params:
           class: class-level/expert
         minimum: 4
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/expert
         maximum: 4
+        as-of: levels
   - id: expert-level-6
     base: expert-level-0
     name: "Expert 6"
@@ -93,10 +102,12 @@ cards:
         query-params:
           class: class-level/expert
         minimum: 5
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/expert
         maximum: 5
+        as-of: levels
   - id: expert-level-7
     base: expert-level-0
     name: "Expert 7"
@@ -105,10 +116,12 @@ cards:
         query-params:
           class: class-level/expert
         minimum: 6
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/expert
         maximum: 6
+        as-of: levels
   - id: expert-level-8
     base: expert-level-0
     name: "Expert 8"
@@ -117,10 +130,12 @@ cards:
         query-params:
           class: class-level/expert
         minimum: 7
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/expert
         maximum: 7
+        as-of: levels
   - id: expert-level-9
     base: expert-level-0
     name: "Expert 9"
@@ -129,10 +144,12 @@ cards:
         query-params:
           class: class-level/expert
         minimum: 8
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/expert
         maximum: 8
+        as-of: levels
   - id: expert-level-10
     base: expert-level-0
     name: "Expert 10"
@@ -141,10 +158,12 @@ cards:
         query-params:
           class: class-level/expert
         minimum: 9
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/expert
         maximum: 9
+        as-of: levels
   - id: expert-level-11
     base: expert-level-0
     name: "Expert 11"
@@ -153,10 +172,12 @@ cards:
         query-params:
           class: class-level/expert
         minimum: 10
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/expert
         maximum: 10
+        as-of: levels
   - id: expert-level-12
     base: expert-level-0
     name: "Expert 12"
@@ -165,10 +186,12 @@ cards:
         query-params:
           class: class-level/expert
         minimum: 11
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/expert
         maximum: 11
+        as-of: levels
   - id: expert-level-13
     base: expert-level-0
     name: "Expert 13"
@@ -177,10 +200,12 @@ cards:
         query-params:
           class: class-level/expert
         minimum: 12
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/expert
         maximum: 12
+        as-of: levels
   - id: expert-level-14
     base: expert-level-0
     name: "Expert 14"
@@ -189,10 +214,12 @@ cards:
         query-params:
           class: class-level/expert
         minimum: 13
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/expert
         maximum: 13
+        as-of: levels
   - id: expert-level-15
     base: expert-level-0
     name: "Expert 15"
@@ -201,10 +228,12 @@ cards:
         query-params:
           class: class-level/expert
         minimum: 14
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/expert
         maximum: 14
+        as-of: levels
   - id: expert-level-16
     base: expert-level-0
     name: "Expert 16"
@@ -213,10 +242,12 @@ cards:
         query-params:
           class: class-level/expert
         minimum: 15
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/expert
         maximum: 15
+        as-of: levels
   - id: expert-level-17
     base: expert-level-0
     name: "Expert 17"
@@ -225,10 +256,12 @@ cards:
         query-params:
           class: class-level/expert
         minimum: 16
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/expert
         maximum: 16
+        as-of: levels
   - id: expert-level-18
     base: expert-level-0
     name: "Expert 18"
@@ -237,10 +270,12 @@ cards:
         query-params:
           class: class-level/expert
         minimum: 17
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/expert
         maximum: 17
+        as-of: levels
   - id: expert-level-19
     base: expert-level-0
     name: "Expert 19"
@@ -249,10 +284,12 @@ cards:
         query-params:
           class: class-level/expert
         minimum: 18
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/expert
         maximum: 18
+        as-of: levels
   - id: expert-level-20
     base: expert-level-0
     name: "Expert 20"
@@ -261,10 +298,12 @@ cards:
         query-params:
           class: class-level/expert
         minimum: 19
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/expert
         maximum: 19
+        as-of: levels
 ---
 
 # Expert
