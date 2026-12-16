@@ -7,6 +7,10 @@ ancestry-points: 1
 status: draft
 pi-review: 2026-11-10
 tags: [ancestry-trait/feat-skill, ancestry-trait/standard]
+cards:
+  - id: fetchling-emissary
+    name: "Emissary"
+    tags: [ancestry-slot/fetchling-shadow-blending]
 ---
 
 # Emissary

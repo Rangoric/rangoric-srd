@@ -10,6 +10,7 @@ tags: [ancestry-trait/offense, ancestry-trait/standard]
 cards:
   - id: poison-use
     name: "Poison Use"
+    tags: [ancestry-slot/poison-use]
 ---
 
 # Poison Use

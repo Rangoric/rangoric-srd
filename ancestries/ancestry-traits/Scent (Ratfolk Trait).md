@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Ratfolk|Ratfolk]]"
 replaces: "tinker"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: ratfolk-scent
+    name: "Scent"
+    tags: [ancestry-slot/ratfolk-tinker]
 ---
 
 # Scent

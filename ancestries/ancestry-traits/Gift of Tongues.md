@@ -7,6 +7,22 @@ ancestry-points: 2
 status: draft
 pi-review: 2026-11-08
 tags: [ancestry-trait/feat-skill, ancestry-trait/standard]
+cards:
+  - id: gnome-gift-of-tongues
+    name: "Gift of Tongues"
+    tags: [ancestry-slot/defensive-training, ancestry-slot/gnome-hatred]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: gnome
+        minimum: 1
+    effects:
+      - on: Deception
+        type: untyped
+        magnitude: 1
+      - on: Persuasion
+        type: untyped
+        magnitude: 1
 ---
 
 # Gift of Tongues

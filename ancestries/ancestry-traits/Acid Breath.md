@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Undine|Undine]]"
 replaces: "spell-like ability"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: undine-acid-breath
+    name: "Acid Breath"
+    tags: [ancestry-slot/undine-spell-like-ability]
 ---
 
 # Acid Breath

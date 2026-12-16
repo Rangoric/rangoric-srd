@@ -5,6 +5,14 @@ ancestry: "[[rangoric-srd/ancestries/Human|Human]]"
 replaces: "skilled"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: human-heart-of-the-sea
+    name: "Heart of the Sea"
+    tags: [ancestry-slot/human-skilled, ancestry-choice/human-heart, unique]
+    decks:
+      - id: human-heart-of-the-sea-class-skills
+        name: "Class Skills"
+        cards: [class-skill-athletics]
 ---
 
 # Heart of the Sea

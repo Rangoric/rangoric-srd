@@ -7,6 +7,10 @@ ancestry-points: 4
 status: draft
 pi-review: 2026-11-10
 tags: [ancestry-trait/magical, ancestry-trait/standard]
+cards:
+  - id: tiefling-soul-seer
+    name: "Soul Seer"
+    tags: [ancestry-slot/tiefling-spell-like-ability, ancestry-slot/tiefling-fiendish-sorcery]
 ---
 
 # Soul Seer

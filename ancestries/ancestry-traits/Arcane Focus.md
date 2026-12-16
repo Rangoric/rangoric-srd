@@ -7,6 +7,10 @@ ancestry-points: 1
 status: draft
 pi-review: 2026-11-08
 tags: [ancestry-trait/magical, ancestry-trait/standard]
+cards:
+  - id: elf-arcane-focus
+    name: "Arcane Focus"
+    tags: [ancestry-slot/elf-weapon-familiarity]
 ---
 
 # Arcane Focus

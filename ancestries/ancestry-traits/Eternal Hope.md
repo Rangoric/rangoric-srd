@@ -7,6 +7,15 @@ ancestry-points: 2
 status: draft
 pi-review: 2026-11-08
 tags: [ancestry-trait/defense, ancestry-trait/standard]
+cards:
+  - id: gnome-eternal-hope
+    name: "Eternal Hope"
+    tags: [ancestry-slot/defensive-training, ancestry-slot/gnome-hatred]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: gnome
+        minimum: 1
 ---
 
 # Eternal Hope

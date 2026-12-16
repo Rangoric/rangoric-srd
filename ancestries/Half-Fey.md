@@ -14,16 +14,28 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/low-light-vision
+            value: 1
+          - tag: ancestry-slot/half-fey-fey-blood
+            value: 1
+          - tag: ancestry-slot/half-fey-spell-like-ability
+            value: 1
+          - tag: ancestry-slot/half-fey-ageless
+            value: 1
         cards: [low-light-vision, half-fey-fey-blood, half-fey-spell-like-ability, half-fey-ageless]
       - id: languages
         name: "Languages"
         cards: [language-common]
   - id: half-fey-fey-blood
     name: "Fey Blood"
+    tags: [ancestry-slot/half-fey-fey-blood]
   - id: half-fey-spell-like-ability
     name: "Spell-Like Ability"
+    tags: [ancestry-slot/half-fey-spell-like-ability]
   - id: half-fey-ageless
     name: "Ageless"
+    tags: [ancestry-slot/half-fey-ageless]
 ---
 
 ## Half-Fey

@@ -42,31 +42,60 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/gnome-constitution
+            value: 1
+          - tag: ancestry-slot/gnome-charisma
+            value: 1
+          - tag: ancestry-slot/gnome-strength
+            value: 1
+          - tag: ancestry-slot/low-light-vision
+            value: 1
+          - tag: ancestry-slot/defensive-training
+            value: 1
+          - tag: ancestry-slot/gnome-illusion-resistance
+            value: 1
+          - tag: ancestry-slot/gnome-hatred
+            value: 1
+          - tag: ancestry-slot/gnome-weapon-familiarity
+            value: 1
+          - tag: ancestry-slot/gnome-keen-senses
+            value: 1
+          - tag: ancestry-slot/gnome-obsessive
+            value: 1
+          - tag: ancestry-slot/gnome-gnome-magic
+            value: 1
         cards: [gnome-constitution, gnome-charisma, gnome-strength, low-light-vision, defensive-training, gnome-illusion-resistance, gnome-hatred, gnome-weapon-familiarity, gnome-keen-senses, gnome-obsessive, gnome-gnome-magic]
       - id: languages
         name: "Languages"
         cards: [language-common, language-gnome, language-sylvan]
   - id: gnome-constitution
     name: "Gnome Constitution +2"
+    tags: [ancestry-slot/gnome-constitution]
     on: Constitution
     type: ancestry
     magnitude: 2
   - id: gnome-charisma
     name: "Gnome Charisma +2"
+    tags: [ancestry-slot/gnome-charisma]
     on: Charisma
     type: ancestry
     magnitude: 2
   - id: gnome-strength
     name: "Gnome Strength -2"
+    tags: [ancestry-slot/gnome-strength]
     on: Strength
     type: ancestry
     magnitude: -2
   - id: gnome-illusion-resistance
     name: "Illusion Resistance"
+    tags: [ancestry-slot/gnome-illusion-resistance]
   - id: gnome-hatred
     name: "Hatred"
+    tags: [ancestry-slot/gnome-hatred]
   - id: gnome-weapon-familiarity
     name: "Weapon Familiarity"
+    tags: [ancestry-slot/gnome-weapon-familiarity]
     effects:
       - on: Familiar
         type: base
@@ -74,18 +103,22 @@ cards:
         for-tags: [weapon-familiarity/gnome]
   - id: gnome-keen-senses
     name: "Keen Senses"
+    tags: [ancestry-slot/gnome-keen-senses]
     on: Perception
     type: ancestry
     magnitude: 2
   - id: gnome-obsessive
     name: "Obsessive"
+    tags: [ancestry-slot/gnome-obsessive]
   - id: gnome-gnome-magic
     name: "Gnome Magic"
+    tags: [ancestry-slot/gnome-gnome-magic]
   - id: query-ancestry-gnome
     name: "Gnome Ancestry"
     tags: [query]
     find:
       - cards-by-template: gnome
+      - cards-by-tags: counts-as-ancestry/gnome
 ---
 
 ## Gnomes

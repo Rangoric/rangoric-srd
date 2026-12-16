@@ -5,6 +5,13 @@ ancestry: "[[rangoric-srd/ancestries/Strix|Strix]]"
 replaces: "nocturnal"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: strix-frightening
+    name: "Frightening"
+    tags: [ancestry-slot/strix-nocturnal]
+    on: Intimidation
+    type: ancestry
+    magnitude: 2
 ---
 
 # Frightening

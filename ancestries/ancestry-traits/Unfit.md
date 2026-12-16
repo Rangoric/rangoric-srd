@@ -5,6 +5,17 @@ ancestry: "[[rangoric-srd/ancestries/Hobgoblin|Hobgoblin]]"
 replaces: "sneaky"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: hobgoblin-unfit
+    name: "Unfit"
+    tags: [ancestry-slot/hobgoblin-sneaky]
+    effects:
+      - on: Deception
+        type: ancestry
+        magnitude: 1
+      - on: Persuasion
+        type: ancestry
+        magnitude: 1
 ---
 
 # Unfit

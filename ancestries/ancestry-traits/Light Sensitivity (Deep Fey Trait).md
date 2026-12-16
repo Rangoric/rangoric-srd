@@ -8,6 +8,7 @@ pi-review: 2026-11-10
 cards:
   - id: deep-fey-light-sensitivity
     name: "Light Sensitivity"
+    tags: [ancestry-slot/deep-fey-light-sensitivity]
 ---
 
 # Light Sensitivity

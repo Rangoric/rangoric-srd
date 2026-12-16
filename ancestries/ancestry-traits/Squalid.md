@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Orc|Orc]], [[rangoric-srd/ancestries/Half-O
 replaces: "ferocity (half-orc: orc ferocity)"
 status: draft
 pi-review: 2026-11-14
+cards:
+  - id: orc-squalid
+    name: "Squalid"
+    tags: [ancestry-slot/half-orc-orc-ferocity, ancestry-slot/orc-ferocity]
 ---
 
 # Squalid

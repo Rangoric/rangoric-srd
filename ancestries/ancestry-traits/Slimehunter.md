@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Gillman|Gillman]]"
 replaces: "enchantment resistance"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: gillman-slimehunter
+    name: "Slimehunter"
+    tags: [ancestry-slot/gillman-enchantment-resistance]
 ---
 
 # Slimehunter

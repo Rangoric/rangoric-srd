@@ -5,6 +5,21 @@ ancestry: "[[rangoric-srd/ancestries/Kobold|Kobold]]"
 replaces: "crafty"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: kobold-jester
+    name: "Jester"
+    tags: [ancestry-slot/kobold-crafty]
+    effects:
+      - on: Persuasion
+        type: ancestry
+        magnitude: 2
+      - on: Performance
+        type: ancestry
+        magnitude: 2
+    decks:
+      - id: kobold-jester-class-skills
+        name: "Class Skills"
+        cards: [class-skill-persuasion]
 ---
 
 # Jester

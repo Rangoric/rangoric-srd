@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Elf|Elf]]"
 replaces: "elven magic and weapon familiarity"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: elf-spirit-of-the-waters
+    name: "Spirit of the Waters"
+    tags: [ancestry-slot/elf-weapon-familiarity, ancestry-slot/elf-elven-magic]
 ---
 
 # Spirit of the Waters

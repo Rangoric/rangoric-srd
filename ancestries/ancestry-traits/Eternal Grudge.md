@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Elf|Elf]]"
 replaces: "elven magic"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: elf-eternal-grudge
+    name: "Eternal Grudge"
+    tags: [ancestry-slot/elf-elven-magic]
 ---
 
 # Eternal Grudge

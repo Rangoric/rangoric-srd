@@ -37,37 +37,58 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/valco-strength
+            value: 1
+          - tag: ancestry-slot/valco-constitution
+            value: 1
+          - tag: ancestry-slot/valco-dexterity
+            value: 1
+          - tag: ancestry-slot/valco-charisma
+            value: 1
+          - tag: ancestry-slot/low-light-vision
+            value: 1
+          - tag: ancestry-slot/valco-natural-armor
+            value: 1
+          - tag: ancestry-slot/valco-hardy
+            value: 1
         cards: [valco-strength, valco-constitution, valco-dexterity, valco-charisma, low-light-vision, valco-natural-armor, valco-hardy]
       - id: languages
         name: "Languages"
         cards: [language-common, language-valco]
   - id: valco-strength
     name: "Valco Strength +2"
+    tags: [ancestry-slot/valco-strength]
     on: Strength
     type: ancestry
     magnitude: 2
   - id: valco-constitution
     name: "Valco Constitution +2"
+    tags: [ancestry-slot/valco-constitution]
     on: Constitution
     type: ancestry
     magnitude: 2
   - id: valco-dexterity
     name: "Valco Dexterity -2"
+    tags: [ancestry-slot/valco-dexterity]
     on: Dexterity
     type: ancestry
     magnitude: -2
   - id: valco-charisma
     name: "Valco Charisma -2"
+    tags: [ancestry-slot/valco-charisma]
     on: Charisma
     type: ancestry
     magnitude: -2
   - id: valco-natural-armor
     name: "Natural Armor"
+    tags: [ancestry-slot/valco-natural-armor]
     on: AC
     type: natural-armor
     magnitude: 1
   - id: valco-hardy
     name: "Hardy"
+    tags: [ancestry-slot/valco-hardy]
 ---
 
 ## Valcos

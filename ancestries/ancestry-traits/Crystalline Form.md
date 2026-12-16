@@ -7,6 +7,10 @@ ancestry-points: 2
 status: draft
 pi-review: 2026-11-10
 tags: [ancestry-trait/defense, ancestry-trait/standard]
+cards:
+  - id: oread-crystalline-form
+    name: "Crystalline Form"
+    tags: [ancestry-slot/oread-earth-affinity]
 ---
 
 # Crystalline Form

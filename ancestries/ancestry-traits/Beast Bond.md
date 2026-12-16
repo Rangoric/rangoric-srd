@@ -5,6 +5,13 @@ ancestry: "[[rangoric-srd/ancestries/Kobold|Kobold]]"
 replaces: "crafty"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: kobold-beast-bond
+    name: "Beast Bond"
+    tags: [ancestry-slot/kobold-crafty]
+    on: Animal Handling
+    type: ancestry
+    magnitude: 2
 ---
 
 # Beast Bond

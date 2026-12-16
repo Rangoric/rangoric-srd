@@ -7,6 +7,13 @@ ancestry-points: 4
 status: draft
 pi-review: 2026-11-10
 tags: [ancestry-trait/defense, ancestry-trait/standard]
+cards:
+  - id: hobgoblin-battle-hardened
+    name: "Battle-Hardened"
+    tags: [ancestry-slot/hobgoblin-sneaky]
+    on: CMD
+    type: untyped
+    magnitude: 1
 ---
 
 # Battle-Hardened

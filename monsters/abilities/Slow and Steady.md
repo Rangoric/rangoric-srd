@@ -9,6 +9,7 @@ pi-review: 2026-11-22
 cards:
   - id: slow-and-steady
     name: "Slow and Steady"
+    tags: [ancestry-slot/slow-and-steady]
     on: Normal Speed In Armor
     type: base
     magnitude: 2

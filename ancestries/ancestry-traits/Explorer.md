@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Gnome|Gnome]]"
 replaces: "hatred and obsessive"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: gnome-explorer
+    name: "Explorer"
+    tags: [ancestry-slot/gnome-hatred, ancestry-slot/gnome-obsessive]
 ---
 
 # Explorer

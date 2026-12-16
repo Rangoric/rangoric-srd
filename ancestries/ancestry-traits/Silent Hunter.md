@@ -7,6 +7,10 @@ ancestry-points: 2
 status: draft
 pi-review: 2026-11-08
 tags: [ancestry-trait/feat-skill, ancestry-trait/standard]
+cards:
+  - id: elf-silent-hunter
+    name: "Silent Hunter"
+    tags: [ancestry-slot/elf-elven-magic]
 ---
 
 # Silent Hunter

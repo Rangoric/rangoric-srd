@@ -5,6 +5,15 @@ ancestry: "[[rangoric-srd/ancestries/Elf|Elf]]"
 replaces: "elven immunities"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: elf-elemental-resistance
+    name: "Elemental Resistance"
+    tags: [ancestry-slot/elf-elven-immunities]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: elf
+        minimum: 1
 ---
 
 # Elemental Resistance

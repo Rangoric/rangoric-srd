@@ -21,31 +21,54 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/tengu-dexterity
+            value: 1
+          - tag: ancestry-slot/tengu-wisdom
+            value: 1
+          - tag: ancestry-slot/tengu-constitution
+            value: 1
+          - tag: ancestry-slot/low-light-vision
+            value: 1
+          - tag: ancestry-slot/tengu-swordtrained
+            value: 1
+          - tag: ancestry-slot/tengu-natural-weapon
+            value: 1
+          - tag: ancestry-slot/tengu-sneaky
+            value: 1
+          - tag: ancestry-slot/tengu-gifted-linguist
+            value: 1
         cards: [tengu-dexterity, tengu-wisdom, tengu-constitution, low-light-vision, tengu-swordtrained, tengu-natural-weapon, tengu-sneaky, tengu-gifted-linguist]
       - id: languages
         name: "Languages"
         cards: [language-common, language-tengu]
   - id: tengu-dexterity
     name: "Tengu Dexterity +2"
+    tags: [ancestry-slot/tengu-dexterity]
     on: Dexterity
     type: ancestry
     magnitude: 2
   - id: tengu-wisdom
     name: "Tengu Wisdom +2"
+    tags: [ancestry-slot/tengu-wisdom]
     on: Wisdom
     type: ancestry
     magnitude: 2
   - id: tengu-constitution
     name: "Tengu Constitution -2"
+    tags: [ancestry-slot/tengu-constitution]
     on: Constitution
     type: ancestry
     magnitude: -2
   - id: tengu-swordtrained
     name: "Swordtrained"
+    tags: [ancestry-slot/tengu-swordtrained]
   - id: tengu-natural-weapon
     name: "Natural Weapon"
+    tags: [ancestry-slot/tengu-natural-weapon]
   - id: tengu-sneaky
     name: "Sneaky"
+    tags: [ancestry-slot/tengu-sneaky]
     effects:
       - on: Perception
         type: ancestry
@@ -55,6 +78,7 @@ cards:
         magnitude: 2
   - id: tengu-gifted-linguist
     name: "Gifted Linguist"
+    tags: [ancestry-slot/tengu-gifted-linguist]
     on: Linguistics
     type: ancestry
     magnitude: 4

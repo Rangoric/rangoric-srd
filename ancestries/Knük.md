@@ -33,34 +33,55 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/knuk-strength
+            value: 1
+          - tag: ancestry-slot/knuk-dexterity
+            value: 1
+          - tag: ancestry-slot/knuk-wisdom
+            value: 1
+          - tag: ancestry-slot/low-light-vision
+            value: 1
+          - tag: ancestry-slot/knuk-natural-armor
+            value: 1
+          - tag: ancestry-slot/knuk-natural-weapons
+            value: 1
+          - tag: ancestry-slot/knuk-multiweapon-fighting
+            value: 1
         cards: [knuk-strength, knuk-dexterity, knuk-wisdom, low-light-vision, knuk-natural-armor, knuk-natural-weapons, knuk-multiweapon-fighting]
       - id: languages
         name: "Languages"
         cards: [language-knuk]
   - id: knuk-strength
     name: "Knük Strength +2"
+    tags: [ancestry-slot/knuk-strength]
     on: Strength
     type: ancestry
     magnitude: 2
   - id: knuk-dexterity
     name: "Knük Dexterity +4"
+    tags: [ancestry-slot/knuk-dexterity]
     on: Dexterity
     type: ancestry
     magnitude: 4
   - id: knuk-wisdom
     name: "Knük Wisdom +4"
+    tags: [ancestry-slot/knuk-wisdom]
     on: Wisdom
     type: ancestry
     magnitude: 4
   - id: knuk-natural-armor
     name: "Natural Armor"
+    tags: [ancestry-slot/knuk-natural-armor]
     on: AC
     type: natural-armor
     magnitude: 2
   - id: knuk-natural-weapons
     name: "Natural Weapons"
+    tags: [ancestry-slot/knuk-natural-weapons]
   - id: knuk-multiweapon-fighting
     name: "Multiweapon Fighting"
+    tags: [ancestry-slot/knuk-multiweapon-fighting]
 ---
 
 ## Knük

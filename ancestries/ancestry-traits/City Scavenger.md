@@ -5,6 +5,17 @@ ancestry: "[[rangoric-srd/ancestries/Goblin|Goblin]]"
 replaces: "skilled"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: goblin-city-scavenger
+    name: "City Scavenger"
+    tags: [ancestry-slot/goblin-skilled]
+    effects:
+      - on: Perception
+        type: ancestry
+        magnitude: 2
+      - on: Fieldcraft
+        type: ancestry
+        magnitude: 2
 ---
 
 # City Scavenger

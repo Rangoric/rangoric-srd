@@ -7,6 +7,10 @@ ancestry-points: 1
 status: draft
 pi-review: 2026-11-10
 tags: [ancestry-trait/defense, ancestry-trait/standard]
+cards:
+  - id: changeling-mist-child
+    name: "Mist Child"
+    tags: [ancestry-choice/changeling-hag]
 ---
 
 # Mist Child

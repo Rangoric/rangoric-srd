@@ -5,6 +5,16 @@ ancestry: "[[rangoric-srd/ancestries/Human|Human]]"
 replaces: "bonus feat"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: human-mixed-heritage
+    name: "Mixed Heritage"
+    tags: [ancestry-slot/human-bonus-feat]
+    decks:
+      - id: mixed-heritage
+        name: "Mixed Heritage"
+        capacity:
+          - tag: ancestry-choice/human-heart
+            value: 1
 ---
 
 # Mixed Heritage

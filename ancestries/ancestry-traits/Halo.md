@@ -7,6 +7,15 @@ ancestry-points: 2
 status: draft
 pi-review: 2026-11-10
 tags: [ancestry-trait/defense, ancestry-trait/standard]
+cards:
+  - id: aasimar-halo
+    name: "Halo"
+    tags: [ancestry-slot/darkvision]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: aasimar
+        minimum: 1
 ---
 
 # Halo

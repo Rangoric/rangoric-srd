@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Duergar|Duergar]]"
 replaces: "the invisibility spell-like ability"
 status: draft
 pi-review: 2026-11-21
+cards:
+  - id: duergar-twilight-touched
+    name: "Twilight-Touched"
+    tags: [ancestry-slot/duergar-invisibility]
 ---
 
 # Twilight-Touched

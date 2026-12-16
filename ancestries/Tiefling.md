@@ -54,6 +54,23 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/tiefling-dexterity
+            value: 1
+          - tag: ancestry-slot/tiefling-intelligence
+            value: 1
+          - tag: ancestry-slot/tiefling-charisma
+            value: 1
+          - tag: ancestry-slot/darkvision
+            value: 1
+          - tag: ancestry-slot/tiefling-fiendish-resistance
+            value: 1
+          - tag: ancestry-slot/tiefling-skilled
+            value: 1
+          - tag: ancestry-slot/tiefling-spell-like-ability
+            value: 1
+          - tag: ancestry-slot/tiefling-fiendish-sorcery
+            value: 1
         cards: [tiefling-dexterity, tiefling-intelligence, tiefling-charisma, darkvision, tiefling-fiendish-resistance, tiefling-skilled, tiefling-spell-like-ability, tiefling-fiendish-sorcery]
       - id: languages
         name: "Languages"
@@ -65,23 +82,28 @@ cards:
             value: 1
   - id: tiefling-dexterity
     name: "Tiefling Dexterity +2"
+    tags: [ancestry-slot/tiefling-dexterity]
     on: Dexterity
     type: ancestry
     magnitude: 2
   - id: tiefling-intelligence
     name: "Tiefling Intelligence +2"
+    tags: [ancestry-slot/tiefling-intelligence]
     on: Intelligence
     type: ancestry
     magnitude: 2
   - id: tiefling-charisma
     name: "Tiefling Charisma -2"
+    tags: [ancestry-slot/tiefling-charisma]
     on: Charisma
     type: ancestry
     magnitude: -2
   - id: tiefling-fiendish-resistance
     name: "Fiendish Resistance"
+    tags: [ancestry-slot/tiefling-fiendish-resistance]
   - id: tiefling-skilled
     name: "Skilled"
+    tags: [ancestry-slot/tiefling-skilled]
     effects:
       - on: Deception
         type: ancestry
@@ -91,8 +113,10 @@ cards:
         magnitude: 2
   - id: tiefling-spell-like-ability
     name: "Spell-Like Ability"
+    tags: [ancestry-slot/tiefling-spell-like-ability]
   - id: tiefling-fiendish-sorcery
     name: "Fiendish Sorcery"
+    tags: [ancestry-slot/tiefling-fiendish-sorcery]
 ---
 
 ## Tieflings

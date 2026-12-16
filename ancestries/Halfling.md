@@ -38,29 +38,55 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
-        cards: [halfling-dexterity, halfling-wisdom, halfling-strength, halfling-fearless, halfling-halfling-luck, halfling-thrown-weapons-and-slings, halfling-weapon-familiarity, halfling-keen-senses, halfling-sure-footed]
+        capacity:
+          - tag: ancestry-slot/halfling-dexterity
+            value: 1
+          - tag: ancestry-slot/halfling-wisdom
+            value: 1
+          - tag: ancestry-slot/halfling-strength
+            value: 1
+          - tag: ancestry-slot/halfling-fearless
+            value: 1
+          - tag: ancestry-slot/halfling-halfling-luck
+            value: 1
+          - tag: ancestry-slot/halfling-thrown-weapons-and-slings
+            value: 1
+          - tag: ancestry-slot/halfling-weapon-familiarity
+            value: 1
+          - tag: ancestry-slot/halfling-keen-senses
+            value: 1
+          - tag: ancestry-slot/halfling-sure-footed
+            value: 1
+          - tag: ancestry-slot/halfling-sure-footed-stealth
+            value: 1
+        cards: [halfling-dexterity, halfling-wisdom, halfling-strength, halfling-fearless, halfling-halfling-luck, halfling-thrown-weapons-and-slings, halfling-weapon-familiarity, halfling-keen-senses, halfling-sure-footed, halfling-sure-footed-stealth]
       - id: languages
         name: "Languages"
         cards: [language-common, language-halfling]
   - id: halfling-dexterity
     name: "Halfling Dexterity +2"
+    tags: [ancestry-slot/halfling-dexterity]
     on: Dexterity
     type: ancestry
     magnitude: 2
   - id: halfling-wisdom
     name: "Halfling Wisdom +2"
+    tags: [ancestry-slot/halfling-wisdom]
     on: Wisdom
     type: ancestry
     magnitude: 2
   - id: halfling-strength
     name: "Halfling Strength -2"
+    tags: [ancestry-slot/halfling-strength]
     on: Strength
     type: ancestry
     magnitude: -2
   - id: halfling-fearless
     name: "Fearless"
+    tags: [ancestry-slot/halfling-fearless]
   - id: halfling-halfling-luck
     name: "Halfling Luck"
+    tags: [ancestry-slot/halfling-halfling-luck]
     effects:
       - on: Fortitude
         type: ancestry
@@ -73,8 +99,10 @@ cards:
         magnitude: 1
   - id: halfling-thrown-weapons-and-slings
     name: "Thrown Weapons and Slings"
+    tags: [ancestry-slot/halfling-thrown-weapons-and-slings]
   - id: halfling-weapon-familiarity
     name: "Weapon Familiarity"
+    tags: [ancestry-slot/halfling-weapon-familiarity]
     effects:
       - on: Familiar
         type: base
@@ -86,11 +114,13 @@ cards:
         for: sling
   - id: halfling-keen-senses
     name: "Keen Senses"
+    tags: [ancestry-slot/halfling-keen-senses]
     on: Perception
     type: ancestry
     magnitude: 2
   - id: halfling-sure-footed
     name: "Sure-Footed"
+    tags: [ancestry-slot/halfling-sure-footed]
     effects:
       - on: Acrobatics
         type: ancestry
@@ -98,14 +128,18 @@ cards:
       - on: Athletics
         type: ancestry
         magnitude: 2
-      - on: Stealth
-        type: ancestry
-        magnitude: 2
+  - id: halfling-sure-footed-stealth
+    name: "Sure-Footed (Stealth)"
+    tags: [ancestry-slot/halfling-sure-footed-stealth]
+    on: Stealth
+    type: ancestry
+    magnitude: 2
   - id: query-ancestry-halfling
     name: "Halfling Ancestry"
     tags: [query]
     find:
       - cards-by-template: halfling
+      - cards-by-tags: counts-as-ancestry/halfling
 ---
 
 ## Halflings

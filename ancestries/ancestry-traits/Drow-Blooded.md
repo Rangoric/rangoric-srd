@@ -5,6 +5,15 @@ ancestry: "[[rangoric-srd/ancestries/Half-Elf|Half-Elf]]"
 replaces: "low-light vision"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: half-elf-drow-blooded
+    name: "Drow-Blooded"
+    tags: [ancestry-slot/low-light-vision]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: half-elf
+        minimum: 1
 ---
 
 # Drow-Blooded

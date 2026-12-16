@@ -54,32 +54,66 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/svirfneblin-dexterity
+            value: 1
+          - tag: ancestry-slot/svirfneblin-wisdom
+            value: 1
+          - tag: ancestry-slot/svirfneblin-strength
+            value: 1
+          - tag: ancestry-slot/svirfneblin-charisma
+            value: 1
+          - tag: ancestry-slot/darkvision
+            value: 1
+          - tag: ancestry-slot/low-light-vision
+            value: 1
+          - tag: ancestry-slot/svirfneblin-defensive-training
+            value: 1
+          - tag: ancestry-slot/svirfneblin-fortunate
+            value: 1
+          - tag: ancestry-slot/svirfneblin-spell-resistance
+            value: 1
+          - tag: ancestry-slot/svirfneblin-hatred
+            value: 1
+          - tag: ancestry-slot/svirfneblin-weapon-familiarity
+            value: 1
+          - tag: ancestry-slot/svirfneblin-skilled
+            value: 1
+          - tag: ancestry-slot/dwarf-stonecunning
+            value: 1
+          - tag: ancestry-slot/svirfneblin-svirfneblin-magic
+            value: 1
         cards: [svirfneblin-dexterity, svirfneblin-wisdom, svirfneblin-strength, svirfneblin-charisma, darkvision, low-light-vision, svirfneblin-defensive-training, svirfneblin-fortunate, svirfneblin-spell-resistance, svirfneblin-hatred, svirfneblin-weapon-familiarity, svirfneblin-skilled, dwarf-stonecunning, svirfneblin-svirfneblin-magic]
       - id: languages
         name: "Languages"
         cards: [language-gnome, language-undercommon]
   - id: svirfneblin-dexterity
     name: "Svirfneblin Dexterity +2"
+    tags: [ancestry-slot/svirfneblin-dexterity]
     on: Dexterity
     type: ancestry
     magnitude: 2
   - id: svirfneblin-wisdom
     name: "Svirfneblin Wisdom +2"
+    tags: [ancestry-slot/svirfneblin-wisdom]
     on: Wisdom
     type: ancestry
     magnitude: 2
   - id: svirfneblin-strength
     name: "Svirfneblin Strength -2"
+    tags: [ancestry-slot/svirfneblin-strength]
     on: Strength
     type: ancestry
     magnitude: -2
   - id: svirfneblin-charisma
     name: "Svirfneblin Charisma -4"
+    tags: [ancestry-slot/svirfneblin-charisma]
     on: Charisma
     type: ancestry
     magnitude: -4
   - id: svirfneblin-fortunate
     name: "Fortunate"
+    tags: [ancestry-slot/svirfneblin-fortunate]
     effects:
       - on: Fortitude
         type: ancestry
@@ -92,10 +126,13 @@ cards:
         magnitude: 2
   - id: svirfneblin-spell-resistance
     name: "Spell Resistance"
+    tags: [ancestry-slot/svirfneblin-spell-resistance]
   - id: svirfneblin-hatred
     name: "Hatred"
+    tags: [ancestry-slot/svirfneblin-hatred]
   - id: svirfneblin-weapon-familiarity
     name: "Weapon Familiarity"
+    tags: [ancestry-slot/svirfneblin-weapon-familiarity]
     effects:
       - on: Familiar
         type: base
@@ -103,6 +140,7 @@ cards:
         for-tags: [weapon-familiarity/gnome]
   - id: svirfneblin-skilled
     name: "Skilled"
+    tags: [ancestry-slot/svirfneblin-skilled]
     effects:
       - on: Stealth
         type: ancestry
@@ -115,6 +153,7 @@ cards:
         magnitude: 2
   - id: svirfneblin-svirfneblin-magic
     name: "Svirfneblin Magic"
+    tags: [ancestry-slot/svirfneblin-svirfneblin-magic]
 ---
 
 ## Svirfneblin

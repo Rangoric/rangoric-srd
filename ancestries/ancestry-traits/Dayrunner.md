@@ -5,6 +5,15 @@ ancestry: "[[rangoric-srd/ancestries/Orc|Orc]]"
 replaces: "light sensitivity"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: orc-dayrunner
+    name: "Dayrunner"
+    tags: [ancestry-slot/light-sensitivity]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: orc
+        minimum: 1
 ---
 
 # Dayrunner

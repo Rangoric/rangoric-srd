@@ -7,6 +7,13 @@ ancestry-points: 3
 status: draft
 pi-review: 2026-11-10
 tags: [ancestry-trait/magical, ancestry-trait/standard]
+cards:
+  - id: aasimar-heavenborn
+    name: "Heavenborn"
+    tags: [ancestry-slot/aasimar-skilled, ancestry-slot/aasimar-spell-like-ability]
+    on: Theology
+    type: untyped
+    magnitude: 2
 ---
 
 # Heavenborn

@@ -38,22 +38,34 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/hobgoblin-dexterity
+            value: 1
+          - tag: ancestry-slot/hobgoblin-constitution
+            value: 1
+          - tag: ancestry-slot/darkvision
+            value: 1
+          - tag: ancestry-slot/hobgoblin-sneaky
+            value: 1
         cards: [hobgoblin-dexterity, hobgoblin-constitution, darkvision, hobgoblin-sneaky]
       - id: languages
         name: "Languages"
         cards: [language-common, language-goblin]
   - id: hobgoblin-dexterity
     name: "Hobgoblin Dexterity +2"
+    tags: [ancestry-slot/hobgoblin-dexterity]
     on: Dexterity
     type: ancestry
     magnitude: 2
   - id: hobgoblin-constitution
     name: "Hobgoblin Constitution +2"
+    tags: [ancestry-slot/hobgoblin-constitution]
     on: Constitution
     type: ancestry
     magnitude: 2
   - id: hobgoblin-sneaky
     name: "Sneaky"
+    tags: [ancestry-slot/hobgoblin-sneaky]
     on: Stealth
     type: ancestry
     magnitude: 4

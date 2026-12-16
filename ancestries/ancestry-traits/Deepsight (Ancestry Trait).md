@@ -7,6 +7,15 @@ ancestry-points: 2
 status: draft
 pi-review: 2026-11-10
 tags: [ancestry-trait/senses, ancestry-trait/standard]
+cards:
+  - id: undine-deepsight
+    name: "Deepsight"
+    tags: [ancestry-slot/darkvision]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: undine
+        minimum: 1
 ---
 
 # Deepsight

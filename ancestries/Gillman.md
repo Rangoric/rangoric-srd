@@ -33,31 +33,52 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/gillman-constitution
+            value: 1
+          - tag: ancestry-slot/gillman-charisma
+            value: 1
+          - tag: ancestry-slot/gillman-wisdom
+            value: 1
+          - tag: ancestry-slot/gillman-enchantment-resistance
+            value: 1
+          - tag: ancestry-slot/gillman-swim-speed
+            value: 1
+          - tag: ancestry-slot/amphibious
+            value: 1
+          - tag: ancestry-slot/gillman-water-dependent
+            value: 1
         cards: [gillman-constitution, gillman-charisma, gillman-wisdom, gillman-enchantment-resistance, gillman-swim-speed, amphibious, gillman-water-dependent]
       - id: languages
         name: "Languages"
         cards: [language-common, language-aboleth]
   - id: gillman-constitution
     name: "Gillman Constitution +2"
+    tags: [ancestry-slot/gillman-constitution]
     on: Constitution
     type: ancestry
     magnitude: 2
   - id: gillman-charisma
     name: "Gillman Charisma +2"
+    tags: [ancestry-slot/gillman-charisma]
     on: Charisma
     type: ancestry
     magnitude: 2
   - id: gillman-wisdom
     name: "Gillman Wisdom -2"
+    tags: [ancestry-slot/gillman-wisdom]
     on: Wisdom
     type: ancestry
     magnitude: -2
   - id: gillman-enchantment-resistance
     name: "Enchantment Resistance"
+    tags: [ancestry-slot/gillman-enchantment-resistance]
   - id: gillman-swim-speed
     name: "Swim Speed"
+    tags: [ancestry-slot/gillman-swim-speed]
   - id: gillman-water-dependent
     name: "Water Dependent"
+    tags: [ancestry-slot/gillman-water-dependent]
 ---
 
 ## Gillmen

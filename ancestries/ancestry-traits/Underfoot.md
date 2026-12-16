@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Halfling|Halfling]]"
 replaces: "halfling luck"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: halfling-underfoot
+    name: "Underfoot"
+    tags: [ancestry-slot/halfling-halfling-luck]
 ---
 
 # Underfoot

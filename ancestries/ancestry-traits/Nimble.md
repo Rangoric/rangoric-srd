@@ -5,6 +5,13 @@ ancestry: "[[rangoric-srd/ancestries/Strix|Strix]]"
 replaces: "suspicious"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: strix-nimble
+    name: "Nimble"
+    tags: [ancestry-slot/strix-suspicious]
+    on: Reflex
+    type: ancestry
+    magnitude: 1
 ---
 
 # Nimble

@@ -7,6 +7,15 @@ ancestry-points: 1
 status: draft
 pi-review: 2026-11-08
 tags: [ancestry-trait/magical, ancestry-trait/standard]
+cards:
+  - id: dwarf-stonesinger
+    name: "Stonesinger"
+    tags: [ancestry-slot/dwarf-stonecunning]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: dwarf
+        minimum: 1
 ---
 
 # Stonesinger

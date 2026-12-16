@@ -37,36 +37,62 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/merfolk-dexterity
+            value: 1
+          - tag: ancestry-slot/merfolk-constitution
+            value: 1
+          - tag: ancestry-slot/merfolk-charisma
+            value: 1
+          - tag: ancestry-slot/merfolk-swim-speed
+            value: 1
+          - tag: ancestry-slot/low-light-vision
+            value: 1
+          - tag: ancestry-slot/merfolk-armor
+            value: 1
+          - tag: ancestry-slot/merfolk-legless
+            value: 1
+          - tag: ancestry-slot/merfolk-slow-speed
+            value: 1
+          - tag: ancestry-slot/amphibious
+            value: 1
         cards: [merfolk-dexterity, merfolk-constitution, merfolk-charisma, merfolk-swim-speed, low-light-vision, merfolk-armor, merfolk-legless, merfolk-slow-speed, amphibious]
       - id: languages
         name: "Languages"
         cards: [language-common, language-aquan]
   - id: merfolk-dexterity
     name: "Merfolk Dexterity +2"
+    tags: [ancestry-slot/merfolk-dexterity]
     on: Dexterity
     type: ancestry
     magnitude: 2
   - id: merfolk-constitution
     name: "Merfolk Constitution +2"
+    tags: [ancestry-slot/merfolk-constitution]
     on: Constitution
     type: ancestry
     magnitude: 2
   - id: merfolk-charisma
     name: "Merfolk Charisma +2"
+    tags: [ancestry-slot/merfolk-charisma]
     on: Charisma
     type: ancestry
     magnitude: 2
   - id: merfolk-swim-speed
     name: "Swim 50 ft."
+    tags: [ancestry-slot/merfolk-swim-speed]
   - id: merfolk-armor
     name: "Armor"
+    tags: [ancestry-slot/merfolk-armor]
     on: AC
     type: natural-armor
     magnitude: 2
   - id: merfolk-legless
     name: "Legless"
+    tags: [ancestry-slot/merfolk-legless]
   - id: merfolk-slow-speed
     name: "Slow Speed"
+    tags: [ancestry-slot/merfolk-slow-speed]
 ---
 
 ## Merfolk

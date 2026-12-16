@@ -9,6 +9,7 @@ pi-review: 2026-11-14
 cards:
   - id: scent
     name: "Scent"
+    tags: [ancestry-slot/scent]
 ---
 
 # Scent

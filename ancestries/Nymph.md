@@ -32,36 +32,60 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/nymph-charisma
+            value: 1
+          - tag: ancestry-slot/nymph-wisdom
+            value: 1
+          - tag: ancestry-slot/nymph-strength
+            value: 1
+          - tag: ancestry-slot/nymph-constitution
+            value: 1
+          - tag: ancestry-slot/low-light-vision
+            value: 1
+          - tag: ancestry-slot/nymph-fey-blood
+            value: 1
+          - tag: ancestry-slot/nymph-spell-like-abilities
+            value: 1
+          - tag: ancestry-slot/nymph-ageless
+            value: 1
         cards: [nymph-charisma, nymph-wisdom, nymph-strength, nymph-constitution, low-light-vision, nymph-fey-blood, nymph-spell-like-abilities, nymph-ageless]
       - id: languages
         name: "Languages"
         cards: [language-fae, language-sylvan]
   - id: nymph-charisma
     name: "Nymph Charisma +3"
+    tags: [ancestry-slot/nymph-charisma]
     on: Charisma
     type: ancestry
     magnitude: 3
   - id: nymph-wisdom
     name: "Nymph Wisdom +1"
+    tags: [ancestry-slot/nymph-wisdom]
     on: Wisdom
     type: ancestry
     magnitude: 1
   - id: nymph-strength
     name: "Nymph Strength -2"
+    tags: [ancestry-slot/nymph-strength]
     on: Strength
     type: ancestry
     magnitude: -2
   - id: nymph-constitution
     name: "Nymph Constitution -1"
+    tags: [ancestry-slot/nymph-constitution]
     on: Constitution
     type: ancestry
     magnitude: -1
   - id: nymph-fey-blood
     name: "Fey Blood"
+    tags: [ancestry-slot/nymph-fey-blood]
   - id: nymph-spell-like-abilities
     name: "Spell-Like Abilities"
+    tags: [ancestry-slot/nymph-spell-like-abilities]
   - id: nymph-ageless
     name: "Ageless"
+    tags: [ancestry-slot/nymph-ageless]
 ---
 
 ## Nymphs
