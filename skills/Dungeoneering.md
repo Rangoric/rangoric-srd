@@ -43,7 +43,7 @@ cards:
       - add-query: query-skill-dungeoneering-class-bonus
   - id: class-skill-dungeoneering
     name: "Class Skill: Dungeoneering"
-    tags: [class-skill]
+    tags: [class-skill, class-skill/knowledge]
     on: Dungeoneering Class Skill
     type: base
     magnitude: 1

@@ -6,6 +6,62 @@ class: ["Sorcerer"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: arcane-bloodline
+    name: "Arcane Bloodline"
+    tags: [option-type/bloodline]
+    decks:
+      - id: arcane-bloodline-class-skills
+        name: "Class Skills"
+        capacity:
+          - tag: class-skill/knowledge
+            value: 1
+      - id: arcane-bloodline-features
+        name: "Bloodline Features"
+        cards: [arcane-bloodline-arcana, arcane-bloodline-arcane-bond]
+      - id: arcane-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: sorcerer-bonus/arcane
+            value: query-sorcerer-bloodline-feats
+  - id: arcane-bloodline-arcana
+    name: "Arcane Bloodline Arcana"
+  - id: arcane-bloodline-arcane-bond
+    name: "Arcane Bond"
+    tags: [sorcerer-bloodline-power/1]
+    decks: [arcane-bond]
+  - id: arcane-bloodline-metamagic-adept
+    name: "Metamagic Adept"
+    tags: [sorcerer-bloodline-power/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: arcane-bloodline
+        count: 1
+  - id: arcane-bloodline-new-arcana
+    name: "New Arcana"
+    tags: [sorcerer-bloodline-power/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: arcane-bloodline
+        count: 1
+  - id: arcane-bloodline-school-power
+    name: "School Power"
+    tags: [sorcerer-bloodline-power/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: arcane-bloodline
+        count: 1
+  - id: arcane-bloodline-arcane-apotheosis
+    name: "Arcane Apotheosis"
+    tags: [sorcerer-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: arcane-bloodline
+        count: 1
 ---
 
 # Arcane Bloodline

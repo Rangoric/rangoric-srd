@@ -16,6 +16,34 @@ decks:
     capacity:
       - tag: spellcasting/sorcerer
         value: 1
+  - id: sorcerer-features
+    name: "Class Features"
+    cards: [hit-die-d6, bab-weak, fortitude-poor, reflex-poor, will-good, skill-points-2, sorcerer-level-point]
+  - id: sorcerer-bloodline
+    name: "Bloodline"
+    capacity:
+      - tag: option-type/bloodline
+        value: 1
+  - id: sorcerer-bloodline-power-3
+    name: "Bloodline Power"
+    capacity:
+      - tag: sorcerer-bloodline-power/3
+        value: 1
+  - id: sorcerer-bloodline-power-9
+    name: "Bloodline Power"
+    capacity:
+      - tag: sorcerer-bloodline-power/9
+        value: 1
+  - id: sorcerer-bloodline-power-15
+    name: "Bloodline Power"
+    capacity:
+      - tag: sorcerer-bloodline-power/15
+        value: 1
+  - id: sorcerer-bloodline-power-20
+    name: "Bloodline Power"
+    capacity:
+      - tag: sorcerer-bloodline-power/20
+        value: 1
 cards:
   - id: sorcerer-spellcasting
     name: "Sorcerer Spellcasting"
@@ -461,6 +489,327 @@ cards:
       - on: Sorcerer Spells Known (9th)
         type: base
         magnitude: 3
+  - id: sorcerer-level-0
+    name: "Sorcerer"
+    tags: [class-level, class-level/sorcerer, level-slot, abstract, unique]
+    decks: [sorcerer-features, sorcerer-spellcasting-level]
+  - id: sorcerer-level-1
+    base: sorcerer-level-0
+    name: "Sorcerer 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: sorcerer-features
+        cards: [will-good-bonus, sorcerer-cantrips, sorcerer-eschew-materials]
+      - id: sorcerer-class-skills
+        name: "Class Skills"
+        cards: [class-skill-acrobatics, class-skill-arcana, class-skill-deception, class-skill-emulation, class-skill-intimidation, class-skill-mysticism]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency]
+      - sorcerer-bloodline
+  - id: sorcerer-level-2
+    base: sorcerer-level-0
+    name: "Sorcerer 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        maximum: 1
+        as-of: levels
+  - id: sorcerer-level-3
+    base: sorcerer-level-0
+    name: "Sorcerer 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        maximum: 2
+        as-of: levels
+    decks:
+      - sorcerer-bloodline-power-3
+  - id: sorcerer-level-4
+    base: sorcerer-level-0
+    name: "Sorcerer 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        minimum: 3
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        maximum: 3
+        as-of: levels
+  - id: sorcerer-level-5
+    base: sorcerer-level-0
+    name: "Sorcerer 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        minimum: 4
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        maximum: 4
+        as-of: levels
+  - id: sorcerer-level-6
+    base: sorcerer-level-0
+    name: "Sorcerer 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        minimum: 5
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        maximum: 5
+        as-of: levels
+  - id: sorcerer-level-7
+    base: sorcerer-level-0
+    name: "Sorcerer 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        minimum: 6
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        maximum: 6
+        as-of: levels
+  - id: sorcerer-level-8
+    base: sorcerer-level-0
+    name: "Sorcerer 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        minimum: 7
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        maximum: 7
+        as-of: levels
+  - id: sorcerer-level-9
+    base: sorcerer-level-0
+    name: "Sorcerer 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        minimum: 8
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        maximum: 8
+        as-of: levels
+    decks:
+      - sorcerer-bloodline-power-9
+  - id: sorcerer-level-10
+    base: sorcerer-level-0
+    name: "Sorcerer 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        minimum: 9
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        maximum: 9
+        as-of: levels
+  - id: sorcerer-level-11
+    base: sorcerer-level-0
+    name: "Sorcerer 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        minimum: 10
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        maximum: 10
+        as-of: levels
+  - id: sorcerer-level-12
+    base: sorcerer-level-0
+    name: "Sorcerer 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        minimum: 11
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        maximum: 11
+        as-of: levels
+  - id: sorcerer-level-13
+    base: sorcerer-level-0
+    name: "Sorcerer 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        minimum: 12
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        maximum: 12
+        as-of: levels
+  - id: sorcerer-level-14
+    base: sorcerer-level-0
+    name: "Sorcerer 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        minimum: 13
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        maximum: 13
+        as-of: levels
+  - id: sorcerer-level-15
+    base: sorcerer-level-0
+    name: "Sorcerer 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        minimum: 14
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        maximum: 14
+        as-of: levels
+    decks:
+      - sorcerer-bloodline-power-15
+  - id: sorcerer-level-16
+    base: sorcerer-level-0
+    name: "Sorcerer 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        minimum: 15
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        maximum: 15
+        as-of: levels
+  - id: sorcerer-level-17
+    base: sorcerer-level-0
+    name: "Sorcerer 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        minimum: 16
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        maximum: 16
+        as-of: levels
+  - id: sorcerer-level-18
+    base: sorcerer-level-0
+    name: "Sorcerer 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        minimum: 17
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        maximum: 17
+        as-of: levels
+  - id: sorcerer-level-19
+    base: sorcerer-level-0
+    name: "Sorcerer 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        minimum: 18
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        maximum: 18
+        as-of: levels
+  - id: sorcerer-level-20
+    base: sorcerer-level-0
+    name: "Sorcerer 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        minimum: 19
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        maximum: 19
+        as-of: levels
+    decks:
+      - sorcerer-bloodline-power-20
+  - id: sorcerer-level-point
+    name: "Sorcerer Level +1"
+    on: Sorcerer Level
+    type: levels
+    magnitude: 1
+  - id: query-sorcerer-level
+    name: "Sorcerer Level"
+    tags: [query]
+    steps:
+      - add-value: Sorcerer Level
+        sum-of: [levels]
+  - id: query-sorcerer-bloodline-feats
+    name: "Bloodline Feats"
+    tags: [query]
+    steps:
+      - add-query: query-sorcerer-level
+      - subtract: 1
+      - divide: 6
+      - at-least: 0
+      - at-most: 3
+  - id: sorcerer-cantrips
+    name: "Cantrips"
+  - id: sorcerer-eschew-materials
+    name: "Eschew Materials (Sorcerer)"
 ---
 
 ## Character Classes

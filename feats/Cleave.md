@@ -10,7 +10,7 @@ tags: [fighter-bonus]
 cards:
   - id: cleave
     name: "Cleave"
-    tags: [feat, fighter-bonus, unique]
+    tags: [feat, fighter-bonus, sorcerer-bonus/abyssal, unique]
     prerequisites:
       - query: query-strength
         minimum: 13

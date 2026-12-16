@@ -6,6 +6,59 @@ class: ["Sorcerer"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: verdant-bloodline
+    name: "Verdant Bloodline"
+    tags: [option-type/bloodline]
+    decks:
+      - id: verdant-bloodline-class-skills
+        name: "Class Skills"
+        cards: [class-skill-nature]
+      - id: verdant-bloodline-features
+        name: "Bloodline Features"
+        cards: [verdant-bloodline-arcana, verdant-bloodline-tanglevine]
+      - id: verdant-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: sorcerer-bonus/verdant
+            value: query-sorcerer-bloodline-feats
+  - id: verdant-bloodline-arcana
+    name: "Verdant Bloodline Arcana"
+  - id: verdant-bloodline-tanglevine
+    name: "Tanglevine"
+    tags: [sorcerer-bloodline-power/1]
+  - id: verdant-bloodline-photosynthesis
+    name: "Photosynthesis"
+    tags: [sorcerer-bloodline-power/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: verdant-bloodline
+        count: 1
+  - id: verdant-bloodline-massmorph
+    name: "Massmorph"
+    tags: [sorcerer-bloodline-power/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: verdant-bloodline
+        count: 1
+  - id: verdant-bloodline-rooting
+    name: "Rooting"
+    tags: [sorcerer-bloodline-power/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: verdant-bloodline
+        count: 1
+  - id: verdant-bloodline-shepherd-of-the-trees
+    name: "Shepherd of the Trees"
+    tags: [sorcerer-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: verdant-bloodline
+        count: 1
 ---
 
 # Verdant Bloodline

@@ -6,6 +6,59 @@ class: ["Sorcerer"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: accursed-bloodline
+    name: "Accursed Bloodline"
+    tags: [option-type/bloodline]
+    decks:
+      - id: accursed-bloodline-class-skills
+        name: "Class Skills"
+        cards: [class-skill-perception]
+      - id: accursed-bloodline-features
+        name: "Bloodline Features"
+        cards: [accursed-bloodline-arcana, accursed-bloodline-horrific-visage]
+      - id: accursed-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: sorcerer-bonus/accursed
+            value: query-sorcerer-bloodline-feats
+  - id: accursed-bloodline-arcana
+    name: "Accursed Bloodline Arcana"
+  - id: accursed-bloodline-horrific-visage
+    name: "Horrific Visage"
+    tags: [sorcerer-bloodline-power/1]
+  - id: accursed-bloodline-wretched-endurance
+    name: "Wretched Endurance"
+    tags: [sorcerer-bloodline-power/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: accursed-bloodline
+        count: 1
+  - id: accursed-bloodline-dread-gaze
+    name: "Dread Gaze"
+    tags: [sorcerer-bloodline-power/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: accursed-bloodline
+        count: 1
+  - id: accursed-bloodline-dream-walking
+    name: "Dream Walking"
+    tags: [sorcerer-bloodline-power/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: accursed-bloodline
+        count: 1
+  - id: accursed-bloodline-fearsome-survival
+    name: "Fearsome Survival"
+    tags: [sorcerer-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: accursed-bloodline
+        count: 1
 ---
 
 # Accursed Bloodline

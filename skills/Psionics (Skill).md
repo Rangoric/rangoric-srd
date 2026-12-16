@@ -43,7 +43,7 @@ cards:
       - add-query: query-skill-psionics-class-bonus
   - id: class-skill-psionics
     name: "Class Skill: Psionics"
-    tags: [class-skill]
+    tags: [class-skill, class-skill/knowledge]
     on: Psionics Class Skill
     type: base
     magnitude: 1

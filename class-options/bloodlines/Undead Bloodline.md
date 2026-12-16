@@ -6,6 +6,59 @@ class: ["Sorcerer"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: undead-bloodline
+    name: "Undead Bloodline"
+    tags: [option-type/bloodline]
+    decks:
+      - id: undead-bloodline-class-skills
+        name: "Class Skills"
+        cards: [class-skill-theology]
+      - id: undead-bloodline-features
+        name: "Bloodline Features"
+        cards: [undead-bloodline-arcana, undead-bloodline-grave-touch]
+      - id: undead-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: sorcerer-bonus/undead
+            value: query-sorcerer-bloodline-feats
+  - id: undead-bloodline-arcana
+    name: "Undead Bloodline Arcana"
+  - id: undead-bloodline-grave-touch
+    name: "Grave Touch"
+    tags: [sorcerer-bloodline-power/1]
+  - id: undead-bloodline-deaths-gift
+    name: "Death's Gift"
+    tags: [sorcerer-bloodline-power/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: undead-bloodline
+        count: 1
+  - id: undead-bloodline-grasp-of-the-dead
+    name: "Grasp of the Dead"
+    tags: [sorcerer-bloodline-power/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: undead-bloodline
+        count: 1
+  - id: undead-bloodline-incorporeal-form
+    name: "Incorporeal Form"
+    tags: [sorcerer-bloodline-power/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: undead-bloodline
+        count: 1
+  - id: undead-bloodline-one-of-us
+    name: "One of Us"
+    tags: [sorcerer-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: undead-bloodline
+        count: 1
 ---
 
 # Undead Bloodline

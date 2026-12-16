@@ -6,6 +6,59 @@ class: ["Sorcerer"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: stormborn-bloodline
+    name: "Stormborn Bloodline"
+    tags: [option-type/bloodline]
+    decks:
+      - id: stormborn-bloodline-class-skills
+        name: "Class Skills"
+        cards: [class-skill-nature]
+      - id: stormborn-bloodline-features
+        name: "Bloodline Features"
+        cards: [stormborn-bloodline-arcana, stormborn-bloodline-thunderstaff]
+      - id: stormborn-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: sorcerer-bonus/stormborn
+            value: query-sorcerer-bloodline-feats
+  - id: stormborn-bloodline-arcana
+    name: "Stormborn Bloodline Arcana"
+  - id: stormborn-bloodline-thunderstaff
+    name: "Thunderstaff"
+    tags: [sorcerer-bloodline-power/1]
+  - id: stormborn-bloodline-stormchild
+    name: "Stormchild"
+    tags: [sorcerer-bloodline-power/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: stormborn-bloodline
+        count: 1
+  - id: stormborn-bloodline-thunderbolt
+    name: "Thunderbolt"
+    tags: [sorcerer-bloodline-power/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: stormborn-bloodline
+        count: 1
+  - id: stormborn-bloodline-ride-the-lightning
+    name: "Ride the Lightning"
+    tags: [sorcerer-bloodline-power/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: stormborn-bloodline
+        count: 1
+  - id: stormborn-bloodline-storm-lord
+    name: "Storm Lord"
+    tags: [sorcerer-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: stormborn-bloodline
+        count: 1
 ---
 
 # Stormborn Bloodline

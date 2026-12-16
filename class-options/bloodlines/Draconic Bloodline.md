@@ -6,6 +6,94 @@ class: ["Sorcerer"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: draconic-bloodline
+    name: "Draconic Bloodline"
+    tags: [option-type/bloodline]
+    decks:
+      - id: draconic-bloodline-class-skills
+        name: "Class Skills"
+        cards: [class-skill-perception]
+      - id: draconic-bloodline-features
+        name: "Bloodline Features"
+        cards: [draconic-bloodline-arcana, draconic-bloodline-claws]
+      - id: draconic-bloodline-dragon-type
+        name: "Dragon Type"
+        capacity:
+          - tag: sorcerer-bloodline-choice/dragon-type
+            value: 1
+      - id: draconic-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: sorcerer-bonus/draconic
+            value: query-sorcerer-bloodline-feats
+  - id: draconic-bloodline-arcana
+    name: "Draconic Bloodline Arcana"
+  - id: draconic-bloodline-claws
+    name: "Claws"
+    tags: [sorcerer-bloodline-power/1]
+  - id: draconic-bloodline-dragon-resistances
+    name: "Dragon Resistances"
+    tags: [sorcerer-bloodline-power/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: draconic-bloodline
+        count: 1
+  - id: draconic-bloodline-breath-weapon
+    name: "Breath Weapon"
+    tags: [sorcerer-bloodline-power/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: draconic-bloodline
+        count: 1
+  - id: draconic-bloodline-wings
+    name: "Wings"
+    tags: [sorcerer-bloodline-power/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: draconic-bloodline
+        count: 1
+  - id: draconic-bloodline-power-of-wyrms
+    name: "Power of Wyrms"
+    tags: [sorcerer-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: draconic-bloodline
+        count: 1
+  - id: draconic-bloodline-black
+    name: "Dragon Type (Black)"
+    tags: [sorcerer-bloodline-choice/dragon-type]
+  - id: draconic-bloodline-blue
+    name: "Dragon Type (Blue)"
+    tags: [sorcerer-bloodline-choice/dragon-type]
+  - id: draconic-bloodline-green
+    name: "Dragon Type (Green)"
+    tags: [sorcerer-bloodline-choice/dragon-type]
+  - id: draconic-bloodline-red
+    name: "Dragon Type (Red)"
+    tags: [sorcerer-bloodline-choice/dragon-type]
+  - id: draconic-bloodline-white
+    name: "Dragon Type (White)"
+    tags: [sorcerer-bloodline-choice/dragon-type]
+  - id: draconic-bloodline-brass
+    name: "Dragon Type (Brass)"
+    tags: [sorcerer-bloodline-choice/dragon-type]
+  - id: draconic-bloodline-bronze
+    name: "Dragon Type (Bronze)"
+    tags: [sorcerer-bloodline-choice/dragon-type]
+  - id: draconic-bloodline-copper
+    name: "Dragon Type (Copper)"
+    tags: [sorcerer-bloodline-choice/dragon-type]
+  - id: draconic-bloodline-gold
+    name: "Dragon Type (Gold)"
+    tags: [sorcerer-bloodline-choice/dragon-type]
+  - id: draconic-bloodline-silver
+    name: "Dragon Type (Silver)"
+    tags: [sorcerer-bloodline-choice/dragon-type]
 ---
 
 # Draconic Bloodline

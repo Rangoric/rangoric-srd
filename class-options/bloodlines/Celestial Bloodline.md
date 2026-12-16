@@ -6,6 +6,59 @@ class: ["Sorcerer"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: celestial-bloodline
+    name: "Celestial Bloodline"
+    tags: [option-type/bloodline]
+    decks:
+      - id: celestial-bloodline-class-skills
+        name: "Class Skills"
+        cards: [class-skill-fieldcraft, class-skill-medicine]
+      - id: celestial-bloodline-features
+        name: "Bloodline Features"
+        cards: [celestial-bloodline-arcana, celestial-bloodline-heavenly-fire]
+      - id: celestial-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: sorcerer-bonus/celestial
+            value: query-sorcerer-bloodline-feats
+  - id: celestial-bloodline-arcana
+    name: "Celestial Bloodline Arcana"
+  - id: celestial-bloodline-heavenly-fire
+    name: "Heavenly Fire"
+    tags: [sorcerer-bloodline-power/1]
+  - id: celestial-bloodline-celestial-resistances
+    name: "Celestial Resistances"
+    tags: [sorcerer-bloodline-power/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: celestial-bloodline
+        count: 1
+  - id: celestial-bloodline-wings-of-heaven
+    name: "Wings of Heaven"
+    tags: [sorcerer-bloodline-power/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: celestial-bloodline
+        count: 1
+  - id: celestial-bloodline-conviction
+    name: "Conviction"
+    tags: [sorcerer-bloodline-power/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: celestial-bloodline
+        count: 1
+  - id: celestial-bloodline-ascension
+    name: "Ascension"
+    tags: [sorcerer-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: celestial-bloodline
+        count: 1
 ---
 
 # Celestial Bloodline

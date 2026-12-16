@@ -6,6 +6,59 @@ class: ["Sorcerer"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: psychic-bloodline
+    name: "Psychic Bloodline"
+    tags: [option-type/bloodline]
+    decks:
+      - id: psychic-bloodline-class-skills
+        name: "Class Skills"
+        cards: [class-skill-sense-motive]
+      - id: psychic-bloodline-features
+        name: "Bloodline Features"
+        cards: [psychic-bloodline-arcana, psychic-bloodline-psychic-strike]
+      - id: psychic-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: sorcerer-bonus/psychic
+            value: query-sorcerer-bloodline-feats
+  - id: psychic-bloodline-arcana
+    name: "Psychic Bloodline Arcana"
+  - id: psychic-bloodline-psychic-strike
+    name: "Psychic Strike"
+    tags: [sorcerer-bloodline-power/1]
+  - id: psychic-bloodline-mental-resistance
+    name: "Mental Resistance"
+    tags: [sorcerer-bloodline-power/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: psychic-bloodline
+        count: 1
+  - id: psychic-bloodline-undercasting-prodigy
+    name: "Undercasting Prodigy"
+    tags: [sorcerer-bloodline-power/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: psychic-bloodline
+        count: 1
+  - id: psychic-bloodline-thoughtsense
+    name: "Thoughtsense"
+    tags: [sorcerer-bloodline-power/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: psychic-bloodline
+        count: 1
+  - id: psychic-bloodline-true-thought-form
+    name: "True Thought-Form"
+    tags: [sorcerer-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: psychic-bloodline
+        count: 1
 ---
 
 # Psychic Bloodline

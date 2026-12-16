@@ -6,6 +6,59 @@ class: ["Sorcerer"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: dreamspun-bloodline
+    name: "Dreamspun Bloodline"
+    tags: [option-type/bloodline]
+    decks:
+      - id: dreamspun-bloodline-class-skills
+        name: "Class Skills"
+        cards: [class-skill-sense-motive]
+      - id: dreamspun-bloodline-features
+        name: "Bloodline Features"
+        cards: [dreamspun-bloodline-arcana, dreamspun-bloodline-lullaby]
+      - id: dreamspun-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: sorcerer-bonus/dreamspun
+            value: query-sorcerer-bloodline-feats
+  - id: dreamspun-bloodline-arcana
+    name: "Dreamspun Bloodline Arcana"
+  - id: dreamspun-bloodline-lullaby
+    name: "Lullaby"
+    tags: [sorcerer-bloodline-power/1]
+  - id: dreamspun-bloodline-combat-precognition
+    name: "Combat Precognition"
+    tags: [sorcerer-bloodline-power/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: dreamspun-bloodline
+        count: 1
+  - id: dreamspun-bloodline-dreamshaper
+    name: "Dreamshaper"
+    tags: [sorcerer-bloodline-power/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: dreamspun-bloodline
+        count: 1
+  - id: dreamspun-bloodline-eye-of-somnus
+    name: "Eye of Somnus"
+    tags: [sorcerer-bloodline-power/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: dreamspun-bloodline
+        count: 1
+  - id: dreamspun-bloodline-solipsism
+    name: "Solipsism"
+    tags: [sorcerer-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: dreamspun-bloodline
+        count: 1
 ---
 
 # Dreamspun Bloodline

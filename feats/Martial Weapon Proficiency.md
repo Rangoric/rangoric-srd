@@ -13,7 +13,7 @@ cards:
     for-tags: [martial]
   - id: martial-weapon-proficiency-feat
     name: "Martial Weapon Proficiency"
-    tags: [feat, unique]
+    tags: [feat, sorcerer-bonus/rakshasa, unique]
     pick-tags: [weapon, martial]
     on: Proficient
     type: base

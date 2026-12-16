@@ -6,6 +6,59 @@ class: ["Sorcerer"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: marid-bloodline
+    name: "Marid Bloodline"
+    tags: [option-type/bloodline]
+    decks:
+      - id: marid-bloodline-class-skills
+        name: "Class Skills"
+        cards: [class-skill-theology]
+      - id: marid-bloodline-features
+        name: "Bloodline Features"
+        cards: [marid-bloodline-arcana, marid-bloodline-frost-ray]
+      - id: marid-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: sorcerer-bonus/marid
+            value: query-sorcerer-bloodline-feats
+  - id: marid-bloodline-arcana
+    name: "Marid Bloodline Arcana"
+  - id: marid-bloodline-frost-ray
+    name: "Frost Ray"
+    tags: [sorcerer-bloodline-power/1]
+  - id: marid-bloodline-elemental-resistance
+    name: "Elemental Resistance"
+    tags: [sorcerer-bloodline-power/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: marid-bloodline
+        count: 1
+  - id: marid-bloodline-waters-fury
+    name: "Water's Fury"
+    tags: [sorcerer-bloodline-power/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: marid-bloodline
+        count: 1
+  - id: marid-bloodline-elemental-movement
+    name: "Elemental Movement"
+    tags: [sorcerer-bloodline-power/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: marid-bloodline
+        count: 1
+  - id: marid-bloodline-power-of-the-marid
+    name: "Power of the Marid"
+    tags: [sorcerer-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: marid-bloodline
+        count: 1
 ---
 
 # Marid Bloodline

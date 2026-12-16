@@ -6,6 +6,59 @@ class: ["Sorcerer"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: shadow-bloodline
+    name: "Shadow Bloodline"
+    tags: [option-type/bloodline]
+    decks:
+      - id: shadow-bloodline-class-skills
+        name: "Class Skills"
+        cards: [class-skill-stealth]
+      - id: shadow-bloodline-features
+        name: "Bloodline Features"
+        cards: [shadow-bloodline-arcana, shadow-bloodline-shadowstrike]
+      - id: shadow-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: sorcerer-bonus/shadow
+            value: query-sorcerer-bloodline-feats
+  - id: shadow-bloodline-arcana
+    name: "Shadow Bloodline Arcana"
+  - id: shadow-bloodline-shadowstrike
+    name: "Shadowstrike"
+    tags: [sorcerer-bloodline-power/1]
+  - id: shadow-bloodline-nighteye
+    name: "Nighteye"
+    tags: [sorcerer-bloodline-power/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: shadow-bloodline
+        count: 1
+  - id: shadow-bloodline-shadow-well
+    name: "Shadow Well"
+    tags: [sorcerer-bloodline-power/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: shadow-bloodline
+        count: 1
+  - id: shadow-bloodline-enveloping-darkness
+    name: "Enveloping Darkness"
+    tags: [sorcerer-bloodline-power/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: shadow-bloodline
+        count: 1
+  - id: shadow-bloodline-shadow-master
+    name: "Shadow Master"
+    tags: [sorcerer-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: shadow-bloodline
+        count: 1
 ---
 
 # Shadow Bloodline
