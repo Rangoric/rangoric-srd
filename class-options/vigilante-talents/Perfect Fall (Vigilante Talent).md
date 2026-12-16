@@ -10,6 +10,14 @@ cards:
   - id: vigilante-talent-perfect-fall
     name: "Perfect Fall"
     tags: [option-type/vigilante-talent, unique]
+    effects:
+      - on: No Falling Damage # near a wall or another surface: no damage
+        type: base
+        magnitude: 1
+        conditional-when-query: query-fall-near-wall
+      - on: Falling Halvings # otherwise only half damage
+        type: untyped
+        magnitude: 1
 ---
 
 # Perfect Fall

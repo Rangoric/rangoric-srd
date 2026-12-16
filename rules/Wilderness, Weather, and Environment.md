@@ -3,6 +3,77 @@ srd-type: "overview"
 section: "Rules"
 status: draft
 pi-review: 2026-11-15
+cards:
+  - id: falling # a host adds it to the faller's penalties deck, with feet (and near-wall) set
+    name: "Falling"
+    tags: [penalty, unique]
+    scalars:
+      - id: feet # the distance fallen, in feet
+      - id: near-wall # 1 while a wall or other surface is within arm's reach for the fall, else 0
+    decks:
+      - id: actions
+        name: Actions
+        cards: [falling-land]
+  - id: falling-land
+    name: "Land"
+    tags: [action]
+    target: self # only the faller takes its own fall; the host hands the faller as Land's target
+    do:
+      - id: dice
+        roll: query-falling-dice
+        die-sides: 6
+    apply:
+      - damage: dice
+        halve-query: query-falling-halvings
+    recoil:
+      - remove-card: feather-falling # feather fall's effect lasts until landing
+      - remove-card: falling
+  - id: query-falls
+    name: "Falls"
+    tags: [query]
+    find:
+      - cards-by-template: falling
+  - id: query-fall-feet
+    name: "Fall Distance Fallen"
+    tags: [query]
+    within: query-falls
+    steps:
+      - add-scalar: feet
+  - id: query-fall-near-wall
+    name: "Falling Near a Wall"
+    tags: [query]
+    within: query-falls
+    steps:
+      - add-scalar: near-wall
+      - at-least: 0
+      - at-most: 1
+  - id: query-falling-dice # d6s of falling damage
+    name: "Falling Dice"
+    tags: [query]
+    steps:
+      - add-query: query-fall-feet
+      - add-value: Fall Distance # "as if the fall were N feet shorter" is a negative effect
+        sum-of: [untyped]
+      - at-least: 0
+      - divide: 10 # 1d6 per full 10 feet: the fraction is rounded down at the end
+      - at-most: 20
+      - multiply-query: query-takes-falling-damage
+  - id: query-takes-falling-damage # 0 while something says no falling damage is taken
+    name: "Takes Falling Damage"
+    tags: [query]
+    steps:
+      - add-value: No Falling Damage
+        best-of: [base]
+      - at-most: 1
+      - multiply: -1
+      - add: 1
+  - id: query-falling-halvings # how many times falling damage is halved, each halving what the others left
+    name: "Falling Halvings"
+    tags: [query]
+    steps:
+      - add-value: Falling Halvings
+        sum-of: [untyped]
+      - at-least: 0
 ---
 
 # Wilderness, Weather, and Environment

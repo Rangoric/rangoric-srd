@@ -17,6 +17,18 @@ cards:
           first: armor-proficiency-medium
           second: armor-proficiency-heavy
         minimum: 1
+    on: Falling Halvings # half the damage directed to the armor
+    type: untyped
+    magnitude: 1
+    conditional-when-query: query-cushioning-armor
+  - id: query-cushioning-armor # armor mastery's suit, and only medium or heavy
+    name: "Cushioning Armor"
+    tags: [query]
+    steps:
+      - add-query: query-light-or-no-armor
+      - multiply: -1
+      - add: 1
+      - multiply-query: query-armor-mastery-armor
 ---
 
 # Cushioning Armor
