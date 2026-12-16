@@ -25,11 +25,18 @@ cards:
       - add-query: query-melee
       - subtract-query: query-strength-modifier
       - add-query: query-dexterity-modifier
+      - add-query: query-weapon-finesse-shield-penalty
       - add-query: query-weapon-nonproficient
       - add-value: Attack
         best-of: [enhancement, luck, morale, weapon-focus, greater-weapon-focus]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
+  - id: query-weapon-finesse-shield-penalty
+    name: "Shield Penalty (Weapon Finesse)"
+    tags: [query]
+    steps:
+      - add-query: query-shield-check-penalty
+      - subtract-query: query-shield-nonproficiency-penalty
   - id: query-weapon-finesse-usable
     name: "Usable with Weapon Finesse"
     tags: [query]
