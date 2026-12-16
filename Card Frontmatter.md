@@ -454,6 +454,9 @@ A card tagged `sheet` says what a character sheet shows, in order: each of its d
     - id: feats
       name: Feats
       cards: [row-feats]
+    - id: languages
+      name: Languages
+      cards: [row-languages]
 - id: row-strength
   name: STR
   row: value
@@ -464,8 +467,17 @@ A card tagged `sheet` says what a character sheet shows, in order: each of its d
   query: query-strength-modifier
 - id: row-feats
   name: Feats
+  row: list
+  query: query-feats
+- id: query-feats
+  name: Feats
+  tags: [query]
+  find:
+    - cards-by-tags: feat
+- id: row-languages
+  name: Languages
   row: deck
-  deck: feats
+  deck: languages
 ```
 
 A row whose `row` is anything else, a value or list row without `query` or a deck or attacks row without `deck` is left off the sheet and reported; a `query` naming no query card is reported too (`unknown_query`), but the row stays and shows 0 (a list row shows nothing). A list row naming a number query is `not_a_list`, and stays empty. A `threat-query`, `multiplier-query` or `confirm-query` naming no query card is reported the same way; the row stays, uses each attack's own values and confirms no threat automatically.
