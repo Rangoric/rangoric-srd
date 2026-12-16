@@ -15,6 +15,7 @@ cards:
         best-of: [good-save, resistance, luck, morale, trait]
         sum-of: [ancestry, untyped, penalty]
       - add-query: query-constitution-modifier
+      - add-query: query-charisma-to-defenses
       - add: 10
   - id: query-reflex
     name: "Reflex Defense"
@@ -29,6 +30,7 @@ cards:
         best-of: [good-save, resistance, luck, morale, trait]
         sum-of: [ancestry, untyped, penalty]
       - add-query: query-dexterity-modifier
+      - add-query: query-charisma-to-defenses
       - add: 10
   - id: query-will
     name: "Will Defense"
@@ -41,6 +43,7 @@ cards:
         best-of: [good-save, resistance, luck, morale, trait]
         sum-of: [ancestry, untyped, penalty]
       - add-query: query-wisdom-modifier
+      - add-query: query-charisma-to-defenses
       - add: 10
   - id: fortitude-good
     name: "Fortitude (good)"
