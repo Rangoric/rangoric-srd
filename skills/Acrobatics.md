@@ -54,6 +54,11 @@ cards:
   - id: acrobatics-unlocks
     name: "Acrobatics Unlocks"
     tags: [skill-unlocks, unique]
+    on: Lands On Feet # 20 ranks: never prone at the end of a fall
+    type: base
+    magnitude: 1
+    conditional-when-card: acrobatics-rank
+    conditional-minimum: 20
 ---
 
 # Acrobatics

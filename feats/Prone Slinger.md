@@ -4,6 +4,14 @@ section: "Feats"
 status: draft
 pi-review: 2026-11-06
 tags: [fighter-bonus]
+cards:
+  - id: prone-slinger
+    name: "Prone Slinger"
+    tags: [feat, fighter-bonus, unique]
+    on: Usable While Prone
+    type: base
+    magnitude: 1
+    for: sling
 ---
 
 # Prone Slinger

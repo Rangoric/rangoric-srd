@@ -103,6 +103,16 @@ cards:
       - add-query: query-weapon-effort-hands
       - multiply-query: query-weapon-effort-shifts
       - add-query: query-weapon-hands-unshifted
+      - multiply-query: query-weapon-not-barred
+  - id: query-weapon-not-barred # 0 while something bars this attack (a prone wielder's bow)
+    name: "Attack Not Barred"
+    tags: [query]
+    steps:
+      - add-value: Attack Barred
+        best-of: [base]
+      - at-most: 1
+      - multiply: -1
+      - add: 1
   - id: query-weapon-light-or-one-handed
     name: "Light or One-Handed for the Wielder"
     tags: [query]

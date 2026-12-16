@@ -58,6 +58,40 @@ cards:
     name: "Light Sensitivity"
   - id: low-light-vision
     name: "Low-Light Vision"
+  - id: prone
+    name: "Prone"
+    tags: [penalty, unique]
+    effects:
+      - on: Melee # –4 on melee attack rolls
+        type: penalty
+        magnitude: -4
+      - on: Attack Barred # no ranged weapon but a crossbow (or a firearm, equipment/Firearms)
+        type: base
+        magnitude: 1
+        for-query: query-weapon-barred-prone
+      - on: AC # +4 against ranged attacks
+        type: untyped
+        magnitude: 4
+        for-tags: ranged
+      - on: AC # –4 against melee attacks
+        type: penalty
+        magnitude: -4
+        for-tags: melee
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [action-stand-up]
+  - id: query-weapon-barred-prone # 1 for a ranged attack a prone wielder can't make
+    name: "Barred While Prone"
+    tags: [query]
+    steps:
+      - count-subject-tags: weapon-group/crossbows
+      - add-query: query-weapon-is-firearm
+      - add-value: Usable While Prone # Prone Slinger's sling
+        best-of: [base]
+      - multiply: -1
+      - count-subject-tags: ranged
+      - at-least: 0
 ---
 
 # Special Abilities and Conditions

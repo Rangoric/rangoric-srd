@@ -9,6 +9,8 @@ cards:
     tags: [new-character]
     scalars:
       - id: damage
+      - id: nonlethal # nonlethal damage taken (combat/Injury and Death); past its max it lands as lethal
+        max: query-hit-points
       - id: xp
     decks:
       - id: ancestry
@@ -39,7 +41,7 @@ cards:
         capacity:
           - tag: action
             value: unlimited
-        cards: [action-attack]
+        cards: [action-attack, action-drop-prone]
       - id: languages
         name: "Languages"
         capacity:
