@@ -10,6 +10,409 @@ will: good
 skill-points: "6 + Int modifier"
 status: draft
 pi-review: 2026-11-06
+decks:
+  - id: bard-spellcasting-level
+    name: "Spellcasting"
+    capacity:
+      - tag: spellcasting/bard
+        value: 1
+cards:
+  - id: bard-spellcasting
+    name: "Bard Spellcasting"
+    tags: [spellcasting, spellcasting/bard, spellcasting-ability/charisma, unique, abstract]
+    effects:
+      - on: Bard Caster Level
+        type: levels
+        magnitude: 1
+      - override: query-bard-caster-level
+  - id: query-bard-caster-level
+    name: "Bard Caster Level"
+    tags: [query]
+    overrides: query-caster-level
+    steps:
+      - add-value: Bard Caster Level
+        sum-of: [levels, untyped]
+  - id: bard-spellcasting-1
+    base: bard-spellcasting
+    name: "Bard Spellcasting 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        minimum: 1
+    effects:
+      - on: Bard Highest Spell Level
+        type: base
+        magnitude: 1
+      - on: Bard Spells per Day (1st)
+        type: base
+        magnitude: 1
+      - on: Bard Spells Known (0)
+        type: base
+        magnitude: 4
+      - on: Bard Spells Known (1st)
+        type: base
+        magnitude: 2
+  - id: bard-spellcasting-2
+    base: bard-spellcasting
+    name: "Bard Spellcasting 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/bard
+        minimum: 1
+    effects:
+      - on: Bard Spells per Day (1st)
+        type: base
+        magnitude: 2
+      - on: Bard Spells Known (0)
+        type: base
+        magnitude: 5
+      - on: Bard Spells Known (1st)
+        type: base
+        magnitude: 3
+  - id: bard-spellcasting-3
+    base: bard-spellcasting
+    name: "Bard Spellcasting 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/bard
+        minimum: 2
+    effects:
+      - on: Bard Spells per Day (1st)
+        type: base
+        magnitude: 3
+      - on: Bard Spells Known (0)
+        type: base
+        magnitude: 6
+      - on: Bard Spells Known (1st)
+        type: base
+        magnitude: 4
+  - id: bard-spellcasting-4
+    base: bard-spellcasting
+    name: "Bard Spellcasting 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/bard
+        minimum: 3
+    effects:
+      - on: Bard Highest Spell Level
+        type: base
+        magnitude: 2
+      - on: Bard Spells per Day (2nd)
+        type: base
+        magnitude: 1
+      - on: Bard Spells Known (2nd)
+        type: base
+        magnitude: 2
+  - id: bard-spellcasting-5
+    base: bard-spellcasting
+    name: "Bard Spellcasting 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/bard
+        minimum: 4
+    effects:
+      - on: Bard Spells per Day (1st)
+        type: base
+        magnitude: 4
+      - on: Bard Spells per Day (2nd)
+        type: base
+        magnitude: 2
+      - on: Bard Spells Known (2nd)
+        type: base
+        magnitude: 3
+  - id: bard-spellcasting-6
+    base: bard-spellcasting
+    name: "Bard Spellcasting 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/bard
+        minimum: 5
+    effects:
+      - on: Bard Spells per Day (2nd)
+        type: base
+        magnitude: 3
+      - on: Bard Spells Known (2nd)
+        type: base
+        magnitude: 4
+  - id: bard-spellcasting-7
+    base: bard-spellcasting
+    name: "Bard Spellcasting 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/bard
+        minimum: 6
+    effects:
+      - on: Bard Highest Spell Level
+        type: base
+        magnitude: 3
+      - on: Bard Spells per Day (3rd)
+        type: base
+        magnitude: 1
+      - on: Bard Spells Known (1st)
+        type: base
+        magnitude: 5
+      - on: Bard Spells Known (3rd)
+        type: base
+        magnitude: 2
+  - id: bard-spellcasting-8
+    base: bard-spellcasting
+    name: "Bard Spellcasting 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/bard
+        minimum: 7
+    effects:
+      - on: Bard Spells per Day (2nd)
+        type: base
+        magnitude: 4
+      - on: Bard Spells per Day (3rd)
+        type: base
+        magnitude: 2
+      - on: Bard Spells Known (3rd)
+        type: base
+        magnitude: 3
+  - id: bard-spellcasting-9
+    base: bard-spellcasting
+    name: "Bard Spellcasting 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/bard
+        minimum: 8
+    effects:
+      - on: Bard Spells per Day (1st)
+        type: base
+        magnitude: 5
+      - on: Bard Spells per Day (3rd)
+        type: base
+        magnitude: 3
+      - on: Bard Spells Known (3rd)
+        type: base
+        magnitude: 4
+  - id: bard-spellcasting-10
+    base: bard-spellcasting
+    name: "Bard Spellcasting 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/bard
+        minimum: 9
+    effects:
+      - on: Bard Highest Spell Level
+        type: base
+        magnitude: 4
+      - on: Bard Spells per Day (4th)
+        type: base
+        magnitude: 1
+      - on: Bard Spells Known (2nd)
+        type: base
+        magnitude: 5
+      - on: Bard Spells Known (4th)
+        type: base
+        magnitude: 2
+  - id: bard-spellcasting-11
+    base: bard-spellcasting
+    name: "Bard Spellcasting 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/bard
+        minimum: 10
+    effects:
+      - on: Bard Spells per Day (3rd)
+        type: base
+        magnitude: 4
+      - on: Bard Spells per Day (4th)
+        type: base
+        magnitude: 2
+      - on: Bard Spells Known (1st)
+        type: base
+        magnitude: 6
+      - on: Bard Spells Known (4th)
+        type: base
+        magnitude: 3
+  - id: bard-spellcasting-12
+    base: bard-spellcasting
+    name: "Bard Spellcasting 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/bard
+        minimum: 11
+    effects:
+      - on: Bard Spells per Day (2nd)
+        type: base
+        magnitude: 5
+      - on: Bard Spells per Day (4th)
+        type: base
+        magnitude: 3
+      - on: Bard Spells Known (4th)
+        type: base
+        magnitude: 4
+  - id: bard-spellcasting-13
+    base: bard-spellcasting
+    name: "Bard Spellcasting 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/bard
+        minimum: 12
+    effects:
+      - on: Bard Highest Spell Level
+        type: base
+        magnitude: 5
+      - on: Bard Spells per Day (5th)
+        type: base
+        magnitude: 1
+      - on: Bard Spells Known (3rd)
+        type: base
+        magnitude: 5
+      - on: Bard Spells Known (5th)
+        type: base
+        magnitude: 2
+  - id: bard-spellcasting-14
+    base: bard-spellcasting
+    name: "Bard Spellcasting 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/bard
+        minimum: 13
+    effects:
+      - on: Bard Spells per Day (4th)
+        type: base
+        magnitude: 4
+      - on: Bard Spells per Day (5th)
+        type: base
+        magnitude: 2
+      - on: Bard Spells Known (2nd)
+        type: base
+        magnitude: 6
+      - on: Bard Spells Known (5th)
+        type: base
+        magnitude: 3
+  - id: bard-spellcasting-15
+    base: bard-spellcasting
+    name: "Bard Spellcasting 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/bard
+        minimum: 14
+    effects:
+      - on: Bard Spells per Day (3rd)
+        type: base
+        magnitude: 5
+      - on: Bard Spells per Day (5th)
+        type: base
+        magnitude: 3
+      - on: Bard Spells Known (5th)
+        type: base
+        magnitude: 4
+  - id: bard-spellcasting-16
+    base: bard-spellcasting
+    name: "Bard Spellcasting 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/bard
+        minimum: 15
+    effects:
+      - on: Bard Highest Spell Level
+        type: base
+        magnitude: 6
+      - on: Bard Spells per Day (6th)
+        type: base
+        magnitude: 1
+      - on: Bard Spells Known (4th)
+        type: base
+        magnitude: 5
+      - on: Bard Spells Known (6th)
+        type: base
+        magnitude: 2
+  - id: bard-spellcasting-17
+    base: bard-spellcasting
+    name: "Bard Spellcasting 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/bard
+        minimum: 16
+    effects:
+      - on: Bard Spells per Day (5th)
+        type: base
+        magnitude: 4
+      - on: Bard Spells per Day (6th)
+        type: base
+        magnitude: 2
+      - on: Bard Spells Known (3rd)
+        type: base
+        magnitude: 6
+      - on: Bard Spells Known (6th)
+        type: base
+        magnitude: 3
+  - id: bard-spellcasting-18
+    base: bard-spellcasting
+    name: "Bard Spellcasting 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/bard
+        minimum: 17
+    effects:
+      - on: Bard Spells per Day (4th)
+        type: base
+        magnitude: 5
+      - on: Bard Spells per Day (6th)
+        type: base
+        magnitude: 3
+      - on: Bard Spells Known (6th)
+        type: base
+        magnitude: 4
+  - id: bard-spellcasting-19
+    base: bard-spellcasting
+    name: "Bard Spellcasting 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/bard
+        minimum: 18
+    effects:
+      - on: Bard Spells per Day (5th)
+        type: base
+        magnitude: 5
+      - on: Bard Spells per Day (6th)
+        type: base
+        magnitude: 4
+      - on: Bard Spells Known (5th)
+        type: base
+        magnitude: 5
+  - id: bard-spellcasting-20
+    base: bard-spellcasting
+    name: "Bard Spellcasting 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/bard
+        minimum: 19
+    effects:
+      - on: Bard Spells per Day (6th)
+        type: base
+        magnitude: 5
+      - on: Bard Spells Known (4th)
+        type: base
+        magnitude: 6
+      - on: Bard Spells Known (6th)
+        type: base
+        magnitude: 5
 ---
 
 ## Character Classes

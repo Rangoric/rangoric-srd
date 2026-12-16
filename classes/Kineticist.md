@@ -600,6 +600,13 @@ cards:
     steps:
       - add-value: Kineticist Level
         sum-of: [levels]
+  - id: query-kineticist-caster-level
+    name: "Kineticist Caster Level"
+    tags: [query]
+    steps:
+      - add-query: query-kineticist-level
+      - add-value: Kineticist Caster Level
+        sum-of: [untyped]
   - id: kineticist-burn
     name: "Burn"
   - id: kineticist-gather-power

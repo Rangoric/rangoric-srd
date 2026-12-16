@@ -10,6 +10,409 @@ will: good
 skill-points: "2 + Int modifier"
 status: draft
 pi-review: 2026-11-10
+decks:
+  - id: summoner-spellcasting-level
+    name: "Spellcasting"
+    capacity:
+      - tag: spellcasting/summoner
+        value: 1
+cards:
+  - id: summoner-spellcasting
+    name: "Summoner Spellcasting"
+    tags: [spellcasting, spellcasting/summoner, spellcasting-ability/charisma, unique, abstract]
+    effects:
+      - on: Summoner Caster Level
+        type: levels
+        magnitude: 1
+      - override: query-summoner-caster-level
+  - id: query-summoner-caster-level
+    name: "Summoner Caster Level"
+    tags: [query]
+    overrides: query-caster-level
+    steps:
+      - add-value: Summoner Caster Level
+        sum-of: [levels, untyped]
+  - id: summoner-spellcasting-1
+    base: summoner-spellcasting
+    name: "Summoner Spellcasting 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        minimum: 1
+    effects:
+      - on: Summoner Highest Spell Level
+        type: base
+        magnitude: 1
+      - on: Summoner Spells per Day (1st)
+        type: base
+        magnitude: 1
+      - on: Summoner Spells Known (0)
+        type: base
+        magnitude: 4
+      - on: Summoner Spells Known (1st)
+        type: base
+        magnitude: 2
+  - id: summoner-spellcasting-2
+    base: summoner-spellcasting
+    name: "Summoner Spellcasting 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/summoner
+        minimum: 1
+    effects:
+      - on: Summoner Spells per Day (1st)
+        type: base
+        magnitude: 2
+      - on: Summoner Spells Known (0)
+        type: base
+        magnitude: 5
+      - on: Summoner Spells Known (1st)
+        type: base
+        magnitude: 3
+  - id: summoner-spellcasting-3
+    base: summoner-spellcasting
+    name: "Summoner Spellcasting 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/summoner
+        minimum: 2
+    effects:
+      - on: Summoner Spells per Day (1st)
+        type: base
+        magnitude: 3
+      - on: Summoner Spells Known (0)
+        type: base
+        magnitude: 6
+      - on: Summoner Spells Known (1st)
+        type: base
+        magnitude: 4
+  - id: summoner-spellcasting-4
+    base: summoner-spellcasting
+    name: "Summoner Spellcasting 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/summoner
+        minimum: 3
+    effects:
+      - on: Summoner Highest Spell Level
+        type: base
+        magnitude: 2
+      - on: Summoner Spells per Day (2nd)
+        type: base
+        magnitude: 1
+      - on: Summoner Spells Known (2nd)
+        type: base
+        magnitude: 2
+  - id: summoner-spellcasting-5
+    base: summoner-spellcasting
+    name: "Summoner Spellcasting 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/summoner
+        minimum: 4
+    effects:
+      - on: Summoner Spells per Day (1st)
+        type: base
+        magnitude: 4
+      - on: Summoner Spells per Day (2nd)
+        type: base
+        magnitude: 2
+      - on: Summoner Spells Known (2nd)
+        type: base
+        magnitude: 3
+  - id: summoner-spellcasting-6
+    base: summoner-spellcasting
+    name: "Summoner Spellcasting 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/summoner
+        minimum: 5
+    effects:
+      - on: Summoner Spells per Day (2nd)
+        type: base
+        magnitude: 3
+      - on: Summoner Spells Known (2nd)
+        type: base
+        magnitude: 4
+  - id: summoner-spellcasting-7
+    base: summoner-spellcasting
+    name: "Summoner Spellcasting 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/summoner
+        minimum: 6
+    effects:
+      - on: Summoner Highest Spell Level
+        type: base
+        magnitude: 3
+      - on: Summoner Spells per Day (3rd)
+        type: base
+        magnitude: 1
+      - on: Summoner Spells Known (1st)
+        type: base
+        magnitude: 5
+      - on: Summoner Spells Known (3rd)
+        type: base
+        magnitude: 2
+  - id: summoner-spellcasting-8
+    base: summoner-spellcasting
+    name: "Summoner Spellcasting 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/summoner
+        minimum: 7
+    effects:
+      - on: Summoner Spells per Day (2nd)
+        type: base
+        magnitude: 4
+      - on: Summoner Spells per Day (3rd)
+        type: base
+        magnitude: 2
+      - on: Summoner Spells Known (3rd)
+        type: base
+        magnitude: 3
+  - id: summoner-spellcasting-9
+    base: summoner-spellcasting
+    name: "Summoner Spellcasting 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/summoner
+        minimum: 8
+    effects:
+      - on: Summoner Spells per Day (1st)
+        type: base
+        magnitude: 5
+      - on: Summoner Spells per Day (3rd)
+        type: base
+        magnitude: 3
+      - on: Summoner Spells Known (3rd)
+        type: base
+        magnitude: 4
+  - id: summoner-spellcasting-10
+    base: summoner-spellcasting
+    name: "Summoner Spellcasting 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/summoner
+        minimum: 9
+    effects:
+      - on: Summoner Highest Spell Level
+        type: base
+        magnitude: 4
+      - on: Summoner Spells per Day (4th)
+        type: base
+        magnitude: 1
+      - on: Summoner Spells Known (2nd)
+        type: base
+        magnitude: 5
+      - on: Summoner Spells Known (4th)
+        type: base
+        magnitude: 2
+  - id: summoner-spellcasting-11
+    base: summoner-spellcasting
+    name: "Summoner Spellcasting 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/summoner
+        minimum: 10
+    effects:
+      - on: Summoner Spells per Day (3rd)
+        type: base
+        magnitude: 4
+      - on: Summoner Spells per Day (4th)
+        type: base
+        magnitude: 2
+      - on: Summoner Spells Known (1st)
+        type: base
+        magnitude: 6
+      - on: Summoner Spells Known (4th)
+        type: base
+        magnitude: 3
+  - id: summoner-spellcasting-12
+    base: summoner-spellcasting
+    name: "Summoner Spellcasting 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/summoner
+        minimum: 11
+    effects:
+      - on: Summoner Spells per Day (2nd)
+        type: base
+        magnitude: 5
+      - on: Summoner Spells per Day (4th)
+        type: base
+        magnitude: 3
+      - on: Summoner Spells Known (4th)
+        type: base
+        magnitude: 4
+  - id: summoner-spellcasting-13
+    base: summoner-spellcasting
+    name: "Summoner Spellcasting 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/summoner
+        minimum: 12
+    effects:
+      - on: Summoner Highest Spell Level
+        type: base
+        magnitude: 5
+      - on: Summoner Spells per Day (5th)
+        type: base
+        magnitude: 1
+      - on: Summoner Spells Known (3rd)
+        type: base
+        magnitude: 5
+      - on: Summoner Spells Known (5th)
+        type: base
+        magnitude: 2
+  - id: summoner-spellcasting-14
+    base: summoner-spellcasting
+    name: "Summoner Spellcasting 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/summoner
+        minimum: 13
+    effects:
+      - on: Summoner Spells per Day (4th)
+        type: base
+        magnitude: 4
+      - on: Summoner Spells per Day (5th)
+        type: base
+        magnitude: 2
+      - on: Summoner Spells Known (2nd)
+        type: base
+        magnitude: 6
+      - on: Summoner Spells Known (5th)
+        type: base
+        magnitude: 3
+  - id: summoner-spellcasting-15
+    base: summoner-spellcasting
+    name: "Summoner Spellcasting 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/summoner
+        minimum: 14
+    effects:
+      - on: Summoner Spells per Day (3rd)
+        type: base
+        magnitude: 5
+      - on: Summoner Spells per Day (5th)
+        type: base
+        magnitude: 3
+      - on: Summoner Spells Known (5th)
+        type: base
+        magnitude: 4
+  - id: summoner-spellcasting-16
+    base: summoner-spellcasting
+    name: "Summoner Spellcasting 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/summoner
+        minimum: 15
+    effects:
+      - on: Summoner Highest Spell Level
+        type: base
+        magnitude: 6
+      - on: Summoner Spells per Day (6th)
+        type: base
+        magnitude: 1
+      - on: Summoner Spells Known (4th)
+        type: base
+        magnitude: 5
+      - on: Summoner Spells Known (6th)
+        type: base
+        magnitude: 2
+  - id: summoner-spellcasting-17
+    base: summoner-spellcasting
+    name: "Summoner Spellcasting 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/summoner
+        minimum: 16
+    effects:
+      - on: Summoner Spells per Day (5th)
+        type: base
+        magnitude: 4
+      - on: Summoner Spells per Day (6th)
+        type: base
+        magnitude: 2
+      - on: Summoner Spells Known (3rd)
+        type: base
+        magnitude: 6
+      - on: Summoner Spells Known (6th)
+        type: base
+        magnitude: 3
+  - id: summoner-spellcasting-18
+    base: summoner-spellcasting
+    name: "Summoner Spellcasting 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/summoner
+        minimum: 17
+    effects:
+      - on: Summoner Spells per Day (4th)
+        type: base
+        magnitude: 5
+      - on: Summoner Spells per Day (6th)
+        type: base
+        magnitude: 3
+      - on: Summoner Spells Known (6th)
+        type: base
+        magnitude: 4
+  - id: summoner-spellcasting-19
+    base: summoner-spellcasting
+    name: "Summoner Spellcasting 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/summoner
+        minimum: 18
+    effects:
+      - on: Summoner Spells per Day (5th)
+        type: base
+        magnitude: 5
+      - on: Summoner Spells per Day (6th)
+        type: base
+        magnitude: 4
+      - on: Summoner Spells Known (5th)
+        type: base
+        magnitude: 5
+  - id: summoner-spellcasting-20
+    base: summoner-spellcasting
+    name: "Summoner Spellcasting 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/summoner
+        minimum: 19
+    effects:
+      - on: Summoner Spells per Day (6th)
+        type: base
+        magnitude: 5
+      - on: Summoner Spells Known (4th)
+        type: base
+        magnitude: 6
+      - on: Summoner Spells Known (6th)
+        type: base
+        magnitude: 5
 ---
 
 ## Character Classes

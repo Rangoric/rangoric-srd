@@ -10,6 +10,409 @@ will: poor
 skill-points: "6 + Int modifier"
 status: draft
 pi-review: 2026-11-09
+decks:
+  - id: hunter-spellcasting-level
+    name: "Spellcasting"
+    capacity:
+      - tag: spellcasting/hunter
+        value: 1
+cards:
+  - id: hunter-spellcasting
+    name: "Hunter Spellcasting"
+    tags: [spellcasting, spellcasting/hunter, spellcasting-ability/wisdom, unique, abstract]
+    effects:
+      - on: Hunter Caster Level
+        type: levels
+        magnitude: 1
+      - override: query-hunter-caster-level
+  - id: query-hunter-caster-level
+    name: "Hunter Caster Level"
+    tags: [query]
+    overrides: query-caster-level
+    steps:
+      - add-value: Hunter Caster Level
+        sum-of: [levels, untyped]
+  - id: hunter-spellcasting-1
+    base: hunter-spellcasting
+    name: "Hunter Spellcasting 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        minimum: 1
+    effects:
+      - on: Hunter Highest Spell Level
+        type: base
+        magnitude: 1
+      - on: Hunter Spells per Day (1st)
+        type: base
+        magnitude: 1
+      - on: Hunter Spells Known (0)
+        type: base
+        magnitude: 4
+      - on: Hunter Spells Known (1st)
+        type: base
+        magnitude: 2
+  - id: hunter-spellcasting-2
+    base: hunter-spellcasting
+    name: "Hunter Spellcasting 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/hunter
+        minimum: 1
+    effects:
+      - on: Hunter Spells per Day (1st)
+        type: base
+        magnitude: 2
+      - on: Hunter Spells Known (0)
+        type: base
+        magnitude: 5
+      - on: Hunter Spells Known (1st)
+        type: base
+        magnitude: 3
+  - id: hunter-spellcasting-3
+    base: hunter-spellcasting
+    name: "Hunter Spellcasting 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/hunter
+        minimum: 2
+    effects:
+      - on: Hunter Spells per Day (1st)
+        type: base
+        magnitude: 3
+      - on: Hunter Spells Known (0)
+        type: base
+        magnitude: 6
+      - on: Hunter Spells Known (1st)
+        type: base
+        magnitude: 4
+  - id: hunter-spellcasting-4
+    base: hunter-spellcasting
+    name: "Hunter Spellcasting 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/hunter
+        minimum: 3
+    effects:
+      - on: Hunter Highest Spell Level
+        type: base
+        magnitude: 2
+      - on: Hunter Spells per Day (2nd)
+        type: base
+        magnitude: 1
+      - on: Hunter Spells Known (2nd)
+        type: base
+        magnitude: 2
+  - id: hunter-spellcasting-5
+    base: hunter-spellcasting
+    name: "Hunter Spellcasting 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/hunter
+        minimum: 4
+    effects:
+      - on: Hunter Spells per Day (1st)
+        type: base
+        magnitude: 4
+      - on: Hunter Spells per Day (2nd)
+        type: base
+        magnitude: 2
+      - on: Hunter Spells Known (2nd)
+        type: base
+        magnitude: 3
+  - id: hunter-spellcasting-6
+    base: hunter-spellcasting
+    name: "Hunter Spellcasting 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/hunter
+        minimum: 5
+    effects:
+      - on: Hunter Spells per Day (2nd)
+        type: base
+        magnitude: 3
+      - on: Hunter Spells Known (2nd)
+        type: base
+        magnitude: 4
+  - id: hunter-spellcasting-7
+    base: hunter-spellcasting
+    name: "Hunter Spellcasting 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/hunter
+        minimum: 6
+    effects:
+      - on: Hunter Highest Spell Level
+        type: base
+        magnitude: 3
+      - on: Hunter Spells per Day (3rd)
+        type: base
+        magnitude: 1
+      - on: Hunter Spells Known (1st)
+        type: base
+        magnitude: 5
+      - on: Hunter Spells Known (3rd)
+        type: base
+        magnitude: 2
+  - id: hunter-spellcasting-8
+    base: hunter-spellcasting
+    name: "Hunter Spellcasting 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/hunter
+        minimum: 7
+    effects:
+      - on: Hunter Spells per Day (2nd)
+        type: base
+        magnitude: 4
+      - on: Hunter Spells per Day (3rd)
+        type: base
+        magnitude: 2
+      - on: Hunter Spells Known (3rd)
+        type: base
+        magnitude: 3
+  - id: hunter-spellcasting-9
+    base: hunter-spellcasting
+    name: "Hunter Spellcasting 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/hunter
+        minimum: 8
+    effects:
+      - on: Hunter Spells per Day (1st)
+        type: base
+        magnitude: 5
+      - on: Hunter Spells per Day (3rd)
+        type: base
+        magnitude: 3
+      - on: Hunter Spells Known (3rd)
+        type: base
+        magnitude: 4
+  - id: hunter-spellcasting-10
+    base: hunter-spellcasting
+    name: "Hunter Spellcasting 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/hunter
+        minimum: 9
+    effects:
+      - on: Hunter Highest Spell Level
+        type: base
+        magnitude: 4
+      - on: Hunter Spells per Day (4th)
+        type: base
+        magnitude: 1
+      - on: Hunter Spells Known (2nd)
+        type: base
+        magnitude: 5
+      - on: Hunter Spells Known (4th)
+        type: base
+        magnitude: 2
+  - id: hunter-spellcasting-11
+    base: hunter-spellcasting
+    name: "Hunter Spellcasting 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/hunter
+        minimum: 10
+    effects:
+      - on: Hunter Spells per Day (3rd)
+        type: base
+        magnitude: 4
+      - on: Hunter Spells per Day (4th)
+        type: base
+        magnitude: 2
+      - on: Hunter Spells Known (1st)
+        type: base
+        magnitude: 6
+      - on: Hunter Spells Known (4th)
+        type: base
+        magnitude: 3
+  - id: hunter-spellcasting-12
+    base: hunter-spellcasting
+    name: "Hunter Spellcasting 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/hunter
+        minimum: 11
+    effects:
+      - on: Hunter Spells per Day (2nd)
+        type: base
+        magnitude: 5
+      - on: Hunter Spells per Day (4th)
+        type: base
+        magnitude: 3
+      - on: Hunter Spells Known (4th)
+        type: base
+        magnitude: 4
+  - id: hunter-spellcasting-13
+    base: hunter-spellcasting
+    name: "Hunter Spellcasting 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/hunter
+        minimum: 12
+    effects:
+      - on: Hunter Highest Spell Level
+        type: base
+        magnitude: 5
+      - on: Hunter Spells per Day (5th)
+        type: base
+        magnitude: 1
+      - on: Hunter Spells Known (3rd)
+        type: base
+        magnitude: 5
+      - on: Hunter Spells Known (5th)
+        type: base
+        magnitude: 2
+  - id: hunter-spellcasting-14
+    base: hunter-spellcasting
+    name: "Hunter Spellcasting 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/hunter
+        minimum: 13
+    effects:
+      - on: Hunter Spells per Day (4th)
+        type: base
+        magnitude: 4
+      - on: Hunter Spells per Day (5th)
+        type: base
+        magnitude: 2
+      - on: Hunter Spells Known (2nd)
+        type: base
+        magnitude: 6
+      - on: Hunter Spells Known (5th)
+        type: base
+        magnitude: 3
+  - id: hunter-spellcasting-15
+    base: hunter-spellcasting
+    name: "Hunter Spellcasting 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/hunter
+        minimum: 14
+    effects:
+      - on: Hunter Spells per Day (3rd)
+        type: base
+        magnitude: 5
+      - on: Hunter Spells per Day (5th)
+        type: base
+        magnitude: 3
+      - on: Hunter Spells Known (5th)
+        type: base
+        magnitude: 4
+  - id: hunter-spellcasting-16
+    base: hunter-spellcasting
+    name: "Hunter Spellcasting 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/hunter
+        minimum: 15
+    effects:
+      - on: Hunter Highest Spell Level
+        type: base
+        magnitude: 6
+      - on: Hunter Spells per Day (6th)
+        type: base
+        magnitude: 1
+      - on: Hunter Spells Known (4th)
+        type: base
+        magnitude: 5
+      - on: Hunter Spells Known (6th)
+        type: base
+        magnitude: 2
+  - id: hunter-spellcasting-17
+    base: hunter-spellcasting
+    name: "Hunter Spellcasting 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/hunter
+        minimum: 16
+    effects:
+      - on: Hunter Spells per Day (5th)
+        type: base
+        magnitude: 4
+      - on: Hunter Spells per Day (6th)
+        type: base
+        magnitude: 2
+      - on: Hunter Spells Known (3rd)
+        type: base
+        magnitude: 6
+      - on: Hunter Spells Known (6th)
+        type: base
+        magnitude: 3
+  - id: hunter-spellcasting-18
+    base: hunter-spellcasting
+    name: "Hunter Spellcasting 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/hunter
+        minimum: 17
+    effects:
+      - on: Hunter Spells per Day (4th)
+        type: base
+        magnitude: 5
+      - on: Hunter Spells per Day (6th)
+        type: base
+        magnitude: 3
+      - on: Hunter Spells Known (6th)
+        type: base
+        magnitude: 4
+  - id: hunter-spellcasting-19
+    base: hunter-spellcasting
+    name: "Hunter Spellcasting 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/hunter
+        minimum: 18
+    effects:
+      - on: Hunter Spells per Day (5th)
+        type: base
+        magnitude: 5
+      - on: Hunter Spells per Day (6th)
+        type: base
+        magnitude: 4
+      - on: Hunter Spells Known (5th)
+        type: base
+        magnitude: 5
+  - id: hunter-spellcasting-20
+    base: hunter-spellcasting
+    name: "Hunter Spellcasting 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/hunter
+        minimum: 19
+    effects:
+      - on: Hunter Spells per Day (6th)
+        type: base
+        magnitude: 5
+      - on: Hunter Spells Known (4th)
+        type: base
+        magnitude: 6
+      - on: Hunter Spells Known (6th)
+        type: base
+        magnitude: 5
 ---
 
 ## Character Classes

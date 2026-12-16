@@ -10,6 +10,349 @@ will: good
 skill-points: "2 + Int modifier"
 status: draft
 pi-review: 2026-11-07
+decks:
+  - id: witch-spellcasting-level
+    name: "Spellcasting"
+    capacity:
+      - tag: spellcasting/witch
+        value: 1
+cards:
+  - id: witch-spellcasting
+    name: "Witch Spellcasting"
+    tags: [spellcasting, spellcasting/witch, spellcasting-ability/intelligence, unique, abstract]
+    effects:
+      - on: Witch Caster Level
+        type: levels
+        magnitude: 1
+      - override: query-witch-caster-level
+  - id: query-witch-caster-level
+    name: "Witch Caster Level"
+    tags: [query]
+    overrides: query-caster-level
+    steps:
+      - add-value: Witch Caster Level
+        sum-of: [levels, untyped]
+  - id: witch-spellcasting-1
+    base: witch-spellcasting
+    name: "Witch Spellcasting 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        minimum: 1
+    effects:
+      - on: Witch Highest Spell Level
+        type: base
+        magnitude: 1
+      - on: Witch Spells per Day (0)
+        type: base
+        magnitude: 3
+      - on: Witch Spells per Day (1st)
+        type: base
+        magnitude: 1
+  - id: witch-spellcasting-2
+    base: witch-spellcasting
+    name: "Witch Spellcasting 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/witch
+        minimum: 1
+    effects:
+      - on: Witch Spells per Day (0)
+        type: base
+        magnitude: 4
+      - on: Witch Spells per Day (1st)
+        type: base
+        magnitude: 2
+  - id: witch-spellcasting-3
+    base: witch-spellcasting
+    name: "Witch Spellcasting 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/witch
+        minimum: 2
+    effects:
+      - on: Witch Highest Spell Level
+        type: base
+        magnitude: 2
+      - on: Witch Spells per Day (2nd)
+        type: base
+        magnitude: 1
+  - id: witch-spellcasting-4
+    base: witch-spellcasting
+    name: "Witch Spellcasting 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/witch
+        minimum: 3
+    effects:
+      - on: Witch Spells per Day (1st)
+        type: base
+        magnitude: 3
+      - on: Witch Spells per Day (2nd)
+        type: base
+        magnitude: 2
+  - id: witch-spellcasting-5
+    base: witch-spellcasting
+    name: "Witch Spellcasting 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/witch
+        minimum: 4
+    effects:
+      - on: Witch Highest Spell Level
+        type: base
+        magnitude: 3
+      - on: Witch Spells per Day (3rd)
+        type: base
+        magnitude: 1
+  - id: witch-spellcasting-6
+    base: witch-spellcasting
+    name: "Witch Spellcasting 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/witch
+        minimum: 5
+    effects:
+      - on: Witch Spells per Day (2nd)
+        type: base
+        magnitude: 3
+      - on: Witch Spells per Day (3rd)
+        type: base
+        magnitude: 2
+  - id: witch-spellcasting-7
+    base: witch-spellcasting
+    name: "Witch Spellcasting 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/witch
+        minimum: 6
+    effects:
+      - on: Witch Highest Spell Level
+        type: base
+        magnitude: 4
+      - on: Witch Spells per Day (1st)
+        type: base
+        magnitude: 4
+      - on: Witch Spells per Day (4th)
+        type: base
+        magnitude: 1
+  - id: witch-spellcasting-8
+    base: witch-spellcasting
+    name: "Witch Spellcasting 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/witch
+        minimum: 7
+    effects:
+      - on: Witch Spells per Day (3rd)
+        type: base
+        magnitude: 3
+      - on: Witch Spells per Day (4th)
+        type: base
+        magnitude: 2
+  - id: witch-spellcasting-9
+    base: witch-spellcasting
+    name: "Witch Spellcasting 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/witch
+        minimum: 8
+    effects:
+      - on: Witch Highest Spell Level
+        type: base
+        magnitude: 5
+      - on: Witch Spells per Day (2nd)
+        type: base
+        magnitude: 4
+      - on: Witch Spells per Day (5th)
+        type: base
+        magnitude: 1
+  - id: witch-spellcasting-10
+    base: witch-spellcasting
+    name: "Witch Spellcasting 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/witch
+        minimum: 9
+    effects:
+      - on: Witch Spells per Day (4th)
+        type: base
+        magnitude: 3
+      - on: Witch Spells per Day (5th)
+        type: base
+        magnitude: 2
+  - id: witch-spellcasting-11
+    base: witch-spellcasting
+    name: "Witch Spellcasting 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/witch
+        minimum: 10
+    effects:
+      - on: Witch Highest Spell Level
+        type: base
+        magnitude: 6
+      - on: Witch Spells per Day (3rd)
+        type: base
+        magnitude: 4
+      - on: Witch Spells per Day (6th)
+        type: base
+        magnitude: 1
+  - id: witch-spellcasting-12
+    base: witch-spellcasting
+    name: "Witch Spellcasting 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/witch
+        minimum: 11
+    effects:
+      - on: Witch Spells per Day (5th)
+        type: base
+        magnitude: 3
+      - on: Witch Spells per Day (6th)
+        type: base
+        magnitude: 2
+  - id: witch-spellcasting-13
+    base: witch-spellcasting
+    name: "Witch Spellcasting 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/witch
+        minimum: 12
+    effects:
+      - on: Witch Highest Spell Level
+        type: base
+        magnitude: 7
+      - on: Witch Spells per Day (4th)
+        type: base
+        magnitude: 4
+      - on: Witch Spells per Day (7th)
+        type: base
+        magnitude: 1
+  - id: witch-spellcasting-14
+    base: witch-spellcasting
+    name: "Witch Spellcasting 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/witch
+        minimum: 13
+    effects:
+      - on: Witch Spells per Day (6th)
+        type: base
+        magnitude: 3
+      - on: Witch Spells per Day (7th)
+        type: base
+        magnitude: 2
+  - id: witch-spellcasting-15
+    base: witch-spellcasting
+    name: "Witch Spellcasting 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/witch
+        minimum: 14
+    effects:
+      - on: Witch Highest Spell Level
+        type: base
+        magnitude: 8
+      - on: Witch Spells per Day (5th)
+        type: base
+        magnitude: 4
+      - on: Witch Spells per Day (8th)
+        type: base
+        magnitude: 1
+  - id: witch-spellcasting-16
+    base: witch-spellcasting
+    name: "Witch Spellcasting 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/witch
+        minimum: 15
+    effects:
+      - on: Witch Spells per Day (7th)
+        type: base
+        magnitude: 3
+      - on: Witch Spells per Day (8th)
+        type: base
+        magnitude: 2
+  - id: witch-spellcasting-17
+    base: witch-spellcasting
+    name: "Witch Spellcasting 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/witch
+        minimum: 16
+    effects:
+      - on: Witch Highest Spell Level
+        type: base
+        magnitude: 9
+      - on: Witch Spells per Day (6th)
+        type: base
+        magnitude: 4
+      - on: Witch Spells per Day (9th)
+        type: base
+        magnitude: 1
+  - id: witch-spellcasting-18
+    base: witch-spellcasting
+    name: "Witch Spellcasting 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/witch
+        minimum: 17
+    effects:
+      - on: Witch Spells per Day (8th)
+        type: base
+        magnitude: 3
+      - on: Witch Spells per Day (9th)
+        type: base
+        magnitude: 2
+  - id: witch-spellcasting-19
+    base: witch-spellcasting
+    name: "Witch Spellcasting 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/witch
+        minimum: 18
+    effects:
+      - on: Witch Spells per Day (7th)
+        type: base
+        magnitude: 4
+      - on: Witch Spells per Day (9th)
+        type: base
+        magnitude: 3
+  - id: witch-spellcasting-20
+    base: witch-spellcasting
+    name: "Witch Spellcasting 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/witch
+        minimum: 19
+    effects:
+      - on: Witch Spells per Day (8th)
+        type: base
+        magnitude: 4
+      - on: Witch Spells per Day (9th)
+        type: base
+        magnitude: 4
 ---
 
 ## Character Classes

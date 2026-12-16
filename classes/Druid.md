@@ -10,6 +10,12 @@ will: good
 skill-points: "4 + Int modifier"
 status: draft
 pi-review: 2026-11-23
+decks:
+  - id: druid-spellcasting-level
+    name: "Spellcasting"
+    capacity:
+      - tag: spellcasting/druid
+        value: 1
 cards:
   - id: druid-bonus-languages
     name: "Bonus Languages"
@@ -18,6 +24,363 @@ cards:
         type: base
         magnitude: 1
         for: language-sylvan
+  - id: druid-spellcasting
+    name: "Druid Spellcasting"
+    tags: [spellcasting, spellcasting/druid, spellcasting-ability/wisdom, unique, abstract]
+    effects:
+      - on: Druid Caster Level
+        type: levels
+        magnitude: 1
+      - override: query-druid-caster-level
+  - id: query-druid-caster-level
+    name: "Druid Caster Level"
+    tags: [query]
+    overrides: query-caster-level
+    steps:
+      - add-value: Druid Caster Level
+        sum-of: [levels, untyped]
+  - id: druid-spellcasting-1
+    base: druid-spellcasting
+    name: "Druid Spellcasting 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        minimum: 1
+    effects:
+      - on: Druid Highest Spell Level
+        type: base
+        magnitude: 1
+      - on: Druid Spells per Day (0)
+        type: base
+        magnitude: 3
+      - on: Druid Spells per Day (1st)
+        type: base
+        magnitude: 1
+  - id: druid-spellcasting-2
+    base: druid-spellcasting
+    name: "Druid Spellcasting 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/druid
+        minimum: 1
+    effects:
+      - on: Druid Spells per Day (0)
+        type: base
+        magnitude: 4
+      - on: Druid Spells per Day (1st)
+        type: base
+        magnitude: 2
+  - id: druid-spellcasting-3
+    base: druid-spellcasting
+    name: "Druid Spellcasting 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/druid
+        minimum: 2
+    effects:
+      - on: Druid Highest Spell Level
+        type: base
+        magnitude: 2
+      - on: Druid Spells per Day (2nd)
+        type: base
+        magnitude: 1
+  - id: druid-spellcasting-4
+    base: druid-spellcasting
+    name: "Druid Spellcasting 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/druid
+        minimum: 3
+    effects:
+      - on: Druid Spells per Day (0)
+        type: base
+        magnitude: 5
+      - on: Druid Spells per Day (1st)
+        type: base
+        magnitude: 3
+      - on: Druid Spells per Day (2nd)
+        type: base
+        magnitude: 2
+  - id: druid-spellcasting-5
+    base: druid-spellcasting
+    name: "Druid Spellcasting 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/druid
+        minimum: 4
+    effects:
+      - on: Druid Highest Spell Level
+        type: base
+        magnitude: 3
+      - on: Druid Spells per Day (3rd)
+        type: base
+        magnitude: 1
+  - id: druid-spellcasting-6
+    base: druid-spellcasting
+    name: "Druid Spellcasting 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/druid
+        minimum: 5
+    effects:
+      - on: Druid Spells per Day (2nd)
+        type: base
+        magnitude: 3
+      - on: Druid Spells per Day (3rd)
+        type: base
+        magnitude: 2
+  - id: druid-spellcasting-7
+    base: druid-spellcasting
+    name: "Druid Spellcasting 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/druid
+        minimum: 6
+    effects:
+      - on: Druid Highest Spell Level
+        type: base
+        magnitude: 4
+      - on: Druid Spells per Day (0)
+        type: base
+        magnitude: 6
+      - on: Druid Spells per Day (1st)
+        type: base
+        magnitude: 4
+      - on: Druid Spells per Day (4th)
+        type: base
+        magnitude: 1
+  - id: druid-spellcasting-8
+    base: druid-spellcasting
+    name: "Druid Spellcasting 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/druid
+        minimum: 7
+    effects:
+      - on: Druid Spells per Day (3rd)
+        type: base
+        magnitude: 3
+      - on: Druid Spells per Day (4th)
+        type: base
+        magnitude: 2
+  - id: druid-spellcasting-9
+    base: druid-spellcasting
+    name: "Druid Spellcasting 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/druid
+        minimum: 8
+    effects:
+      - on: Druid Highest Spell Level
+        type: base
+        magnitude: 5
+      - on: Druid Spells per Day (2nd)
+        type: base
+        magnitude: 4
+      - on: Druid Spells per Day (5th)
+        type: base
+        magnitude: 1
+  - id: druid-spellcasting-10
+    base: druid-spellcasting
+    name: "Druid Spellcasting 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/druid
+        minimum: 9
+    effects:
+      - on: Druid Spells per Day (4th)
+        type: base
+        magnitude: 3
+      - on: Druid Spells per Day (5th)
+        type: base
+        magnitude: 2
+  - id: druid-spellcasting-11
+    base: druid-spellcasting
+    name: "Druid Spellcasting 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/druid
+        minimum: 10
+    effects:
+      - on: Druid Highest Spell Level
+        type: base
+        magnitude: 6
+      - on: Druid Spells per Day (1st)
+        type: base
+        magnitude: 5
+      - on: Druid Spells per Day (3rd)
+        type: base
+        magnitude: 4
+      - on: Druid Spells per Day (6th)
+        type: base
+        magnitude: 1
+  - id: druid-spellcasting-12
+    base: druid-spellcasting
+    name: "Druid Spellcasting 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/druid
+        minimum: 11
+    effects:
+      - on: Druid Spells per Day (5th)
+        type: base
+        magnitude: 3
+      - on: Druid Spells per Day (6th)
+        type: base
+        magnitude: 2
+  - id: druid-spellcasting-13
+    base: druid-spellcasting
+    name: "Druid Spellcasting 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/druid
+        minimum: 12
+    effects:
+      - on: Druid Highest Spell Level
+        type: base
+        magnitude: 7
+      - on: Druid Spells per Day (2nd)
+        type: base
+        magnitude: 5
+      - on: Druid Spells per Day (4th)
+        type: base
+        magnitude: 4
+      - on: Druid Spells per Day (7th)
+        type: base
+        magnitude: 1
+  - id: druid-spellcasting-14
+    base: druid-spellcasting
+    name: "Druid Spellcasting 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/druid
+        minimum: 13
+    effects:
+      - on: Druid Spells per Day (6th)
+        type: base
+        magnitude: 3
+      - on: Druid Spells per Day (7th)
+        type: base
+        magnitude: 2
+  - id: druid-spellcasting-15
+    base: druid-spellcasting
+    name: "Druid Spellcasting 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/druid
+        minimum: 14
+    effects:
+      - on: Druid Highest Spell Level
+        type: base
+        magnitude: 8
+      - on: Druid Spells per Day (3rd)
+        type: base
+        magnitude: 5
+      - on: Druid Spells per Day (5th)
+        type: base
+        magnitude: 4
+      - on: Druid Spells per Day (8th)
+        type: base
+        magnitude: 1
+  - id: druid-spellcasting-16
+    base: druid-spellcasting
+    name: "Druid Spellcasting 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/druid
+        minimum: 15
+    effects:
+      - on: Druid Spells per Day (7th)
+        type: base
+        magnitude: 3
+      - on: Druid Spells per Day (8th)
+        type: base
+        magnitude: 2
+  - id: druid-spellcasting-17
+    base: druid-spellcasting
+    name: "Druid Spellcasting 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/druid
+        minimum: 16
+    effects:
+      - on: Druid Highest Spell Level
+        type: base
+        magnitude: 9
+      - on: Druid Spells per Day (4th)
+        type: base
+        magnitude: 5
+      - on: Druid Spells per Day (6th)
+        type: base
+        magnitude: 4
+      - on: Druid Spells per Day (9th)
+        type: base
+        magnitude: 1
+  - id: druid-spellcasting-18
+    base: druid-spellcasting
+    name: "Druid Spellcasting 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/druid
+        minimum: 17
+    effects:
+      - on: Druid Spells per Day (8th)
+        type: base
+        magnitude: 3
+      - on: Druid Spells per Day (9th)
+        type: base
+        magnitude: 2
+  - id: druid-spellcasting-19
+    base: druid-spellcasting
+    name: "Druid Spellcasting 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/druid
+        minimum: 18
+    effects:
+      - on: Druid Spells per Day (5th)
+        type: base
+        magnitude: 5
+      - on: Druid Spells per Day (7th)
+        type: base
+        magnitude: 4
+      - on: Druid Spells per Day (9th)
+        type: base
+        magnitude: 3
+  - id: druid-spellcasting-20
+    base: druid-spellcasting
+    name: "Druid Spellcasting 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/druid
+        minimum: 19
+    effects:
+      - on: Druid Spells per Day (8th)
+        type: base
+        magnitude: 4
+      - on: Druid Spells per Day (9th)
+        type: base
+        magnitude: 4
 ---
 
 ## Character Classes

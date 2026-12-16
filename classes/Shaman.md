@@ -10,6 +10,349 @@ will: good
 skill-points: "4 + Int modifier"
 status: draft
 pi-review: 2026-11-08
+decks:
+  - id: shaman-spellcasting-level
+    name: "Spellcasting"
+    capacity:
+      - tag: spellcasting/shaman
+        value: 1
+cards:
+  - id: shaman-spellcasting
+    name: "Shaman Spellcasting"
+    tags: [spellcasting, spellcasting/shaman, spellcasting-ability/wisdom, unique, abstract]
+    effects:
+      - on: Shaman Caster Level
+        type: levels
+        magnitude: 1
+      - override: query-shaman-caster-level
+  - id: query-shaman-caster-level
+    name: "Shaman Caster Level"
+    tags: [query]
+    overrides: query-caster-level
+    steps:
+      - add-value: Shaman Caster Level
+        sum-of: [levels, untyped]
+  - id: shaman-spellcasting-1
+    base: shaman-spellcasting
+    name: "Shaman Spellcasting 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        minimum: 1
+    effects:
+      - on: Shaman Highest Spell Level
+        type: base
+        magnitude: 1
+      - on: Shaman Spells per Day (0)
+        type: base
+        magnitude: 3
+      - on: Shaman Spells per Day (1st)
+        type: base
+        magnitude: 1
+  - id: shaman-spellcasting-2
+    base: shaman-spellcasting
+    name: "Shaman Spellcasting 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/shaman
+        minimum: 1
+    effects:
+      - on: Shaman Spells per Day (0)
+        type: base
+        magnitude: 4
+      - on: Shaman Spells per Day (1st)
+        type: base
+        magnitude: 2
+  - id: shaman-spellcasting-3
+    base: shaman-spellcasting
+    name: "Shaman Spellcasting 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/shaman
+        minimum: 2
+    effects:
+      - on: Shaman Highest Spell Level
+        type: base
+        magnitude: 2
+      - on: Shaman Spells per Day (2nd)
+        type: base
+        magnitude: 1
+  - id: shaman-spellcasting-4
+    base: shaman-spellcasting
+    name: "Shaman Spellcasting 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/shaman
+        minimum: 3
+    effects:
+      - on: Shaman Spells per Day (1st)
+        type: base
+        magnitude: 3
+      - on: Shaman Spells per Day (2nd)
+        type: base
+        magnitude: 2
+  - id: shaman-spellcasting-5
+    base: shaman-spellcasting
+    name: "Shaman Spellcasting 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/shaman
+        minimum: 4
+    effects:
+      - on: Shaman Highest Spell Level
+        type: base
+        magnitude: 3
+      - on: Shaman Spells per Day (3rd)
+        type: base
+        magnitude: 1
+  - id: shaman-spellcasting-6
+    base: shaman-spellcasting
+    name: "Shaman Spellcasting 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/shaman
+        minimum: 5
+    effects:
+      - on: Shaman Spells per Day (2nd)
+        type: base
+        magnitude: 3
+      - on: Shaman Spells per Day (3rd)
+        type: base
+        magnitude: 2
+  - id: shaman-spellcasting-7
+    base: shaman-spellcasting
+    name: "Shaman Spellcasting 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/shaman
+        minimum: 6
+    effects:
+      - on: Shaman Highest Spell Level
+        type: base
+        magnitude: 4
+      - on: Shaman Spells per Day (1st)
+        type: base
+        magnitude: 4
+      - on: Shaman Spells per Day (4th)
+        type: base
+        magnitude: 1
+  - id: shaman-spellcasting-8
+    base: shaman-spellcasting
+    name: "Shaman Spellcasting 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/shaman
+        minimum: 7
+    effects:
+      - on: Shaman Spells per Day (3rd)
+        type: base
+        magnitude: 3
+      - on: Shaman Spells per Day (4th)
+        type: base
+        magnitude: 2
+  - id: shaman-spellcasting-9
+    base: shaman-spellcasting
+    name: "Shaman Spellcasting 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/shaman
+        minimum: 8
+    effects:
+      - on: Shaman Highest Spell Level
+        type: base
+        magnitude: 5
+      - on: Shaman Spells per Day (2nd)
+        type: base
+        magnitude: 4
+      - on: Shaman Spells per Day (5th)
+        type: base
+        magnitude: 1
+  - id: shaman-spellcasting-10
+    base: shaman-spellcasting
+    name: "Shaman Spellcasting 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/shaman
+        minimum: 9
+    effects:
+      - on: Shaman Spells per Day (4th)
+        type: base
+        magnitude: 3
+      - on: Shaman Spells per Day (5th)
+        type: base
+        magnitude: 2
+  - id: shaman-spellcasting-11
+    base: shaman-spellcasting
+    name: "Shaman Spellcasting 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/shaman
+        minimum: 10
+    effects:
+      - on: Shaman Highest Spell Level
+        type: base
+        magnitude: 6
+      - on: Shaman Spells per Day (3rd)
+        type: base
+        magnitude: 4
+      - on: Shaman Spells per Day (6th)
+        type: base
+        magnitude: 1
+  - id: shaman-spellcasting-12
+    base: shaman-spellcasting
+    name: "Shaman Spellcasting 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/shaman
+        minimum: 11
+    effects:
+      - on: Shaman Spells per Day (5th)
+        type: base
+        magnitude: 3
+      - on: Shaman Spells per Day (6th)
+        type: base
+        magnitude: 2
+  - id: shaman-spellcasting-13
+    base: shaman-spellcasting
+    name: "Shaman Spellcasting 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/shaman
+        minimum: 12
+    effects:
+      - on: Shaman Highest Spell Level
+        type: base
+        magnitude: 7
+      - on: Shaman Spells per Day (4th)
+        type: base
+        magnitude: 4
+      - on: Shaman Spells per Day (7th)
+        type: base
+        magnitude: 1
+  - id: shaman-spellcasting-14
+    base: shaman-spellcasting
+    name: "Shaman Spellcasting 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/shaman
+        minimum: 13
+    effects:
+      - on: Shaman Spells per Day (6th)
+        type: base
+        magnitude: 3
+      - on: Shaman Spells per Day (7th)
+        type: base
+        magnitude: 2
+  - id: shaman-spellcasting-15
+    base: shaman-spellcasting
+    name: "Shaman Spellcasting 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/shaman
+        minimum: 14
+    effects:
+      - on: Shaman Highest Spell Level
+        type: base
+        magnitude: 8
+      - on: Shaman Spells per Day (5th)
+        type: base
+        magnitude: 4
+      - on: Shaman Spells per Day (8th)
+        type: base
+        magnitude: 1
+  - id: shaman-spellcasting-16
+    base: shaman-spellcasting
+    name: "Shaman Spellcasting 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/shaman
+        minimum: 15
+    effects:
+      - on: Shaman Spells per Day (7th)
+        type: base
+        magnitude: 3
+      - on: Shaman Spells per Day (8th)
+        type: base
+        magnitude: 2
+  - id: shaman-spellcasting-17
+    base: shaman-spellcasting
+    name: "Shaman Spellcasting 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/shaman
+        minimum: 16
+    effects:
+      - on: Shaman Highest Spell Level
+        type: base
+        magnitude: 9
+      - on: Shaman Spells per Day (6th)
+        type: base
+        magnitude: 4
+      - on: Shaman Spells per Day (9th)
+        type: base
+        magnitude: 1
+  - id: shaman-spellcasting-18
+    base: shaman-spellcasting
+    name: "Shaman Spellcasting 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/shaman
+        minimum: 17
+    effects:
+      - on: Shaman Spells per Day (8th)
+        type: base
+        magnitude: 3
+      - on: Shaman Spells per Day (9th)
+        type: base
+        magnitude: 2
+  - id: shaman-spellcasting-19
+    base: shaman-spellcasting
+    name: "Shaman Spellcasting 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/shaman
+        minimum: 18
+    effects:
+      - on: Shaman Spells per Day (7th)
+        type: base
+        magnitude: 4
+      - on: Shaman Spells per Day (9th)
+        type: base
+        magnitude: 3
+  - id: shaman-spellcasting-20
+    base: shaman-spellcasting
+    name: "Shaman Spellcasting 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/shaman
+        minimum: 19
+    effects:
+      - on: Shaman Spells per Day (8th)
+        type: base
+        magnitude: 4
+      - on: Shaman Spells per Day (9th)
+        type: base
+        magnitude: 4
 ---
 
 ## Character Classes

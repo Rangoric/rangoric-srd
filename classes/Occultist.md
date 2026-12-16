@@ -10,6 +10,316 @@ will: good
 skill-points: "4 + Int modifier"
 status: draft
 pi-review: 2026-11-17
+decks:
+  - id: occultist-spellcasting-level
+    name: "Spellcasting"
+    capacity:
+      - tag: spellcasting/occultist
+        value: 1
+cards:
+  - id: occultist-spellcasting
+    name: "Occultist Spellcasting"
+    tags: [spellcasting, spellcasting/occultist, spellcasting-ability/intelligence, unique, abstract]
+    effects:
+      - on: Occultist Caster Level
+        type: levels
+        magnitude: 1
+      - override: query-occultist-caster-level
+  - id: query-occultist-caster-level
+    name: "Occultist Caster Level"
+    tags: [query]
+    overrides: query-caster-level
+    steps:
+      - add-value: Occultist Caster Level
+        sum-of: [levels, untyped]
+  - id: occultist-spellcasting-1
+    base: occultist-spellcasting
+    name: "Occultist Spellcasting 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        minimum: 1
+    effects:
+      - on: Occultist Highest Spell Level
+        type: base
+        magnitude: 1
+      - on: Occultist Spells per Day (1st)
+        type: base
+        magnitude: 1
+  - id: occultist-spellcasting-2
+    base: occultist-spellcasting
+    name: "Occultist Spellcasting 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/occultist
+        minimum: 1
+    effects:
+      - on: Occultist Spells per Day (1st)
+        type: base
+        magnitude: 2
+  - id: occultist-spellcasting-3
+    base: occultist-spellcasting
+    name: "Occultist Spellcasting 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/occultist
+        minimum: 2
+    effects:
+      - on: Occultist Spells per Day (1st)
+        type: base
+        magnitude: 3
+  - id: occultist-spellcasting-4
+    base: occultist-spellcasting
+    name: "Occultist Spellcasting 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/occultist
+        minimum: 3
+    effects:
+      - on: Occultist Highest Spell Level
+        type: base
+        magnitude: 2
+      - on: Occultist Spells per Day (2nd)
+        type: base
+        magnitude: 1
+  - id: occultist-spellcasting-5
+    base: occultist-spellcasting
+    name: "Occultist Spellcasting 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/occultist
+        minimum: 4
+    effects:
+      - on: Occultist Spells per Day (1st)
+        type: base
+        magnitude: 4
+      - on: Occultist Spells per Day (2nd)
+        type: base
+        magnitude: 2
+  - id: occultist-spellcasting-6
+    base: occultist-spellcasting
+    name: "Occultist Spellcasting 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/occultist
+        minimum: 5
+    effects:
+      - on: Occultist Spells per Day (2nd)
+        type: base
+        magnitude: 3
+  - id: occultist-spellcasting-7
+    base: occultist-spellcasting
+    name: "Occultist Spellcasting 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/occultist
+        minimum: 6
+    effects:
+      - on: Occultist Highest Spell Level
+        type: base
+        magnitude: 3
+      - on: Occultist Spells per Day (3rd)
+        type: base
+        magnitude: 1
+  - id: occultist-spellcasting-8
+    base: occultist-spellcasting
+    name: "Occultist Spellcasting 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/occultist
+        minimum: 7
+    effects:
+      - on: Occultist Spells per Day (2nd)
+        type: base
+        magnitude: 4
+      - on: Occultist Spells per Day (3rd)
+        type: base
+        magnitude: 2
+  - id: occultist-spellcasting-9
+    base: occultist-spellcasting
+    name: "Occultist Spellcasting 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/occultist
+        minimum: 8
+    effects:
+      - on: Occultist Spells per Day (1st)
+        type: base
+        magnitude: 5
+      - on: Occultist Spells per Day (3rd)
+        type: base
+        magnitude: 3
+  - id: occultist-spellcasting-10
+    base: occultist-spellcasting
+    name: "Occultist Spellcasting 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/occultist
+        minimum: 9
+    effects:
+      - on: Occultist Highest Spell Level
+        type: base
+        magnitude: 4
+      - on: Occultist Spells per Day (4th)
+        type: base
+        magnitude: 1
+  - id: occultist-spellcasting-11
+    base: occultist-spellcasting
+    name: "Occultist Spellcasting 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/occultist
+        minimum: 10
+    effects:
+      - on: Occultist Spells per Day (3rd)
+        type: base
+        magnitude: 4
+      - on: Occultist Spells per Day (4th)
+        type: base
+        magnitude: 2
+  - id: occultist-spellcasting-12
+    base: occultist-spellcasting
+    name: "Occultist Spellcasting 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/occultist
+        minimum: 11
+    effects:
+      - on: Occultist Spells per Day (2nd)
+        type: base
+        magnitude: 5
+      - on: Occultist Spells per Day (4th)
+        type: base
+        magnitude: 3
+  - id: occultist-spellcasting-13
+    base: occultist-spellcasting
+    name: "Occultist Spellcasting 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/occultist
+        minimum: 12
+    effects:
+      - on: Occultist Highest Spell Level
+        type: base
+        magnitude: 5
+      - on: Occultist Spells per Day (5th)
+        type: base
+        magnitude: 1
+  - id: occultist-spellcasting-14
+    base: occultist-spellcasting
+    name: "Occultist Spellcasting 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/occultist
+        minimum: 13
+    effects:
+      - on: Occultist Spells per Day (4th)
+        type: base
+        magnitude: 4
+      - on: Occultist Spells per Day (5th)
+        type: base
+        magnitude: 2
+  - id: occultist-spellcasting-15
+    base: occultist-spellcasting
+    name: "Occultist Spellcasting 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/occultist
+        minimum: 14
+    effects:
+      - on: Occultist Spells per Day (3rd)
+        type: base
+        magnitude: 5
+      - on: Occultist Spells per Day (5th)
+        type: base
+        magnitude: 3
+  - id: occultist-spellcasting-16
+    base: occultist-spellcasting
+    name: "Occultist Spellcasting 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/occultist
+        minimum: 15
+    effects:
+      - on: Occultist Highest Spell Level
+        type: base
+        magnitude: 6
+      - on: Occultist Spells per Day (6th)
+        type: base
+        magnitude: 1
+  - id: occultist-spellcasting-17
+    base: occultist-spellcasting
+    name: "Occultist Spellcasting 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/occultist
+        minimum: 16
+    effects:
+      - on: Occultist Spells per Day (5th)
+        type: base
+        magnitude: 4
+      - on: Occultist Spells per Day (6th)
+        type: base
+        magnitude: 2
+  - id: occultist-spellcasting-18
+    base: occultist-spellcasting
+    name: "Occultist Spellcasting 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/occultist
+        minimum: 17
+    effects:
+      - on: Occultist Spells per Day (4th)
+        type: base
+        magnitude: 5
+      - on: Occultist Spells per Day (6th)
+        type: base
+        magnitude: 3
+  - id: occultist-spellcasting-19
+    base: occultist-spellcasting
+    name: "Occultist Spellcasting 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/occultist
+        minimum: 18
+    effects:
+      - on: Occultist Spells per Day (5th)
+        type: base
+        magnitude: 5
+      - on: Occultist Spells per Day (6th)
+        type: base
+        magnitude: 4
+  - id: occultist-spellcasting-20
+    base: occultist-spellcasting
+    name: "Occultist Spellcasting 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/occultist
+        minimum: 19
+    effects:
+      - on: Occultist Spells per Day (6th)
+        type: base
+        magnitude: 5
 ---
 
 ## Character Classes
