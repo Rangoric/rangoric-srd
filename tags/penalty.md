@@ -10,4 +10,4 @@ home: ["[[Card Frontmatter]]"]
 
 # penalty
 
-A card for a condition or other effect that hinders a character, such as fatigued.
+A card for a condition or other effect that hinders a character, such as fatigued. New Character's Penalties deck takes only cards tagged `penalty`.

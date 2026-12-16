@@ -52,6 +52,16 @@ cards:
           - tag: linguistics-language
             value: query-linguistics-languages
       - character-traits
+      - id: buffs
+        name: "Buffs"
+        capacity:
+          - tag: buff
+            value: unlimited
+      - id: penalties
+        name: "Penalties"
+        capacity:
+          - tag: penalty
+            value: unlimited
   - id: query-experience
     name: "Experience"
     tags: [query]
