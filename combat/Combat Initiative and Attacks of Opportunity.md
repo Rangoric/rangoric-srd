@@ -13,6 +13,7 @@ cards:
         best-of: [trait]
         sum-of: [untyped, penalty]
       - add-query: query-nonproficiency-penalty
+      - add-query: query-sprightly-armor-initiative
 ---
 
 ## Combat

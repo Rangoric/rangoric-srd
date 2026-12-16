@@ -5,6 +5,26 @@ prerequisites: "Poised Bearing, base attack bonus +11 or fighter level 8th, armo
 status: draft
 pi-review: 2026-12-07
 tags: [fighter-bonus, armor-mastery]
+cards:
+  - id: imposing-bearing
+    name: "Imposing Bearing"
+    tags: [feat, fighter-bonus, armor-mastery, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: poised-bearing
+        count: 1
+      - query: query-armor-mastery-attack-or-fighter-level
+        query-params:
+          attack: 11
+          fighter: 8
+        minimum: 1
+      - query: query-armor-mastery-training
+        minimum: 1
+      - query: query-card-by-id
+        query-params:
+          id: armor-proficiency-heavy
+        count: 1
 ---
 
 # Imposing Bearing

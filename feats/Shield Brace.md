@@ -5,6 +5,22 @@ prerequisites: "Shield Focus; base attack bonus +3 or fighter level 1st; profici
 status: draft
 pi-review: 2026-12-07
 tags: [fighter-bonus, shield-mastery]
+cards:
+  - id: shield-brace
+    name: "Shield Brace"
+    tags: [feat, fighter-bonus, shield-mastery, unique]
+    prerequisites:
+      - query: query-shield-mastery-focus
+        minimum: 1
+      - query: query-shield-mastery-attack-or-fighter-level
+        query-params:
+          attack: 3
+          fighter: 1
+        minimum: 1
+      - query: query-card-by-id
+        query-params:
+          id: shield-proficiency
+        count: 1
 ---
 
 # Shield Brace

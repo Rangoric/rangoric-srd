@@ -5,6 +5,28 @@ prerequisites: "Str 13, Power Attack, base attack bonus +6 or fighter level 4th,
 status: draft
 pi-review: 2026-12-07
 tags: [fighter-bonus, armor-mastery]
+cards:
+  - id: intense-blows
+    name: "Intense Blows"
+    tags: [feat, fighter-bonus, armor-mastery, unique]
+    prerequisites:
+      - query: query-strength
+        minimum: 13
+      - query: query-card-by-id
+        query-params:
+          id: power-attack
+        count: 1
+      - query: query-armor-mastery-attack-or-fighter-level
+        query-params:
+          attack: 6
+          fighter: 4
+        minimum: 1
+      - query: query-armor-mastery-training
+        minimum: 1
+      - query: query-card-by-id
+        query-params:
+          id: armor-proficiency-heavy
+        count: 1
 ---
 
 # Intense Blows
