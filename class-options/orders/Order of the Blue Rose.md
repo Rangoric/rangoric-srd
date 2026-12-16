@@ -27,6 +27,14 @@ cards:
         query-params:
           id: order-of-the-blue-rose
         count: 1
+    effects:
+      - on: Nonlethal Without Penalty # no -4 using a lethal weapon to deal nonlethal damage
+        type: base
+        magnitude: 1
+      - on: Damage # +2 on damage rolls when dealing nonlethal damage
+        type: untyped
+        magnitude: 2
+        for-query: query-weapon-nonlethal
   - id: order-of-the-blue-rose-inner-peace
     name: "Inner Peace"
     tags: [order-ability/8]

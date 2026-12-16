@@ -61,13 +61,113 @@ cards:
     tags: [query]
     steps:
       - add-scalar: nonlethal
-  - id: query-weapon-nonlethal # 1 for an attack that deals nonlethal damage
-    name: "Deals Nonlethal Damage"
+  - id: query-weapon-nonlethal-natively # 1 for an attack whose weapon deals nonlethal damage
+    name: "Weapon Deals Nonlethal Damage"
     tags: [query]
     steps:
       - count-subject-tags: nonlethal
       - add-value: Deals Nonlethal # Merciful, when magic weapons are carded (#1075)
         best-of: [base]
+      - at-most: 1
+  - id: query-weapon-nonlethal # 1 for an attack that deals nonlethal damage: the weapon's own, or the action's choice
+    name: "Deals Nonlethal Damage"
+    tags: [query]
+    steps:
+      - add-query: query-weapon-nonlethal-natively
+      - add-value: Nonlethal By Choice # Attack: Nonlethal Damage
+        best-of: [base]
+      - at-most: 1
+  - id: query-weapon-nonlethal-allowed # 1 for an attack that can be used to deal nonlethal damage by choice
+    name: "Can Deal Nonlethal Damage by Choice"
+    tags: [query]
+    steps:
+      - count-subject-tags: melee
+      - add-value: Nonlethal Choice Allowed # the slave catcher's lash; blunt arrows with ammunition
+        best-of: [base]
+      - at-most: 1
+      - subtract-query: query-weapon-nonlethal-natively
+      - at-least: 0
+  - id: query-weapon-hands-nonlethal-by-choice # the hands an attack takes under Attack: Nonlethal Damage; 0 lists it nowhere
+    name: "Hands to Wield, Nonlethal by Choice"
+    tags: [query]
+    steps:
+      - add-query: query-weapon-hands
+      - multiply-query: query-weapon-nonlethal-allowed
+  - id: query-weapon-hands-lethal-by-choice # the hands an attack takes under Attack: Lethal Damage; 0 lists it nowhere
+    name: "Hands to Wield, Lethal by Choice"
+    tags: [query]
+    steps:
+      - add-query: query-weapon-hands
+      - multiply-query: query-weapon-nonlethal-natively
+  - id: query-weapon-nonlethal-choice-penalized # 0 while something lifts the -4 (Flat of the Blade, slave catcher)
+    name: "Nonlethal by Choice Penalized"
+    tags: [query]
+    steps:
+      - add-value: Nonlethal Without Penalty
+        best-of: [base]
+      - at-most: 1
+      - multiply: -1
+      - add: 1
+  - id: query-weapon-lethal-choice-penalized # 0 while something lifts the -4 (Improved Unarmed Strike)
+    name: "Lethal by Choice Penalized"
+    tags: [query]
+    steps:
+      - add-value: Lethal Without Penalty
+        best-of: [base]
+      - at-most: 1
+      - multiply: -1
+      - add: 1
+  - id: action-attack-nonlethal # a melee weapon that deals lethal damage, used to deal nonlethal damage at -4
+    base: action-attack
+    name: "Attack: Nonlethal Damage"
+    effects:
+      - on: Nonlethal By Choice # the attack deals nonlethal damage (query-weapon-nonlethal)
+        type: base
+        magnitude: 1
+        for: self
+      - on: Attack # -4, unless something lifts it (query-weapon-nonlethal-choice-penalized)
+        type: penalty
+        magnitude: -4
+        for: self
+        for-query: query-weapon-nonlethal-choice-penalized
+    do:
+      - id: hit
+        attack: equipped
+        threat-query: query-weapon-threat
+        multiplier-query: query-weapon-multiplier
+        confirm-query: query-weapon-automatic-confirmation
+        hands-query: query-weapon-hands-nonlethal-by-choice
+        nonlethal-query: query-weapon-nonlethal
+  - id: action-attack-lethal # a weapon that deals nonlethal damage, used to deal lethal damage at -4
+    base: action-attack
+    name: "Attack: Lethal Damage"
+    effects:
+      - on: Attack # -4, unless something lifts it (query-weapon-lethal-choice-penalized)
+        type: penalty
+        magnitude: -4
+        for: self
+        for-query: query-weapon-lethal-choice-penalized
+    do:
+      - id: hit
+        attack: equipped
+        threat-query: query-weapon-threat
+        multiplier-query: query-weapon-multiplier
+        confirm-query: query-weapon-automatic-confirmation
+        hands-query: query-weapon-hands-lethal-by-choice
+  - id: query-nonlethal-immune # constructs and undead are not subject to nonlethal damage
+    name: "Immune to Nonlethal Damage"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: creature-type/construct
+      - count-cards-by-tags: creature-type/undead
+      - add-value: Nonlethal Immunity # One of Us, Ghoulish Aspect; inevitables and others when carded
+        best-of: [base]
+      - at-most: 1
+  - id: query-nonlethal-uncapped # regeneration: nonlethal damage accrues past maximum hit points
+    name: "Nonlethal Damage Uncapped"
+    tags: [query]
+    steps:
+      - count-cards-by-template: regeneration
       - at-most: 1
   - id: query-hit-points-above-nonlethal # 1 while current hit points exceed nonlethal damage
     name: "Hit Points Above Nonlethal"
