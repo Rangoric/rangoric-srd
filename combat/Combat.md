@@ -52,6 +52,7 @@ cards:
         best-of: [base, natural-armor, deflection, insight, luck, morale, profane, sacred]
         sum-of: [circumstance, dodge, untyped, penalty]
       - add-query: query-dexterity-modifier
+      - add-query: query-size-modifier
       - add-query: query-dodge-in-light-or-no-armor
       - add-query: query-monk-ac-bonus
   - id: query-ac-touch
@@ -62,6 +63,7 @@ cards:
         best-of: [base, deflection, insight, luck, morale, profane, sacred]
         sum-of: [circumstance, dodge, untyped, penalty]
       - add-query: query-dexterity-modifier
+      - add-query: query-size-modifier
       - add-query: query-dodge-in-light-or-no-armor
       - add-query: query-monk-ac-bonus
   - id: query-ac-flat-footed
@@ -74,6 +76,7 @@ cards:
         best-of: [base, natural-armor, deflection, insight, luck, morale, profane, sacred]
         sum-of: [circumstance, untyped, penalty]
       - add-query: query-dexterity-penalty
+      - add-query: query-size-modifier
       - add-query: query-monk-ac-bonus
   - id: query-dodge-in-light-or-no-armor
     name: "Dodge in Light or No Armor"
@@ -85,12 +88,41 @@ cards:
       - add-value: AC In Light Or No Armor
         sum-of: [dodge]
       - multiply-query: query-light-or-no-armor
+  - id: query-size-modifier
+    name: "Size Modifier"
+    tags: [query]
+    steps:
+      - subtract-query: query-size-steps-larger
+        query-params:
+          past: 0
+      - subtract-query: query-size-steps-larger
+        query-params:
+          past: 2
+      - subtract-query: query-size-steps-larger
+        query-params:
+          past: 3
+      - subtract-query: query-size-steps-larger
+        query-params:
+          past: 3
+      - add-query: query-size-steps-smaller
+        query-params:
+          past: 0
+      - add-query: query-size-steps-smaller
+        query-params:
+          past: 2
+      - add-query: query-size-steps-smaller
+        query-params:
+          past: 3
+      - add-query: query-size-steps-smaller
+        query-params:
+          past: 3
   - id: query-melee
     name: "Melee"
     tags: [query]
     steps:
       - add-query: query-base-attack-bonus
       - add-query: query-strength-modifier
+      - add-query: query-size-modifier
       - add-value: Melee
         best-of: [enhancement, luck, morale]
         sum-of: [untyped, penalty]
@@ -101,6 +133,7 @@ cards:
     steps:
       - add-query: query-base-attack-bonus
       - add-query: query-dexterity-modifier
+      - add-query: query-size-modifier
       - add-value: Ranged
         best-of: [enhancement, luck, morale]
         sum-of: [untyped, penalty]

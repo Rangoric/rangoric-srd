@@ -33,6 +33,12 @@ cards:
       - multiply-value: Stealth Class Skill
         best-of: [base]
       - multiply: 3
+  - id: query-skill-stealth-size
+    name: "Stealth Size Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-size-steps
+      - multiply: -4
   - id: query-skill-stealth
     name: "Stealth"
     tags: [query]
@@ -42,6 +48,7 @@ cards:
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-dexterity-modifier
       - add-query: query-skill-stealth-class-bonus
+      - add-query: query-skill-stealth-size
       - add-query: query-skill-armor-check-penalty
         query-params:
           ignored: Stealth Armor Check Penalty Ignored

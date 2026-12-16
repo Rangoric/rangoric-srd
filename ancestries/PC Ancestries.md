@@ -11,6 +11,22 @@ cards:
     tags: [query]
     steps:
       - count-size-by-tags: ancestry
+  - id: query-size-steps-larger
+    name: "Size Steps Larger"
+    tags: [query]
+    params: [past]
+    steps:
+      - add-query: query-size-steps
+      - subtract: $past
+      - at-least: 0
+  - id: query-size-steps-smaller
+    name: "Size Steps Smaller"
+    tags: [query]
+    params: [past]
+    steps:
+      - subtract-query: query-size-steps
+      - subtract: $past
+      - at-least: 0
 ---
 
 ## Ancestries
