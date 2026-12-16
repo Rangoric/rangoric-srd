@@ -5,6 +5,17 @@ trait-type: "social"
 tags: [trait-type/social]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-orphaned
+    name: "Orphaned"
+    tags: [trait, trait-type/social]
+    on: Fieldcraft
+    type: trait
+    magnitude: 1
+    decks:
+      - id: trait-orphaned-class-skills
+        name: "Class Skills"
+        cards: [class-skill-fieldcraft]
 ---
 
 # Orphaned

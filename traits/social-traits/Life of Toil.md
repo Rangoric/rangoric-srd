@@ -5,6 +5,13 @@ trait-type: "social"
 tags: [trait-type/social]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-life-of-toil
+    name: "Life of Toil"
+    tags: [trait, trait-type/social]
+    on: Fortitude
+    type: trait
+    magnitude: 1
 ---
 
 # Life of Toil

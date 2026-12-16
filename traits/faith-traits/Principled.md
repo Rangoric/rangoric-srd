@@ -5,6 +5,13 @@ trait-type: "faith"
 tags: [trait-type/faith]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-principled
+    name: "Principled"
+    tags: [trait, trait-type/faith]
+    on: Deception
+    type: penalty
+    magnitude: -2
 ---
 
 # Principled

@@ -5,6 +5,10 @@ trait-type: "combat"
 tags: [trait-type/combat]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-dirty-fighter
+    name: "Dirty Fighter"
+    tags: [trait, trait-type/combat]
 ---
 
 # Dirty Fighter

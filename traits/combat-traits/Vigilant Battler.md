@@ -5,6 +5,13 @@ trait-type: "combat"
 tags: [trait-type/combat]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-vigilant-battler
+    name: "Vigilant Battler"
+    tags: [trait, trait-type/combat]
+    on: Sense Motive
+    type: trait
+    magnitude: 1
 ---
 
 # Vigilant Battler

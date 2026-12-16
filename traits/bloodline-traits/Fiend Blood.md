@@ -5,6 +5,10 @@ trait-type: "bloodline"
 tags: [trait-type/bloodline]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-fiend-blood
+    name: "Fiend Blood"
+    tags: [trait, trait-type/bloodline, trait-type/ancestral]
 ---
 
 # Fiend Blood

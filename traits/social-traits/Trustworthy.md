@@ -5,6 +5,17 @@ trait-type: "social"
 tags: [trait-type/social]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-trustworthy
+    name: "Trustworthy"
+    tags: [trait, trait-type/social]
+    on: Persuasion
+    type: trait
+    magnitude: 1
+    decks:
+      - id: trait-trustworthy-class-skills
+        name: "Class Skills"
+        cards: [class-skill-persuasion]
 ---
 
 # Trustworthy

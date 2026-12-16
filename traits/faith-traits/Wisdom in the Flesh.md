@@ -5,6 +5,10 @@ trait-type: "religion"
 tags: [trait-type/religion]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-wisdom-in-the-flesh
+    name: "Wisdom in the Flesh"
+    tags: [trait, trait-type/religion]
 ---
 
 # Wisdom in the Flesh

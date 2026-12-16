@@ -5,6 +5,17 @@ trait-type: "social"
 tags: [trait-type/social]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-bastard
+    name: "Bastard"
+    tags: [trait, trait-type/social]
+    on: Sense Motive
+    type: trait
+    magnitude: 1
+    decks:
+      - id: trait-bastard-class-skills
+        name: "Class Skills"
+        cards: [class-skill-sense-motive]
 ---
 
 # Bastard

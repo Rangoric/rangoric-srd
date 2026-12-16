@@ -38,7 +38,7 @@ cards:
     tags: [query]
     steps:
       - add-value: Stealth
-        best-of: [competence, insight]
+        best-of: [competence, insight, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-dexterity-modifier
       - add-query: query-skill-stealth-class-bonus

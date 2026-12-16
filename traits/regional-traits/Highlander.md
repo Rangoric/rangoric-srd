@@ -5,6 +5,17 @@ trait-type: "regional"
 tags: [trait-type/regional]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-highlander
+    name: "Highlander"
+    tags: [trait, trait-type/regional]
+    on: Stealth
+    type: trait
+    magnitude: 1
+    decks:
+      - id: trait-highlander-class-skills
+        name: "Class Skills"
+        cards: [class-skill-stealth]
 ---
 
 # Highlander

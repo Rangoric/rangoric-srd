@@ -6,6 +6,20 @@ ancestry: "[[rangoric-srd/ancestries/Gnome|Gnome]]"
 tags: [trait-type/ancestral]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-rapscallion
+    name: "Rapscallion"
+    tags: [trait, trait-type/ancestral]
+    prerequisites:
+      - query: query-ancestry-gnome
+        count: 1
+    effects:
+      - on: Escape Artist
+        type: trait
+        magnitude: 1
+      - on: Initiative
+        type: trait
+        magnitude: 1
 ---
 
 # Rapscallion

@@ -81,6 +81,11 @@ cards:
     name: "Obsessive"
   - id: gnome-gnome-magic
     name: "Gnome Magic"
+  - id: query-ancestry-gnome
+    name: "Gnome Ancestry"
+    tags: [query]
+    find:
+      - cards-by-template: gnome
 ---
 
 ## Gnomes

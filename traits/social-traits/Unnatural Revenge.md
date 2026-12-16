@@ -5,6 +5,14 @@ trait-type: "social"
 tags: [trait-type/social]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-unnatural-revenge
+    name: "Unnatural Revenge"
+    tags: [trait, trait-type/social]
+    decks:
+      - id: trait-unnatural-revenge-class-skills
+        name: "Class Skills"
+        cards: [class-skill-intimidation]
 ---
 
 # Unnatural Revenge

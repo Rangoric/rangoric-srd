@@ -5,6 +5,17 @@ trait-type: "faith"
 tags: [trait-type/faith]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-ease-of-faith
+    name: "Ease of Faith"
+    tags: [trait, trait-type/faith]
+    on: Persuasion
+    type: untyped
+    magnitude: 1
+    decks:
+      - id: trait-ease-of-faith-class-skills
+        name: "Class Skills"
+        cards: [class-skill-persuasion]
 ---
 
 # Ease of Faith

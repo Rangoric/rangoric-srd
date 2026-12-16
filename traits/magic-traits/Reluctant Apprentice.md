@@ -5,6 +5,13 @@ trait-type: "magic"
 tags: [trait-type/magic]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-reluctant-apprentice
+    name: "Reluctant Apprentice"
+    tags: [trait, trait-type/magic]
+    on: Arcana
+    type: trait
+    magnitude: 1
 ---
 
 # Reluctant Apprentice

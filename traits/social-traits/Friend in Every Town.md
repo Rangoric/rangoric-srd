@@ -5,6 +5,17 @@ trait-type: "social"
 tags: [trait-type/social]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-friend-in-every-town
+    name: "Friend in Every Town"
+    tags: [trait, trait-type/social]
+    effects:
+      - on: Society
+        type: trait
+        magnitude: 1
+      - on: Persuasion
+        type: trait
+        magnitude: 1
 ---
 
 # Friend in Every Town

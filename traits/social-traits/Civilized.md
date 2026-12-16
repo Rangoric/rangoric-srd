@@ -5,6 +5,17 @@ trait-type: "social"
 tags: [trait-type/social]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-civilized
+    name: "Civilized"
+    tags: [trait, trait-type/social]
+    on: Society
+    type: trait
+    magnitude: 1
+    decks:
+      - id: trait-civilized-class-skills
+        name: "Class Skills"
+        cards: [class-skill-society]
 ---
 
 # Civilized

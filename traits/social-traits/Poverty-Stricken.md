@@ -5,6 +5,17 @@ trait-type: "social"
 tags: [trait-type/social]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-poverty-stricken
+    name: "Poverty-Stricken"
+    tags: [trait, trait-type/social]
+    on: Fieldcraft
+    type: untyped
+    magnitude: 1
+    decks:
+      - id: trait-poverty-stricken-class-skills
+        name: "Class Skills"
+        cards: [class-skill-fieldcraft]
 ---
 
 # Poverty-Stricken

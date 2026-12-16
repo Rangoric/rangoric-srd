@@ -5,6 +5,10 @@ trait-type: "drawback"
 tags: [trait-type/drawback]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-sentimental
+    name: "Sentimental"
+    tags: [trait-type/drawback]
 ---
 
 # Sentimental

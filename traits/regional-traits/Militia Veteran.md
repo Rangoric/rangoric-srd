@@ -5,6 +5,10 @@ trait-type: "regional"
 tags: [trait-type/regional]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-militia-veteran
+    name: "Militia Veteran"
+    tags: [trait, trait-type/regional]
 ---
 
 # Militia Veteran

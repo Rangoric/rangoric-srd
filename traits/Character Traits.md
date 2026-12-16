@@ -3,6 +3,39 @@ srd-type: "rule"
 section: "Traits"
 status: draft
 pi-review: 2026-11-24
+decks:
+  - id: character-traits
+    name: "Traits"
+    capacity:
+      - tag: trait
+        value: query-traits
+      - tag: trait-type/combat
+        value: 1
+      - tag: trait-type/faith
+        value: 1
+      - tag: trait-type/magic
+        value: 1
+      - tag: trait-type/social
+        value: 1
+      - tag: trait-type/campaign
+        value: 1
+      - tag: trait-type/ancestral
+        value: 1
+      - tag: trait-type/regional
+        value: 1
+      - tag: trait-type/religion
+        value: 1
+      - tag: trait-type/drawback
+        value: 1
+cards:
+  - id: query-traits
+    name: "Traits"
+    tags: [query]
+    steps:
+      - add: 2
+      - add-value: Traits
+        sum-of: [untyped]
+      - count-cards-by-tags: trait-type/drawback
 ---
 
 # Character Traits

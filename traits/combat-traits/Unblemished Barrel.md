@@ -5,6 +5,17 @@ trait-type: "combat"
 tags: [trait-type/combat]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-unblemished-barrel
+    name: "Unblemished Barrel"
+    tags: [trait, trait-type/combat]
+    effects:
+      - on: Alchemy
+        type: trait
+        magnitude: 1
+      - on: Background (weaponsmithing)
+        type: trait
+        magnitude: 1
 ---
 
 # Unblemished Barrel

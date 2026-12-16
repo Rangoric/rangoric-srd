@@ -5,6 +5,14 @@ trait-type: "social"
 tags: [trait-type/social]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-destined-diplomat
+    name: "Destined Diplomat"
+    tags: [trait, trait-type/social]
+    decks:
+      - id: trait-destined-diplomat-class-skills
+        name: "Class Skills"
+        cards: [class-skill-persuasion]
 ---
 
 # Destined Diplomat

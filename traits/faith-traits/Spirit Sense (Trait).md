@@ -5,6 +5,10 @@ trait-type: "faith"
 tags: [trait-type/faith]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-spirit-sense
+    name: "Spirit Sense"
+    tags: [trait, trait-type/faith]
 ---
 
 # Spirit Sense

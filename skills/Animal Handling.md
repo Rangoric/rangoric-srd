@@ -35,7 +35,7 @@ cards:
     tags: [query]
     steps:
       - add-value: Animal Handling
-        best-of: [competence, flavor-class-skill, insight]
+        best-of: [competence, flavor-class-skill, insight, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-charisma-modifier
       - add-query: query-skill-animal-handling-class-bonus

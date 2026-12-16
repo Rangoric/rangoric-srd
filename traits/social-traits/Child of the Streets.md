@@ -5,6 +5,17 @@ trait-type: "social"
 tags: [trait-type/social]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-child-of-the-streets
+    name: "Child of the Streets"
+    tags: [trait, trait-type/social]
+    on: Sleight of Hand
+    type: trait
+    magnitude: 1
+    decks:
+      - id: trait-child-of-the-streets-class-skills
+        name: "Class Skills"
+        cards: [class-skill-sleight-of-hand]
 ---
 
 # Child of the Streets

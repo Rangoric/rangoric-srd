@@ -35,7 +35,7 @@ cards:
     tags: [query]
     steps:
       - add-value: Linguistics
-        best-of: [competence, flavor-class-skill, insight]
+        best-of: [competence, flavor-class-skill, insight, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-intelligence-modifier
       - add-query: query-skill-linguistics-class-bonus

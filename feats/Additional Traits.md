@@ -3,6 +3,13 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: additional-traits
+    name: "Additional Traits"
+    tags: [feat, unique]
+    on: Traits
+    type: untyped
+    magnitude: 2
 ---
 
 # Additional Traits

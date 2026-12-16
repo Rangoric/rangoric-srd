@@ -5,6 +5,13 @@ trait-type: "magic"
 tags: [trait-type/magic]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-magic-crafter
+    name: "Magic Crafter"
+    tags: [trait, trait-type/magic]
+    on: Appraise
+    type: trait
+    magnitude: 1
 ---
 
 # Magic Crafter

@@ -5,6 +5,17 @@ trait-type: "combat"
 tags: [trait-type/combat]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-natures-mimic
+    name: "Nature's Mimic"
+    tags: [trait, trait-type/combat]
+    on: Nature
+    type: trait
+    magnitude: 1
+    decks:
+      - id: trait-natures-mimic-class-skills
+        name: "Class Skills"
+        cards: [class-skill-nature]
 ---
 
 # Nature's Mimic

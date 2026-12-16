@@ -5,6 +5,13 @@ trait-type: "social"
 tags: [trait-type/social]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-unintentional-linguist
+    name: "Unintentional Linguist"
+    tags: [trait, trait-type/social]
+    on: Linguistics
+    type: trait
+    magnitude: 1
 ---
 
 # Unintentional Linguist

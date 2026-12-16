@@ -6,6 +6,16 @@ ancestry: "[[rangoric-srd/ancestries/Elf|Elf]]"
 tags: [trait-type/ancestral]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-warrior-of-old
+    name: "Warrior of Old"
+    tags: [trait, trait-type/ancestral]
+    prerequisites:
+      - query: query-ancestry-elf
+        count: 1
+    on: Initiative
+    type: trait
+    magnitude: 2
 ---
 
 # Warrior of Old

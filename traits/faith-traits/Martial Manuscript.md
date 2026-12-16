@@ -5,6 +5,10 @@ trait-type: "faith"
 tags: [trait-type/faith]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-martial-manuscript
+    name: "Martial Manuscript"
+    tags: [trait, trait-type/faith]
 ---
 
 # Martial Manuscript

@@ -92,6 +92,11 @@ cards:
     name: "Greed"
   - id: dwarf-stonecunning
     name: "Stonecunning"
+  - id: query-ancestry-dwarf
+    name: "Dwarf Ancestry"
+    tags: [query]
+    find:
+      - cards-by-template: dwarf
 ---
 
 ## Dwarves

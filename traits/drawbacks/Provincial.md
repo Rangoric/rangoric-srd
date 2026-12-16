@@ -5,6 +5,10 @@ trait-type: "drawback"
 tags: [trait-type/drawback]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-provincial
+    name: "Provincial"
+    tags: [trait-type/drawback]
 ---
 
 # Provincial

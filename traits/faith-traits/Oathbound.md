@@ -5,6 +5,10 @@ trait-type: "faith"
 tags: [trait-type/faith]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: trait-oathbound
+    name: "Oathbound"
+    tags: [trait, trait-type/faith]
 ---
 
 # Oathbound

@@ -10,6 +10,7 @@ cards:
     steps:
       - add-query: query-dexterity-modifier
       - add-value: Initiative
+        best-of: [trait]
         sum-of: [untyped, penalty]
       - add-query: query-nonproficiency-penalty
 ---

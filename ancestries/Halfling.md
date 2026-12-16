@@ -101,6 +101,11 @@ cards:
       - on: Stealth
         type: ancestry
         magnitude: 2
+  - id: query-ancestry-halfling
+    name: "Halfling Ancestry"
+    tags: [query]
+    find:
+      - cards-by-template: halfling
 ---
 
 ## Halflings

@@ -67,6 +67,11 @@ cards:
     magnitude: 2
   - id: half-orc-orc-blood
     name: "Orc Blood"
+  - id: query-ancestry-half-orc
+    name: "Half-Orc Ancestry"
+    tags: [query]
+    find:
+      - cards-by-template: half-orc
 ---
 
 ## Half-Orcs
