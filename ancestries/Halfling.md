@@ -237,10 +237,20 @@ cards:
         cards: [darkvision, dwarf-stonecunning]
   - id: halfling-tallfellow
     name: "Tallfellow"
-    tags: [ancestry-slot/halfling-sure-footed, ancestry-slot/halfling-sure-footed-stealth, ancestry-variant/halfling]
-    on: Investigation
-    type: ancestry
-    magnitude: 2
+    tags: [ancestry-slot/halfling-keen-senses, ancestry-slot/halfling-sure-footed, ancestry-slot/halfling-sure-footed-stealth, ancestry-variant/halfling]
+    decks:
+      - id: halfling-tallfellow-traits
+        name: "Tallfellow Traits"
+        cards: [halfling-tallfellow-keen-senses]
+  - id: halfling-tallfellow-keen-senses
+    name: "Keen Senses (Tallfellow)"
+    effects:
+      - on: Perception
+        type: ancestry
+        magnitude: 2
+      - on: Investigation
+        type: ancestry
+        magnitude: 2
   - id: query-ancestry-halfling
     name: "Halfling Ancestry"
     tags: [query]
