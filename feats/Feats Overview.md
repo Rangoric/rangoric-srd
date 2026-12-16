@@ -3,6 +3,14 @@ srd-type: "overview"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: query-shield-mastery-focus
+    name: "Shield Focus or Armor Training"
+    tags: [query]
+    steps:
+      - count-cards-by-template: shield-focus
+      - count-cards-by-template: fighter-armor-training-1
+      - at-most: 1
 ---
 
 ## Feats

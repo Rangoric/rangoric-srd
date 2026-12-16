@@ -140,6 +140,12 @@ cards:
     steps:
       - add-query: query-wisdom-modifier
       - at-most: 0
+  - id: query-wisdom-bonus
+    name: "Wisdom Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-wisdom-modifier
+      - at-least: 0
   - id: query-charisma
     name: "Charisma"
     tags: [query]

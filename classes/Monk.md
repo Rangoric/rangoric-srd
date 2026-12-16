@@ -500,8 +500,44 @@ cards:
     steps:
       - add-value: Monk Level
         sum-of: [levels]
+  - id: query-monk-unhindered # 1 with no armor and no shield (a buckler not counted with Unhindering Shield), else 0
+    name: "Monk Unhindered"
+    tags: [query]
+    steps:
+      - add-value: Monk Ignores Shield
+        best-of: [base]
+      - multiply: -1
+      - count-cards-by-tags: shield
+      - count-cards-by-tags: armor
+      - at-least: 0
+      - at-most: 1
+      - multiply: -1
+      - add: 1
+  - id: query-monk-ac-bonus
+    name: "Monk AC Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-wisdom-bonus
+      - multiply-value: Monk Wisdom To AC
+        best-of: [base]
+      - add-value: Monk AC Bonus
+        sum-of: [untyped]
+      - multiply-query: query-monk-unhindered
+  - id: query-monk-fast-movement # max(fast movement if unhindered, Speed's enhancement) − Speed's enhancement
+    name: "Monk Fast Movement"
+    tags: [query]
+    steps:
+      - add-value: Monk Fast Movement
+        best-of: [enhancement]
+      - multiply-query: query-monk-unhindered
+      - subtract-value: Speed
+        best-of: [enhancement]
+      - at-least: 0
   - id: monk-ac-bonus
     name: "AC Bonus (Wisdom)"
+    on: Monk Wisdom To AC
+    type: base
+    magnitude: 1
   - id: monk-flurry-of-blows-1
     name: "Flurry of Blows (1 Bonus Attack)"
   - id: monk-stunning-fist
@@ -525,6 +561,9 @@ cards:
     name: "Evasion"
   - id: monk-fast-movement-10
     name: "Fast Movement +10 ft."
+    on: Monk Fast Movement
+    type: enhancement
+    magnitude: 10
   - id: monk-ki-pool
     base: ki-pool
     name: "Ki Pool"
@@ -534,6 +573,9 @@ cards:
     name: "Ki Strike (Magic)"
   - id: monk-ac-bonus-1
     name: "AC Bonus +1"
+    on: Monk AC Bonus
+    type: untyped
+    magnitude: 1
   - id: monk-unarmed-damage-1d8
     name: "Unarmed Damage 1d8"
     effects:
@@ -555,10 +597,16 @@ cards:
     name: "Style Strike 1/round"
   - id: monk-fast-movement-20
     name: "Fast Movement +20 ft."
+    on: Monk Fast Movement
+    type: enhancement
+    magnitude: 20
   - id: monk-ki-strike-cold-iron-and-silver
     name: "Ki Strike (Cold Iron and Silver)"
   - id: monk-ac-bonus-2
     name: "AC Bonus +2"
+    on: Monk AC Bonus
+    type: untyped
+    magnitude: 1
   - id: monk-unarmed-damage-1d10
     name: "Unarmed Damage 1d10"
     effects:
@@ -576,12 +624,18 @@ cards:
     name: "Improved Evasion"
   - id: monk-fast-movement-30
     name: "Fast Movement +30 ft."
+    on: Monk Fast Movement
+    type: enhancement
+    magnitude: 30
   - id: monk-ki-strike-lawful
     name: "Ki Strike (Lawful)"
   - id: monk-flurry-of-blows-2
     name: "Flurry of Blows (2 Bonus Attacks)"
   - id: monk-ac-bonus-3
     name: "AC Bonus +3"
+    on: Monk AC Bonus
+    type: untyped
+    magnitude: 1
   - id: monk-unarmed-damage-2d6
     name: "Unarmed Damage 2d6"
     effects:
@@ -597,14 +651,23 @@ cards:
     name: "Stunning Fist (Staggered)"
   - id: monk-fast-movement-40
     name: "Fast Movement +40 ft."
+    on: Monk Fast Movement
+    type: enhancement
+    magnitude: 40
   - id: monk-tongue-of-the-sun-and-moon
     name: "Tongue of the Sun and Moon"
   - id: monk-style-strike-2
     name: "Style Strike 2/round"
   - id: monk-fast-movement-50
     name: "Fast Movement +50 ft."
+    on: Monk Fast Movement
+    type: enhancement
+    magnitude: 50
   - id: monk-ac-bonus-4
     name: "AC Bonus +4"
+    on: Monk AC Bonus
+    type: untyped
+    magnitude: 1
   - id: monk-unarmed-damage-2d8
     name: "Unarmed Damage 2d8"
     effects:
@@ -624,10 +687,16 @@ cards:
     name: "Timeless Body"
   - id: monk-fast-movement-60
     name: "Fast Movement +60 ft."
+    on: Monk Fast Movement
+    type: enhancement
+    magnitude: 60
   - id: monk-flawless-mind
     name: "Flawless Mind"
   - id: monk-ac-bonus-5
     name: "AC Bonus +5"
+    on: Monk AC Bonus
+    type: untyped
+    magnitude: 1
   - id: monk-unarmed-damage-2d10
     name: "Unarmed Damage 2d10"
     effects:
