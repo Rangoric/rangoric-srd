@@ -10,7 +10,10 @@ pi-review: 2026-11-02
 cards:
   - id: ki-power-ki-mount
     name: "Ki Mount"
-    tags: [option-type/ki-power, ki-power-level/6, unique]
+    tags: [option-type/ki-power, ki-power-level/6, unique, action]
+    recoil:
+      - spend: ki-spent
+        of-tags: ki-pool
 ---
 
 # Ki Mount

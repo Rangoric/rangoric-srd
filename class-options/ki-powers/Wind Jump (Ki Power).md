@@ -10,12 +10,15 @@ pi-review: 2026-11-02
 cards:
   - id: ki-power-wind-jump
     name: "Wind Jump"
-    tags: [option-type/ki-power, ki-power-level/8, unique]
+    tags: [option-type/ki-power, ki-power-level/8, unique, action]
     prerequisites:
       - query: query-card-by-id
         query-params:
           id: ki-power-high-jump
         count: 1
+    recoil:
+      - spend: ki-spent
+        of-tags: ki-pool
 ---
 
 # Wind Jump

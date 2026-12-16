@@ -339,9 +339,14 @@ cards:
         cards: [ninja-hidden-master]
   - id: ninja-level-point
     name: "Ninja Level +1"
-    on: Ninja Level
-    type: levels
-    magnitude: 1
+    effects:
+      - on: Ninja Level
+        type: levels
+        magnitude: 1
+      - on: Ki Pool Levels
+        type: sixths
+        magnitude: 3
+        conditional-when-tags: ki-pool/ninja
   - id: query-ninja-level
     name: "Ninja Level"
     tags: [query]
@@ -356,7 +361,52 @@ cards:
   - id: ninja-poison-use
     name: "Poison Use"
   - id: ninja-ki-pool
+    base: ki-pool
     name: "Ki Pool"
+    tags: [ki-pool/class, ki-pool/ninja]
+    override: query-ki-ability-charisma
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [ninja-ki-speed, ninja-ki-stealth]
+  - id: ninja-ki-speed
+    name: "Ki Speed"
+    tags: [action]
+    recoil:
+      - spend: ki-spent
+        of-tags: ki-pool
+      - add-card: ninja-ki-speed-active
+        deck: buffs
+  - id: ninja-ki-speed-active
+    name: "Ki Speed (+20 ft.)"
+    tags: [buff, unique]
+    on: Speed
+    type: untyped
+    magnitude: 20
+    scalars:
+      - id: duration-remaining
+        start: 1
+    each-round:
+      - count-down: duration-remaining
+  - id: ninja-ki-stealth
+    name: "Ki Stealth"
+    tags: [action]
+    recoil:
+      - spend: ki-spent
+        of-tags: ki-pool
+      - add-card: ninja-ki-stealth-active
+        deck: buffs
+  - id: ninja-ki-stealth-active
+    name: "Ki Stealth (+4 insight)"
+    tags: [buff, unique]
+    on: Stealth
+    type: insight
+    magnitude: 4
+    scalars:
+      - id: duration-remaining
+        start: 1
+    each-round:
+      - count-down: duration-remaining
   - id: ninja-no-trace-1
     name: "No Trace +1"
   - id: ninja-no-trace-2
@@ -377,6 +427,17 @@ cards:
     name: "Improved Uncanny Dodge"
   - id: ninja-hidden-master
     name: "Hidden Master"
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [ninja-hidden-master-invisibility]
+  - id: ninja-hidden-master-invisibility
+    name: "Hidden Master Invisibility"
+    tags: [action]
+    recoil:
+      - spend: ki-spent
+        of-tags: ki-pool
+        amount: 3
 ---
 
 ## Character Classes

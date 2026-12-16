@@ -3,6 +3,114 @@ srd-type: "rule"
 section: "Rules"
 status: draft
 pi-review: 2026-11-29
+cards:
+  - id: ki-pool
+    name: "Ki Pool"
+    tags: [ki-pool, abstract]
+    scalars:
+      - id: ki-spent
+        max: query-ki-points
+    decks:
+      - id: ki-ability-choice
+        name: "Ki Pool Ability"
+        capacity:
+          - tag: ki-ability-choice
+            value: query-ki-ability-room
+  - id: query-ki-pools
+    name: "Ki Pools"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: ki-pool
+  - id: query-class-ki-pools
+    name: "Class Ki Pools"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: ki-pool/class
+  - id: query-ki-points
+    name: "Ki Points"
+    tags: [query]
+    steps:
+      - add-value: Ki Pool Levels
+        sum-of: [sixths]
+      - divide: 6
+      - add-query: query-ki-ability-modifier
+      - add-value: Ki Points
+        sum-of: [untyped]
+      - at-least: 0
+  - id: query-ki-ability-modifier
+    name: "Ki Pool Ability Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-wisdom-modifier
+      - subtract-query: query-ki-wisdom-over-charisma
+  - id: query-ki-wisdom-over-charisma
+    name: "Wisdom over Charisma for Ki"
+    tags: [query]
+    steps:
+      - add-query: query-wisdom-modifier
+      - subtract-query: query-charisma-modifier
+      - at-least: 0
+  - id: query-ki-ability-wisdom
+    name: "Ki Pool Ability Modifier (Wisdom)"
+    tags: [query]
+    overrides: query-ki-ability-modifier
+    prerequisites:
+      - query: query-ki-ability-choices
+        maximum: 0
+    steps:
+      - add-query: query-wisdom-modifier
+  - id: query-ki-ability-charisma
+    name: "Ki Pool Ability Modifier (Charisma)"
+    tags: [query]
+    overrides: query-ki-ability-modifier
+    prerequisites:
+      - query: query-ki-ability-choices
+        maximum: 0
+    steps:
+      - add-query: query-charisma-modifier
+  - id: query-ki-ability-choices
+    name: "Ki Pool Ability Choices"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: ki-ability-choice
+  - id: query-ki-ability-room
+    name: "Ki Pool Ability Room"
+    tags: [query]
+    steps:
+      - add-query: query-class-ki-pools
+      - subtract: 1
+      - at-least: 0
+      - at-most: 1
+  - id: ki-ability-choice-wisdom
+    name: "Ki Pool Ability: Wisdom"
+    tags: [ki-ability-choice]
+    prerequisites:
+      - query: query-class-ki-pools
+        minimum: 2
+      - query: query-ki-ability-choices
+        maximum: 0
+    override: query-ki-ability-chosen-wisdom
+  - id: query-ki-ability-chosen-wisdom
+    name: "Ki Pool Ability Modifier (Wisdom, chosen)"
+    tags: [query]
+    overrides: query-ki-ability-modifier
+    steps:
+      - add-query: query-wisdom-modifier
+  - id: ki-ability-choice-charisma
+    name: "Ki Pool Ability: Charisma"
+    tags: [ki-ability-choice]
+    prerequisites:
+      - query: query-class-ki-pools
+        minimum: 2
+      - query: query-ki-ability-choices
+        maximum: 0
+    override: query-ki-ability-chosen-charisma
+  - id: query-ki-ability-chosen-charisma
+    name: "Ki Pool Ability Modifier (Charisma, chosen)"
+    tags: [query]
+    overrides: query-ki-ability-modifier
+    steps:
+      - add-query: query-charisma-modifier
 ---
 
 # Ki Pool

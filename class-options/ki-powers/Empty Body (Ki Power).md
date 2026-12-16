@@ -10,7 +10,11 @@ pi-review: 2026-11-02
 cards:
   - id: ki-power-empty-body
     name: "Empty Body"
-    tags: [option-type/ki-power, unique]
+    tags: [option-type/ki-power, unique, action]
+    recoil:
+      - spend: ki-spent
+        of-tags: ki-pool
+        amount: 3
 ---
 
 # Empty Body

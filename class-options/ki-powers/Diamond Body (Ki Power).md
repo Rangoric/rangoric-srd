@@ -10,7 +10,10 @@ pi-review: 2026-11-02
 cards:
   - id: ki-power-diamond-body
     name: "Diamond Body"
-    tags: [option-type/ki-power, ki-power-level/8, unique]
+    tags: [option-type/ki-power, ki-power-level/8, unique, action]
+    recoil:
+      - spend: ki-spent
+        of-tags: ki-pool
 ---
 
 # Diamond Body
