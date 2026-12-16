@@ -42,24 +42,41 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/aasimar-wisdom
+            value: 1
+          - tag: ancestry-slot/aasimar-charisma
+            value: 1
+          - tag: ancestry-slot/darkvision
+            value: 1
+          - tag: ancestry-slot/aasimar-celestial-resistance
+            value: 1
+          - tag: ancestry-slot/aasimar-skilled
+            value: 1
+          - tag: ancestry-slot/aasimar-spell-like-ability
+            value: 1
         cards: [aasimar-wisdom, aasimar-charisma, darkvision, aasimar-celestial-resistance, aasimar-skilled, aasimar-spell-like-ability]
       - id: languages
         name: "Languages"
         cards: [language-common, language-celestial]
   - id: aasimar-wisdom
     name: "Aasimar Wisdom +2"
+    tags: [ancestry-slot/aasimar-wisdom]
     on: Wisdom
     type: ancestry
     magnitude: 2
   - id: aasimar-charisma
     name: "Aasimar Charisma +2"
+    tags: [ancestry-slot/aasimar-charisma]
     on: Charisma
     type: ancestry
     magnitude: 2
   - id: aasimar-celestial-resistance
     name: "Celestial Resistance"
+    tags: [ancestry-slot/aasimar-celestial-resistance]
   - id: aasimar-skilled
     name: "Skilled"
+    tags: [ancestry-slot/aasimar-skilled]
     effects:
       - on: Persuasion
         type: ancestry
@@ -69,6 +86,7 @@ cards:
         magnitude: 2
   - id: aasimar-spell-like-ability
     name: "Spell-Like Ability"
+    tags: [ancestry-slot/aasimar-spell-like-ability]
 ---
 
 ## Aasimars

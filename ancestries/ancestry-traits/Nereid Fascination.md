@@ -7,6 +7,10 @@ ancestry-points: 3
 status: draft
 pi-review: 2026-11-10
 tags: [ancestry-trait/magical, ancestry-trait/standard]
+cards:
+  - id: undine-nereid-fascination
+    name: "Nereid Fascination"
+    tags: [ancestry-slot/undine-spell-like-ability]
 ---
 
 # Nereid Fascination

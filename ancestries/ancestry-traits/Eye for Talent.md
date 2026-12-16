@@ -5,6 +5,13 @@ ancestry: "[[rangoric-srd/ancestries/Human|Human]]"
 replaces: "bonus feat"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: human-eye-for-talent
+    name: "Eye for Talent"
+    tags: [ancestry-slot/human-bonus-feat]
+    on: Sense Motive
+    type: ancestry
+    magnitude: 2
 ---
 
 # Eye for Talent

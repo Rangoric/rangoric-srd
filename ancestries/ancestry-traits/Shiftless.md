@@ -5,6 +5,21 @@ ancestry: "[[rangoric-srd/ancestries/Halfling|Halfling]]"
 replaces: "sure-footed (its Acrobatics and Athletics bonus; the Stealth bonus stays)"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: halfling-shiftless
+    name: "Shiftless"
+    tags: [ancestry-slot/halfling-sure-footed]
+    effects:
+      - on: Deception
+        type: ancestry
+        magnitude: 2
+      - on: Sleight of Hand
+        type: ancestry
+        magnitude: 2
+    decks:
+      - id: halfling-shiftless-class-skills
+        name: "Class Skills"
+        cards: [class-skill-sleight-of-hand]
 ---
 
 # Shiftless

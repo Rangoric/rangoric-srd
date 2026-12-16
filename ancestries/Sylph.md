@@ -45,31 +45,52 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/sylph-dexterity
+            value: 1
+          - tag: ancestry-slot/sylph-intelligence
+            value: 1
+          - tag: ancestry-slot/sylph-constitution
+            value: 1
+          - tag: ancestry-slot/darkvision
+            value: 1
+          - tag: ancestry-slot/sylph-energy-resistance
+            value: 1
+          - tag: ancestry-slot/sylph-spell-like-ability
+            value: 1
+          - tag: ancestry-slot/sylph-air-affinity
+            value: 1
         cards: [sylph-dexterity, sylph-intelligence, sylph-constitution, darkvision, sylph-energy-resistance, sylph-spell-like-ability, sylph-air-affinity]
       - id: languages
         name: "Languages"
         cards: [language-common, language-auran]
   - id: sylph-dexterity
     name: "Sylph Dexterity +2"
+    tags: [ancestry-slot/sylph-dexterity]
     on: Dexterity
     type: ancestry
     magnitude: 2
   - id: sylph-intelligence
     name: "Sylph Intelligence +2"
+    tags: [ancestry-slot/sylph-intelligence]
     on: Intelligence
     type: ancestry
     magnitude: 2
   - id: sylph-constitution
     name: "Sylph Constitution -2"
+    tags: [ancestry-slot/sylph-constitution]
     on: Constitution
     type: ancestry
     magnitude: -2
   - id: sylph-energy-resistance
     name: "Energy Resistance"
+    tags: [ancestry-slot/sylph-energy-resistance]
   - id: sylph-spell-like-ability
     name: "Spell-Like Ability"
+    tags: [ancestry-slot/sylph-spell-like-ability]
   - id: sylph-air-affinity
     name: "Air Affinity"
+    tags: [ancestry-slot/sylph-air-affinity]
 ---
 
 ## Sylphs

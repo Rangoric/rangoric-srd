@@ -5,6 +5,22 @@ ancestry: "[[rangoric-srd/ancestries/Half-Orc|Half-Orc]]"
 replaces: "orc ferocity"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: half-orc-beastmaster
+    name: "Beastmaster"
+    tags: [ancestry-slot/half-orc-orc-ferocity]
+    effects:
+      - on: Animal Handling
+        type: ancestry
+        magnitude: 2
+      - on: Familiar
+        type: base
+        magnitude: 1
+        for: whip
+      - on: Familiar
+        type: base
+        magnitude: 1
+        for: net
 ---
 
 # Beastmaster

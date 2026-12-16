@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Duergar|Duergar]]"
 replaces: "the enlarge person spell-like ability"
 status: draft
 pi-review: 2026-11-21
+cards:
+  - id: duergar-ironskinned
+    name: "Ironskinned"
+    tags: [ancestry-slot/duergar-enlarge-person]
 ---
 
 # Ironskinned

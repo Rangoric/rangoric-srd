@@ -5,6 +5,13 @@ ancestry: "[[rangoric-srd/ancestries/Halfling|Halfling]]"
 replaces: "keen senses and sure-footed (its Acrobatics and Athletics bonus; the Stealth bonus stays)"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: halfling-ingratiating
+    name: "Ingratiating"
+    tags: [ancestry-slot/halfling-keen-senses, ancestry-slot/halfling-sure-footed]
+    on: Performance
+    type: untyped
+    magnitude: 2
 ---
 
 # Ingratiating

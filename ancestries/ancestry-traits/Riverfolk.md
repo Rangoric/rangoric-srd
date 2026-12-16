@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Gillman|Gillman]]"
 replaces: "water dependent"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: gillman-riverfolk
+    name: "Riverfolk"
+    tags: [ancestry-slot/gillman-water-dependent]
 ---
 
 # Riverfolk

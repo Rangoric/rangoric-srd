@@ -7,6 +7,10 @@ ancestry-points: 7
 status: draft
 pi-review: 2026-11-10
 tags: [ancestry-trait/offense, ancestry-trait/standard]
+cards:
+  - id: aasimar-celestial-crusader
+    name: "Celestial Crusader"
+    tags: [ancestry-slot/aasimar-celestial-resistance, ancestry-slot/aasimar-skilled]
 ---
 
 # Celestial Crusader

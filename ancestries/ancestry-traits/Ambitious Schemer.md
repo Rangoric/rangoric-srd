@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Drow|Drow]]"
 replaces: "keen senses"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: drow-ambitious-schemer
+    name: "Ambitious Schemer"
+    tags: [ancestry-slot/drow-keen-senses]
 ---
 
 # Ambitious Schemer

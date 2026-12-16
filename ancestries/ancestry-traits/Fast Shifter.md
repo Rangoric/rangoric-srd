@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Kitsune|Kitsune]]"
 replaces: "kitsune magic"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: kitsune-fast-shifter
+    name: "Fast Shifter"
+    tags: [ancestry-slot/kitsune-kitsune-magic]
 ---
 
 # Fast Shifter

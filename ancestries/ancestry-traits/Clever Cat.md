@@ -5,6 +5,20 @@ ancestry: "[[rangoric-srd/ancestries/Catfolk|Catfolk]]"
 replaces: "natural hunter"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: catfolk-clever-cat
+    name: "Clever Cat"
+    tags: [ancestry-slot/catfolk-natural-hunter]
+    effects:
+      - on: Deception
+        type: ancestry
+        magnitude: 2
+      - on: Persuasion
+        type: ancestry
+        magnitude: 2
+      - on: Sense Motive
+        type: ancestry
+        magnitude: 2
 ---
 
 # Clever Cat

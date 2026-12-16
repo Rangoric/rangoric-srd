@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Grippli|Grippli]]"
 replaces: "swamp stride and camouflage"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: grippli-toxic-skin
+    name: "Toxic Skin"
+    tags: [ancestry-slot/grippli-swamp-stride, ancestry-slot/grippli-camouflage]
 ---
 
 # Toxic Skin

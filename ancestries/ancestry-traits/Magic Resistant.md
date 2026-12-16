@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Dwarf|Dwarf]], [[rangoric-srd/ancestries/Du
 replaces: "hardy for the dwarf; duergar immunities for the duergar"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: dwarf-magic-resistant
+    name: "Magic Resistant"
+    tags: [ancestry-slot/duergar-duergar-immunities, ancestry-slot/dwarf-hardy]
 ---
 
 # Magic Resistant

@@ -5,6 +5,16 @@ ancestry: "[[rangoric-srd/ancestries/Ifrit|Ifrit]], [[rangoric-srd/ancestries/Or
 replaces: "the ancestry's elemental affinity"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: ifrit-fire-in-the-blood
+    name: "Fire in the Blood"
+    tags: [ancestry-slot/ifrit-fire-affinity]
+  - id: oread-stone-in-the-blood
+    name: "Stone in the Blood"
+    tags: [ancestry-slot/oread-earth-affinity]
+  - id: sylph-storm-in-the-blood
+    name: "Storm in the Blood"
+    tags: [ancestry-slot/sylph-air-affinity]
 ---
 
 # Elemental Vitality

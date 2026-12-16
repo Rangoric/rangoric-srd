@@ -28,38 +28,65 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/bogie-strength
+            value: 1
+          - tag: ancestry-slot/bogie-intelligence
+            value: 1
+          - tag: ancestry-slot/bogie-dexterity
+            value: 1
+          - tag: ancestry-slot/bogie-charisma
+            value: 1
+          - tag: ancestry-slot/darkvision
+            value: 1
+          - tag: ancestry-slot/bogie-fey-blood
+            value: 1
+          - tag: ancestry-slot/bogie-spell-like-abilities
+            value: 1
+          - tag: ancestry-slot/bogie-ageless
+            value: 1
+          - tag: ancestry-slot/bogie-faerie-traits
+            value: 1
         cards: [bogie-strength, bogie-intelligence, bogie-dexterity, bogie-charisma, darkvision, bogie-fey-blood, bogie-spell-like-abilities, bogie-ageless, bogie-faerie-traits]
       - id: languages
         name: "Languages"
         cards: [language-fae, language-shadow]
   - id: bogie-strength
     name: "Bogie Strength +2"
+    tags: [ancestry-slot/bogie-strength]
     on: Strength
     type: ancestry
     magnitude: 2
   - id: bogie-intelligence
     name: "Bogie Intelligence +1"
+    tags: [ancestry-slot/bogie-intelligence]
     on: Intelligence
     type: ancestry
     magnitude: 1
   - id: bogie-dexterity
     name: "Bogie Dexterity -2"
+    tags: [ancestry-slot/bogie-dexterity]
     on: Dexterity
     type: ancestry
     magnitude: -2
   - id: bogie-charisma
     name: "Bogie Charisma -1"
+    tags: [ancestry-slot/bogie-charisma]
     on: Charisma
     type: ancestry
     magnitude: -1
   - id: bogie-fey-blood
     name: "Fey Blood"
+    tags: [ancestry-slot/bogie-fey-blood]
   - id: bogie-spell-like-abilities
     name: "Spell-Like Abilities"
+    tags: [ancestry-slot/bogie-spell-like-abilities]
   - id: bogie-ageless
     name: "Ageless"
+    tags: [ancestry-slot/bogie-ageless]
   - id: bogie-faerie-traits
     name: "Faerie Traits"
+    tags: [ancestry-slot/bogie-faerie-traits]
 ---
 
 ## Bogies

@@ -22,6 +22,17 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/low-light-vision
+            value: 1
+          - tag: ancestry-slot/elf-elven-immunities
+            value: 1
+          - tag: ancestry-slot/half-elf-adaptability
+            value: 1
+          - tag: ancestry-slot/half-elf-keen-senses
+            value: 1
+          - tag: ancestry-slot/half-elf-elf-blood
+            value: 1
         cards: [low-light-vision, elf-elven-immunities, half-elf-adaptability, half-elf-keen-senses, half-elf-elf-blood]
       - id: languages
         name: "Languages"
@@ -29,6 +40,7 @@ cards:
       - ancestry-ability-choice
   - id: half-elf-adaptability
     name: "Adaptability"
+    tags: [ancestry-slot/half-elf-adaptability]
     decks:
       - id: half-elf-adaptability-skill-focus
         name: "Skill Focus"
@@ -37,6 +49,7 @@ cards:
             value: 1
   - id: half-elf-keen-senses
     name: "Keen Senses"
+    tags: [ancestry-slot/half-elf-keen-senses]
     effects:
       - on: Perception
         type: ancestry
@@ -46,11 +59,13 @@ cards:
         magnitude: 2
   - id: half-elf-elf-blood
     name: "Elf Blood"
+    tags: [ancestry-slot/half-elf-elf-blood, counts-as-ancestry/elf, counts-as-ancestry/human]
   - id: query-ancestry-half-elf
     name: "Half-Elf Ancestry"
     tags: [query]
     find:
       - cards-by-template: half-elf
+      - cards-by-tags: counts-as-ancestry/half-elf
 ---
 
 ## Half-Elves

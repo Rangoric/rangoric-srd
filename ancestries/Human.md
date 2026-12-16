@@ -22,11 +22,20 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/human-bonus-feat
+            value: 1
+          - tag: ancestry-slot/human-skilled
+            value: 1
         cards: [human-bonus-feat, human-skilled]
       - id: languages
         name: "Languages"
         cards: [language-common]
       - ancestry-ability-choice
+  - id: human-bonus-feat
+    name: "Bonus Feat"
+    tags: [ancestry-slot/human-bonus-feat]
+    decks:
       - id: bonus-feat
         name: "Bonus Feat"
         capacity:
@@ -34,15 +43,15 @@ cards:
             value: 1
           - tag: option-type/arcane-discovery
             value: 0
+  - id: human-skilled
+    name: "Skilled"
+    tags: [ancestry-slot/human-skilled]
+    decks:
       - id: skilled
         name: "Skilled"
         capacity:
           - tag: skill-rank
             value: query-character-level
-  - id: human-bonus-feat
-    name: "Bonus Feat"
-  - id: human-skilled
-    name: "Skilled"
   - id: ancestry-choice-strength
     name: "Strength +2"
     tags: [ancestry-choice/ability]
@@ -84,8 +93,7 @@ cards:
     tags: [query]
     find:
       - cards-by-template: human
-      - cards-by-template: half-elf
-      - cards-by-template: half-orc
+      - cards-by-tags: counts-as-ancestry/human
 decks:
   - id: ancestry-ability-choice
     name: "Ability Score +2"

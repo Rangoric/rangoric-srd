@@ -5,6 +5,14 @@ ancestry: "[[rangoric-srd/ancestries/Vanara|Vanara]]"
 replaces: "the climb speed"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: vanara-tree-stranger
+    name: "Tree Stranger"
+    tags: [ancestry-slot/vanara-climb-speed]
+    decks:
+      - id: vanara-tree-stranger-class-skills
+        name: "Class Skills"
+        cards: [class-skill-arcana, class-skill-background, class-skill-dungeoneering, class-skill-nature, class-skill-psionics, class-skill-psychic, class-skill-society, class-skill-tactics, class-skill-theology]
 ---
 
 # Tree Stranger

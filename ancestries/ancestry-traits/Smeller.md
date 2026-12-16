@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Orc|Orc]]"
 replaces: "ferocity and weapon familiarity"
 status: draft
 pi-review: 2026-11-14
+cards:
+  - id: orc-smeller
+    name: "Smeller"
+    tags: [ancestry-slot/orc-ferocity, ancestry-slot/orc-weapon-familiarity]
 ---
 
 # Smeller

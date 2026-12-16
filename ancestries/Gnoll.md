@@ -37,22 +37,34 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/gnoll-strength
+            value: 1
+          - tag: ancestry-slot/gnoll-constitution
+            value: 1
+          - tag: ancestry-slot/darkvision
+            value: 1
+          - tag: ancestry-slot/gnoll-natural-armor
+            value: 1
         cards: [gnoll-strength, gnoll-constitution, darkvision, gnoll-natural-armor]
       - id: languages
         name: "Languages"
         cards: [language-gnoll]
   - id: gnoll-strength
     name: "Gnoll Strength +2"
+    tags: [ancestry-slot/gnoll-strength]
     on: Strength
     type: ancestry
     magnitude: 2
   - id: gnoll-constitution
     name: "Gnoll Constitution +2"
+    tags: [ancestry-slot/gnoll-constitution]
     on: Constitution
     type: ancestry
     magnitude: 2
   - id: gnoll-natural-armor
     name: "Natural Armor"
+    tags: [ancestry-slot/gnoll-natural-armor]
     on: AC
     type: natural-armor
     magnitude: 1

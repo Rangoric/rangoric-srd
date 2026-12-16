@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Human|Human]]"
 replaces: "bonus feat"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: human-adoptive-parentage
+    name: "Adoptive Parentage"
+    tags: [ancestry-slot/human-bonus-feat]
 ---
 
 # Adoptive Parentage

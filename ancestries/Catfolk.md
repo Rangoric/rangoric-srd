@@ -45,29 +45,49 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/catfolk-dexterity
+            value: 1
+          - tag: ancestry-slot/catfolk-charisma
+            value: 1
+          - tag: ancestry-slot/catfolk-wisdom
+            value: 1
+          - tag: ancestry-slot/low-light-vision
+            value: 1
+          - tag: ancestry-slot/catfolk-cats-luck
+            value: 1
+          - tag: ancestry-slot/sprinter
+            value: 1
+          - tag: ancestry-slot/catfolk-natural-hunter
+            value: 1
         cards: [catfolk-dexterity, catfolk-charisma, catfolk-wisdom, low-light-vision, catfolk-cats-luck, sprinter, catfolk-natural-hunter]
       - id: languages
         name: "Languages"
         cards: [language-common, language-catfolk]
   - id: catfolk-dexterity
     name: "Catfolk Dexterity +2"
+    tags: [ancestry-slot/catfolk-dexterity]
     on: Dexterity
     type: ancestry
     magnitude: 2
   - id: catfolk-charisma
     name: "Catfolk Charisma +2"
+    tags: [ancestry-slot/catfolk-charisma]
     on: Charisma
     type: ancestry
     magnitude: 2
   - id: catfolk-wisdom
     name: "Catfolk Wisdom -2"
+    tags: [ancestry-slot/catfolk-wisdom]
     on: Wisdom
     type: ancestry
     magnitude: -2
   - id: catfolk-cats-luck
     name: "Cat's Luck"
+    tags: [ancestry-slot/catfolk-cats-luck]
   - id: catfolk-natural-hunter
     name: "Natural Hunter"
+    tags: [ancestry-slot/catfolk-natural-hunter]
     effects:
       - on: Perception
         type: ancestry

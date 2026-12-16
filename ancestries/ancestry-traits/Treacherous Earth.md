@@ -7,6 +7,10 @@ ancestry-points: 2
 status: draft
 pi-review: 2026-11-10
 tags: [ancestry-trait/magical, ancestry-trait/standard]
+cards:
+  - id: oread-treacherous-earth
+    name: "Treacherous Earth"
+    tags: [ancestry-slot/oread-spell-like-ability]
 ---
 
 # Treacherous Earth

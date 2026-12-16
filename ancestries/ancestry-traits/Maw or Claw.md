@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Tiefling|Tiefling]]"
 replaces: "spell-like ability"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: tiefling-maw-or-claw
+    name: "Maw or Claw"
+    tags: [ancestry-slot/tiefling-spell-like-ability]
 ---
 
 # Maw or Claw

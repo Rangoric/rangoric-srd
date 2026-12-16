@@ -7,6 +7,10 @@ ancestry-points: 3
 status: draft
 pi-review: 2026-11-10
 tags: [ancestry-trait/magical, ancestry-trait/standard]
+cards:
+  - id: duergar-deep-magic
+    name: "Deep Magic"
+    tags: [ancestry-slot/duergar-enlarge-person, ancestry-slot/duergar-invisibility]
 ---
 
 # Deep Magic

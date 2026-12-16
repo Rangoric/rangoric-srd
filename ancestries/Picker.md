@@ -33,32 +33,54 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/picker-dexterity
+            value: 1
+          - tag: ancestry-slot/picker-intelligence
+            value: 1
+          - tag: ancestry-slot/picker-constitution
+            value: 1
+          - tag: ancestry-slot/picker-wisdom
+            value: 1
+          - tag: ancestry-slot/low-light-vision
+            value: 1
+          - tag: ancestry-slot/picker-skilled
+            value: 1
+          - tag: ancestry-slot/picker-detect-magic
+            value: 1
+          - tag: ancestry-slot/picker-enhanced-memory
+            value: 1
         cards: [picker-dexterity, picker-intelligence, picker-constitution, picker-wisdom, low-light-vision, picker-skilled, picker-detect-magic, picker-enhanced-memory]
       - id: languages
         name: "Languages"
         cards: [language-common, language-draconic]
   - id: picker-dexterity
     name: "Picker Dexterity +2"
+    tags: [ancestry-slot/picker-dexterity]
     on: Dexterity
     type: ancestry
     magnitude: 2
   - id: picker-intelligence
     name: "Picker Intelligence +2"
+    tags: [ancestry-slot/picker-intelligence]
     on: Intelligence
     type: ancestry
     magnitude: 2
   - id: picker-constitution
     name: "Picker Constitution -2"
+    tags: [ancestry-slot/picker-constitution]
     on: Constitution
     type: ancestry
     magnitude: -2
   - id: picker-wisdom
     name: "Picker Wisdom -2"
+    tags: [ancestry-slot/picker-wisdom]
     on: Wisdom
     type: ancestry
     magnitude: -2
   - id: picker-skilled
     name: "Skilled"
+    tags: [ancestry-slot/picker-skilled]
     effects:
       - on: Appraise
         type: ancestry
@@ -68,8 +90,10 @@ cards:
         magnitude: 2
   - id: picker-detect-magic
     name: "Detect Magic"
+    tags: [ancestry-slot/picker-detect-magic]
   - id: picker-enhanced-memory
     name: "Enhanced Memory"
+    tags: [ancestry-slot/picker-enhanced-memory]
 ---
 
 ## Pickers

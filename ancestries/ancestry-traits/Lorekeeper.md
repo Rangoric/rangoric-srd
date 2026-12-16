@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Dwarf|Dwarf]]"
 replaces: "greed"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: dwarf-lorekeeper
+    name: "Lorekeeper"
+    tags: [ancestry-slot/dwarf-greed]
 ---
 
 # Lorekeeper

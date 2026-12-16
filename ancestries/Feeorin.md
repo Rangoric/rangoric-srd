@@ -28,6 +28,25 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/feeorin-intelligence
+            value: 1
+          - tag: ancestry-slot/feeorin-charisma
+            value: 1
+          - tag: ancestry-slot/feeorin-strength
+            value: 1
+          - tag: ancestry-slot/low-light-vision
+            value: 1
+          - tag: ancestry-slot/feeorin-fey-blood
+            value: 1
+          - tag: ancestry-slot/feeorin-weapon-familiarity
+            value: 1
+          - tag: ancestry-slot/feeorin-spell-like-abilities
+            value: 1
+          - tag: ancestry-slot/feeorin-ageless
+            value: 1
+          - tag: ancestry-slot/feeorin-faerie-traits
+            value: 1
         cards: [feeorin-intelligence, feeorin-charisma, feeorin-strength, low-light-vision, feeorin-fey-blood, feeorin-weapon-familiarity, feeorin-spell-like-abilities, feeorin-ageless, feeorin-faerie-traits]
       - id: languages
         name: "Languages"
@@ -41,21 +60,25 @@ cards:
             value: 1
   - id: feeorin-intelligence
     name: "Feeorin Intelligence +2"
+    tags: [ancestry-slot/feeorin-intelligence]
     on: Intelligence
     type: ancestry
     magnitude: 2
   - id: feeorin-charisma
     name: "Feeorin Charisma +2"
+    tags: [ancestry-slot/feeorin-charisma]
     on: Charisma
     type: ancestry
     magnitude: 2
   - id: feeorin-strength
     name: "Feeorin Strength -2"
+    tags: [ancestry-slot/feeorin-strength]
     on: Strength
     type: ancestry
     magnitude: -2
   - id: feeorin-fey-blood
     name: "Fey Blood"
+    tags: [ancestry-slot/feeorin-fey-blood]
   - id: feeorin-weapon-familiarity-longsword
     name: "Weapon Familiarity: Longsword"
     tags: [ancestry-choice/feeorin-blade]
@@ -100,12 +123,16 @@ cards:
     for: composite-longbow
   - id: feeorin-weapon-familiarity
     name: "Weapon Familiarity"
+    tags: [ancestry-slot/feeorin-weapon-familiarity]
   - id: feeorin-spell-like-abilities
     name: "Spell-Like Abilities"
+    tags: [ancestry-slot/feeorin-spell-like-abilities]
   - id: feeorin-ageless
     name: "Ageless"
+    tags: [ancestry-slot/feeorin-ageless]
   - id: feeorin-faerie-traits
     name: "Faerie Traits"
+    tags: [ancestry-slot/feeorin-faerie-traits]
 ---
 
 ## Feeorin

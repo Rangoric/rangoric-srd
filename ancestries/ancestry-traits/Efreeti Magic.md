@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Ifrit|Ifrit]]"
 replaces: "spell-like ability"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: ifrit-efreeti-magic
+    name: "Efreeti Magic"
+    tags: [ancestry-slot/ifrit-spell-like-ability]
 ---
 
 # Efreeti Magic

@@ -5,6 +5,17 @@ ancestry: "[[rangoric-srd/ancestries/Hobgoblin|Hobgoblin]]"
 replaces: "sneaky"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: hobgoblin-engineer
+    name: "Engineer"
+    tags: [ancestry-slot/hobgoblin-sneaky]
+    effects:
+      - on: Alchemy
+        type: ancestry
+        magnitude: 2
+      - on: Engineering
+        type: ancestry
+        magnitude: 2
 ---
 
 # Engineer

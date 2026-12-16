@@ -7,6 +7,10 @@ ancestry-points: 2
 status: draft
 pi-review: 2026-11-10
 tags: [ancestry-trait/magical, ancestry-trait/standard]
+cards:
+  - id: fetchling-shadow-magic
+    name: "Shadow Magic"
+    tags: [ancestry-slot/fetchling-skilled]
 ---
 
 # Shadow Magic

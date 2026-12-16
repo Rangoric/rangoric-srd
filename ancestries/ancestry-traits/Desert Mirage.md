@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Ifrit|Ifrit]]"
 replaces: "fire affinity"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: ifrit-desert-mirage
+    name: "Desert Mirage"
+    tags: [ancestry-slot/ifrit-fire-affinity]
 ---
 
 # Desert Mirage

@@ -5,6 +5,42 @@ ancestry: "[[rangoric-srd/ancestries/Elf|Elf]], [[rangoric-srd/ancestries/Gnome|
 replaces: "low-light vision (half-orc: orc ferocity)"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: elf-darkvision
+    name: "Darkvision"
+    tags: [ancestry-slot/low-light-vision]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: elf
+        minimum: 1
+    decks:
+      - id: elf-darkvision-light-sensitivity
+        name: "Light Sensitivity"
+        cards: [light-sensitivity]
+  - id: gnome-darkvision
+    name: "Darkvision"
+    tags: [ancestry-slot/low-light-vision, ancestry-slot/gnome-keen-senses]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: gnome
+        minimum: 1
+  - id: half-orc-acute-darkvision
+    name: "Acute Darkvision"
+    tags: [ancestry-slot/half-orc-orc-ferocity]
+  - id: merfolk-darkvision
+    name: "Darkvision"
+    tags: [ancestry-slot/low-light-vision]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: merfolk
+        minimum: 1
+    decks:
+      - id: merfolk-darkvision-light-sensitivity
+        name: "Light Sensitivity"
+        cards: [light-sensitivity]
 ---
 
 # Darkvision

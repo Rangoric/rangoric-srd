@@ -41,31 +41,56 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/fetchling-dexterity
+            value: 1
+          - tag: ancestry-slot/fetchling-charisma
+            value: 1
+          - tag: ancestry-slot/fetchling-wisdom
+            value: 1
+          - tag: ancestry-slot/darkvision
+            value: 1
+          - tag: ancestry-slot/low-light-vision
+            value: 1
+          - tag: ancestry-slot/fetchling-shadow-blending
+            value: 1
+          - tag: ancestry-slot/fetchling-shadowy-resistance
+            value: 1
+          - tag: ancestry-slot/fetchling-skilled
+            value: 1
+          - tag: ancestry-slot/fetchling-spell-like-abilities
+            value: 1
         cards: [fetchling-dexterity, fetchling-charisma, fetchling-wisdom, darkvision, low-light-vision, fetchling-shadow-blending, fetchling-shadowy-resistance, fetchling-skilled, fetchling-spell-like-abilities]
       - id: languages
         name: "Languages"
         cards: [language-common]
   - id: fetchling-dexterity
     name: "Fetchling Dexterity +2"
+    tags: [ancestry-slot/fetchling-dexterity]
     on: Dexterity
     type: ancestry
     magnitude: 2
   - id: fetchling-charisma
     name: "Fetchling Charisma +2"
+    tags: [ancestry-slot/fetchling-charisma]
     on: Charisma
     type: ancestry
     magnitude: 2
   - id: fetchling-wisdom
     name: "Fetchling Wisdom -2"
+    tags: [ancestry-slot/fetchling-wisdom]
     on: Wisdom
     type: ancestry
     magnitude: -2
   - id: fetchling-shadow-blending
     name: "Shadow Blending"
+    tags: [ancestry-slot/fetchling-shadow-blending]
   - id: fetchling-shadowy-resistance
     name: "Shadowy Resistance"
+    tags: [ancestry-slot/fetchling-shadowy-resistance]
   - id: fetchling-skilled
     name: "Skilled"
+    tags: [ancestry-slot/fetchling-skilled]
     effects:
       - on: Theology
         type: ancestry
@@ -75,6 +100,7 @@ cards:
         magnitude: 2
   - id: fetchling-spell-like-abilities
     name: "Spell-Like Abilities"
+    tags: [ancestry-slot/fetchling-spell-like-abilities]
 ---
 
 ## Fetchlings

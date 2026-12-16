@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Ifrit|Ifrit]]"
 replaces: "spell-like ability"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: ifrit-forge-hardened
+    name: "Forge-Hardened"
+    tags: [ancestry-slot/ifrit-spell-like-ability]
 ---
 
 # Forge-Hardened

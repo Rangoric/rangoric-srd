@@ -57,40 +57,70 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/deep-one-hybrid-constitution
+            value: 1
+          - tag: ancestry-slot/deep-one-hybrid-wisdom
+            value: 1
+          - tag: ancestry-slot/deep-one-hybrid-dexterity
+            value: 1
+          - tag: ancestry-slot/deep-one-hybrid-swim-speed
+            value: 1
+          - tag: ancestry-slot/low-light-vision
+            value: 1
+          - tag: ancestry-slot/deep-one-hybrid-natural-armor
+            value: 1
+          - tag: ancestry-slot/deep-one-hybrid-slow
+            value: 1
+          - tag: ancestry-slot/deep-one-hybrid-take-to-the-water-ex
+            value: 1
+          - tag: ancestry-slot/deep-one-hybrid-final-change-su
+            value: 1
+          - tag: ancestry-slot/deep-one-hybrid-sea-longing-ex
+            value: 1
         cards: [deep-one-hybrid-constitution, deep-one-hybrid-wisdom, deep-one-hybrid-dexterity, deep-one-hybrid-swim-speed, low-light-vision, deep-one-hybrid-natural-armor, deep-one-hybrid-slow, deep-one-hybrid-take-to-the-water-ex, deep-one-hybrid-final-change-su, deep-one-hybrid-sea-longing-ex]
       - id: languages
         name: "Languages"
         cards: [language-common, language-aklo]
   - id: deep-one-hybrid-constitution
     name: "Deep One Hybrid Constitution +2"
+    tags: [ancestry-slot/deep-one-hybrid-constitution]
     on: Constitution
     type: ancestry
     magnitude: 2
   - id: deep-one-hybrid-wisdom
     name: "Deep One Hybrid Wisdom +2"
+    tags: [ancestry-slot/deep-one-hybrid-wisdom]
     on: Wisdom
     type: ancestry
     magnitude: 2
   - id: deep-one-hybrid-dexterity
     name: "Deep One Hybrid Dexterity -2"
+    tags: [ancestry-slot/deep-one-hybrid-dexterity]
     on: Dexterity
     type: ancestry
     magnitude: -2
   - id: deep-one-hybrid-swim-speed
     name: "Swim 30 ft."
+    tags: [ancestry-slot/deep-one-hybrid-swim-speed]
   - id: deep-one-hybrid-natural-armor
     name: "Natural Armor"
+    tags: [ancestry-slot/deep-one-hybrid-natural-armor]
     on: AC
     type: natural-armor
     magnitude: 1
   - id: deep-one-hybrid-slow
     name: "Slow"
+    tags: [ancestry-slot/deep-one-hybrid-slow]
   - id: deep-one-hybrid-take-to-the-water-ex
     name: "Take to the Water (Ex)"
+    tags: [ancestry-slot/deep-one-hybrid-take-to-the-water-ex]
   - id: deep-one-hybrid-final-change-su
     name: "Final Change (Su)"
+    tags: [ancestry-slot/deep-one-hybrid-final-change-su]
   - id: deep-one-hybrid-sea-longing-ex
     name: "Sea Longing (Ex)"
+    tags: [ancestry-slot/deep-one-hybrid-sea-longing-ex]
 ---
 
 ## Deep One Hybrids

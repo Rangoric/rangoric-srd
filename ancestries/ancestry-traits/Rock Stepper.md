@@ -5,6 +5,15 @@ ancestry: "[[rangoric-srd/ancestries/Dwarf|Dwarf]]"
 replaces: "stonecunning"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: dwarf-rock-stepper
+    name: "Rock Stepper"
+    tags: [ancestry-slot/dwarf-stonecunning]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: dwarf
+        minimum: 1
 ---
 
 # Rock Stepper

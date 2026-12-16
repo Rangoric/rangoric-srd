@@ -7,6 +7,10 @@ ancestry-points: 2
 status: draft
 pi-review: 2026-11-10
 tags: [ancestry-trait/magical, ancestry-trait/standard]
+cards:
+  - id: ifrit-hypnotic
+    name: "Hypnotic"
+    tags: [ancestry-slot/ifrit-fire-affinity]
 ---
 
 # Hypnotic

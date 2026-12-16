@@ -5,6 +5,15 @@ ancestry: "[[rangoric-srd/ancestries/Vishkanya|Vishkanya]]"
 replaces: "low-light vision"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: vishkanya-subtle-appearance
+    name: "Subtle Appearance"
+    tags: [ancestry-slot/low-light-vision]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: vishkanya
+        minimum: 1
 ---
 
 # Subtle Appearance

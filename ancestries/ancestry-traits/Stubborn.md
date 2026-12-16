@@ -7,6 +7,10 @@ ancestry-points: 2
 status: draft
 pi-review: 2026-11-10
 tags: [ancestry-trait/defense, ancestry-trait/standard]
+cards:
+  - id: dwarf-stubborn
+    name: "Stubborn"
+    tags: [ancestry-slot/duergar-duergar-immunities, ancestry-slot/dwarf-hardy]
 ---
 
 # Stubborn

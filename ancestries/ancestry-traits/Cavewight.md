@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Half-Orc|Half-Orc]]"
 replaces: "intimidating"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: half-orc-cavewight
+    name: "Cavewight"
+    tags: [ancestry-slot/half-orc-intimidating]
 ---
 
 # Cavewight

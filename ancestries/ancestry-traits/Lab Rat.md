@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Ratfolk|Ratfolk]]"
 replaces: "tinker"
 status: draft
 pi-review: 2026-11-23
+cards:
+  - id: ratfolk-lab-rat
+    name: "Lab Rat"
+    tags: [ancestry-slot/ratfolk-tinker]
 ---
 
 # Lab Rat

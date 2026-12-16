@@ -7,6 +7,10 @@ ancestry-points: 4
 status: draft
 pi-review: 2026-11-10
 tags: [ancestry-trait/defense, ancestry-trait/standard]
+cards:
+  - id: ratfolk-cornered-fury
+    name: "Cornered Fury"
+    tags: [ancestry-slot/ratfolk-swarming]
 ---
 
 # Cornered Fury

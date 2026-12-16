@@ -5,6 +5,18 @@ ancestry: "[[rangoric-srd/ancestries/Hobgoblin|Hobgoblin]]"
 replaces: "darkvision"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: hobgoblin-scarred
+    name: "Scarred"
+    tags: [ancestry-slot/darkvision]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: hobgoblin
+        minimum: 1
+    on: AC
+    type: natural-armor
+    magnitude: 1
 ---
 
 # Scarred

@@ -5,6 +5,16 @@ ancestry: "[[rangoric-srd/ancestries/Ifrit|Ifrit]], [[rangoric-srd/ancestries/Or
 replaces: "the ancestry's elemental affinity"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: ifrit-fire-insight
+    name: "Fire Insight"
+    tags: [ancestry-slot/ifrit-fire-affinity]
+  - id: oread-earth-insight
+    name: "Earth Insight"
+    tags: [ancestry-slot/oread-earth-affinity]
+  - id: sylph-air-insight
+    name: "Air Insight"
+    tags: [ancestry-slot/sylph-air-affinity]
 ---
 
 # Elemental Insight

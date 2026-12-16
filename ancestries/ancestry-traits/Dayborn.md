@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Dhampir|Dhampir]]"
 replaces: "spell-like ability"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: dhampir-dayborn
+    name: "Dayborn"
+    tags: [ancestry-slot/dhampir-spell-like-ability]
 ---
 
 # Dayborn

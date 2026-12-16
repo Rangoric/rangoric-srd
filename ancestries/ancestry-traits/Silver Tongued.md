@@ -7,6 +7,17 @@ ancestry-points: 3
 status: draft
 pi-review: 2026-11-08
 tags: [ancestry-trait/feat-skill, ancestry-trait/standard]
+cards:
+  - id: human-silver-tongued
+    name: "Silver Tongued"
+    tags: [ancestry-slot/human-skilled]
+    effects:
+      - on: Persuasion
+        type: untyped
+        magnitude: 2
+      - on: Deception
+        type: untyped
+        magnitude: 2
 ---
 
 # Silver Tongued

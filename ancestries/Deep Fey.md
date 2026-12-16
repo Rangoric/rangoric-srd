@@ -28,38 +28,65 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/deep-fey-dexterity
+            value: 1
+          - tag: ancestry-slot/deep-fey-wisdom
+            value: 1
+          - tag: ancestry-slot/deep-fey-constitution
+            value: 1
+          - tag: ancestry-slot/deep-fey-charisma
+            value: 1
+          - tag: ancestry-slot/deep-fey-darkvision
+            value: 1
+          - tag: ancestry-slot/deep-fey-light-sensitivity
+            value: 1
+          - tag: ancestry-slot/deep-fey-spell-resistance
+            value: 1
+          - tag: ancestry-slot/deep-fey-fey-blood
+            value: 1
+          - tag: ancestry-slot/deep-fey-spell-like-abilities
+            value: 1
         cards: [deep-fey-dexterity, deep-fey-wisdom, deep-fey-constitution, deep-fey-charisma, deep-fey-darkvision, deep-fey-light-sensitivity, deep-fey-spell-resistance, deep-fey-fey-blood, deep-fey-spell-like-abilities]
       - id: languages
         name: "Languages"
         cards: [language-fae, language-sylvan, language-undercommon]
   - id: deep-fey-dexterity
     name: "Deep Fey Dexterity +1"
+    tags: [ancestry-slot/deep-fey-dexterity]
     on: Dexterity
     type: ancestry
     magnitude: 1
   - id: deep-fey-wisdom
     name: "Deep Fey Wisdom +2"
+    tags: [ancestry-slot/deep-fey-wisdom]
     on: Wisdom
     type: ancestry
     magnitude: 2
   - id: deep-fey-constitution
     name: "Deep Fey Constitution -1"
+    tags: [ancestry-slot/deep-fey-constitution]
     on: Constitution
     type: ancestry
     magnitude: -1
   - id: deep-fey-charisma
     name: "Deep Fey Charisma -2"
+    tags: [ancestry-slot/deep-fey-charisma]
     on: Charisma
     type: ancestry
     magnitude: -2
   - id: deep-fey-darkvision
     name: "Darkvision"
+    tags: [ancestry-slot/deep-fey-darkvision]
   - id: deep-fey-spell-resistance
     name: "Spell Resistance"
+    tags: [ancestry-slot/deep-fey-spell-resistance]
   - id: deep-fey-fey-blood
     name: "Fey Blood"
+    tags: [ancestry-slot/deep-fey-fey-blood]
   - id: deep-fey-spell-like-abilities
     name: "Spell-Like Abilities"
+    tags: [ancestry-slot/deep-fey-spell-like-abilities]
 ---
 
 ## Deep Fey

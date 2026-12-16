@@ -11,7 +11,7 @@ cards:
       - add-query: query-dexterity-modifier
       - add-value: Initiative
         best-of: [trait]
-        sum-of: [untyped, penalty]
+        sum-of: [ancestry, untyped, penalty]
       - add-query: query-nonproficiency-penalty
       - add-query: query-sprightly-armor-initiative
 ---

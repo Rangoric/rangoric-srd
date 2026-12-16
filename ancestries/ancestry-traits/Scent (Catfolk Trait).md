@@ -5,6 +5,15 @@ ancestry: "[[rangoric-srd/ancestries/Catfolk|Catfolk]]"
 replaces: "low-light vision"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: catfolk-scent
+    name: "Scent"
+    tags: [ancestry-slot/low-light-vision]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: catfolk
+        minimum: 1
 ---
 
 # Scent

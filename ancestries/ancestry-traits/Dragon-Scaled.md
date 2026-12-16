@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Kobold|Kobold]]"
 replaces: "armor"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: kobold-dragon-scaled
+    name: "Dragon-Scaled"
+    tags: [ancestry-slot/kobold-armor]
 ---
 
 # Dragon-Scaled

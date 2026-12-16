@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Catfolk|Catfolk]]"
 replaces: "natural hunter"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: catfolk-cats-claws
+    name: "Cat's Claws"
+    tags: [ancestry-slot/catfolk-natural-hunter]
 ---
 
 # Cat's Claws

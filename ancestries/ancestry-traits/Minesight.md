@@ -7,6 +7,15 @@ ancestry-points: 2
 status: draft
 pi-review: 2026-11-08
 tags: [ancestry-trait/senses, ancestry-trait/standard]
+cards:
+  - id: dwarf-minesight
+    name: "Minesight"
+    tags: [ancestry-slot/darkvision]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: dwarf
+        minimum: 1
 ---
 
 # Minesight

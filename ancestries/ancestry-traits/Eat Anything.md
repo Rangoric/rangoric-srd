@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Goblin|Goblin]]"
 replaces: "skilled"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: goblin-eat-anything
+    name: "Eat Anything"
+    tags: [ancestry-slot/goblin-skilled]
 ---
 
 # Eat Anything

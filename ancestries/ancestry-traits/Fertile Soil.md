@@ -7,6 +7,10 @@ ancestry-points: 2
 status: draft
 pi-review: 2026-11-10
 tags: [ancestry-trait/magical, ancestry-trait/standard]
+cards:
+  - id: oread-fertile-soil
+    name: "Fertile Soil"
+    tags: [ancestry-slot/oread-earth-affinity]
 ---
 
 # Fertile Soil

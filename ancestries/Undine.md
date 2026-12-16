@@ -45,33 +45,57 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/undine-dexterity
+            value: 1
+          - tag: ancestry-slot/undine-wisdom
+            value: 1
+          - tag: ancestry-slot/undine-strength
+            value: 1
+          - tag: ancestry-slot/darkvision
+            value: 1
+          - tag: ancestry-slot/undine-energy-resistance
+            value: 1
+          - tag: ancestry-slot/undine-swim-speed
+            value: 1
+          - tag: ancestry-slot/undine-spell-like-ability
+            value: 1
+          - tag: ancestry-slot/undine-water-affinity
+            value: 1
         cards: [undine-dexterity, undine-wisdom, undine-strength, darkvision, undine-energy-resistance, undine-swim-speed, undine-spell-like-ability, undine-water-affinity]
       - id: languages
         name: "Languages"
         cards: [language-common, language-aquan]
   - id: undine-dexterity
     name: "Undine Dexterity +2"
+    tags: [ancestry-slot/undine-dexterity]
     on: Dexterity
     type: ancestry
     magnitude: 2
   - id: undine-wisdom
     name: "Undine Wisdom +2"
+    tags: [ancestry-slot/undine-wisdom]
     on: Wisdom
     type: ancestry
     magnitude: 2
   - id: undine-strength
     name: "Undine Strength -2"
+    tags: [ancestry-slot/undine-strength]
     on: Strength
     type: ancestry
     magnitude: -2
   - id: undine-energy-resistance
     name: "Energy Resistance"
+    tags: [ancestry-slot/undine-energy-resistance]
   - id: undine-swim-speed
     name: "Swim Speed"
+    tags: [ancestry-slot/undine-swim-speed]
   - id: undine-spell-like-ability
     name: "Spell-Like Ability"
+    tags: [ancestry-slot/undine-spell-like-ability]
   - id: undine-water-affinity
     name: "Water Affinity"
+    tags: [ancestry-slot/undine-water-affinity]
 ---
 
 ## Undines

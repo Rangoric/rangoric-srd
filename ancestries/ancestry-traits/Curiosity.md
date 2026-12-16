@@ -7,6 +7,14 @@ ancestry-points: 4
 status: draft
 pi-review: 2026-11-10
 tags: [ancestry-trait/feat-skill, ancestry-trait/standard]
+cards:
+  - id: catfolk-curiosity
+    name: "Curiosity"
+    tags: [ancestry-slot/catfolk-natural-hunter]
+    decks:
+      - id: catfolk-curiosity-class-skills
+        name: "Class Skills"
+        cards: [class-skill-society]
 ---
 
 # Curiosity
