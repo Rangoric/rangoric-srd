@@ -41,7 +41,7 @@ cards:
         capacity:
           - tag: action
             value: unlimited
-        cards: [action-attack]
+        cards: [action-attack, action-drop-prone]
       - id: languages
         name: "Languages"
         capacity:

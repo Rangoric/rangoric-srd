@@ -28,6 +28,15 @@ cards:
     recoil:
       - remove-card: feather-falling # feather fall's effect lasts until landing
       - remove-card: falling
+      - add-card: prone # creatures that take lethal damage from a fall land prone
+        deck: penalties
+        prerequisites:
+          - query: query-fall-lands-prone
+            minimum: 1
+          - query: query-card-by-id # already prone: stays so
+            query-params:
+              id: prone
+            maximum: 0
   - id: query-falls
     name: "Falls"
     tags: [query]
@@ -74,6 +83,22 @@ cards:
       - add-value: Falling Halvings
         sum-of: [untyped]
       - at-least: 0
+  - id: query-lands-on-feet # 1 while something lands the faller on its feet
+    name: "Lands on Its Feet"
+    tags: [query]
+    steps:
+      - add-value: Lands On Feet
+        best-of: [base]
+      - at-most: 1
+  - id: query-fall-lands-prone # 1 when the fall deals lethal damage and nothing lands the faller on its feet
+    name: "Fall Lands Prone"
+    tags: [query]
+    steps:
+      - add-query: query-lands-on-feet
+      - multiply: -1
+      - add: 1
+      - multiply-query: query-falling-dice
+      - at-most: 1
 ---
 
 # Wilderness, Weather, and Environment
