@@ -81,6 +81,14 @@ cards:
       - add-query: query-shield-mastery-attack-bonus
       - subtract: $attack
       - add: 1
+  - id: query-shield-mastery-shield # 1 while wielding a shield with which you are proficient
+    name: "Shield Mastery Shield"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: shield
+      - at-most: 1
+      - subtract-query: query-shield-nonproficient
+      - at-least: 0
 ---
 
 ## Feats

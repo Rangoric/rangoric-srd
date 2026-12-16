@@ -17,6 +17,10 @@ cards:
           attack: 6
           fighter: 4
         minimum: 1
+    on: Falling Halvings # half the damage directed to the shield
+    type: untyped
+    magnitude: 1
+    conditional-when-query: query-shield-mastery-shield
 ---
 
 # Cushioning Shield
