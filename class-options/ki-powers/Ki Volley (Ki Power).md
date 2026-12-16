@@ -10,12 +10,16 @@ pi-review: 2026-11-02
 cards:
   - id: ki-power-ki-volley
     name: "Ki Volley"
-    tags: [option-type/ki-power, ki-power-level/16, unique]
+    tags: [option-type/ki-power, ki-power-level/16, unique, action]
     prerequisites:
       - query: query-card-by-id
         query-params:
           id: ki-power-diamond-soul
         count: 1
+    recoil:
+      - spend: ki-spent
+        of-tags: ki-pool
+        amount: 2
 ---
 
 # Ki Volley

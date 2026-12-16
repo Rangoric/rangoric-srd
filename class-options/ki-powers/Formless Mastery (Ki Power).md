@@ -10,7 +10,10 @@ pi-review: 2026-11-02
 cards:
   - id: ki-power-formless-mastery
     name: "Formless Mastery"
-    tags: [option-type/ki-power, ki-power-level/7, unique]
+    tags: [option-type/ki-power, ki-power-level/7, unique, action]
+    recoil:
+      - spend: ki-spent
+        of-tags: ki-pool
 ---
 
 # Formless Mastery

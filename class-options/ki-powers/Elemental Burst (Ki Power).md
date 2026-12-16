@@ -10,12 +10,16 @@ pi-review: 2026-11-02
 cards:
   - id: ki-power-elemental-burst
     name: "Elemental Burst"
-    tags: [option-type/ki-power, ki-power-level/18, unique]
+    tags: [option-type/ki-power, ki-power-level/18, unique, action]
     prerequisites:
       - query: query-card-by-id
         query-params:
           id: ki-power-elemental-fury
         count: 1
+    recoil:
+      - spend: ki-spent
+        of-tags: ki-pool
+        amount: 4
 ---
 
 # Elemental Burst

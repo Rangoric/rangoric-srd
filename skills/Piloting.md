@@ -37,7 +37,7 @@ cards:
     tags: [query]
     steps:
       - add-value: Piloting
-        best-of: [competence]
+        best-of: [competence, insight]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-dexterity-modifier
       - add-query: query-skill-piloting-class-bonus

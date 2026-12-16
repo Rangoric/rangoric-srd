@@ -10,7 +10,11 @@ pi-review: 2026-11-02
 cards:
   - id: ki-power-diamond-soul
     name: "Diamond Soul"
-    tags: [option-type/ki-power, ki-power-level/12, unique]
+    tags: [option-type/ki-power, ki-power-level/12, unique, action]
+    recoil:
+      - spend: ki-spent
+        of-tags: ki-pool
+        amount: 2
 ---
 
 # Diamond Soul
