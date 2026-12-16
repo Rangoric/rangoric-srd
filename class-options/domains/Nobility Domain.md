@@ -6,6 +6,28 @@ class: ["Cleric"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: nobility-domain
+    name: "Nobility Domain"
+    tags: [option-type/domain, cleric-domain, domain/nobility]
+    decks:
+      - id: nobility-domain-powers
+        name: "Granted Powers"
+        cards: [nobility-domain-inspiring-word]
+      - id: nobility-domain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/leadership
+            value: query-domain-power-8
+  - id: nobility-domain-granted-power
+    name: "Nobility Domain (Granted Power)"
+    tags: [option-type/domain, cleric-domain, domain/nobility]
+  - id: nobility-domain-inspiring-word
+    name: "Inspiring Word"
+    tags: [domain-power]
+  - id: nobility-domain-leadership
+    name: "Leadership"
+    tags: [domain-power, domain-power/leadership]
 ---
 
 # Nobility Domain

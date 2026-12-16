@@ -7,6 +7,22 @@ domain: ["Weather"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: seasons-subdomain
+    name: "Seasons Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/weather]
+    decks:
+      - id: seasons-subdomain-powers
+        name: "Granted Powers"
+        cards: [seasons-subdomain-untouched-by-the-seasons]
+      - id: seasons-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/lightning-lord
+            value: query-domain-power-8
+  - id: seasons-subdomain-untouched-by-the-seasons
+    name: "Untouched by the Seasons"
+    tags: [domain-power]
 ---
 
 # Seasons Subdomain

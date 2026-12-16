@@ -7,6 +7,22 @@ domain: ["Fire"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: ash-subdomain
+    name: "Ash Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/fire]
+    decks:
+      - id: ash-subdomain-powers
+        name: "Granted Powers"
+        cards: [fire-domain-fire-bolt]
+      - id: ash-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/wall-of-ashes
+            value: query-domain-power-8
+  - id: ash-subdomain-wall-of-ashes
+    name: "Wall of Ashes"
+    tags: [domain-power, domain-power/wall-of-ashes]
 ---
 
 # Ash Subdomain

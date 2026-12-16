@@ -6,6 +6,28 @@ class: ["Cleric"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: good-domain
+    name: "Good Domain"
+    tags: [option-type/domain, cleric-domain, domain/good]
+    decks:
+      - id: good-domain-powers
+        name: "Granted Powers"
+        cards: [good-domain-touch-of-good]
+      - id: good-domain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/holy-lance
+            value: query-domain-power-8
+  - id: good-domain-granted-power
+    name: "Good Domain (Granted Power)"
+    tags: [option-type/domain, cleric-domain, domain/good]
+  - id: good-domain-touch-of-good
+    name: "Touch of Good"
+    tags: [domain-power]
+  - id: good-domain-holy-lance
+    name: "Holy Lance"
+    tags: [domain-power, domain-power/holy-lance]
 ---
 
 # Good Domain

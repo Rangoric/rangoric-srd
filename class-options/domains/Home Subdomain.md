@@ -7,6 +7,22 @@ domain: ["Community"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: home-subdomain
+    name: "Home Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/community]
+    decks:
+      - id: home-subdomain-powers
+        name: "Granted Powers"
+        cards: [community-domain-calming-touch]
+      - id: home-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/guarded-hearth
+            value: query-domain-power-8
+  - id: home-subdomain-guarded-hearth
+    name: "Guarded Hearth"
+    tags: [domain-power, domain-power/guarded-hearth]
 ---
 
 # Home Subdomain

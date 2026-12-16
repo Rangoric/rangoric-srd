@@ -6,6 +6,10 @@ class: ["Cleric"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-12
+cards:
+  - id: dream-domain
+    name: "Dream Domain"
+    tags: [option-type/domain, cleric-domain, domain/dream]
 ---
 
 # Dream Domain

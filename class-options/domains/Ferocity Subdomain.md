@@ -7,6 +7,22 @@ domain: ["Strength"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: ferocity-subdomain
+    name: "Ferocity Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/strength]
+    decks:
+      - id: ferocity-subdomain-powers
+        name: "Granted Powers"
+        cards: [ferocity-subdomain-ferocious-strike]
+      - id: ferocity-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/might-of-the-gods
+            value: query-domain-power-8
+  - id: ferocity-subdomain-ferocious-strike
+    name: "Ferocious Strike"
+    tags: [domain-power]
 ---
 
 # Ferocity Subdomain

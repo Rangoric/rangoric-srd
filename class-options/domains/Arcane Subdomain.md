@@ -7,6 +7,22 @@ domain: ["Magic"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: arcane-subdomain
+    name: "Arcane Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/magic]
+    decks:
+      - id: arcane-subdomain-powers
+        name: "Granted Powers"
+        cards: [arcane-subdomain-arcane-beacon]
+      - id: arcane-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/dispelling-touch
+            value: query-domain-power-8
+  - id: arcane-subdomain-arcane-beacon
+    name: "Arcane Beacon"
+    tags: [domain-power]
 ---
 
 # Arcane Subdomain

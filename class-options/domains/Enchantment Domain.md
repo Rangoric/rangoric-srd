@@ -6,6 +6,10 @@ class: ["Cleric"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: enchantment-domain
+    name: "Enchantment Domain"
+    tags: [option-type/domain, cleric-domain, domain/enchantment]
 ---
 
 # Enchantment Domain

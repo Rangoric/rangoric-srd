@@ -6,6 +6,28 @@ class: ["Cleric"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: glory-domain
+    name: "Glory Domain"
+    tags: [option-type/domain, cleric-domain, domain/glory]
+    decks:
+      - id: glory-domain-powers
+        name: "Granted Powers"
+        cards: [glory-domain-touch-of-glory]
+      - id: glory-domain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/divine-presence
+            value: query-domain-power-8
+  - id: glory-domain-granted-power
+    name: "Glory Domain (Granted Power)"
+    tags: [option-type/domain, cleric-domain, domain/glory]
+  - id: glory-domain-touch-of-glory
+    name: "Touch of Glory"
+    tags: [domain-power]
+  - id: glory-domain-divine-presence
+    name: "Divine Presence"
+    tags: [domain-power, domain-power/divine-presence]
 ---
 
 # Glory Domain

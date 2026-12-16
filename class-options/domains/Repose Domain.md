@@ -6,6 +6,28 @@ class: ["Cleric"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: repose-domain
+    name: "Repose Domain"
+    tags: [option-type/domain, cleric-domain, domain/repose]
+    decks:
+      - id: repose-domain-powers
+        name: "Granted Powers"
+        cards: [repose-domain-gentle-rest]
+      - id: repose-domain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/ward-against-death
+            value: query-domain-power-8
+  - id: repose-domain-granted-power
+    name: "Repose Domain (Granted Power)"
+    tags: [option-type/domain, cleric-domain, domain/repose]
+  - id: repose-domain-gentle-rest
+    name: "Gentle Rest"
+    tags: [domain-power]
+  - id: repose-domain-ward-against-death
+    name: "Ward Against Death"
+    tags: [domain-power, domain-power/ward-against-death]
 ---
 
 # Repose Domain

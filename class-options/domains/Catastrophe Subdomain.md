@@ -7,6 +7,22 @@ domain: ["Destruction"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: catastrophe-subdomain
+    name: "Catastrophe Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/destruction]
+    decks:
+      - id: catastrophe-subdomain-powers
+        name: "Granted Powers"
+        cards: [destruction-domain-destructive-smite]
+      - id: catastrophe-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/deadly-weather
+            value: query-domain-power-8
+  - id: catastrophe-subdomain-deadly-weather
+    name: "Deadly Weather"
+    tags: [domain-power, domain-power/deadly-weather]
 ---
 
 # Catastrophe Subdomain

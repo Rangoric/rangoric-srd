@@ -6,6 +6,10 @@ class: ["Cleric"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: skalykind-domain
+    name: "Skalykind Domain"
+    tags: [option-type/domain, cleric-domain, domain/skalykind]
 ---
 
 # Skalykind Domain

@@ -3,6 +3,13 @@ srd-type: "overview"
 section: "Combat"
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: channel-positive-energy
+    name: "Channel Positive Energy"
+    tags: [channel-energy-kind]
+  - id: channel-negative-energy
+    name: "Channel Negative Energy"
+    tags: [channel-energy-kind]
 ---
 
 ## Combat

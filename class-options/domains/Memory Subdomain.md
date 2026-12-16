@@ -7,6 +7,22 @@ domain: ["Knowledge"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: memory-subdomain
+    name: "Memory Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/knowledge]
+    decks:
+      - id: memory-subdomain-powers
+        name: "Granted Powers"
+        cards: [memory-subdomain-recall]
+      - id: memory-subdomain-power-6
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/remote-viewing
+            value: query-domain-power-6
+  - id: memory-subdomain-recall
+    name: "Recall"
+    tags: [domain-power]
 ---
 
 # Memory Subdomain

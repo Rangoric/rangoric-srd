@@ -7,6 +7,22 @@ domain: ["Chaos"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: protean-subdomain
+    name: "Protean Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/chaos]
+    decks:
+      - id: protean-subdomain-powers
+        name: "Granted Powers"
+        cards: [chaos-domain-touch-of-chaos]
+      - id: protean-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/aura-of-chaos
+            value: query-domain-power-8
+  - id: protean-subdomain-aura-of-chaos
+    name: "Aura of Chaos"
+    tags: [domain-power, domain-power/aura-of-chaos]
 ---
 
 # Protean Subdomain

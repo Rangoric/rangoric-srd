@@ -7,6 +7,22 @@ domain: ["Healing"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: resurrection-subdomain
+    name: "Resurrection Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/healing]
+    decks:
+      - id: resurrection-subdomain-powers
+        name: "Granted Powers"
+        cards: [healing-domain-rebuke-death]
+      - id: resurrection-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/gift-of-life
+            value: query-domain-power-8
+  - id: resurrection-subdomain-gift-of-life
+    name: "Gift of Life"
+    tags: [domain-power, domain-power/gift-of-life]
 ---
 
 # Resurrection Subdomain

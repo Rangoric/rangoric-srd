@@ -6,6 +6,28 @@ class: ["Cleric"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: evil-domain
+    name: "Evil Domain"
+    tags: [option-type/domain, cleric-domain, domain/evil]
+    decks:
+      - id: evil-domain-powers
+        name: "Granted Powers"
+        cards: [evil-domain-touch-of-evil]
+      - id: evil-domain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/scythe-of-evil
+            value: query-domain-power-8
+  - id: evil-domain-granted-power
+    name: "Evil Domain (Granted Power)"
+    tags: [option-type/domain, cleric-domain, domain/evil]
+  - id: evil-domain-touch-of-evil
+    name: "Touch of Evil"
+    tags: [domain-power]
+  - id: evil-domain-scythe-of-evil
+    name: "Scythe of Evil"
+    tags: [domain-power, domain-power/scythe-of-evil]
 ---
 
 # Evil Domain

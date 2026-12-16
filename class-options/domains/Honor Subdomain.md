@@ -7,6 +7,22 @@ domain: ["Glory"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: honor-subdomain
+    name: "Honor Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/glory]
+    decks:
+      - id: honor-subdomain-powers
+        name: "Granted Powers"
+        cards: [honor-subdomain-honor-bound]
+      - id: honor-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/divine-presence
+            value: query-domain-power-8
+  - id: honor-subdomain-honor-bound
+    name: "Honor Bound"
+    tags: [domain-power]
 ---
 
 # Honor Subdomain

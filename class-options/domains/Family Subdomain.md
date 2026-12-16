@@ -7,6 +7,22 @@ domain: ["Community"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: family-subdomain
+    name: "Family Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/community]
+    decks:
+      - id: family-subdomain-powers
+        name: "Granted Powers"
+        cards: [family-subdomain-binding-ties]
+      - id: family-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/unity
+            value: query-domain-power-8
+  - id: family-subdomain-binding-ties
+    name: "Binding Ties"
+    tags: [domain-power]
 ---
 
 # Family Subdomain

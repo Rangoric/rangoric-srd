@@ -7,6 +7,44 @@ domain: ["Chaos", "Good"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: azata-subdomain-chaos
+    name: "Azata Subdomain (Chaos)"
+    tags: [option-type/subdomain, cleric-domain, domain/chaos]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: azata-subdomain-good
+        maximum: 0
+    decks:
+      - id: azata-subdomain-chaos-powers
+        name: "Granted Powers"
+        cards: [azata-subdomain-elysiums-call]
+      - id: azata-subdomain-chaos-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/chaos-blade
+            value: query-domain-power-8
+  - id: azata-subdomain-good
+    name: "Azata Subdomain (Good)"
+    tags: [option-type/subdomain, cleric-domain, domain/good]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: azata-subdomain-chaos
+        maximum: 0
+    decks:
+      - id: azata-subdomain-good-powers
+        name: "Granted Powers"
+        cards: [azata-subdomain-elysiums-call]
+      - id: azata-subdomain-good-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/holy-lance
+            value: query-domain-power-8
+  - id: azata-subdomain-elysiums-call
+    name: "Elysium's Call"
+    tags: [domain-power]
 ---
 
 # Azata Subdomain

@@ -6,6 +6,28 @@ class: ["Cleric", "Druid"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: air-domain
+    name: "Air Domain"
+    tags: [option-type/domain, cleric-domain, domain/air]
+    decks:
+      - id: air-domain-powers
+        name: "Granted Powers"
+        cards: [air-domain-lightning-arc]
+      - id: air-domain-power-6
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/electricity-resistance
+            value: query-domain-power-6
+  - id: air-domain-granted-power
+    name: "Air Domain (Granted Power)"
+    tags: [option-type/domain, cleric-domain, domain/air]
+  - id: air-domain-lightning-arc
+    name: "Lightning Arc"
+    tags: [domain-power]
+  - id: air-domain-electricity-resistance
+    name: "Electricity Resistance"
+    tags: [domain-power, domain-power/electricity-resistance]
 ---
 
 # Air Domain

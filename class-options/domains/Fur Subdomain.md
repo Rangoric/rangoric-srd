@@ -7,6 +7,22 @@ domain: ["Animal"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: fur-subdomain
+    name: "Fur Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/animal]
+    decks:
+      - id: fur-subdomain-powers
+        name: "Granted Powers"
+        cards: [fur-subdomain-predators-grace]
+      - id: fur-subdomain-power-4
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/animal-companion
+            value: query-domain-power-4
+  - id: fur-subdomain-predators-grace
+    name: "Predator's Grace"
+    tags: [domain-power]
 ---
 
 # Fur Subdomain

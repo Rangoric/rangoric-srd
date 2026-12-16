@@ -7,6 +7,22 @@ domain: ["Darkness"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: loss-subdomain
+    name: "Loss Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/darkness]
+    decks:
+      - id: loss-subdomain-powers
+        name: "Granted Powers"
+        cards: [darkness-domain-touch-of-darkness]
+      - id: loss-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/aura-of-forgetfulness
+            value: query-domain-power-8
+  - id: loss-subdomain-aura-of-forgetfulness
+    name: "Aura of Forgetfulness"
+    tags: [domain-power, domain-power/aura-of-forgetfulness]
 ---
 
 # Loss Subdomain

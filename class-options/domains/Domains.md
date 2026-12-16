@@ -3,6 +3,36 @@ srd-type: "overview"
 section: "Class Options"
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: query-domain-level
+    name: "Domain Level"
+    tags: [query]
+    steps:
+      - add-query: query-cleric-level
+  - id: query-domain-power-4
+    name: "Domain Power from 4th Level"
+    tags: [query]
+    steps:
+      - add-query: query-domain-level
+      - subtract: 3
+      - at-least: 0
+      - at-most: 1
+  - id: query-domain-power-6
+    name: "Domain Power from 6th Level"
+    tags: [query]
+    steps:
+      - add-query: query-domain-level
+      - subtract: 5
+      - at-least: 0
+      - at-most: 1
+  - id: query-domain-power-8
+    name: "Domain Power from 8th Level"
+    tags: [query]
+    steps:
+      - add-query: query-domain-level
+      - subtract: 7
+      - at-least: 0
+      - at-most: 1
 ---
 
 # Domains

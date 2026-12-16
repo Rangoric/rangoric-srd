@@ -6,6 +6,28 @@ class: ["Cleric"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: community-domain
+    name: "Community Domain"
+    tags: [option-type/domain, cleric-domain, domain/community]
+    decks:
+      - id: community-domain-powers
+        name: "Granted Powers"
+        cards: [community-domain-calming-touch]
+      - id: community-domain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/unity
+            value: query-domain-power-8
+  - id: community-domain-granted-power
+    name: "Community Domain (Granted Power)"
+    tags: [option-type/domain, cleric-domain, domain/community]
+  - id: community-domain-calming-touch
+    name: "Calming Touch"
+    tags: [domain-power]
+  - id: community-domain-unity
+    name: "Unity"
+    tags: [domain-power, domain-power/unity]
 ---
 
 # Community Domain

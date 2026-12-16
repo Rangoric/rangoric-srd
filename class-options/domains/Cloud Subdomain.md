@@ -7,6 +7,22 @@ domain: ["Air"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: cloud-subdomain
+    name: "Cloud Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/air]
+    decks:
+      - id: cloud-subdomain-powers
+        name: "Granted Powers"
+        cards: [air-domain-lightning-arc]
+      - id: cloud-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/thundercloud
+            value: query-domain-power-8
+  - id: cloud-subdomain-thundercloud
+    name: "Thundercloud"
+    tags: [domain-power, domain-power/thundercloud]
 ---
 
 # Cloud Subdomain

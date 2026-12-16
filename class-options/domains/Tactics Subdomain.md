@@ -7,6 +7,22 @@ domain: ["War"]
 tags: [option-type/subdomain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: tactics-subdomain
+    name: "Tactics Subdomain"
+    tags: [option-type/subdomain, cleric-domain, domain/war]
+    decks:
+      - id: tactics-subdomain-powers
+        name: "Granted Powers"
+        cards: [tactics-subdomain-seize-the-initiative]
+      - id: tactics-subdomain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/weapon-master
+            value: query-domain-power-8
+  - id: tactics-subdomain-seize-the-initiative
+    name: "Seize the Initiative"
+    tags: [domain-power]
 ---
 
 # Tactics Subdomain
