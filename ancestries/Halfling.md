@@ -60,6 +60,8 @@ cards:
             value: 1
           - tag: ancestry-slot/halfling-languages
             value: 1
+          - tag: ancestry-variant/halfling
+            value: 1
         cards: [halfling-base-speed, halfling-dexterity, halfling-wisdom, halfling-strength, halfling-fearless, halfling-halfling-luck, halfling-thrown-weapons-and-slings, halfling-weapon-familiarity, halfling-keen-senses, halfling-sure-footed, halfling-sure-footed-stealth, halfling-languages]
   - id: halfling-base-speed
     name: "Base Speed 20 ft."
@@ -145,6 +147,100 @@ cards:
       - id: languages
         name: "Languages"
         cards: [language-common, language-halfling]
+  - id: halfling-water-halfling
+    name: "Water Halfling"
+    tags: [ancestry-slot/halfling-dexterity, ancestry-slot/halfling-strength, ancestry-variant/halfling]
+    effects:
+      - on: Dexterity
+        type: ancestry
+        magnitude: 2
+      - on: Constitution
+        type: ancestry
+        magnitude: 2
+      - on: Strength
+        type: ancestry
+        magnitude: -2
+    decks:
+      - id: halfling-water-halfling-traits
+        name: "Water Halfling Traits"
+        cards: [water-ancestry-traits]
+  - id: halfling-aquatic-halfling
+    name: "Aquatic Halfling"
+    tags: [ancestry-variant/halfling]
+    decks:
+      - id: halfling-aquatic-halfling-traits
+        name: "Aquatic Halfling Traits"
+        cards: [aquatic-ancestry-traits, superior-low-light-vision]
+  - id: halfling-arctic-halfling
+    name: "Arctic Halfling"
+    tags: [ancestry-slot/halfling-thrown-weapons-and-slings, ancestry-variant/halfling]
+    on: Athletics
+    type: ancestry
+    magnitude: 2
+    decks:
+      - id: halfling-arctic-halfling-traits
+        name: "Arctic Halfling Traits"
+        cards: [cold-endurance, halfling-arctic-halfling-thrown-weapons-and-slings]
+  - id: halfling-arctic-halfling-thrown-weapons-and-slings
+    name: "Thrown Weapons and Slings (Arctic Halfling)"
+  - id: halfling-desert-halfling
+    name: "Desert Halfling"
+    tags: [ancestry-slot/halfling-sure-footed, ancestry-variant/halfling]
+    effects:
+      - on: Sleight of Hand
+        type: ancestry
+        magnitude: 2
+      - on: Stealth
+        type: ancestry
+        magnitude: 2
+    decks:
+      - id: halfling-desert-halfling-traits
+        name: "Desert Halfling Traits"
+        cards: [heat-endurance, halfling-desert-halfling-sure-footed]
+  - id: halfling-desert-halfling-sure-footed
+    name: "Sure-Footed (Desert Halfling)"
+    on: Acrobatics
+    type: ancestry
+    magnitude: 2
+  - id: halfling-jungle-halfling
+    name: "Jungle Halfling"
+    tags: [ancestry-slot/halfling-fearless, ancestry-slot/halfling-halfling-luck, ancestry-slot/halfling-thrown-weapons-and-slings, ancestry-variant/halfling]
+    effects:
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: throwing-axe
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: handaxe
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: shortbow
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: composite-shortbow
+    decks:
+      - id: halfling-jungle-halfling-traits
+        name: "Jungle Halfling Traits"
+        cards: [halfling-jungle-halfling-thrown-weapons-and-slings, poison-use]
+  - id: halfling-jungle-halfling-thrown-weapons-and-slings
+    name: "Thrown Weapons and Slings (Jungle Halfling)"
+  - id: halfling-deep-halfling
+    name: "Deep Halfling"
+    tags: [ancestry-slot/halfling-sure-footed, ancestry-slot/halfling-sure-footed-stealth, ancestry-variant/halfling]
+    decks:
+      - id: halfling-deep-halfling-traits
+        name: "Deep Halfling Traits"
+        cards: [darkvision, dwarf-stonecunning]
+  - id: halfling-tallfellow
+    name: "Tallfellow"
+    tags: [ancestry-slot/halfling-sure-footed, ancestry-slot/halfling-sure-footed-stealth, ancestry-variant/halfling]
+    on: Investigation
+    type: ancestry
+    magnitude: 2
   - id: query-ancestry-halfling
     name: "Halfling Ancestry"
     tags: [query]

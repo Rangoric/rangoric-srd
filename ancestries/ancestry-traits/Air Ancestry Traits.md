@@ -5,6 +5,9 @@ ancestry: "variant ancestries (see each ancestry's subtypes)"
 replaces: "nothing; added to the ancestry"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: air-ancestry-traits
+    name: "Air Ancestry Traits"
 ---
 
 # Air Ancestry Traits

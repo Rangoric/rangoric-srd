@@ -5,6 +5,12 @@ ancestry: "[[rangoric-srd/ancestries/Half-Orc|Half-Orc]]"
 replaces: "nothing; added in the aquatic half-orc subtype"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: half-orc-emissaries
+    name: "Emissaries"
+    on: Persuasion
+    type: ancestry
+    magnitude: 2
 ---
 
 # Emissaries

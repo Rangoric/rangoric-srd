@@ -52,6 +52,8 @@ cards:
             value: 1
           - tag: ancestry-slot/half-orc-languages
             value: 1
+          - tag: ancestry-variant/half-orc
+            value: 1
         cards: [half-orc-base-speed, half-orc-ability-score, darkvision, half-orc-orc-ferocity, half-orc-weapon-familiarity, half-orc-intimidating, half-orc-orc-blood, half-orc-languages]
   - id: half-orc-base-speed
     name: "Base Speed 30 ft."
@@ -99,6 +101,68 @@ cards:
       - id: languages
         name: "Languages"
         cards: [language-common, language-orc]
+  - id: half-orc-water-half-orc
+    name: "Water Half-Orc"
+    tags: [ancestry-variant/half-orc]
+  - id: half-orc-aquatic-half-orc
+    name: "Aquatic Half-Orc"
+    tags: [ancestry-variant/half-orc]
+    decks:
+      - id: half-orc-aquatic-half-orc-traits
+        name: "Aquatic Half-Orc Traits"
+        cards: [aquatic-ancestry-traits, half-orc-emissaries]
+  - id: half-orc-arctic-half-orc
+    name: "Arctic Half-Orc"
+    tags: [ancestry-slot/darkvision, ancestry-variant/half-orc]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: half-orc
+        minimum: 1
+    on: Persuasion
+    type: ancestry
+    magnitude: 2
+    decks:
+      - id: half-orc-arctic-half-orc-traits
+        name: "Arctic Half-Orc Traits"
+        cards: [cold-endurance, low-light-vision]
+  - id: half-orc-desert-half-orc
+    name: "Desert Half-Orc"
+    tags: [ancestry-slot/darkvision, ancestry-variant/half-orc]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: half-orc
+        minimum: 1
+    effects:
+      - on: Constitution
+        type: ancestry
+        magnitude: 2
+      - on: Intelligence
+        type: ancestry
+        magnitude: -2
+    decks:
+      - id: half-orc-desert-half-orc-traits
+        name: "Desert Half-Orc Traits"
+        cards: [heat-endurance, low-light-vision]
+      - id: half-orc-desert-half-orc-bonus-feat
+        name: "Bonus Feat"
+        cards: [run]
+  - id: half-orc-jungle-half-orc
+    name: "Jungle Half-Orc"
+    tags: [ancestry-slot/darkvision, ancestry-variant/half-orc]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: half-orc
+        minimum: 1
+    on: Athletics
+    type: ancestry
+    magnitude: 2
+    decks:
+      - id: half-orc-jungle-half-orc-traits
+        name: "Jungle Half-Orc Traits"
+        cards: [low-light-vision]
   - id: query-ancestry-half-orc
     name: "Half-Orc Ancestry"
     tags: [query]

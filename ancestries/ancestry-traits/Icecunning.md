@@ -5,6 +5,9 @@ ancestry: "[[rangoric-srd/ancestries/Dwarf|Dwarf]]"
 replaces: "nothing; adds to stonecunning"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: dwarf-icecunning
+    name: "Icecunning"
 ---
 
 # Icecunning

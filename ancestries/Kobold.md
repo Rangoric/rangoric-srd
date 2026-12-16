@@ -50,6 +50,8 @@ cards:
             value: 1
           - tag: ancestry-slot/kobold-languages
             value: 1
+          - tag: ancestry-variant/kobold
+            value: 1
         cards: [kobold-base-speed, kobold-dexterity, kobold-strength, kobold-constitution, darkvision, light-sensitivity, kobold-armor, kobold-crafty, kobold-languages]
   - id: kobold-base-speed
     name: "Base Speed 30 ft."
@@ -98,6 +100,107 @@ cards:
       - id: languages
         name: "Languages"
         cards: [language-draconic]
+  - id: kobold-earth-kobold
+    name: "Earth Kobold"
+    tags: [ancestry-slot/kobold-dexterity, ancestry-slot/kobold-strength, ancestry-slot/kobold-constitution, ancestry-variant/kobold]
+    effects:
+      - on: Strength
+        type: ancestry
+        magnitude: -2
+      - on: Constitution
+        type: ancestry
+        magnitude: -2
+    decks:
+      - id: kobold-earth-kobold-traits
+        name: "Earth Kobold Traits"
+        cards: [earth-ancestry-traits]
+  - id: kobold-aquatic-kobold
+    name: "Aquatic Kobold"
+    tags: [ancestry-variant/kobold]
+    decks:
+      - id: kobold-aquatic-kobold-traits
+        name: "Aquatic Kobold Traits"
+        cards: [aquatic-ancestry-traits]
+  - id: kobold-arctic-kobold
+    name: "Arctic Kobold"
+    tags: [ancestry-slot/kobold-dexterity, ancestry-slot/kobold-strength, ancestry-slot/kobold-constitution, ancestry-variant/kobold]
+    effects:
+      - on: Strength
+        type: ancestry
+        magnitude: -2
+      - on: Dexterity
+        type: ancestry
+        magnitude: 2
+      - on: Constitution
+        type: ancestry
+        magnitude: -2
+      - on: Wisdom
+        type: ancestry
+        magnitude: -2
+    decks:
+      - id: kobold-arctic-kobold-traits
+        name: "Arctic Kobold Traits"
+        cards: [cold-endurance]
+  - id: kobold-desert-kobold
+    name: "Desert Kobold"
+    tags: [ancestry-slot/kobold-dexterity, ancestry-slot/kobold-strength, ancestry-slot/kobold-constitution, ancestry-slot/light-sensitivity, ancestry-slot/kobold-crafty, ancestry-variant/kobold]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: kobold
+        minimum: 1
+    effects:
+      - on: Strength
+        type: ancestry
+        magnitude: -4
+      - on: Dexterity
+        type: ancestry
+        magnitude: 2
+      - on: Wisdom
+        type: ancestry
+        magnitude: -2
+      - on: Fieldcraft
+        type: ancestry
+        magnitude: 2
+    decks:
+      - id: kobold-desert-kobold-traits
+        name: "Desert Kobold Traits"
+        cards: [heat-endurance, kobold-desert-kobold-crafty]
+  - id: kobold-desert-kobold-crafty
+    name: "Crafty (Desert Kobold)"
+    effects:
+      - on: Investigation
+        type: ancestry
+        magnitude: 2
+      - on: Perception
+        type: ancestry
+        magnitude: 2
+  - id: kobold-jungle-kobold
+    name: "Jungle Kobold"
+    tags: [ancestry-slot/kobold-dexterity, ancestry-slot/kobold-strength, ancestry-slot/kobold-constitution, ancestry-slot/kobold-crafty, ancestry-variant/kobold]
+    effects:
+      - on: Strength
+        type: ancestry
+        magnitude: -4
+      - on: Dexterity
+        type: ancestry
+        magnitude: 2
+      - on: Intelligence
+        type: ancestry
+        magnitude: -2
+    decks:
+      - id: kobold-jungle-kobold-traits
+        name: "Jungle Kobold Traits"
+        cards: [kobold-jungle-kobold-crafty]
+  - id: kobold-jungle-kobold-crafty
+    name: "Crafty (Jungle Kobold)"
+    effects:
+      - on: Investigation
+        type: ancestry
+        magnitude: 2
+      - on: Perception
+        type: ancestry
+        magnitude: 2
 ---
 
 ## Kobolds

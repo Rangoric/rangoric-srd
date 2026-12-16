@@ -36,6 +36,8 @@ cards:
             value: 1
           - tag: ancestry-slot/half-elf-languages
             value: 1
+          - tag: ancestry-variant/half-elf
+            value: 1
         cards: [half-elf-base-speed, half-elf-ability-score, low-light-vision, elf-elven-immunities, half-elf-adaptability, half-elf-keen-senses, half-elf-elf-blood, half-elf-languages]
   - id: half-elf-base-speed
     name: "Base Speed 30 ft."
@@ -77,6 +79,54 @@ cards:
       - id: languages
         name: "Languages"
         cards: [language-common, language-elven]
+  - id: half-elf-fire-half-elf
+    name: "Fire Half-Elf"
+    tags: [ancestry-variant/half-elf]
+  - id: half-elf-aquatic-half-elf
+    name: "Aquatic Half-Elf"
+    tags: [ancestry-variant/half-elf]
+    on: Fieldcraft
+    type: ancestry
+    magnitude: 2
+    decks:
+      - id: half-elf-aquatic-half-elf-traits
+        name: "Aquatic Half-Elf Traits"
+        cards: [aquatic-ancestry-traits]
+  - id: half-elf-arctic-half-elf
+    name: "Arctic Half-Elf"
+    tags: [ancestry-variant/half-elf]
+    on: Fieldcraft
+    type: ancestry
+    magnitude: 2
+    decks:
+      - id: half-elf-arctic-half-elf-traits
+        name: "Arctic Half-Elf Traits"
+        cards: [cold-endurance]
+  - id: half-elf-desert-half-elf
+    name: "Desert Half-Elf"
+    tags: [ancestry-slot/half-elf-keen-senses, ancestry-variant/half-elf]
+    on: Sense Motive
+    type: ancestry
+    magnitude: 2
+    decks:
+      - id: half-elf-desert-half-elf-traits
+        name: "Desert Half-Elf Traits"
+        cards: [heat-endurance, half-elf-desert-half-elf-keen-senses]
+  - id: half-elf-desert-half-elf-keen-senses
+    name: "Keen Senses (Desert Half-Elf)"
+    on: Investigation
+    type: ancestry
+    magnitude: 2
+  - id: half-elf-jungle-half-elf
+    name: "Jungle Half-Elf"
+    tags: [ancestry-variant/half-elf]
+    effects:
+      - on: Deception
+        type: ancestry
+        magnitude: 2
+      - on: Sense Motive
+        type: ancestry
+        magnitude: 2
   - id: query-ancestry-half-elf
     name: "Half-Elf Ancestry"
     tags: [query]
