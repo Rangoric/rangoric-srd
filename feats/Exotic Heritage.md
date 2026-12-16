@@ -3,6 +3,29 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: exotic-heritage
+    name: "Exotic Heritage"
+    tags: [feat, unique]
+    pick-tags: [skill-rank]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: exotic-heritage
+        maximum: 0
+    effects:
+      - on: pick
+        type: skill-focus
+        magnitude: 3
+      - on: pick
+        type: skill-focus
+        magnitude: 6
+        conditional-when-card: pick
+        conditional-minimum: 10
+      - on: Skill Focus for Eldritch Heritage
+        type: base
+        magnitude: 1
+        for: pick
 ---
 
 # Exotic Heritage
