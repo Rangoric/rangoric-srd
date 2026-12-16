@@ -66,6 +66,8 @@ cards:
             value: 1
           - tag: ancestry-slot/gnome-languages
             value: 1
+          - tag: ancestry-variant/gnome
+            value: 1
         cards: [gnome-base-speed, gnome-constitution, gnome-charisma, gnome-strength, low-light-vision, defensive-training, gnome-illusion-resistance, gnome-hatred, gnome-weapon-familiarity, gnome-keen-senses, gnome-obsessive, gnome-gnome-magic, gnome-languages]
   - id: gnome-base-speed
     name: "Base Speed 20 ft."
@@ -124,6 +126,102 @@ cards:
       - id: languages
         name: "Languages"
         cards: [language-common, language-gnome, language-sylvan]
+  - id: gnome-air-gnome
+    name: "Air Gnome"
+    tags: [ancestry-slot/gnome-constitution, ancestry-slot/gnome-strength, ancestry-slot/defensive-training, ancestry-slot/gnome-hatred, ancestry-variant/gnome]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: gnome
+        minimum: 1
+    effects:
+      - on: Dexterity
+        type: ancestry
+        magnitude: 2
+      - on: Strength
+        type: ancestry
+        magnitude: -2
+    decks:
+      - id: gnome-air-gnome-traits
+        name: "Air Gnome Traits"
+        cards: [air-ancestry-traits, gnome-air-gnome-defensive-training]
+  - id: gnome-air-gnome-defensive-training
+    name: "Defensive Training (Air Gnome)"
+  - id: gnome-aquatic-gnome
+    name: "Aquatic Gnome"
+    tags: [ancestry-slot/gnome-hatred, ancestry-slot/gnome-keen-senses, ancestry-slot/gnome-obsessive, ancestry-variant/gnome]
+    decks:
+      - id: gnome-aquatic-gnome-traits
+        name: "Aquatic Gnome Traits"
+        cards: [aquatic-ancestry-traits, gnome-well-traveled, gnome-aquatic-gnome-hatred]
+  - id: gnome-aquatic-gnome-hatred
+    name: "Hatred (Aquatic Gnome)"
+  - id: gnome-arctic-gnome
+    name: "Arctic Gnome"
+    tags: [ancestry-slot/gnome-obsessive, ancestry-variant/gnome]
+    on: Sense Motive
+    type: ancestry
+    magnitude: 2
+    decks:
+      - id: gnome-arctic-gnome-traits
+        name: "Arctic Gnome Traits"
+        cards: [cold-endurance]
+  - id: gnome-desert-gnome
+    name: "Desert Gnome"
+    tags: [ancestry-slot/gnome-keen-senses, ancestry-slot/gnome-obsessive, ancestry-variant/gnome]
+    effects:
+      - on: Deception
+        type: ancestry
+        magnitude: 2
+      - on: Persuasion
+        type: ancestry
+        magnitude: 2
+      - on: Sense Motive
+        type: ancestry
+        magnitude: 2
+    decks:
+      - id: gnome-desert-gnome-traits
+        name: "Desert Gnome Traits"
+        cards: [heat-endurance]
+  - id: gnome-jungle-gnome
+    name: "Jungle Gnome"
+    tags: [ancestry-slot/defensive-training, ancestry-slot/gnome-hatred, ancestry-slot/gnome-keen-senses, ancestry-slot/gnome-obsessive, ancestry-variant/gnome]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: gnome
+        minimum: 1
+    effects:
+      - on: Athletics
+        type: ancestry
+        magnitude: 2
+      - on: Fieldcraft
+        type: ancestry
+        magnitude: 2
+    decks:
+      - id: gnome-jungle-gnome-traits
+        name: "Jungle Gnome Traits"
+        cards: [gnome-jungle-gnome-hatred]
+  - id: gnome-jungle-gnome-hatred
+    name: "Hatred (Jungle Gnome)"
+  - id: gnome-forest-gnome
+    name: "Forest Gnome"
+    tags: [ancestry-slot/gnome-gnome-magic, ancestry-slot/gnome-languages, ancestry-variant/gnome]
+    on: Stealth
+    type: ancestry
+    magnitude: 4
+    decks:
+      - id: gnome-forest-gnome-traits
+        name: "Forest Gnome Traits"
+        cards: [gnome-forest-gnome-gnome-magic, gnome-forest-gnome-languages]
+  - id: gnome-forest-gnome-gnome-magic
+    name: "Gnome Magic (Forest Gnome)"
+  - id: gnome-forest-gnome-languages
+    name: "Languages (Forest Gnome)"
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-gnome, language-elven, language-sylvan]
   - id: query-ancestry-gnome
     name: "Gnome Ancestry"
     tags: [query]

@@ -56,6 +56,8 @@ cards:
             value: 1
           - tag: ancestry-slot/orc-languages
             value: 1
+          - tag: ancestry-variant/orc
+            value: 1
         cards: [orc-base-speed, orc-strength, orc-intelligence, orc-wisdom, orc-charisma, darkvision, light-sensitivity, orc-ferocity, orc-weapon-familiarity, orc-languages]
   - id: orc-base-speed
     name: "Base Speed 30 ft."
@@ -113,6 +115,81 @@ cards:
       - id: languages
         name: "Languages"
         cards: [language-common, language-orc]
+  - id: orc-water-orc
+    name: "Water Orc"
+    tags: [ancestry-slot/orc-strength, ancestry-slot/orc-intelligence, ancestry-slot/orc-wisdom, ancestry-slot/orc-charisma, ancestry-variant/orc]
+    effects:
+      - on: Strength
+        type: ancestry
+        magnitude: 4
+      - on: Constitution
+        type: ancestry
+        magnitude: 2
+      - on: Intelligence
+        type: ancestry
+        magnitude: -2
+      - on: Wisdom
+        type: ancestry
+        magnitude: -2
+      - on: Charisma
+        type: ancestry
+        magnitude: -2
+    decks:
+      - id: orc-water-orc-traits
+        name: "Water Orc Traits"
+        cards: [water-ancestry-traits]
+  - id: orc-aquatic-orc
+    name: "Aquatic Orc"
+    tags: [ancestry-variant/orc]
+    decks:
+      - id: orc-aquatic-orc-traits
+        name: "Aquatic Orc Traits"
+        cards: [aquatic-ancestry-traits]
+  - id: orc-arctic-orc
+    name: "Arctic Orc"
+    tags: [ancestry-slot/darkvision, ancestry-slot/light-sensitivity, ancestry-variant/orc]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: orc
+        minimum: 1
+    on: Animal Handling
+    type: ancestry
+    magnitude: 2
+    decks:
+      - id: orc-arctic-orc-traits
+        name: "Arctic Orc Traits"
+        cards: [cold-endurance, low-light-vision]
+  - id: orc-desert-orc
+    name: "Desert Orc"
+    tags: [ancestry-slot/darkvision, ancestry-variant/orc]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: orc
+        minimum: 1
+    decks:
+      - id: orc-desert-orc-traits
+        name: "Desert Orc Traits"
+        cards: [heat-endurance, low-light-vision]
+      - id: orc-desert-orc-bonus-feat
+        name: "Bonus Feat"
+        cards: [endurance]
+  - id: orc-jungle-orc
+    name: "Jungle Orc"
+    tags: [ancestry-slot/darkvision, ancestry-variant/orc]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: orc
+        minimum: 1
+    on: Fieldcraft
+    type: ancestry
+    magnitude: 2
+    decks:
+      - id: orc-jungle-orc-traits
+        name: "Jungle Orc Traits"
+        cards: [low-light-vision]
 ---
 
 ## Orcs

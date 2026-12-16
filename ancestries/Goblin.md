@@ -54,6 +54,8 @@ cards:
         capacity:
           - tag: ancestry-slot/goblin-dexterity
             value: 1
+          - tag: ancestry-slot/goblin-extra-dexterity
+            value: 1
           - tag: ancestry-slot/goblin-strength
             value: 1
           - tag: ancestry-slot/goblin-charisma
@@ -66,13 +68,21 @@ cards:
             value: 1
           - tag: ancestry-slot/goblin-languages
             value: 1
-        cards: [goblin-dexterity, goblin-strength, goblin-charisma, darkvision, goblin-fast, goblin-skilled, goblin-languages]
+          - tag: ancestry-variant/goblin
+            value: 1
+        cards: [goblin-dexterity, goblin-extra-dexterity, goblin-strength, goblin-charisma, darkvision, goblin-fast, goblin-skilled, goblin-languages]
   - id: goblin-dexterity
-    name: "Goblin Dexterity +4"
+    name: "Goblin Dexterity +2"
     tags: [ancestry-slot/goblin-dexterity]
     on: Dexterity
     type: ancestry
-    magnitude: 4
+    magnitude: 2
+  - id: goblin-extra-dexterity
+    name: "Goblin Extra Dexterity +2"
+    tags: [ancestry-slot/goblin-extra-dexterity]
+    on: Dexterity
+    type: ancestry
+    magnitude: 2
   - id: goblin-strength
     name: "Goblin Strength -2"
     tags: [ancestry-slot/goblin-strength]
@@ -108,6 +118,128 @@ cards:
       - id: languages
         name: "Languages"
         cards: [language-goblin]
+  - id: goblin-air-goblin
+    name: "Air Goblin"
+    tags: [ancestry-slot/goblin-dexterity, ancestry-slot/goblin-strength, ancestry-slot/goblin-charisma, ancestry-slot/goblin-skilled, ancestry-variant/goblin]
+    effects:
+      - on: Dexterity
+        type: ancestry
+        magnitude: 4
+      - on: Strength
+        type: ancestry
+        magnitude: -2
+      - on: Constitution
+        type: ancestry
+        magnitude: -2
+    decks:
+      - id: goblin-air-goblin-traits
+        name: "Air Goblin Traits"
+        cards: [air-ancestry-traits, goblin-air-goblin-skilled]
+  - id: goblin-air-goblin-skilled
+    name: "Skilled (Air Goblin)"
+    on: Stealth
+    type: ancestry
+    magnitude: 4
+  - id: goblin-aquatic-goblin
+    name: "Aquatic Goblin"
+    tags: [ancestry-slot/goblin-dexterity, ancestry-slot/goblin-strength, ancestry-slot/goblin-charisma, ancestry-slot/goblin-skilled, ancestry-variant/goblin]
+    effects:
+      - on: Strength
+        type: ancestry
+        magnitude: -2
+      - on: Constitution
+        type: ancestry
+        magnitude: 2
+      - on: Charisma
+        type: ancestry
+        magnitude: -2
+      - on: Engineering
+        type: ancestry
+        magnitude: 2
+      - on: Sleight of Hand
+        type: ancestry
+        magnitude: 2
+    decks:
+      - id: goblin-aquatic-goblin-traits
+        name: "Aquatic Goblin Traits"
+        cards: [aquatic-ancestry-traits, goblin-aquatic-goblin-skilled]
+  - id: goblin-aquatic-goblin-skilled
+    name: "Skilled (Aquatic Goblin)"
+    effects:
+      - on: Animal Handling
+        type: ancestry
+        magnitude: 2
+      - on: Stealth
+        type: ancestry
+        magnitude: 2
+  - id: goblin-arctic-goblin
+    name: "Arctic Goblin"
+    tags: [ancestry-slot/goblin-dexterity, ancestry-slot/goblin-strength, ancestry-slot/goblin-charisma, ancestry-slot/darkvision, ancestry-slot/goblin-skilled, ancestry-variant/goblin]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: goblin
+        minimum: 1
+    effects:
+      - on: Strength
+        type: ancestry
+        magnitude: -2
+      - on: Constitution
+        type: ancestry
+        magnitude: 2
+      - on: Charisma
+        type: ancestry
+        magnitude: -2
+      - on: Deception
+        type: ancestry
+        magnitude: 2
+      - on: Sleight of Hand
+        type: ancestry
+        magnitude: 2
+    decks:
+      - id: goblin-arctic-goblin-traits
+        name: "Arctic Goblin Traits"
+        cards: [cold-endurance, low-light-vision, goblin-arctic-goblin-skilled]
+  - id: goblin-arctic-goblin-skilled
+    name: "Skilled (Arctic Goblin)"
+    on: Animal Handling
+    type: ancestry
+    magnitude: 4
+  - id: goblin-desert-goblin
+    name: "Desert Goblin"
+    tags: [ancestry-slot/darkvision, ancestry-variant/goblin]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: goblin
+        minimum: 1
+    on: Persuasion
+    type: ancestry
+    magnitude: 2
+    decks:
+      - id: goblin-desert-goblin-traits
+        name: "Desert Goblin Traits"
+        cards: [heat-endurance, low-light-vision]
+  - id: goblin-jungle-goblin
+    name: "Jungle Goblin"
+    tags: [ancestry-slot/darkvision, ancestry-slot/goblin-skilled, ancestry-variant/goblin]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: goblin
+        minimum: 1
+    on: Athletics
+    type: ancestry
+    magnitude: 4
+    decks:
+      - id: goblin-jungle-goblin-traits
+        name: "Jungle Goblin Traits"
+        cards: [low-light-vision, goblin-jungle-goblin-skilled]
+  - id: goblin-jungle-goblin-skilled
+    name: "Skilled (Jungle Goblin)"
+    on: Animal Handling
+    type: ancestry
+    magnitude: 4
 ---
 
 ## Goblins

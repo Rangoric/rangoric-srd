@@ -5,6 +5,9 @@ ancestry: "[[rangoric-srd/ancestries/Dwarf|Dwarf]]"
 replaces: "stonecunning (it is stonecunning with a bigger bonus)"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: dwarf-improved-stonecunning
+    name: "Improved Stonecunning"
 ---
 
 # Improved Stonecunning
