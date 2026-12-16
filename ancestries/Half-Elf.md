@@ -29,6 +29,12 @@ cards:
       - ancestry-ability-choice
   - id: half-elf-adaptability
     name: "Adaptability"
+    decks:
+      - id: half-elf-adaptability-skill-focus
+        name: "Skill Focus"
+        capacity:
+          - tag: skill-focus
+            value: 1
   - id: half-elf-keen-senses
     name: "Keen Senses"
     effects:

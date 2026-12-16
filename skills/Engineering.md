@@ -37,7 +37,7 @@ cards:
     tags: [query]
     steps:
       - add-value: Engineering
-        best-of: [competence, insight, trait]
+        best-of: [competence, insight, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-intelligence-modifier
       - add-query: query-skill-engineering-class-bonus
@@ -46,7 +46,7 @@ cards:
     tags: [query]
     steps:
       - add-value: [Engineering, Engineering to disarm traps]
-        best-of: [competence, insight, trait, trapfinding]
+        best-of: [competence, insight, skill-focus, trait, trapfinding]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-intelligence-modifier
       - add-query: query-skill-engineering-class-bonus
