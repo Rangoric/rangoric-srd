@@ -16,6 +16,13 @@ cards:
     recoil:
       - spend: ki-spent
         of-tags: ki-pool
+      - add-card: feather-falling
+        deck: buffs
+        prerequisites:
+          - query: query-card-by-id # only while falling
+            query-params:
+              id: falling
+            count: 1
 ---
 
 # Feather Fall

@@ -5,6 +5,18 @@ prerequisites: "Sylph."
 status: draft
 pi-review: 2026-11-12
 tags: [ancestry-feat]
+cards:
+  - id: airy-step
+    name: "Airy Step"
+    tags: [feat, ancestry-feat, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: sylph
+        count: 1
+    on: Fall Distance # "ignore the first 30 feet of any fall"
+    type: untyped
+    magnitude: -30
 ---
 
 # Airy Step

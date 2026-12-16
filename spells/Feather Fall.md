@@ -23,6 +23,13 @@ spell-resistance: "Yes (object)"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: feather-falling # feather fall's effect on a falling creature, until it lands
+    name: "Feather Falling"
+    tags: [buff, unique]
+    on: No Falling Damage
+    type: base
+    magnitude: 1
 ---
 
 # Feather Fall

@@ -14,6 +14,15 @@ cards:
     recoil:
       - spend: ki-spent
         of-tags: ki-pool
+      - add-card: feather-falling
+        deck: buffs
+        prerequisites:
+          - query: query-card-by-id # only while falling
+            query-params:
+              id: falling
+            count: 1
+          - query: query-fall-near-wall # "he must be adjacent to a wall"
+            minimum: 1
 ---
 
 # Slow Fall

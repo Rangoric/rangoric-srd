@@ -4,6 +4,33 @@ section: "Feats"
 prerequisites: "Acrobatics 5 ranks or slow fall ki power."
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: slow-faller
+    name: "Slow Faller"
+    tags: [feat]
+    prerequisites:
+      - query: query-slow-faller-prerequisite
+        minimum: 1
+    on: Fall Distance # "as if the fall were 10 feet shorter"; it stacks with itself
+    type: untyped
+    magnitude: -10
+    conditional-when-query: query-slow-faller
+  - id: query-slow-faller-prerequisite # Acrobatics 5 ranks, or the slow fall ki power
+    name: "Slow Faller Prerequisite"
+    tags: [query]
+    steps:
+      - add-value: Acrobatics
+        sum-of: [ranks]
+      - divide: 5 # below 5 ranks a fraction, rounded down to 0 at the end
+      - at-most: 1
+      - count-cards-by-template: ki-power-slow-fall
+      - at-most: 1
+  - id: query-slow-faller # near a wall and not in heavy armor
+    name: "Slow Faller"
+    tags: [query]
+    steps:
+      - add-query: query-fall-near-wall
+      - multiply-query: query-no-heavy-armor
 ---
 
 # Slow Faller
