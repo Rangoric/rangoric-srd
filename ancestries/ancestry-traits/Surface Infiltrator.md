@@ -5,6 +5,15 @@ ancestry: "[[rangoric-srd/ancestries/Drow|Drow]]"
 replaces: "darkvision and light blindness"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: drow-surface-infiltrator
+    name: "Surface Infiltrator"
+    tags: [ancestry-slot/darkvision, ancestry-slot/light-blindness]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: drow
+        minimum: 1
 ---
 
 # Surface Infiltrator

@@ -21,31 +21,60 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/dhampir-dexterity
+            value: 1
+          - tag: ancestry-slot/dhampir-charisma
+            value: 1
+          - tag: ancestry-slot/dhampir-constitution
+            value: 1
+          - tag: ancestry-slot/low-light-vision
+            value: 1
+          - tag: ancestry-slot/darkvision
+            value: 1
+          - tag: ancestry-slot/light-sensitivity
+            value: 1
+          - tag: ancestry-slot/dhampir-undead-resistance
+            value: 1
+          - tag: ancestry-slot/negative-energy-affinity
+            value: 1
+          - tag: ancestry-slot/dhampir-resist-level-drain
+            value: 1
+          - tag: ancestry-slot/dhampir-manipulative
+            value: 1
+          - tag: ancestry-slot/dhampir-spell-like-ability
+            value: 1
         cards: [dhampir-dexterity, dhampir-charisma, dhampir-constitution, low-light-vision, darkvision, light-sensitivity, dhampir-undead-resistance, negative-energy-affinity, dhampir-resist-level-drain, dhampir-manipulative, dhampir-spell-like-ability]
       - id: languages
         name: "Languages"
         cards: [language-common]
   - id: dhampir-dexterity
     name: "Dhampir Dexterity +2"
+    tags: [ancestry-slot/dhampir-dexterity]
     on: Dexterity
     type: ancestry
     magnitude: 2
   - id: dhampir-charisma
     name: "Dhampir Charisma +2"
+    tags: [ancestry-slot/dhampir-charisma]
     on: Charisma
     type: ancestry
     magnitude: 2
   - id: dhampir-constitution
     name: "Dhampir Constitution -2"
+    tags: [ancestry-slot/dhampir-constitution]
     on: Constitution
     type: ancestry
     magnitude: -2
   - id: dhampir-undead-resistance
     name: "Undead Resistance"
+    tags: [ancestry-slot/dhampir-undead-resistance]
   - id: dhampir-resist-level-drain
     name: "Resist Level Drain"
+    tags: [ancestry-slot/dhampir-resist-level-drain]
   - id: dhampir-manipulative
     name: "Manipulative"
+    tags: [ancestry-slot/dhampir-manipulative]
     effects:
       - on: Deception
         type: ancestry
@@ -55,6 +84,7 @@ cards:
         magnitude: 2
   - id: dhampir-spell-like-ability
     name: "Spell-Like Ability"
+    tags: [ancestry-slot/dhampir-spell-like-ability]
 ---
 
 ## Dhampirs

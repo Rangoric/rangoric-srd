@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Dhampir|Dhampir]]"
 replaces: "manipulative"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: dhampir-vampiric-empathy
+    name: "Vampiric Empathy"
+    tags: [ancestry-slot/dhampir-manipulative]
 ---
 
 # Vampiric Empathy

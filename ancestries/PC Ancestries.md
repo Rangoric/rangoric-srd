@@ -6,6 +6,7 @@ pi-review: 2026-11-10
 cards:
   - id: defensive-training
     name: "Defensive Training"
+    tags: [ancestry-slot/defensive-training]
   - id: query-size-steps
     name: "Size (steps from Medium)"
     tags: [query]

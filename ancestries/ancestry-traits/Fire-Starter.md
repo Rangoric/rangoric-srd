@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Ifrit|Ifrit]]"
 replaces: "fire affinity"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: ifrit-fire-starter
+    name: "Fire-Starter"
+    tags: [ancestry-slot/ifrit-fire-affinity]
 ---
 
 # Fire-Starter

@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Grippli|Grippli]]"
 replaces: "swamp stride"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: grippli-glider
+    name: "Glider"
+    tags: [ancestry-slot/grippli-swamp-stride]
 ---
 
 # Glider

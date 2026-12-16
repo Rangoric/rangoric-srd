@@ -45,31 +45,54 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/dover-dexterity
+            value: 1
+          - tag: ancestry-slot/dover-wisdom
+            value: 1
+          - tag: ancestry-slot/dover-intelligence
+            value: 1
+          - tag: ancestry-slot/low-light-vision
+            value: 1
+          - tag: ancestry-slot/scent
+            value: 1
+          - tag: ancestry-slot/dover-natural-weapon
+            value: 1
+          - tag: ancestry-slot/dover-two-weapon-fighting
+            value: 1
+          - tag: ancestry-slot/dover-sensitive-ears
+            value: 1
         cards: [dover-dexterity, dover-wisdom, dover-intelligence, low-light-vision, scent, dover-natural-weapon, dover-two-weapon-fighting, dover-sensitive-ears]
       - id: languages
         name: "Languages"
         cards: [language-dover]
   - id: dover-dexterity
     name: "Dover Dexterity +2"
+    tags: [ancestry-slot/dover-dexterity]
     on: Dexterity
     type: ancestry
     magnitude: 2
   - id: dover-wisdom
     name: "Dover Wisdom +2"
+    tags: [ancestry-slot/dover-wisdom]
     on: Wisdom
     type: ancestry
     magnitude: 2
   - id: dover-intelligence
     name: "Dover Intelligence -2"
+    tags: [ancestry-slot/dover-intelligence]
     on: Intelligence
     type: ancestry
     magnitude: -2
   - id: dover-natural-weapon
     name: "Natural Weapon"
+    tags: [ancestry-slot/dover-natural-weapon]
   - id: dover-two-weapon-fighting
     name: "Two-Weapon Fighting"
+    tags: [ancestry-slot/dover-two-weapon-fighting]
   - id: dover-sensitive-ears
     name: "Sensitive Ears"
+    tags: [ancestry-slot/dover-sensitive-ears]
 ---
 
 ## Dover

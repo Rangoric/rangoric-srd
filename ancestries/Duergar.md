@@ -42,34 +42,66 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
-        cards: [duergar-constitution, duergar-wisdom, duergar-charisma, darkvision, light-sensitivity, duergar-duergar-immunities, dwarf-stability, slow-and-steady, duergar-stealthy, duergar-spell-like-abilities]
+        capacity:
+          - tag: ancestry-slot/duergar-constitution
+            value: 1
+          - tag: ancestry-slot/duergar-wisdom
+            value: 1
+          - tag: ancestry-slot/duergar-charisma
+            value: 1
+          - tag: ancestry-slot/darkvision
+            value: 1
+          - tag: ancestry-slot/light-sensitivity
+            value: 1
+          - tag: ancestry-slot/duergar-duergar-immunities
+            value: 1
+          - tag: ancestry-slot/dwarf-stability
+            value: 1
+          - tag: ancestry-slot/slow-and-steady
+            value: 1
+          - tag: ancestry-slot/duergar-stealthy
+            value: 1
+          - tag: ancestry-slot/duergar-enlarge-person
+            value: 1
+          - tag: ancestry-slot/duergar-invisibility
+            value: 1
+        cards: [duergar-constitution, duergar-wisdom, duergar-charisma, darkvision, light-sensitivity, duergar-duergar-immunities, dwarf-stability, slow-and-steady, duergar-stealthy, duergar-enlarge-person, duergar-invisibility]
       - id: languages
         name: "Languages"
         cards: [language-common, language-dwarven, language-undercommon]
   - id: duergar-constitution
     name: "Duergar Constitution +2"
+    tags: [ancestry-slot/duergar-constitution]
     on: Constitution
     type: ancestry
     magnitude: 2
   - id: duergar-wisdom
     name: "Duergar Wisdom +2"
+    tags: [ancestry-slot/duergar-wisdom]
     on: Wisdom
     type: ancestry
     magnitude: 2
   - id: duergar-charisma
     name: "Duergar Charisma -4"
+    tags: [ancestry-slot/duergar-charisma]
     on: Charisma
     type: ancestry
     magnitude: -4
   - id: duergar-duergar-immunities
     name: "Duergar Immunities"
+    tags: [ancestry-slot/duergar-duergar-immunities]
   - id: duergar-stealthy
     name: "Stealthy"
+    tags: [ancestry-slot/duergar-stealthy]
     on: Stealth
     type: ancestry
     magnitude: 4
-  - id: duergar-spell-like-abilities
-    name: "Spell-Like Abilities"
+  - id: duergar-enlarge-person
+    name: "Spell-Like Ability (Enlarge Person)"
+    tags: [ancestry-slot/duergar-enlarge-person]
+  - id: duergar-invisibility
+    name: "Spell-Like Ability (Invisibility)"
+    tags: [ancestry-slot/duergar-invisibility]
 ---
 
 ## Duergar

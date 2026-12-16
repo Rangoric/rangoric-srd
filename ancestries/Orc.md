@@ -38,34 +38,57 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/orc-strength
+            value: 1
+          - tag: ancestry-slot/orc-intelligence
+            value: 1
+          - tag: ancestry-slot/orc-wisdom
+            value: 1
+          - tag: ancestry-slot/orc-charisma
+            value: 1
+          - tag: ancestry-slot/darkvision
+            value: 1
+          - tag: ancestry-slot/light-sensitivity
+            value: 1
+          - tag: ancestry-slot/orc-ferocity
+            value: 1
+          - tag: ancestry-slot/orc-weapon-familiarity
+            value: 1
         cards: [orc-strength, orc-intelligence, orc-wisdom, orc-charisma, darkvision, light-sensitivity, orc-ferocity, orc-weapon-familiarity]
       - id: languages
         name: "Languages"
         cards: [language-common, language-orc]
   - id: orc-strength
     name: "Orc Strength +4"
+    tags: [ancestry-slot/orc-strength]
     on: Strength
     type: ancestry
     magnitude: 4
   - id: orc-intelligence
     name: "Orc Intelligence -2"
+    tags: [ancestry-slot/orc-intelligence]
     on: Intelligence
     type: ancestry
     magnitude: -2
   - id: orc-wisdom
     name: "Orc Wisdom -2"
+    tags: [ancestry-slot/orc-wisdom]
     on: Wisdom
     type: ancestry
     magnitude: -2
   - id: orc-charisma
     name: "Orc Charisma -2"
+    tags: [ancestry-slot/orc-charisma]
     on: Charisma
     type: ancestry
     magnitude: -2
   - id: orc-ferocity
     name: "Ferocity"
+    tags: [ancestry-slot/orc-ferocity]
   - id: orc-weapon-familiarity
     name: "Weapon Familiarity"
+    tags: [ancestry-slot/orc-weapon-familiarity]
     effects:
       - on: Familiar
         type: base

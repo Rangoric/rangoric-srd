@@ -7,6 +7,10 @@ ancestry-points: 3
 status: draft
 pi-review: 2026-11-08
 tags: [ancestry-trait/magical, ancestry-trait/standard]
+cards:
+  - id: gnome-pyromaniac
+    name: "Pyromaniac"
+    tags: [ancestry-slot/gnome-illusion-resistance, ancestry-slot/gnome-gnome-magic]
 ---
 
 # Pyromaniac

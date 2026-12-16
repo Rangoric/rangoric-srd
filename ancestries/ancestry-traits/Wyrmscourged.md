@@ -7,6 +7,15 @@ ancestry-points: 3
 status: draft
 pi-review: 2026-11-08
 tags: [ancestry-trait/offense, ancestry-trait/standard]
+cards:
+  - id: dwarf-wyrmscourged
+    name: "Wyrmscourged"
+    tags: [ancestry-slot/defensive-training, ancestry-slot/dwarf-hatred, ancestry-slot/dwarf-stonecunning]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: dwarf
+        minimum: 1
 ---
 
 # Wyrmscourged

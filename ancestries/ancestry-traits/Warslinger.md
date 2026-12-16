@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Halfling|Halfling]]"
 replaces: "sure-footed (its Acrobatics and Athletics bonus; the Stealth bonus stays)"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: halfling-warslinger
+    name: "Warslinger"
+    tags: [ancestry-slot/halfling-sure-footed]
 ---
 
 # Warslinger

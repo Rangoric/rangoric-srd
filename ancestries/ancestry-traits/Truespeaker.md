@@ -5,6 +5,17 @@ ancestry: "[[rangoric-srd/ancestries/Aasimar|Aasimar]]"
 replaces: "skilled"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: aasimar-truespeaker
+    name: "Truespeaker"
+    tags: [ancestry-slot/aasimar-skilled]
+    effects:
+      - on: Linguistics
+        type: untyped
+        magnitude: 2
+      - on: Sense Motive
+        type: untyped
+        magnitude: 2
 ---
 
 # Truespeaker

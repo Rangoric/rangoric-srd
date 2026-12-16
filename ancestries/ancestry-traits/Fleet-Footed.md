@@ -7,6 +7,17 @@ ancestry-points: 3
 status: draft
 pi-review: 2026-11-08
 tags: [ancestry-trait/movement, ancestry-trait/standard]
+cards:
+  - id: elf-fleet-footed
+    name: "Fleet-Footed"
+    tags: [ancestry-slot/elf-weapon-familiarity, ancestry-slot/elf-keen-senses]
+    on: Initiative
+    type: ancestry
+    magnitude: 2
+    decks:
+      - id: elf-fleet-footed-bonus-feat
+        name: "Bonus Feat"
+        cards: [run]
 ---
 
 # Fleet-Footed

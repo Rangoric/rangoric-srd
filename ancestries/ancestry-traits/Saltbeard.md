@@ -5,6 +5,15 @@ ancestry: "[[rangoric-srd/ancestries/Dwarf|Dwarf]]"
 replaces: "defensive training, hatred, and stonecunning"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: dwarf-saltbeard
+    name: "Saltbeard"
+    tags: [ancestry-slot/defensive-training, ancestry-slot/dwarf-hatred, ancestry-slot/dwarf-stonecunning]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: dwarf
+        minimum: 1
 ---
 
 # Saltbeard

@@ -7,6 +7,10 @@ ancestry-points: 4
 status: draft
 pi-review: 2026-11-08
 tags: [ancestry-trait/feat-skill, ancestry-trait/standard]
+cards:
+  - id: half-elf-water-child
+    name: "Water Child"
+    tags: [ancestry-slot/half-elf-adaptability]
 ---
 
 # Water Child

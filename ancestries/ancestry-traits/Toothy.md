@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Half-Orc|Half-Orc]]"
 replaces: "orc ferocity"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: half-orc-toothy
+    name: "Toothy"
+    tags: [ancestry-slot/half-orc-orc-ferocity]
 ---
 
 # Toothy

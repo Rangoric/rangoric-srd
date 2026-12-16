@@ -5,6 +5,15 @@ ancestry: "[[rangoric-srd/ancestries/Merfolk|Merfolk]]"
 replaces: "low-light vision"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: merfolk-seasinger
+    name: "Seasinger"
+    tags: [ancestry-slot/low-light-vision]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: merfolk
+        minimum: 1
 ---
 
 # Seasinger

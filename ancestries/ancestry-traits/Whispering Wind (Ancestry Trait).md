@@ -5,6 +5,13 @@ ancestry: "[[rangoric-srd/ancestries/Sylph|Sylph]]"
 replaces: "spell-like ability"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: sylph-whispering-wind
+    name: "Whispering Wind"
+    tags: [ancestry-slot/sylph-spell-like-ability]
+    on: Stealth
+    type: ancestry
+    magnitude: 4
 ---
 
 # Whispering Wind

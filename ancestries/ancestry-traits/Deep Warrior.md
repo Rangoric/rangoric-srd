@@ -5,6 +5,15 @@ ancestry: "[[rangoric-srd/ancestries/Dwarf|Dwarf]]"
 replaces: "defensive training"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: dwarf-deep-warrior
+    name: "Deep Warrior"
+    tags: [ancestry-slot/defensive-training]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: dwarf
+        minimum: 1
 ---
 
 # Deep Warrior

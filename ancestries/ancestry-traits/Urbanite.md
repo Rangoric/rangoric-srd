@@ -7,6 +7,10 @@ ancestry-points: 1
 status: draft
 pi-review: 2026-11-08
 tags: [ancestry-trait/feat-skill, ancestry-trait/standard]
+cards:
+  - id: elf-urbanite
+    name: "Urbanite"
+    tags: [ancestry-slot/elf-keen-senses]
 ---
 
 # Urbanite

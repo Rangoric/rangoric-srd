@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Vanara|Vanara]]"
 replaces: "prehensile tail"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: vanara-whitecape
+    name: "Whitecape"
+    tags: [ancestry-slot/prehensile-tail]
 ---
 
 # Whitecape

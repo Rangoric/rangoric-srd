@@ -7,6 +7,13 @@ ancestry-points: 1
 status: draft
 pi-review: 2026-11-08
 tags: [ancestry-trait/defense, ancestry-trait/standard]
+cards:
+  - id: half-elf-dual-minded
+    name: "Dual Minded"
+    tags: [ancestry-slot/half-elf-adaptability]
+    on: Will
+    type: untyped
+    magnitude: 2
 ---
 
 # Dual Minded

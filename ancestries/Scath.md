@@ -27,38 +27,65 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/scath-dexterity
+            value: 1
+          - tag: ancestry-slot/scath-wisdom
+            value: 1
+          - tag: ancestry-slot/scath-constitution
+            value: 1
+          - tag: ancestry-slot/scath-charisma
+            value: 1
+          - tag: ancestry-slot/scath-darkvision
+            value: 1
+          - tag: ancestry-slot/deep-fey-light-sensitivity
+            value: 1
+          - tag: ancestry-slot/scath-spell-resistance
+            value: 1
+          - tag: ancestry-slot/scath-fey-blood
+            value: 1
+          - tag: ancestry-slot/scath-spell-like-abilities
+            value: 1
         cards: [scath-dexterity, scath-wisdom, scath-constitution, scath-charisma, scath-darkvision, deep-fey-light-sensitivity, scath-spell-resistance, scath-fey-blood, scath-spell-like-abilities]
       - id: languages
         name: "Languages"
         cards: [language-fae, language-sylvan, language-undercommon]
   - id: scath-dexterity
     name: "Scath Dexterity +1"
+    tags: [ancestry-slot/scath-dexterity]
     on: Dexterity
     type: ancestry
     magnitude: 1
   - id: scath-wisdom
     name: "Scath Wisdom +2"
+    tags: [ancestry-slot/scath-wisdom]
     on: Wisdom
     type: ancestry
     magnitude: 2
   - id: scath-constitution
     name: "Scath Constitution -1"
+    tags: [ancestry-slot/scath-constitution]
     on: Constitution
     type: ancestry
     magnitude: -1
   - id: scath-charisma
     name: "Scath Charisma -2"
+    tags: [ancestry-slot/scath-charisma]
     on: Charisma
     type: ancestry
     magnitude: -2
   - id: scath-darkvision
     name: "Darkvision"
+    tags: [ancestry-slot/scath-darkvision]
   - id: scath-spell-resistance
     name: "Spell Resistance"
+    tags: [ancestry-slot/scath-spell-resistance]
   - id: scath-fey-blood
     name: "Fey Blood"
+    tags: [ancestry-slot/scath-fey-blood]
   - id: scath-spell-like-abilities
     name: "Spell-Like Abilities"
+    tags: [ancestry-slot/scath-spell-like-abilities]
 ---
 
 ## Scath

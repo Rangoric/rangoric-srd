@@ -5,6 +5,13 @@ ancestry: "[[rangoric-srd/ancestries/Half-Orc|Half-Orc]]"
 replaces: "orc ferocity"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: half-orc-bestial
+    name: "Bestial"
+    tags: [ancestry-slot/half-orc-orc-ferocity]
+    on: Perception
+    type: ancestry
+    magnitude: 2
 ---
 
 # Bestial

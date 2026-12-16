@@ -7,6 +7,10 @@ ancestry-points: 2
 status: draft
 pi-review: 2026-11-08
 tags: [ancestry-trait/magical, ancestry-trait/standard]
+cards:
+  - id: gnome-magical-linguist
+    name: "Magical Linguist"
+    tags: [ancestry-slot/gnome-illusion-resistance, ancestry-slot/gnome-gnome-magic]
 ---
 
 # Magical Linguist

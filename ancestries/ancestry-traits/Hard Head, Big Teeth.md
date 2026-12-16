@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Goblin|Goblin]]"
 replaces: "skilled"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: goblin-hard-head-big-teeth
+    name: "Hard Head, Big Teeth"
+    tags: [ancestry-slot/goblin-skilled]
 ---
 
 # Hard Head, Big Teeth

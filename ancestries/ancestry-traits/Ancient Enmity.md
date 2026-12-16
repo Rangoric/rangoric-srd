@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Dwarf|Dwarf]]"
 replaces: "hatred"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: dwarf-ancient-enmity
+    name: "Ancient Enmity"
+    tags: [ancestry-slot/dwarf-hatred]
 ---
 
 # Ancient Enmity

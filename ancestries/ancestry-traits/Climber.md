@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Catfolk|Catfolk]]"
 replaces: "sprinter"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: catfolk-climber
+    name: "Climber"
+    tags: [ancestry-slot/sprinter]
 ---
 
 # Climber

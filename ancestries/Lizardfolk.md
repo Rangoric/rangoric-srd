@@ -37,29 +37,45 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/lizardfolk-strength
+            value: 1
+          - tag: ancestry-slot/lizardfolk-constitution
+            value: 1
+          - tag: ancestry-slot/lizardfolk-natural-armor
+            value: 1
+          - tag: ancestry-slot/lizardfolk-natural-weapons
+            value: 1
+          - tag: ancestry-slot/lizardfolk-swim-speed
+            value: 1
         cards: [lizardfolk-strength, lizardfolk-constitution, lizardfolk-natural-armor, lizardfolk-natural-weapons, lizardfolk-swim-speed]
       - id: languages
         name: "Languages"
         cards: [language-draconic]
   - id: lizardfolk-strength
     name: "Lizardfolk Strength +2"
+    tags: [ancestry-slot/lizardfolk-strength]
     on: Strength
     type: ancestry
     magnitude: 2
   - id: lizardfolk-constitution
     name: "Lizardfolk Constitution +2"
+    tags: [ancestry-slot/lizardfolk-constitution]
     on: Constitution
     type: ancestry
     magnitude: 2
   - id: lizardfolk-natural-armor
     name: "Natural Armor"
+    tags: [ancestry-slot/lizardfolk-natural-armor]
     on: AC
     type: natural-armor
     magnitude: 1
   - id: lizardfolk-natural-weapons
     name: "Natural Weapons"
+    tags: [ancestry-slot/lizardfolk-natural-weapons]
   - id: lizardfolk-swim-speed
     name: "Swim Speed"
+    tags: [ancestry-slot/lizardfolk-swim-speed]
 ---
 
 ## Lizardfolk

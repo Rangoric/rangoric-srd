@@ -7,6 +7,10 @@ ancestry-points: 2
 status: draft
 pi-review: 2026-11-10
 tags: [ancestry-trait/defense, ancestry-trait/standard]
+cards:
+  - id: ratfolk-unnatural
+    name: "Unnatural"
+    tags: [ancestry-slot/ratfolk-rodent-empathy]
 ---
 
 # Unnatural

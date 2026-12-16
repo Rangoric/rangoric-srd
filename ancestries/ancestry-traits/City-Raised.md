@@ -5,6 +5,22 @@ ancestry: "[[rangoric-srd/ancestries/Half-Orc|Half-Orc]]"
 replaces: "weapon familiarity"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: half-orc-city-raised
+    name: "City-Raised"
+    tags: [ancestry-slot/half-orc-weapon-familiarity]
+    effects:
+      - on: Society
+        type: ancestry
+        magnitude: 2
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: whip
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: longsword
 ---
 
 # City-Raised

@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Goblin|Goblin]]"
 replaces: "fast"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: goblin-cave-crawler
+    name: "Cave Crawler"
+    tags: [ancestry-slot/goblin-fast]
 ---
 
 # Cave Crawler

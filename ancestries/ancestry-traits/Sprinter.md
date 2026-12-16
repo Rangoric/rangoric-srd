@@ -10,6 +10,7 @@ tags: [ancestry-trait/movement, ancestry-trait/standard]
 cards:
   - id: sprinter
     name: "Sprinter"
+    tags: [ancestry-slot/sprinter, ancestry-slot/tiefling-skilled]
 ---
 
 # Sprinter

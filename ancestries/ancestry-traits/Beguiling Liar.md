@@ -7,6 +7,10 @@ ancestry-points: 2
 status: draft
 pi-review: 2026-11-10
 tags: [ancestry-trait/feat-skill, ancestry-trait/standard]
+cards:
+  - id: tiefling-beguiling-liar
+    name: "Beguiling Liar"
+    tags: [ancestry-slot/tiefling-skilled]
 ---
 
 # Beguiling Liar

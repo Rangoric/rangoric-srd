@@ -5,6 +5,13 @@ ancestry: "[[rangoric-srd/ancestries/Halfling|Halfling]]"
 replaces: "fearless and halfling luck"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: halfling-craven
+    name: "Craven"
+    tags: [ancestry-slot/halfling-fearless, ancestry-slot/halfling-halfling-luck]
+    on: Initiative
+    type: untyped
+    magnitude: 1
 ---
 
 # Craven

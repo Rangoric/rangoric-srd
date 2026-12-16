@@ -5,6 +5,15 @@ ancestry: "[[rangoric-srd/ancestries/Drow|Drow]]"
 replaces: "keen senses and poison use"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: drow-blasphemous-covenant
+    name: "Blasphemous Covenant"
+    tags: [ancestry-slot/poison-use, ancestry-slot/drow-keen-senses]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: drow
+        minimum: 1
 ---
 
 # Blasphemous Covenant

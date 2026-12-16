@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Halfling|Halfling]]"
 replaces: "keen senses"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: halfling-low-blow
+    name: "Low Blow"
+    tags: [ancestry-slot/halfling-keen-senses]
 ---
 
 # Low Blow

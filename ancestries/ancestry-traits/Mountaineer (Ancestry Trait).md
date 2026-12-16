@@ -7,6 +7,10 @@ ancestry-points: 1
 status: draft
 pi-review: 2026-11-10
 tags: [ancestry-trait/movement, ancestry-trait/standard]
+cards:
+  - id: dwarf-mountaineer
+    name: "Mountaineer"
+    tags: [ancestry-slot/dwarf-stability]
 ---
 
 # Mountaineer

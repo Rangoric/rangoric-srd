@@ -7,6 +7,10 @@ ancestry-points: 1
 status: draft
 pi-review: 2026-11-08
 tags: [ancestry-trait/magical, ancestry-trait/standard]
+cards:
+  - id: elf-envoy
+    name: "Envoy"
+    tags: [ancestry-slot/elf-elven-magic]
 ---
 
 # Envoy

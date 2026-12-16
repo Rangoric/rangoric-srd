@@ -9,6 +9,7 @@ pi-review: 2026-11-13
 cards:
   - id: negative-energy-affinity
     name: "Negative Energy Affinity"
+    tags: [ancestry-slot/negative-energy-affinity]
 ---
 
 # Negative Energy Affinity

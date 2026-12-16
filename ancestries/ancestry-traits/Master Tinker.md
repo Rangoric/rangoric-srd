@@ -7,6 +7,18 @@ ancestry-points: 2
 status: draft
 pi-review: 2026-11-08
 tags: [ancestry-trait/feat-skill, ancestry-trait/standard]
+cards:
+  - id: gnome-master-tinker
+    name: "Master Tinker"
+    tags: [ancestry-slot/defensive-training, ancestry-slot/gnome-hatred]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: gnome
+        minimum: 1
+    on: Engineering
+    type: untyped
+    magnitude: 1
 ---
 
 # Master Tinker

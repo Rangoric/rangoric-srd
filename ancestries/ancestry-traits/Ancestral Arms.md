@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Half-Elf|Half-Elf]]"
 replaces: "adaptability"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: half-elf-ancestral-arms
+    name: "Ancestral Arms"
+    tags: [ancestry-slot/half-elf-adaptability]
 ---
 
 # Ancestral Arms

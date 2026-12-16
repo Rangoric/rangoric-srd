@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Tengu|Tengu]]"
 replaces: "swordtrained"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: tengu-claw-attack
+    name: "Claw Attack"
+    tags: [ancestry-slot/tengu-swordtrained]
 ---
 
 # Claw Attack

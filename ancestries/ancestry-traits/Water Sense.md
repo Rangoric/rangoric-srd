@@ -7,6 +7,10 @@ ancestry-points: 1
 status: draft
 pi-review: 2026-11-10
 tags: [ancestry-trait/senses, ancestry-trait/standard]
+cards:
+  - id: undine-water-sense
+    name: "Water Sense"
+    tags: [ancestry-slot/undine-energy-resistance]
 ---
 
 # Water Sense

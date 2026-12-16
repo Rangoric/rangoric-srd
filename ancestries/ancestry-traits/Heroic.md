@@ -7,6 +7,10 @@ ancestry-points: 4
 status: draft
 pi-review: 2026-11-13
 tags: [ancestry-trait/other, ancestry-trait/standard]
+cards:
+  - id: human-heroic
+    name: "Heroic"
+    tags: [ancestry-slot/human-bonus-feat]
 ---
 
 # Heroic

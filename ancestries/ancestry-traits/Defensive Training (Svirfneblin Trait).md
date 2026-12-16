@@ -8,6 +8,7 @@ pi-review: 2026-11-10
 cards:
   - id: svirfneblin-defensive-training
     name: "Defensive Training"
+    tags: [ancestry-slot/svirfneblin-defensive-training]
 ---
 
 # Defensive Training

@@ -7,6 +7,10 @@ ancestry-points: 4
 status: draft
 pi-review: 2026-11-10
 tags: [ancestry-trait/offense, ancestry-trait/standard]
+cards:
+  - id: hobgoblin-magehunter
+    name: "Magehunter"
+    tags: [ancestry-slot/hobgoblin-sneaky]
 ---
 
 # Magehunter

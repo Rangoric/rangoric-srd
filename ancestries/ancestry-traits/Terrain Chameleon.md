@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Undine|Undine]]"
 replaces: "energy resistance"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: undine-terrain-chameleon
+    name: "Terrain Chameleon"
+    tags: [ancestry-slot/undine-energy-resistance]
 ---
 
 # Terrain Chameleon

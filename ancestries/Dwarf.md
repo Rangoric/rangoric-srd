@@ -42,33 +42,67 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/dwarf-constitution
+            value: 1
+          - tag: ancestry-slot/dwarf-wisdom
+            value: 1
+          - tag: ancestry-slot/dwarf-charisma
+            value: 1
+          - tag: ancestry-slot/darkvision
+            value: 1
+          - tag: ancestry-slot/defensive-training
+            value: 1
+          - tag: ancestry-slot/dwarf-hardy
+            value: 1
+          - tag: ancestry-slot/dwarf-stability
+            value: 1
+          - tag: ancestry-slot/dwarf-hatred
+            value: 1
+          - tag: ancestry-slot/dwarf-weapon-familiarity
+            value: 1
+          - tag: ancestry-slot/slow-and-steady
+            value: 1
+          - tag: ancestry-slot/dwarf-craftsman
+            value: 1
+          - tag: ancestry-slot/dwarf-greed
+            value: 1
+          - tag: ancestry-slot/dwarf-stonecunning
+            value: 1
         cards: [dwarf-constitution, dwarf-wisdom, dwarf-charisma, darkvision, defensive-training, dwarf-hardy, dwarf-stability, dwarf-hatred, dwarf-weapon-familiarity, slow-and-steady, dwarf-craftsman, dwarf-greed, dwarf-stonecunning]
       - id: languages
         name: "Languages"
         cards: [language-common, language-dwarven]
   - id: dwarf-constitution
     name: "Dwarf Constitution +2"
+    tags: [ancestry-slot/dwarf-constitution]
     on: Constitution
     type: ancestry
     magnitude: 2
   - id: dwarf-wisdom
     name: "Dwarf Wisdom +2"
+    tags: [ancestry-slot/dwarf-wisdom]
     on: Wisdom
     type: ancestry
     magnitude: 2
   - id: dwarf-charisma
     name: "Dwarf Charisma -2"
+    tags: [ancestry-slot/dwarf-charisma]
     on: Charisma
     type: ancestry
     magnitude: -2
   - id: dwarf-hardy
     name: "Hardy"
+    tags: [ancestry-slot/dwarf-hardy]
   - id: dwarf-stability
     name: "Stability"
+    tags: [ancestry-slot/dwarf-stability]
   - id: dwarf-hatred
     name: "Hatred"
+    tags: [ancestry-slot/dwarf-hatred]
   - id: dwarf-weapon-familiarity
     name: "Weapon Familiarity"
+    tags: [ancestry-slot/dwarf-weapon-familiarity]
     effects:
       - on: Familiar
         type: base
@@ -88,15 +122,19 @@ cards:
         for: warhammer
   - id: dwarf-craftsman
     name: "Craftsman"
+    tags: [ancestry-slot/dwarf-craftsman]
   - id: dwarf-greed
     name: "Greed"
+    tags: [ancestry-slot/dwarf-greed]
   - id: dwarf-stonecunning
     name: "Stonecunning"
+    tags: [ancestry-slot/dwarf-stonecunning]
   - id: query-ancestry-dwarf
     name: "Dwarf Ancestry"
     tags: [query]
     find:
       - cards-by-template: dwarf
+      - cards-by-tags: counts-as-ancestry/dwarf
 ---
 
 ## Dwarves

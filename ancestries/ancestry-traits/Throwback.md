@@ -5,6 +5,15 @@ ancestry: "[[rangoric-srd/ancestries/Gillman|Gillman]]"
 replaces: "aquatic, amphibious, the swim speed and water dependent"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: gillman-throwback
+    name: "Throwback"
+    tags: [ancestry-slot/gillman-swim-speed, ancestry-slot/amphibious, ancestry-slot/gillman-water-dependent]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: gillman
+        minimum: 1
 ---
 
 # Throwback

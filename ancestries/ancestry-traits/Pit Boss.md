@@ -5,6 +5,14 @@ ancestry: "[[rangoric-srd/ancestries/Hobgoblin|Hobgoblin]]"
 replaces: "sneaky"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: hobgoblin-pit-boss
+    name: "Pit Boss"
+    tags: [ancestry-slot/hobgoblin-sneaky]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: whip
 ---
 
 # Pit Boss

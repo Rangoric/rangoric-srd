@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Ratfolk|Ratfolk]]"
 replaces: "swarming"
 status: draft
 pi-review: 2026-11-23
+cards:
+  - id: ratfolk-cheek-pouches
+    name: "Cheek Pouches"
+    tags: [ancestry-slot/ratfolk-swarming]
 ---
 
 # Cheek Pouches

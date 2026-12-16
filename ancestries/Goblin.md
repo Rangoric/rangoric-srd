@@ -54,29 +54,47 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/goblin-dexterity
+            value: 1
+          - tag: ancestry-slot/goblin-strength
+            value: 1
+          - tag: ancestry-slot/goblin-charisma
+            value: 1
+          - tag: ancestry-slot/darkvision
+            value: 1
+          - tag: ancestry-slot/goblin-fast
+            value: 1
+          - tag: ancestry-slot/goblin-skilled
+            value: 1
         cards: [goblin-dexterity, goblin-strength, goblin-charisma, darkvision, goblin-fast, goblin-skilled]
       - id: languages
         name: "Languages"
         cards: [language-goblin]
   - id: goblin-dexterity
     name: "Goblin Dexterity +4"
+    tags: [ancestry-slot/goblin-dexterity]
     on: Dexterity
     type: ancestry
     magnitude: 4
   - id: goblin-strength
     name: "Goblin Strength -2"
+    tags: [ancestry-slot/goblin-strength]
     on: Strength
     type: ancestry
     magnitude: -2
   - id: goblin-charisma
     name: "Goblin Charisma -2"
+    tags: [ancestry-slot/goblin-charisma]
     on: Charisma
     type: ancestry
     magnitude: -2
   - id: goblin-fast
     name: "Fast"
+    tags: [ancestry-slot/goblin-fast]
   - id: goblin-skilled
     name: "Skilled"
+    tags: [ancestry-slot/goblin-skilled]
     effects:
       - on: Animal Handling
         type: ancestry

@@ -5,6 +5,13 @@ ancestry: "[[rangoric-srd/ancestries/Goblin|Goblin]]"
 replaces: "skilled"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: goblin-over-sized-ears
+    name: "Over-Sized Ears"
+    tags: [ancestry-slot/goblin-skilled]
+    on: Perception
+    type: untyped
+    magnitude: 4
 ---
 
 # Over-Sized Ears

@@ -7,6 +7,10 @@ ancestry-points: 4
 status: draft
 pi-review: 2026-11-10
 tags: [ancestry-trait/defense, ancestry-trait/standard]
+cards:
+  - id: sylph-breeze-kissed
+    name: "Breeze-Kissed"
+    tags: [ancestry-slot/sylph-air-affinity]
 ---
 
 # Breeze-Kissed

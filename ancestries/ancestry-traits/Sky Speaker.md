@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Sylph|Sylph]]"
 replaces: "spell-like ability"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: sylph-sky-speaker
+    name: "Sky Speaker"
+    tags: [ancestry-slot/sylph-spell-like-ability]
 ---
 
 # Sky Speaker

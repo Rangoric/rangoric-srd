@@ -7,6 +7,10 @@ ancestry-points: 2
 status: draft
 pi-review: 2026-11-10
 tags: [ancestry-trait/movement, ancestry-trait/standard]
+cards:
+  - id: tiefling-vestigial-wings
+    name: "Vestigial Wings"
+    tags: [ancestry-slot/tiefling-skilled]
 ---
 
 # Vestigial Wings

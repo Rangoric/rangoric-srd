@@ -41,31 +41,58 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/vishkanya-dexterity
+            value: 1
+          - tag: ancestry-slot/vishkanya-charisma
+            value: 1
+          - tag: ancestry-slot/vishkanya-wisdom
+            value: 1
+          - tag: ancestry-slot/low-light-vision
+            value: 1
+          - tag: ancestry-slot/vishkanya-poison-resistance
+            value: 1
+          - tag: ancestry-slot/poison-use
+            value: 1
+          - tag: ancestry-slot/vishkanya-toxic
+            value: 1
+          - tag: ancestry-slot/vishkanya-weapon-familiarity
+            value: 1
+          - tag: ancestry-slot/vishkanya-keen-senses
+            value: 1
+          - tag: ancestry-slot/vishkanya-limber
+            value: 1
         cards: [vishkanya-dexterity, vishkanya-charisma, vishkanya-wisdom, low-light-vision, vishkanya-poison-resistance, poison-use, vishkanya-toxic, vishkanya-weapon-familiarity, vishkanya-keen-senses, vishkanya-limber]
       - id: languages
         name: "Languages"
         cards: [language-common, language-vishkanya]
   - id: vishkanya-dexterity
     name: "Vishkanya Dexterity +2"
+    tags: [ancestry-slot/vishkanya-dexterity]
     on: Dexterity
     type: ancestry
     magnitude: 2
   - id: vishkanya-charisma
     name: "Vishkanya Charisma +2"
+    tags: [ancestry-slot/vishkanya-charisma]
     on: Charisma
     type: ancestry
     magnitude: 2
   - id: vishkanya-wisdom
     name: "Vishkanya Wisdom -2"
+    tags: [ancestry-slot/vishkanya-wisdom]
     on: Wisdom
     type: ancestry
     magnitude: -2
   - id: vishkanya-poison-resistance
     name: "Poison Resistance"
+    tags: [ancestry-slot/vishkanya-poison-resistance]
   - id: vishkanya-toxic
     name: "Toxic"
+    tags: [ancestry-slot/vishkanya-toxic]
   - id: vishkanya-weapon-familiarity
     name: "Weapon Familiarity"
+    tags: [ancestry-slot/vishkanya-weapon-familiarity]
     effects:
       - on: Proficient
         type: base
@@ -81,11 +108,13 @@ cards:
         for: shuriken
   - id: vishkanya-keen-senses
     name: "Keen Senses"
+    tags: [ancestry-slot/vishkanya-keen-senses]
     on: Perception
     type: ancestry
     magnitude: 2
   - id: vishkanya-limber
     name: "Limber"
+    tags: [ancestry-slot/vishkanya-limber]
     effects:
       - on: Escape Artist
         type: ancestry

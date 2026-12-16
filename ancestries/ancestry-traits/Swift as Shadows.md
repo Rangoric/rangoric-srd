@@ -7,6 +7,10 @@ ancestry-points: 3
 status: draft
 pi-review: 2026-11-08
 tags: [ancestry-trait/movement, ancestry-trait/standard]
+cards:
+  - id: halfling-swift-as-shadows
+    name: "Swift as Shadows"
+    tags: [ancestry-slot/halfling-sure-footed]
 ---
 
 # Swift as Shadows
