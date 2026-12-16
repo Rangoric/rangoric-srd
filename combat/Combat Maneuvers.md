@@ -4,12 +4,34 @@ section: "Combat"
 status: draft
 pi-review: 2026-11-01
 cards:
+  - id: query-special-size-modifier
+    name: "Special Size Modifier"
+    tags: [query]
+    steps:
+      - subtract-query: query-size-modifier
+  - id: query-size-tiny-or-smaller
+    name: "Tiny or Smaller"
+    tags: [query]
+    steps:
+      - add-query: query-size-steps-smaller
+        query-params:
+          past: 1
+      - at-most: 1
+  - id: query-cmb-tiny-dexterity
+    name: "Dexterity for Strength (Tiny or Smaller)"
+    tags: [query]
+    steps:
+      - add-query: query-dexterity-modifier
+      - subtract-query: query-strength-modifier
+      - multiply-query: query-size-tiny-or-smaller
   - id: query-cmb
     name: "CMB"
     tags: [query]
     steps:
       - add-query: query-base-attack-bonus
       - add-query: query-strength-modifier
+      - add-query: query-cmb-tiny-dexterity
+      - add-query: query-special-size-modifier
       - add-value: CMB
         best-of: [enhancement, luck, morale]
         sum-of: [untyped, penalty]
@@ -29,6 +51,7 @@ cards:
       - add-query: query-base-attack-bonus
       - add-query: query-strength-modifier
       - add-query: query-dexterity-modifier
+      - add-query: query-special-size-modifier
       - add-value: CMD
         sum-of: [untyped]
       - add-query: query-cmd-bonuses
