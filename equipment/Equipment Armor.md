@@ -112,7 +112,7 @@ cards:
       - at-most: 1
       - multiply: -1
       - add: 1
-  - id: query-no-shield
+  - id: query-no-shield # 1 with no shield worn, else 0
     name: "No Shield"
     tags: [query]
     steps:

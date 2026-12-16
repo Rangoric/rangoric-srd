@@ -500,7 +500,7 @@ cards:
     steps:
       - add-value: Monk Level
         sum-of: [levels]
-  - id: query-monk-unhindered
+  - id: query-monk-unhindered # 1 with no armor and no shield (a buckler not counted with Unhindering Shield), else 0
     name: "Monk Unhindered"
     tags: [query]
     steps:
@@ -523,7 +523,7 @@ cards:
       - add-value: Monk AC Bonus
         sum-of: [untyped]
       - multiply-query: query-monk-unhindered
-  - id: query-monk-fast-movement
+  - id: query-monk-fast-movement # max(fast movement if unhindered, Speed's enhancement) − Speed's enhancement
     name: "Monk Fast Movement"
     tags: [query]
     steps:

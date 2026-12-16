@@ -379,7 +379,7 @@ cards:
     steps:
       - add-value: Fighter Level
         sum-of: [levels]
-  - id: query-attack-bonus-or-fighter-level
+  - id: query-attack-bonus-or-fighter-level # max(fighter level − fighter, BAB − attack) + 1: 1 or more when either is met
     name: "Base Attack Bonus or Fighter Level"
     tags: [query]
     params: [attack, fighter]
