@@ -32,6 +32,7 @@ cards:
         query-params:
           class: class-level/brawler
         maximum: 0
+        as-of: levels
     decks:
       - id: brawler-features
         cards: [fortitude-good-bonus, reflex-good-bonus, brawler-cunning, brawler-martial-flexibility, brawler-martial-training, brawler-unarmed-strike, brawler-unarmed-strike-improved-unarmed-strike, brawler-unarmed-damage-1d6]
@@ -49,10 +50,12 @@ cards:
         query-params:
           class: class-level/brawler
         minimum: 1
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/brawler
         maximum: 1
+        as-of: levels
     decks:
       - brawler-bonus-feat
       - id: brawler-features
@@ -65,10 +68,12 @@ cards:
         query-params:
           class: class-level/brawler
         minimum: 2
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/brawler
         maximum: 2
+        as-of: levels
     decks:
       - id: brawler-features
         cards: [brawler-maneuver-training-1]
@@ -80,10 +85,12 @@ cards:
         query-params:
           class: class-level/brawler
         minimum: 3
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/brawler
         maximum: 3
+        as-of: levels
     decks:
       - id: brawler-features
         cards: [brawler-ac-bonus-1, brawler-knockout-1, brawler-unarmed-damage-1d8]
@@ -95,10 +102,12 @@ cards:
         query-params:
           class: class-level/brawler
         minimum: 4
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/brawler
         maximum: 4
+        as-of: levels
     decks:
       - brawler-bonus-feat
       - id: brawler-features
@@ -111,10 +120,12 @@ cards:
         query-params:
           class: class-level/brawler
         minimum: 5
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/brawler
         maximum: 5
+        as-of: levels
     decks:
       - id: brawler-features
         cards: [brawler-martial-flexibility-swift]
@@ -126,10 +137,12 @@ cards:
         query-params:
           class: class-level/brawler
         minimum: 6
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/brawler
         maximum: 6
+        as-of: levels
     decks:
       - id: brawler-features
         cards: [brawler-maneuver-training-2]
@@ -141,10 +154,12 @@ cards:
         query-params:
           class: class-level/brawler
         minimum: 7
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/brawler
         maximum: 7
+        as-of: levels
     decks:
       - brawler-bonus-feat
       - id: brawler-features
@@ -157,10 +172,12 @@ cards:
         query-params:
           class: class-level/brawler
         minimum: 8
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/brawler
         maximum: 8
+        as-of: levels
     decks:
       - id: brawler-features
         cards: [brawler-ac-bonus-2, brawler-strike-cold-iron-and-silver]
@@ -172,10 +189,12 @@ cards:
         query-params:
           class: class-level/brawler
         minimum: 9
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/brawler
         maximum: 9
+        as-of: levels
     decks:
       - id: brawler-features
         cards: [brawler-martial-flexibility-free, brawler-knockout-2]
@@ -187,10 +206,12 @@ cards:
         query-params:
           class: class-level/brawler
         minimum: 10
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/brawler
         maximum: 10
+        as-of: levels
     decks:
       - brawler-bonus-feat
       - id: brawler-features
@@ -203,10 +224,12 @@ cards:
         query-params:
           class: class-level/brawler
         minimum: 11
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/brawler
         maximum: 11
+        as-of: levels
     decks:
       - id: brawler-features
         cards: [brawler-strike-alignment, brawler-martial-flexibility-immediate, brawler-unarmed-damage-2d6]
@@ -218,10 +241,12 @@ cards:
         query-params:
           class: class-level/brawler
         minimum: 12
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/brawler
         maximum: 12
+        as-of: levels
     decks:
       - id: brawler-features
         cards: [brawler-ac-bonus-3]
@@ -233,10 +258,12 @@ cards:
         query-params:
           class: class-level/brawler
         minimum: 13
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/brawler
         maximum: 13
+        as-of: levels
     decks:
       - brawler-bonus-feat
   - id: brawler-level-15
@@ -247,10 +274,12 @@ cards:
         query-params:
           class: class-level/brawler
         minimum: 14
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/brawler
         maximum: 14
+        as-of: levels
     decks:
       - id: brawler-features
         cards: [brawler-flurry-3, brawler-maneuver-training-4]
@@ -262,10 +291,12 @@ cards:
         query-params:
           class: class-level/brawler
         minimum: 15
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/brawler
         maximum: 15
+        as-of: levels
     decks:
       - id: brawler-features
         cards: [brawler-awesome-blow, brawler-knockout-3, brawler-unarmed-damage-2d8]
@@ -277,10 +308,12 @@ cards:
         query-params:
           class: class-level/brawler
         minimum: 16
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/brawler
         maximum: 16
+        as-of: levels
     decks:
       - brawler-bonus-feat
       - id: brawler-features
@@ -293,10 +326,12 @@ cards:
         query-params:
           class: class-level/brawler
         minimum: 17
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/brawler
         maximum: 17
+        as-of: levels
     decks:
       - id: brawler-features
         cards: [brawler-ac-bonus-4]
@@ -308,10 +343,12 @@ cards:
         query-params:
           class: class-level/brawler
         minimum: 18
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/brawler
         maximum: 18
+        as-of: levels
     decks:
       - id: brawler-features
         cards: [brawler-maneuver-training-5]
@@ -323,10 +360,12 @@ cards:
         query-params:
           class: class-level/brawler
         minimum: 19
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/brawler
         maximum: 19
+        as-of: levels
     decks:
       - brawler-bonus-feat
       - id: brawler-features

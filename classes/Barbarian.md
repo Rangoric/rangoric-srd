@@ -104,6 +104,7 @@ cards:
         query-params:
           class: class-level/barbarian
         maximum: 0
+        as-of: levels
     decks:
       - id: barbarian-features
         cards: [fortitude-good-bonus, barbarian-fast-movement, barbarian-rage]
@@ -121,10 +122,12 @@ cards:
         query-params:
           class: class-level/barbarian
         minimum: 1
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/barbarian
         maximum: 1
+        as-of: levels
     decks:
       - barbarian-rage-power-2
       - id: barbarian-features
@@ -137,10 +140,12 @@ cards:
         query-params:
           class: class-level/barbarian
         minimum: 2
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/barbarian
         maximum: 2
+        as-of: levels
     decks:
       - id: barbarian-features
         cards: [barbarian-trap-sense-point]
@@ -152,10 +157,12 @@ cards:
         query-params:
           class: class-level/barbarian
         minimum: 3
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/barbarian
         maximum: 3
+        as-of: levels
     decks:
       - barbarian-rage-power-4
   - id: barbarian-level-5
@@ -166,10 +173,12 @@ cards:
         query-params:
           class: class-level/barbarian
         minimum: 4
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/barbarian
         maximum: 4
+        as-of: levels
     decks:
       - id: barbarian-features
         cards: [barbarian-improved-uncanny-dodge]
@@ -181,10 +190,12 @@ cards:
         query-params:
           class: class-level/barbarian
         minimum: 5
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/barbarian
         maximum: 5
+        as-of: levels
     decks:
       - barbarian-rage-power-6
       - id: barbarian-features
@@ -197,10 +208,12 @@ cards:
         query-params:
           class: class-level/barbarian
         minimum: 6
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/barbarian
         maximum: 6
+        as-of: levels
     decks:
       - id: barbarian-features
         cards: [barbarian-damage-reduction-1]
@@ -212,10 +225,12 @@ cards:
         query-params:
           class: class-level/barbarian
         minimum: 7
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/barbarian
         maximum: 7
+        as-of: levels
     decks:
       - barbarian-rage-power-8
   - id: barbarian-level-9
@@ -226,10 +241,12 @@ cards:
         query-params:
           class: class-level/barbarian
         minimum: 8
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/barbarian
         maximum: 8
+        as-of: levels
     decks:
       - id: barbarian-features
         cards: [barbarian-trap-sense-point]
@@ -241,10 +258,12 @@ cards:
         query-params:
           class: class-level/barbarian
         minimum: 9
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/barbarian
         maximum: 9
+        as-of: levels
     decks:
       - barbarian-rage-power-10
       - id: barbarian-features
@@ -257,10 +276,12 @@ cards:
         query-params:
           class: class-level/barbarian
         minimum: 10
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/barbarian
         maximum: 10
+        as-of: levels
     decks:
       - id: barbarian-features
         cards: [barbarian-greater-rage]
@@ -272,10 +293,12 @@ cards:
         query-params:
           class: class-level/barbarian
         minimum: 11
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/barbarian
         maximum: 11
+        as-of: levels
     decks:
       - barbarian-rage-power-12
       - id: barbarian-features
@@ -288,10 +311,12 @@ cards:
         query-params:
           class: class-level/barbarian
         minimum: 12
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/barbarian
         maximum: 12
+        as-of: levels
     decks:
       - id: barbarian-features
         cards: [barbarian-damage-reduction-3]
@@ -303,10 +328,12 @@ cards:
         query-params:
           class: class-level/barbarian
         minimum: 13
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/barbarian
         maximum: 13
+        as-of: levels
     decks:
       - barbarian-rage-power-12
       - id: barbarian-features
@@ -319,10 +346,12 @@ cards:
         query-params:
           class: class-level/barbarian
         minimum: 14
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/barbarian
         maximum: 14
+        as-of: levels
     decks:
       - id: barbarian-features
         cards: [barbarian-trap-sense-point]
@@ -334,10 +363,12 @@ cards:
         query-params:
           class: class-level/barbarian
         minimum: 15
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/barbarian
         maximum: 15
+        as-of: levels
     decks:
       - barbarian-rage-power-16
       - id: barbarian-features
@@ -350,10 +381,12 @@ cards:
         query-params:
           class: class-level/barbarian
         minimum: 16
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/barbarian
         maximum: 16
+        as-of: levels
     decks:
       - id: barbarian-features
         cards: [barbarian-tireless-rage]
@@ -365,10 +398,12 @@ cards:
         query-params:
           class: class-level/barbarian
         minimum: 17
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/barbarian
         maximum: 17
+        as-of: levels
     decks:
       - barbarian-rage-power-16
       - id: barbarian-features
@@ -381,10 +416,12 @@ cards:
         query-params:
           class: class-level/barbarian
         minimum: 18
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/barbarian
         maximum: 18
+        as-of: levels
     decks:
       - id: barbarian-features
         cards: [barbarian-damage-reduction-5]
@@ -396,10 +433,12 @@ cards:
         query-params:
           class: class-level/barbarian
         minimum: 19
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/barbarian
         maximum: 19
+        as-of: levels
     decks:
       - barbarian-rage-power-16
       - id: barbarian-features

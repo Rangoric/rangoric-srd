@@ -32,6 +32,7 @@ cards:
         query-params:
           class: class-level/shifter
         maximum: 0
+        as-of: levels
     decks:
       - id: shifter-features
         cards: [fortitude-good-bonus, reflex-good-bonus, shifter-aspect, shifter-claws, shifter-claw-damage-1d4, shifter-wild-empathy, shifter-bonus-languages]
@@ -50,10 +51,12 @@ cards:
         query-params:
           class: class-level/shifter
         minimum: 1
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/shifter
         maximum: 1
+        as-of: levels
     decks:
       - id: shifter-features
         cards: [shifter-defensive-instinct, shifter-track]
@@ -65,10 +68,12 @@ cards:
         query-params:
           class: class-level/shifter
         minimum: 2
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/shifter
         maximum: 2
+        as-of: levels
     decks:
       - id: shifter-features
         cards: [shifter-woodland-stride, shifter-claws-cold-iron-magic-silver]
@@ -80,10 +85,12 @@ cards:
         query-params:
           class: class-level/shifter
         minimum: 3
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/shifter
         maximum: 3
+        as-of: levels
     decks:
       - id: shifter-features
         cards: [shifter-wild-shape, shifter-defensive-instinct-1]
@@ -95,10 +102,12 @@ cards:
         query-params:
           class: class-level/shifter
         minimum: 4
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/shifter
         maximum: 4
+        as-of: levels
     decks:
       - shifter-aspects
       - id: shifter-features
@@ -111,10 +120,12 @@ cards:
         query-params:
           class: class-level/shifter
         minimum: 5
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/shifter
         maximum: 5
+        as-of: levels
     decks:
       - id: shifter-features
         cards: [shifter-fury-2]
@@ -126,10 +137,12 @@ cards:
         query-params:
           class: class-level/shifter
         minimum: 6
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/shifter
         maximum: 6
+        as-of: levels
     decks:
       - id: shifter-features
         cards: [shifter-claw-damage-1d6]
@@ -141,10 +154,12 @@ cards:
         query-params:
           class: class-level/shifter
         minimum: 7
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/shifter
         maximum: 7
+        as-of: levels
     decks:
       - id: shifter-features
         cards: [shifter-defensive-instinct-2]
@@ -156,10 +171,12 @@ cards:
         query-params:
           class: class-level/shifter
         minimum: 8
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/shifter
         maximum: 8
+        as-of: levels
     decks:
       - id: shifter-features
         cards: [shifter-chimeric-aspect]
@@ -171,10 +188,12 @@ cards:
         query-params:
           class: class-level/shifter
         minimum: 9
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/shifter
         maximum: 9
+        as-of: levels
     decks:
       - shifter-aspects
   - id: shifter-level-11
@@ -185,10 +204,12 @@ cards:
         query-params:
           class: class-level/shifter
         minimum: 10
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/shifter
         maximum: 10
+        as-of: levels
     decks:
       - id: shifter-features
         cards: [shifter-claw-damage-1d8, shifter-fury-3]
@@ -200,10 +221,12 @@ cards:
         query-params:
           class: class-level/shifter
         minimum: 11
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/shifter
         maximum: 11
+        as-of: levels
     decks:
       - id: shifter-features
         cards: [shifter-defensive-instinct-3]
@@ -215,10 +238,12 @@ cards:
         query-params:
           class: class-level/shifter
         minimum: 12
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/shifter
         maximum: 12
+        as-of: levels
     decks:
       - id: shifter-features
         cards: [shifter-claw-damage-1d10]
@@ -230,10 +255,12 @@ cards:
         query-params:
           class: class-level/shifter
         minimum: 13
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/shifter
         maximum: 13
+        as-of: levels
     decks:
       - id: shifter-features
         cards: [shifter-greater-chimeric-aspect]
@@ -245,10 +272,12 @@ cards:
         query-params:
           class: class-level/shifter
         minimum: 14
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/shifter
         maximum: 14
+        as-of: levels
     decks:
       - shifter-aspects
   - id: shifter-level-16
@@ -259,10 +288,12 @@ cards:
         query-params:
           class: class-level/shifter
         minimum: 15
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/shifter
         maximum: 15
+        as-of: levels
     decks:
       - id: shifter-features
         cards: [shifter-defensive-instinct-4, shifter-fury-4]
@@ -274,10 +305,12 @@ cards:
         query-params:
           class: class-level/shifter
         minimum: 16
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/shifter
         maximum: 16
+        as-of: levels
     decks:
       - id: shifter-features
         cards: [shifter-claws-critical-x3]
@@ -289,10 +322,12 @@ cards:
         query-params:
           class: class-level/shifter
         minimum: 17
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/shifter
         maximum: 17
+        as-of: levels
     decks:
       - id: shifter-features
         cards: [shifter-a-thousand-faces, shifter-timeless-body]
@@ -304,10 +339,12 @@ cards:
         query-params:
           class: class-level/shifter
         minimum: 18
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/shifter
         maximum: 18
+        as-of: levels
     decks:
       - id: shifter-features
         cards: [shifter-claws-adamantine]
@@ -319,10 +356,12 @@ cards:
         query-params:
           class: class-level/shifter
         minimum: 19
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/shifter
         maximum: 19
+        as-of: levels
     decks:
       - shifter-aspects
       - id: shifter-features

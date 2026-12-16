@@ -26,6 +26,7 @@ cards:
         query-params:
           class: class-level/commoner
         maximum: 0
+        as-of: levels
     decks:
       - id: commoner-class-skills
         name: "Class Skills"
@@ -43,10 +44,12 @@ cards:
         query-params:
           class: class-level/commoner
         minimum: 1
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/commoner
         maximum: 1
+        as-of: levels
   - id: commoner-level-3
     base: commoner-level-0
     name: "Commoner 3"
@@ -55,10 +58,12 @@ cards:
         query-params:
           class: class-level/commoner
         minimum: 2
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/commoner
         maximum: 2
+        as-of: levels
   - id: commoner-level-4
     base: commoner-level-0
     name: "Commoner 4"
@@ -67,10 +72,12 @@ cards:
         query-params:
           class: class-level/commoner
         minimum: 3
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/commoner
         maximum: 3
+        as-of: levels
   - id: commoner-level-5
     base: commoner-level-0
     name: "Commoner 5"
@@ -79,10 +86,12 @@ cards:
         query-params:
           class: class-level/commoner
         minimum: 4
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/commoner
         maximum: 4
+        as-of: levels
   - id: commoner-level-6
     base: commoner-level-0
     name: "Commoner 6"
@@ -91,10 +100,12 @@ cards:
         query-params:
           class: class-level/commoner
         minimum: 5
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/commoner
         maximum: 5
+        as-of: levels
   - id: commoner-level-7
     base: commoner-level-0
     name: "Commoner 7"
@@ -103,10 +114,12 @@ cards:
         query-params:
           class: class-level/commoner
         minimum: 6
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/commoner
         maximum: 6
+        as-of: levels
   - id: commoner-level-8
     base: commoner-level-0
     name: "Commoner 8"
@@ -115,10 +128,12 @@ cards:
         query-params:
           class: class-level/commoner
         minimum: 7
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/commoner
         maximum: 7
+        as-of: levels
   - id: commoner-level-9
     base: commoner-level-0
     name: "Commoner 9"
@@ -127,10 +142,12 @@ cards:
         query-params:
           class: class-level/commoner
         minimum: 8
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/commoner
         maximum: 8
+        as-of: levels
   - id: commoner-level-10
     base: commoner-level-0
     name: "Commoner 10"
@@ -139,10 +156,12 @@ cards:
         query-params:
           class: class-level/commoner
         minimum: 9
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/commoner
         maximum: 9
+        as-of: levels
   - id: commoner-level-11
     base: commoner-level-0
     name: "Commoner 11"
@@ -151,10 +170,12 @@ cards:
         query-params:
           class: class-level/commoner
         minimum: 10
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/commoner
         maximum: 10
+        as-of: levels
   - id: commoner-level-12
     base: commoner-level-0
     name: "Commoner 12"
@@ -163,10 +184,12 @@ cards:
         query-params:
           class: class-level/commoner
         minimum: 11
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/commoner
         maximum: 11
+        as-of: levels
   - id: commoner-level-13
     base: commoner-level-0
     name: "Commoner 13"
@@ -175,10 +198,12 @@ cards:
         query-params:
           class: class-level/commoner
         minimum: 12
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/commoner
         maximum: 12
+        as-of: levels
   - id: commoner-level-14
     base: commoner-level-0
     name: "Commoner 14"
@@ -187,10 +212,12 @@ cards:
         query-params:
           class: class-level/commoner
         minimum: 13
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/commoner
         maximum: 13
+        as-of: levels
   - id: commoner-level-15
     base: commoner-level-0
     name: "Commoner 15"
@@ -199,10 +226,12 @@ cards:
         query-params:
           class: class-level/commoner
         minimum: 14
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/commoner
         maximum: 14
+        as-of: levels
   - id: commoner-level-16
     base: commoner-level-0
     name: "Commoner 16"
@@ -211,10 +240,12 @@ cards:
         query-params:
           class: class-level/commoner
         minimum: 15
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/commoner
         maximum: 15
+        as-of: levels
   - id: commoner-level-17
     base: commoner-level-0
     name: "Commoner 17"
@@ -223,10 +254,12 @@ cards:
         query-params:
           class: class-level/commoner
         minimum: 16
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/commoner
         maximum: 16
+        as-of: levels
   - id: commoner-level-18
     base: commoner-level-0
     name: "Commoner 18"
@@ -235,10 +268,12 @@ cards:
         query-params:
           class: class-level/commoner
         minimum: 17
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/commoner
         maximum: 17
+        as-of: levels
   - id: commoner-level-19
     base: commoner-level-0
     name: "Commoner 19"
@@ -247,10 +282,12 @@ cards:
         query-params:
           class: class-level/commoner
         minimum: 18
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/commoner
         maximum: 18
+        as-of: levels
   - id: commoner-level-20
     base: commoner-level-0
     name: "Commoner 20"
@@ -259,10 +296,12 @@ cards:
         query-params:
           class: class-level/commoner
         minimum: 19
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/commoner
         maximum: 19
+        as-of: levels
 ---
 
 # Commoner

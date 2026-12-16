@@ -188,6 +188,7 @@ cards:
         query-params:
           class: class-level/vigilante
         maximum: 0
+        as-of: levels
     decks:
       - id: vigilante-features
         cards: [reflex-good-bonus, will-good-bonus, vigilante-dual-identity, vigilante-seamless-guise, vigilante-hidden-strike-die]
@@ -207,10 +208,12 @@ cards:
         query-params:
           class: class-level/vigilante
         minimum: 1
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/vigilante
         maximum: 1
+        as-of: levels
     decks:
       - vigilante-talent-2
   - id: vigilante-level-3
@@ -221,10 +224,12 @@ cards:
         query-params:
           class: class-level/vigilante
         minimum: 2
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/vigilante
         maximum: 2
+        as-of: levels
     decks:
       - vigilante-social-talent-3
       - id: vigilante-features
@@ -237,10 +242,12 @@ cards:
         query-params:
           class: class-level/vigilante
         minimum: 3
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/vigilante
         maximum: 3
+        as-of: levels
     decks:
       - vigilante-talent-4
   - id: vigilante-level-5
@@ -251,10 +258,12 @@ cards:
         query-params:
           class: class-level/vigilante
         minimum: 4
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/vigilante
         maximum: 4
+        as-of: levels
     decks:
       - vigilante-social-talent-5
       - id: vigilante-features
@@ -267,10 +276,12 @@ cards:
         query-params:
           class: class-level/vigilante
         minimum: 5
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/vigilante
         maximum: 5
+        as-of: levels
     decks:
       - vigilante-talent-6
   - id: vigilante-level-7
@@ -281,10 +292,12 @@ cards:
         query-params:
           class: class-level/vigilante
         minimum: 6
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/vigilante
         maximum: 6
+        as-of: levels
     decks:
       - vigilante-social-talent-7
       - id: vigilante-features
@@ -297,10 +310,12 @@ cards:
         query-params:
           class: class-level/vigilante
         minimum: 7
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/vigilante
         maximum: 7
+        as-of: levels
     decks:
       - vigilante-talent-8
   - id: vigilante-level-9
@@ -311,10 +326,12 @@ cards:
         query-params:
           class: class-level/vigilante
         minimum: 8
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/vigilante
         maximum: 8
+        as-of: levels
     decks:
       - vigilante-social-talent-9
       - id: vigilante-features
@@ -327,10 +344,12 @@ cards:
         query-params:
           class: class-level/vigilante
         minimum: 9
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/vigilante
         maximum: 9
+        as-of: levels
     decks:
       - vigilante-talent-10
   - id: vigilante-level-11
@@ -341,10 +360,12 @@ cards:
         query-params:
           class: class-level/vigilante
         minimum: 10
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/vigilante
         maximum: 10
+        as-of: levels
     decks:
       - vigilante-social-talent-11
       - id: vigilante-features
@@ -357,10 +378,12 @@ cards:
         query-params:
           class: class-level/vigilante
         minimum: 11
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/vigilante
         maximum: 11
+        as-of: levels
     decks:
       - vigilante-talent-12
   - id: vigilante-level-13
@@ -371,10 +394,12 @@ cards:
         query-params:
           class: class-level/vigilante
         minimum: 12
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/vigilante
         maximum: 12
+        as-of: levels
     decks:
       - vigilante-social-talent-13
       - id: vigilante-features
@@ -387,10 +412,12 @@ cards:
         query-params:
           class: class-level/vigilante
         minimum: 13
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/vigilante
         maximum: 13
+        as-of: levels
     decks:
       - vigilante-talent-12
   - id: vigilante-level-15
@@ -401,10 +428,12 @@ cards:
         query-params:
           class: class-level/vigilante
         minimum: 14
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/vigilante
         maximum: 14
+        as-of: levels
     decks:
       - vigilante-social-talent-13
       - id: vigilante-features
@@ -417,10 +446,12 @@ cards:
         query-params:
           class: class-level/vigilante
         minimum: 15
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/vigilante
         maximum: 15
+        as-of: levels
     decks:
       - vigilante-talent-12
   - id: vigilante-level-17
@@ -431,10 +462,12 @@ cards:
         query-params:
           class: class-level/vigilante
         minimum: 16
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/vigilante
         maximum: 16
+        as-of: levels
     decks:
       - vigilante-social-talent-17
       - id: vigilante-features
@@ -447,10 +480,12 @@ cards:
         query-params:
           class: class-level/vigilante
         minimum: 17
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/vigilante
         maximum: 17
+        as-of: levels
     decks:
       - vigilante-talent-12
   - id: vigilante-level-19
@@ -461,10 +496,12 @@ cards:
         query-params:
           class: class-level/vigilante
         minimum: 18
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/vigilante
         maximum: 18
+        as-of: levels
     decks:
       - vigilante-social-talent-17
       - id: vigilante-features
@@ -477,10 +514,12 @@ cards:
         query-params:
           class: class-level/vigilante
         minimum: 19
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/vigilante
         maximum: 19
+        as-of: levels
     decks:
       - vigilante-talent-12
       - id: vigilante-features

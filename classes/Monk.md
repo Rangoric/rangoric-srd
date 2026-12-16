@@ -134,6 +134,7 @@ cards:
         query-params:
           class: class-level/monk
         maximum: 0
+        as-of: levels
     decks:
       - id: monk-features
         cards: [fortitude-good-bonus, reflex-good-bonus, monk-ac-bonus, monk-flurry-of-blows-1, monk-stunning-fist, monk-unarmed-strike, monk-unarmed-strike-improved-unarmed-strike, monk-unarmed-damage-1d6]
@@ -152,10 +153,12 @@ cards:
         query-params:
           class: class-level/monk
         minimum: 1
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/monk
         maximum: 1
+        as-of: levels
     decks:
       - monk-bonus-feat-1
       - id: monk-features
@@ -168,10 +171,12 @@ cards:
         query-params:
           class: class-level/monk
         minimum: 2
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/monk
         maximum: 2
+        as-of: levels
     decks:
       - id: monk-features
         cards: [monk-fast-movement-10, monk-ki-pool, monk-ki-strike-magic]
@@ -183,10 +188,12 @@ cards:
         query-params:
           class: class-level/monk
         minimum: 3
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/monk
         maximum: 3
+        as-of: levels
     decks:
       - monk-ki-power-4
       - id: monk-features
@@ -199,10 +206,12 @@ cards:
         query-params:
           class: class-level/monk
         minimum: 4
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/monk
         maximum: 4
+        as-of: levels
     decks:
       - monk-style-strike
       - id: monk-features
@@ -215,10 +224,12 @@ cards:
         query-params:
           class: class-level/monk
         minimum: 5
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/monk
         maximum: 5
+        as-of: levels
     decks:
       - monk-bonus-feat-6
       - monk-ki-power-6
@@ -232,10 +243,12 @@ cards:
         query-params:
           class: class-level/monk
         minimum: 6
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/monk
         maximum: 6
+        as-of: levels
     decks:
       - id: monk-features
         cards: [monk-ki-strike-cold-iron-and-silver]
@@ -247,10 +260,12 @@ cards:
         query-params:
           class: class-level/monk
         minimum: 7
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/monk
         maximum: 7
+        as-of: levels
     decks:
       - monk-ki-power-8
       - id: monk-features
@@ -263,10 +278,12 @@ cards:
         query-params:
           class: class-level/monk
         minimum: 8
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/monk
         maximum: 8
+        as-of: levels
     decks:
       - monk-style-strike
       - id: monk-features
@@ -279,10 +296,12 @@ cards:
         query-params:
           class: class-level/monk
         minimum: 9
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/monk
         maximum: 9
+        as-of: levels
     decks:
       - monk-bonus-feat-10
       - monk-ki-power-10
@@ -296,10 +315,12 @@ cards:
         query-params:
           class: class-level/monk
         minimum: 10
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/monk
         maximum: 10
+        as-of: levels
     decks:
       - id: monk-features
         cards: [monk-flurry-of-blows-2]
@@ -311,10 +332,12 @@ cards:
         query-params:
           class: class-level/monk
         minimum: 11
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/monk
         maximum: 11
+        as-of: levels
     decks:
       - monk-ki-power-12
       - id: monk-features
@@ -327,10 +350,12 @@ cards:
         query-params:
           class: class-level/monk
         minimum: 12
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/monk
         maximum: 12
+        as-of: levels
     decks:
       - monk-style-strike
       - id: monk-features
@@ -343,10 +368,12 @@ cards:
         query-params:
           class: class-level/monk
         minimum: 13
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/monk
         maximum: 13
+        as-of: levels
     decks:
       - monk-bonus-feat-10
       - monk-ki-power-12
@@ -358,10 +385,12 @@ cards:
         query-params:
           class: class-level/monk
         minimum: 14
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/monk
         maximum: 14
+        as-of: levels
     decks:
       - id: monk-features
         cards: [monk-style-strike-2, monk-fast-movement-50]
@@ -373,10 +402,12 @@ cards:
         query-params:
           class: class-level/monk
         minimum: 15
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/monk
         maximum: 15
+        as-of: levels
     decks:
       - monk-ki-power-16
       - id: monk-features
@@ -389,10 +420,12 @@ cards:
         query-params:
           class: class-level/monk
         minimum: 16
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/monk
         maximum: 16
+        as-of: levels
     decks:
       - monk-style-strike
       - id: monk-features
@@ -405,10 +438,12 @@ cards:
         query-params:
           class: class-level/monk
         minimum: 17
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/monk
         maximum: 17
+        as-of: levels
     decks:
       - monk-bonus-feat-10
       - monk-ki-power-18
@@ -422,10 +457,12 @@ cards:
         query-params:
           class: class-level/monk
         minimum: 18
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/monk
         maximum: 18
+        as-of: levels
     decks:
       - id: monk-features
         cards: [monk-flawless-mind]
@@ -437,10 +474,12 @@ cards:
         query-params:
           class: class-level/monk
         minimum: 19
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/monk
         maximum: 19
+        as-of: levels
     decks:
       - monk-ki-power-18
       - id: monk-features
