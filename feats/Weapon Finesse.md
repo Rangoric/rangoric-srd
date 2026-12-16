@@ -37,6 +37,7 @@ cards:
     steps:
       - add-query: query-shield-check-penalty
       - subtract-query: query-shield-nonproficiency-penalty
+      - multiply-query: query-weapon-finesse-shield-counts
   - id: query-weapon-finesse-usable
     name: "Usable with Weapon Finesse"
     tags: [query]

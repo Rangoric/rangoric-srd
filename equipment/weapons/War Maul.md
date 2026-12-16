@@ -26,6 +26,11 @@ cards:
     damage-types: [bludgeoning]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-two-handed-damage
+    effects:
+      - on: Attack
+        type: penalty
+        magnitude: -2
+        for: self
   - id: weapon-proficiency-war-maul
     name: "Weapon Proficiency (War Maul)"
     tags: [proficiency, weapon-proficiency/exotic]

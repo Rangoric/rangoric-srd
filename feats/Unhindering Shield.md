@@ -25,6 +25,24 @@ cards:
     type: base
     magnitude: 1
     conditional-when-tags: buckler
+  - id: query-free-buckler-hand
+    name: "Free Buckler Hand"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: [buckler, arms]
+      - at-most: 1
+      - multiply-query: query-card-by-id
+        query-params:
+          id: unhindering-shield
+      - at-most: 1
+  - id: query-weapon-finesse-shield-counts
+    name: "Shield Counts for Weapon Finesse"
+    tags: [query]
+    steps:
+      - add: 1
+      - subtract-query: query-free-buckler-hand
+      - count-cards-by-tags: [shield, held]
+      - at-most: 1
 ---
 
 # Unhindering Shield

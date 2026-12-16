@@ -27,6 +27,7 @@ cards:
           - id: jump-spear-jump
             name: "Jump"
             tags: [exotic, two-handed]
+            uses: 2
             die-count: 1
             die-sides: 8
             multiplier: 3
@@ -36,6 +37,7 @@ cards:
           - id: jump-spear-shortspear
             name: "Shortspear"
             tags: [simple, one-handed]
+            uses: 1
             counts-as: shortspear
             die-count: 1
             die-sides: 6
