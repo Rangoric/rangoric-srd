@@ -10,6 +10,57 @@ cards:
   - id: order-of-the-beast
     name: "Order of the Beast"
     tags: [option-type/order]
+    effects:
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-cavalier-level
+        conditional-minimum: 1
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-cavalier-level
+        conditional-minimum: 4
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-cavalier-level
+        conditional-minimum: 6
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-cavalier-level
+        conditional-minimum: 8
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-cavalier-level
+        conditional-minimum: 10
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-cavalier-level
+        conditional-minimum: 12
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-cavalier-level
+        conditional-minimum: 14
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-cavalier-level
+        conditional-minimum: 16
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-cavalier-level
+        conditional-minimum: 18
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-cavalier-level
+        conditional-minimum: 20
     decks:
       - id: order-of-the-beast-class-skills
         name: "Class Skills"

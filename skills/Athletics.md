@@ -50,6 +50,9 @@ cards:
     on: Athletics Class Skill
     type: base
     magnitude: 1
+  - id: athletics-unlocks
+    name: "Athletics Unlocks"
+    tags: [skill-unlocks, unique]
 ---
 
 # Athletics

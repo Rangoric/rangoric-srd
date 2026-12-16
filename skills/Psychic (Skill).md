@@ -8,7 +8,7 @@ tags: [core, knowledge]
 cards:
   - id: psychic-rank
     name: "Psychic Rank"
-    tags: [skill-rank]
+    tags: [skill-rank, knowledge]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -41,6 +41,14 @@ cards:
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-intelligence-modifier
       - add-query: query-skill-psychic-class-bonus
+  - id: query-skill-psychic-untrained-use
+    name: "Psychic Untrained Use"
+    tags: [query]
+    steps:
+      - add-query: query-skill-psychic-trained
+      - add-value: Psychic Untrained Use
+        best-of: [base]
+      - at-most: 1
   - id: class-skill-psychic
     name: "Class Skill: Psychic"
     tags: [class-skill, class-skill/knowledge]

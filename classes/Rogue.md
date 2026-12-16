@@ -26,6 +26,11 @@ decks:
     capacity:
       - tag: option-type/rogue-talent
         value: 1
+  - id: rogue-edge
+    name: "Rogue’s Edge"
+    capacity:
+      - tag: skill-unlocks
+        value: 1
 cards:
   - id: rogue-level-0
     name: "Rogue"
@@ -414,6 +419,116 @@ cards:
         for-tags: [finesse]
   - id: rogue-trapfinding
     name: "Trapfinding"
+    effects:
+      - on: Trapfinding
+        type: base
+        magnitude: 1
+      - on: Investigation to find traps
+        type: trapfinding
+        magnitude: 1
+        conditional-when-query: query-rogue-level
+        conditional-minimum: 1
+      - on: Investigation to find traps
+        type: trapfinding
+        magnitude: 2
+        conditional-when-query: query-rogue-level
+        conditional-minimum: 4
+      - on: Investigation to find traps
+        type: trapfinding
+        magnitude: 3
+        conditional-when-query: query-rogue-level
+        conditional-minimum: 6
+      - on: Investigation to find traps
+        type: trapfinding
+        magnitude: 4
+        conditional-when-query: query-rogue-level
+        conditional-minimum: 8
+      - on: Investigation to find traps
+        type: trapfinding
+        magnitude: 5
+        conditional-when-query: query-rogue-level
+        conditional-minimum: 10
+      - on: Investigation to find traps
+        type: trapfinding
+        magnitude: 6
+        conditional-when-query: query-rogue-level
+        conditional-minimum: 12
+      - on: Investigation to find traps
+        type: trapfinding
+        magnitude: 7
+        conditional-when-query: query-rogue-level
+        conditional-minimum: 14
+      - on: Investigation to find traps
+        type: trapfinding
+        magnitude: 8
+        conditional-when-query: query-rogue-level
+        conditional-minimum: 16
+      - on: Investigation to find traps
+        type: trapfinding
+        magnitude: 9
+        conditional-when-query: query-rogue-level
+        conditional-minimum: 18
+      - on: Investigation to find traps
+        type: trapfinding
+        magnitude: 10
+        conditional-when-query: query-rogue-level
+        conditional-minimum: 20
+      - on: Engineering to disarm traps
+        type: trapfinding
+        magnitude: 1
+        conditional-when-query: query-rogue-level
+        conditional-minimum: 1
+      - on: Engineering to disarm traps
+        type: trapfinding
+        magnitude: 2
+        conditional-when-query: query-rogue-level
+        conditional-minimum: 4
+      - on: Engineering to disarm traps
+        type: trapfinding
+        magnitude: 3
+        conditional-when-query: query-rogue-level
+        conditional-minimum: 6
+      - on: Engineering to disarm traps
+        type: trapfinding
+        magnitude: 4
+        conditional-when-query: query-rogue-level
+        conditional-minimum: 8
+      - on: Engineering to disarm traps
+        type: trapfinding
+        magnitude: 5
+        conditional-when-query: query-rogue-level
+        conditional-minimum: 10
+      - on: Engineering to disarm traps
+        type: trapfinding
+        magnitude: 6
+        conditional-when-query: query-rogue-level
+        conditional-minimum: 12
+      - on: Engineering to disarm traps
+        type: trapfinding
+        magnitude: 7
+        conditional-when-query: query-rogue-level
+        conditional-minimum: 14
+      - on: Engineering to disarm traps
+        type: trapfinding
+        magnitude: 8
+        conditional-when-query: query-rogue-level
+        conditional-minimum: 16
+      - on: Engineering to disarm traps
+        type: trapfinding
+        magnitude: 9
+        conditional-when-query: query-rogue-level
+        conditional-minimum: 18
+      - on: Engineering to disarm traps
+        type: trapfinding
+        magnitude: 10
+        conditional-when-query: query-rogue-level
+        conditional-minimum: 20
+  - id: query-trapfinding
+    name: "Trapfinding"
+    tags: [query]
+    steps:
+      - add-value: Trapfinding
+        best-of: [base]
   - id: rogue-finesse-training
     name: "Finesse Training"
     tags: [unique]
@@ -439,12 +554,16 @@ cards:
     name: "Improved Uncanny Dodge"
   - id: rogue-edge-1
     name: "Rogue’s Edge 1"
+    decks: [rogue-edge]
   - id: rogue-edge-2
     name: "Rogue’s Edge 2"
+    decks: [rogue-edge]
   - id: rogue-edge-3
     name: "Rogue’s Edge 3"
+    decks: [rogue-edge]
   - id: rogue-edge-4
     name: "Rogue’s Edge 4"
+    decks: [rogue-edge]
   - id: rogue-master-strike
     name: "Master Strike"
 ---

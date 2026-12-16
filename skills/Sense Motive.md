@@ -47,6 +47,9 @@ cards:
     on: Sense Motive Class Skill
     type: base
     magnitude: 1
+  - id: sense-motive-unlocks
+    name: "Sense Motive Unlocks"
+    tags: [skill-unlocks, unique]
 ---
 
 # Sense Motive

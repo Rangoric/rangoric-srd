@@ -11,6 +11,10 @@ cards:
   - id: order-of-the-paw
     name: "Order of the Paw"
     tags: [option-type/order]
+    effects:
+      - on: Nature Untrained Use
+        type: base
+        magnitude: 1
     decks:
       - id: order-of-the-paw-class-skills
         name: "Class Skills"

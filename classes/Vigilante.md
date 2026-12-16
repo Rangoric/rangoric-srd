@@ -559,6 +559,97 @@ cards:
     name: "Seamless Guise"
   - id: vigilante-unshakable
     name: "Unshakable"
+    effects:
+      - on: DC to Intimidate
+        type: untyped
+        magnitude: 3
+        conditional-when-query: query-vigilante-level
+        conditional-minimum: 3
+      - on: DC to Intimidate
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-vigilante-level
+        conditional-minimum: 4
+      - on: DC to Intimidate
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-vigilante-level
+        conditional-minimum: 5
+      - on: DC to Intimidate
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-vigilante-level
+        conditional-minimum: 6
+      - on: DC to Intimidate
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-vigilante-level
+        conditional-minimum: 7
+      - on: DC to Intimidate
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-vigilante-level
+        conditional-minimum: 8
+      - on: DC to Intimidate
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-vigilante-level
+        conditional-minimum: 9
+      - on: DC to Intimidate
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-vigilante-level
+        conditional-minimum: 10
+      - on: DC to Intimidate
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-vigilante-level
+        conditional-minimum: 11
+      - on: DC to Intimidate
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-vigilante-level
+        conditional-minimum: 12
+      - on: DC to Intimidate
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-vigilante-level
+        conditional-minimum: 13
+      - on: DC to Intimidate
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-vigilante-level
+        conditional-minimum: 14
+      - on: DC to Intimidate
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-vigilante-level
+        conditional-minimum: 15
+      - on: DC to Intimidate
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-vigilante-level
+        conditional-minimum: 16
+      - on: DC to Intimidate
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-vigilante-level
+        conditional-minimum: 17
+      - on: DC to Intimidate
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-vigilante-level
+        conditional-minimum: 18
+      - on: DC to Intimidate
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-vigilante-level
+        conditional-minimum: 19
+      - on: DC to Intimidate
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-vigilante-level
+        conditional-minimum: 20
   - id: vigilante-startling-appearance
     name: "Startling Appearance"
   - id: vigilante-frightening-appearance
