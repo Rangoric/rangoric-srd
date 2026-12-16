@@ -336,8 +336,19 @@ cards:
         sum-of: [levels]
   - id: swashbuckler-panache
     name: "Panache"
+  - id: query-weapon-light-or-one-handed-piercing-melee
+    name: "Light or One-Handed Piercing Melee Weapon"
+    tags: [query]
+    steps:
+      - count-subject-tags: [light-weapon, melee, piercing]
+      - count-subject-tags: [one-handed, melee, piercing]
+      - count-subject-tags: [light-weapon, thrown, piercing]
+      - count-subject-tags: [one-handed, thrown, piercing]
+      - at-most: 1
   - id: swashbuckler-finesse
     name: "Swashbuckler Finesse"
+    override: query-weapon-melee-attack-finesse
+    for-query: query-weapon-light-or-one-handed-piercing-melee
   - id: swashbuckler-charmed-life-3
     name: "Charmed Life 3/day"
   - id: swashbuckler-charmed-life-4
@@ -375,14 +386,58 @@ cards:
     magnitude: 1
   - id: swashbuckler-weapon-training-1
     name: "Swashbuckler Weapon Training +1"
+    effects:
+      - on: Attack
+        type: untyped
+        magnitude: 1
+        for-query: query-weapon-light-or-one-handed-piercing-melee
+      - on: Damage
+        type: untyped
+        magnitude: 1
+        for-query: query-weapon-light-or-one-handed-piercing-melee
+      - on: Threat
+        type: doubling
+        magnitude: 1
+        for-query: query-weapon-light-or-one-handed-piercing-melee
   - id: swashbuckler-weapon-training-2
     name: "Swashbuckler Weapon Training +2"
+    effects:
+      - on: Attack
+        type: untyped
+        magnitude: 1
+        for-query: query-weapon-light-or-one-handed-piercing-melee
+      - on: Damage
+        type: untyped
+        magnitude: 1
+        for-query: query-weapon-light-or-one-handed-piercing-melee
   - id: swashbuckler-weapon-training-3
     name: "Swashbuckler Weapon Training +3"
+    effects:
+      - on: Attack
+        type: untyped
+        magnitude: 1
+        for-query: query-weapon-light-or-one-handed-piercing-melee
+      - on: Damage
+        type: untyped
+        magnitude: 1
+        for-query: query-weapon-light-or-one-handed-piercing-melee
   - id: swashbuckler-weapon-training-4
     name: "Swashbuckler Weapon Training +4"
+    effects:
+      - on: Attack
+        type: untyped
+        magnitude: 1
+        for-query: query-weapon-light-or-one-handed-piercing-melee
+      - on: Damage
+        type: untyped
+        magnitude: 1
+        for-query: query-weapon-light-or-one-handed-piercing-melee
   - id: swashbuckler-weapon-mastery
     name: "Swashbuckler Weapon Mastery"
+    on: Weapon Mastery
+    type: weapon-mastery
+    magnitude: 1
+    for-query: query-weapon-light-or-one-handed-piercing-melee
 ---
 
 ## Character Classes
