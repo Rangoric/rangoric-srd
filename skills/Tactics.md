@@ -8,7 +8,7 @@ tags: [core, knowledge]
 cards:
   - id: tactics-rank
     name: "Tactics Rank"
-    tags: [skill-rank]
+    tags: [skill-rank, knowledge]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -41,6 +41,14 @@ cards:
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-intelligence-modifier
       - add-query: query-skill-tactics-class-bonus
+  - id: query-skill-tactics-untrained-use
+    name: "Tactics Untrained Use"
+    tags: [query]
+    steps:
+      - add-query: query-skill-tactics-trained
+      - add-value: Tactics Untrained Use
+        best-of: [base]
+      - at-most: 1
   - id: class-skill-tactics
     name: "Class Skill: Tactics"
     tags: [class-skill, class-skill/knowledge]

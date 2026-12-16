@@ -990,7 +990,7 @@ cards:
     magnitude: 1
   - id: background-astrology-rank
     name: "Background (astrology) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, knowledge]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -1001,7 +1001,7 @@ cards:
     magnitude: 1
   - id: background-dragons-rank
     name: "Background (dragons) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, knowledge]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -1012,7 +1012,7 @@ cards:
     magnitude: 1
   - id: background-fey-rank
     name: "Background (fey) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, knowledge]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -1023,7 +1023,7 @@ cards:
     magnitude: 1
   - id: background-folk-tales-rank
     name: "Background (folk tales) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, knowledge]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -1034,7 +1034,7 @@ cards:
     magnitude: 1
   - id: background-heraldry-rank
     name: "Background (heraldry) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, knowledge]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -1045,7 +1045,7 @@ cards:
     magnitude: 1
   - id: background-poisons-rank
     name: "Background (poisons) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, knowledge]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -1056,7 +1056,7 @@ cards:
     magnitude: 1
   - id: background-runes-rank
     name: "Background (runes) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, knowledge]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -1065,6 +1065,14 @@ cards:
     on: Background (runes)
     type: ranks
     magnitude: 1
+  - id: background-unlocks
+    name: "Background Unlocks"
+    tags: [skill-unlocks, unique]
+    pick-tags: [skill-subject/background]
+    prerequisites:
+      - query: query-knowledge-skill
+        about: pick
+        maximum: 0
 ---
 
 # Background

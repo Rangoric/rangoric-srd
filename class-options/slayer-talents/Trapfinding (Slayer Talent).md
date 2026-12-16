@@ -13,6 +13,110 @@ cards:
   - id: slayer-talent-trapfinding
     name: "Trapfinding"
     tags: [option-type/slayer-talent, unique]
+    effects:
+      - on: Trapfinding
+        type: base
+        magnitude: 1
+      - on: Investigation to find traps
+        type: trapfinding
+        magnitude: 1
+        conditional-when-query: query-slayer-level
+        conditional-minimum: 1
+      - on: Investigation to find traps
+        type: trapfinding
+        magnitude: 2
+        conditional-when-query: query-slayer-level
+        conditional-minimum: 4
+      - on: Investigation to find traps
+        type: trapfinding
+        magnitude: 3
+        conditional-when-query: query-slayer-level
+        conditional-minimum: 6
+      - on: Investigation to find traps
+        type: trapfinding
+        magnitude: 4
+        conditional-when-query: query-slayer-level
+        conditional-minimum: 8
+      - on: Investigation to find traps
+        type: trapfinding
+        magnitude: 5
+        conditional-when-query: query-slayer-level
+        conditional-minimum: 10
+      - on: Investigation to find traps
+        type: trapfinding
+        magnitude: 6
+        conditional-when-query: query-slayer-level
+        conditional-minimum: 12
+      - on: Investigation to find traps
+        type: trapfinding
+        magnitude: 7
+        conditional-when-query: query-slayer-level
+        conditional-minimum: 14
+      - on: Investigation to find traps
+        type: trapfinding
+        magnitude: 8
+        conditional-when-query: query-slayer-level
+        conditional-minimum: 16
+      - on: Investigation to find traps
+        type: trapfinding
+        magnitude: 9
+        conditional-when-query: query-slayer-level
+        conditional-minimum: 18
+      - on: Investigation to find traps
+        type: trapfinding
+        magnitude: 10
+        conditional-when-query: query-slayer-level
+        conditional-minimum: 20
+      - on: Engineering to disarm traps
+        type: trapfinding
+        magnitude: 1
+        conditional-when-query: query-slayer-level
+        conditional-minimum: 1
+      - on: Engineering to disarm traps
+        type: trapfinding
+        magnitude: 2
+        conditional-when-query: query-slayer-level
+        conditional-minimum: 4
+      - on: Engineering to disarm traps
+        type: trapfinding
+        magnitude: 3
+        conditional-when-query: query-slayer-level
+        conditional-minimum: 6
+      - on: Engineering to disarm traps
+        type: trapfinding
+        magnitude: 4
+        conditional-when-query: query-slayer-level
+        conditional-minimum: 8
+      - on: Engineering to disarm traps
+        type: trapfinding
+        magnitude: 5
+        conditional-when-query: query-slayer-level
+        conditional-minimum: 10
+      - on: Engineering to disarm traps
+        type: trapfinding
+        magnitude: 6
+        conditional-when-query: query-slayer-level
+        conditional-minimum: 12
+      - on: Engineering to disarm traps
+        type: trapfinding
+        magnitude: 7
+        conditional-when-query: query-slayer-level
+        conditional-minimum: 14
+      - on: Engineering to disarm traps
+        type: trapfinding
+        magnitude: 8
+        conditional-when-query: query-slayer-level
+        conditional-minimum: 16
+      - on: Engineering to disarm traps
+        type: trapfinding
+        magnitude: 9
+        conditional-when-query: query-slayer-level
+        conditional-minimum: 18
+      - on: Engineering to disarm traps
+        type: trapfinding
+        magnitude: 10
+        conditional-when-query: query-slayer-level
+        conditional-minimum: 20
 ---
 
 # Trapfinding

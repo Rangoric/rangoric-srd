@@ -10,6 +10,10 @@ cards:
   - id: order-of-the-lion
     name: "Order of the Lion"
     tags: [option-type/order]
+    effects:
+      - on: Society Untrained Use
+        type: base
+        magnitude: 1
     decks:
       - id: order-of-the-lion-class-skills
         name: "Class Skills"

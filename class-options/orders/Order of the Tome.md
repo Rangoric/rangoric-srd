@@ -27,6 +27,12 @@ cards:
         query-params:
           id: order-of-the-tome
         count: 1
+    decks:
+      - id: order-of-the-tome-specialized-knowledge-skill
+        name: "Chosen Skill"
+        capacity:
+          - tag: order-choice/tome-knowledge
+            value: 1
   - id: order-of-the-tome-powerful-knowledge
     name: "Powerful Knowledge"
     tags: [order-ability/8]
@@ -43,6 +49,18 @@ cards:
         query-params:
           id: order-of-the-tome
         count: 1
+  - id: order-of-the-tome-specialized-knowledge-arcana
+    name: "Specialized Knowledge (Arcana)"
+    tags: [order-choice/tome-knowledge]
+    on: Arcana Untrained Use
+    type: base
+    magnitude: 1
+  - id: order-of-the-tome-specialized-knowledge-theology
+    name: "Specialized Knowledge (Theology)"
+    tags: [order-choice/tome-knowledge]
+    on: Theology Untrained Use
+    type: base
+    magnitude: 1
 ---
 
 # Order of the Tome

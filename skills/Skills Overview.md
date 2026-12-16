@@ -85,6 +85,14 @@ cards:
       - add: 8
       - add-query: query-skill-point-intelligence-modifier
       - at-least: 1
+  - id: query-skill-unlock-tier
+    name: "Skill Unlock Tier"
+    tags: [query]
+    params: [rank]
+    steps:
+      - count-cards-by-template: $rank
+      - divide: 5
+      - at-most: 4
 ---
 
 ## Skills

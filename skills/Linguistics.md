@@ -112,6 +112,9 @@ cards:
     tags: [query]
     steps:
       - count-subject-tags: secret-language
+  - id: linguistics-unlocks
+    name: "Linguistics Unlocks"
+    tags: [skill-unlocks, unique]
 ---
 
 # Linguistics

@@ -3,6 +3,13 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: query-track-dc
+    name: "DC to Track"
+    tags: [query]
+    steps:
+      - add-value: DC to Track
+        sum-of: [untyped]
 ---
 
 # Track

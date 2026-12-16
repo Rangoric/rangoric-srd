@@ -8,7 +8,7 @@ tags: [core, knowledge]
 cards:
   - id: society-rank
     name: "Society Rank"
-    tags: [skill-rank]
+    tags: [skill-rank, knowledge]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -41,6 +41,14 @@ cards:
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-intelligence-modifier
       - add-query: query-skill-society-class-bonus
+  - id: query-skill-society-untrained-use
+    name: "Society Untrained Use"
+    tags: [query]
+    steps:
+      - add-query: query-skill-society-trained
+      - add-value: Society Untrained Use
+        best-of: [base]
+      - at-most: 1
   - id: class-skill-society
     name: "Class Skill: Society"
     tags: [class-skill, class-skill/knowledge]

@@ -47,6 +47,9 @@ cards:
     on: Deception Class Skill
     type: base
     magnitude: 1
+  - id: deception-unlocks
+    name: "Deception Unlocks"
+    tags: [skill-unlocks, unique]
 ---
 
 # Deception

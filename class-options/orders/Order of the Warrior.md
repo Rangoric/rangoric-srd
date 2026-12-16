@@ -10,6 +10,10 @@ cards:
   - id: order-of-the-warrior
     name: "Order of the Warrior"
     tags: [option-type/order]
+    effects:
+      - on: Society Untrained Use
+        type: base
+        magnitude: 1
     decks:
       - id: order-of-the-warrior-class-skills
         name: "Class Skills"

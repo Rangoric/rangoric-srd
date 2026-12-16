@@ -41,12 +41,24 @@ cards:
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-intelligence-modifier
       - add-query: query-skill-engineering-class-bonus
+  - id: query-skill-engineering-disarm-traps
+    name: "Engineering to disarm traps"
+    tags: [query]
+    steps:
+      - add-value: [Engineering, Engineering to disarm traps]
+        best-of: [competence, insight, trait, trapfinding]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-intelligence-modifier
+      - add-query: query-skill-engineering-class-bonus
   - id: class-skill-engineering
     name: "Class Skill: Engineering"
     tags: [class-skill]
     on: Engineering Class Skill
     type: base
     magnitude: 1
+  - id: engineering-unlocks
+    name: "Engineering Unlocks"
+    tags: [skill-unlocks, unique]
 ---
 
 # Engineering
