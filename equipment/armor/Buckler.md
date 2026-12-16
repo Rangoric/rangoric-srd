@@ -23,6 +23,10 @@ cards:
       - on: Armor Check Penalty
         type: shield
         magnitude: -1
+      - on: Attack # the shield arm helping wield a weapon
+        type: penalty
+        magnitude: -1
+        for-query: query-buckler-arm-attack
   - id: shield-proficiency-buckler
     name: "Bucklers"
     tags: [proficiency]
@@ -30,6 +34,38 @@ cards:
     type: base
     magnitude: 1
     conditional-when-tags: buckler
+  - id: query-buckler-arm-attack # 1 for an attack its arm helps with, but not a bow or crossbow
+    name: "Buckler Arm Attack"
+    tags: [query]
+    steps:
+      - count-subject-tags: weapon-group/bows
+      - count-subject-tags: weapon-group/crossbows
+      - add-query: query-free-buckler-hand # Unhindering Shield: free for wielding weapons
+      - at-most: 1
+      - multiply: -1
+      - add-query: query-weapon-held-two-handed
+      - at-least: 0
+  - id: shield-hand-used # the rest of the round after the shield's hand used a weapon: no shield bonus to AC
+    name: "Shield Hand Used"
+    tags: [penalty, unique]
+    on: AC
+    limit: query-shield
+    to: 0
+    scalars:
+      - id: rounds
+        start: 1
+    each-round:
+      - count-down: rounds
+  - id: query-weapon-shield-hand-loses-ac # 1 for an attack that costs the shield's AC for the round
+    name: "Shield Hand Loses AC"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: [buckler, arms]
+      - subtract-query: query-free-buckler-hand # Unhindering Shield keeps it
+      - at-least: 0
+      - count-cards-by-template: contoured-shield
+      - at-most: 1
+      - multiply-query: query-weapon-held-two-handed
 ---
 
 # Buckler

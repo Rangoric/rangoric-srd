@@ -145,6 +145,7 @@ cards:
       - add-query: query-melee
       - add-query: query-weapon-nonproficient
       - add-query: query-weapon-size-penalty
+      - add-query: query-weapon-shield-brace-penalty
       - add-value: Attack
         best-of: [enhancement, luck, morale, weapon-focus, greater-weapon-focus]
         sum-of: [untyped, penalty]
@@ -156,6 +157,7 @@ cards:
       - add-query: query-ranged
       - add-query: query-weapon-nonproficient
       - add-query: query-weapon-size-penalty
+      - add-query: query-weapon-shield-brace-penalty
       - add-value: Attack
         best-of: [enhancement, luck, morale, weapon-focus, greater-weapon-focus]
         sum-of: [untyped, penalty]

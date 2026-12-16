@@ -17,14 +17,16 @@ cards:
           attack: 6
           fighter: 4
         minimum: 1
-      - query: query-card-by-id
+      - query: query-either-card-by-id
         query-params:
-          id: shield-proficiency
-        count: 1
+          first: shield-proficiency
+          second: shield-proficiency-buckler
+        minimum: 1
     on: Monk Ignores Shield
     type: base
     magnitude: 1
     conditional-when-tags: buckler
+    conditional-when-query: query-shield-mastery-shield
   - id: query-free-buckler-hand
     name: "Free Buckler Hand"
     tags: [query]
@@ -35,6 +37,7 @@ cards:
         query-params:
           id: unhindering-shield
       - at-most: 1
+      - multiply-query: query-shield-mastery-shield
   - id: query-weapon-finesse-shield-counts
     name: "Shield Counts for Weapon Finesse"
     tags: [query]
