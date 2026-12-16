@@ -12,7 +12,10 @@ pi-review: 2026-11-08
 cards:
   - id: ninja-trick-see-the-unseen
     name: "See the Unseen"
-    tags: [option-type/ninja-trick, master-ninja-trick, unique]
+    tags: [option-type/ninja-trick, master-ninja-trick, unique, action]
+    recoil:
+      - spend: ki-spent
+        of-tags: ki-pool
 ---
 
 # See the Unseen

@@ -447,9 +447,14 @@ cards:
         cards: [monk-ac-bonus-5, monk-unarmed-damage-2d10, monk-stunning-fist-paralyzed, monk-perfect-self]
   - id: monk-level-point
     name: "Monk Level +1"
-    on: Monk Level
-    type: levels
-    magnitude: 1
+    effects:
+      - on: Monk Level
+        type: levels
+        magnitude: 1
+      - on: Ki Pool Levels
+        type: sixths
+        magnitude: 3
+        conditional-when-tags: ki-pool/monk
   - id: query-monk-level
     name: "Monk Level"
     tags: [query]
@@ -482,7 +487,10 @@ cards:
   - id: monk-fast-movement-10
     name: "Fast Movement +10 ft."
   - id: monk-ki-pool
+    base: ki-pool
     name: "Ki Pool"
+    tags: [ki-pool/class, ki-pool/monk]
+    override: query-ki-ability-wisdom
   - id: monk-ki-strike-magic
     name: "Ki Strike (Magic)"
   - id: monk-ac-bonus-1

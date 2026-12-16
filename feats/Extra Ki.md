@@ -4,6 +4,16 @@ section: "Feats"
 prerequisites: "Ki pool class feature."
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: extra-ki
+    name: "Extra Ki"
+    tags: [feat]
+    prerequisites:
+      - query: query-ki-pools
+        minimum: 1
+    on: Ki Points
+    type: untyped
+    magnitude: 2
 ---
 
 # Extra Ki

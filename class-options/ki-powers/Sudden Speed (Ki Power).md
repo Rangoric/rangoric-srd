@@ -10,7 +10,23 @@ pi-review: 2026-11-02
 cards:
   - id: ki-power-sudden-speed
     name: "Sudden Speed"
-    tags: [option-type/ki-power, unique]
+    tags: [option-type/ki-power, unique, action]
+    recoil:
+      - spend: ki-spent
+        of-tags: ki-pool
+      - add-card: ki-power-sudden-speed-active
+        deck: buffs
+  - id: ki-power-sudden-speed-active
+    name: "Sudden Speed (+30 ft.)"
+    tags: [buff, unique]
+    on: Speed
+    type: untyped
+    magnitude: 30
+    scalars:
+      - id: duration-remaining
+        start: 10
+    each-round:
+      - count-down: duration-remaining
 ---
 
 # Sudden Speed

@@ -12,7 +12,10 @@ pi-review: 2026-11-08
 cards:
   - id: ninja-trick-shadow-split
     name: "Shadow Split"
-    tags: [option-type/ninja-trick, master-ninja-trick, unique]
+    tags: [option-type/ninja-trick, master-ninja-trick, unique, action]
+    recoil:
+      - spend: ki-spent
+        of-tags: ki-pool
 ---
 
 # Shadow Split

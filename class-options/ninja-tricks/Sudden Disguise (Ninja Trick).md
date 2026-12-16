@@ -12,7 +12,10 @@ pi-review: 2026-11-08
 cards:
   - id: ninja-trick-sudden-disguise
     name: "Sudden Disguise"
-    tags: [option-type/ninja-trick, unique]
+    tags: [option-type/ninja-trick, unique, action]
+    recoil:
+      - spend: ki-spent
+        of-tags: ki-pool
 ---
 
 # Sudden Disguise
