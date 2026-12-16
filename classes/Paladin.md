@@ -10,6 +10,234 @@ will: good
 skill-points: "2 + Int modifier"
 status: draft
 pi-review: 2026-11-02
+decks:
+  - id: paladin-spellcasting-level
+    name: "Spellcasting"
+    capacity:
+      - tag: spellcasting/paladin
+        value: 1
+cards:
+  - id: paladin-spellcasting
+    name: "Paladin Spellcasting"
+    tags: [spellcasting, spellcasting/paladin, spellcasting-ability/charisma, unique, abstract]
+    effects:
+      - on: Paladin Caster Level
+        type: levels
+        magnitude: 1
+      - override: query-paladin-caster-level
+  - id: query-paladin-caster-level
+    name: "Paladin Caster Level"
+    tags: [query]
+    overrides: query-caster-level
+    steps:
+      - add-value: Paladin Caster Level
+        sum-of: [levels, untyped]
+  - id: paladin-spellcasting-4
+    base: paladin-spellcasting
+    name: "Paladin Spellcasting 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        minimum: 4
+    effects:
+      - on: Paladin Highest Spell Level
+        type: base
+        magnitude: 1
+  - id: paladin-spellcasting-5
+    base: paladin-spellcasting
+    name: "Paladin Spellcasting 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/paladin
+        minimum: 1
+    effects:
+      - on: Paladin Spells per Day (1st)
+        type: base
+        magnitude: 1
+  - id: paladin-spellcasting-6
+    base: paladin-spellcasting
+    name: "Paladin Spellcasting 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/paladin
+        minimum: 2
+  - id: paladin-spellcasting-7
+    base: paladin-spellcasting
+    name: "Paladin Spellcasting 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/paladin
+        minimum: 3
+    effects:
+      - on: Paladin Highest Spell Level
+        type: base
+        magnitude: 2
+  - id: paladin-spellcasting-8
+    base: paladin-spellcasting
+    name: "Paladin Spellcasting 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/paladin
+        minimum: 4
+    effects:
+      - on: Paladin Spells per Day (2nd)
+        type: base
+        magnitude: 1
+  - id: paladin-spellcasting-9
+    base: paladin-spellcasting
+    name: "Paladin Spellcasting 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/paladin
+        minimum: 5
+    effects:
+      - on: Paladin Spells per Day (1st)
+        type: base
+        magnitude: 2
+  - id: paladin-spellcasting-10
+    base: paladin-spellcasting
+    name: "Paladin Spellcasting 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/paladin
+        minimum: 6
+    effects:
+      - on: Paladin Highest Spell Level
+        type: base
+        magnitude: 3
+  - id: paladin-spellcasting-11
+    base: paladin-spellcasting
+    name: "Paladin Spellcasting 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/paladin
+        minimum: 7
+    effects:
+      - on: Paladin Spells per Day (3rd)
+        type: base
+        magnitude: 1
+  - id: paladin-spellcasting-12
+    base: paladin-spellcasting
+    name: "Paladin Spellcasting 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/paladin
+        minimum: 8
+    effects:
+      - on: Paladin Spells per Day (2nd)
+        type: base
+        magnitude: 2
+  - id: paladin-spellcasting-13
+    base: paladin-spellcasting
+    name: "Paladin Spellcasting 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/paladin
+        minimum: 9
+    effects:
+      - on: Paladin Highest Spell Level
+        type: base
+        magnitude: 4
+      - on: Paladin Spells per Day (1st)
+        type: base
+        magnitude: 3
+  - id: paladin-spellcasting-14
+    base: paladin-spellcasting
+    name: "Paladin Spellcasting 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/paladin
+        minimum: 10
+    effects:
+      - on: Paladin Spells per Day (4th)
+        type: base
+        magnitude: 1
+  - id: paladin-spellcasting-15
+    base: paladin-spellcasting
+    name: "Paladin Spellcasting 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/paladin
+        minimum: 11
+    effects:
+      - on: Paladin Spells per Day (3rd)
+        type: base
+        magnitude: 2
+  - id: paladin-spellcasting-16
+    base: paladin-spellcasting
+    name: "Paladin Spellcasting 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/paladin
+        minimum: 12
+    effects:
+      - on: Paladin Spells per Day (2nd)
+        type: base
+        magnitude: 3
+  - id: paladin-spellcasting-17
+    base: paladin-spellcasting
+    name: "Paladin Spellcasting 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/paladin
+        minimum: 13
+    effects:
+      - on: Paladin Spells per Day (1st)
+        type: base
+        magnitude: 4
+  - id: paladin-spellcasting-18
+    base: paladin-spellcasting
+    name: "Paladin Spellcasting 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/paladin
+        minimum: 14
+    effects:
+      - on: Paladin Spells per Day (4th)
+        type: base
+        magnitude: 2
+  - id: paladin-spellcasting-19
+    base: paladin-spellcasting
+    name: "Paladin Spellcasting 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/paladin
+        minimum: 15
+    effects:
+      - on: Paladin Spells per Day (3rd)
+        type: base
+        magnitude: 3
+  - id: paladin-spellcasting-20
+    base: paladin-spellcasting
+    name: "Paladin Spellcasting 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/paladin
+        minimum: 16
+    effects:
+      - on: Paladin Spells per Day (2nd)
+        type: base
+        magnitude: 4
+      - on: Paladin Spells per Day (4th)
+        type: base
+        magnitude: 3
 ---
 
 ## Character Classes

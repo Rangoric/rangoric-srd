@@ -10,6 +10,234 @@ will: poor
 skill-points: "6 + Int modifier"
 status: draft
 pi-review: 2026-11-02
+decks:
+  - id: ranger-spellcasting-level
+    name: "Spellcasting"
+    capacity:
+      - tag: spellcasting/ranger
+        value: 1
+cards:
+  - id: ranger-spellcasting
+    name: "Ranger Spellcasting"
+    tags: [spellcasting, spellcasting/ranger, spellcasting-ability/wisdom, unique, abstract]
+    effects:
+      - on: Ranger Caster Level
+        type: levels
+        magnitude: 1
+      - override: query-ranger-caster-level
+  - id: query-ranger-caster-level
+    name: "Ranger Caster Level"
+    tags: [query]
+    overrides: query-caster-level
+    steps:
+      - add-value: Ranger Caster Level
+        sum-of: [levels, untyped]
+  - id: ranger-spellcasting-4
+    base: ranger-spellcasting
+    name: "Ranger Spellcasting 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        minimum: 4
+    effects:
+      - on: Ranger Highest Spell Level
+        type: base
+        magnitude: 1
+  - id: ranger-spellcasting-5
+    base: ranger-spellcasting
+    name: "Ranger Spellcasting 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/ranger
+        minimum: 1
+    effects:
+      - on: Ranger Spells per Day (1st)
+        type: base
+        magnitude: 1
+  - id: ranger-spellcasting-6
+    base: ranger-spellcasting
+    name: "Ranger Spellcasting 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/ranger
+        minimum: 2
+  - id: ranger-spellcasting-7
+    base: ranger-spellcasting
+    name: "Ranger Spellcasting 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/ranger
+        minimum: 3
+    effects:
+      - on: Ranger Highest Spell Level
+        type: base
+        magnitude: 2
+  - id: ranger-spellcasting-8
+    base: ranger-spellcasting
+    name: "Ranger Spellcasting 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/ranger
+        minimum: 4
+    effects:
+      - on: Ranger Spells per Day (2nd)
+        type: base
+        magnitude: 1
+  - id: ranger-spellcasting-9
+    base: ranger-spellcasting
+    name: "Ranger Spellcasting 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/ranger
+        minimum: 5
+    effects:
+      - on: Ranger Spells per Day (1st)
+        type: base
+        magnitude: 2
+  - id: ranger-spellcasting-10
+    base: ranger-spellcasting
+    name: "Ranger Spellcasting 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/ranger
+        minimum: 6
+    effects:
+      - on: Ranger Highest Spell Level
+        type: base
+        magnitude: 3
+  - id: ranger-spellcasting-11
+    base: ranger-spellcasting
+    name: "Ranger Spellcasting 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/ranger
+        minimum: 7
+    effects:
+      - on: Ranger Spells per Day (3rd)
+        type: base
+        magnitude: 1
+  - id: ranger-spellcasting-12
+    base: ranger-spellcasting
+    name: "Ranger Spellcasting 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/ranger
+        minimum: 8
+    effects:
+      - on: Ranger Spells per Day (2nd)
+        type: base
+        magnitude: 2
+  - id: ranger-spellcasting-13
+    base: ranger-spellcasting
+    name: "Ranger Spellcasting 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/ranger
+        minimum: 9
+    effects:
+      - on: Ranger Highest Spell Level
+        type: base
+        magnitude: 4
+      - on: Ranger Spells per Day (1st)
+        type: base
+        magnitude: 3
+  - id: ranger-spellcasting-14
+    base: ranger-spellcasting
+    name: "Ranger Spellcasting 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/ranger
+        minimum: 10
+    effects:
+      - on: Ranger Spells per Day (4th)
+        type: base
+        magnitude: 1
+  - id: ranger-spellcasting-15
+    base: ranger-spellcasting
+    name: "Ranger Spellcasting 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/ranger
+        minimum: 11
+    effects:
+      - on: Ranger Spells per Day (3rd)
+        type: base
+        magnitude: 2
+  - id: ranger-spellcasting-16
+    base: ranger-spellcasting
+    name: "Ranger Spellcasting 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/ranger
+        minimum: 12
+    effects:
+      - on: Ranger Spells per Day (2nd)
+        type: base
+        magnitude: 3
+  - id: ranger-spellcasting-17
+    base: ranger-spellcasting
+    name: "Ranger Spellcasting 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/ranger
+        minimum: 13
+    effects:
+      - on: Ranger Spells per Day (1st)
+        type: base
+        magnitude: 4
+  - id: ranger-spellcasting-18
+    base: ranger-spellcasting
+    name: "Ranger Spellcasting 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/ranger
+        minimum: 14
+    effects:
+      - on: Ranger Spells per Day (4th)
+        type: base
+        magnitude: 2
+  - id: ranger-spellcasting-19
+    base: ranger-spellcasting
+    name: "Ranger Spellcasting 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/ranger
+        minimum: 15
+    effects:
+      - on: Ranger Spells per Day (3rd)
+        type: base
+        magnitude: 3
+  - id: ranger-spellcasting-20
+    base: ranger-spellcasting
+    name: "Ranger Spellcasting 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/ranger
+        minimum: 16
+    effects:
+      - on: Ranger Spells per Day (2nd)
+        type: base
+        magnitude: 4
+      - on: Ranger Spells per Day (4th)
+        type: base
+        magnitude: 3
 ---
 
 ## Character Classes
