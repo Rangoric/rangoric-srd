@@ -10,9 +10,6 @@ cards:
     size: medium
     creature-type: fey
     effects:
-      - on: Speed
-        type: base
-        magnitude: 30
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -33,6 +30,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/nymph-base-speed
+            value: 1
           - tag: ancestry-slot/nymph-charisma
             value: 1
           - tag: ancestry-slot/nymph-wisdom
@@ -49,10 +48,15 @@ cards:
             value: 1
           - tag: ancestry-slot/nymph-ageless
             value: 1
-        cards: [nymph-charisma, nymph-wisdom, nymph-strength, nymph-constitution, low-light-vision, nymph-fey-blood, nymph-spell-like-abilities, nymph-ageless]
-      - id: languages
-        name: "Languages"
-        cards: [language-fae, language-sylvan]
+          - tag: ancestry-slot/nymph-languages
+            value: 1
+        cards: [nymph-base-speed, nymph-charisma, nymph-wisdom, nymph-strength, nymph-constitution, low-light-vision, nymph-fey-blood, nymph-spell-like-abilities, nymph-ageless, nymph-languages]
+  - id: nymph-base-speed
+    name: "Base Speed 30 ft."
+    tags: [ancestry-slot/nymph-base-speed]
+    on: Speed
+    type: base
+    magnitude: 30
   - id: nymph-charisma
     name: "Nymph Charisma +3"
     tags: [ancestry-slot/nymph-charisma]
@@ -86,6 +90,13 @@ cards:
   - id: nymph-ageless
     name: "Ageless"
     tags: [ancestry-slot/nymph-ageless]
+  - id: nymph-languages
+    name: "Languages"
+    tags: [ancestry-slot/nymph-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-fae, language-sylvan]
 ---
 
 ## Nymphs

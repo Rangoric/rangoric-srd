@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Fetchling|Fetchling]]"
 replaces: "nothing (modifies spell-like abilities)"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: fetchling-subtle-manipulator
+    name: "Subtle Manipulator"
+    tags: [ancestry-slot/fetchling-disguise-self]
 ---
 
 # Subtle Manipulator

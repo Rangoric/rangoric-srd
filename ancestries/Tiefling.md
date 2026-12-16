@@ -12,9 +12,6 @@ cards:
     creature-type: outsider
     creature-subtype: native
     effects:
-      - on: Speed
-        type: base
-        magnitude: 30
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -55,6 +52,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/tiefling-base-speed
+            value: 1
           - tag: ancestry-slot/tiefling-dexterity
             value: 1
           - tag: ancestry-slot/tiefling-intelligence
@@ -71,15 +70,15 @@ cards:
             value: 1
           - tag: ancestry-slot/tiefling-fiendish-sorcery
             value: 1
-        cards: [tiefling-dexterity, tiefling-intelligence, tiefling-charisma, darkvision, tiefling-fiendish-resistance, tiefling-skilled, tiefling-spell-like-ability, tiefling-fiendish-sorcery]
-      - id: languages
-        name: "Languages"
-        cards: [language-common]
-      - id: tiefling-language
-        name: "Abyssal or Infernal"
-        capacity:
-          - tag: ancestry-choice/tiefling-language
+          - tag: ancestry-slot/tiefling-languages
             value: 1
+        cards: [tiefling-base-speed, tiefling-dexterity, tiefling-intelligence, tiefling-charisma, darkvision, tiefling-fiendish-resistance, tiefling-skilled, tiefling-spell-like-ability, tiefling-fiendish-sorcery, tiefling-languages]
+  - id: tiefling-base-speed
+    name: "Base Speed 30 ft."
+    tags: [ancestry-slot/tiefling-base-speed]
+    on: Speed
+    type: base
+    magnitude: 30
   - id: tiefling-dexterity
     name: "Tiefling Dexterity +2"
     tags: [ancestry-slot/tiefling-dexterity]
@@ -117,6 +116,18 @@ cards:
   - id: tiefling-fiendish-sorcery
     name: "Fiendish Sorcery"
     tags: [ancestry-slot/tiefling-fiendish-sorcery]
+  - id: tiefling-languages
+    name: "Languages"
+    tags: [ancestry-slot/tiefling-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-common]
+      - id: tiefling-language
+        name: "Abyssal or Infernal"
+        capacity:
+          - tag: ancestry-choice/tiefling-language
+            value: 1
 ---
 
 ## Tieflings

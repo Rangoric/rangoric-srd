@@ -12,9 +12,6 @@ cards:
     creature-type: outsider
     creature-subtype: native
     effects:
-      - on: Speed
-        type: base
-        magnitude: 30
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -43,6 +40,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/aasimar-base-speed
+            value: 1
           - tag: ancestry-slot/aasimar-wisdom
             value: 1
           - tag: ancestry-slot/aasimar-charisma
@@ -55,10 +54,15 @@ cards:
             value: 1
           - tag: ancestry-slot/aasimar-spell-like-ability
             value: 1
-        cards: [aasimar-wisdom, aasimar-charisma, darkvision, aasimar-celestial-resistance, aasimar-skilled, aasimar-spell-like-ability]
-      - id: languages
-        name: "Languages"
-        cards: [language-common, language-celestial]
+          - tag: ancestry-slot/aasimar-languages
+            value: 1
+        cards: [aasimar-base-speed, aasimar-wisdom, aasimar-charisma, darkvision, aasimar-celestial-resistance, aasimar-skilled, aasimar-spell-like-ability, aasimar-languages]
+  - id: aasimar-base-speed
+    name: "Base Speed 30 ft."
+    tags: [ancestry-slot/aasimar-base-speed]
+    on: Speed
+    type: base
+    magnitude: 30
   - id: aasimar-wisdom
     name: "Aasimar Wisdom +2"
     tags: [ancestry-slot/aasimar-wisdom]
@@ -87,6 +91,13 @@ cards:
   - id: aasimar-spell-like-ability
     name: "Spell-Like Ability"
     tags: [ancestry-slot/aasimar-spell-like-ability]
+  - id: aasimar-languages
+    name: "Languages"
+    tags: [ancestry-slot/aasimar-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-celestial]
 ---
 
 ## Aasimars

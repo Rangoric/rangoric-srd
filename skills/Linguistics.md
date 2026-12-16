@@ -49,6 +49,13 @@ cards:
     name: "Bonus Languages"
     tags: [query]
     steps:
+      - add-value: Bonus Languages
+        sum-of: [untyped]
+      - add-query: query-intelligence-bonus-languages
+  - id: query-intelligence-bonus-languages
+    name: "Bonus Languages from Intelligence"
+    tags: [query]
+    steps:
       - add-value: Intelligence
         best-of: [base]
         sum-of: [ancestry]
@@ -61,7 +68,14 @@ cards:
     steps:
       - add-value: Linguistics
         sum-of: [ranks]
-      - divide: 2
+      - divide-query: query-linguistics-ranks-per-language
+  - id: query-linguistics-ranks-per-language
+    name: "Linguistics Ranks per Language"
+    tags: [query]
+    steps:
+      - add-value: Linguistics Ranks per Language
+        best-of: [base]
+      - at-least: 2
   - id: bonus-language
     name: "Bonus Language"
     tags: [bonus-language, unique]

@@ -11,9 +11,6 @@ cards:
     creature-type: outsider
     creature-subtype: native
     effects:
-      - on: Speed
-        type: base
-        magnitude: 20
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -50,6 +47,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/oread-base-speed
+            value: 1
           - tag: ancestry-slot/oread-strength
             value: 1
           - tag: ancestry-slot/oread-wisdom
@@ -64,10 +63,15 @@ cards:
             value: 1
           - tag: ancestry-slot/oread-earth-affinity
             value: 1
-        cards: [oread-strength, oread-wisdom, oread-charisma, darkvision, oread-energy-resistance, oread-spell-like-ability, oread-earth-affinity]
-      - id: languages
-        name: "Languages"
-        cards: [language-common, language-terran]
+          - tag: ancestry-slot/oread-languages
+            value: 1
+        cards: [oread-base-speed, oread-strength, oread-wisdom, oread-charisma, darkvision, oread-energy-resistance, oread-spell-like-ability, oread-earth-affinity, oread-languages]
+  - id: oread-base-speed
+    name: "Base Speed 20 ft."
+    tags: [ancestry-slot/oread-base-speed]
+    on: Speed
+    type: base
+    magnitude: 20
   - id: oread-strength
     name: "Oread Strength +2"
     tags: [ancestry-slot/oread-strength]
@@ -95,6 +99,13 @@ cards:
   - id: oread-earth-affinity
     name: "Earth Affinity"
     tags: [ancestry-slot/oread-earth-affinity]
+  - id: oread-languages
+    name: "Languages"
+    tags: [ancestry-slot/oread-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-terran]
 ---
 
 ## Oreads

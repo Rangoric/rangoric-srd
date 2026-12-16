@@ -11,9 +11,6 @@ cards:
     creature-type: humanoid
     creature-subtype: changeling
     effects:
-      - on: Speed
-        type: base
-        magnitude: 30
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -50,6 +47,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/changeling-base-speed
+            value: 1
           - tag: ancestry-slot/changeling-wisdom
             value: 1
           - tag: ancestry-slot/changeling-charisma
@@ -64,20 +63,20 @@ cards:
             value: 1
           - tag: ancestry-slot/changeling-hag-ancestry-trait
             value: 1
-        cards: [changeling-wisdom, changeling-charisma, changeling-constitution, darkvision, changeling-natural-armor, changeling-claws, changeling-hag-ancestry-trait]
-      - id: languages
-        name: "Languages"
-        cards: [language-common]
+          - tag: ancestry-slot/changeling-languages
+            value: 1
+        cards: [changeling-base-speed, changeling-wisdom, changeling-charisma, changeling-constitution, darkvision, changeling-natural-armor, changeling-claws, changeling-hag-ancestry-trait, changeling-languages]
       - id: changeling-hag-trait
         name: "Hag Ancestry Trait"
         capacity:
           - tag: ancestry-choice/changeling-hag
             value: 1
-      - id: changeling-language
-        name: "One Other Language"
-        capacity:
-          - tag: language
-            value: 1
+  - id: changeling-base-speed
+    name: "Base Speed 30 ft."
+    tags: [ancestry-slot/changeling-base-speed]
+    on: Speed
+    type: base
+    magnitude: 30
   - id: changeling-wisdom
     name: "Changeling Wisdom +2"
     tags: [ancestry-slot/changeling-wisdom]
@@ -108,6 +107,18 @@ cards:
   - id: changeling-hag-ancestry-trait
     name: "Hag Ancestry Trait"
     tags: [ancestry-slot/changeling-hag-ancestry-trait]
+  - id: changeling-languages
+    name: "Languages"
+    tags: [ancestry-slot/changeling-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-common]
+      - id: changeling-language
+        name: "One Other Language"
+        capacity:
+          - tag: language
+            value: 1
 ---
 
 ## Changelings

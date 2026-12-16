@@ -5,6 +5,21 @@ ancestry: "[[rangoric-srd/ancestries/Dwarf|Dwarf]]"
 replaces: "the dwarf's normal languages"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: dwarf-xenophobic
+    name: "Xenophobic"
+    tags: [ancestry-slot/dwarf-languages]
+    effects:
+      - on: Bonus Languages
+        limit: query-intelligence-bonus-languages
+        to: 0
+      - on: Linguistics Ranks per Language
+        type: base
+        magnitude: 4
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-dwarven]
 ---
 
 # Xenophobic

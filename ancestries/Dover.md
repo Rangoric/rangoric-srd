@@ -11,9 +11,6 @@ cards:
     creature-type: humanoid
     creature-subtype: canine
     effects:
-      - on: Speed
-        type: base
-        magnitude: 30
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -46,6 +43,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/dover-base-speed
+            value: 1
           - tag: ancestry-slot/dover-dexterity
             value: 1
           - tag: ancestry-slot/dover-wisdom
@@ -62,10 +61,15 @@ cards:
             value: 1
           - tag: ancestry-slot/dover-sensitive-ears
             value: 1
-        cards: [dover-dexterity, dover-wisdom, dover-intelligence, low-light-vision, scent, dover-natural-weapon, dover-two-weapon-fighting, dover-sensitive-ears]
-      - id: languages
-        name: "Languages"
-        cards: [language-dover]
+          - tag: ancestry-slot/dover-languages
+            value: 1
+        cards: [dover-base-speed, dover-dexterity, dover-wisdom, dover-intelligence, low-light-vision, scent, dover-natural-weapon, dover-two-weapon-fighting, dover-sensitive-ears, dover-languages]
+  - id: dover-base-speed
+    name: "Base Speed 30 ft."
+    tags: [ancestry-slot/dover-base-speed]
+    on: Speed
+    type: base
+    magnitude: 30
   - id: dover-dexterity
     name: "Dover Dexterity +2"
     tags: [ancestry-slot/dover-dexterity]
@@ -93,6 +97,13 @@ cards:
   - id: dover-sensitive-ears
     name: "Sensitive Ears"
     tags: [ancestry-slot/dover-sensitive-ears]
+  - id: dover-languages
+    name: "Languages"
+    tags: [ancestry-slot/dover-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-dover]
 ---
 
 ## Dover

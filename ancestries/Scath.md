@@ -9,9 +9,6 @@ cards:
     tags: [ancestry]
     size: medium
     effects:
-      - on: Speed
-        type: base
-        magnitude: 30
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -28,6 +25,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/scath-base-speed
+            value: 1
           - tag: ancestry-slot/scath-dexterity
             value: 1
           - tag: ancestry-slot/scath-wisdom
@@ -46,10 +45,15 @@ cards:
             value: 1
           - tag: ancestry-slot/scath-spell-like-abilities
             value: 1
-        cards: [scath-dexterity, scath-wisdom, scath-constitution, scath-charisma, scath-darkvision, deep-fey-light-sensitivity, scath-spell-resistance, scath-fey-blood, scath-spell-like-abilities]
-      - id: languages
-        name: "Languages"
-        cards: [language-fae, language-sylvan, language-undercommon]
+          - tag: ancestry-slot/scath-languages
+            value: 1
+        cards: [scath-base-speed, scath-dexterity, scath-wisdom, scath-constitution, scath-charisma, scath-darkvision, deep-fey-light-sensitivity, scath-spell-resistance, scath-fey-blood, scath-spell-like-abilities, scath-languages]
+  - id: scath-base-speed
+    name: "Base Speed 30 ft."
+    tags: [ancestry-slot/scath-base-speed]
+    on: Speed
+    type: base
+    magnitude: 30
   - id: scath-dexterity
     name: "Scath Dexterity +1"
     tags: [ancestry-slot/scath-dexterity]
@@ -86,6 +90,13 @@ cards:
   - id: scath-spell-like-abilities
     name: "Spell-Like Abilities"
     tags: [ancestry-slot/scath-spell-like-abilities]
+  - id: scath-languages
+    name: "Languages"
+    tags: [ancestry-slot/scath-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-fae, language-sylvan, language-undercommon]
 ---
 
 ## Scath

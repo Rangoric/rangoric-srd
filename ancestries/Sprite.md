@@ -10,9 +10,6 @@ cards:
     size: small
     creature-type: fey
     effects:
-      - on: Speed
-        type: base
-        magnitude: 20
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -29,6 +26,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/sprite-base-speed
+            value: 1
           - tag: ancestry-slot/sprite-dexterity
             value: 1
           - tag: ancestry-slot/sprite-charisma
@@ -51,10 +50,15 @@ cards:
             value: 1
           - tag: ancestry-slot/sprite-faerie-traits
             value: 1
-        cards: [sprite-dexterity, sprite-charisma, sprite-strength, sprite-intelligence, sprite-fly-speed, low-light-vision, sprite-fey-blood, sprite-magic-item-affinity, sprite-spell-like-abilities, sprite-ageless, sprite-faerie-traits]
-      - id: languages
-        name: "Languages"
-        cards: [language-common, language-fae, language-sylvan]
+          - tag: ancestry-slot/sprite-languages
+            value: 1
+        cards: [sprite-base-speed, sprite-dexterity, sprite-charisma, sprite-strength, sprite-intelligence, sprite-fly-speed, low-light-vision, sprite-fey-blood, sprite-magic-item-affinity, sprite-spell-like-abilities, sprite-ageless, sprite-faerie-traits, sprite-languages]
+  - id: sprite-base-speed
+    name: "Base Speed 20 ft."
+    tags: [ancestry-slot/sprite-base-speed]
+    on: Speed
+    type: base
+    magnitude: 20
   - id: sprite-dexterity
     name: "Sprite Dexterity +2"
     tags: [ancestry-slot/sprite-dexterity]
@@ -97,6 +101,13 @@ cards:
   - id: sprite-faerie-traits
     name: "Faerie Traits"
     tags: [ancestry-slot/sprite-faerie-traits]
+  - id: sprite-languages
+    name: "Languages"
+    tags: [ancestry-slot/sprite-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-fae, language-sylvan]
 ---
 
 ## Sprites

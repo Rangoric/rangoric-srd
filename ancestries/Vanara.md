@@ -11,9 +11,6 @@ cards:
     creature-type: humanoid
     creature-subtype: vanara
     effects:
-      - on: Speed
-        type: base
-        magnitude: 30
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -42,6 +39,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/vanara-base-speed
+            value: 1
           - tag: ancestry-slot/vanara-dexterity
             value: 1
           - tag: ancestry-slot/vanara-wisdom
@@ -56,10 +55,15 @@ cards:
             value: 1
           - tag: ancestry-slot/prehensile-tail
             value: 1
-        cards: [vanara-dexterity, vanara-wisdom, vanara-charisma, low-light-vision, vanara-climb-speed, vanara-nimble, prehensile-tail]
-      - id: languages
-        name: "Languages"
-        cards: [language-common, language-vanaran]
+          - tag: ancestry-slot/vanara-languages
+            value: 1
+        cards: [vanara-base-speed, vanara-dexterity, vanara-wisdom, vanara-charisma, low-light-vision, vanara-climb-speed, vanara-nimble, prehensile-tail, vanara-languages]
+  - id: vanara-base-speed
+    name: "Base Speed 30 ft."
+    tags: [ancestry-slot/vanara-base-speed]
+    on: Speed
+    type: base
+    magnitude: 30
   - id: vanara-dexterity
     name: "Vanara Dexterity +2"
     tags: [ancestry-slot/vanara-dexterity]
@@ -91,6 +95,13 @@ cards:
       - on: Stealth
         type: ancestry
         magnitude: 2
+  - id: vanara-languages
+    name: "Languages"
+    tags: [ancestry-slot/vanara-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-vanaran]
 ---
 
 ## Vanaras

@@ -11,9 +11,6 @@ cards:
     creature-type: humanoid
     creature-subtype: reptilian
     effects:
-      - on: Speed
-        type: base
-        magnitude: 20
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -34,6 +31,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/picker-base-speed
+            value: 1
           - tag: ancestry-slot/picker-dexterity
             value: 1
           - tag: ancestry-slot/picker-intelligence
@@ -50,10 +49,15 @@ cards:
             value: 1
           - tag: ancestry-slot/picker-enhanced-memory
             value: 1
-        cards: [picker-dexterity, picker-intelligence, picker-constitution, picker-wisdom, low-light-vision, picker-skilled, picker-detect-magic, picker-enhanced-memory]
-      - id: languages
-        name: "Languages"
-        cards: [language-common, language-draconic]
+          - tag: ancestry-slot/picker-languages
+            value: 1
+        cards: [picker-base-speed, picker-dexterity, picker-intelligence, picker-constitution, picker-wisdom, low-light-vision, picker-skilled, picker-detect-magic, picker-enhanced-memory, picker-languages]
+  - id: picker-base-speed
+    name: "Base Speed 20 ft."
+    tags: [ancestry-slot/picker-base-speed]
+    on: Speed
+    type: base
+    magnitude: 20
   - id: picker-dexterity
     name: "Picker Dexterity +2"
     tags: [ancestry-slot/picker-dexterity]
@@ -94,6 +98,13 @@ cards:
   - id: picker-enhanced-memory
     name: "Enhanced Memory"
     tags: [ancestry-slot/picker-enhanced-memory]
+  - id: picker-languages
+    name: "Languages"
+    tags: [ancestry-slot/picker-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-draconic]
 ---
 
 ## Pickers

@@ -12,9 +12,6 @@ cards:
     creature-type: humanoid
     creature-subtype: gnome
     effects:
-      - on: Speed
-        type: base
-        magnitude: 20
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -55,6 +52,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/svirfneblin-base-speed
+            value: 1
           - tag: ancestry-slot/svirfneblin-dexterity
             value: 1
           - tag: ancestry-slot/svirfneblin-wisdom
@@ -83,10 +82,15 @@ cards:
             value: 1
           - tag: ancestry-slot/svirfneblin-svirfneblin-magic
             value: 1
-        cards: [svirfneblin-dexterity, svirfneblin-wisdom, svirfneblin-strength, svirfneblin-charisma, darkvision, low-light-vision, svirfneblin-defensive-training, svirfneblin-fortunate, svirfneblin-spell-resistance, svirfneblin-hatred, svirfneblin-weapon-familiarity, svirfneblin-skilled, dwarf-stonecunning, svirfneblin-svirfneblin-magic]
-      - id: languages
-        name: "Languages"
-        cards: [language-gnome, language-undercommon]
+          - tag: ancestry-slot/svirfneblin-languages
+            value: 1
+        cards: [svirfneblin-base-speed, svirfneblin-dexterity, svirfneblin-wisdom, svirfneblin-strength, svirfneblin-charisma, darkvision, low-light-vision, svirfneblin-defensive-training, svirfneblin-fortunate, svirfneblin-spell-resistance, svirfneblin-hatred, svirfneblin-weapon-familiarity, svirfneblin-skilled, dwarf-stonecunning, svirfneblin-svirfneblin-magic, svirfneblin-languages]
+  - id: svirfneblin-base-speed
+    name: "Base Speed 20 ft."
+    tags: [ancestry-slot/svirfneblin-base-speed]
+    on: Speed
+    type: base
+    magnitude: 20
   - id: svirfneblin-dexterity
     name: "Svirfneblin Dexterity +2"
     tags: [ancestry-slot/svirfneblin-dexterity]
@@ -154,6 +158,13 @@ cards:
   - id: svirfneblin-svirfneblin-magic
     name: "Svirfneblin Magic"
     tags: [ancestry-slot/svirfneblin-svirfneblin-magic]
+  - id: svirfneblin-languages
+    name: "Languages"
+    tags: [ancestry-slot/svirfneblin-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-gnome, language-undercommon]
 ---
 
 ## Svirfneblin

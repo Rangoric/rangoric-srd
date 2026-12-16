@@ -9,6 +9,9 @@ cards:
   - id: goblin-cave-crawler
     name: "Cave Crawler"
     tags: [ancestry-slot/goblin-fast]
+    on: Speed
+    type: base
+    magnitude: 20
 ---
 
 # Cave Crawler

@@ -11,9 +11,6 @@ cards:
     creature-type: humanoid
     creature-subtype: reptilian
     effects:
-      - on: Speed
-        type: base
-        magnitude: 30
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -38,6 +35,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/lizardfolk-base-speed
+            value: 1
           - tag: ancestry-slot/lizardfolk-strength
             value: 1
           - tag: ancestry-slot/lizardfolk-constitution
@@ -48,10 +47,15 @@ cards:
             value: 1
           - tag: ancestry-slot/lizardfolk-swim-speed
             value: 1
-        cards: [lizardfolk-strength, lizardfolk-constitution, lizardfolk-natural-armor, lizardfolk-natural-weapons, lizardfolk-swim-speed]
-      - id: languages
-        name: "Languages"
-        cards: [language-draconic]
+          - tag: ancestry-slot/lizardfolk-languages
+            value: 1
+        cards: [lizardfolk-base-speed, lizardfolk-strength, lizardfolk-constitution, lizardfolk-natural-armor, lizardfolk-natural-weapons, lizardfolk-swim-speed, lizardfolk-languages]
+  - id: lizardfolk-base-speed
+    name: "Base Speed 30 ft."
+    tags: [ancestry-slot/lizardfolk-base-speed]
+    on: Speed
+    type: base
+    magnitude: 30
   - id: lizardfolk-strength
     name: "Lizardfolk Strength +2"
     tags: [ancestry-slot/lizardfolk-strength]
@@ -76,6 +80,13 @@ cards:
   - id: lizardfolk-swim-speed
     name: "Swim Speed"
     tags: [ancestry-slot/lizardfolk-swim-speed]
+  - id: lizardfolk-languages
+    name: "Languages"
+    tags: [ancestry-slot/lizardfolk-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-draconic]
 ---
 
 ## Lizardfolk

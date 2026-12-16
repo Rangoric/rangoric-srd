@@ -11,9 +11,6 @@ cards:
     creature-type: humanoid
     creature-subtype: tengu
     effects:
-      - on: Speed
-        type: base
-        magnitude: 30
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -22,6 +19,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/tengu-base-speed
+            value: 1
           - tag: ancestry-slot/tengu-dexterity
             value: 1
           - tag: ancestry-slot/tengu-wisdom
@@ -38,10 +37,15 @@ cards:
             value: 1
           - tag: ancestry-slot/tengu-gifted-linguist
             value: 1
-        cards: [tengu-dexterity, tengu-wisdom, tengu-constitution, low-light-vision, tengu-swordtrained, tengu-natural-weapon, tengu-sneaky, tengu-gifted-linguist]
-      - id: languages
-        name: "Languages"
-        cards: [language-common, language-tengu]
+          - tag: ancestry-slot/tengu-languages
+            value: 1
+        cards: [tengu-base-speed, tengu-dexterity, tengu-wisdom, tengu-constitution, low-light-vision, tengu-swordtrained, tengu-natural-weapon, tengu-sneaky, tengu-gifted-linguist, tengu-languages]
+  - id: tengu-base-speed
+    name: "Base Speed 30 ft."
+    tags: [ancestry-slot/tengu-base-speed]
+    on: Speed
+    type: base
+    magnitude: 30
   - id: tengu-dexterity
     name: "Tengu Dexterity +2"
     tags: [ancestry-slot/tengu-dexterity]
@@ -82,6 +86,13 @@ cards:
     on: Linguistics
     type: ancestry
     magnitude: 4
+  - id: tengu-languages
+    name: "Languages"
+    tags: [ancestry-slot/tengu-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-tengu]
 ---
 
 ## Tengus

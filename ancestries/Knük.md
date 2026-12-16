@@ -11,9 +11,6 @@ cards:
     creature-type: humanoid
     creature-subtype: feline
     effects:
-      - on: Speed
-        type: base
-        magnitude: 30
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -34,6 +31,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/knuk-base-speed
+            value: 1
           - tag: ancestry-slot/knuk-strength
             value: 1
           - tag: ancestry-slot/knuk-dexterity
@@ -48,10 +47,15 @@ cards:
             value: 1
           - tag: ancestry-slot/knuk-multiweapon-fighting
             value: 1
-        cards: [knuk-strength, knuk-dexterity, knuk-wisdom, low-light-vision, knuk-natural-armor, knuk-natural-weapons, knuk-multiweapon-fighting]
-      - id: languages
-        name: "Languages"
-        cards: [language-knuk]
+          - tag: ancestry-slot/knuk-languages
+            value: 1
+        cards: [knuk-base-speed, knuk-strength, knuk-dexterity, knuk-wisdom, low-light-vision, knuk-natural-armor, knuk-natural-weapons, knuk-multiweapon-fighting, knuk-languages]
+  - id: knuk-base-speed
+    name: "Base Speed 30 ft."
+    tags: [ancestry-slot/knuk-base-speed]
+    on: Speed
+    type: base
+    magnitude: 30
   - id: knuk-strength
     name: "Knük Strength +2"
     tags: [ancestry-slot/knuk-strength]
@@ -82,6 +86,13 @@ cards:
   - id: knuk-multiweapon-fighting
     name: "Multiweapon Fighting"
     tags: [ancestry-slot/knuk-multiweapon-fighting]
+  - id: knuk-languages
+    name: "Languages"
+    tags: [ancestry-slot/knuk-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-knuk]
 ---
 
 ## Knük

@@ -12,9 +12,6 @@ cards:
     creature-type: humanoid
     creature-subtype: reptilian
     effects:
-      - on: Speed
-        type: base
-        magnitude: 30
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -35,6 +32,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/kobold-base-speed
+            value: 1
           - tag: ancestry-slot/kobold-dexterity
             value: 1
           - tag: ancestry-slot/kobold-strength
@@ -49,10 +48,15 @@ cards:
             value: 1
           - tag: ancestry-slot/kobold-crafty
             value: 1
-        cards: [kobold-dexterity, kobold-strength, kobold-constitution, darkvision, light-sensitivity, kobold-armor, kobold-crafty]
-      - id: languages
-        name: "Languages"
-        cards: [language-draconic]
+          - tag: ancestry-slot/kobold-languages
+            value: 1
+        cards: [kobold-base-speed, kobold-dexterity, kobold-strength, kobold-constitution, darkvision, light-sensitivity, kobold-armor, kobold-crafty, kobold-languages]
+  - id: kobold-base-speed
+    name: "Base Speed 30 ft."
+    tags: [ancestry-slot/kobold-base-speed]
+    on: Speed
+    type: base
+    magnitude: 30
   - id: kobold-dexterity
     name: "Kobold Dexterity +2"
     tags: [ancestry-slot/kobold-dexterity]
@@ -87,6 +91,13 @@ cards:
       - on: Perception
         type: ancestry
         magnitude: 2
+  - id: kobold-languages
+    name: "Languages"
+    tags: [ancestry-slot/kobold-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-draconic]
 ---
 
 ## Kobolds

@@ -12,9 +12,6 @@ cards:
     creature-type: humanoid
     creature-subtype: dwarf
     effects:
-      - on: Speed
-        type: base
-        magnitude: 20
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -43,6 +40,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/dwarf-base-speed
+            value: 1
           - tag: ancestry-slot/dwarf-constitution
             value: 1
           - tag: ancestry-slot/dwarf-wisdom
@@ -69,10 +68,15 @@ cards:
             value: 1
           - tag: ancestry-slot/dwarf-stonecunning
             value: 1
-        cards: [dwarf-constitution, dwarf-wisdom, dwarf-charisma, darkvision, defensive-training, dwarf-hardy, dwarf-stability, dwarf-hatred, dwarf-weapon-familiarity, slow-and-steady, dwarf-craftsman, dwarf-greed, dwarf-stonecunning]
-      - id: languages
-        name: "Languages"
-        cards: [language-common, language-dwarven]
+          - tag: ancestry-slot/dwarf-languages
+            value: 1
+        cards: [dwarf-base-speed, dwarf-constitution, dwarf-wisdom, dwarf-charisma, darkvision, defensive-training, dwarf-hardy, dwarf-stability, dwarf-hatred, dwarf-weapon-familiarity, slow-and-steady, dwarf-craftsman, dwarf-greed, dwarf-stonecunning, dwarf-languages]
+  - id: dwarf-base-speed
+    name: "Base Speed 20 ft."
+    tags: [ancestry-slot/dwarf-base-speed]
+    on: Speed
+    type: base
+    magnitude: 20
   - id: dwarf-constitution
     name: "Dwarf Constitution +2"
     tags: [ancestry-slot/dwarf-constitution]
@@ -129,6 +133,13 @@ cards:
   - id: dwarf-stonecunning
     name: "Stonecunning"
     tags: [ancestry-slot/dwarf-stonecunning]
+  - id: dwarf-languages
+    name: "Languages"
+    tags: [ancestry-slot/dwarf-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-dwarven]
   - id: query-ancestry-dwarf
     name: "Dwarf Ancestry"
     tags: [query]

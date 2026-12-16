@@ -12,9 +12,6 @@ cards:
     creature-type: humanoid
     creature-subtype: halfling
     effects:
-      - on: Speed
-        type: base
-        magnitude: 20
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -39,6 +36,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/halfling-base-speed
+            value: 1
           - tag: ancestry-slot/halfling-dexterity
             value: 1
           - tag: ancestry-slot/halfling-wisdom
@@ -59,10 +58,15 @@ cards:
             value: 1
           - tag: ancestry-slot/halfling-sure-footed-stealth
             value: 1
-        cards: [halfling-dexterity, halfling-wisdom, halfling-strength, halfling-fearless, halfling-halfling-luck, halfling-thrown-weapons-and-slings, halfling-weapon-familiarity, halfling-keen-senses, halfling-sure-footed, halfling-sure-footed-stealth]
-      - id: languages
-        name: "Languages"
-        cards: [language-common, language-halfling]
+          - tag: ancestry-slot/halfling-languages
+            value: 1
+        cards: [halfling-base-speed, halfling-dexterity, halfling-wisdom, halfling-strength, halfling-fearless, halfling-halfling-luck, halfling-thrown-weapons-and-slings, halfling-weapon-familiarity, halfling-keen-senses, halfling-sure-footed, halfling-sure-footed-stealth, halfling-languages]
+  - id: halfling-base-speed
+    name: "Base Speed 20 ft."
+    tags: [ancestry-slot/halfling-base-speed]
+    on: Speed
+    type: base
+    magnitude: 20
   - id: halfling-dexterity
     name: "Halfling Dexterity +2"
     tags: [ancestry-slot/halfling-dexterity]
@@ -134,6 +138,13 @@ cards:
     on: Stealth
     type: ancestry
     magnitude: 2
+  - id: halfling-languages
+    name: "Languages"
+    tags: [ancestry-slot/halfling-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-halfling]
   - id: query-ancestry-halfling
     name: "Halfling Ancestry"
     tags: [query]

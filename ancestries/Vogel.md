@@ -11,9 +11,6 @@ cards:
     creature-type: humanoid
     creature-subtype: avian
     effects:
-      - on: Speed
-        type: base
-        magnitude: 20
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -34,6 +31,8 @@ cards:
       - id: ancestry-traits
         name: "Ancestry Traits"
         capacity:
+          - tag: ancestry-slot/vogel-base-speed
+            value: 1
           - tag: ancestry-slot/vogel-dexterity
             value: 1
           - tag: ancestry-slot/vogel-wisdom
@@ -44,10 +43,15 @@ cards:
             value: 1
           - tag: ancestry-slot/vogel-fly-speed
             value: 1
-        cards: [vogel-dexterity, vogel-wisdom, vogel-constitution, vogel-natural-armor, vogel-fly-speed]
-      - id: languages
-        name: "Languages"
-        cards: [language-common, language-vogel]
+          - tag: ancestry-slot/vogel-languages
+            value: 1
+        cards: [vogel-base-speed, vogel-dexterity, vogel-wisdom, vogel-constitution, vogel-natural-armor, vogel-fly-speed, vogel-languages]
+  - id: vogel-base-speed
+    name: "Base Speed 20 ft."
+    tags: [ancestry-slot/vogel-base-speed]
+    on: Speed
+    type: base
+    magnitude: 20
   - id: vogel-dexterity
     name: "Vogel Dexterity +2"
     tags: [ancestry-slot/vogel-dexterity]
@@ -75,6 +79,13 @@ cards:
   - id: vogel-fly-speed
     name: "Fly Speed"
     tags: [ancestry-slot/vogel-fly-speed]
+  - id: vogel-languages
+    name: "Languages"
+    tags: [ancestry-slot/vogel-languages]
+    decks:
+      - id: languages
+        name: "Languages"
+        cards: [language-common, language-vogel]
 ---
 
 ## Vogels
