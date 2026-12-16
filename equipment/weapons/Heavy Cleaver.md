@@ -18,7 +18,7 @@ cards:
     name: "Heavy Cleaver"
     tags: [item, weapon, held, martial, two-handed, melee, weapon-group/axes]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 200
     cost: 3500
     die-count: 1

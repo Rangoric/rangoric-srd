@@ -19,7 +19,7 @@ cards:
     name: "Bardiche"
     tags: [item, weapon, held, martial, two-handed, melee, brace, reach, weapon-group/pole-arms]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 140
     cost: 1300
     die-count: 1

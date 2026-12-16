@@ -46,6 +46,8 @@ cards:
     prerequisites:
       - query: query-items-in-hands
         maximum: 1
+      - query: query-weapon-made-for-wielder
+        minimum: 1
     steps:
       - add-query: query-weapon-slashing-grace-usable
 ---

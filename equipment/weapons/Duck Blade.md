@@ -17,7 +17,7 @@ cards:
   - id: duck-blade
     name: "Duck Blade"
     tags: [item, weapon, held, exotic, one-handed, melee, weapon-group/heavy-blades]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 20
     cost: 1200
     die-count: 1

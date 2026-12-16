@@ -19,7 +19,7 @@ cards:
     name: "Dire Flail"
     tags: [item, weapon, held, exotic, two-handed, melee, double, disarm, trip, weapon-group/double, weapon-group/flails]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 100
     cost: 9000
     decks:

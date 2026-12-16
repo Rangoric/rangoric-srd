@@ -17,7 +17,7 @@ cards:
   - id: tekko-kagi
     name: "Tekko-Kagi"
     tags: [item, weapon, held, exotic, light-weapon, melee, disarm, weapon-group/close]
-    settable-values: [size]
+    settable-values: [size, uses]
     die-count: 1
     die-sides: 3
     damage-types: [piercing]

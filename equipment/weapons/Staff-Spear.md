@@ -19,7 +19,7 @@ cards:
     name: "Staff-Spear"
     tags: [item, weapon, held, simple, two-handed, melee, double, weapon-group/double, weapon-group/spears]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 50
     cost: 4500
     decks:

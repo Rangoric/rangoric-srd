@@ -17,7 +17,7 @@ cards:
   - id: bladed-buckler
     name: "Bladed Buckler"
     tags: [item, weapon, held, exotic, one-handed, melee, weapon-group/close]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 60
     cost: 2000
     die-count: 1

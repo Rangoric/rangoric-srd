@@ -17,7 +17,7 @@ cards:
   - id: handaxe
     name: "Handaxe"
     tags: [item, weapon, held, martial, light-weapon, melee, weapon-group/axes]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 30
     cost: 600
     die-count: 1

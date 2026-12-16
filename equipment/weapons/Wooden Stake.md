@@ -17,7 +17,7 @@ cards:
   - id: wooden-stake
     name: "Wooden Stake"
     tags: [item, weapon, held, simple, light-weapon, weapon-group/close, weapon-group/thrown]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 10
     decks:
       - id: attacks

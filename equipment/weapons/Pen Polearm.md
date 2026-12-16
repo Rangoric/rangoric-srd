@@ -19,7 +19,7 @@ cards:
     name: "Pen Polearm"
     tags: [item, weapon, held, exotic, two-handed, melee, finesse, reach, weapon-group/pole-arms]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 50
     cost: 1500
     die-count: 1

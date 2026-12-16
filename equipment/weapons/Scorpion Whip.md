@@ -18,7 +18,7 @@ cards:
   - id: scorpion-whip
     name: "Scorpion Whip"
     tags: [item, weapon, held, exotic, light-weapon, melee, performance-weapon, weapon-group/flails]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 30
     cost: 500
     die-count: 1

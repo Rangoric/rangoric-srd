@@ -17,7 +17,7 @@ cards:
   - id: falcata
     name: "Falcata"
     tags: [item, weapon, held, exotic, one-handed, melee, weapon-group/heavy-blades]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 40
     cost: 1800
     die-count: 1

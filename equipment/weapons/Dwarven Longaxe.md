@@ -21,7 +21,7 @@ cards:
     name: "Dwarven Longaxe"
     tags: [item, weapon, held, exotic, two-handed, melee, reach, weapon-familiarity/dwarven, weapon-group/axes]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 140
     cost: 5000
     die-count: 1

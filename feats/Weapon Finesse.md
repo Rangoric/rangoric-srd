@@ -21,12 +21,16 @@ cards:
     name: "Melee Attack (Weapon Finesse)"
     tags: [query]
     overrides: query-weapon-melee-attack
+    prerequisites:
+      - query: query-weapon-made-for-wielder
+        minimum: 1
     steps:
       - add-query: query-melee
       - subtract-query: query-strength-modifier
       - add-query: query-dexterity-modifier
       - add-query: query-weapon-finesse-shield-penalty
       - add-query: query-weapon-nonproficient
+      - add-query: query-weapon-size-penalty
       - add-value: Attack
         best-of: [enhancement, luck, morale, weapon-focus, greater-weapon-focus]
         sum-of: [untyped, penalty]

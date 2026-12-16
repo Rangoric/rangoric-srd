@@ -17,7 +17,7 @@ cards:
   - id: rooster-blade
     name: "Rooster Blade"
     tags: [item, weapon, held, exotic, one-handed, melee, weapon-group/heavy-blades]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 20
     cost: 1600
     die-count: 1

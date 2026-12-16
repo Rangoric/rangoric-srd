@@ -18,7 +18,7 @@ cards:
     name: "Bladestaff"
     tags: [item, weapon, held, exotic, two-handed, melee, weapon-group/heavy-blades]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 80
     cost: 2000
     decks:

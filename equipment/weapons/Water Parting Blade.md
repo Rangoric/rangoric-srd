@@ -18,7 +18,7 @@ cards:
     name: "Water Parting Blade"
     tags: [item, weapon, held, exotic, two-handed, melee, weapon-group/heavy-blades]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 30
     cost: 1200
     die-count: 1

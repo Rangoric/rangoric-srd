@@ -18,7 +18,7 @@ cards:
     name: "Elephant Axe"
     tags: [item, weapon, held, exotic, two-handed, melee, reach, weapon-group/axes]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 250
     cost: 4000
     die-count: 1
@@ -28,6 +28,17 @@ cards:
     damage-types: [slashing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-two-handed-damage
+    effects:
+      - on: Attack
+        type: penalty
+        magnitude: -4
+        for: self
+        for-query: query-weapon-made-for-wielder
+      - on: Attack
+        type: penalty
+        magnitude: -2
+        for: self
+        for-query: query-weapon-larger-one-handed
   - id: weapon-proficiency-elephant-axe
     name: "Weapon Proficiency (Elephant Axe)"
     tags: [proficiency, weapon-proficiency/exotic]

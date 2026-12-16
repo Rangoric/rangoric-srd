@@ -20,7 +20,7 @@ cards:
     name: "Slave Catcher"
     tags: [item, weapon, held, exotic, two-handed, double, trip, disarm, weapon-group/double, weapon-group/flails, weapon-group/thrown]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 80
     cost: 2500
     decks:

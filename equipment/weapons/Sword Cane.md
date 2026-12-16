@@ -17,7 +17,7 @@ cards:
   - id: sword-cane
     name: "Sword Cane"
     tags: [item, weapon, held, martial, one-handed, melee, weapon-group/light-blades]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 40
     cost: 4500
     die-count: 1

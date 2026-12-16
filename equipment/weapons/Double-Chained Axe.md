@@ -19,7 +19,7 @@ cards:
     name: "Double-Chained Axe"
     tags: [item, weapon, held, exotic, two-handed, melee, trip, disarm, double, weapon-group/axes, weapon-group/flails]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 200
     cost: 3000
     decks:

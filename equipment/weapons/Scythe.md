@@ -19,7 +19,7 @@ cards:
     name: "Scythe"
     tags: [item, weapon, held, martial, two-handed, melee, trip, weapon-group/heavy-blades]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 100
     cost: 1800
     decks:

@@ -19,7 +19,7 @@ cards:
     name: "Naginata"
     tags: [item, weapon, held, martial, two-handed, melee, reach, weapon-group/pole-arms]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 90
     cost: 3500
     die-count: 1

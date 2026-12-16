@@ -18,7 +18,7 @@ cards:
     name: "Ghost Head Sword"
     tags: [item, weapon, held, martial, two-handed, melee, weapon-group/heavy-blades]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 170
     cost: 8000
     die-count: 1

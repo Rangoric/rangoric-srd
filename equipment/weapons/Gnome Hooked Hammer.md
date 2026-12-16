@@ -19,7 +19,7 @@ cards:
     name: "Gnome Hooked Hammer"
     tags: [item, weapon, held, exotic, two-handed, melee, double, trip, weapon-familiarity/gnome, weapon-group/double]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 60
     cost: 2000
     decks:

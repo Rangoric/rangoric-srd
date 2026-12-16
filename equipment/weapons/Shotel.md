@@ -18,7 +18,7 @@ cards:
   - id: shotel
     name: "Shotel"
     tags: [item, weapon, held, exotic, one-handed, melee, performance-weapon, weapon-group/heavy-blades]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 30
     cost: 3000
     die-count: 1

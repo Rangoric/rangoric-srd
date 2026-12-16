@@ -18,7 +18,7 @@ cards:
   - id: hokk
     name: "Hokk"
     tags: [item, weapon, held, exotic, one-handed, melee, trip, disarm, weapon-group/axes]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 30
     cost: 1000
     die-count: 1

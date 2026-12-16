@@ -20,7 +20,7 @@ cards:
     name: "Bane Spear"
     tags: [item, weapon, held, exotic, two-handed, double, weapon-group/double, weapon-group/spears, weapon-group/thrown]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 70
     cost: 5000
     decks:

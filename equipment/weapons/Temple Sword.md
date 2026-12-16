@@ -18,7 +18,7 @@ cards:
   - id: temple-sword
     name: "Temple Sword"
     tags: [item, weapon, held, exotic, one-handed, melee, monk, trip, weapon-group/heavy-blades, weapon-group/monk]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 30
     cost: 3000
     die-count: 1

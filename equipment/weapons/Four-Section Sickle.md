@@ -19,7 +19,7 @@ cards:
     name: "Four-Section Sickle"
     tags: [item, weapon, held, exotic, two-handed, melee, disarm, trip, double, weapon-group/flails]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 110
     cost: 1200
     decks:

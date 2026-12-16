@@ -18,7 +18,7 @@ cards:
     name: "Ogre Maul"
     tags: [item, weapon, held, martial, two-handed, melee, weapon-group/hammers]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 500
     cost: 7000
     decks:

@@ -18,7 +18,7 @@ cards:
   - id: madu-leather
     name: "Madu, Leather"
     tags: [item, weapon, held, exotic, light-weapon, melee, performance-weapon, weapon-group/close]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 50
     cost: 4000
     die-count: 1

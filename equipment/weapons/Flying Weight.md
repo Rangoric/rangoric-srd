@@ -20,7 +20,7 @@ cards:
     name: "Flying Weight"
     tags: [item, weapon, held, exotic, two-handed, finesse, reach, trip, disarm, weapon-group/flails, weapon-group/thrown]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 15
     cost: 500
     decks:

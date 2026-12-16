@@ -18,7 +18,7 @@ cards:
   - id: throwing-axe
     name: "Throwing Axe"
     tags: [item, weapon, held, martial, light-weapon, weapon-group/axes, weapon-group/thrown]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 20
     cost: 800
     decks:
