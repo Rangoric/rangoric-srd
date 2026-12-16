@@ -5,6 +5,25 @@ prerequisites: "Armor Focus, base attack bonus +6, proficiency with selected arm
 status: draft
 pi-review: 2026-12-07
 tags: [fighter-bonus]
+cards:
+  - id: improved-armor-focus
+    name: "Improved Armor Focus"
+    tags: [feat, fighter-bonus, unique]
+    pick-tags: [armor]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: armor-focus
+        count: 1
+      - query: query-base-attack-bonus
+        minimum: 6
+      - query: query-armor-proficient
+        about: pick
+        minimum: 1
+    on: Armor Check Penalty
+    type: armor-reduction
+    magnitude: 1
+    conditional-when-card: pick
 ---
 
 # Improved Armor Focus

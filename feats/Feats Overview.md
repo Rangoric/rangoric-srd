@@ -11,6 +11,30 @@ cards:
       - count-cards-by-template: shield-focus
       - count-cards-by-template: fighter-armor-training-1
       - at-most: 1
+  - id: query-shield-mastery-attack-bonus # base attack bonus, or character level with Improved Shield Focus
+    name: "Shield Mastery Base Attack Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-character-level
+      - multiply-query: query-card-by-id
+        query-params:
+          id: improved-shield-focus
+      - subtract-query: query-base-attack-bonus
+      - at-least: 0
+      - add-query: query-base-attack-bonus # max(character level × held, base attack bonus)
+  - id: query-shield-mastery-attack-or-fighter-level # as query-attack-bonus-or-fighter-level, with the above
+    name: "Shield Mastery Base Attack Bonus or Fighter Level"
+    tags: [query]
+    params: [attack, fighter]
+    steps:
+      - add-query: query-fighter-level
+      - subtract: $fighter
+      - subtract-query: query-shield-mastery-attack-bonus
+      - add: $attack
+      - at-least: 0
+      - add-query: query-shield-mastery-attack-bonus
+      - subtract: $attack
+      - add: 1
 ---
 
 ## Feats

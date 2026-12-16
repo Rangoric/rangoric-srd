@@ -63,6 +63,22 @@ cards:
         best-of: [base]
       - at-least: 0
       - at-most: 1
+  - id: query-armor-proficient # asked about a suit: 1 when proficient with its category, else 0
+    name: "Proficient with Armor"
+    tags: [query]
+    steps:
+      - count-subject-tags: light-armor # light 1, medium 2, heavy 3, as query-armor-nonproficient
+      - count-subject-tags: medium-armor
+      - count-subject-tags: medium-armor
+      - count-subject-tags: heavy-armor
+      - count-subject-tags: heavy-armor
+      - count-subject-tags: heavy-armor
+      - subtract-value: Armor Proficiency
+        best-of: [base]
+      - at-least: 0
+      - at-most: 1
+      - multiply: -1
+      - add: 1
   - id: query-shield-nonproficient
     name: "Nonproficient with Shield"
     tags: [query]
