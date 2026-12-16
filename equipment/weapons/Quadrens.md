@@ -18,7 +18,7 @@ cards:
   - id: quadrens
     name: "Quadrens"
     tags: [item, weapon, held, exotic, light-weapon, melee, performance-weapon, weapon-group/light-blades]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 20
     cost: 800
     die-count: 1

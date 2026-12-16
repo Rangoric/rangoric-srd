@@ -19,7 +19,7 @@ cards:
     name: "Horse Hacking Polearm"
     tags: [item, weapon, held, exotic, two-handed, melee, double, weapon-group/double, weapon-group/pole-arms]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 80
     cost: 3000
     decks:

@@ -20,7 +20,7 @@ cards:
     name: "Hooked Spear"
     tags: [item, weapon, held, martial, two-handed, trip, weapon-group/spears, weapon-group/thrown]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 50
     cost: 400
     decks:

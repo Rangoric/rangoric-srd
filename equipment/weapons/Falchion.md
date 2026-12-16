@@ -18,7 +18,7 @@ cards:
     name: "Falchion"
     tags: [item, weapon, held, martial, two-handed, melee, weapon-group/heavy-blades]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 80
     cost: 7500
     die-count: 2

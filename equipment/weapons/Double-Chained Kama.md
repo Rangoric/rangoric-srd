@@ -21,7 +21,7 @@ cards:
     name: "Double-Chained Kama"
     tags: [item, weapon, held, exotic, two-handed, melee, double, monk, reach, trip, disarm, weapon-group/double, weapon-group/flails, weapon-group/monk]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 40
     cost: 800
     decks:

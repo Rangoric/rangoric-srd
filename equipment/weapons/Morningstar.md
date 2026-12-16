@@ -17,7 +17,7 @@ cards:
   - id: morningstar
     name: "Morningstar"
     tags: [item, weapon, held, simple, one-handed, melee, weapon-group/flails]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 60
     cost: 800
     die-count: 1

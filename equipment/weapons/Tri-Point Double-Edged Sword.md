@@ -19,7 +19,7 @@ cards:
     name: "Tri-Point Double-Edged Sword"
     tags: [item, weapon, held, martial, two-handed, melee, monk, reach, weapon-group/monk]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 140
     cost: 1200
     die-count: 1

@@ -18,7 +18,7 @@ cards:
     name: "Bayonet"
     tags: [item, weapon, held, simple, two-handed, melee, weapon-group/close, weapon-group/light-blades]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 10
     cost: 500
     die-count: 1

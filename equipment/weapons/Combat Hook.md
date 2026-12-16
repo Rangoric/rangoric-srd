@@ -18,7 +18,7 @@ cards:
   - id: combat-hook
     name: "Combat Hook"
     tags: [item, weapon, held, exotic, one-handed, melee, trip, weapon-group/close]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 30
     cost: 1000
     die-count: 1

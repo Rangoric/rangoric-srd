@@ -111,6 +111,7 @@ cards:
     steps:
       - add-query: query-melee
       - add-query: query-weapon-nonproficient
+      - add-query: query-weapon-size-penalty
       - add-value: Attack
         best-of: [enhancement, luck, morale, weapon-focus, greater-weapon-focus]
         sum-of: [untyped, penalty]
@@ -121,6 +122,7 @@ cards:
     steps:
       - add-query: query-ranged
       - add-query: query-weapon-nonproficient
+      - add-query: query-weapon-size-penalty
       - add-value: Attack
         best-of: [enhancement, luck, morale, weapon-focus, greater-weapon-focus]
         sum-of: [untyped, penalty]
@@ -189,6 +191,8 @@ cards:
     prerequisites:
       - query: query-items-in-hands
         maximum: 1
+      - query: query-weapon-made-for-wielder
+        minimum: 1
     steps:
       - add-query: query-weapon-dexterity-damage
   - id: query-weapon-two-handed-damage

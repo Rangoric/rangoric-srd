@@ -18,7 +18,7 @@ cards:
   - id: urumi
     name: "Urumi"
     tags: [item, weapon, held, exotic, one-handed, melee, distracting, monk, weapon-group/flails, weapon-group/monk]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 60
     cost: 3000
     die-count: 1

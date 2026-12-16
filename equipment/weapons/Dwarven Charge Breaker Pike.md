@@ -19,7 +19,7 @@ cards:
     name: "Dwarven Charge Breaker Pike"
     tags: [item, weapon, held, exotic, two-handed, melee, reach, weapon-familiarity/dwarven, weapon-group/spears]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 10
     cost: 7000
     die-count: 2

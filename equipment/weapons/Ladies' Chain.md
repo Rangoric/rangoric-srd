@@ -17,7 +17,7 @@ cards:
   - id: ladies-chain
     name: "Ladies' Chain"
     tags: [item, weapon, held, simple, light-weapon, melee, weapon-group/flails]
-    settable-values: [size]
+    settable-values: [size, uses]
     cost: 500
     die-count: 1
     die-sides: 3

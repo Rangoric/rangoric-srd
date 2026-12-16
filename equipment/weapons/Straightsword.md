@@ -17,7 +17,7 @@ cards:
   - id: straightsword
     name: "Straightsword"
     tags: [item, weapon, held, martial, one-handed, melee, finesse, weapon-group/heavy-blades]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 20
     cost: 2000
     decks:

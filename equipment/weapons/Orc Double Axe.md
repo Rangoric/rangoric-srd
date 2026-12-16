@@ -19,7 +19,7 @@ cards:
     name: "Orc Double Axe"
     tags: [item, weapon, held, exotic, two-handed, melee, double, weapon-familiarity/orc, weapon-group/axes, weapon-group/double]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 150
     cost: 6000
     decks:

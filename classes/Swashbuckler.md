@@ -379,11 +379,10 @@ cards:
     name: "Light or One-Handed Piercing Melee Weapon"
     tags: [query]
     steps:
-      - count-subject-tags: [light-weapon, melee, piercing]
-      - count-subject-tags: [one-handed, melee, piercing]
-      - count-subject-tags: [light-weapon, thrown, piercing]
-      - count-subject-tags: [one-handed, thrown, piercing]
+      - count-subject-tags: [melee, piercing]
+      - count-subject-tags: [thrown, piercing]
       - at-most: 1
+      - multiply-query: query-weapon-light-or-one-handed
   - id: swashbuckler-finesse
     name: "Swashbuckler Finesse"
     override: query-weapon-melee-attack-finesse

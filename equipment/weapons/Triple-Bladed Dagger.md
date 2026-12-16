@@ -18,7 +18,7 @@ cards:
   - id: triple-bladed-dagger
     name: "Triple-Bladed Dagger"
     tags: [item, weapon, held, exotic, light-weapon, melee, disarm, weapon-group/light-blades]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 30
     cost: 4500
     decks:

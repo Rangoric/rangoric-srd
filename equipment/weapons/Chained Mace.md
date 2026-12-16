@@ -18,7 +18,7 @@ cards:
   - id: chained-mace
     name: "Chained Mace"
     tags: [item, weapon, held, simple, one-handed, melee, trip, disarm, weapon-group/flails]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 120
     cost: 7500
     die-count: 1

@@ -20,7 +20,7 @@ cards:
     name: "Spear"
     tags: [item, weapon, held, simple, two-handed, brace, weapon-group/spears, weapon-group/thrown]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 60
     cost: 200
     decks:

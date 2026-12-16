@@ -21,7 +21,7 @@ cards:
     name: "Dwarven Longhammer"
     tags: [item, weapon, held, exotic, two-handed, melee, reach, weapon-familiarity/dwarven, weapon-group/hammers]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 200
     cost: 7000
     die-count: 2

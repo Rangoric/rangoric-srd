@@ -18,7 +18,7 @@ cards:
   - id: ta-mo-dagger
     name: "Ta Mo Dagger"
     tags: [item, weapon, held, simple, light-weapon, finesse, weapon-group/light-blades, weapon-group/thrown]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 20
     cost: 600
     decks:

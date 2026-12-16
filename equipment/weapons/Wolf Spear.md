@@ -19,7 +19,7 @@ cards:
     name: "Wolf Spear"
     tags: [item, weapon, held, martial, two-handed, melee, reach, weapon-group/spears]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 200
     cost: 2000
     die-count: 1

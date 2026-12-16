@@ -19,7 +19,7 @@ cards:
     name: "Cicada Wing Sword"
     tags: [item, weapon, held, exotic, two-handed, melee, double, weapon-group/heavy-blades, weapon-group/double]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 100
     cost: 12000
     decks:

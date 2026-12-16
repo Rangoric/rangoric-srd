@@ -17,7 +17,7 @@ cards:
   - id: cat-glove
     name: "Cat Glove"
     tags: [item, weapon, held, exotic, light-weapon, melee, finesse, weapon-group/close]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 20
     cost: 500
     die-count: 1

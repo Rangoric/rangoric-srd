@@ -20,7 +20,7 @@ cards:
     name: "Dragon Whisker Fork"
     tags: [item, weapon, held, martial, two-handed, trip, weapon-group/pole-arms, weapon-group/spears, weapon-group/thrown]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 70
     cost: 2000
     decks:

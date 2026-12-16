@@ -17,7 +17,7 @@ cards:
   - id: ring-blade
     name: "Ring Blade"
     tags: [item, weapon, held, exotic, one-handed, melee, weapon-group/heavy-blades]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 40
     cost: 2500
     die-count: 1

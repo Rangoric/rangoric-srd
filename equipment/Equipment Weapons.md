@@ -11,6 +11,126 @@ cards:
     type: base
     magnitude: 1
     for-tags: [weapon-group/close]
+  - id: query-weapon-size-larger
+    name: "Wielder Larger than Weapon"
+    tags: [query]
+    steps:
+      - add-query: query-size-steps
+      - subtract-subject: size
+      - at-least: 0
+  - id: query-weapon-size-smaller
+    name: "Wielder Smaller than Weapon"
+    tags: [query]
+    steps:
+      - add-subject: size
+      - subtract-query: query-size-steps
+      - at-least: 0
+  - id: query-weapon-size-penalty
+    name: "Inappropriately Sized Weapon"
+    tags: [query]
+    steps:
+      - add-query: query-weapon-size-larger
+      - add-query: query-weapon-size-smaller
+      - multiply: -2
+  - id: query-weapon-made-for-wielder
+    name: "Made for the Wielder's Size"
+    tags: [query]
+    steps:
+      - add: 1
+      - subtract-query: query-weapon-size-larger
+      - subtract-query: query-weapon-size-smaller
+      - at-least: 0
+  - id: query-weapon-is-firearm
+    name: "Firearm"
+    tags: [query]
+    steps:
+      - count-subject-tags: weapon-group/firearms
+  - id: query-weapon-effort-shifts
+    name: "Effort Shifts with Size"
+    tags: [query]
+    steps:
+      - count-subject-tags: light-weapon
+      - count-subject-tags: one-handed
+      - count-subject-tags: two-handed
+      - at-most: 1
+      - subtract-query: query-weapon-is-firearm
+      - at-least: 0
+  - id: query-weapon-effort
+    name: "Effort for the Wielder"
+    tags: [query]
+    steps:
+      - count-subject-tags: one-handed
+      - count-subject-tags: two-handed
+      - count-subject-tags: two-handed
+      - subtract-query: query-weapon-size-larger
+      - add-query: query-weapon-size-smaller
+  - id: query-weapon-not-too-light
+    name: "Not Too Light for the Wielder"
+    tags: [query]
+    steps:
+      - add-query: query-weapon-effort
+      - add: 1
+      - at-least: 0
+      - at-most: 1
+  - id: query-weapon-not-too-heavy
+    name: "Not Too Heavy for the Wielder"
+    tags: [query]
+    steps:
+      - add: 3
+      - subtract-query: query-weapon-effort
+      - at-least: 0
+      - at-most: 1
+  - id: query-weapon-effort-hands
+    name: "Hands for the Effort"
+    tags: [query]
+    steps:
+      - add-query: query-weapon-effort
+      - at-least: 1
+      - at-most: 2
+      - multiply-query: query-weapon-not-too-light
+      - multiply-query: query-weapon-not-too-heavy
+  - id: query-weapon-hands-unshifted
+    name: "Hands Held (Effort Doesn't Shift)"
+    tags: [query]
+    steps:
+      - add: 1
+      - subtract-query: query-weapon-effort-shifts
+      - multiply-subject: uses
+  - id: query-weapon-hands
+    name: "Hands to Wield"
+    tags: [query]
+    steps:
+      - add-query: query-weapon-effort-hands
+      - multiply-query: query-weapon-effort-shifts
+      - add-query: query-weapon-hands-unshifted
+  - id: query-weapon-light-or-one-handed
+    name: "Light or One-Handed for the Wielder"
+    tags: [query]
+    steps:
+      - add: 2
+      - subtract-query: query-weapon-effort
+      - at-least: 0
+      - at-most: 1
+      - multiply-query: query-weapon-not-too-light
+      - multiply-query: query-weapon-effort-shifts
+  - id: query-weapon-larger-two-handed
+    name: "Larger Wielder, Two Hands"
+    tags: [query]
+    steps:
+      - add-query: query-weapon-size-larger
+      - at-most: 1
+      - multiply-subject: uses
+      - subtract: 1
+      - at-least: 0
+  - id: query-weapon-larger-one-handed
+    name: "Larger Wielder, One Hand"
+    tags: [query]
+    steps:
+      - add: 2
+      - subtract-subject: uses
+      - at-least: 0
+      - multiply-query: query-weapon-size-larger
+      - at-most: 1
 ---
 
 ## Equipment

@@ -18,7 +18,7 @@ cards:
     name: "War Maul"
     tags: [item, weapon, held, exotic, two-handed, melee, weapon-group/hammers]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 300
     cost: 7500
     die-count: 2
@@ -32,6 +32,12 @@ cards:
         type: penalty
         magnitude: -2
         for: self
+        for-query: query-weapon-made-for-wielder
+      - on: Familiar
+        type: base
+        magnitude: 1
+        for: self
+        for-query: query-weapon-larger-two-handed
   - id: weapon-proficiency-war-maul
     name: "Weapon Proficiency (War Maul)"
     tags: [proficiency, weapon-proficiency/exotic]

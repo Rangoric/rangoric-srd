@@ -17,7 +17,7 @@ cards:
   - id: gutblade
     name: "Gutblade"
     tags: [item, weapon, held, simple, light-weapon, melee, weapon-group/light-blades]
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 10
     cost: 500
     die-count: 1

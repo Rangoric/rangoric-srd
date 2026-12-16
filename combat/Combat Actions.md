@@ -18,6 +18,7 @@ cards:
         threat-query: query-weapon-threat
         multiplier-query: query-weapon-multiplier
         confirm-query: query-weapon-automatic-confirmation
+        hands-query: query-weapon-hands
     apply:
       - damage: hit
 ---

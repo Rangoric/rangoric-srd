@@ -18,7 +18,7 @@ cards:
     name: "Wolf Teeth Club"
     tags: [item, weapon, held, martial, two-handed, melee, weapon-group/hammers]
     uses: 2
-    settable-values: [size]
+    settable-values: [size, uses]
     weight: 50
     cost: 800
     die-count: 1
