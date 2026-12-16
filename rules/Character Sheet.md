@@ -202,8 +202,13 @@ cards:
     query: query-skill-stealth
   - id: row-feats
     name: "Feats"
-    row: deck
-    deck: feats
+    row: list
+    query: query-feats
+  - id: query-feats
+    name: "Feats"
+    tags: [query]
+    find:
+      - cards-by-tags: feat
   - id: row-ancestry-traits
     name: "Ancestry Traits"
     row: deck
@@ -236,4 +241,4 @@ cards:
 
 # Character Sheet
 
-What a character sheet shows, in order. Each section lists numbers worked out from a character's cards, such as ability scores, Armor Class and defenses, or the cards in one of the character's decks, such as feats and gear. How a sheet card is written is in [[rangoric-srd/Card Frontmatter#Character sheets|Card Frontmatter]].
+What a character sheet shows, in order. Each section lists numbers worked out from a character's cards, such as ability scores, Armor Class and defenses, the cards in one of the character's decks, such as gear, or the cards of one kind, such as feats. How a sheet card is written is in [[rangoric-srd/Card Frontmatter#Character sheets|Card Frontmatter]].
