@@ -22,6 +22,17 @@ cards:
         nonlethal-query: query-weapon-nonlethal
     apply:
       - damage: hit
+    recoil:
+      - add-card: shield-hand-used # a buckler's or contoured shield's hand helped: its AC is gone for the round
+        deck: penalties
+        prerequisites:
+          - query: query-weapon-shield-hand-loses-ac
+            about: hit
+            minimum: 1
+          - query: query-card-by-id
+            query-params:
+              id: shield-hand-used
+            maximum: 0
   - id: action-stand-up
     name: "Stand Up"
     tags: [action]
