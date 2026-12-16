@@ -11,9 +11,34 @@ cards:
     size: medium
     creature-type: humanoid
     creature-subtype: dwarf
-    on: Speed
-    type: base
-    magnitude: 20
+    effects:
+      - on: Speed
+        type: base
+        magnitude: 20
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-giant
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-gnome
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-goblin
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-orc
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-terran
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-undercommon
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"

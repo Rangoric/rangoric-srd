@@ -5,6 +5,49 @@ prerequisites: "Dex 13, Weapon Finesse, Weapon Focus with the chosen weapon."
 status: draft
 pi-review: 2026-11-06
 tags: [fighter-bonus]
+cards:
+  - id: slashing-grace
+    name: "Slashing Grace"
+    tags: [feat, fighter-bonus, unique]
+    pick-tags: [weapon]
+    prerequisites:
+      - query: query-dexterity
+        minimum: 13
+      - query: query-card-by-id
+        query-params:
+          id: weapon-finesse
+        count: 1
+      - query: query-weapon-focus
+        about: pick
+        minimum: 1
+      - query: query-weapon-slashing-grace-usable
+        about: pick
+        minimum: 1
+      - query: query-card-by-id
+        query-params:
+          id: slashing-grace
+        maximum: 0
+    effects:
+      - override: query-weapon-dexterity-damage-hand-free
+        for: pick
+      - override: query-weapon-light-or-one-handed-piercing-melee-slashing-grace
+        for: pick
+  - id: query-weapon-slashing-grace-usable
+    name: "Usable with Slashing Grace"
+    tags: [query]
+    steps:
+      - count-subject-tags: [light-weapon, slashing]
+      - count-subject-tags: [one-handed, slashing]
+      - at-most: 1
+  - id: query-weapon-light-or-one-handed-piercing-melee-slashing-grace
+    name: "Light or One-Handed Piercing Melee Weapon (Slashing Grace)"
+    tags: [query]
+    overrides: query-weapon-light-or-one-handed-piercing-melee
+    prerequisites:
+      - query: query-items-in-hands
+        maximum: 1
+    steps:
+      - add-query: query-weapon-slashing-grace-usable
 ---
 
 # Slashing Grace

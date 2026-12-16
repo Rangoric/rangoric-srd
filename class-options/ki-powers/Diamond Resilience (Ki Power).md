@@ -10,7 +10,10 @@ pi-review: 2026-11-02
 cards:
   - id: ki-power-diamond-resilience
     name: "Diamond Resilience"
-    tags: [option-type/ki-power, ki-power-level/12, unique]
+    tags: [option-type/ki-power, ki-power-level/12, unique, action]
+    recoil:
+      - spend: ki-spent
+        of-tags: ki-pool
 ---
 
 # Diamond Resilience

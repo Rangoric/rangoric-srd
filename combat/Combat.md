@@ -112,7 +112,7 @@ cards:
       - add-query: query-melee
       - add-query: query-weapon-nonproficient
       - add-value: Attack
-        best-of: [enhancement, luck, morale]
+        best-of: [enhancement, luck, morale, weapon-focus, greater-weapon-focus]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
   - id: query-weapon-ranged-attack
@@ -122,7 +122,7 @@ cards:
       - add-query: query-ranged
       - add-query: query-weapon-nonproficient
       - add-value: Attack
-        best-of: [enhancement, luck, morale]
+        best-of: [enhancement, luck, morale, weapon-focus, greater-weapon-focus]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
   - id: query-weapon-composite-attack
@@ -169,9 +169,28 @@ cards:
     steps:
       - add-query: query-strength-modifier
       - add-value: Damage
-        best-of: [enhancement]
+        best-of: [enhancement, weapon-specialization, greater-weapon-specialization]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
+  - id: query-weapon-dexterity-damage
+    name: "Damage (Dexterity)"
+    tags: [query]
+    overrides: query-weapon-strength-damage
+    steps:
+      - add-query: query-dexterity-modifier
+      - add-value: Damage
+        best-of: [enhancement, weapon-specialization, greater-weapon-specialization]
+        sum-of: [untyped, penalty]
+      - add-query: query-weapon-training
+  - id: query-weapon-dexterity-damage-hand-free
+    name: "Damage (Dexterity, other hand free)"
+    tags: [query]
+    overrides: query-weapon-strength-damage
+    prerequisites:
+      - query: query-items-in-hands
+        maximum: 1
+    steps:
+      - add-query: query-weapon-dexterity-damage
   - id: query-weapon-two-handed-damage
     name: "Two-Handed Damage"
     tags: [query]
@@ -179,7 +198,17 @@ cards:
       - add-query: query-strength-bonus-and-a-half
       - add-query: query-strength-penalty
       - add-value: Damage
-        best-of: [enhancement]
+        best-of: [enhancement, weapon-specialization, greater-weapon-specialization]
+        sum-of: [untyped, penalty]
+      - add-query: query-weapon-training
+  - id: query-weapon-two-handed-dexterity-damage
+    name: "Two-Handed Damage (Dexterity)"
+    tags: [query]
+    overrides: query-weapon-two-handed-damage
+    steps:
+      - add-query: query-dexterity-modifier
+      - add-value: Damage
+        best-of: [enhancement, weapon-specialization, greater-weapon-specialization]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
   - id: query-strength-bonus-and-a-half
@@ -197,7 +226,7 @@ cards:
       - add-query: query-strength-modifier
       - at-most-subject: strength-rating
       - add-value: Damage
-        best-of: [enhancement]
+        best-of: [enhancement, weapon-specialization, greater-weapon-specialization]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
   - id: query-weapon-bow-damage
@@ -206,7 +235,7 @@ cards:
     steps:
       - add-query: query-strength-penalty
       - add-value: Damage
-        best-of: [enhancement]
+        best-of: [enhancement, weapon-specialization, greater-weapon-specialization]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
   - id: query-weapon-no-strength-damage
@@ -214,7 +243,17 @@ cards:
     tags: [query]
     steps:
       - add-value: Damage
-        best-of: [enhancement]
+        best-of: [enhancement, weapon-specialization, greater-weapon-specialization]
+        sum-of: [untyped, penalty]
+      - add-query: query-weapon-training
+  - id: query-weapon-no-strength-dexterity-damage
+    name: "Damage (no Strength, plus Dexterity)"
+    tags: [query]
+    overrides: query-weapon-no-strength-damage
+    steps:
+      - add-query: query-dexterity-modifier
+      - add-value: Damage
+        best-of: [enhancement, weapon-specialization, greater-weapon-specialization]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
   - id: query-weapon-threat

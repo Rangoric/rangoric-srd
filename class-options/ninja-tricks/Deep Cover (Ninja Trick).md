@@ -12,7 +12,10 @@ pi-review: 2026-11-12
 cards:
   - id: ninja-trick-deep-cover
     name: "Deep Cover"
-    tags: [option-type/ninja-trick, master-ninja-trick, unique]
+    tags: [option-type/ninja-trick, master-ninja-trick, unique, action]
+    recoil:
+      - spend: ki-spent
+        of-tags: ki-pool
 ---
 
 # Deep Cover

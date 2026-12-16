@@ -5,6 +5,22 @@ prerequisites: "Dex 13, Weapon Finesse, Weapon Focus (starknife)."
 status: draft
 pi-review: 2026-11-06
 tags: [fighter-bonus]
+cards:
+  - id: starry-grace
+    name: "Starry Grace"
+    tags: [feat, fighter-bonus, unique]
+    prerequisites:
+      - query: query-dexterity
+        minimum: 13
+      - query: query-card-by-id
+        query-params:
+          id: weapon-finesse
+        count: 1
+      - query: query-weapon-focus
+        about: starknife
+        minimum: 1
+    override: query-weapon-dexterity-damage-hand-free
+    for: starknife
 ---
 
 # Starry Grace

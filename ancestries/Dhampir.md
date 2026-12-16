@@ -10,9 +10,14 @@ cards:
     size: medium
     creature-type: humanoid
     creature-subtype: dhampir
-    on: Speed
-    type: base
-    magnitude: 30
+    effects:
+      - on: Speed
+        type: base
+        magnitude: 30
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for-tags: [language]
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"

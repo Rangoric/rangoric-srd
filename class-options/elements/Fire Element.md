@@ -6,6 +6,163 @@ class: ["Kineticist"]
 tags: [option-type/element]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: fire-element
+    name: "Fire Element"
+    tags: [option-type/element, kinetic-element/fire]
+    decks:
+      - id: fire-element-class-skills
+        name: "Class Skills"
+        cards: [class-skill-escape-artist, class-skill-nature]
+      - id: fire-element-features
+        name: "Element Features"
+        cards: [wild-talent-basic-pyrokinesis]
+      - id: fire-element-kinetic-blast
+        name: "Kinetic Blast"
+        capacity:
+          - tag: simple-blast/fire
+            value: 1
+  - id: expanded-element-fire
+    name: "Expanded Element (Fire)"
+    tags: [expanded-element, kinetic-element/fire, unique]
+    decks:
+      - id: expanded-element-fire-features
+        name: "Element Features"
+        cards: [wild-talent-basic-pyrokinesis]
+      - id: expanded-element-fire-kinetic-blast
+        name: "Kinetic Blast"
+        capacity:
+          - tag: simple-blast/fire
+            value: 1
+      - id: expanded-element-fire-composite-blasts
+        name: "Composite Blasts"
+        capacity:
+          - tag: wild-talent-type/composite-blast
+            value: unlimited
+  - id: expanded-element-fire-primary-utility-7
+    name: "Expanded Element (Fire, Primary): Utility Wild Talent"
+    tags: [expanded-element, expanded-element-primary, expanded-element-primary/7]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: fire-element
+        count: 1
+    decks:
+      - id: expanded-element-fire-primary-utility-7-talent
+        name: "Utility Wild Talent"
+        capacity:
+          - tag: wild-talent-type/utility
+            value: 1
+          - tag: wild-talent-level/4
+            value: 0
+          - tag: wild-talent-level/5
+            value: 0
+          - tag: wild-talent-level/6
+            value: 0
+          - tag: wild-talent-level/7
+            value: 0
+          - tag: wild-talent-level/8
+            value: 0
+          - tag: wild-talent-level/9
+            value: 0
+      - id: expanded-element-fire-primary-utility-7-kinetic-blast
+        name: "Kinetic Blast"
+        capacity:
+          - tag: simple-blast/fire
+            value: 1
+      - id: expanded-element-fire-primary-utility-7-composite-blasts
+        name: "Composite Blasts"
+        capacity:
+          - tag: wild-talent-type/composite-blast
+            value: unlimited
+  - id: expanded-element-fire-primary-infusion-7
+    name: "Expanded Element (Fire, Primary): Infusion"
+    tags: [expanded-element, expanded-element-primary, expanded-element-primary/7]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: fire-element
+        count: 1
+    decks:
+      - id: expanded-element-fire-primary-infusion-7-talent
+        name: "Infusion"
+        capacity:
+          - tag: wild-talent-type/infusion
+            value: 1
+          - tag: wild-talent-level/4
+            value: 0
+          - tag: wild-talent-level/5
+            value: 0
+          - tag: wild-talent-level/6
+            value: 0
+          - tag: wild-talent-level/7
+            value: 0
+          - tag: wild-talent-level/8
+            value: 0
+      - id: expanded-element-fire-primary-infusion-7-kinetic-blast
+        name: "Kinetic Blast"
+        capacity:
+          - tag: simple-blast/fire
+            value: 1
+      - id: expanded-element-fire-primary-infusion-7-composite-blasts
+        name: "Composite Blasts"
+        capacity:
+          - tag: wild-talent-type/composite-blast
+            value: unlimited
+  - id: expanded-element-fire-primary-utility-15
+    name: "Expanded Element (Fire, Primary): Utility Wild Talent"
+    tags: [expanded-element, expanded-element-primary, expanded-element-primary/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: fire-element
+        count: 1
+    decks:
+      - id: expanded-element-fire-primary-utility-15-talent
+        name: "Utility Wild Talent"
+        capacity:
+          - tag: wild-talent-type/utility
+            value: 1
+          - tag: wild-talent-level/8
+            value: 0
+          - tag: wild-talent-level/9
+            value: 0
+      - id: expanded-element-fire-primary-utility-15-kinetic-blast
+        name: "Kinetic Blast"
+        capacity:
+          - tag: simple-blast/fire
+            value: 1
+      - id: expanded-element-fire-primary-utility-15-composite-blasts
+        name: "Composite Blasts"
+        capacity:
+          - tag: wild-talent-type/composite-blast
+            value: unlimited
+  - id: expanded-element-fire-primary-infusion-15
+    name: "Expanded Element (Fire, Primary): Infusion"
+    tags: [expanded-element, expanded-element-primary, expanded-element-primary/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: fire-element
+        count: 1
+    decks:
+      - id: expanded-element-fire-primary-infusion-15-talent
+        name: "Infusion"
+        capacity:
+          - tag: wild-talent-type/infusion
+            value: 1
+          - tag: wild-talent-level/8
+            value: 0
+      - id: expanded-element-fire-primary-infusion-15-kinetic-blast
+        name: "Kinetic Blast"
+        capacity:
+          - tag: simple-blast/fire
+            value: 1
+      - id: expanded-element-fire-primary-infusion-15-composite-blasts
+        name: "Composite Blasts"
+        capacity:
+          - tag: wild-talent-type/composite-blast
+            value: unlimited
 ---
 
 # Fire Element

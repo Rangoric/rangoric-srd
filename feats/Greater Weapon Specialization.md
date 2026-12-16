@@ -5,6 +5,30 @@ prerequisites: "Proficiency with selected weapon, Greater Weapon Focus with sele
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+cards:
+  - id: greater-weapon-specialization
+    name: "Greater Weapon Specialization"
+    tags: [feat, fighter-bonus, unique]
+    pick-tags: [weapon]
+    prerequisites:
+      - query: query-weapon-proficient
+        about: pick
+        minimum: 1
+      - query: query-greater-weapon-focus
+        about: pick
+        minimum: 1
+      - query: query-weapon-focus
+        about: pick
+        minimum: 1
+      - query: query-weapon-specialization
+        about: pick
+        minimum: 1
+      - query: query-fighter-level
+        minimum: 12
+    on: Damage
+    type: greater-weapon-specialization
+    magnitude: 2
+    for: pick
 ---
 
 # Greater Weapon Specialization

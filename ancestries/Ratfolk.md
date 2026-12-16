@@ -10,9 +10,46 @@ cards:
     size: small
     creature-type: humanoid
     creature-subtype: ratfolk
-    on: Speed
-    type: base
-    magnitude: 20
+    effects:
+      - on: Speed
+        type: base
+        magnitude: 20
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-aklo
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-draconic
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-dwarven
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-gnoll
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-gnome
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-goblin
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-halfling
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-orc
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-undercommon
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"

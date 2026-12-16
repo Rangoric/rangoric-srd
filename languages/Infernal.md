@@ -7,6 +7,10 @@ cards:
   - id: language-infernal
     name: "Infernal"
     tags: [language, ancestry-choice/tiefling-language]
+    on: Known Language
+    type: base
+    magnitude: 1
+    for: language-infernal
 ---
 
 # Infernal

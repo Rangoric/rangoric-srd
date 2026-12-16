@@ -7,6 +7,10 @@ cards:
   - id: language-ignan
     name: "Ignan"
     tags: [language]
+    on: Known Language
+    type: base
+    magnitude: 1
+    for: language-ignan
 ---
 
 # Ignan

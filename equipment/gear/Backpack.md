@@ -17,7 +17,9 @@ cards:
     decks:
       - id: inventory
         name: "Inventory"
-        capacity: 10
+        capacity:
+          - tag: item
+            value: 10
 ---
 
 # Backpack

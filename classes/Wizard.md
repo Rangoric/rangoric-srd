@@ -10,6 +10,356 @@ will: good
 skill-points: "2 + Int modifier"
 status: draft
 pi-review: 2026-11-07
+decks:
+  - id: wizard-spellcasting-level
+    name: "Spellcasting"
+    capacity:
+      - tag: spellcasting/wizard
+        value: 1
+cards:
+  - id: wizard-bonus-languages
+    name: "Bonus Languages"
+    effects:
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-draconic
+  - id: wizard-spellcasting
+    name: "Wizard Spellcasting"
+    tags: [spellcasting, spellcasting/wizard, spellcasting-ability/intelligence, unique, abstract]
+    effects:
+      - on: Wizard Caster Level
+        type: levels
+        magnitude: 1
+      - override: query-wizard-caster-level
+  - id: query-wizard-caster-level
+    name: "Wizard Caster Level"
+    tags: [query]
+    overrides: query-caster-level
+    steps:
+      - add-value: Wizard Caster Level
+        sum-of: [levels, untyped]
+  - id: wizard-spellcasting-1
+    base: wizard-spellcasting
+    name: "Wizard Spellcasting 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/wizard
+        minimum: 1
+    effects:
+      - on: Wizard Highest Spell Level
+        type: base
+        magnitude: 1
+      - on: Wizard Spells per Day (0)
+        type: base
+        magnitude: 3
+      - on: Wizard Spells per Day (1st)
+        type: base
+        magnitude: 1
+  - id: wizard-spellcasting-2
+    base: wizard-spellcasting
+    name: "Wizard Spellcasting 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/wizard
+        minimum: 1
+    effects:
+      - on: Wizard Spells per Day (0)
+        type: base
+        magnitude: 4
+      - on: Wizard Spells per Day (1st)
+        type: base
+        magnitude: 2
+  - id: wizard-spellcasting-3
+    base: wizard-spellcasting
+    name: "Wizard Spellcasting 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/wizard
+        minimum: 2
+    effects:
+      - on: Wizard Highest Spell Level
+        type: base
+        magnitude: 2
+      - on: Wizard Spells per Day (2nd)
+        type: base
+        magnitude: 1
+  - id: wizard-spellcasting-4
+    base: wizard-spellcasting
+    name: "Wizard Spellcasting 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/wizard
+        minimum: 3
+    effects:
+      - on: Wizard Spells per Day (1st)
+        type: base
+        magnitude: 3
+      - on: Wizard Spells per Day (2nd)
+        type: base
+        magnitude: 2
+  - id: wizard-spellcasting-5
+    base: wizard-spellcasting
+    name: "Wizard Spellcasting 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/wizard
+        minimum: 4
+    effects:
+      - on: Wizard Highest Spell Level
+        type: base
+        magnitude: 3
+      - on: Wizard Spells per Day (3rd)
+        type: base
+        magnitude: 1
+  - id: wizard-spellcasting-6
+    base: wizard-spellcasting
+    name: "Wizard Spellcasting 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/wizard
+        minimum: 5
+    effects:
+      - on: Wizard Spells per Day (2nd)
+        type: base
+        magnitude: 3
+      - on: Wizard Spells per Day (3rd)
+        type: base
+        magnitude: 2
+  - id: wizard-spellcasting-7
+    base: wizard-spellcasting
+    name: "Wizard Spellcasting 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/wizard
+        minimum: 6
+    effects:
+      - on: Wizard Highest Spell Level
+        type: base
+        magnitude: 4
+      - on: Wizard Spells per Day (1st)
+        type: base
+        magnitude: 4
+      - on: Wizard Spells per Day (4th)
+        type: base
+        magnitude: 1
+  - id: wizard-spellcasting-8
+    base: wizard-spellcasting
+    name: "Wizard Spellcasting 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/wizard
+        minimum: 7
+    effects:
+      - on: Wizard Spells per Day (3rd)
+        type: base
+        magnitude: 3
+      - on: Wizard Spells per Day (4th)
+        type: base
+        magnitude: 2
+  - id: wizard-spellcasting-9
+    base: wizard-spellcasting
+    name: "Wizard Spellcasting 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/wizard
+        minimum: 8
+    effects:
+      - on: Wizard Highest Spell Level
+        type: base
+        magnitude: 5
+      - on: Wizard Spells per Day (2nd)
+        type: base
+        magnitude: 4
+      - on: Wizard Spells per Day (5th)
+        type: base
+        magnitude: 1
+  - id: wizard-spellcasting-10
+    base: wizard-spellcasting
+    name: "Wizard Spellcasting 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/wizard
+        minimum: 9
+    effects:
+      - on: Wizard Spells per Day (4th)
+        type: base
+        magnitude: 3
+      - on: Wizard Spells per Day (5th)
+        type: base
+        magnitude: 2
+  - id: wizard-spellcasting-11
+    base: wizard-spellcasting
+    name: "Wizard Spellcasting 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/wizard
+        minimum: 10
+    effects:
+      - on: Wizard Highest Spell Level
+        type: base
+        magnitude: 6
+      - on: Wizard Spells per Day (3rd)
+        type: base
+        magnitude: 4
+      - on: Wizard Spells per Day (6th)
+        type: base
+        magnitude: 1
+  - id: wizard-spellcasting-12
+    base: wizard-spellcasting
+    name: "Wizard Spellcasting 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/wizard
+        minimum: 11
+    effects:
+      - on: Wizard Spells per Day (5th)
+        type: base
+        magnitude: 3
+      - on: Wizard Spells per Day (6th)
+        type: base
+        magnitude: 2
+  - id: wizard-spellcasting-13
+    base: wizard-spellcasting
+    name: "Wizard Spellcasting 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/wizard
+        minimum: 12
+    effects:
+      - on: Wizard Highest Spell Level
+        type: base
+        magnitude: 7
+      - on: Wizard Spells per Day (4th)
+        type: base
+        magnitude: 4
+      - on: Wizard Spells per Day (7th)
+        type: base
+        magnitude: 1
+  - id: wizard-spellcasting-14
+    base: wizard-spellcasting
+    name: "Wizard Spellcasting 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/wizard
+        minimum: 13
+    effects:
+      - on: Wizard Spells per Day (6th)
+        type: base
+        magnitude: 3
+      - on: Wizard Spells per Day (7th)
+        type: base
+        magnitude: 2
+  - id: wizard-spellcasting-15
+    base: wizard-spellcasting
+    name: "Wizard Spellcasting 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/wizard
+        minimum: 14
+    effects:
+      - on: Wizard Highest Spell Level
+        type: base
+        magnitude: 8
+      - on: Wizard Spells per Day (5th)
+        type: base
+        magnitude: 4
+      - on: Wizard Spells per Day (8th)
+        type: base
+        magnitude: 1
+  - id: wizard-spellcasting-16
+    base: wizard-spellcasting
+    name: "Wizard Spellcasting 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/wizard
+        minimum: 15
+    effects:
+      - on: Wizard Spells per Day (7th)
+        type: base
+        magnitude: 3
+      - on: Wizard Spells per Day (8th)
+        type: base
+        magnitude: 2
+  - id: wizard-spellcasting-17
+    base: wizard-spellcasting
+    name: "Wizard Spellcasting 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/wizard
+        minimum: 16
+    effects:
+      - on: Wizard Highest Spell Level
+        type: base
+        magnitude: 9
+      - on: Wizard Spells per Day (6th)
+        type: base
+        magnitude: 4
+      - on: Wizard Spells per Day (9th)
+        type: base
+        magnitude: 1
+  - id: wizard-spellcasting-18
+    base: wizard-spellcasting
+    name: "Wizard Spellcasting 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/wizard
+        minimum: 17
+    effects:
+      - on: Wizard Spells per Day (8th)
+        type: base
+        magnitude: 3
+      - on: Wizard Spells per Day (9th)
+        type: base
+        magnitude: 2
+  - id: wizard-spellcasting-19
+    base: wizard-spellcasting
+    name: "Wizard Spellcasting 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/wizard
+        minimum: 18
+    effects:
+      - on: Wizard Spells per Day (7th)
+        type: base
+        magnitude: 4
+      - on: Wizard Spells per Day (9th)
+        type: base
+        magnitude: 3
+  - id: wizard-spellcasting-20
+    base: wizard-spellcasting
+    name: "Wizard Spellcasting 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/wizard
+        minimum: 19
+    effects:
+      - on: Wizard Spells per Day (8th)
+        type: base
+        magnitude: 4
+      - on: Wizard Spells per Day (9th)
+        type: base
+        magnitude: 4
 ---
 
 ## Character Classes

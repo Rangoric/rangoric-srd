@@ -37,7 +37,7 @@ cards:
     tags: [query]
     steps:
       - add-value: Medicine
-        best-of: [competence]
+        best-of: [competence, insight]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-intelligence-modifier
       - add-query: query-skill-medicine-class-bonus

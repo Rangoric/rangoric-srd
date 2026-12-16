@@ -10,9 +10,30 @@ cards:
     size: medium
     creature-type: humanoid
     creature-subtype: caprine
-    on: Speed
-    type: base
-    magnitude: 30
+    effects:
+      - on: Speed
+        type: base
+        magnitude: 30
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-dover
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-elven
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-picker
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-sylvan
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-undercommon
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"

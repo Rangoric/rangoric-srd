@@ -10,9 +10,30 @@ cards:
     size: medium
     creature-type: humanoid
     creature-subtype: aquatic
-    on: Speed
-    type: base
-    magnitude: 5
+    effects:
+      - on: Speed
+        type: base
+        magnitude: 5
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-aboleth
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-aklo
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-draconic
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-elven
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-sylvan
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"

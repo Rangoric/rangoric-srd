@@ -10,6 +10,433 @@ will: good
 skill-points: "2 + Int modifier"
 status: draft
 pi-review: 2026-11-09
+decks:
+  - id: arcanist-spellcasting-level
+    name: "Spellcasting"
+    capacity:
+      - tag: spellcasting/arcanist
+        value: 1
+cards:
+  - id: arcanist-spellcasting
+    name: "Arcanist Spellcasting"
+    tags: [spellcasting, spellcasting/arcanist, spellcasting-ability/intelligence, unique, abstract]
+    effects:
+      - on: Arcanist Caster Level
+        type: levels
+        magnitude: 1
+      - override: query-arcanist-caster-level
+  - id: query-arcanist-caster-level
+    name: "Arcanist Caster Level"
+    tags: [query]
+    overrides: query-caster-level
+    steps:
+      - add-value: Arcanist Caster Level
+        sum-of: [levels, untyped]
+  - id: arcanist-spellcasting-1
+    base: arcanist-spellcasting
+    name: "Arcanist Spellcasting 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        minimum: 1
+    effects:
+      - on: Arcanist Highest Spell Level
+        type: base
+        magnitude: 1
+      - on: Arcanist Spells per Day (1st)
+        type: base
+        magnitude: 2
+      - on: Arcanist Spells Prepared (0)
+        type: base
+        magnitude: 4
+      - on: Arcanist Spells Prepared (1st)
+        type: base
+        magnitude: 2
+  - id: arcanist-spellcasting-2
+    base: arcanist-spellcasting
+    name: "Arcanist Spellcasting 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/arcanist
+        minimum: 1
+    effects:
+      - on: Arcanist Spells per Day (1st)
+        type: base
+        magnitude: 3
+      - on: Arcanist Spells Prepared (0)
+        type: base
+        magnitude: 5
+  - id: arcanist-spellcasting-3
+    base: arcanist-spellcasting
+    name: "Arcanist Spellcasting 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/arcanist
+        minimum: 2
+    effects:
+      - on: Arcanist Spells per Day (1st)
+        type: base
+        magnitude: 4
+      - on: Arcanist Spells Prepared (1st)
+        type: base
+        magnitude: 3
+  - id: arcanist-spellcasting-4
+    base: arcanist-spellcasting
+    name: "Arcanist Spellcasting 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/arcanist
+        minimum: 3
+    effects:
+      - on: Arcanist Highest Spell Level
+        type: base
+        magnitude: 2
+      - on: Arcanist Spells per Day (2nd)
+        type: base
+        magnitude: 2
+      - on: Arcanist Spells Prepared (0)
+        type: base
+        magnitude: 6
+      - on: Arcanist Spells Prepared (2nd)
+        type: base
+        magnitude: 1
+  - id: arcanist-spellcasting-5
+    base: arcanist-spellcasting
+    name: "Arcanist Spellcasting 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/arcanist
+        minimum: 4
+    effects:
+      - on: Arcanist Spells per Day (2nd)
+        type: base
+        magnitude: 3
+      - on: Arcanist Spells Prepared (1st)
+        type: base
+        magnitude: 4
+      - on: Arcanist Spells Prepared (2nd)
+        type: base
+        magnitude: 2
+  - id: arcanist-spellcasting-6
+    base: arcanist-spellcasting
+    name: "Arcanist Spellcasting 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/arcanist
+        minimum: 5
+    effects:
+      - on: Arcanist Highest Spell Level
+        type: base
+        magnitude: 3
+      - on: Arcanist Spells per Day (2nd)
+        type: base
+        magnitude: 4
+      - on: Arcanist Spells per Day (3rd)
+        type: base
+        magnitude: 2
+      - on: Arcanist Spells Prepared (0)
+        type: base
+        magnitude: 7
+      - on: Arcanist Spells Prepared (3rd)
+        type: base
+        magnitude: 1
+  - id: arcanist-spellcasting-7
+    base: arcanist-spellcasting
+    name: "Arcanist Spellcasting 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/arcanist
+        minimum: 6
+    effects:
+      - on: Arcanist Spells per Day (3rd)
+        type: base
+        magnitude: 3
+      - on: Arcanist Spells Prepared (1st)
+        type: base
+        magnitude: 5
+      - on: Arcanist Spells Prepared (2nd)
+        type: base
+        magnitude: 3
+      - on: Arcanist Spells Prepared (3rd)
+        type: base
+        magnitude: 2
+  - id: arcanist-spellcasting-8
+    base: arcanist-spellcasting
+    name: "Arcanist Spellcasting 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/arcanist
+        minimum: 7
+    effects:
+      - on: Arcanist Highest Spell Level
+        type: base
+        magnitude: 4
+      - on: Arcanist Spells per Day (3rd)
+        type: base
+        magnitude: 4
+      - on: Arcanist Spells per Day (4th)
+        type: base
+        magnitude: 2
+      - on: Arcanist Spells Prepared (0)
+        type: base
+        magnitude: 8
+      - on: Arcanist Spells Prepared (4th)
+        type: base
+        magnitude: 1
+  - id: arcanist-spellcasting-9
+    base: arcanist-spellcasting
+    name: "Arcanist Spellcasting 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/arcanist
+        minimum: 8
+    effects:
+      - on: Arcanist Spells per Day (4th)
+        type: base
+        magnitude: 3
+      - on: Arcanist Spells Prepared (2nd)
+        type: base
+        magnitude: 4
+      - on: Arcanist Spells Prepared (3rd)
+        type: base
+        magnitude: 3
+      - on: Arcanist Spells Prepared (4th)
+        type: base
+        magnitude: 2
+  - id: arcanist-spellcasting-10
+    base: arcanist-spellcasting
+    name: "Arcanist Spellcasting 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/arcanist
+        minimum: 9
+    effects:
+      - on: Arcanist Highest Spell Level
+        type: base
+        magnitude: 5
+      - on: Arcanist Spells per Day (4th)
+        type: base
+        magnitude: 4
+      - on: Arcanist Spells per Day (5th)
+        type: base
+        magnitude: 2
+      - on: Arcanist Spells Prepared (0)
+        type: base
+        magnitude: 9
+      - on: Arcanist Spells Prepared (5th)
+        type: base
+        magnitude: 1
+  - id: arcanist-spellcasting-11
+    base: arcanist-spellcasting
+    name: "Arcanist Spellcasting 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/arcanist
+        minimum: 10
+    effects:
+      - on: Arcanist Spells per Day (5th)
+        type: base
+        magnitude: 3
+      - on: Arcanist Spells Prepared (2nd)
+        type: base
+        magnitude: 5
+      - on: Arcanist Spells Prepared (3rd)
+        type: base
+        magnitude: 4
+      - on: Arcanist Spells Prepared (4th)
+        type: base
+        magnitude: 3
+      - on: Arcanist Spells Prepared (5th)
+        type: base
+        magnitude: 2
+  - id: arcanist-spellcasting-12
+    base: arcanist-spellcasting
+    name: "Arcanist Spellcasting 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/arcanist
+        minimum: 11
+    effects:
+      - on: Arcanist Highest Spell Level
+        type: base
+        magnitude: 6
+      - on: Arcanist Spells per Day (5th)
+        type: base
+        magnitude: 4
+      - on: Arcanist Spells per Day (6th)
+        type: base
+        magnitude: 2
+      - on: Arcanist Spells Prepared (6th)
+        type: base
+        magnitude: 1
+  - id: arcanist-spellcasting-13
+    base: arcanist-spellcasting
+    name: "Arcanist Spellcasting 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/arcanist
+        minimum: 12
+    effects:
+      - on: Arcanist Spells per Day (6th)
+        type: base
+        magnitude: 3
+      - on: Arcanist Spells Prepared (4th)
+        type: base
+        magnitude: 4
+      - on: Arcanist Spells Prepared (5th)
+        type: base
+        magnitude: 3
+      - on: Arcanist Spells Prepared (6th)
+        type: base
+        magnitude: 2
+  - id: arcanist-spellcasting-14
+    base: arcanist-spellcasting
+    name: "Arcanist Spellcasting 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/arcanist
+        minimum: 13
+    effects:
+      - on: Arcanist Highest Spell Level
+        type: base
+        magnitude: 7
+      - on: Arcanist Spells per Day (6th)
+        type: base
+        magnitude: 4
+      - on: Arcanist Spells per Day (7th)
+        type: base
+        magnitude: 2
+      - on: Arcanist Spells Prepared (7th)
+        type: base
+        magnitude: 1
+  - id: arcanist-spellcasting-15
+    base: arcanist-spellcasting
+    name: "Arcanist Spellcasting 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/arcanist
+        minimum: 14
+    effects:
+      - on: Arcanist Spells per Day (7th)
+        type: base
+        magnitude: 3
+      - on: Arcanist Spells Prepared (5th)
+        type: base
+        magnitude: 4
+      - on: Arcanist Spells Prepared (6th)
+        type: base
+        magnitude: 3
+      - on: Arcanist Spells Prepared (7th)
+        type: base
+        magnitude: 2
+  - id: arcanist-spellcasting-16
+    base: arcanist-spellcasting
+    name: "Arcanist Spellcasting 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/arcanist
+        minimum: 15
+    effects:
+      - on: Arcanist Highest Spell Level
+        type: base
+        magnitude: 8
+      - on: Arcanist Spells per Day (7th)
+        type: base
+        magnitude: 4
+      - on: Arcanist Spells per Day (8th)
+        type: base
+        magnitude: 2
+      - on: Arcanist Spells Prepared (8th)
+        type: base
+        magnitude: 1
+  - id: arcanist-spellcasting-17
+    base: arcanist-spellcasting
+    name: "Arcanist Spellcasting 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/arcanist
+        minimum: 16
+    effects:
+      - on: Arcanist Spells per Day (8th)
+        type: base
+        magnitude: 3
+      - on: Arcanist Spells Prepared (7th)
+        type: base
+        magnitude: 3
+      - on: Arcanist Spells Prepared (8th)
+        type: base
+        magnitude: 2
+  - id: arcanist-spellcasting-18
+    base: arcanist-spellcasting
+    name: "Arcanist Spellcasting 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/arcanist
+        minimum: 17
+    effects:
+      - on: Arcanist Highest Spell Level
+        type: base
+        magnitude: 9
+      - on: Arcanist Spells per Day (8th)
+        type: base
+        magnitude: 4
+      - on: Arcanist Spells per Day (9th)
+        type: base
+        magnitude: 2
+      - on: Arcanist Spells Prepared (9th)
+        type: base
+        magnitude: 1
+  - id: arcanist-spellcasting-19
+    base: arcanist-spellcasting
+    name: "Arcanist Spellcasting 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/arcanist
+        minimum: 18
+    effects:
+      - on: Arcanist Spells per Day (9th)
+        type: base
+        magnitude: 3
+      - on: Arcanist Spells Prepared (8th)
+        type: base
+        magnitude: 3
+      - on: Arcanist Spells Prepared (9th)
+        type: base
+        magnitude: 2
+  - id: arcanist-spellcasting-20
+    base: arcanist-spellcasting
+    name: "Arcanist Spellcasting 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/arcanist
+        minimum: 19
+    effects:
+      - on: Arcanist Spells per Day (9th)
+        type: base
+        magnitude: 4
+      - on: Arcanist Spells Prepared (9th)
+        type: base
+        magnitude: 3
 ---
 
 ## Character Classes

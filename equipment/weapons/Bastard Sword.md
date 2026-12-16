@@ -16,7 +16,7 @@ tags: [item, weapon-group/heavy-blades]
 cards:
   - id: bastard-sword
     name: "Bastard Sword"
-    tags: [item, weapon, held, melee, weapon-group/heavy-blades]
+    tags: [item, weapon, held, melee, exotic-strength-13, weapon-group/heavy-blades]
     weight: 60
     cost: 3500
     decks:

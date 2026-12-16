@@ -35,7 +35,7 @@ cards:
     tags: [query]
     steps:
       - add-value: Appraise
-        best-of: [competence, flavor-class-skill]
+        best-of: [competence, flavor-class-skill, insight]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-intelligence-modifier
       - add-query: query-skill-appraise-class-bonus

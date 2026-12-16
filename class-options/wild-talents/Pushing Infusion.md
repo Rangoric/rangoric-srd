@@ -10,6 +10,20 @@ burn: "1"
 tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: wild-talent-pushing-infusion
+    name: "Pushing Infusion"
+    tags: [option-type/wild-talent, wild-talent-type/infusion, unique]
+    prerequisites:
+      - query: query-kinetic-elements-6
+        query-params:
+          first: kinetic-element/aether
+          second: kinetic-element/air
+          third: kinetic-element/earth
+          fourth: kinetic-element/void
+          fifth: kinetic-element/water
+          sixth: kinetic-element/wood
+        minimum: 1
 ---
 
 # Pushing Infusion

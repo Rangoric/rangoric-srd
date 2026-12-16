@@ -5,6 +5,35 @@ prerequisites: "Proficiency with selected weapon, Weapon Focus with selected wea
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+cards:
+  - id: weapon-specialization
+    name: "Weapon Specialization"
+    tags: [feat, fighter-bonus, unique]
+    pick-tags: [weapon]
+    prerequisites:
+      - query: query-weapon-proficient
+        about: pick
+        minimum: 1
+      - query: query-weapon-focus
+        about: pick
+        minimum: 1
+      - query: query-fighter-level
+        minimum: 4
+    effects:
+      - on: Damage
+        type: weapon-specialization
+        magnitude: 2
+        for: pick
+      - on: Weapon Specialization
+        type: base
+        magnitude: 1
+        for: pick
+  - id: query-weapon-specialization
+    name: "Weapon Specialization"
+    tags: [query]
+    steps:
+      - add-value: Weapon Specialization
+        best-of: [base]
 ---
 
 # Weapon Specialization

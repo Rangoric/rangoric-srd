@@ -10,6 +10,17 @@ burn: "2"
 tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: wild-talent-aetheric-boost
+    name: "Aetheric Boost"
+    tags: [option-type/wild-talent, wild-talent-type/composite-blast, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: wild-talent-telekinetic-blast
+        count: 1
+      - query: query-expanded-elements
+        minimum: 1
 ---
 
 # Aetheric Boost

@@ -17,7 +17,7 @@ tags: [item, weapon-group/flails, weapon-group/monk, eastern]
 cards:
   - id: nine-section-whip
     name: "Nine-Section Whip"
-    tags: [item, weapon, held, melee, blocking, distracting, monk, trip, weapon-group/flails, weapon-group/monk]
+    tags: [item, weapon, held, exotic, melee, blocking, distracting, monk, trip, weapon-group/flails, weapon-group/monk]
     weight: 30
     cost: 800
     decks:
@@ -26,7 +26,7 @@ cards:
         cards:
           - id: nine-section-whip-one-handed
             name: "One-handed"
-            tags: [exotic, one-handed]
+            tags: [one-handed]
             die-count: 1
             die-sides: 8
             threat: 2
@@ -35,7 +35,7 @@ cards:
             damage-query: query-weapon-strength-damage
           - id: nine-section-whip-two-handed
             name: "Two-handed"
-            tags: [exotic, two-handed]
+            tags: [two-handed]
             die-count: 1
             die-sides: 8
             threat: 2

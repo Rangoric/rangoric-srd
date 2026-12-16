@@ -7,6 +7,10 @@ cards:
   - id: language-aklo
     name: "Aklo"
     tags: [language]
+    on: Known Language
+    type: base
+    magnitude: 1
+    for: language-aklo
 ---
 
 # Aklo

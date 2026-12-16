@@ -10,6 +10,17 @@ burn: "2"
 tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: wild-talent-impale
+    name: "Impale"
+    tags: [option-type/wild-talent, wild-talent-type/infusion, wild-talent-level/3, unique]
+    prerequisites:
+      - query: query-kinetic-elements-3
+        query-params:
+          first: kinetic-element/earth
+          second: kinetic-element/water
+          third: kinetic-element/wood
+        minimum: 1
 ---
 
 # Impale

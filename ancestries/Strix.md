@@ -10,9 +10,38 @@ cards:
     size: medium
     creature-type: humanoid
     creature-subtype: strix
-    on: Speed
-    type: base
-    magnitude: 30
+    effects:
+      - on: Speed
+        type: base
+        magnitude: 30
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-auran
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-common
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-draconic
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-giant
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-gnome
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-goblin
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-infernal
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"

@@ -28,20 +28,11 @@ cards:
             value: 6
       - id: defenses
         name: "Defenses"
-      - id: feats
-        name: "Feats"
-        capacity:
-          - tag: feat
-            value: unlimited
+        cards: [base-armor-class]
       - id: gear
         name: "Gear"
         capacity:
           - tag: container
-            value: unlimited
-      - id: skills
-        name: "Skill Ranks"
-        capacity:
-          - tag: skill-rank
             value: unlimited
       - id: actions
         name: "Actions"
@@ -49,6 +40,13 @@ cards:
           - tag: action
             value: unlimited
         cards: [action-attack]
+      - id: languages
+        name: "Languages"
+        capacity:
+          - tag: bonus-language
+            value: query-bonus-languages
+          - tag: linguistics-language
+            value: query-linguistics-languages
   - id: query-experience
     name: "Experience"
     tags: [query]
@@ -60,6 +58,13 @@ cards:
     params: [id]
     steps:
       - count-cards-by-template: $id
+  - id: query-either-card-by-id
+    name: "Either Card by Id"
+    tags: [query]
+    params: [first, second]
+    steps:
+      - count-cards-by-template: $first
+      - count-cards-by-template: $second
 ---
 
 # Basics

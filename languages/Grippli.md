@@ -7,6 +7,10 @@ cards:
   - id: language-grippli
     name: "Grippli"
     tags: [language]
+    on: Known Language
+    type: base
+    magnitude: 1
+    for: language-grippli
 ---
 
 # Grippli

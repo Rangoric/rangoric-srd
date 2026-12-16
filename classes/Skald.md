@@ -10,6 +10,409 @@ will: good
 skill-points: "4 + Int modifier"
 status: draft
 pi-review: 2026-11-09
+decks:
+  - id: skald-spellcasting-level
+    name: "Spellcasting"
+    capacity:
+      - tag: spellcasting/skald
+        value: 1
+cards:
+  - id: skald-spellcasting
+    name: "Skald Spellcasting"
+    tags: [spellcasting, spellcasting/skald, spellcasting-ability/charisma, unique, abstract]
+    effects:
+      - on: Skald Caster Level
+        type: levels
+        magnitude: 1
+      - override: query-skald-caster-level
+  - id: query-skald-caster-level
+    name: "Skald Caster Level"
+    tags: [query]
+    overrides: query-caster-level
+    steps:
+      - add-value: Skald Caster Level
+        sum-of: [levels, untyped]
+  - id: skald-spellcasting-1
+    base: skald-spellcasting
+    name: "Skald Spellcasting 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        minimum: 1
+    effects:
+      - on: Skald Highest Spell Level
+        type: base
+        magnitude: 1
+      - on: Skald Spells per Day (1st)
+        type: base
+        magnitude: 1
+      - on: Skald Spells Known (0)
+        type: base
+        magnitude: 4
+      - on: Skald Spells Known (1st)
+        type: base
+        magnitude: 2
+  - id: skald-spellcasting-2
+    base: skald-spellcasting
+    name: "Skald Spellcasting 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/skald
+        minimum: 1
+    effects:
+      - on: Skald Spells per Day (1st)
+        type: base
+        magnitude: 2
+      - on: Skald Spells Known (0)
+        type: base
+        magnitude: 5
+      - on: Skald Spells Known (1st)
+        type: base
+        magnitude: 3
+  - id: skald-spellcasting-3
+    base: skald-spellcasting
+    name: "Skald Spellcasting 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/skald
+        minimum: 2
+    effects:
+      - on: Skald Spells per Day (1st)
+        type: base
+        magnitude: 3
+      - on: Skald Spells Known (0)
+        type: base
+        magnitude: 6
+      - on: Skald Spells Known (1st)
+        type: base
+        magnitude: 4
+  - id: skald-spellcasting-4
+    base: skald-spellcasting
+    name: "Skald Spellcasting 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/skald
+        minimum: 3
+    effects:
+      - on: Skald Highest Spell Level
+        type: base
+        magnitude: 2
+      - on: Skald Spells per Day (2nd)
+        type: base
+        magnitude: 1
+      - on: Skald Spells Known (2nd)
+        type: base
+        magnitude: 2
+  - id: skald-spellcasting-5
+    base: skald-spellcasting
+    name: "Skald Spellcasting 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/skald
+        minimum: 4
+    effects:
+      - on: Skald Spells per Day (1st)
+        type: base
+        magnitude: 4
+      - on: Skald Spells per Day (2nd)
+        type: base
+        magnitude: 2
+      - on: Skald Spells Known (2nd)
+        type: base
+        magnitude: 3
+  - id: skald-spellcasting-6
+    base: skald-spellcasting
+    name: "Skald Spellcasting 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/skald
+        minimum: 5
+    effects:
+      - on: Skald Spells per Day (2nd)
+        type: base
+        magnitude: 3
+      - on: Skald Spells Known (2nd)
+        type: base
+        magnitude: 4
+  - id: skald-spellcasting-7
+    base: skald-spellcasting
+    name: "Skald Spellcasting 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/skald
+        minimum: 6
+    effects:
+      - on: Skald Highest Spell Level
+        type: base
+        magnitude: 3
+      - on: Skald Spells per Day (3rd)
+        type: base
+        magnitude: 1
+      - on: Skald Spells Known (1st)
+        type: base
+        magnitude: 5
+      - on: Skald Spells Known (3rd)
+        type: base
+        magnitude: 2
+  - id: skald-spellcasting-8
+    base: skald-spellcasting
+    name: "Skald Spellcasting 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/skald
+        minimum: 7
+    effects:
+      - on: Skald Spells per Day (2nd)
+        type: base
+        magnitude: 4
+      - on: Skald Spells per Day (3rd)
+        type: base
+        magnitude: 2
+      - on: Skald Spells Known (3rd)
+        type: base
+        magnitude: 3
+  - id: skald-spellcasting-9
+    base: skald-spellcasting
+    name: "Skald Spellcasting 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/skald
+        minimum: 8
+    effects:
+      - on: Skald Spells per Day (1st)
+        type: base
+        magnitude: 5
+      - on: Skald Spells per Day (3rd)
+        type: base
+        magnitude: 3
+      - on: Skald Spells Known (3rd)
+        type: base
+        magnitude: 4
+  - id: skald-spellcasting-10
+    base: skald-spellcasting
+    name: "Skald Spellcasting 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/skald
+        minimum: 9
+    effects:
+      - on: Skald Highest Spell Level
+        type: base
+        magnitude: 4
+      - on: Skald Spells per Day (4th)
+        type: base
+        magnitude: 1
+      - on: Skald Spells Known (2nd)
+        type: base
+        magnitude: 5
+      - on: Skald Spells Known (4th)
+        type: base
+        magnitude: 2
+  - id: skald-spellcasting-11
+    base: skald-spellcasting
+    name: "Skald Spellcasting 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/skald
+        minimum: 10
+    effects:
+      - on: Skald Spells per Day (3rd)
+        type: base
+        magnitude: 4
+      - on: Skald Spells per Day (4th)
+        type: base
+        magnitude: 2
+      - on: Skald Spells Known (1st)
+        type: base
+        magnitude: 6
+      - on: Skald Spells Known (4th)
+        type: base
+        magnitude: 3
+  - id: skald-spellcasting-12
+    base: skald-spellcasting
+    name: "Skald Spellcasting 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/skald
+        minimum: 11
+    effects:
+      - on: Skald Spells per Day (2nd)
+        type: base
+        magnitude: 5
+      - on: Skald Spells per Day (4th)
+        type: base
+        magnitude: 3
+      - on: Skald Spells Known (4th)
+        type: base
+        magnitude: 4
+  - id: skald-spellcasting-13
+    base: skald-spellcasting
+    name: "Skald Spellcasting 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/skald
+        minimum: 12
+    effects:
+      - on: Skald Highest Spell Level
+        type: base
+        magnitude: 5
+      - on: Skald Spells per Day (5th)
+        type: base
+        magnitude: 1
+      - on: Skald Spells Known (3rd)
+        type: base
+        magnitude: 5
+      - on: Skald Spells Known (5th)
+        type: base
+        magnitude: 2
+  - id: skald-spellcasting-14
+    base: skald-spellcasting
+    name: "Skald Spellcasting 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/skald
+        minimum: 13
+    effects:
+      - on: Skald Spells per Day (4th)
+        type: base
+        magnitude: 4
+      - on: Skald Spells per Day (5th)
+        type: base
+        magnitude: 2
+      - on: Skald Spells Known (2nd)
+        type: base
+        magnitude: 6
+      - on: Skald Spells Known (5th)
+        type: base
+        magnitude: 3
+  - id: skald-spellcasting-15
+    base: skald-spellcasting
+    name: "Skald Spellcasting 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/skald
+        minimum: 14
+    effects:
+      - on: Skald Spells per Day (3rd)
+        type: base
+        magnitude: 5
+      - on: Skald Spells per Day (5th)
+        type: base
+        magnitude: 3
+      - on: Skald Spells Known (5th)
+        type: base
+        magnitude: 4
+  - id: skald-spellcasting-16
+    base: skald-spellcasting
+    name: "Skald Spellcasting 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/skald
+        minimum: 15
+    effects:
+      - on: Skald Highest Spell Level
+        type: base
+        magnitude: 6
+      - on: Skald Spells per Day (6th)
+        type: base
+        magnitude: 1
+      - on: Skald Spells Known (4th)
+        type: base
+        magnitude: 5
+      - on: Skald Spells Known (6th)
+        type: base
+        magnitude: 2
+  - id: skald-spellcasting-17
+    base: skald-spellcasting
+    name: "Skald Spellcasting 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/skald
+        minimum: 16
+    effects:
+      - on: Skald Spells per Day (5th)
+        type: base
+        magnitude: 4
+      - on: Skald Spells per Day (6th)
+        type: base
+        magnitude: 2
+      - on: Skald Spells Known (3rd)
+        type: base
+        magnitude: 6
+      - on: Skald Spells Known (6th)
+        type: base
+        magnitude: 3
+  - id: skald-spellcasting-18
+    base: skald-spellcasting
+    name: "Skald Spellcasting 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/skald
+        minimum: 17
+    effects:
+      - on: Skald Spells per Day (4th)
+        type: base
+        magnitude: 5
+      - on: Skald Spells per Day (6th)
+        type: base
+        magnitude: 3
+      - on: Skald Spells Known (6th)
+        type: base
+        magnitude: 4
+  - id: skald-spellcasting-19
+    base: skald-spellcasting
+    name: "Skald Spellcasting 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/skald
+        minimum: 18
+    effects:
+      - on: Skald Spells per Day (5th)
+        type: base
+        magnitude: 5
+      - on: Skald Spells per Day (6th)
+        type: base
+        magnitude: 4
+      - on: Skald Spells Known (5th)
+        type: base
+        magnitude: 5
+  - id: skald-spellcasting-20
+    base: skald-spellcasting
+    name: "Skald Spellcasting 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/skald
+        minimum: 19
+    effects:
+      - on: Skald Spells per Day (6th)
+        type: base
+        magnitude: 5
+      - on: Skald Spells Known (4th)
+        type: base
+        magnitude: 6
+      - on: Skald Spells Known (6th)
+        type: base
+        magnitude: 5
 ---
 
 ## Character Classes

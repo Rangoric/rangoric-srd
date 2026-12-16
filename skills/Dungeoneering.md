@@ -37,7 +37,7 @@ cards:
     tags: [query]
     steps:
       - add-value: Dungeoneering
-        best-of: [competence]
+        best-of: [competence, insight]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-intelligence-modifier
       - add-query: query-skill-dungeoneering-class-bonus

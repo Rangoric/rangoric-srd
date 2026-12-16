@@ -6,6 +6,163 @@ class: ["Kineticist"]
 tags: [option-type/element]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: void-element
+    name: "Void Element"
+    tags: [option-type/element, kinetic-element/void]
+    decks:
+      - id: void-element-class-skills
+        name: "Class Skills"
+        cards: [class-skill-dungeoneering, class-skill-escape-artist]
+      - id: void-element-features
+        name: "Element Features"
+        cards: [wild-talent-basic-chaokinesis]
+      - id: void-element-kinetic-blast
+        name: "Kinetic Blast"
+        capacity:
+          - tag: simple-blast/void
+            value: 1
+  - id: expanded-element-void
+    name: "Expanded Element (Void)"
+    tags: [expanded-element, kinetic-element/void, unique]
+    decks:
+      - id: expanded-element-void-features
+        name: "Element Features"
+        cards: [wild-talent-basic-chaokinesis]
+      - id: expanded-element-void-kinetic-blast
+        name: "Kinetic Blast"
+        capacity:
+          - tag: simple-blast/void
+            value: 1
+      - id: expanded-element-void-composite-blasts
+        name: "Composite Blasts"
+        capacity:
+          - tag: wild-talent-type/composite-blast
+            value: unlimited
+  - id: expanded-element-void-primary-utility-7
+    name: "Expanded Element (Void, Primary): Utility Wild Talent"
+    tags: [expanded-element, expanded-element-primary, expanded-element-primary/7]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: void-element
+        count: 1
+    decks:
+      - id: expanded-element-void-primary-utility-7-talent
+        name: "Utility Wild Talent"
+        capacity:
+          - tag: wild-talent-type/utility
+            value: 1
+          - tag: wild-talent-level/4
+            value: 0
+          - tag: wild-talent-level/5
+            value: 0
+          - tag: wild-talent-level/6
+            value: 0
+          - tag: wild-talent-level/7
+            value: 0
+          - tag: wild-talent-level/8
+            value: 0
+          - tag: wild-talent-level/9
+            value: 0
+      - id: expanded-element-void-primary-utility-7-kinetic-blast
+        name: "Kinetic Blast"
+        capacity:
+          - tag: simple-blast/void
+            value: 1
+      - id: expanded-element-void-primary-utility-7-composite-blasts
+        name: "Composite Blasts"
+        capacity:
+          - tag: wild-talent-type/composite-blast
+            value: unlimited
+  - id: expanded-element-void-primary-infusion-7
+    name: "Expanded Element (Void, Primary): Infusion"
+    tags: [expanded-element, expanded-element-primary, expanded-element-primary/7]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: void-element
+        count: 1
+    decks:
+      - id: expanded-element-void-primary-infusion-7-talent
+        name: "Infusion"
+        capacity:
+          - tag: wild-talent-type/infusion
+            value: 1
+          - tag: wild-talent-level/4
+            value: 0
+          - tag: wild-talent-level/5
+            value: 0
+          - tag: wild-talent-level/6
+            value: 0
+          - tag: wild-talent-level/7
+            value: 0
+          - tag: wild-talent-level/8
+            value: 0
+      - id: expanded-element-void-primary-infusion-7-kinetic-blast
+        name: "Kinetic Blast"
+        capacity:
+          - tag: simple-blast/void
+            value: 1
+      - id: expanded-element-void-primary-infusion-7-composite-blasts
+        name: "Composite Blasts"
+        capacity:
+          - tag: wild-talent-type/composite-blast
+            value: unlimited
+  - id: expanded-element-void-primary-utility-15
+    name: "Expanded Element (Void, Primary): Utility Wild Talent"
+    tags: [expanded-element, expanded-element-primary, expanded-element-primary/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: void-element
+        count: 1
+    decks:
+      - id: expanded-element-void-primary-utility-15-talent
+        name: "Utility Wild Talent"
+        capacity:
+          - tag: wild-talent-type/utility
+            value: 1
+          - tag: wild-talent-level/8
+            value: 0
+          - tag: wild-talent-level/9
+            value: 0
+      - id: expanded-element-void-primary-utility-15-kinetic-blast
+        name: "Kinetic Blast"
+        capacity:
+          - tag: simple-blast/void
+            value: 1
+      - id: expanded-element-void-primary-utility-15-composite-blasts
+        name: "Composite Blasts"
+        capacity:
+          - tag: wild-talent-type/composite-blast
+            value: unlimited
+  - id: expanded-element-void-primary-infusion-15
+    name: "Expanded Element (Void, Primary): Infusion"
+    tags: [expanded-element, expanded-element-primary, expanded-element-primary/15]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: void-element
+        count: 1
+    decks:
+      - id: expanded-element-void-primary-infusion-15-talent
+        name: "Infusion"
+        capacity:
+          - tag: wild-talent-type/infusion
+            value: 1
+          - tag: wild-talent-level/8
+            value: 0
+      - id: expanded-element-void-primary-infusion-15-kinetic-blast
+        name: "Kinetic Blast"
+        capacity:
+          - tag: simple-blast/void
+            value: 1
+      - id: expanded-element-void-primary-infusion-15-composite-blasts
+        name: "Composite Blasts"
+        capacity:
+          - tag: wild-talent-type/composite-blast
+            value: unlimited
 ---
 
 # Void Element

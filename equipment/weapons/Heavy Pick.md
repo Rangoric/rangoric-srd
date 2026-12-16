@@ -16,7 +16,7 @@ tags: [item, weapon-group/axes]
 cards:
   - id: heavy-pick
     name: "Heavy Pick"
-    tags: [item, weapon, held, melee, weapon-group/axes]
+    tags: [item, weapon, held, martial, melee, weapon-group/axes]
     weight: 60
     cost: 800
     decks:
@@ -25,7 +25,7 @@ cards:
         cards:
           - id: heavy-pick-one-handed
             name: "One-handed"
-            tags: [martial, one-handed]
+            tags: [one-handed]
             die-count: 1
             die-sides: 6
             multiplier: 4
@@ -34,7 +34,7 @@ cards:
             damage-query: query-weapon-strength-damage
           - id: heavy-pick-two-handed
             name: "Two-handed"
-            tags: [martial, two-handed]
+            tags: [two-handed]
             die-count: 1
             die-sides: 6
             multiplier: 4

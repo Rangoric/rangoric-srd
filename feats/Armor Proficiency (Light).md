@@ -6,11 +6,17 @@ pi-review: 2026-11-15
 tags: [fighter-bonus]
 cards:
   - id: armor-proficiency-light
-    name: "Armor Proficiency (Light)"
+    name: "Light Armor"
     tags: [proficiency]
     on: Armor Proficiency
     type: base
     magnitude: 1
+  - id: armor-proficiency-light-feat
+    name: "Armor Proficiency (Light)"
+    tags: [feat, fighter-bonus, unique]
+    decks:
+      - id: proficiency
+        cards: [armor-proficiency-light]
 ---
 
 # Armor Proficiency (Light)

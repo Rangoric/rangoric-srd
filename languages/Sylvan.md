@@ -7,6 +7,10 @@ cards:
   - id: language-sylvan
     name: "Sylvan"
     tags: [language]
+    on: Known Language
+    type: base
+    magnitude: 1
+    for: language-sylvan
 ---
 
 # Sylvan

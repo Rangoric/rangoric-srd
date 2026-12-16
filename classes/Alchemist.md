@@ -10,6 +10,316 @@ will: poor
 skill-points: "4 + Int modifier"
 status: draft
 pi-review: 2026-11-15
+decks:
+  - id: alchemist-spellcasting-level
+    name: "Spellcasting"
+    capacity:
+      - tag: spellcasting/alchemist
+        value: 1
+cards:
+  - id: alchemist-spellcasting
+    name: "Alchemist Spellcasting"
+    tags: [spellcasting, spellcasting/alchemist, spellcasting-ability/intelligence, unique, abstract]
+    effects:
+      - on: Alchemist Caster Level
+        type: levels
+        magnitude: 1
+      - override: query-alchemist-caster-level
+  - id: query-alchemist-caster-level
+    name: "Alchemist Caster Level"
+    tags: [query]
+    overrides: query-caster-level
+    steps:
+      - add-value: Alchemist Caster Level
+        sum-of: [levels, untyped]
+  - id: alchemist-spellcasting-1
+    base: alchemist-spellcasting
+    name: "Alchemist Spellcasting 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        minimum: 1
+    effects:
+      - on: Alchemist Highest Spell Level
+        type: base
+        magnitude: 1
+      - on: Alchemist Extracts per Day (1st)
+        type: base
+        magnitude: 1
+  - id: alchemist-spellcasting-2
+    base: alchemist-spellcasting
+    name: "Alchemist Spellcasting 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/alchemist
+        minimum: 1
+    effects:
+      - on: Alchemist Extracts per Day (1st)
+        type: base
+        magnitude: 2
+  - id: alchemist-spellcasting-3
+    base: alchemist-spellcasting
+    name: "Alchemist Spellcasting 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/alchemist
+        minimum: 2
+    effects:
+      - on: Alchemist Extracts per Day (1st)
+        type: base
+        magnitude: 3
+  - id: alchemist-spellcasting-4
+    base: alchemist-spellcasting
+    name: "Alchemist Spellcasting 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/alchemist
+        minimum: 3
+    effects:
+      - on: Alchemist Highest Spell Level
+        type: base
+        magnitude: 2
+      - on: Alchemist Extracts per Day (2nd)
+        type: base
+        magnitude: 1
+  - id: alchemist-spellcasting-5
+    base: alchemist-spellcasting
+    name: "Alchemist Spellcasting 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/alchemist
+        minimum: 4
+    effects:
+      - on: Alchemist Extracts per Day (1st)
+        type: base
+        magnitude: 4
+      - on: Alchemist Extracts per Day (2nd)
+        type: base
+        magnitude: 2
+  - id: alchemist-spellcasting-6
+    base: alchemist-spellcasting
+    name: "Alchemist Spellcasting 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/alchemist
+        minimum: 5
+    effects:
+      - on: Alchemist Extracts per Day (2nd)
+        type: base
+        magnitude: 3
+  - id: alchemist-spellcasting-7
+    base: alchemist-spellcasting
+    name: "Alchemist Spellcasting 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/alchemist
+        minimum: 6
+    effects:
+      - on: Alchemist Highest Spell Level
+        type: base
+        magnitude: 3
+      - on: Alchemist Extracts per Day (3rd)
+        type: base
+        magnitude: 1
+  - id: alchemist-spellcasting-8
+    base: alchemist-spellcasting
+    name: "Alchemist Spellcasting 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/alchemist
+        minimum: 7
+    effects:
+      - on: Alchemist Extracts per Day (2nd)
+        type: base
+        magnitude: 4
+      - on: Alchemist Extracts per Day (3rd)
+        type: base
+        magnitude: 2
+  - id: alchemist-spellcasting-9
+    base: alchemist-spellcasting
+    name: "Alchemist Spellcasting 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/alchemist
+        minimum: 8
+    effects:
+      - on: Alchemist Extracts per Day (1st)
+        type: base
+        magnitude: 5
+      - on: Alchemist Extracts per Day (3rd)
+        type: base
+        magnitude: 3
+  - id: alchemist-spellcasting-10
+    base: alchemist-spellcasting
+    name: "Alchemist Spellcasting 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/alchemist
+        minimum: 9
+    effects:
+      - on: Alchemist Highest Spell Level
+        type: base
+        magnitude: 4
+      - on: Alchemist Extracts per Day (4th)
+        type: base
+        magnitude: 1
+  - id: alchemist-spellcasting-11
+    base: alchemist-spellcasting
+    name: "Alchemist Spellcasting 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/alchemist
+        minimum: 10
+    effects:
+      - on: Alchemist Extracts per Day (3rd)
+        type: base
+        magnitude: 4
+      - on: Alchemist Extracts per Day (4th)
+        type: base
+        magnitude: 2
+  - id: alchemist-spellcasting-12
+    base: alchemist-spellcasting
+    name: "Alchemist Spellcasting 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/alchemist
+        minimum: 11
+    effects:
+      - on: Alchemist Extracts per Day (2nd)
+        type: base
+        magnitude: 5
+      - on: Alchemist Extracts per Day (4th)
+        type: base
+        magnitude: 3
+  - id: alchemist-spellcasting-13
+    base: alchemist-spellcasting
+    name: "Alchemist Spellcasting 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/alchemist
+        minimum: 12
+    effects:
+      - on: Alchemist Highest Spell Level
+        type: base
+        magnitude: 5
+      - on: Alchemist Extracts per Day (5th)
+        type: base
+        magnitude: 1
+  - id: alchemist-spellcasting-14
+    base: alchemist-spellcasting
+    name: "Alchemist Spellcasting 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/alchemist
+        minimum: 13
+    effects:
+      - on: Alchemist Extracts per Day (4th)
+        type: base
+        magnitude: 4
+      - on: Alchemist Extracts per Day (5th)
+        type: base
+        magnitude: 2
+  - id: alchemist-spellcasting-15
+    base: alchemist-spellcasting
+    name: "Alchemist Spellcasting 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/alchemist
+        minimum: 14
+    effects:
+      - on: Alchemist Extracts per Day (3rd)
+        type: base
+        magnitude: 5
+      - on: Alchemist Extracts per Day (5th)
+        type: base
+        magnitude: 3
+  - id: alchemist-spellcasting-16
+    base: alchemist-spellcasting
+    name: "Alchemist Spellcasting 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/alchemist
+        minimum: 15
+    effects:
+      - on: Alchemist Highest Spell Level
+        type: base
+        magnitude: 6
+      - on: Alchemist Extracts per Day (6th)
+        type: base
+        magnitude: 1
+  - id: alchemist-spellcasting-17
+    base: alchemist-spellcasting
+    name: "Alchemist Spellcasting 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/alchemist
+        minimum: 16
+    effects:
+      - on: Alchemist Extracts per Day (5th)
+        type: base
+        magnitude: 4
+      - on: Alchemist Extracts per Day (6th)
+        type: base
+        magnitude: 2
+  - id: alchemist-spellcasting-18
+    base: alchemist-spellcasting
+    name: "Alchemist Spellcasting 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/alchemist
+        minimum: 17
+    effects:
+      - on: Alchemist Extracts per Day (4th)
+        type: base
+        magnitude: 5
+      - on: Alchemist Extracts per Day (6th)
+        type: base
+        magnitude: 3
+  - id: alchemist-spellcasting-19
+    base: alchemist-spellcasting
+    name: "Alchemist Spellcasting 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/alchemist
+        minimum: 18
+    effects:
+      - on: Alchemist Extracts per Day (5th)
+        type: base
+        magnitude: 5
+      - on: Alchemist Extracts per Day (6th)
+        type: base
+        magnitude: 4
+  - id: alchemist-spellcasting-20
+    base: alchemist-spellcasting
+    name: "Alchemist Spellcasting 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/alchemist
+        minimum: 19
+    effects:
+      - on: Alchemist Extracts per Day (6th)
+        type: base
+        magnitude: 5
 ---
 
 ## Character Classes

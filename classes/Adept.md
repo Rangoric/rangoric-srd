@@ -9,6 +9,262 @@ will: good
 skill-points: "2 + Int modifier"
 status: draft
 pi-review: 2026-11-01
+decks:
+  - id: adept-spellcasting-level
+    name: "Spellcasting"
+    capacity:
+      - tag: spellcasting/adept
+        value: 1
+cards:
+  - id: adept-spellcasting
+    name: "Adept Spellcasting"
+    tags: [spellcasting, spellcasting/adept, spellcasting-ability/wisdom, unique, abstract]
+    effects:
+      - on: Adept Caster Level
+        type: levels
+        magnitude: 1
+      - override: query-adept-caster-level
+  - id: query-adept-caster-level
+    name: "Adept Caster Level"
+    tags: [query]
+    overrides: query-caster-level
+    steps:
+      - add-value: Adept Caster Level
+        sum-of: [levels, untyped]
+  - id: adept-spellcasting-1
+    base: adept-spellcasting
+    name: "Adept Spellcasting 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        minimum: 1
+    effects:
+      - on: Adept Highest Spell Level
+        type: base
+        magnitude: 1
+      - on: Adept Spells per Day (0)
+        type: base
+        magnitude: 3
+      - on: Adept Spells per Day (1st)
+        type: base
+        magnitude: 1
+  - id: adept-spellcasting-2
+    base: adept-spellcasting
+    name: "Adept Spellcasting 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/adept
+        minimum: 1
+  - id: adept-spellcasting-3
+    base: adept-spellcasting
+    name: "Adept Spellcasting 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/adept
+        minimum: 2
+    effects:
+      - on: Adept Spells per Day (1st)
+        type: base
+        magnitude: 2
+  - id: adept-spellcasting-4
+    base: adept-spellcasting
+    name: "Adept Spellcasting 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/adept
+        minimum: 3
+    effects:
+      - on: Adept Highest Spell Level
+        type: base
+        magnitude: 2
+  - id: adept-spellcasting-5
+    base: adept-spellcasting
+    name: "Adept Spellcasting 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/adept
+        minimum: 4
+    effects:
+      - on: Adept Spells per Day (2nd)
+        type: base
+        magnitude: 1
+  - id: adept-spellcasting-6
+    base: adept-spellcasting
+    name: "Adept Spellcasting 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/adept
+        minimum: 5
+  - id: adept-spellcasting-7
+    base: adept-spellcasting
+    name: "Adept Spellcasting 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/adept
+        minimum: 6
+    effects:
+      - on: Adept Spells per Day (1st)
+        type: base
+        magnitude: 3
+      - on: Adept Spells per Day (2nd)
+        type: base
+        magnitude: 2
+  - id: adept-spellcasting-8
+    base: adept-spellcasting
+    name: "Adept Spellcasting 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/adept
+        minimum: 7
+    effects:
+      - on: Adept Highest Spell Level
+        type: base
+        magnitude: 3
+  - id: adept-spellcasting-9
+    base: adept-spellcasting
+    name: "Adept Spellcasting 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/adept
+        minimum: 8
+    effects:
+      - on: Adept Spells per Day (3rd)
+        type: base
+        magnitude: 1
+  - id: adept-spellcasting-10
+    base: adept-spellcasting
+    name: "Adept Spellcasting 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/adept
+        minimum: 9
+  - id: adept-spellcasting-11
+    base: adept-spellcasting
+    name: "Adept Spellcasting 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/adept
+        minimum: 10
+    effects:
+      - on: Adept Spells per Day (2nd)
+        type: base
+        magnitude: 3
+      - on: Adept Spells per Day (3rd)
+        type: base
+        magnitude: 2
+  - id: adept-spellcasting-12
+    base: adept-spellcasting
+    name: "Adept Spellcasting 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/adept
+        minimum: 11
+    effects:
+      - on: Adept Highest Spell Level
+        type: base
+        magnitude: 4
+  - id: adept-spellcasting-13
+    base: adept-spellcasting
+    name: "Adept Spellcasting 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/adept
+        minimum: 12
+    effects:
+      - on: Adept Spells per Day (4th)
+        type: base
+        magnitude: 1
+  - id: adept-spellcasting-14
+    base: adept-spellcasting
+    name: "Adept Spellcasting 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/adept
+        minimum: 13
+  - id: adept-spellcasting-15
+    base: adept-spellcasting
+    name: "Adept Spellcasting 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/adept
+        minimum: 14
+    effects:
+      - on: Adept Spells per Day (3rd)
+        type: base
+        magnitude: 3
+      - on: Adept Spells per Day (4th)
+        type: base
+        magnitude: 2
+  - id: adept-spellcasting-16
+    base: adept-spellcasting
+    name: "Adept Spellcasting 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/adept
+        minimum: 15
+    effects:
+      - on: Adept Highest Spell Level
+        type: base
+        magnitude: 5
+  - id: adept-spellcasting-17
+    base: adept-spellcasting
+    name: "Adept Spellcasting 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/adept
+        minimum: 16
+    effects:
+      - on: Adept Spells per Day (5th)
+        type: base
+        magnitude: 1
+  - id: adept-spellcasting-18
+    base: adept-spellcasting
+    name: "Adept Spellcasting 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/adept
+        minimum: 17
+  - id: adept-spellcasting-19
+    base: adept-spellcasting
+    name: "Adept Spellcasting 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/adept
+        minimum: 18
+    effects:
+      - on: Adept Spells per Day (4th)
+        type: base
+        magnitude: 3
+      - on: Adept Spells per Day (5th)
+        type: base
+        magnitude: 2
+  - id: adept-spellcasting-20
+    base: adept-spellcasting
+    name: "Adept Spellcasting 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/adept
+        minimum: 19
 ---
 
 # Adept

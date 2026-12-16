@@ -10,6 +10,316 @@ will: good
 skill-points: "6 + Int modifier"
 status: draft
 pi-review: 2026-11-15
+decks:
+  - id: investigator-spellcasting-level
+    name: "Spellcasting"
+    capacity:
+      - tag: spellcasting/investigator
+        value: 1
+cards:
+  - id: investigator-spellcasting
+    name: "Investigator Spellcasting"
+    tags: [spellcasting, spellcasting/investigator, spellcasting-ability/intelligence, unique, abstract]
+    effects:
+      - on: Investigator Caster Level
+        type: levels
+        magnitude: 1
+      - override: query-investigator-caster-level
+  - id: query-investigator-caster-level
+    name: "Investigator Caster Level"
+    tags: [query]
+    overrides: query-caster-level
+    steps:
+      - add-value: Investigator Caster Level
+        sum-of: [levels, untyped]
+  - id: investigator-spellcasting-1
+    base: investigator-spellcasting
+    name: "Investigator Spellcasting 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        minimum: 1
+    effects:
+      - on: Investigator Highest Spell Level
+        type: base
+        magnitude: 1
+      - on: Investigator Extracts per Day (1st)
+        type: base
+        magnitude: 1
+  - id: investigator-spellcasting-2
+    base: investigator-spellcasting
+    name: "Investigator Spellcasting 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/investigator
+        minimum: 1
+    effects:
+      - on: Investigator Extracts per Day (1st)
+        type: base
+        magnitude: 2
+  - id: investigator-spellcasting-3
+    base: investigator-spellcasting
+    name: "Investigator Spellcasting 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/investigator
+        minimum: 2
+    effects:
+      - on: Investigator Extracts per Day (1st)
+        type: base
+        magnitude: 3
+  - id: investigator-spellcasting-4
+    base: investigator-spellcasting
+    name: "Investigator Spellcasting 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/investigator
+        minimum: 3
+    effects:
+      - on: Investigator Highest Spell Level
+        type: base
+        magnitude: 2
+      - on: Investigator Extracts per Day (2nd)
+        type: base
+        magnitude: 1
+  - id: investigator-spellcasting-5
+    base: investigator-spellcasting
+    name: "Investigator Spellcasting 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/investigator
+        minimum: 4
+    effects:
+      - on: Investigator Extracts per Day (1st)
+        type: base
+        magnitude: 4
+      - on: Investigator Extracts per Day (2nd)
+        type: base
+        magnitude: 2
+  - id: investigator-spellcasting-6
+    base: investigator-spellcasting
+    name: "Investigator Spellcasting 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/investigator
+        minimum: 5
+    effects:
+      - on: Investigator Extracts per Day (2nd)
+        type: base
+        magnitude: 3
+  - id: investigator-spellcasting-7
+    base: investigator-spellcasting
+    name: "Investigator Spellcasting 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/investigator
+        minimum: 6
+    effects:
+      - on: Investigator Highest Spell Level
+        type: base
+        magnitude: 3
+      - on: Investigator Extracts per Day (3rd)
+        type: base
+        magnitude: 1
+  - id: investigator-spellcasting-8
+    base: investigator-spellcasting
+    name: "Investigator Spellcasting 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/investigator
+        minimum: 7
+    effects:
+      - on: Investigator Extracts per Day (2nd)
+        type: base
+        magnitude: 4
+      - on: Investigator Extracts per Day (3rd)
+        type: base
+        magnitude: 2
+  - id: investigator-spellcasting-9
+    base: investigator-spellcasting
+    name: "Investigator Spellcasting 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/investigator
+        minimum: 8
+    effects:
+      - on: Investigator Extracts per Day (1st)
+        type: base
+        magnitude: 5
+      - on: Investigator Extracts per Day (3rd)
+        type: base
+        magnitude: 3
+  - id: investigator-spellcasting-10
+    base: investigator-spellcasting
+    name: "Investigator Spellcasting 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/investigator
+        minimum: 9
+    effects:
+      - on: Investigator Highest Spell Level
+        type: base
+        magnitude: 4
+      - on: Investigator Extracts per Day (4th)
+        type: base
+        magnitude: 1
+  - id: investigator-spellcasting-11
+    base: investigator-spellcasting
+    name: "Investigator Spellcasting 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/investigator
+        minimum: 10
+    effects:
+      - on: Investigator Extracts per Day (3rd)
+        type: base
+        magnitude: 4
+      - on: Investigator Extracts per Day (4th)
+        type: base
+        magnitude: 2
+  - id: investigator-spellcasting-12
+    base: investigator-spellcasting
+    name: "Investigator Spellcasting 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/investigator
+        minimum: 11
+    effects:
+      - on: Investigator Extracts per Day (2nd)
+        type: base
+        magnitude: 5
+      - on: Investigator Extracts per Day (4th)
+        type: base
+        magnitude: 3
+  - id: investigator-spellcasting-13
+    base: investigator-spellcasting
+    name: "Investigator Spellcasting 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/investigator
+        minimum: 12
+    effects:
+      - on: Investigator Highest Spell Level
+        type: base
+        magnitude: 5
+      - on: Investigator Extracts per Day (5th)
+        type: base
+        magnitude: 1
+  - id: investigator-spellcasting-14
+    base: investigator-spellcasting
+    name: "Investigator Spellcasting 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/investigator
+        minimum: 13
+    effects:
+      - on: Investigator Extracts per Day (4th)
+        type: base
+        magnitude: 4
+      - on: Investigator Extracts per Day (5th)
+        type: base
+        magnitude: 2
+  - id: investigator-spellcasting-15
+    base: investigator-spellcasting
+    name: "Investigator Spellcasting 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/investigator
+        minimum: 14
+    effects:
+      - on: Investigator Extracts per Day (3rd)
+        type: base
+        magnitude: 5
+      - on: Investigator Extracts per Day (5th)
+        type: base
+        magnitude: 3
+  - id: investigator-spellcasting-16
+    base: investigator-spellcasting
+    name: "Investigator Spellcasting 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/investigator
+        minimum: 15
+    effects:
+      - on: Investigator Highest Spell Level
+        type: base
+        magnitude: 6
+      - on: Investigator Extracts per Day (6th)
+        type: base
+        magnitude: 1
+  - id: investigator-spellcasting-17
+    base: investigator-spellcasting
+    name: "Investigator Spellcasting 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/investigator
+        minimum: 16
+    effects:
+      - on: Investigator Extracts per Day (5th)
+        type: base
+        magnitude: 4
+      - on: Investigator Extracts per Day (6th)
+        type: base
+        magnitude: 2
+  - id: investigator-spellcasting-18
+    base: investigator-spellcasting
+    name: "Investigator Spellcasting 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/investigator
+        minimum: 17
+    effects:
+      - on: Investigator Extracts per Day (4th)
+        type: base
+        magnitude: 5
+      - on: Investigator Extracts per Day (6th)
+        type: base
+        magnitude: 3
+  - id: investigator-spellcasting-19
+    base: investigator-spellcasting
+    name: "Investigator Spellcasting 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/investigator
+        minimum: 18
+    effects:
+      - on: Investigator Extracts per Day (5th)
+        type: base
+        magnitude: 5
+      - on: Investigator Extracts per Day (6th)
+        type: base
+        magnitude: 4
+  - id: investigator-spellcasting-20
+    base: investigator-spellcasting
+    name: "Investigator Spellcasting 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/investigator
+        minimum: 19
+    effects:
+      - on: Investigator Extracts per Day (6th)
+        type: base
+        magnitude: 5
 ---
 
 ## Character Classes

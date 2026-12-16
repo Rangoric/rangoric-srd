@@ -10,6 +10,15 @@ burn: "2"
 tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: wild-talent-flurry-of-blasts
+    name: "Flurry of Blasts"
+    tags: [option-type/wild-talent, wild-talent-type/infusion, wild-talent-level/3, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: wild-talent-extended-range
+        count: 1
 ---
 
 # Flurry of Blasts

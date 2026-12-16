@@ -10,6 +10,10 @@ burn: "0"
 tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: wild-talent-earth-blast
+    name: "Earth Blast"
+    tags: [option-type/wild-talent, wild-talent-type/simple-blast, simple-blast/earth, blast-type/physical, unique]
 ---
 
 # Earth Blast

@@ -10,7 +10,23 @@ pi-review: 2026-11-02
 cards:
   - id: ki-power-furious-defense
     name: "Furious Defense"
-    tags: [option-type/ki-power, ki-power-level/7, unique]
+    tags: [option-type/ki-power, ki-power-level/7, unique, action]
+    recoil:
+      - spend: ki-spent
+        of-tags: ki-pool
+      - add-card: ki-power-furious-defense-active
+        deck: buffs
+  - id: ki-power-furious-defense-active
+    name: "Furious Defense (+4 dodge)"
+    tags: [buff, unique]
+    on: AC
+    type: dodge
+    magnitude: 4
+    scalars:
+      - id: duration-remaining
+        start: 1
+    each-round:
+      - count-down: duration-remaining
 ---
 
 # Furious Defense

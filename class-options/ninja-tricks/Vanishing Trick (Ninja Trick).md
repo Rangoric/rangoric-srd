@@ -12,7 +12,10 @@ pi-review: 2026-11-08
 cards:
   - id: ninja-trick-vanishing-trick
     name: "Vanishing Trick"
-    tags: [option-type/ninja-trick, unique]
+    tags: [option-type/ninja-trick, unique, action]
+    recoil:
+      - spend: ki-spent
+        of-tags: ki-pool
 ---
 
 # Vanishing Trick

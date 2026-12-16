@@ -10,6 +10,16 @@ burn: "—"
 tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: wild-talent-expanded-defense
+    name: "Expanded Defense"
+    tags: [option-type/wild-talent, wild-talent-type/utility, wild-talent-level/4]
+    decks:
+      - id: wild-talent-expanded-defense-defense
+        name: "Defense"
+        capacity:
+          - tag: wild-talent-type/defense
+            value: 1
 ---
 
 # Expanded Defense

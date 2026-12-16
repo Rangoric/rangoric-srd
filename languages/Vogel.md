@@ -7,6 +7,10 @@ cards:
   - id: language-vogel
     name: "Vogel"
     tags: [language]
+    on: Known Language
+    type: base
+    magnitude: 1
+    for: language-vogel
 ---
 
 # Vogel

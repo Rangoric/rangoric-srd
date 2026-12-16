@@ -10,6 +10,289 @@ will: poor
 skill-points: "4 + Int modifier"
 status: draft
 pi-review: 2026-11-09
+decks:
+  - id: bloodrager-spellcasting-level
+    name: "Spellcasting"
+    capacity:
+      - tag: spellcasting/bloodrager
+        value: 1
+cards:
+  - id: bloodrager-spellcasting
+    name: "Bloodrager Spellcasting"
+    tags: [spellcasting, spellcasting/bloodrager, spellcasting-ability/charisma, unique, abstract]
+    effects:
+      - on: Bloodrager Caster Level
+        type: levels
+        magnitude: 1
+      - override: query-bloodrager-caster-level
+  - id: query-bloodrager-caster-level
+    name: "Bloodrager Caster Level"
+    tags: [query]
+    overrides: query-caster-level
+    steps:
+      - add-value: Bloodrager Caster Level
+        sum-of: [levels, untyped]
+  - id: bloodrager-spellcasting-4
+    base: bloodrager-spellcasting
+    name: "Bloodrager Spellcasting 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        minimum: 4
+    effects:
+      - on: Bloodrager Highest Spell Level
+        type: base
+        magnitude: 1
+      - on: Bloodrager Spells per Day (1st)
+        type: base
+        magnitude: 1
+      - on: Bloodrager Spells Known (1st)
+        type: base
+        magnitude: 2
+  - id: bloodrager-spellcasting-5
+    base: bloodrager-spellcasting
+    name: "Bloodrager Spellcasting 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/bloodrager
+        minimum: 1
+    effects:
+      - on: Bloodrager Spells Known (1st)
+        type: base
+        magnitude: 3
+  - id: bloodrager-spellcasting-6
+    base: bloodrager-spellcasting
+    name: "Bloodrager Spellcasting 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/bloodrager
+        minimum: 2
+    effects:
+      - on: Bloodrager Spells Known (1st)
+        type: base
+        magnitude: 4
+  - id: bloodrager-spellcasting-7
+    base: bloodrager-spellcasting
+    name: "Bloodrager Spellcasting 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/bloodrager
+        minimum: 3
+    effects:
+      - on: Bloodrager Highest Spell Level
+        type: base
+        magnitude: 2
+      - on: Bloodrager Spells per Day (2nd)
+        type: base
+        magnitude: 1
+      - on: Bloodrager Spells Known (2nd)
+        type: base
+        magnitude: 2
+  - id: bloodrager-spellcasting-8
+    base: bloodrager-spellcasting
+    name: "Bloodrager Spellcasting 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/bloodrager
+        minimum: 4
+    effects:
+      - on: Bloodrager Spells Known (2nd)
+        type: base
+        magnitude: 3
+  - id: bloodrager-spellcasting-9
+    base: bloodrager-spellcasting
+    name: "Bloodrager Spellcasting 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/bloodrager
+        minimum: 5
+    effects:
+      - on: Bloodrager Spells per Day (1st)
+        type: base
+        magnitude: 2
+      - on: Bloodrager Spells Known (1st)
+        type: base
+        magnitude: 5
+      - on: Bloodrager Spells Known (2nd)
+        type: base
+        magnitude: 4
+  - id: bloodrager-spellcasting-10
+    base: bloodrager-spellcasting
+    name: "Bloodrager Spellcasting 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/bloodrager
+        minimum: 6
+    effects:
+      - on: Bloodrager Highest Spell Level
+        type: base
+        magnitude: 3
+      - on: Bloodrager Spells per Day (3rd)
+        type: base
+        magnitude: 1
+      - on: Bloodrager Spells Known (3rd)
+        type: base
+        magnitude: 2
+  - id: bloodrager-spellcasting-11
+    base: bloodrager-spellcasting
+    name: "Bloodrager Spellcasting 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/bloodrager
+        minimum: 7
+    effects:
+      - on: Bloodrager Spells Known (3rd)
+        type: base
+        magnitude: 3
+  - id: bloodrager-spellcasting-12
+    base: bloodrager-spellcasting
+    name: "Bloodrager Spellcasting 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/bloodrager
+        minimum: 8
+    effects:
+      - on: Bloodrager Spells per Day (2nd)
+        type: base
+        magnitude: 2
+      - on: Bloodrager Spells Known (1st)
+        type: base
+        magnitude: 6
+      - on: Bloodrager Spells Known (2nd)
+        type: base
+        magnitude: 5
+      - on: Bloodrager Spells Known (3rd)
+        type: base
+        magnitude: 4
+  - id: bloodrager-spellcasting-13
+    base: bloodrager-spellcasting
+    name: "Bloodrager Spellcasting 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/bloodrager
+        minimum: 9
+    effects:
+      - on: Bloodrager Highest Spell Level
+        type: base
+        magnitude: 4
+      - on: Bloodrager Spells per Day (1st)
+        type: base
+        magnitude: 3
+      - on: Bloodrager Spells per Day (4th)
+        type: base
+        magnitude: 1
+      - on: Bloodrager Spells Known (4th)
+        type: base
+        magnitude: 2
+  - id: bloodrager-spellcasting-14
+    base: bloodrager-spellcasting
+    name: "Bloodrager Spellcasting 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/bloodrager
+        minimum: 10
+    effects:
+      - on: Bloodrager Spells Known (4th)
+        type: base
+        magnitude: 3
+  - id: bloodrager-spellcasting-15
+    base: bloodrager-spellcasting
+    name: "Bloodrager Spellcasting 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/bloodrager
+        minimum: 11
+    effects:
+      - on: Bloodrager Spells per Day (3rd)
+        type: base
+        magnitude: 2
+      - on: Bloodrager Spells Known (2nd)
+        type: base
+        magnitude: 6
+      - on: Bloodrager Spells Known (3rd)
+        type: base
+        magnitude: 5
+      - on: Bloodrager Spells Known (4th)
+        type: base
+        magnitude: 4
+  - id: bloodrager-spellcasting-16
+    base: bloodrager-spellcasting
+    name: "Bloodrager Spellcasting 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/bloodrager
+        minimum: 12
+    effects:
+      - on: Bloodrager Spells per Day (2nd)
+        type: base
+        magnitude: 3
+  - id: bloodrager-spellcasting-17
+    base: bloodrager-spellcasting
+    name: "Bloodrager Spellcasting 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/bloodrager
+        minimum: 13
+    effects:
+      - on: Bloodrager Spells per Day (1st)
+        type: base
+        magnitude: 4
+  - id: bloodrager-spellcasting-18
+    base: bloodrager-spellcasting
+    name: "Bloodrager Spellcasting 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/bloodrager
+        minimum: 14
+    effects:
+      - on: Bloodrager Spells per Day (4th)
+        type: base
+        magnitude: 2
+      - on: Bloodrager Spells Known (3rd)
+        type: base
+        magnitude: 6
+      - on: Bloodrager Spells Known (4th)
+        type: base
+        magnitude: 5
+  - id: bloodrager-spellcasting-19
+    base: bloodrager-spellcasting
+    name: "Bloodrager Spellcasting 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/bloodrager
+        minimum: 15
+    effects:
+      - on: Bloodrager Spells per Day (3rd)
+        type: base
+        magnitude: 3
+  - id: bloodrager-spellcasting-20
+    base: bloodrager-spellcasting
+    name: "Bloodrager Spellcasting 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/bloodrager
+        minimum: 16
+    effects:
+      - on: Bloodrager Spells per Day (2nd)
+        type: base
+        magnitude: 4
 ---
 
 ## Character Classes

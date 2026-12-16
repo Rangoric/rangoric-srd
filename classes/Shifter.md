@@ -10,6 +10,401 @@ will: poor
 skill-points: "4 + Int modifier"
 status: draft
 pi-review: 2026-11-10
+decks:
+  - id: shifter-features
+    name: "Class Features"
+    cards: [hit-die-d10, bab-full, fortitude-good, reflex-good, will-poor, skill-points-4, shifter-level-point]
+  - id: shifter-aspects
+    name: "Aspect"
+    capacity:
+      - tag: option-type/aspect
+        value: 1
+cards:
+  - id: shifter-level-0
+    name: "Shifter"
+    tags: [class-level, class-level/shifter, level-slot, abstract, unique]
+    decks: [shifter-features]
+  - id: shifter-level-1
+    base: shifter-level-0
+    name: "Shifter 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        maximum: 0
+    decks:
+      - id: shifter-features
+        cards: [fortitude-good-bonus, reflex-good-bonus, shifter-aspect, shifter-claws, shifter-claw-damage-1d4, shifter-wild-empathy, shifter-bonus-languages]
+      - id: shifter-class-skills
+        name: "Class Skills"
+        cards: [class-skill-acrobatics, class-skill-athletics, class-skill-fieldcraft, class-skill-investigation, class-skill-nature, class-skill-perception, class-skill-stealth]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [weapon-proficiency-club, weapon-proficiency-dagger, weapon-proficiency-dart, weapon-proficiency-quarterstaff, weapon-proficiency-scimitar, weapon-proficiency-scythe, weapon-proficiency-sickle, weapon-proficiency-shortspear, weapon-proficiency-sling, weapon-proficiency-spear, armor-proficiency-light, armor-proficiency-medium, shield-proficiency]
+      - shifter-aspects
+  - id: shifter-level-2
+    base: shifter-level-0
+    name: "Shifter 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        minimum: 1
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        maximum: 1
+    decks:
+      - id: shifter-features
+        cards: [shifter-defensive-instinct, shifter-track]
+  - id: shifter-level-3
+    base: shifter-level-0
+    name: "Shifter 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        minimum: 2
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        maximum: 2
+    decks:
+      - id: shifter-features
+        cards: [shifter-woodland-stride, shifter-claws-cold-iron-magic-silver]
+  - id: shifter-level-4
+    base: shifter-level-0
+    name: "Shifter 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        minimum: 3
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        maximum: 3
+    decks:
+      - id: shifter-features
+        cards: [shifter-wild-shape, shifter-defensive-instinct-1]
+  - id: shifter-level-5
+    base: shifter-level-0
+    name: "Shifter 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        minimum: 4
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        maximum: 4
+    decks:
+      - shifter-aspects
+      - id: shifter-features
+        cards: [shifter-trackless-step]
+  - id: shifter-level-6
+    base: shifter-level-0
+    name: "Shifter 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        minimum: 5
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        maximum: 5
+    decks:
+      - id: shifter-features
+        cards: [shifter-fury-2]
+  - id: shifter-level-7
+    base: shifter-level-0
+    name: "Shifter 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        minimum: 6
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        maximum: 6
+    decks:
+      - id: shifter-features
+        cards: [shifter-claw-damage-1d6]
+  - id: shifter-level-8
+    base: shifter-level-0
+    name: "Shifter 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        minimum: 7
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        maximum: 7
+    decks:
+      - id: shifter-features
+        cards: [shifter-defensive-instinct-2]
+  - id: shifter-level-9
+    base: shifter-level-0
+    name: "Shifter 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        minimum: 8
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        maximum: 8
+    decks:
+      - id: shifter-features
+        cards: [shifter-chimeric-aspect]
+  - id: shifter-level-10
+    base: shifter-level-0
+    name: "Shifter 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        minimum: 9
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        maximum: 9
+    decks:
+      - shifter-aspects
+  - id: shifter-level-11
+    base: shifter-level-0
+    name: "Shifter 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        minimum: 10
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        maximum: 10
+    decks:
+      - id: shifter-features
+        cards: [shifter-claw-damage-1d8, shifter-fury-3]
+  - id: shifter-level-12
+    base: shifter-level-0
+    name: "Shifter 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        minimum: 11
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        maximum: 11
+    decks:
+      - id: shifter-features
+        cards: [shifter-defensive-instinct-3]
+  - id: shifter-level-13
+    base: shifter-level-0
+    name: "Shifter 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        minimum: 12
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        maximum: 12
+    decks:
+      - id: shifter-features
+        cards: [shifter-claw-damage-1d10]
+  - id: shifter-level-14
+    base: shifter-level-0
+    name: "Shifter 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        minimum: 13
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        maximum: 13
+    decks:
+      - id: shifter-features
+        cards: [shifter-greater-chimeric-aspect]
+  - id: shifter-level-15
+    base: shifter-level-0
+    name: "Shifter 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        minimum: 14
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        maximum: 14
+    decks:
+      - shifter-aspects
+  - id: shifter-level-16
+    base: shifter-level-0
+    name: "Shifter 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        minimum: 15
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        maximum: 15
+    decks:
+      - id: shifter-features
+        cards: [shifter-defensive-instinct-4, shifter-fury-4]
+  - id: shifter-level-17
+    base: shifter-level-0
+    name: "Shifter 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        minimum: 16
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        maximum: 16
+    decks:
+      - id: shifter-features
+        cards: [shifter-claws-critical-x3]
+  - id: shifter-level-18
+    base: shifter-level-0
+    name: "Shifter 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        minimum: 17
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        maximum: 17
+    decks:
+      - id: shifter-features
+        cards: [shifter-a-thousand-faces, shifter-timeless-body]
+  - id: shifter-level-19
+    base: shifter-level-0
+    name: "Shifter 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        minimum: 18
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        maximum: 18
+    decks:
+      - id: shifter-features
+        cards: [shifter-claws-adamantine]
+  - id: shifter-level-20
+    base: shifter-level-0
+    name: "Shifter 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        minimum: 19
+      - query: query-class-levels
+        query-params:
+          class: class-level/shifter
+        maximum: 19
+    decks:
+      - shifter-aspects
+      - id: shifter-features
+        cards: [shifter-defensive-instinct-5, shifter-final-aspect]
+  - id: shifter-level-point
+    name: "Shifter Level +1"
+    on: Shifter Level
+    type: levels
+    magnitude: 1
+  - id: query-shifter-level
+    name: "Shifter Level"
+    tags: [query]
+    steps:
+      - add-value: Shifter Level
+        sum-of: [levels]
+  - id: shifter-aspect
+    name: "Shifter Aspect"
+  - id: shifter-claws
+    name: "Shifter Claws"
+  - id: shifter-claw-damage-1d4
+    name: "Claw Damage 1d4"
+  - id: shifter-wild-empathy
+    name: "Wild Empathy"
+  - id: shifter-bonus-languages
+    name: "Bonus Languages"
+    effects:
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-sylvan
+      - on: Bonus Language Option
+        type: base
+        magnitude: 1
+        for: language-aklo
+  - id: shifter-defensive-instinct
+    name: "Defensive Instinct (Wisdom)"
+  - id: shifter-track
+    name: "Track (Shifter)"
+  - id: shifter-woodland-stride
+    name: "Woodland Stride"
+  - id: shifter-claws-cold-iron-magic-silver
+    name: "Shifter Claws (Cold Iron, Magic, Silver)"
+  - id: shifter-wild-shape
+    name: "Wild Shape"
+  - id: shifter-defensive-instinct-1
+    name: "Defensive Instinct +1"
+  - id: shifter-trackless-step
+    name: "Trackless Step"
+  - id: shifter-fury-2
+    name: "Shifter's Fury (2 Attacks)"
+  - id: shifter-claw-damage-1d6
+    name: "Claw Damage 1d6"
+  - id: shifter-defensive-instinct-2
+    name: "Defensive Instinct +2"
+  - id: shifter-chimeric-aspect
+    name: "Chimeric Aspect"
+  - id: shifter-claw-damage-1d8
+    name: "Claw Damage 1d8"
+  - id: shifter-fury-3
+    name: "Shifter's Fury (3 Attacks)"
+  - id: shifter-defensive-instinct-3
+    name: "Defensive Instinct +3"
+  - id: shifter-claw-damage-1d10
+    name: "Claw Damage 1d10"
+  - id: shifter-greater-chimeric-aspect
+    name: "Greater Chimeric Aspect"
+  - id: shifter-defensive-instinct-4
+    name: "Defensive Instinct +4"
+  - id: shifter-fury-4
+    name: "Shifter's Fury (4 Attacks)"
+  - id: shifter-claws-critical-x3
+    name: "Shifter Claws (x3 Critical)"
+  - id: shifter-a-thousand-faces
+    name: "A Thousand Faces"
+  - id: shifter-timeless-body
+    name: "Timeless Body"
+  - id: shifter-claws-adamantine
+    name: "Shifter Claws (Adamantine, —)"
+  - id: shifter-defensive-instinct-5
+    name: "Defensive Instinct +5"
+  - id: shifter-final-aspect
+    name: "Final Aspect"
 ---
 
 ## Character Classes

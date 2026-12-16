@@ -10,6 +10,15 @@ burn: "0"
 tags: [option-type/wild-talent]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: wild-talent-green-tongue
+    name: "Green Tongue"
+    tags: [option-type/wild-talent, wild-talent-type/utility, wild-talent-level/6, unique]
+    prerequisites:
+      - query: query-kinetic-elements-1
+        query-params:
+          first: kinetic-element/wood
+        minimum: 1
 ---
 
 # Green Tongue

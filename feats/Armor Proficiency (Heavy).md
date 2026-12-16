@@ -7,11 +7,26 @@ pi-review: 2026-11-15
 tags: [fighter-bonus]
 cards:
   - id: armor-proficiency-heavy
-    name: "Armor Proficiency (Heavy)"
+    name: "Heavy Armor"
     tags: [proficiency]
     on: Armor Proficiency
     type: base
     magnitude: 3
+  - id: armor-proficiency-heavy-feat
+    name: "Armor Proficiency (Heavy)"
+    tags: [feat, fighter-bonus, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: armor-proficiency-light
+        count: 1
+      - query: query-card-by-id
+        query-params:
+          id: armor-proficiency-medium
+        count: 1
+    decks:
+      - id: proficiency
+        cards: [armor-proficiency-heavy]
 ---
 
 # Armor Proficiency (Heavy)

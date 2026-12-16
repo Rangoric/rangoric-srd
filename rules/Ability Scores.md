@@ -166,6 +166,93 @@ cards:
     steps:
       - add-query: query-charisma-modifier
       - at-most: 0
+  - id: query-bonus-spells-intelligence
+    name: "Bonus Spells (Intelligence)"
+    tags: [query]
+    params: [spell-level]
+    steps:
+      - add-query: query-intelligence-modifier
+      - subtract: $spell-level
+      - add: 4
+      - at-least: 0
+      - divide: 4
+  - id: query-bonus-spells-wisdom
+    name: "Bonus Spells (Wisdom)"
+    tags: [query]
+    params: [spell-level]
+    steps:
+      - add-query: query-wisdom-modifier
+      - subtract: $spell-level
+      - add: 4
+      - at-least: 0
+      - divide: 4
+  - id: query-bonus-spells-charisma
+    name: "Bonus Spells (Charisma)"
+    tags: [query]
+    params: [spell-level]
+    steps:
+      - add-query: query-charisma-modifier
+      - subtract: $spell-level
+      - add: 4
+      - at-least: 0
+      - divide: 4
+  - id: query-bonus-spells-apply
+    name: "Bonus Spells Apply"
+    tags: [query]
+    params: [highest-spell-level, spell-level]
+    steps:
+      - add-value: $highest-spell-level
+        best-of: [base]
+      - subtract: $spell-level
+      - add: 1
+      - at-most: $spell-level
+      - at-most: 1
+      - at-least: 0
+  - id: query-spells-per-day-intelligence
+    name: "Spells per Day (Intelligence)"
+    tags: [query]
+    params: [spells-per-day, highest-spell-level, spell-level]
+    steps:
+      - add-query: query-bonus-spells-intelligence
+        query-params:
+          spell-level: $spell-level
+      - multiply-query: query-bonus-spells-apply
+        query-params:
+          highest-spell-level: $highest-spell-level
+          spell-level: $spell-level
+      - add-value: $spells-per-day
+        best-of: [base]
+        sum-of: [untyped]
+  - id: query-spells-per-day-wisdom
+    name: "Spells per Day (Wisdom)"
+    tags: [query]
+    params: [spells-per-day, highest-spell-level, spell-level]
+    steps:
+      - add-query: query-bonus-spells-wisdom
+        query-params:
+          spell-level: $spell-level
+      - multiply-query: query-bonus-spells-apply
+        query-params:
+          highest-spell-level: $highest-spell-level
+          spell-level: $spell-level
+      - add-value: $spells-per-day
+        best-of: [base]
+        sum-of: [untyped]
+  - id: query-spells-per-day-charisma
+    name: "Spells per Day (Charisma)"
+    tags: [query]
+    params: [spells-per-day, highest-spell-level, spell-level]
+    steps:
+      - add-query: query-bonus-spells-charisma
+        query-params:
+          spell-level: $spell-level
+      - multiply-query: query-bonus-spells-apply
+        query-params:
+          highest-spell-level: $highest-spell-level
+          spell-level: $spell-level
+      - add-value: $spells-per-day
+        best-of: [base]
+        sum-of: [untyped]
 ---
 
 # Ability Scores

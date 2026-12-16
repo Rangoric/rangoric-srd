@@ -37,7 +37,7 @@ cards:
     tags: [query]
     steps:
       - add-value: Intimidation
-        best-of: [competence]
+        best-of: [competence, insight]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-charisma-modifier
       - add-query: query-skill-intimidation-class-bonus

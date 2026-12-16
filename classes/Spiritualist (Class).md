@@ -12,6 +12,409 @@ will: good
 skill-points: "4 + Int modifier"
 status: draft
 pi-review: 2026-11-17
+decks:
+  - id: spiritualist-spellcasting-level
+    name: "Spellcasting"
+    capacity:
+      - tag: spellcasting/spiritualist
+        value: 1
+cards:
+  - id: spiritualist-spellcasting
+    name: "Spiritualist Spellcasting"
+    tags: [spellcasting, spellcasting/spiritualist, spellcasting-ability/wisdom, unique, abstract]
+    effects:
+      - on: Spiritualist Caster Level
+        type: levels
+        magnitude: 1
+      - override: query-spiritualist-caster-level
+  - id: query-spiritualist-caster-level
+    name: "Spiritualist Caster Level"
+    tags: [query]
+    overrides: query-caster-level
+    steps:
+      - add-value: Spiritualist Caster Level
+        sum-of: [levels, untyped]
+  - id: spiritualist-spellcasting-1
+    base: spiritualist-spellcasting
+    name: "Spiritualist Spellcasting 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        minimum: 1
+    effects:
+      - on: Spiritualist Highest Spell Level
+        type: base
+        magnitude: 1
+      - on: Spiritualist Spells per Day (1st)
+        type: base
+        magnitude: 1
+      - on: Spiritualist Spells Known (0)
+        type: base
+        magnitude: 4
+      - on: Spiritualist Spells Known (1st)
+        type: base
+        magnitude: 2
+  - id: spiritualist-spellcasting-2
+    base: spiritualist-spellcasting
+    name: "Spiritualist Spellcasting 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/spiritualist
+        minimum: 1
+    effects:
+      - on: Spiritualist Spells per Day (1st)
+        type: base
+        magnitude: 2
+      - on: Spiritualist Spells Known (0)
+        type: base
+        magnitude: 5
+      - on: Spiritualist Spells Known (1st)
+        type: base
+        magnitude: 3
+  - id: spiritualist-spellcasting-3
+    base: spiritualist-spellcasting
+    name: "Spiritualist Spellcasting 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/spiritualist
+        minimum: 2
+    effects:
+      - on: Spiritualist Spells per Day (1st)
+        type: base
+        magnitude: 3
+      - on: Spiritualist Spells Known (0)
+        type: base
+        magnitude: 6
+      - on: Spiritualist Spells Known (1st)
+        type: base
+        magnitude: 4
+  - id: spiritualist-spellcasting-4
+    base: spiritualist-spellcasting
+    name: "Spiritualist Spellcasting 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/spiritualist
+        minimum: 3
+    effects:
+      - on: Spiritualist Highest Spell Level
+        type: base
+        magnitude: 2
+      - on: Spiritualist Spells per Day (2nd)
+        type: base
+        magnitude: 1
+      - on: Spiritualist Spells Known (2nd)
+        type: base
+        magnitude: 2
+  - id: spiritualist-spellcasting-5
+    base: spiritualist-spellcasting
+    name: "Spiritualist Spellcasting 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/spiritualist
+        minimum: 4
+    effects:
+      - on: Spiritualist Spells per Day (1st)
+        type: base
+        magnitude: 4
+      - on: Spiritualist Spells per Day (2nd)
+        type: base
+        magnitude: 2
+      - on: Spiritualist Spells Known (2nd)
+        type: base
+        magnitude: 3
+  - id: spiritualist-spellcasting-6
+    base: spiritualist-spellcasting
+    name: "Spiritualist Spellcasting 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/spiritualist
+        minimum: 5
+    effects:
+      - on: Spiritualist Spells per Day (2nd)
+        type: base
+        magnitude: 3
+      - on: Spiritualist Spells Known (2nd)
+        type: base
+        magnitude: 4
+  - id: spiritualist-spellcasting-7
+    base: spiritualist-spellcasting
+    name: "Spiritualist Spellcasting 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/spiritualist
+        minimum: 6
+    effects:
+      - on: Spiritualist Highest Spell Level
+        type: base
+        magnitude: 3
+      - on: Spiritualist Spells per Day (3rd)
+        type: base
+        magnitude: 1
+      - on: Spiritualist Spells Known (1st)
+        type: base
+        magnitude: 5
+      - on: Spiritualist Spells Known (3rd)
+        type: base
+        magnitude: 2
+  - id: spiritualist-spellcasting-8
+    base: spiritualist-spellcasting
+    name: "Spiritualist Spellcasting 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/spiritualist
+        minimum: 7
+    effects:
+      - on: Spiritualist Spells per Day (2nd)
+        type: base
+        magnitude: 4
+      - on: Spiritualist Spells per Day (3rd)
+        type: base
+        magnitude: 2
+      - on: Spiritualist Spells Known (3rd)
+        type: base
+        magnitude: 3
+  - id: spiritualist-spellcasting-9
+    base: spiritualist-spellcasting
+    name: "Spiritualist Spellcasting 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/spiritualist
+        minimum: 8
+    effects:
+      - on: Spiritualist Spells per Day (1st)
+        type: base
+        magnitude: 5
+      - on: Spiritualist Spells per Day (3rd)
+        type: base
+        magnitude: 3
+      - on: Spiritualist Spells Known (3rd)
+        type: base
+        magnitude: 4
+  - id: spiritualist-spellcasting-10
+    base: spiritualist-spellcasting
+    name: "Spiritualist Spellcasting 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/spiritualist
+        minimum: 9
+    effects:
+      - on: Spiritualist Highest Spell Level
+        type: base
+        magnitude: 4
+      - on: Spiritualist Spells per Day (4th)
+        type: base
+        magnitude: 1
+      - on: Spiritualist Spells Known (2nd)
+        type: base
+        magnitude: 5
+      - on: Spiritualist Spells Known (4th)
+        type: base
+        magnitude: 2
+  - id: spiritualist-spellcasting-11
+    base: spiritualist-spellcasting
+    name: "Spiritualist Spellcasting 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/spiritualist
+        minimum: 10
+    effects:
+      - on: Spiritualist Spells per Day (3rd)
+        type: base
+        magnitude: 4
+      - on: Spiritualist Spells per Day (4th)
+        type: base
+        magnitude: 2
+      - on: Spiritualist Spells Known (1st)
+        type: base
+        magnitude: 6
+      - on: Spiritualist Spells Known (4th)
+        type: base
+        magnitude: 3
+  - id: spiritualist-spellcasting-12
+    base: spiritualist-spellcasting
+    name: "Spiritualist Spellcasting 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/spiritualist
+        minimum: 11
+    effects:
+      - on: Spiritualist Spells per Day (2nd)
+        type: base
+        magnitude: 5
+      - on: Spiritualist Spells per Day (4th)
+        type: base
+        magnitude: 3
+      - on: Spiritualist Spells Known (4th)
+        type: base
+        magnitude: 4
+  - id: spiritualist-spellcasting-13
+    base: spiritualist-spellcasting
+    name: "Spiritualist Spellcasting 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/spiritualist
+        minimum: 12
+    effects:
+      - on: Spiritualist Highest Spell Level
+        type: base
+        magnitude: 5
+      - on: Spiritualist Spells per Day (5th)
+        type: base
+        magnitude: 1
+      - on: Spiritualist Spells Known (3rd)
+        type: base
+        magnitude: 5
+      - on: Spiritualist Spells Known (5th)
+        type: base
+        magnitude: 2
+  - id: spiritualist-spellcasting-14
+    base: spiritualist-spellcasting
+    name: "Spiritualist Spellcasting 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/spiritualist
+        minimum: 13
+    effects:
+      - on: Spiritualist Spells per Day (4th)
+        type: base
+        magnitude: 4
+      - on: Spiritualist Spells per Day (5th)
+        type: base
+        magnitude: 2
+      - on: Spiritualist Spells Known (2nd)
+        type: base
+        magnitude: 6
+      - on: Spiritualist Spells Known (5th)
+        type: base
+        magnitude: 3
+  - id: spiritualist-spellcasting-15
+    base: spiritualist-spellcasting
+    name: "Spiritualist Spellcasting 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/spiritualist
+        minimum: 14
+    effects:
+      - on: Spiritualist Spells per Day (3rd)
+        type: base
+        magnitude: 5
+      - on: Spiritualist Spells per Day (5th)
+        type: base
+        magnitude: 3
+      - on: Spiritualist Spells Known (5th)
+        type: base
+        magnitude: 4
+  - id: spiritualist-spellcasting-16
+    base: spiritualist-spellcasting
+    name: "Spiritualist Spellcasting 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/spiritualist
+        minimum: 15
+    effects:
+      - on: Spiritualist Highest Spell Level
+        type: base
+        magnitude: 6
+      - on: Spiritualist Spells per Day (6th)
+        type: base
+        magnitude: 1
+      - on: Spiritualist Spells Known (4th)
+        type: base
+        magnitude: 5
+      - on: Spiritualist Spells Known (6th)
+        type: base
+        magnitude: 2
+  - id: spiritualist-spellcasting-17
+    base: spiritualist-spellcasting
+    name: "Spiritualist Spellcasting 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/spiritualist
+        minimum: 16
+    effects:
+      - on: Spiritualist Spells per Day (5th)
+        type: base
+        magnitude: 4
+      - on: Spiritualist Spells per Day (6th)
+        type: base
+        magnitude: 2
+      - on: Spiritualist Spells Known (3rd)
+        type: base
+        magnitude: 6
+      - on: Spiritualist Spells Known (6th)
+        type: base
+        magnitude: 3
+  - id: spiritualist-spellcasting-18
+    base: spiritualist-spellcasting
+    name: "Spiritualist Spellcasting 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/spiritualist
+        minimum: 17
+    effects:
+      - on: Spiritualist Spells per Day (4th)
+        type: base
+        magnitude: 5
+      - on: Spiritualist Spells per Day (6th)
+        type: base
+        magnitude: 3
+      - on: Spiritualist Spells Known (6th)
+        type: base
+        magnitude: 4
+  - id: spiritualist-spellcasting-19
+    base: spiritualist-spellcasting
+    name: "Spiritualist Spellcasting 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/spiritualist
+        minimum: 18
+    effects:
+      - on: Spiritualist Spells per Day (5th)
+        type: base
+        magnitude: 5
+      - on: Spiritualist Spells per Day (6th)
+        type: base
+        magnitude: 4
+      - on: Spiritualist Spells Known (5th)
+        type: base
+        magnitude: 5
+  - id: spiritualist-spellcasting-20
+    base: spiritualist-spellcasting
+    name: "Spiritualist Spellcasting 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/spiritualist
+        minimum: 19
+    effects:
+      - on: Spiritualist Spells per Day (6th)
+        type: base
+        magnitude: 5
+      - on: Spiritualist Spells Known (4th)
+        type: base
+        magnitude: 6
+      - on: Spiritualist Spells Known (6th)
+        type: base
+        magnitude: 5
 ---
 
 ## Character Classes

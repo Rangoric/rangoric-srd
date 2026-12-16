@@ -3,6 +3,20 @@ srd-type: "overview"
 section: "Spells"
 status: draft
 pi-review: 2026-11-23
+cards:
+  - id: query-caster-level
+    name: "Caster Level"
+    tags: [query]
+    steps:
+      - add: 0
+  - id: query-spells-known
+    name: "Spells Known"
+    tags: [query]
+    params: [spells-known]
+    steps:
+      - add-value: $spells-known
+        best-of: [base]
+        sum-of: [untyped]
 ---
 
 ## Magic Overview

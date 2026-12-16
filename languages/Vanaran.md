@@ -7,6 +7,10 @@ cards:
   - id: language-vanaran
     name: "Vanaran"
     tags: [language]
+    on: Known Language
+    type: base
+    magnitude: 1
+    for: language-vanaran
 ---
 
 # Vanaran

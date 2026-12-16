@@ -5,6 +5,35 @@ prerequisites: "Proficiency with selected weapon, Weapon Focus with selected wea
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+cards:
+  - id: greater-weapon-focus
+    name: "Greater Weapon Focus"
+    tags: [feat, fighter-bonus, unique]
+    pick-tags: [weapon]
+    prerequisites:
+      - query: query-weapon-proficient
+        about: pick
+        minimum: 1
+      - query: query-weapon-focus
+        about: pick
+        minimum: 1
+      - query: query-fighter-level
+        minimum: 8
+    effects:
+      - on: Attack
+        type: greater-weapon-focus
+        magnitude: 1
+        for: pick
+      - on: Greater Weapon Focus
+        type: base
+        magnitude: 1
+        for: pick
+  - id: query-greater-weapon-focus
+    name: "Greater Weapon Focus"
+    tags: [query]
+    steps:
+      - add-value: Greater Weapon Focus
+        best-of: [base]
 ---
 
 # Greater Weapon Focus

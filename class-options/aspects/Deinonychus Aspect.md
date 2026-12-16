@@ -6,6 +6,10 @@ class: ["Shifter"]
 tags: [option-type/aspect]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: deinonychus-aspect
+    name: "Deinonychus Aspect"
+    tags: [option-type/aspect, unique]
 ---
 
 # Deinonychus Aspect

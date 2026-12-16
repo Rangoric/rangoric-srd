@@ -35,7 +35,7 @@ cards:
     tags: [query]
     steps:
       - add-value: Linguistics
-        best-of: [competence, flavor-class-skill]
+        best-of: [competence, flavor-class-skill, insight]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-intelligence-modifier
       - add-query: query-skill-linguistics-class-bonus
@@ -45,6 +45,73 @@ cards:
     on: Linguistics
     type: flavor-class-skill
     magnitude: 2
+  - id: query-bonus-languages
+    name: "Bonus Languages"
+    tags: [query]
+    steps:
+      - add-value: Intelligence
+        best-of: [base]
+        sum-of: [ancestry]
+      - divide: 2
+      - subtract: 5
+      - at-least: 0
+  - id: query-linguistics-languages
+    name: "Linguistics Languages"
+    tags: [query]
+    steps:
+      - add-value: Linguistics
+        sum-of: [ranks]
+      - divide: 2
+  - id: bonus-language
+    name: "Bonus Language"
+    tags: [bonus-language, unique]
+    pick-tags: [language]
+    prerequisites:
+      - query: query-bonus-language-option
+        about: pick
+        minimum: 1
+      - query: query-language-known
+        about: pick
+        maximum: 0
+      - query: query-secret-language
+        about: pick
+        maximum: 0
+    on: Known Language
+    type: base
+    magnitude: 1
+    for: pick
+  - id: linguistics-language
+    name: "Linguistics Language"
+    tags: [linguistics-language, unique]
+    pick-tags: [language]
+    prerequisites:
+      - query: query-language-known
+        about: pick
+        maximum: 0
+      - query: query-secret-language
+        about: pick
+        maximum: 0
+    on: Known Language
+    type: base
+    magnitude: 1
+    for: pick
+  - id: query-bonus-language-option
+    name: "Bonus Language Option"
+    tags: [query]
+    steps:
+      - add-value: Bonus Language Option
+        best-of: [base]
+  - id: query-language-known
+    name: "Known Language"
+    tags: [query]
+    steps:
+      - add-value: Known Language
+        best-of: [base]
+  - id: query-secret-language
+    name: "Secret Language"
+    tags: [query]
+    steps:
+      - count-subject-tags: secret-language
 ---
 
 # Linguistics
