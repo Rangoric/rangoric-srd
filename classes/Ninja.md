@@ -448,16 +448,58 @@ cards:
       - count-down: duration-remaining
   - id: ninja-no-trace-1
     name: "No Trace +1"
+    effects:
+      - on: DC to Track
+        type: untyped
+        magnitude: 1
+      - on: Imitation
+        type: insight
+        magnitude: 1
   - id: ninja-no-trace-2
     name: "No Trace +2"
+    effects:
+      - on: DC to Track
+        type: untyped
+        magnitude: 1
+      - on: Imitation
+        type: insight
+        magnitude: 2
   - id: ninja-no-trace-3
     name: "No Trace +3"
+    effects:
+      - on: DC to Track
+        type: untyped
+        magnitude: 1
+      - on: Imitation
+        type: insight
+        magnitude: 3
   - id: ninja-no-trace-4
     name: "No Trace +4"
+    effects:
+      - on: DC to Track
+        type: untyped
+        magnitude: 1
+      - on: Imitation
+        type: insight
+        magnitude: 4
   - id: ninja-no-trace-5
     name: "No Trace +5"
+    effects:
+      - on: DC to Track
+        type: untyped
+        magnitude: 1
+      - on: Imitation
+        type: insight
+        magnitude: 5
   - id: ninja-no-trace-6
     name: "No Trace +6"
+    effects:
+      - on: DC to Track
+        type: untyped
+        magnitude: 1
+      - on: Imitation
+        type: insight
+        magnitude: 6
   - id: ninja-uncanny-dodge
     name: "Uncanny Dodge"
   - id: ninja-light-steps

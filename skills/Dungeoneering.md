@@ -8,7 +8,7 @@ tags: [core, knowledge]
 cards:
   - id: dungeoneering-rank
     name: "Dungeoneering Rank"
-    tags: [skill-rank]
+    tags: [skill-rank, knowledge]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -41,6 +41,14 @@ cards:
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-intelligence-modifier
       - add-query: query-skill-dungeoneering-class-bonus
+  - id: query-skill-dungeoneering-untrained-use
+    name: "Dungeoneering Untrained Use"
+    tags: [query]
+    steps:
+      - add-query: query-skill-dungeoneering-trained
+      - add-value: Dungeoneering Untrained Use
+        best-of: [base]
+      - at-most: 1
   - id: class-skill-dungeoneering
     name: "Class Skill: Dungeoneering"
     tags: [class-skill, class-skill/knowledge]

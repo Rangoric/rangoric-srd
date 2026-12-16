@@ -47,6 +47,9 @@ cards:
     on: Imitation Class Skill
     type: base
     magnitude: 1
+  - id: imitation-unlocks
+    name: "Imitation Unlocks"
+    tags: [skill-unlocks, unique]
 ---
 
 # Imitation

@@ -47,6 +47,9 @@ cards:
     on: Perception Class Skill
     type: base
     magnitude: 1
+  - id: perception-unlocks
+    name: "Perception Unlocks"
+    tags: [skill-unlocks, unique]
 ---
 
 # Perception

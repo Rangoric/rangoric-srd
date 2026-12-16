@@ -47,6 +47,9 @@ cards:
     on: Alchemy Class Skill
     type: base
     magnitude: 1
+  - id: alchemy-unlocks
+    name: "Alchemy Unlocks"
+    tags: [skill-unlocks, unique]
 ---
 
 # Alchemy

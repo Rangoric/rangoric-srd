@@ -8,7 +8,7 @@ tags: [core, knowledge]
 cards:
   - id: arcana-rank
     name: "Arcana Rank"
-    tags: [skill-rank]
+    tags: [skill-rank, knowledge]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -41,6 +41,14 @@ cards:
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-intelligence-modifier
       - add-query: query-skill-arcana-class-bonus
+  - id: query-skill-arcana-untrained-use
+    name: "Arcana Untrained Use"
+    tags: [query]
+    steps:
+      - add-query: query-skill-arcana-trained
+      - add-value: Arcana Untrained Use
+        best-of: [base]
+      - at-most: 1
   - id: class-skill-arcana
     name: "Class Skill: Arcana"
     tags: [class-skill, class-skill/knowledge]

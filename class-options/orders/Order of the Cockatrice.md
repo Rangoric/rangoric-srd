@@ -10,6 +10,9 @@ cards:
   - id: order-of-the-cockatrice
     name: "Order of the Cockatrice"
     tags: [option-type/order]
+    on: Demoralize DC Adds Charisma
+    type: base
+    magnitude: 1
     decks:
       - id: order-of-the-cockatrice-features
         name: "Order Features"
