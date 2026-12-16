@@ -56,6 +56,46 @@ cards:
       - subtract-query: query-is-dying
       - subtract-query: query-is-dead
       - at-least: 0
+  - id: query-nonlethal-damage
+    name: "Nonlethal Damage"
+    tags: [query]
+    steps:
+      - add-scalar: nonlethal
+  - id: query-weapon-nonlethal # 1 for an attack that deals nonlethal damage
+    name: "Deals Nonlethal Damage"
+    tags: [query]
+    steps:
+      - count-subject-tags: nonlethal
+      - add-value: Deals Nonlethal # Merciful, when magic weapons are carded (#1075)
+        best-of: [base]
+      - at-most: 1
+  - id: query-hit-points-above-nonlethal # 1 while current hit points exceed nonlethal damage
+    name: "Hit Points Above Nonlethal"
+    tags: [query]
+    steps:
+      - add-query: query-current-hit-points
+      - subtract-query: query-nonlethal-damage
+      - at-least: 0
+      - at-most: 1
+  - id: query-is-unconscious # nonlethal damage past current hit points; negative hit points too (dying)
+    name: "Unconscious"
+    tags: [query]
+    steps:
+      - add-query: query-nonlethal-damage
+      - subtract-query: query-current-hit-points
+      - at-least: 0
+      - at-most: 1
+      - subtract-query: query-is-dead
+      - at-least: 0
+  - id: query-is-staggered # nonlethal damage equal to current hit points; 0 and 0 is disabled, also staggered
+    name: "Staggered"
+    tags: [query]
+    steps:
+      - add: 1
+      - subtract-query: query-is-unconscious
+      - subtract-query: query-hit-points-above-nonlethal
+      - subtract-query: query-is-dead
+      - at-least: 0
 ---
 
 ## Combat
