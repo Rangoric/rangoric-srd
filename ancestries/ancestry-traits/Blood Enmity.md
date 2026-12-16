@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Duergar|Duergar]]"
 replaces: "the invisibility spell-like ability"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: duergar-blood-enmity
+    name: "Blood Enmity"
+    tags: [ancestry-slot/duergar-invisibility]
 ---
 
 # Blood Enmity

@@ -45,31 +45,52 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/ifrit-dexterity
+            value: 1
+          - tag: ancestry-slot/ifrit-charisma
+            value: 1
+          - tag: ancestry-slot/ifrit-wisdom
+            value: 1
+          - tag: ancestry-slot/darkvision
+            value: 1
+          - tag: ancestry-slot/ifrit-energy-resistance
+            value: 1
+          - tag: ancestry-slot/ifrit-spell-like-ability
+            value: 1
+          - tag: ancestry-slot/ifrit-fire-affinity
+            value: 1
         cards: [ifrit-dexterity, ifrit-charisma, ifrit-wisdom, darkvision, ifrit-energy-resistance, ifrit-spell-like-ability, ifrit-fire-affinity]
       - id: languages
         name: "Languages"
         cards: [language-common, language-ignan]
   - id: ifrit-dexterity
     name: "Ifrit Dexterity +2"
+    tags: [ancestry-slot/ifrit-dexterity]
     on: Dexterity
     type: ancestry
     magnitude: 2
   - id: ifrit-charisma
     name: "Ifrit Charisma +2"
+    tags: [ancestry-slot/ifrit-charisma]
     on: Charisma
     type: ancestry
     magnitude: 2
   - id: ifrit-wisdom
     name: "Ifrit Wisdom -2"
+    tags: [ancestry-slot/ifrit-wisdom]
     on: Wisdom
     type: ancestry
     magnitude: -2
   - id: ifrit-energy-resistance
     name: "Energy Resistance"
+    tags: [ancestry-slot/ifrit-energy-resistance]
   - id: ifrit-spell-like-ability
     name: "Spell-Like Ability"
+    tags: [ancestry-slot/ifrit-spell-like-ability]
   - id: ifrit-fire-affinity
     name: "Fire Affinity"
+    tags: [ancestry-slot/ifrit-fire-affinity]
 ---
 
 ## Ifrits

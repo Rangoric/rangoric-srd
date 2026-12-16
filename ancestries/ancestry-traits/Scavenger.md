@@ -7,6 +7,10 @@ ancestry-points: 2
 status: draft
 pi-review: 2026-11-08
 tags: [ancestry-trait/feat-skill, ancestry-trait/standard]
+cards:
+  - id: half-orc-scavenger
+    name: "Scavenger"
+    tags: [ancestry-slot/half-orc-intimidating]
 ---
 
 # Scavenger

@@ -37,37 +37,60 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/ogre-strength
+            value: 1
+          - tag: ancestry-slot/ogre-constitution
+            value: 1
+          - tag: ancestry-slot/ogre-intelligence
+            value: 1
+          - tag: ancestry-slot/ogre-charisma
+            value: 1
+          - tag: ancestry-slot/darkvision
+            value: 1
+          - tag: ancestry-slot/low-light-vision
+            value: 1
+          - tag: ancestry-slot/ogre-natural-armor
+            value: 1
+          - tag: ancestry-slot/ogre-reach
+            value: 1
         cards: [ogre-strength, ogre-constitution, ogre-intelligence, ogre-charisma, darkvision, low-light-vision, ogre-natural-armor, ogre-reach]
       - id: languages
         name: "Languages"
         cards: [language-giant]
   - id: ogre-strength
     name: "Ogre Strength +4"
+    tags: [ancestry-slot/ogre-strength]
     on: Strength
     type: ancestry
     magnitude: 4
   - id: ogre-constitution
     name: "Ogre Constitution +2"
+    tags: [ancestry-slot/ogre-constitution]
     on: Constitution
     type: ancestry
     magnitude: 2
   - id: ogre-intelligence
     name: "Ogre Intelligence -2"
+    tags: [ancestry-slot/ogre-intelligence]
     on: Intelligence
     type: ancestry
     magnitude: -2
   - id: ogre-charisma
     name: "Ogre Charisma -2"
+    tags: [ancestry-slot/ogre-charisma]
     on: Charisma
     type: ancestry
     magnitude: -2
   - id: ogre-natural-armor
     name: "Natural Armor"
+    tags: [ancestry-slot/ogre-natural-armor]
     on: AC
     type: natural-armor
     magnitude: 3
   - id: ogre-reach
     name: "Reach"
+    tags: [ancestry-slot/ogre-reach]
 ---
 
 ## Ogres

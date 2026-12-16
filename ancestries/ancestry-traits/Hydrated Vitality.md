@@ -7,6 +7,10 @@ ancestry-points: 3
 status: draft
 pi-review: 2026-11-10
 tags: [ancestry-trait/defense, ancestry-trait/standard]
+cards:
+  - id: undine-hydrated-vitality
+    name: "Hydrated Vitality"
+    tags: [ancestry-slot/undine-water-affinity]
 ---
 
 # Hydrated Vitality

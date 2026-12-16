@@ -5,6 +5,15 @@ ancestry: "[[rangoric-srd/ancestries/Gnome|Gnome]]"
 replaces: "defensive training and hatred"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: gnome-warden-of-nature
+    name: "Warden of Nature"
+    tags: [ancestry-slot/defensive-training, ancestry-slot/gnome-hatred]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: gnome
+        minimum: 1
 ---
 
 # Warden of Nature

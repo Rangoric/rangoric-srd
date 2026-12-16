@@ -5,6 +5,13 @@ ancestry: "[[rangoric-srd/ancestries/Ratfolk|Ratfolk]]"
 replaces: "tinker"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: ratfolk-skulk
+    name: "Skulk"
+    tags: [ancestry-slot/ratfolk-tinker]
+    on: Stealth
+    type: ancestry
+    magnitude: 2
 ---
 
 # Skulk

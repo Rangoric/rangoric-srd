@@ -45,28 +45,51 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/strix-dexterity
+            value: 1
+          - tag: ancestry-slot/strix-charisma
+            value: 1
+          - tag: ancestry-slot/low-light-vision
+            value: 1
+          - tag: ancestry-slot/darkvision
+            value: 1
+          - tag: ancestry-slot/strix-suspicious
+            value: 1
+          - tag: ancestry-slot/strix-hatred
+            value: 1
+          - tag: ancestry-slot/strix-fly-speed
+            value: 1
+          - tag: ancestry-slot/strix-nocturnal
+            value: 1
         cards: [strix-dexterity, strix-charisma, low-light-vision, darkvision, strix-suspicious, strix-hatred, strix-fly-speed, strix-nocturnal]
       - id: languages
         name: "Languages"
         cards: [language-strix]
   - id: strix-dexterity
     name: "Strix Dexterity +2"
+    tags: [ancestry-slot/strix-dexterity]
     on: Dexterity
     type: ancestry
     magnitude: 2
   - id: strix-charisma
     name: "Strix Charisma -2"
+    tags: [ancestry-slot/strix-charisma]
     on: Charisma
     type: ancestry
     magnitude: -2
   - id: strix-suspicious
     name: "Suspicious"
+    tags: [ancestry-slot/strix-suspicious]
   - id: strix-hatred
     name: "Hatred"
+    tags: [ancestry-slot/strix-hatred]
   - id: strix-fly-speed
     name: "Fly Speed"
+    tags: [ancestry-slot/strix-fly-speed]
   - id: strix-nocturnal
     name: "Nocturnal"
+    tags: [ancestry-slot/strix-nocturnal]
 ---
 
 ## Strix

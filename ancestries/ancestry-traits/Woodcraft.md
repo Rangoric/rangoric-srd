@@ -5,6 +5,17 @@ ancestry: "[[rangoric-srd/ancestries/Elf|Elf]]"
 replaces: "elven magic"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: elf-woodcraft
+    name: "Woodcraft"
+    tags: [ancestry-slot/elf-elven-magic]
+    effects:
+      - on: Nature
+        type: ancestry
+        magnitude: 1
+      - on: Fieldcraft
+        type: ancestry
+        magnitude: 1
 ---
 
 # Woodcraft

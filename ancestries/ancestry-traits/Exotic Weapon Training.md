@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Tengu|Tengu]]"
 replaces: "swordtrained"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: tengu-exotic-weapon-training
+    name: "Exotic Weapon Training"
+    tags: [ancestry-slot/tengu-swordtrained]
 ---
 
 # Exotic Weapon Training

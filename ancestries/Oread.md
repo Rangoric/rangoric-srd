@@ -49,31 +49,52 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/oread-strength
+            value: 1
+          - tag: ancestry-slot/oread-wisdom
+            value: 1
+          - tag: ancestry-slot/oread-charisma
+            value: 1
+          - tag: ancestry-slot/darkvision
+            value: 1
+          - tag: ancestry-slot/oread-energy-resistance
+            value: 1
+          - tag: ancestry-slot/oread-spell-like-ability
+            value: 1
+          - tag: ancestry-slot/oread-earth-affinity
+            value: 1
         cards: [oread-strength, oread-wisdom, oread-charisma, darkvision, oread-energy-resistance, oread-spell-like-ability, oread-earth-affinity]
       - id: languages
         name: "Languages"
         cards: [language-common, language-terran]
   - id: oread-strength
     name: "Oread Strength +2"
+    tags: [ancestry-slot/oread-strength]
     on: Strength
     type: ancestry
     magnitude: 2
   - id: oread-wisdom
     name: "Oread Wisdom +2"
+    tags: [ancestry-slot/oread-wisdom]
     on: Wisdom
     type: ancestry
     magnitude: 2
   - id: oread-charisma
     name: "Oread Charisma -2"
+    tags: [ancestry-slot/oread-charisma]
     on: Charisma
     type: ancestry
     magnitude: -2
   - id: oread-energy-resistance
     name: "Energy Resistance"
+    tags: [ancestry-slot/oread-energy-resistance]
   - id: oread-spell-like-ability
     name: "Spell-Like Ability"
+    tags: [ancestry-slot/oread-spell-like-ability]
   - id: oread-earth-affinity
     name: "Earth Affinity"
+    tags: [ancestry-slot/oread-earth-affinity]
 ---
 
 ## Oreads

@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Human|Human]]"
 replaces: "skilled"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: human-heart-of-the-wilderness
+    name: "Heart of the Wilderness"
+    tags: [ancestry-slot/human-skilled, ancestry-choice/human-heart, unique]
 ---
 
 # Heart of the Wilderness

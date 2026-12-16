@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Ratfolk|Ratfolk]]"
 replaces: "rodent empathy"
 status: draft
 pi-review: 2026-11-23
+cards:
+  - id: ratfolk-cleanliness
+    name: "Cleanliness"
+    tags: [ancestry-slot/ratfolk-rodent-empathy]
 ---
 
 # Cleanliness

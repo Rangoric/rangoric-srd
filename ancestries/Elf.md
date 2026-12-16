@@ -46,29 +46,51 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/elf-dexterity
+            value: 1
+          - tag: ancestry-slot/elf-intelligence
+            value: 1
+          - tag: ancestry-slot/elf-constitution
+            value: 1
+          - tag: ancestry-slot/low-light-vision
+            value: 1
+          - tag: ancestry-slot/elf-elven-immunities
+            value: 1
+          - tag: ancestry-slot/elf-weapon-familiarity
+            value: 1
+          - tag: ancestry-slot/elf-keen-senses
+            value: 1
+          - tag: ancestry-slot/elf-elven-magic
+            value: 1
         cards: [elf-dexterity, elf-intelligence, elf-constitution, low-light-vision, elf-elven-immunities, elf-weapon-familiarity, elf-keen-senses, elf-elven-magic]
       - id: languages
         name: "Languages"
         cards: [language-common, language-elven]
   - id: elf-dexterity
     name: "Elf Dexterity +2"
+    tags: [ancestry-slot/elf-dexterity]
     on: Dexterity
     type: ancestry
     magnitude: 2
   - id: elf-intelligence
     name: "Elf Intelligence +2"
+    tags: [ancestry-slot/elf-intelligence]
     on: Intelligence
     type: ancestry
     magnitude: 2
   - id: elf-constitution
     name: "Elf Constitution -2"
+    tags: [ancestry-slot/elf-constitution]
     on: Constitution
     type: ancestry
     magnitude: -2
   - id: elf-elven-immunities
     name: "Elven Immunities"
+    tags: [ancestry-slot/elf-elven-immunities]
   - id: elf-weapon-familiarity
     name: "Weapon Familiarity"
+    tags: [ancestry-slot/elf-weapon-familiarity]
     effects:
       - on: Familiar
         type: base
@@ -100,6 +122,7 @@ cards:
         for: composite-shortbow
   - id: elf-keen-senses
     name: "Keen Senses"
+    tags: [ancestry-slot/elf-keen-senses]
     effects:
       - on: Perception
         type: ancestry
@@ -109,12 +132,13 @@ cards:
         magnitude: 2
   - id: elf-elven-magic
     name: "Elven Magic"
+    tags: [ancestry-slot/elf-elven-magic]
   - id: query-ancestry-elf
     name: "Elf Ancestry"
     tags: [query]
     find:
       - cards-by-template: elf
-      - cards-by-template: half-elf
+      - cards-by-tags: counts-as-ancestry/elf
 ---
 
 ## Elves

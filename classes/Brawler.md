@@ -391,6 +391,11 @@ cards:
     name: "Unarmed Strike"
   - id: brawler-unarmed-strike-improved-unarmed-strike
     name: "Improved Unarmed Strike (Unarmed Strike)"
+    effects:
+      - on: Lethal Without Penalty # unarmed strikes deal lethal or nonlethal damage at no penalty
+        type: base
+        magnitude: 1
+        for: unarmed-strike
   - id: brawler-unarmed-damage-1d6
     name: "Unarmed Damage 1d6"
     tags: [brawler-unarmed-damage/1d6]

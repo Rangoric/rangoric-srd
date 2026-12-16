@@ -10,7 +10,7 @@ home: ["[[rangoric-srd/ancestries/PC Ancestries|PC Ancestries]]"]
 
 # ancestry-choice
 
-A choice an ancestry's traits give, made once: the ancestry card has a deck that takes one card with the tag.
+A choice an ancestry's traits, or a feat about ancestry, give, made once: the card has a deck that takes one card with the tag.
 
 Written `ancestry-choice/<choice>`. The values:
 
@@ -19,3 +19,5 @@ Written `ancestry-choice/<choice>`. The values:
 - `ancestry-choice/feeorin-bow`: the feeorin's shortbow, longbow, composite shortbow or composite longbow
 - `ancestry-choice/changeling-hag`: the changeling's hag ancestry trait
 - `ancestry-choice/tiefling-language`: the tiefling's Abyssal or Infernal
+- `ancestry-choice/human-heart`: the human's "Heart of the ..." ancestry trait, and Mixed Heritage's second one
+- `ancestry-choice/ancestral-heritage`: the ancestry Ancestral Heritage chooses

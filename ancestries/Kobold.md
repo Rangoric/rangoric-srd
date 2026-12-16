@@ -34,32 +34,52 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/kobold-dexterity
+            value: 1
+          - tag: ancestry-slot/kobold-strength
+            value: 1
+          - tag: ancestry-slot/kobold-constitution
+            value: 1
+          - tag: ancestry-slot/darkvision
+            value: 1
+          - tag: ancestry-slot/light-sensitivity
+            value: 1
+          - tag: ancestry-slot/kobold-armor
+            value: 1
+          - tag: ancestry-slot/kobold-crafty
+            value: 1
         cards: [kobold-dexterity, kobold-strength, kobold-constitution, darkvision, light-sensitivity, kobold-armor, kobold-crafty]
       - id: languages
         name: "Languages"
         cards: [language-draconic]
   - id: kobold-dexterity
     name: "Kobold Dexterity +2"
+    tags: [ancestry-slot/kobold-dexterity]
     on: Dexterity
     type: ancestry
     magnitude: 2
   - id: kobold-strength
     name: "Kobold Strength -4"
+    tags: [ancestry-slot/kobold-strength]
     on: Strength
     type: ancestry
     magnitude: -4
   - id: kobold-constitution
     name: "Kobold Constitution -2"
+    tags: [ancestry-slot/kobold-constitution]
     on: Constitution
     type: ancestry
     magnitude: -2
   - id: kobold-armor
     name: "Armor"
+    tags: [ancestry-slot/kobold-armor]
     on: AC
     type: natural-armor
     magnitude: 1
   - id: kobold-crafty
     name: "Crafty"
+    tags: [ancestry-slot/kobold-crafty]
     effects:
       - on: Investigation
         type: ancestry

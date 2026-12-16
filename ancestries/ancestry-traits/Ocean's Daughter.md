@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Changeling|Changeling]]"
 replaces: "sea lungs"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: changeling-oceans-daughter
+    name: "Ocean's Daughter"
+    tags: [ancestry-choice/changeling-hag]
 ---
 
 # Ocean's Daughter

@@ -5,6 +5,17 @@ ancestry: "[[rangoric-srd/ancestries/Human|Human]]"
 replaces: "skilled"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: human-heart-of-the-slums
+    name: "Heart of the Slums"
+    tags: [ancestry-slot/human-skilled, ancestry-choice/human-heart, unique]
+    effects:
+      - on: Sleight of Hand
+        type: ancestry
+        magnitude: 2
+      - on: Stealth
+        type: ancestry
+        magnitude: 2
 ---
 
 # Heart of the Slums

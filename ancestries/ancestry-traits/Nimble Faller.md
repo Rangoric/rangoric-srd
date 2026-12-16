@@ -10,6 +10,7 @@ tags: [ancestry-trait/feat-skill, ancestry-trait/standard]
 cards:
   - id: nimble-faller
     name: "Nimble Faller"
+    tags: [ancestry-slot/sprinter]
     on: Lands On Feet # lands on its feet even when it takes lethal damage from a fall
     type: base
     magnitude: 1

@@ -5,6 +5,13 @@ ancestry: "[[rangoric-srd/ancestries/Tiefling|Tiefling]]"
 replaces: "fiendish resistance"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: tiefling-scaled-skin
+    name: "Scaled Skin"
+    tags: [ancestry-slot/tiefling-fiendish-resistance]
+    on: AC
+    type: natural-armor
+    magnitude: 1
 ---
 
 # Scaled Skin

@@ -5,6 +5,17 @@ ancestry: "[[rangoric-srd/ancestries/Half-Elf|Half-Elf]]"
 replaces: "keen senses"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: half-elf-wary
+    name: "Wary"
+    tags: [ancestry-slot/half-elf-keen-senses]
+    effects:
+      - on: Sense Motive
+        type: ancestry
+        magnitude: 1
+      - on: Deception
+        type: ancestry
+        magnitude: 1
 ---
 
 # Wary

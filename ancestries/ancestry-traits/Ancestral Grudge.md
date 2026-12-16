@@ -5,6 +5,15 @@ ancestry: "[[rangoric-srd/ancestries/Drow|Drow]]"
 replaces: "poison use"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: drow-ancestral-grudge
+    name: "Ancestral Grudge"
+    tags: [ancestry-slot/poison-use]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: drow
+        minimum: 1
 ---
 
 # Ancestral Grudge

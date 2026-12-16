@@ -7,6 +7,10 @@ ancestry-points: 2
 status: draft
 pi-review: 2026-11-08
 tags: [ancestry-trait/defense, ancestry-trait/standard]
+cards:
+  - id: elf-desert-runner
+    name: "Desert Runner"
+    tags: [ancestry-slot/elf-elven-magic]
 ---
 
 # Desert Runner

@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Half-Elf|Half-Elf]]"
 replaces: "adaptability"
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: half-elf-arcane-training
+    name: "Arcane Training"
+    tags: [ancestry-slot/half-elf-adaptability]
 ---
 
 # Arcane Training

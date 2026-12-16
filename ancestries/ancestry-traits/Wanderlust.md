@@ -5,6 +5,17 @@ ancestry: "[[rangoric-srd/ancestries/Halfling|Halfling]]"
 replaces: "fearless and halfling luck"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: halfling-wanderlust
+    name: "Wanderlust"
+    tags: [ancestry-slot/halfling-fearless, ancestry-slot/halfling-halfling-luck]
+    effects:
+      - on: Nature
+        type: untyped
+        magnitude: 2
+      - on: Fieldcraft
+        type: untyped
+        magnitude: 2
 ---
 
 # Wanderlust

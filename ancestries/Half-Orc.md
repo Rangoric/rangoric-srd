@@ -38,6 +38,17 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/darkvision
+            value: 1
+          - tag: ancestry-slot/half-orc-orc-ferocity
+            value: 1
+          - tag: ancestry-slot/half-orc-weapon-familiarity
+            value: 1
+          - tag: ancestry-slot/half-orc-intimidating
+            value: 1
+          - tag: ancestry-slot/half-orc-orc-blood
+            value: 1
         cards: [darkvision, half-orc-orc-ferocity, half-orc-weapon-familiarity, half-orc-intimidating, half-orc-orc-blood]
       - id: languages
         name: "Languages"
@@ -45,8 +56,10 @@ cards:
       - ancestry-ability-choice
   - id: half-orc-orc-ferocity
     name: "Orc Ferocity"
+    tags: [ancestry-slot/half-orc-orc-ferocity]
   - id: half-orc-weapon-familiarity
     name: "Weapon Familiarity"
+    tags: [ancestry-slot/half-orc-weapon-familiarity]
     effects:
       - on: Familiar
         type: base
@@ -62,16 +75,19 @@ cards:
         for: falchion
   - id: half-orc-intimidating
     name: "Intimidating"
+    tags: [ancestry-slot/half-orc-intimidating]
     on: Intimidation
     type: ancestry
     magnitude: 2
   - id: half-orc-orc-blood
     name: "Orc Blood"
+    tags: [ancestry-slot/half-orc-orc-blood, counts-as-ancestry/human, counts-as-ancestry/orc]
   - id: query-ancestry-half-orc
     name: "Half-Orc Ancestry"
     tags: [query]
     find:
       - cards-by-template: half-orc
+      - cards-by-tags: counts-as-ancestry/half-orc
 ---
 
 ## Half-Orcs

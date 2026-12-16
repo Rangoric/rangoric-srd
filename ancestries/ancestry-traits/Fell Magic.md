@@ -7,6 +7,10 @@ ancestry-points: 3
 status: draft
 pi-review: 2026-11-08
 tags: [ancestry-trait/magical, ancestry-trait/standard]
+cards:
+  - id: gnome-fell-magic
+    name: "Fell Magic"
+    tags: [ancestry-slot/gnome-gnome-magic]
 ---
 
 # Fell Magic

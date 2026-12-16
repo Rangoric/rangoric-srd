@@ -7,6 +7,10 @@ ancestry-points: 4
 status: draft
 pi-review: 2026-11-10
 tags: [ancestry-trait/movement, ancestry-trait/standard]
+cards:
+  - id: drow-deep-stalker
+    name: "Deep Stalker"
+    tags: [ancestry-slot/drow-spell-like-abilities]
 ---
 
 # Deep Stalker

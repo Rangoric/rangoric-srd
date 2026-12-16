@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Gnome|Gnome]]"
 replaces: "illusion resistance and obsessive"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: gnome-knack-with-poison
+    name: "Knack with Poison"
+    tags: [ancestry-slot/gnome-illusion-resistance, ancestry-slot/gnome-obsessive]
 ---
 
 # Knack with Poison

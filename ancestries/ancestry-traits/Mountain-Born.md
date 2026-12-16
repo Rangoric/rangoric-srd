@@ -7,6 +7,10 @@ ancestry-points: 1
 status: draft
 pi-review: 2026-11-10
 tags: [ancestry-trait/defense, ancestry-trait/standard]
+cards:
+  - id: oread-mountain-born
+    name: "Mountain-Born"
+    tags: [ancestry-slot/oread-spell-like-ability]
 ---
 
 # Mountain-Born

@@ -6,6 +6,7 @@ pi-review: scanned 2026-10-15
 cards:
   - id: darkvision
     name: "Darkvision"
+    tags: [ancestry-slot/darkvision]
   - id: query-evasion # 1 while the character has evasion (Evasion and Improved Evasion)
     name: "Evasion"
     tags: [query]
@@ -54,10 +55,13 @@ cards:
       - count-cards-by-tags: fatigued
   - id: light-blindness
     name: "Light Blindness"
+    tags: [ancestry-slot/light-blindness]
   - id: light-sensitivity
     name: "Light Sensitivity"
+    tags: [ancestry-slot/light-sensitivity]
   - id: low-light-vision
     name: "Low-Light Vision"
+    tags: [ancestry-slot/low-light-vision]
   - id: prone
     name: "Prone"
     tags: [penalty, unique]

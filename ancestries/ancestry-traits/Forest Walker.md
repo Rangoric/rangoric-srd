@@ -5,6 +5,15 @@ ancestry: "[[rangoric-srd/ancestries/Half-Orc|Half-Orc]]"
 replaces: "darkvision"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: half-orc-forest-walker
+    name: "Forest Walker"
+    tags: [ancestry-slot/darkvision]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: half-orc
+        minimum: 1
 ---
 
 # Forest Walker

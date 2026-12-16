@@ -7,6 +7,15 @@ ancestry-points: 2
 status: draft
 pi-review: 2026-11-08
 tags: [ancestry-trait/magical, ancestry-trait/standard]
+cards:
+  - id: elf-lightbringer
+    name: "Lightbringer"
+    tags: [ancestry-slot/elf-elven-immunities, ancestry-slot/elf-elven-magic]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: elf
+        minimum: 1
 ---
 
 # Lightbringer

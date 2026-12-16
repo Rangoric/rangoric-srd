@@ -7,6 +7,20 @@ ancestry-points: 1
 status: draft
 pi-review: 2026-11-08
 tags: [ancestry-trait/feat-skill, ancestry-trait/standard]
+cards:
+  - id: half-elf-integrated
+    name: "Integrated"
+    tags: [ancestry-slot/half-elf-adaptability]
+    effects:
+      - on: Deception
+        type: untyped
+        magnitude: 1
+      - on: Imitation
+        type: untyped
+        magnitude: 1
+      - on: Society
+        type: untyped
+        magnitude: 1
 ---
 
 # Integrated

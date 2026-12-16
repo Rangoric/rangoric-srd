@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Gnome|Gnome]]"
 replaces: "obsessive"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: gnome-academician
+    name: "Academician"
+    tags: [ancestry-slot/gnome-obsessive]
 ---
 
 # Academician

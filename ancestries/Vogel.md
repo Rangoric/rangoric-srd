@@ -33,32 +33,48 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/vogel-dexterity
+            value: 1
+          - tag: ancestry-slot/vogel-wisdom
+            value: 1
+          - tag: ancestry-slot/vogel-constitution
+            value: 1
+          - tag: ancestry-slot/vogel-natural-armor
+            value: 1
+          - tag: ancestry-slot/vogel-fly-speed
+            value: 1
         cards: [vogel-dexterity, vogel-wisdom, vogel-constitution, vogel-natural-armor, vogel-fly-speed]
       - id: languages
         name: "Languages"
         cards: [language-common, language-vogel]
   - id: vogel-dexterity
     name: "Vogel Dexterity +2"
+    tags: [ancestry-slot/vogel-dexterity]
     on: Dexterity
     type: ancestry
     magnitude: 2
   - id: vogel-wisdom
     name: "Vogel Wisdom +2"
+    tags: [ancestry-slot/vogel-wisdom]
     on: Wisdom
     type: ancestry
     magnitude: 2
   - id: vogel-constitution
     name: "Vogel Constitution -2"
+    tags: [ancestry-slot/vogel-constitution]
     on: Constitution
     type: ancestry
     magnitude: -2
   - id: vogel-natural-armor
     name: "Natural Armor"
+    tags: [ancestry-slot/vogel-natural-armor]
     on: AC
     type: natural-armor
     magnitude: 1
   - id: vogel-fly-speed
     name: "Fly Speed"
+    tags: [ancestry-slot/vogel-fly-speed]
 ---
 
 ## Vogels

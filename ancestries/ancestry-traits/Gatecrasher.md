@@ -7,6 +7,10 @@ ancestry-points: 2
 status: draft
 pi-review: 2026-11-08
 tags: [ancestry-trait/offense, ancestry-trait/standard]
+cards:
+  - id: half-orc-gatecrasher
+    name: "Gatecrasher"
+    tags: [ancestry-slot/half-orc-orc-ferocity]
 ---
 
 # Gatecrasher

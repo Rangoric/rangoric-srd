@@ -5,6 +5,10 @@ ancestry: "[[rangoric-srd/ancestries/Aasimar|Aasimar]]"
 replaces: "spell-like ability"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: aasimar-incorruptible
+    name: "Incorruptible"
+    tags: [ancestry-slot/aasimar-spell-like-ability]
 ---
 
 # Incorruptible

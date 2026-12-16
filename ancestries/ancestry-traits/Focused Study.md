@@ -7,6 +7,10 @@ ancestry-points: 4
 status: draft
 pi-review: 2026-11-08
 tags: [ancestry-trait/feat-skill, ancestry-trait/standard]
+cards:
+  - id: human-focused-study
+    name: "Focused Study"
+    tags: [ancestry-slot/human-bonus-feat]
 ---
 
 # Focused Study

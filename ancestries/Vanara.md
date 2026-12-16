@@ -41,29 +41,49 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/vanara-dexterity
+            value: 1
+          - tag: ancestry-slot/vanara-wisdom
+            value: 1
+          - tag: ancestry-slot/vanara-charisma
+            value: 1
+          - tag: ancestry-slot/low-light-vision
+            value: 1
+          - tag: ancestry-slot/vanara-climb-speed
+            value: 1
+          - tag: ancestry-slot/vanara-nimble
+            value: 1
+          - tag: ancestry-slot/prehensile-tail
+            value: 1
         cards: [vanara-dexterity, vanara-wisdom, vanara-charisma, low-light-vision, vanara-climb-speed, vanara-nimble, prehensile-tail]
       - id: languages
         name: "Languages"
         cards: [language-common, language-vanaran]
   - id: vanara-dexterity
     name: "Vanara Dexterity +2"
+    tags: [ancestry-slot/vanara-dexterity]
     on: Dexterity
     type: ancestry
     magnitude: 2
   - id: vanara-wisdom
     name: "Vanara Wisdom +2"
+    tags: [ancestry-slot/vanara-wisdom]
     on: Wisdom
     type: ancestry
     magnitude: 2
   - id: vanara-charisma
     name: "Vanara Charisma -2"
+    tags: [ancestry-slot/vanara-charisma]
     on: Charisma
     type: ancestry
     magnitude: -2
   - id: vanara-climb-speed
     name: "Climb Speed"
+    tags: [ancestry-slot/vanara-climb-speed]
   - id: vanara-nimble
     name: "Nimble"
+    tags: [ancestry-slot/vanara-nimble]
     effects:
       - on: Acrobatics
         type: ancestry

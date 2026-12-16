@@ -53,29 +53,49 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/ratfolk-dexterity
+            value: 1
+          - tag: ancestry-slot/ratfolk-intelligence
+            value: 1
+          - tag: ancestry-slot/ratfolk-strength
+            value: 1
+          - tag: ancestry-slot/darkvision
+            value: 1
+          - tag: ancestry-slot/ratfolk-swarming
+            value: 1
+          - tag: ancestry-slot/ratfolk-tinker
+            value: 1
+          - tag: ancestry-slot/ratfolk-rodent-empathy
+            value: 1
         cards: [ratfolk-dexterity, ratfolk-intelligence, ratfolk-strength, darkvision, ratfolk-swarming, ratfolk-tinker, ratfolk-rodent-empathy]
       - id: languages
         name: "Languages"
         cards: [language-common]
   - id: ratfolk-dexterity
     name: "Ratfolk Dexterity +2"
+    tags: [ancestry-slot/ratfolk-dexterity]
     on: Dexterity
     type: ancestry
     magnitude: 2
   - id: ratfolk-intelligence
     name: "Ratfolk Intelligence +2"
+    tags: [ancestry-slot/ratfolk-intelligence]
     on: Intelligence
     type: ancestry
     magnitude: 2
   - id: ratfolk-strength
     name: "Ratfolk Strength -2"
+    tags: [ancestry-slot/ratfolk-strength]
     on: Strength
     type: ancestry
     magnitude: -2
   - id: ratfolk-swarming
     name: "Swarming"
+    tags: [ancestry-slot/ratfolk-swarming]
   - id: ratfolk-tinker
     name: "Tinker"
+    tags: [ancestry-slot/ratfolk-tinker]
     effects:
       - on: Alchemy
         type: ancestry
@@ -88,6 +108,7 @@ cards:
         magnitude: 2
   - id: ratfolk-rodent-empathy
     name: "Rodent Empathy"
+    tags: [ancestry-slot/ratfolk-rodent-empathy]
 ---
 
 ## Ratfolk

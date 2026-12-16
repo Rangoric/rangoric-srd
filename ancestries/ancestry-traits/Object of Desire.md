@@ -7,6 +7,10 @@ ancestry-points: 1
 status: draft
 pi-review: 2026-11-10
 tags: [ancestry-trait/magical, ancestry-trait/standard]
+cards:
+  - id: changeling-object-of-desire
+    name: "Object of Desire"
+    tags: [ancestry-choice/changeling-hag]
 ---
 
 # Object of Desire

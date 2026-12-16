@@ -5,6 +5,13 @@ ancestry: "[[rangoric-srd/ancestries/Hobgoblin|Hobgoblin]]"
 replaces: "sneaky"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: hobgoblin-slave-hunter
+    name: "Slave Hunter"
+    tags: [ancestry-slot/hobgoblin-sneaky]
+    on: Fieldcraft
+    type: ancestry
+    magnitude: 2
 ---
 
 # Slave Hunter

@@ -7,6 +7,13 @@ ancestry-points: 7
 status: draft
 pi-review: 2026-11-10
 tags: [ancestry-trait/magical, ancestry-trait/standard]
+cards:
+  - id: aasimar-immortal-spark
+    name: "Immortal Spark"
+    tags: [ancestry-slot/aasimar-skilled, ancestry-slot/aasimar-spell-like-ability]
+    on: Society
+    type: untyped
+    magnitude: 2
 ---
 
 # Immortal Spark

@@ -28,42 +28,75 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/sprite-dexterity
+            value: 1
+          - tag: ancestry-slot/sprite-charisma
+            value: 1
+          - tag: ancestry-slot/sprite-strength
+            value: 1
+          - tag: ancestry-slot/sprite-intelligence
+            value: 1
+          - tag: ancestry-slot/sprite-fly-speed
+            value: 1
+          - tag: ancestry-slot/low-light-vision
+            value: 1
+          - tag: ancestry-slot/sprite-fey-blood
+            value: 1
+          - tag: ancestry-slot/sprite-magic-item-affinity
+            value: 1
+          - tag: ancestry-slot/sprite-spell-like-abilities
+            value: 1
+          - tag: ancestry-slot/sprite-ageless
+            value: 1
+          - tag: ancestry-slot/sprite-faerie-traits
+            value: 1
         cards: [sprite-dexterity, sprite-charisma, sprite-strength, sprite-intelligence, sprite-fly-speed, low-light-vision, sprite-fey-blood, sprite-magic-item-affinity, sprite-spell-like-abilities, sprite-ageless, sprite-faerie-traits]
       - id: languages
         name: "Languages"
         cards: [language-common, language-fae, language-sylvan]
   - id: sprite-dexterity
     name: "Sprite Dexterity +2"
+    tags: [ancestry-slot/sprite-dexterity]
     on: Dexterity
     type: ancestry
     magnitude: 2
   - id: sprite-charisma
     name: "Sprite Charisma +1"
+    tags: [ancestry-slot/sprite-charisma]
     on: Charisma
     type: ancestry
     magnitude: 1
   - id: sprite-strength
     name: "Sprite Strength -2"
+    tags: [ancestry-slot/sprite-strength]
     on: Strength
     type: ancestry
     magnitude: -2
   - id: sprite-intelligence
     name: "Sprite Intelligence -1"
+    tags: [ancestry-slot/sprite-intelligence]
     on: Intelligence
     type: ancestry
     magnitude: -1
   - id: sprite-fly-speed
     name: "Fly 40 ft."
+    tags: [ancestry-slot/sprite-fly-speed]
   - id: sprite-fey-blood
     name: "Fey Blood"
+    tags: [ancestry-slot/sprite-fey-blood]
   - id: sprite-magic-item-affinity
     name: "Magic Item Affinity"
+    tags: [ancestry-slot/sprite-magic-item-affinity]
   - id: sprite-spell-like-abilities
     name: "Spell-Like Abilities"
+    tags: [ancestry-slot/sprite-spell-like-abilities]
   - id: sprite-ageless
     name: "Ageless"
+    tags: [ancestry-slot/sprite-ageless]
   - id: sprite-faerie-traits
     name: "Faerie Traits"
+    tags: [ancestry-slot/sprite-faerie-traits]
 ---
 
 ## Sprites

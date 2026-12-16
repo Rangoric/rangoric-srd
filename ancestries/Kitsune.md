@@ -37,36 +37,60 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/kitsune-dexterity
+            value: 1
+          - tag: ancestry-slot/kitsune-charisma
+            value: 1
+          - tag: ancestry-slot/kitsune-strength
+            value: 1
+          - tag: ancestry-slot/low-light-vision
+            value: 1
+          - tag: ancestry-slot/kitsune-natural-weapon
+            value: 1
+          - tag: ancestry-slot/kitsune-agile
+            value: 1
+          - tag: ancestry-slot/kitsune-change-shape-su
+            value: 1
+          - tag: ancestry-slot/kitsune-kitsune-magic
+            value: 1
         cards: [kitsune-dexterity, kitsune-charisma, kitsune-strength, low-light-vision, kitsune-natural-weapon, kitsune-agile, kitsune-change-shape-su, kitsune-kitsune-magic]
       - id: languages
         name: "Languages"
         cards: [language-common, language-sylvan]
   - id: kitsune-dexterity
     name: "Kitsune Dexterity +2"
+    tags: [ancestry-slot/kitsune-dexterity]
     on: Dexterity
     type: ancestry
     magnitude: 2
   - id: kitsune-charisma
     name: "Kitsune Charisma +2"
+    tags: [ancestry-slot/kitsune-charisma]
     on: Charisma
     type: ancestry
     magnitude: 2
   - id: kitsune-strength
     name: "Kitsune Strength -2"
+    tags: [ancestry-slot/kitsune-strength]
     on: Strength
     type: ancestry
     magnitude: -2
   - id: kitsune-natural-weapon
     name: "Natural Weapon"
+    tags: [ancestry-slot/kitsune-natural-weapon]
   - id: kitsune-agile
     name: "Agile"
+    tags: [ancestry-slot/kitsune-agile]
     on: Acrobatics
     type: ancestry
     magnitude: 2
   - id: kitsune-change-shape-su
     name: "Change Shape (Su)"
+    tags: [ancestry-slot/kitsune-change-shape-su]
   - id: kitsune-kitsune-magic
     name: "Kitsune Magic"
+    tags: [ancestry-slot/kitsune-kitsune-magic]
 ---
 
 ## Kitsune

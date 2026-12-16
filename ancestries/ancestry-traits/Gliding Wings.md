@@ -7,6 +7,13 @@ ancestry-points: 3
 status: draft
 pi-review: 2026-11-10
 tags: [ancestry-trait/movement, ancestry-trait/standard]
+cards:
+  - id: kobold-gliding-wings
+    name: "Gliding Wings"
+    tags: [ancestry-slot/kobold-crafty]
+  - id: tengu-glide
+    name: "Glide"
+    tags: [ancestry-slot/tengu-gifted-linguist]
 ---
 
 # Gliding Wings

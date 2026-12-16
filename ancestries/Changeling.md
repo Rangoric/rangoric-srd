@@ -49,6 +49,21 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/changeling-wisdom
+            value: 1
+          - tag: ancestry-slot/changeling-charisma
+            value: 1
+          - tag: ancestry-slot/changeling-constitution
+            value: 1
+          - tag: ancestry-slot/darkvision
+            value: 1
+          - tag: ancestry-slot/changeling-natural-armor
+            value: 1
+          - tag: ancestry-slot/changeling-claws
+            value: 1
+          - tag: ancestry-slot/changeling-hag-ancestry-trait
+            value: 1
         cards: [changeling-wisdom, changeling-charisma, changeling-constitution, darkvision, changeling-natural-armor, changeling-claws, changeling-hag-ancestry-trait]
       - id: languages
         name: "Languages"
@@ -65,28 +80,34 @@ cards:
             value: 1
   - id: changeling-wisdom
     name: "Changeling Wisdom +2"
+    tags: [ancestry-slot/changeling-wisdom]
     on: Wisdom
     type: ancestry
     magnitude: 2
   - id: changeling-charisma
     name: "Changeling Charisma +2"
+    tags: [ancestry-slot/changeling-charisma]
     on: Charisma
     type: ancestry
     magnitude: 2
   - id: changeling-constitution
     name: "Changeling Constitution -2"
+    tags: [ancestry-slot/changeling-constitution]
     on: Constitution
     type: ancestry
     magnitude: -2
   - id: changeling-natural-armor
     name: "Natural Armor"
+    tags: [ancestry-slot/changeling-natural-armor]
     on: AC
     type: natural-armor
     magnitude: 1
   - id: changeling-claws
     name: "Claws"
+    tags: [ancestry-slot/changeling-claws]
   - id: changeling-hag-ancestry-trait
     name: "Hag Ancestry Trait"
+    tags: [ancestry-slot/changeling-hag-ancestry-trait]
 ---
 
 ## Changelings

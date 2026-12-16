@@ -7,6 +7,10 @@ ancestry-points: 1
 status: draft
 pi-review: 2026-11-08
 tags: [ancestry-trait/defense, ancestry-trait/standard]
+cards:
+  - id: half-orc-plagueborn
+    name: "Plagueborn"
+    tags: [ancestry-slot/half-orc-orc-ferocity, ancestry-slot/half-orc-intimidating]
 ---
 
 # Plagueborn

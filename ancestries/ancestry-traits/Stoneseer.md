@@ -7,6 +7,10 @@ ancestry-points: 2
 status: draft
 pi-review: 2026-11-10
 tags: [ancestry-trait/magical, ancestry-trait/standard]
+cards:
+  - id: svirfneblin-stoneseer
+    name: "Stoneseer"
+    tags: [ancestry-slot/svirfneblin-svirfneblin-magic]
 ---
 
 # Stoneseer

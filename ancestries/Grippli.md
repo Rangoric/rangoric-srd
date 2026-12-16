@@ -41,27 +41,48 @@ cards:
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
+        capacity:
+          - tag: ancestry-slot/grippli-dexterity
+            value: 1
+          - tag: ancestry-slot/grippli-wisdom
+            value: 1
+          - tag: ancestry-slot/grippli-strength
+            value: 1
+          - tag: ancestry-slot/darkvision
+            value: 1
+          - tag: ancestry-slot/grippli-weapon-familiarity
+            value: 1
+          - tag: ancestry-slot/grippli-climb-speed
+            value: 1
+          - tag: ancestry-slot/grippli-swamp-stride
+            value: 1
+          - tag: ancestry-slot/grippli-camouflage
+            value: 1
         cards: [grippli-dexterity, grippli-wisdom, grippli-strength, darkvision, grippli-weapon-familiarity, grippli-climb-speed, grippli-swamp-stride, grippli-camouflage]
       - id: languages
         name: "Languages"
         cards: [language-common, language-grippli]
   - id: grippli-dexterity
     name: "Grippli Dexterity +2"
+    tags: [ancestry-slot/grippli-dexterity]
     on: Dexterity
     type: ancestry
     magnitude: 2
   - id: grippli-wisdom
     name: "Grippli Wisdom +2"
+    tags: [ancestry-slot/grippli-wisdom]
     on: Wisdom
     type: ancestry
     magnitude: 2
   - id: grippli-strength
     name: "Grippli Strength -2"
+    tags: [ancestry-slot/grippli-strength]
     on: Strength
     type: ancestry
     magnitude: -2
   - id: grippli-weapon-familiarity
     name: "Weapon Familiarity"
+    tags: [ancestry-slot/grippli-weapon-familiarity]
     effects:
       - on: Proficient
         type: base
@@ -69,10 +90,13 @@ cards:
         for: net
   - id: grippli-climb-speed
     name: "Climb Speed"
+    tags: [ancestry-slot/grippli-climb-speed]
   - id: grippli-swamp-stride
     name: "Swamp Stride"
+    tags: [ancestry-slot/grippli-swamp-stride]
   - id: grippli-camouflage
     name: "Camouflage"
+    tags: [ancestry-slot/grippli-camouflage]
 ---
 
 ## Gripplis

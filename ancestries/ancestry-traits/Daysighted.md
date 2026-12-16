@@ -5,6 +5,15 @@ ancestry: "[[rangoric-srd/ancestries/Duergar|Duergar]]"
 replaces: "light sensitivity (modifies superior darkvision)"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: duergar-daysighted
+    name: "Daysighted"
+    tags: [ancestry-slot/light-sensitivity]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: duergar
+        minimum: 1
 ---
 
 # Daysighted

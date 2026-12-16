@@ -5,6 +5,13 @@ ancestry: "[[rangoric-srd/ancestries/Hobgoblin|Hobgoblin]]"
 replaces: "sneaky"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: hobgoblin-fearsome
+    name: "Fearsome"
+    tags: [ancestry-slot/hobgoblin-sneaky]
+    on: Intimidation
+    type: ancestry
+    magnitude: 4
 ---
 
 # Fearsome

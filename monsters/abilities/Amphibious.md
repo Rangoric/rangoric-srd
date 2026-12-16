@@ -9,6 +9,7 @@ pi-review: 2026-11-13
 cards:
   - id: amphibious
     name: "Amphibious"
+    tags: [ancestry-slot/amphibious]
 ---
 
 # Amphibious
