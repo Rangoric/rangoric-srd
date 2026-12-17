@@ -22,6 +22,19 @@ cards:
   - id: bloodrager-destined-bloodline-destined-strike
     name: "Destined Strike"
     tags: [bloodrager-bloodline-power/1]
+    scalars:
+      - id: uses-spent
+        max: query-bloodrager-destined-bloodline-destined-strike-uses
+  - id: query-bloodrager-destined-bloodline-destined-strike-uses
+    name: "Destined Strike Uses"
+    tags: [query]
+    steps:
+      - add-query: query-bloodrager-bloodline-level
+      - subtract: 11
+      - at-least: 0
+      - at-most: 1
+      - multiply: 2
+      - add: 3
   - id: bloodrager-destined-bloodline-fated-bloodrager
     name: "Fated Bloodrager"
     tags: [bloodrager-bloodline-power/4]
@@ -30,6 +43,107 @@ cards:
         query-params:
           id: bloodrager-destined-bloodline
         count: 1
+    effects:
+      - on: AC
+        type: luck
+        magnitude: 1
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 4
+      - on: AC
+        type: luck
+        magnitude: 2
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 8
+      - on: AC
+        type: luck
+        magnitude: 3
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 12
+      - on: AC
+        type: luck
+        magnitude: 4
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 16
+      - on: AC
+        type: luck
+        magnitude: 5
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 20
+      - on: Fortitude
+        type: luck
+        magnitude: 1
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 4
+      - on: Fortitude
+        type: luck
+        magnitude: 2
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 8
+      - on: Fortitude
+        type: luck
+        magnitude: 3
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 12
+      - on: Fortitude
+        type: luck
+        magnitude: 4
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 16
+      - on: Fortitude
+        type: luck
+        magnitude: 5
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 20
+      - on: Reflex
+        type: luck
+        magnitude: 1
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 4
+      - on: Reflex
+        type: luck
+        magnitude: 2
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 8
+      - on: Reflex
+        type: luck
+        magnitude: 3
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 12
+      - on: Reflex
+        type: luck
+        magnitude: 4
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 16
+      - on: Reflex
+        type: luck
+        magnitude: 5
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 20
+      - on: Will
+        type: luck
+        magnitude: 1
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 4
+      - on: Will
+        type: luck
+        magnitude: 2
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 8
+      - on: Will
+        type: luck
+        magnitude: 3
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 12
+      - on: Will
+        type: luck
+        magnitude: 4
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 16
+      - on: Will
+        type: luck
+        magnitude: 5
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 20
   - id: bloodrager-destined-bloodline-certain-strike
     name: "Certain Strike"
     tags: [bloodrager-bloodline-power/8]
@@ -46,6 +160,14 @@ cards:
         query-params:
           id: bloodrager-destined-bloodline
         count: 1
+    scalars:
+      - id: uses-spent
+        max: query-bloodrager-destined-bloodline-defy-death-uses
+  - id: query-bloodrager-destined-bloodline-defy-death-uses
+    name: "Defy Death Uses"
+    tags: [query]
+    steps:
+      - add: 1
   - id: bloodrager-destined-bloodline-unstoppable
     name: "Unstoppable"
     tags: [bloodrager-bloodline-power/16]
@@ -54,6 +176,12 @@ cards:
         query-params:
           id: bloodrager-destined-bloodline
         count: 1
+    effects:
+      - on: Automatic Confirmation
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 16
   - id: bloodrager-destined-bloodline-victory-or-death
     name: "Victory or Death"
     tags: [bloodrager-bloodline-power/20]

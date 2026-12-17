@@ -54,6 +54,14 @@ cards:
         query-params:
           id: bloodrager-fey-bloodline
         count: 1
+    scalars:
+      - id: uses-spent
+        max: query-bloodrager-fey-bloodline-one-with-nature-uses
+  - id: query-bloodrager-fey-bloodline-one-with-nature-uses
+    name: "One with Nature Uses"
+    tags: [query]
+    steps:
+      - add: 3
   - id: bloodrager-fey-bloodline-fury-of-the-fey
     name: "Fury of the Fey"
     tags: [bloodrager-bloodline-power/20]

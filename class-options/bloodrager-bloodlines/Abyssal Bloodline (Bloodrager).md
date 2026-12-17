@@ -38,6 +38,37 @@ cards:
         query-params:
           id: bloodrager-abyssal-bloodline
         count: 1
+    effects:
+      - on: acid
+        type: resistance
+        magnitude: 5
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 8
+      - on: acid
+        type: resistance
+        magnitude: 10
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 16
+      - on: cold
+        type: resistance
+        magnitude: 5
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 8
+      - on: cold
+        type: resistance
+        magnitude: 10
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 16
+      - on: fire
+        type: resistance
+        magnitude: 5
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 8
+      - on: fire
+        type: resistance
+        magnitude: 10
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 16
   - id: bloodrager-abyssal-bloodline-abyssal-bloodrage
     name: "Abyssal Bloodrage"
     tags: [bloodrager-bloodline-power/12]
@@ -46,6 +77,27 @@ cards:
         query-params:
           id: bloodrager-abyssal-bloodline
         count: 1
+    effects:
+      - on: Strength
+        type: morale
+        magnitude: 8
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 12
+      - on: Strength
+        type: morale
+        magnitude: 10
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 16
+      - on: Strength
+        type: morale
+        magnitude: 14
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 20
+      - on: AC
+        type: penalty
+        magnitude: -2
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 12
   - id: bloodrager-abyssal-bloodline-demonic-aura
     name: "Demonic Aura"
     tags: [bloodrager-bloodline-power/16]
@@ -62,6 +114,10 @@ cards:
         query-params:
           id: bloodrager-abyssal-bloodline
         count: 1
+    effects:
+      - on: electricity
+        type: immunity
+        magnitude: 1
 ---
 
 # Abyssal Bloodline (Bloodrager)
