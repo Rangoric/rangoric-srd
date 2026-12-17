@@ -19,10 +19,14 @@ tags: [item, weapon-group/monk, weapon-group/thrown, eastern]
 cards:
   - id: shuriken
     name: "Shuriken"
-    tags: [item, weapon, held, exotic, ranged, thrown, monk, weapon-group/monk, weapon-group/thrown]
+    tags: [item, weapon, held, exotic, ranged, thrown, destroyed-when-thrown, monk, weapon-group/monk, weapon-group/thrown] # treated as ammunition after the throw: used up, hit or miss
     settable-values: [size]
     weight: 5
+    weight-per: 5 # a stack: the weight is for 5
     cost: 100
+    scalars:
+      - id: quantity # how many are left; each throw uses one
+        start: 5
     die-count: 1
     die-sides: 2
     range: 10

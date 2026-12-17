@@ -133,6 +133,21 @@ cards:
       - multiply: -1
       - count-subject-tags: [ranged, thrown]
       - at-least: 0
+  - id: query-weapon-thrown-used-up # 1 for a throw that uses up its weapon, hit or miss (a jolting dart; one shuriken of the stack)
+    name: "Thrown and Used Up"
+    tags: [query]
+    steps:
+      - count-subject-tags: [ranged, thrown, destroyed-when-thrown]
+  - id: query-weapon-thrown-destroyed-on-hit # 1 for a throw whose weapon is destroyed when it hits (a pilum); a miss lands as any throw does
+    name: "Thrown and Destroyed on a Hit"
+    tags: [query]
+    steps:
+      - count-subject-tags: [ranged, thrown, destroyed-on-hit]
+  - id: query-weapon-thrown-sticks-on-critical # 1 for a throw whose weapon sticks in the foe on a critical hit and doesn't come back (a rang blade)
+    name: "Thrown and Stuck on a Critical"
+    tags: [query]
+    steps:
+      - count-subject-tags: [ranged, thrown, sticks-on-critical]
   - id: query-weapon-spiked # 1 while the attack's shield or armor has spikes
     name: "Spiked"
     tags: [query]
