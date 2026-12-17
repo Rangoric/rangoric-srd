@@ -34,12 +34,30 @@ cards:
   - id: evocation-intense-spells
     name: "Intense Spells"
     tags: [arcane-school-power]
+  - id: query-evocation-intense-spells
+    name: "Intense Spells Damage"
+    tags: [query]
+    steps:
+      - add-query: query-arcane-school-half-level
+      - at-least: 1
+      - multiply-query: query-card-by-id
+        query-params:
+          id: evocation-intense-spells
   - id: evocation-force-missile
     name: "Force Missile"
-    tags: [arcane-school-power]
+    tags: [arcane-school-power, action]
     scalars:
       - id: uses-spent
         max: query-arcane-school-power-uses
+    do:
+      - id: dice
+        roll: 1
+        die-sides: 4
+        add-query: query-evocation-intense-spells
+    apply:
+      - damage: dice
+    recoil:
+      - spend: uses-spent
   - id: evocation-elemental-wall
     name: "Elemental Wall"
     tags: [arcane-school-power, arcane-school-power/elemental-wall]
