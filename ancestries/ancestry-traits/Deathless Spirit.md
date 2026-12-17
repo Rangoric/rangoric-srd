@@ -15,6 +15,9 @@ cards:
       - on: negative-energy
         type: resistance
         magnitude: 5
+      - on: No Negative Level Hit Point Loss # "They do not lose hit points when they gain a negative level"
+        type: base
+        magnitude: 1
 ---
 
 # Deathless Spirit

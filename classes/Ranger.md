@@ -55,6 +55,8 @@ cards:
     steps:
       - add-value: Ranger Caster Level
         sum-of: [levels, untyped]
+      - add-query: query-negative-level-penalty
+      - at-least: 0
   - id: ranger-spellcasting-4
     base: ranger-spellcasting
     name: "Ranger Spellcasting 4"

@@ -57,6 +57,8 @@ cards:
     steps:
       - add-value: Medium Caster Level
         sum-of: [levels, untyped]
+      - add-query: query-negative-level-penalty
+      - at-least: 0
   - id: medium-spellcasting-1
     base: medium-spellcasting
     name: "Medium Spellcasting 1"

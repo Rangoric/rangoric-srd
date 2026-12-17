@@ -41,6 +41,7 @@ cards:
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-wisdom-modifier
       - add-query: query-skill-fieldcraft-class-bonus
+      - add-query: query-negative-level-penalty
   - id: query-skill-fieldcraft-follow-tracks
     name: "Fieldcraft to follow tracks"
     tags: [query]
@@ -50,6 +51,7 @@ cards:
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-wisdom-modifier
       - add-query: query-skill-fieldcraft-class-bonus
+      - add-query: query-negative-level-penalty
   - id: class-skill-fieldcraft
     name: "Class Skill: Fieldcraft"
     tags: [class-skill]

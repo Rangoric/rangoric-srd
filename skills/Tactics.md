@@ -41,6 +41,7 @@ cards:
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-intelligence-modifier
       - add-query: query-skill-tactics-class-bonus
+      - add-query: query-negative-level-penalty
   - id: query-skill-tactics-untrained-use
     name: "Tactics Untrained Use"
     tags: [query]

@@ -40,6 +40,8 @@ cards:
     steps:
       - add-value: Hunter Caster Level
         sum-of: [levels, untyped]
+      - add-query: query-negative-level-penalty
+      - at-least: 0
   - id: hunter-spellcasting-1
     base: hunter-spellcasting
     name: "Hunter Spellcasting 1"

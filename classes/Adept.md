@@ -34,6 +34,8 @@ cards:
     steps:
       - add-value: Adept Caster Level
         sum-of: [levels, untyped]
+      - add-query: query-negative-level-penalty
+      - at-least: 0
   - id: adept-spellcasting-1
     base: adept-spellcasting
     name: "Adept Spellcasting 1"

@@ -41,6 +41,7 @@ cards:
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-charisma-modifier
       - add-query: query-skill-persuasion-class-bonus
+      - add-query: query-negative-level-penalty
   - id: class-skill-persuasion
     name: "Class Skill: Persuasion"
     tags: [class-skill]

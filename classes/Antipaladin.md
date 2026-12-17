@@ -67,6 +67,8 @@ cards:
     steps:
       - add-value: Antipaladin Caster Level
         sum-of: [levels, untyped]
+      - add-query: query-negative-level-penalty
+      - at-least: 0
   - id: antipaladin-spellcasting-4
     base: antipaladin-spellcasting
     name: "Antipaladin Spellcasting 4"

@@ -138,6 +138,8 @@ cards:
     steps:
       - add-value: Alchemist Caster Level
         sum-of: [levels, untyped]
+      - add-query: query-negative-level-penalty
+      - at-least: 0
   - id: alchemist-spellcasting-1
     base: alchemist-spellcasting
     name: "Alchemist Spellcasting 1"

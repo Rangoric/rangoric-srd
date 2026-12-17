@@ -55,6 +55,8 @@ cards:
     steps:
       - add-value: Warpriest Caster Level
         sum-of: [levels, untyped]
+      - add-query: query-negative-level-penalty
+      - at-least: 0
   - id: warpriest-spellcasting-1
     base: warpriest-spellcasting
     name: "Warpriest Spellcasting 1"

@@ -42,6 +42,8 @@ cards:
     steps:
       - add-value: Spiritualist Caster Level
         sum-of: [levels, untyped]
+      - add-query: query-negative-level-penalty
+      - at-least: 0
   - id: spiritualist-spellcasting-1
     base: spiritualist-spellcasting
     name: "Spiritualist Spellcasting 1"

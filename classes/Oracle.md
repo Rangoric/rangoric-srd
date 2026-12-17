@@ -81,6 +81,8 @@ cards:
     steps:
       - add-value: Oracle Caster Level
         sum-of: [levels, untyped]
+      - add-query: query-negative-level-penalty
+      - at-least: 0
   - id: oracle-spellcasting-1
     base: oracle-spellcasting
     name: "Oracle Spellcasting 1"

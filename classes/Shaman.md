@@ -75,6 +75,8 @@ cards:
     steps:
       - add-value: Shaman Caster Level
         sum-of: [levels, untyped]
+      - add-query: query-negative-level-penalty
+      - at-least: 0
   - id: shaman-spellcasting-1
     base: shaman-spellcasting
     name: "Shaman Spellcasting 1"

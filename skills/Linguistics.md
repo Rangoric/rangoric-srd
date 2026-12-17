@@ -39,6 +39,7 @@ cards:
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-intelligence-modifier
       - add-query: query-skill-linguistics-class-bonus
+      - add-query: query-negative-level-penalty
   - id: class-skill-linguistics
     name: "Class Skill: Linguistics"
     tags: [flavor-class-skill]

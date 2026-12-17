@@ -45,6 +45,7 @@ cards:
       - add-query: query-skill-armor-check-penalty
         query-params:
           ignored: Acrobatics Armor Check Penalty Ignored
+      - add-query: query-negative-level-penalty
   - id: query-skill-acrobatics-balance
     name: "Acrobatics to balance"
     tags: [query]
@@ -57,6 +58,7 @@ cards:
       - add-query: query-skill-armor-check-penalty
         query-params:
           ignored: Acrobatics Armor Check Penalty Ignored
+      - add-query: query-negative-level-penalty
   - id: query-skill-acrobatics-fly
     name: "Acrobatics to fly"
     tags: [query]
@@ -71,6 +73,7 @@ cards:
           ignored: Acrobatics Armor Check Penalty Ignored
       - add-query: query-acrobatics-fly-maneuverability
       - add-query: query-acrobatics-fly-size
+      - add-query: query-negative-level-penalty
   - id: query-acrobatics-fly-maneuverability
     name: "Flying Maneuverability Modifier"
     tags: [query]

@@ -41,6 +41,7 @@ cards:
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-intelligence-modifier
       - add-query: query-skill-theology-class-bonus
+      - add-query: query-negative-level-penalty
   - id: query-skill-theology-untrained-use
     name: "Theology Untrained Use"
     tags: [query]

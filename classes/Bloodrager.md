@@ -65,6 +65,8 @@ cards:
     steps:
       - add-value: Bloodrager Caster Level
         sum-of: [levels, untyped]
+      - add-query: query-negative-level-penalty
+      - at-least: 0
   - id: bloodrager-spellcasting-4
     base: bloodrager-spellcasting
     name: "Bloodrager Spellcasting 4"

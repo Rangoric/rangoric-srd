@@ -60,6 +60,8 @@ cards:
     steps:
       - add-value: Sorcerer Caster Level
         sum-of: [levels, untyped]
+      - add-query: query-negative-level-penalty
+      - at-least: 0
   - id: sorcerer-spellcasting-1
     base: sorcerer-spellcasting
     name: "Sorcerer Spellcasting 1"
