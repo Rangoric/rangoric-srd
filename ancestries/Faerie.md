@@ -129,8 +129,13 @@ cards:
     uses: 1 # ECL +0.25
   - id: faerie-body-snake-like
     name: "Body, Snake-Like"
-    tags: [faerie-trait, unique]
+    tags: [faerie-trait, faerie-part/legs, unique]
     uses: 3 # ECL +0.75
+    prerequisites:
+      - query: query-faerie-part # one pair of legs, or a snake-like body, built or later
+        query-params:
+          part: faerie-part/legs
+        maximum: 0
     effects:
       - on: Speed
         type: base
@@ -145,12 +150,22 @@ cards:
     settable-values: [uses] # +0.25 to +1 ECL, at the GM's discretion
   - id: faerie-claws
     name: "Claws"
-    tags: [faerie-trait, unique]
+    tags: [faerie-trait, faerie-part/claws, unique]
     uses: 2 # ECL +0.5
+    prerequisites:
+      - query: query-faerie-part # one set of claws, built or later
+        query-params:
+          part: faerie-part/claws
+        maximum: 0
   - id: faerie-claws-retractable
     name: "Claws, Retractable"
-    tags: [faerie-trait, unique]
+    tags: [faerie-trait, faerie-part/claws, unique]
     uses: 2 # ECL +0.5
+    prerequisites:
+      - query: query-faerie-part # one set of claws, built or later
+        query-params:
+          part: faerie-part/claws
+        maximum: 0
   - id: faerie-ears-long
     name: "Ears, Long"
     tags: [faerie-trait, unique]
@@ -161,51 +176,95 @@ cards:
         magnitude: 4
   - id: faerie-eyes-big
     name: "Eyes, Big"
-    tags: [faerie-trait, unique]
+    tags: [faerie-trait, faerie-part/eyes, unique]
     uses: 1 # ECL +0.25
+    prerequisites:
+      - query: query-faerie-part # one kind of eyes, built or later
+        query-params:
+          part: faerie-part/eyes
+        maximum: 0
     effects:
       - on: Perception to see
         type: ancestry
         magnitude: 1
   - id: faerie-eyes-dark
     name: "Eyes, Dark"
-    tags: [faerie-trait, unique]
+    tags: [faerie-trait, faerie-part/eyes, unique]
     uses: 1 # ECL +0.25
+    prerequisites:
+      - query: query-faerie-part # one kind of eyes, built or later
+        query-params:
+          part: faerie-part/eyes
+        maximum: 0
     decks:
       - id: faerie-eyes-dark-vision
         name: "Darkvision"
         cards: [darkvision]
   - id: faerie-eyes-distance
     name: "Eyes, Distance"
-    tags: [faerie-trait, unique]
+    tags: [faerie-trait, faerie-part/eyes, unique]
     uses: 1 # ECL +0.25
+    prerequisites:
+      - query: query-faerie-part # one kind of eyes, built or later
+        query-params:
+          part: faerie-part/eyes
+        maximum: 0
   - id: faerie-fangs
     name: "Fangs"
-    tags: [faerie-trait, unique]
+    tags: [faerie-trait, faerie-part/fangs, unique]
     uses: 1 # ECL +0.25
+    prerequisites:
+      - query: query-faerie-part # one set of fangs, built or later
+        query-params:
+          part: faerie-part/fangs
+        maximum: 0
   - id: faerie-fangs-drugged
     name: "Fangs, Drugged"
-    tags: [faerie-trait, unique]
+    tags: [faerie-trait, faerie-part/fangs, unique]
     uses: 2 # ECL +0.5
+    prerequisites:
+      - query: query-faerie-part # one set of fangs, built or later
+        query-params:
+          part: faerie-part/fangs
+        maximum: 0
   - id: faerie-fangs-poisoned
     name: "Fangs, Poisoned"
-    tags: [faerie-trait, unique]
+    tags: [faerie-trait, faerie-part/fangs, unique]
     uses: 3 # ECL +0.75
+    prerequisites:
+      - query: query-faerie-part # one set of fangs, built or later
+        query-params:
+          part: faerie-part/fangs
+        maximum: 0
   - id: faerie-horns-blunt
     name: "Horns, Blunt"
-    tags: [faerie-trait, unique]
+    tags: [faerie-trait, faerie-part/horns, unique]
     uses: 2 # ECL +0.5
+    prerequisites:
+      - query: query-faerie-part # one pair of horns, built or later
+        query-params:
+          part: faerie-part/horns
+        maximum: 0
   - id: faerie-horns-sharp
     name: "Horns, Sharp"
-    tags: [faerie-trait, unique]
+    tags: [faerie-trait, faerie-part/horns, unique]
     uses: 2 # ECL +0.5
+    prerequisites:
+      - query: query-faerie-part # one pair of horns, built or later
+        query-params:
+          part: faerie-part/horns
+        maximum: 0
   - id: faerie-legs-goat
     name: "Legs, Goat"
-    tags: [faerie-trait, unique]
+    tags: [faerie-trait, faerie-part/legs, unique]
     uses: 3 # ECL +0.75
     prerequisites:
       - query: query-size-steps # size Small and bigger
         minimum: -1
+      - query: query-faerie-part # one pair of legs, or a snake-like body, built or later
+        query-params:
+          part: faerie-part/legs
+        maximum: 0
     decks:
       - id: faerie-legs-goat-feats
         name: "Feats"
@@ -220,11 +279,15 @@ cards:
         magnitude: 4
   - id: faerie-legs-grasshopper
     name: "Legs, Grasshopper"
-    tags: [faerie-trait, unique]
+    tags: [faerie-trait, faerie-part/legs, unique]
     uses: 1 # ECL +0.25
     prerequisites:
       - query: query-size-tiny-or-smaller # size Tiny and smaller
         minimum: 1
+      - query: query-faerie-part # one pair of legs, or a snake-like body, built or later
+        query-params:
+          part: faerie-part/legs
+        maximum: 0
   - id: faerie-nose-long
     name: "Nose, Long"
     tags: [faerie-trait, unique]
@@ -289,8 +352,13 @@ cards:
         magnitude: -4
   - id: faerie-skin-furred
     name: "Skin, Furred"
-    tags: [faerie-trait, unique]
+    tags: [faerie-trait, faerie-part/skin, unique]
     uses: 2 # ECL +0.5
+    prerequisites:
+      - query: query-faerie-part # one skin, built or later
+        query-params:
+          part: faerie-part/skin
+        maximum: 0
     effects:
       - on: AC
         type: natural-armor
@@ -300,32 +368,52 @@ cards:
         magnitude: 5
   - id: faerie-skin-leafy
     name: "Skin, Leafy"
-    tags: [faerie-trait, unique]
+    tags: [faerie-trait, faerie-part/skin, unique]
     uses: 1 # ECL +0.25
+    prerequisites:
+      - query: query-faerie-part # one skin, built or later
+        query-params:
+          part: faerie-part/skin
+        maximum: 0
     effects:
       - on: AC
         type: natural-armor
         magnitude: 2
   - id: faerie-tail
     name: "Tail"
-    tags: [faerie-trait, unique]
+    tags: [faerie-trait, faerie-part/tail, unique]
     uses: 1 # ECL +0.25
+    prerequisites:
+      - query: query-faerie-part # one tail, built or later
+        query-params:
+          part: faerie-part/tail
+        maximum: 0
     effects:
       - on: Acrobatics to balance
         type: ancestry
         magnitude: 2
   - id: faerie-tail-prehensile
     name: "Tail, Prehensile"
-    tags: [faerie-trait, unique]
+    tags: [faerie-trait, faerie-part/tail, unique]
     uses: 3 # ECL +0.75
+    prerequisites:
+      - query: query-faerie-part # one tail, built or later
+        query-params:
+          part: faerie-part/tail
+        maximum: 0
     effects:
       - on: Acrobatics to balance
         type: ancestry
         magnitude: 2
   - id: faerie-wings-butterfly
     name: "Wings, Butterfly"
-    tags: [faerie-trait, unique]
+    tags: [faerie-trait, faerie-part/wings, unique]
     uses: 2 # ECL +0.5
+    prerequisites:
+      - query: query-faerie-part # one pair of wings, built or later
+        query-params:
+          part: faerie-part/wings
+        maximum: 0
     effects:
       - on: Fly Maneuverability # average
         type: base
@@ -335,8 +423,13 @@ cards:
         magnitude: 1
   - id: faerie-wings-gossamer
     name: "Wings, Gossamer"
-    tags: [faerie-trait, unique]
+    tags: [faerie-trait, faerie-part/wings, unique]
     uses: 3 # ECL +0.75
+    prerequisites:
+      - query: query-faerie-part # one pair of wings, built or later
+        query-params:
+          part: faerie-part/wings
+        maximum: 0
     effects:
       - on: Fly Maneuverability # good
         type: base
@@ -346,8 +439,13 @@ cards:
         magnitude: 1
   - id: faerie-wings-bat
     name: "Wings, Bat"
-    tags: [faerie-trait, unique]
+    tags: [faerie-trait, faerie-part/wings, unique]
     uses: 3 # ECL +0.75
+    prerequisites:
+      - query: query-faerie-part # one pair of wings, built or later
+        query-params:
+          part: faerie-part/wings
+        maximum: 0
     effects:
       - on: Fly Maneuverability # perfect
         type: base
@@ -360,8 +458,13 @@ cards:
         magnitude: -2
   - id: faerie-wings-bird
     name: "Wings, Bird"
-    tags: [faerie-trait, unique]
+    tags: [faerie-trait, faerie-part/wings, unique]
     uses: 3 # ECL +0.75
+    prerequisites:
+      - query: query-faerie-part # one pair of wings, built or later
+        query-params:
+          part: faerie-part/wings
+        maximum: 0
     effects:
       - on: Fly Maneuverability # perfect
         type: base
@@ -371,8 +474,19 @@ cards:
         magnitude: 1
   - id: faerie-wings-furred-flaps
     name: "Wings, Furred Flaps"
-    tags: [faerie-trait, unique]
+    tags: [faerie-trait, faerie-part/wings, unique]
     uses: 2 # ECL +0.5
+    prerequisites:
+      - query: query-faerie-part # one pair of wings, built or later
+        query-params:
+          part: faerie-part/wings
+        maximum: 0
+  - id: query-faerie-part # the faerie traits of one body part (`faerie-part/<part>`)
+    name: "Faerie Traits of One Body Part"
+    tags: [query]
+    params: [part]
+    steps:
+      - count-cards-by-tags: $part
   - id: query-size-medium-or-larger # 1 while Medium or larger: a faerie's base speed 30 ft.
     name: "Medium or Larger"
     tags: [query]
