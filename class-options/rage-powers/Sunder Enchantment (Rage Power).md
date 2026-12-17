@@ -10,7 +10,7 @@ pi-review: 2026-11-06
 cards:
   - id: rage-power-sunder-enchantment
     name: "Sunder Enchantment"
-    tags: [option-type/rage-power, rage-power-level/8, unique]
+    tags: [option-type/rage-power, rage-power-level/8, skald-rage-power, unique]
 ---
 
 # Sunder Enchantment

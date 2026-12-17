@@ -10,7 +10,7 @@ pi-review: 2026-11-06
 cards:
   - id: rage-power-world-serpent-spirit
     name: "World Serpent Spirit"
-    tags: [option-type/rage-power, rage-power-level/6, unique]
+    tags: [option-type/rage-power, rage-power-level/6, skald-rage-power, unique]
 ---
 
 # World Serpent Spirit

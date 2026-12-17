@@ -10,7 +10,7 @@ pi-review: 2026-11-06
 cards:
   - id: rage-power-spirit-totem-greater
     name: "Spirit Totem, Greater"
-    tags: [option-type/rage-power, rage-power-level/10, unique]
+    tags: [option-type/rage-power, rage-power-level/10, skald-rage-power, unique]
 ---
 
 # Spirit Totem, Greater

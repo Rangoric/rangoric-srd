@@ -10,7 +10,7 @@ pi-review: 2026-11-06
 cards:
   - id: rage-power-powerful-blow
     name: "Powerful Blow"
-    tags: [option-type/rage-power, unique]
+    tags: [option-type/rage-power, skald-rage-power, unique]
 ---
 
 # Powerful Blow

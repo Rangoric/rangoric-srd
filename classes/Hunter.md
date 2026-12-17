@@ -16,6 +16,14 @@ decks:
     capacity:
       - tag: spellcasting/hunter
         value: 1
+  - id: hunter-features
+    name: "Class Features"
+    cards: [hit-die-d8, bab-medium, fortitude-good, reflex-good, will-poor, skill-points-6, hunter-level-point]
+  - id: hunter-teamwork-feat
+    name: "Teamwork Feat"
+    capacity:
+      - tag: teamwork
+        value: 1
 cards:
   - id: hunter-spellcasting
     name: "Hunter Spellcasting"
@@ -413,6 +421,457 @@ cards:
       - on: Hunter Spells Known (6th)
         type: base
         magnitude: 5
+  - id: hunter-level-0
+    name: "Hunter"
+    tags: [class-level, class-level/hunter, level-slot, abstract, unique]
+    decks: [hunter-features, hunter-spellcasting-level]
+  - id: hunter-level-1
+    base: hunter-level-0
+    name: "Hunter 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: hunter-features
+        cards: [fortitude-good-bonus, reflex-good-bonus, hunter-animal-companion, hunter-animal-focus, hunter-nature-training, hunter-orisons, hunter-wild-empathy]
+      - id: hunter-class-skills
+        name: "Class Skills"
+        cards: [class-skill-arcana, class-skill-athletics, class-skill-dungeoneering, class-skill-fieldcraft, class-skill-intimidation, class-skill-investigation, class-skill-medicine, class-skill-mysticism, class-skill-nature, class-skill-perception, class-skill-society, class-skill-stealth]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, martial-weapon-proficiency, armor-proficiency-light, armor-proficiency-medium, shield-proficiency]
+  - id: hunter-level-2
+    base: hunter-level-0
+    name: "Hunter 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        maximum: 1
+        as-of: levels
+    decks:
+      - id: hunter-features
+        cards: [hunter-precise-companion, hunter-track]
+  - id: hunter-level-3
+    base: hunter-level-0
+    name: "Hunter 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        maximum: 2
+        as-of: levels
+    decks:
+      - hunter-teamwork-feat
+      - id: hunter-features
+        cards: [hunter-tactics]
+  - id: hunter-level-4
+    base: hunter-level-0
+    name: "Hunter 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        minimum: 3
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        maximum: 3
+        as-of: levels
+    decks:
+      - id: hunter-features
+        cards: [hunter-improved-empathic-link]
+  - id: hunter-level-5
+    base: hunter-level-0
+    name: "Hunter 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        minimum: 4
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        maximum: 4
+        as-of: levels
+    decks:
+      - id: hunter-features
+        cards: [hunter-woodland-stride]
+  - id: hunter-level-6
+    base: hunter-level-0
+    name: "Hunter 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        minimum: 5
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        maximum: 5
+        as-of: levels
+    decks:
+      - hunter-teamwork-feat
+  - id: hunter-level-7
+    base: hunter-level-0
+    name: "Hunter 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        minimum: 6
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        maximum: 6
+        as-of: levels
+    decks:
+      - id: hunter-features
+        cards: [hunter-bonus-trick]
+  - id: hunter-level-8
+    base: hunter-level-0
+    name: "Hunter 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        minimum: 7
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        maximum: 7
+        as-of: levels
+    decks:
+      - id: hunter-features
+        cards: [hunter-second-animal-focus, hunter-swift-tracker]
+  - id: hunter-level-9
+    base: hunter-level-0
+    name: "Hunter 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        minimum: 8
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        maximum: 8
+        as-of: levels
+    decks:
+      - hunter-teamwork-feat
+  - id: hunter-level-10
+    base: hunter-level-0
+    name: "Hunter 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        minimum: 9
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        maximum: 9
+        as-of: levels
+    decks:
+      - id: hunter-features
+        cards: [hunter-raise-animal-companion]
+  - id: hunter-level-11
+    base: hunter-level-0
+    name: "Hunter 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        minimum: 10
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        maximum: 10
+        as-of: levels
+    decks:
+      - id: hunter-features
+        cards: [hunter-speak-with-master]
+  - id: hunter-level-12
+    base: hunter-level-0
+    name: "Hunter 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        minimum: 11
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        maximum: 11
+        as-of: levels
+    decks:
+      - hunter-teamwork-feat
+  - id: hunter-level-13
+    base: hunter-level-0
+    name: "Hunter 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        minimum: 12
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        maximum: 12
+        as-of: levels
+    decks:
+      - id: hunter-features
+        cards: [hunter-bonus-trick]
+  - id: hunter-level-14
+    base: hunter-level-0
+    name: "Hunter 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        minimum: 13
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        maximum: 13
+        as-of: levels
+    decks:
+      - id: hunter-features
+        cards: [hunter-greater-empathic-link]
+  - id: hunter-level-15
+    base: hunter-level-0
+    name: "Hunter 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        minimum: 14
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        maximum: 14
+        as-of: levels
+    decks:
+      - hunter-teamwork-feat
+  - id: hunter-level-16
+    base: hunter-level-0
+    name: "Hunter 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        minimum: 15
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        maximum: 15
+        as-of: levels
+  - id: hunter-level-17
+    base: hunter-level-0
+    name: "Hunter 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        minimum: 16
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        maximum: 16
+        as-of: levels
+    decks:
+      - id: hunter-features
+        cards: [hunter-one-with-the-wild]
+  - id: hunter-level-18
+    base: hunter-level-0
+    name: "Hunter 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        minimum: 17
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        maximum: 17
+        as-of: levels
+    decks:
+      - hunter-teamwork-feat
+  - id: hunter-level-19
+    base: hunter-level-0
+    name: "Hunter 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        minimum: 18
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        maximum: 18
+        as-of: levels
+    decks:
+      - id: hunter-features
+        cards: [hunter-bonus-trick]
+  - id: hunter-level-20
+    base: hunter-level-0
+    name: "Hunter 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        minimum: 19
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/hunter
+        maximum: 19
+        as-of: levels
+    decks:
+      - id: hunter-features
+        cards: [hunter-master-hunter]
+  - id: hunter-level-point
+    name: "Hunter Level +1"
+    on: Hunter Level
+    type: levels
+    magnitude: 1
+  - id: query-hunter-level
+    name: "Hunter Level"
+    tags: [query]
+    steps:
+      - add-value: Hunter Level
+        sum-of: [levels]
+  - id: hunter-animal-companion
+    name: "Animal Companion"
+  - id: hunter-animal-focus
+    name: "Animal Focus"
+    scalars:
+      - id: minutes-spent
+        max: query-hunter-level
+  - id: hunter-nature-training
+    name: "Nature Training"
+  - id: hunter-orisons
+    name: "Orisons"
+  - id: hunter-wild-empathy
+    name: "Wild Empathy"
+  - id: hunter-tactics
+    name: "Hunter Tactics"
+  - id: hunter-improved-empathic-link
+    name: "Improved Empathic Link"
+  - id: hunter-woodland-stride
+    name: "Woodland Stride"
+  - id: hunter-bonus-trick
+    name: "Bonus Trick"
+  - id: hunter-second-animal-focus
+    name: "Second Animal Focus"
+  - id: hunter-swift-tracker
+    name: "Swift Tracker"
+  - id: hunter-raise-animal-companion
+    name: "Raise Animal Companion"
+  - id: hunter-speak-with-master
+    name: "Speak with Master"
+  - id: hunter-greater-empathic-link
+    name: "Greater Empathic Link"
+  - id: hunter-one-with-the-wild
+    name: "One with the Wild"
+  - id: hunter-master-hunter
+    name: "Master Hunter"
+  - id: hunter-track
+    name: "Track (Hunter)"
+    effects:
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-hunter-level
+        conditional-minimum: 2
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-hunter-level
+        conditional-minimum: 4
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-hunter-level
+        conditional-minimum: 6
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-hunter-level
+        conditional-minimum: 8
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-hunter-level
+        conditional-minimum: 10
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-hunter-level
+        conditional-minimum: 12
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-hunter-level
+        conditional-minimum: 14
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-hunter-level
+        conditional-minimum: 16
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-hunter-level
+        conditional-minimum: 18
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-hunter-level
+        conditional-minimum: 20
+  - id: hunter-precise-companion
+    name: "Precise Companion"
+    decks:
+      - id: hunter-precise-companion-feat
+        name: "Bonus Feat"
+        capacity:
+          - tag: hunter-choice/precise-companion
+            value: 1
+  - id: hunter-precise-companion-precise-shot
+    name: "Precise Shot (Hunter)"
+    tags: [hunter-choice/precise-companion]
+  - id: hunter-precise-companion-outflank
+    name: "Outflank (Hunter)"
+    tags: [hunter-choice/precise-companion]
 ---
 
 ## Character Classes

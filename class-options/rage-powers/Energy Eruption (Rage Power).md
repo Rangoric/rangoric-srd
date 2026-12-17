@@ -10,7 +10,7 @@ pi-review: 2026-11-28
 cards:
   - id: rage-power-energy-eruption
     name: "Energy Eruption"
-    tags: [option-type/rage-power, rage-power-level/16, unique]
+    tags: [option-type/rage-power, rage-power-level/16, skald-rage-power, unique]
 ---
 
 # Energy Eruption

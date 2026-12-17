@@ -11,7 +11,7 @@ pi-review: 2026-11-06
 cards:
   - id: rage-power-powerful-stance
     name: "Powerful Stance"
-    tags: [option-type/rage-power, unique]
+    tags: [option-type/rage-power, skald-rage-power, unique]
 ---
 
 # Powerful Stance

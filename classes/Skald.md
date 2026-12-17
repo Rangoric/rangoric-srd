@@ -16,6 +16,89 @@ decks:
     capacity:
       - tag: spellcasting/skald
         value: 1
+  - id: skald-features
+    name: "Class Features"
+    cards: [hit-die-d8, bab-medium, fortitude-good, reflex-poor, will-good, skill-points-4, skald-level-point]
+  - id: skald-versatile-performance
+    name: "Versatile Performance"
+    capacity:
+      - tag: skald-versatile-performance
+        value: 1
+  - id: skald-rage-power-3
+    name: "Rage Power"
+    capacity:
+      - tag: skald-rage-power
+        value: 1
+      - tag: rage-power-level/4
+        value: query-rage-power-level-4
+        as-of: levels
+      - tag: rage-power-level/6
+        value: query-rage-power-level-6
+        as-of: levels
+      - tag: rage-power-level/8
+        value: query-rage-power-level-8
+        as-of: levels
+      - tag: rage-power-level/10
+        value: query-rage-power-level-10
+        as-of: levels
+      - tag: rage-power-level/12
+        value: query-rage-power-level-12
+        as-of: levels
+      - tag: rage-power-level/16
+        value: query-rage-power-level-16
+        as-of: levels
+  - id: skald-rage-power-6
+    name: "Rage Power"
+    capacity:
+      - tag: skald-rage-power
+        value: 1
+      - tag: rage-power-level/8
+        value: query-rage-power-level-8
+        as-of: levels
+      - tag: rage-power-level/10
+        value: query-rage-power-level-10
+        as-of: levels
+      - tag: rage-power-level/12
+        value: query-rage-power-level-12
+        as-of: levels
+      - tag: rage-power-level/16
+        value: query-rage-power-level-16
+        as-of: levels
+  - id: skald-rage-power-9
+    name: "Rage Power"
+    capacity:
+      - tag: skald-rage-power
+        value: 1
+      - tag: rage-power-level/10
+        value: query-rage-power-level-10
+        as-of: levels
+      - tag: rage-power-level/12
+        value: query-rage-power-level-12
+        as-of: levels
+      - tag: rage-power-level/16
+        value: query-rage-power-level-16
+        as-of: levels
+  - id: skald-rage-power-12
+    name: "Rage Power"
+    capacity:
+      - tag: skald-rage-power
+        value: 1
+      - tag: rage-power-level/16
+        value: query-rage-power-level-16
+        as-of: levels
+  - id: skald-rage-power-15
+    name: "Rage Power"
+    capacity:
+      - tag: skald-rage-power
+        value: 1
+      - tag: rage-power-level/16
+        value: query-rage-power-level-16
+        as-of: levels
+  - id: skald-rage-power-18
+    name: "Rage Power"
+    capacity:
+      - tag: skald-rage-power
+        value: 1
 cards:
   - id: skald-spellcasting
     name: "Skald Spellcasting"
@@ -413,6 +496,912 @@ cards:
       - on: Skald Spells Known (6th)
         type: base
         magnitude: 5
+  - id: skald-level-0
+    name: "Skald"
+    tags: [class-level, class-level/skald, level-slot, abstract, unique]
+    decks: [skald-features, skald-spellcasting-level]
+  - id: skald-level-1
+    base: skald-level-0
+    name: "Skald 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: skald-features
+        cards: [fortitude-good-bonus, will-good-bonus, skald-bardic-knowledge, skald-cantrips, skald-raging-song, skald-inspired-rage, skald-scribe-scroll]
+      - id: skald-class-skills
+        name: "Class Skills"
+        cards: [class-skill-acrobatics, class-skill-athletics, class-skill-deception, class-skill-emulation, class-skill-escape-artist, class-skill-intimidation, class-skill-investigation, class-skill-knowledge-all, class-skill-mysticism, class-skill-perception, class-skill-persuasion, class-skill-sense-motive]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, martial-weapon-proficiency, armor-proficiency-light, armor-proficiency-medium, shield-proficiency]
+  - id: skald-level-2
+    base: skald-level-0
+    name: "Skald 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        maximum: 1
+        as-of: levels
+    decks:
+      - skald-versatile-performance
+      - id: skald-features
+        cards: [skald-well-versed]
+  - id: skald-level-3
+    base: skald-level-0
+    name: "Skald 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        maximum: 2
+        as-of: levels
+    decks:
+      - skald-rage-power-3
+      - id: skald-features
+        cards: [skald-song-of-marching]
+  - id: skald-level-4
+    base: skald-level-0
+    name: "Skald 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        minimum: 3
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        maximum: 3
+        as-of: levels
+    decks:
+      - id: skald-features
+        cards: [skald-uncanny-dodge]
+  - id: skald-level-5
+    base: skald-level-0
+    name: "Skald 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        minimum: 4
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        maximum: 4
+        as-of: levels
+    decks:
+      - id: skald-features
+        cards: [skald-spell-kenning]
+  - id: skald-level-6
+    base: skald-level-0
+    name: "Skald 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        minimum: 5
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        maximum: 5
+        as-of: levels
+    decks:
+      - skald-rage-power-6
+      - id: skald-features
+        cards: [skald-song-of-strength]
+  - id: skald-level-7
+    base: skald-level-0
+    name: "Skald 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        minimum: 6
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        maximum: 6
+        as-of: levels
+    decks:
+      - skald-versatile-performance
+      - id: skald-features
+        cards: [skald-lore-master]
+  - id: skald-level-8
+    base: skald-level-0
+    name: "Skald 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        minimum: 7
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        maximum: 7
+        as-of: levels
+    decks:
+      - id: skald-features
+        cards: [skald-improved-uncanny-dodge]
+  - id: skald-level-9
+    base: skald-level-0
+    name: "Skald 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        minimum: 8
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        maximum: 8
+        as-of: levels
+    decks:
+      - skald-rage-power-9
+      - id: skald-features
+        cards: [skald-damage-reduction-1]
+  - id: skald-level-10
+    base: skald-level-0
+    name: "Skald 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        minimum: 9
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        maximum: 9
+        as-of: levels
+    decks:
+      - id: skald-features
+        cards: [skald-dirge-of-doom]
+  - id: skald-level-11
+    base: skald-level-0
+    name: "Skald 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        minimum: 10
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        maximum: 10
+        as-of: levels
+  - id: skald-level-12
+    base: skald-level-0
+    name: "Skald 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        minimum: 11
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        maximum: 11
+        as-of: levels
+    decks:
+      - skald-versatile-performance
+      - skald-rage-power-12
+  - id: skald-level-13
+    base: skald-level-0
+    name: "Skald 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        minimum: 12
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        maximum: 12
+        as-of: levels
+  - id: skald-level-14
+    base: skald-level-0
+    name: "Skald 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        minimum: 13
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        maximum: 13
+        as-of: levels
+    decks:
+      - id: skald-features
+        cards: [skald-damage-reduction-2, skald-song-of-the-fallen]
+  - id: skald-level-15
+    base: skald-level-0
+    name: "Skald 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        minimum: 14
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        maximum: 14
+        as-of: levels
+    decks:
+      - skald-rage-power-15
+  - id: skald-level-16
+    base: skald-level-0
+    name: "Skald 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        minimum: 15
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        maximum: 15
+        as-of: levels
+  - id: skald-level-17
+    base: skald-level-0
+    name: "Skald 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        minimum: 16
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        maximum: 16
+        as-of: levels
+    decks:
+      - skald-versatile-performance
+  - id: skald-level-18
+    base: skald-level-0
+    name: "Skald 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        minimum: 17
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        maximum: 17
+        as-of: levels
+    decks:
+      - skald-rage-power-18
+  - id: skald-level-19
+    base: skald-level-0
+    name: "Skald 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        minimum: 18
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        maximum: 18
+        as-of: levels
+    decks:
+      - id: skald-features
+        cards: [skald-damage-reduction-3]
+  - id: skald-level-20
+    base: skald-level-0
+    name: "Skald 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        minimum: 19
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/skald
+        maximum: 19
+        as-of: levels
+    decks:
+      - id: skald-features
+        cards: [skald-master-skald]
+  - id: skald-level-point
+    name: "Skald Level +1"
+    on: Skald Level
+    type: levels
+    magnitude: 1
+  - id: query-skald-level
+    name: "Skald Level"
+    tags: [query]
+    steps:
+      - add-value: Skald Level
+        sum-of: [levels]
+  - id: skald-bardic-knowledge
+    name: "Bardic Knowledge"
+    effects:
+      - on: Knowledge
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 1
+      - on: Knowledge
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 4
+      - on: Knowledge
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 6
+      - on: Knowledge
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 8
+      - on: Knowledge
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 10
+      - on: Knowledge
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 12
+      - on: Knowledge
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 14
+      - on: Knowledge
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 16
+      - on: Knowledge
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 18
+      - on: Knowledge
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 20
+      - on: Background (astrology)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 1
+      - on: Background (astrology)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 4
+      - on: Background (astrology)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 6
+      - on: Background (astrology)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 8
+      - on: Background (astrology)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 10
+      - on: Background (astrology)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 12
+      - on: Background (astrology)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 14
+      - on: Background (astrology)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 16
+      - on: Background (astrology)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 18
+      - on: Background (astrology)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 20
+      - on: Background (dragons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 1
+      - on: Background (dragons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 4
+      - on: Background (dragons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 6
+      - on: Background (dragons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 8
+      - on: Background (dragons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 10
+      - on: Background (dragons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 12
+      - on: Background (dragons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 14
+      - on: Background (dragons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 16
+      - on: Background (dragons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 18
+      - on: Background (dragons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 20
+      - on: Background (fey)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 1
+      - on: Background (fey)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 4
+      - on: Background (fey)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 6
+      - on: Background (fey)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 8
+      - on: Background (fey)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 10
+      - on: Background (fey)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 12
+      - on: Background (fey)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 14
+      - on: Background (fey)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 16
+      - on: Background (fey)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 18
+      - on: Background (fey)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 20
+      - on: Background (folk tales)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 1
+      - on: Background (folk tales)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 4
+      - on: Background (folk tales)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 6
+      - on: Background (folk tales)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 8
+      - on: Background (folk tales)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 10
+      - on: Background (folk tales)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 12
+      - on: Background (folk tales)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 14
+      - on: Background (folk tales)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 16
+      - on: Background (folk tales)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 18
+      - on: Background (folk tales)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 20
+      - on: Background (heraldry)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 1
+      - on: Background (heraldry)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 4
+      - on: Background (heraldry)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 6
+      - on: Background (heraldry)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 8
+      - on: Background (heraldry)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 10
+      - on: Background (heraldry)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 12
+      - on: Background (heraldry)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 14
+      - on: Background (heraldry)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 16
+      - on: Background (heraldry)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 18
+      - on: Background (heraldry)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 20
+      - on: Background (poisons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 1
+      - on: Background (poisons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 4
+      - on: Background (poisons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 6
+      - on: Background (poisons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 8
+      - on: Background (poisons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 10
+      - on: Background (poisons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 12
+      - on: Background (poisons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 14
+      - on: Background (poisons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 16
+      - on: Background (poisons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 18
+      - on: Background (poisons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 20
+      - on: Background (runes)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 1
+      - on: Background (runes)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 4
+      - on: Background (runes)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 6
+      - on: Background (runes)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 8
+      - on: Background (runes)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 10
+      - on: Background (runes)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 12
+      - on: Background (runes)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 14
+      - on: Background (runes)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 16
+      - on: Background (runes)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 18
+      - on: Background (runes)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-skald-level
+        conditional-minimum: 20
+      - on: Arcana Untrained Use
+        type: base
+        magnitude: 1
+      - on: Dungeoneering Untrained Use
+        type: base
+        magnitude: 1
+      - on: Nature Untrained Use
+        type: base
+        magnitude: 1
+      - on: Psionics Untrained Use
+        type: base
+        magnitude: 1
+      - on: Psychic Untrained Use
+        type: base
+        magnitude: 1
+      - on: Society Untrained Use
+        type: base
+        magnitude: 1
+      - on: Tactics Untrained Use
+        type: base
+        magnitude: 1
+      - on: Theology Untrained Use
+        type: base
+        magnitude: 1
+  - id: skald-raging-song
+    name: "Raging Song"
+    tags: [bardic-performance]
+    scalars:
+      - id: rounds-spent
+        max: query-skald-raging-song-rounds
+  - id: query-skald-raging-song-rounds
+    name: "Raging Song Rounds per Day"
+    tags: [query]
+    steps:
+      - add-query: query-skald-level
+      - multiply: 2
+      - add: 1
+      - add-query: query-charisma-modifier
+      - add-value: Bardic Performance Rounds
+        sum-of: [untyped]
+      - at-least: 0
+  - id: skald-spell-kenning
+    name: "Spell Kenning"
+    scalars:
+      - id: uses-spent
+        max: query-skald-spell-kenning-uses
+  - id: query-skald-spell-kenning-uses
+    name: "Spell Kenning Uses"
+    tags: [query]
+    steps:
+      - add-query: query-skald-level
+      - add: 1
+      - divide: 6
+      - at-most: 3
+  - id: skald-lore-master
+    name: "Lore Master"
+    scalars:
+      - id: uses-spent
+        max: query-skald-lore-master-uses
+  - id: query-skald-lore-master-uses
+    name: "Lore Master Uses (Skald)"
+    tags: [query]
+    steps:
+      - add-query: query-skald-level
+      - subtract: 1
+      - divide: 6
+      - at-most: 3
+  - id: skald-inspired-rage
+    name: "Inspired Rage"
+    tags: [raging-song-type]
+  - id: skald-song-of-marching
+    name: "Song of Marching"
+    tags: [raging-song-type]
+  - id: skald-song-of-strength
+    name: "Song of Strength"
+    tags: [raging-song-type]
+  - id: skald-dirge-of-doom
+    name: "Dirge of Doom"
+    tags: [raging-song-type]
+  - id: skald-song-of-the-fallen
+    name: "Song of the Fallen"
+    tags: [raging-song-type]
+  - id: skald-cantrips
+    name: "Cantrips"
+  - id: skald-scribe-scroll
+    name: "Scribe Scroll (Skald)"
+  - id: skald-well-versed
+    name: "Well-Versed"
+  - id: skald-uncanny-dodge
+    name: "Uncanny Dodge"
+  - id: skald-improved-uncanny-dodge
+    name: "Improved Uncanny Dodge"
+  - id: skald-damage-reduction-1
+    name: "Damage Reduction 1/—"
+  - id: skald-damage-reduction-2
+    name: "Damage Reduction 2/—"
+  - id: skald-damage-reduction-3
+    name: "Damage Reduction 3/—"
+  - id: skald-master-skald
+    name: "Master Skald"
+  - id: query-rage-power-level
+    name: "Barbarian Level for Rage Powers"
+    tags: [query]
+    steps:
+      - add-query: query-barbarian-level
+      - add-query: query-skald-level
+  - id: query-rage-power-level-4
+    name: "Rage Powers of 4th Level"
+    tags: [query]
+    steps:
+      - add-query: query-rage-power-level
+      - subtract: 3
+      - at-least: 0
+      - at-most: 1
+  - id: query-rage-power-level-6
+    name: "Rage Powers of 6th Level"
+    tags: [query]
+    steps:
+      - add-query: query-rage-power-level
+      - subtract: 5
+      - at-least: 0
+      - at-most: 1
+  - id: query-rage-power-level-8
+    name: "Rage Powers of 8th Level"
+    tags: [query]
+    steps:
+      - add-query: query-rage-power-level
+      - subtract: 7
+      - at-least: 0
+      - at-most: 1
+  - id: query-rage-power-level-10
+    name: "Rage Powers of 10th Level"
+    tags: [query]
+    steps:
+      - add-query: query-rage-power-level
+      - subtract: 9
+      - at-least: 0
+      - at-most: 1
+  - id: query-rage-power-level-12
+    name: "Rage Powers of 12th Level"
+    tags: [query]
+    steps:
+      - add-query: query-rage-power-level
+      - subtract: 11
+      - at-least: 0
+      - at-most: 1
+  - id: query-rage-power-level-16
+    name: "Rage Powers of 16th Level"
+    tags: [query]
+    steps:
+      - add-query: query-rage-power-level
+      - subtract: 15
+      - at-least: 0
+      - at-most: 1
 ---
 
 ## Character Classes

@@ -10,7 +10,7 @@ pi-review: 2026-11-06
 cards:
   - id: rage-power-chaos-totem-lesser
     name: "Chaos Totem, Lesser"
-    tags: [option-type/rage-power, unique]
+    tags: [option-type/rage-power, skald-rage-power, unique]
 ---
 
 # Chaos Totem, Lesser

@@ -10,7 +10,7 @@ pi-review: 2026-11-06
 cards:
   - id: rage-power-rolling-dodge
     name: "Rolling Dodge"
-    tags: [option-type/rage-power, unique]
+    tags: [option-type/rage-power, skald-rage-power, unique]
 ---
 
 # Rolling Dodge
