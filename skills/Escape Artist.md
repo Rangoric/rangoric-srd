@@ -45,6 +45,7 @@ cards:
       - add-query: query-skill-armor-check-penalty
         query-params:
           ignored: Escape Artist Armor Check Penalty Ignored
+      - add-query: query-negative-level-penalty
   - id: class-skill-escape-artist
     name: "Class Skill: Escape Artist"
     tags: [class-skill]

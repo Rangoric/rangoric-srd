@@ -36,6 +36,7 @@ cards:
         best-of: [enhancement, luck, morale]
         sum-of: [untyped, penalty]
       - add-query: query-nonproficiency-penalty
+      - add-query: query-negative-level-penalty
   - id: query-cmd-bonuses # CMD's typed bonuses and penalties, with AC's that CMD adds: one "to AC and CMD" goes on AC only
     name: "CMD Bonuses"
     tags: [query]
@@ -58,6 +59,7 @@ cards:
       - add-query: query-dodge-in-light-or-no-armor
       - add-query: query-monk-ac-bonus
       - add-query: query-defensive-instinct
+      - add-query: query-negative-level-penalty
 ---
 
 # Combat Maneuvers

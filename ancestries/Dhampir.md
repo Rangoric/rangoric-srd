@@ -76,6 +76,9 @@ cards:
   - id: dhampir-resist-level-drain
     name: "Resist Level Drain"
     tags: [ancestry-slot/dhampir-resist-level-drain]
+    on: No Negative Level Penalties
+    type: base
+    magnitude: 1
   - id: dhampir-manipulative
     name: "Manipulative"
     tags: [ancestry-slot/dhampir-manipulative]

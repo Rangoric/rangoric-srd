@@ -67,6 +67,8 @@ cards:
     steps:
       - add-value: Paladin Caster Level
         sum-of: [levels, untyped]
+      - add-query: query-negative-level-penalty
+      - at-least: 0
   - id: paladin-spellcasting-4
     base: paladin-spellcasting
     name: "Paladin Spellcasting 4"

@@ -38,6 +38,7 @@ cards:
       - add-query: query-skill-background-class-bonus
         query-params:
           skill: $skill
+      - add-query: query-negative-level-penalty
   - id: query-skill-background-subjects
     name: "Background Subjects"
     tags: [query]

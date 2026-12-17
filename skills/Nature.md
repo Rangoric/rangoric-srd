@@ -41,6 +41,7 @@ cards:
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-intelligence-modifier
       - add-query: query-skill-nature-class-bonus
+      - add-query: query-negative-level-penalty
   - id: query-skill-nature-untrained-use
     name: "Nature Untrained Use"
     tags: [query]

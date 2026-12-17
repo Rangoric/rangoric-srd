@@ -41,6 +41,7 @@ cards:
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-intelligence-modifier
       - add-query: query-skill-mysticism-class-bonus
+      - add-query: query-negative-level-penalty
   - id: class-skill-mysticism
     name: "Class Skill: Mysticism"
     tags: [class-skill]

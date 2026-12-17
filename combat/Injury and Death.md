@@ -28,6 +28,7 @@ cards:
       - at-least: 0
       - at-most: 1
       - add-query: query-constitution-gone
+      - add-query: query-negative-levels-dead
       - at-most: 1
   - id: query-is-healthy
     name: "Healthy"

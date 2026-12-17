@@ -607,6 +607,8 @@ cards:
       - add-query: query-kineticist-level
       - add-value: Kineticist Caster Level
         sum-of: [untyped]
+      - add-query: query-negative-level-penalty
+      - at-least: 0
   - id: kineticist-burn
     name: "Burn"
   - id: kineticist-gather-power

@@ -41,6 +41,7 @@ cards:
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-intelligence-modifier
       - add-query: query-skill-arcana-class-bonus
+      - add-query: query-negative-level-penalty
   - id: query-skill-arcana-untrained-use
     name: "Arcana Untrained Use"
     tags: [query]

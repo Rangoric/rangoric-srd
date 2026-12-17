@@ -115,6 +115,8 @@ cards:
     steps:
       - add-value: Skald Caster Level
         sum-of: [levels, untyped]
+      - add-query: query-negative-level-penalty
+      - at-least: 0
   - id: skald-spellcasting-1
     base: skald-spellcasting
     name: "Skald Spellcasting 1"

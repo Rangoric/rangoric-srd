@@ -41,6 +41,7 @@ cards:
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-intelligence-modifier
       - add-query: query-skill-computers-class-bonus
+      - add-query: query-negative-level-penalty
   - id: class-skill-computers
     name: "Class Skill: Computers"
     tags: [class-skill]

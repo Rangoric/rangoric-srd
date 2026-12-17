@@ -54,6 +54,8 @@ cards:
     steps:
       - add-value: Druid Caster Level
         sum-of: [levels, untyped]
+      - add-query: query-negative-level-penalty
+      - at-least: 0
   - id: druid-spellcasting-1
     base: druid-spellcasting
     name: "Druid Spellcasting 1"
@@ -768,6 +770,7 @@ cards:
       - add-query: query-wild-empathy-level
       - add-query: query-charisma-modifier
       - add-query: query-animal-companion-link-bonus
+      - add-query: query-negative-level-penalty
   - id: query-wild-empathy-animal-companion-by-animal-handling
     name: "Wild Empathy with an animal companion (Animal Handling)"
     tags: [query]
@@ -841,6 +844,7 @@ cards:
         sum-of: [ancestry, circumstance, untyped, penalty]
       - add-query: query-wild-empathy-level
       - add-query: query-charisma-modifier
+      - add-query: query-negative-level-penalty
   - id: query-wild-empathy-by-animal-handling
     name: "Wild Empathy (Animal Handling)"
     tags: [query]

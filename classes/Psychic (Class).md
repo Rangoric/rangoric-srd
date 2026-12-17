@@ -54,6 +54,8 @@ cards:
     steps:
       - add-value: Psychic Caster Level
         sum-of: [levels, untyped]
+      - add-query: query-negative-level-penalty
+      - at-least: 0
   - id: psychic-spellcasting-1
     base: psychic-spellcasting
     name: "Psychic Spellcasting 1"
