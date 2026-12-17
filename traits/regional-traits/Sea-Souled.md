@@ -9,9 +9,13 @@ cards:
   - id: trait-sea-souled
     name: "Sea-Souled"
     tags: [trait, trait-type/regional]
-    on: Athletics to swim
-    type: trait
-    magnitude: 1
+    effects:
+      - on: Athletics to swim
+        type: trait
+        magnitude: 1
+      - on: Athletics to swim Take 10 Under Stress
+        type: base
+        magnitude: 1
 ---
 
 # Sea-Souled

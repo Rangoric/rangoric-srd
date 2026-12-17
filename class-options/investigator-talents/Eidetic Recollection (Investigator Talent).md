@@ -12,6 +12,9 @@ cards:
   - id: investigator-talent-eidetic-recollection
     name: "Eidetic Recollection"
     tags: [option-type/investigator-talent, investigator-talent-level/11, unique]
+    on: Knowledge Take 10 Under Stress
+    type: base
+    magnitude: 1
 ---
 
 # Eidetic Recollection
