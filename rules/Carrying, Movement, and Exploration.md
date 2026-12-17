@@ -72,16 +72,11 @@ cards:
       - count-weight-by-tags: item
         size-weights: [1, 1, 1, 5, 10, 20, 50, 80, 120] # tenths of the Medium weight, fine to colossal
       - divide: 10
-  - id: query-carrying-strength # the Strength Table: Carrying Capacity reads
-    name: "Carrying Strength"
-    tags: [query]
-    steps:
-      - add-query: query-strength
   - id: query-carrying-fours # tens of Strength above 20 (Tremendous Strength)
     name: "Carrying Strength Fours"
     tags: [query]
     steps:
-      - add-query: query-carrying-strength
+      - add-query: query-strength
       - subtract: 20
       - divide: 10
       - at-least: 0
@@ -92,7 +87,7 @@ cards:
     steps:
       - add-query: query-carrying-fours
       - multiply: -10
-      - add-query: query-carrying-strength # the row of the table: Strength less 10 for each ten above 20
+      - add-query: query-strength # the row of the table: Strength less 10 for each ten above 20
       - subtract: $from
       - at-least: 0
       - at-most: $span
@@ -249,7 +244,7 @@ cards:
       - multiply-query: query-carrying-fours-factor
         query-params:
           past: 3
-  - id: query-light-load-limit # the heaviest light load, in tenths of a pound
+  - id: query-light-load-limit # the heaviest light load, in tenths of a pound (the load queries work it out themselves)
     name: "Light Load Limit"
     tags: [query]
     steps:
@@ -259,7 +254,7 @@ cards:
       - multiply-query: query-carrying-multiplier-eighths
       - multiply: 10
       - divide: 8
-  - id: query-medium-load-limit # the heaviest medium load, in tenths of a pound
+  - id: query-medium-load-limit # the heaviest medium load, in tenths of a pound (the load queries work it out themselves)
     name: "Medium Load Limit"
     tags: [query]
     steps:
@@ -269,20 +264,36 @@ cards:
       - multiply-query: query-carrying-multiplier-eighths
       - multiply: 10
       - divide: 8
+  - id: query-weight-carried-eighths # the weight carried times 8, to compare with a limit before its last division
+    name: "Weight Carried Eighths"
+    tags: [query]
+    steps:
+      - add-query: query-weight-carried
+      - multiply: 8
   - id: query-medium-or-heavy-load # 1 over the light load limit, else 0
     name: "Medium or Heavy Load"
     tags: [query]
     steps:
-      - add-query: query-weight-carried
-      - subtract-query: query-light-load-limit
+      - add-query: query-carrying-row-thirds # the limit before its last division by 8, so the chain stays short
+        query-params:
+          thirds: 1
+      - multiply-query: query-carrying-multiplier-eighths
+      - multiply: 10
+      - multiply: -1
+      - add-query: query-weight-carried-eighths
       - at-least: 0
       - at-most: 1
   - id: query-heavy-load # 1 over the medium load limit, else 0
     name: "Heavy Load"
     tags: [query]
     steps:
-      - add-query: query-weight-carried
-      - subtract-query: query-medium-load-limit
+      - add-query: query-carrying-row-thirds # the limit before its last division by 8, so the chain stays short
+        query-params:
+          thirds: 2
+      - multiply-query: query-carrying-multiplier-eighths
+      - multiply: 10
+      - multiply: -1
+      - add-query: query-weight-carried-eighths
       - at-least: 0
       - at-most: 1
   - id: query-load # 0 light, 1 medium, 2 heavy
