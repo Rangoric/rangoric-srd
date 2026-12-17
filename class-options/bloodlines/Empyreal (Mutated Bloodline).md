@@ -7,6 +7,17 @@ associated-bloodline: "[[rangoric-srd/class-options/bloodlines/Celestial Bloodli
 tags: [option-type/mutated-bloodline]
 status: draft
 pi-review: 2026-11-15
+cards:
+  - id: empyreal-bloodline-arcana
+    name: "Empyreal Bloodline Arcana"
+    tags: [spellcasting-ability-for/sorcerer, spellcasting-ability/wisdom]
+    effects:
+      - on: Medicine
+        type: untyped
+        magnitude: 2
+      - on: Theology
+        type: untyped
+        magnitude: 2
 ---
 
 # Empyreal

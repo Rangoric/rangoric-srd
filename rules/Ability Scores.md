@@ -220,44 +220,86 @@ cards:
       - at-most: $spell-level
       - at-most: 1
       - at-least: 0
-  - id: query-spells-per-day-intelligence
-    name: "Spells per Day (Intelligence)"
+  - id: query-spellcasting-ability-unswitched
+    name: "Spellcasting Ability Unswitched"
     tags: [query]
-    params: [spells-per-day, highest-spell-level, spell-level]
+    params: [ability-for]
+    steps:
+      - count-cards-by-tags: [$ability-for]
+      - at-most: 1
+      - multiply: -1
+      - add: 1
+  - id: query-spellcasting-ability
+    name: "Spellcasting Ability"
+    tags: [query]
+    params: [class, ability-for, ability]
+    steps:
+      - count-cards-by-tags: [$class, $ability]
+      - at-most: 1
+      - multiply-query: query-spellcasting-ability-unswitched
+        query-params:
+          ability-for: $ability-for
+      - count-cards-by-tags: [$ability-for, $ability]
+      - at-most: 1
+  - id: query-spellcasting-bonus-spells-intelligence
+    name: "Spellcasting Bonus Spells (Intelligence)"
+    tags: [query]
+    params: [class, ability-for, spell-level]
     steps:
       - add-query: query-bonus-spells-intelligence
         query-params:
           spell-level: $spell-level
-      - multiply-query: query-bonus-spells-apply
+      - multiply-query: query-spellcasting-ability
         query-params:
-          highest-spell-level: $highest-spell-level
-          spell-level: $spell-level
-      - add-value: $spells-per-day
-        best-of: [base]
-        sum-of: [untyped]
-  - id: query-spells-per-day-wisdom
-    name: "Spells per Day (Wisdom)"
+          class: $class
+          ability-for: $ability-for
+          ability: spellcasting-ability/intelligence
+  - id: query-spellcasting-bonus-spells-wisdom
+    name: "Spellcasting Bonus Spells (Wisdom)"
     tags: [query]
-    params: [spells-per-day, highest-spell-level, spell-level]
+    params: [class, ability-for, spell-level]
     steps:
       - add-query: query-bonus-spells-wisdom
         query-params:
           spell-level: $spell-level
-      - multiply-query: query-bonus-spells-apply
+      - multiply-query: query-spellcasting-ability
         query-params:
-          highest-spell-level: $highest-spell-level
-          spell-level: $spell-level
-      - add-value: $spells-per-day
-        best-of: [base]
-        sum-of: [untyped]
-  - id: query-spells-per-day-charisma
-    name: "Spells per Day (Charisma)"
+          class: $class
+          ability-for: $ability-for
+          ability: spellcasting-ability/wisdom
+  - id: query-spellcasting-bonus-spells-charisma
+    name: "Spellcasting Bonus Spells (Charisma)"
     tags: [query]
-    params: [spells-per-day, highest-spell-level, spell-level]
+    params: [class, ability-for, spell-level]
     steps:
       - add-query: query-bonus-spells-charisma
         query-params:
           spell-level: $spell-level
+      - multiply-query: query-spellcasting-ability
+        query-params:
+          class: $class
+          ability-for: $ability-for
+          ability: spellcasting-ability/charisma
+  - id: query-spells-per-day
+    name: "Spells per Day"
+    tags: [query]
+    params: [class, ability-for, spells-per-day, highest-spell-level, spell-level]
+    steps:
+      - add-query: query-spellcasting-bonus-spells-intelligence
+        query-params:
+          class: $class
+          ability-for: $ability-for
+          spell-level: $spell-level
+      - add-query: query-spellcasting-bonus-spells-wisdom
+        query-params:
+          class: $class
+          ability-for: $ability-for
+          spell-level: $spell-level
+      - add-query: query-spellcasting-bonus-spells-charisma
+        query-params:
+          class: $class
+          ability-for: $ability-for
+          spell-level: $spell-level
       - multiply-query: query-bonus-spells-apply
         query-params:
           highest-spell-level: $highest-spell-level
@@ -265,6 +307,56 @@ cards:
       - add-value: $spells-per-day
         best-of: [base]
         sum-of: [untyped]
+  - id: query-spellcasting-modifier-intelligence
+    name: "Spellcasting Modifier (Intelligence)"
+    tags: [query]
+    params: [class, ability-for]
+    steps:
+      - add-query: query-intelligence-modifier
+      - multiply-query: query-spellcasting-ability
+        query-params:
+          class: $class
+          ability-for: $ability-for
+          ability: spellcasting-ability/intelligence
+  - id: query-spellcasting-modifier-wisdom
+    name: "Spellcasting Modifier (Wisdom)"
+    tags: [query]
+    params: [class, ability-for]
+    steps:
+      - add-query: query-wisdom-modifier
+      - multiply-query: query-spellcasting-ability
+        query-params:
+          class: $class
+          ability-for: $ability-for
+          ability: spellcasting-ability/wisdom
+  - id: query-spellcasting-modifier-charisma
+    name: "Spellcasting Modifier (Charisma)"
+    tags: [query]
+    params: [class, ability-for]
+    steps:
+      - add-query: query-charisma-modifier
+      - multiply-query: query-spellcasting-ability
+        query-params:
+          class: $class
+          ability-for: $ability-for
+          ability: spellcasting-ability/charisma
+  - id: query-spellcasting-modifier
+    name: "Spellcasting Modifier"
+    tags: [query]
+    params: [class, ability-for]
+    steps:
+      - add-query: query-spellcasting-modifier-intelligence
+        query-params:
+          class: $class
+          ability-for: $ability-for
+      - add-query: query-spellcasting-modifier-wisdom
+        query-params:
+          class: $class
+          ability-for: $ability-for
+      - add-query: query-spellcasting-modifier-charisma
+        query-params:
+          class: $class
+          ability-for: $ability-for
 ---
 
 # Ability Scores
