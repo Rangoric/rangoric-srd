@@ -17,7 +17,7 @@ cards:
       - query: query-weapon-focus
         about: pick
         minimum: 1
-      - query: query-fighter-level
+      - query: query-feat-fighter-level
         minimum: 8
     effects:
       - on: Attack

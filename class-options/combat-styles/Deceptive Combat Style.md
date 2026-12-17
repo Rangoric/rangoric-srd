@@ -13,6 +13,7 @@ cards:
     decks:
       - id: deceptive-combat-style-feats
         name: "Combat Style Feats"
+        granted: true
         capacity:
           - tag: combat-style/deceptive
             value: query-ranger-combat-style-feats

@@ -23,7 +23,7 @@ cards:
       - query: query-weapon-specialization
         about: pick
         minimum: 1
-      - query: query-fighter-level
+      - query: query-feat-fighter-level
         minimum: 12
     on: Damage
     type: greater-weapon-specialization

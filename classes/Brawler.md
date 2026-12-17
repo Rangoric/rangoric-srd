@@ -372,9 +372,13 @@ cards:
         cards: [brawler-improved-awesome-blow, brawler-martial-flexibility-any-number, brawler-unarmed-damage-2d10]
   - id: brawler-level-point
     name: "Brawler Level +1"
-    on: Brawler Level
-    type: levels
-    magnitude: 1
+    effects:
+      - on: Brawler Level
+        type: levels
+        magnitude: 1
+      - on: Fighter Level for Feats # brawler levels are fighter levels for the purpose of qualifying for feats
+        type: levels
+        magnitude: 1
   - id: query-brawler-level
     name: "Brawler Level"
     tags: [query]

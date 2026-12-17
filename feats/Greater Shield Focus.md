@@ -20,7 +20,7 @@ cards:
         count: 1
       - query: query-base-attack-bonus
         minimum: 1
-      - query: query-fighter-level
+      - query: query-feat-fighter-level
         minimum: 8
     on: Shield
     type: untyped

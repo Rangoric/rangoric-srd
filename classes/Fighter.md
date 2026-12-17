@@ -379,12 +379,18 @@ cards:
     steps:
       - add-value: Fighter Level
         sum-of: [levels]
+  - id: query-feat-fighter-level # fighter levels, plus the class levels counted as fighter levels for feat prerequisites
+    name: "Fighter Level for Feats"
+    tags: [query]
+    steps:
+      - add-value: [Fighter Level, Fighter Level for Feats] # one pool: a fighter level and a stand-in each add 1
+        sum-of: [levels]
   - id: query-attack-bonus-or-fighter-level # max(fighter level − fighter, BAB − attack) + 1: 1 or more when either is met
     name: "Base Attack Bonus or Fighter Level"
     tags: [query]
     params: [attack, fighter]
     steps:
-      - add-query: query-fighter-level
+      - add-query: query-feat-fighter-level
       - subtract: $fighter
       - subtract-query: query-base-attack-bonus
       - add: $attack

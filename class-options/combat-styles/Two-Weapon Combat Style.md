@@ -13,6 +13,7 @@ cards:
     decks:
       - id: two-weapon-combat-style-feats
         name: "Combat Style Feats"
+        granted: true
         capacity:
           - tag: combat-style/two-weapon
             value: query-ranger-combat-style-feats

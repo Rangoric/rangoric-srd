@@ -13,6 +13,7 @@ cards:
     decks:
       - id: archery-combat-style-feats
         name: "Combat Style Feats"
+        granted: true
         capacity:
           - tag: combat-style/archery
             value: query-ranger-combat-style-feats
