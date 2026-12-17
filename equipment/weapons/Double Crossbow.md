@@ -26,6 +26,7 @@ cards:
     cost: 30000
     die-count: 1
     die-sides: 8
+    damage-rolls: 2
     threat: 2
     range: 80
     damage-types: [piercing]
