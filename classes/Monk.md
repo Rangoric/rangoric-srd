@@ -503,7 +503,7 @@ cards:
     steps:
       - add-value: Monk Level
         sum-of: [levels]
-  - id: query-monk-unhindered # 1 with no armor and no shield (a buckler not counted with Unhindering Shield), else 0
+  - id: query-monk-unhindered # 1 with no armor, no shield (a buckler not counted with Unhindering Shield) and no medium or heavy load, else 0
     name: "Monk Unhindered"
     tags: [query]
     steps:
@@ -512,6 +512,7 @@ cards:
       - multiply: -1
       - count-cards-by-tags: shield
       - count-cards-by-tags: armor
+      - add-query: query-medium-or-heavy-load
       - at-least: 0
       - at-most: 1
       - multiply: -1

@@ -25,7 +25,7 @@ cards:
       - damage: hit
     recoil:
       - count-down: quantity
-        of-ammunition: hit # one round of the ammunition the attack was fired with; the last one removes the stack (a loaded round is 1)
+        of-ammunition: hit # one round per damage roll of the ammunition the attack was fired with; the last removes the stack (a loaded round is 1)
       - add-card: broken-misfire # a misfire breaks the firearm (equipment/Firearms); nothing when it is broken already
         deck: item-conditions
         on-misfire: hit
