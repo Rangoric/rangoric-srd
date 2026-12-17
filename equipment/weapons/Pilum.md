@@ -17,7 +17,7 @@ tags: [item, weapon-group/spears, weapon-group/thrown]
 cards:
   - id: pilum
     name: "Pilum"
-    tags: [item, weapon, held, martial, ranged, thrown, weapon-group/spears, weapon-group/thrown]
+    tags: [item, weapon, held, martial, ranged, thrown, destroyed-on-hit, weapon-group/spears, weapon-group/thrown] # a thrown pilum that hits its target is destroyed
     settable-values: [size]
     weight: 40
     cost: 500

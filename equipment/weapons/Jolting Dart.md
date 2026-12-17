@@ -17,7 +17,7 @@ tags: [item, weapon-group/thrown]
 cards:
   - id: jolting-dart
     name: "Jolting Dart"
-    tags: [item, weapon, held, martial, ranged, thrown, weapon-group/thrown]
+    tags: [item, weapon, held, martial, ranged, thrown, destroyed-when-thrown, weapon-group/thrown] # once thrown, the dart is destroyed
     settable-values: [size]
     weight: 5
     cost: 10000
