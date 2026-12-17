@@ -14,15 +14,39 @@ status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/close, eastern]
 cards:
-  - id: tekko-kagi
+  - id: tekko-kagi # a buckler on the forearm whose blades strike with its hand
     name: "Tekko-Kagi"
-    tags: [item, weapon, held, exotic, light-weapon, melee, disarm, weapon-group/close]
-    settable-values: [size, uses]
-    die-count: 1
-    die-sides: 3
-    damage-types: [piercing]
-    attack-query: query-weapon-melee-attack
-    damage-query: query-weapon-strength-damage
+    tags: [item, shield, arms, buckler, weapon, weapon-group/close]
+    settable-values: [size]
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - id: tekko-kagi-blades
+            name: "Blades"
+            tags: [exotic, light-weapon, melee, disarm, shield-hand]
+            die-count: 1
+            die-sides: 3
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+            effects:
+              - on: Attack # the buckler arm wielding a weapon (equipment/armor/Buckler); this note waives no -1
+                type: penalty
+                magnitude: -1
+                for: self
+                for-query: query-buckler-hand-not-free
+    effects: # the buckler's three, as equipment/armor/Buckler writes them
+      - on: Shield
+        type: base
+        magnitude: 1
+      - on: Armor Check Penalty
+        type: shield
+        magnitude: -1
+      - on: Attack # the shield arm helping wield a weapon
+        type: penalty
+        magnitude: -1
+        for-query: query-buckler-arm-attack
   - id: weapon-proficiency-tekko-kagi
     name: "Weapon Proficiency (Tekko-Kagi)"
     tags: [proficiency, weapon-proficiency/exotic]

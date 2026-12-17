@@ -11,15 +11,39 @@ status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/thrown]
 cards:
-  - id: dueling-cloak
+  - id: dueling-cloak # a buckler wound round the arm, thrown off it like a net
     name: "Dueling Cloak"
-    tags: [item, weapon, held, exotic, ranged, thrown, weapon-group/thrown]
+    tags: [item, shield, arms, buckler, weapon, weapon-group/thrown]
     weight: 30
     cost: 1500
-    range: 10
-    range-max: 10
-    attack-query: query-weapon-ranged-attack
-    defense: query-ac-touch
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - id: dueling-cloak-thrown
+            name: "Thrown"
+            tags: [exotic, ranged, thrown]
+            range: 10
+            range-max: 10
+            attack-query: query-weapon-ranged-attack
+            defense: query-ac-touch
+            effects:
+              - on: Attack # the throw is made with the buckler arm (equipment/armor/Buckler); this note waives no -1
+                type: penalty
+                magnitude: -1
+                for: self
+                for-query: query-buckler-hand-not-free
+    effects: # the buckler's three, as equipment/armor/Buckler writes them
+      - on: Shield
+        type: base
+        magnitude: 1
+      - on: Armor Check Penalty
+        type: shield
+        magnitude: -1
+      - on: Attack # the shield arm helping wield a weapon
+        type: penalty
+        magnitude: -1
+        for-query: query-buckler-arm-attack
   - id: weapon-proficiency-dueling-cloak
     name: "Weapon Proficiency (Dueling Cloak)"
     tags: [proficiency, weapon-proficiency/exotic]

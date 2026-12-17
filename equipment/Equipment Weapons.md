@@ -122,6 +122,14 @@ cards:
       - subtract: 1
       - at-least: 0
       - at-most: 1
+  - id: query-weapon-thrown-away # 1 for a throw that lets go of the weapon: a ranged attack tagged thrown, but not one whose weapon comes back to the hand
+    name: "Thrown Away"
+    tags: [query]
+    steps:
+      - count-subject-tags: returns-to-hand
+      - multiply: -1
+      - count-subject-tags: [ranged, thrown]
+      - at-least: 0
   - id: query-weapon-spiked # 1 while the attack's shield or armor has spikes
     name: "Spiked"
     tags: [query]
