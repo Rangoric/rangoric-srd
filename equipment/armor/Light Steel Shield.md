@@ -13,7 +13,7 @@ pi-review: scanned 2026-10-15
 tags: [item]
 cards:
   - id: light-steel-shield
-    tags: [item, shield, held]
+    tags: [item, shield, held, material/metal]
     settable-values: [size, spiked, cost, weight]
     decks:
       - id: attacks

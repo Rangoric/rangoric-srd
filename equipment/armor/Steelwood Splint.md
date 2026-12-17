@@ -18,7 +18,7 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: steelwood-splint
-    tags: [item, armor, heavy-armor]
+    tags: [item, armor, heavy-armor, material/wood]
     settable-values: [size, spiked, cost, weight]
     decks:
       - id: attacks

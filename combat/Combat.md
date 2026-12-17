@@ -56,6 +56,7 @@ cards:
       - add-query: query-dodge-in-light-or-no-armor
       - add-query: query-monk-ac-bonus
       - add-query: query-defensive-instinct
+      - add-query: query-defensive-instinct-nonmetal-ac
   - id: query-ac-touch
     name: "Touch AC"
     tags: [query]
@@ -68,6 +69,7 @@ cards:
       - add-query: query-dodge-in-light-or-no-armor
       - add-query: query-monk-ac-bonus
       - add-query: query-defensive-instinct
+      - add-query: query-defensive-instinct-nonmetal-ac
   - id: query-ac-flat-footed
     name: "Flat-footed AC"
     tags: [query]
@@ -81,6 +83,7 @@ cards:
       - add-query: query-size-modifier
       - add-query: query-monk-ac-bonus
       - add-query: query-defensive-instinct
+      - add-query: query-defensive-instinct-nonmetal-ac
   - id: query-dodge-in-light-or-no-armor
     name: "Dodge in Light or No Armor"
     tags: [query]

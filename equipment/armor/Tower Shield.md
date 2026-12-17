@@ -15,7 +15,7 @@ pi-review: scanned 2026-10-15
 tags: [item]
 cards:
   - id: tower-shield
-    tags: [item, shield, held, tower-shield]
+    tags: [item, shield, held, tower-shield, material/wood]
     weight: 450
     cost: 3000
     effects:

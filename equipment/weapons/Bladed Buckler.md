@@ -16,7 +16,7 @@ tags: [item, weapon-group/close]
 cards:
   - id: bladed-buckler # a buckler a proficient wielder bashes with
     name: "Bladed Buckler"
-    tags: [item, shield, arms, buckler, weapon, weapon-group/close]
+    tags: [item, shield, arms, buckler, weapon, weapon-group/close, material/metal]
     settable-values: [size]
     weight: 60
     cost: 2000

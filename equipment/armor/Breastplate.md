@@ -16,7 +16,7 @@ pi-review: scanned 2026-10-15
 tags: [item]
 cards:
   - id: breastplate
-    tags: [item, armor, medium-armor]
+    tags: [item, armor, medium-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
     decks:
       - id: attacks

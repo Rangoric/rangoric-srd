@@ -16,7 +16,7 @@ pi-review: scanned 2026-10-15
 tags: [item]
 cards:
   - id: half-plate
-    tags: [item, armor, heavy-armor]
+    tags: [item, armor, heavy-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
     decks:
       - id: attacks

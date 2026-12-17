@@ -16,7 +16,7 @@ pi-review: 2026-11-23
 tags: [item]
 cards:
   - id: tatami-do
-    tags: [item, armor, heavy-armor]
+    tags: [item, armor, heavy-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
     decks:
       - id: attacks

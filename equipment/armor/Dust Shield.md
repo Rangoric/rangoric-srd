@@ -13,7 +13,7 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: dust-shield
-    tags: [item, shield, held]
+    tags: [item, shield, held, material/metal]
     settable-values: [size]
     spiked: 1
     decks:
