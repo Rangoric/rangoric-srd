@@ -11,8 +11,16 @@ tags: [item]
 cards:
   - id: salt-shot-cartridge
     name: "Salt Shot Cartridge"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/scatter-cartridge]
     cost: 1200
+    scalars:
+      - id: quantity
+        start: 1
+    effects:
+      - on: Deals Nonlethal # deals nonlethal damage; no card is a scatter weapon's cone attack yet, so no launcher takes it
+        type: base
+        magnitude: 1
+        for: self
 ---
 
 # Salt Shot Cartridge

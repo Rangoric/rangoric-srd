@@ -20,6 +20,7 @@ cards:
     name: "Hand Crossbow"
     tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/crossbows]
     settable-values: [size]
+    takes-ammunition: ammunition-kind/crossbow-bolts
     weight: 20
     cost: 10000
     die-count: 1

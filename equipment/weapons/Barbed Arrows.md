@@ -19,9 +19,12 @@ tags: [item]
 cards:
   - id: barbed-arrows
     name: "Barbed Arrows"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/arrows]
     weight: 30
     cost: 200
+    scalars:
+      - id: quantity
+        start: 20
 ---
 
 # Barbed Arrows

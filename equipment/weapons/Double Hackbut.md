@@ -21,12 +21,18 @@ tags: [item, weapon-group/firearms]
 cards:
   - id: double-hackbut
     name: "Double Hackbut"
+    base: firearm-early-two-handed
     tags: [item, weapon, held, exotic, two-handed, ranged, projectile, weapon-group/firearms]
     uses: 2
     settable-values: [size]
     weight: 180
     cost: 400000
     decks:
+      - id: loaded
+        name: Loaded
+        capacity:
+          - tag: ammunition
+            value: 2
       - id: attacks
         name: Attacks
         cards:

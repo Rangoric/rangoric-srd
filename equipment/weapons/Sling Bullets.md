@@ -12,9 +12,12 @@ tags: [item]
 cards:
   - id: sling-bullets
     name: "Sling Bullets"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/sling-bullets]
     weight: 50
     cost: 10
+    scalars:
+      - id: quantity
+        start: 10
 ---
 
 # Sling Bullets

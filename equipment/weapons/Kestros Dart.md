@@ -12,9 +12,12 @@ tags: [item]
 cards:
   - id: kestros-dart
     name: "Kestros Dart"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/kestros-darts]
     weight: 50
     cost: 500
+    scalars:
+      - id: quantity
+        start: 10
 ---
 
 # Kestros Dart

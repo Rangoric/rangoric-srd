@@ -25,6 +25,8 @@ cards:
             value: 2
           - tag: slotless
             value: unlimited
+          - tag: ammunition # arrows and rounds at hand beside the weapon that fires them
+            value: unlimited
   - id: inventory
     name: "Inventory"
     tags: [container]

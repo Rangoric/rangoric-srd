@@ -12,9 +12,12 @@ tags: [item]
 cards:
   - id: razor-disks
     name: "Razor Disks"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/razor-disks]
     weight: 10
     cost: 500
+    scalars:
+      - id: quantity
+        start: 5
 ---
 
 # Razor Disks

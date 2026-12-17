@@ -21,11 +21,18 @@ tags: [item, weapon-group/firearms]
 cards:
   - id: buckler-gun # a buckler with a double-barreled gun its hand shoots
     name: "Buckler Gun"
+    base: firearm
     tags: [item, shield, arms, buckler, weapon, weapon-group/firearms]
     settable-values: [size]
+    takes-ammunition: ammunition-kind/early-firearm
     weight: 60
     cost: 75000
     decks:
+      - id: loaded
+        name: Loaded
+        capacity:
+          - tag: ammunition
+            value: 2
       - id: attacks
         name: Attacks
         cards:

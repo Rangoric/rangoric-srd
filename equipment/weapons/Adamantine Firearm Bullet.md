@@ -11,8 +11,11 @@ tags: [item]
 cards:
   - id: adamantine-firearm-bullet
     name: "Adamantine Firearm Bullet"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/early-firearm]
     cost: 6100
+    scalars:
+      - id: quantity
+        start: 1
 ---
 
 # Adamantine Firearm Bullet

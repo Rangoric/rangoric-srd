@@ -21,6 +21,7 @@ cards:
     tags: [item, weapon, held, martial, ranged, projectile, weapon-group/bows]
     uses: 2
     settable-values: [size, strength-rating, cost]
+    takes-ammunition: ammunition-kind/arrows
     counts-as: shortbow
     strength-rating: 0
     weight: 20

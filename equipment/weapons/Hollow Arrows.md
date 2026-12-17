@@ -18,9 +18,12 @@ tags: [item]
 cards:
   - id: hollow-arrows
     name: "Hollow Arrows"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/arrows]
     weight: 30
     cost: 2500
+    scalars:
+      - id: quantity
+        start: 20
 ---
 
 # Hollow Arrows

@@ -23,6 +23,8 @@ cards:
     apply:
       - damage: hit
     recoil:
+      - count-down: quantity
+        of-ammunition: hit # one round of the ammunition the attack was fired with; the last one removes the stack (a loaded round is 1)
       - move-weapon: hit # a thrown weapon leaves the hand: into the Dropped deck, off the sheet's attack lines (a rang blade or rope dart comes back)
         deck: dropped
         prerequisites:

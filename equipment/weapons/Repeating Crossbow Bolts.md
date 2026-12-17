@@ -12,9 +12,12 @@ tags: [item]
 cards:
   - id: repeating-crossbow-bolts
     name: "Repeating Crossbow Bolts"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/crossbow-bolts]
     weight: 10
     cost: 100
+    scalars:
+      - id: quantity
+        start: 5
 ---
 
 # Repeating Crossbow Bolts

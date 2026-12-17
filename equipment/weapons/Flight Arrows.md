@@ -16,9 +16,12 @@ tags: [item]
 cards:
   - id: flight-arrows
     name: "Flight Arrows"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/arrows]
     weight: 30
     cost: 200
+    scalars:
+      - id: quantity
+        start: 20
 ---
 
 # Flight Arrows
