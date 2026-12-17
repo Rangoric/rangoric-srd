@@ -399,7 +399,7 @@ cards:
         as-of: levels
     decks:
       - id: druid-features
-        cards: [druid-bonus-languages, fortitude-good-bonus, will-good-bonus, druid-nature-bond, druid-nature-sense, druid-orisons, druid-spontaneous-casting, druid-wild-empathy]
+        cards: [fortitude-good-bonus, will-good-bonus, druid-bonus-languages, druid-nature-bond, druid-nature-sense, druid-orisons, druid-spontaneous-casting, druid-wild-empathy]
       - id: druid-class-skills
         name: "Class Skills"
         cards: [class-skill-acrobatics, class-skill-alchemy, class-skill-arcana, class-skill-athletics, class-skill-fieldcraft, class-skill-investigation, class-skill-medicine, class-skill-mysticism, class-skill-nature, class-skill-perception, class-skill-persuasion, class-skill-society]
