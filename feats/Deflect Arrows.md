@@ -8,7 +8,7 @@ tags: [fighter-bonus]
 cards:
   - id: deflect-arrows
     name: "Deflect Arrows"
-    tags: [feat, fighter-bonus, monk-bonus, unique]
+    tags: [feat, fighter-bonus, magus-bonus, monk-bonus, unique]
     prerequisites:
       - query: query-dexterity
         minimum: 13

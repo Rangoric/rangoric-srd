@@ -11,7 +11,7 @@ pi-review: 2026-11-09
 cards:
   - id: swashbuckler-deed-superior-feint
     name: "Superior Feint"
-    tags: [option-type/deed, swashbuckler-deed, swashbuckler-deed/7]
+    tags: [option-type/deed, swashbuckler-deed, swashbuckler-deed/7, unique]
 ---
 
 # Superior Feint

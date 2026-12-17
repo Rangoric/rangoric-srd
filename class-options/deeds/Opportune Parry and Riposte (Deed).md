@@ -11,7 +11,7 @@ pi-review: 2026-11-09
 cards:
   - id: swashbuckler-deed-opportune-parry-and-riposte
     name: "Opportune Parry and Riposte"
-    tags: [option-type/deed, swashbuckler-deed, swashbuckler-deed/1]
+    tags: [option-type/deed, swashbuckler-deed, swashbuckler-deed/1, unique]
 ---
 
 # Opportune Parry and Riposte

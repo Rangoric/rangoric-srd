@@ -8,7 +8,7 @@ tags: [fighter-bonus]
 cards:
   - id: manyshot
     name: "Manyshot"
-    tags: [combat-style-level/archery-6, combat-style/archery, feat, fighter-bonus, unique]
+    tags: [combat-style-level/archery-6, combat-style/archery, feat, fighter-bonus, magus-bonus, unique]
     prerequisites:
       - query: query-dexterity
         minimum: 17

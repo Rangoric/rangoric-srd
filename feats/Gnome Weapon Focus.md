@@ -8,7 +8,7 @@ tags: [fighter-bonus, ancestry-feat]
 cards:
   - id: gnome-weapon-focus
     name: "Gnome Weapon Focus"
-    tags: [feat, fighter-bonus, ancestry-feat, unique]
+    tags: [feat, fighter-bonus, ancestry-feat, magus-bonus, unique]
     prerequisites:
       - query: query-base-attack-bonus
         minimum: 1

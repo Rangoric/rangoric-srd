@@ -8,7 +8,7 @@ tags: [fighter-bonus]
 cards:
   - id: rapid-shot
     name: "Rapid Shot"
-    tags: [combat-style/archery, feat, fighter-bonus, unique] # the extra attack waits on the full attack (workshop #989)
+    tags: [combat-style/archery, feat, fighter-bonus, magus-bonus, unique] # the extra attack waits on the full attack (workshop #989)
     prerequisites:
       - query: query-dexterity
         minimum: 13

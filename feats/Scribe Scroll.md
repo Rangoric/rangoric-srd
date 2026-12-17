@@ -8,7 +8,7 @@ tags: [item-creation]
 cards:
   - id: scribe-scroll
     name: "Scribe Scroll"
-    tags: [feat, item-creation, sorcerer-bonus/arcane, unique, wizard-bonus]
+    tags: [feat, item-creation, magus-bonus, sorcerer-bonus/arcane, unique, wizard-bonus]
     prerequisites:
       - query: query-caster-level
         minimum: 1

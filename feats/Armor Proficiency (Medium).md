@@ -14,7 +14,7 @@ cards:
     magnitude: 2
   - id: armor-proficiency-medium-feat
     name: "Armor Proficiency (Medium)"
-    tags: [feat, fighter-bonus, unique]
+    tags: [feat, fighter-bonus, magus-bonus, unique]
     prerequisites:
       - query: query-card-by-id
         query-params:

@@ -7,7 +7,7 @@ tags: [fighter-bonus]
 cards:
   - id: improved-unarmed-strike
     name: "Improved Unarmed Strike"
-    tags: [feat, fighter-bonus, sorcerer-bonus/aberrant, unique]
+    tags: [feat, fighter-bonus, magus-bonus, sorcerer-bonus/aberrant, unique]
     on: Lethal Without Penalty # unarmed strikes deal lethal or nonlethal damage at no penalty
     type: base
     magnitude: 1

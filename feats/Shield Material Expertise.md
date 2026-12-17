@@ -8,7 +8,7 @@ tags: [fighter-bonus, shield-mastery]
 cards:
   - id: shield-material-expertise
     name: "Shield Material Expertise"
-    tags: [feat, fighter-bonus, shield-mastery, unique]
+    tags: [feat, fighter-bonus, magus-bonus, shield-mastery, unique]
     prerequisites:
       - query: query-shield-mastery-focus
         minimum: 1

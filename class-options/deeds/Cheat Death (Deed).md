@@ -11,7 +11,7 @@ pi-review: 2026-11-09
 cards:
   - id: swashbuckler-deed-cheat-death
     name: "Cheat Death"
-    tags: [option-type/deed, swashbuckler-deed, swashbuckler-deed/19]
+    tags: [option-type/deed, swashbuckler-deed, swashbuckler-deed/19, unique]
 ---
 
 # Cheat Death

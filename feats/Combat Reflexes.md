@@ -7,7 +7,7 @@ tags: [fighter-bonus]
 cards:
   - id: combat-reflexes
     name: "Combat Reflexes"
-    tags: [bloodrager-bonus/aberrant, bloodrager-bonus/arcane, bloodrager-bonus/fey, bloodrager-bonus/infernal, feat, fighter-bonus, monk-bonus, sorcerer-bonus/serpentine, unique]
+    tags: [bloodrager-bonus/aberrant, bloodrager-bonus/arcane, bloodrager-bonus/fey, bloodrager-bonus/infernal, feat, fighter-bonus, magus-bonus, monk-bonus, sorcerer-bonus/serpentine, unique]
 ---
 
 # Combat Reflexes

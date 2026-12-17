@@ -8,7 +8,7 @@ tags: [item-creation]
 cards:
   - id: brew-potion
     name: "Brew Potion"
-    tags: [feat, item-creation, sorcerer-bonus/aquatic, unique, wizard-bonus]
+    tags: [feat, item-creation, magus-bonus, sorcerer-bonus/aquatic, unique, wizard-bonus]
     prerequisites:
       - query: query-caster-level
         minimum: 3

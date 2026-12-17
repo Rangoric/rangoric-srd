@@ -20,3 +20,5 @@ Written `swashbuckler-deed/<value>` for the deed's level. The values:
 - `swashbuckler-deed/11`
 - `swashbuckler-deed/15`
 - `swashbuckler-deed/19`
+
+Each deed's card is `unique`: a character holds a deed once. A class level or option that gives deeds by name holds them in a `granted` deck, so a deed already held from elsewhere arrives switched off.

@@ -11,7 +11,7 @@ pi-review: 2026-11-09
 cards:
   - id: swashbuckler-deed-swashbuckler-initiative
     name: "Swashbuckler Initiative"
-    tags: [option-type/deed, swashbuckler-deed, swashbuckler-deed/3]
+    tags: [option-type/deed, swashbuckler-deed, swashbuckler-deed/3, unique]
 ---
 
 # Swashbuckler Initiative

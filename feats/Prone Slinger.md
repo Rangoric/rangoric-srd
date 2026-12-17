@@ -7,7 +7,7 @@ tags: [fighter-bonus]
 cards:
   - id: prone-slinger
     name: "Prone Slinger"
-    tags: [feat, fighter-bonus, unique]
+    tags: [feat, fighter-bonus, magus-bonus, unique]
     on: Usable While Prone
     type: base
     magnitude: 1
