@@ -16,6 +16,15 @@ cards:
       - on: Persuasion
         type: ancestry
         magnitude: 2
+      - on: Athletics to climb
+        type: ancestry
+        magnitude: 2
+      - on: Fly Maneuverability
+        type: base
+        magnitude: -4
+      - on: Acrobatics Class Skill
+        type: base
+        magnitude: 1
 ---
 
 # Wing-Clipped

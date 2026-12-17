@@ -79,6 +79,13 @@ cards:
   - id: vogel-fly-speed
     name: "Fly Speed"
     tags: [ancestry-slot/vogel-fly-speed]
+    effects:
+      - on: Fly Maneuverability
+        type: base
+        magnitude: 0
+      - on: Acrobatics Class Skill
+        type: base
+        magnitude: 1
   - id: vogel-languages
     name: "Languages"
     tags: [ancestry-slot/vogel-languages]
