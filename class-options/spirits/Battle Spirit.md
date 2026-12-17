@@ -20,7 +20,7 @@ cards:
     name: "Spirit Animal (Battle)"
   - id: battle-spirit-enemies-bane
     name: "Enemies' Bane"
-    tags: [shaman-spirit-power/greater]
+    tags: [shaman-spirit-power/greater, unique]
     prerequisites:
       - query: query-shaman-spirit-greater-bond
         query-params:
@@ -29,7 +29,7 @@ cards:
         minimum: 1
   - id: battle-spirit-paragon-of-battle
     name: "Paragon of Battle"
-    tags: [shaman-spirit-power/true]
+    tags: [shaman-spirit-power/true, unique]
     prerequisites:
       - query: query-shaman-spirit-true-bond
         query-params:
@@ -38,7 +38,7 @@ cards:
         minimum: 1
   - id: battle-spirit-manifestation
     name: "Manifestation (Battle)"
-    tags: [shaman-spirit-power/manifestation]
+    tags: [shaman-spirit-power/manifestation, unique]
     prerequisites:
       - query: query-card-by-id
         query-params:

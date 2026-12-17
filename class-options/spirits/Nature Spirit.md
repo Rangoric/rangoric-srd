@@ -20,7 +20,7 @@ cards:
     name: "Spirit Animal (Nature)"
   - id: nature-spirit-spirit-of-nature
     name: "Spirit of Nature"
-    tags: [shaman-spirit-power/greater]
+    tags: [shaman-spirit-power/greater, unique]
     prerequisites:
       - query: query-shaman-spirit-greater-bond
         query-params:
@@ -29,7 +29,7 @@ cards:
         minimum: 1
   - id: nature-spirit-companion-animal
     name: "Companion Animal"
-    tags: [shaman-spirit-power/true]
+    tags: [shaman-spirit-power/true, unique]
     prerequisites:
       - query: query-shaman-spirit-true-bond
         query-params:
@@ -38,7 +38,7 @@ cards:
         minimum: 1
   - id: nature-spirit-manifestation
     name: "Manifestation (Nature)"
-    tags: [shaman-spirit-power/manifestation]
+    tags: [shaman-spirit-power/manifestation, unique]
     prerequisites:
       - query: query-card-by-id
         query-params:

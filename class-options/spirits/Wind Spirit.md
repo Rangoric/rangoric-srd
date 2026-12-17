@@ -20,7 +20,7 @@ cards:
     name: "Spirit Animal (Wind)"
   - id: wind-spirit-spark-soul
     name: "Spark Soul"
-    tags: [shaman-spirit-power/greater]
+    tags: [shaman-spirit-power/greater, unique]
     prerequisites:
       - query: query-shaman-spirit-greater-bond
         query-params:
@@ -29,7 +29,7 @@ cards:
         minimum: 1
   - id: wind-spirit-elemental-form
     name: "Elemental Form"
-    tags: [shaman-spirit-power/true]
+    tags: [shaman-spirit-power/true, unique]
     prerequisites:
       - query: query-shaman-spirit-true-bond
         query-params:
@@ -38,7 +38,7 @@ cards:
         minimum: 1
   - id: wind-spirit-manifestation
     name: "Manifestation (Wind)"
-    tags: [shaman-spirit-power/manifestation]
+    tags: [shaman-spirit-power/manifestation, unique]
     prerequisites:
       - query: query-card-by-id
         query-params:
