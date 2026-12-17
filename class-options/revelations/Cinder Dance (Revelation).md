@@ -7,6 +7,15 @@ mystery: ["Flame"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-cinder-dance
+    name: "Cinder Dance (Revelation)"
+    tags: [option-type/revelation, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: flame-mystery
+        count: 1
 ---
 
 # Cinder Dance

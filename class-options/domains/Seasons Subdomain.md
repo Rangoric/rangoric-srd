@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: seasons-subdomain
     name: "Seasons Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/weather, unique]
+    tags: [option-type/subdomain, cleric-domain, druid-domain, domain/weather, unique]
     decks:
       - id: seasons-subdomain-powers
         name: "Granted Powers"

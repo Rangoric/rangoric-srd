@@ -6,6 +6,10 @@ class: ["Oracle"]
 tags: [option-type/curse]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: wasting-curse
+    name: "Wasting Curse"
+    tags: [option-type/curse]
 ---
 
 # Wasting Curse

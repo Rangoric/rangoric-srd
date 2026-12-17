@@ -6,6 +6,22 @@ class: ["Oracle"]
 tags: [option-type/mystery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: battle-mystery
+    name: "Battle Mystery"
+    tags: [option-type/mystery]
+    decks:
+      - id: battle-mystery-class-skills
+        name: "Class Skills"
+        cards: [class-skill-engineering, class-skill-intimidation, class-skill-investigation, class-skill-perception]
+      - id: battle-mystery-final
+        name: "Final Revelation"
+        capacity:
+          - tag: oracle-final-revelation/battle
+            value: query-oracle-final-revelation
+  - id: battle-final-revelation
+    name: "Final Revelation (Battle)"
+    tags: [oracle-final-revelation/battle]
 ---
 
 # Battle Mystery

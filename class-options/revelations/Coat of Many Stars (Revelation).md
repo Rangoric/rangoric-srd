@@ -7,6 +7,15 @@ mystery: ["Heavens"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-coat-of-many-stars
+    name: "Coat of Many Stars (Revelation)"
+    tags: [option-type/revelation, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: heavens-mystery
+        count: 1
 ---
 
 # Coat of Many Stars

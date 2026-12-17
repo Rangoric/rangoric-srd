@@ -6,6 +6,25 @@ class: ["Druid"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: mountain-domain
+    name: "Mountain Domain"
+    tags: [option-type/domain, druid-domain, domain/mountain, unique]
+    decks:
+      - id: mountain-domain-powers
+        name: "Granted Powers"
+        cards: [mountain-domain-foothold]
+      - id: mountain-domain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/thin-air
+            value: query-domain-power-8
+  - id: mountain-domain-foothold
+    name: "Foothold"
+    tags: [domain-power]
+  - id: mountain-domain-thin-air
+    name: "Thin Air"
+    tags: [domain-power, domain-power/thin-air]
 ---
 
 # Mountain Domain

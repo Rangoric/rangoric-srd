@@ -10,6 +10,15 @@ cards:
     steps:
       - add-query: query-cleric-level
       - add-query: query-inquisitor-level
+      - add-query: query-domain-level-druid
+  - id: query-domain-power-3
+    name: "Domain Power from 3rd Level"
+    tags: [query]
+    steps:
+      - add-query: query-domain-level
+      - subtract: 2
+      - at-least: 0
+      - at-most: 1
   - id: query-domain-power-4
     name: "Domain Power from 4th Level"
     tags: [query]

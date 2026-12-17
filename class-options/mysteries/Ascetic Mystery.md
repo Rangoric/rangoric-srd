@@ -6,6 +6,22 @@ class: ["Oracle"]
 tags: [option-type/mystery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: ascetic-mystery
+    name: "Ascetic Mystery"
+    tags: [option-type/mystery]
+    decks:
+      - id: ascetic-mystery-class-skills
+        name: "Class Skills"
+        cards: [class-skill-acrobatics, class-skill-athletics, class-skill-escape-artist]
+      - id: ascetic-mystery-final
+        name: "Final Revelation"
+        capacity:
+          - tag: oracle-final-revelation/ascetic
+            value: query-oracle-final-revelation
+  - id: ascetic-final-revelation
+    name: "Final Revelation (Ascetic)"
+    tags: [oracle-final-revelation/ascetic]
 ---
 
 # Ascetic Mystery

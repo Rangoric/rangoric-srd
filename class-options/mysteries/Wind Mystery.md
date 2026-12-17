@@ -6,6 +6,22 @@ class: ["Oracle"]
 tags: [option-type/mystery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: wind-mystery
+    name: "Wind Mystery"
+    tags: [option-type/mystery]
+    decks:
+      - id: wind-mystery-class-skills
+        name: "Class Skills"
+        cards: [class-skill-acrobatics, class-skill-escape-artist, class-skill-stealth]
+      - id: wind-mystery-final
+        name: "Final Revelation"
+        capacity:
+          - tag: oracle-final-revelation/wind
+            value: query-oracle-final-revelation
+  - id: wind-final-revelation
+    name: "Final Revelation (Wind)"
+    tags: [oracle-final-revelation/wind]
 ---
 
 # Wind Mystery

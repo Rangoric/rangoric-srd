@@ -6,6 +6,25 @@ class: ["Druid"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: arctic-domain
+    name: "Arctic Domain"
+    tags: [option-type/domain, druid-domain, domain/arctic, unique]
+    decks:
+      - id: arctic-domain-powers
+        name: "Granted Powers"
+        cards: [arctic-domain-call-cold]
+      - id: arctic-domain-power-6
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/banish-flame
+            value: query-domain-power-6
+  - id: arctic-domain-call-cold
+    name: "Call Cold"
+    tags: [domain-power]
+  - id: arctic-domain-banish-flame
+    name: "Banish Flame"
+    tags: [domain-power, domain-power/banish-flame]
 ---
 
 # Arctic Domain

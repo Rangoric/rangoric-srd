@@ -7,6 +7,15 @@ mystery: ["Outer Dark"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-gift-of-madness
+    name: "Gift of Madness (Revelation)"
+    tags: [option-type/revelation, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: outer-dark-mystery
+        count: 1
 ---
 
 # Gift of Madness

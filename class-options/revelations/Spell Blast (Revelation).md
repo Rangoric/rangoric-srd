@@ -7,6 +7,15 @@ mystery: ["Apocalypse"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-spell-blast
+    name: "Spell Blast (Revelation)"
+    tags: [option-type/revelation, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: apocalypse-mystery
+        count: 1
 ---
 
 # Spell Blast

@@ -7,6 +7,15 @@ mystery: ["Wood"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-tree-form
+    name: "Tree Form (Revelation)"
+    tags: [option-type/revelation, oracle-revelation-level/3, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: wood-mystery
+        count: 1
 ---
 
 # Tree Form

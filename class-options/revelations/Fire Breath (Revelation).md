@@ -7,6 +7,15 @@ mystery: ["Flame"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-fire-breath
+    name: "Fire Breath (Revelation)"
+    tags: [option-type/revelation, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: flame-mystery
+        count: 1
 ---
 
 # Fire Breath

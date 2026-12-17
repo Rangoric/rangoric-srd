@@ -16,6 +16,9 @@ decks:
     capacity:
       - tag: spellcasting/druid
         value: 1
+  - id: druid-features
+    name: "Class Features"
+    cards: [hit-die-d8, bab-medium, fortitude-good, reflex-poor, will-good, skill-points-4, druid-level-point]
 cards:
   - id: druid-bonus-languages
     name: "Bonus Languages"
@@ -381,6 +384,410 @@ cards:
       - on: Druid Spells per Day (9th)
         type: base
         magnitude: 4
+  - id: druid-level-0
+    name: "Druid"
+    tags: [class-level, class-level/druid, level-slot, abstract, unique]
+    decks: [druid-features, druid-spellcasting-level]
+  - id: druid-level-1
+    base: druid-level-0
+    name: "Druid 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: druid-features
+        cards: [fortitude-good-bonus, will-good-bonus, druid-bonus-languages, druid-nature-bond, druid-nature-sense, druid-orisons, druid-spontaneous-casting, druid-wild-empathy]
+      - id: druid-class-skills
+        name: "Class Skills"
+        cards: [class-skill-acrobatics, class-skill-alchemy, class-skill-arcana, class-skill-athletics, class-skill-fieldcraft, class-skill-investigation, class-skill-medicine, class-skill-mysticism, class-skill-nature, class-skill-perception, class-skill-persuasion, class-skill-society]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [weapon-proficiency-club, weapon-proficiency-dagger, weapon-proficiency-dart, weapon-proficiency-quarterstaff, weapon-proficiency-scimitar, weapon-proficiency-scythe, weapon-proficiency-sickle, weapon-proficiency-shortspear, weapon-proficiency-sling, weapon-proficiency-spear, armor-proficiency-light, armor-proficiency-medium, shield-proficiency]
+  - id: druid-level-2
+    base: druid-level-0
+    name: "Druid 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        maximum: 1
+        as-of: levels
+    decks:
+      - id: druid-features
+        cards: [druid-woodland-stride]
+  - id: druid-level-3
+    base: druid-level-0
+    name: "Druid 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        maximum: 2
+        as-of: levels
+    decks:
+      - id: druid-features
+        cards: [druid-trackless-step]
+  - id: druid-level-4
+    base: druid-level-0
+    name: "Druid 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        minimum: 3
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        maximum: 3
+        as-of: levels
+    decks:
+      - id: druid-features
+        cards: [druid-resist-natures-lure, druid-wild-shape]
+  - id: druid-level-5
+    base: druid-level-0
+    name: "Druid 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        minimum: 4
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        maximum: 4
+        as-of: levels
+  - id: druid-level-6
+    base: druid-level-0
+    name: "Druid 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        minimum: 5
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        maximum: 5
+        as-of: levels
+  - id: druid-level-7
+    base: druid-level-0
+    name: "Druid 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        minimum: 6
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        maximum: 6
+        as-of: levels
+  - id: druid-level-8
+    base: druid-level-0
+    name: "Druid 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        minimum: 7
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        maximum: 7
+        as-of: levels
+  - id: druid-level-9
+    base: druid-level-0
+    name: "Druid 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        minimum: 8
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        maximum: 8
+        as-of: levels
+    decks:
+      - id: druid-features
+        cards: [druid-venom-immunity]
+  - id: druid-level-10
+    base: druid-level-0
+    name: "Druid 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        minimum: 9
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        maximum: 9
+        as-of: levels
+  - id: druid-level-11
+    base: druid-level-0
+    name: "Druid 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        minimum: 10
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        maximum: 10
+        as-of: levels
+  - id: druid-level-12
+    base: druid-level-0
+    name: "Druid 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        minimum: 11
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        maximum: 11
+        as-of: levels
+  - id: druid-level-13
+    base: druid-level-0
+    name: "Druid 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        minimum: 12
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        maximum: 12
+        as-of: levels
+    decks:
+      - id: druid-features
+        cards: [druid-a-thousand-faces]
+  - id: druid-level-14
+    base: druid-level-0
+    name: "Druid 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        minimum: 13
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        maximum: 13
+        as-of: levels
+  - id: druid-level-15
+    base: druid-level-0
+    name: "Druid 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        minimum: 14
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        maximum: 14
+        as-of: levels
+    decks:
+      - id: druid-features
+        cards: [druid-timeless-body]
+  - id: druid-level-16
+    base: druid-level-0
+    name: "Druid 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        minimum: 15
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        maximum: 15
+        as-of: levels
+  - id: druid-level-17
+    base: druid-level-0
+    name: "Druid 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        minimum: 16
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        maximum: 16
+        as-of: levels
+  - id: druid-level-18
+    base: druid-level-0
+    name: "Druid 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        minimum: 17
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        maximum: 17
+        as-of: levels
+  - id: druid-level-19
+    base: druid-level-0
+    name: "Druid 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        minimum: 18
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        maximum: 18
+        as-of: levels
+  - id: druid-level-20
+    base: druid-level-0
+    name: "Druid 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        minimum: 19
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/druid
+        maximum: 19
+        as-of: levels
+    decks:
+      - id: druid-features
+        cards: [druid-wild-shape-at-will]
+  - id: druid-level-point
+    name: "Druid Level +1"
+    on: Druid Level
+    type: levels
+    magnitude: 1
+  - id: query-druid-level
+    name: "Druid Level"
+    tags: [query]
+    steps:
+      - add-value: Druid Level
+        sum-of: [levels]
+  - id: druid-nature-bond
+    name: "Nature Bond"
+    decks:
+      - id: druid-nature-bond-form
+        name: "Bond"
+        capacity:
+          - tag: druid-choice/nature-bond
+            value: 1
+  - id: druid-nature-bond-domain
+    name: "Domain"
+    tags: [druid-choice/nature-bond]
+    effects:
+      - on: Druid Domain Slots
+        type: base
+        magnitude: 1
+    decks:
+      - id: druid-nature-bond-domain-choice
+        name: "Domain"
+        capacity:
+          - tag: druid-domain
+            value: 1
+  - id: druid-nature-bond-animal-companion
+    name: "Animal Companion"
+    tags: [druid-choice/nature-bond]
+  - id: query-domain-level-druid
+    name: "Domain Level (Druid)"
+    tags: [query]
+    steps:
+      - count-cards-by-template: druid-nature-bond-domain
+      - multiply-query: query-druid-level
+  - id: query-druid-domain-slots
+    name: "Druid Domain Slots"
+    tags: [query]
+    params: [spell-level]
+    steps:
+      - add-value: Druid Domain Slots
+        best-of: [base]
+      - multiply-query: query-bonus-spells-apply
+        query-params:
+          highest-spell-level: Druid Highest Spell Level
+          spell-level: $spell-level
+  - id: druid-nature-sense
+    name: "Nature Sense"
+    effects:
+      - on: Nature
+        type: untyped
+        magnitude: 2
+      - on: Fieldcraft
+        type: untyped
+        magnitude: 2
+  - id: druid-orisons
+    name: "Orisons"
+  - id: druid-spontaneous-casting
+    name: "Spontaneous Casting"
+  - id: druid-wild-empathy
+    name: "Wild Empathy"
+  - id: druid-woodland-stride
+    name: "Woodland Stride"
+  - id: druid-trackless-step
+    name: "Trackless Step"
+  - id: druid-resist-natures-lure
+    name: "Resist Nature’s Lure"
+  - id: druid-wild-shape
+    name: "Wild Shape"
+    scalars:
+      - id: uses-spent
+        max: query-druid-wild-shape-uses
+  - id: query-druid-wild-shape-uses
+    name: "Wild Shape Uses"
+    tags: [query]
+    steps:
+      - add-query: query-druid-level
+      - divide: 2
+      - subtract: 1
+      - at-least: 0
+      - at-most: 8
+  - id: druid-wild-shape-at-will
+    name: "Wild Shape (At Will)"
+  - id: druid-venom-immunity
+    name: "Venom Immunity"
+  - id: druid-a-thousand-faces
+    name: "A Thousand Faces"
+  - id: druid-timeless-body
+    name: "Timeless Body"
 ---
 
 ## Character Classes

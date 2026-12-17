@@ -6,6 +6,25 @@ class: ["Druid"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: erosion-domain
+    name: "Erosion Domain"
+    tags: [option-type/domain, druid-domain, domain/erosion, unique]
+    decks:
+      - id: erosion-domain-powers
+        name: "Granted Powers"
+        cards: [erosion-domain-rusting-touch]
+      - id: erosion-domain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/erosion-aura
+            value: query-domain-power-8
+  - id: erosion-domain-rusting-touch
+    name: "Rusting Touch"
+    tags: [domain-power]
+  - id: erosion-domain-erosion-aura
+    name: "Erosion Aura"
+    tags: [domain-power, domain-power/erosion-aura]
 ---
 
 # Erosion Domain

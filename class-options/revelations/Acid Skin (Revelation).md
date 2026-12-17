@@ -7,6 +7,15 @@ mystery: ["Stone"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-acid-skin
+    name: "Acid Skin (Revelation)"
+    tags: [option-type/revelation, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: stone-mystery
+        count: 1
 ---
 
 # Acid Skin

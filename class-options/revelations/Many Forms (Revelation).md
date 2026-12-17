@@ -7,6 +7,15 @@ mystery: ["Outer Dark"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-many-forms
+    name: "Many Forms (Revelation)"
+    tags: [option-type/revelation, oracle-revelation-level/3, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: outer-dark-mystery
+        count: 1
 ---
 
 # Many Forms

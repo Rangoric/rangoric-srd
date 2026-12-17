@@ -6,6 +6,25 @@ class: ["Druid"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: plains-domain
+    name: "Plains Domain"
+    tags: [option-type/domain, druid-domain, domain/plains, unique]
+    decks:
+      - id: plains-domain-powers
+        name: "Granted Powers"
+        cards: [plains-domain-migrating-herd]
+      - id: plains-domain-power-6
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/pounce
+            value: query-domain-power-6
+  - id: plains-domain-migrating-herd
+    name: "Migrating Herd"
+    tags: [domain-power]
+  - id: plains-domain-pounce
+    name: "Pounce"
+    tags: [domain-power, domain-power/pounce]
 ---
 
 # Plains Domain

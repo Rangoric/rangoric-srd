@@ -7,6 +7,15 @@ mystery: ["Apocalypse"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-power-of-the-fallen
+    name: "Power of the Fallen (Revelation)"
+    tags: [option-type/revelation, oracle-revelation-level/5, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: apocalypse-mystery
+        count: 1
 ---
 
 # Power of the Fallen

@@ -19,4 +19,5 @@ Written `channel-energy-kind/<value>` for the family. The values:
 - `channel-energy-kind/cleric`: the cleric's energy cards, the ones her Channel Energy's deck takes.
 - `channel-energy-kind/paladin`: the paladin's energy card, which she starts with at 4th level, counted by the same feats.
 - `channel-energy-kind/antipaladin`: the antipaladin's energy card, which he starts with at 4th level, counted by the same feats.
+- `channel-energy-kind/oracle`: the oracle's energy card, the Channel revelation, counted by the same feats.
 - `channel-energy-kind/warpriest`: the warpriest's energy cards, the ones his Channel Energy's deck takes at 4th level, counted by the same feats.

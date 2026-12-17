@@ -7,6 +7,16 @@ mystery: ["Battle", "Metal"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-iron-skin
+    name: "Iron Skin (Revelation)"
+    tags: [option-type/revelation, oracle-revelation-level/11, unique]
+    prerequisites:
+      - query: query-either-card-by-id
+        query-params:
+          first: battle-mystery
+          second: metal-mystery
+        minimum: 1
 ---
 
 # Iron Skin

@@ -7,6 +7,15 @@ mystery: ["Nature"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-transcendental-bond
+    name: "Transcendental Bond (Revelation)"
+    tags: [option-type/revelation, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: nature-mystery
+        count: 1
 ---
 
 # Transcendental Bond
