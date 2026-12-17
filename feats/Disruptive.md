@@ -8,7 +8,7 @@ tags: [fighter-bonus]
 cards:
   - id: disruptive
     name: "Disruptive"
-    tags: [feat, fighter-bonus, magus-bonus, unique]
+    tags: [bloodrager-bonus/arcane, feat, fighter-bonus, magus-bonus, unique]
     prerequisites:
       - query: query-feat-fighter-level
         minimum: 6

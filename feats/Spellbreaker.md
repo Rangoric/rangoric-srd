@@ -8,7 +8,7 @@ tags: [fighter-bonus]
 cards:
   - id: spellbreaker
     name: "Spellbreaker"
-    tags: [feat, fighter-bonus, magus-bonus, unique]
+    tags: [bloodrager-bonus/arcane, feat, fighter-bonus, magus-bonus, unique]
     prerequisites:
       - query: query-card-by-id
         query-params:

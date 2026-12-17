@@ -7,7 +7,7 @@ pi-review: scanned 2026-10-15
 cards:
   - id: diehard
     name: "Diehard"
-    tags: [feat, sorcerer-bonus/boreal, sorcerer-bonus/destined, sorcerer-bonus/imperious, sorcerer-bonus/undead, unique]
+    tags: [bloodrager-bonus/destined, bloodrager-bonus/undead, feat, sorcerer-bonus/boreal, sorcerer-bonus/destined, sorcerer-bonus/imperious, sorcerer-bonus/undead, unique]
     prerequisites:
       - query: query-card-by-id
         query-params:

@@ -13,6 +13,11 @@ cards:
   - id: rogue-talent-strong-impression
     name: "Strong Impression"
     tags: [option-type/rogue-talent, unique]
+    decks:
+      - id: rogue-talent-strong-impression-feat
+        name: "Bonus Feat"
+        granted: true
+        cards: [intimidating-prowess]
 ---
 
 # Strong Impression
