@@ -19,6 +19,7 @@ cards:
     name: "Halfling Slingstick"
     tags: [item, weapon, held, exotic, ranged, projectile, weapon-familiarity/halfling, weapon-group/thrown]
     settable-values: [size]
+    takes-ammunition: [ammunition-kind/crossbow-bolts, ammunition-kind/sling-bullets]
     weight: 10
     cost: 1000
     die-count: 1

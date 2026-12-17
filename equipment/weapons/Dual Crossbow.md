@@ -21,6 +21,7 @@ cards:
     tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/crossbows]
     uses: 2
     settable-values: [size]
+    takes-ammunition: ammunition-kind/crossbow-bolts
     weight: 90
     cost: 15000
     die-count: 1

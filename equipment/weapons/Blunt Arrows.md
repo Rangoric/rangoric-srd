@@ -16,9 +16,17 @@ tags: [item]
 cards:
   - id: blunt-arrows
     name: "Blunt Arrows"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/arrows]
     weight: 30
     cost: 200
+    scalars:
+      - id: quantity
+        start: 20
+    effects:
+      - on: Nonlethal Choice Allowed # a bow's attack made with these can deal nonlethal damage by choice (Attack: Nonlethal Damage)
+        type: base
+        magnitude: 1
+        for: self
 ---
 
 # Blunt Arrows

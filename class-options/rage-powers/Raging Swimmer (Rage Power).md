@@ -10,7 +10,7 @@ pi-review: 2026-11-06
 cards:
   - id: rage-power-raging-swimmer
     name: "Raging Swimmer"
-    tags: [option-type/rage-power, unique]
+    tags: [option-type/rage-power, skald-rage-power, unique]
     effects:
       - on: Athletics to swim
         type: enhancement

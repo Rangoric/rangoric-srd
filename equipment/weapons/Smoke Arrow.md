@@ -14,8 +14,11 @@ tags: [item]
 cards:
   - id: smoke-arrow
     name: "Smoke Arrow"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/arrows]
     cost: 1000
+    scalars:
+      - id: quantity
+        start: 1
 ---
 
 # Smoke Arrow

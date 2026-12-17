@@ -18,9 +18,12 @@ tags: [item]
 cards:
   - id: hollow-crossbow-bolts
     name: "Hollow Crossbow Bolts"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/crossbow-bolts]
     weight: 10
     cost: 2500
+    scalars:
+      - id: quantity
+        start: 10
 ---
 
 # Hollow Crossbow Bolts

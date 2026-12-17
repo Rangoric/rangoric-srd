@@ -11,8 +11,11 @@ tags: [item]
 cards:
   - id: blowgun-darts
     name: "Blowgun Darts"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/blowgun-darts]
     cost: 50
+    scalars:
+      - id: quantity
+        start: 10
 ---
 
 # Blowgun Darts

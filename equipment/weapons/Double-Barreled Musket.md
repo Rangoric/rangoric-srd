@@ -21,12 +21,18 @@ tags: [item, weapon-group/firearms]
 cards:
   - id: double-barreled-musket
     name: "Double-Barreled Musket"
+    base: firearm-early-two-handed
     tags: [item, weapon, held, exotic, two-handed, ranged, projectile, weapon-group/firearms]
     uses: 2
     settable-values: [size]
     weight: 110
     cost: 250000
     decks:
+      - id: loaded
+        name: Loaded
+        capacity:
+          - tag: ammunition
+            value: 2
       - id: attacks
         name: Attacks
         cards:

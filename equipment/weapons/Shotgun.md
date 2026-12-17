@@ -22,12 +22,18 @@ tags: [item, weapon-group/firearms]
 cards:
   - id: shotgun
     name: "Shotgun"
+    base: firearm-advanced-two-handed
     tags: [item, weapon, held, exotic, two-handed, ranged, projectile, scatter, weapon-group/firearms]
     uses: 2
     settable-values: [size]
     weight: 120
     cost: 500000
     decks:
+      - id: loaded
+        name: Loaded
+        capacity:
+          - tag: ammunition
+            value: 1
       - id: attacks
         name: Attacks
         cards:

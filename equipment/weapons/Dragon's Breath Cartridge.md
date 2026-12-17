@@ -11,8 +11,11 @@ tags: [item]
 cards:
   - id: dragons-breath-cartridge
     name: "Dragon's Breath Cartridge"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/scatter-cartridge]
     cost: 4000
+    scalars:
+      - id: quantity
+        start: 1
 ---
 
 # Dragon's Breath Cartridge

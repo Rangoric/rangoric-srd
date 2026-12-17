@@ -20,6 +20,7 @@ cards:
     name: "Tube Arrow Shooter"
     tags: [item, weapon, held, martial, ranged, projectile, weapon-group/crossbows]
     settable-values: [size]
+    takes-ammunition: ammunition-kind/bamboo-shafts
     weight: 5
     cost: 300
     die-count: 1

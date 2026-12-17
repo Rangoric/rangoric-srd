@@ -16,9 +16,12 @@ tags: [item, eastern]
 cards:
   - id: bamboo-shaft-arrows
     name: "Bamboo Shaft Arrows"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/bamboo-shafts]
     weight: 5
     cost: 100
+    scalars:
+      - id: quantity
+        start: 10
 ---
 
 # Bamboo Shaft Arrows

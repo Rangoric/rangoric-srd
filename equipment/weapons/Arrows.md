@@ -12,9 +12,12 @@ tags: [item]
 cards:
   - id: arrows
     name: "Arrows"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/arrows]
     weight: 30
     cost: 100
+    scalars:
+      - id: quantity
+        start: 20
 ---
 
 # Arrows

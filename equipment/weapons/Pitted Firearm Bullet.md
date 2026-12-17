@@ -12,8 +12,11 @@ tags: [item]
 cards:
   - id: pitted-firearm-bullet
     name: "Pitted Firearm Bullet"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/early-firearm]
     cost: 500
+    scalars:
+      - id: quantity
+        start: 1
 ---
 
 # Pitted Firearm Bullet

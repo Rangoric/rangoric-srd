@@ -10,7 +10,7 @@ pi-review: 2026-11-06
 cards:
   - id: rage-power-internal-fortitude
     name: "Internal Fortitude"
-    tags: [option-type/rage-power, rage-power-level/8, unique]
+    tags: [option-type/rage-power, rage-power-level/8, skald-rage-power, unique]
 ---
 
 # Internal Fortitude

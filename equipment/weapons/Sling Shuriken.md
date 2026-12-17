@@ -16,9 +16,12 @@ tags: [item]
 cards:
   - id: sling-shuriken
     name: "Sling Shuriken"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/sling-bullets]
     weight: 60
     cost: 500
+    scalars:
+      - id: quantity
+        start: 20
 ---
 
 # Sling Shuriken

@@ -14,8 +14,11 @@ tags: [item]
 cards:
   - id: black-powder
     name: "Black Powder"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition]
     cost: 1000
+    scalars:
+      - id: quantity
+        start: 1
 ---
 
 # Black Powder

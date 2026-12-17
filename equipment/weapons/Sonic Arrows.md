@@ -19,9 +19,12 @@ tags: [item]
 cards:
   - id: sonic-arrows
     name: "Sonic Arrows"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/arrows]
     weight: 30
     cost: 1000
+    scalars:
+      - id: quantity
+        start: 5
 ---
 
 # Sonic Arrows

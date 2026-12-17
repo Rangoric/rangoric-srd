@@ -16,9 +16,12 @@ tags: [item, eastern]
 cards:
   - id: whistling-arrows
     name: "Whistling Arrows"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/arrows]
     weight: 30
     cost: 200
+    scalars:
+      - id: quantity
+        start: 20
 ---
 
 # Whistling Arrows

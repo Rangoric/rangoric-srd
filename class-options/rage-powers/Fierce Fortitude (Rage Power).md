@@ -10,7 +10,7 @@ pi-review: 2026-11-09
 cards:
   - id: rage-power-fierce-fortitude
     name: "Fierce Fortitude"
-    tags: [option-type/rage-power, unique]
+    tags: [option-type/rage-power, skald-rage-power, unique]
 ---
 
 # Fierce Fortitude

@@ -10,7 +10,7 @@ pi-review: 2026-11-06
 cards:
   - id: rage-power-hurling-charge
     name: "Hurling Charge"
-    tags: [option-type/rage-power, rage-power-level/6, unique]
+    tags: [option-type/rage-power, rage-power-level/6, skald-rage-power, unique]
 ---
 
 # Hurling Charge

@@ -20,6 +20,7 @@ cards:
     tags: [item, weapon, held, simple, ranged, projectile, weapon-group/crossbows]
     uses: 2
     settable-values: [size]
+    takes-ammunition: ammunition-kind/crossbow-bolts
     counts-as: light-crossbow
     weight: 40
     cost: 7000

@@ -11,8 +11,11 @@ tags: [item]
 cards:
   - id: metal-cartridge
     name: "Metal Cartridge"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/advanced-firearm]
     cost: 1500
+    scalars:
+      - id: quantity
+        start: 1
 ---
 
 # Metal Cartridge

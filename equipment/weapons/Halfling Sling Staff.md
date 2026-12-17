@@ -31,6 +31,7 @@ cards:
           - id: halfling-sling-staff-sling
             name: "Sling"
             tags: [exotic, ranged, projectile]
+            takes-ammunition: ammunition-kind/sling-bullets
             die-count: 1
             die-sides: 8
             multiplier: 3

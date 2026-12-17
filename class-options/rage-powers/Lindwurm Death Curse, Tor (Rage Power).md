@@ -10,7 +10,7 @@ pi-review: 2026-11-09
 cards:
   - id: rage-power-lindwurm-death-curse-tor
     name: "Lindwurm Death Curse, Tor"
-    tags: [option-type/rage-power, rage-power-level/8, unique]
+    tags: [option-type/rage-power, rage-power-level/8, skald-rage-power, unique]
 ---
 
 # Lindwurm Death Curse, Tor

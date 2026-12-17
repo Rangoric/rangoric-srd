@@ -11,9 +11,12 @@ tags: [item]
 cards:
   - id: atlatl-dart
     name: "Atlatl Dart"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/atlatl-darts]
     weight: 20
     cost: 100
+    scalars:
+      - id: quantity
+        start: 1
 ---
 
 # Atlatl Dart

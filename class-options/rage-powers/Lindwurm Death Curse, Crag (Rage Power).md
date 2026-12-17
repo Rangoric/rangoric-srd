@@ -10,7 +10,7 @@ pi-review: 2026-11-09
 cards:
   - id: rage-power-lindwurm-death-curse-crag
     name: "Lindwurm Death Curse, Crag"
-    tags: [option-type/rage-power, rage-power-level/4, unique]
+    tags: [option-type/rage-power, rage-power-level/4, skald-rage-power, unique]
 ---
 
 # Lindwurm Death Curse, Crag

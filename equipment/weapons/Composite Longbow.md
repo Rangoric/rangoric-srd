@@ -21,6 +21,7 @@ cards:
     tags: [item, weapon, held, martial, ranged, projectile, weapon-group/bows]
     uses: 2
     settable-values: [size, strength-rating, cost]
+    takes-ammunition: ammunition-kind/arrows
     counts-as: longbow
     strength-rating: 0
     weight: 30

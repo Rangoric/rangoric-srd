@@ -11,6 +11,93 @@ cards:
     type: base
     magnitude: 1
     for-tags: [weapon-group/firearms]
+  - id: firearm # what every firearm shares: a deck of the rounds loaded in it, up to its capacity (each card writes its own)
+    tags: [abstract]
+    decks:
+      - id: loaded
+        name: Loaded
+        capacity:
+          - tag: ammunition
+            value: 1
+  - id: firearm-early-one-handed # an early firearm's rounds and its Load action
+    base: firearm
+    tags: [abstract]
+    takes-ammunition: ammunition-kind/early-firearm
+    decks:
+      - id: actions
+        name: Actions
+        cards: [action-load-early-one-handed-firearm]
+  - id: firearm-early-two-handed
+    base: firearm
+    tags: [abstract]
+    takes-ammunition: ammunition-kind/early-firearm
+    decks:
+      - id: actions
+        name: Actions
+        cards: [action-load-early-two-handed-firearm]
+  - id: firearm-advanced-one-handed
+    base: firearm
+    tags: [abstract]
+    takes-ammunition: ammunition-kind/advanced-firearm
+    decks:
+      - id: actions
+        name: Actions
+        cards: [action-load-advanced-one-handed-firearm]
+  - id: firearm-advanced-two-handed
+    base: firearm
+    tags: [abstract]
+    takes-ammunition: ammunition-kind/advanced-firearm
+    decks:
+      - id: actions
+        name: Actions
+        cards: [action-load-advanced-two-handed-firearm]
+  - id: action-load-early-one-handed-firearm # a standard action for each barrel, and it provokes (neither is carded yet)
+    name: "Load One Barrel"
+    tags: [action]
+    recoil:
+      - load-rounds: 1 # one round of the picked ammunition, from its stack into this firearm's loaded deck
+        prerequisites:
+          - query: query-hands-full-for-loading # the pistol in one hand, nothing that fills the other
+            maximum: 1
+  - id: action-load-early-two-handed-firearm # a full action for each barrel, and it provokes (neither is carded yet)
+    name: "Load One Barrel"
+    tags: [action]
+    recoil:
+      - load-rounds: 1
+        prerequisites:
+          - query: query-hands-full-for-loading # held in one hand, loaded with the other: the gun's two hands and nothing else
+            maximum: 2
+  - id: action-load-advanced-one-handed-firearm # a move action to load it to its full capacity, and it provokes (neither is carded yet)
+    name: "Load"
+    tags: [action]
+    recoil:
+      - load-rounds: full # as many rounds of the picked ammunition as the gun has room for
+        prerequisites:
+          - query: query-hands-full-for-loading
+            maximum: 1
+  - id: action-load-advanced-two-handed-firearm # a move action to load it to its full capacity, and it provokes (neither is carded yet)
+    name: "Load"
+    tags: [action]
+    recoil:
+      - load-rounds: full
+        prerequisites:
+          - query: query-hands-full-for-loading
+            maximum: 2
+  - id: query-shield-hand-holds-firearm # 1 while a buckler or contoured shield is on the arm: its hand can hold the gun to load
+    name: "Shield Hand Holds a Firearm"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: [buckler, arms]
+      - at-most: 1
+      - count-cards-by-template: contoured-shield
+      - at-most: 1
+  - id: query-hands-full-for-loading # hands that can't load: held items, plus a shield on the arm whose hand can't hold the gun
+    name: "Hands Full for Loading"
+    tags: [query]
+    steps:
+      - count-uses-by-tags: held
+      - count-cards-by-tags: [shield, arms]
+      - subtract-query: query-shield-hand-holds-firearm
 ---
 
 # Firearms

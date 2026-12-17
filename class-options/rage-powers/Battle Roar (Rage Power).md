@@ -10,7 +10,7 @@ pi-review: 2026-11-09
 cards:
   - id: rage-power-battle-roar
     name: "Battle Roar"
-    tags: [option-type/rage-power, rage-power-level/6, unique]
+    tags: [option-type/rage-power, rage-power-level/6, skald-rage-power, unique]
 ---
 
 # Battle Roar

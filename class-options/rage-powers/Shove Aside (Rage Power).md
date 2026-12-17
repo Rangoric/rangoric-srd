@@ -10,7 +10,7 @@ pi-review: 2026-11-06
 cards:
   - id: rage-power-shove-aside
     name: "Shove Aside"
-    tags: [option-type/rage-power, unique]
+    tags: [option-type/rage-power, skald-rage-power, unique]
 ---
 
 # Shove Aside
