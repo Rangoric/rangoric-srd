@@ -19,6 +19,7 @@ cards:
     name: "Stun Stones"
     tags: [item, weapon, ammunition, ammunition-kind/sling-bullets]
     weight: 50
+    weight-per: 20
     cost: 100
     scalars:
       - id: quantity

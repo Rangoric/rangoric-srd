@@ -13,6 +13,7 @@ cards:
     name: "Harpoon Spear"
     tags: [item, weapon, ammunition, ammunition-kind/harpoon-spears]
     weight: 50
+    weight-per: 1
     cost: 500
     scalars:
       - id: quantity

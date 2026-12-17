@@ -17,6 +17,7 @@ cards:
     name: "Heartstake Bolts"
     tags: [item, weapon, ammunition, ammunition-kind/crossbow-bolts]
     weight: 30
+    weight-per: 5
     cost: 10000
     scalars:
       - id: quantity

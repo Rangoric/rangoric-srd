@@ -21,6 +21,7 @@ cards:
     name: "Ironshod Arrows"
     tags: [item, weapon, ammunition, ammunition-kind/arrows]
     weight: 200
+    weight-per: 20
     cost: 1000
     scalars:
       - id: quantity

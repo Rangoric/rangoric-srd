@@ -18,6 +18,7 @@ cards:
     name: "Sling Shuriken"
     tags: [item, weapon, ammunition, ammunition-kind/sling-bullets]
     weight: 60
+    weight-per: 20
     cost: 500
     scalars:
       - id: quantity

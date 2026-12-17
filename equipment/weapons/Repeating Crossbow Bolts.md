@@ -14,6 +14,7 @@ cards:
     name: "Repeating Crossbow Bolts"
     tags: [item, weapon, ammunition, ammunition-kind/crossbow-bolts]
     weight: 10
+    weight-per: 5
     cost: 100
     scalars:
       - id: quantity

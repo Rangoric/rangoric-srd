@@ -13,6 +13,7 @@ cards:
     name: "Atlatl Dart"
     tags: [item, weapon, ammunition, ammunition-kind/atlatl-darts]
     weight: 20
+    weight-per: 1
     cost: 100
     scalars:
       - id: quantity

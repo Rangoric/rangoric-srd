@@ -18,6 +18,7 @@ cards:
     name: "Bamboo Shaft Arrows"
     tags: [item, weapon, ammunition, ammunition-kind/bamboo-shafts]
     weight: 5
+    weight-per: 10
     cost: 100
     scalars:
       - id: quantity

@@ -15,6 +15,8 @@ cards:
   - id: black-powder
     name: "Black Powder"
     tags: [item, weapon, ammunition]
+    weight: 50
+    weight-per: 100
     cost: 1000
     scalars:
       - id: quantity

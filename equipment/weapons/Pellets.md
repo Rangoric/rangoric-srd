@@ -15,6 +15,8 @@ cards:
   - id: pellets
     name: "Pellets"
     tags: [item, weapon, ammunition, ammunition-kind/pellets]
+    weight: 5
+    weight-per: 30
     cost: 100
     scalars:
       - id: quantity
