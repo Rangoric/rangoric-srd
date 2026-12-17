@@ -6,6 +6,31 @@ class: ["Magus"]
 tags: [option-type/magus-arcana]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: magus-arcana-arcane-deed
+    name: "Arcane Deed"
+    tags: [option-type/magus-arcana]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: magus-arcana-flamboyant-arcana
+        minimum: 1
+    decks:
+      - id: arcane-deed-pick
+        name: "Deed"
+        capacity:
+          - tag: swashbuckler-deed
+            value: 1
+          - tag: swashbuckler-deed/3
+            value: query-magus-arcane-deed-3
+          - tag: swashbuckler-deed/7
+            value: query-magus-arcane-deed-7
+          - tag: swashbuckler-deed/11
+            value: query-magus-arcane-deed-11
+          - tag: swashbuckler-deed/15
+            value: query-magus-arcane-deed-15
+          - tag: swashbuckler-deed/19
+            value: query-magus-arcane-deed-19
 ---
 
 # Arcane Deed

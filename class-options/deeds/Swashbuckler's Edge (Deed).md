@@ -11,7 +11,7 @@ pi-review: 2026-11-09
 cards:
   - id: swashbuckler-deed-swashbucklers-edge
     name: "Swashbuckler's Edge"
-    tags: [option-type/deed]
+    tags: [option-type/deed, swashbuckler-deed, swashbuckler-deed/15]
 ---
 
 # Swashbuckler's Edge

@@ -11,7 +11,7 @@ pi-review: 2026-11-09
 cards:
   - id: swashbuckler-deed-stunning-stab
     name: "Stunning Stab"
-    tags: [option-type/deed]
+    tags: [option-type/deed, swashbuckler-deed, swashbuckler-deed/19]
 ---
 
 # Stunning Stab

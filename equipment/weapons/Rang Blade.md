@@ -36,7 +36,7 @@ cards:
             damage-query: query-weapon-strength-damage
           - id: rang-blade-thrown
             name: "Thrown"
-            tags: [ranged, thrown]
+            tags: [ranged, thrown, returns-to-hand] # it flies like a boomerang and returns to the wielder's hand
             die-count: 1
             die-sides: 8
             threat: 2

@@ -6,6 +6,10 @@ class: ["Magus"]
 tags: [option-type/magus-arcana]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: magus-arcana-devoted-blade
+    name: "Devoted Blade"
+    tags: [option-type/magus-arcana, magus-arcana-level/12, unique]
 ---
 
 # Devoted Blade

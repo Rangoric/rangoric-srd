@@ -36,7 +36,7 @@ cards:
     name: "Arcana"
     tags: [query]
     steps:
-      - add-value: Arcana
+      - add-value: [Arcana, Knowledge]
         best-of: [competence, insight, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-intelligence-modifier

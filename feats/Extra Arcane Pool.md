@@ -4,6 +4,18 @@ section: "Feats"
 prerequisites: "Arcane pool class feature."
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: extra-arcane-pool
+    name: "Extra Arcane Pool"
+    tags: [feat]
+    pick-tags: [arcane-pool]
+    prerequisites:
+      - query: query-arcane-pool
+        minimum: 1
+    on: Arcane Pool Points
+    type: untyped
+    magnitude: 2
+    for: pick
 ---
 
 # Extra Arcane Pool
