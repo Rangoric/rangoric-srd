@@ -8,7 +8,7 @@ tags: [fighter-bonus, armor-mastery]
 cards:
   - id: poised-bearing
     name: "Poised Bearing"
-    tags: [feat, fighter-bonus, armor-mastery, unique]
+    tags: [feat, fighter-bonus, armor-mastery, magus-bonus, unique]
     prerequisites:
       - query: query-armor-mastery-attack-or-fighter-level
         query-params:

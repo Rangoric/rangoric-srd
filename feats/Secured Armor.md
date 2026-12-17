@@ -8,7 +8,7 @@ tags: [fighter-bonus, armor-mastery]
 cards:
   - id: secured-armor
     name: "Secured Armor"
-    tags: [feat, fighter-bonus, armor-mastery, unique]
+    tags: [feat, fighter-bonus, armor-mastery, magus-bonus, unique]
     prerequisites:
       - query: query-armor-mastery-attack-or-fighter-level
         query-params:

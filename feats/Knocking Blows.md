@@ -8,7 +8,7 @@ tags: [fighter-bonus, armor-mastery]
 cards:
   - id: knocking-blows
     name: "Knocking Blows"
-    tags: [feat, fighter-bonus, armor-mastery, unique]
+    tags: [feat, fighter-bonus, armor-mastery, magus-bonus, unique]
     prerequisites:
       - query: query-strength
         minimum: 13

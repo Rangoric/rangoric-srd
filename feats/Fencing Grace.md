@@ -8,7 +8,7 @@ tags: [fighter-bonus]
 cards:
   - id: fencing-grace
     name: "Fencing Grace"
-    tags: [feat, fighter-bonus, unique]
+    tags: [feat, fighter-bonus, magus-bonus, unique]
     prerequisites:
       - query: query-dexterity
         minimum: 13

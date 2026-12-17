@@ -35,7 +35,11 @@ cards:
         as-of: levels
     decks:
       - id: swashbuckler-features
-        cards: [reflex-good-bonus, swashbuckler-deed-derring-do, swashbuckler-deed-dodging-panache, swashbuckler-deed-opportune-parry-and-riposte, swashbuckler-panache, swashbuckler-finesse]
+        cards: [reflex-good-bonus, swashbuckler-panache, swashbuckler-finesse]
+      - id: swashbuckler-deeds-1
+        name: "Deeds"
+        granted: true
+        cards: [swashbuckler-deed-derring-do, swashbuckler-deed-dodging-panache, swashbuckler-deed-opportune-parry-and-riposte]
       - id: swashbuckler-class-skills
         name: "Class Skills"
         cards: [class-skill-acrobatics, class-skill-athletics, class-skill-deception, class-skill-escape-artist, class-skill-intimidation, class-skill-investigation, class-skill-perception, class-skill-persuasion, class-skill-sense-motive, class-skill-sleight-of-hand, class-skill-society]
@@ -75,7 +79,11 @@ cards:
         as-of: levels
     decks:
       - id: swashbuckler-features
-        cards: [swashbuckler-deed-kip-up, swashbuckler-deed-menacing-swordplay, swashbuckler-deed-precise-strike, swashbuckler-deed-swashbuckler-initiative, swashbuckler-nimble-1]
+        cards: [swashbuckler-nimble-1]
+      - id: swashbuckler-deeds-3
+        name: "Deeds"
+        granted: true
+        cards: [swashbuckler-deed-kip-up, swashbuckler-deed-menacing-swordplay, swashbuckler-deed-precise-strike, swashbuckler-deed-swashbuckler-initiative]
   - id: swashbuckler-level-4
     base: swashbuckler-level-0
     name: "Swashbuckler 4"
@@ -142,7 +150,11 @@ cards:
         as-of: levels
     decks:
       - id: swashbuckler-features
-        cards: [swashbuckler-deed-superior-feint, swashbuckler-deed-swashbucklers-grace, swashbuckler-deed-targeted-strike, swashbuckler-nimble-2]
+        cards: [swashbuckler-nimble-2]
+      - id: swashbuckler-deeds-7
+        name: "Deeds"
+        granted: true
+        cards: [swashbuckler-deed-superior-feint, swashbuckler-deed-swashbucklers-grace, swashbuckler-deed-targeted-strike]
   - id: swashbuckler-level-8
     base: swashbuckler-level-0
     name: "Swashbuckler 8"
@@ -209,7 +221,11 @@ cards:
         as-of: levels
     decks:
       - id: swashbuckler-features
-        cards: [swashbuckler-deed-bleeding-wound, swashbuckler-deed-evasive, swashbuckler-deed-subtle-blade, swashbuckler-nimble-3]
+        cards: [swashbuckler-nimble-3]
+      - id: swashbuckler-deeds-11
+        name: "Deeds"
+        granted: true
+        cards: [swashbuckler-deed-bleeding-wound, swashbuckler-deed-evasive, swashbuckler-deed-subtle-blade]
   - id: swashbuckler-level-12
     base: swashbuckler-level-0
     name: "Swashbuckler 12"
@@ -276,7 +292,11 @@ cards:
         as-of: levels
     decks:
       - id: swashbuckler-features
-        cards: [swashbuckler-deed-dizzying-defense, swashbuckler-deed-perfect-thrust, swashbuckler-deed-swashbucklers-edge, swashbuckler-nimble-4]
+        cards: [swashbuckler-nimble-4]
+      - id: swashbuckler-deeds-15
+        name: "Deeds"
+        granted: true
+        cards: [swashbuckler-deed-dizzying-defense, swashbuckler-deed-perfect-thrust, swashbuckler-deed-swashbucklers-edge]
   - id: swashbuckler-level-16
     base: swashbuckler-level-0
     name: "Swashbuckler 16"
@@ -343,7 +363,11 @@ cards:
         as-of: levels
     decks:
       - id: swashbuckler-features
-        cards: [swashbuckler-deed-cheat-death, swashbuckler-deed-deadly-stab, swashbuckler-deed-stunning-stab, swashbuckler-nimble-5]
+        cards: [swashbuckler-nimble-5]
+      - id: swashbuckler-deeds-19
+        name: "Deeds"
+        granted: true
+        cards: [swashbuckler-deed-cheat-death, swashbuckler-deed-deadly-stab, swashbuckler-deed-stunning-stab]
   - id: swashbuckler-level-20
     base: swashbuckler-level-0
     name: "Swashbuckler 20"

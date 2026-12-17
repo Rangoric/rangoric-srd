@@ -7,7 +7,7 @@ tags: [fighter-bonus]
 cards:
   - id: throw-anything
     name: "Throw Anything"
-    tags: [feat, fighter-bonus, unique]
+    tags: [feat, fighter-bonus, magus-bonus, unique]
 ---
 
 # Throw Anything

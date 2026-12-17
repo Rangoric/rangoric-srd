@@ -14,4 +14,4 @@ A fighter can take it as a bonus feat, including the epic fighter's list. The Co
 
 The warpriest's Bonus Feat slot takes it as well ([[rangoric-srd/classes/Warpriest#^warpriest-bonus-feats|Bonus Feats]]).
 
-The magus's Bonus Feat slot takes it as well ([[rangoric-srd/classes/Magus#^magus-bonus-feats|Bonus Feats]]). The magus's feats are also item creation and metamagic feats; metamagic feats have no cards yet and item creation feats only some, so the slot takes combat feats only. When all of them do, the work that makes their cards gives the slot's three kinds a shared tag and the slot holds that tag instead, as a slot that takes either of two kinds does.
+The magus's Bonus Feat slot takes combat feats through [[rangoric-srd/tags/magus-bonus|magus-bonus]] ([[rangoric-srd/classes/Magus#^magus-bonus-feats|Bonus Feats]]): every card with this tag carries that one too.

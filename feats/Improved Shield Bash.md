@@ -8,7 +8,7 @@ tags: [fighter-bonus]
 cards:
   - id: improved-shield-bash
     name: "Improved Shield Bash"
-    tags: [combat-style/two-weapon, combat-style/weapon-and-shield, feat, fighter-bonus, unique]
+    tags: [combat-style/two-weapon, combat-style/weapon-and-shield, feat, fighter-bonus, magus-bonus, unique]
     prerequisites:
       - query: query-card-by-id
         query-params:

@@ -10,7 +10,7 @@ tags: [fighter-bonus]
 cards:
   - id: cleave
     name: "Cleave"
-    tags: [bloodrager-bonus/abyssal, bloodrager-bonus/draconic, bloodrager-bonus/elemental, combat-style/two-handed-weapon, feat, fighter-bonus, sorcerer-bonus/abyssal, unique]
+    tags: [bloodrager-bonus/abyssal, bloodrager-bonus/draconic, bloodrager-bonus/elemental, combat-style/two-handed-weapon, feat, fighter-bonus, magus-bonus, sorcerer-bonus/abyssal, unique]
     prerequisites:
       - query: query-strength
         minimum: 13

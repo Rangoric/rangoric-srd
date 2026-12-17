@@ -8,7 +8,7 @@ tags: [fighter-bonus]
 cards:
   - id: exotic-weapon-proficiency
     name: "Exotic Weapon Proficiency"
-    tags: [feat, fighter-bonus, sorcerer-bonus/boreal, unique]
+    tags: [feat, fighter-bonus, magus-bonus, sorcerer-bonus/boreal, unique]
     pick-tags: [weapon, exotic]
     prerequisites:
       - query: query-base-attack-bonus
@@ -29,7 +29,7 @@ cards:
       - subtract-query: query-strength
   - id: exotic-weapon-proficiency-firearms
     name: "Exotic Weapon Proficiency (Firearms)"
-    tags: [feat, fighter-bonus, sorcerer-bonus/boreal, unique]
+    tags: [feat, fighter-bonus, magus-bonus, sorcerer-bonus/boreal, unique]
     prerequisites:
       - query: query-base-attack-bonus
         minimum: 1
