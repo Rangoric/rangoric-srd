@@ -7,6 +7,15 @@ level: 9
 tags: [option-type/cruelty]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: cruelty-exhausted
+    name: "Exhausted"
+    tags: [option-type/cruelty, cruelty-level/9, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: cruelty-fatigued
+        count: 1
 ---
 
 # Exhausted

@@ -7,6 +7,10 @@ level: 3
 tags: [option-type/cruelty]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: cruelty-fatigued
+    name: "Fatigued"
+    tags: [option-type/cruelty, unique]
 ---
 
 # Fatigued

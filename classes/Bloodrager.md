@@ -16,6 +16,39 @@ decks:
     capacity:
       - tag: spellcasting/bloodrager
         value: 1
+  - id: bloodrager-features
+    name: "Class Features"
+    cards: [hit-die-d10, bab-full, fortitude-good, reflex-poor, will-poor, skill-points-4, bloodrager-level-point]
+  - id: bloodrager-bloodline
+    name: "Bloodline"
+    capacity:
+      - tag: bloodrager-choice/bloodline
+        value: 1
+  - id: bloodrager-bloodline-power-4
+    name: "Bloodline Power"
+    capacity:
+      - tag: bloodrager-bloodline-power/4
+        value: 1
+  - id: bloodrager-bloodline-power-8
+    name: "Bloodline Power"
+    capacity:
+      - tag: bloodrager-bloodline-power/8
+        value: 1
+  - id: bloodrager-bloodline-power-12
+    name: "Bloodline Power"
+    capacity:
+      - tag: bloodrager-bloodline-power/12
+        value: 1
+  - id: bloodrager-bloodline-power-16
+    name: "Bloodline Power"
+    capacity:
+      - tag: bloodrager-bloodline-power/16
+        value: 1
+  - id: bloodrager-bloodline-power-20
+    name: "Bloodline Power"
+    capacity:
+      - tag: bloodrager-bloodline-power/20
+        value: 1
 cards:
   - id: bloodrager-spellcasting
     name: "Bloodrager Spellcasting"
@@ -293,6 +326,486 @@ cards:
       - on: Bloodrager Spells per Day (2nd)
         type: base
         magnitude: 4
+  - id: bloodrager-level-0
+    name: "Bloodrager"
+    tags: [class-level, class-level/bloodrager, level-slot, abstract, unique]
+    decks: [bloodrager-features]
+  - id: bloodrager-level-1
+    base: bloodrager-level-0
+    name: "Bloodrager 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: bloodrager-features
+        cards: [fortitude-good-bonus, bloodrager-bloodrage, bloodrager-fast-movement]
+      - id: bloodrager-class-skills
+        name: "Class Skills"
+        cards: [class-skill-acrobatics, class-skill-arcana, class-skill-athletics, class-skill-fieldcraft, class-skill-intimidation, class-skill-investigation, class-skill-mysticism, class-skill-perception]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, martial-weapon-proficiency, armor-proficiency-light, armor-proficiency-medium, shield-proficiency]
+      - bloodrager-bloodline
+  - id: bloodrager-level-2
+    base: bloodrager-level-0
+    name: "Bloodrager 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        maximum: 1
+        as-of: levels
+    decks:
+      - id: bloodrager-features
+        cards: [bloodrager-uncanny-dodge]
+  - id: bloodrager-level-3
+    base: bloodrager-level-0
+    name: "Bloodrager 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        maximum: 2
+        as-of: levels
+    decks:
+      - id: bloodrager-features
+        cards: [bloodrager-blood-sanctuary]
+  - id: bloodrager-level-4
+    base: bloodrager-level-0
+    name: "Bloodrager 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        minimum: 3
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        maximum: 3
+        as-of: levels
+    decks:
+      - bloodrager-spellcasting-level
+      - bloodrager-bloodline-power-4
+      - id: bloodrager-features
+        cards: [bloodrager-blood-casting, bloodrager-eschew-materials]
+  - id: bloodrager-level-5
+    base: bloodrager-level-0
+    name: "Bloodrager 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        minimum: 4
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        maximum: 4
+        as-of: levels
+    decks:
+      - bloodrager-spellcasting-level
+      - id: bloodrager-features
+        cards: [bloodrager-improved-uncanny-dodge]
+  - id: bloodrager-level-6
+    base: bloodrager-level-0
+    name: "Bloodrager 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        minimum: 5
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        maximum: 5
+        as-of: levels
+    decks:
+      - bloodrager-spellcasting-level
+  - id: bloodrager-level-7
+    base: bloodrager-level-0
+    name: "Bloodrager 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        minimum: 6
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        maximum: 6
+        as-of: levels
+    decks:
+      - bloodrager-spellcasting-level
+      - id: bloodrager-features
+        cards: [bloodrager-damage-reduction-1]
+  - id: bloodrager-level-8
+    base: bloodrager-level-0
+    name: "Bloodrager 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        minimum: 7
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        maximum: 7
+        as-of: levels
+    decks:
+      - bloodrager-spellcasting-level
+      - bloodrager-bloodline-power-8
+  - id: bloodrager-level-9
+    base: bloodrager-level-0
+    name: "Bloodrager 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        minimum: 8
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        maximum: 8
+        as-of: levels
+    decks:
+      - bloodrager-spellcasting-level
+  - id: bloodrager-level-10
+    base: bloodrager-level-0
+    name: "Bloodrager 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        minimum: 9
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        maximum: 9
+        as-of: levels
+    decks:
+      - bloodrager-spellcasting-level
+      - id: bloodrager-features
+        cards: [bloodrager-damage-reduction-2]
+  - id: bloodrager-level-11
+    base: bloodrager-level-0
+    name: "Bloodrager 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        minimum: 10
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        maximum: 10
+        as-of: levels
+    decks:
+      - bloodrager-spellcasting-level
+      - id: bloodrager-features
+        cards: [bloodrager-greater-bloodrage]
+  - id: bloodrager-level-12
+    base: bloodrager-level-0
+    name: "Bloodrager 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        minimum: 11
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        maximum: 11
+        as-of: levels
+    decks:
+      - bloodrager-spellcasting-level
+      - bloodrager-bloodline-power-12
+  - id: bloodrager-level-13
+    base: bloodrager-level-0
+    name: "Bloodrager 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        minimum: 12
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        maximum: 12
+        as-of: levels
+    decks:
+      - bloodrager-spellcasting-level
+      - id: bloodrager-features
+        cards: [bloodrager-damage-reduction-3]
+  - id: bloodrager-level-14
+    base: bloodrager-level-0
+    name: "Bloodrager 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        minimum: 13
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        maximum: 13
+        as-of: levels
+    decks:
+      - bloodrager-spellcasting-level
+      - id: bloodrager-features
+        cards: [bloodrager-indomitable-will]
+  - id: bloodrager-level-15
+    base: bloodrager-level-0
+    name: "Bloodrager 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        minimum: 14
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        maximum: 14
+        as-of: levels
+    decks:
+      - bloodrager-spellcasting-level
+  - id: bloodrager-level-16
+    base: bloodrager-level-0
+    name: "Bloodrager 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        minimum: 15
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        maximum: 15
+        as-of: levels
+    decks:
+      - bloodrager-spellcasting-level
+      - bloodrager-bloodline-power-16
+      - id: bloodrager-features
+        cards: [bloodrager-damage-reduction-4]
+  - id: bloodrager-level-17
+    base: bloodrager-level-0
+    name: "Bloodrager 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        minimum: 16
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        maximum: 16
+        as-of: levels
+    decks:
+      - bloodrager-spellcasting-level
+      - id: bloodrager-features
+        cards: [bloodrager-tireless-bloodrage]
+  - id: bloodrager-level-18
+    base: bloodrager-level-0
+    name: "Bloodrager 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        minimum: 17
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        maximum: 17
+        as-of: levels
+    decks:
+      - bloodrager-spellcasting-level
+  - id: bloodrager-level-19
+    base: bloodrager-level-0
+    name: "Bloodrager 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        minimum: 18
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        maximum: 18
+        as-of: levels
+    decks:
+      - bloodrager-spellcasting-level
+      - id: bloodrager-features
+        cards: [bloodrager-damage-reduction-5]
+  - id: bloodrager-level-20
+    base: bloodrager-level-0
+    name: "Bloodrager 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        minimum: 19
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        maximum: 19
+        as-of: levels
+    decks:
+      - bloodrager-spellcasting-level
+      - bloodrager-bloodline-power-20
+      - id: bloodrager-features
+        cards: [bloodrager-mighty-bloodrage]
+  - id: bloodrager-level-point
+    name: "Bloodrager Level +1"
+    on: Bloodrager Level
+    type: levels
+    magnitude: 1
+  - id: query-bloodrager-level
+    name: "Bloodrager Level"
+    tags: [query]
+    steps:
+      - add-value: Bloodrager Level
+        sum-of: [levels]
+  - id: bloodrager-bloodrage
+    name: "Bloodrage"
+    tags: [action, rage]
+    scalars:
+      - id: rounds-spent
+        max: query-bloodrage-rounds
+    recoil:
+      - add-card: bloodrager-bloodraging
+        deck: buffs
+      - spend: rounds-spent
+  - id: query-bloodrage-rounds
+    name: "Bloodrage Rounds per Day"
+    tags: [query]
+    steps:
+      - add-query: query-bloodrager-level
+      - multiply: 2
+      - add: 2
+      - add-query: query-rage-constitution-modifier
+      - add-value: Rage Rounds
+        sum-of: [untyped]
+  - id: bloodrager-bloodraging
+    base: rage-state-base
+    name: "Bloodraging"
+    each-round:
+      - spend: rounds-spent
+        of: bloodrager-bloodrage
+      - count-up: rounds
+    ends-with: bloodrager-end-bloodrage
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [bloodrager-end-bloodrage]
+  - id: bloodrager-end-bloodrage
+    name: "End Bloodrage"
+    tags: [action]
+    recoil:
+      - add-card: barbarian-rage-fatigue
+        deck: penalties
+        scalars:
+          duration-remaining: query-rage-fatigue-rounds
+        prerequisites:
+          - query: query-card-by-id
+            query-params:
+              id: bloodrager-tireless-bloodrage
+            maximum: 0
+      - remove-card: bloodrager-bloodraging
+  - id: bloodrager-fast-movement
+    name: "Fast Movement"
+    on: Speed Without Heavy Armor
+    type: untyped
+    magnitude: 10
+  - id: bloodrager-uncanny-dodge
+    name: "Uncanny Dodge"
+  - id: bloodrager-improved-uncanny-dodge
+    name: "Improved Uncanny Dodge"
+  - id: bloodrager-blood-sanctuary
+    name: "Blood Sanctuary"
+  - id: bloodrager-blood-casting
+    name: "Blood Casting"
+  - id: bloodrager-eschew-materials
+    name: "Eschew Materials (Bloodrager)"
+  - id: bloodrager-damage-reduction-1
+    name: "Damage Reduction 1/—"
+  - id: bloodrager-damage-reduction-2
+    name: "Damage Reduction 2/—"
+  - id: bloodrager-damage-reduction-3
+    name: "Damage Reduction 3/—"
+  - id: bloodrager-damage-reduction-4
+    name: "Damage Reduction 4/—"
+  - id: bloodrager-damage-reduction-5
+    name: "Damage Reduction 5/—"
+  - id: bloodrager-greater-bloodrage
+    name: "Greater Bloodrage"
+    effects:
+      - on: Strength
+        type: morale
+        magnitude: 6
+        conditional-when-card: bloodrager-bloodraging
+      - on: Constitution
+        type: morale
+        magnitude: 6
+        conditional-when-card: bloodrager-bloodraging
+      - on: Will
+        type: morale
+        magnitude: 3
+        conditional-when-card: bloodrager-bloodraging
+  - id: bloodrager-indomitable-will
+    name: "Indomitable Will"
+  - id: bloodrager-tireless-bloodrage
+    name: "Tireless Bloodrage"
+  - id: bloodrager-mighty-bloodrage
+    name: "Mighty Bloodrage"
+    effects:
+      - on: Strength
+        type: morale
+        magnitude: 8
+        conditional-when-card: bloodrager-bloodraging
+      - on: Constitution
+        type: morale
+        magnitude: 8
+        conditional-when-card: bloodrager-bloodraging
+      - on: Will
+        type: morale
+        magnitude: 4
+        conditional-when-card: bloodrager-bloodraging
+  - id: query-bloodrager-bloodline-feats
+    name: "Bloodline Feats"
+    tags: [query]
+    steps:
+      - add-query: query-bloodrager-level
+      - subtract: 3
+      - divide: 3
+      - at-least: 0
 ---
 
 ## Character Classes

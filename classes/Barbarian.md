@@ -472,7 +472,7 @@ cards:
     magnitude: 10
   - id: barbarian-rage
     name: "Rage"
-    tags: [action]
+    tags: [action, rage]
     scalars:
       - id: rounds-spent
         max: query-rage-rounds
@@ -499,13 +499,15 @@ cards:
         sum-of: [ancestry, untyped, penalty]
       - divide: 2
       - subtract: 5
-  - id: barbarian-raging
+  - id: rage-state-base
     name: "Raging"
-    tags: [buff, raging, unique]
+    tags: [buff, rage-state, unique, abstract]
     prerequisites:
       - query: query-fatigued
         maximum: 0
       - query: query-exhausted
+        maximum: 0
+      - query: query-rage-state
         maximum: 0
     scalars:
       - id: rounds
@@ -523,6 +525,20 @@ cards:
       - on: AC
         type: penalty
         magnitude: -2
+  - id: query-rage-state
+    name: "In a Rage"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: rage-state
+  - id: query-rage
+    name: "Rage"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: rage
+  - id: barbarian-raging
+    base: rage-state-base
+    name: "Raging"
+    tags: [raging]
     each-round:
       - spend: rounds-spent
         of: barbarian-rage
@@ -557,7 +573,7 @@ cards:
     name: "Raging Cards"
     tags: [query]
     find:
-      - cards-by-tags: raging
+      - cards-by-tags: rage-state
   - id: query-rage-fatigue-rounds
     name: "Rounds Fatigued after Rage"
     tags: [query]

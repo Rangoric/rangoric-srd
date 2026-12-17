@@ -6,6 +6,62 @@ class: ["Bloodrager"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-09
+cards:
+  - id: bloodrager-aberrant-bloodline
+    name: "Aberrant Bloodline (Bloodrager)"
+    tags: [bloodrager-choice/bloodline]
+    decks:
+      - id: bloodrager-aberrant-bloodline-features
+        name: "Bloodline Features"
+        cards: [bloodrager-aberrant-bloodline-staggering-strike]
+      - id: bloodrager-aberrant-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: bloodrager-bonus/aberrant
+            value: query-bloodrager-bloodline-feats
+  - id: bloodrager-aberrant-bloodline-staggering-strike
+    name: "Staggering Strike"
+    tags: [bloodrager-bloodline-power/1]
+  - id: bloodrager-aberrant-bloodline-abnormal-reach
+    name: "Abnormal Reach"
+    tags: [bloodrager-bloodline-power/4]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-aberrant-bloodline
+        count: 1
+  - id: bloodrager-aberrant-bloodline-aberrant-fortitude
+    name: "Aberrant Fortitude"
+    tags: [bloodrager-bloodline-power/8]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-aberrant-bloodline
+        count: 1
+  - id: bloodrager-aberrant-bloodline-unusual-anatomy
+    name: "Unusual Anatomy"
+    tags: [bloodrager-bloodline-power/12]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-aberrant-bloodline
+        count: 1
+  - id: bloodrager-aberrant-bloodline-aberrant-resistance
+    name: "Aberrant Resistance"
+    tags: [bloodrager-bloodline-power/16]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-aberrant-bloodline
+        count: 1
+  - id: bloodrager-aberrant-bloodline-aberrant-form
+    name: "Aberrant Form"
+    tags: [bloodrager-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-aberrant-bloodline
+        count: 1
 ---
 
 # Aberrant Bloodline (Bloodrager)

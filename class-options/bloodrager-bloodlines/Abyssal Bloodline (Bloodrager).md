@@ -6,6 +6,62 @@ class: ["Bloodrager"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-09
+cards:
+  - id: bloodrager-abyssal-bloodline
+    name: "Abyssal Bloodline (Bloodrager)"
+    tags: [bloodrager-choice/bloodline]
+    decks:
+      - id: bloodrager-abyssal-bloodline-features
+        name: "Bloodline Features"
+        cards: [bloodrager-abyssal-bloodline-claws]
+      - id: bloodrager-abyssal-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: bloodrager-bonus/abyssal
+            value: query-bloodrager-bloodline-feats
+  - id: bloodrager-abyssal-bloodline-claws
+    name: "Claws"
+    tags: [bloodrager-bloodline-power/1]
+  - id: bloodrager-abyssal-bloodline-demonic-bulk
+    name: "Demonic Bulk"
+    tags: [bloodrager-bloodline-power/4]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-abyssal-bloodline
+        count: 1
+  - id: bloodrager-abyssal-bloodline-demon-resistances
+    name: "Demon Resistances"
+    tags: [bloodrager-bloodline-power/8]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-abyssal-bloodline
+        count: 1
+  - id: bloodrager-abyssal-bloodline-abyssal-bloodrage
+    name: "Abyssal Bloodrage"
+    tags: [bloodrager-bloodline-power/12]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-abyssal-bloodline
+        count: 1
+  - id: bloodrager-abyssal-bloodline-demonic-aura
+    name: "Demonic Aura"
+    tags: [bloodrager-bloodline-power/16]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-abyssal-bloodline
+        count: 1
+  - id: bloodrager-abyssal-bloodline-demonic-immunities
+    name: "Demonic Immunities"
+    tags: [bloodrager-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-abyssal-bloodline
+        count: 1
 ---
 
 # Abyssal Bloodline (Bloodrager)

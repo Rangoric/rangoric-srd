@@ -6,6 +6,79 @@ class: ["Bloodrager"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-09
+cards:
+  - id: bloodrager-elemental-bloodline
+    name: "Elemental Bloodline (Bloodrager)"
+    tags: [bloodrager-choice/bloodline]
+    decks:
+      - id: bloodrager-elemental-bloodline-features
+        name: "Bloodline Features"
+        cards: [bloodrager-elemental-bloodline-elemental-strikes]
+      - id: bloodrager-elemental-bloodline-element
+        name: "Element"
+        capacity:
+          - tag: bloodrager-choice/element
+            value: 1
+      - id: bloodrager-elemental-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: bloodrager-bonus/elemental
+            value: query-bloodrager-bloodline-feats
+  - id: bloodrager-elemental-bloodline-elemental-strikes
+    name: "Elemental Strikes"
+    tags: [bloodrager-bloodline-power/1]
+  - id: bloodrager-elemental-bloodline-elemental-resistance
+    name: "Elemental Resistance"
+    tags: [bloodrager-bloodline-power/4]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-elemental-bloodline
+        count: 1
+  - id: bloodrager-elemental-bloodline-elemental-movement
+    name: "Elemental Movement"
+    tags: [bloodrager-bloodline-power/8]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-elemental-bloodline
+        count: 1
+  - id: bloodrager-elemental-bloodline-power-of-the-elements
+    name: "Power of the Elements"
+    tags: [bloodrager-bloodline-power/12]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-elemental-bloodline
+        count: 1
+  - id: bloodrager-elemental-bloodline-elemental-form
+    name: "Elemental Form"
+    tags: [bloodrager-bloodline-power/16]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-elemental-bloodline
+        count: 1
+  - id: bloodrager-elemental-bloodline-elemental-body
+    name: "Elemental Body"
+    tags: [bloodrager-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-elemental-bloodline
+        count: 1
+  - id: bloodrager-elemental-bloodline-air
+    name: "Element (Air)"
+    tags: [bloodrager-choice/element]
+  - id: bloodrager-elemental-bloodline-earth
+    name: "Element (Earth)"
+    tags: [bloodrager-choice/element]
+  - id: bloodrager-elemental-bloodline-fire
+    name: "Element (Fire)"
+    tags: [bloodrager-choice/element]
+  - id: bloodrager-elemental-bloodline-water
+    name: "Element (Water)"
+    tags: [bloodrager-choice/element]
 ---
 
 # Elemental Bloodline (Bloodrager)

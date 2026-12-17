@@ -6,6 +6,62 @@ class: ["Bloodrager"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-09
+cards:
+  - id: bloodrager-infernal-bloodline
+    name: "Infernal Bloodline (Bloodrager)"
+    tags: [bloodrager-choice/bloodline]
+    decks:
+      - id: bloodrager-infernal-bloodline-features
+        name: "Bloodline Features"
+        cards: [bloodrager-infernal-bloodline-hellfire-strike]
+      - id: bloodrager-infernal-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: bloodrager-bonus/infernal
+            value: query-bloodrager-bloodline-feats
+  - id: bloodrager-infernal-bloodline-hellfire-strike
+    name: "Hellfire Strike"
+    tags: [bloodrager-bloodline-power/1]
+  - id: bloodrager-infernal-bloodline-infernal-resistance
+    name: "Infernal Resistance"
+    tags: [bloodrager-bloodline-power/4]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-infernal-bloodline
+        count: 1
+  - id: bloodrager-infernal-bloodline-diabolical-arrogance
+    name: "Diabolical Arrogance"
+    tags: [bloodrager-bloodline-power/8]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-infernal-bloodline
+        count: 1
+  - id: bloodrager-infernal-bloodline-dark-wings
+    name: "Dark Wings"
+    tags: [bloodrager-bloodline-power/12]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-infernal-bloodline
+        count: 1
+  - id: bloodrager-infernal-bloodline-hellfire-charge
+    name: "Hellfire Charge"
+    tags: [bloodrager-bloodline-power/16]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-infernal-bloodline
+        count: 1
+  - id: bloodrager-infernal-bloodline-fiend-of-the-pit
+    name: "Fiend of the Pit"
+    tags: [bloodrager-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-infernal-bloodline
+        count: 1
 ---
 
 # Infernal Bloodline (Bloodrager)
