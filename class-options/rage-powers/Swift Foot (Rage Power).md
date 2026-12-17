@@ -10,7 +10,7 @@ pi-review: 2026-11-06
 cards:
   - id: rage-power-swift-foot
     name: "Swift Foot"
-    tags: [option-type/rage-power]
+    tags: [option-type/rage-power, skald-rage-power]
 ---
 
 # Swift Foot

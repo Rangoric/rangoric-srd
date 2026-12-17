@@ -10,7 +10,7 @@ pi-review: 2026-11-06
 cards:
   - id: rage-power-damage-reduction
     name: "Damage Reduction"
-    tags: [option-type/rage-power, unique]
+    tags: [option-type/rage-power, skald-rage-power, unique]
 ---
 
 # Damage Reduction

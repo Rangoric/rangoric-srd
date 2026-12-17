@@ -10,7 +10,7 @@ pi-review: 2026-11-06
 cards:
   - id: rage-power-ground-breaker-greater
     name: "Ground Breaker, Greater"
-    tags: [option-type/rage-power, rage-power-level/8]
+    tags: [option-type/rage-power, rage-power-level/8, skald-rage-power]
 ---
 
 # Ground Breaker, Greater

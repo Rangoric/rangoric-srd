@@ -10,7 +10,7 @@ pi-review: 2026-11-28
 cards:
   - id: rage-power-energy-resistance-greater
     name: "Energy Resistance, Greater"
-    tags: [option-type/rage-power, rage-power-level/8, unique]
+    tags: [option-type/rage-power, rage-power-level/8, skald-rage-power, unique]
 ---
 
 # Energy Resistance, Greater

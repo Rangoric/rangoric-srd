@@ -17,3 +17,5 @@ On a teamwork feat's card too: a cavalier's Tactician Feat slot takes cards by t
 A psychic's Team Player discipline power holds a teamwork feat at 5th level and a second at 13th ([[rangoric-srd/classes/Psychic (Class)#^psychic-discipline|Psychic Discipline]]).
 
 An inquisitor's Teamwork Feat slot takes cards by this tag too ([[rangoric-srd/classes/Inquisitor (Class)#^inquisitor-teamwork-feat|Teamwork Feat]]).
+
+A hunter's Teamwork Feat slot takes cards by this tag too ([[rangoric-srd/classes/Hunter#^hunter-teamwork-feat|Teamwork Feat]]).

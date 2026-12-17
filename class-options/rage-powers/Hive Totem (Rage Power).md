@@ -10,7 +10,7 @@ pi-review: 2026-11-06
 cards:
   - id: rage-power-hive-totem
     name: "Hive Totem"
-    tags: [option-type/rage-power, rage-power-level/4, unique]
+    tags: [option-type/rage-power, rage-power-level/4, skald-rage-power, unique]
 ---
 
 # Hive Totem

@@ -1490,31 +1490,31 @@ cards:
       - override: query-versatile-performance-keyboard-instruments-persuasion
   - id: versatile-performance-oratory
     name: "Versatile Performance: Oratory"
-    tags: [versatile-performance, unique]
+    tags: [versatile-performance, skald-versatile-performance, unique]
     effects:
       - override: query-versatile-performance-oratory-persuasion
       - override: query-versatile-performance-oratory-sense-motive
   - id: versatile-performance-percussion-instruments
     name: "Versatile Performance: Percussion Instruments"
-    tags: [versatile-performance, unique]
+    tags: [versatile-performance, skald-versatile-performance, unique]
     effects:
       - override: query-versatile-performance-percussion-instruments-animal-handling
       - override: query-versatile-performance-percussion-instruments-intimidation
   - id: versatile-performance-sing
     name: "Versatile Performance: Sing"
-    tags: [versatile-performance, unique]
+    tags: [versatile-performance, skald-versatile-performance, unique]
     effects:
       - override: query-versatile-performance-sing-deception
       - override: query-versatile-performance-sing-sense-motive
   - id: versatile-performance-string-instruments
     name: "Versatile Performance: String Instruments"
-    tags: [versatile-performance, unique]
+    tags: [versatile-performance, skald-versatile-performance, unique]
     effects:
       - override: query-versatile-performance-string-instruments-deception
       - override: query-versatile-performance-string-instruments-persuasion
   - id: versatile-performance-wind-instruments
     name: "Versatile Performance: Wind Instruments"
-    tags: [versatile-performance, unique]
+    tags: [versatile-performance, skald-versatile-performance, unique]
     effects:
       - override: query-versatile-performance-wind-instruments-animal-handling
       - override: query-versatile-performance-wind-instruments-persuasion

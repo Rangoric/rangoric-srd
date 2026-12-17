@@ -10,7 +10,7 @@ pi-review: 2026-11-06
 cards:
   - id: rage-power-chaos-totem-greater
     name: "Chaos Totem, Greater"
-    tags: [option-type/rage-power, rage-power-level/10, unique]
+    tags: [option-type/rage-power, rage-power-level/10, skald-rage-power, unique]
 ---
 
 # Chaos Totem, Greater

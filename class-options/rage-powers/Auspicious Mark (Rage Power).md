@@ -10,7 +10,7 @@ pi-review: 2026-11-06
 cards:
   - id: rage-power-auspicious-mark
     name: "Auspicious Mark"
-    tags: [option-type/rage-power, unique]
+    tags: [option-type/rage-power, skald-rage-power, unique]
 ---
 
 # Auspicious Mark
