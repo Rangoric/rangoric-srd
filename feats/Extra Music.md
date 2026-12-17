@@ -3,6 +3,18 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: extra-music
+    name: "Extra Music"
+    tags: [feat]
+    pick-tags: [bardic-performance]
+    prerequisites:
+      - query: query-bardic-performance
+        minimum: 1
+    on: Bardic Performance Rounds
+    type: untyped
+    magnitude: 12
+    for: pick
 ---
 
 # Extra Music

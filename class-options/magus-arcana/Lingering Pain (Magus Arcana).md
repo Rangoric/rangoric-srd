@@ -6,6 +6,10 @@ class: ["Magus"]
 tags: [option-type/magus-arcana]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: magus-arcana-lingering-pain
+    name: "Lingering Pain"
+    tags: [option-type/magus-arcana, unique]
 ---
 
 # Lingering Pain

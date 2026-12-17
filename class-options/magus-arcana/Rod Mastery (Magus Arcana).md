@@ -6,6 +6,10 @@ class: ["Magus"]
 tags: [option-type/magus-arcana]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: magus-arcana-rod-mastery
+    name: "Rod Mastery"
+    tags: [option-type/magus-arcana, unique]
 ---
 
 # Rod Mastery

@@ -4,6 +4,18 @@ section: "Feats"
 prerequisites: "Bardic performance class feature."
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: extra-performance
+    name: "Extra Performance"
+    tags: [feat]
+    pick-tags: [bardic-performance]
+    prerequisites:
+      - query: query-bardic-performance
+        minimum: 1
+    on: Bardic Performance Rounds
+    type: untyped
+    magnitude: 6
+    for: pick
 ---
 
 # Extra Performance

@@ -10,7 +10,7 @@ home: ["[[rangoric-srd/class-options/Class Options Note Rules|Class Options Note
 
 # option-type
 
-What kind of class option a note is (an archetype, a rage power, a hex); the tag always matches the note's `option-type:`. On a card, it is the card for that option; where a class has a slot for it (a rogue talent, a rage power, a ninja trick, a slayer talent, a cavalier's order, a vigilante's social and vigilante talents, a monk's ki powers and style strikes, a kineticist's element, a medium's spirit, a shifter's aspects, a wizard's arcane school, a sorcerer's bloodline, a paladin's mercies, an antipaladin's cruelties, a warpriest's blessings), the slot takes cards by this tag.
+What kind of class option a note is (an archetype, a rage power, a hex); the tag always matches the note's `option-type:`. On a card, it is the card for that option; where a class has a slot for it (a rogue talent, a rage power, a ninja trick, a slayer talent, a cavalier's order, a vigilante's social and vigilante talents, a monk's ki powers and style strikes, a kineticist's element, a medium's spirit, a shifter's aspects, a wizard's arcane school, a sorcerer's bloodline, a paladin's mercies, an antipaladin's cruelties, a warpriest's blessings, a magus's arcana), the slot takes cards by this tag.
 
 Written `option-type/<value>`. The values:
 

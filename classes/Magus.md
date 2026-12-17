@@ -16,6 +16,64 @@ decks:
     capacity:
       - tag: spellcasting/magus
         value: 1
+  - id: magus-features
+    name: "Class Features"
+    cards: [hit-die-d8, bab-medium, fortitude-good, reflex-poor, will-good, skill-points-2, magus-level-point]
+  - id: magus-arcana-3
+    name: "Magus Arcana"
+    capacity:
+      - tag: option-type/magus-arcana
+        value: 1
+      - tag: magus-arcana-level/6
+        value: 0
+      - tag: magus-arcana-level/9
+        value: 0
+      - tag: magus-arcana-level/12
+        value: 0
+      - tag: magus-arcana-level/15
+        value: 0
+  - id: magus-arcana-6
+    name: "Magus Arcana"
+    capacity:
+      - tag: option-type/magus-arcana
+        value: 1
+      - tag: magus-arcana-level/9
+        value: 0
+      - tag: magus-arcana-level/12
+        value: 0
+      - tag: magus-arcana-level/15
+        value: 0
+  - id: magus-arcana-9
+    name: "Magus Arcana"
+    capacity:
+      - tag: option-type/magus-arcana
+        value: 1
+      - tag: magus-arcana-level/12
+        value: 0
+      - tag: magus-arcana-level/15
+        value: 0
+  - id: magus-arcana-12
+    name: "Magus Arcana"
+    capacity:
+      - tag: option-type/magus-arcana
+        value: 1
+      - tag: magus-arcana-level/15
+        value: 0
+  - id: magus-arcana-15
+    name: "Magus Arcana"
+    capacity:
+      - tag: option-type/magus-arcana
+        value: 1
+  - id: magus-arcana-18
+    name: "Magus Arcana"
+    capacity:
+      - tag: option-type/magus-arcana
+        value: 1
+  - id: magus-bonus-feat
+    name: "Bonus Feat"
+    capacity:
+      - tag: fighter-bonus
+        value: 1
 cards:
   - id: magus-spellcasting
     name: "Magus Spellcasting"
@@ -329,6 +387,455 @@ cards:
       - on: Magus Spells per Day (6th)
         type: base
         magnitude: 5
+  - id: magus-level-0
+    name: "Magus"
+    tags: [class-level, class-level/magus, level-slot, abstract, unique]
+    decks: [magus-features, magus-spellcasting-level]
+  - id: magus-level-1
+    base: magus-level-0
+    name: "Magus 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: magus-features
+        cards: [fortitude-good-bonus, will-good-bonus, magus-arcane-pool, magus-cantrips, magus-spell-combat, magus-spellbooks]
+      - id: magus-class-skills
+        name: "Class Skills"
+        cards: [class-skill-acrobatics, class-skill-arcana, class-skill-athletics, class-skill-dungeoneering, class-skill-emulation, class-skill-intimidation, class-skill-mysticism, class-skill-theology]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, martial-weapon-proficiency, armor-proficiency-light]
+  - id: magus-level-2
+    base: magus-level-0
+    name: "Magus 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        maximum: 1
+        as-of: levels
+    decks:
+      - id: magus-features
+        cards: [magus-spellstrike]
+  - id: magus-level-3
+    base: magus-level-0
+    name: "Magus 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        maximum: 2
+        as-of: levels
+    decks:
+      - magus-arcana-3
+  - id: magus-level-4
+    base: magus-level-0
+    name: "Magus 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        minimum: 3
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        maximum: 3
+        as-of: levels
+    decks:
+      - id: magus-features
+        cards: [magus-spell-recall]
+  - id: magus-level-5
+    base: magus-level-0
+    name: "Magus 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        minimum: 4
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        maximum: 4
+        as-of: levels
+    decks:
+      - magus-bonus-feat
+  - id: magus-level-6
+    base: magus-level-0
+    name: "Magus 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        minimum: 5
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        maximum: 5
+        as-of: levels
+    decks:
+      - magus-arcana-6
+  - id: magus-level-7
+    base: magus-level-0
+    name: "Magus 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        minimum: 6
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        maximum: 6
+        as-of: levels
+    decks:
+      - id: magus-features
+        cards: [magus-knowledge-pool, magus-medium-armor]
+  - id: magus-level-8
+    base: magus-level-0
+    name: "Magus 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        minimum: 7
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        maximum: 7
+        as-of: levels
+    decks:
+      - id: magus-features
+        cards: [magus-improved-spell-combat]
+  - id: magus-level-9
+    base: magus-level-0
+    name: "Magus 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        minimum: 8
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        maximum: 8
+        as-of: levels
+    decks:
+      - magus-arcana-9
+  - id: magus-level-10
+    base: magus-level-0
+    name: "Magus 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        minimum: 9
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        maximum: 9
+        as-of: levels
+    decks:
+      - id: magus-features
+        cards: [magus-fighter-training]
+  - id: magus-level-11
+    base: magus-level-0
+    name: "Magus 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        minimum: 10
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        maximum: 10
+        as-of: levels
+    decks:
+      - magus-bonus-feat
+      - id: magus-features
+        cards: [magus-improved-spell-recall]
+  - id: magus-level-12
+    base: magus-level-0
+    name: "Magus 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        minimum: 11
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        maximum: 11
+        as-of: levels
+    decks:
+      - magus-arcana-12
+  - id: magus-level-13
+    base: magus-level-0
+    name: "Magus 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        minimum: 12
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        maximum: 12
+        as-of: levels
+    decks:
+      - id: magus-features
+        cards: [magus-heavy-armor]
+  - id: magus-level-14
+    base: magus-level-0
+    name: "Magus 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        minimum: 13
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        maximum: 13
+        as-of: levels
+    decks:
+      - id: magus-features
+        cards: [magus-greater-spell-combat]
+  - id: magus-level-15
+    base: magus-level-0
+    name: "Magus 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        minimum: 14
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        maximum: 14
+        as-of: levels
+    decks:
+      - magus-arcana-15
+  - id: magus-level-16
+    base: magus-level-0
+    name: "Magus 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        minimum: 15
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        maximum: 15
+        as-of: levels
+    decks:
+      - id: magus-features
+        cards: [magus-counterstrike]
+  - id: magus-level-17
+    base: magus-level-0
+    name: "Magus 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        minimum: 16
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        maximum: 16
+        as-of: levels
+    decks:
+      - magus-bonus-feat
+  - id: magus-level-18
+    base: magus-level-0
+    name: "Magus 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        minimum: 17
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        maximum: 17
+        as-of: levels
+    decks:
+      - magus-arcana-18
+  - id: magus-level-19
+    base: magus-level-0
+    name: "Magus 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        minimum: 18
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        maximum: 18
+        as-of: levels
+    decks:
+      - id: magus-features
+        cards: [magus-greater-spell-access]
+  - id: magus-level-20
+    base: magus-level-0
+    name: "Magus 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        minimum: 19
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/magus
+        maximum: 19
+        as-of: levels
+    decks:
+      - id: magus-features
+        cards: [magus-true-magus]
+  - id: magus-level-point
+    name: "Magus Level +1"
+    on: Magus Level
+    type: levels
+    magnitude: 1
+  - id: query-magus-level
+    name: "Magus Level"
+    tags: [query]
+    steps:
+      - add-value: Magus Level
+        sum-of: [levels]
+  - id: magus-arcane-pool
+    name: "Arcane Pool"
+    tags: [arcane-pool]
+    scalars:
+      - id: points-spent
+        max: query-magus-arcane-pool-points
+  - id: query-magus-arcane-pool-points
+    name: "Arcane Pool Points"
+    tags: [query]
+    steps:
+      - add-query: query-magus-level
+      - divide: 2
+      - at-least: 1
+      - add-query: query-intelligence-modifier
+      - add-value: Arcane Pool Points
+        sum-of: [untyped]
+      - at-least: 0
+  - id: query-arcane-pool
+    name: "Arcane Pool"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: arcane-pool
+  - id: magus-cantrips
+    name: "Cantrips"
+  - id: magus-spell-combat
+    name: "Spell Combat"
+  - id: magus-spellbooks
+    name: "Spellbooks"
+  - id: magus-spellstrike
+    name: "Spellstrike"
+  - id: magus-spell-recall
+    name: "Spell Recall"
+  - id: magus-knowledge-pool
+    name: "Knowledge Pool"
+  - id: magus-medium-armor
+    name: "Medium Armor"
+    decks:
+      - id: magus-medium-armor-proficiencies
+        name: "Proficiencies"
+        cards: [armor-proficiency-medium]
+  - id: magus-improved-spell-combat
+    name: "Improved Spell Combat"
+  - id: magus-fighter-training
+    name: "Fighter Training"
+  - id: magus-improved-spell-recall
+    name: "Improved Spell Recall"
+  - id: magus-heavy-armor
+    name: "Heavy Armor"
+    decks:
+      - id: magus-heavy-armor-proficiencies
+        name: "Proficiencies"
+        cards: [armor-proficiency-heavy]
+  - id: magus-greater-spell-combat
+    name: "Greater Spell Combat"
+  - id: magus-counterstrike
+    name: "Counterstrike"
+  - id: magus-greater-spell-access
+    name: "Greater Spell Access"
+  - id: magus-true-magus
+    name: "True Magus"
+  - id: query-magus-arcane-deed-3
+    name: "Arcane Deed: 3rd-Level Deeds"
+    tags: [query]
+    steps:
+      - add-query: query-magus-level
+      - subtract: 2
+      - at-least: 0
+      - at-most: 1
+  - id: query-magus-arcane-deed-7
+    name: "Arcane Deed: 7th-Level Deeds"
+    tags: [query]
+    steps:
+      - add-query: query-magus-level
+      - subtract: 6
+      - at-least: 0
+      - at-most: 1
+  - id: query-magus-arcane-deed-11
+    name: "Arcane Deed: 11th-Level Deeds"
+    tags: [query]
+    steps:
+      - add-query: query-magus-level
+      - subtract: 10
+      - at-least: 0
+      - at-most: 1
+  - id: query-magus-arcane-deed-15
+    name: "Arcane Deed: 15th-Level Deeds"
+    tags: [query]
+    steps:
+      - add-query: query-magus-level
+      - subtract: 14
+      - at-least: 0
+      - at-most: 1
+  - id: query-magus-arcane-deed-19
+    name: "Arcane Deed: 19th-Level Deeds"
+    tags: [query]
+    steps:
+      - add-query: query-magus-level
+      - subtract: 18
+      - at-least: 0
+      - at-most: 1
 ---
 
 ## Character Classes

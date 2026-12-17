@@ -6,6 +6,14 @@ class: ["Magus"]
 tags: [option-type/magus-arcana]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: magus-arcana-flamboyant-arcana
+    name: "Flamboyant Arcana"
+    tags: [option-type/magus-arcana, unique]
+    decks:
+      - id: flamboyant-arcana-deeds
+        name: "Deeds"
+        cards: [swashbuckler-deed-derring-do, swashbuckler-deed-opportune-parry-and-riposte]
 ---
 
 # Flamboyant Arcana
