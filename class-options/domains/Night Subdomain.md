@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: night-subdomain
     name: "Night Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/darkness]
+    tags: [option-type/subdomain, cleric-domain, domain/darkness, unique]
     decks:
       - id: night-subdomain-powers
         name: "Granted Powers"

@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: divine-subdomain
     name: "Divine Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/magic]
+    tags: [option-type/subdomain, cleric-domain, domain/magic, unique]
     decks:
       - id: divine-subdomain-powers
         name: "Granted Powers"

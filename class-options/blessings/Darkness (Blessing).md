@@ -6,6 +6,25 @@ class: ["Warpriest"]
 tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: darkness-blessing
+    name: "Darkness Blessing"
+    tags: [option-type/blessing, unique]
+    decks:
+      - id: darkness-blessing-minor
+        name: "Minor Power"
+        cards: [darkness-blessing-enshrouding-darkness]
+      - id: darkness-blessing-major
+        name: "Major Power"
+        capacity:
+          - tag: blessing-power/darkness
+            value: query-warpriest-major-blessing
+  - id: darkness-blessing-enshrouding-darkness
+    name: "Enshrouding Darkness"
+    tags: [blessing-power]
+  - id: darkness-blessing-darkened-vision
+    name: "Darkened Vision"
+    tags: [blessing-power, blessing-power/darkness]
 ---
 
 # Darkness Blessing

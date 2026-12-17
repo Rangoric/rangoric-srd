@@ -9,7 +9,7 @@ pi-review: 2026-11-07
 cards:
   - id: liberation-domain
     name: "Liberation Domain"
-    tags: [option-type/domain, cleric-domain, domain/liberation]
+    tags: [option-type/domain, cleric-domain, domain/liberation, unique]
     decks:
       - id: liberation-domain-powers
         name: "Granted Powers"
@@ -21,7 +21,7 @@ cards:
             value: query-domain-power-8
   - id: liberation-domain-granted-power
     name: "Liberation Domain (Granted Power)"
-    tags: [option-type/domain, cleric-domain, domain/liberation]
+    tags: [option-type/domain, cleric-domain, domain/liberation, unique]
   - id: liberation-domain-liberation
     name: "Liberation"
     tags: [domain-power]

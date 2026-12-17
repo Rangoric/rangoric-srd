@@ -9,7 +9,7 @@ pi-review: 2026-11-07
 cards:
   - id: skalykind-domain
     name: "Skalykind Domain"
-    tags: [option-type/domain, cleric-domain, domain/skalykind]
+    tags: [option-type/domain, cleric-domain, domain/skalykind, unique]
 ---
 
 # Skalykind Domain

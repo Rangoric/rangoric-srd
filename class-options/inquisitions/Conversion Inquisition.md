@@ -6,6 +6,25 @@ class: ["Inquisitor"]
 tags: [option-type/inquisition]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: conversion-inquisition
+    name: "Conversion Inquisition"
+    tags: [option-type/inquisition, cleric-domain, unique]
+    decks:
+      - id: conversion-inquisition-powers
+        name: "Granted Powers"
+        cards: [conversion-inquisition-charm-of-wisdom]
+      - id: conversion-inquisition-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: inquisition-power/swaying-word
+            value: query-domain-power-8
+  - id: conversion-inquisition-charm-of-wisdom
+    name: "Charm of Wisdom"
+    tags: [inquisition-power]
+  - id: conversion-inquisition-swaying-word
+    name: "Swaying Word"
+    tags: [inquisition-power, inquisition-power/swaying-word]
 ---
 
 # Conversion Inquisition

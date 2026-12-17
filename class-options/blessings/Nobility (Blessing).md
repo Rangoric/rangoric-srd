@@ -6,6 +6,25 @@ class: ["Warpriest"]
 tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: nobility-blessing
+    name: "Nobility Blessing"
+    tags: [option-type/blessing, unique]
+    decks:
+      - id: nobility-blessing-minor
+        name: "Minor Power"
+        cards: [nobility-blessing-inspiring-word]
+      - id: nobility-blessing-major
+        name: "Major Power"
+        capacity:
+          - tag: blessing-power/nobility
+            value: query-warpriest-major-blessing
+  - id: nobility-blessing-inspiring-word
+    name: "Inspiring Word"
+    tags: [blessing-power]
+  - id: nobility-blessing-lead-by-example
+    name: "Lead by Example"
+    tags: [blessing-power, blessing-power/nobility]
 ---
 
 # Nobility Blessing

@@ -14,6 +14,7 @@ cards:
         sum-of: [ancestry, untyped, penalty]
       - add-query: query-nonproficiency-penalty
       - add-query: query-sprightly-armor-initiative
+      - add-query: query-wisdom-to-initiative
 ---
 
 ## Combat

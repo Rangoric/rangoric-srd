@@ -6,6 +6,25 @@ class: ["Inquisitor"]
 tags: [option-type/inquisition]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: fervor-inquisition
+    name: "Fervor Inquisition"
+    tags: [option-type/inquisition, cleric-domain, unique]
+    decks:
+      - id: fervor-inquisition-powers
+        name: "Granted Powers"
+        cards: [fervor-inquisition-fire-of-belief]
+      - id: fervor-inquisition-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: inquisition-power/fervent-action
+            value: query-domain-power-8
+  - id: fervor-inquisition-fire-of-belief
+    name: "Fire of Belief"
+    tags: [inquisition-power]
+  - id: fervor-inquisition-fervent-action
+    name: "Fervent Action"
+    tags: [inquisition-power, inquisition-power/fervent-action]
 ---
 
 # Fervor Inquisition

@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: azata-subdomain-chaos
     name: "Azata Subdomain (Chaos)"
-    tags: [option-type/subdomain, cleric-domain, domain/chaos]
+    tags: [option-type/subdomain, cleric-domain, domain/chaos, unique]
     prerequisites:
       - query: query-card-by-id
         query-params:
@@ -27,7 +27,7 @@ cards:
             value: query-domain-power-8
   - id: azata-subdomain-good
     name: "Azata Subdomain (Good)"
-    tags: [option-type/subdomain, cleric-domain, domain/good]
+    tags: [option-type/subdomain, cleric-domain, domain/good, unique]
     prerequisites:
       - query: query-card-by-id
         query-params:

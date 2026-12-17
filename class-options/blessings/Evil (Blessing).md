@@ -6,6 +6,25 @@ class: ["Warpriest"]
 tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: evil-blessing
+    name: "Evil Blessing"
+    tags: [option-type/blessing, unique]
+    decks:
+      - id: evil-blessing-minor
+        name: "Minor Power"
+        cards: [evil-blessing-unholy-strike]
+      - id: evil-blessing-major
+        name: "Major Power"
+        capacity:
+          - tag: blessing-power/evil
+            value: query-warpriest-major-blessing
+  - id: evil-blessing-unholy-strike
+    name: "Unholy Strike"
+    tags: [blessing-power]
+  - id: evil-blessing-battle-companion
+    name: "Battle Companion"
+    tags: [blessing-power, blessing-power/evil]
 ---
 
 # Evil Blessing

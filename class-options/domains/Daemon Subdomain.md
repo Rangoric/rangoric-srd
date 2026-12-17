@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: daemon-subdomain
     name: "Daemon Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/evil]
+    tags: [option-type/subdomain, cleric-domain, domain/evil, unique]
     decks:
       - id: daemon-subdomain-powers
         name: "Granted Powers"

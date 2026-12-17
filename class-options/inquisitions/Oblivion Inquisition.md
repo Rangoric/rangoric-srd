@@ -6,6 +6,25 @@ class: ["Inquisitor"]
 tags: [option-type/inquisition]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: oblivion-inquisition
+    name: "Oblivion Inquisition"
+    tags: [option-type/inquisition, cleric-domain, unique]
+    decks:
+      - id: oblivion-inquisition-powers
+        name: "Granted Powers"
+        cards: [oblivion-inquisition-life-anchor]
+      - id: oblivion-inquisition-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: inquisition-power/stare-of-oblivion
+            value: query-domain-power-8
+  - id: oblivion-inquisition-life-anchor
+    name: "Life Anchor"
+    tags: [inquisition-power]
+  - id: oblivion-inquisition-stare-of-oblivion
+    name: "Stare of Oblivion"
+    tags: [inquisition-power, inquisition-power/stare-of-oblivion]
 ---
 
 # Oblivion Inquisition

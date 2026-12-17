@@ -6,6 +6,25 @@ class: ["Warpriest"]
 tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: war-blessing
+    name: "War Blessing"
+    tags: [option-type/blessing, unique]
+    decks:
+      - id: war-blessing-minor
+        name: "Minor Power"
+        cards: [war-blessing-war-mind]
+      - id: war-blessing-major
+        name: "Major Power"
+        capacity:
+          - tag: blessing-power/war
+            value: query-warpriest-major-blessing
+  - id: war-blessing-war-mind
+    name: "War Mind"
+    tags: [blessing-power]
+  - id: war-blessing-battle-lust
+    name: "Battle Lust"
+    tags: [blessing-power, blessing-power/war]
 ---
 
 # War Blessing

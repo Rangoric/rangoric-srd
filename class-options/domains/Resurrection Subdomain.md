@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: resurrection-subdomain
     name: "Resurrection Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/healing]
+    tags: [option-type/subdomain, cleric-domain, domain/healing, unique]
     decks:
       - id: resurrection-subdomain-powers
         name: "Granted Powers"

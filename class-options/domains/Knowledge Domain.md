@@ -9,7 +9,7 @@ pi-review: 2026-11-07
 cards:
   - id: knowledge-domain
     name: "Knowledge Domain"
-    tags: [option-type/domain, cleric-domain, domain/knowledge]
+    tags: [option-type/domain, cleric-domain, domain/knowledge, unique]
     decks:
       - id: knowledge-domain-powers
         name: "Granted Powers"
@@ -21,7 +21,7 @@ cards:
             value: query-domain-power-6
   - id: knowledge-domain-granted-power
     name: "Knowledge Domain (Granted Power)"
-    tags: [option-type/domain, cleric-domain, domain/knowledge]
+    tags: [option-type/domain, cleric-domain, domain/knowledge, unique]
   - id: knowledge-domain-lore-keeper
     name: "Lore Keeper"
     tags: [domain-power]

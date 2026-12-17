@@ -9,7 +9,7 @@ pi-review: 2026-11-07
 cards:
   - id: glory-domain
     name: "Glory Domain"
-    tags: [option-type/domain, cleric-domain, domain/glory]
+    tags: [option-type/domain, cleric-domain, domain/glory, unique]
     decks:
       - id: glory-domain-powers
         name: "Granted Powers"
@@ -21,7 +21,7 @@ cards:
             value: query-domain-power-8
   - id: glory-domain-granted-power
     name: "Glory Domain (Granted Power)"
-    tags: [option-type/domain, cleric-domain, domain/glory]
+    tags: [option-type/domain, cleric-domain, domain/glory, unique]
   - id: glory-domain-touch-of-glory
     name: "Touch of Glory"
     tags: [domain-power]

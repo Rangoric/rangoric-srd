@@ -9,7 +9,7 @@ pi-review: 2026-11-07
 cards:
   - id: travel-domain
     name: "Travel Domain"
-    tags: [option-type/domain, cleric-domain, domain/travel]
+    tags: [option-type/domain, cleric-domain, domain/travel, unique]
     decks:
       - id: travel-domain-powers
         name: "Granted Powers"
@@ -21,7 +21,7 @@ cards:
             value: query-domain-power-8
   - id: travel-domain-granted-power
     name: "Travel Domain (Granted Power)"
-    tags: [option-type/domain, cleric-domain, domain/travel]
+    tags: [option-type/domain, cleric-domain, domain/travel, unique]
   - id: travel-domain-agile-feet
     name: "Agile Feet"
     tags: [domain-power]

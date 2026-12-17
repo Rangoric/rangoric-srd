@@ -6,6 +6,25 @@ class: ["Warpriest"]
 tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: travel-blessing
+    name: "Travel Blessing"
+    tags: [option-type/blessing, unique]
+    decks:
+      - id: travel-blessing-minor
+        name: "Minor Power"
+        cards: [travel-blessing-agile-feet]
+      - id: travel-blessing-major
+        name: "Major Power"
+        capacity:
+          - tag: blessing-power/travel
+            value: query-warpriest-major-blessing
+  - id: travel-blessing-agile-feet
+    name: "Agile Feet"
+    tags: [blessing-power]
+  - id: travel-blessing-dimensional-hop
+    name: "Dimensional Hop"
+    tags: [blessing-power, blessing-power/travel]
 ---
 
 # Travel Blessing

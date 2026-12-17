@@ -9,7 +9,7 @@ pi-review: 2026-11-10
 cards:
   - id: illusion-domain
     name: "Illusion Domain"
-    tags: [option-type/domain, cleric-domain, domain/illusion]
+    tags: [option-type/domain, cleric-domain, domain/illusion, unique]
 ---
 
 # Illusion Domain

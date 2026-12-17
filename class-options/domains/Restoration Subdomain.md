@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: restoration-subdomain
     name: "Restoration Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/healing]
+    tags: [option-type/subdomain, cleric-domain, domain/healing, unique]
     decks:
       - id: restoration-subdomain-powers
         name: "Granted Powers"

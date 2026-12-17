@@ -6,6 +6,25 @@ class: ["Warpriest"]
 tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: rune-blessing
+    name: "Rune Blessing"
+    tags: [option-type/blessing, unique]
+    decks:
+      - id: rune-blessing-minor
+        name: "Minor Power"
+        cards: [rune-blessing-blast-rune]
+      - id: rune-blessing-major
+        name: "Major Power"
+        capacity:
+          - tag: blessing-power/rune
+            value: query-warpriest-major-blessing
+  - id: rune-blessing-blast-rune
+    name: "Blast Rune"
+    tags: [blessing-power]
+  - id: rune-blessing-spell-storing-weapon
+    name: "Spell-Storing Weapon"
+    tags: [blessing-power, blessing-power/rune]
 ---
 
 # Rune Blessing

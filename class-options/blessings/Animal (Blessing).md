@@ -6,6 +6,25 @@ class: ["Warpriest"]
 tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: animal-blessing
+    name: "Animal Blessing"
+    tags: [option-type/blessing, unique]
+    decks:
+      - id: animal-blessing-minor
+        name: "Minor Power"
+        cards: [animal-blessing-animal-fury]
+      - id: animal-blessing-major
+        name: "Major Power"
+        capacity:
+          - tag: blessing-power/animal
+            value: query-warpriest-major-blessing
+  - id: animal-blessing-animal-fury
+    name: "Animal Fury"
+    tags: [blessing-power]
+  - id: animal-blessing-battle-companion
+    name: "Battle Companion"
+    tags: [blessing-power, blessing-power/animal]
 ---
 
 # Animal Blessing

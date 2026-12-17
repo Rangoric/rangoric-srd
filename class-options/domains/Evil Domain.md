@@ -9,7 +9,7 @@ pi-review: 2026-11-07
 cards:
   - id: evil-domain
     name: "Evil Domain"
-    tags: [option-type/domain, cleric-domain, domain/evil]
+    tags: [option-type/domain, cleric-domain, domain/evil, unique]
     decks:
       - id: evil-domain-powers
         name: "Granted Powers"
@@ -21,7 +21,7 @@ cards:
             value: query-domain-power-8
   - id: evil-domain-granted-power
     name: "Evil Domain (Granted Power)"
-    tags: [option-type/domain, cleric-domain, domain/evil]
+    tags: [option-type/domain, cleric-domain, domain/evil, unique]
   - id: evil-domain-touch-of-evil
     name: "Touch of Evil"
     tags: [domain-power]

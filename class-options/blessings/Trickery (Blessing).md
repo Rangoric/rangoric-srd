@@ -6,6 +6,25 @@ class: ["Warpriest"]
 tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: trickery-blessing
+    name: "Trickery Blessing"
+    tags: [option-type/blessing, unique]
+    decks:
+      - id: trickery-blessing-minor
+        name: "Minor Power"
+        cards: [trickery-blessing-double]
+      - id: trickery-blessing-major
+        name: "Major Power"
+        capacity:
+          - tag: blessing-power/trickery
+            value: query-warpriest-major-blessing
+  - id: trickery-blessing-double
+    name: "Double"
+    tags: [blessing-power]
+  - id: trickery-blessing-greater-invisibility
+    name: "Greater Invisibility"
+    tags: [blessing-power, blessing-power/trickery]
 ---
 
 # Trickery Blessing

@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: trade-subdomain
     name: "Trade Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/travel]
+    tags: [option-type/subdomain, cleric-domain, domain/travel, unique]
     decks:
       - id: trade-subdomain-powers
         name: "Granted Powers"

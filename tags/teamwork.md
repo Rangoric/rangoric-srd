@@ -13,3 +13,5 @@ home: ["[[rangoric-srd/feats/Feats Overview#Teamwork Feats|Feats Overview]]"]
 A teamwork feat: works only with an ally who also has it, positioned as the feat says.
 
 On a teamwork feat's card too: a cavalier's Tactician Feat slot takes cards by this tag (see [[rangoric-srd/classes/Cavalier#^cavalier-tactician|Tactician]]).
+
+An inquisitor's Teamwork Feat slot takes cards by this tag too ([[rangoric-srd/classes/Inquisitor (Class)#^inquisitor-teamwork-feat|Teamwork Feat]]).

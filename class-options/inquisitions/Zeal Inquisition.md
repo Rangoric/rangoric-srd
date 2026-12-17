@@ -6,6 +6,25 @@ class: ["Inquisitor"]
 tags: [option-type/inquisition]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: zeal-inquisition
+    name: "Zeal Inquisition"
+    tags: [option-type/inquisition, cleric-domain, unique]
+    decks:
+      - id: zeal-inquisition-powers
+        name: "Granted Powers"
+        cards: [zeal-inquisition-zealous-surge]
+      - id: zeal-inquisition-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: inquisition-power/scourge-of-the-enemy
+            value: query-domain-power-8
+  - id: zeal-inquisition-zealous-surge
+    name: "Zealous Surge"
+    tags: [inquisition-power]
+  - id: zeal-inquisition-scourge-of-the-enemy
+    name: "Scourge of the Enemy"
+    tags: [inquisition-power, inquisition-power/scourge-of-the-enemy]
 ---
 
 # Zeal Inquisition

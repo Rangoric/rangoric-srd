@@ -6,6 +6,25 @@ class: ["Warpriest"]
 tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: glory-blessing
+    name: "Glory Blessing"
+    tags: [option-type/blessing, unique]
+    decks:
+      - id: glory-blessing-minor
+        name: "Minor Power"
+        cards: [glory-blessing-glorious-presence]
+      - id: glory-blessing-major
+        name: "Major Power"
+        capacity:
+          - tag: blessing-power/glory
+            value: query-warpriest-major-blessing
+  - id: glory-blessing-glorious-presence
+    name: "Glorious Presence"
+    tags: [blessing-power]
+  - id: glory-blessing-demoralizing-glory
+    name: "Demoralizing Glory"
+    tags: [blessing-power, blessing-power/glory]
 ---
 
 # Glory Blessing

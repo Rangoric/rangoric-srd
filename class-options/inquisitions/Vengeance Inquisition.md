@@ -6,6 +6,25 @@ class: ["Inquisitor"]
 tags: [option-type/inquisition]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: vengeance-inquisition
+    name: "Vengeance Inquisition"
+    tags: [option-type/inquisition, cleric-domain, unique]
+    decks:
+      - id: vengeance-inquisition-powers
+        name: "Granted Powers"
+        cards: [vengeance-inquisition-divine-retribution]
+      - id: vengeance-inquisition-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: inquisition-power/final-vengeance
+            value: query-domain-power-8
+  - id: vengeance-inquisition-divine-retribution
+    name: "Divine Retribution"
+    tags: [inquisition-power]
+  - id: vengeance-inquisition-final-vengeance
+    name: "Final Vengeance"
+    tags: [inquisition-power, inquisition-power/final-vengeance]
 ---
 
 # Vengeance Inquisition

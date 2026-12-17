@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: insanity-subdomain
     name: "Insanity Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/madness]
+    tags: [option-type/subdomain, cleric-domain, domain/madness, unique]
     decks:
       - id: insanity-subdomain-powers
         name: "Granted Powers"

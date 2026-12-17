@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: storms-subdomain
     name: "Storms Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/weather]
+    tags: [option-type/subdomain, cleric-domain, domain/weather, unique]
     decks:
       - id: storms-subdomain-powers
         name: "Granted Powers"

@@ -6,6 +6,25 @@ class: ["Warpriest"]
 tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: death-blessing
+    name: "Death Blessing"
+    tags: [option-type/blessing, unique]
+    decks:
+      - id: death-blessing-minor
+        name: "Minor Power"
+        cards: [death-blessing-from-the-grave]
+      - id: death-blessing-major
+        name: "Major Power"
+        capacity:
+          - tag: blessing-power/death
+            value: query-warpriest-major-blessing
+  - id: death-blessing-from-the-grave
+    name: "From the Grave"
+    tags: [blessing-power]
+  - id: death-blessing-deaths-touch
+    name: "Death’s Touch"
+    tags: [blessing-power, blessing-power/death]
 ---
 
 # Death Blessing

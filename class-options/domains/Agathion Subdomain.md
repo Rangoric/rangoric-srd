@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: agathion-subdomain
     name: "Agathion Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/good]
+    tags: [option-type/subdomain, cleric-domain, domain/good, unique]
     decks:
       - id: agathion-subdomain-powers
         name: "Granted Powers"

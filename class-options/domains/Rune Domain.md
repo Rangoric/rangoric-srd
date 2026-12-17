@@ -9,7 +9,7 @@ pi-review: 2026-11-07
 cards:
   - id: rune-domain
     name: "Rune Domain"
-    tags: [option-type/domain, cleric-domain, domain/rune]
+    tags: [option-type/domain, cleric-domain, domain/rune, unique]
     decks:
       - id: rune-domain-powers
         name: "Granted Powers"
@@ -21,7 +21,7 @@ cards:
             value: query-domain-power-8
   - id: rune-domain-granted-power
     name: "Rune Domain (Granted Power)"
-    tags: [option-type/domain, cleric-domain, domain/rune]
+    tags: [option-type/domain, cleric-domain, domain/rune, unique]
   - id: rune-domain-blast-rune
     name: "Blast Rune"
     tags: [domain-power]

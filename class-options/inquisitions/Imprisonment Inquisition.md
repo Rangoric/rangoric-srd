@@ -6,6 +6,25 @@ class: ["Inquisitor"]
 tags: [option-type/inquisition]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: imprisonment-inquisition
+    name: "Imprisonment Inquisition"
+    tags: [option-type/inquisition, cleric-domain, unique]
+    decks:
+      - id: imprisonment-inquisition-powers
+        name: "Granted Powers"
+        cards: [imprisonment-inquisition-caging-strike]
+      - id: imprisonment-inquisition-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: inquisition-power/divine-prison
+            value: query-domain-power-8
+  - id: imprisonment-inquisition-caging-strike
+    name: "Caging Strike"
+    tags: [inquisition-power]
+  - id: imprisonment-inquisition-divine-prison
+    name: "Divine Prison"
+    tags: [inquisition-power, inquisition-power/divine-prison]
 ---
 
 # Imprisonment Inquisition

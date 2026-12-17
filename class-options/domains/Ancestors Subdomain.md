@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: ancestors-subdomain
     name: "Ancestors Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/repose]
+    tags: [option-type/subdomain, cleric-domain, domain/repose, unique]
     decks:
       - id: ancestors-subdomain-powers
         name: "Granted Powers"

@@ -6,6 +6,25 @@ class: ["Inquisitor"]
 tags: [option-type/inquisition]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: tactics-inquisition
+    name: "Tactics Inquisition"
+    tags: [option-type/inquisition, cleric-domain, unique]
+    decks:
+      - id: tactics-inquisition-powers
+        name: "Granted Powers"
+        cards: [tactics-inquisition-inquisitors-direction]
+      - id: tactics-inquisition-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: inquisition-power/grant-the-initiative
+            value: query-domain-power-8
+  - id: tactics-inquisition-inquisitors-direction
+    name: "Inquisitor's Direction"
+    tags: [inquisition-power]
+  - id: tactics-inquisition-grant-the-initiative
+    name: "Grant the Initiative"
+    tags: [inquisition-power, inquisition-power/grant-the-initiative]
 ---
 
 # Tactics Inquisition

@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: resolve-subdomain
     name: "Resolve Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/strength]
+    tags: [option-type/subdomain, cleric-domain, domain/strength, unique]
     decks:
       - id: resolve-subdomain-powers
         name: "Granted Powers"
