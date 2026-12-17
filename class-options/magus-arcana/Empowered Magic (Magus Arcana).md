@@ -6,6 +6,10 @@ class: ["Magus"]
 tags: [option-type/magus-arcana]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: magus-arcana-empowered-magic
+    name: "Empowered Magic"
+    tags: [option-type/magus-arcana, magus-arcana-level/6, unique]
 ---
 
 # Empowered Magic

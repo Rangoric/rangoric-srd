@@ -36,7 +36,7 @@ cards:
     name: "Theology"
     tags: [query]
     steps:
-      - add-value: Theology
+      - add-value: [Theology, Knowledge]
         best-of: [competence, insight, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-intelligence-modifier

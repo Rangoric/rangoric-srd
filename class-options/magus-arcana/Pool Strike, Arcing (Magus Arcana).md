@@ -6,6 +6,15 @@ class: ["Magus"]
 tags: [option-type/magus-arcana]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: magus-arcana-pool-strike-arcing
+    name: "Pool Strike, Arcing"
+    tags: [option-type/magus-arcana, magus-arcana-level/12, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: magus-arcana-pool-strike
+        minimum: 1
 ---
 
 # Pool Strike, Arcing

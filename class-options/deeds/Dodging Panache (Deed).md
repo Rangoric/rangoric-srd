@@ -11,7 +11,7 @@ pi-review: 2026-11-09
 cards:
   - id: swashbuckler-deed-dodging-panache
     name: "Dodging Panache"
-    tags: [option-type/deed]
+    tags: [option-type/deed, swashbuckler-deed, swashbuckler-deed/1]
 ---
 
 # Dodging Panache

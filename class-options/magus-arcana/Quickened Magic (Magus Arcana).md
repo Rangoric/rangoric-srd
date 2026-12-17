@@ -6,6 +6,10 @@ class: ["Magus"]
 tags: [option-type/magus-arcana]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: magus-arcana-quickened-magic
+    name: "Quickened Magic"
+    tags: [option-type/magus-arcana, magus-arcana-level/15, unique]
 ---
 
 # Quickened Magic

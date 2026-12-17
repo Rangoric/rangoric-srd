@@ -16,6 +16,14 @@ decks:
     capacity:
       - tag: spellcasting/bard
         value: 1
+  - id: bard-features
+    name: "Class Features"
+    cards: [hit-die-d8, bab-medium, fortitude-poor, reflex-good, will-good, skill-points-6, bard-level-point]
+  - id: bard-versatile-performance
+    name: "Versatile Performance"
+    capacity:
+      - tag: versatile-performance
+        value: 1
 cards:
   - id: bard-spellcasting
     name: "Bard Spellcasting"
@@ -413,6 +421,1102 @@ cards:
       - on: Bard Spells Known (6th)
         type: base
         magnitude: 5
+  - id: bard-level-0
+    name: "Bard"
+    tags: [class-level, class-level/bard, level-slot, abstract, unique]
+    decks: [bard-features, bard-spellcasting-level]
+  - id: bard-level-1
+    base: bard-level-0
+    name: "Bard 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: bard-features
+        cards: [reflex-good-bonus, will-good-bonus, bard-bardic-knowledge, bard-bardic-performance, bard-cantrips, bard-masterpieces, bard-countersong, bard-distraction, bard-fascinate, bard-inspire-courage]
+      - id: bard-class-skills
+        name: "Class Skills"
+        cards: [class-skill-acrobatics, class-skill-athletics, class-skill-deception, class-skill-emulation, class-skill-escape-artist, class-skill-imitation, class-skill-intimidation, class-skill-investigation, class-skill-knowledge-all, class-skill-mysticism, class-skill-perception, class-skill-persuasion, class-skill-sense-motive, class-skill-sleight-of-hand, class-skill-stealth]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, weapon-proficiency-longsword, weapon-proficiency-rapier, weapon-proficiency-sap, weapon-proficiency-short-sword, weapon-proficiency-shortbow, weapon-proficiency-whip, armor-proficiency-light, shield-proficiency]
+  - id: bard-level-2
+    base: bard-level-0
+    name: "Bard 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        maximum: 1
+        as-of: levels
+    decks:
+      - bard-versatile-performance
+      - id: bard-features
+        cards: [bard-well-versed]
+  - id: bard-level-3
+    base: bard-level-0
+    name: "Bard 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        maximum: 2
+        as-of: levels
+    decks:
+      - id: bard-features
+        cards: [bard-inspire-competence]
+  - id: bard-level-4
+    base: bard-level-0
+    name: "Bard 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        minimum: 3
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        maximum: 3
+        as-of: levels
+  - id: bard-level-5
+    base: bard-level-0
+    name: "Bard 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        minimum: 4
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        maximum: 4
+        as-of: levels
+    decks:
+      - id: bard-features
+        cards: [bard-lore-master]
+  - id: bard-level-6
+    base: bard-level-0
+    name: "Bard 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        minimum: 5
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        maximum: 5
+        as-of: levels
+    decks:
+      - bard-versatile-performance
+      - id: bard-features
+        cards: [bard-suggestion]
+  - id: bard-level-7
+    base: bard-level-0
+    name: "Bard 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        minimum: 6
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        maximum: 6
+        as-of: levels
+  - id: bard-level-8
+    base: bard-level-0
+    name: "Bard 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        minimum: 7
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        maximum: 7
+        as-of: levels
+    decks:
+      - id: bard-features
+        cards: [bard-dirge-of-doom]
+  - id: bard-level-9
+    base: bard-level-0
+    name: "Bard 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        minimum: 8
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        maximum: 8
+        as-of: levels
+    decks:
+      - id: bard-features
+        cards: [bard-inspire-greatness]
+  - id: bard-level-10
+    base: bard-level-0
+    name: "Bard 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        minimum: 9
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        maximum: 9
+        as-of: levels
+    decks:
+      - bard-versatile-performance
+      - id: bard-features
+        cards: [bard-jack-of-all-trades]
+  - id: bard-level-11
+    base: bard-level-0
+    name: "Bard 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        minimum: 10
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        maximum: 10
+        as-of: levels
+  - id: bard-level-12
+    base: bard-level-0
+    name: "Bard 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        minimum: 11
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        maximum: 11
+        as-of: levels
+    decks:
+      - id: bard-features
+        cards: [bard-soothing-performance, bard-song-of-freedom]
+  - id: bard-level-13
+    base: bard-level-0
+    name: "Bard 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        minimum: 12
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        maximum: 12
+        as-of: levels
+  - id: bard-level-14
+    base: bard-level-0
+    name: "Bard 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        minimum: 13
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        maximum: 13
+        as-of: levels
+    decks:
+      - bard-versatile-performance
+      - id: bard-features
+        cards: [bard-frightening-tune]
+  - id: bard-level-15
+    base: bard-level-0
+    name: "Bard 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        minimum: 14
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        maximum: 14
+        as-of: levels
+    decks:
+      - id: bard-features
+        cards: [bard-inspire-heroics]
+  - id: bard-level-16
+    base: bard-level-0
+    name: "Bard 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        minimum: 15
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        maximum: 15
+        as-of: levels
+    decks:
+      - id: bard-features
+        cards: [bard-jack-of-all-trades-class-skills]
+  - id: bard-level-17
+    base: bard-level-0
+    name: "Bard 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        minimum: 16
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        maximum: 16
+        as-of: levels
+  - id: bard-level-18
+    base: bard-level-0
+    name: "Bard 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        minimum: 17
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        maximum: 17
+        as-of: levels
+    decks:
+      - bard-versatile-performance
+      - id: bard-features
+        cards: [bard-mass-suggestion]
+  - id: bard-level-19
+    base: bard-level-0
+    name: "Bard 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        minimum: 18
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        maximum: 18
+        as-of: levels
+    decks:
+      - id: bard-features
+        cards: [bard-jack-of-all-trades-take-10]
+  - id: bard-level-20
+    base: bard-level-0
+    name: "Bard 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        minimum: 19
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/bard
+        maximum: 19
+        as-of: levels
+    decks:
+      - id: bard-features
+        cards: [bard-deadly-performance]
+  - id: bard-level-point
+    name: "Bard Level +1"
+    on: Bard Level
+    type: levels
+    magnitude: 1
+  - id: query-bard-level
+    name: "Bard Level"
+    tags: [query]
+    steps:
+      - add-value: Bard Level
+        sum-of: [levels]
+  - id: bard-bardic-knowledge
+    name: "Bardic Knowledge"
+    effects:
+      - on: Knowledge
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 1
+      - on: Knowledge
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 4
+      - on: Knowledge
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 6
+      - on: Knowledge
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 8
+      - on: Knowledge
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 10
+      - on: Knowledge
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 12
+      - on: Knowledge
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 14
+      - on: Knowledge
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 16
+      - on: Knowledge
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 18
+      - on: Knowledge
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 20
+      - on: Background (astrology)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 1
+      - on: Background (astrology)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 4
+      - on: Background (astrology)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 6
+      - on: Background (astrology)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 8
+      - on: Background (astrology)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 10
+      - on: Background (astrology)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 12
+      - on: Background (astrology)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 14
+      - on: Background (astrology)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 16
+      - on: Background (astrology)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 18
+      - on: Background (astrology)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 20
+      - on: Background (dragons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 1
+      - on: Background (dragons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 4
+      - on: Background (dragons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 6
+      - on: Background (dragons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 8
+      - on: Background (dragons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 10
+      - on: Background (dragons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 12
+      - on: Background (dragons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 14
+      - on: Background (dragons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 16
+      - on: Background (dragons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 18
+      - on: Background (dragons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 20
+      - on: Background (fey)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 1
+      - on: Background (fey)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 4
+      - on: Background (fey)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 6
+      - on: Background (fey)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 8
+      - on: Background (fey)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 10
+      - on: Background (fey)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 12
+      - on: Background (fey)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 14
+      - on: Background (fey)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 16
+      - on: Background (fey)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 18
+      - on: Background (fey)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 20
+      - on: Background (folk tales)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 1
+      - on: Background (folk tales)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 4
+      - on: Background (folk tales)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 6
+      - on: Background (folk tales)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 8
+      - on: Background (folk tales)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 10
+      - on: Background (folk tales)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 12
+      - on: Background (folk tales)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 14
+      - on: Background (folk tales)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 16
+      - on: Background (folk tales)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 18
+      - on: Background (folk tales)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 20
+      - on: Background (heraldry)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 1
+      - on: Background (heraldry)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 4
+      - on: Background (heraldry)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 6
+      - on: Background (heraldry)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 8
+      - on: Background (heraldry)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 10
+      - on: Background (heraldry)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 12
+      - on: Background (heraldry)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 14
+      - on: Background (heraldry)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 16
+      - on: Background (heraldry)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 18
+      - on: Background (heraldry)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 20
+      - on: Background (poisons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 1
+      - on: Background (poisons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 4
+      - on: Background (poisons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 6
+      - on: Background (poisons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 8
+      - on: Background (poisons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 10
+      - on: Background (poisons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 12
+      - on: Background (poisons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 14
+      - on: Background (poisons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 16
+      - on: Background (poisons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 18
+      - on: Background (poisons)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 20
+      - on: Background (runes)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 1
+      - on: Background (runes)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 4
+      - on: Background (runes)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 6
+      - on: Background (runes)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 8
+      - on: Background (runes)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 10
+      - on: Background (runes)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 12
+      - on: Background (runes)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 14
+      - on: Background (runes)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 16
+      - on: Background (runes)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 18
+      - on: Background (runes)
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-bard-level
+        conditional-minimum: 20
+      - on: Arcana Untrained Use
+        type: base
+        magnitude: 1
+      - on: Dungeoneering Untrained Use
+        type: base
+        magnitude: 1
+      - on: Nature Untrained Use
+        type: base
+        magnitude: 1
+      - on: Psionics Untrained Use
+        type: base
+        magnitude: 1
+      - on: Psychic Untrained Use
+        type: base
+        magnitude: 1
+      - on: Society Untrained Use
+        type: base
+        magnitude: 1
+      - on: Tactics Untrained Use
+        type: base
+        magnitude: 1
+      - on: Theology Untrained Use
+        type: base
+        magnitude: 1
+  - id: query-bardic-knowledge-check
+    name: "Bardic Knowledge Check"
+    tags: [query]
+    steps:
+      - add-query: query-bard-level
+      - add-query: query-intelligence-modifier
+  - id: bard-bardic-performance
+    name: "Bardic Performance"
+    tags: [bardic-performance]
+    scalars:
+      - id: rounds-spent
+        max: query-bard-performance-rounds
+  - id: query-bard-performance-rounds
+    name: "Bardic Performance Rounds per Day"
+    tags: [query]
+    steps:
+      - add-query: query-bard-level
+      - multiply: 2
+      - add: 2
+      - add-query: query-charisma-modifier
+      - add-value: Bardic Performance Rounds
+        sum-of: [untyped]
+      - at-least: 0
+  - id: query-bardic-performance
+    name: "Bardic Performance"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: bardic-performance
+  - id: bard-cantrips
+    name: "Cantrips"
+  - id: bard-masterpieces
+    name: "Masterpieces"
+  - id: bard-countersong
+    name: "Countersong"
+    tags: [bardic-performance-type]
+  - id: bard-distraction
+    name: "Distraction"
+    tags: [bardic-performance-type]
+  - id: bard-fascinate
+    name: "Fascinate"
+    tags: [bardic-performance-type]
+  - id: bard-inspire-courage
+    name: "Inspire Courage"
+    tags: [bardic-performance-type]
+  - id: bard-inspire-competence
+    name: "Inspire Competence"
+    tags: [bardic-performance-type]
+  - id: bard-suggestion
+    name: "Suggestion"
+    tags: [bardic-performance-type]
+  - id: bard-dirge-of-doom
+    name: "Dirge of Doom"
+    tags: [bardic-performance-type]
+  - id: bard-inspire-greatness
+    name: "Inspire Greatness"
+    tags: [bardic-performance-type]
+  - id: bard-soothing-performance
+    name: "Soothing Performance"
+    tags: [bardic-performance-type]
+  - id: bard-song-of-freedom
+    name: "Song of Freedom"
+    tags: [bardic-performance-type]
+  - id: bard-frightening-tune
+    name: "Frightening Tune"
+    tags: [bardic-performance-type]
+  - id: bard-inspire-heroics
+    name: "Inspire Heroics"
+    tags: [bardic-performance-type]
+  - id: bard-mass-suggestion
+    name: "Mass Suggestion"
+    tags: [bardic-performance-type]
+  - id: bard-deadly-performance
+    name: "Deadly Performance"
+    tags: [bardic-performance-type]
+  - id: bard-well-versed
+    name: "Well-Versed"
+  - id: bard-lore-master
+    name: "Lore Master"
+    scalars:
+      - id: uses-spent
+        max: query-bard-lore-master-uses
+  - id: query-bard-lore-master-uses
+    name: "Lore Master Uses"
+    tags: [query]
+    steps:
+      - add-query: query-bard-level
+      - add: 1
+      - divide: 6
+  - id: bard-jack-of-all-trades
+    name: "Jack-of-All-Trades"
+    effects:
+      - on: Arcana Untrained Use
+        type: base
+        magnitude: 1
+      - on: Dungeoneering Untrained Use
+        type: base
+        magnitude: 1
+      - on: Nature Untrained Use
+        type: base
+        magnitude: 1
+      - on: Psionics Untrained Use
+        type: base
+        magnitude: 1
+      - on: Psychic Untrained Use
+        type: base
+        magnitude: 1
+      - on: Society Untrained Use
+        type: base
+        magnitude: 1
+      - on: Tactics Untrained Use
+        type: base
+        magnitude: 1
+      - on: Theology Untrained Use
+        type: base
+        magnitude: 1
+  - id: bard-jack-of-all-trades-class-skills
+    name: "Jack-of-All-Trades: Class Skills"
+    decks:
+      - id: bard-all-class-skills
+        name: "Class Skills"
+        cards: [class-skill-acrobatics, class-skill-alchemy, class-skill-animal-handling, class-skill-appraise, class-skill-arcana, class-skill-athletics, class-skill-background, class-skill-computers, class-skill-deception, class-skill-dungeoneering, class-skill-emulation, class-skill-engineering, class-skill-escape-artist, class-skill-fieldcraft, class-skill-imitation, class-skill-intimidation, class-skill-investigation, class-skill-linguistics, class-skill-medicine, class-skill-meditation, class-skill-mysticism, class-skill-nature, class-skill-perception, class-skill-performance, class-skill-persuasion, class-skill-piloting, class-skill-psionics, class-skill-psychic, class-skill-sense-motive, class-skill-sleight-of-hand, class-skill-society, class-skill-stealth, class-skill-tactics, class-skill-theology]
+  - id: bard-jack-of-all-trades-take-10
+    name: "Jack-of-All-Trades: Take 10"
+  - id: query-versatile-performance-act-deception
+    name: "Deception by Performance (act)"
+    tags: [query]
+    overrides: query-skill-deception
+    steps:
+      - add-query: query-skill-performance
+        query-params:
+          skill: "Performance (act)"
+  - id: query-versatile-performance-act-imitation
+    name: "Imitation by Performance (act)"
+    tags: [query]
+    overrides: query-skill-imitation
+    steps:
+      - add-query: query-skill-performance
+        query-params:
+          skill: "Performance (act)"
+  - id: query-versatile-performance-comedy-deception
+    name: "Deception by Performance (comedy)"
+    tags: [query]
+    overrides: query-skill-deception
+    steps:
+      - add-query: query-skill-performance
+        query-params:
+          skill: "Performance (comedy)"
+  - id: query-versatile-performance-comedy-intimidation
+    name: "Intimidation by Performance (comedy)"
+    tags: [query]
+    overrides: query-skill-intimidation
+    steps:
+      - add-query: query-skill-performance
+        query-params:
+          skill: "Performance (comedy)"
+  - id: query-versatile-performance-dance-acrobatics
+    name: "Acrobatics by Performance (dance)"
+    tags: [query]
+    overrides: query-skill-acrobatics
+    steps:
+      - add-query: query-skill-performance
+        query-params:
+          skill: "Performance (dance)"
+  - id: query-versatile-performance-keyboard-instruments-intimidation
+    name: "Intimidation by Performance (keyboard instruments)"
+    tags: [query]
+    overrides: query-skill-intimidation
+    steps:
+      - add-query: query-skill-performance
+        query-params:
+          skill: "Performance (keyboard instruments)"
+  - id: query-versatile-performance-keyboard-instruments-persuasion
+    name: "Persuasion by Performance (keyboard instruments)"
+    tags: [query]
+    overrides: query-skill-persuasion
+    steps:
+      - add-query: query-skill-performance
+        query-params:
+          skill: "Performance (keyboard instruments)"
+  - id: query-versatile-performance-oratory-persuasion
+    name: "Persuasion by Performance (oratory)"
+    tags: [query]
+    overrides: query-skill-persuasion
+    steps:
+      - add-query: query-skill-performance
+        query-params:
+          skill: "Performance (oratory)"
+  - id: query-versatile-performance-oratory-sense-motive
+    name: "Sense Motive by Performance (oratory)"
+    tags: [query]
+    overrides: query-skill-sense-motive
+    steps:
+      - add-query: query-skill-performance
+        query-params:
+          skill: "Performance (oratory)"
+  - id: query-versatile-performance-percussion-instruments-animal-handling
+    name: "Animal Handling by Performance (percussion instruments)"
+    tags: [query]
+    overrides: query-skill-animal-handling
+    steps:
+      - add-query: query-skill-performance
+        query-params:
+          skill: "Performance (percussion instruments)"
+  - id: query-versatile-performance-percussion-instruments-intimidation
+    name: "Intimidation by Performance (percussion instruments)"
+    tags: [query]
+    overrides: query-skill-intimidation
+    steps:
+      - add-query: query-skill-performance
+        query-params:
+          skill: "Performance (percussion instruments)"
+  - id: query-versatile-performance-sing-deception
+    name: "Deception by Performance (sing)"
+    tags: [query]
+    overrides: query-skill-deception
+    steps:
+      - add-query: query-skill-performance
+        query-params:
+          skill: "Performance (sing)"
+  - id: query-versatile-performance-sing-sense-motive
+    name: "Sense Motive by Performance (sing)"
+    tags: [query]
+    overrides: query-skill-sense-motive
+    steps:
+      - add-query: query-skill-performance
+        query-params:
+          skill: "Performance (sing)"
+  - id: query-versatile-performance-string-instruments-deception
+    name: "Deception by Performance (string instruments)"
+    tags: [query]
+    overrides: query-skill-deception
+    steps:
+      - add-query: query-skill-performance
+        query-params:
+          skill: "Performance (string instruments)"
+  - id: query-versatile-performance-string-instruments-persuasion
+    name: "Persuasion by Performance (string instruments)"
+    tags: [query]
+    overrides: query-skill-persuasion
+    steps:
+      - add-query: query-skill-performance
+        query-params:
+          skill: "Performance (string instruments)"
+  - id: query-versatile-performance-wind-instruments-animal-handling
+    name: "Animal Handling by Performance (wind instruments)"
+    tags: [query]
+    overrides: query-skill-animal-handling
+    steps:
+      - add-query: query-skill-performance
+        query-params:
+          skill: "Performance (wind instruments)"
+  - id: query-versatile-performance-wind-instruments-persuasion
+    name: "Persuasion by Performance (wind instruments)"
+    tags: [query]
+    overrides: query-skill-persuasion
+    steps:
+      - add-query: query-skill-performance
+        query-params:
+          skill: "Performance (wind instruments)"
+  - id: query-versatile-performance-dance-acrobatics-fly
+    name: "Acrobatics to fly by Performance (dance)"
+    tags: [query]
+    overrides: query-skill-acrobatics-fly
+    steps:
+      - add-query: query-skill-performance
+        query-params:
+          skill: "Performance (dance)"
+      - add-query: query-acrobatics-fly-maneuverability
+      - add-query: query-acrobatics-fly-size
+  - id: versatile-performance-act
+    name: "Versatile Performance: Act"
+    tags: [versatile-performance, unique]
+    effects:
+      - override: query-versatile-performance-act-deception
+      - override: query-versatile-performance-act-imitation
+  - id: versatile-performance-comedy
+    name: "Versatile Performance: Comedy"
+    tags: [versatile-performance, unique]
+    effects:
+      - override: query-versatile-performance-comedy-deception
+      - override: query-versatile-performance-comedy-intimidation
+  - id: versatile-performance-dance
+    name: "Versatile Performance: Dance"
+    tags: [versatile-performance, unique]
+    effects:
+      - override: query-versatile-performance-dance-acrobatics
+      - override: query-versatile-performance-dance-acrobatics-fly
+  - id: versatile-performance-keyboard-instruments
+    name: "Versatile Performance: Keyboard Instruments"
+    tags: [versatile-performance, unique]
+    effects:
+      - override: query-versatile-performance-keyboard-instruments-intimidation
+      - override: query-versatile-performance-keyboard-instruments-persuasion
+  - id: versatile-performance-oratory
+    name: "Versatile Performance: Oratory"
+    tags: [versatile-performance, unique]
+    effects:
+      - override: query-versatile-performance-oratory-persuasion
+      - override: query-versatile-performance-oratory-sense-motive
+  - id: versatile-performance-percussion-instruments
+    name: "Versatile Performance: Percussion Instruments"
+    tags: [versatile-performance, unique]
+    effects:
+      - override: query-versatile-performance-percussion-instruments-animal-handling
+      - override: query-versatile-performance-percussion-instruments-intimidation
+  - id: versatile-performance-sing
+    name: "Versatile Performance: Sing"
+    tags: [versatile-performance, unique]
+    effects:
+      - override: query-versatile-performance-sing-deception
+      - override: query-versatile-performance-sing-sense-motive
+  - id: versatile-performance-string-instruments
+    name: "Versatile Performance: String Instruments"
+    tags: [versatile-performance, unique]
+    effects:
+      - override: query-versatile-performance-string-instruments-deception
+      - override: query-versatile-performance-string-instruments-persuasion
+  - id: versatile-performance-wind-instruments
+    name: "Versatile Performance: Wind Instruments"
+    tags: [versatile-performance, unique]
+    effects:
+      - override: query-versatile-performance-wind-instruments-animal-handling
+      - override: query-versatile-performance-wind-instruments-persuasion
 ---
 
 ## Character Classes

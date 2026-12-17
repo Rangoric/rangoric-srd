@@ -6,6 +6,10 @@ class: ["Magus"]
 tags: [option-type/magus-arcana]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: magus-arcana-enduring-blade
+    name: "Enduring Blade"
+    tags: [option-type/magus-arcana, magus-arcana-level/6, unique]
 ---
 
 # Enduring Blade
