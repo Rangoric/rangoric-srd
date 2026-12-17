@@ -15,6 +15,11 @@ cards:
         query-params:
           id: vigilante-avenger
         count: 1
+    decks:
+      - id: vigilante-talent-signature-weapon-feat
+        name: "Bonus Feat"
+        granted: true
+        cards: [weapon-focus]
 ---
 
 # Signature Weapon

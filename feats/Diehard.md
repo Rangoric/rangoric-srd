@@ -4,6 +4,15 @@ section: "Feats"
 prerequisites: "Endurance."
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: diehard
+    name: "Diehard"
+    tags: [feat, sorcerer-bonus/boreal, sorcerer-bonus/destined, sorcerer-bonus/imperious, sorcerer-bonus/undead, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: endurance
+        count: 1
 ---
 
 # Diehard

@@ -12,6 +12,11 @@ cards:
   - id: discovery-promethean-disciple
     name: "Promethean Disciple"
     tags: [option-type/discovery, discovery-level/6, unique]
+    decks:
+      - id: discovery-promethean-disciple-feat
+        name: "Bonus Feat"
+        granted: true
+        cards: [craft-construct]
 ---
 
 # Promethean Disciple

@@ -27,6 +27,11 @@ cards:
         query-params:
           id: order-of-the-cockatrice
         count: 1
+    decks:
+      - id: order-of-the-cockatrice-braggart-feat
+        name: "Bonus Feat"
+        granted: true
+        cards: [dazzling-display]
   - id: order-of-the-cockatrice-steal-glory
     name: "Steal Glory"
     tags: [order-ability/8]

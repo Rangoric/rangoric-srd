@@ -35,6 +35,11 @@ cards:
         query-params:
           id: order-of-the-shield
         count: 1
+    decks:
+      - id: order-of-the-shield-stem-the-tide-feat
+        name: "Bonus Feat"
+        granted: true
+        cards: [stand-still]
   - id: order-of-the-shield-protect-the-meek
     name: "Protect the Meek"
     tags: [order-ability/15]

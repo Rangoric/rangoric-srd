@@ -15,6 +15,11 @@ cards:
         query-params:
           id: vigilante-avenger
         count: 1
+    decks:
+      - id: vigilante-talent-unkillable-feat
+        name: "Bonus Feat"
+        granted: true
+        cards: [diehard]
 ---
 
 # Unkillable

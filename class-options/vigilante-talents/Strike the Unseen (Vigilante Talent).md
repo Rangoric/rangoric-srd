@@ -10,6 +10,11 @@ cards:
   - id: vigilante-talent-strike-the-unseen
     name: "Strike the Unseen"
     tags: [option-type/vigilante-talent, unique]
+    decks:
+      - id: vigilante-talent-strike-the-unseen-feat
+        name: "Bonus Feat"
+        granted: true
+        cards: [blind-fight]
 ---
 
 # Strike the Unseen
