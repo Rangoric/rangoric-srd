@@ -405,12 +405,13 @@ cards:
         type: base
         magnitude: 1
         for: language-aklo
-  - id: query-defensive-instinct-unhindered # 1 with no armor and no shield, else 0: the Wisdom part's (loads: #1042)
+  - id: query-defensive-instinct-unhindered # 1 with no armor, no shield and no medium or heavy load, else 0: the Wisdom part's
     name: "Defensive Instinct Unhindered"
     tags: [query]
     steps:
       - count-cards-by-tags: armor
       - count-cards-by-tags: shield
+      - add-query: query-medium-or-heavy-load
       - at-most: 1
       - multiply: -1
       - add: 1

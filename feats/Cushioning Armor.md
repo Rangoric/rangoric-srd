@@ -25,7 +25,7 @@ cards:
     name: "Cushioning Armor"
     tags: [query]
     steps:
-      - add-query: query-light-or-no-armor
+      - add-query: query-light-or-no-armor-worn
       - multiply: -1
       - add: 1
       - multiply-query: query-armor-mastery-armor

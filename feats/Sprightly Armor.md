@@ -29,7 +29,7 @@ cards:
     steps:
       - add-value: Armor
         best-of: [enhancement]
-      - multiply-query: query-light-or-no-armor
+      - multiply-query: query-light-or-no-armor-worn
       - multiply-query: query-armor-mastery-armor
       - multiply-query: query-card-by-id
         query-params:
