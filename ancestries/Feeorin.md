@@ -137,6 +137,12 @@ cards:
   - id: feeorin-faerie-traits
     name: "Faerie Traits"
     tags: [ancestry-slot/feeorin-faerie-traits]
+    decks:
+      - id: later-faerie-traits # picked from 3rd level; their ECL is paid from the room, not the level adjustment
+        name: "Later Faerie Traits"
+        capacity:
+          - tag: faerie-trait
+            value: query-faerie-later-trait-room-every-4
   - id: feeorin-languages
     name: "Languages"
     tags: [ancestry-slot/feeorin-languages]

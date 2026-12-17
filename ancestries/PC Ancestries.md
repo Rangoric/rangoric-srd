@@ -12,6 +12,7 @@ cards:
     tags: [query]
     steps:
       - count-size-by-tags: ancestry
+      - count-size-by-tags: faerie-size # a faerie's size trait, from its Medium
   - id: query-size-steps-larger
     name: "Size Steps Larger"
     tags: [query]
