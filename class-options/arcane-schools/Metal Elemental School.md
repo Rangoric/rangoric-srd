@@ -99,6 +99,7 @@ cards:
       - id: dice
         roll: query-metal-shrapnel-burst-dice
         die-sides: 6
+        damage-types: piercing
       - id: reflex
         attack-defense: query-reflex
         attack-query: query-arcane-school-power-attack

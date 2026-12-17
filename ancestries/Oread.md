@@ -93,6 +93,10 @@ cards:
   - id: oread-energy-resistance
     name: "Energy Resistance"
     tags: [ancestry-slot/oread-energy-resistance]
+    effects:
+      - on: acid
+        type: resistance
+        magnitude: 5
   - id: oread-spell-like-ability
     name: "Spell-Like Ability"
     tags: [ancestry-slot/oread-spell-like-ability]

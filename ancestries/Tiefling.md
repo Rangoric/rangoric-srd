@@ -100,6 +100,16 @@ cards:
   - id: tiefling-fiendish-resistance
     name: "Fiendish Resistance"
     tags: [ancestry-slot/tiefling-fiendish-resistance]
+    effects:
+      - on: cold
+        type: resistance
+        magnitude: 5
+      - on: electricity
+        type: resistance
+        magnitude: 5
+      - on: fire
+        type: resistance
+        magnitude: 5
   - id: tiefling-skilled
     name: "Skilled"
     tags: [ancestry-slot/tiefling-skilled]

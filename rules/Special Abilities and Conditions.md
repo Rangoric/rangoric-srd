@@ -39,6 +39,23 @@ cards:
         best-of: [base]
       - at-least: 0
       - at-most: 1
+  - id: query-damage-type-resistance # how much damage of one type is ignored per attack (Resistance to Energy)
+    name: "Damage Type Resistance"
+    tags: [query]
+    params: [damage-type]
+    steps:
+      - add-value: $damage-type
+        best-of: [resistance]
+      - at-least: 0
+  - id: query-damage-type-immunity # 1 while damage of one type is never taken (Fire Immunity, Cold Immunity)
+    name: "Damage Type Immunity"
+    tags: [query]
+    params: [damage-type]
+    steps:
+      - add-value: $damage-type
+        best-of: [immunity]
+      - at-least: 0
+      - at-most: 1
   - id: exhausted
     name: "Exhausted"
     tags: [penalty, exhausted]
