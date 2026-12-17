@@ -7,6 +7,36 @@ phrenic-pool-ability: "Wisdom"
 tags: [option-type/psychic-discipline]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: lore-discipline
+    name: "Lore Discipline"
+    tags: [option-type/psychic-discipline]
+    decks:
+      - id: lore-discipline-powers
+        name: "Discipline Powers"
+        cards: [lore-discipline-illuminating-answers, lore-discipline-mnemonic-cache]
+      - id: lore-discipline-power-superior-automatic-writing
+        name: "Discipline Power"
+        capacity:
+          - tag: psychic-discipline-power/superior-automatic-writing
+            value: query-psychic-discipline-power-5
+      - id: lore-discipline-power-memory-palace
+        name: "Discipline Power"
+        capacity:
+          - tag: psychic-discipline-power/memory-palace
+            value: query-psychic-discipline-power-13
+  - id: lore-discipline-illuminating-answers
+    name: "Illuminating Answers"
+    tags: [psychic-discipline-power]
+  - id: lore-discipline-mnemonic-cache
+    name: "Mnemonic Cache"
+    tags: [psychic-discipline-power]
+  - id: lore-discipline-superior-automatic-writing
+    name: "Superior Automatic Writing"
+    tags: [psychic-discipline-power, psychic-discipline-power/superior-automatic-writing]
+  - id: lore-discipline-memory-palace
+    name: "Memory Palace"
+    tags: [psychic-discipline-power, psychic-discipline-power/memory-palace]
 ---
 
 # Lore Discipline

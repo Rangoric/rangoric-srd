@@ -7,6 +7,36 @@ phrenic-pool-ability: "Wisdom"
 tags: [option-type/psychic-discipline]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: psychedelia-discipline
+    name: "Psychedelia Discipline"
+    tags: [option-type/psychic-discipline]
+    decks:
+      - id: psychedelia-discipline-powers
+        name: "Discipline Powers"
+        cards: [psychedelia-discipline-drug-resistance, psychedelia-discipline-cognatogen]
+      - id: psychedelia-discipline-power-warped-brain
+        name: "Discipline Power"
+        capacity:
+          - tag: psychic-discipline-power/warped-brain
+            value: query-psychic-discipline-power-5
+      - id: psychedelia-discipline-power-hallucinogenic-aura
+        name: "Discipline Power"
+        capacity:
+          - tag: psychic-discipline-power/hallucinogenic-aura
+            value: query-psychic-discipline-power-13
+  - id: psychedelia-discipline-drug-resistance
+    name: "Drug Resistance"
+    tags: [psychic-discipline-power]
+  - id: psychedelia-discipline-cognatogen
+    name: "Cognatogen"
+    tags: [psychic-discipline-power]
+  - id: psychedelia-discipline-warped-brain
+    name: "Warped Brain"
+    tags: [psychic-discipline-power, psychic-discipline-power/warped-brain]
+  - id: psychedelia-discipline-hallucinogenic-aura
+    name: "Hallucinogenic Aura"
+    tags: [psychic-discipline-power, psychic-discipline-power/hallucinogenic-aura]
 ---
 
 # Psychedelia Discipline

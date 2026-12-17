@@ -9,6 +9,10 @@ ability-type: "Ex"
 tags: [option-type/phrenic-amplification, ability-type/ex]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: phrenic-amplification-mimic-metamagic
+    name: "Mimic Metamagic (Phrenic Amplification)"
+    tags: [option-type/phrenic-amplification, phrenic-amplification-level/11]
 ---
 
 # Mimic Metamagic

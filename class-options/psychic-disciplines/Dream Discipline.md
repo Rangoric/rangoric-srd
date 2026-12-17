@@ -7,6 +7,36 @@ phrenic-pool-ability: "Charisma"
 tags: [option-type/psychic-discipline]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: dream-discipline
+    name: "Dream Discipline"
+    tags: [option-type/psychic-discipline]
+    decks:
+      - id: dream-discipline-powers
+        name: "Discipline Powers"
+        cards: [dream-discipline-dream-leech, dream-discipline-oneiromancy]
+      - id: dream-discipline-power-mind-heist
+        name: "Discipline Power"
+        capacity:
+          - tag: psychic-discipline-power/mind-heist
+            value: query-psychic-discipline-power-5
+      - id: dream-discipline-power-waking-dream
+        name: "Discipline Power"
+        capacity:
+          - tag: psychic-discipline-power/waking-dream
+            value: query-psychic-discipline-power-13
+  - id: dream-discipline-dream-leech
+    name: "Dream Leech"
+    tags: [psychic-discipline-power]
+  - id: dream-discipline-oneiromancy
+    name: "Oneiromancy"
+    tags: [psychic-discipline-power]
+  - id: dream-discipline-mind-heist
+    name: "Mind Heist"
+    tags: [psychic-discipline-power, psychic-discipline-power/mind-heist]
+  - id: dream-discipline-waking-dream
+    name: "Waking Dream"
+    tags: [psychic-discipline-power, psychic-discipline-power/waking-dream]
 ---
 
 # Dream Discipline
