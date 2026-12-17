@@ -716,6 +716,7 @@ cards:
       - id: dice
         roll: query-antipaladin-channel-dice
         die-sides: 6
+        damage-types: negative-energy
       - id: will
         attack-defense: query-will
         attack-query: query-antipaladin-channel-attack
@@ -750,6 +751,7 @@ cards:
       - id: dice
         roll: query-antipaladin-channel-dice
         die-sides: 6
+        damage-types: negative-energy
       - id: will
         attack-defense: query-will
         attack-query: query-antipaladin-channel-attack

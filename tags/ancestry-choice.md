@@ -22,3 +22,4 @@ Written `ancestry-choice/<choice>`. The values:
 - `ancestry-choice/human-heart`: the human's "Heart of the ..." ancestry trait, and Mixed Heritage's second one
 - `ancestry-choice/ancestral-heritage`: the ancestry Ancestral Heritage chooses
 - `ancestry-choice/halfling-polyglot-language`: the one other language of the halfling's Polyglot
+- `ancestry-choice/kobold-scale-color`: the kobold's scale color under [[rangoric-srd/ancestries/ancestry-traits/Dragon-Scaled|Dragon-Scaled]], one card for each of black, blue, green, red and white, each with its color's resistance 5
