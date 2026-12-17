@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: murder-subdomain
     name: "Murder Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/death]
+    tags: [option-type/subdomain, cleric-domain, domain/death, unique]
     decks:
       - id: murder-subdomain-powers
         name: "Granted Powers"

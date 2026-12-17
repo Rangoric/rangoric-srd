@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: demon-subdomain-chaos
     name: "Demon Subdomain (Chaos)"
-    tags: [option-type/subdomain, cleric-domain, domain/chaos]
+    tags: [option-type/subdomain, cleric-domain, domain/chaos, unique]
     prerequisites:
       - query: query-card-by-id
         query-params:
@@ -27,7 +27,7 @@ cards:
             value: query-domain-power-8
   - id: demon-subdomain-evil
     name: "Demon Subdomain (Evil)"
-    tags: [option-type/subdomain, cleric-domain, domain/evil]
+    tags: [option-type/subdomain, cleric-domain, domain/evil, unique]
     prerequisites:
       - query: query-card-by-id
         query-params:

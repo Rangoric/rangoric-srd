@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: rage-subdomain
     name: "Rage Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/destruction]
+    tags: [option-type/subdomain, cleric-domain, domain/destruction, unique]
     decks:
       - id: rage-subdomain-powers
         name: "Granted Powers"

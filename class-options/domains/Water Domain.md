@@ -9,7 +9,7 @@ pi-review: 2026-11-07
 cards:
   - id: water-domain
     name: "Water Domain"
-    tags: [option-type/domain, cleric-domain, domain/water]
+    tags: [option-type/domain, cleric-domain, domain/water, unique]
     decks:
       - id: water-domain-powers
         name: "Granted Powers"
@@ -21,7 +21,7 @@ cards:
             value: query-domain-power-6
   - id: water-domain-granted-power
     name: "Water Domain (Granted Power)"
-    tags: [option-type/domain, cleric-domain, domain/water]
+    tags: [option-type/domain, cleric-domain, domain/water, unique]
   - id: water-domain-icicle
     name: "Icicle"
     tags: [domain-power]

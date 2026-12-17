@@ -6,6 +6,33 @@ class: ["Inquisitor"]
 tags: [option-type/inquisition]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: heresy-inquisition
+    name: "Heresy Inquisition"
+    tags: [option-type/inquisition, cleric-domain, unique]
+    decks:
+      - id: heresy-inquisition-powers
+        name: "Granted Powers"
+        cards: [heresy-inquisition-righteous-infiltration]
+      - id: heresy-inquisition-power-4
+        name: "Granted Power"
+        capacity:
+          - tag: inquisition-power/blessed-infiltration
+            value: query-domain-power-4
+      - id: heresy-inquisition-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: inquisition-power/word-of-anathema
+            value: query-domain-power-8
+  - id: heresy-inquisition-righteous-infiltration
+    name: "Righteous Infiltration"
+    tags: [inquisition-power]
+  - id: heresy-inquisition-blessed-infiltration
+    name: "Blessed Infiltration"
+    tags: [inquisition-power, inquisition-power/blessed-infiltration]
+  - id: heresy-inquisition-word-of-anathema
+    name: "Word of Anathema"
+    tags: [inquisition-power, inquisition-power/word-of-anathema]
 ---
 
 # Heresy Inquisition

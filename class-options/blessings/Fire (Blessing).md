@@ -6,6 +6,25 @@ class: ["Warpriest"]
 tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: fire-blessing
+    name: "Fire Blessing"
+    tags: [option-type/blessing, unique]
+    decks:
+      - id: fire-blessing-minor
+        name: "Minor Power"
+        cards: [fire-blessing-fire-strike]
+      - id: fire-blessing-major
+        name: "Major Power"
+        capacity:
+          - tag: blessing-power/fire
+            value: query-warpriest-major-blessing
+  - id: fire-blessing-fire-strike
+    name: "Fire Strike"
+    tags: [blessing-power]
+  - id: fire-blessing-armor-of-flame
+    name: "Armor of Flame"
+    tags: [blessing-power, blessing-power/fire]
 ---
 
 # Fire Blessing

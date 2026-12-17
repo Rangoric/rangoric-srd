@@ -9,7 +9,7 @@ pi-review: 2026-11-07
 cards:
   - id: community-domain
     name: "Community Domain"
-    tags: [option-type/domain, cleric-domain, domain/community]
+    tags: [option-type/domain, cleric-domain, domain/community, unique]
     decks:
       - id: community-domain-powers
         name: "Granted Powers"
@@ -21,7 +21,7 @@ cards:
             value: query-domain-power-8
   - id: community-domain-granted-power
     name: "Community Domain (Granted Power)"
-    tags: [option-type/domain, cleric-domain, domain/community]
+    tags: [option-type/domain, cleric-domain, domain/community, unique]
   - id: community-domain-calming-touch
     name: "Calming Touch"
     tags: [domain-power]

@@ -6,6 +6,25 @@ class: ["Warpriest"]
 tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: earthquake-blessing
+    name: "Earthquake Blessing"
+    tags: [option-type/blessing, unique]
+    decks:
+      - id: earthquake-blessing-minor
+        name: "Minor Power"
+        cards: [earthquake-blessing-stones-base]
+      - id: earthquake-blessing-major
+        name: "Major Power"
+        capacity:
+          - tag: blessing-power/earthquake
+            value: query-warpriest-major-blessing
+  - id: earthquake-blessing-stones-base
+    name: "Stone’s Base"
+    tags: [blessing-power]
+  - id: earthquake-blessing-earth-hammer
+    name: "Earth Hammer"
+    tags: [blessing-power, blessing-power/earthquake]
 ---
 
 # Earthquake Blessing

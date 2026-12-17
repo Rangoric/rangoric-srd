@@ -9,7 +9,7 @@ pi-review: 2026-11-07
 cards:
   - id: trickery-domain
     name: "Trickery Domain"
-    tags: [option-type/domain, cleric-domain, domain/trickery]
+    tags: [option-type/domain, cleric-domain, domain/trickery, unique]
     decks:
       - id: trickery-domain-powers
         name: "Granted Powers"
@@ -21,7 +21,7 @@ cards:
             value: query-domain-power-8
   - id: trickery-domain-granted-power
     name: "Trickery Domain (Granted Power)"
-    tags: [option-type/domain, cleric-domain, domain/trickery]
+    tags: [option-type/domain, cleric-domain, domain/trickery, unique]
   - id: trickery-domain-copycat
     name: "Copycat"
     tags: [domain-power]

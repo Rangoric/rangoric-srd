@@ -11,3 +11,5 @@ home: ["[[rangoric-srd/feats/Feats Overview#Fighter Bonus Feats|Feats Overview]]
 # fighter-bonus
 
 A fighter can take it as a bonus feat, including the epic fighter's list. The Combat feat type will be a tag of its own.
+
+The warpriest's Bonus Feat slot takes it as well ([[rangoric-srd/classes/Warpriest#^warpriest-bonus-feats|Bonus Feats]]).

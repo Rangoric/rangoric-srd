@@ -10,7 +10,7 @@ home: ["[[rangoric-srd/rules/Ki Pool|Ki Pool]]"]
 
 # ki-pool
 
-A card that grants a ki pool, built on the abstract Ki Pool card of [[rangoric-srd/rules/Ki Pool|Ki Pool]]: the monk's, the ninja's and the [[rangoric-srd/class-options/rogue-talents/Ki Pool (Rogue Talent)|ki pool rogue talent]]'s. A character's ki points are spent from the first card with this tag (`of-tags: ki-pool`), so pools from several features are one pool, and a feat that needs a ki pool counts these cards.
+A card that grants a ki pool, built on the abstract Ki Pool card of [[rangoric-srd/rules/Ki Pool|Ki Pool]]: the monk's, the ninja's and the [[rangoric-srd/class-options/rogue-talents/Ki Pool (Rogue Talent)|ki pool rogue talent]]'s. A character's ki points are spent from the first card with this tag (`of-tags: ki-pool`), but the points spent are counted over every such card (`pool-tag: ki-pool` on `ki-spent`), so pools from several features are one pool, and a feat that needs a ki pool counts these cards.
 
 Written `ki-pool/<value>` for the family. The values:
 

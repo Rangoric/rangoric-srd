@@ -9,7 +9,7 @@ pi-review: 2026-11-07
 cards:
   - id: sun-domain
     name: "Sun Domain"
-    tags: [option-type/domain, cleric-domain, domain/sun]
+    tags: [option-type/domain, cleric-domain, domain/sun, unique]
     decks:
       - id: sun-domain-powers
         name: "Granted Powers"
@@ -21,7 +21,7 @@ cards:
             value: query-domain-power-8
   - id: sun-domain-granted-power
     name: "Sun Domain (Granted Power)"
-    tags: [option-type/domain, cleric-domain, domain/sun]
+    tags: [option-type/domain, cleric-domain, domain/sun, unique]
   - id: sun-domain-suns-blessing
     name: "Sun's Blessing"
     tags: [domain-power]

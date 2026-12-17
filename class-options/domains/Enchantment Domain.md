@@ -9,7 +9,7 @@ pi-review: 2026-11-10
 cards:
   - id: enchantment-domain
     name: "Enchantment Domain"
-    tags: [option-type/domain, cleric-domain, domain/enchantment]
+    tags: [option-type/domain, cleric-domain, domain/enchantment, unique]
 ---
 
 # Enchantment Domain

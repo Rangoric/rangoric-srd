@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: thievery-subdomain
     name: "Thievery Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/trickery]
+    tags: [option-type/subdomain, cleric-domain, domain/trickery, unique]
     decks:
       - id: thievery-subdomain-powers
         name: "Granted Powers"

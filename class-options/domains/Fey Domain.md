@@ -9,7 +9,7 @@ pi-review: 2026-11-12
 cards:
   - id: fey-domain
     name: "Fey Domain"
-    tags: [option-type/domain, cleric-domain, domain/fey]
+    tags: [option-type/domain, cleric-domain, domain/fey, unique]
 ---
 
 # Fey Domain

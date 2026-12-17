@@ -6,6 +6,25 @@ class: ["Inquisitor"]
 tags: [option-type/inquisition]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: anger-inquisition
+    name: "Anger Inquisition"
+    tags: [option-type/inquisition, cleric-domain, unique]
+    decks:
+      - id: anger-inquisition-powers
+        name: "Granted Powers"
+        cards: [anger-inquisition-hateful-retort]
+      - id: anger-inquisition-power-6
+        name: "Granted Power"
+        capacity:
+          - tag: inquisition-power/divine-anger
+            value: query-domain-power-6
+  - id: anger-inquisition-hateful-retort
+    name: "Hateful Retort"
+    tags: [inquisition-power]
+  - id: anger-inquisition-divine-anger
+    name: "Divine Anger"
+    tags: [inquisition-power, inquisition-power/divine-anger]
 ---
 
 # Anger Inquisition

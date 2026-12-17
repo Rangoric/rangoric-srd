@@ -6,6 +6,25 @@ class: ["Warpriest"]
 tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: protection-blessing
+    name: "Protection Blessing"
+    tags: [option-type/blessing, unique]
+    decks:
+      - id: protection-blessing-minor
+        name: "Minor Power"
+        cards: [protection-blessing-increased-defense]
+      - id: protection-blessing-major
+        name: "Major Power"
+        capacity:
+          - tag: blessing-power/protection
+            value: query-warpriest-major-blessing
+  - id: protection-blessing-increased-defense
+    name: "Increased Defense"
+    tags: [blessing-power]
+  - id: protection-blessing-aura-of-protection
+    name: "Aura of Protection"
+    tags: [blessing-power, blessing-power/protection]
 ---
 
 # Protection Blessing

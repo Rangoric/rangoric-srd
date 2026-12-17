@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: loss-subdomain
     name: "Loss Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/darkness]
+    tags: [option-type/subdomain, cleric-domain, domain/darkness, unique]
     decks:
       - id: loss-subdomain-powers
         name: "Granted Powers"

@@ -9,7 +9,7 @@ pi-review: 2026-11-07
 cards:
   - id: death-domain
     name: "Death Domain"
-    tags: [option-type/domain, cleric-domain, domain/death]
+    tags: [option-type/domain, cleric-domain, domain/death, unique]
     decks:
       - id: death-domain-powers
         name: "Granted Powers"
@@ -21,7 +21,7 @@ cards:
             value: query-domain-power-8
   - id: death-domain-granted-power
     name: "Death Domain (Granted Power)"
-    tags: [option-type/domain, cleric-domain, domain/death]
+    tags: [option-type/domain, cleric-domain, domain/death, unique]
   - id: death-domain-bleeding-touch
     name: "Bleeding Touch"
     tags: [domain-power]

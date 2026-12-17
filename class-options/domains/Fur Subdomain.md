@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: fur-subdomain
     name: "Fur Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/animal]
+    tags: [option-type/subdomain, cleric-domain, domain/animal, unique]
     decks:
       - id: fur-subdomain-powers
         name: "Granted Powers"

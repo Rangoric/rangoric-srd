@@ -6,6 +6,25 @@ class: ["Warpriest"]
 tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: strength-blessing
+    name: "Strength Blessing"
+    tags: [option-type/blessing, unique]
+    decks:
+      - id: strength-blessing-minor
+        name: "Minor Power"
+        cards: [strength-blessing-strength-surge]
+      - id: strength-blessing-major
+        name: "Major Power"
+        capacity:
+          - tag: blessing-power/strength
+            value: query-warpriest-major-blessing
+  - id: strength-blessing-strength-surge
+    name: "Strength Surge"
+    tags: [blessing-power]
+  - id: strength-blessing-strength-of-will
+    name: "Strength of Will"
+    tags: [blessing-power, blessing-power/strength]
 ---
 
 # Strength Blessing

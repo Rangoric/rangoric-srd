@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: protean-subdomain
     name: "Protean Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/chaos]
+    tags: [option-type/subdomain, cleric-domain, domain/chaos, unique]
     decks:
       - id: protean-subdomain-powers
         name: "Granted Powers"

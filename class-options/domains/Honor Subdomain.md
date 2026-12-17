@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: honor-subdomain
     name: "Honor Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/glory]
+    tags: [option-type/subdomain, cleric-domain, domain/glory, unique]
     decks:
       - id: honor-subdomain-powers
         name: "Granted Powers"

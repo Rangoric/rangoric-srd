@@ -6,6 +6,25 @@ class: ["Warpriest"]
 tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: healing-blessing
+    name: "Healing Blessing"
+    tags: [option-type/blessing, unique]
+    decks:
+      - id: healing-blessing-minor
+        name: "Minor Power"
+        cards: [healing-blessing-powerful-healer]
+      - id: healing-blessing-major
+        name: "Major Power"
+        capacity:
+          - tag: blessing-power/healing
+            value: query-warpriest-major-blessing
+  - id: healing-blessing-powerful-healer
+    name: "Powerful Healer"
+    tags: [blessing-power]
+  - id: healing-blessing-fast-healing
+    name: "Fast Healing"
+    tags: [blessing-power, blessing-power/healing]
 ---
 
 # Healing Blessing

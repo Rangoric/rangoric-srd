@@ -9,7 +9,7 @@ pi-review: 2026-11-12
 cards:
   - id: dream-domain
     name: "Dream Domain"
-    tags: [option-type/domain, cleric-domain, domain/dream]
+    tags: [option-type/domain, cleric-domain, domain/dream, unique]
 ---
 
 # Dream Domain

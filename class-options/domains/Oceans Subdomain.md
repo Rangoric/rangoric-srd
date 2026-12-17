@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: oceans-subdomain
     name: "Oceans Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/water]
+    tags: [option-type/subdomain, cleric-domain, domain/water, unique]
     decks:
       - id: oceans-subdomain-powers
         name: "Granted Powers"

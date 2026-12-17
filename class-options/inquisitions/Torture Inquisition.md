@@ -6,6 +6,28 @@ class: ["Inquisitor"]
 tags: [option-type/inquisition]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: torture-inquisition
+    name: "Torture Inquisition"
+    tags: [option-type/inquisition, cleric-domain, unique]
+    decks:
+      - id: torture-inquisition-powers
+        name: "Granted Powers"
+        cards: [torture-inquisition-torturers-presence, torture-inquisition-torturers-touch]
+      - id: torture-inquisition-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: inquisition-power/critical-precision
+            value: query-domain-power-8
+  - id: torture-inquisition-torturers-presence
+    name: "Torturer's Presence"
+    tags: [inquisition-power]
+  - id: torture-inquisition-torturers-touch
+    name: "Torturer's Touch"
+    tags: [inquisition-power]
+  - id: torture-inquisition-critical-precision
+    name: "Critical Precision"
+    tags: [inquisition-power, inquisition-power/critical-precision]
 ---
 
 # Torture Inquisition

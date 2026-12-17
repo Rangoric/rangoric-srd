@@ -6,6 +6,25 @@ class: ["Inquisitor"]
 tags: [option-type/inquisition]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: persistence-inquisition
+    name: "Persistence Inquisition"
+    tags: [option-type/inquisition, cleric-domain, unique]
+    decks:
+      - id: persistence-inquisition-powers
+        name: "Granted Powers"
+        cards: [persistence-inquisition-relentless-footing]
+      - id: persistence-inquisition-power-6
+        name: "Granted Power"
+        capacity:
+          - tag: inquisition-power/inner-strength
+            value: query-domain-power-6
+  - id: persistence-inquisition-relentless-footing
+    name: "Relentless Footing"
+    tags: [inquisition-power]
+  - id: persistence-inquisition-inner-strength
+    name: "Inner Strength"
+    tags: [inquisition-power, inquisition-power/inner-strength]
 ---
 
 # Persistence Inquisition

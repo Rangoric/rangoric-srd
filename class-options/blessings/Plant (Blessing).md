@@ -6,6 +6,25 @@ class: ["Warpriest"]
 tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: plant-blessing
+    name: "Plant Blessing"
+    tags: [option-type/blessing, unique]
+    decks:
+      - id: plant-blessing-minor
+        name: "Minor Power"
+        cards: [plant-blessing-creeping-vines]
+      - id: plant-blessing-major
+        name: "Major Power"
+        capacity:
+          - tag: blessing-power/plant
+            value: query-warpriest-major-blessing
+  - id: plant-blessing-creeping-vines
+    name: "Creeping Vines"
+    tags: [blessing-power]
+  - id: plant-blessing-battle-companion
+    name: "Battle Companion"
+    tags: [blessing-power, blessing-power/plant]
 ---
 
 # Plant Blessing

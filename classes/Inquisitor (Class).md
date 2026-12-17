@@ -16,6 +16,19 @@ decks:
     capacity:
       - tag: spellcasting/inquisitor
         value: 1
+  - id: inquisitor-features
+    name: "Class Features"
+    cards: [hit-die-d8, bab-medium, fortitude-good, reflex-poor, will-good, skill-points-6, inquisitor-level-point]
+  - id: inquisitor-domain
+    name: "Domain"
+    capacity:
+      - tag: cleric-domain
+        value: 1
+  - id: inquisitor-teamwork-feat
+    name: "Teamwork Feat"
+    capacity:
+      - tag: teamwork
+        value: 1
 cards:
   - id: inquisitor-spellcasting
     name: "Inquisitor Spellcasting"
@@ -413,6 +426,579 @@ cards:
       - on: Inquisitor Spells Known (6th)
         type: base
         magnitude: 5
+  - id: inquisitor-level-0
+    name: "Inquisitor"
+    tags: [class-level, class-level/inquisitor, level-slot, abstract, unique]
+    decks: [inquisitor-features, inquisitor-spellcasting-level]
+  - id: inquisitor-level-1
+    base: inquisitor-level-0
+    name: "Inquisitor 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: inquisitor-features
+        cards: [fortitude-good-bonus, will-good-bonus, inquisitor-judgment, inquisitor-monster-lore, inquisitor-orisons, inquisitor-stern-gaze]
+      - id: inquisitor-class-skills
+        name: "Class Skills"
+        cards: [class-skill-arcana, class-skill-athletics, class-skill-deception, class-skill-dungeoneering, class-skill-fieldcraft, class-skill-imitation, class-skill-intimidation, class-skill-investigation, class-skill-medicine, class-skill-mysticism, class-skill-nature, class-skill-perception, class-skill-persuasion, class-skill-sense-motive, class-skill-stealth, class-skill-theology]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, weapon-proficiency-hand-crossbow, weapon-proficiency-longbow, weapon-proficiency-light-repeating-crossbow, weapon-proficiency-heavy-repeating-crossbow, weapon-proficiency-shortbow, armor-proficiency-light, armor-proficiency-medium, shield-proficiency]
+      - inquisitor-domain
+  - id: inquisitor-level-2
+    base: inquisitor-level-0
+    name: "Inquisitor 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        maximum: 1
+        as-of: levels
+    decks:
+      - id: inquisitor-features
+        cards: [inquisitor-cunning-initiative, inquisitor-detect-alignment, inquisitor-track]
+  - id: inquisitor-level-3
+    base: inquisitor-level-0
+    name: "Inquisitor 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        maximum: 2
+        as-of: levels
+    decks:
+      - inquisitor-teamwork-feat
+      - id: inquisitor-features
+        cards: [inquisitor-solo-tactics]
+  - id: inquisitor-level-4
+    base: inquisitor-level-0
+    name: "Inquisitor 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        minimum: 3
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        maximum: 3
+        as-of: levels
+  - id: inquisitor-level-5
+    base: inquisitor-level-0
+    name: "Inquisitor 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        minimum: 4
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        maximum: 4
+        as-of: levels
+    decks:
+      - id: inquisitor-features
+        cards: [inquisitor-bane, inquisitor-discern-lies]
+  - id: inquisitor-level-6
+    base: inquisitor-level-0
+    name: "Inquisitor 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        minimum: 5
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        maximum: 5
+        as-of: levels
+    decks:
+      - inquisitor-teamwork-feat
+  - id: inquisitor-level-7
+    base: inquisitor-level-0
+    name: "Inquisitor 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        minimum: 6
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        maximum: 6
+        as-of: levels
+  - id: inquisitor-level-8
+    base: inquisitor-level-0
+    name: "Inquisitor 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        minimum: 7
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        maximum: 7
+        as-of: levels
+    decks:
+      - id: inquisitor-features
+        cards: [inquisitor-second-judgment]
+  - id: inquisitor-level-9
+    base: inquisitor-level-0
+    name: "Inquisitor 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        minimum: 8
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        maximum: 8
+        as-of: levels
+    decks:
+      - inquisitor-teamwork-feat
+  - id: inquisitor-level-10
+    base: inquisitor-level-0
+    name: "Inquisitor 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        minimum: 9
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        maximum: 9
+        as-of: levels
+  - id: inquisitor-level-11
+    base: inquisitor-level-0
+    name: "Inquisitor 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        minimum: 10
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        maximum: 10
+        as-of: levels
+    decks:
+      - id: inquisitor-features
+        cards: [inquisitor-stalwart]
+  - id: inquisitor-level-12
+    base: inquisitor-level-0
+    name: "Inquisitor 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        minimum: 11
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        maximum: 11
+        as-of: levels
+    decks:
+      - inquisitor-teamwork-feat
+      - id: inquisitor-features
+        cards: [inquisitor-greater-bane]
+  - id: inquisitor-level-13
+    base: inquisitor-level-0
+    name: "Inquisitor 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        minimum: 12
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        maximum: 12
+        as-of: levels
+  - id: inquisitor-level-14
+    base: inquisitor-level-0
+    name: "Inquisitor 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        minimum: 13
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        maximum: 13
+        as-of: levels
+    decks:
+      - id: inquisitor-features
+        cards: [inquisitor-exploit-weakness]
+  - id: inquisitor-level-15
+    base: inquisitor-level-0
+    name: "Inquisitor 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        minimum: 14
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        maximum: 14
+        as-of: levels
+    decks:
+      - inquisitor-teamwork-feat
+  - id: inquisitor-level-16
+    base: inquisitor-level-0
+    name: "Inquisitor 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        minimum: 15
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        maximum: 15
+        as-of: levels
+    decks:
+      - id: inquisitor-features
+        cards: [inquisitor-third-judgment]
+  - id: inquisitor-level-17
+    base: inquisitor-level-0
+    name: "Inquisitor 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        minimum: 16
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        maximum: 16
+        as-of: levels
+    decks:
+      - id: inquisitor-features
+        cards: [inquisitor-slayer]
+  - id: inquisitor-level-18
+    base: inquisitor-level-0
+    name: "Inquisitor 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        minimum: 17
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        maximum: 17
+        as-of: levels
+    decks:
+      - inquisitor-teamwork-feat
+  - id: inquisitor-level-19
+    base: inquisitor-level-0
+    name: "Inquisitor 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        minimum: 18
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        maximum: 18
+        as-of: levels
+  - id: inquisitor-level-20
+    base: inquisitor-level-0
+    name: "Inquisitor 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        minimum: 19
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        maximum: 19
+        as-of: levels
+    decks:
+      - id: inquisitor-features
+        cards: [inquisitor-true-judgment]
+  - id: inquisitor-level-point
+    name: "Inquisitor Level +1"
+    on: Inquisitor Level
+    type: levels
+    magnitude: 1
+  - id: query-inquisitor-level
+    name: "Inquisitor Level"
+    tags: [query]
+    steps:
+      - add-value: Inquisitor Level
+        sum-of: [levels]
+  - id: inquisitor-judgment
+    name: "Judgment"
+    scalars:
+      - id: uses-spent
+        max: query-inquisitor-judgment-uses
+    decks:
+      - id: inquisitor-judgment-bonus
+        name: "Bonus Type"
+        capacity:
+          - tag: inquisitor-choice/judgment-bonus
+            value: 1
+  - id: inquisitor-judgment-sacred
+    name: "Sacred Bonuses"
+    tags: [inquisitor-choice/judgment-bonus]
+  - id: inquisitor-judgment-profane
+    name: "Profane Bonuses"
+    tags: [inquisitor-choice/judgment-bonus]
+  - id: query-inquisitor-judgment-uses
+    name: "Judgment Uses"
+    tags: [query]
+    steps:
+      - add-query: query-inquisitor-level
+      - add: 2
+      - divide: 3
+  - id: inquisitor-monster-lore
+    name: "Monster Lore"
+  - id: inquisitor-orisons
+    name: "Orisons"
+  - id: inquisitor-stern-gaze
+    name: "Stern Gaze"
+    effects:
+      - on: Intimidation
+        type: morale
+        magnitude: 1
+        conditional-when-query: query-inquisitor-level
+        conditional-minimum: 1
+      - on: Intimidation
+        type: morale
+        magnitude: 2
+        conditional-when-query: query-inquisitor-level
+        conditional-minimum: 4
+      - on: Intimidation
+        type: morale
+        magnitude: 3
+        conditional-when-query: query-inquisitor-level
+        conditional-minimum: 6
+      - on: Intimidation
+        type: morale
+        magnitude: 4
+        conditional-when-query: query-inquisitor-level
+        conditional-minimum: 8
+      - on: Intimidation
+        type: morale
+        magnitude: 5
+        conditional-when-query: query-inquisitor-level
+        conditional-minimum: 10
+      - on: Intimidation
+        type: morale
+        magnitude: 6
+        conditional-when-query: query-inquisitor-level
+        conditional-minimum: 12
+      - on: Intimidation
+        type: morale
+        magnitude: 7
+        conditional-when-query: query-inquisitor-level
+        conditional-minimum: 14
+      - on: Intimidation
+        type: morale
+        magnitude: 8
+        conditional-when-query: query-inquisitor-level
+        conditional-minimum: 16
+      - on: Intimidation
+        type: morale
+        magnitude: 9
+        conditional-when-query: query-inquisitor-level
+        conditional-minimum: 18
+      - on: Intimidation
+        type: morale
+        magnitude: 10
+        conditional-when-query: query-inquisitor-level
+        conditional-minimum: 20
+      - on: Sense Motive
+        type: morale
+        magnitude: 1
+        conditional-when-query: query-inquisitor-level
+        conditional-minimum: 1
+      - on: Sense Motive
+        type: morale
+        magnitude: 2
+        conditional-when-query: query-inquisitor-level
+        conditional-minimum: 4
+      - on: Sense Motive
+        type: morale
+        magnitude: 3
+        conditional-when-query: query-inquisitor-level
+        conditional-minimum: 6
+      - on: Sense Motive
+        type: morale
+        magnitude: 4
+        conditional-when-query: query-inquisitor-level
+        conditional-minimum: 8
+      - on: Sense Motive
+        type: morale
+        magnitude: 5
+        conditional-when-query: query-inquisitor-level
+        conditional-minimum: 10
+      - on: Sense Motive
+        type: morale
+        magnitude: 6
+        conditional-when-query: query-inquisitor-level
+        conditional-minimum: 12
+      - on: Sense Motive
+        type: morale
+        magnitude: 7
+        conditional-when-query: query-inquisitor-level
+        conditional-minimum: 14
+      - on: Sense Motive
+        type: morale
+        magnitude: 8
+        conditional-when-query: query-inquisitor-level
+        conditional-minimum: 16
+      - on: Sense Motive
+        type: morale
+        magnitude: 9
+        conditional-when-query: query-inquisitor-level
+        conditional-minimum: 18
+      - on: Sense Motive
+        type: morale
+        magnitude: 10
+        conditional-when-query: query-inquisitor-level
+        conditional-minimum: 20
+  - id: inquisitor-cunning-initiative
+    name: "Cunning Initiative"
+    on: Wisdom To Initiative
+    type: base
+    magnitude: 1
+  - id: query-wisdom-to-initiative
+    name: "Wisdom on Initiative"
+    tags: [query]
+    steps:
+      - add-query: query-wisdom-modifier
+      - multiply-value: Wisdom To Initiative
+        best-of: [base]
+  - id: inquisitor-detect-alignment
+    name: "Detect Alignment"
+  - id: inquisitor-track
+    name: "Track (Inquisitor)"
+    effects:
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-inquisitor-level
+        conditional-minimum: 2
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-inquisitor-level
+        conditional-minimum: 4
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-inquisitor-level
+        conditional-minimum: 6
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-inquisitor-level
+        conditional-minimum: 8
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-inquisitor-level
+        conditional-minimum: 10
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-inquisitor-level
+        conditional-minimum: 12
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-inquisitor-level
+        conditional-minimum: 14
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-inquisitor-level
+        conditional-minimum: 16
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-inquisitor-level
+        conditional-minimum: 18
+      - on: Fieldcraft to follow tracks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-inquisitor-level
+        conditional-minimum: 20
+  - id: inquisitor-solo-tactics
+    name: "Solo Tactics"
+  - id: inquisitor-bane
+    name: "Bane"
+    scalars:
+      - id: rounds-spent
+        max: query-inquisitor-level
+  - id: inquisitor-discern-lies
+    name: "Discern Lies"
+    scalars:
+      - id: rounds-spent
+        max: query-inquisitor-level
+  - id: inquisitor-second-judgment
+    name: "Second Judgment"
+  - id: inquisitor-stalwart
+    name: "Stalwart"
+    effects:
+      - on: Fortitude Evasion
+        type: base
+        magnitude: 1
+        conditional-when-query: query-no-heavy-armor
+      - on: Will Evasion
+        type: base
+        magnitude: 1
+        conditional-when-query: query-no-heavy-armor
+  - id: inquisitor-greater-bane
+    name: "Greater Bane"
+  - id: inquisitor-exploit-weakness
+    name: "Exploit Weakness"
+  - id: inquisitor-third-judgment
+    name: "Third Judgment"
+  - id: inquisitor-slayer
+    name: "Slayer"
+  - id: inquisitor-true-judgment
+    name: "True Judgment"
 ---
 
 ## Character Classes

@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: revolution-subdomain
     name: "Revolution Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/liberation]
+    tags: [option-type/subdomain, cleric-domain, domain/liberation, unique]
     decks:
       - id: revolution-subdomain-powers
         name: "Granted Powers"

@@ -9,7 +9,7 @@ pi-review: 2026-11-07
 cards:
   - id: weather-domain
     name: "Weather Domain"
-    tags: [option-type/domain, cleric-domain, domain/weather]
+    tags: [option-type/domain, cleric-domain, domain/weather, unique]
     decks:
       - id: weather-domain-powers
         name: "Granted Powers"
@@ -21,7 +21,7 @@ cards:
             value: query-domain-power-8
   - id: weather-domain-granted-power
     name: "Weather Domain (Granted Power)"
-    tags: [option-type/domain, cleric-domain, domain/weather]
+    tags: [option-type/domain, cleric-domain, domain/weather, unique]
   - id: weather-domain-storm-burst
     name: "Storm Burst"
     tags: [domain-power]

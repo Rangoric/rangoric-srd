@@ -9,7 +9,7 @@ pi-review: 2026-11-07
 cards:
   - id: madness-domain
     name: "Madness Domain"
-    tags: [option-type/domain, cleric-domain, domain/madness]
+    tags: [option-type/domain, cleric-domain, domain/madness, unique]
     decks:
       - id: madness-domain-powers
         name: "Granted Powers"
@@ -21,7 +21,7 @@ cards:
             value: query-domain-power-8
   - id: madness-domain-granted-power
     name: "Madness Domain (Granted Power)"
-    tags: [option-type/domain, cleric-domain, domain/madness]
+    tags: [option-type/domain, cleric-domain, domain/madness, unique]
     effects:
       - on: Wisdom
         type: penalty

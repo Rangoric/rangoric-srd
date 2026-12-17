@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: leadership-subdomain
     name: "Leadership Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/nobility]
+    tags: [option-type/subdomain, cleric-domain, domain/nobility, unique]
     decks:
       - id: leadership-subdomain-powers
         name: "Granted Powers"

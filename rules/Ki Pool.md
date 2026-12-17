@@ -10,6 +10,7 @@ cards:
     scalars:
       - id: ki-spent
         max: query-ki-points
+        pool-tag: ki-pool
     decks:
       - id: ki-ability-choice
         name: "Ki Pool Ability"
@@ -21,6 +22,17 @@ cards:
     tags: [query]
     steps:
       - count-cards-by-tags: ki-pool
+  - id: query-ki-pool-cards
+    name: "Ki Pool Cards"
+    tags: [query]
+    find:
+      - cards-by-tags: ki-pool
+  - id: query-ki-spent
+    name: "Ki Points Spent"
+    tags: [query]
+    within: query-ki-pool-cards
+    steps:
+      - add-scalar: ki-spent
   - id: query-class-ki-pools
     name: "Class Ki Pools"
     tags: [query]

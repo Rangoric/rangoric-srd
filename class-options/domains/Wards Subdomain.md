@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: wards-subdomain
     name: "Wards Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/rune]
+    tags: [option-type/subdomain, cleric-domain, domain/rune, unique]
     decks:
       - id: wards-subdomain-powers
         name: "Granted Powers"

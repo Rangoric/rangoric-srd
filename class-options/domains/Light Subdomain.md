@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: light-subdomain
     name: "Light Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/sun]
+    tags: [option-type/subdomain, cleric-domain, domain/sun, unique]
     decks:
       - id: light-subdomain-powers
         name: "Granted Powers"

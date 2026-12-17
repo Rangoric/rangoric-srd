@@ -6,6 +6,25 @@ class: ["Warpriest"]
 tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: madness-blessing
+    name: "Madness Blessing"
+    tags: [option-type/blessing, unique]
+    decks:
+      - id: madness-blessing-minor
+        name: "Minor Power"
+        cards: [madness-blessing-madness-supremacy]
+      - id: madness-blessing-major
+        name: "Major Power"
+        capacity:
+          - tag: blessing-power/madness
+            value: query-warpriest-major-blessing
+  - id: madness-blessing-madness-supremacy
+    name: "Madness Supremacy"
+    tags: [blessing-power]
+  - id: madness-blessing-control-madness
+    name: "Control Madness"
+    tags: [blessing-power, blessing-power/madness]
 ---
 
 # Madness Blessing

@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: thought-subdomain
     name: "Thought Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/knowledge]
+    tags: [option-type/subdomain, cleric-domain, domain/knowledge, unique]
     decks:
       - id: thought-subdomain-powers
         name: "Granted Powers"

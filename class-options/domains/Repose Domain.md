@@ -9,7 +9,7 @@ pi-review: 2026-11-07
 cards:
   - id: repose-domain
     name: "Repose Domain"
-    tags: [option-type/domain, cleric-domain, domain/repose]
+    tags: [option-type/domain, cleric-domain, domain/repose, unique]
     decks:
       - id: repose-domain-powers
         name: "Granted Powers"
@@ -21,7 +21,7 @@ cards:
             value: query-domain-power-8
   - id: repose-domain-granted-power
     name: "Repose Domain (Granted Power)"
-    tags: [option-type/domain, cleric-domain, domain/repose]
+    tags: [option-type/domain, cleric-domain, domain/repose, unique]
   - id: repose-domain-gentle-rest
     name: "Gentle Rest"
     tags: [domain-power]
