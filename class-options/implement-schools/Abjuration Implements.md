@@ -6,6 +6,18 @@ class: ["Occultist"]
 tags: [option-type/implement-school]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: abjuration-implements
+    name: "Abjuration Implements"
+    tags: [option-type/implement-school]
+    decks:
+      - id: abjuration-implements-base-focus-power
+        name: "Base Focus Power"
+        granted: true
+        cards: [focus-power-mind-barrier]
+  - id: focus-power-mind-barrier
+    name: "Mind Barrier (Focus Power)"
+    tags: [unique]
 ---
 
 # Abjuration Implements

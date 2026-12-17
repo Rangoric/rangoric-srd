@@ -9,6 +9,15 @@ ability-type: "Sp"
 tags: [option-type/focus-power, ability-type/sp]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: focus-power-telekinetic-mastery
+    name: "Telekinetic Mastery (Focus Power)"
+    tags: [option-type/focus-power, focus-power-level/9, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: transmutation-implements
+        count: 1
 ---
 
 # Telekinetic Mastery

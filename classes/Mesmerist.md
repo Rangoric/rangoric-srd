@@ -16,6 +16,26 @@ decks:
     capacity:
       - tag: spellcasting/mesmerist
         value: 1
+  - id: mesmerist-features
+    name: "Class Features"
+    cards: [hit-die-d8, bab-medium, fortitude-poor, reflex-good, will-good, skill-points-6, mesmerist-level-point]
+  - id: mesmerist-trick-slot
+    name: "Mesmerist Trick"
+    capacity:
+      - tag: option-type/mesmerist-trick
+        value: 1
+      - tag: mesmerist-trick-level/12
+        value: 0
+  - id: mesmerist-masterful-trick-slot
+    name: "Trick or Masterful Trick"
+    capacity:
+      - tag: option-type/mesmerist-trick
+        value: 1
+  - id: mesmerist-bold-stare
+    name: "Bold Stare"
+    capacity:
+      - tag: option-type/bold-stare
+        value: 1
 cards:
   - id: mesmerist-spellcasting
     name: "Mesmerist Spellcasting"
@@ -413,6 +433,471 @@ cards:
       - on: Mesmerist Spells Known (6th)
         type: base
         magnitude: 5
+  - id: mesmerist-level-0
+    name: "Mesmerist"
+    tags: [class-level, class-level/mesmerist, level-slot, abstract, unique]
+    decks: [mesmerist-features, mesmerist-spellcasting-level]
+  - id: mesmerist-level-1
+    base: mesmerist-level-0
+    name: "Mesmerist 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: mesmerist-features
+        cards: [reflex-good-bonus, will-good-bonus, mesmerist-consummate-liar, mesmerist-hypnotic-stare, mesmerist-knacks, mesmerist-tricks, mesmerist-painful-stare]
+      - id: mesmerist-class-skills
+        name: "Class Skills"
+        cards: [class-skill-arcana, class-skill-deception, class-skill-dungeoneering, class-skill-emulation, class-skill-escape-artist, class-skill-imitation, class-skill-intimidation, class-skill-investigation, class-skill-mysticism, class-skill-perception, class-skill-persuasion, class-skill-sense-motive, class-skill-sleight-of-hand, class-skill-society, class-skill-stealth, class-skill-theology]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, weapon-proficiency-hand-crossbow, weapon-proficiency-sap, weapon-proficiency-sword-cane, weapon-proficiency-whip, armor-proficiency-light]
+      - mesmerist-trick-slot
+  - id: mesmerist-level-2
+    base: mesmerist-level-0
+    name: "Mesmerist 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        maximum: 1
+        as-of: levels
+    decks:
+      - mesmerist-trick-slot
+      - id: mesmerist-features
+        cards: [mesmerist-towering-ego]
+  - id: mesmerist-level-3
+    base: mesmerist-level-0
+    name: "Mesmerist 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        maximum: 2
+        as-of: levels
+    decks:
+      - mesmerist-bold-stare
+      - id: mesmerist-features
+        cards: [mesmerist-touch-treatment]
+  - id: mesmerist-level-4
+    base: mesmerist-level-0
+    name: "Mesmerist 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        minimum: 3
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        maximum: 3
+        as-of: levels
+    decks:
+      - mesmerist-trick-slot
+  - id: mesmerist-level-5
+    base: mesmerist-level-0
+    name: "Mesmerist 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        minimum: 4
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        maximum: 4
+        as-of: levels
+    decks:
+      - id: mesmerist-features
+        cards: [mesmerist-manifold-tricks, mesmerist-mental-potency]
+  - id: mesmerist-level-6
+    base: mesmerist-level-0
+    name: "Mesmerist 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        minimum: 5
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        maximum: 5
+        as-of: levels
+    decks:
+      - mesmerist-trick-slot
+  - id: mesmerist-level-7
+    base: mesmerist-level-0
+    name: "Mesmerist 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        minimum: 6
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        maximum: 6
+        as-of: levels
+    decks:
+      - mesmerist-bold-stare
+  - id: mesmerist-level-8
+    base: mesmerist-level-0
+    name: "Mesmerist 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        minimum: 7
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        maximum: 7
+        as-of: levels
+    decks:
+      - mesmerist-trick-slot
+  - id: mesmerist-level-9
+    base: mesmerist-level-0
+    name: "Mesmerist 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        minimum: 8
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        maximum: 8
+        as-of: levels
+  - id: mesmerist-level-10
+    base: mesmerist-level-0
+    name: "Mesmerist 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        minimum: 9
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        maximum: 9
+        as-of: levels
+    decks:
+      - mesmerist-trick-slot
+  - id: mesmerist-level-11
+    base: mesmerist-level-0
+    name: "Mesmerist 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        minimum: 10
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        maximum: 10
+        as-of: levels
+    decks:
+      - mesmerist-bold-stare
+      - id: mesmerist-features
+        cards: [mesmerist-glib-lie]
+  - id: mesmerist-level-12
+    base: mesmerist-level-0
+    name: "Mesmerist 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        minimum: 11
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        maximum: 11
+        as-of: levels
+    decks:
+      - mesmerist-masterful-trick-slot
+      - id: mesmerist-features
+        cards: [mesmerist-masterful-tricks]
+  - id: mesmerist-level-13
+    base: mesmerist-level-0
+    name: "Mesmerist 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        minimum: 12
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        maximum: 12
+        as-of: levels
+  - id: mesmerist-level-14
+    base: mesmerist-level-0
+    name: "Mesmerist 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        minimum: 13
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        maximum: 13
+        as-of: levels
+    decks:
+      - mesmerist-masterful-trick-slot
+  - id: mesmerist-level-15
+    base: mesmerist-level-0
+    name: "Mesmerist 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        minimum: 14
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        maximum: 14
+        as-of: levels
+    decks:
+      - mesmerist-bold-stare
+  - id: mesmerist-level-16
+    base: mesmerist-level-0
+    name: "Mesmerist 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        minimum: 15
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        maximum: 15
+        as-of: levels
+    decks:
+      - mesmerist-masterful-trick-slot
+  - id: mesmerist-level-17
+    base: mesmerist-level-0
+    name: "Mesmerist 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        minimum: 16
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        maximum: 16
+        as-of: levels
+  - id: mesmerist-level-18
+    base: mesmerist-level-0
+    name: "Mesmerist 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        minimum: 17
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        maximum: 17
+        as-of: levels
+    decks:
+      - mesmerist-masterful-trick-slot
+  - id: mesmerist-level-19
+    base: mesmerist-level-0
+    name: "Mesmerist 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        minimum: 18
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        maximum: 18
+        as-of: levels
+    decks:
+      - mesmerist-bold-stare
+  - id: mesmerist-level-20
+    base: mesmerist-level-0
+    name: "Mesmerist 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        minimum: 19
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        maximum: 19
+        as-of: levels
+    decks:
+      - mesmerist-masterful-trick-slot
+      - id: mesmerist-features
+        cards: [mesmerist-rule-minds]
+  - id: mesmerist-level-point
+    name: "Mesmerist Level +1"
+    on: Mesmerist Level
+    type: levels
+    magnitude: 1
+  - id: query-mesmerist-level
+    name: "Mesmerist Level"
+    tags: [query]
+    steps:
+      - add-value: Mesmerist Level
+        sum-of: [levels]
+  - id: mesmerist-consummate-liar
+    name: "Consummate Liar"
+    effects:
+      - on: Deception
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-mesmerist-level
+        conditional-minimum: 1
+      - on: Deception
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-mesmerist-level
+        conditional-minimum: 4
+      - on: Deception
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-mesmerist-level
+        conditional-minimum: 6
+      - on: Deception
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-mesmerist-level
+        conditional-minimum: 8
+      - on: Deception
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-mesmerist-level
+        conditional-minimum: 10
+      - on: Deception
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-mesmerist-level
+        conditional-minimum: 12
+      - on: Deception
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-mesmerist-level
+        conditional-minimum: 14
+      - on: Deception
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-mesmerist-level
+        conditional-minimum: 16
+      - on: Deception
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-mesmerist-level
+        conditional-minimum: 18
+      - on: Deception
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-mesmerist-level
+        conditional-minimum: 20
+  - id: mesmerist-hypnotic-stare
+    name: "Hypnotic Stare"
+  - id: mesmerist-knacks
+    name: "Knacks"
+  - id: mesmerist-tricks
+    name: "Mesmerist Tricks"
+    tags: [mesmerist-trick-pool]
+    scalars:
+      - id: uses-spent
+        max: query-mesmerist-tricks-per-day
+  - id: mesmerist-painful-stare
+    name: "Painful Stare"
+  - id: mesmerist-towering-ego
+    name: "Towering Ego"
+    on: Charisma To Will
+    type: base
+    magnitude: 1
+  - id: mesmerist-touch-treatment
+    name: "Touch Treatment"
+    tags: [touch-treatment-pool]
+    scalars:
+      - id: uses-spent
+        max: query-mesmerist-touch-treatment-uses
+  - id: mesmerist-manifold-tricks
+    name: "Manifold Tricks"
+  - id: mesmerist-mental-potency
+    name: "Mental Potency"
+  - id: mesmerist-glib-lie
+    name: "Glib Lie"
+  - id: mesmerist-masterful-tricks
+    name: "Masterful Tricks"
+  - id: mesmerist-rule-minds
+    name: "Rule Minds"
+  - id: query-charisma-to-will
+    name: "Charisma Bonus to Will Defense"
+    tags: [query]
+    steps:
+      - add-query: query-charisma-bonus
+      - multiply-value: Charisma To Will
+        best-of: [base]
+  - id: query-mesmerist-tricks-per-day
+    name: "Mesmerist Tricks per Day"
+    tags: [query]
+    steps:
+      - add-query: query-mesmerist-level
+      - divide: 2
+      - at-least: 1
+      - add-query: query-charisma-bonus
+      - add-value: Mesmerist Trick Uses
+        sum-of: [untyped]
+  - id: query-mesmerist-trick-pool
+    name: "Mesmerist Trick Pools"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: mesmerist-trick-pool
+  - id: query-mesmerist-touch-treatment-uses
+    name: "Touch Treatment Uses per Day"
+    tags: [query]
+    steps:
+      - add: 3
+      - add-query: query-charisma-modifier
+      - add-value: Touch Treatment Uses
+        sum-of: [untyped]
+      - at-least: 0
+  - id: query-touch-treatment-pool
+    name: "Touch Treatment Pools"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: touch-treatment-pool
 ---
 
 ## Character Classes

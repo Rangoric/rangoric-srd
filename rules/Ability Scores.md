@@ -152,6 +152,12 @@ cards:
     steps:
       - add-query: query-wisdom-modifier
       - at-least: 0
+  - id: query-charisma-bonus
+    name: "Charisma Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-charisma-modifier
+      - at-least: 0
   - id: query-charisma
     name: "Charisma"
     tags: [query]

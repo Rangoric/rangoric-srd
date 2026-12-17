@@ -9,6 +9,15 @@ ability-type: "Sp"
 tags: [option-type/focus-power, ability-type/sp]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: focus-power-loci-sentry
+    name: "Loci Sentry (Focus Power)"
+    tags: [option-type/focus-power, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: abjuration-implements
+        count: 1
 ---
 
 # Loci Sentry

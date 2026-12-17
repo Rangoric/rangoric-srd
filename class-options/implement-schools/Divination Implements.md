@@ -6,6 +6,18 @@ class: ["Occultist"]
 tags: [option-type/implement-school]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: divination-implements
+    name: "Divination Implements"
+    tags: [option-type/implement-school]
+    decks:
+      - id: divination-implements-base-focus-power
+        name: "Base Focus Power"
+        granted: true
+        cards: [focus-power-sudden-insight]
+  - id: focus-power-sudden-insight
+    name: "Sudden Insight (Focus Power)"
+    tags: [unique]
 ---
 
 # Divination Implements

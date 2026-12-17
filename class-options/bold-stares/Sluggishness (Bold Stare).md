@@ -8,6 +8,10 @@ ability-type: "Su"
 tags: [option-type/bold-stare, ability-type/su]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: bold-stare-sluggishness
+    name: "Sluggishness (Bold Stare)"
+    tags: [option-type/bold-stare, unique]
 ---
 
 # Sluggishness

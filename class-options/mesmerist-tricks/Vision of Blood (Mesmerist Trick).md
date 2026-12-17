@@ -9,6 +9,10 @@ ability-type: "Su"
 tags: [option-type/mesmerist-trick, ability-type/su]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: mesmerist-trick-vision-of-blood
+    name: "Vision of Blood (Mesmerist Trick)"
+    tags: [option-type/mesmerist-trick, mesmerist-trick-level/12, unique]
 ---
 
 # Vision of Blood
