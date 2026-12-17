@@ -6,6 +6,10 @@ class: ["Summoner"]
 tags: [option-type/eidolon-subtype]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: angel-eidolon
+    name: "Angel Eidolon"
+    tags: [option-type/eidolon-subtype, unique]
 ---
 
 # Angel Eidolon

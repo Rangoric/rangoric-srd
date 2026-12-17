@@ -15,6 +15,9 @@ decks:
     capacity:
       - tag: spellcasting/adept
         value: 1
+  - id: adept-features
+    name: "Class Features"
+    cards: [hit-die-d6, bab-weak, fortitude-poor, reflex-poor, will-good, skill-points-2, adept-level-point]
 cards:
   - id: adept-spellcasting
     name: "Adept Spellcasting"
@@ -265,6 +268,310 @@ cards:
         query-params:
           class: spellcasting/adept
         minimum: 19
+  - id: adept-level-0
+    name: "Adept"
+    tags: [class-level, class-level/adept, level-slot, abstract, unique]
+    decks: [adept-features, adept-spellcasting-level]
+  - id: adept-level-1
+    base: adept-level-0
+    name: "Adept 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: adept-features
+        cards: [will-good-bonus]
+      - id: adept-class-skills
+        name: "Class Skills"
+        cards: [class-skill-fieldcraft, class-skill-knowledge-all, class-skill-medicine, class-skill-mysticism]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency]
+  - id: adept-level-2
+    base: adept-level-0
+    name: "Adept 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        maximum: 1
+        as-of: levels
+    decks:
+      - id: adept-features
+        cards: [adept-summon-familiar]
+  - id: adept-level-3
+    base: adept-level-0
+    name: "Adept 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        maximum: 2
+        as-of: levels
+  - id: adept-level-4
+    base: adept-level-0
+    name: "Adept 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        minimum: 3
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        maximum: 3
+        as-of: levels
+  - id: adept-level-5
+    base: adept-level-0
+    name: "Adept 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        minimum: 4
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        maximum: 4
+        as-of: levels
+  - id: adept-level-6
+    base: adept-level-0
+    name: "Adept 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        minimum: 5
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        maximum: 5
+        as-of: levels
+  - id: adept-level-7
+    base: adept-level-0
+    name: "Adept 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        minimum: 6
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        maximum: 6
+        as-of: levels
+  - id: adept-level-8
+    base: adept-level-0
+    name: "Adept 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        minimum: 7
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        maximum: 7
+        as-of: levels
+  - id: adept-level-9
+    base: adept-level-0
+    name: "Adept 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        minimum: 8
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        maximum: 8
+        as-of: levels
+  - id: adept-level-10
+    base: adept-level-0
+    name: "Adept 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        minimum: 9
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        maximum: 9
+        as-of: levels
+  - id: adept-level-11
+    base: adept-level-0
+    name: "Adept 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        minimum: 10
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        maximum: 10
+        as-of: levels
+  - id: adept-level-12
+    base: adept-level-0
+    name: "Adept 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        minimum: 11
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        maximum: 11
+        as-of: levels
+  - id: adept-level-13
+    base: adept-level-0
+    name: "Adept 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        minimum: 12
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        maximum: 12
+        as-of: levels
+  - id: adept-level-14
+    base: adept-level-0
+    name: "Adept 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        minimum: 13
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        maximum: 13
+        as-of: levels
+  - id: adept-level-15
+    base: adept-level-0
+    name: "Adept 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        minimum: 14
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        maximum: 14
+        as-of: levels
+  - id: adept-level-16
+    base: adept-level-0
+    name: "Adept 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        minimum: 15
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        maximum: 15
+        as-of: levels
+  - id: adept-level-17
+    base: adept-level-0
+    name: "Adept 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        minimum: 16
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        maximum: 16
+        as-of: levels
+  - id: adept-level-18
+    base: adept-level-0
+    name: "Adept 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        minimum: 17
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        maximum: 17
+        as-of: levels
+  - id: adept-level-19
+    base: adept-level-0
+    name: "Adept 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        minimum: 18
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        maximum: 18
+        as-of: levels
+  - id: adept-level-20
+    base: adept-level-0
+    name: "Adept 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        minimum: 19
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/adept
+        maximum: 19
+        as-of: levels
+  - id: adept-level-point
+    name: "Adept Level +1"
+    on: Adept Level
+    type: levels
+    magnitude: 1
+  - id: query-adept-level
+    name: "Adept Level"
+    tags: [query]
+    steps:
+      - add-value: Adept Level
+        sum-of: [levels]
+  - id: adept-summon-familiar
+    name: "Summon Familiar"
 ---
 
 # Adept
