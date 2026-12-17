@@ -91,6 +91,13 @@ cards:
   - id: strix-fly-speed
     name: "Fly Speed"
     tags: [ancestry-slot/strix-fly-speed]
+    effects:
+      - on: Fly Maneuverability
+        type: base
+        magnitude: 0
+      - on: Acrobatics Class Skill
+        type: base
+        magnitude: 1
   - id: strix-nocturnal
     name: "Nocturnal"
     tags: [ancestry-slot/strix-nocturnal]

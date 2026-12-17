@@ -11,6 +11,9 @@ cards:
   - id: tiefling-vestigial-wings
     name: "Vestigial Wings"
     tags: [ancestry-slot/tiefling-skilled]
+    on: Acrobatics to fly
+    type: ancestry
+    magnitude: 4
 ---
 
 # Vestigial Wings
