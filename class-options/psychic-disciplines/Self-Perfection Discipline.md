@@ -7,6 +7,36 @@ phrenic-pool-ability: "Wisdom"
 tags: [option-type/psychic-discipline]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: self-perfection-discipline
+    name: "Self-Perfection Discipline"
+    tags: [option-type/psychic-discipline]
+    decks:
+      - id: self-perfection-discipline-powers
+        name: "Discipline Powers"
+        cards: [self-perfection-discipline-ac-bonus, self-perfection-discipline-physical-push]
+      - id: self-perfection-discipline-power-bodily-purge
+        name: "Discipline Power"
+        capacity:
+          - tag: psychic-discipline-power/bodily-purge
+            value: query-psychic-discipline-power-5
+      - id: self-perfection-discipline-power-pure-body
+        name: "Discipline Power"
+        capacity:
+          - tag: psychic-discipline-power/pure-body
+            value: query-psychic-discipline-power-13
+  - id: self-perfection-discipline-ac-bonus
+    name: "AC Bonus"
+    tags: [psychic-discipline-power]
+  - id: self-perfection-discipline-physical-push
+    name: "Physical Push"
+    tags: [psychic-discipline-power]
+  - id: self-perfection-discipline-bodily-purge
+    name: "Bodily Purge"
+    tags: [psychic-discipline-power, psychic-discipline-power/bodily-purge]
+  - id: self-perfection-discipline-pure-body
+    name: "Pure Body"
+    tags: [psychic-discipline-power, psychic-discipline-power/pure-body]
 ---
 
 # Self-Perfection Discipline

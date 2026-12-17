@@ -12,6 +12,8 @@ home: ["[[rangoric-srd/classes/Wizard|Wizard]]"]
 
 A wizard's school power, one card per power, in the note of the [[rangoric-srd/classes/Wizard#^wizard-arcane-school|arcane school]] that defines it. A school's card holds its 1st-level powers, and a focused school's holds the powers of its standard school that it doesn't replace.
 
+An arcanist's School Understanding exploit ([[rangoric-srd/class-options/arcanist-exploits/School Understanding (Exploit)|School Understanding]]) holds one 1st-level power: its deck takes this tag with each value below held to 0.
+
 A power gained after 1st level also carries its own value, and the school's School Power deck takes only that value, with room from the power's wizard level. Written `arcane-school-power/<power>`. The values:
 
 - `arcane-school-power/aura-of-banishment`

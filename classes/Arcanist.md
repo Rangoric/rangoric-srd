@@ -16,6 +16,21 @@ decks:
     capacity:
       - tag: spellcasting/arcanist
         value: 1
+  - id: arcanist-features
+    name: "Class Features"
+    cards: [hit-die-d6, bab-weak, fortitude-poor, reflex-poor, will-good, skill-points-2, arcanist-level-point]
+  - id: arcanist-exploit-slot
+    name: "Exploit"
+    capacity:
+      - tag: option-type/arcanist-exploit
+        value: 1
+      - tag: arcanist-exploit-level/11
+        value: 0
+  - id: arcanist-greater-exploit-slot
+    name: "Exploit or Greater Exploit"
+    capacity:
+      - tag: option-type/arcanist-exploit
+        value: 1
 cards:
   - id: arcanist-spellcasting
     name: "Arcanist Spellcasting"
@@ -437,6 +452,337 @@ cards:
       - on: Arcanist Spells Prepared (9th)
         type: base
         magnitude: 3
+  - id: arcanist-level-0
+    name: "Arcanist"
+    tags: [class-level, class-level/arcanist, level-slot, abstract, unique]
+    decks: [arcanist-features, arcanist-spellcasting-level]
+  - id: arcanist-level-1
+    base: arcanist-level-0
+    name: "Arcanist 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: arcanist-features
+        cards: [will-good-bonus, arcanist-arcane-reservoir, arcanist-cantrips, arcanist-consume-spells, arcanist-spellbooks]
+      - id: arcanist-class-skills
+        name: "Class Skills"
+        cards: [class-skill-acrobatics, class-skill-emulation, class-skill-engineering, class-skill-knowledge-all, class-skill-mysticism]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency]
+      - arcanist-exploit-slot
+  - id: arcanist-level-2
+    base: arcanist-level-0
+    name: "Arcanist 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        maximum: 1
+        as-of: levels
+  - id: arcanist-level-3
+    base: arcanist-level-0
+    name: "Arcanist 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        maximum: 2
+        as-of: levels
+    decks:
+      - arcanist-exploit-slot
+  - id: arcanist-level-4
+    base: arcanist-level-0
+    name: "Arcanist 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        minimum: 3
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        maximum: 3
+        as-of: levels
+  - id: arcanist-level-5
+    base: arcanist-level-0
+    name: "Arcanist 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        minimum: 4
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        maximum: 4
+        as-of: levels
+    decks:
+      - arcanist-exploit-slot
+  - id: arcanist-level-6
+    base: arcanist-level-0
+    name: "Arcanist 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        minimum: 5
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        maximum: 5
+        as-of: levels
+  - id: arcanist-level-7
+    base: arcanist-level-0
+    name: "Arcanist 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        minimum: 6
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        maximum: 6
+        as-of: levels
+    decks:
+      - arcanist-exploit-slot
+  - id: arcanist-level-8
+    base: arcanist-level-0
+    name: "Arcanist 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        minimum: 7
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        maximum: 7
+        as-of: levels
+  - id: arcanist-level-9
+    base: arcanist-level-0
+    name: "Arcanist 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        minimum: 8
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        maximum: 8
+        as-of: levels
+    decks:
+      - arcanist-exploit-slot
+  - id: arcanist-level-10
+    base: arcanist-level-0
+    name: "Arcanist 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        minimum: 9
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        maximum: 9
+        as-of: levels
+  - id: arcanist-level-11
+    base: arcanist-level-0
+    name: "Arcanist 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        minimum: 10
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        maximum: 10
+        as-of: levels
+    decks:
+      - arcanist-greater-exploit-slot
+  - id: arcanist-level-12
+    base: arcanist-level-0
+    name: "Arcanist 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        minimum: 11
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        maximum: 11
+        as-of: levels
+  - id: arcanist-level-13
+    base: arcanist-level-0
+    name: "Arcanist 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        minimum: 12
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        maximum: 12
+        as-of: levels
+    decks:
+      - arcanist-greater-exploit-slot
+  - id: arcanist-level-14
+    base: arcanist-level-0
+    name: "Arcanist 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        minimum: 13
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        maximum: 13
+        as-of: levels
+  - id: arcanist-level-15
+    base: arcanist-level-0
+    name: "Arcanist 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        minimum: 14
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        maximum: 14
+        as-of: levels
+    decks:
+      - arcanist-greater-exploit-slot
+  - id: arcanist-level-16
+    base: arcanist-level-0
+    name: "Arcanist 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        minimum: 15
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        maximum: 15
+        as-of: levels
+  - id: arcanist-level-17
+    base: arcanist-level-0
+    name: "Arcanist 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        minimum: 16
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        maximum: 16
+        as-of: levels
+    decks:
+      - arcanist-greater-exploit-slot
+  - id: arcanist-level-18
+    base: arcanist-level-0
+    name: "Arcanist 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        minimum: 17
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        maximum: 17
+        as-of: levels
+  - id: arcanist-level-19
+    base: arcanist-level-0
+    name: "Arcanist 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        minimum: 18
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        maximum: 18
+        as-of: levels
+    decks:
+      - arcanist-greater-exploit-slot
+  - id: arcanist-level-20
+    base: arcanist-level-0
+    name: "Arcanist 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        minimum: 19
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        maximum: 19
+        as-of: levels
+    decks:
+      - id: arcanist-features
+        cards: [arcanist-magical-supremacy]
+  - id: arcanist-level-point
+    name: "Arcanist Level +1"
+    on: Arcanist Level
+    type: levels
+    magnitude: 1
+  - id: query-arcanist-level
+    name: "Arcanist Level"
+    tags: [query]
+    steps:
+      - add-value: Arcanist Level
+        sum-of: [levels]
+  - id: arcanist-arcane-reservoir
+    name: "Arcane Reservoir"
+  - id: arcanist-cantrips
+    name: "Cantrips"
+  - id: arcanist-consume-spells
+    name: "Consume Spells"
+  - id: arcanist-spellbooks
+    name: "Spellbooks"
+  - id: arcanist-magical-supremacy
+    name: "Magical Supremacy"
 ---
 
 ## Character Classes

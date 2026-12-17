@@ -9,6 +9,10 @@ ability-type: "Su"
 tags: [option-type/phrenic-amplification, ability-type/su]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: phrenic-amplification-space-rending-spell
+    name: "Space-Rending Spell (Phrenic Amplification)"
+    tags: [option-type/phrenic-amplification, phrenic-amplification-level/11, unique]
 ---
 
 # Space-Rending Spell

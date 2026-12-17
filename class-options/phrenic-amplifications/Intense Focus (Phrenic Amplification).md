@@ -9,6 +9,10 @@ ability-type: "Ex"
 tags: [option-type/phrenic-amplification, ability-type/ex]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: phrenic-amplification-intense-focus
+    name: "Intense Focus (Phrenic Amplification)"
+    tags: [option-type/phrenic-amplification, unique]
 ---
 
 # Intense Focus

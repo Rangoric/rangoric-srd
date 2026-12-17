@@ -7,6 +7,36 @@ phrenic-pool-ability: "Wisdom"
 tags: [option-type/psychic-discipline]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: faith-discipline
+    name: "Faith Discipline"
+    tags: [option-type/psychic-discipline]
+    decks:
+      - id: faith-discipline-powers
+        name: "Discipline Powers"
+        cards: [faith-discipline-deity, faith-discipline-divine-energy]
+      - id: faith-discipline-power-resilience-of-the-faithful
+        name: "Discipline Power"
+        capacity:
+          - tag: psychic-discipline-power/resilience-of-the-faithful
+            value: query-psychic-discipline-power-5
+      - id: faith-discipline-power-prayer-aura
+        name: "Discipline Power"
+        capacity:
+          - tag: psychic-discipline-power/prayer-aura
+            value: query-psychic-discipline-power-13
+  - id: faith-discipline-deity
+    name: "Deity"
+    tags: [psychic-discipline-power]
+  - id: faith-discipline-divine-energy
+    name: "Divine Energy"
+    tags: [psychic-discipline-power]
+  - id: faith-discipline-resilience-of-the-faithful
+    name: "Resilience of the Faithful"
+    tags: [psychic-discipline-power, psychic-discipline-power/resilience-of-the-faithful]
+  - id: faith-discipline-prayer-aura
+    name: "Prayer Aura"
+    tags: [psychic-discipline-power, psychic-discipline-power/prayer-aura]
 ---
 
 # Faith Discipline

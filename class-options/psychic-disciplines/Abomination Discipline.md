@@ -7,6 +7,33 @@ phrenic-pool-ability: "Charisma"
 tags: [option-type/psychic-discipline]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: abomination-discipline
+    name: "Abomination Discipline"
+    tags: [option-type/psychic-discipline]
+    decks:
+      - id: abomination-discipline-powers
+        name: "Discipline Powers"
+        cards: [abomination-discipline-dark-half]
+      - id: abomination-discipline-power-morphic-form
+        name: "Discipline Power"
+        capacity:
+          - tag: psychic-discipline-power/morphic-form
+            value: query-psychic-discipline-power-5
+      - id: abomination-discipline-power-psychic-safeguard
+        name: "Discipline Power"
+        capacity:
+          - tag: psychic-discipline-power/psychic-safeguard
+            value: query-psychic-discipline-power-13
+  - id: abomination-discipline-dark-half
+    name: "Dark Half"
+    tags: [psychic-discipline-power]
+  - id: abomination-discipline-morphic-form
+    name: "Morphic Form"
+    tags: [psychic-discipline-power, psychic-discipline-power/morphic-form]
+  - id: abomination-discipline-psychic-safeguard
+    name: "Psychic Safeguard"
+    tags: [psychic-discipline-power, psychic-discipline-power/psychic-safeguard]
 ---
 
 # Abomination Discipline
