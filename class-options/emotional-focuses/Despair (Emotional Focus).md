@@ -6,6 +6,10 @@ class: ["Spiritualist"]
 tags: [option-type/emotional-focus]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: emotional-focus-despair
+    name: "Despair (Emotional Focus)"
+    tags: [option-type/emotional-focus, unique]
 ---
 
 # Despair
