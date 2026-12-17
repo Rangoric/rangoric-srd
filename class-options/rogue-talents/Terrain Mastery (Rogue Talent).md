@@ -12,7 +12,7 @@ pi-review: 2026-11-06
 cards:
   - id: rogue-talent-terrain-mastery
     name: "Terrain Mastery"
-    tags: [option-type/rogue-talent, slayer-rogue-talent]
+    tags: [option-type/rogue-talent, slayer-rogue-talent, investigator-rogue-talent]
 ---
 
 # Terrain Mastery

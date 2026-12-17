@@ -8,6 +8,10 @@ level: 16
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: discovery-elixir-of-life
+    name: "Elixir of Life"
+    tags: [option-type/discovery, discovery-level/16, investigator-discovery, unique]
 ---
 
 # Elixir of Life

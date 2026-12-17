@@ -7,6 +7,10 @@ studied: false
 tags: [option-type/investigator-talent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: investigator-talent-inspired-intelligence
+    name: "Inspired Intelligence"
+    tags: [option-type/investigator-talent, unique]
 ---
 
 # Inspired Intelligence

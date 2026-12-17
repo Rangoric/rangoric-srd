@@ -8,6 +8,10 @@ level: 6
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: discovery-promethean-disciple
+    name: "Promethean Disciple"
+    tags: [option-type/discovery, discovery-level/6, unique]
 ---
 
 # Promethean Disciple

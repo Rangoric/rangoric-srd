@@ -8,6 +8,10 @@ level: 12
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: discovery-dilution
+    name: "Dilution"
+    tags: [option-type/discovery, discovery-level/12, investigator-discovery, unique]
 ---
 
 # Dilution

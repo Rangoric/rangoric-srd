@@ -4,6 +4,10 @@ section: "Feats"
 status: draft
 pi-review: 2026-11-06
 tags: [fighter-bonus]
+cards:
+  - id: throw-anything
+    name: "Throw Anything"
+    tags: [feat, fighter-bonus, unique]
 ---
 
 # Throw Anything

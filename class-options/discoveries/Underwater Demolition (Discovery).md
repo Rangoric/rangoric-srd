@@ -7,6 +7,10 @@ bomb: false
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: discovery-underwater-demolition
+    name: "Underwater Demolition"
+    tags: [option-type/discovery, unique]
 ---
 
 # Underwater Demolition

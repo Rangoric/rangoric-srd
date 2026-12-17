@@ -8,6 +8,15 @@ level: 14
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: discovery-greater-alchemical-simulacrum
+    name: "Greater Alchemical Simulacrum"
+    tags: [option-type/discovery, discovery-level/14, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: discovery-alchemical-simulacrum
+        minimum: 1
 ---
 
 # Greater Alchemical Simulacrum

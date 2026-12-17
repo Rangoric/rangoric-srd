@@ -8,6 +8,10 @@ level: 8
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: discovery-lingering-plague
+    name: "Lingering Plague"
+    tags: [option-type/discovery, discovery-level/8, unique]
 ---
 
 # Lingering Plague

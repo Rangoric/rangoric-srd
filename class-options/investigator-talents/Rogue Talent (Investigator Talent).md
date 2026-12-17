@@ -7,6 +7,22 @@ studied: false
 tags: [option-type/investigator-talent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: investigator-talent-rogue-talent
+    name: "Rogue Talent"
+    tags: [option-type/investigator-talent]
+    decks:
+      - id: investigator-talent-rogue-talent-pick
+        name: "Rogue Talent"
+        capacity:
+          - tag: investigator-rogue-talent
+            value: 1
+  - id: query-rogue-talent-level
+    name: "Rogue Level for Rogue Talents"
+    tags: [query]
+    steps:
+      - add-query: query-rogue-level
+      - add-query: query-investigator-level
 ---
 
 # Rogue Talent

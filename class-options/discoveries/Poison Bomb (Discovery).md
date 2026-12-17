@@ -8,6 +8,15 @@ level: 12
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: discovery-poison-bomb
+    name: "Poison Bomb"
+    tags: [option-type/discovery, discovery-level/12, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: discovery-smoke-bomb
+        minimum: 1
 ---
 
 # Poison Bomb

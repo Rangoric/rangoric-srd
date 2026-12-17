@@ -7,6 +7,11 @@ bomb: false
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: discovery-mutagen
+    name: "Mutagen"
+    tags: [option-type/discovery, investigator-discovery, unique]
+    counts-as: alchemist-mutagen
 ---
 
 # Mutagen

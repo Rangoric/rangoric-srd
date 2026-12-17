@@ -7,6 +7,10 @@ bomb: true
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: discovery-darkness-bomb
+    name: "Darkness Bomb"
+    tags: [option-type/discovery, unique]
 ---
 
 # Darkness Bomb

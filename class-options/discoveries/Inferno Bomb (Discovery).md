@@ -8,6 +8,15 @@ level: 16
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: discovery-inferno-bomb
+    name: "Inferno Bomb"
+    tags: [option-type/discovery, discovery-level/16, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: discovery-smoke-bomb
+        minimum: 1
 ---
 
 # Inferno Bomb

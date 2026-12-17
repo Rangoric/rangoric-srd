@@ -7,6 +7,13 @@ level: 20
 tags: [option-type/grand-discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: grand-discovery-awakened-intellect
+    name: "Awakened Intellect"
+    tags: [option-type/grand-discovery, unique]
+    on: Intelligence
+    type: untyped
+    magnitude: 2
 ---
 
 # Awakened Intellect

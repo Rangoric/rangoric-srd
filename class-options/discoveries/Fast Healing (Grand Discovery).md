@@ -7,6 +7,10 @@ level: 20
 tags: [option-type/grand-discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: grand-discovery-fast-healing
+    name: "Fast Healing"
+    tags: [option-type/grand-discovery, unique]
 ---
 
 # Fast Healing

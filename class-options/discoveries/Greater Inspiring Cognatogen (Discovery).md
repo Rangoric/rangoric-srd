@@ -8,6 +8,15 @@ level: 12
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: discovery-greater-inspiring-cognatogen
+    name: "Greater Inspiring Cognatogen"
+    tags: [option-type/discovery, discovery-level/12, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: discovery-inspiring-cognatogen
+        minimum: 1
 ---
 
 # Greater Inspiring Cognatogen
