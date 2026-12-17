@@ -22,6 +22,10 @@ cards:
   - id: vermin-domain-vermin-whisperer
     name: "Vermin Whisperer"
     tags: [domain-power]
+    effects:
+      - on: Wild Empathy On Vermin
+        type: base
+        magnitude: 1
   - id: vermin-domain-sudden-sting
     name: "Sudden Sting"
     tags: [domain-power, domain-power/sudden-sting]

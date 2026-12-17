@@ -693,6 +693,15 @@ cards:
         conditional-minimum: 20
   - id: ranger-wild-empathy
     name: "Wild Empathy"
+    effects:
+      - override: query-wild-empathy-by-animal-handling
+      - override: query-wild-empathy-animal-companion-by-animal-handling
+  - id: query-wild-empathy-level-ranger
+    name: "Wild Empathy Level (Ranger)"
+    tags: [query]
+    steps:
+      - count-cards-by-template: ranger-wild-empathy
+      - multiply-query: query-ranger-level
   - id: ranger-combat-style
     name: "Combat Style"
     applies-when-query: query-no-heavy-armor
@@ -737,6 +746,10 @@ cards:
   - id: ranger-hunters-bond-animal-companion
     name: "Animal Companion"
     tags: [ranger-choice/hunters-bond]
+    effects:
+      - on: Animal Companion Link
+        type: base
+        magnitude: 1
   - id: ranger-woodland-stride
     name: "Woodland Stride"
   - id: ranger-swift-tracker
