@@ -5,6 +5,13 @@ prerequisites: "Familiar with the share spells ability."
 status: draft
 pi-review: 2026-11-09
 tags: [teamwork]
+cards:
+  - id: group-shared-spells
+    name: "Group Shared Spells"
+    tags: [feat, teamwork, unique]
+    prerequisites:
+      - query: query-familiar
+        minimum: 1
 ---
 
 # Group Shared Spells

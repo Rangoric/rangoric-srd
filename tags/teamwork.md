@@ -19,3 +19,5 @@ A psychic's Team Player discipline power holds a teamwork feat at 5th level and 
 An inquisitor's Teamwork Feat slot takes cards by this tag too ([[rangoric-srd/classes/Inquisitor (Class)#^inquisitor-teamwork-feat|Teamwork Feat]]).
 
 A hunter's Teamwork Feat slot takes cards by this tag too ([[rangoric-srd/classes/Hunter#^hunter-teamwork-feat|Teamwork Feat]]).
+
+A feat that needs other teamwork feats, such as [[rangoric-srd/feats/Coordinated Charge|Coordinated Charge]], asks `query-teamwork-feats` ([[rangoric-srd/feats/Feats Overview#^teamwork-feats|Feats Overview]]).

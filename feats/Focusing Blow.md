@@ -5,6 +5,17 @@ prerequisites: "Hobgoblin Discipline, hobgoblin."
 status: draft
 pi-review: 2026-11-12
 tags: [teamwork, ancestry-feat]
+cards:
+  - id: focusing-blow
+    name: "Focusing Blow"
+    tags: [ancestry-feat, feat, teamwork, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: hobgoblin-discipline
+        count: 1
+      - query: query-ancestry-hobgoblin
+        count: 1
 ---
 
 # Focusing Blow

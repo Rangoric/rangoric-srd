@@ -9,7 +9,7 @@ pi-review: 2026-11-10
 cards:
   - id: magus-arcana-familiar
     name: "Familiar"
-    tags: [option-type/magus-arcana, unique]
+    tags: [familiar, option-type/magus-arcana, unique]
 ---
 
 # Familiar

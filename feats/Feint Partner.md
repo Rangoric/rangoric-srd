@@ -5,6 +5,15 @@ prerequisites: "Deception 1 rank."
 status: draft
 pi-review: 2026-11-09
 tags: [fighter-bonus, teamwork]
+cards:
+  - id: feint-partner
+    name: "Feint Partner"
+    tags: [feat, fighter-bonus, magus-bonus, teamwork, unique]
+    prerequisites:
+      - query: query-skill-ranks
+        query-params:
+          skill: Deception
+        minimum: 1
 ---
 
 # Feint Partner

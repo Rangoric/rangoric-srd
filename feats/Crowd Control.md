@@ -5,6 +5,13 @@ prerequisites: "Base attack bonus +3."
 status: draft
 pi-review: 2026-11-09
 tags: [fighter-bonus, teamwork]
+cards:
+  - id: crowd-control
+    name: "Crowd Control"
+    tags: [feat, fighter-bonus, magus-bonus, teamwork, unique]
+    prerequisites:
+      - query: query-base-attack-bonus
+        minimum: 3
 ---
 
 # Crowd Control

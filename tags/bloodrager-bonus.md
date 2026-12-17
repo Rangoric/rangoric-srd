@@ -16,11 +16,11 @@ Written `bloodrager-bonus/<bloodline>`, the bloodline's name less "Bloodline (Bl
 
 - `bloodrager-bonus/aberrant`: Combat Reflexes, Improved Initiative, Iron Will
 - `bloodrager-bonus/abyssal`: Cleave, Power Attack, Toughness
-- `bloodrager-bonus/arcane`: Combat Reflexes, Improved Initiative, Iron Will, Power Attack
-- `bloodrager-bonus/celestial`: Dodge, Improved Initiative, Iron Will, Weapon Focus
+- `bloodrager-bonus/arcane`: Combat Reflexes, Improved Initiative, Iron Will, Power Attack, Quick Draw
+- `bloodrager-bonus/celestial`: Dodge, Improved Initiative, Iron Will, Mounted Combat, Weapon Focus
 - `bloodrager-bonus/destined`: Endurance, Improved Initiative, Weapon Focus
 - `bloodrager-bonus/draconic`: Cleave, Improved Initiative, Power Attack, Toughness
 - `bloodrager-bonus/elemental`: Cleave, Dodge, Improved Initiative, Power Attack, Weapon Focus
-- `bloodrager-bonus/fey`: Combat Reflexes, Dodge, Improved Initiative
+- `bloodrager-bonus/fey`: Combat Reflexes, Dodge, Improved Initiative, Step Up
 - `bloodrager-bonus/infernal`: Combat Reflexes, Iron Will
 - `bloodrager-bonus/undead`: Dodge, Endurance, Iron Will, Toughness

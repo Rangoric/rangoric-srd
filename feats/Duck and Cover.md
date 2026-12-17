@@ -4,6 +4,10 @@ section: "Feats"
 status: draft
 pi-review: 2026-11-09
 tags: [teamwork]
+cards:
+  - id: duck-and-cover
+    name: "Duck and Cover"
+    tags: [feat, teamwork, unique]
 ---
 
 # Duck and Cover

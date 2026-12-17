@@ -12,7 +12,7 @@ pi-review: 2026-11-06
 cards:
   - id: rogue-talent-familiar
     name: "Familiar"
-    tags: [option-type/rogue-talent, advanced-rogue-talent, unique]
+    tags: [advanced-rogue-talent, familiar, option-type/rogue-talent, unique]
 ---
 
 # Familiar

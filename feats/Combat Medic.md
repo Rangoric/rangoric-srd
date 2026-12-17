@@ -5,6 +5,26 @@ prerequisites: "Fieldcraft or Medicine 5 ranks."
 status: draft
 pi-review: 2026-11-09
 tags: [teamwork]
+cards:
+  - id: combat-medic
+    name: "Combat Medic"
+    tags: [feat, teamwork, unique]
+    prerequisites:
+      - query: query-combat-medic-ranks
+        minimum: 1
+  - id: query-combat-medic-ranks # 1 with 5 ranks in Fieldcraft or in Medicine
+    name: "Combat Medic Ranks"
+    tags: [query]
+    steps:
+      - add-query: query-skill-ranks-at-least
+        query-params:
+          skill: Fieldcraft
+          ranks: 5
+      - add-query: query-skill-ranks-at-least
+        query-params:
+          skill: Medicine
+          ranks: 5
+      - at-most: 1
 ---
 
 # Combat Medic

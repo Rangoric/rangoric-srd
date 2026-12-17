@@ -10,6 +10,11 @@ cards:
   - id: vigilante-talent-unexpected-strike
     name: "Unexpected Strike"
     tags: [option-type/vigilante-talent, unique]
+    decks:
+      - id: vigilante-talent-unexpected-strike-feat
+        name: "Bonus Feat"
+        granted: true
+        cards: [quick-draw]
 ---
 
 # Unexpected Strike

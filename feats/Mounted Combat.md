@@ -5,6 +5,15 @@ prerequisites: "Animal Handling 1 rank."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+cards:
+  - id: mounted-combat
+    name: "Mounted Combat"
+    tags: [bloodrager-bonus/celestial, combat-style/mounted, feat, fighter-bonus, magus-bonus, sorcerer-bonus/accursed, sorcerer-bonus/celestial, unique]
+    prerequisites:
+      - query: query-skill-ranks
+        query-params:
+          skill: Animal Handling
+        minimum: 1
 ---
 
 # Mounted Combat

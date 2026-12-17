@@ -19,6 +19,10 @@ cards:
         capacity:
           - tag: inquisition-power/inner-strength
             value: query-domain-power-6
+      - id: persistence-inquisition-feat
+        name: "Bonus Feat"
+        granted: true
+        cards: [step-up]
   - id: persistence-inquisition-relentless-footing
     name: "Relentless Footing"
     tags: [inquisition-power]
