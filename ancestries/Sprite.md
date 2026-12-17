@@ -114,8 +114,6 @@ cards:
         capacity:
           - tag: faerie-trait
             value: query-faerie-later-trait-room-every-3
-          - tag: faerie-size
-            value: 0
   - id: sprite-languages
     name: "Languages"
     tags: [ancestry-slot/sprite-languages]

@@ -10,4 +10,4 @@ home: ["[[rangoric-srd/ancestries/Faerie|Faerie]]"]
 
 # faerie-size
 
-A faerie's size trait (Size, Large, Small or Tiny): its `size` is the faerie's, counted beside its ancestry's Medium. A faerie takes one at most, as it is built; a Later Faerie Traits deck takes none.
+A faerie's size trait (Size, Large, Small or Tiny): its `size` is the faerie's, counted beside its ancestry's Medium. It is taken only while the character is Medium (a faerie with no size trait, or a feeorin), as it is built or later, so a character has one at most and a Small sprite or bogie takes none.

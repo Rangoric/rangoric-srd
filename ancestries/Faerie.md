@@ -116,8 +116,6 @@ cards:
         capacity:
           - tag: faerie-trait
             value: query-faerie-later-trait-room-every-3
-          - tag: faerie-size
-            value: 0
   - id: faerie-languages
     name: "Languages"
     tags: [ancestry-slot/faerie-languages]
@@ -129,10 +127,6 @@ cards:
     name: "Antennae"
     tags: [faerie-trait, unique]
     uses: 1 # ECL +0.25
-    effects:
-      - on: Perception to see
-        type: ancestry
-        magnitude: 4
   - id: faerie-body-snake-like
     name: "Body, Snake-Like"
     tags: [faerie-trait, unique]
@@ -231,10 +225,6 @@ cards:
     prerequisites:
       - query: query-size-tiny-or-smaller # size Tiny and smaller
         minimum: 1
-    effects:
-      - on: Always Running Start
-        type: base
-        magnitude: 1
   - id: faerie-nose-long
     name: "Nose, Long"
     tags: [faerie-trait, unique]
@@ -245,7 +235,9 @@ cards:
     uses: 2 # ECL +0.5
     size: large # AC and attack -1 come from the size modifier
     prerequisites:
-      - query: query-faerie-size-traits
+      - query: query-size-steps # taken only while Medium: one size trait, never on a Small sprite or bogie
+        minimum: 0
+      - query: query-size-steps
         maximum: 0
     effects:
       - on: Strength
@@ -263,7 +255,9 @@ cards:
     uses: 1 # ECL +0.25
     size: small # AC and attack +1 come from the size modifier
     prerequisites:
-      - query: query-faerie-size-traits
+      - query: query-size-steps # taken only while Medium: one size trait, never on a Small sprite or bogie
+        minimum: 0
+      - query: query-size-steps
         maximum: 0
     effects:
       - on: Dexterity
@@ -278,7 +272,13 @@ cards:
     uses: 3 # ECL +0.75
     size: tiny # AC and attack +2 come from the size modifier
     prerequisites:
-      - query: query-faerie-size-traits
+      - query: query-size-steps # taken only while Medium: one size trait, never on a Small sprite or bogie
+        minimum: 0
+      - query: query-size-steps
+        maximum: 0
+      - query: query-card-by-id # goat legs need size Small and bigger
+        query-params:
+          id: faerie-legs-goat
         maximum: 0
     effects:
       - on: Dexterity
@@ -381,11 +381,6 @@ cards:
       - add: 1
       - at-least: 0
       - at-most: 1
-  - id: query-faerie-size-traits # size traits held: a faerie takes one at most
-    name: "Faerie Size Traits"
-    tags: [query]
-    steps:
-      - count-cards-by-tags: faerie-size
   - id: query-faerie-later-traits-from-3rd # 1 from 3rd level
     name: "Faerie Traits from 3rd Level"
     tags: [query]

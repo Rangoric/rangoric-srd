@@ -143,8 +143,6 @@ cards:
         capacity:
           - tag: faerie-trait
             value: query-faerie-later-trait-room-every-4
-          - tag: faerie-size
-            value: 0
   - id: feeorin-languages
     name: "Languages"
     tags: [ancestry-slot/feeorin-languages]
