@@ -10,4 +10,4 @@ home: ["[[rangoric-srd/equipment/armor/Buckler|Buckler]]"]
 
 # shield-hand
 
-An attack made with a weapon fitted to a buckler (the buckler-blade's dagger, the buckler gun): the buckler's hand wields it, so it costs the buckler's AC for the round as a weapon in that hand does, and it is no shield bash.
+An attack the buckler's own hand makes with a weapon, not a bash: a weapon fitted to a buckler (the buckler-blade's dagger, the buckler gun) or a buckler that is itself a weapon (the battle gauntlet, the tekko-kagi). It costs the buckler's AC for the round, as a weapon in that hand does.

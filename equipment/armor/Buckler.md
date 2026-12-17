@@ -64,7 +64,7 @@ cards:
         start: 1
     each-round:
       - count-down: rounds
-  - id: query-weapon-shield-hand-loses-ac # 1 for an attack, a bash or a throw that costs the shield's AC for the round
+  - id: query-weapon-shield-hand-loses-ac # 1 for an attack or a bash that costs the shield's AC for the round
     name: "Shield Hand Loses AC"
     tags: [query]
     steps:
@@ -75,7 +75,6 @@ cards:
       - at-most: 1
       - multiply-query: query-weapon-shield-hand-wields
       - add-query: query-weapon-shield-bash-loses-ac # Improved Shield Bash keeps it
-      - add-query: query-weapon-shield-thrown # a thrown shield is gone from the arm: Improved Shield Bash doesn't keep it
       - at-most: 1
   - id: query-weapon-shield-hand-wields # 1 while the shield's hand wields the attack's weapon: helping hold it in two hands, or attacking with a weapon fitted to a buckler
     name: "Shield Hand Wields"
@@ -84,7 +83,7 @@ cards:
       - add-query: query-weapon-held-two-handed
       - add-query: query-weapon-shield-hand-weapon
       - at-most: 1
-  - id: query-weapon-shield-hand-weapon # 1 for an attack with a weapon fitted to a buckler (Buckler-Blade, Buckler Gun): its hand wields it, it is no bash
+  - id: query-weapon-shield-hand-weapon # 1 for an attack the buckler's hand makes with a weapon (Buckler-Blade, Buckler Gun, Battle Gauntlet, Tekko-Kagi): its hand wields it, it is no bash
     name: "Shield Hand Weapon"
     tags: [query]
     steps:

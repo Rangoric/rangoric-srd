@@ -38,6 +38,7 @@ cards:
         capacity:
           - tag: container
             value: unlimited
+        cards: [dropped-items]
       - id: actions
         name: "Actions"
         capacity:
