@@ -693,6 +693,7 @@ cards:
     name: "Wild Empathy"
   - id: ranger-combat-style
     name: "Combat Style"
+    applies-when-query: query-no-heavy-armor
     decks:
       - id: ranger-combat-style-choice
         name: "Combat Style"
