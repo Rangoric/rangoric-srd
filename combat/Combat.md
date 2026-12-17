@@ -363,6 +363,11 @@ cards:
     on: Hit Points
     type: hit-dice
     magnitude: 12
+  - id: query-hit-dice # the character's Hit Dice: one per Hit Die card
+    name: "Hit Dice"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: hit-die
 ---
 
 ## Combat
