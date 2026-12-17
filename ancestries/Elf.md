@@ -64,6 +64,8 @@ cards:
             value: 1
           - tag: ancestry-slot/elf-languages
             value: 1
+          - tag: ancestry-variant/elf
+            value: 1
         cards: [elf-base-speed, elf-dexterity, elf-intelligence, elf-constitution, low-light-vision, elf-elven-immunities, elf-weapon-familiarity, elf-keen-senses, elf-elven-magic, elf-languages]
   - id: elf-base-speed
     name: "Base Speed 30 ft."
@@ -144,6 +146,180 @@ cards:
       - id: languages
         name: "Languages"
         cards: [language-common, language-elven]
+  - id: elf-fire-elf
+    name: "Fire Elf"
+    tags: [ancestry-slot/elf-dexterity, ancestry-slot/elf-constitution, ancestry-variant/elf]
+    effects:
+      - on: Dexterity
+        type: ancestry
+        magnitude: 2
+      - on: Constitution
+        type: ancestry
+        magnitude: -2
+      - on: Charisma
+        type: ancestry
+        magnitude: -2
+    decks:
+      - id: elf-fire-elf-traits
+        name: "Fire Elf Traits"
+        cards: [fire-ancestry-traits]
+  - id: elf-aquatic-elf
+    name: "Aquatic Elf"
+    tags: [ancestry-slot/elf-dexterity, ancestry-slot/elf-constitution, ancestry-slot/low-light-vision, ancestry-variant/elf]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: elf
+        minimum: 1
+    on: Dexterity
+    type: ancestry
+    magnitude: 2
+    decks:
+      - id: elf-aquatic-elf-traits
+        name: "Aquatic Elf Traits"
+        cards: [aquatic-ancestry-traits, superior-low-light-vision]
+  - id: elf-arctic-elf
+    name: "Arctic Elf"
+    tags: [ancestry-slot/elf-dexterity, ancestry-slot/elf-constitution, ancestry-slot/elf-keen-senses, ancestry-variant/elf]
+    effects:
+      - on: Dexterity
+        type: ancestry
+        magnitude: 2
+      - on: Strength
+        type: ancestry
+        magnitude: -2
+    decks:
+      - id: elf-arctic-elf-traits
+        name: "Arctic Elf Traits"
+        cards: [cold-endurance, elf-arctic-elf-keen-senses]
+  - id: elf-arctic-elf-keen-senses
+    name: "Keen Senses (Arctic Elf)"
+    on: Perception
+    type: ancestry
+    magnitude: 2
+  - id: elf-desert-elf
+    name: "Desert Elf"
+    tags: [ancestry-slot/elf-dexterity, ancestry-slot/elf-constitution, ancestry-slot/elf-weapon-familiarity, ancestry-slot/elf-keen-senses, ancestry-variant/elf]
+    effects:
+      - on: Dexterity
+        type: ancestry
+        magnitude: 2
+      - on: Strength
+        type: ancestry
+        magnitude: -2
+      - on: Animal Handling
+        type: ancestry
+        magnitude: 2
+    decks:
+      - id: elf-desert-elf-traits
+        name: "Desert Elf Traits"
+        cards: [heat-endurance, elf-desert-elf-weapon-familiarity, elf-desert-elf-keen-senses]
+  - id: elf-desert-elf-weapon-familiarity
+    name: "Weapon Familiarity (Desert Elf)"
+    effects:
+      - on: Familiar
+        type: base
+        magnitude: 1
+        for-tags: [weapon-familiarity/elven]
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: scimitar
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: rapier
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: shortbow
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: composite-shortbow
+  - id: elf-desert-elf-keen-senses
+    name: "Keen Senses (Desert Elf)"
+    on: Investigation
+    type: ancestry
+    magnitude: 2
+  - id: elf-jungle-elf
+    name: "Jungle Elf"
+    tags: [ancestry-slot/elf-weapon-familiarity, ancestry-slot/elf-keen-senses, ancestry-variant/elf]
+    on: Society
+    type: ancestry
+    magnitude: 2
+    decks:
+      - id: elf-jungle-elf-traits
+        name: "Jungle Elf Traits"
+        cards: [elf-jungle-elf-weapon-familiarity, elf-jungle-elf-keen-senses]
+  - id: elf-jungle-elf-weapon-familiarity
+    name: "Weapon Familiarity (Jungle Elf)"
+    effects:
+      - on: Familiar
+        type: base
+        magnitude: 1
+        for-tags: [weapon-familiarity/elven]
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: handaxe
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: rapier
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: short-sword
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: shortbow
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: composite-shortbow
+  - id: elf-jungle-elf-keen-senses
+    name: "Keen Senses (Jungle Elf)"
+    effects:
+      - on: Perception
+        type: ancestry
+        magnitude: 2
+      - on: Investigation
+        type: ancestry
+        magnitude: 2
+  - id: elf-gray-elf
+    name: "Gray Elf"
+    tags: [ancestry-slot/elf-dexterity, ancestry-slot/elf-constitution, ancestry-variant/elf]
+    effects:
+      - on: Dexterity
+        type: ancestry
+        magnitude: 2
+      - on: Strength
+        type: ancestry
+        magnitude: -2
+      - on: Constitution
+        type: ancestry
+        magnitude: -2
+  - id: elf-wild-elf
+    name: "Wild Elf"
+    tags: [ancestry-slot/elf-dexterity, ancestry-slot/elf-constitution, ancestry-variant/elf]
+    on: Dexterity
+    type: ancestry
+    magnitude: 2
+  - id: elf-wood-elf
+    name: "Wood Elf"
+    tags: [ancestry-slot/elf-dexterity, ancestry-slot/elf-constitution, ancestry-variant/elf]
+    effects:
+      - on: Strength
+        type: ancestry
+        magnitude: 2
+      - on: Dexterity
+        type: ancestry
+        magnitude: 2
+      - on: Constitution
+        type: ancestry
+        magnitude: -2
   - id: query-ancestry-elf
     name: "Elf Ancestry"
     tags: [query]

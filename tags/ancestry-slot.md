@@ -12,7 +12,7 @@ home: ["[[rangoric-srd/ancestries/PC Ancestries|PC Ancestries]]"]
 
 The place a trait has in its ancestry's Ancestry Traits deck, named by the card that starts there.
 
-Written `ancestry-slot/<card id>`. Every card in an Ancestry Traits deck carries the tag of its own id, and the deck has a capacity row of 1 for each of its cards, so the deck takes exactly one card for each place. An alternate ancestry trait carries the tag of every trait it replaces: it fits only once those traits are removed, a second alternate for the same trait doesn't fit, and neither does the trait while an alternate holds its place. A place two ancestries share (`darkvision`) is one tag in both decks; an alternate on it needs its own ancestry. A tag in a deck with no row for it counts for nothing. An ancestry's base speed, its languages and the human's, half-elf's and half-orc's ability choice are cards in the deck too, so alternates that replace them take their places like any other.
+Written `ancestry-slot/<card id>`. Every card in an Ancestry Traits deck carries the tag of its own id, and the deck has a capacity row of 1 for each of its cards, so the deck takes exactly one card for each place. An alternate ancestry trait carries the tag of every trait it replaces: it fits only once those traits are removed, a second alternate for the same trait doesn't fit, and neither does the trait while an alternate holds its place. An ancestry variant takes places the same way, for the ability scores and traits it replaces, removes or changes (see [[rangoric-srd/tags/ancestry-variant|ancestry-variant]]). A place two ancestries share (`darkvision`) is one tag in both decks; an alternate on it needs its own ancestry. A tag in a deck with no row for it counts for nothing. An ancestry's base speed, its languages and the human's, half-elf's and half-orc's ability choice are cards in the deck too, so alternates that replace them take their places like any other.
 
 The values:
 
@@ -415,6 +415,7 @@ The values:
 - `ancestry-slot/scath-spell-like-abilities`
 - `ancestry-slot/scath-languages`
 - `ancestry-slot/goblin-dexterity`
+- `ancestry-slot/goblin-extra-dexterity`
 - `ancestry-slot/goblin-strength`
 - `ancestry-slot/goblin-charisma`
 - `ancestry-slot/goblin-fast`

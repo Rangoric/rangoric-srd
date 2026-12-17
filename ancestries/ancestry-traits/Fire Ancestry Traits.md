@@ -5,6 +5,9 @@ ancestry: "variant ancestries (see each ancestry's subtypes)"
 replaces: "nothing; added to the ancestry"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: fire-ancestry-traits
+    name: "Fire Ancestry Traits"
 ---
 
 # Fire Ancestry Traits

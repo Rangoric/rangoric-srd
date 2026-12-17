@@ -70,6 +70,8 @@ cards:
             value: 1
           - tag: ancestry-slot/dwarf-languages
             value: 1
+          - tag: ancestry-variant/dwarf
+            value: 1
         cards: [dwarf-base-speed, dwarf-constitution, dwarf-wisdom, dwarf-charisma, darkvision, defensive-training, dwarf-hardy, dwarf-stability, dwarf-hatred, dwarf-weapon-familiarity, slow-and-steady, dwarf-craftsman, dwarf-greed, dwarf-stonecunning, dwarf-languages]
   - id: dwarf-base-speed
     name: "Base Speed 20 ft."
@@ -140,6 +142,136 @@ cards:
       - id: languages
         name: "Languages"
         cards: [language-common, language-dwarven]
+  - id: dwarf-earth-dwarf
+    name: "Earth Dwarf"
+    tags: [ancestry-slot/dwarf-constitution, ancestry-slot/dwarf-charisma, ancestry-slot/dwarf-hardy, ancestry-slot/dwarf-hatred, ancestry-slot/dwarf-craftsman, ancestry-slot/dwarf-greed, ancestry-slot/dwarf-stonecunning, ancestry-variant/dwarf]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: dwarf
+        minimum: 1
+    effects:
+      - on: Strength
+        type: ancestry
+        magnitude: 2
+      - on: Constitution
+        type: ancestry
+        magnitude: 2
+      - on: Dexterity
+        type: ancestry
+        magnitude: -2
+      - on: Charisma
+        type: ancestry
+        magnitude: -2
+    decks:
+      - id: dwarf-earth-dwarf-traits
+        name: "Earth Dwarf Traits"
+        cards: [earth-ancestry-traits, dwarf-improved-stonecunning, dwarf-earth-dwarf-hardy, dwarf-earth-dwarf-craftsman, dwarf-earth-dwarf-greed]
+  - id: dwarf-earth-dwarf-hardy
+    name: "Hardy (Earth Dwarf)"
+  - id: dwarf-earth-dwarf-craftsman
+    name: "Craftsman (Earth Dwarf)"
+  - id: dwarf-earth-dwarf-greed
+    name: "Greed (Earth Dwarf)"
+  - id: dwarf-aquatic-dwarf
+    name: "Aquatic Dwarf"
+    tags: [ancestry-slot/dwarf-constitution, ancestry-slot/dwarf-charisma, ancestry-variant/dwarf]
+    effects:
+      - on: Strength
+        type: ancestry
+        magnitude: 2
+      - on: Constitution
+        type: ancestry
+        magnitude: 2
+      - on: Dexterity
+        type: ancestry
+        magnitude: -4
+      - on: Charisma
+        type: ancestry
+        magnitude: -2
+    decks:
+      - id: dwarf-aquatic-dwarf-traits
+        name: "Aquatic Dwarf Traits"
+        cards: [aquatic-ancestry-traits]
+  - id: dwarf-arctic-dwarf
+    name: "Arctic Dwarf"
+    tags: [ancestry-slot/dwarf-constitution, ancestry-slot/dwarf-charisma, ancestry-slot/dwarf-hatred, ancestry-variant/dwarf]
+    effects:
+      - on: Strength
+        type: ancestry
+        magnitude: 2
+      - on: Constitution
+        type: ancestry
+        magnitude: 2
+      - on: Dexterity
+        type: ancestry
+        magnitude: -4
+      - on: Charisma
+        type: ancestry
+        magnitude: -2
+    decks:
+      - id: dwarf-arctic-dwarf-traits
+        name: "Arctic Dwarf Traits"
+        cards: [cold-endurance, dwarf-icecunning, dwarf-arctic-dwarf-hatred]
+  - id: dwarf-arctic-dwarf-hatred
+    name: "Hatred (Arctic Dwarf)"
+  - id: dwarf-desert-dwarf
+    name: "Desert Dwarf"
+    tags: [ancestry-slot/dwarf-constitution, ancestry-slot/dwarf-charisma, ancestry-slot/defensive-training, ancestry-slot/dwarf-hatred, ancestry-slot/dwarf-craftsman, ancestry-slot/dwarf-stonecunning, ancestry-variant/dwarf]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: dwarf
+        minimum: 1
+    effects:
+      - on: Constitution
+        type: ancestry
+        magnitude: 2
+      - on: Dexterity
+        type: ancestry
+        magnitude: -2
+      - on: Dungeoneering
+        type: ancestry
+        magnitude: 2
+    decks:
+      - id: dwarf-desert-dwarf-traits
+        name: "Desert Dwarf Traits"
+        cards: [heat-endurance, dwarf-desert-dwarf-defensive-training, dwarf-desert-dwarf-hatred]
+  - id: dwarf-desert-dwarf-defensive-training
+    name: "Defensive Training (Desert Dwarf)"
+  - id: dwarf-desert-dwarf-hatred
+    name: "Hatred (Desert Dwarf)"
+  - id: dwarf-jungle-dwarf
+    name: "Jungle Dwarf"
+    tags: [ancestry-slot/darkvision, ancestry-slot/dwarf-craftsman, ancestry-slot/dwarf-stonecunning, ancestry-variant/dwarf]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: dwarf
+        minimum: 1
+    effects:
+      - on: Fieldcraft
+        type: untyped
+        magnitude: 2
+      - on: Nature
+        type: untyped
+        magnitude: 2
+      - on: Perception
+        type: untyped
+        magnitude: 2
+    decks:
+      - id: dwarf-jungle-dwarf-traits
+        name: "Jungle Dwarf Traits"
+        cards: [low-light-vision]
+  - id: dwarf-deep-dwarf
+    name: "Deep Dwarf"
+    tags: [ancestry-slot/dwarf-hardy, ancestry-variant/dwarf]
+    decks:
+      - id: dwarf-deep-dwarf-traits
+        name: "Deep Dwarf Traits"
+        cards: [dwarf-deep-dwarf-hardy, light-sensitivity]
+  - id: dwarf-deep-dwarf-hardy
+    name: "Hardy (Deep Dwarf)"
   - id: query-ancestry-dwarf
     name: "Dwarf Ancestry"
     tags: [query]
