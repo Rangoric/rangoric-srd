@@ -141,6 +141,7 @@ cards:
         confirm-query: query-weapon-automatic-confirmation
         hands-query: query-weapon-hands-nonlethal-by-choice
         nonlethal-query: query-weapon-nonlethal
+        misfire-query: query-weapon-misfire
   - id: action-attack-lethal # a weapon that deals nonlethal damage, used to deal lethal damage at -4
     base: action-attack
     name: "Attack: Lethal Damage"
@@ -161,6 +162,7 @@ cards:
         multiplier-query: query-weapon-multiplier
         confirm-query: query-weapon-automatic-confirmation
         hands-query: query-weapon-hands-lethal-by-choice
+        misfire-query: query-weapon-misfire
   - id: query-nonlethal-immune # constructs and undead are not subject to nonlethal damage
     name: "Immune to Nonlethal Damage"
     tags: [query]

@@ -408,8 +408,14 @@ cards:
     name: "Gun Training"
     tags: [unique]
     pick-tags: [weapon, weapon-group/firearms]
-    override: query-weapon-no-strength-dexterity-damage
-    for: pick
+    effects:
+      - override: query-weapon-no-strength-dexterity-damage
+        for: pick
+      - on: Misfire # a broken firearm's misfire value rises by 2 instead of 4 (equipment/Firearms)
+        type: untyped
+        magnitude: -2
+        for: pick
+        for-query: query-weapon-broken
   - id: gunslinger-true-grit
     name: "True Grit"
   - id: bonus-grit-feat
