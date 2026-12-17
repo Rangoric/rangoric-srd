@@ -8,6 +8,10 @@ ability-type: "Su"
 tags: [option-type/bold-stare, ability-type/su]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: bold-stare-sapped-magic
+    name: "Sapped Magic (Bold Stare)"
+    tags: [option-type/bold-stare, unique]
 ---
 
 # Sapped Magic

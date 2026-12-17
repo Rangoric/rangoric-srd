@@ -6,6 +6,18 @@ class: ["Occultist"]
 tags: [option-type/implement-school]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: transmutation-implements
+    name: "Transmutation Implements"
+    tags: [option-type/implement-school]
+    decks:
+      - id: transmutation-implements-base-focus-power
+        name: "Base Focus Power"
+        granted: true
+        cards: [focus-power-legacy-weapon]
+  - id: focus-power-legacy-weapon
+    name: "Legacy Weapon (Focus Power)"
+    tags: [unique]
 ---
 
 # Transmutation Implements

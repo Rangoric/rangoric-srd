@@ -4,6 +4,18 @@ section: "Feats"
 prerequisites: "Touch treatment class feature."
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: extra-touch-treatment
+    name: "Extra Touch Treatment"
+    tags: [feat, unique]
+    pick-tags: [touch-treatment-pool]
+    prerequisites:
+      - query: query-touch-treatment-pool
+        minimum: 1
+    on: Touch Treatment Uses
+    type: untyped
+    magnitude: 2
+    for: pick
 ---
 
 # Extra Touch Treatment

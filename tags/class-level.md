@@ -34,8 +34,10 @@ Written `class-level/<value>` for the class, on that class's level 0, so every l
 - `class-level/kineticist`
 - `class-level/magus`
 - `class-level/medium`
+- `class-level/mesmerist`
 - `class-level/monk`
 - `class-level/ninja`
+- `class-level/occultist`
 - `class-level/paladin`
 - `class-level/psychic`
 - `class-level/ranger`
