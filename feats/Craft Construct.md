@@ -5,6 +5,19 @@ prerequisites: "Craft Magic Arms and Armor, Craft Wondrous Item."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item-creation]
+cards:
+  - id: craft-construct
+    name: "Craft Construct"
+    tags: [feat, item-creation, magus-bonus, unique, wizard-bonus]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: craft-magic-arms-and-armor
+        count: 1
+      - query: query-card-by-id
+        query-params:
+          id: craft-wondrous-item
+        count: 1
 ---
 
 # Craft Construct

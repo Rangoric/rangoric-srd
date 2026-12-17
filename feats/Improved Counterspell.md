@@ -3,6 +3,10 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: improved-counterspell
+    name: "Improved Counterspell"
+    tags: [feat, sorcerer-bonus/arcane, sorcerer-bonus/starsoul, unique]
 ---
 
 # Improved Counterspell

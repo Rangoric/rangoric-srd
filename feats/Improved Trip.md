@@ -5,6 +5,17 @@ prerequisites: "Int 13, Combat Expertise."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+cards:
+  - id: improved-trip
+    name: "Improved Trip"
+    tags: [feat, fighter-bonus, magus-bonus, monk-bonus, monk-bonus-level/6, unique]
+    prerequisites:
+      - query: query-intelligence
+        minimum: 13
+      - query: query-card-by-id
+        query-params:
+          id: combat-expertise
+        count: 1
 ---
 
 # Improved Trip

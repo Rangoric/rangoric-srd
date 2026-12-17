@@ -4,6 +4,10 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+cards:
+  - id: blind-fight
+    name: "Blind-Fight"
+    tags: [feat, fighter-bonus, magus-bonus, sorcerer-bonus/accursed, sorcerer-bonus/deep-earth, sorcerer-bonus/draconic, sorcerer-bonus/dreamspun, sorcerer-bonus/ectoplasm, sorcerer-bonus/infernal, sorcerer-bonus/shadow, sorcerer-bonus/starsoul, unique]
 ---
 
 # Blind-Fight

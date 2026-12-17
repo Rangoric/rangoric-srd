@@ -10,6 +10,11 @@ cards:
   - id: vigilante-talent-shield-of-blades
     name: "Shield of Blades"
     tags: [option-type/vigilante-talent, unique]
+    decks:
+      - id: vigilante-talent-shield-of-blades-feat
+        name: "Bonus Feat"
+        granted: true
+        cards: [power-attack]
 ---
 
 # Shield of Blades

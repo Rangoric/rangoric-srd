@@ -16,9 +16,10 @@ cards:
           id: vigilante-avenger
         count: 1
     decks:
-      - id: vigilante-talent-heavy-training-proficiencies
-        name: "Proficiencies"
-        cards: [armor-proficiency-heavy]
+      - id: vigilante-talent-heavy-training-feat
+        name: "Bonus Feat"
+        granted: true
+        cards: [armor-proficiency-heavy-feat]
     effects:
       - on: Acrobatics Armor Check Penalty Ignored # armor skin's penalty half reaches heavy armor
         type: base

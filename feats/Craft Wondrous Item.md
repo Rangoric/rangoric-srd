@@ -5,6 +5,13 @@ prerequisites: "Caster level 3rd."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item-creation]
+cards:
+  - id: craft-wondrous-item
+    name: "Craft Wondrous Item"
+    tags: [feat, item-creation, magus-bonus, unique, wizard-bonus]
+    prerequisites:
+      - query: query-caster-level
+        minimum: 3
 ---
 
 # Craft Wondrous Item

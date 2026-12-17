@@ -5,6 +5,15 @@ prerequisites: "Weapon Focus, proficiency with the selected weapon."
 status: draft
 pi-review: 2026-11-06
 tags: [fighter-bonus]
+cards:
+  - id: dazzling-display
+    name: "Dazzling Display"
+    tags: [combat-style/menacing, feat, fighter-bonus, magus-bonus, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: weapon-focus
+        count: 1
 ---
 
 # Dazzling Display

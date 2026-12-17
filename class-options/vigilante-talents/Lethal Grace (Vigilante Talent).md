@@ -10,6 +10,11 @@ cards:
   - id: vigilante-talent-lethal-grace
     name: "Lethal Grace"
     tags: [option-type/vigilante-talent, unique]
+    decks:
+      - id: vigilante-talent-lethal-grace-feat
+        name: "Bonus Feat"
+        granted: true
+        cards: [weapon-finesse]
 ---
 
 # Lethal Grace

@@ -5,6 +5,13 @@ prerequisites: "Caster level 5th."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item-creation]
+cards:
+  - id: craft-magic-arms-and-armor
+    name: "Craft Magic Arms and Armor"
+    tags: [feat, item-creation, magus-bonus, unique, wizard-bonus]
+    prerequisites:
+      - query: query-caster-level
+        minimum: 5
 ---
 
 # Craft Magic Arms and Armor
