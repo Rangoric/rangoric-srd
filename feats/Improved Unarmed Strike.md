@@ -4,6 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+cards:
+  - id: improved-unarmed-strike
+    name: "Improved Unarmed Strike"
+    tags: [feat, fighter-bonus, sorcerer-bonus/aberrant, unique]
+    on: Lethal Without Penalty # unarmed strikes deal lethal or nonlethal damage at no penalty
+    type: base
+    magnitude: 1
+    for: unarmed-strike
 ---
 
 # Improved Unarmed Strike

@@ -140,7 +140,11 @@ cards:
         as-of: levels
     decks:
       - id: monk-features
-        cards: [fortitude-good-bonus, reflex-good-bonus, monk-ac-bonus, monk-flurry-of-blows-1, monk-stunning-fist, monk-unarmed-strike, monk-unarmed-strike-improved-unarmed-strike, monk-unarmed-damage-1d6]
+        cards: [fortitude-good-bonus, reflex-good-bonus, monk-ac-bonus, monk-flurry-of-blows-1, monk-stunning-fist, monk-unarmed-strike, monk-unarmed-damage-1d6]
+      - id: monk-unarmed-strike-feat
+        name: "Unarmed Strike"
+        granted: true
+        cards: [improved-unarmed-strike]
       - id: monk-class-skills
         name: "Class Skills"
         cards: [class-skill-acrobatics, class-skill-athletics, class-skill-escape-artist, class-skill-intimidation, class-skill-investigation, class-skill-perception, class-skill-sense-motive, class-skill-society, class-skill-stealth, class-skill-meditation, class-skill-theology]
@@ -548,13 +552,6 @@ cards:
     name: "Stunning Fist (Monk)"
   - id: monk-unarmed-strike
     name: "Unarmed Strike"
-  - id: monk-unarmed-strike-improved-unarmed-strike
-    name: "Improved Unarmed Strike (Unarmed Strike)"
-    effects:
-      - on: Lethal Without Penalty # unarmed strikes deal lethal or nonlethal damage at no penalty
-        type: base
-        magnitude: 1
-        for: unarmed-strike
   - id: monk-unarmed-damage-1d6
     name: "Unarmed Damage 1d6"
     effects:

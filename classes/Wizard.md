@@ -393,7 +393,11 @@ cards:
         as-of: levels
     decks:
       - id: wizard-features
-        cards: [will-good-bonus, wizard-bonus-languages, wizard-cantrips, wizard-scribe-scroll, wizard-spellbooks]
+        cards: [will-good-bonus, wizard-bonus-languages, wizard-cantrips, wizard-spellbooks]
+      - id: wizard-scribe-scroll-feat
+        name: "Scribe Scroll"
+        granted: true
+        cards: [scribe-scroll]
       - id: wizard-class-skills
         name: "Class Skills"
         cards: [class-skill-acrobatics, class-skill-alchemy, class-skill-engineering, class-skill-knowledge-all, class-skill-mysticism]
@@ -689,8 +693,6 @@ cards:
         sum-of: [levels]
   - id: wizard-cantrips
     name: "Cantrips"
-  - id: wizard-scribe-scroll
-    name: "Scribe Scroll (Wizard)"
   - id: wizard-spellbooks
     name: "Spellbooks"
   - id: arcane-bond-familiar

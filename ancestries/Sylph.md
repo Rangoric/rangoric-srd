@@ -89,6 +89,10 @@ cards:
   - id: sylph-energy-resistance
     name: "Energy Resistance"
     tags: [ancestry-slot/sylph-energy-resistance]
+    effects:
+      - on: electricity
+        type: resistance
+        magnitude: 5
   - id: sylph-spell-like-ability
     name: "Spell-Like Ability"
     tags: [ancestry-slot/sylph-spell-like-ability]

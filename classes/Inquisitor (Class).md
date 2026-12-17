@@ -466,6 +466,10 @@ cards:
     decks:
       - id: inquisitor-features
         cards: [inquisitor-cunning-initiative, inquisitor-detect-alignment, inquisitor-track]
+      - id: inquisitor-track-feat
+        name: "Track"
+        granted: true
+        cards: [track]
   - id: inquisitor-level-3
     base: inquisitor-level-0
     name: "Inquisitor 3"

@@ -10,6 +10,11 @@ cards:
   - id: spellkiller-inquisition
     name: "Spellkiller Inquisition"
     tags: [option-type/inquisition, cleric-domain, unique]
+    decks:
+      - id: spellkiller-inquisition-feat
+        name: "Bonus Feat"
+        granted: true
+        cards: [disruptive]
 ---
 
 # Spellkiller Inquisition

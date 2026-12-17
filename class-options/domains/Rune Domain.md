@@ -19,9 +19,18 @@ cards:
         capacity:
           - tag: domain-power/spell-rune
             value: query-domain-power-8
+      - id: rune-domain-feat
+        name: "Bonus Feat"
+        granted: true
+        cards: [scribe-scroll]
   - id: rune-domain-granted-power
     name: "Rune Domain (Granted Power)"
     tags: [option-type/domain, cleric-domain, domain/rune, unique]
+    decks:
+      - id: rune-domain-granted-power-feat
+        name: "Bonus Feat"
+        granted: true
+        cards: [scribe-scroll]
   - id: rune-domain-blast-rune
     name: "Blast Rune"
     tags: [domain-power]

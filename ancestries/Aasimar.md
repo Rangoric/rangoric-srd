@@ -78,6 +78,16 @@ cards:
   - id: aasimar-celestial-resistance
     name: "Celestial Resistance"
     tags: [ancestry-slot/aasimar-celestial-resistance]
+    effects:
+      - on: acid
+        type: resistance
+        magnitude: 5
+      - on: cold
+        type: resistance
+        magnitude: 5
+      - on: electricity
+        type: resistance
+        magnitude: 5
   - id: aasimar-skilled
     name: "Skilled"
     tags: [ancestry-slot/aasimar-skilled]

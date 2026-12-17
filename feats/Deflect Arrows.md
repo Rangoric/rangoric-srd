@@ -5,6 +5,17 @@ prerequisites: "Dex 13, Improved Unarmed Strike."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+cards:
+  - id: deflect-arrows
+    name: "Deflect Arrows"
+    tags: [feat, fighter-bonus, monk-bonus, unique]
+    prerequisites:
+      - query: query-dexterity
+        minimum: 13
+      - query: query-card-by-id
+        query-params:
+          id: improved-unarmed-strike
+        count: 1
 ---
 
 # Deflect Arrows

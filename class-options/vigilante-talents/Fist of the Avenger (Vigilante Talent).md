@@ -15,6 +15,11 @@ cards:
         query-params:
           id: vigilante-avenger
         count: 1
+    decks:
+      - id: vigilante-talent-fist-of-the-avenger-feat
+        name: "Bonus Feat"
+        granted: true
+        cards: [improved-unarmed-strike]
 ---
 
 # Fist of the Avenger

@@ -442,6 +442,10 @@ cards:
     decks:
       - id: alchemist-features
         cards: [fortitude-good-bonus, reflex-good-bonus, alchemist-alchemy, alchemist-bomb, alchemist-bomb-die, alchemist-brew-potion, alchemist-mutagen, alchemist-throw-anything]
+      - id: alchemist-brew-potion-feat
+        name: "Brew Potion"
+        granted: true
+        cards: [brew-potion]
       - id: alchemist-class-skills
         name: "Class Skills"
         cards: [class-skill-acrobatics, class-skill-alchemy, class-skill-arcana, class-skill-emulation, class-skill-engineering, class-skill-fieldcraft, class-skill-investigation, class-skill-medicine, class-skill-mysticism, class-skill-nature, class-skill-perception, class-skill-sleight-of-hand]

@@ -5,6 +5,13 @@ prerequisites: "Caster level 3rd."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item-creation]
+cards:
+  - id: brew-potion
+    name: "Brew Potion"
+    tags: [feat, item-creation, sorcerer-bonus/aquatic, unique, wizard-bonus]
+    prerequisites:
+      - query: query-caster-level
+        minimum: 3
 ---
 
 # Brew Potion

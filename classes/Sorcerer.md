@@ -504,7 +504,11 @@ cards:
         as-of: levels
     decks:
       - id: sorcerer-features
-        cards: [will-good-bonus, sorcerer-cantrips, sorcerer-eschew-materials]
+        cards: [will-good-bonus, sorcerer-cantrips]
+      - id: sorcerer-eschew-materials-feat
+        name: "Eschew Materials"
+        granted: true
+        cards: [eschew-materials]
       - id: sorcerer-class-skills
         name: "Class Skills"
         cards: [class-skill-acrobatics, class-skill-arcana, class-skill-deception, class-skill-emulation, class-skill-intimidation, class-skill-mysticism]
@@ -808,8 +812,6 @@ cards:
       - at-most: 3
   - id: sorcerer-cantrips
     name: "Cantrips"
-  - id: sorcerer-eschew-materials
-    name: "Eschew Materials (Sorcerer)"
 ---
 
 ## Character Classes
