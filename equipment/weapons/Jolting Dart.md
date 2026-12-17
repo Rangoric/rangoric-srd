@@ -27,6 +27,13 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-ranged-attack
     damage-query: query-weapon-strength-damage
+    effects:
+      - on: Damage # a creature struck takes 1d6 electricity damage too
+        type: untyped
+        die-count: 1
+        die-sides: 6
+        damage-types: [electricity]
+        for: self
   - id: weapon-proficiency-jolting-dart
     name: "Weapon Proficiency (Jolting Dart)"
     tags: [proficiency, weapon-proficiency/martial]
