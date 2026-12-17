@@ -825,6 +825,7 @@ cards:
     on: Mental Focus Points
     type: untyped
     magnitude: 4
+    for: occultist-mental-focus
   - id: query-occultist-mental-focus
     name: "Mental Focus Points"
     tags: [query]
