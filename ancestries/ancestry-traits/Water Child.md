@@ -11,6 +11,9 @@ cards:
   - id: half-elf-water-child
     name: "Water Child"
     tags: [ancestry-slot/half-elf-adaptability]
+    on: Athletics to swim Take 10 Under Stress
+    type: base
+    magnitude: 1
 ---
 
 # Water Child

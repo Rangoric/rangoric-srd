@@ -792,6 +792,16 @@ cards:
       - divide: 3
   - id: inquisitor-monster-lore
     name: "Monster Lore"
+    on: Wisdom To Identify Creatures
+    type: base
+    magnitude: 1
+  - id: query-wisdom-to-identify-creatures
+    name: "Wisdom to Identify Creatures"
+    tags: [query]
+    steps:
+      - add-query: query-wisdom-modifier
+      - multiply-value: Wisdom To Identify Creatures
+        best-of: [base]
   - id: inquisitor-orisons
     name: "Orisons"
   - id: inquisitor-stern-gaze

@@ -3,6 +3,92 @@ srd-type: "overview"
 section: "Skills"
 status: draft
 pi-review: 2026-10-30
+cards:
+  - id: query-skill-arcana-identify-creatures
+    name: "Arcana to identify creatures"
+    tags: [query]
+    steps:
+      - add-value: [Arcana, Knowledge, Identify Creatures]
+        best-of: [competence, insight, sacred, skill-focus, trait]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-intelligence-modifier
+      - add-query: query-skill-arcana-class-bonus
+      - add-query: query-wisdom-to-identify-creatures
+  - id: query-skill-computers-identify-creatures
+    name: "Computers to identify creatures"
+    tags: [query]
+    steps:
+      - add-value: [Computers, Identify Creatures]
+        best-of: [competence, insight, sacred, skill-focus, trait]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-intelligence-modifier
+      - add-query: query-skill-computers-class-bonus
+  - id: query-skill-dungeoneering-identify-creatures
+    name: "Dungeoneering to identify creatures"
+    tags: [query]
+    steps:
+      - add-value: [Dungeoneering, Knowledge, Identify Creatures]
+        best-of: [competence, insight, sacred, skill-focus, trait]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-intelligence-modifier
+      - add-query: query-skill-dungeoneering-class-bonus
+      - add-query: query-wisdom-to-identify-creatures
+  - id: query-skill-nature-identify-creatures
+    name: "Nature to identify creatures"
+    tags: [query]
+    steps:
+      - add-value: [Nature, Knowledge, Identify Creatures]
+        best-of: [competence, insight, sacred, skill-focus, trait]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-intelligence-modifier
+      - add-query: query-skill-nature-class-bonus
+      - add-query: query-wisdom-to-identify-creatures
+  - id: query-skill-psionics-identify-creatures
+    name: "Psionics to identify creatures"
+    tags: [query]
+    steps:
+      - add-value: [Psionics, Knowledge, Identify Creatures]
+        best-of: [competence, insight, sacred, skill-focus, trait]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-intelligence-modifier
+      - add-query: query-skill-psionics-class-bonus
+      - add-query: query-wisdom-to-identify-creatures
+  - id: query-skill-society-identify-creatures
+    name: "Society to identify creatures"
+    tags: [query]
+    steps:
+      - add-value: [Society, Knowledge, Identify Creatures]
+        best-of: [competence, insight, sacred, skill-focus, trait]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-intelligence-modifier
+      - add-query: query-skill-society-class-bonus
+      - add-query: query-wisdom-to-identify-creatures
+  - id: query-skill-theology-identify-creatures
+    name: "Theology to identify creatures"
+    tags: [query]
+    steps:
+      - add-value: [Theology, Knowledge, Identify Creatures]
+        best-of: [competence, insight, sacred, skill-focus, trait]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-intelligence-modifier
+      - add-query: query-skill-theology-class-bonus
+      - add-query: query-wisdom-to-identify-creatures
+  - id: query-skill-background-identify-creatures
+    name: "Background to identify creatures"
+    tags: [query]
+    params: [skill]
+    steps:
+      - add-value: $skill
+        best-of: [competence, flavor-class-skill, insight, skill-focus, trait]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-value: [Background, Identify Creatures]
+        best-of: [competence, insight, sacred, skill-focus, trait]
+        sum-of: [ancestry, circumstance, untyped, penalty]
+      - add-query: query-intelligence-modifier
+      - add-query: query-skill-background-class-bonus
+        query-params:
+          skill: $skill
+      - add-query: query-wisdom-to-identify-creatures
 ---
 
 # Identifying Creatures

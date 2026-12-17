@@ -93,6 +93,272 @@ cards:
       - count-cards-by-template: $rank
       - divide: 5
       - at-most: 4
+  - id: query-skill-acrobatics-take-10-under-stress
+    name: "Acrobatics Take 10 Under Stress"
+    tags: [query]
+    steps:
+      - add-value: [Acrobatics Take 10 Under Stress, Take 10 Under Stress]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-alchemy-take-10-under-stress
+    name: "Alchemy Take 10 Under Stress"
+    tags: [query]
+    steps:
+      - add-value: [Alchemy Take 10 Under Stress, Take 10 Under Stress]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-animal-handling-take-10-under-stress
+    name: "Animal Handling Take 10 Under Stress"
+    tags: [query]
+    steps:
+      - add-value: [Animal Handling Take 10 Under Stress, Take 10 Under Stress]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-appraise-take-10-under-stress
+    name: "Appraise Take 10 Under Stress"
+    tags: [query]
+    steps:
+      - add-value: [Appraise Take 10 Under Stress, Take 10 Under Stress]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-arcana-take-10-under-stress
+    name: "Arcana Take 10 Under Stress"
+    tags: [query]
+    steps:
+      - add-value: [Arcana Take 10 Under Stress, Knowledge Take 10 Under Stress, Take 10 Under Stress]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-athletics-take-10-under-stress
+    name: "Athletics Take 10 Under Stress"
+    tags: [query]
+    steps:
+      - add-value: [Athletics Take 10 Under Stress, Take 10 Under Stress]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-background-take-10-under-stress
+    name: "Background Take 10 Under Stress"
+    tags: [query]
+    steps:
+      - add-value: [Background Take 10 Under Stress, Take 10 Under Stress]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-computers-take-10-under-stress
+    name: "Computers Take 10 Under Stress"
+    tags: [query]
+    steps:
+      - add-value: [Computers Take 10 Under Stress, Take 10 Under Stress]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-deception-take-10-under-stress
+    name: "Deception Take 10 Under Stress"
+    tags: [query]
+    steps:
+      - add-value: [Deception Take 10 Under Stress, Take 10 Under Stress]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-dungeoneering-take-10-under-stress
+    name: "Dungeoneering Take 10 Under Stress"
+    tags: [query]
+    steps:
+      - add-value: [Dungeoneering Take 10 Under Stress, Knowledge Take 10 Under Stress, Take 10 Under Stress]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-emulation-take-10-under-stress
+    name: "Emulation Take 10 Under Stress"
+    tags: [query]
+    steps:
+      - add-value: [Emulation Take 10 Under Stress, Take 10 Under Stress]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-engineering-take-10-under-stress
+    name: "Engineering Take 10 Under Stress"
+    tags: [query]
+    steps:
+      - add-value: [Engineering Take 10 Under Stress, Take 10 Under Stress]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-escape-artist-take-10-under-stress
+    name: "Escape Artist Take 10 Under Stress"
+    tags: [query]
+    steps:
+      - add-value: [Escape Artist Take 10 Under Stress, Take 10 Under Stress]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-fieldcraft-take-10-under-stress
+    name: "Fieldcraft Take 10 Under Stress"
+    tags: [query]
+    steps:
+      - add-value: [Fieldcraft Take 10 Under Stress, Take 10 Under Stress]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-imitation-take-10-under-stress
+    name: "Imitation Take 10 Under Stress"
+    tags: [query]
+    steps:
+      - add-value: [Imitation Take 10 Under Stress, Take 10 Under Stress]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-intimidation-take-10-under-stress
+    name: "Intimidation Take 10 Under Stress"
+    tags: [query]
+    steps:
+      - add-value: [Intimidation Take 10 Under Stress, Take 10 Under Stress]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-investigation-take-10-under-stress
+    name: "Investigation Take 10 Under Stress"
+    tags: [query]
+    steps:
+      - add-value: [Investigation Take 10 Under Stress, Take 10 Under Stress]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-linguistics-take-10-under-stress
+    name: "Linguistics Take 10 Under Stress"
+    tags: [query]
+    steps:
+      - add-value: [Linguistics Take 10 Under Stress, Take 10 Under Stress]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-medicine-take-10-under-stress
+    name: "Medicine Take 10 Under Stress"
+    tags: [query]
+    steps:
+      - add-value: [Medicine Take 10 Under Stress, Take 10 Under Stress]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-meditation-take-10-under-stress
+    name: "Meditation Take 10 Under Stress"
+    tags: [query]
+    steps:
+      - add-value: [Meditation Take 10 Under Stress, Take 10 Under Stress]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-mysticism-take-10-under-stress
+    name: "Mysticism Take 10 Under Stress"
+    tags: [query]
+    steps:
+      - add-value: [Mysticism Take 10 Under Stress, Take 10 Under Stress]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-nature-take-10-under-stress
+    name: "Nature Take 10 Under Stress"
+    tags: [query]
+    steps:
+      - add-value: [Nature Take 10 Under Stress, Knowledge Take 10 Under Stress, Take 10 Under Stress]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-perception-take-10-under-stress
+    name: "Perception Take 10 Under Stress"
+    tags: [query]
+    steps:
+      - add-value: [Perception Take 10 Under Stress, Take 10 Under Stress]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-performance-take-10-under-stress
+    name: "Performance Take 10 Under Stress"
+    tags: [query]
+    steps:
+      - add-value: [Performance Take 10 Under Stress, Take 10 Under Stress]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-persuasion-take-10-under-stress
+    name: "Persuasion Take 10 Under Stress"
+    tags: [query]
+    steps:
+      - add-value: [Persuasion Take 10 Under Stress, Take 10 Under Stress]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-piloting-take-10-under-stress
+    name: "Piloting Take 10 Under Stress"
+    tags: [query]
+    steps:
+      - add-value: [Piloting Take 10 Under Stress, Take 10 Under Stress]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-psionics-take-10-under-stress
+    name: "Psionics Take 10 Under Stress"
+    tags: [query]
+    steps:
+      - add-value: [Psionics Take 10 Under Stress, Knowledge Take 10 Under Stress, Take 10 Under Stress]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-psychic-take-10-under-stress
+    name: "Psychic Take 10 Under Stress"
+    tags: [query]
+    steps:
+      - add-value: [Psychic Take 10 Under Stress, Knowledge Take 10 Under Stress, Take 10 Under Stress]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-sense-motive-take-10-under-stress
+    name: "Sense Motive Take 10 Under Stress"
+    tags: [query]
+    steps:
+      - add-value: [Sense Motive Take 10 Under Stress, Take 10 Under Stress]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-sleight-of-hand-take-10-under-stress
+    name: "Sleight of Hand Take 10 Under Stress"
+    tags: [query]
+    steps:
+      - add-value: [Sleight of Hand Take 10 Under Stress, Take 10 Under Stress]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-society-take-10-under-stress
+    name: "Society Take 10 Under Stress"
+    tags: [query]
+    steps:
+      - add-value: [Society Take 10 Under Stress, Knowledge Take 10 Under Stress, Take 10 Under Stress]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-stealth-take-10-under-stress
+    name: "Stealth Take 10 Under Stress"
+    tags: [query]
+    steps:
+      - add-value: [Stealth Take 10 Under Stress, Take 10 Under Stress]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-tactics-take-10-under-stress
+    name: "Tactics Take 10 Under Stress"
+    tags: [query]
+    steps:
+      - add-value: [Tactics Take 10 Under Stress, Knowledge Take 10 Under Stress, Take 10 Under Stress]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-theology-take-10-under-stress
+    name: "Theology Take 10 Under Stress"
+    tags: [query]
+    steps:
+      - add-value: [Theology Take 10 Under Stress, Knowledge Take 10 Under Stress, Take 10 Under Stress]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-athletics-climb-take-10-under-stress
+    name: "Athletics to climb Take 10 Under Stress"
+    tags: [query]
+    steps:
+      - add-value: [Athletics Take 10 Under Stress, Athletics to climb Take 10 Under Stress, Take 10 Under Stress]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-athletics-swim-take-10-under-stress
+    name: "Athletics to swim Take 10 Under Stress"
+    tags: [query]
+    steps:
+      - add-value: [Athletics Take 10 Under Stress, Athletics to swim Take 10 Under Stress, Take 10 Under Stress]
+        best-of: [base]
+      - at-most: 1
+  - id: query-take-10-where-not-allowed
+    name: "Take 10 Where Not Allowed"
+    tags: [query]
+    steps:
+      - add-value: Take 10 Where Not Allowed
+        best-of: [base]
+      - at-most: 1
+  - id: query-knowledge-take-20-where-not-allowed
+    name: "Knowledge Take 20 Where Not Allowed"
+    tags: [query]
+    steps:
+      - add-value: Knowledge Take 20 Where Not Allowed
+        best-of: [base]
+      - at-most: 1
 ---
 
 ## Skills

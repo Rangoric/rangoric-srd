@@ -44,6 +44,9 @@ cards:
         query-params:
           id: lore-spirit
         count: 1
+    on: Knowledge Take 20 Where Not Allowed
+    type: base
+    magnitude: 1
   - id: lore-wandering-spirit
     name: "Lore Spirit (Wandering)"
     tags: [shaman-wandering-spirit]
