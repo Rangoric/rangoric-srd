@@ -129,6 +129,62 @@ cards:
       - multiply: -1
       - count-subject-tags: ranged
       - at-least: 0
+  - id: negative-level # one temporary negative level (Energy Drain and Negative Levels)
+    name: "Negative Level"
+    tags: [penalty, negative-level]
+  - id: negative-level-permanent # one permanent negative level: never attacks again, never removed by a miss
+    name: "Permanent Negative Level"
+    tags: [penalty, negative-level, permanent-negative-level]
+  - id: query-negative-levels # every negative level the character has, temporary and permanent
+    name: "Negative Levels"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: negative-level
+  - id: query-has-negative-levels # 1 while the character has a negative level
+    name: "Has Negative Levels"
+    tags: [query]
+    steps:
+      - add-query: query-negative-levels
+      - at-most: 1
+  - id: query-negative-level-penalties-felt # 0 while something lifts a negative level's penalties (Resist Level Drain), else 1
+    name: "Negative Level Penalties Felt"
+    tags: [query]
+    steps:
+      - add: 1
+      - subtract-value: No Negative Level Penalties
+        best-of: [base]
+      - at-least: 0
+  - id: query-negative-level-penalty # –1 per negative level on checks, attack rolls and defenses, and on caster level
+    name: "Negative Level Penalty"
+    tags: [query]
+    steps:
+      - subtract-query: query-negative-levels
+      - multiply-query: query-negative-level-penalties-felt
+  - id: query-negative-level-hit-points-lost # 0 while negative levels cost no hit points (Deathless Spirit), else 1
+    name: "Negative Level Hit Points Lost"
+    tags: [query]
+    steps:
+      - add: 1
+      - subtract-value: No Negative Level Hit Point Loss
+        best-of: [base]
+      - at-least: 0
+  - id: query-negative-level-hit-points # –5 current and total hit points per negative level
+    name: "Negative Level Hit Points"
+    tags: [query]
+    steps:
+      - add-query: query-negative-level-penalty
+      - multiply: 5
+      - multiply-query: query-negative-level-hit-points-lost
+  - id: query-negative-levels-dead # 1 once negative levels equal or exceed Hit Dice
+    name: "Dead From Negative Levels"
+    tags: [query]
+    steps:
+      - add-query: query-negative-levels
+      - subtract-query: query-hit-dice
+      - add: 1
+      - at-least: 0
+      - at-most: 1
+      - multiply-query: query-has-negative-levels
 ---
 
 # Special Abilities and Conditions

@@ -41,6 +41,7 @@ cards:
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-charisma-modifier
       - add-query: query-skill-emulation-class-bonus
+      - add-query: query-negative-level-penalty
   - id: class-skill-emulation
     name: "Class Skill: Emulation"
     tags: [class-skill]

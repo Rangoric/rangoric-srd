@@ -61,6 +61,8 @@ cards:
     steps:
       - add-value: Witch Caster Level
         sum-of: [levels, untyped]
+      - add-query: query-negative-level-penalty
+      - at-least: 0
   - id: witch-spellcasting-1
     base: witch-spellcasting
     name: "Witch Spellcasting 1"

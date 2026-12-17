@@ -57,6 +57,8 @@ cards:
     steps:
       - add-value: Wizard Caster Level
         sum-of: [levels, untyped]
+      - add-query: query-negative-level-penalty
+      - at-least: 0
   - id: wizard-spellcasting-1
     base: wizard-spellcasting
     name: "Wizard Spellcasting 1"

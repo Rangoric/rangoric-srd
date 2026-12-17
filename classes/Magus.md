@@ -90,6 +90,8 @@ cards:
     steps:
       - add-value: Magus Caster Level
         sum-of: [levels, untyped]
+      - add-query: query-negative-level-penalty
+      - at-least: 0
   - id: magus-spellcasting-1
     base: magus-spellcasting
     name: "Magus Spellcasting 1"

@@ -152,6 +152,8 @@ cards:
     steps:
       - add-value: Investigator Caster Level
         sum-of: [levels, untyped]
+      - add-query: query-negative-level-penalty
+      - at-least: 0
   - id: investigator-spellcasting-1
     base: investigator-spellcasting
     name: "Investigator Spellcasting 1"

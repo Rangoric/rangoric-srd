@@ -38,6 +38,7 @@ cards:
       - add-query: query-skill-performance-class-bonus
         query-params:
           skill: $skill
+      - add-query: query-negative-level-penalty
   - id: query-skill-performance-subjects
     name: "Performance Subjects"
     tags: [query]

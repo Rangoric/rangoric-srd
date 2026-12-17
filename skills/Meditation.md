@@ -41,6 +41,7 @@ cards:
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-wisdom-modifier
       - add-query: query-skill-meditation-class-bonus
+      - add-query: query-negative-level-penalty
   - id: class-skill-meditation
     name: "Class Skill: Meditation"
     tags: [class-skill]

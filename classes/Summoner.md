@@ -40,6 +40,8 @@ cards:
     steps:
       - add-value: Summoner Caster Level
         sum-of: [levels, untyped]
+      - add-query: query-negative-level-penalty
+      - at-least: 0
   - id: summoner-spellcasting-1
     base: summoner-spellcasting
     name: "Summoner Spellcasting 1"
