@@ -20,6 +20,7 @@ cards:
     name: "Repeating Hand Crossbow"
     tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/crossbows]
     settable-values: [size]
+    takes-ammunition: ammunition-kind/bolt-clips
     weight: 40
     cost: 35000
     die-count: 1

@@ -21,11 +21,17 @@ tags: [item, weapon-group/firearms]
 cards:
   - id: dagger-pistol
     name: "Dagger Pistol"
+    base: firearm-early-one-handed
     tags: [item, weapon, held, exotic, one-handed, ranged, projectile, weapon-group/firearms]
     settable-values: [size]
     weight: 10
     cost: 74000
     decks:
+      - id: loaded
+        name: Loaded
+        capacity:
+          - tag: ammunition
+            value: 1
       - id: attacks
         name: Attacks
         cards:

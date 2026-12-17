@@ -14,8 +14,11 @@ tags: [item]
 cards:
   - id: pellets
     name: "Pellets"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/pellets]
     cost: 100
+    scalars:
+      - id: quantity
+        start: 1
 ---
 
 # Pellets

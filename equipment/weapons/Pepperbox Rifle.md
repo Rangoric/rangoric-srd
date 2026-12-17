@@ -21,12 +21,18 @@ tags: [item, weapon-group/firearms]
 cards:
   - id: pepperbox-rifle
     name: "Pepperbox Rifle"
+    base: firearm-advanced-two-handed
     tags: [item, weapon, held, exotic, two-handed, ranged, projectile, weapon-group/firearms]
     uses: 2
     settable-values: [size]
     weight: 150
     cost: 700000
     decks:
+      - id: loaded
+        name: Loaded
+        capacity:
+          - tag: ammunition
+            value: 4
       - id: attacks
         name: Attacks
         cards:

@@ -15,9 +15,12 @@ tags: [item]
 cards:
   - id: heartstake-bolts
     name: "Heartstake Bolts"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/crossbow-bolts]
     weight: 30
     cost: 10000
+    scalars:
+      - id: quantity
+        start: 5
 ---
 
 # Heartstake Bolts

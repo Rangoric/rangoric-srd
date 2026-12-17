@@ -20,6 +20,7 @@ cards:
     name: "Blowgun"
     tags: [item, weapon, held, simple, ranged, projectile, weapon-group/thrown]
     settable-values: [size]
+    takes-ammunition: ammunition-kind/blowgun-darts
     weight: 10
     cost: 200
     die-count: 1

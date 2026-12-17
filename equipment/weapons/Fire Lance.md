@@ -21,12 +21,18 @@ tags: [item, weapon-group/firearms]
 cards:
   - id: fire-lance
     name: "Fire Lance"
+    base: firearm-early-two-handed
     tags: [item, weapon, held, exotic, two-handed, ranged, projectile, weapon-group/firearms]
     uses: 2
     settable-values: [size]
     weight: 40
     cost: 2500
     decks:
+      - id: loaded
+        name: Loaded
+        capacity:
+          - tag: ammunition
+            value: 1
       - id: attacks
         name: Attacks
         cards:

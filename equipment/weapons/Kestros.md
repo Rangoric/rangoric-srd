@@ -20,6 +20,7 @@ cards:
     name: "Kestros"
     tags: [item, weapon, held, exotic, ranged, projectile, weapon-familiarity/halfling, weapon-group/thrown]
     settable-values: [size]
+    takes-ammunition: ammunition-kind/kestros-darts
     weight: 10
     cost: 100
     die-count: 1

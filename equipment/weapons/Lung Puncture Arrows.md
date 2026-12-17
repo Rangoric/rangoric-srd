@@ -19,9 +19,12 @@ tags: [item]
 cards:
   - id: lung-puncture-arrows
     name: "Lung Puncture Arrows"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/arrows]
     weight: 20
     cost: 400
+    scalars:
+      - id: quantity
+        start: 20
 ---
 
 # Lung Puncture Arrows

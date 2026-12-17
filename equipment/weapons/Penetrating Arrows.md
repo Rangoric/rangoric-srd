@@ -17,9 +17,12 @@ tags: [item]
 cards:
   - id: penetrating-arrows
     name: "Penetrating Arrows"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/arrows]
     weight: 90
     cost: 300
+    scalars:
+      - id: quantity
+        start: 20
 ---
 
 # Penetrating Arrows

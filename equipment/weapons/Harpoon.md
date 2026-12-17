@@ -21,6 +21,7 @@ cards:
     tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/crossbows]
     uses: 2
     settable-values: [size]
+    takes-ammunition: ammunition-kind/harpoon-spears
     weight: 150
     cost: 10000
     die-count: 1

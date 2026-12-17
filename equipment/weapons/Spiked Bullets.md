@@ -16,9 +16,12 @@ tags: [item]
 cards:
   - id: spiked-bullets
     name: "Spiked Bullets"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/sling-bullets]
     weight: 50
     cost: 50
+    scalars:
+      - id: quantity
+        start: 10
 ---
 
 # Spiked Bullets

@@ -21,11 +21,17 @@ tags: [item, weapon-group/firearms]
 cards:
   - id: double-barreled-pistol
     name: "Double-Barreled Pistol"
+    base: firearm-early-one-handed
     tags: [item, weapon, held, exotic, one-handed, ranged, projectile, weapon-group/firearms]
     settable-values: [size]
     weight: 50
     cost: 175000
     decks:
+      - id: loaded
+        name: Loaded
+        capacity:
+          - tag: ammunition
+            value: 2
       - id: attacks
         name: Attacks
         cards:

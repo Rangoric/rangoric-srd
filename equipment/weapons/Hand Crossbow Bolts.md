@@ -12,9 +12,12 @@ tags: [item]
 cards:
   - id: hand-crossbow-bolts
     name: "Hand Crossbow Bolts"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/crossbow-bolts]
     weight: 10
     cost: 100
+    scalars:
+      - id: quantity
+        start: 10
 ---
 
 # Hand Crossbow Bolts
