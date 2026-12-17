@@ -23,6 +23,15 @@ cards:
         misfire-query: query-weapon-misfire # a natural roll within the firearm's misfire value misses (equipment/Firearms)
     apply:
       - damage: hit
+      - add-card: pilum-in-shield # a pilum that hits a shield-using foe lodges in its shield: no shield AC until pried out
+        deck: penalties
+        on-hit: hit
+        prerequisites:
+          - query: query-weapon-lodges-in-shield
+            about: hit
+            minimum: 1
+          - query: query-shield # asked of the target: it has a shield bonus to lose
+            minimum: 1
     recoil:
       - count-down: quantity
         of-ammunition: hit # one round per damage roll of the ammunition the attack was fired with; the last removes the stack (a loaded round is 1)
@@ -42,14 +51,16 @@ cards:
           - query: query-weapon-thrown-destroyed-on-hit
             about: hit
             minimum: 1
-      - move-weapon: hit # a thrown weapon leaves the hand: into the Dropped deck, off the sheet's attack lines (a rang blade or rope dart comes back)
+      - move-weapon: hit # a thrown weapon leaves the hand: into the Dropped deck, off the sheet's attack lines (a rang blade or rope dart comes back); one of a stack (wushu darts) moves one
         deck: dropped
+        one-of: quantity
         prerequisites:
           - query: query-weapon-thrown-away
             about: hit
             minimum: 1
       - move-weapon: hit # a rang blade's critical sticks it in the foe: it doesn't come back
         deck: dropped
+        one-of: quantity
         when: critical
         prerequisites:
           - query: query-weapon-thrown-sticks-on-critical

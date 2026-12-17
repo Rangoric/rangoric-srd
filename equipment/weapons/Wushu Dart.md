@@ -20,7 +20,10 @@ cards:
     name: "Wushu Dart"
     tags: [item, weapon, held, martial, light-weapon, monk, weapon-group/close, weapon-group/monk, weapon-group/thrown]
     settable-values: [size, uses]
-    cost: 100
+    cost: 100 # for 5
+    scalars:
+      - id: quantity # how many are in the stack; a throw moves one to Dropped and leaves the rest in hand
+        start: 5
     decks:
       - id: attacks
         name: Attacks
