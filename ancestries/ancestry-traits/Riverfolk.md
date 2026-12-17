@@ -9,6 +9,9 @@ cards:
   - id: gillman-riverfolk
     name: "Riverfolk"
     tags: [ancestry-slot/gillman-water-dependent]
+    on: fire
+    type: vulnerability
+    magnitude: 1
 ---
 
 # Riverfolk

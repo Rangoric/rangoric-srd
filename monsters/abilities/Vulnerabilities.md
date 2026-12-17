@@ -7,6 +7,16 @@ kind: ["weakness"]
 tags: [ability-kind/weakness, ability-type/su]
 status: draft
 pi-review: 2026-11-13
+cards:
+  - id: query-damage-type-vulnerability # 1 while damage of one type deals half again as much (+50%)
+    name: "Damage Type Vulnerability"
+    tags: [query]
+    params: [damage-type]
+    steps:
+      - add-value: $damage-type
+        best-of: [vulnerability]
+      - at-least: 0
+      - at-most: 1
 ---
 
 # Vulnerabilities

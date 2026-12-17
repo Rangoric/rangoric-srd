@@ -49,6 +49,7 @@ cards:
       - id: dice
         roll: query-oracle-channel-dice
         die-sides: 6
+        damage-types: positive-energy
       - id: will
         attack-defense: query-will
         attack-query: query-oracle-channel-attack
