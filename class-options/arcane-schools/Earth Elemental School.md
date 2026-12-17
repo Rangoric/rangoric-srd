@@ -32,10 +32,23 @@ cards:
     tags: [arcane-school-power]
   - id: earth-acid-cloud
     name: "Acid Cloud"
-    tags: [arcane-school-power]
+    tags: [arcane-school-power, action]
     scalars:
       - id: uses-spent
         max: query-arcane-school-power-uses
+    do:
+      - id: dice
+        roll: 1
+        die-sides: 6
+        add-query: query-arcane-school-half-level
+      - id: fortitude
+        attack-defense: query-fortitude
+        attack-query: query-arcane-school-power-attack
+    apply:
+      - damage: dice
+        half-on-miss: fortitude
+    recoil:
+      - spend: uses-spent
   - id: earth-earth-glide
     name: "Earth Glide"
     tags: [arcane-school-power, arcane-school-power/earth-glide]
