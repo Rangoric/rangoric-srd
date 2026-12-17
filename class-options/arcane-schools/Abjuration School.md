@@ -34,6 +34,107 @@ cards:
   - id: abjuration-resistance
     name: "Resistance"
     tags: [arcane-school-power]
+    decks:
+      - id: abjuration-resistance-energy
+        name: "Energy Type"
+        capacity:
+          - tag: arcane-school-choice/resistance
+            value: 1
+  - id: abjuration-resistance-acid
+    name: "Resistance (Acid)"
+    tags: [arcane-school-choice/resistance]
+    effects:
+      - on: acid
+        type: resistance
+        magnitude: 5
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 1
+      - on: acid
+        type: resistance
+        magnitude: 10
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 11
+      - on: acid
+        type: immunity
+        magnitude: 1
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 20
+  - id: abjuration-resistance-cold
+    name: "Resistance (Cold)"
+    tags: [arcane-school-choice/resistance]
+    effects:
+      - on: cold
+        type: resistance
+        magnitude: 5
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 1
+      - on: cold
+        type: resistance
+        magnitude: 10
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 11
+      - on: cold
+        type: immunity
+        magnitude: 1
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 20
+  - id: abjuration-resistance-electricity
+    name: "Resistance (Electricity)"
+    tags: [arcane-school-choice/resistance]
+    effects:
+      - on: electricity
+        type: resistance
+        magnitude: 5
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 1
+      - on: electricity
+        type: resistance
+        magnitude: 10
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 11
+      - on: electricity
+        type: immunity
+        magnitude: 1
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 20
+  - id: abjuration-resistance-fire
+    name: "Resistance (Fire)"
+    tags: [arcane-school-choice/resistance]
+    effects:
+      - on: fire
+        type: resistance
+        magnitude: 5
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 1
+      - on: fire
+        type: resistance
+        magnitude: 10
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 11
+      - on: fire
+        type: immunity
+        magnitude: 1
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 20
+  - id: abjuration-resistance-sonic
+    name: "Resistance (Sonic)"
+    tags: [arcane-school-choice/resistance]
+    effects:
+      - on: sonic
+        type: resistance
+        magnitude: 5
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 1
+      - on: sonic
+        type: resistance
+        magnitude: 10
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 11
+      - on: sonic
+        type: immunity
+        magnitude: 1
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 20
   - id: abjuration-protective-ward
     name: "Protective Ward"
     tags: [arcane-school-power]

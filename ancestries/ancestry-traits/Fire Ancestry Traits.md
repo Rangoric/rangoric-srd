@@ -8,6 +8,10 @@ pi-review: 2026-11-08
 cards:
   - id: fire-ancestry-traits
     name: "Fire Ancestry Traits"
+    effects:
+      - on: fire
+        type: resistance
+        magnitude: 5
 ---
 
 # Fire Ancestry Traits

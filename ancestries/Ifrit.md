@@ -89,6 +89,10 @@ cards:
   - id: ifrit-energy-resistance
     name: "Energy Resistance"
     tags: [ancestry-slot/ifrit-energy-resistance]
+    effects:
+      - on: fire
+        type: resistance
+        magnitude: 5
   - id: ifrit-spell-like-ability
     name: "Spell-Like Ability"
     tags: [ancestry-slot/ifrit-spell-like-ability]

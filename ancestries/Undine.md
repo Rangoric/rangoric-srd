@@ -91,6 +91,10 @@ cards:
   - id: undine-energy-resistance
     name: "Energy Resistance"
     tags: [ancestry-slot/undine-energy-resistance]
+    effects:
+      - on: cold
+        type: resistance
+        magnitude: 5
   - id: undine-swim-speed
     name: "Swim Speed"
     tags: [ancestry-slot/undine-swim-speed]

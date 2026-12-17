@@ -98,6 +98,13 @@ cards:
   - id: fetchling-shadowy-resistance
     name: "Shadowy Resistance"
     tags: [ancestry-slot/fetchling-shadowy-resistance]
+    effects:
+      - on: cold
+        type: resistance
+        magnitude: 5
+      - on: electricity
+        type: resistance
+        magnitude: 5
   - id: fetchling-skilled
     name: "Skilled"
     tags: [ancestry-slot/fetchling-skilled]
