@@ -19,6 +19,7 @@ cards:
     tags: [query]
     steps:
       - count-subject-tags: shield
+      - subtract-query: query-weapon-shield-hand-weapon # a weapon fitted to a buckler is no bash
       - subtract-query: query-card-by-id
         query-params:
           id: improved-shield-bash

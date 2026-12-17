@@ -45,6 +45,14 @@ cards:
       - multiply: -1
       - add-query: query-weapon-held-two-handed
       - at-least: 0
+  - id: query-buckler-hand-not-free # 1 while a buckler is on the arm and Unhindering Shield doesn't free its hand: a weapon its arm wields takes the -1
+    name: "Buckler Hand Not Free"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: [buckler, arms]
+      - at-most: 1
+      - subtract-query: query-free-buckler-hand
+      - at-least: 0
   - id: shield-hand-used # the rest of the round after the shield's hand used a weapon, or bashed or threw: no shield bonus to AC
     name: "Shield Hand Used"
     tags: [penalty, unique]
@@ -65,10 +73,22 @@ cards:
       - at-least: 0
       - count-cards-by-template: contoured-shield
       - at-most: 1
-      - multiply-query: query-weapon-held-two-handed
+      - multiply-query: query-weapon-shield-hand-wields
       - add-query: query-weapon-shield-bash-loses-ac # Improved Shield Bash keeps it
       - add-query: query-weapon-shield-thrown # a thrown shield is gone from the arm: Improved Shield Bash doesn't keep it
       - at-most: 1
+  - id: query-weapon-shield-hand-wields # 1 while the shield's hand wields the attack's weapon: helping hold it in two hands, or attacking with a weapon fitted to a buckler
+    name: "Shield Hand Wields"
+    tags: [query]
+    steps:
+      - add-query: query-weapon-held-two-handed
+      - add-query: query-weapon-shield-hand-weapon
+      - at-most: 1
+  - id: query-weapon-shield-hand-weapon # 1 for an attack with a weapon fitted to a buckler (Buckler-Blade, Buckler Gun): its hand wields it, it is no bash
+    name: "Shield Hand Weapon"
+    tags: [query]
+    steps:
+      - count-subject-tags: shield-hand
 ---
 
 # Buckler
