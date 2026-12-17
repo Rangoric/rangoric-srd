@@ -20,6 +20,7 @@ cards:
     name: "Razor Disk Launcher"
     tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/thrown]
     settable-values: [size]
+    takes-ammunition: ammunition-kind/razor-disks
     weight: 20
     cost: 100
     die-count: 1

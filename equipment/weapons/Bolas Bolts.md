@@ -13,9 +13,12 @@ tags: [item]
 cards:
   - id: bolas-bolts
     name: "Bolas Bolts"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/bolas-bolts]
     weight: 40
     cost: 2000
+    scalars:
+      - id: quantity
+        start: 1
 ---
 
 # Bolas Bolts

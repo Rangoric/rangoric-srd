@@ -21,6 +21,7 @@ cards:
     tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/bows]
     uses: 2
     settable-values: [size]
+    takes-ammunition: ammunition-kind/arrows
     weight: 20
     cost: 9000
     die-count: 1

@@ -11,9 +11,12 @@ tags: [item]
 cards:
   - id: harpoon-spear
     name: "Harpoon Spear"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/harpoon-spears]
     weight: 50
     cost: 500
+    scalars:
+      - id: quantity
+        start: 1
 ---
 
 # Harpoon Spear

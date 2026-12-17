@@ -14,8 +14,11 @@ tags: [item]
 cards:
   - id: firearm-bullet
     name: "Firearm Bullet"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/early-firearm]
     cost: 100
+    scalars:
+      - id: quantity
+        start: 1
 ---
 
 # Firearm Bullet

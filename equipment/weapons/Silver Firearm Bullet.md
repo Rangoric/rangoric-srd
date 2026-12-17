@@ -11,8 +11,11 @@ tags: [item]
 cards:
   - id: silver-firearm-bullet
     name: "Silver Firearm Bullet"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/early-firearm]
     cost: 2500
+    scalars:
+      - id: quantity
+        start: 1
 ---
 
 # Silver Firearm Bullet

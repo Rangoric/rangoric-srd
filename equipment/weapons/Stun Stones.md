@@ -17,9 +17,17 @@ tags: [item]
 cards:
   - id: stun-stones
     name: "Stun Stones"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/sling-bullets]
     weight: 50
     cost: 100
+    scalars:
+      - id: quantity
+        start: 20
+    effects:
+      - on: Deals Nonlethal # a sling shot made with these deals only nonlethal damage
+        type: base
+        magnitude: 1
+        for: self
 ---
 
 # Stun Stones

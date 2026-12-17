@@ -18,9 +18,12 @@ tags: [item]
 cards:
   - id: grappling-arrows
     name: "Grappling Arrows"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/arrows]
     weight: 30
     cost: 5000
+    scalars:
+      - id: quantity
+        start: 5
 ---
 
 # Grappling Arrows

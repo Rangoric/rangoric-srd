@@ -11,8 +11,11 @@ tags: [item]
 cards:
   - id: paper-cartridge
     name: "Paper Cartridge"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/early-firearm]
     cost: 1200
+    scalars:
+      - id: quantity
+        start: 1
 ---
 
 # Paper Cartridge

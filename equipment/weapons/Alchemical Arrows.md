@@ -19,9 +19,12 @@ tags: [item]
 cards:
   - id: alchemical-arrows
     name: "Alchemical Arrows"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/arrows]
     weight: 10
     cost: 5000
+    scalars:
+      - id: quantity
+        start: 5
 ---
 
 # Alchemical Arrows

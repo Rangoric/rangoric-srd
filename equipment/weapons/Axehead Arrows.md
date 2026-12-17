@@ -17,9 +17,12 @@ tags: [item]
 cards:
   - id: axehead-arrows
     name: "Axehead Arrows"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/arrows]
     weight: 70
     cost: 500
+    scalars:
+      - id: quantity
+        start: 20
 ---
 
 # Axehead Arrows

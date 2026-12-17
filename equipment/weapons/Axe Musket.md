@@ -21,12 +21,18 @@ tags: [item, weapon-group/firearms]
 cards:
   - id: axe-musket
     name: "Axe Musket"
+    base: firearm-early-two-handed
     tags: [item, weapon, held, exotic, two-handed, ranged, projectile, weapon-group/firearms]
     uses: 2
     settable-values: [size]
     weight: 60
     cost: 160000
     decks:
+      - id: loaded
+        name: Loaded
+        capacity:
+          - tag: ammunition
+            value: 1
       - id: attacks
         name: Attacks
         cards:

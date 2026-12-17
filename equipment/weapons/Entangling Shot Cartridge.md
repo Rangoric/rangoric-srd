@@ -11,8 +11,11 @@ tags: [item]
 cards:
   - id: entangling-shot-cartridge
     name: "Entangling Shot Cartridge"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/scatter-cartridge]
     cost: 4000
+    scalars:
+      - id: quantity
+        start: 1
 ---
 
 # Entangling Shot Cartridge

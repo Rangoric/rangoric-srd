@@ -12,9 +12,12 @@ tags: [item]
 cards:
   - id: 10-bolt-clip
     name: "10-Bolt Clip"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/bolt-clips]
     weight: 10
     cost: 200
+    scalars:
+      - id: quantity
+        start: 10
 ---
 
 # 10-Bolt Clip

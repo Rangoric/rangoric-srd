@@ -21,11 +21,17 @@ tags: [item, weapon-group/firearms]
 cards:
   - id: revolver
     name: "Revolver"
+    base: firearm-advanced-one-handed
     tags: [item, weapon, held, exotic, one-handed, ranged, projectile, weapon-group/firearms]
     settable-values: [size]
     weight: 40
     cost: 400000
     decks:
+      - id: loaded
+        name: Loaded
+        capacity:
+          - tag: ammunition
+            value: 6
       - id: attacks
         name: Attacks
         cards:

@@ -16,9 +16,12 @@ tags: [item, eastern]
 cards:
   - id: iron-tipped-distance-arrows
     name: "Iron-Tipped Distance Arrows"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/arrows]
     weight: 40
     cost: 100
+    scalars:
+      - id: quantity
+        start: 20
 ---
 
 # Iron-Tipped Distance Arrows

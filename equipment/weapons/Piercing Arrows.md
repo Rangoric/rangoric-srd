@@ -19,9 +19,12 @@ tags: [item]
 cards:
   - id: piercing-arrows
     name: "Piercing Arrows"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/arrows]
     weight: 30
     cost: 200
+    scalars:
+      - id: quantity
+        start: 20
 ---
 
 # Piercing Arrows

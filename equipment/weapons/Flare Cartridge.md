@@ -11,8 +11,11 @@ tags: [item]
 cards:
   - id: flare-cartridge
     name: "Flare Cartridge"
-    tags: [item, weapon]
+    tags: [item, weapon, ammunition, ammunition-kind/early-firearm]
     cost: 1000
+    scalars:
+      - id: quantity
+        start: 1
 ---
 
 # Flare Cartridge
