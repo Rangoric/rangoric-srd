@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: wind-subdomain
     name: "Wind Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/air, unique]
+    tags: [option-type/subdomain, cleric-domain, druid-domain, domain/air, unique]
     decks:
       - id: wind-subdomain-powers
         name: "Granted Powers"

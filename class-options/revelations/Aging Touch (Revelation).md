@@ -7,6 +7,15 @@ mystery: ["Time"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-aging-touch
+    name: "Aging Touch (Revelation)"
+    tags: [option-type/revelation, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: time-mystery
+        count: 1
 ---
 
 # Aging Touch

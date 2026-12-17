@@ -6,6 +6,25 @@ class: ["Druid"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: aquatic-domain
+    name: "Aquatic Domain"
+    tags: [option-type/domain, druid-domain, domain/aquatic, unique]
+    decks:
+      - id: aquatic-domain-powers
+        name: "Granted Powers"
+        cards: [aquatic-domain-sealord]
+      - id: aquatic-domain-power-6
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/seastrike
+            value: query-domain-power-6
+  - id: aquatic-domain-sealord
+    name: "Sealord"
+    tags: [domain-power]
+  - id: aquatic-domain-seastrike
+    name: "Seastrike"
+    tags: [domain-power, domain-power/seastrike]
 ---
 
 # Aquatic Domain

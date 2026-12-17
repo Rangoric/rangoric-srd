@@ -6,6 +6,22 @@ class: ["Oracle"]
 tags: [option-type/mystery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: flame-mystery
+    name: "Flame Mystery"
+    tags: [option-type/mystery]
+    decks:
+      - id: flame-mystery-class-skills
+        name: "Class Skills"
+        cards: [class-skill-acrobatics, class-skill-athletics, class-skill-intimidation]
+      - id: flame-mystery-final
+        name: "Final Revelation"
+        capacity:
+          - tag: oracle-final-revelation/flame
+            value: query-oracle-final-revelation
+  - id: flame-final-revelation
+    name: "Final Revelation (Flame)"
+    tags: [oracle-final-revelation/flame]
 ---
 
 # Flame Mystery

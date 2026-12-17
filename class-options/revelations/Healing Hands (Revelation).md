@@ -7,6 +7,15 @@ mystery: ["Life"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-healing-hands
+    name: "Healing Hands (Revelation)"
+    tags: [option-type/revelation, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: life-mystery
+        count: 1
 ---
 
 # Healing Hands

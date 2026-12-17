@@ -6,6 +6,22 @@ class: ["Oracle"]
 tags: [option-type/mystery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: wood-mystery
+    name: "Wood Mystery"
+    tags: [option-type/mystery]
+    decks:
+      - id: wood-mystery-class-skills
+        name: "Class Skills"
+        cards: [class-skill-athletics, class-skill-fieldcraft, class-skill-nature, class-skill-stealth]
+      - id: wood-mystery-final
+        name: "Final Revelation"
+        capacity:
+          - tag: oracle-final-revelation/wood
+            value: query-oracle-final-revelation
+  - id: wood-final-revelation
+    name: "Final Revelation (Wood)"
+    tags: [oracle-final-revelation/wood]
 ---
 
 # Wood Mystery

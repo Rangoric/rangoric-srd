@@ -6,6 +6,22 @@ class: ["Oracle"]
 tags: [option-type/mystery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: ancestor-mystery
+    name: "Ancestor Mystery"
+    tags: [option-type/mystery]
+    decks:
+      - id: ancestor-mystery-class-skills
+        name: "Class Skills"
+        cards: [class-skill-knowledge-all]
+      - id: ancestor-mystery-final
+        name: "Final Revelation"
+        capacity:
+          - tag: oracle-final-revelation/ancestor
+            value: query-oracle-final-revelation
+  - id: ancestor-final-revelation
+    name: "Final Revelation (Ancestor)"
+    tags: [oracle-final-revelation/ancestor]
 ---
 
 # Ancestor Mystery

@@ -6,6 +6,25 @@ class: ["Druid"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: desert-domain
+    name: "Desert Domain"
+    tags: [option-type/domain, druid-domain, domain/desert, unique]
+    decks:
+      - id: desert-domain-powers
+        name: "Granted Powers"
+        cards: [desert-domain-heat-shimmer]
+      - id: desert-domain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/servant-of-the-sands
+            value: query-domain-power-8
+  - id: desert-domain-heat-shimmer
+    name: "Heat Shimmer"
+    tags: [domain-power]
+  - id: desert-domain-servant-of-the-sands
+    name: "Servant of the Sands"
+    tags: [domain-power, domain-power/servant-of-the-sands]
 ---
 
 # Desert Domain

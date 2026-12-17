@@ -6,6 +6,25 @@ class: ["Druid"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: vermin-domain
+    name: "Vermin Domain"
+    tags: [option-type/domain, druid-domain, domain/vermin, unique]
+    decks:
+      - id: vermin-domain-powers
+        name: "Granted Powers"
+        cards: [vermin-domain-vermin-whisperer]
+      - id: vermin-domain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/sudden-sting
+            value: query-domain-power-8
+  - id: vermin-domain-vermin-whisperer
+    name: "Vermin Whisperer"
+    tags: [domain-power]
+  - id: vermin-domain-sudden-sting
+    name: "Sudden Sting"
+    tags: [domain-power, domain-power/sudden-sting]
 ---
 
 # Vermin Domain

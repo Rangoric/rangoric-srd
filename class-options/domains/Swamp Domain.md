@@ -6,6 +6,25 @@ class: ["Druid"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: swamp-domain
+    name: "Swamp Domain"
+    tags: [option-type/domain, druid-domain, domain/swamp, unique]
+    decks:
+      - id: swamp-domain-powers
+        name: "Granted Powers"
+        cards: [swamp-domain-natural-healing]
+      - id: swamp-domain-power-6
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/reed-hunter
+            value: query-domain-power-6
+  - id: swamp-domain-natural-healing
+    name: "Natural Healing"
+    tags: [domain-power]
+  - id: swamp-domain-reed-hunter
+    name: "Reed Hunter"
+    tags: [domain-power, domain-power/reed-hunter]
 ---
 
 # Swamp Domain

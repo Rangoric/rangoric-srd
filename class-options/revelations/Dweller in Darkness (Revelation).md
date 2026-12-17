@@ -7,6 +7,16 @@ mystery: ["Heavens", "Outer Dark"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-dweller-in-darkness
+    name: "Dweller in Darkness (Revelation)"
+    tags: [option-type/revelation, oracle-revelation-level/11, unique]
+    prerequisites:
+      - query: query-either-card-by-id
+        query-params:
+          first: heavens-mystery
+          second: outer-dark-mystery
+        minimum: 1
 ---
 
 # Dweller in Darkness

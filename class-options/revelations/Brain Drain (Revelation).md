@@ -7,6 +7,16 @@ mystery: ["Lore", "Outer Dark"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-brain-drain
+    name: "Brain Drain (Revelation)"
+    tags: [option-type/revelation, unique]
+    prerequisites:
+      - query: query-either-card-by-id
+        query-params:
+          first: lore-mystery
+          second: outer-dark-mystery
+        minimum: 1
 ---
 
 # Brain Drain

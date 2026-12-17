@@ -6,6 +6,25 @@ class: ["Druid"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: frog-domain
+    name: "Frog Domain"
+    tags: [option-type/domain, druid-domain, domain/frog, unique]
+    decks:
+      - id: frog-domain-powers
+        name: "Granted Powers"
+        cards: [frog-domain-sticky-strike]
+      - id: frog-domain-power-6
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/webfoot
+            value: query-domain-power-6
+  - id: frog-domain-sticky-strike
+    name: "Sticky Strike"
+    tags: [domain-power]
+  - id: frog-domain-webfoot
+    name: "Webfoot"
+    tags: [domain-power, domain-power/webfoot]
 ---
 
 # Frog Domain

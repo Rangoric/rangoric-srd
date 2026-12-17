@@ -7,6 +7,15 @@ mystery: ["Wood"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-wooden-weapon
+    name: "Wooden Weapon (Revelation)"
+    tags: [option-type/revelation, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: wood-mystery
+        count: 1
 ---
 
 # Wooden Weapon

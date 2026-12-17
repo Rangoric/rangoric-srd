@@ -6,6 +6,25 @@ class: ["Druid"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: wolf-domain
+    name: "Wolf Domain"
+    tags: [option-type/domain, druid-domain, domain/wolf, unique]
+    decks:
+      - id: wolf-domain-powers
+        name: "Granted Powers"
+        cards: [wolf-domain-improved-trip]
+      - id: wolf-domain-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/pack-tactics
+            value: query-domain-power-8
+  - id: wolf-domain-improved-trip
+    name: "Improved Trip"
+    tags: [domain-power]
+  - id: wolf-domain-pack-tactics
+    name: "Pack Tactics"
+    tags: [domain-power, domain-power/pack-tactics]
 ---
 
 # Wolf Domain

@@ -6,6 +6,22 @@ class: ["Oracle"]
 tags: [option-type/mystery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: lore-mystery
+    name: "Lore Mystery"
+    tags: [option-type/mystery]
+    decks:
+      - id: lore-mystery-class-skills
+        name: "Class Skills"
+        cards: [class-skill-knowledge-all]
+      - id: lore-mystery-final
+        name: "Final Revelation"
+        capacity:
+          - tag: oracle-final-revelation/lore
+            value: query-oracle-final-revelation
+  - id: lore-final-revelation
+    name: "Final Revelation (Lore)"
+    tags: [oracle-final-revelation/lore]
 ---
 
 # Lore Mystery

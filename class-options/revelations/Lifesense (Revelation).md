@@ -7,6 +7,15 @@ mystery: ["Life"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-lifesense
+    name: "Lifesense (Revelation)"
+    tags: [option-type/revelation, oracle-revelation-level/11, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: life-mystery
+        count: 1
 ---
 
 # Lifesense

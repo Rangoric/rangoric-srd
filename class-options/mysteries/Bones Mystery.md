@@ -6,6 +6,22 @@ class: ["Oracle"]
 tags: [option-type/mystery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: bones-mystery
+    name: "Bones Mystery"
+    tags: [option-type/mystery]
+    decks:
+      - id: bones-mystery-class-skills
+        name: "Class Skills"
+        cards: [class-skill-deception, class-skill-imitation, class-skill-intimidation, class-skill-stealth]
+      - id: bones-mystery-final
+        name: "Final Revelation"
+        capacity:
+          - tag: oracle-final-revelation/bones
+            value: query-oracle-final-revelation
+  - id: bones-final-revelation
+    name: "Final Revelation (Bones)"
+    tags: [oracle-final-revelation/bones]
 ---
 
 # Bones Mystery

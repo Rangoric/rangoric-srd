@@ -6,6 +6,22 @@ class: ["Oracle"]
 tags: [option-type/mystery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: stone-mystery
+    name: "Stone Mystery"
+    tags: [option-type/mystery]
+    decks:
+      - id: stone-mystery-class-skills
+        name: "Class Skills"
+        cards: [class-skill-athletics, class-skill-fieldcraft, class-skill-intimidation]
+      - id: stone-mystery-final
+        name: "Final Revelation"
+        capacity:
+          - tag: oracle-final-revelation/stone
+            value: query-oracle-final-revelation
+  - id: stone-final-revelation
+    name: "Final Revelation (Stone)"
+    tags: [oracle-final-revelation/stone]
 ---
 
 # Stone Mystery

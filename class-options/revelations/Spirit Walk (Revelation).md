@@ -7,6 +7,16 @@ mystery: ["Bones", "Ancestor"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-spirit-walk
+    name: "Spirit Walk (Revelation)"
+    tags: [option-type/revelation, oracle-revelation-level/11, unique]
+    prerequisites:
+      - query: query-either-card-by-id
+        query-params:
+          first: bones-mystery
+          second: ancestor-mystery
+        minimum: 1
 ---
 
 # Spirit Walk

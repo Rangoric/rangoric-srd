@@ -6,6 +6,22 @@ class: ["Oracle"]
 tags: [option-type/mystery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: time-mystery
+    name: "Time Mystery"
+    tags: [option-type/mystery]
+    decks:
+      - id: time-mystery-class-skills
+        name: "Class Skills"
+        cards: [class-skill-acrobatics, class-skill-arcana, class-skill-emulation, class-skill-investigation, class-skill-perception]
+      - id: time-mystery-final
+        name: "Final Revelation"
+        capacity:
+          - tag: oracle-final-revelation/time
+            value: query-oracle-final-revelation
+  - id: time-final-revelation
+    name: "Final Revelation (Time)"
+    tags: [oracle-final-revelation/time]
 ---
 
 # Time Mystery

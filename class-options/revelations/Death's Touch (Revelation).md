@@ -7,6 +7,15 @@ mystery: ["Bones"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-deaths-touch
+    name: "Death's Touch (Revelation)"
+    tags: [option-type/revelation, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bones-mystery
+        count: 1
 ---
 
 # Death's Touch

@@ -16,6 +16,55 @@ decks:
     capacity:
       - tag: spellcasting/oracle
         value: 1
+  - id: oracle-features
+    name: "Class Features"
+    cards: [hit-die-d8, bab-medium, fortitude-poor, reflex-poor, will-good, skill-points-4, oracle-level-point]
+  - id: oracle-mystery
+    name: "Mystery"
+    capacity:
+      - tag: option-type/mystery
+        value: 1
+  - id: oracle-curse
+    name: "Oracle’s Curse"
+    capacity:
+      - tag: option-type/curse
+        value: 1
+  - id: oracle-revelation-1
+    name: "Revelation"
+    capacity:
+      - tag: option-type/revelation
+        value: 1
+      - tag: oracle-revelation-level/3
+        value: 0
+      - tag: oracle-revelation-level/5
+        value: 0
+      - tag: oracle-revelation-level/7
+        value: 0
+      - tag: oracle-revelation-level/11
+        value: 0
+  - id: oracle-revelation-3
+    name: "Revelation"
+    capacity:
+      - tag: option-type/revelation
+        value: 1
+      - tag: oracle-revelation-level/5
+        value: 0
+      - tag: oracle-revelation-level/7
+        value: 0
+      - tag: oracle-revelation-level/11
+        value: 0
+  - id: oracle-revelation-7
+    name: "Revelation"
+    capacity:
+      - tag: option-type/revelation
+        value: 1
+      - tag: oracle-revelation-level/11
+        value: 0
+  - id: oracle-revelation
+    name: "Revelation"
+    capacity:
+      - tag: option-type/revelation
+        value: 1
 cards:
   - id: oracle-spellcasting
     name: "Oracle Spellcasting"
@@ -461,6 +510,342 @@ cards:
       - on: Oracle Spells Known (9th)
         type: base
         magnitude: 3
+  - id: oracle-level-0
+    name: "Oracle"
+    tags: [class-level, class-level/oracle, level-slot, abstract, unique]
+    decks: [oracle-features, oracle-spellcasting-level]
+  - id: oracle-level-1
+    base: oracle-level-0
+    name: "Oracle 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: oracle-features
+        cards: [will-good-bonus, oracle-orisons, oracle-cure-or-inflict-spells]
+      - id: oracle-class-skills
+        name: "Class Skills"
+        cards: [class-skill-arcana, class-skill-fieldcraft, class-skill-medicine, class-skill-mysticism, class-skill-persuasion, class-skill-sense-motive, class-skill-society, class-skill-theology]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, armor-proficiency-light, armor-proficiency-medium, shield-proficiency]
+      - oracle-mystery
+      - oracle-curse
+      - oracle-revelation-1
+  - id: oracle-level-2
+    base: oracle-level-0
+    name: "Oracle 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        maximum: 1
+        as-of: levels
+  - id: oracle-level-3
+    base: oracle-level-0
+    name: "Oracle 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        maximum: 2
+        as-of: levels
+    decks:
+      - oracle-revelation-3
+  - id: oracle-level-4
+    base: oracle-level-0
+    name: "Oracle 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        minimum: 3
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        maximum: 3
+        as-of: levels
+  - id: oracle-level-5
+    base: oracle-level-0
+    name: "Oracle 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        minimum: 4
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        maximum: 4
+        as-of: levels
+  - id: oracle-level-6
+    base: oracle-level-0
+    name: "Oracle 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        minimum: 5
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        maximum: 5
+        as-of: levels
+  - id: oracle-level-7
+    base: oracle-level-0
+    name: "Oracle 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        minimum: 6
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        maximum: 6
+        as-of: levels
+    decks:
+      - oracle-revelation-7
+  - id: oracle-level-8
+    base: oracle-level-0
+    name: "Oracle 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        minimum: 7
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        maximum: 7
+        as-of: levels
+  - id: oracle-level-9
+    base: oracle-level-0
+    name: "Oracle 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        minimum: 8
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        maximum: 8
+        as-of: levels
+  - id: oracle-level-10
+    base: oracle-level-0
+    name: "Oracle 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        minimum: 9
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        maximum: 9
+        as-of: levels
+  - id: oracle-level-11
+    base: oracle-level-0
+    name: "Oracle 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        minimum: 10
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        maximum: 10
+        as-of: levels
+    decks:
+      - oracle-revelation
+  - id: oracle-level-12
+    base: oracle-level-0
+    name: "Oracle 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        minimum: 11
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        maximum: 11
+        as-of: levels
+  - id: oracle-level-13
+    base: oracle-level-0
+    name: "Oracle 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        minimum: 12
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        maximum: 12
+        as-of: levels
+  - id: oracle-level-14
+    base: oracle-level-0
+    name: "Oracle 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        minimum: 13
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        maximum: 13
+        as-of: levels
+  - id: oracle-level-15
+    base: oracle-level-0
+    name: "Oracle 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        minimum: 14
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        maximum: 14
+        as-of: levels
+    decks:
+      - oracle-revelation
+  - id: oracle-level-16
+    base: oracle-level-0
+    name: "Oracle 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        minimum: 15
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        maximum: 15
+        as-of: levels
+  - id: oracle-level-17
+    base: oracle-level-0
+    name: "Oracle 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        minimum: 16
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        maximum: 16
+        as-of: levels
+  - id: oracle-level-18
+    base: oracle-level-0
+    name: "Oracle 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        minimum: 17
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        maximum: 17
+        as-of: levels
+  - id: oracle-level-19
+    base: oracle-level-0
+    name: "Oracle 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        minimum: 18
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        maximum: 18
+        as-of: levels
+    decks:
+      - oracle-revelation
+  - id: oracle-level-20
+    base: oracle-level-0
+    name: "Oracle 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        minimum: 19
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/oracle
+        maximum: 19
+        as-of: levels
+  - id: oracle-level-point
+    name: "Oracle Level +1"
+    on: Oracle Level
+    type: levels
+    magnitude: 1
+  - id: query-oracle-level
+    name: "Oracle Level"
+    tags: [query]
+    steps:
+      - add-value: Oracle Level
+        sum-of: [levels]
+  - id: query-oracle-final-revelation
+    name: "Final Revelation"
+    tags: [query]
+    steps:
+      - add-query: query-oracle-level
+      - subtract: 19
+      - at-least: 0
+      - at-most: 1
+  - id: oracle-orisons
+    name: "Orisons"
+  - id: oracle-cure-or-inflict-spells
+    name: "Cure or Inflict Spells"
+    decks:
+      - id: oracle-cure-or-inflict-spells-kind
+        name: "Cure or Inflict"
+        capacity:
+          - tag: oracle-choice/cure-inflict
+            value: 1
+  - id: oracle-cure-spells
+    name: "Cure Spells"
+    tags: [oracle-choice/cure-inflict]
+  - id: oracle-inflict-spells
+    name: "Inflict Spells"
+    tags: [oracle-choice/cure-inflict]
 ---
 
 ## Character Classes

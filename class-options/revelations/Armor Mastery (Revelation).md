@@ -7,6 +7,15 @@ mystery: ["Metal"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-armor-mastery
+    name: "Armor Mastery (Revelation)"
+    tags: [option-type/revelation, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: metal-mystery
+        count: 1
 ---
 
 # Armor Mastery

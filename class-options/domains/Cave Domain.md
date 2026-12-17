@@ -6,6 +6,25 @@ class: ["Druid"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: cave-domain
+    name: "Cave Domain"
+    tags: [option-type/domain, druid-domain, domain/cave, unique]
+    decks:
+      - id: cave-domain-powers
+        name: "Granted Powers"
+        cards: [cave-domain-cavesight]
+      - id: cave-domain-power-6
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/tremorsense
+            value: query-domain-power-6
+  - id: cave-domain-cavesight
+    name: "Cavesight"
+    tags: [domain-power]
+  - id: cave-domain-tremorsense
+    name: "Tremorsense"
+    tags: [domain-power, domain-power/tremorsense]
 ---
 
 # Cave Domain

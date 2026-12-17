@@ -7,6 +7,15 @@ mystery: ["Intrigue"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-assumed-form
+    name: "Assumed Form (Revelation)"
+    tags: [option-type/revelation, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: intrigue-mystery
+        count: 1
 ---
 
 # Assumed Form

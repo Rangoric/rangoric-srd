@@ -6,6 +6,22 @@ class: ["Oracle"]
 tags: [option-type/mystery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: heavens-mystery
+    name: "Heavens Mystery"
+    tags: [option-type/mystery]
+    decks:
+      - id: heavens-mystery-class-skills
+        name: "Class Skills"
+        cards: [class-skill-acrobatics, class-skill-arcana, class-skill-fieldcraft, class-skill-investigation, class-skill-perception]
+      - id: heavens-mystery-final
+        name: "Final Revelation"
+        capacity:
+          - tag: oracle-final-revelation/heavens
+            value: query-oracle-final-revelation
+  - id: heavens-final-revelation
+    name: "Final Revelation (Heavens)"
+    tags: [oracle-final-revelation/heavens]
 ---
 
 # Heavens Mystery

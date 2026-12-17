@@ -6,6 +6,22 @@ class: ["Oracle"]
 tags: [option-type/mystery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: intrigue-mystery
+    name: "Intrigue Mystery"
+    tags: [option-type/mystery]
+    decks:
+      - id: intrigue-mystery-class-skills
+        name: "Class Skills"
+        cards: [class-skill-deception, class-skill-imitation, class-skill-sleight-of-hand, class-skill-stealth]
+      - id: intrigue-mystery-final
+        name: "Final Revelation"
+        capacity:
+          - tag: oracle-final-revelation/intrigue
+            value: query-oracle-final-revelation
+  - id: intrigue-final-revelation
+    name: "Final Revelation (Intrigue)"
+    tags: [oracle-final-revelation/intrigue]
 ---
 
 # Intrigue Mystery

@@ -6,6 +6,25 @@ class: ["Druid"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: eagle-domain
+    name: "Eagle Domain"
+    tags: [option-type/domain, druid-domain, domain/eagle, unique]
+    decks:
+      - id: eagle-domain-powers
+        name: "Granted Powers"
+        cards: [eagle-domain-hawkeye]
+      - id: eagle-domain-power-6
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/aerial-evasion
+            value: query-domain-power-6
+  - id: eagle-domain-hawkeye
+    name: "Hawkeye"
+    tags: [domain-power]
+  - id: eagle-domain-aerial-evasion
+    name: "Aerial Evasion"
+    tags: [domain-power, domain-power/aerial-evasion]
 ---
 
 # Eagle Domain

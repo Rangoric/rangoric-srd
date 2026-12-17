@@ -6,6 +6,22 @@ class: ["Oracle"]
 tags: [option-type/mystery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: waves-mystery
+    name: "Waves Mystery"
+    tags: [option-type/mystery]
+    decks:
+      - id: waves-mystery-class-skills
+        name: "Class Skills"
+        cards: [class-skill-acrobatics, class-skill-athletics, class-skill-escape-artist, class-skill-nature]
+      - id: waves-mystery-final
+        name: "Final Revelation"
+        capacity:
+          - tag: oracle-final-revelation/waves
+            value: query-oracle-final-revelation
+  - id: waves-final-revelation
+    name: "Final Revelation (Waves)"
+    tags: [oracle-final-revelation/waves]
 ---
 
 # Waves Mystery

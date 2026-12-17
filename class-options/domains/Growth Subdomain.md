@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: growth-subdomain
     name: "Growth Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/plant, unique]
+    tags: [option-type/subdomain, cleric-domain, druid-domain, domain/plant, unique]
     decks:
       - id: growth-subdomain-powers
         name: "Granted Powers"
