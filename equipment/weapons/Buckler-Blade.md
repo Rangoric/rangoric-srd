@@ -16,7 +16,7 @@ tags: [item, weapon-group/close]
 cards:
   - id: buckler-blade # a buckler with a punching dagger its hand attacks with
     name: "Buckler-Blade"
-    tags: [item, shield, arms, buckler, weapon, weapon-group/close]
+    tags: [item, shield, arms, buckler, weapon, weapon-group/close, material/metal]
     settable-values: [size]
     weight: 60
     cost: 3000

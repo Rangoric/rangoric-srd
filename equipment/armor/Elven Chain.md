@@ -18,7 +18,7 @@ pi-review: 2026-12-01
 tags: [item]
 cards:
   - id: elven-chain
-    tags: [item, armor, light-armor]
+    tags: [item, armor, light-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
     decks:
       - id: attacks

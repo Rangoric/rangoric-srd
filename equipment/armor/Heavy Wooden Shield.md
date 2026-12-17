@@ -13,7 +13,7 @@ pi-review: scanned 2026-10-15
 tags: [item]
 cards:
   - id: heavy-wooden-shield
-    tags: [item, shield, held]
+    tags: [item, shield, held, material/wood]
     settable-values: [size, spiked, cost, weight]
     decks:
       - id: attacks

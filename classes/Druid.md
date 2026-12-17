@@ -27,8 +27,20 @@ cards:
         type: base
         magnitude: 1
         for: language-sylvan
+  - id: query-no-forbidden-armor # 1 with no metal armor worn and no shield but wooden ones, else 0: druid and shifter
+    name: "Not in Metal Armor or a Nonwooden Shield"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: [shield, material/wood]
+      - multiply: -1
+      - count-cards-by-tags: shield
+      - count-cards-by-tags: [armor, material/metal]
+      - at-most: 1
+      - multiply: -1
+      - add: 1
   - id: druid-spellcasting
     name: "Druid Spellcasting"
+    applies-when-query: query-no-forbidden-armor
     tags: [spellcasting, spellcasting/druid, spellcasting-ability/wisdom, unique, abstract]
     effects:
       - on: Druid Caster Level
@@ -714,6 +726,7 @@ cards:
             value: 1
   - id: druid-nature-bond-domain
     name: "Domain"
+    applies-when-query: query-no-forbidden-armor
     tags: [druid-choice/nature-bond]
     effects:
       - on: Druid Domain Slots
@@ -789,8 +802,10 @@ cards:
         magnitude: 2
   - id: druid-orisons
     name: "Orisons"
+    applies-when-query: query-no-forbidden-armor
   - id: druid-spontaneous-casting
     name: "Spontaneous Casting"
+    applies-when-query: query-no-forbidden-armor
   - id: druid-wild-empathy
     name: "Wild Empathy"
     effects:
@@ -854,6 +869,7 @@ cards:
     name: "Resist Nature’s Lure"
   - id: druid-wild-shape
     name: "Wild Shape"
+    applies-when-query: query-no-forbidden-armor
     scalars:
       - id: uses-spent
         max: query-druid-wild-shape-uses
@@ -868,10 +884,12 @@ cards:
       - at-most: 8
   - id: druid-wild-shape-at-will
     name: "Wild Shape (At Will)"
+    applies-when-query: query-no-forbidden-armor
   - id: druid-venom-immunity
     name: "Venom Immunity"
   - id: druid-a-thousand-faces
     name: "A Thousand Faces"
+    applies-when-query: query-no-forbidden-armor
   - id: druid-timeless-body
     name: "Timeless Body"
 ---

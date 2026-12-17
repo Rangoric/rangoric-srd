@@ -13,7 +13,7 @@ pi-review: scanned 2026-10-15
 tags: [item]
 cards:
   - id: buckler
-    tags: [item, shield, arms, buckler]
+    tags: [item, shield, arms, buckler, material/metal]
     weight: 50
     cost: 500
     effects:
