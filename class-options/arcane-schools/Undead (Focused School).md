@@ -34,6 +34,9 @@ cards:
   - id: undead-bolster
     name: "Bolster"
     tags: [arcane-school-power]
+    scalars:
+      - id: uses-spent
+        max: query-arcane-school-power-uses
 ---
 
 # Undead (Focused School)

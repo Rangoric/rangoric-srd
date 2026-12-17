@@ -34,12 +34,111 @@ cards:
   - id: transmutation-physical-enhancement
     name: "Physical Enhancement"
     tags: [arcane-school-power]
+    decks:
+      - id: transmutation-physical-enhancement-ability
+        name: "Ability"
+        capacity:
+          - tag: arcane-school-choice/physical-enhancement
+            value: query-arcane-school-ability-choices
+  - id: transmutation-physical-enhancement-strength
+    name: "Physical Enhancement (Strength)"
+    tags: [arcane-school-choice/physical-enhancement, unique]
+    effects:
+      - on: Strength
+        type: enhancement
+        magnitude: 1
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 1
+      - on: Strength
+        type: enhancement
+        magnitude: 2
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 5
+      - on: Strength
+        type: enhancement
+        magnitude: 3
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 10
+      - on: Strength
+        type: enhancement
+        magnitude: 4
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 15
+      - on: Strength
+        type: enhancement
+        magnitude: 5
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 20
+  - id: transmutation-physical-enhancement-dexterity
+    name: "Physical Enhancement (Dexterity)"
+    tags: [arcane-school-choice/physical-enhancement, unique]
+    effects:
+      - on: Dexterity
+        type: enhancement
+        magnitude: 1
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 1
+      - on: Dexterity
+        type: enhancement
+        magnitude: 2
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 5
+      - on: Dexterity
+        type: enhancement
+        magnitude: 3
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 10
+      - on: Dexterity
+        type: enhancement
+        magnitude: 4
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 15
+      - on: Dexterity
+        type: enhancement
+        magnitude: 5
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 20
+  - id: transmutation-physical-enhancement-constitution
+    name: "Physical Enhancement (Constitution)"
+    tags: [arcane-school-choice/physical-enhancement, unique]
+    effects:
+      - on: Constitution
+        type: enhancement
+        magnitude: 1
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 1
+      - on: Constitution
+        type: enhancement
+        magnitude: 2
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 5
+      - on: Constitution
+        type: enhancement
+        magnitude: 3
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 10
+      - on: Constitution
+        type: enhancement
+        magnitude: 4
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 15
+      - on: Constitution
+        type: enhancement
+        magnitude: 5
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 20
   - id: transmutation-telekinetic-fist
     name: "Telekinetic Fist"
     tags: [arcane-school-power]
+    scalars:
+      - id: uses-spent
+        max: query-arcane-school-power-uses
   - id: transmutation-change-shape
     name: "Change Shape"
     tags: [arcane-school-power, arcane-school-power/change-shape]
+    scalars:
+      - id: rounds-spent
+        max: query-arcane-school-level
 ---
 
 # Transmutation School

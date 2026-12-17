@@ -33,12 +33,119 @@ cards:
   - id: wood-flexible-enhancement
     name: "Flexible Enhancement"
     tags: [arcane-school-power]
+    decks:
+      - id: wood-flexible-enhancement-ability
+        name: "Ability"
+        capacity:
+          - tag: arcane-school-choice/flexible-enhancement
+            value: query-arcane-school-ability-choices
+  - id: wood-flexible-enhancement-dexterity
+    name: "Flexible Enhancement (Dexterity)"
+    tags: [arcane-school-choice/flexible-enhancement, unique]
+    effects:
+      - on: Dexterity
+        type: enhancement
+        magnitude: 1
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 1
+      - on: Dexterity
+        type: enhancement
+        magnitude: 2
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 5
+      - on: Dexterity
+        type: enhancement
+        magnitude: 3
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 10
+      - on: Dexterity
+        type: enhancement
+        magnitude: 4
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 15
+      - on: Dexterity
+        type: enhancement
+        magnitude: 5
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 20
+  - id: wood-flexible-enhancement-constitution
+    name: "Flexible Enhancement (Constitution)"
+    tags: [arcane-school-choice/flexible-enhancement, unique]
+    effects:
+      - on: Constitution
+        type: enhancement
+        magnitude: 1
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 1
+      - on: Constitution
+        type: enhancement
+        magnitude: 2
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 5
+      - on: Constitution
+        type: enhancement
+        magnitude: 3
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 10
+      - on: Constitution
+        type: enhancement
+        magnitude: 4
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 15
+      - on: Constitution
+        type: enhancement
+        magnitude: 5
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 20
+  - id: wood-flexible-enhancement-wisdom
+    name: "Flexible Enhancement (Wisdom)"
+    tags: [arcane-school-choice/flexible-enhancement, unique]
+    effects:
+      - on: Wisdom
+        type: enhancement
+        magnitude: 1
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 1
+      - on: Wisdom
+        type: enhancement
+        magnitude: 2
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 5
+      - on: Wisdom
+        type: enhancement
+        magnitude: 3
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 10
+      - on: Wisdom
+        type: enhancement
+        magnitude: 4
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 15
+      - on: Wisdom
+        type: enhancement
+        magnitude: 5
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 20
   - id: wood-splintered-spear
     name: "Splintered Spear"
     tags: [arcane-school-power]
+    scalars:
+      - id: uses-spent
+        max: query-arcane-school-power-uses
   - id: wood-cooperative-defense
     name: "Cooperative Defense"
     tags: [arcane-school-power, arcane-school-power/cooperative-defense]
+    scalars:
+      - id: uses-spent
+        max: query-wood-cooperative-defense-uses
+  - id: query-wood-cooperative-defense-uses
+    name: "Cooperative Defense Uses"
+    tags: [query]
+    steps:
+      - add-query: query-arcane-school-level
+      - subtract: 4
+      - divide: 4
+      - at-least: 0
 ---
 
 # Wood Elemental School

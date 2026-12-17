@@ -34,9 +34,15 @@ cards:
   - id: foresight-prescience
     name: "Prescience"
     tags: [arcane-school-power]
+    scalars:
+      - id: uses-spent
+        max: query-arcane-school-power-uses
   - id: foresight-foretell
     name: "Foretell"
     tags: [arcane-school-power, arcane-school-power/foretell]
+    scalars:
+      - id: rounds-spent
+        max: query-arcane-school-level
 ---
 
 # Foresight (Focused School)

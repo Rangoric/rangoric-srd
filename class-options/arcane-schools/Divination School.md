@@ -34,9 +34,63 @@ cards:
   - id: divination-forewarned
     name: "Forewarned"
     tags: [arcane-school-power]
+    effects:
+      - on: Initiative
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 1
+      - on: Initiative
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 4
+      - on: Initiative
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 6
+      - on: Initiative
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 8
+      - on: Initiative
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 10
+      - on: Initiative
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 12
+      - on: Initiative
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 14
+      - on: Initiative
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 16
+      - on: Initiative
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 18
+      - on: Initiative
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 20
   - id: divination-diviners-fortune
     name: "Diviner's Fortune"
     tags: [arcane-school-power]
+    scalars:
+      - id: uses-spent
+        max: query-arcane-school-power-uses
   - id: divination-scrying-adept
     name: "Scrying Adept"
     tags: [arcane-school-power, arcane-school-power/scrying-adept]

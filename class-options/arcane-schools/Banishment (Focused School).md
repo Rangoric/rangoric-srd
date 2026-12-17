@@ -34,9 +34,15 @@ cards:
   - id: banishment-unstable-bonds
     name: "Unstable Bonds"
     tags: [arcane-school-power]
+    scalars:
+      - id: uses-spent
+        max: query-arcane-school-power-uses
   - id: banishment-aura-of-banishment
     name: "Aura of Banishment"
     tags: [arcane-school-power, arcane-school-power/aura-of-banishment]
+    scalars:
+      - id: rounds-spent
+        max: query-arcane-school-level
 ---
 
 # Banishment (Focused School)

@@ -23,9 +23,23 @@ cards:
   - id: universalist-hand-of-the-apprentice
     name: "Hand of the Apprentice"
     tags: [arcane-school-power]
+    scalars:
+      - id: uses-spent
+        max: query-arcane-school-power-uses
   - id: universalist-metamagic-mastery
     name: "Metamagic Mastery"
     tags: [arcane-school-power, arcane-school-power/metamagic-mastery]
+    scalars:
+      - id: uses-spent
+        max: query-universalist-metamagic-mastery-uses
+  - id: query-universalist-metamagic-mastery-uses
+    name: "Metamagic Mastery Uses"
+    tags: [query]
+    steps:
+      - add-query: query-arcane-school-level
+      - subtract: 6
+      - divide: 2
+      - at-least: 0
 ---
 
 # Universalist School

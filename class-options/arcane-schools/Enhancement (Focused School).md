@@ -34,9 +34,15 @@ cards:
   - id: enhancement-augment
     name: "Augment"
     tags: [arcane-school-power]
+    scalars:
+      - id: uses-spent
+        max: query-arcane-school-power-uses
   - id: enhancement-perfection-of-self
     name: "Perfection of Self"
     tags: [arcane-school-power, arcane-school-power/perfection-of-self]
+    scalars:
+      - id: uses-spent
+        max: query-arcane-school-level
 ---
 
 # Enhancement (Focused School)

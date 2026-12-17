@@ -34,34 +34,40 @@ cards:
       - on: Acrobatics to fly
         type: enhancement
         magnitude: 2
-        conditional-when-query: query-wizard-level
+        conditional-when-query: query-arcane-school-level
         conditional-minimum: 1
       - on: Acrobatics to fly
         type: enhancement
         magnitude: 3
-        conditional-when-query: query-wizard-level
+        conditional-when-query: query-arcane-school-level
         conditional-minimum: 5
       - on: Acrobatics to fly
         type: enhancement
         magnitude: 4
-        conditional-when-query: query-wizard-level
+        conditional-when-query: query-arcane-school-level
         conditional-minimum: 10
       - on: Acrobatics to fly
         type: enhancement
         magnitude: 5
-        conditional-when-query: query-wizard-level
+        conditional-when-query: query-arcane-school-level
         conditional-minimum: 15
       - on: Acrobatics to fly
         type: enhancement
         magnitude: 6
-        conditional-when-query: query-wizard-level
+        conditional-when-query: query-arcane-school-level
         conditional-minimum: 20
   - id: air-lightning-flash
     name: "Lightning Flash"
     tags: [arcane-school-power]
+    scalars:
+      - id: uses-spent
+        max: query-arcane-school-power-uses
   - id: air-cyclone
     name: "Cyclone"
     tags: [arcane-school-power, arcane-school-power/cyclone]
+    scalars:
+      - id: rounds-spent
+        max: query-arcane-school-level
 ---
 
 # Air Elemental School

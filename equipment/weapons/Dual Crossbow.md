@@ -24,13 +24,34 @@ cards:
     takes-ammunition: ammunition-kind/crossbow-bolts
     weight: 90
     cost: 15000
-    die-count: 1
-    die-sides: 8
-    threat: 2
-    range: 80
-    damage-types: [piercing]
-    attack-query: query-weapon-ranged-attack
-    damage-query: query-weapon-no-strength-damage
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - id: dual-crossbow-one-bolt
+            name: "One bolt"
+            die-count: 1
+            die-sides: 8
+            threat: 2
+            range: 80
+            damage-types: [piercing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-no-strength-damage
+          - id: dual-crossbow-both-bolts
+            name: "Both bolts"
+            die-count: 1
+            die-sides: 8
+            damage-rolls: 2
+            threat: 2
+            range: 80
+            damage-types: [piercing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-no-strength-damage
+            effects:
+              - on: Attack
+                type: penalty
+                magnitude: -1
+                for: self
   - id: weapon-proficiency-dual-crossbow
     name: "Weapon Proficiency (Dual Crossbow)"
     tags: [proficiency, weapon-proficiency/exotic]

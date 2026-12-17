@@ -37,6 +37,9 @@ cards:
   - id: generation-wind-servant
     name: "Wind Servant"
     tags: [arcane-school-power]
+    scalars:
+      - id: uses-spent
+        max: query-arcane-school-power-uses
 ---
 
 # Generation (Focused School)

@@ -34,9 +34,21 @@ cards:
   - id: shadow-binding-darkness
     name: "Binding Darkness"
     tags: [arcane-school-power]
+    scalars:
+      - id: uses-spent
+        max: query-arcane-school-power-uses
   - id: shadow-shadow-step
     name: "Shadow Step"
     tags: [arcane-school-power, arcane-school-power/shadow-step]
+    scalars:
+      - id: feet-spent
+        max: query-shadow-shadow-step-feet
+  - id: query-shadow-shadow-step-feet
+    name: "Shadow Step Feet"
+    tags: [query]
+    steps:
+      - add-query: query-arcane-school-level
+      - multiply: 30
 ---
 
 # Shadow (Focused School)

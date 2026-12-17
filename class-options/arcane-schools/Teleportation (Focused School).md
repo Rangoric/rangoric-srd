@@ -34,6 +34,9 @@ cards:
   - id: teleportation-shift
     name: "Shift"
     tags: [arcane-school-power]
+    scalars:
+      - id: uses-spent
+        max: query-arcane-school-power-uses
 ---
 
 # Teleportation (Focused School)
