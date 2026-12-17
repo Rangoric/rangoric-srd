@@ -11,7 +11,7 @@ cards:
     type: base
     magnitude: 1
     for-tags: [weapon-group/firearms]
-  - id: firearm # what every firearm shares: a deck of the rounds loaded in it, up to its capacity (each card writes its own)
+  - id: firearm # what every firearm shares: a deck of the rounds loaded in it, up to its capacity (each card writes its own), a Conditions deck, and a broken firearm's higher misfire value
     tags: [abstract]
     decks:
       - id: loaded
@@ -19,6 +19,13 @@ cards:
         capacity:
           - tag: ammunition
             value: 1
+      - item-conditions # where its Broken (Misfire) card goes (rules/conditions/Broken)
+    effects:
+      - on: Misfire # +4 while the firearm is broken; Gun Training takes 2 off it for the type it picked (classes/Gunslinger)
+        type: untyped
+        magnitude: 4
+        for: self
+        for-query: query-weapon-broken
   - id: firearm-early-one-handed # an early firearm's rounds and its Load action
     base: firearm
     tags: [abstract]
@@ -83,6 +90,23 @@ cards:
         prerequisites:
           - query: query-hands-full-for-loading
             maximum: 2
+  - id: broken-misfire # what a misfire gives the firearm: the broken condition, a card Quick Clear and Field Repair can tell from the damage that breaks an item
+    name: "Broken (Misfire)"
+    base: broken
+  - id: query-weapon-can-misfire # 1 for a shot whose card (or gun) has a misfire value, else 0 (a melee attack writes none)
+    tags: [query]
+    steps:
+      - add-subject: misfire
+      - at-most: 1
+  - id: query-weapon-misfire # the highest natural d20 that misfires: the firearm's value, plus its broken condition, Gun Training and the round fired
+    name: "Misfire"
+    tags: [query]
+    steps:
+      - add-subject: misfire
+      - add-value: Misfire
+        sum-of: [untyped]
+      - multiply-query: query-weapon-can-misfire # nothing is added to an attack with no misfire value
+      - at-least: 0
   - id: query-shield-hand-holds-firearm # 1 while a buckler or contoured shield is on the arm: its hand can hold the gun to load
     name: "Shield Hand Holds a Firearm"
     tags: [query]

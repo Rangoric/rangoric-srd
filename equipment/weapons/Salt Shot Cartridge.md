@@ -21,6 +21,10 @@ cards:
         type: base
         magnitude: 1
         for: self
+      - on: Misfire # increases the misfire value of the firearm it is fired from by 1
+        type: untyped
+        magnitude: 1
+        for: self
 ---
 
 # Salt Shot Cartridge

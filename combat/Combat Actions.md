@@ -20,11 +20,15 @@ cards:
         confirm-query: query-weapon-automatic-confirmation
         hands-query: query-weapon-hands
         nonlethal-query: query-weapon-nonlethal
+        misfire-query: query-weapon-misfire # a natural roll within the firearm's misfire value misses (equipment/Firearms)
     apply:
       - damage: hit
     recoil:
       - count-down: quantity
         of-ammunition: hit # one round of the ammunition the attack was fired with; the last one removes the stack (a loaded round is 1)
+      - add-card: broken-misfire # a misfire breaks the firearm (equipment/Firearms); nothing when it is broken already
+        deck: item-conditions
+        on-misfire: hit
       - move-weapon: hit # a thrown weapon leaves the hand: into the Dropped deck, off the sheet's attack lines (a rang blade or rope dart comes back)
         deck: dropped
         prerequisites:
