@@ -405,8 +405,47 @@ cards:
         type: base
         magnitude: 1
         for: language-aklo
+  - id: query-defensive-instinct-unhindered # 1 with no armor and no shield, else 0: the Wisdom part's (loads: #1042)
+    name: "Defensive Instinct Unhindered"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: armor
+      - count-cards-by-tags: shield
+      - at-most: 1
+      - multiply: -1
+      - add: 1
+  - id: query-defensive-instinct-conscious # 1 conscious and alive, else 0: every part's (immobilized, helpless: #916)
+    name: "Defensive Instinct Conscious"
+    tags: [query]
+    steps:
+      - add-query: query-is-unconscious
+      - add-query: query-is-dead
+      - at-most: 1
+      - multiply: -1
+      - add: 1
+  - id: query-defensive-instinct-bonus
+    name: "Defensive Instinct Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-wisdom-bonus
+      - multiply-value: Defensive Instinct Wisdom
+        best-of: [base]
+      - multiply-query: query-defensive-instinct-unhindered
+      - add-value: Defensive Instinct Bonus
+        sum-of: [untyped]
+      - multiply-query: query-defensive-instinct-conscious
+  - id: query-defensive-instinct # what defensive instinct adds beyond the monk's AC bonus: the two don't stack
+    name: "Defensive Instinct"
+    tags: [query]
+    steps:
+      - add-query: query-defensive-instinct-bonus
+      - subtract-query: query-monk-ac-bonus
+      - at-least: 0
   - id: shifter-defensive-instinct
     name: "Defensive Instinct (Wisdom)"
+    on: Defensive Instinct Wisdom
+    type: base
+    magnitude: 1
   - id: shifter-track
     name: "Track (Shifter)"
     effects:
@@ -468,6 +507,9 @@ cards:
     name: "Wild Shape"
   - id: shifter-defensive-instinct-1
     name: "Defensive Instinct +1"
+    on: Defensive Instinct Bonus
+    type: untyped
+    magnitude: 1
   - id: shifter-trackless-step
     name: "Trackless Step"
   - id: shifter-fury-2
@@ -476,6 +518,9 @@ cards:
     name: "Claw Damage 1d6"
   - id: shifter-defensive-instinct-2
     name: "Defensive Instinct +2"
+    on: Defensive Instinct Bonus
+    type: untyped
+    magnitude: 1
   - id: shifter-chimeric-aspect
     name: "Chimeric Aspect"
   - id: shifter-claw-damage-1d8
@@ -484,12 +529,18 @@ cards:
     name: "Shifter's Fury (3 Attacks)"
   - id: shifter-defensive-instinct-3
     name: "Defensive Instinct +3"
+    on: Defensive Instinct Bonus
+    type: untyped
+    magnitude: 1
   - id: shifter-claw-damage-1d10
     name: "Claw Damage 1d10"
   - id: shifter-greater-chimeric-aspect
     name: "Greater Chimeric Aspect"
   - id: shifter-defensive-instinct-4
     name: "Defensive Instinct +4"
+    on: Defensive Instinct Bonus
+    type: untyped
+    magnitude: 1
   - id: shifter-fury-4
     name: "Shifter's Fury (4 Attacks)"
   - id: shifter-claws-critical-x3
@@ -502,6 +553,9 @@ cards:
     name: "Shifter Claws (Adamantine, —)"
   - id: shifter-defensive-instinct-5
     name: "Defensive Instinct +5"
+    on: Defensive Instinct Bonus
+    type: untyped
+    magnitude: 1
   - id: shifter-final-aspect
     name: "Final Aspect"
 ---
