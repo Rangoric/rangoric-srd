@@ -38,6 +38,12 @@ cards:
         query-params:
           id: bloodrager-undead-bloodline
         count: 1
+    effects:
+      - on: cold
+        type: resistance
+        magnitude: 10
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 8
   - id: bloodrager-undead-bloodline-frightful-strikes
     name: "Frightful Strikes"
     tags: [bloodrager-bloodline-power/12]
@@ -54,6 +60,14 @@ cards:
         query-params:
           id: bloodrager-undead-bloodline
         count: 1
+    scalars:
+      - id: uses-spent
+        max: query-bloodrager-undead-bloodline-incorporeal-bloodrager-uses
+  - id: query-bloodrager-undead-bloodline-incorporeal-bloodrager-uses
+    name: "Incorporeal Bloodrager Uses"
+    tags: [query]
+    steps:
+      - add: 1
   - id: bloodrager-undead-bloodline-one-foot-in-the-grave
     name: "One Foot in the Grave"
     tags: [bloodrager-bloodline-power/20]
@@ -62,6 +76,13 @@ cards:
         query-params:
           id: bloodrager-undead-bloodline
         count: 1
+    effects:
+      - on: cold
+        type: immunity
+        magnitude: 1
+      - on: Nonlethal Immunity
+        type: base
+        magnitude: 1
 ---
 
 # Undead Bloodline (Bloodrager)
