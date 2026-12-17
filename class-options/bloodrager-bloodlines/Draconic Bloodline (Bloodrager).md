@@ -79,6 +79,13 @@ cards:
       - divide: 4
       - at-most: 2
       - add: 1
+  - id: query-bloodrager-breath-weapon-level
+    name: "Breath Weapon while Bloodraging"
+    tags: [query]
+    steps:
+      - count-cards-by-template: bloodrager-draconic-bloodline-breath-weapon
+      - at-most: 1
+      - multiply-query: query-bloodrager-bloodraging-level
   - id: bloodrager-draconic-bloodline-dragon-wings
     name: "Dragon Wings"
     tags: [bloodrager-bloodline-power/12]
@@ -236,7 +243,7 @@ cards:
     tags: [action]
     do:
       - id: dice
-        roll: query-bloodrager-bloodraging-level
+        roll: query-bloodrager-breath-weapon-level
         die-sides: 6
         damage-types: acid
       - id: reflex
@@ -249,14 +256,14 @@ cards:
       - spend: uses-spent
         of: bloodrager-draconic-bloodline-breath-weapon
         prerequisites:
-          - query: query-bloodrager-bloodraging-level
+          - query: query-bloodrager-breath-weapon-level
             minimum: 1
   - id: bloodrager-draconic-bloodline-breath-weapon-cold
     name: "Breath Weapon (Cold)"
     tags: [action]
     do:
       - id: dice
-        roll: query-bloodrager-bloodraging-level
+        roll: query-bloodrager-breath-weapon-level
         die-sides: 6
         damage-types: cold
       - id: reflex
@@ -269,14 +276,14 @@ cards:
       - spend: uses-spent
         of: bloodrager-draconic-bloodline-breath-weapon
         prerequisites:
-          - query: query-bloodrager-bloodraging-level
+          - query: query-bloodrager-breath-weapon-level
             minimum: 1
   - id: bloodrager-draconic-bloodline-breath-weapon-electricity
     name: "Breath Weapon (Electricity)"
     tags: [action]
     do:
       - id: dice
-        roll: query-bloodrager-bloodraging-level
+        roll: query-bloodrager-breath-weapon-level
         die-sides: 6
         damage-types: electricity
       - id: reflex
@@ -289,14 +296,14 @@ cards:
       - spend: uses-spent
         of: bloodrager-draconic-bloodline-breath-weapon
         prerequisites:
-          - query: query-bloodrager-bloodraging-level
+          - query: query-bloodrager-breath-weapon-level
             minimum: 1
   - id: bloodrager-draconic-bloodline-breath-weapon-fire
     name: "Breath Weapon (Fire)"
     tags: [action]
     do:
       - id: dice
-        roll: query-bloodrager-bloodraging-level
+        roll: query-bloodrager-breath-weapon-level
         die-sides: 6
         damage-types: fire
       - id: reflex
@@ -309,7 +316,7 @@ cards:
       - spend: uses-spent
         of: bloodrager-draconic-bloodline-breath-weapon
         prerequisites:
-          - query: query-bloodrager-bloodraging-level
+          - query: query-bloodrager-breath-weapon-level
             minimum: 1
 ---
 
