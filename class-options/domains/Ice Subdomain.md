@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: ice-subdomain
     name: "Ice Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/water, unique]
+    tags: [option-type/subdomain, cleric-domain, druid-domain, domain/water, unique]
     decks:
       - id: ice-subdomain-powers
         name: "Granted Powers"

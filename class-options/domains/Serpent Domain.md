@@ -6,6 +6,25 @@ class: ["Druid"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: serpent-domain
+    name: "Serpent Domain"
+    tags: [option-type/domain, druid-domain, domain/serpent, unique]
+    decks:
+      - id: serpent-domain-powers
+        name: "Granted Powers"
+        cards: [serpent-domain-slither]
+      - id: serpent-domain-power-6
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/venom-immunity
+            value: query-domain-power-6
+  - id: serpent-domain-slither
+    name: "Slither"
+    tags: [domain-power]
+  - id: serpent-domain-venom-immunity
+    name: "Venom Immunity"
+    tags: [domain-power, domain-power/venom-immunity]
 ---
 
 # Serpent Domain
