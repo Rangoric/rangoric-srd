@@ -6,6 +6,22 @@ class: ["Oracle"]
 tags: [option-type/mystery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: outer-dark-mystery
+    name: "Outer Dark Mystery"
+    tags: [option-type/mystery]
+    decks:
+      - id: outer-dark-mystery-class-skills
+        name: "Class Skills"
+        cards: [class-skill-arcana, class-skill-imitation, class-skill-intimidation, class-skill-stealth]
+      - id: outer-dark-mystery-final
+        name: "Final Revelation"
+        capacity:
+          - tag: oracle-final-revelation/outer-dark
+            value: query-oracle-final-revelation
+  - id: outer-dark-final-revelation
+    name: "Final Revelation (Outer Dark)"
+    tags: [oracle-final-revelation/outer-dark]
 ---
 
 # Outer Dark Mystery

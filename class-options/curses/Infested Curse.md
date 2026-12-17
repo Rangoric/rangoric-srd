@@ -7,6 +7,15 @@ ancestry: "[[rangoric-srd/ancestries/Goblin|goblins]]"
 tags: [option-type/curse]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: infested-curse
+    name: "Infested Curse"
+    tags: [option-type/curse]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: goblin
+        minimum: 1
 ---
 
 # Infested Curse

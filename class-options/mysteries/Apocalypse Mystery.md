@@ -6,6 +6,22 @@ class: ["Oracle"]
 tags: [option-type/mystery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: apocalypse-mystery
+    name: "Apocalypse Mystery"
+    tags: [option-type/mystery]
+    decks:
+      - id: apocalypse-mystery-class-skills
+        name: "Class Skills"
+        cards: [class-skill-deception, class-skill-fieldcraft, class-skill-imitation, class-skill-stealth]
+      - id: apocalypse-mystery-final
+        name: "Final Revelation"
+        capacity:
+          - tag: oracle-final-revelation/apocalypse
+            value: query-oracle-final-revelation
+  - id: apocalypse-final-revelation
+    name: "Final Revelation (Apocalypse)"
+    tags: [oracle-final-revelation/apocalypse]
 ---
 
 # Apocalypse Mystery

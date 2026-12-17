@@ -6,6 +6,10 @@ class: ["Oracle"]
 tags: [option-type/curse]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: haunted-curse
+    name: "Haunted Curse"
+    tags: [option-type/curse]
 ---
 
 # Haunted Curse

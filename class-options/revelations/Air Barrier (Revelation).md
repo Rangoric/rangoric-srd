@@ -7,6 +7,15 @@ mystery: ["Wind"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-air-barrier
+    name: "Air Barrier (Revelation)"
+    tags: [option-type/revelation, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: wind-mystery
+        count: 1
 ---
 
 # Air Barrier

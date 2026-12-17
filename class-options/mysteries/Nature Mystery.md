@@ -6,6 +6,22 @@ class: ["Oracle"]
 tags: [option-type/mystery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: nature-mystery
+    name: "Nature Mystery"
+    tags: [option-type/mystery]
+    decks:
+      - id: nature-mystery-class-skills
+        name: "Class Skills"
+        cards: [class-skill-acrobatics, class-skill-athletics, class-skill-fieldcraft, class-skill-nature]
+      - id: nature-mystery-final
+        name: "Final Revelation"
+        capacity:
+          - tag: oracle-final-revelation/nature
+            value: query-oracle-final-revelation
+  - id: nature-final-revelation
+    name: "Final Revelation (Nature)"
+    tags: [oracle-final-revelation/nature]
 ---
 
 # Nature Mystery

@@ -7,6 +7,15 @@ mystery: ["Waves"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-fluid-travel
+    name: "Fluid Travel (Revelation)"
+    tags: [option-type/revelation, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: waves-mystery
+        count: 1
 ---
 
 # Fluid Travel

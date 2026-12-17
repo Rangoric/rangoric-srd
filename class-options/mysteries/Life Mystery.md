@@ -6,6 +6,22 @@ class: ["Oracle"]
 tags: [option-type/mystery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: life-mystery
+    name: "Life Mystery"
+    tags: [option-type/mystery]
+    decks:
+      - id: life-mystery-class-skills
+        name: "Class Skills"
+        cards: [class-skill-fieldcraft, class-skill-nature]
+      - id: life-mystery-final
+        name: "Final Revelation"
+        capacity:
+          - tag: oracle-final-revelation/life
+            value: query-oracle-final-revelation
+  - id: life-final-revelation
+    name: "Final Revelation (Life)"
+    tags: [oracle-final-revelation/life]
 ---
 
 # Life Mystery
