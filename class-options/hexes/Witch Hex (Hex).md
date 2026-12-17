@@ -7,6 +7,22 @@ class: ["Shaman"]
 tags: [option-type/hex]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: witch-hex-hex
+    name: "Witch Hex (Hex)"
+    tags: [option-type/hex, shaman-hex, unique]
+    decks:
+      - id: witch-hex-hex-choice
+        name: "Witch Hex"
+        capacity:
+          - tag: witch-hex
+            value: 1
+          - tag: shaman-hex
+            value: 0
+          - tag: witch-hex/major
+            value: 0
+          - tag: witch-hex/grand
+            value: 0
 ---
 
 # Witch Hex

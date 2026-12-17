@@ -35,6 +35,7 @@ Written `class-level/<value>` for the class, on that class's level 0, so every l
 - `class-level/paladin`
 - `class-level/ranger`
 - `class-level/rogue`
+- `class-level/shaman`
 - `class-level/shifter`
 - `class-level/slayer`
 - `class-level/sorcerer`
@@ -42,4 +43,5 @@ Written `class-level/<value>` for the class, on that class's level 0, so every l
 - `class-level/vigilante`
 - `class-level/warpriest`
 - `class-level/warrior`
+- `class-level/witch`
 - `class-level/wizard`

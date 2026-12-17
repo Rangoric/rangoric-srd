@@ -7,6 +7,10 @@ class: ["Witch"]
 tags: [option-type/hex]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: speak-in-dreams-hex
+    name: "Speak in Dreams (Hex)"
+    tags: [option-type/hex, witch-hex, witch-hex/major, unique]
 ---
 
 # Speak in Dreams

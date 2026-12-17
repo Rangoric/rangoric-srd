@@ -8,6 +8,15 @@ spirit: ["Lore"]
 tags: [option-type/hex]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: benefit-of-wisdom-hex
+    name: "Benefit of Wisdom (Hex)"
+    tags: [option-type/hex, shaman-hex, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: lore-spirit
+        count: 1
 ---
 
 # Benefit of Wisdom

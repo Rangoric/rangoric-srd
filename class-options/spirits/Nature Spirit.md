@@ -6,6 +6,58 @@ class: ["Shaman"]
 tags: [option-type/spirit]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: nature-spirit
+    name: "Nature Spirit"
+    tags: [option-type/spirit]
+    decks:
+      - id: nature-spirit-features
+        name: "Spirit Features"
+        cards: [nature-spirit-storm-burst, nature-spirit-animal]
+  - id: nature-spirit-storm-burst
+    name: "Storm Burst"
+  - id: nature-spirit-animal
+    name: "Spirit Animal (Nature)"
+  - id: nature-spirit-spirit-of-nature
+    name: "Spirit of Nature"
+    tags: [shaman-spirit-power/greater, unique]
+    prerequisites:
+      - query: query-shaman-spirit-greater-bond
+        query-params:
+          spirit: nature-spirit
+          wandering: nature-wandering-spirit
+        minimum: 1
+  - id: nature-spirit-companion-animal
+    name: "Companion Animal"
+    tags: [shaman-spirit-power/true, unique]
+    prerequisites:
+      - query: query-shaman-spirit-true-bond
+        query-params:
+          spirit: nature-spirit
+          wandering: nature-wandering-spirit
+        minimum: 1
+  - id: nature-spirit-manifestation
+    name: "Manifestation (Nature)"
+    tags: [shaman-spirit-power/manifestation, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: nature-spirit
+        count: 1
+  - id: nature-wandering-spirit
+    name: "Nature Spirit (Wandering)"
+    tags: [shaman-wandering-spirit]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: nature-spirit
+        maximum: 0
+    decks:
+      - id: nature-wandering-spirit-features
+        name: "Spirit Ability"
+        cards: [nature-spirit-storm-burst]
+      - shaman-wandering-spirit-greater
+      - shaman-wandering-spirit-true
 ---
 
 # Nature Spirit

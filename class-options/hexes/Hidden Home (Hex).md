@@ -7,6 +7,10 @@ class: ["Witch"]
 tags: [option-type/hex]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: hidden-home-hex
+    name: "Hidden Home (Hex)"
+    tags: [option-type/hex, witch-hex, witch-hex/major, unique]
 ---
 
 # Hidden Home

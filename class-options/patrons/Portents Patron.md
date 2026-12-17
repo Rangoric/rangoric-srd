@@ -6,6 +6,10 @@ class: ["Witch"]
 tags: [option-type/patron]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: portents-patron
+    name: "Portents Patron"
+    tags: [option-type/patron]
 ---
 
 # Portents Patron

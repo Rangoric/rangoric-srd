@@ -8,6 +8,15 @@ spirit: ["Bones"]
 tags: [option-type/hex]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: deathly-being-hex
+    name: "Deathly Being (Hex)"
+    tags: [option-type/hex, shaman-hex, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bones-spirit
+        count: 1
 ---
 
 # Deathly Being

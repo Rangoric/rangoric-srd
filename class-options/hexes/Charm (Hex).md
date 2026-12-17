@@ -7,6 +7,10 @@ class: ["Witch", "Shaman"]
 tags: [option-type/hex]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: charm-hex
+    name: "Charm (Hex)"
+    tags: [option-type/hex, witch-hex, shaman-hex, unique]
 ---
 
 # Charm

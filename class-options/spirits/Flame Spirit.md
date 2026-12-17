@@ -6,6 +6,58 @@ class: ["Shaman"]
 tags: [option-type/spirit]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: flame-spirit
+    name: "Flame Spirit"
+    tags: [option-type/spirit]
+    decks:
+      - id: flame-spirit-features
+        name: "Spirit Features"
+        cards: [flame-spirit-touch-of-flame, flame-spirit-animal]
+  - id: flame-spirit-touch-of-flame
+    name: "Touch of Flame"
+  - id: flame-spirit-animal
+    name: "Spirit Animal (Flame)"
+  - id: flame-spirit-fiery-soul
+    name: "Fiery Soul"
+    tags: [shaman-spirit-power/greater, unique]
+    prerequisites:
+      - query: query-shaman-spirit-greater-bond
+        query-params:
+          spirit: flame-spirit
+          wandering: flame-wandering-spirit
+        minimum: 1
+  - id: flame-spirit-elemental-form
+    name: "Elemental Form"
+    tags: [shaman-spirit-power/true, unique]
+    prerequisites:
+      - query: query-shaman-spirit-true-bond
+        query-params:
+          spirit: flame-spirit
+          wandering: flame-wandering-spirit
+        minimum: 1
+  - id: flame-spirit-manifestation
+    name: "Manifestation (Flame)"
+    tags: [shaman-spirit-power/manifestation, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: flame-spirit
+        count: 1
+  - id: flame-wandering-spirit
+    name: "Flame Spirit (Wandering)"
+    tags: [shaman-wandering-spirit]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: flame-spirit
+        maximum: 0
+    decks:
+      - id: flame-wandering-spirit-features
+        name: "Spirit Ability"
+        cards: [flame-spirit-touch-of-flame]
+      - shaman-wandering-spirit-greater
+      - shaman-wandering-spirit-true
 ---
 
 # Flame Spirit

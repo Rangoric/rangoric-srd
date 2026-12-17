@@ -7,6 +7,15 @@ class: ["Shaman"]
 tags: [option-type/hex]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: chant-hex
+    name: "Chant (Hex)"
+    tags: [option-type/hex, shaman-hex, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: cackle-hex
+        maximum: 0
 ---
 
 # Chant

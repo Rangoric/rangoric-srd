@@ -7,6 +7,10 @@ class: ["Witch"]
 tags: [option-type/hex]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: waxen-image-hex
+    name: "Waxen Image (Hex)"
+    tags: [option-type/hex, witch-hex, witch-hex/major, unique]
 ---
 
 # Waxen Image

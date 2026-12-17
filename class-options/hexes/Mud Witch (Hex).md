@@ -8,6 +8,15 @@ ancestry: "[[rangoric-srd/ancestries/Goblin|goblins]]"
 tags: [option-type/hex]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: mud-witch-hex
+    name: "Mud Witch (Hex)"
+    tags: [option-type/hex, witch-hex, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: swamp-hag-hex
+        count: 1
 ---
 
 # Mud Witch

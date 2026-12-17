@@ -8,6 +8,15 @@ spirit: ["Battle"]
 tags: [option-type/hex]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: hampering-hex-hex
+    name: "Hampering Hex (Hex)"
+    tags: [option-type/hex, shaman-hex, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: battle-spirit
+        count: 1
 ---
 
 # Hampering Hex

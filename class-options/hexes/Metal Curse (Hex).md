@@ -8,6 +8,15 @@ spirit: ["Stone"]
 tags: [option-type/hex]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: metal-curse-hex
+    name: "Metal Curse (Hex)"
+    tags: [option-type/hex, shaman-hex, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: stone-spirit
+        count: 1
 ---
 
 # Metal Curse

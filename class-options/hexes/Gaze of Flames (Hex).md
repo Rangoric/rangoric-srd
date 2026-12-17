@@ -8,6 +8,15 @@ spirit: ["Flame"]
 tags: [option-type/hex]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: gaze-of-flames-hex
+    name: "Gaze of Flames (Hex)"
+    tags: [option-type/hex, shaman-hex, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: flame-spirit
+        count: 1
 ---
 
 # Gaze of Flames

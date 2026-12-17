@@ -8,6 +8,16 @@ spirit: ["Battle", "Life"]
 tags: [option-type/hex]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: curse-of-suffering-hex
+    name: "Curse of Suffering (Hex)"
+    tags: [option-type/hex, shaman-hex, unique]
+    prerequisites:
+      - query: query-either-card-by-id
+        query-params:
+          first: battle-spirit
+          second: life-spirit
+        minimum: 1
 ---
 
 # Curse of Suffering
