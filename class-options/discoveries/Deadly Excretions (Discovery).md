@@ -8,6 +8,15 @@ level: 8
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: discovery-deadly-excretions
+    name: "Deadly Excretions"
+    tags: [option-type/discovery, discovery-level/8, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: grippli-toxic-skin
+        minimum: 1
 ---
 
 # Deadly Excretions

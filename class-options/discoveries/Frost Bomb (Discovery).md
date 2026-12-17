@@ -7,6 +7,10 @@ bomb: true
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: discovery-frost-bomb
+    name: "Frost Bomb"
+    tags: [option-type/discovery, unique]
 ---
 
 # Frost Bomb

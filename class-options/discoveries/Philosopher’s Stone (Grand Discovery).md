@@ -7,6 +7,10 @@ level: 20
 tags: [option-type/grand-discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: grand-discovery-philosophers-stone
+    name: "Philosopher’s Stone"
+    tags: [option-type/grand-discovery, unique]
 ---
 
 # Philosopher’s Stone

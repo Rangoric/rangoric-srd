@@ -41,6 +41,15 @@ cards:
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-intelligence-modifier
       - add-query: query-skill-alchemy-class-bonus
+  - id: query-skill-alchemy-make-alchemical-items
+    name: "Alchemy to make alchemical items"
+    tags: [query]
+    steps:
+      - add-value: [Alchemy, Alchemy to make alchemical items]
+        best-of: [competence, insight, skill-focus, trait]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-intelligence-modifier
+      - add-query: query-skill-alchemy-class-bonus
   - id: class-skill-alchemy
     name: "Class Skill: Alchemy"
     tags: [class-skill]

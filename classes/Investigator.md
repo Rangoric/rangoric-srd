@@ -16,6 +16,126 @@ decks:
     capacity:
       - tag: spellcasting/investigator
         value: 1
+  - id: investigator-features
+    name: "Class Features"
+    cards: [hit-die-d8, bab-medium, fortitude-poor, reflex-good, will-good, skill-points-6, investigator-level-point]
+  - id: investigator-talent-3
+    name: "Investigator Talent"
+    capacity:
+      - tag: option-type/investigator-talent
+        value: 1
+      - tag: investigator-talent-level/5
+        value: 0
+      - tag: investigator-talent-level/7
+        value: 0
+      - tag: investigator-talent-level/9
+        value: 0
+      - tag: investigator-talent-level/11
+        value: 0
+      - tag: investigator-talent-level/13
+        value: 0
+      - tag: investigator-talent-level/15
+        value: 0
+      - tag: investigator-talent-level/17
+        value: 0
+      - tag: investigator-talent-level/19
+        value: 0
+  - id: investigator-talent-5
+    name: "Investigator Talent"
+    capacity:
+      - tag: option-type/investigator-talent
+        value: 1
+      - tag: investigator-talent-level/7
+        value: 0
+      - tag: investigator-talent-level/9
+        value: 0
+      - tag: investigator-talent-level/11
+        value: 0
+      - tag: investigator-talent-level/13
+        value: 0
+      - tag: investigator-talent-level/15
+        value: 0
+      - tag: investigator-talent-level/17
+        value: 0
+      - tag: investigator-talent-level/19
+        value: 0
+  - id: investigator-talent-7
+    name: "Investigator Talent"
+    capacity:
+      - tag: option-type/investigator-talent
+        value: 1
+      - tag: investigator-talent-level/9
+        value: 0
+      - tag: investigator-talent-level/11
+        value: 0
+      - tag: investigator-talent-level/13
+        value: 0
+      - tag: investigator-talent-level/15
+        value: 0
+      - tag: investigator-talent-level/17
+        value: 0
+      - tag: investigator-talent-level/19
+        value: 0
+  - id: investigator-talent-9
+    name: "Investigator Talent"
+    capacity:
+      - tag: option-type/investigator-talent
+        value: 1
+      - tag: investigator-talent-level/11
+        value: 0
+      - tag: investigator-talent-level/13
+        value: 0
+      - tag: investigator-talent-level/15
+        value: 0
+      - tag: investigator-talent-level/17
+        value: 0
+      - tag: investigator-talent-level/19
+        value: 0
+  - id: investigator-talent-11
+    name: "Investigator Talent"
+    capacity:
+      - tag: option-type/investigator-talent
+        value: 1
+      - tag: investigator-talent-level/13
+        value: 0
+      - tag: investigator-talent-level/15
+        value: 0
+      - tag: investigator-talent-level/17
+        value: 0
+      - tag: investigator-talent-level/19
+        value: 0
+  - id: investigator-talent-13
+    name: "Investigator Talent"
+    capacity:
+      - tag: option-type/investigator-talent
+        value: 1
+      - tag: investigator-talent-level/15
+        value: 0
+      - tag: investigator-talent-level/17
+        value: 0
+      - tag: investigator-talent-level/19
+        value: 0
+  - id: investigator-talent-15
+    name: "Investigator Talent"
+    capacity:
+      - tag: option-type/investigator-talent
+        value: 1
+      - tag: investigator-talent-level/17
+        value: 0
+      - tag: investigator-talent-level/19
+        value: 0
+  - id: investigator-talent-17
+    name: "Investigator Talent"
+    capacity:
+      - tag: option-type/investigator-talent
+        value: 1
+      - tag: investigator-talent-level/19
+        value: 0
+  - id: investigator-talent-19
+    name: "Investigator Talent"
+    capacity:
+      - tag: option-type/investigator-talent
+        value: 1
 cards:
   - id: investigator-spellcasting
     name: "Investigator Spellcasting"
@@ -320,6 +440,760 @@ cards:
       - on: Investigator Extracts per Day (6th)
         type: base
         magnitude: 5
+  - id: investigator-level-0
+    name: "Investigator"
+    tags: [class-level, class-level/investigator, level-slot, abstract, unique]
+    decks: [investigator-features, investigator-spellcasting-level]
+  - id: investigator-level-1
+    base: investigator-level-0
+    name: "Investigator 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: investigator-features
+        cards: [reflex-good-bonus, will-good-bonus, investigator-alchemy, investigator-inspiration, investigator-trapfinding]
+      - id: investigator-class-skills
+        name: "Class Skills"
+        cards: [class-skill-acrobatics, class-skill-alchemy, class-skill-arcana, class-skill-athletics, class-skill-deception, class-skill-dungeoneering, class-skill-emulation, class-skill-engineering, class-skill-escape-artist, class-skill-fieldcraft, class-skill-imitation, class-skill-intimidation, class-skill-investigation, class-skill-medicine, class-skill-mysticism, class-skill-nature, class-skill-perception, class-skill-persuasion, class-skill-sense-motive, class-skill-sleight-of-hand, class-skill-society, class-skill-stealth, class-skill-theology]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, weapon-proficiency-hand-crossbow, weapon-proficiency-rapier, weapon-proficiency-sap, weapon-proficiency-shortbow, weapon-proficiency-short-sword, weapon-proficiency-sword-cane, armor-proficiency-light]
+  - id: investigator-level-2
+    base: investigator-level-0
+    name: "Investigator 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        maximum: 1
+        as-of: levels
+    decks:
+      - id: investigator-features
+        cards: [investigator-poison-lore, investigator-poison-resistance]
+  - id: investigator-level-3
+    base: investigator-level-0
+    name: "Investigator 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        maximum: 2
+        as-of: levels
+    decks:
+      - investigator-talent-3
+      - id: investigator-features
+        cards: [investigator-keen-recollection, investigator-trap-sense-point]
+  - id: investigator-level-4
+    base: investigator-level-0
+    name: "Investigator 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        minimum: 3
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        maximum: 3
+        as-of: levels
+    decks:
+      - id: investigator-features
+        cards: [investigator-studied-combat, investigator-studied-strike-die, investigator-swift-alchemy]
+  - id: investigator-level-5
+    base: investigator-level-0
+    name: "Investigator 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        minimum: 4
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        maximum: 4
+        as-of: levels
+    decks:
+      - investigator-talent-5
+  - id: investigator-level-6
+    base: investigator-level-0
+    name: "Investigator 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        minimum: 5
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        maximum: 5
+        as-of: levels
+    decks:
+      - id: investigator-features
+        cards: [investigator-studied-strike-die, investigator-trap-sense-point]
+  - id: investigator-level-7
+    base: investigator-level-0
+    name: "Investigator 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        minimum: 6
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        maximum: 6
+        as-of: levels
+    decks:
+      - investigator-talent-7
+  - id: investigator-level-8
+    base: investigator-level-0
+    name: "Investigator 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        minimum: 7
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        maximum: 7
+        as-of: levels
+    decks:
+      - id: investigator-features
+        cards: [investigator-studied-strike-die]
+  - id: investigator-level-9
+    base: investigator-level-0
+    name: "Investigator 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        minimum: 8
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        maximum: 8
+        as-of: levels
+    decks:
+      - investigator-talent-9
+      - id: investigator-features
+        cards: [investigator-trap-sense-point]
+  - id: investigator-level-10
+    base: investigator-level-0
+    name: "Investigator 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        minimum: 9
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        maximum: 9
+        as-of: levels
+    decks:
+      - id: investigator-features
+        cards: [investigator-studied-strike-die]
+  - id: investigator-level-11
+    base: investigator-level-0
+    name: "Investigator 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        minimum: 10
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        maximum: 10
+        as-of: levels
+    decks:
+      - investigator-talent-11
+      - id: investigator-features
+        cards: [investigator-poison-immunity]
+  - id: investigator-level-12
+    base: investigator-level-0
+    name: "Investigator 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        minimum: 11
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        maximum: 11
+        as-of: levels
+    decks:
+      - id: investigator-features
+        cards: [investigator-studied-strike-die, investigator-trap-sense-point]
+  - id: investigator-level-13
+    base: investigator-level-0
+    name: "Investigator 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        minimum: 12
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        maximum: 12
+        as-of: levels
+    decks:
+      - investigator-talent-13
+  - id: investigator-level-14
+    base: investigator-level-0
+    name: "Investigator 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        minimum: 13
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        maximum: 13
+        as-of: levels
+    decks:
+      - id: investigator-features
+        cards: [investigator-studied-strike-die]
+  - id: investigator-level-15
+    base: investigator-level-0
+    name: "Investigator 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        minimum: 14
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        maximum: 14
+        as-of: levels
+    decks:
+      - investigator-talent-15
+      - id: investigator-features
+        cards: [investigator-trap-sense-point]
+  - id: investigator-level-16
+    base: investigator-level-0
+    name: "Investigator 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        minimum: 15
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        maximum: 15
+        as-of: levels
+    decks:
+      - id: investigator-features
+        cards: [investigator-studied-strike-die]
+  - id: investigator-level-17
+    base: investigator-level-0
+    name: "Investigator 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        minimum: 16
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        maximum: 16
+        as-of: levels
+    decks:
+      - investigator-talent-17
+  - id: investigator-level-18
+    base: investigator-level-0
+    name: "Investigator 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        minimum: 17
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        maximum: 17
+        as-of: levels
+    decks:
+      - id: investigator-features
+        cards: [investigator-studied-strike-die, investigator-trap-sense-point]
+  - id: investigator-level-19
+    base: investigator-level-0
+    name: "Investigator 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        minimum: 18
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        maximum: 18
+        as-of: levels
+    decks:
+      - investigator-talent-19
+  - id: investigator-level-20
+    base: investigator-level-0
+    name: "Investigator 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        minimum: 19
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/investigator
+        maximum: 19
+        as-of: levels
+    decks:
+      - id: investigator-features
+        cards: [investigator-studied-strike-die, investigator-true-inspiration]
+  - id: investigator-level-point
+    name: "Investigator Level +1"
+    on: Investigator Level
+    type: levels
+    magnitude: 1
+  - id: query-investigator-level
+    name: "Investigator Level"
+    tags: [query]
+    steps:
+      - add-value: Investigator Level
+        sum-of: [levels]
+  - id: investigator-alchemy
+    name: "Alchemy"
+    effects:
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 1
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 1
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 2
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 2
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 3
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 3
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 4
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 4
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 5
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 5
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 6
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 6
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 7
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 7
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 8
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 8
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 9
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 9
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 10
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 10
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 11
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 11
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 12
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 12
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 13
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 13
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 14
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 14
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 15
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 15
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 16
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 16
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 17
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 17
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 18
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 18
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 19
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 19
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 20
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 20
+  - id: investigator-inspiration
+    name: "Inspiration"
+    tags: [inspiration-pool]
+    scalars:
+      - id: uses-spent
+        max: query-investigator-inspiration
+  - id: query-investigator-inspiration
+    name: "Inspiration per Day"
+    tags: [query]
+    steps:
+      - add-query: query-investigator-level
+      - divide: 2
+      - add-query: query-intelligence-modifier
+      - at-least: 1
+      - add-value: Inspiration Uses
+        sum-of: [untyped]
+  - id: query-inspiration-pool
+    name: "Inspiration Pools"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: inspiration-pool
+  - id: investigator-trapfinding
+    name: "Trapfinding"
+    effects:
+      - on: Trapfinding
+        type: base
+        magnitude: 1
+      - on: Investigation to find traps
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 1
+      - on: Investigation to find traps
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 4
+      - on: Investigation to find traps
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 6
+      - on: Investigation to find traps
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 8
+      - on: Investigation to find traps
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 10
+      - on: Investigation to find traps
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 12
+      - on: Investigation to find traps
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 14
+      - on: Investigation to find traps
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 16
+      - on: Investigation to find traps
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 18
+      - on: Investigation to find traps
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 20
+      - on: Engineering
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 1
+      - on: Engineering
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 4
+      - on: Engineering
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 6
+      - on: Engineering
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 8
+      - on: Engineering
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 10
+      - on: Engineering
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 12
+      - on: Engineering
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 14
+      - on: Engineering
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 16
+      - on: Engineering
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 18
+      - on: Engineering
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 20
+      - on: Sleight of Hand to open locks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 1
+      - on: Sleight of Hand to open locks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 4
+      - on: Sleight of Hand to open locks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 6
+      - on: Sleight of Hand to open locks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 8
+      - on: Sleight of Hand to open locks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 10
+      - on: Sleight of Hand to open locks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 12
+      - on: Sleight of Hand to open locks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 14
+      - on: Sleight of Hand to open locks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 16
+      - on: Sleight of Hand to open locks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 18
+      - on: Sleight of Hand to open locks
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-investigator-level
+        conditional-minimum: 20
+  - id: investigator-poison-lore
+    name: "Poison Lore"
+  - id: investigator-poison-resistance
+    name: "Poison Resistance"
+  - id: investigator-keen-recollection
+    name: "Keen Recollection"
+    effects:
+      - on: Arcana Untrained Use
+        type: base
+        magnitude: 1
+      - on: Dungeoneering Untrained Use
+        type: base
+        magnitude: 1
+      - on: Nature Untrained Use
+        type: base
+        magnitude: 1
+      - on: Psionics Untrained Use
+        type: base
+        magnitude: 1
+      - on: Psychic Untrained Use
+        type: base
+        magnitude: 1
+      - on: Society Untrained Use
+        type: base
+        magnitude: 1
+      - on: Tactics Untrained Use
+        type: base
+        magnitude: 1
+      - on: Theology Untrained Use
+        type: base
+        magnitude: 1
+  - id: investigator-trap-sense-point
+    name: "Trap Sense +1"
+    on: Trap Sense
+    type: levels
+    magnitude: 1
+  - id: investigator-studied-combat
+    name: "Studied Combat"
+  - id: investigator-studied-strike-die
+    name: "Studied Strike +1d6"
+    on: Studied Strike Dice
+    type: levels
+    magnitude: 1
+  - id: query-studied-strike-dice
+    name: "Studied Strike Dice"
+    tags: [query]
+    steps:
+      - add-value: Studied Strike Dice
+        sum-of: [levels]
+  - id: investigator-swift-alchemy
+    name: "Swift Alchemy"
+  - id: investigator-poison-immunity
+    name: "Poison Immunity"
+  - id: investigator-true-inspiration
+    name: "True Inspiration"
+  - id: query-investigator-talent-level-5
+    name: "Investigator Talents of 5th Level"
+    tags: [query]
+    steps:
+      - add-query: query-investigator-level
+      - subtract: 4
+      - at-least: 0
+      - at-most: 1
+  - id: query-investigator-talent-level-7
+    name: "Investigator Talents of 7th Level"
+    tags: [query]
+    steps:
+      - add-query: query-investigator-level
+      - subtract: 6
+      - at-least: 0
+      - at-most: 1
+  - id: query-investigator-talent-level-9
+    name: "Investigator Talents of 9th Level"
+    tags: [query]
+    steps:
+      - add-query: query-investigator-level
+      - subtract: 8
+      - at-least: 0
+      - at-most: 1
+  - id: query-investigator-talent-level-11
+    name: "Investigator Talents of 11th Level"
+    tags: [query]
+    steps:
+      - add-query: query-investigator-level
+      - subtract: 10
+      - at-least: 0
+      - at-most: 1
+  - id: query-investigator-talent-level-13
+    name: "Investigator Talents of 13th Level"
+    tags: [query]
+    steps:
+      - add-query: query-investigator-level
+      - subtract: 12
+      - at-least: 0
+      - at-most: 1
+  - id: query-investigator-talent-level-15
+    name: "Investigator Talents of 15th Level"
+    tags: [query]
+    steps:
+      - add-query: query-investigator-level
+      - subtract: 14
+      - at-least: 0
+      - at-most: 1
+  - id: query-investigator-talent-level-17
+    name: "Investigator Talents of 17th Level"
+    tags: [query]
+    steps:
+      - add-query: query-investigator-level
+      - subtract: 16
+      - at-least: 0
+      - at-most: 1
+  - id: query-investigator-talent-level-19
+    name: "Investigator Talents of 19th Level"
+    tags: [query]
+    steps:
+      - add-query: query-investigator-level
+      - subtract: 18
+      - at-least: 0
+      - at-most: 1
 ---
 
 ## Character Classes

@@ -12,7 +12,7 @@ pi-review: 2026-11-06
 cards:
   - id: rogue-talent-rogue-crawl
     name: "Rogue Crawl"
-    tags: [option-type/rogue-talent, slayer-rogue-talent, unique]
+    tags: [option-type/rogue-talent, slayer-rogue-talent, investigator-rogue-talent, unique]
 ---
 
 # Rogue Crawl

@@ -4,6 +4,35 @@ section: "Feats"
 prerequisites: "Investigator talent class feature."
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: extra-investigator-talent
+    name: "Extra Investigator Talent"
+    tags: [feat]
+    prerequisites:
+      - query: query-investigator-level
+        minimum: 3
+    decks:
+      - id: extra-investigator-talent-pick
+        name: "Investigator Talent"
+        capacity:
+          - tag: option-type/investigator-talent
+            value: 1
+          - tag: investigator-talent-level/5
+            value: query-investigator-talent-level-5
+          - tag: investigator-talent-level/7
+            value: query-investigator-talent-level-7
+          - tag: investigator-talent-level/9
+            value: query-investigator-talent-level-9
+          - tag: investigator-talent-level/11
+            value: query-investigator-talent-level-11
+          - tag: investigator-talent-level/13
+            value: query-investigator-talent-level-13
+          - tag: investigator-talent-level/15
+            value: query-investigator-talent-level-15
+          - tag: investigator-talent-level/17
+            value: query-investigator-talent-level-17
+          - tag: investigator-talent-level/19
+            value: query-investigator-talent-level-19
 ---
 
 # Extra Investigator Talent

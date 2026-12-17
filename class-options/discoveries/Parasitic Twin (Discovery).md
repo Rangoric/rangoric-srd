@@ -7,6 +7,15 @@ bomb: false
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: discovery-parasitic-twin
+    name: "Parasitic Twin"
+    tags: [option-type/discovery, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: discovery-vestigial-arm
+        minimum: 2
 ---
 
 # Parasitic Twin

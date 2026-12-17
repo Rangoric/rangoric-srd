@@ -8,6 +8,19 @@ ancestry: "Drow"
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: discovery-blackstar-bomb
+    name: "Blackstar Bomb"
+    tags: [option-type/discovery, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: drow
+        minimum: 1
+      - query: query-card-by-id
+        query-params:
+          id: discovery-void-bomb
+        minimum: 1
 ---
 
 # Blackstar Bomb

@@ -7,6 +7,15 @@ bomb: false
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: discovery-preserve-organs
+    name: "Preserve Organs"
+    tags: [option-type/discovery]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: discovery-preserve-organs
+        maximum: 2
 ---
 
 # Preserve Organs

@@ -8,6 +8,10 @@ level: 10
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: discovery-sticky-bomb
+    name: "Sticky Bomb"
+    tags: [option-type/discovery, discovery-level/10, unique]
 ---
 
 # Sticky Bomb

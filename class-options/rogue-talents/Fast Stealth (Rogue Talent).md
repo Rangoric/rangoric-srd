@@ -12,7 +12,7 @@ pi-review: 2026-11-08
 cards:
   - id: rogue-talent-fast-stealth
     name: "Fast Stealth"
-    tags: [option-type/rogue-talent, slayer-rogue-talent, option-type/ninja-trick, unique]
+    tags: [option-type/rogue-talent, slayer-rogue-talent, option-type/ninja-trick, investigator-rogue-talent, unique]
 ---
 
 # Fast Stealth

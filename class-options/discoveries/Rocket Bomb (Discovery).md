@@ -9,6 +9,15 @@ ancestry: "Goblin"
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: discovery-rocket-bomb
+    name: "Rocket Bomb"
+    tags: [option-type/discovery, discovery-level/6, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: goblin
+        minimum: 1
 ---
 
 # Rocket Bomb

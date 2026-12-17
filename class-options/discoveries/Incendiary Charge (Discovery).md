@@ -8,6 +8,10 @@ level: 4
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: discovery-incendiary-charge
+    name: "Incendiary Charge"
+    tags: [option-type/discovery, discovery-level/4, unique]
 ---
 
 # Incendiary Charge

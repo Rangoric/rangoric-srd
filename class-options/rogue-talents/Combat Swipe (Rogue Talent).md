@@ -12,7 +12,7 @@ pi-review: 2026-11-06
 cards:
   - id: rogue-talent-combat-swipe
     name: "Combat Swipe"
-    tags: [option-type/rogue-talent, unique]
+    tags: [option-type/rogue-talent, investigator-rogue-talent, unique]
 ---
 
 # Combat Swipe

@@ -8,6 +8,10 @@ level: 6
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: discovery-sticky-poison
+    name: "Sticky Poison"
+    tags: [option-type/discovery, discovery-level/6, unique]
 ---
 
 # Sticky Poison

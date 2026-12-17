@@ -8,6 +8,10 @@ level: 12
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: discovery-madness-bomb
+    name: "Madness Bomb"
+    tags: [option-type/discovery, discovery-level/12, unique]
 ---
 
 # Madness Bomb

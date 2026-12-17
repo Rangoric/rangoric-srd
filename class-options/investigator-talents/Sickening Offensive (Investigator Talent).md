@@ -8,6 +8,10 @@ level: 7
 tags: [option-type/investigator-talent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: investigator-talent-sickening-offensive
+    name: "Sickening Offensive"
+    tags: [option-type/investigator-talent, investigator-talent-level/7, unique]
 ---
 
 # Sickening Offensive

@@ -8,6 +8,10 @@ level: 19
 tags: [option-type/investigator-talent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: investigator-talent-confusing-strike
+    name: "Confusing Strike"
+    tags: [option-type/investigator-talent, investigator-talent-level/19, unique]
 ---
 
 # Confusing Strike

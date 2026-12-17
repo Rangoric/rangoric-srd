@@ -12,107 +12,107 @@ pi-review: 2026-11-06
 cards:
   - id: rogue-talent-expert-leaper
     name: "Expert Leaper"
-    tags: [option-type/rogue-talent, unique]
+    tags: [option-type/rogue-talent, investigator-rogue-talent, unique]
     effects:
       - on: Athletics to jump
         type: untyped
         magnitude: 1
-        conditional-when-query: query-rogue-level
+        conditional-when-query: query-rogue-talent-level
         conditional-minimum: 1
       - on: Athletics to jump
         type: untyped
         magnitude: 1
-        conditional-when-query: query-rogue-level
+        conditional-when-query: query-rogue-talent-level
         conditional-minimum: 2
       - on: Athletics to jump
         type: untyped
         magnitude: 1
-        conditional-when-query: query-rogue-level
+        conditional-when-query: query-rogue-talent-level
         conditional-minimum: 3
       - on: Athletics to jump
         type: untyped
         magnitude: 1
-        conditional-when-query: query-rogue-level
+        conditional-when-query: query-rogue-talent-level
         conditional-minimum: 4
       - on: Athletics to jump
         type: untyped
         magnitude: 1
-        conditional-when-query: query-rogue-level
+        conditional-when-query: query-rogue-talent-level
         conditional-minimum: 5
       - on: Athletics to jump
         type: untyped
         magnitude: 1
-        conditional-when-query: query-rogue-level
+        conditional-when-query: query-rogue-talent-level
         conditional-minimum: 6
       - on: Athletics to jump
         type: untyped
         magnitude: 1
-        conditional-when-query: query-rogue-level
+        conditional-when-query: query-rogue-talent-level
         conditional-minimum: 7
       - on: Athletics to jump
         type: untyped
         magnitude: 1
-        conditional-when-query: query-rogue-level
+        conditional-when-query: query-rogue-talent-level
         conditional-minimum: 8
       - on: Athletics to jump
         type: untyped
         magnitude: 1
-        conditional-when-query: query-rogue-level
+        conditional-when-query: query-rogue-talent-level
         conditional-minimum: 9
       - on: Athletics to jump
         type: untyped
         magnitude: 1
-        conditional-when-query: query-rogue-level
+        conditional-when-query: query-rogue-talent-level
         conditional-minimum: 10
       - on: Athletics to jump
         type: untyped
         magnitude: 1
-        conditional-when-query: query-rogue-level
+        conditional-when-query: query-rogue-talent-level
         conditional-minimum: 11
       - on: Athletics to jump
         type: untyped
         magnitude: 1
-        conditional-when-query: query-rogue-level
+        conditional-when-query: query-rogue-talent-level
         conditional-minimum: 12
       - on: Athletics to jump
         type: untyped
         magnitude: 1
-        conditional-when-query: query-rogue-level
+        conditional-when-query: query-rogue-talent-level
         conditional-minimum: 13
       - on: Athletics to jump
         type: untyped
         magnitude: 1
-        conditional-when-query: query-rogue-level
+        conditional-when-query: query-rogue-talent-level
         conditional-minimum: 14
       - on: Athletics to jump
         type: untyped
         magnitude: 1
-        conditional-when-query: query-rogue-level
+        conditional-when-query: query-rogue-talent-level
         conditional-minimum: 15
       - on: Athletics to jump
         type: untyped
         magnitude: 1
-        conditional-when-query: query-rogue-level
+        conditional-when-query: query-rogue-talent-level
         conditional-minimum: 16
       - on: Athletics to jump
         type: untyped
         magnitude: 1
-        conditional-when-query: query-rogue-level
+        conditional-when-query: query-rogue-talent-level
         conditional-minimum: 17
       - on: Athletics to jump
         type: untyped
         magnitude: 1
-        conditional-when-query: query-rogue-level
+        conditional-when-query: query-rogue-talent-level
         conditional-minimum: 18
       - on: Athletics to jump
         type: untyped
         magnitude: 1
-        conditional-when-query: query-rogue-level
+        conditional-when-query: query-rogue-talent-level
         conditional-minimum: 19
       - on: Athletics to jump
         type: untyped
         magnitude: 1
-        conditional-when-query: query-rogue-level
+        conditional-when-query: query-rogue-talent-level
         conditional-minimum: 20
       - on: Always Running Start
         type: base

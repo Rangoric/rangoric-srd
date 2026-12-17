@@ -8,6 +8,10 @@ level: 4
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: discovery-explosive-missile
+    name: "Explosive Missile"
+    tags: [option-type/discovery, discovery-level/4, unique]
 ---
 
 # Explosive Missile

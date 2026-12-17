@@ -8,6 +8,10 @@ level: 3
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: discovery-immolation-bomb
+    name: "Immolation Bomb"
+    tags: [option-type/discovery, discovery-level/3, unique]
 ---
 
 # Immolation Bomb
