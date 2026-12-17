@@ -24,6 +24,7 @@ cards:
     base: firearm
     tags: [item, shield, arms, buckler, weapon, weapon-group/firearms]
     settable-values: [size]
+    misfire: 1
     takes-ammunition: ammunition-kind/early-firearm
     weight: 60
     cost: 75000

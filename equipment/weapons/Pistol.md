@@ -24,6 +24,7 @@ cards:
     base: firearm-early-one-handed
     tags: [item, weapon, held, exotic, one-handed, ranged, projectile, weapon-group/firearms]
     settable-values: [size]
+    misfire: 1
     weight: 40
     cost: 100000
     decks:

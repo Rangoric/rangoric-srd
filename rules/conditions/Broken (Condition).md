@@ -3,6 +3,42 @@ srd-type: "condition"
 section: "Conditions"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: broken # the broken condition of one item: it sits in that item's own Conditions deck, and a weapon's effects below count for every attack made with it
+    name: "Broken"
+    tags: [broken]
+    effects:
+      - on: Attack # a weapon's attacks suffer a -2 penalty on attack rolls
+        type: penalty
+        magnitude: -2
+        for: self
+      - on: Damage # and on damage rolls
+        type: penalty
+        magnitude: -2
+        for: self
+      - on: Broken # read by query-weapon-broken: a critical only on a natural 20 and x2, and a firearm's higher misfire value
+        type: untyped
+        magnitude: 1
+        for: self
+  - id: query-weapon-broken # 1 for an attack made with a broken weapon, else 0
+    name: "Weapon Broken"
+    tags: [query]
+    steps:
+      - add-value: Broken
+        sum-of: [untyped]
+      - at-most: 1
+  - id: query-weapon-not-broken # 1 for an attack made with a weapon that isn't broken, else 0
+    name: "Weapon Not Broken"
+    tags: [query]
+    steps:
+      - add: 1
+      - subtract-query: query-weapon-broken
+decks:
+  - id: item-conditions # the conditions one item has: at most one broken condition
+    name: "Conditions"
+    capacity:
+      - tag: broken
+        value: 1
 ---
 
 # Broken

@@ -308,6 +308,9 @@ cards:
       - add-subject: threat
       - at-least: 1
       - multiply-query: query-threat-doubling
+      - subtract: 1
+      - multiply-query: query-weapon-not-broken # a broken weapon threatens only on a natural 20
+      - add: 1
   - id: query-threat-doubling
     name: "Threat Doubling"
     tags: [query]
@@ -325,6 +328,9 @@ cards:
       - add-value: Multiplier
         sum-of: [untyped]
       - add-query: query-weapon-mastery
+      - subtract: 2
+      - multiply-query: query-weapon-not-broken # a broken weapon only deals x2 damage on a confirmed critical hit
+      - add: 2
   - id: query-weapon-automatic-confirmation
     name: "Automatic Confirmation"
     tags: [query]

@@ -25,6 +25,7 @@ cards:
     tags: [item, weapon, held, exotic, two-handed, ranged, projectile, weapon-group/firearms]
     uses: 2
     settable-values: [size]
+    misfire: 2
     weight: 90
     cost: 150000
     decks:
