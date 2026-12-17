@@ -10,9 +10,13 @@ cards:
   - id: slow-and-steady
     name: "Slow and Steady"
     tags: [ancestry-slot/slow-and-steady]
-    on: Normal Speed In Armor
-    type: base
-    magnitude: 2
+    effects:
+      - on: Normal Speed In Armor
+        type: base
+        magnitude: 2
+      - on: Normal Speed Under Load
+        type: base
+        magnitude: 2
 ---
 
 # Slow and Steady
