@@ -7,6 +7,10 @@ level: 6
 tags: [option-type/cruelty]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: cruelty-dazed
+    name: "Dazed"
+    tags: [option-type/cruelty, cruelty-level/6, unique]
 ---
 
 # Dazed

@@ -6,6 +6,97 @@ class: ["Bloodrager"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-09
+cards:
+  - id: bloodrager-draconic-bloodline
+    name: "Draconic Bloodline (Bloodrager)"
+    tags: [bloodrager-choice/bloodline]
+    decks:
+      - id: bloodrager-draconic-bloodline-features
+        name: "Bloodline Features"
+        cards: [bloodrager-draconic-bloodline-claws]
+      - id: bloodrager-draconic-bloodline-dragon-type
+        name: "Dragon Type"
+        capacity:
+          - tag: bloodrager-choice/dragon-type
+            value: 1
+      - id: bloodrager-draconic-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: bloodrager-bonus/draconic
+            value: query-bloodrager-bloodline-feats
+  - id: bloodrager-draconic-bloodline-claws
+    name: "Claws"
+    tags: [bloodrager-bloodline-power/1]
+  - id: bloodrager-draconic-bloodline-draconic-resistance
+    name: "Draconic Resistance"
+    tags: [bloodrager-bloodline-power/4]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-draconic-bloodline
+        count: 1
+  - id: bloodrager-draconic-bloodline-breath-weapon
+    name: "Breath Weapon"
+    tags: [bloodrager-bloodline-power/8]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-draconic-bloodline
+        count: 1
+  - id: bloodrager-draconic-bloodline-dragon-wings
+    name: "Dragon Wings"
+    tags: [bloodrager-bloodline-power/12]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-draconic-bloodline
+        count: 1
+  - id: bloodrager-draconic-bloodline-dragon-form
+    name: "Dragon Form"
+    tags: [bloodrager-bloodline-power/16]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-draconic-bloodline
+        count: 1
+  - id: bloodrager-draconic-bloodline-power-of-wyrms
+    name: "Power of Wyrms"
+    tags: [bloodrager-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-draconic-bloodline
+        count: 1
+  - id: bloodrager-draconic-bloodline-black
+    name: "Dragon Type (Black)"
+    tags: [bloodrager-choice/dragon-type]
+  - id: bloodrager-draconic-bloodline-blue
+    name: "Dragon Type (Blue)"
+    tags: [bloodrager-choice/dragon-type]
+  - id: bloodrager-draconic-bloodline-green
+    name: "Dragon Type (Green)"
+    tags: [bloodrager-choice/dragon-type]
+  - id: bloodrager-draconic-bloodline-red
+    name: "Dragon Type (Red)"
+    tags: [bloodrager-choice/dragon-type]
+  - id: bloodrager-draconic-bloodline-white
+    name: "Dragon Type (White)"
+    tags: [bloodrager-choice/dragon-type]
+  - id: bloodrager-draconic-bloodline-brass
+    name: "Dragon Type (Brass)"
+    tags: [bloodrager-choice/dragon-type]
+  - id: bloodrager-draconic-bloodline-bronze
+    name: "Dragon Type (Bronze)"
+    tags: [bloodrager-choice/dragon-type]
+  - id: bloodrager-draconic-bloodline-copper
+    name: "Dragon Type (Copper)"
+    tags: [bloodrager-choice/dragon-type]
+  - id: bloodrager-draconic-bloodline-gold
+    name: "Dragon Type (Gold)"
+    tags: [bloodrager-choice/dragon-type]
+  - id: bloodrager-draconic-bloodline-silver
+    name: "Dragon Type (Silver)"
+    tags: [bloodrager-choice/dragon-type]
 ---
 
 # Draconic Bloodline (Bloodrager)

@@ -6,7 +6,7 @@ pi-review: scanned 2026-10-15
 cards:
   - id: endurance
     name: "Endurance"
-    tags: [feat, unique]
+    tags: [bloodrager-bonus/destined, bloodrager-bonus/undead, feat, unique]
 ---
 
 # Endurance

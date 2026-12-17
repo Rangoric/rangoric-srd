@@ -8,7 +8,7 @@ tags: [fighter-bonus]
 cards:
   - id: weapon-focus
     name: "Weapon Focus"
-    tags: [combat-style/natural-weapon, feat, fighter-bonus, sorcerer-bonus/destined, unique]
+    tags: [bloodrager-bonus/celestial, bloodrager-bonus/destined, bloodrager-bonus/elemental, combat-style/natural-weapon, feat, fighter-bonus, sorcerer-bonus/destined, unique]
     pick-tags: [weapon]
     prerequisites:
       - query: query-weapon-proficient

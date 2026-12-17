@@ -8,14 +8,14 @@ cards:
   - id: extra-rage
     name: "Extra Rage"
     tags: [feat]
+    pick-tags: [rage]
     prerequisites:
-      - query: query-card-by-id
-        query-params:
-          id: barbarian-rage
-        count: 1
+      - query: query-rage
+        minimum: 1
     on: Rage Rounds
     type: untyped
     magnitude: 6
+    for: pick
 ---
 
 # Extra Rage

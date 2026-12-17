@@ -18,3 +18,4 @@ Written `channel-energy-kind/<value>` for the family. The values:
 - `channel-energy-kind/negative`: negative energy, which the feats that need negative energy count.
 - `channel-energy-kind/cleric`: the cleric's energy cards, the ones her Channel Energy's deck takes.
 - `channel-energy-kind/paladin`: the paladin's energy card, which she starts with at 4th level, counted by the same feats.
+- `channel-energy-kind/antipaladin`: the antipaladin's energy card, which he starts with at 4th level, counted by the same feats.

@@ -7,6 +7,10 @@ level: 12
 tags: [option-type/cruelty]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: cruelty-paralyzed
+    name: "Paralyzed"
+    tags: [option-type/cruelty, cruelty-level/12, unique]
 ---
 
 # Paralyzed
