@@ -13,6 +13,16 @@ cards:
   - id: ninja-trick-deflect-arrows
     name: "Deflect Arrows"
     tags: [option-type/ninja-trick, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: improved-unarmed-strike
+        count: 1
+    decks:
+      - id: ninja-trick-deflect-arrows-feat
+        name: "Bonus Feat"
+        granted: true
+        cards: [deflect-arrows]
 ---
 
 # Deflect Arrows

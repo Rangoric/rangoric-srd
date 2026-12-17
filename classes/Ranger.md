@@ -277,6 +277,10 @@ cards:
     decks:
       - id: ranger-features
         cards: [fortitude-good-bonus, reflex-good-bonus, ranger-track, ranger-wild-empathy]
+      - id: ranger-track-feat
+        name: "Track"
+        granted: true
+        cards: [track]
       - id: ranger-class-skills
         name: "Class Skills"
         cards: [class-skill-arcana, class-skill-athletics, class-skill-dungeoneering, class-skill-fieldcraft, class-skill-intimidation, class-skill-investigation, class-skill-medicine, class-skill-mysticism, class-skill-nature, class-skill-perception, class-skill-society, class-skill-stealth, class-skill-tactics]

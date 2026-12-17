@@ -5,6 +5,13 @@ prerequisites: "Fighter level 6th."
 status: draft
 pi-review: 2026-11-02
 tags: [fighter-bonus]
+cards:
+  - id: disruptive
+    name: "Disruptive"
+    tags: [feat, fighter-bonus, unique]
+    prerequisites:
+      - query: query-feat-fighter-level
+        minimum: 6
 ---
 
 # Disruptive

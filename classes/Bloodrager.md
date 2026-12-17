@@ -401,7 +401,11 @@ cards:
       - bloodrager-spellcasting-level
       - bloodrager-bloodline-power-4
       - id: bloodrager-features
-        cards: [bloodrager-blood-casting, bloodrager-eschew-materials]
+        cards: [bloodrager-blood-casting]
+      - id: bloodrager-eschew-materials-feat
+        name: "Eschew Materials"
+        granted: true
+        cards: [eschew-materials]
   - id: bloodrager-level-5
     base: bloodrager-level-0
     name: "Bloodrager 5"
@@ -752,8 +756,6 @@ cards:
     name: "Blood Sanctuary"
   - id: bloodrager-blood-casting
     name: "Blood Casting"
-  - id: bloodrager-eschew-materials
-    name: "Eschew Materials (Bloodrager)"
   - id: bloodrager-damage-reduction-1
     name: "Damage Reduction 1/—"
   - id: bloodrager-damage-reduction-2

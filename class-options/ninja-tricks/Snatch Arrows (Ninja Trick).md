@@ -13,6 +13,20 @@ cards:
   - id: ninja-trick-snatch-arrows
     name: "Snatch Arrows"
     tags: [option-type/ninja-trick, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: improved-unarmed-strike
+        count: 1
+      - query: query-card-by-id
+        query-params:
+          id: deflect-arrows
+        count: 1
+    decks:
+      - id: ninja-trick-snatch-arrows-feat
+        name: "Bonus Feat"
+        granted: true
+        cards: [snatch-arrows]
 ---
 
 # Snatch Arrows

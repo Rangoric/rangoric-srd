@@ -511,7 +511,11 @@ cards:
         as-of: levels
     decks:
       - id: skald-features
-        cards: [fortitude-good-bonus, will-good-bonus, skald-bardic-knowledge, skald-cantrips, skald-raging-song, skald-inspired-rage, skald-scribe-scroll]
+        cards: [fortitude-good-bonus, will-good-bonus, skald-bardic-knowledge, skald-cantrips, skald-raging-song, skald-inspired-rage]
+      - id: skald-scribe-scroll-feat
+        name: "Scribe Scroll"
+        granted: true
+        cards: [scribe-scroll]
       - id: skald-class-skills
         name: "Class Skills"
         cards: [class-skill-acrobatics, class-skill-athletics, class-skill-deception, class-skill-emulation, class-skill-escape-artist, class-skill-intimidation, class-skill-investigation, class-skill-knowledge-all, class-skill-mysticism, class-skill-perception, class-skill-persuasion, class-skill-sense-motive]
@@ -1332,8 +1336,6 @@ cards:
     tags: [raging-song-type]
   - id: skald-cantrips
     name: "Cantrips"
-  - id: skald-scribe-scroll
-    name: "Scribe Scroll (Skald)"
   - id: skald-well-versed
     name: "Well-Versed"
   - id: skald-uncanny-dodge

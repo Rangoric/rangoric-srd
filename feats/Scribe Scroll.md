@@ -5,6 +5,13 @@ prerequisites: "Caster level 1st."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item-creation]
+cards:
+  - id: scribe-scroll
+    name: "Scribe Scroll"
+    tags: [feat, item-creation, sorcerer-bonus/arcane, unique, wizard-bonus]
+    prerequisites:
+      - query: query-caster-level
+        minimum: 1
 ---
 
 # Scribe Scroll

@@ -5,6 +5,17 @@ prerequisites: "Disruptive, fighter level 10th."
 status: draft
 pi-review: 2026-11-02
 tags: [fighter-bonus]
+cards:
+  - id: spellbreaker
+    name: "Spellbreaker"
+    tags: [feat, fighter-bonus, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: disruptive
+        count: 1
+      - query: query-feat-fighter-level
+        minimum: 10
 ---
 
 # Spellbreaker

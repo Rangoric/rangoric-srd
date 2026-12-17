@@ -11,6 +11,11 @@ cards:
   - id: cauldron-hex
     name: "Cauldron (Hex)"
     tags: [option-type/hex, witch-hex, unique]
+    decks:
+      - id: cauldron-hex-feat
+        name: "Bonus Feat"
+        granted: true
+        cards: [brew-potion]
 ---
 
 # Cauldron

@@ -35,7 +35,11 @@ cards:
         as-of: levels
     decks:
       - id: brawler-features
-        cards: [fortitude-good-bonus, reflex-good-bonus, brawler-cunning, brawler-martial-flexibility, brawler-martial-training, brawler-unarmed-strike, brawler-unarmed-strike-improved-unarmed-strike, brawler-unarmed-damage-1d6]
+        cards: [fortitude-good-bonus, reflex-good-bonus, brawler-cunning, brawler-martial-flexibility, brawler-martial-training, brawler-unarmed-strike, brawler-unarmed-damage-1d6]
+      - id: brawler-unarmed-strike-feat
+        name: "Unarmed Strike"
+        granted: true
+        cards: [improved-unarmed-strike]
       - id: brawler-class-skills
         name: "Class Skills"
         cards: [class-skill-acrobatics, class-skill-athletics, class-skill-dungeoneering, class-skill-escape-artist, class-skill-intimidation, class-skill-investigation, class-skill-perception, class-skill-sense-motive, class-skill-society]
@@ -393,13 +397,6 @@ cards:
     name: "Martial Training"
   - id: brawler-unarmed-strike
     name: "Unarmed Strike"
-  - id: brawler-unarmed-strike-improved-unarmed-strike
-    name: "Improved Unarmed Strike (Unarmed Strike)"
-    effects:
-      - on: Lethal Without Penalty # unarmed strikes deal lethal or nonlethal damage at no penalty
-        type: base
-        magnitude: 1
-        for: unarmed-strike
   - id: brawler-unarmed-damage-1d6
     name: "Unarmed Damage 1d6"
     tags: [brawler-unarmed-damage/1d6]
