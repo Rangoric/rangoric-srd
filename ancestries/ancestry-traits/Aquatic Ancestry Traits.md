@@ -5,6 +5,13 @@ ancestry: "variant ancestries (see each ancestry's subtypes)"
 replaces: "nothing; added to the ancestry"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: aquatic-ancestry-traits
+    name: "Aquatic Ancestry Traits"
+    on: Bonus Language Option
+    type: base
+    magnitude: 1
+    for: language-aquan
 ---
 
 # Aquatic Ancestry Traits

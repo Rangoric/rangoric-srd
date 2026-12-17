@@ -48,6 +48,8 @@ cards:
             value: 1
           - tag: ancestry-slot/hobgoblin-languages
             value: 1
+          - tag: ancestry-variant/hobgoblin
+            value: 1
         cards: [hobgoblin-base-speed, hobgoblin-dexterity, hobgoblin-constitution, darkvision, hobgoblin-sneaky, hobgoblin-languages]
   - id: hobgoblin-base-speed
     name: "Base Speed 30 ft."
@@ -80,6 +82,31 @@ cards:
       - id: languages
         name: "Languages"
         cards: [language-common, language-goblin]
+  - id: hobgoblin-fire-hobgoblin
+    name: "Fire Hobgoblin"
+    tags: [ancestry-slot/hobgoblin-dexterity, ancestry-slot/hobgoblin-constitution, ancestry-slot/darkvision, ancestry-slot/hobgoblin-sneaky, ancestry-variant/hobgoblin]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: hobgoblin
+        minimum: 1
+    effects:
+      - on: Dexterity
+        type: ancestry
+        magnitude: 2
+      - on: Constitution
+        type: ancestry
+        magnitude: 2
+      - on: Intelligence
+        type: ancestry
+        magnitude: 2
+      - on: Charisma
+        type: ancestry
+        magnitude: -2
+    decks:
+      - id: hobgoblin-fire-hobgoblin-traits
+        name: "Fire Hobgoblin Traits"
+        cards: [fire-ancestry-traits, low-light-vision]
 ---
 
 ## Hobgoblins

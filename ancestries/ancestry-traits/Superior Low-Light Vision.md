@@ -5,6 +5,9 @@ ancestry: "variant ancestries (see each ancestry's subtypes)"
 replaces: "low-light vision"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: superior-low-light-vision
+    name: "Superior Low-Light Vision"
 ---
 
 # Superior Low-Light Vision

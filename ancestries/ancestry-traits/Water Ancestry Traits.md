@@ -5,6 +5,9 @@ ancestry: "variant ancestries (see each ancestry's subtypes)"
 replaces: "nothing; added to the ancestry"
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: water-ancestry-traits
+    name: "Water Ancestry Traits"
 ---
 
 # Water Ancestry Traits

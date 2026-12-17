@@ -30,6 +30,8 @@ cards:
             value: 1
           - tag: ancestry-slot/human-languages
             value: 1
+          - tag: ancestry-variant/human
+            value: 1
         cards: [human-base-speed, human-ability-score, human-bonus-feat, human-skilled, human-languages]
   - id: human-base-speed
     name: "Base Speed 30 ft."
@@ -105,6 +107,13 @@ cards:
     on: Charisma
     type: ancestry
     magnitude: 2
+  - id: human-aquatic-human
+    name: "Aquatic Human"
+    tags: [ancestry-variant/human]
+    decks:
+      - id: human-aquatic-human-traits
+        name: "Aquatic Human Traits"
+        cards: [aquatic-ancestry-traits, superior-low-light-vision]
   - id: query-ancestry-human
     name: "Human Ancestry"
     tags: [query]
