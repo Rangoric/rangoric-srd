@@ -37,9 +37,15 @@ cards:
   - id: evocation-force-missile
     name: "Force Missile"
     tags: [arcane-school-power]
+    scalars:
+      - id: uses-spent
+        max: query-arcane-school-power-uses
   - id: evocation-elemental-wall
     name: "Elemental Wall"
     tags: [arcane-school-power, arcane-school-power/elemental-wall]
+    scalars:
+      - id: rounds-spent
+        max: query-arcane-school-level
 ---
 
 # Evocation School

@@ -34,6 +34,9 @@ cards:
   - id: shapechange-battleshaping
     name: "Battleshaping"
     tags: [arcane-school-power]
+    scalars:
+      - id: uses-spent
+        max: query-arcane-school-power-uses
 ---
 
 # Shapechange (Focused School)

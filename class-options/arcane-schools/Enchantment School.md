@@ -34,12 +34,94 @@ cards:
   - id: enchantment-enchanting-smile
     name: "Enchanting Smile"
     tags: [arcane-school-power]
+    effects:
+      - on: Deception
+        type: enhancement
+        magnitude: 2
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 1
+      - on: Deception
+        type: enhancement
+        magnitude: 3
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 5
+      - on: Deception
+        type: enhancement
+        magnitude: 4
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 10
+      - on: Deception
+        type: enhancement
+        magnitude: 5
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 15
+      - on: Deception
+        type: enhancement
+        magnitude: 6
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 20
+      - on: Persuasion
+        type: enhancement
+        magnitude: 2
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 1
+      - on: Persuasion
+        type: enhancement
+        magnitude: 3
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 5
+      - on: Persuasion
+        type: enhancement
+        magnitude: 4
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 10
+      - on: Persuasion
+        type: enhancement
+        magnitude: 5
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 15
+      - on: Persuasion
+        type: enhancement
+        magnitude: 6
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 20
+      - on: Intimidation
+        type: enhancement
+        magnitude: 2
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 1
+      - on: Intimidation
+        type: enhancement
+        magnitude: 3
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 5
+      - on: Intimidation
+        type: enhancement
+        magnitude: 4
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 10
+      - on: Intimidation
+        type: enhancement
+        magnitude: 5
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 15
+      - on: Intimidation
+        type: enhancement
+        magnitude: 6
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 20
   - id: enchantment-dazing-touch
     name: "Dazing Touch"
     tags: [arcane-school-power]
+    scalars:
+      - id: uses-spent
+        max: query-arcane-school-power-uses
   - id: enchantment-aura-of-despair
     name: "Aura of Despair"
     tags: [arcane-school-power, arcane-school-power/aura-of-despair]
+    scalars:
+      - id: rounds-spent
+        max: query-arcane-school-level
 ---
 
 # Enchantment School
