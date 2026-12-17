@@ -67,6 +67,7 @@ cards:
         roll: 1
         die-sides: 6
         add-query: query-arcane-school-half-level
+        damage-types: electricity
       - id: reflex
         attack-defense: query-reflex
         attack-query: query-arcane-school-power-attack

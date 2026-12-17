@@ -54,6 +54,7 @@ cards:
         roll: 1
         die-sides: 4
         add-query: query-evocation-intense-spells
+        damage-types: force
     apply:
       - damage: dice
     recoil:

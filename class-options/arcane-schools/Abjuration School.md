@@ -147,6 +147,7 @@ cards:
     scalars:
       - id: energy-absorbed
         max: query-abjuration-energy-absorption
+        absorbs: [acid, cold, electricity, fire, sonic]
   - id: query-abjuration-energy-absorption
     name: "Energy Absorption"
     tags: [query]
