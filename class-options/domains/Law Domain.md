@@ -9,7 +9,7 @@ pi-review: 2026-11-07
 cards:
   - id: law-domain
     name: "Law Domain"
-    tags: [option-type/domain, cleric-domain, domain/law]
+    tags: [option-type/domain, cleric-domain, domain/law, unique]
     decks:
       - id: law-domain-powers
         name: "Granted Powers"
@@ -21,7 +21,7 @@ cards:
             value: query-domain-power-8
   - id: law-domain-granted-power
     name: "Law Domain (Granted Power)"
-    tags: [option-type/domain, cleric-domain, domain/law]
+    tags: [option-type/domain, cleric-domain, domain/law, unique]
   - id: law-domain-touch-of-law
     name: "Touch of Law"
     tags: [domain-power]

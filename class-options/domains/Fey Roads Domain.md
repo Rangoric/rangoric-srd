@@ -9,7 +9,7 @@ pi-review: 2026-11-12
 cards:
   - id: fey-roads-domain
     name: "Fey Roads Domain"
-    tags: [option-type/domain, cleric-domain, domain/fey-roads]
+    tags: [option-type/domain, cleric-domain, domain/fey-roads, unique]
 ---
 
 # Fey Roads Domain

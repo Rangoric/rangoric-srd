@@ -9,7 +9,7 @@ pi-review: 2026-11-07
 cards:
   - id: strength-domain
     name: "Strength Domain"
-    tags: [option-type/domain, cleric-domain, domain/strength]
+    tags: [option-type/domain, cleric-domain, domain/strength, unique]
     decks:
       - id: strength-domain-powers
         name: "Granted Powers"
@@ -21,7 +21,7 @@ cards:
             value: query-domain-power-8
   - id: strength-domain-granted-power
     name: "Strength Domain (Granted Power)"
-    tags: [option-type/domain, cleric-domain, domain/strength]
+    tags: [option-type/domain, cleric-domain, domain/strength, unique]
   - id: strength-domain-strength-surge
     name: "Strength Surge"
     tags: [domain-power]

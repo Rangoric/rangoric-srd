@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: blood-subdomain
     name: "Blood Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/war]
+    tags: [option-type/subdomain, cleric-domain, domain/war, unique]
     decks:
       - id: blood-subdomain-powers
         name: "Granted Powers"

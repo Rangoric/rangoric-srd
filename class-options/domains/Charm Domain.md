@@ -9,7 +9,7 @@ pi-review: 2026-11-07
 cards:
   - id: charm-domain
     name: "Charm Domain"
-    tags: [option-type/domain, cleric-domain, domain/charm]
+    tags: [option-type/domain, cleric-domain, domain/charm, unique]
     decks:
       - id: charm-domain-powers
         name: "Granted Powers"
@@ -21,7 +21,7 @@ cards:
             value: query-domain-power-8
   - id: charm-domain-granted-power
     name: "Charm Domain (Granted Power)"
-    tags: [option-type/domain, cleric-domain, domain/charm]
+    tags: [option-type/domain, cleric-domain, domain/charm, unique]
   - id: charm-domain-dazing-touch
     name: "Dazing Touch"
     tags: [domain-power]

@@ -9,7 +9,7 @@ pi-review: 2026-11-07
 cards:
   - id: good-domain
     name: "Good Domain"
-    tags: [option-type/domain, cleric-domain, domain/good]
+    tags: [option-type/domain, cleric-domain, domain/good, unique]
     decks:
       - id: good-domain-powers
         name: "Granted Powers"
@@ -21,7 +21,7 @@ cards:
             value: query-domain-power-8
   - id: good-domain-granted-power
     name: "Good Domain (Granted Power)"
-    tags: [option-type/domain, cleric-domain, domain/good]
+    tags: [option-type/domain, cleric-domain, domain/good, unique]
   - id: good-domain-touch-of-good
     name: "Touch of Good"
     tags: [domain-power]

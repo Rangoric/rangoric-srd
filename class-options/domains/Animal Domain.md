@@ -9,7 +9,7 @@ pi-review: 2026-11-07
 cards:
   - id: animal-domain
     name: "Animal Domain"
-    tags: [option-type/domain, cleric-domain, domain/animal]
+    tags: [option-type/domain, cleric-domain, domain/animal, unique]
     decks:
       - id: animal-domain-powers
         name: "Granted Powers"
@@ -21,7 +21,7 @@ cards:
             value: query-domain-power-4
   - id: animal-domain-granted-power
     name: "Animal Domain (Granted Power)"
-    tags: [option-type/domain, cleric-domain, domain/animal]
+    tags: [option-type/domain, cleric-domain, domain/animal, unique]
   - id: animal-domain-speak-with-animals
     name: "Speak with Animals"
     tags: [domain-power]

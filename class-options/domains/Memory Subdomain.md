@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: memory-subdomain
     name: "Memory Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/knowledge]
+    tags: [option-type/subdomain, cleric-domain, domain/knowledge, unique]
     decks:
       - id: memory-subdomain-powers
         name: "Granted Powers"

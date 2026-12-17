@@ -9,7 +9,7 @@ pi-review: 2026-11-07
 cards:
   - id: healing-domain
     name: "Healing Domain"
-    tags: [option-type/domain, cleric-domain, domain/healing]
+    tags: [option-type/domain, cleric-domain, domain/healing, unique]
     decks:
       - id: healing-domain-powers
         name: "Granted Powers"
@@ -21,7 +21,7 @@ cards:
             value: query-domain-power-6
   - id: healing-domain-granted-power
     name: "Healing Domain (Granted Power)"
-    tags: [option-type/domain, cleric-domain, domain/healing]
+    tags: [option-type/domain, cleric-domain, domain/healing, unique]
   - id: healing-domain-rebuke-death
     name: "Rebuke Death"
     tags: [domain-power]

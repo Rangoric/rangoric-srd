@@ -9,7 +9,7 @@ pi-review: 2026-11-07
 cards:
   - id: darkness-domain
     name: "Darkness Domain"
-    tags: [option-type/domain, cleric-domain, domain/darkness]
+    tags: [option-type/domain, cleric-domain, domain/darkness, unique]
     decks:
       - id: darkness-domain-powers
         name: "Granted Powers"
@@ -21,7 +21,7 @@ cards:
             value: query-domain-power-8
   - id: darkness-domain-granted-power
     name: "Darkness Domain (Granted Power)"
-    tags: [option-type/domain, cleric-domain, domain/darkness]
+    tags: [option-type/domain, cleric-domain, domain/darkness, unique]
   - id: darkness-domain-touch-of-darkness
     name: "Touch of Darkness"
     tags: [domain-power]

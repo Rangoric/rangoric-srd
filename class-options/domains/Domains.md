@@ -9,6 +9,7 @@ cards:
     tags: [query]
     steps:
       - add-query: query-cleric-level
+      - add-query: query-inquisitor-level
   - id: query-domain-power-4
     name: "Domain Power from 4th Level"
     tags: [query]

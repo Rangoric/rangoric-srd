@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: lust-subdomain
     name: "Lust Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/charm]
+    tags: [option-type/subdomain, cleric-domain, domain/charm, unique]
     decks:
       - id: lust-subdomain-powers
         name: "Granted Powers"

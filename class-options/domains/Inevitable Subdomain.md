@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: inevitable-subdomain
     name: "Inevitable Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/law]
+    tags: [option-type/subdomain, cleric-domain, domain/law, unique]
     decks:
       - id: inevitable-subdomain-powers
         name: "Granted Powers"

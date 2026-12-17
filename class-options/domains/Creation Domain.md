@@ -9,7 +9,7 @@ pi-review: 2026-11-07
 cards:
   - id: creation-domain
     name: "Creation Domain"
-    tags: [option-type/domain, cleric-domain, domain/creation]
+    tags: [option-type/domain, cleric-domain, domain/creation, unique]
 ---
 
 # Creation Domain

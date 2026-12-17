@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: feather-subdomain
     name: "Feather Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/animal]
+    tags: [option-type/subdomain, cleric-domain, domain/animal, unique]
     decks:
       - id: feather-subdomain-powers
         name: "Granted Powers"

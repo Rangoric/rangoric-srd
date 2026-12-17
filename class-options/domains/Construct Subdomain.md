@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: construct-subdomain
     name: "Construct Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/artifice]
+    tags: [option-type/subdomain, cleric-domain, domain/artifice, unique]
     decks:
       - id: construct-subdomain-powers
         name: "Granted Powers"

@@ -9,7 +9,7 @@ pi-review: 2026-11-07
 cards:
   - id: destruction-domain
     name: "Destruction Domain"
-    tags: [option-type/domain, cleric-domain, domain/destruction]
+    tags: [option-type/domain, cleric-domain, domain/destruction, unique]
     decks:
       - id: destruction-domain-powers
         name: "Granted Powers"
@@ -21,7 +21,7 @@ cards:
             value: query-domain-power-8
   - id: destruction-domain-granted-power
     name: "Destruction Domain (Granted Power)"
-    tags: [option-type/domain, cleric-domain, domain/destruction]
+    tags: [option-type/domain, cleric-domain, domain/destruction, unique]
   - id: destruction-domain-destructive-smite
     name: "Destructive Smite"
     tags: [domain-power]
