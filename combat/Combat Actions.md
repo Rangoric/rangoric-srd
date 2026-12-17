@@ -29,10 +29,30 @@ cards:
       - add-card: broken-misfire # a misfire breaks the firearm (equipment/Firearms); nothing when it is broken already
         deck: item-conditions
         on-misfire: hit
+      - count-down: quantity # a throw that uses its weapon up, hit or miss: the jolting dart, one shuriken of the stack
+        of-weapon: hit
+        prerequisites:
+          - query: query-weapon-thrown-used-up
+            about: hit
+            minimum: 1
+      - count-down: quantity # a pilum that hits is destroyed; on a miss it lands in Dropped below
+        of-weapon: hit
+        when: hit
+        prerequisites:
+          - query: query-weapon-thrown-destroyed-on-hit
+            about: hit
+            minimum: 1
       - move-weapon: hit # a thrown weapon leaves the hand: into the Dropped deck, off the sheet's attack lines (a rang blade or rope dart comes back)
         deck: dropped
         prerequisites:
           - query: query-weapon-thrown-away
+            about: hit
+            minimum: 1
+      - move-weapon: hit # a rang blade's critical sticks it in the foe: it doesn't come back
+        deck: dropped
+        when: critical
+        prerequisites:
+          - query: query-weapon-thrown-sticks-on-critical
             about: hit
             minimum: 1
       - add-card: shield-hand-used # a buckler's or contoured shield's hand helped, or a shield bashed: its AC is gone for the round
