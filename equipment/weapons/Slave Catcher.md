@@ -47,11 +47,12 @@ cards:
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-two-handed-damage
           - id: slave-catcher-thrown
-            name: "Thrown"
-            tags: [ranged, thrown]
+            name: "Lash"
+            tags: [ranged]
             die-count: 1
             die-sides: 4
             range: 15
+            range-max: 15
             damage-types: [bludgeoning]
             attack-query: query-weapon-ranged-attack
             damage-query: query-weapon-two-handed-damage

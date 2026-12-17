@@ -17,7 +17,7 @@ tags: [item, weapon-group/monk, weapon-group/thrown, eastern]
 cards:
   - id: rope-dart
     name: "Rope Dart"
-    tags: [item, weapon, held, exotic, ranged, thrown, blocking, distracting, monk, weapon-group/monk, weapon-group/thrown]
+    tags: [item, weapon, held, exotic, ranged, thrown, returns-to-hand, blocking, distracting, monk, weapon-group/monk, weapon-group/thrown] # the wielder retrieves it with a tug of the rope
     settable-values: [size]
     cost: 100
     die-count: 1

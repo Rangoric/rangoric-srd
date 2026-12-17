@@ -23,7 +23,13 @@ cards:
     apply:
       - damage: hit
     recoil:
-      - add-card: shield-hand-used # a buckler's or contoured shield's hand helped, or a shield bashed or thrown: its AC is gone for the round
+      - move-weapon: hit # a thrown weapon leaves the hand: into the Dropped deck, off the sheet's attack lines (a rang blade or rope dart comes back)
+        deck: dropped
+        prerequisites:
+          - query: query-weapon-thrown-away
+            about: hit
+            minimum: 1
+      - add-card: shield-hand-used # a buckler's or contoured shield's hand helped, or a shield bashed: its AC is gone for the round
         deck: penalties
         prerequisites:
           - query: query-weapon-shield-hand-loses-ac
@@ -44,6 +50,16 @@ cards:
     recoil:
       - add-card: prone
         deck: penalties
+  - id: dropped-items # where the character's own items go once let go of (a thrown weapon): no longer carried, still theirs to pick up
+    name: "Dropped Items"
+    tags: [container]
+    applies-to-parent: false
+    decks:
+      - id: dropped
+        name: "Dropped"
+        capacity:
+          - tag: item
+            value: unlimited
 ---
 
 ## Combat

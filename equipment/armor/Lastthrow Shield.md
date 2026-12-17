@@ -57,7 +57,7 @@ cards:
       - subtract-query: query-size-steps
       - at-least: 0
       - at-most: 1
-  - id: query-weapon-shield-thrown # 1 for a thrown shield: its AC is gone, Improved Shield Bash or not
+  - id: query-weapon-shield-thrown # 1 for a thrown shield: no bash, the throw takes it off the arm
     name: "Shield Thrown"
     tags: [query]
     steps:
