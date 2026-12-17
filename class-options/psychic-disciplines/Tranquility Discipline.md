@@ -7,6 +7,33 @@ phrenic-pool-ability: "Wisdom"
 tags: [option-type/psychic-discipline]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: tranquility-discipline
+    name: "Tranquility Discipline"
+    tags: [option-type/psychic-discipline]
+    decks:
+      - id: tranquility-discipline-powers
+        name: "Discipline Powers"
+        cards: [tranquility-discipline-mental-placidity]
+      - id: tranquility-discipline-power-calming-presence
+        name: "Discipline Power"
+        capacity:
+          - tag: psychic-discipline-power/calming-presence
+            value: query-psychic-discipline-power-5
+      - id: tranquility-discipline-power-purge-disquiet
+        name: "Discipline Power"
+        capacity:
+          - tag: psychic-discipline-power/purge-disquiet
+            value: query-psychic-discipline-power-13
+  - id: tranquility-discipline-mental-placidity
+    name: "Mental Placidity"
+    tags: [psychic-discipline-power]
+  - id: tranquility-discipline-calming-presence
+    name: "Calming Presence"
+    tags: [psychic-discipline-power, psychic-discipline-power/calming-presence]
+  - id: tranquility-discipline-purge-disquiet
+    name: "Purge Disquiet"
+    tags: [psychic-discipline-power, psychic-discipline-power/purge-disquiet]
 ---
 
 # Tranquility Discipline

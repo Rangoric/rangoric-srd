@@ -14,4 +14,6 @@ A teamwork feat: works only with an ally who also has it, positioned as the feat
 
 On a teamwork feat's card too: a cavalier's Tactician Feat slot takes cards by this tag (see [[rangoric-srd/classes/Cavalier#^cavalier-tactician|Tactician]]).
 
+A psychic's Team Player discipline power holds a teamwork feat at 5th level and a second at 13th ([[rangoric-srd/classes/Psychic (Class)#^psychic-discipline|Psychic Discipline]]).
+
 An inquisitor's Teamwork Feat slot takes cards by this tag too ([[rangoric-srd/classes/Inquisitor (Class)#^inquisitor-teamwork-feat|Teamwork Feat]]).

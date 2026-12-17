@@ -18,6 +18,26 @@ decks:
     capacity:
       - tag: spellcasting/psychic
         value: 1
+  - id: psychic-features
+    name: "Class Features"
+    cards: [hit-die-d6, bab-weak, fortitude-poor, reflex-poor, will-good, skill-points-2, psychic-level-point]
+  - id: psychic-discipline
+    name: "Psychic Discipline"
+    capacity:
+      - tag: option-type/psychic-discipline
+        value: 1
+  - id: psychic-amplification-slot
+    name: "Phrenic Amplification"
+    capacity:
+      - tag: option-type/phrenic-amplification
+        value: 1
+      - tag: phrenic-amplification-level/11
+        value: 0
+  - id: psychic-major-amplification-slot
+    name: "Phrenic or Major Amplification"
+    capacity:
+      - tag: option-type/phrenic-amplification
+        value: 1
 cards:
   - id: psychic-spellcasting
     name: "Psychic Spellcasting"
@@ -463,6 +483,357 @@ cards:
       - on: Psychic Spells Known (9th)
         type: base
         magnitude: 3
+  - id: psychic-level-0
+    name: "Psychic"
+    tags: [class-level, class-level/psychic, level-slot, abstract, unique]
+    decks: [psychic-features, psychic-spellcasting-level]
+  - id: psychic-level-1
+    base: psychic-level-0
+    name: "Psychic 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: psychic-features
+        cards: [will-good-bonus, psychic-knacks, psychic-phrenic-pool]
+      - id: psychic-class-skills
+        name: "Class Skills"
+        cards: [class-skill-acrobatics, class-skill-deception, class-skill-engineering, class-skill-intimidation, class-skill-investigation, class-skill-knowledge-all, class-skill-mysticism, class-skill-perception, class-skill-persuasion, class-skill-sense-motive]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency]
+      - psychic-discipline
+      - psychic-amplification-slot
+  - id: psychic-level-2
+    base: psychic-level-0
+    name: "Psychic 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        maximum: 1
+        as-of: levels
+    decks:
+      - id: psychic-features
+        cards: [psychic-detect-thoughts]
+  - id: psychic-level-3
+    base: psychic-level-0
+    name: "Psychic 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        maximum: 2
+        as-of: levels
+    decks:
+      - psychic-amplification-slot
+  - id: psychic-level-4
+    base: psychic-level-0
+    name: "Psychic 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        minimum: 3
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        maximum: 3
+        as-of: levels
+  - id: psychic-level-5
+    base: psychic-level-0
+    name: "Psychic 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        minimum: 4
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        maximum: 4
+        as-of: levels
+  - id: psychic-level-6
+    base: psychic-level-0
+    name: "Psychic 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        minimum: 5
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        maximum: 5
+        as-of: levels
+  - id: psychic-level-7
+    base: psychic-level-0
+    name: "Psychic 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        minimum: 6
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        maximum: 6
+        as-of: levels
+    decks:
+      - psychic-amplification-slot
+  - id: psychic-level-8
+    base: psychic-level-0
+    name: "Psychic 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        minimum: 7
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        maximum: 7
+        as-of: levels
+  - id: psychic-level-9
+    base: psychic-level-0
+    name: "Psychic 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        minimum: 8
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        maximum: 8
+        as-of: levels
+    decks:
+      - id: psychic-features
+        cards: [psychic-telepathic-bond]
+  - id: psychic-level-10
+    base: psychic-level-0
+    name: "Psychic 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        minimum: 9
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        maximum: 9
+        as-of: levels
+  - id: psychic-level-11
+    base: psychic-level-0
+    name: "Psychic 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        minimum: 10
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        maximum: 10
+        as-of: levels
+    decks:
+      - psychic-major-amplification-slot
+  - id: psychic-level-12
+    base: psychic-level-0
+    name: "Psychic 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        minimum: 11
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        maximum: 11
+        as-of: levels
+  - id: psychic-level-13
+    base: psychic-level-0
+    name: "Psychic 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        minimum: 12
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        maximum: 12
+        as-of: levels
+  - id: psychic-level-14
+    base: psychic-level-0
+    name: "Psychic 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        minimum: 13
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        maximum: 13
+        as-of: levels
+  - id: psychic-level-15
+    base: psychic-level-0
+    name: "Psychic 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        minimum: 14
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        maximum: 14
+        as-of: levels
+    decks:
+      - psychic-major-amplification-slot
+  - id: psychic-level-16
+    base: psychic-level-0
+    name: "Psychic 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        minimum: 15
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        maximum: 15
+        as-of: levels
+  - id: psychic-level-17
+    base: psychic-level-0
+    name: "Psychic 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        minimum: 16
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        maximum: 16
+        as-of: levels
+    decks:
+      - id: psychic-features
+        cards: [psychic-telepathy]
+  - id: psychic-level-18
+    base: psychic-level-0
+    name: "Psychic 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        minimum: 17
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        maximum: 17
+        as-of: levels
+  - id: psychic-level-19
+    base: psychic-level-0
+    name: "Psychic 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        minimum: 18
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        maximum: 18
+        as-of: levels
+    decks:
+      - psychic-major-amplification-slot
+  - id: psychic-level-20
+    base: psychic-level-0
+    name: "Psychic 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        minimum: 19
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/psychic
+        maximum: 19
+        as-of: levels
+    decks:
+      - id: psychic-features
+        cards: [psychic-remade-self]
+  - id: psychic-level-point
+    name: "Psychic Level +1"
+    on: Psychic Level
+    type: levels
+    magnitude: 1
+  - id: query-psychic-level
+    name: "Psychic Level"
+    tags: [query]
+    steps:
+      - add-value: Psychic Level
+        sum-of: [levels]
+  - id: psychic-knacks
+    name: "Knacks"
+  - id: psychic-phrenic-pool
+    name: "Phrenic Pool"
+  - id: psychic-detect-thoughts
+    name: "Detect Thoughts"
+  - id: psychic-telepathic-bond
+    name: "Telepathic Bond"
+  - id: psychic-telepathy
+    name: "Telepathy"
+  - id: psychic-remade-self
+    name: "Remade Self"
+  - id: query-psychic-discipline-power-5
+    name: "Discipline Power from 5th Level"
+    tags: [query]
+    steps:
+      - add-query: query-psychic-level
+      - subtract: 4
+      - at-least: 0
+      - at-most: 1
+  - id: query-psychic-discipline-power-13
+    name: "Discipline Power from 13th Level"
+    tags: [query]
+    steps:
+      - add-query: query-psychic-level
+      - subtract: 12
+      - at-least: 0
+      - at-most: 1
 ---
 
 ## Character Classes

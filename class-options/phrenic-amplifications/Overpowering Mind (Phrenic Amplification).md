@@ -9,6 +9,10 @@ ability-type: "Ex"
 tags: [option-type/phrenic-amplification, ability-type/ex]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: phrenic-amplification-overpowering-mind
+    name: "Overpowering Mind (Phrenic Amplification)"
+    tags: [option-type/phrenic-amplification, unique]
 ---
 
 # Overpowering Mind

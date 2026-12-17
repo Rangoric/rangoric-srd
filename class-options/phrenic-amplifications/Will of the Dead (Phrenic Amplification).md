@@ -9,6 +9,10 @@ ability-type: "Su"
 tags: [option-type/phrenic-amplification, ability-type/su]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: phrenic-amplification-will-of-the-dead
+    name: "Will of the Dead (Phrenic Amplification)"
+    tags: [option-type/phrenic-amplification, unique]
 ---
 
 # Will of the Dead
