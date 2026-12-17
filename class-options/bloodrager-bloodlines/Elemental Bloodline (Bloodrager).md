@@ -26,7 +26,49 @@ cards:
             value: query-bloodrager-bloodline-feats
   - id: bloodrager-elemental-bloodline-elemental-strikes
     name: "Elemental Strikes"
-    tags: [bloodrager-bloodline-power/1]
+    tags: [bloodrager-bloodline-power/1, action]
+    scalars:
+      - id: uses-spent
+        max: query-bloodrager-elemental-bloodline-elemental-strikes-uses
+    recoil:
+      - spend: uses-spent
+        prerequisites:
+          - query: query-bloodrager-bloodraging-level
+            minimum: 1
+          - query: query-bloodrager-elemental-strikes-level
+            maximum: 19
+      - add-card: bloodrager-elemental-bloodline-elemental-strikes-active
+        deck: buffs
+        prerequisites:
+          - query: query-bloodrager-bloodraging-level
+            minimum: 1
+          - query: query-bloodrager-elemental-strikes-level
+            maximum: 19
+  - id: query-bloodrager-elemental-bloodline-elemental-strikes-uses
+    name: "Elemental Strikes Uses"
+    tags: [query]
+    steps:
+      - add-query: query-bloodrager-bloodline-level
+      - subtract: 7
+      - at-least: 0
+      - at-most: 1
+      - multiply: 2
+      - add: 3
+  - id: query-bloodrager-elemental-strikes-level
+    name: "Elemental Strikes while Bloodraging"
+    tags: [query]
+    steps:
+      - count-cards-by-template: bloodrager-elemental-bloodline-elemental-strikes
+      - at-most: 1
+      - multiply-query: query-bloodrager-bloodraging-level
+  - id: bloodrager-elemental-bloodline-elemental-strikes-active
+    name: "Elemental Strikes (active)"
+    tags: [buff, unique]
+    scalars:
+      - id: duration-remaining
+        start: 1
+    each-round:
+      - count-down: duration-remaining
   - id: bloodrager-elemental-bloodline-elemental-resistance
     name: "Elemental Resistance"
     tags: [bloodrager-bloodline-power/4]
@@ -59,6 +101,14 @@ cards:
         query-params:
           id: bloodrager-elemental-bloodline
         count: 1
+    scalars:
+      - id: uses-spent
+        max: query-bloodrager-elemental-bloodline-elemental-form-uses
+  - id: query-bloodrager-elemental-bloodline-elemental-form-uses
+    name: "Elemental Form Uses"
+    tags: [query]
+    steps:
+      - add: 1
   - id: bloodrager-elemental-bloodline-elemental-body
     name: "Elemental Body"
     tags: [bloodrager-bloodline-power/20]
@@ -70,15 +120,134 @@ cards:
   - id: bloodrager-elemental-bloodline-air
     name: "Element (Air)"
     tags: [bloodrager-choice/element]
+    effects:
+      - on: Damage
+        type: untyped
+        die-count: 1
+        die-sides: 6
+        damage-types: electricity
+        for-tags: melee
+        conditional-when-card: bloodrager-elemental-bloodline-elemental-strikes-active
+        conditional-when-query: query-bloodrager-bloodraging-level
+      - on: Damage
+        type: untyped
+        die-count: 1
+        die-sides: 6
+        damage-types: electricity
+        for-tags: melee
+        conditional-when-query: query-bloodrager-elemental-strikes-level
+        conditional-minimum: 20
+      - on: electricity
+        type: resistance
+        magnitude: 10
+        conditional-when-card: bloodrager-elemental-bloodline-elemental-resistance
+        conditional-when-query: query-bloodrager-bloodraging-level
+      - on: electricity
+        type: immunity
+        magnitude: 1
+        conditional-when-card: bloodrager-elemental-bloodline-elemental-body
+      - on: Fly Maneuverability
+        type: base
+        magnitude: 4
+        conditional-when-card: bloodrager-elemental-bloodline-elemental-movement
+        conditional-when-query: query-bloodrager-bloodraging-level
+      - on: Acrobatics Class Skill
+        type: base
+        magnitude: 1
+        conditional-when-card: bloodrager-elemental-bloodline-elemental-movement
+        conditional-when-query: query-bloodrager-bloodraging-level
   - id: bloodrager-elemental-bloodline-earth
     name: "Element (Earth)"
     tags: [bloodrager-choice/element]
+    effects:
+      - on: Damage
+        type: untyped
+        die-count: 1
+        die-sides: 6
+        damage-types: acid
+        for-tags: melee
+        conditional-when-card: bloodrager-elemental-bloodline-elemental-strikes-active
+        conditional-when-query: query-bloodrager-bloodraging-level
+      - on: Damage
+        type: untyped
+        die-count: 1
+        die-sides: 6
+        damage-types: acid
+        for-tags: melee
+        conditional-when-query: query-bloodrager-elemental-strikes-level
+        conditional-minimum: 20
+      - on: acid
+        type: resistance
+        magnitude: 10
+        conditional-when-card: bloodrager-elemental-bloodline-elemental-resistance
+        conditional-when-query: query-bloodrager-bloodraging-level
+      - on: acid
+        type: immunity
+        magnitude: 1
+        conditional-when-card: bloodrager-elemental-bloodline-elemental-body
   - id: bloodrager-elemental-bloodline-fire
     name: "Element (Fire)"
     tags: [bloodrager-choice/element]
+    effects:
+      - on: Damage
+        type: untyped
+        die-count: 1
+        die-sides: 6
+        damage-types: fire
+        for-tags: melee
+        conditional-when-card: bloodrager-elemental-bloodline-elemental-strikes-active
+        conditional-when-query: query-bloodrager-bloodraging-level
+      - on: Damage
+        type: untyped
+        die-count: 1
+        die-sides: 6
+        damage-types: fire
+        for-tags: melee
+        conditional-when-query: query-bloodrager-elemental-strikes-level
+        conditional-minimum: 20
+      - on: fire
+        type: resistance
+        magnitude: 10
+        conditional-when-card: bloodrager-elemental-bloodline-elemental-resistance
+        conditional-when-query: query-bloodrager-bloodraging-level
+      - on: fire
+        type: immunity
+        magnitude: 1
+        conditional-when-card: bloodrager-elemental-bloodline-elemental-body
+      - on: Speed
+        type: untyped
+        magnitude: 30
+        conditional-when-card: bloodrager-elemental-bloodline-elemental-movement
+        conditional-when-query: query-bloodrager-bloodraging-level
   - id: bloodrager-elemental-bloodline-water
     name: "Element (Water)"
     tags: [bloodrager-choice/element]
+    effects:
+      - on: Damage
+        type: untyped
+        die-count: 1
+        die-sides: 6
+        damage-types: cold
+        for-tags: melee
+        conditional-when-card: bloodrager-elemental-bloodline-elemental-strikes-active
+        conditional-when-query: query-bloodrager-bloodraging-level
+      - on: Damage
+        type: untyped
+        die-count: 1
+        die-sides: 6
+        damage-types: cold
+        for-tags: melee
+        conditional-when-query: query-bloodrager-elemental-strikes-level
+        conditional-minimum: 20
+      - on: cold
+        type: resistance
+        magnitude: 10
+        conditional-when-card: bloodrager-elemental-bloodline-elemental-resistance
+        conditional-when-query: query-bloodrager-bloodraging-level
+      - on: cold
+        type: immunity
+        magnitude: 1
+        conditional-when-card: bloodrager-elemental-bloodline-elemental-body
 ---
 
 # Elemental Bloodline (Bloodrager)

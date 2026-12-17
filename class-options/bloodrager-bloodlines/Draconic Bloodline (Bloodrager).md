@@ -35,6 +35,29 @@ cards:
         query-params:
           id: bloodrager-draconic-bloodline
         count: 1
+    effects:
+      - on: AC
+        type: natural-armor
+        magnitude: 1
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 4
+      - on: AC
+        type: natural-armor
+        magnitude: 2
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 8
+      - on: AC
+        type: natural-armor
+        magnitude: 4
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 16
+  - id: query-bloodrager-draconic-resistance-level
+    name: "Draconic Resistance while Bloodraging"
+    tags: [query]
+    steps:
+      - count-cards-by-template: bloodrager-draconic-bloodline-draconic-resistance
+      - at-most: 1
+      - multiply-query: query-bloodrager-bloodraging-level
   - id: bloodrager-draconic-bloodline-breath-weapon
     name: "Breath Weapon"
     tags: [bloodrager-bloodline-power/8]
@@ -43,6 +66,26 @@ cards:
         query-params:
           id: bloodrager-draconic-bloodline
         count: 1
+    scalars:
+      - id: uses-spent
+        max: query-bloodrager-draconic-bloodline-breath-weapon-uses
+  - id: query-bloodrager-draconic-bloodline-breath-weapon-uses
+    name: "Breath Weapon Uses"
+    tags: [query]
+    steps:
+      - add-query: query-bloodrager-bloodline-level
+      - subtract: 12
+      - at-least: 0
+      - divide: 4
+      - at-most: 2
+      - add: 1
+  - id: query-bloodrager-breath-weapon-level
+    name: "Breath Weapon while Bloodraging"
+    tags: [query]
+    steps:
+      - count-cards-by-template: bloodrager-draconic-bloodline-breath-weapon
+      - at-most: 1
+      - multiply-query: query-bloodrager-bloodraging-level
   - id: bloodrager-draconic-bloodline-dragon-wings
     name: "Dragon Wings"
     tags: [bloodrager-bloodline-power/12]
@@ -68,35 +111,213 @@ cards:
           id: bloodrager-draconic-bloodline
         count: 1
   - id: bloodrager-draconic-bloodline-black
+    base: bloodrager-draconic-bloodline-energy-acid
     name: "Dragon Type (Black)"
     tags: [bloodrager-choice/dragon-type]
   - id: bloodrager-draconic-bloodline-blue
+    base: bloodrager-draconic-bloodline-energy-electricity
     name: "Dragon Type (Blue)"
     tags: [bloodrager-choice/dragon-type]
   - id: bloodrager-draconic-bloodline-green
+    base: bloodrager-draconic-bloodline-energy-acid
     name: "Dragon Type (Green)"
     tags: [bloodrager-choice/dragon-type]
   - id: bloodrager-draconic-bloodline-red
+    base: bloodrager-draconic-bloodline-energy-fire
     name: "Dragon Type (Red)"
     tags: [bloodrager-choice/dragon-type]
   - id: bloodrager-draconic-bloodline-white
+    base: bloodrager-draconic-bloodline-energy-cold
     name: "Dragon Type (White)"
     tags: [bloodrager-choice/dragon-type]
   - id: bloodrager-draconic-bloodline-brass
+    base: bloodrager-draconic-bloodline-energy-fire
     name: "Dragon Type (Brass)"
     tags: [bloodrager-choice/dragon-type]
   - id: bloodrager-draconic-bloodline-bronze
+    base: bloodrager-draconic-bloodline-energy-electricity
     name: "Dragon Type (Bronze)"
     tags: [bloodrager-choice/dragon-type]
   - id: bloodrager-draconic-bloodline-copper
+    base: bloodrager-draconic-bloodline-energy-acid
     name: "Dragon Type (Copper)"
     tags: [bloodrager-choice/dragon-type]
   - id: bloodrager-draconic-bloodline-gold
+    base: bloodrager-draconic-bloodline-energy-fire
     name: "Dragon Type (Gold)"
     tags: [bloodrager-choice/dragon-type]
   - id: bloodrager-draconic-bloodline-silver
+    base: bloodrager-draconic-bloodline-energy-cold
     name: "Dragon Type (Silver)"
     tags: [bloodrager-choice/dragon-type]
+  - id: bloodrager-draconic-bloodline-energy-acid
+    name: "Energy Type (Acid)"
+    tags: [abstract]
+    effects:
+      - on: acid
+        type: resistance
+        magnitude: 5
+        conditional-when-query: query-bloodrager-draconic-resistance-level
+        conditional-minimum: 4
+      - on: acid
+        type: resistance
+        magnitude: 10
+        conditional-when-query: query-bloodrager-draconic-resistance-level
+        conditional-minimum: 8
+      - on: acid
+        type: immunity
+        magnitude: 1
+        conditional-when-card: bloodrager-draconic-bloodline-power-of-wyrms
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [bloodrager-draconic-bloodline-breath-weapon-acid]
+  - id: bloodrager-draconic-bloodline-energy-cold
+    name: "Energy Type (Cold)"
+    tags: [abstract]
+    effects:
+      - on: cold
+        type: resistance
+        magnitude: 5
+        conditional-when-query: query-bloodrager-draconic-resistance-level
+        conditional-minimum: 4
+      - on: cold
+        type: resistance
+        magnitude: 10
+        conditional-when-query: query-bloodrager-draconic-resistance-level
+        conditional-minimum: 8
+      - on: cold
+        type: immunity
+        magnitude: 1
+        conditional-when-card: bloodrager-draconic-bloodline-power-of-wyrms
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [bloodrager-draconic-bloodline-breath-weapon-cold]
+  - id: bloodrager-draconic-bloodline-energy-electricity
+    name: "Energy Type (Electricity)"
+    tags: [abstract]
+    effects:
+      - on: electricity
+        type: resistance
+        magnitude: 5
+        conditional-when-query: query-bloodrager-draconic-resistance-level
+        conditional-minimum: 4
+      - on: electricity
+        type: resistance
+        magnitude: 10
+        conditional-when-query: query-bloodrager-draconic-resistance-level
+        conditional-minimum: 8
+      - on: electricity
+        type: immunity
+        magnitude: 1
+        conditional-when-card: bloodrager-draconic-bloodline-power-of-wyrms
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [bloodrager-draconic-bloodline-breath-weapon-electricity]
+  - id: bloodrager-draconic-bloodline-energy-fire
+    name: "Energy Type (Fire)"
+    tags: [abstract]
+    effects:
+      - on: fire
+        type: resistance
+        magnitude: 5
+        conditional-when-query: query-bloodrager-draconic-resistance-level
+        conditional-minimum: 4
+      - on: fire
+        type: resistance
+        magnitude: 10
+        conditional-when-query: query-bloodrager-draconic-resistance-level
+        conditional-minimum: 8
+      - on: fire
+        type: immunity
+        magnitude: 1
+        conditional-when-card: bloodrager-draconic-bloodline-power-of-wyrms
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [bloodrager-draconic-bloodline-breath-weapon-fire]
+  - id: bloodrager-draconic-bloodline-breath-weapon-acid
+    name: "Breath Weapon (Acid)"
+    tags: [action]
+    do:
+      - id: dice
+        roll: query-bloodrager-breath-weapon-level
+        die-sides: 6
+        damage-types: acid
+      - id: reflex
+        attack-defense: query-reflex
+        attack-query: query-bloodrager-bloodline-attack
+    apply:
+      - damage: dice
+        half-on-miss: reflex
+    recoil:
+      - spend: uses-spent
+        of: bloodrager-draconic-bloodline-breath-weapon
+        prerequisites:
+          - query: query-bloodrager-breath-weapon-level
+            minimum: 1
+  - id: bloodrager-draconic-bloodline-breath-weapon-cold
+    name: "Breath Weapon (Cold)"
+    tags: [action]
+    do:
+      - id: dice
+        roll: query-bloodrager-breath-weapon-level
+        die-sides: 6
+        damage-types: cold
+      - id: reflex
+        attack-defense: query-reflex
+        attack-query: query-bloodrager-bloodline-attack
+    apply:
+      - damage: dice
+        half-on-miss: reflex
+    recoil:
+      - spend: uses-spent
+        of: bloodrager-draconic-bloodline-breath-weapon
+        prerequisites:
+          - query: query-bloodrager-breath-weapon-level
+            minimum: 1
+  - id: bloodrager-draconic-bloodline-breath-weapon-electricity
+    name: "Breath Weapon (Electricity)"
+    tags: [action]
+    do:
+      - id: dice
+        roll: query-bloodrager-breath-weapon-level
+        die-sides: 6
+        damage-types: electricity
+      - id: reflex
+        attack-defense: query-reflex
+        attack-query: query-bloodrager-bloodline-attack
+    apply:
+      - damage: dice
+        half-on-miss: reflex
+    recoil:
+      - spend: uses-spent
+        of: bloodrager-draconic-bloodline-breath-weapon
+        prerequisites:
+          - query: query-bloodrager-breath-weapon-level
+            minimum: 1
+  - id: bloodrager-draconic-bloodline-breath-weapon-fire
+    name: "Breath Weapon (Fire)"
+    tags: [action]
+    do:
+      - id: dice
+        roll: query-bloodrager-breath-weapon-level
+        die-sides: 6
+        damage-types: fire
+      - id: reflex
+        attack-defense: query-reflex
+        attack-query: query-bloodrager-bloodline-attack
+    apply:
+      - damage: dice
+        half-on-miss: reflex
+    recoil:
+      - spend: uses-spent
+        of: bloodrager-draconic-bloodline-breath-weapon
+        prerequisites:
+          - query: query-bloodrager-breath-weapon-level
+            minimum: 1
 ---
 
 # Draconic Bloodline (Bloodrager)
