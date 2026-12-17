@@ -6,6 +6,44 @@ class: ["Medium"]
 tags: [option-type/medium-spirit]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: archmage-spirit
+    name: "Archmage Spirit"
+    tags: [option-type/medium-spirit]
+    decks:
+      - id: medium-spirit-power-lesser
+        name: "Lesser Spirit Power"
+        cards: [archmage-spirit-archmage-arcana]
+      - medium-spirit-power-intermediate
+      - medium-spirit-power-greater
+      - medium-spirit-power-supreme
+  - id: archmage-spirit-archmage-arcana
+    name: "Archmage Arcana"
+    tags: [medium-spirit-power/lesser]
+  - id: archmage-spirit-arcane-surge
+    name: "Arcane Surge"
+    tags: [medium-spirit-power/intermediate]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: archmage-spirit-archmage-arcana
+        count: 1
+  - id: archmage-spirit-wild-arcana
+    name: "Wild Arcana"
+    tags: [medium-spirit-power/greater]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: archmage-spirit-arcane-surge
+        count: 1
+  - id: archmage-spirit-legendary-archmage
+    name: "Legendary Archmage"
+    tags: [medium-spirit-power/supreme]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: archmage-spirit-wild-arcana
+        count: 1
 ---
 
 # Archmage Spirit

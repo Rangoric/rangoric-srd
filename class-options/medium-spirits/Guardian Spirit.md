@@ -6,6 +6,48 @@ class: ["Medium"]
 tags: [option-type/medium-spirit]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: guardian-spirit
+    name: "Guardian Spirit"
+    tags: [option-type/medium-spirit]
+    decks:
+      - id: medium-spirit-power-lesser
+        name: "Lesser Spirit Power"
+        cards: [guardian-spirit-guardians-shield]
+      - medium-spirit-power-intermediate
+      - medium-spirit-power-greater
+      - medium-spirit-power-supreme
+  - id: guardian-spirit-guardians-shield
+    name: "Guardian’s Shield"
+    tags: [medium-spirit-power/lesser]
+    decks:
+      - id: proficiency
+        name: "Proficiencies"
+        cards: [armor-proficiency-heavy, shield-proficiency, tower-shield-proficiency]
+  - id: guardian-spirit-absorb-blow
+    name: "Absorb Blow"
+    tags: [medium-spirit-power/intermediate]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: guardian-spirit-guardians-shield
+        count: 1
+  - id: guardian-spirit-sudden-block
+    name: "Sudden Block"
+    tags: [medium-spirit-power/greater]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: guardian-spirit-absorb-blow
+        count: 1
+  - id: guardian-spirit-legendary-guardian
+    name: "Legendary Guardian"
+    tags: [medium-spirit-power/supreme]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: guardian-spirit-sudden-block
+        count: 1
 ---
 
 # Guardian Spirit

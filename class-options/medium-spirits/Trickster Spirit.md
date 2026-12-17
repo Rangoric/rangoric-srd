@@ -6,6 +6,44 @@ class: ["Medium"]
 tags: [option-type/medium-spirit]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: trickster-spirit
+    name: "Trickster Spirit"
+    tags: [option-type/medium-spirit]
+    decks:
+      - id: medium-spirit-power-lesser
+        name: "Lesser Spirit Power"
+        cards: [trickster-spirit-tricksters-edge]
+      - medium-spirit-power-intermediate
+      - medium-spirit-power-greater
+      - medium-spirit-power-supreme
+  - id: trickster-spirit-tricksters-edge
+    name: "Trickster’s Edge"
+    tags: [medium-spirit-power/lesser]
+  - id: trickster-spirit-surprise-strike
+    name: "Surprise Strike"
+    tags: [medium-spirit-power/intermediate]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: trickster-spirit-tricksters-edge
+        count: 1
+  - id: trickster-spirit-transfer-magic
+    name: "Transfer Magic"
+    tags: [medium-spirit-power/greater]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: trickster-spirit-surprise-strike
+        count: 1
+  - id: trickster-spirit-legendary-trickster
+    name: "Legendary Trickster"
+    tags: [medium-spirit-power/supreme]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: trickster-spirit-transfer-magic
+        count: 1
 ---
 
 # Trickster Spirit
