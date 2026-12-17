@@ -21,6 +21,7 @@ cards:
     name: "Lung Puncture Arrows"
     tags: [item, weapon, ammunition, ammunition-kind/arrows]
     weight: 20
+    weight-per: 20
     cost: 400
     scalars:
       - id: quantity

@@ -15,6 +15,8 @@ cards:
   - id: firearm-bullet
     name: "Firearm Bullet"
     tags: [item, weapon, ammunition, ammunition-kind/early-firearm]
+    weight: 5
+    weight-per: 30
     cost: 100
     scalars:
       - id: quantity

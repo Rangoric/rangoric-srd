@@ -14,6 +14,7 @@ cards:
     name: "Razor Disks"
     tags: [item, weapon, ammunition, ammunition-kind/razor-disks]
     weight: 10
+    weight-per: 5
     cost: 500
     scalars:
       - id: quantity

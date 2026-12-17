@@ -14,6 +14,7 @@ cards:
     name: "Kestros Dart"
     tags: [item, weapon, ammunition, ammunition-kind/kestros-darts]
     weight: 50
+    weight-per: 10
     cost: 500
     scalars:
       - id: quantity

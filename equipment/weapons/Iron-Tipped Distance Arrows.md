@@ -18,6 +18,7 @@ cards:
     name: "Iron-Tipped Distance Arrows"
     tags: [item, weapon, ammunition, ammunition-kind/arrows]
     weight: 40
+    weight-per: 20
     cost: 100
     scalars:
       - id: quantity

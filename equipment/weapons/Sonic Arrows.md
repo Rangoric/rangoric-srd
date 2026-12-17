@@ -21,6 +21,7 @@ cards:
     name: "Sonic Arrows"
     tags: [item, weapon, ammunition, ammunition-kind/arrows]
     weight: 30
+    weight-per: 5
     cost: 1000
     scalars:
       - id: quantity

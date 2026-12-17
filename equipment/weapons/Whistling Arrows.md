@@ -18,6 +18,7 @@ cards:
     name: "Whistling Arrows"
     tags: [item, weapon, ammunition, ammunition-kind/arrows]
     weight: 30
+    weight-per: 20
     cost: 200
     scalars:
       - id: quantity

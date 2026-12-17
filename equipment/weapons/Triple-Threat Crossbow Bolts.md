@@ -14,6 +14,7 @@ cards:
     name: "Triple-Threat Crossbow Bolts"
     tags: [item, weapon, ammunition, ammunition-kind/crossbow-bolts]
     weight: 10
+    weight-per: 12
     cost: 300
     scalars:
       - id: quantity

@@ -14,6 +14,7 @@ cards:
     name: "3-Bolt Clip"
     tags: [item, weapon, ammunition, ammunition-kind/bolt-clips]
     weight: 10
+    weight-per: 3
     cost: 50
     scalars:
       - id: quantity
