@@ -11,7 +11,7 @@ pi-review: 2026-11-09
 cards:
   - id: swashbuckler-deed-subtle-blade
     name: "Subtle Blade"
-    tags: [option-type/deed]
+    tags: [option-type/deed, swashbuckler-deed, swashbuckler-deed/11]
 ---
 
 # Subtle Blade
