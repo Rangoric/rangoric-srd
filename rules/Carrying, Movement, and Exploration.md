@@ -19,6 +19,8 @@ cards:
       - subtract-query: query-run-limited
       - add-value: Run Multiplier
         sum-of: [untyped]
+      - multiply-query: query-not-overloaded # overloaded, 5 feet a round is all it moves
+      - add-query: query-overloaded
   - id: query-running-speed
     name: "Running Speed"
     tags: [query]
@@ -36,6 +38,8 @@ cards:
         best-of: [base, enhancement]
         sum-of: [untyped, penalty]
       - add-query: query-monk-fast-movement
+      - multiply-query: query-not-overloaded # overloaded, 5 feet whatever the base speed
+      - add-query: query-overloaded-speed
   - id: query-armor-speed-first-step
     name: "Armor Speed First Step"
     tags: [query]
@@ -195,7 +199,43 @@ cards:
           past: $past
       - at-most: 1
       - multiply: $times
-  - id: query-carrying-multiplier-eighths # the size's multiplier in eighths (Large 16, Small 6), times 4 for each ten above 20
+  - id: query-quadruped # 1 when a card the character holds says it carries as a quadruped
+    name: "Quadruped"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: quadruped
+      - at-most: 1
+  - id: query-carrying-quadruped-eighths # what a quadruped adds to the multiplier in eighths, else 0
+    name: "Carrying Capacity Quadruped"
+    tags: [query]
+    steps:
+      - add: 4 # Medium 12 in place of 8
+      - add-query: query-carrying-size-larger # Large 24, Huge 48, Gargantuan 96, Colossal 192
+        query-params:
+          past: 0
+          times: 4
+      - add-query: query-carrying-size-larger
+        query-params:
+          past: 1
+          times: 8
+      - add-query: query-carrying-size-larger
+        query-params:
+          past: 2
+          times: 16
+      - add-query: query-carrying-size-larger
+        query-params:
+          past: 3
+          times: 32
+      - add-query: query-carrying-size-smaller # Small 8, Tiny 6, Diminutive 4, Fine 2
+        query-params:
+          past: 0
+          times: -2
+      - add-query: query-carrying-size-smaller
+        query-params:
+          past: 3
+          times: -1
+      - multiply-query: query-quadruped
+  - id: query-carrying-multiplier-eighths # the size's multiplier in eighths (Large 16, Small 6; a quadruped's own table), times 4 for each ten above 20
     name: "Carrying Capacity Multiplier"
     tags: [query]
     steps:
@@ -232,6 +272,7 @@ cards:
         query-params:
           past: 3
           times: -1
+      - add-query: query-carrying-quadruped-eighths
       - multiply-query: query-carrying-fours-factor
         query-params:
           past: 0
@@ -264,6 +305,28 @@ cards:
       - multiply-query: query-carrying-multiplier-eighths
       - multiply: 10
       - divide: 8
+  - id: query-heavy-load-limit # the heaviest heavy load (the maximum load), in tenths of a pound
+    name: "Heavy Load Limit (Maximum Load)"
+    tags: [query]
+    steps:
+      - add-query: query-carrying-row-thirds
+        query-params:
+          thirds: 3
+      - multiply-query: query-carrying-multiplier-eighths
+      - multiply: 10
+      - divide: 8
+  - id: query-lift-off-ground-limit # twice the maximum load, in tenths of a pound
+    name: "Lift Off the Ground"
+    tags: [query]
+    steps:
+      - add-query: query-heavy-load-limit
+      - multiply: 2
+  - id: query-push-or-drag-limit # five times the maximum load, in tenths of a pound
+    name: "Push or Drag"
+    tags: [query]
+    steps:
+      - add-query: query-heavy-load-limit
+      - multiply: 5
   - id: query-weight-carried-eighths # the weight carried times 8, to compare with a limit before its last division
     name: "Weight Carried Eighths"
     tags: [query]
@@ -296,13 +359,39 @@ cards:
       - add-query: query-weight-carried-eighths
       - at-least: 0
       - at-most: 1
-  - id: query-load # 0 light, 1 medium, 2 heavy
+  - id: query-overloaded # 1 over the heavy load limit (the maximum load), else 0
+    name: "Overloaded"
+    tags: [query]
+    steps:
+      - add-query: query-carrying-row-thirds # the limit before its last division by 8, as the other loads
+        query-params:
+          thirds: 3
+      - multiply-query: query-carrying-multiplier-eighths
+      - multiply: 10
+      - multiply: -1
+      - add-query: query-weight-carried-eighths
+      - at-least: 0
+      - at-most: 1
+  - id: query-not-overloaded # 1 less overloaded
+    name: "Not Overloaded"
+    tags: [query]
+    steps:
+      - add: 1
+      - subtract-query: query-overloaded
+  - id: query-overloaded-speed # 5 when overloaded, else 0
+    name: "Overloaded Speed"
+    tags: [query]
+    steps:
+      - add-query: query-overloaded
+      - multiply: 5
+  - id: query-load # 0 light, 1 medium, 2 heavy, 3 overloaded
     name: "Load"
     tags: [query]
     steps:
       - add-query: query-medium-or-heavy-load
       - add-query: query-heavy-load
-  - id: carrying-load # a medium load caps Dexterity to AC at +3, a heavy one at +1 (the lowest cap wins)
+      - add-query: query-overloaded
+  - id: carrying-load # a medium load caps Dexterity to AC at +3, a heavy one at +1, an overloaded one at 0 (the lowest cap wins)
     name: "Carrying Load"
     effects:
       - on: AC
@@ -315,11 +404,17 @@ cards:
         to: 1
         conditional-when-query: query-load
         conditional-minimum: 2
-  - id: query-load-check-penalty # 0, -3, -6
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 0
+        conditional-when-query: query-load
+        conditional-minimum: 3
+  - id: query-load-check-penalty # 0, -3, -6 (an overloaded load stays -6)
     name: "Load Check Penalty"
     tags: [query]
     steps:
       - add-query: query-load
+      - at-most: 2
       - multiply: -3
   - id: query-load-check-penalty-past-armor # how much worse than the suit's penalty the load's is, else 0
     name: "Load Check Penalty Past Armor"

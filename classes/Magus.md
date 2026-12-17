@@ -72,7 +72,7 @@ decks:
   - id: magus-bonus-feat
     name: "Bonus Feat"
     capacity:
-      - tag: fighter-bonus
+      - tag: magus-bonus
         value: 1
 cards:
   - id: magus-spellcasting

@@ -13,6 +13,7 @@ cards:
     decks:
       - id: flamboyant-arcana-deeds
         name: "Deeds"
+        granted: true
         cards: [swashbuckler-deed-derring-do, swashbuckler-deed-opportune-parry-and-riposte]
 ---
 

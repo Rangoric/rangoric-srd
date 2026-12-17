@@ -30,6 +30,22 @@ cards:
   - id: fire-fire-supremacy
     name: "Fire Supremacy"
     tags: [arcane-school-power]
+    effects:
+      - on: fire
+        type: resistance
+        magnitude: 5
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 1
+      - on: fire
+        type: resistance
+        magnitude: 10
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 10
+      - on: fire
+        type: immunity
+        magnitude: 1
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 20
   - id: fire-fire-jet
     name: "Fire Jet"
     tags: [arcane-school-power, action]
@@ -41,6 +57,7 @@ cards:
         roll: 1
         die-sides: 6
         add-query: query-arcane-school-half-level
+        damage-types: fire
       - id: reflex
         attack-defense: query-reflex
         attack-query: query-arcane-school-power-attack

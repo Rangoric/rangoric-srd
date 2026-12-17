@@ -39,6 +39,38 @@ cards:
         capacity:
           - tag: item
             value: unlimited
+  - id: copper-pieces
+    name: "Copper Pieces"
+    tags: [item]
+    weight: 10
+    weight-per: 50
+    scalars:
+      - id: quantity
+        start: 0
+  - id: silver-pieces
+    name: "Silver Pieces"
+    tags: [item]
+    weight: 10
+    weight-per: 50
+    scalars:
+      - id: quantity
+        start: 0
+  - id: gold-pieces
+    name: "Gold Pieces"
+    tags: [item]
+    weight: 10
+    weight-per: 50
+    scalars:
+      - id: quantity
+        start: 0
+  - id: platinum-pieces
+    name: "Platinum Pieces"
+    tags: [item]
+    weight: 10
+    weight-per: 50
+    scalars:
+      - id: quantity
+        start: 0
   - id: query-items-in-hands
     name: "Items in Hands"
     tags: [query]

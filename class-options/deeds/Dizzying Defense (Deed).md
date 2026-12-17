@@ -11,7 +11,7 @@ pi-review: 2026-11-09
 cards:
   - id: swashbuckler-deed-dizzying-defense
     name: "Dizzying Defense"
-    tags: [option-type/deed, swashbuckler-deed, swashbuckler-deed/15]
+    tags: [option-type/deed, swashbuckler-deed, swashbuckler-deed/15, unique]
 ---
 
 # Dizzying Defense

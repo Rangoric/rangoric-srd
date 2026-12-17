@@ -31,7 +31,7 @@ cards:
         cards: [row-initiative]
       - id: movement
         name: "Movement"
-        cards: [row-speed, row-running-speed, row-weight-carried, row-load]
+        cards: [row-speed, row-running-speed, row-weight-carried, row-load, row-heavy-load-limit, row-lift-off-ground, row-push-or-drag]
       - id: skills
         name: "Skills"
         cards: [row-armor-check-penalty, row-skill-athletics, row-skill-perception, row-skill-stealth]
@@ -196,9 +196,21 @@ cards:
     row: value
     query: query-weight-carried
   - id: row-load
-    name: "Load (1 medium, 2 heavy)"
+    name: "Load (1 medium, 2 heavy, 3 overloaded)"
     row: value
     query: query-load
+  - id: row-heavy-load-limit
+    name: "Maximum Load (tenths of a lb.)"
+    row: value
+    query: query-heavy-load-limit
+  - id: row-lift-off-ground
+    name: "Lift Off the Ground (tenths of a lb.)"
+    row: value
+    query: query-lift-off-ground-limit
+  - id: row-push-or-drag
+    name: "Push or Drag (tenths of a lb.)"
+    row: value
+    query: query-push-or-drag-limit
   - id: row-armor-check-penalty
     name: "Armor Check Penalty"
     row: value

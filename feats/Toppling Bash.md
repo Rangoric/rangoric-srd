@@ -8,7 +8,7 @@ tags: [fighter-bonus, shield-mastery]
 cards:
   - id: toppling-bash
     name: "Toppling Bash"
-    tags: [feat, fighter-bonus, shield-mastery, unique]
+    tags: [feat, fighter-bonus, magus-bonus, shield-mastery, unique]
     prerequisites:
       - query: query-card-by-id
         query-params:

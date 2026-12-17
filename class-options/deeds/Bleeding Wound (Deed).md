@@ -11,7 +11,7 @@ pi-review: 2026-11-09
 cards:
   - id: swashbuckler-deed-bleeding-wound
     name: "Bleeding Wound"
-    tags: [option-type/deed, swashbuckler-deed, swashbuckler-deed/11]
+    tags: [option-type/deed, swashbuckler-deed, swashbuckler-deed/11, unique]
 ---
 
 # Bleeding Wound

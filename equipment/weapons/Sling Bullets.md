@@ -14,6 +14,7 @@ cards:
     name: "Sling Bullets"
     tags: [item, weapon, ammunition, ammunition-kind/sling-bullets]
     weight: 50
+    weight-per: 10
     cost: 10
     scalars:
       - id: quantity

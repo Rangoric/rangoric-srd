@@ -9,6 +9,8 @@ cards:
     tags: [new-character]
     scalars:
       - id: damage
+        resistance-query: query-damage-type-resistance # asked with each damage type a target is dealt
+        immunity-query: query-damage-type-immunity
       - id: nonlethal # nonlethal damage taken (combat/Injury and Death); past its max it lands as lethal
         max: query-hit-points
         immune-query: query-nonlethal-immune

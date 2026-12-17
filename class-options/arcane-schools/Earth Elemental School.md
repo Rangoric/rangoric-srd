@@ -41,6 +41,7 @@ cards:
         roll: 1
         die-sides: 6
         add-query: query-arcane-school-half-level
+        damage-types: acid
       - id: fortitude
         attack-defense: query-fortitude
         attack-query: query-arcane-school-power-attack

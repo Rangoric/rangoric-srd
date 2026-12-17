@@ -8,7 +8,7 @@ tags: [fighter-bonus, armor-mastery]
 cards:
   - id: cushioning-armor
     name: "Cushioning Armor"
-    tags: [feat, fighter-bonus, armor-mastery, unique]
+    tags: [feat, fighter-bonus, armor-mastery, magus-bonus, unique]
     prerequisites:
       - query: query-armor-mastery-training
         minimum: 1

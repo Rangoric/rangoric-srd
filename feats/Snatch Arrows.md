@@ -8,7 +8,7 @@ tags: [fighter-bonus]
 cards:
   - id: snatch-arrows
     name: "Snatch Arrows"
-    tags: [feat, fighter-bonus, monk-bonus, monk-bonus-level/10, unique]
+    tags: [feat, fighter-bonus, magus-bonus, monk-bonus, monk-bonus-level/10, unique]
     prerequisites:
       - query: query-dexterity
         minimum: 15

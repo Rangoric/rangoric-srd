@@ -14,6 +14,7 @@ cards:
     name: "Arrows"
     tags: [item, weapon, ammunition, ammunition-kind/arrows]
     weight: 30
+    weight-per: 20
     cost: 100
     scalars:
       - id: quantity

@@ -18,6 +18,7 @@ cards:
     name: "Spiked Bullets"
     tags: [item, weapon, ammunition, ammunition-kind/sling-bullets]
     weight: 50
+    weight-per: 10
     cost: 50
     scalars:
       - id: quantity
