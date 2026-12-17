@@ -14,18 +14,36 @@ status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/close]
 cards:
-  - id: buckler-blade
+  - id: buckler-blade # a buckler with a punching dagger its hand attacks with
     name: "Buckler-Blade"
-    tags: [item, weapon, held, exotic, one-handed, melee, weapon-group/close]
-    settable-values: [size, uses]
+    tags: [item, shield, arms, buckler, weapon, weapon-group/close]
+    settable-values: [size]
     weight: 60
     cost: 3000
-    die-count: 1
-    die-sides: 4
-    multiplier: 3
-    damage-types: [piercing]
-    attack-query: query-weapon-melee-attack
-    damage-query: query-weapon-strength-damage
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - id: buckler-blade-blade
+            name: "Blade"
+            tags: [exotic, one-handed, melee, shield-hand]
+            die-count: 1
+            die-sides: 4
+            multiplier: 3
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+    effects: # the buckler's three, as equipment/armor/Buckler writes them
+      - on: Shield
+        type: base
+        magnitude: 1
+      - on: Armor Check Penalty
+        type: shield
+        magnitude: -1
+      - on: Attack # the shield arm helping wield a weapon
+        type: penalty
+        magnitude: -1
+        for-query: query-buckler-arm-attack
   - id: weapon-proficiency-buckler-blade
     name: "Weapon Proficiency (Buckler-Blade)"
     tags: [proficiency, weapon-proficiency/exotic]

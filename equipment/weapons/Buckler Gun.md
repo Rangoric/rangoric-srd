@@ -19,9 +19,9 @@ status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/firearms]
 cards:
-  - id: buckler-gun
+  - id: buckler-gun # a buckler with a double-barreled gun its hand shoots
     name: "Buckler Gun"
-    tags: [item, weapon, held, exotic, one-handed, ranged, projectile, weapon-group/firearms]
+    tags: [item, shield, arms, buckler, weapon, weapon-group/firearms]
     settable-values: [size]
     weight: 60
     cost: 75000
@@ -31,6 +31,7 @@ cards:
         cards:
           - id: buckler-gun-near
             name: "Near"
+            tags: [exotic, one-handed, ranged, projectile, shield-hand]
             die-count: 1
             die-sides: 6
             multiplier: 4
@@ -40,8 +41,15 @@ cards:
             attack-query: query-weapon-ranged-attack
             damage-query: query-weapon-no-strength-damage
             defense: query-ac-touch
+            effects:
+              - on: Attack # the buckler arm wielding an off-hand weapon (equipment/armor/Buckler); this note waives no -1
+                type: penalty
+                magnitude: -1
+                for: self
+                for-query: query-buckler-hand-not-free
           - id: buckler-gun-far
             name: "Far"
+            tags: [exotic, one-handed, ranged, projectile, shield-hand]
             die-count: 1
             die-sides: 6
             multiplier: 4
@@ -50,6 +58,23 @@ cards:
             damage-types: [bludgeoning, piercing]
             attack-query: query-weapon-ranged-attack
             damage-query: query-weapon-no-strength-damage
+            effects:
+              - on: Attack # the buckler arm wielding an off-hand weapon (equipment/armor/Buckler); this note waives no -1
+                type: penalty
+                magnitude: -1
+                for: self
+                for-query: query-buckler-hand-not-free
+    effects: # the buckler's three, as equipment/armor/Buckler writes them
+      - on: Shield
+        type: base
+        magnitude: 1
+      - on: Armor Check Penalty
+        type: shield
+        magnitude: -1
+      - on: Attack # the shield arm helping wield a weapon
+        type: penalty
+        magnitude: -1
+        for-query: query-buckler-arm-attack
 ---
 
 # Buckler Gun
