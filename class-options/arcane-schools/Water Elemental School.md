@@ -58,10 +58,23 @@ cards:
         conditional-minimum: 20
   - id: water-cold-blast
     name: "Cold Blast"
-    tags: [arcane-school-power]
+    tags: [arcane-school-power, action]
     scalars:
       - id: uses-spent
         max: query-arcane-school-power-uses
+    do:
+      - id: dice
+        roll: 1
+        die-sides: 6
+        add-query: query-arcane-school-half-level
+      - id: reflex
+        attack-defense: query-reflex
+        attack-query: query-arcane-school-power-attack
+    apply:
+      - damage: dice
+        half-on-miss: reflex
+    recoil:
+      - spend: uses-spent
   - id: water-wave
     name: "Wave"
     tags: [arcane-school-power, arcane-school-power/wave]
