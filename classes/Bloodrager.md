@@ -808,6 +808,25 @@ cards:
       - subtract: 3
       - divide: 3
       - at-least: 0
+  - id: query-bloodrager-bloodline-level # the level his bloodline powers read
+    name: "Bloodrager Bloodline Level"
+    tags: [query]
+    steps:
+      - add-query: query-bloodrager-level
+  - id: query-bloodrager-bloodraging-level # his bloodline level while he bloodrages, else 0
+    name: "Bloodline Level while Bloodraging"
+    tags: [query]
+    steps:
+      - count-cards-by-template: bloodrager-bloodraging
+      - at-most: 1
+      - multiply-query: query-bloodrager-bloodline-level
+  - id: query-bloodrager-bloodline-attack # 1/2 bloodrager level + Constitution modifier
+    name: "Bloodline Power Attack"
+    tags: [query]
+    steps:
+      - add-query: query-bloodrager-bloodline-level
+      - divide: 2
+      - add-query: query-constitution-modifier
 ---
 
 ## Character Classes

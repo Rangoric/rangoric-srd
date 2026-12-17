@@ -30,6 +30,27 @@ cards:
         query-params:
           id: bloodrager-celestial-bloodline
         count: 1
+    effects:
+      - on: acid
+        type: resistance
+        magnitude: 5
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 4
+      - on: acid
+        type: resistance
+        magnitude: 10
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 12
+      - on: cold
+        type: resistance
+        magnitude: 5
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 4
+      - on: cold
+        type: resistance
+        magnitude: 10
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 12
   - id: bloodrager-celestial-bloodline-conviction
     name: "Conviction"
     tags: [bloodrager-bloodline-power/8]
@@ -62,6 +83,19 @@ cards:
         query-params:
           id: bloodrager-celestial-bloodline
         count: 1
+    effects:
+      - on: acid
+        type: immunity
+        magnitude: 1
+      - on: cold
+        type: immunity
+        magnitude: 1
+      - on: electricity
+        type: resistance
+        magnitude: 10
+      - on: fire
+        type: resistance
+        magnitude: 10
 ---
 
 # Celestial Bloodline (Bloodrager)

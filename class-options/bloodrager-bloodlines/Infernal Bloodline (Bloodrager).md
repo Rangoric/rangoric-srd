@@ -21,7 +21,46 @@ cards:
             value: query-bloodrager-bloodline-feats
   - id: bloodrager-infernal-bloodline-hellfire-strike
     name: "Hellfire Strike"
-    tags: [bloodrager-bloodline-power/1]
+    tags: [bloodrager-bloodline-power/1, action]
+    scalars:
+      - id: uses-spent
+        max: query-bloodrager-infernal-bloodline-hellfire-strike-uses
+    recoil:
+      - spend: uses-spent
+        prerequisites:
+          - query: query-bloodrager-bloodraging-level
+            minimum: 1
+      - add-card: bloodrager-infernal-bloodline-hellfire-strike-active
+        deck: buffs
+        prerequisites:
+          - query: query-bloodrager-bloodraging-level
+            minimum: 1
+  - id: query-bloodrager-infernal-bloodline-hellfire-strike-uses
+    name: "Hellfire Strike Uses"
+    tags: [query]
+    steps:
+      - add-query: query-bloodrager-bloodline-level
+      - subtract: 11
+      - at-least: 0
+      - at-most: 1
+      - multiply: 2
+      - add: 3
+  - id: bloodrager-infernal-bloodline-hellfire-strike-active
+    name: "Hellfire Strike (active)"
+    tags: [buff, unique]
+    scalars:
+      - id: duration-remaining
+        start: 1
+    each-round:
+      - count-down: duration-remaining
+    effects:
+      - on: Damage
+        type: untyped
+        die-count: 1
+        die-sides: 6
+        damage-types: fire
+        for-tags: melee
+        conditional-when-query: query-bloodrager-bloodraging-level
   - id: bloodrager-infernal-bloodline-infernal-resistance
     name: "Infernal Resistance"
     tags: [bloodrager-bloodline-power/4]
@@ -30,6 +69,17 @@ cards:
         query-params:
           id: bloodrager-infernal-bloodline
         count: 1
+    effects:
+      - on: fire
+        type: resistance
+        magnitude: 5
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 4
+      - on: fire
+        type: resistance
+        magnitude: 10
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 8
   - id: bloodrager-infernal-bloodline-diabolical-arrogance
     name: "Diabolical Arrogance"
     tags: [bloodrager-bloodline-power/8]
@@ -62,6 +112,16 @@ cards:
         query-params:
           id: bloodrager-infernal-bloodline
         count: 1
+    effects:
+      - on: fire
+        type: immunity
+        magnitude: 1
+      - on: acid
+        type: resistance
+        magnitude: 10
+      - on: cold
+        type: resistance
+        magnitude: 10
 ---
 
 # Infernal Bloodline (Bloodrager)
