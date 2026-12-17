@@ -11,6 +11,10 @@ cards:
   - id: aasimar-deathless-spirit
     name: "Deathless Spirit"
     tags: [ancestry-slot/aasimar-celestial-resistance]
+    effects:
+      - on: negative-energy
+        type: resistance
+        magnitude: 5
 ---
 
 # Deathless Spirit
