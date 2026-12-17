@@ -572,6 +572,7 @@ cards:
         sum-of: [levels]
   - id: adept-summon-familiar
     name: "Summon Familiar"
+    tags: [familiar]
 ---
 
 # Adept

@@ -5,6 +5,15 @@ prerequisites: "Performance 5 ranks."
 status: draft
 pi-review: 2026-11-09
 tags: [teamwork]
+cards:
+  - id: ensemble
+    name: "Ensemble"
+    tags: [feat, teamwork, unique]
+    prerequisites:
+      - query: query-performance-ranks-at-least
+        query-params:
+          ranks: 5
+        minimum: 1
 ---
 
 # Ensemble

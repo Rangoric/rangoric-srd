@@ -4,6 +4,10 @@ section: "Feats"
 status: draft
 pi-review: 2026-11-09
 tags: [teamwork]
+cards:
+  - id: escape-route
+    name: "Escape Route"
+    tags: [feat, teamwork, unique]
 ---
 
 # Escape Route

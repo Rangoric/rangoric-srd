@@ -5,6 +5,21 @@ prerequisites: "Point Blank Shot, Precise Shot, one other teamwork feat."
 status: draft
 pi-review: 2026-11-09
 tags: [fighter-bonus, teamwork]
+cards:
+  - id: enfilading-fire
+    name: "Enfilading Fire"
+    tags: [feat, fighter-bonus, magus-bonus, teamwork, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: point-blank-shot
+        count: 1
+      - query: query-card-by-id
+        query-params:
+          id: precise-shot
+        count: 1
+      - query: query-teamwork-feats
+        minimum: 1
 ---
 
 # Enfilading Fire

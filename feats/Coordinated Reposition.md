@@ -5,6 +5,15 @@ prerequisites: "Step Up."
 status: draft
 pi-review: 2026-11-09
 tags: [teamwork]
+cards:
+  - id: coordinated-reposition
+    name: "Coordinated Reposition"
+    tags: [feat, teamwork, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: step-up
+        count: 1
 ---
 
 # Coordinated Reposition

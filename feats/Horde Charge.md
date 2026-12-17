@@ -5,6 +5,22 @@ prerequisites: "Base attack bonus +1, half-orc or orc."
 status: draft
 pi-review: 2026-11-10
 tags: [teamwork, ancestry-feat]
+cards:
+  - id: horde-charge
+    name: "Horde Charge"
+    tags: [ancestry-feat, feat, teamwork, unique]
+    prerequisites:
+      - query: query-base-attack-bonus
+        minimum: 1
+      - query: query-horde-charge-ancestry
+        minimum: 1
+  - id: query-horde-charge-ancestry # 1 as a half-orc or an orc
+    name: "Half-Orc or Orc"
+    tags: [query]
+    steps:
+      - add-query: query-ancestry-half-orc
+      - add-query: query-ancestry-orc
+      - at-most: 1
 ---
 
 # Horde Charge

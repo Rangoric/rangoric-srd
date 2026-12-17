@@ -5,6 +5,25 @@ prerequisites: "Quick Draw, base attack bonus +1, Sleight of Hand 1 rank, swarmi
 status: draft
 pi-review: 2026-11-24
 tags: [teamwork, ancestry-feat]
+cards:
+  - id: shared-stash
+    name: "Shared Stash"
+    tags: [ancestry-feat, feat, teamwork, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: quick-draw
+        count: 1
+      - query: query-base-attack-bonus
+        minimum: 1
+      - query: query-skill-ranks
+        query-params:
+          skill: Sleight of Hand
+        minimum: 1
+      - query: query-card-by-id
+        query-params:
+          id: ratfolk-swarming
+        count: 1
 ---
 
 # Shared Stash

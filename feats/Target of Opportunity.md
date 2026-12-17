@@ -5,6 +5,17 @@ prerequisites: "Point Blank Shot, base attack bonus +6."
 status: draft
 pi-review: 2026-11-09
 tags: [fighter-bonus, teamwork]
+cards:
+  - id: target-of-opportunity
+    name: "Target of Opportunity"
+    tags: [feat, fighter-bonus, magus-bonus, teamwork, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: point-blank-shot
+        count: 1
+      - query: query-base-attack-bonus
+        minimum: 6
 ---
 
 # Target of Opportunity

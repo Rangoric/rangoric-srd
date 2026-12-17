@@ -5,6 +5,22 @@ prerequisites: "Ability to acquire an animal companion, eidolon, familiar, or sp
 status: draft
 pi-review: 2026-11-09
 tags: [teamwork]
+cards:
+  - id: improved-spell-sharing
+    name: "Improved Spell Sharing"
+    tags: [feat, teamwork, unique]
+    prerequisites:
+      - query: query-companion-creature
+        minimum: 1
+  - id: query-companion-creature # 1 with an animal companion, eidolon, familiar or special mount
+    name: "Companion or Familiar"
+    tags: [query]
+    steps:
+      - add-query: query-animal-companion-link
+      - add-query: query-familiar
+      - count-cards-by-template: summoner-eidolon
+      - count-cards-by-template: paladin-divine-bond-mount
+      - at-most: 1
 ---
 
 # Improved Spell Sharing

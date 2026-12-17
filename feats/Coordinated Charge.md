@@ -5,6 +5,15 @@ prerequisites: "You have at least two other teamwork feats, base attack bonus +1
 status: draft
 pi-review: 2026-11-09
 tags: [fighter-bonus, teamwork]
+cards:
+  - id: coordinated-charge
+    name: "Coordinated Charge"
+    tags: [feat, fighter-bonus, magus-bonus, teamwork, unique]
+    prerequisites:
+      - query: query-teamwork-feats
+        minimum: 2
+      - query: query-base-attack-bonus
+        minimum: 10
 ---
 
 # Coordinated Charge

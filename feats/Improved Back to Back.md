@@ -5,6 +5,19 @@ prerequisites: "Back to Back, Perception 5 ranks."
 status: draft
 pi-review: 2026-11-09
 tags: [teamwork]
+cards:
+  - id: improved-back-to-back
+    name: "Improved Back to Back"
+    tags: [feat, teamwork, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: back-to-back
+        count: 1
+      - query: query-skill-ranks
+        query-params:
+          skill: Perception
+        minimum: 5
 ---
 
 # Improved Back to Back

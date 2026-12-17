@@ -886,9 +886,19 @@ cards:
   - id: hunter-precise-companion-precise-shot
     name: "Precise Shot (Hunter)"
     tags: [hunter-choice/precise-companion]
+    decks:
+      - id: hunter-precise-companion-precise-shot-feat
+        name: "Bonus Feat"
+        granted: true
+        cards: [precise-shot]
   - id: hunter-precise-companion-outflank
     name: "Outflank (Hunter)"
     tags: [hunter-choice/precise-companion]
+    decks:
+      - id: hunter-precise-companion-outflank-feat
+        name: "Bonus Feat"
+        granted: true
+        cards: [outflank]
 ---
 
 ## Character Classes

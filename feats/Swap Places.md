@@ -4,6 +4,10 @@ section: "Feats"
 status: draft
 pi-review: 2026-11-09
 tags: [fighter-bonus, teamwork]
+cards:
+  - id: swap-places
+    name: "Swap Places"
+    tags: [feat, fighter-bonus, magus-bonus, teamwork, unique]
 ---
 
 # Swap Places

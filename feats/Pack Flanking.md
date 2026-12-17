@@ -5,6 +5,19 @@ prerequisites: "Int 13, Combat Expertise, ability to acquire an animal companion
 status: draft
 pi-review: 2026-11-09
 tags: [teamwork]
+cards:
+  - id: pack-flanking
+    name: "Pack Flanking"
+    tags: [feat, teamwork, unique]
+    prerequisites:
+      - query: query-intelligence
+        minimum: 13
+      - query: query-card-by-id
+        query-params:
+          id: combat-expertise
+        count: 1
+      - query: query-animal-companion-link
+        minimum: 1
 ---
 
 # Pack Flanking

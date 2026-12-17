@@ -5,6 +5,15 @@ prerequisites: "Fieldcraft 1 rank."
 status: draft
 pi-review: 2026-11-09
 tags: [teamwork]
+cards:
+  - id: scion-of-the-land
+    name: "Scion of the Land"
+    tags: [feat, teamwork, unique]
+    prerequisites:
+      - query: query-skill-ranks
+        query-params:
+          skill: Fieldcraft
+        minimum: 1
 ---
 
 # Scion of the Land

@@ -5,6 +5,15 @@ prerequisites: "Swap Places."
 status: draft
 pi-review: 2026-11-09
 tags: [fighter-bonus, teamwork]
+cards:
+  - id: improved-swap-places
+    name: "Improved Swap Places"
+    tags: [feat, fighter-bonus, magus-bonus, teamwork, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: swap-places
+        count: 1
 ---
 
 # Improved Swap Places
