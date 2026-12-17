@@ -25,7 +25,7 @@ cards:
     die-sides: 4
     damage-types: [bludgeoning]
     attack-query: query-weapon-melee-attack
-    damage-query: query-weapon-two-handed-damage
+    damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-monks-cudgel
     name: "Weapon Proficiency (Monk's Cudgel)"
     tags: [proficiency, weapon-proficiency/martial]

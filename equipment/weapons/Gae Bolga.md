@@ -34,7 +34,7 @@ cards:
             multiplier: 3
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: gae-bolga-thrown
             name: "Thrown"
             tags: [ranged, thrown]
@@ -44,7 +44,7 @@ cards:
             range: 15
             damage-types: [piercing]
             attack-query: query-weapon-ranged-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-gae-bolga
     name: "Weapon Proficiency (Gae Bolga)"
     tags: [proficiency, weapon-proficiency/martial]

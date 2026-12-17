@@ -34,7 +34,7 @@ cards:
             multiplier: 3
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: jump-spear-shortspear
             name: "Shortspear"
             tags: [simple, one-handed]

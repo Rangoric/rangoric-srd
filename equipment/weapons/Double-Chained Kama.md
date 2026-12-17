@@ -35,7 +35,7 @@ cards:
             reach: 10
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: double-chained-kama-second-end
             name: "Second end"
             die-count: 1
@@ -43,7 +43,7 @@ cards:
             reach: 10
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-double-chained-kama
     name: "Weapon Proficiency (Double-Chained Kama)"
     tags: [proficiency, weapon-proficiency/exotic]

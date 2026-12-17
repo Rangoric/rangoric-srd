@@ -33,7 +33,7 @@ cards:
             multiplier: 3
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: four-section-sickle-slashing
             name: "Slashing"
             die-count: 2
@@ -41,7 +41,7 @@ cards:
             multiplier: 3
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-four-section-sickle
     name: "Weapon Proficiency (Four-Section Sickle)"
     tags: [proficiency, weapon-proficiency/exotic]

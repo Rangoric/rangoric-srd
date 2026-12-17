@@ -10,6 +10,14 @@ weight: "2 lbs."
 status: draft
 pi-review: 2026-11-16
 tags: [item, wondrous-item, hands]
+cards:
+  - id: irongrip-gauntlets
+    name: "Irongrip Gauntlets"
+    tags: [item, magic-item, hands]
+    weight: 20
+    on: Inappropriately Sized Weapon # reduces the penalty by 2; the improvised half waits for improvised weapons (#1542)
+    type: size-reduction
+    magnitude: 2
 ---
 
 # Irongrip Gauntlets

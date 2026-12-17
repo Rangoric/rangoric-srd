@@ -33,7 +33,7 @@ cards:
             threat: 2
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: hook-flail-slashing
             name: "Slashing"
             die-count: 1
@@ -41,7 +41,7 @@ cards:
             threat: 2
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-hook-flail
     name: "Weapon Proficiency (Hook Flail)"
     tags: [proficiency, weapon-proficiency/exotic]

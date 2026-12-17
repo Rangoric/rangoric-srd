@@ -33,7 +33,7 @@ cards:
             multiplier: 3
             damage-types: [bludgeoning, piercing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: gnome-hooked-hammer-second-end
             name: "Second end"
             die-count: 1
@@ -41,7 +41,7 @@ cards:
             multiplier: 4
             damage-types: [bludgeoning, piercing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-gnome-hooked-hammer
     name: "Weapon Proficiency (Gnome Hooked Hammer)"
     tags: [proficiency, weapon-proficiency/exotic]

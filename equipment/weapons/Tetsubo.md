@@ -26,7 +26,7 @@ cards:
     multiplier: 4
     damage-types: [bludgeoning]
     attack-query: query-weapon-melee-attack
-    damage-query: query-weapon-two-handed-damage
+    damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-tetsubo
     name: "Weapon Proficiency (Tetsubo)"
     tags: [proficiency, weapon-proficiency/exotic]

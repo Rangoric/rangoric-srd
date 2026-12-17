@@ -32,6 +32,9 @@ cards:
       - add-query: query-weapon-size-larger
       - add-query: query-weapon-size-smaller
       - multiply: -2
+      - add-value: Inappropriately Sized Weapon
+        sum-of: [size-reduction]
+      - at-most: 0
   - id: query-weapon-made-for-wielder
     name: "Made for the Wielder's Size"
     tags: [query]

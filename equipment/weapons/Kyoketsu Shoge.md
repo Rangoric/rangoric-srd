@@ -35,7 +35,7 @@ cards:
             reach: 10
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: kyoketsu-shoge-melee-slashing
             name: "Melee, slashing"
             tags: [melee]
@@ -44,7 +44,7 @@ cards:
             reach: 10
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: kyoketsu-shoge-melee-piercing
             name: "Melee, piercing"
             tags: [melee]
@@ -53,7 +53,7 @@ cards:
             reach: 10
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: kyoketsu-shoge-thrown-bludgeoning
             name: "Thrown, bludgeoning"
             tags: [ranged, thrown]
@@ -62,7 +62,7 @@ cards:
             range: 20
             damage-types: [bludgeoning]
             attack-query: query-weapon-ranged-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: kyoketsu-shoge-thrown-slashing
             name: "Thrown, slashing"
             tags: [ranged, thrown]
@@ -71,7 +71,7 @@ cards:
             range: 20
             damage-types: [slashing]
             attack-query: query-weapon-ranged-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: kyoketsu-shoge-thrown-piercing
             name: "Thrown, piercing"
             tags: [ranged, thrown]
@@ -80,7 +80,7 @@ cards:
             range: 20
             damage-types: [piercing]
             attack-query: query-weapon-ranged-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-kyoketsu-shoge
     name: "Weapon Proficiency (Kyoketsu Shoge)"
     tags: [proficiency, weapon-proficiency/exotic]

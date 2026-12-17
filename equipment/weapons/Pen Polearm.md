@@ -28,7 +28,7 @@ cards:
     reach: 10
     damage-types: [piercing]
     attack-query: query-weapon-melee-attack
-    damage-query: query-weapon-two-handed-damage
+    damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-pen-polearm
     name: "Weapon Proficiency (Pen Polearm)"
     tags: [proficiency, weapon-proficiency/exotic]

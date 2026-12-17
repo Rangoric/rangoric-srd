@@ -32,14 +32,14 @@ cards:
             die-sides: 8
             damage-types: [bludgeoning, piercing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: balled-chain-second-end
             name: "Second end"
             die-count: 1
             die-sides: 8
             damage-types: [bludgeoning, piercing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-balled-chain
     name: "Weapon Proficiency (Balled Chain)"
     tags: [proficiency, weapon-proficiency/exotic]

@@ -33,7 +33,7 @@ cards:
             threat: 2
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: bladeharp-second-end
             name: "Second end"
             die-count: 1
@@ -41,7 +41,7 @@ cards:
             threat: 2
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-bladeharp
     name: "Weapon Proficiency (Bladeharp)"
     tags: [proficiency, weapon-proficiency/exotic]

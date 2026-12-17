@@ -34,7 +34,7 @@ cards:
             multiplier: 3
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: double-headed-spear-thrown
             name: "Thrown"
             tags: [ranged, thrown]
@@ -44,7 +44,7 @@ cards:
             range: 20
             damage-types: [piercing]
             attack-query: query-weapon-ranged-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: double-headed-spear-second-end-melee
             name: "Second end, melee"
             tags: [melee]
@@ -53,7 +53,7 @@ cards:
             multiplier: 3
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-double-headed-spear
     name: "Weapon Proficiency (Double-Headed Spear)"
     tags: [proficiency, weapon-proficiency/exotic]

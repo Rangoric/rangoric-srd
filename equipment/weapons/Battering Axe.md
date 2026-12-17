@@ -25,7 +25,7 @@ cards:
     multiplier: 3
     damage-types: [piercing, slashing]
     attack-query: query-weapon-melee-attack
-    damage-query: query-weapon-two-handed-damage
+    damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-battering-axe
     name: "Weapon Proficiency (Battering Axe)"
     tags: [proficiency, weapon-proficiency/exotic]

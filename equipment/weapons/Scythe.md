@@ -33,7 +33,7 @@ cards:
             multiplier: 4
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: scythe-slashing
             name: "Slashing"
             die-count: 2
@@ -41,7 +41,7 @@ cards:
             multiplier: 4
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-scythe
     name: "Weapon Proficiency (Scythe)"
     tags: [proficiency, weapon-proficiency/martial]

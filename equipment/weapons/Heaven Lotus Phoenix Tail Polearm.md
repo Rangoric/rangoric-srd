@@ -36,7 +36,7 @@ cards:
             reach: 10
             damage-types: [piercing, slashing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: heaven-lotus-phoenix-tail-polearm-thrown
             name: "Thrown"
             tags: [ranged, thrown]
@@ -46,7 +46,7 @@ cards:
             range: 20
             damage-types: [piercing, slashing]
             attack-query: query-weapon-ranged-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: heaven-lotus-phoenix-tail-polearm-second-end-melee
             name: "Second end, melee"
             tags: [melee]
@@ -56,7 +56,7 @@ cards:
             reach: 10
             damage-types: [piercing, slashing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-heaven-lotus-phoenix-tail-polearm
     name: "Weapon Proficiency (Heaven Lotus Phoenix Tail Polearm)"
     tags: [proficiency, weapon-proficiency/exotic]

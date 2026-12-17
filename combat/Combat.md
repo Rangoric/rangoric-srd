@@ -211,6 +211,7 @@ cards:
     tags: [query]
     steps:
       - add-query: query-strength-modifier
+      - add-query: query-weapon-two-handed-strength
       - add-value: Damage
         best-of: [enhancement, weapon-specialization, greater-weapon-specialization]
         sum-of: [untyped, penalty]
@@ -236,34 +237,27 @@ cards:
         minimum: 1
     steps:
       - add-query: query-weapon-dexterity-damage
-  - id: query-weapon-two-handed-damage
-    name: "Two-Handed Damage"
+  - id: query-weapon-wielded-two-handed
+    name: "Wielded Two-Handed"
     tags: [query]
     steps:
-      - add-query: query-strength-bonus-and-a-half
-      - add-query: query-strength-penalty
-      - add-value: Damage
-        best-of: [enhancement, weapon-specialization, greater-weapon-specialization]
-        sum-of: [untyped, penalty]
-      - add-query: query-weapon-training
-  - id: query-weapon-two-handed-dexterity-damage
-    name: "Two-Handed Damage (Dexterity)"
-    tags: [query]
-    overrides: query-weapon-two-handed-damage
-    steps:
-      - add-query: query-dexterity-modifier
-      - add-value: Damage
-        best-of: [enhancement, weapon-specialization, greater-weapon-specialization]
-        sum-of: [untyped, penalty]
-      - add-query: query-weapon-training
-  - id: query-strength-bonus-and-a-half
-    name: "Strength Bonus x1.5"
+      - add-query: query-weapon-effort # 0 light, 1 one-handed, 2 two-handed, for the wielder
+      - subtract: 1
+      - add-query: query-weapon-held-two-handed # 1 while the weapon card's uses is 2 or more
+      - at-least: 0
+      - at-most: 1
+      - multiply-query: query-weapon-effort-shifts # 0 for a weapon with no effort tag, and for a firearm
+      - count-subject-tags: melee # with the two steps after it: and a melee attack
+      - subtract: 1
+      - at-least: 0
+  - id: query-weapon-two-handed-strength
+    name: "Two-Handed Strength"
     tags: [query]
     steps:
       - add-query: query-strength-modifier
       - at-least: 0
-      - multiply: 3
       - divide: 2
+      - multiply-query: query-weapon-wielded-two-handed
   - id: query-weapon-composite-damage
     name: "Composite Bow Damage"
     tags: [query]

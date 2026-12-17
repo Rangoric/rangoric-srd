@@ -28,7 +28,7 @@ cards:
     reach: 10
     damage-types: [piercing]
     attack-query: query-weapon-melee-attack
-    damage-query: query-weapon-two-handed-damage
+    damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-tri-point-double-edged-sword
     name: "Weapon Proficiency (Tri-Point Double-Edged Sword)"
     tags: [proficiency, weapon-proficiency/martial]
