@@ -190,6 +190,12 @@ cards:
       - id: orc-jungle-orc-traits
         name: "Jungle Orc Traits"
         cards: [low-light-vision]
+  - id: query-ancestry-orc
+    name: "Orc Ancestry"
+    tags: [query]
+    find:
+      - cards-by-template: orc
+      - cards-by-tags: counts-as-ancestry/orc
 ---
 
 ## Orcs

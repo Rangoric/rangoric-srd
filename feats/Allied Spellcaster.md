@@ -5,6 +5,15 @@ prerequisites: "Caster level 1st."
 status: draft
 pi-review: 2026-11-09
 tags: [teamwork]
+cards:
+  - id: allied-spellcaster
+    name: "Allied Spellcaster"
+    # Every teamwork feat's benefit needs an ally who also has it: no effects until allies
+    # give each other bonuses (workshop #1071, #984).
+    tags: [feat, teamwork, unique]
+    prerequisites:
+      - query: query-caster-level
+        minimum: 1
 ---
 
 # Allied Spellcaster

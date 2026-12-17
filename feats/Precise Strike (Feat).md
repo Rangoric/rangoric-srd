@@ -5,6 +5,15 @@ prerequisites: "Dex 13, base attack bonus +1."
 status: draft
 pi-review: 2026-11-09
 tags: [fighter-bonus, teamwork]
+cards:
+  - id: precise-strike-feat
+    name: "Precise Strike"
+    tags: [feat, fighter-bonus, magus-bonus, teamwork, unique]
+    prerequisites:
+      - query: query-dexterity
+        minimum: 13
+      - query: query-base-attack-bonus
+        minimum: 1
 ---
 
 # Precise Strike

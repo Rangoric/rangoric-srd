@@ -5,6 +5,17 @@ prerequisites: "Engineering 1 rank, trapfinding class feature."
 status: draft
 pi-review: 2026-11-09
 tags: [teamwork]
+cards:
+  - id: cooperative-disabling
+    name: "Cooperative Disabling"
+    tags: [feat, teamwork, unique]
+    prerequisites:
+      - query: query-skill-ranks
+        query-params:
+          skill: Engineering
+        minimum: 1
+      - query: query-trapfinding
+        minimum: 1
 ---
 
 # Cooperative Disabling

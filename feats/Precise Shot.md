@@ -5,6 +5,15 @@ prerequisites: "Point Blank Shot."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+cards:
+  - id: precise-shot
+    name: "Precise Shot"
+    tags: [combat-style/archery, combat-style/crossbow, combat-style/thrown-weapon, feat, fighter-bonus, magus-bonus, sorcerer-bonus/fey, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: point-blank-shot
+        count: 1
 ---
 
 # Precise Shot

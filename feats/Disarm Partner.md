@@ -5,6 +5,13 @@ prerequisites: "Base attack bonus +1."
 status: draft
 pi-review: 2026-11-09
 tags: [fighter-bonus, teamwork]
+cards:
+  - id: disarm-partner
+    name: "Disarm Partner"
+    tags: [feat, fighter-bonus, magus-bonus, teamwork, unique]
+    prerequisites:
+      - query: query-base-attack-bonus
+        minimum: 1
 ---
 
 # Disarm Partner

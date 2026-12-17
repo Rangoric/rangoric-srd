@@ -4,6 +4,10 @@ section: "Feats"
 status: draft
 pi-review: 2026-11-09
 tags: [fighter-bonus, teamwork]
+cards:
+  - id: spirit-of-the-corps
+    name: "Spirit of the Corps"
+    tags: [feat, fighter-bonus, magus-bonus, teamwork, unique]
 ---
 
 # Spirit of the Corps

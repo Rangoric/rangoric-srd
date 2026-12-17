@@ -5,6 +5,23 @@ prerequisites: "Str 13, Int 13, Combat Expertise, Power Attack."
 status: draft
 pi-review: 2026-11-09
 tags: [fighter-bonus, teamwork]
+cards:
+  - id: harder-they-fall
+    name: "Harder They Fall"
+    tags: [feat, fighter-bonus, magus-bonus, teamwork, unique]
+    prerequisites:
+      - query: query-strength
+        minimum: 13
+      - query: query-intelligence
+        minimum: 13
+      - query: query-card-by-id
+        query-params:
+          id: combat-expertise
+        count: 1
+      - query: query-card-by-id
+        query-params:
+          id: power-attack
+        count: 1
 ---
 
 # Harder They Fall

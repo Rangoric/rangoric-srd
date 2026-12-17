@@ -4,6 +4,10 @@ section: "Feats"
 status: draft
 pi-review: 2026-11-09
 tags: [teamwork]
+cards:
+  - id: stealth-synergy
+    name: "Stealth Synergy"
+    tags: [feat, teamwork, unique]
 ---
 
 # Stealth Synergy

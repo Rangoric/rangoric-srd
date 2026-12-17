@@ -5,6 +5,15 @@ prerequisites: "Base attack bonus +1, hobgoblin."
 status: draft
 pi-review: 2026-11-12
 tags: [ancestry-feat]
+cards:
+  - id: hobgoblin-discipline
+    name: "Hobgoblin Discipline"
+    tags: [ancestry-feat, feat, unique]
+    prerequisites:
+      - query: query-base-attack-bonus
+        minimum: 1
+      - query: query-ancestry-hobgoblin
+        count: 1
 ---
 
 # Hobgoblin Discipline

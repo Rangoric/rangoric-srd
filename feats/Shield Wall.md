@@ -5,6 +5,15 @@ prerequisites: "Shield Proficiency."
 status: draft
 pi-review: 2026-11-09
 tags: [fighter-bonus, teamwork]
+cards:
+  - id: shield-wall
+    name: "Shield Wall"
+    tags: [feat, fighter-bonus, magus-bonus, teamwork, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: shield-proficiency
+        count: 1
 ---
 
 # Shield Wall

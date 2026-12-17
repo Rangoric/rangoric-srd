@@ -5,6 +5,15 @@ prerequisites: "Kinetic blast class feature."
 status: draft
 pi-review: 2026-11-16
 tags: [fighter-bonus, teamwork]
+cards:
+  - id: interweave-composite-blast
+    name: "Interweave Composite Blast"
+    tags: [feat, fighter-bonus, magus-bonus, teamwork, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: kineticist-kinetic-blast
+        count: 1
 ---
 
 # Interweave Composite Blast

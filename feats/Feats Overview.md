@@ -89,6 +89,11 @@ cards:
       - at-most: 1
       - subtract-query: query-shield-nonproficient
       - at-least: 0
+  - id: query-teamwork-feats
+    name: "Teamwork Feats"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: [feat, teamwork]
 ---
 
 ## Feats

@@ -5,6 +5,15 @@ prerequisites: "Duck and Cover."
 status: draft
 pi-review: 2026-11-09
 tags: [teamwork]
+cards:
+  - id: improved-duck-and-cover
+    name: "Improved Duck and Cover"
+    tags: [feat, teamwork, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: duck-and-cover
+        count: 1
 ---
 
 # Improved Duck and Cover

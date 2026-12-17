@@ -5,6 +5,19 @@ prerequisites: "Deception 1 rank, Sleight of Hand 1 rank."
 status: draft
 pi-review: 2026-11-09
 tags: [teamwork]
+cards:
+  - id: team-pickpocketing
+    name: "Team Pickpocketing"
+    tags: [feat, teamwork, unique]
+    prerequisites:
+      - query: query-skill-ranks
+        query-params:
+          skill: Deception
+        minimum: 1
+      - query: query-skill-ranks
+        query-params:
+          skill: Sleight of Hand
+        minimum: 1
 ---
 
 # Team Pickpocketing

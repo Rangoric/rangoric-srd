@@ -10,7 +10,7 @@ pi-review: 2026-11-10
 cards:
   - id: discovery-tumor-familiar
     name: "Tumor Familiar"
-    tags: [option-type/discovery, unique]
+    tags: [familiar, option-type/discovery, unique]
 ---
 
 # Tumor Familiar

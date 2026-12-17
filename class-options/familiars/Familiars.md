@@ -3,6 +3,13 @@ srd-type: "overview"
 section: "Class Options"
 status: draft
 pi-review: 2026-12-02
+cards:
+  - id: query-familiar # 1 with a familiar
+    name: "Familiar"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: familiar
+      - at-most: 1
 ---
 
 # Familiars

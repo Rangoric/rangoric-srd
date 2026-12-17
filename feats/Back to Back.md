@@ -5,6 +5,15 @@ prerequisites: "Perception 3 ranks."
 status: draft
 pi-review: 2026-11-09
 tags: [teamwork]
+cards:
+  - id: back-to-back
+    name: "Back to Back"
+    tags: [feat, teamwork, unique]
+    prerequisites:
+      - query: query-skill-ranks
+        query-params:
+          skill: Perception
+        minimum: 3
 ---
 
 # Back to Back

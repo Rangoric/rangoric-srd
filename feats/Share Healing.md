@@ -5,6 +5,13 @@ prerequisites: "Ability to acquire an animal companion, eidolon, familiar, or sp
 status: draft
 pi-review: 2026-11-09
 tags: [teamwork]
+cards:
+  - id: share-healing
+    name: "Share Healing"
+    tags: [feat, teamwork, unique]
+    prerequisites:
+      - query: query-companion-creature
+        minimum: 1
 ---
 
 # Share Healing

@@ -5,6 +5,13 @@ prerequisites: "Base attack bonus +1."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+cards:
+  - id: quick-draw
+    name: "Quick Draw"
+    tags: [bloodrager-bonus/arcane, combat-style/thrown-weapon, combat-style/two-weapon, feat, fighter-bonus, magus-bonus, sorcerer-bonus/shadow, unique]
+    prerequisites:
+      - query: query-base-attack-bonus
+        minimum: 1
 ---
 
 # Quick Draw

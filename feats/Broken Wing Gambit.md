@@ -5,6 +5,15 @@ prerequisites: "Deception 5 ranks."
 status: draft
 pi-review: 2026-11-09
 tags: [fighter-bonus, teamwork]
+cards:
+  - id: broken-wing-gambit
+    name: "Broken Wing Gambit"
+    tags: [feat, fighter-bonus, magus-bonus, teamwork, unique]
+    prerequisites:
+      - query: query-skill-ranks
+        query-params:
+          skill: Deception
+        minimum: 5
 ---
 
 # Broken Wing Gambit

@@ -707,6 +707,7 @@ cards:
     name: "Cantrips"
   - id: witch-familiar
     name: "Witch's Familiar"
+    tags: [familiar]
 ---
 
 ## Character Classes
