@@ -6,6 +6,58 @@ class: ["Shaman"]
 tags: [option-type/spirit]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: stone-spirit
+    name: "Stone Spirit"
+    tags: [option-type/spirit]
+    decks:
+      - id: stone-spirit-features
+        name: "Spirit Features"
+        cards: [stone-spirit-touch-of-acid, stone-spirit-animal]
+  - id: stone-spirit-touch-of-acid
+    name: "Touch of Acid"
+  - id: stone-spirit-animal
+    name: "Spirit Animal (Stone)"
+  - id: stone-spirit-body-of-earth
+    name: "Body of Earth"
+    tags: [shaman-spirit-power/greater, unique]
+    prerequisites:
+      - query: query-shaman-spirit-greater-bond
+        query-params:
+          spirit: stone-spirit
+          wandering: stone-wandering-spirit
+        minimum: 1
+  - id: stone-spirit-elemental-form
+    name: "Elemental Form"
+    tags: [shaman-spirit-power/true, unique]
+    prerequisites:
+      - query: query-shaman-spirit-true-bond
+        query-params:
+          spirit: stone-spirit
+          wandering: stone-wandering-spirit
+        minimum: 1
+  - id: stone-spirit-manifestation
+    name: "Manifestation (Stone)"
+    tags: [shaman-spirit-power/manifestation, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: stone-spirit
+        count: 1
+  - id: stone-wandering-spirit
+    name: "Stone Spirit (Wandering)"
+    tags: [shaman-wandering-spirit]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: stone-spirit
+        maximum: 0
+    decks:
+      - id: stone-wandering-spirit-features
+        name: "Spirit Ability"
+        cards: [stone-spirit-touch-of-acid]
+      - shaman-wandering-spirit-greater
+      - shaman-wandering-spirit-true
 ---
 
 # Stone Spirit

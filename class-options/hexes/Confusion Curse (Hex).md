@@ -8,6 +8,15 @@ spirit: ["Lore"]
 tags: [option-type/hex]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: confusion-curse-hex
+    name: "Confusion Curse (Hex)"
+    tags: [option-type/hex, shaman-hex, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: lore-spirit
+        count: 1
 ---
 
 # Confusion Curse

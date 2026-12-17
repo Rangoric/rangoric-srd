@@ -8,6 +8,15 @@ spirit: ["Stone"]
 tags: [option-type/hex]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: ward-of-stone-hex
+    name: "Ward of Stone (Hex)"
+    tags: [option-type/hex, shaman-hex, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: stone-spirit
+        count: 1
 ---
 
 # Ward of Stone

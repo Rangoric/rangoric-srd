@@ -7,6 +7,15 @@ class: ["Witch"]
 tags: [option-type/hex]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: cackle-hex
+    name: "Cackle (Hex)"
+    tags: [option-type/hex, witch-hex, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: chant-hex
+        maximum: 0
 ---
 
 # Cackle

@@ -8,6 +8,15 @@ spirit: ["Wind"]
 tags: [option-type/hex]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: sparking-aura-hex
+    name: "Sparking Aura (Hex)"
+    tags: [option-type/hex, shaman-hex, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: wind-spirit
+        count: 1
 ---
 
 # Sparking Aura

@@ -8,6 +8,15 @@ spirit: ["Flame"]
 tags: [option-type/hex]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: fire-nimbus-hex
+    name: "Fire Nimbus (Hex)"
+    tags: [option-type/hex, shaman-hex, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: flame-spirit
+        count: 1
 ---
 
 # Fire Nimbus

@@ -16,6 +16,35 @@ decks:
     capacity:
       - tag: spellcasting/witch
         value: 1
+  - id: witch-features
+    name: "Class Features"
+    cards: [hit-die-d6, bab-weak, fortitude-poor, reflex-poor, will-good, skill-points-2, witch-level-point]
+  - id: witch-patron
+    name: "Patron"
+    capacity:
+      - tag: option-type/patron
+        value: 1
+  - id: witch-hex-slot
+    name: "Hex"
+    capacity:
+      - tag: witch-hex
+        value: 1
+      - tag: witch-hex/major
+        value: 0
+      - tag: witch-hex/grand
+        value: 0
+  - id: witch-major-hex-slot
+    name: "Hex or Major Hex"
+    capacity:
+      - tag: witch-hex
+        value: 1
+      - tag: witch-hex/grand
+        value: 0
+  - id: witch-grand-hex-slot
+    name: "Hex, Major Hex or Grand Hex"
+    capacity:
+      - tag: witch-hex
+        value: 1
 cards:
   - id: witch-spellcasting
     name: "Witch Spellcasting"
@@ -353,6 +382,331 @@ cards:
       - on: Witch Spells per Day (9th)
         type: base
         magnitude: 4
+  - id: witch-level-0
+    name: "Witch"
+    tags: [class-level, class-level/witch, level-slot, abstract, unique]
+    decks: [witch-features, witch-spellcasting-level]
+  - id: witch-level-1
+    base: witch-level-0
+    name: "Witch 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: witch-features
+        cards: [will-good-bonus, witch-cantrips, witch-familiar]
+      - id: witch-class-skills
+        name: "Class Skills"
+        cards: [class-skill-acrobatics, class-skill-alchemy, class-skill-arcana, class-skill-emulation, class-skill-intimidation, class-skill-medicine, class-skill-mysticism, class-skill-nature, class-skill-society, class-skill-theology]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency]
+      - witch-patron
+      - witch-hex-slot
+  - id: witch-level-2
+    base: witch-level-0
+    name: "Witch 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        maximum: 1
+        as-of: levels
+    decks:
+      - witch-hex-slot
+  - id: witch-level-3
+    base: witch-level-0
+    name: "Witch 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        maximum: 2
+        as-of: levels
+  - id: witch-level-4
+    base: witch-level-0
+    name: "Witch 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        minimum: 3
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        maximum: 3
+        as-of: levels
+    decks:
+      - witch-hex-slot
+  - id: witch-level-5
+    base: witch-level-0
+    name: "Witch 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        minimum: 4
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        maximum: 4
+        as-of: levels
+  - id: witch-level-6
+    base: witch-level-0
+    name: "Witch 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        minimum: 5
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        maximum: 5
+        as-of: levels
+    decks:
+      - witch-hex-slot
+  - id: witch-level-7
+    base: witch-level-0
+    name: "Witch 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        minimum: 6
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        maximum: 6
+        as-of: levels
+  - id: witch-level-8
+    base: witch-level-0
+    name: "Witch 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        minimum: 7
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        maximum: 7
+        as-of: levels
+    decks:
+      - witch-hex-slot
+  - id: witch-level-9
+    base: witch-level-0
+    name: "Witch 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        minimum: 8
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        maximum: 8
+        as-of: levels
+  - id: witch-level-10
+    base: witch-level-0
+    name: "Witch 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        minimum: 9
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        maximum: 9
+        as-of: levels
+    decks:
+      - witch-major-hex-slot
+  - id: witch-level-11
+    base: witch-level-0
+    name: "Witch 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        minimum: 10
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        maximum: 10
+        as-of: levels
+  - id: witch-level-12
+    base: witch-level-0
+    name: "Witch 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        minimum: 11
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        maximum: 11
+        as-of: levels
+    decks:
+      - witch-major-hex-slot
+  - id: witch-level-13
+    base: witch-level-0
+    name: "Witch 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        minimum: 12
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        maximum: 12
+        as-of: levels
+  - id: witch-level-14
+    base: witch-level-0
+    name: "Witch 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        minimum: 13
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        maximum: 13
+        as-of: levels
+    decks:
+      - witch-major-hex-slot
+  - id: witch-level-15
+    base: witch-level-0
+    name: "Witch 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        minimum: 14
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        maximum: 14
+        as-of: levels
+  - id: witch-level-16
+    base: witch-level-0
+    name: "Witch 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        minimum: 15
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        maximum: 15
+        as-of: levels
+    decks:
+      - witch-major-hex-slot
+  - id: witch-level-17
+    base: witch-level-0
+    name: "Witch 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        minimum: 16
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        maximum: 16
+        as-of: levels
+  - id: witch-level-18
+    base: witch-level-0
+    name: "Witch 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        minimum: 17
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        maximum: 17
+        as-of: levels
+    decks:
+      - witch-grand-hex-slot
+  - id: witch-level-19
+    base: witch-level-0
+    name: "Witch 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        minimum: 18
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        maximum: 18
+        as-of: levels
+  - id: witch-level-20
+    base: witch-level-0
+    name: "Witch 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        minimum: 19
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/witch
+        maximum: 19
+        as-of: levels
+    decks:
+      - witch-grand-hex-slot
+  - id: witch-level-point
+    name: "Witch Level +1"
+    on: Witch Level
+    type: levels
+    magnitude: 1
+  - id: query-witch-level
+    name: "Witch Level"
+    tags: [query]
+    steps:
+      - add-value: Witch Level
+        sum-of: [levels]
+  - id: witch-cantrips
+    name: "Cantrips"
+  - id: witch-familiar
+    name: "Witch's Familiar"
 ---
 
 ## Character Classes

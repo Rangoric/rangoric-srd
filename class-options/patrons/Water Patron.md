@@ -6,6 +6,10 @@ class: ["Witch"]
 tags: [option-type/patron]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: water-patron
+    name: "Water Patron"
+    tags: [option-type/patron]
 ---
 
 # Water Patron

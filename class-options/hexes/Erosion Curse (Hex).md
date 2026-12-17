@@ -8,6 +8,15 @@ spirit: ["Nature"]
 tags: [option-type/hex]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: erosion-curse-hex
+    name: "Erosion Curse (Hex)"
+    tags: [option-type/hex, shaman-hex, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: nature-spirit
+        count: 1
 ---
 
 # Erosion Curse

@@ -8,6 +8,15 @@ spirit: ["Heavens"]
 tags: [option-type/hex]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: lure-of-the-heavens-hex
+    name: "Lure of the Heavens (Hex)"
+    tags: [option-type/hex, shaman-hex, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: heavens-spirit
+        count: 1
 ---
 
 # Lure of the Heavens

@@ -6,6 +6,10 @@ class: ["Witch"]
 tags: [option-type/patron]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: ethereal-patron
+    name: "Ethereal Patron"
+    tags: [option-type/patron]
 ---
 
 # Ethereal Patron

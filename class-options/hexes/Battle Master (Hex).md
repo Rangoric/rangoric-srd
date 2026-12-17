@@ -8,6 +8,15 @@ spirit: ["Battle"]
 tags: [option-type/hex]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: battle-master-hex
+    name: "Battle Master (Hex)"
+    tags: [option-type/hex, shaman-hex, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: battle-spirit
+        count: 1
 ---
 
 # Battle Master

@@ -6,6 +6,58 @@ class: ["Shaman"]
 tags: [option-type/spirit]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: life-spirit
+    name: "Life Spirit"
+    tags: [option-type/spirit]
+    decks:
+      - id: life-spirit-features
+        name: "Spirit Features"
+        cards: [life-spirit-channel, life-spirit-animal]
+  - id: life-spirit-channel
+    name: "Channel"
+  - id: life-spirit-animal
+    name: "Spirit Animal (Life)"
+  - id: life-spirit-healers-touch
+    name: "Healer's Touch"
+    tags: [shaman-spirit-power/greater, unique]
+    prerequisites:
+      - query: query-shaman-spirit-greater-bond
+        query-params:
+          spirit: life-spirit
+          wandering: life-wandering-spirit
+        minimum: 1
+  - id: life-spirit-quick-healing
+    name: "Quick Healing"
+    tags: [shaman-spirit-power/true, unique]
+    prerequisites:
+      - query: query-shaman-spirit-true-bond
+        query-params:
+          spirit: life-spirit
+          wandering: life-wandering-spirit
+        minimum: 1
+  - id: life-spirit-manifestation
+    name: "Manifestation (Life)"
+    tags: [shaman-spirit-power/manifestation, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: life-spirit
+        count: 1
+  - id: life-wandering-spirit
+    name: "Life Spirit (Wandering)"
+    tags: [shaman-wandering-spirit]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: life-spirit
+        maximum: 0
+    decks:
+      - id: life-wandering-spirit-features
+        name: "Spirit Ability"
+        cards: [life-spirit-channel]
+      - shaman-wandering-spirit-greater
+      - shaman-wandering-spirit-true
 ---
 
 # Life Spirit

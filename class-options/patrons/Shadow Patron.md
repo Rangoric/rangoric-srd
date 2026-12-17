@@ -6,6 +6,10 @@ class: ["Witch"]
 tags: [option-type/patron]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: shadow-patron
+    name: "Shadow Patron"
+    tags: [option-type/patron]
 ---
 
 # Shadow Patron

@@ -7,6 +7,10 @@ class: ["Witch"]
 tags: [option-type/hex]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: summon-spirit-hex
+    name: "Summon Spirit (Hex)"
+    tags: [option-type/hex, witch-hex, witch-hex/grand, unique]
 ---
 
 # Summon Spirit
