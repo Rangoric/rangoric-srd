@@ -10,6 +10,11 @@ cards:
   - id: magus-arcana-disruptive
     name: "Disruptive"
     tags: [option-type/magus-arcana, magus-arcana-level/6, unique]
+    decks:
+      - id: magus-arcana-disruptive-feat
+        name: "Bonus Feat"
+        granted: true
+        cards: [disruptive]
 ---
 
 # Disruptive

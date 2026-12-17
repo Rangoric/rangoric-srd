@@ -3,6 +3,10 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: gunsmithing
+    name: "Gunsmithing"
+    tags: [feat, unique]
 ---
 
 # Gunsmithing

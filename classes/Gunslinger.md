@@ -35,7 +35,11 @@ cards:
         as-of: levels
     decks:
       - id: gunslinger-features
-        cards: [fortitude-good-bonus, reflex-good-bonus, gunslinger-deed-deadeye, gunslinger-deed-gunslingers-dodge, gunslinger-deed-quick-clear, gunslinger-grit, gunslinger-gunsmith, gunslinger-gunsmith-gunsmithing]
+        cards: [fortitude-good-bonus, reflex-good-bonus, gunslinger-deed-deadeye, gunslinger-deed-gunslingers-dodge, gunslinger-deed-quick-clear, gunslinger-grit, gunslinger-gunsmith]
+      - id: gunslinger-gunsmith-feat
+        name: "Gunsmith"
+        granted: true
+        cards: [gunsmithing]
       - id: gunslinger-class-skills
         name: "Class Skills"
         cards: [class-skill-acrobatics, class-skill-athletics, class-skill-deception, class-skill-engineering, class-skill-fieldcraft, class-skill-intimidation, class-skill-investigation, class-skill-medicine, class-skill-perception, class-skill-sleight-of-hand, class-skill-society]
@@ -377,8 +381,6 @@ cards:
     name: "Grit"
   - id: gunslinger-gunsmith
     name: "Gunsmith"
-  - id: gunslinger-gunsmith-gunsmithing
-    name: "Gunsmithing (Gunsmith)"
   - id: gunslinger-nimble-1
     name: "Nimble +1"
     on: AC In Light Or No Armor

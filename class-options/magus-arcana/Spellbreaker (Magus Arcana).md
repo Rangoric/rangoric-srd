@@ -10,6 +10,11 @@ cards:
   - id: magus-arcana-spellbreaker
     name: "Spellbreaker"
     tags: [option-type/magus-arcana, magus-arcana-level/9, unique]
+    decks:
+      - id: magus-arcana-spellbreaker-feat
+        name: "Bonus Feat"
+        granted: true
+        cards: [spellbreaker]
 ---
 
 # Spellbreaker
