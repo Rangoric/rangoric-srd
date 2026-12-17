@@ -37,9 +37,21 @@ cards:
   - id: conjuration-acid-dart
     name: "Acid Dart"
     tags: [arcane-school-power]
+    scalars:
+      - id: uses-spent
+        max: query-arcane-school-power-uses
   - id: conjuration-dimensional-steps
     name: "Dimensional Steps"
     tags: [arcane-school-power, arcane-school-power/dimensional-steps]
+    scalars:
+      - id: feet-spent
+        max: query-conjuration-dimensional-steps-feet
+  - id: query-conjuration-dimensional-steps-feet
+    name: "Dimensional Steps Feet"
+    tags: [query]
+    steps:
+      - add-query: query-arcane-school-level
+      - multiply: 30
 ---
 
 # Conjuration School

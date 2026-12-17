@@ -34,9 +34,15 @@ cards:
   - id: admixture-versatile-evocation
     name: "Versatile Evocation"
     tags: [arcane-school-power]
+    scalars:
+      - id: uses-spent
+        max: query-arcane-school-power-uses
   - id: admixture-elemental-manipulation
     name: "Elemental Manipulation"
     tags: [arcane-school-power, arcane-school-power/elemental-manipulation]
+    scalars:
+      - id: rounds-spent
+        max: query-arcane-school-level
 ---
 
 # Admixture (Focused School)

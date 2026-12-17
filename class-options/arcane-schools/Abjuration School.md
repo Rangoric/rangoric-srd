@@ -37,9 +37,21 @@ cards:
   - id: abjuration-protective-ward
     name: "Protective Ward"
     tags: [arcane-school-power]
+    scalars:
+      - id: uses-spent
+        max: query-arcane-school-power-uses
   - id: abjuration-energy-absorption
     name: "Energy Absorption"
     tags: [arcane-school-power, arcane-school-power/energy-absorption]
+    scalars:
+      - id: energy-absorbed
+        max: query-abjuration-energy-absorption
+  - id: query-abjuration-energy-absorption
+    name: "Energy Absorption"
+    tags: [query]
+    steps:
+      - add-query: query-arcane-school-level
+      - multiply: 3
 ---
 
 # Abjuration School

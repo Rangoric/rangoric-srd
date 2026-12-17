@@ -37,9 +37,15 @@ cards:
   - id: illusion-blinding-ray
     name: "Blinding Ray"
     tags: [arcane-school-power]
+    scalars:
+      - id: uses-spent
+        max: query-arcane-school-power-uses
   - id: illusion-invisibility-field
     name: "Invisibility Field"
     tags: [arcane-school-power, arcane-school-power/invisibility-field]
+    scalars:
+      - id: rounds-spent
+        max: query-arcane-school-level
 ---
 
 # Illusion School

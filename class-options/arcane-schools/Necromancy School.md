@@ -37,9 +37,15 @@ cards:
   - id: necromancy-grave-touch
     name: "Grave Touch"
     tags: [arcane-school-power]
+    scalars:
+      - id: uses-spent
+        max: query-arcane-school-power-uses
   - id: necromancy-life-sight
     name: "Life Sight"
     tags: [arcane-school-power, arcane-school-power/life-sight]
+    scalars:
+      - id: rounds-spent
+        max: query-arcane-school-level
 ---
 
 # Necromancy School

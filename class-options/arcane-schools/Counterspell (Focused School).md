@@ -34,9 +34,23 @@ cards:
   - id: counterspell-disruption
     name: "Disruption"
     tags: [arcane-school-power]
+    scalars:
+      - id: uses-spent
+        max: query-arcane-school-power-uses
   - id: counterspell-counterspell-mastery
     name: "Counterspell Mastery"
     tags: [arcane-school-power, arcane-school-power/counterspell-mastery]
+    scalars:
+      - id: uses-spent
+        max: query-counterspell-counterspell-mastery-uses
+  - id: query-counterspell-counterspell-mastery-uses
+    name: "Counterspell Mastery Uses"
+    tags: [query]
+    steps:
+      - add-query: query-arcane-school-level
+      - subtract: 2
+      - divide: 4
+      - at-least: 0
 ---
 
 # Counterspell (Focused School)

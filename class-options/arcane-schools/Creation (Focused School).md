@@ -34,9 +34,15 @@ cards:
   - id: creation-create-gear
     name: "Create Gear"
     tags: [arcane-school-power]
+    scalars:
+      - id: uses-spent
+        max: query-arcane-school-power-uses
   - id: creation-creators-will
     name: "Creator's Will"
     tags: [arcane-school-power, arcane-school-power/creators-will]
+    scalars:
+      - id: uses-spent
+        max: query-arcane-school-half-level
 ---
 
 # Creation (Focused School)

@@ -34,9 +34,15 @@ cards:
   - id: phantasm-terror
     name: "Terror"
     tags: [arcane-school-power]
+    scalars:
+      - id: uses-spent
+        max: query-arcane-school-power-uses
   - id: phantasm-bedeviling-aura
     name: "Bedeviling Aura"
     tags: [arcane-school-power, arcane-school-power/bedeviling-aura]
+    scalars:
+      - id: rounds-spent
+        max: query-arcane-school-level
 ---
 
 # Phantasm (Focused School)

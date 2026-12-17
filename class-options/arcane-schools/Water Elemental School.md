@@ -34,34 +34,40 @@ cards:
       - on: Athletics to swim
         type: enhancement
         magnitude: 2
-        conditional-when-query: query-wizard-level
+        conditional-when-query: query-arcane-school-level
         conditional-minimum: 1
       - on: Athletics to swim
         type: enhancement
         magnitude: 3
-        conditional-when-query: query-wizard-level
+        conditional-when-query: query-arcane-school-level
         conditional-minimum: 5
       - on: Athletics to swim
         type: enhancement
         magnitude: 4
-        conditional-when-query: query-wizard-level
+        conditional-when-query: query-arcane-school-level
         conditional-minimum: 10
       - on: Athletics to swim
         type: enhancement
         magnitude: 5
-        conditional-when-query: query-wizard-level
+        conditional-when-query: query-arcane-school-level
         conditional-minimum: 15
       - on: Athletics to swim
         type: enhancement
         magnitude: 6
-        conditional-when-query: query-wizard-level
+        conditional-when-query: query-arcane-school-level
         conditional-minimum: 20
   - id: water-cold-blast
     name: "Cold Blast"
     tags: [arcane-school-power]
+    scalars:
+      - id: uses-spent
+        max: query-arcane-school-power-uses
   - id: water-wave
     name: "Wave"
     tags: [arcane-school-power, arcane-school-power/wave]
+    scalars:
+      - id: rounds-spent
+        max: query-arcane-school-half-level
 ---
 
 # Water Elemental School
