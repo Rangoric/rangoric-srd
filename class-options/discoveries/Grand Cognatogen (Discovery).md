@@ -8,6 +8,15 @@ level: 16
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: discovery-grand-cognatogen
+    name: "Grand Cognatogen"
+    tags: [option-type/discovery, discovery-level/16, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: discovery-greater-cognatogen
+        minimum: 1
 ---
 
 # Grand Cognatogen

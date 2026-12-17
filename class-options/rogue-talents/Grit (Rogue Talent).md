@@ -12,7 +12,7 @@ pi-review: 2026-11-10
 cards:
   - id: rogue-talent-grit
     name: "Grit"
-    tags: [option-type/rogue-talent, slayer-rogue-talent, unique]
+    tags: [option-type/rogue-talent, slayer-rogue-talent, investigator-rogue-talent, unique]
 ---
 
 # Grit

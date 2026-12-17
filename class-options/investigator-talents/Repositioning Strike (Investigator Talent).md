@@ -8,6 +8,10 @@ level: 13
 tags: [option-type/investigator-talent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: investigator-talent-repositioning-strike
+    name: "Repositioning Strike"
+    tags: [option-type/investigator-talent, investigator-talent-level/13, unique]
 ---
 
 # Repositioning Strike

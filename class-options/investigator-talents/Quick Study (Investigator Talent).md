@@ -7,6 +7,10 @@ studied: false
 tags: [option-type/investigator-talent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: investigator-talent-quick-study
+    name: "Quick Study"
+    tags: [option-type/investigator-talent, unique]
 ---
 
 # Quick Study

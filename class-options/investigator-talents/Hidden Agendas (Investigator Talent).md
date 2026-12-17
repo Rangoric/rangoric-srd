@@ -8,6 +8,10 @@ level: 11
 tags: [option-type/investigator-talent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: investigator-talent-hidden-agendas
+    name: "Hidden Agendas"
+    tags: [option-type/investigator-talent, investigator-talent-level/11, unique]
 ---
 
 # Hidden Agendas

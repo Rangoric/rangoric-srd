@@ -8,6 +8,10 @@ level: 5
 tags: [option-type/investigator-talent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: investigator-talent-empathy
+    name: "Empathy"
+    tags: [option-type/investigator-talent, investigator-talent-level/5, unique]
 ---
 
 # Empathy (Ex, Su)

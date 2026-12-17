@@ -12,7 +12,7 @@ pi-review: 2026-11-06
 cards:
   - id: rogue-talent-black-market-connections
     name: "Black Market Connections"
-    tags: [option-type/rogue-talent, unique]
+    tags: [option-type/rogue-talent, investigator-rogue-talent, unique]
 ---
 
 # Black Market Connections

@@ -8,6 +8,10 @@ level: 5
 tags: [option-type/investigator-talent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: investigator-talent-sapping-offensive
+    name: "Sapping Offensive"
+    tags: [option-type/investigator-talent, investigator-talent-level/5, unique]
 ---
 
 # Sapping Offensive

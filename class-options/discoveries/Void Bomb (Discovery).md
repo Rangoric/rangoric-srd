@@ -8,6 +8,15 @@ ancestry: "Drow"
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: discovery-void-bomb
+    name: "Void Bomb"
+    tags: [option-type/discovery, discovery-level/6, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: drow
+        minimum: 1
 ---
 
 # Void Bomb

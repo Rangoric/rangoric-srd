@@ -8,6 +8,15 @@ level: 10
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: discovery-doppelganger-simulacrum
+    name: "Doppelganger Simulacrum"
+    tags: [option-type/discovery, discovery-level/10, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: discovery-alchemical-simulacrum
+        minimum: 1
 ---
 
 # Doppelganger Simulacrum

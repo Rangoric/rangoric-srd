@@ -7,6 +7,10 @@ level: 20
 tags: [option-type/grand-discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: grand-discovery-poison-touch
+    name: "Poison Touch"
+    tags: [option-type/grand-discovery, unique]
 ---
 
 # Poison Touch

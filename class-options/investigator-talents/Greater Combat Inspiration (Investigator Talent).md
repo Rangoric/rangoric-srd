@@ -8,6 +8,15 @@ level: 19
 tags: [option-type/investigator-talent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: investigator-talent-greater-combat-inspiration
+    name: "Greater Combat Inspiration"
+    tags: [option-type/investigator-talent, investigator-talent-level/19, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: investigator-talent-combat-inspiration
+        minimum: 1
 ---
 
 # Greater Combat Inspiration

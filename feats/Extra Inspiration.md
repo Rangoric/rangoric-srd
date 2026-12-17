@@ -4,6 +4,32 @@ section: "Feats"
 prerequisites: "Amateur Investigator or inspiration class feature."
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: extra-inspiration
+    name: "Extra Inspiration"
+    tags: [feat]
+    pick-tags: [inspiration-pool]
+    prerequisites:
+      - query: query-inspiration-pool
+        minimum: 1
+      - query: query-extra-inspiration-room
+        minimum: 1
+    on: Inspiration Uses
+    type: untyped
+    magnitude: 3
+    for: pick
+  - id: query-extra-inspiration-room
+    name: "Extra Inspiration: Room for Another"
+    tags: [query]
+    steps:
+      - add: 1
+      - subtract-query: query-card-by-id
+        query-params:
+          id: extra-inspiration
+      - at-least: 0
+      - add-query: query-class-levels
+        query-params:
+          class: class-level/investigator
 ---
 
 # Extra Inspiration

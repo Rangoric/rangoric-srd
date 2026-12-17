@@ -12,7 +12,7 @@ pi-review: 2026-11-06
 cards:
   - id: rogue-talent-nimble-climber
     name: "Nimble Climber"
-    tags: [option-type/rogue-talent, unique]
+    tags: [option-type/rogue-talent, investigator-rogue-talent, unique]
 ---
 
 # Nimble Climber

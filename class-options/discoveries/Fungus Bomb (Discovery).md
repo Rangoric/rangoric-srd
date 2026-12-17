@@ -7,6 +7,10 @@ bomb: true
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-12
+cards:
+  - id: discovery-fungus-bomb
+    name: "Fungus Bomb"
+    tags: [option-type/discovery, unique]
 ---
 
 # Fungus Bomb

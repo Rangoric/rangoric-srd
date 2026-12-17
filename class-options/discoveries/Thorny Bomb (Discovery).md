@@ -7,6 +7,10 @@ bomb: false
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: discovery-thorny-bomb
+    name: "Thorny Bomb"
+    tags: [option-type/discovery, unique]
 ---
 
 # Thorny Bomb

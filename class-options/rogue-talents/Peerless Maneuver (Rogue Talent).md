@@ -12,7 +12,7 @@ pi-review: 2026-11-23
 cards:
   - id: rogue-talent-peerless-maneuver
     name: "Peerless Maneuver"
-    tags: [option-type/rogue-talent, unique]
+    tags: [option-type/rogue-talent, investigator-rogue-talent, unique]
 ---
 
 # Peerless Maneuver

@@ -8,6 +8,10 @@ level: 17
 tags: [option-type/investigator-talent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: investigator-talent-unconventional-inspiration
+    name: "Unconventional Inspiration"
+    tags: [option-type/investigator-talent, investigator-talent-level/17, unique]
 ---
 
 # Unconventional Inspiration

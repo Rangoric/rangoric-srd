@@ -7,6 +7,15 @@ bomb: false
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: discovery-vestigial-arm
+    name: "Vestigial Arm"
+    tags: [option-type/discovery]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: discovery-vestigial-arm
+        maximum: 1
 ---
 
 # Vestigial Arm
