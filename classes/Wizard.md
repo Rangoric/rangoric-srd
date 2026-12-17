@@ -695,7 +695,7 @@ cards:
     name: "Spellbooks"
   - id: arcane-bond-familiar
     name: "Arcane Bond (Familiar)"
-    tags: [arcane-bond, arcane-bond/familiar]
+    tags: [arcane-bond]
     prerequisites:
       - query: query-either-card-by-id
         query-params:
