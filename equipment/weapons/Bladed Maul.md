@@ -31,14 +31,14 @@ cards:
             die-sides: 10
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: bladed-maul-slashing
             name: "Slashing"
             die-count: 1
             die-sides: 10
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-bladed-maul
     name: "Weapon Proficiency (Bladed Maul)"
     tags: [proficiency, weapon-proficiency/martial]

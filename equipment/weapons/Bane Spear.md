@@ -35,7 +35,7 @@ cards:
             multiplier: 3
             damage-types: [bludgeoning, piercing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: bane-spear-thrown
             name: "Thrown"
             tags: [ranged, thrown]
@@ -45,7 +45,7 @@ cards:
             range: 20
             damage-types: [bludgeoning, piercing]
             attack-query: query-weapon-ranged-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: bane-spear-second-end-melee
             name: "Second end, melee"
             tags: [melee]
@@ -53,7 +53,7 @@ cards:
             die-sides: 8
             damage-types: [bludgeoning, piercing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-bane-spear
     name: "Weapon Proficiency (Bane Spear)"
     tags: [proficiency, weapon-proficiency/exotic]

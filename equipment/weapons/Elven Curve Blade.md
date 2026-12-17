@@ -26,7 +26,7 @@ cards:
     threat: 3
     damage-types: [slashing]
     attack-query: query-weapon-melee-attack
-    damage-query: query-weapon-two-handed-damage
+    damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-elven-curve-blade
     name: "Weapon Proficiency (Elven Curve Blade)"
     tags: [proficiency, weapon-proficiency/exotic]

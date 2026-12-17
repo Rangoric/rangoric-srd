@@ -26,7 +26,7 @@ cards:
     multiplier: 3
     damage-types: [bludgeoning]
     attack-query: query-weapon-melee-attack
-    damage-query: query-weapon-two-handed-damage
+    damage-query: query-weapon-strength-damage
     effects:
       - on: Attack
         type: penalty

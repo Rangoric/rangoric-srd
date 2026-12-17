@@ -27,7 +27,7 @@ cards:
     reach: 10
     damage-types: [bludgeoning]
     attack-query: query-weapon-melee-attack
-    damage-query: query-weapon-two-handed-damage
+    damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-meteor-hammer
     name: "Weapon Proficiency (Meteor Hammer)"
     tags: [proficiency, weapon-proficiency/exotic]

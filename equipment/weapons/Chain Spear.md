@@ -32,14 +32,14 @@ cards:
             die-sides: 6
             damage-types: [piercing, slashing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: chain-spear-second-end
             name: "Second end"
             die-count: 1
             die-sides: 6
             damage-types: [piercing, slashing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-chain-spear
     name: "Weapon Proficiency (Chain Spear)"
     tags: [proficiency, weapon-proficiency/exotic]

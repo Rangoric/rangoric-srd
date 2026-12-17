@@ -32,14 +32,14 @@ cards:
             die-sides: 6
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: bo-staff-second-end
             name: "Second end"
             die-count: 1
             die-sides: 6
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-bo-staff
     name: "Weapon Proficiency (Bo Staff)"
     tags: [proficiency, weapon-proficiency/exotic]

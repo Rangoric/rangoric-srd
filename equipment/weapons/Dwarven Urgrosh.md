@@ -33,7 +33,7 @@ cards:
             multiplier: 3
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: dwarven-urgrosh-second-end
             name: "Second end"
             die-count: 1
@@ -41,7 +41,7 @@ cards:
             multiplier: 3
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-dwarven-urgrosh
     name: "Weapon Proficiency (Dwarven Urgrosh)"
     tags: [proficiency, weapon-proficiency/exotic]

@@ -25,7 +25,7 @@ cards:
     die-sides: 10
     damage-types: [bludgeoning]
     attack-query: query-weapon-melee-attack
-    damage-query: query-weapon-two-handed-damage
+    damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-greatclub
     name: "Weapon Proficiency (Greatclub)"
     tags: [proficiency, weapon-proficiency/martial]

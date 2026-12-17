@@ -538,9 +538,6 @@ cards:
       - override: query-weapon-dexterity-damage
         for: pick
         for-tags: [melee]
-      - override: query-weapon-two-handed-dexterity-damage
-        for: pick
-        for-tags: [melee]
   - id: rogue-evasion
     name: "Evasion"
     on: Evasion

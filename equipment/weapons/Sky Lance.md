@@ -26,7 +26,7 @@ cards:
     multiplier: 3
     damage-types: [piercing]
     attack-query: query-weapon-melee-attack
-    damage-query: query-weapon-two-handed-damage
+    damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-sky-lance
     name: "Weapon Proficiency (Sky Lance)"
     tags: [proficiency, weapon-proficiency/exotic]

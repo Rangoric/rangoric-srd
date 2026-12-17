@@ -32,7 +32,7 @@ cards:
             multiplier: 3
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: rake-piercing
             name: "Piercing"
             die-count: 1
@@ -40,7 +40,7 @@ cards:
             multiplier: 3
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-rake
     name: "Weapon Proficiency (Rake)"
     tags: [proficiency, weapon-proficiency/simple]

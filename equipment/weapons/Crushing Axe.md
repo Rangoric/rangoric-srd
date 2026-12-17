@@ -33,14 +33,14 @@ cards:
             multiplier: 3
             damage-types: [bludgeoning, slashing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: crushing-axe-second-end
             name: "Second end"
             die-count: 1
             die-sides: 8
             damage-types: [bludgeoning, slashing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-crushing-axe
     name: "Weapon Proficiency (Crushing Axe)"
     tags: [proficiency, weapon-proficiency/exotic]

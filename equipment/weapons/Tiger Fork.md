@@ -34,7 +34,7 @@ cards:
             die-sides: 10
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: tiger-fork-thrown
             name: "Thrown"
             tags: [ranged, thrown]
@@ -43,7 +43,7 @@ cards:
             range: 20
             damage-types: [piercing]
             attack-query: query-weapon-ranged-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-tiger-fork
     name: "Weapon Proficiency (Tiger Fork)"
     tags: [proficiency, weapon-proficiency/martial]

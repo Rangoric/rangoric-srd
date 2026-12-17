@@ -35,7 +35,7 @@ cards:
             threat: 2
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: double-walking-stick-katana-second-end
             name: "Second end"
             die-count: 1
@@ -43,7 +43,7 @@ cards:
             threat: 2
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-double-walking-stick-katana
     name: "Weapon Proficiency (Double Walking Stick Katana)"
     tags: [proficiency, weapon-proficiency/exotic]

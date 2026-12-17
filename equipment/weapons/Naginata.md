@@ -28,7 +28,7 @@ cards:
     reach: 10
     damage-types: [slashing]
     attack-query: query-weapon-melee-attack
-    damage-query: query-weapon-two-handed-damage
+    damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-naginata
     name: "Weapon Proficiency (Naginata)"
     tags: [proficiency, weapon-proficiency/martial]

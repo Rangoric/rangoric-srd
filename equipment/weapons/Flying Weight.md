@@ -36,7 +36,7 @@ cards:
             reach: 15
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: flying-weight-thrown
             name: "Thrown"
             tags: [ranged, thrown]
@@ -46,7 +46,7 @@ cards:
             range: 10
             damage-types: [bludgeoning]
             attack-query: query-weapon-ranged-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-flying-weight
     name: "Weapon Proficiency (Flying Weight)"
     tags: [proficiency, weapon-proficiency/exotic]

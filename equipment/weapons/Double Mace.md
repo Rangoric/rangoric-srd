@@ -32,14 +32,14 @@ cards:
             die-sides: 8
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: double-mace-second-end
             name: "Second end"
             die-count: 1
             die-sides: 8
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-double-mace
     name: "Weapon Proficiency (Double Mace)"
     tags: [proficiency, weapon-proficiency/exotic]

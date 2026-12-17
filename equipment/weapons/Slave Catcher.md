@@ -45,7 +45,7 @@ cards:
             die-sides: 4
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: slave-catcher-thrown
             name: "Lash"
             tags: [ranged]
@@ -55,7 +55,7 @@ cards:
             range-max: 15
             damage-types: [bludgeoning]
             attack-query: query-weapon-ranged-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: slave-catcher-second-end-melee
             name: "Second end, melee"
             tags: [melee]
@@ -63,7 +63,7 @@ cards:
             die-sides: 4
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-slave-catcher
     name: "Weapon Proficiency (Slave Catcher)"
     tags: [proficiency, weapon-proficiency/exotic]
