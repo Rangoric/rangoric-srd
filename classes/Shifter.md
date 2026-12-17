@@ -385,6 +385,15 @@ cards:
     name: "Claw Damage 1d4"
   - id: shifter-wild-empathy
     name: "Wild Empathy"
+    effects:
+      - override: query-wild-empathy-by-animal-handling
+      - override: query-wild-empathy-animal-companion-by-animal-handling
+  - id: query-wild-empathy-level-shifter
+    name: "Wild Empathy Level (Shifter)"
+    tags: [query]
+    steps:
+      - count-cards-by-template: shifter-wild-empathy
+      - multiply-query: query-shifter-level
   - id: shifter-bonus-languages
     name: "Bonus Languages"
     effects:

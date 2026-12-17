@@ -36,6 +36,10 @@ cards:
           spirit: nature-spirit
           wandering: nature-wandering-spirit
         minimum: 1
+    effects:
+      - on: Animal Companion Link
+        type: base
+        magnitude: 1
   - id: nature-spirit-manifestation
     name: "Manifestation (Nature)"
     tags: [shaman-spirit-power/manifestation, unique]

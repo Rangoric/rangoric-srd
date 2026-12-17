@@ -728,6 +728,39 @@ cards:
   - id: druid-nature-bond-animal-companion
     name: "Animal Companion"
     tags: [druid-choice/nature-bond]
+    effects:
+      - on: Animal Companion Link
+        type: base
+        magnitude: 1
+  - id: query-animal-companion-link
+    name: "Animal Companion Link"
+    tags: [query]
+    steps:
+      - add-value: Animal Companion Link
+        best-of: [base]
+      - at-most: 1
+  - id: query-animal-companion-link-bonus
+    name: "Animal Companion Link Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-animal-companion-link
+      - multiply: 4
+  - id: query-wild-empathy-animal-companion
+    name: "Wild Empathy with an animal companion"
+    tags: [query]
+    steps:
+      - add-value: [Wild Empathy, Wild Empathy with an animal companion]
+        best-of: [competence, insight, trait]
+        sum-of: [ancestry, circumstance, untyped, penalty]
+      - add-query: query-wild-empathy-level
+      - add-query: query-charisma-modifier
+      - add-query: query-animal-companion-link-bonus
+  - id: query-wild-empathy-animal-companion-by-animal-handling
+    name: "Wild Empathy with an animal companion (Animal Handling)"
+    tags: [query]
+    overrides: query-wild-empathy-animal-companion
+    steps:
+      - add-query: query-skill-animal-handling-animal-companion
   - id: query-domain-level-druid
     name: "Domain Level (Druid)"
     tags: [query]
@@ -760,6 +793,59 @@ cards:
     name: "Spontaneous Casting"
   - id: druid-wild-empathy
     name: "Wild Empathy"
+    effects:
+      - override: query-wild-empathy-by-animal-handling
+      - override: query-wild-empathy-animal-companion-by-animal-handling
+  - id: query-wild-empathy-level-druid
+    name: "Wild Empathy Level (Druid)"
+    tags: [query]
+    steps:
+      - count-cards-by-template: druid-wild-empathy
+      - multiply-query: query-druid-level
+  - id: query-wild-empathy-level
+    name: "Wild Empathy Level"
+    tags: [query]
+    steps:
+      - add-query: query-wild-empathy-level-druid
+      - add-query: query-wild-empathy-level-ranger
+      - add-query: query-wild-empathy-level-shifter
+      - add-query: query-wild-empathy-level-hunter
+      - add-query: query-wild-empathy-level-order-of-the-beast
+  - id: query-has-wild-empathy
+    name: "Has Wild Empathy"
+    tags: [query]
+    steps:
+      - add-query: query-wild-empathy-level
+      - at-most: 1
+  - id: query-wild-empathy
+    name: "Wild Empathy"
+    tags: [query]
+    steps:
+      - add-value: Wild Empathy
+        best-of: [competence, insight, trait]
+        sum-of: [ancestry, circumstance, untyped, penalty]
+      - add-query: query-wild-empathy-level
+      - add-query: query-charisma-modifier
+  - id: query-wild-empathy-by-animal-handling
+    name: "Wild Empathy (Animal Handling)"
+    tags: [query]
+    overrides: query-wild-empathy
+    steps:
+      - add-query: query-skill-animal-handling
+  - id: query-wild-empathy-magical-beast
+    name: "Wild Empathy with a magical beast"
+    tags: [query]
+    steps:
+      - add-query: query-wild-empathy
+      - subtract: 4
+  - id: query-wild-empathy-on-vermin
+    name: "Wild Empathy On Vermin"
+    tags: [query]
+    steps:
+      - add-value: Wild Empathy On Vermin
+        best-of: [base]
+      - at-most: 1
+      - multiply-query: query-has-wild-empathy
   - id: druid-woodland-stride
     name: "Woodland Stride"
   - id: druid-trackless-step

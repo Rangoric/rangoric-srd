@@ -772,6 +772,10 @@ cards:
         sum-of: [levels]
   - id: hunter-animal-companion
     name: "Animal Companion"
+    effects:
+      - on: Animal Companion Link
+        type: base
+        magnitude: 1
   - id: hunter-animal-focus
     name: "Animal Focus"
     scalars:
@@ -783,6 +787,15 @@ cards:
     name: "Orisons"
   - id: hunter-wild-empathy
     name: "Wild Empathy"
+    effects:
+      - override: query-wild-empathy-by-animal-handling
+      - override: query-wild-empathy-animal-companion-by-animal-handling
+  - id: query-wild-empathy-level-hunter
+    name: "Wild Empathy Level (Hunter)"
+    tags: [query]
+    steps:
+      - count-cards-by-template: hunter-wild-empathy
+      - multiply-query: query-hunter-level
   - id: hunter-tactics
     name: "Hunter Tactics"
   - id: hunter-improved-empathic-link
