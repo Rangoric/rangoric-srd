@@ -18,7 +18,7 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: woodweave-coat
-    tags: [item, armor, medium-armor]
+    tags: [item, armor, medium-armor, material/wood]
     settable-values: [size, spiked, cost, weight]
     decks:
       - id: attacks

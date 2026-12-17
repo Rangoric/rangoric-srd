@@ -18,7 +18,7 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: plated-leather
-    tags: [item, armor, light-armor]
+    tags: [item, armor, light-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
     decks:
       - id: attacks

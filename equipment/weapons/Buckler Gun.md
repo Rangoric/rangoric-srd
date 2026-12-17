@@ -22,7 +22,7 @@ cards:
   - id: buckler-gun # a buckler with a double-barreled gun its hand shoots
     name: "Buckler Gun"
     base: firearm
-    tags: [item, shield, arms, buckler, weapon, weapon-group/firearms]
+    tags: [item, shield, arms, buckler, weapon, weapon-group/firearms, material/metal]
     settable-values: [size]
     misfire: 1
     takes-ammunition: ammunition-kind/early-firearm

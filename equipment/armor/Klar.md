@@ -13,7 +13,7 @@ pi-review: 2026-11-22
 tags: [item]
 cards:
   - id: klar
-    tags: [item, shield, held]
+    tags: [item, shield, held, material/wood]
     settable-values: [size]
     spiked: 1
     decks:
