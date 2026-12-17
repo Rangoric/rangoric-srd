@@ -6,6 +6,44 @@ class: ["Medium"]
 tags: [option-type/medium-spirit]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: marshal-spirit
+    name: "Marshal Spirit"
+    tags: [option-type/medium-spirit]
+    decks:
+      - id: medium-spirit-power-lesser
+        name: "Lesser Spirit Power"
+        cards: [marshal-spirit-marshals-order]
+      - medium-spirit-power-intermediate
+      - medium-spirit-power-greater
+      - medium-spirit-power-supreme
+  - id: marshal-spirit-marshals-order
+    name: "Marshal’s Order"
+    tags: [medium-spirit-power/lesser]
+  - id: marshal-spirit-inspiring-call
+    name: "Inspiring Call"
+    tags: [medium-spirit-power/intermediate]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: marshal-spirit-marshals-order
+        count: 1
+  - id: marshal-spirit-decisive-strike
+    name: "Decisive Strike"
+    tags: [medium-spirit-power/greater]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: marshal-spirit-inspiring-call
+        count: 1
+  - id: marshal-spirit-legendary-marshal
+    name: "Legendary Marshal"
+    tags: [medium-spirit-power/supreme]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: marshal-spirit-decisive-strike
+        count: 1
 ---
 
 # Marshal Spirit

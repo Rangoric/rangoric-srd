@@ -6,6 +6,56 @@ class: ["Medium"]
 tags: [option-type/medium-spirit]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: champion-spirit
+    name: "Champion Spirit"
+    tags: [option-type/medium-spirit]
+    decks:
+      - id: medium-spirit-power-lesser
+        name: "Lesser Spirit Power"
+        cards: [champion-spirit-champions-prowess]
+      - medium-spirit-power-intermediate
+      - medium-spirit-power-greater
+      - medium-spirit-power-supreme
+  - id: champion-spirit-champions-prowess
+    name: "Champion’s Prowess"
+    tags: [medium-spirit-power/lesser]
+    decks:
+      - id: proficiency
+        name: "Proficiencies"
+        cards: [martial-weapon-proficiency, champion-spirit-champions-prowess-exotic]
+  - id: champion-spirit-sudden-attack
+    name: "Sudden Attack"
+    tags: [medium-spirit-power/intermediate]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: champion-spirit-champions-prowess
+        count: 1
+  - id: champion-spirit-fleet-charge
+    name: "Fleet Charge"
+    tags: [medium-spirit-power/greater]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: champion-spirit-sudden-attack
+        count: 1
+  - id: champion-spirit-legendary-champion
+    name: "Legendary Champion"
+    tags: [medium-spirit-power/supreme]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: champion-spirit-fleet-charge
+        count: 1
+  - id: champion-spirit-champions-prowess-exotic
+    name: "Exotic Weapon (Champion’s Prowess)"
+    tags: [proficiency]
+    pick-tags: [weapon, exotic]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: pick
 ---
 
 # Champion Spirit
