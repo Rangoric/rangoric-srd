@@ -9,6 +9,15 @@ ability-type: "Sp"
 tags: [option-type/focus-power, ability-type/sp]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: focus-power-necromantic-servant
+    name: "Necromantic Servant (Focus Power)"
+    tags: [option-type/focus-power, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: necromancy-implements
+        count: 1
 ---
 
 # Necromantic Servant

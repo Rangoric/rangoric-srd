@@ -16,6 +16,79 @@ decks:
     capacity:
       - tag: spellcasting/occultist
         value: 1
+  - id: occultist-features
+    name: "Class Features"
+    cards: [hit-die-d8, bab-medium, fortitude-good, reflex-poor, will-good, skill-points-4, occultist-level-point]
+  - id: occultist-implement-schools-1
+    name: "Implement Schools"
+    capacity:
+      - tag: option-type/implement-school
+        value: 2
+  - id: occultist-implement-school
+    name: "Implement School"
+    capacity:
+      - tag: option-type/implement-school
+        value: 1
+  - id: occultist-focus-power-1
+    name: "Focus Power"
+    capacity:
+      - tag: option-type/focus-power
+        value: 1
+      - tag: focus-power-level/3
+        value: 0
+      - tag: focus-power-level/5
+        value: 0
+      - tag: focus-power-level/7
+        value: 0
+      - tag: focus-power-level/9
+        value: 0
+      - tag: focus-power-level/11
+        value: 0
+  - id: occultist-focus-power-3
+    name: "Focus Power"
+    capacity:
+      - tag: option-type/focus-power
+        value: 1
+      - tag: focus-power-level/5
+        value: 0
+      - tag: focus-power-level/7
+        value: 0
+      - tag: focus-power-level/9
+        value: 0
+      - tag: focus-power-level/11
+        value: 0
+  - id: occultist-focus-power-5
+    name: "Focus Power"
+    capacity:
+      - tag: option-type/focus-power
+        value: 1
+      - tag: focus-power-level/7
+        value: 0
+      - tag: focus-power-level/9
+        value: 0
+      - tag: focus-power-level/11
+        value: 0
+  - id: occultist-focus-power-7
+    name: "Focus Power"
+    capacity:
+      - tag: option-type/focus-power
+        value: 1
+      - tag: focus-power-level/9
+        value: 0
+      - tag: focus-power-level/11
+        value: 0
+  - id: occultist-focus-power-9
+    name: "Focus Power"
+    capacity:
+      - tag: option-type/focus-power
+        value: 1
+      - tag: focus-power-level/11
+        value: 0
+  - id: occultist-focus-power-11
+    name: "Focus Power"
+    capacity:
+      - tag: option-type/focus-power
+        value: 1
 cards:
   - id: occultist-spellcasting
     name: "Occultist Spellcasting"
@@ -320,6 +393,452 @@ cards:
       - on: Occultist Spells per Day (6th)
         type: base
         magnitude: 5
+  - id: occultist-level-0
+    name: "Occultist"
+    tags: [class-level, class-level/occultist, level-slot, abstract, unique]
+    decks: [occultist-features, occultist-spellcasting-level]
+  - id: occultist-level-1
+    base: occultist-level-0
+    name: "Occultist 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: occultist-features
+        cards: [fortitude-good-bonus, will-good-bonus, occultist-focus-powers, occultist-implements, occultist-knacks, occultist-mental-focus]
+      - id: occultist-class-skills
+        name: "Class Skills"
+        cards: [class-skill-acrobatics, class-skill-arcana, class-skill-emulation, class-skill-engineering, class-skill-imitation, class-skill-investigation, class-skill-mysticism, class-skill-perception, class-skill-persuasion, class-skill-sense-motive, class-skill-sleight-of-hand, class-skill-society, class-skill-theology]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, martial-weapon-proficiency, armor-proficiency-light, armor-proficiency-medium, shield-proficiency]
+      - occultist-implement-schools-1
+      - occultist-focus-power-1
+  - id: occultist-level-2
+    base: occultist-level-0
+    name: "Occultist 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        maximum: 1
+        as-of: levels
+    decks:
+      - occultist-implement-school
+      - id: occultist-features
+        cards: [occultist-magic-item-skill, occultist-object-reading]
+  - id: occultist-level-3
+    base: occultist-level-0
+    name: "Occultist 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        maximum: 2
+        as-of: levels
+    decks:
+      - occultist-focus-power-3
+  - id: occultist-level-4
+    base: occultist-level-0
+    name: "Occultist 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        minimum: 3
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        maximum: 3
+        as-of: levels
+    decks:
+      - id: occultist-features
+        cards: [occultist-shift-focus]
+  - id: occultist-level-5
+    base: occultist-level-0
+    name: "Occultist 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        minimum: 4
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        maximum: 4
+        as-of: levels
+    decks:
+      - occultist-focus-power-5
+      - id: occultist-features
+        cards: [occultist-aura-sight]
+  - id: occultist-level-6
+    base: occultist-level-0
+    name: "Occultist 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        minimum: 5
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        maximum: 5
+        as-of: levels
+    decks:
+      - occultist-implement-school
+  - id: occultist-level-7
+    base: occultist-level-0
+    name: "Occultist 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        minimum: 6
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        maximum: 6
+        as-of: levels
+    decks:
+      - occultist-focus-power-7
+  - id: occultist-level-8
+    base: occultist-level-0
+    name: "Occultist 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        minimum: 7
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        maximum: 7
+        as-of: levels
+    decks:
+      - id: occultist-features
+        cards: [occultist-magic-circles, occultist-outside-contact]
+  - id: occultist-level-9
+    base: occultist-level-0
+    name: "Occultist 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        minimum: 8
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        maximum: 8
+        as-of: levels
+    decks:
+      - occultist-focus-power-9
+  - id: occultist-level-10
+    base: occultist-level-0
+    name: "Occultist 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        minimum: 9
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        maximum: 9
+        as-of: levels
+    decks:
+      - occultist-implement-school
+  - id: occultist-level-11
+    base: occultist-level-0
+    name: "Occultist 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        minimum: 10
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        maximum: 10
+        as-of: levels
+    decks:
+      - occultist-focus-power-11
+  - id: occultist-level-12
+    base: occultist-level-0
+    name: "Occultist 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        minimum: 11
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        maximum: 11
+        as-of: levels
+    decks:
+      - id: occultist-features
+        cards: [occultist-binding-circles]
+  - id: occultist-level-13
+    base: occultist-level-0
+    name: "Occultist 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        minimum: 12
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        maximum: 12
+        as-of: levels
+    decks:
+      - occultist-focus-power-11
+  - id: occultist-level-14
+    base: occultist-level-0
+    name: "Occultist 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        minimum: 13
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        maximum: 13
+        as-of: levels
+    decks:
+      - occultist-implement-school
+  - id: occultist-level-15
+    base: occultist-level-0
+    name: "Occultist 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        minimum: 14
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        maximum: 14
+        as-of: levels
+    decks:
+      - occultist-focus-power-11
+  - id: occultist-level-16
+    base: occultist-level-0
+    name: "Occultist 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        minimum: 15
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        maximum: 15
+        as-of: levels
+    decks:
+      - id: occultist-features
+        cards: [occultist-fast-circles]
+  - id: occultist-level-17
+    base: occultist-level-0
+    name: "Occultist 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        minimum: 16
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        maximum: 16
+        as-of: levels
+    decks:
+      - occultist-focus-power-11
+  - id: occultist-level-18
+    base: occultist-level-0
+    name: "Occultist 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        minimum: 17
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        maximum: 17
+        as-of: levels
+    decks:
+      - occultist-implement-school
+  - id: occultist-level-19
+    base: occultist-level-0
+    name: "Occultist 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        minimum: 18
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        maximum: 18
+        as-of: levels
+    decks:
+      - occultist-focus-power-11
+  - id: occultist-level-20
+    base: occultist-level-0
+    name: "Occultist 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        minimum: 19
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/occultist
+        maximum: 19
+        as-of: levels
+    decks:
+      - id: occultist-features
+        cards: [occultist-implement-mastery]
+  - id: occultist-level-point
+    name: "Occultist Level +1"
+    on: Occultist Level
+    type: levels
+    magnitude: 1
+  - id: query-occultist-level
+    name: "Occultist Level"
+    tags: [query]
+    steps:
+      - add-value: Occultist Level
+        sum-of: [levels]
+  - id: occultist-focus-powers
+    name: "Focus Powers"
+  - id: occultist-implements
+    name: "Implements"
+  - id: occultist-knacks
+    name: "Knacks"
+  - id: occultist-mental-focus
+    name: "Mental Focus"
+    tags: [mental-focus-pool]
+    scalars:
+      - id: points-spent
+        max: query-occultist-mental-focus
+  - id: occultist-magic-item-skill
+    name: "Magic Item Skill"
+    effects:
+      - on: Emulation
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-occultist-level
+        conditional-minimum: 2
+      - on: Emulation
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-occultist-level
+        conditional-minimum: 4
+      - on: Emulation
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-occultist-level
+        conditional-minimum: 6
+      - on: Emulation
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-occultist-level
+        conditional-minimum: 8
+      - on: Emulation
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-occultist-level
+        conditional-minimum: 10
+      - on: Emulation
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-occultist-level
+        conditional-minimum: 12
+      - on: Emulation
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-occultist-level
+        conditional-minimum: 14
+      - on: Emulation
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-occultist-level
+        conditional-minimum: 16
+      - on: Emulation
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-occultist-level
+        conditional-minimum: 18
+      - on: Emulation
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-occultist-level
+        conditional-minimum: 20
+  - id: occultist-object-reading
+    name: "Object Reading"
+  - id: occultist-shift-focus
+    name: "Shift Focus"
+  - id: occultist-aura-sight
+    name: "Aura Sight"
+  - id: occultist-magic-circles
+    name: "Magic Circles"
+  - id: occultist-outside-contact
+    name: "Outside Contact"
+  - id: occultist-binding-circles
+    name: "Binding Circles"
+  - id: occultist-fast-circles
+    name: "Fast Circles"
+  - id: occultist-implement-mastery
+    name: "Implement Mastery"
+    on: Mental Focus Points
+    type: untyped
+    magnitude: 4
+  - id: query-occultist-mental-focus
+    name: "Mental Focus Points"
+    tags: [query]
+    steps:
+      - add-query: query-occultist-level
+      - add-query: query-intelligence-modifier
+      - add-value: Mental Focus Points
+        sum-of: [untyped]
+      - at-least: 0
+  - id: query-mental-focus-pool
+    name: "Mental Focus Pools"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: mental-focus-pool
 ---
 
 ## Character Classes

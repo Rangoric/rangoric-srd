@@ -46,6 +46,7 @@ cards:
         sum-of: [ancestry, untyped, penalty]
       - add-query: query-wisdom-modifier
       - add-query: query-charisma-to-defenses
+      - add-query: query-charisma-to-will
       - add: 10
   - id: fortitude-good
     name: "Fortitude (good)"

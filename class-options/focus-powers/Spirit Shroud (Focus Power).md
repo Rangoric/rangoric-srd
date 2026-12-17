@@ -9,6 +9,15 @@ ability-type: "Su"
 tags: [option-type/focus-power, ability-type/su]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: focus-power-spirit-shroud
+    name: "Spirit Shroud (Focus Power)"
+    tags: [option-type/focus-power, focus-power-level/3, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: necromancy-implements
+        count: 1
 ---
 
 # Spirit Shroud

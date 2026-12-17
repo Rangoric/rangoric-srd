@@ -6,6 +6,18 @@ class: ["Occultist"]
 tags: [option-type/implement-school]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: evocation-implements
+    name: "Evocation Implements"
+    tags: [option-type/implement-school]
+    decks:
+      - id: evocation-implements-base-focus-power
+        name: "Base Focus Power"
+        granted: true
+        cards: [focus-power-energy-ray]
+  - id: focus-power-energy-ray
+    name: "Energy Ray (Focus Power)"
+    tags: [unique]
 ---
 
 # Evocation Implements

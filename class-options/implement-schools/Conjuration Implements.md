@@ -6,6 +6,18 @@ class: ["Occultist"]
 tags: [option-type/implement-school]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: conjuration-implements
+    name: "Conjuration Implements"
+    tags: [option-type/implement-school]
+    decks:
+      - id: conjuration-implements-base-focus-power
+        name: "Base Focus Power"
+        granted: true
+        cards: [focus-power-servitor]
+  - id: focus-power-servitor
+    name: "Servitor (Focus Power)"
+    tags: [unique]
 ---
 
 # Conjuration Implements

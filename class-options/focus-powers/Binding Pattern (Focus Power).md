@@ -9,6 +9,15 @@ ability-type: "Sp"
 tags: [option-type/focus-power, ability-type/sp]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: focus-power-binding-pattern
+    name: "Binding Pattern (Focus Power)"
+    tags: [option-type/focus-power, focus-power-level/7, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: enchantment-implements
+        count: 1
 ---
 
 # Binding Pattern

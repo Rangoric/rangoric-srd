@@ -9,6 +9,15 @@ ability-type: "Su"
 tags: [option-type/focus-power, ability-type/su]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: focus-power-soulbound-puppet
+    name: "Soulbound Puppet (Focus Power)"
+    tags: [option-type/focus-power, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: necromancy-implements
+        count: 1
 ---
 
 # Soulbound Puppet
