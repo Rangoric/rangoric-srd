@@ -26,6 +26,7 @@ Written `class-level/<value>` for the class, on that class's level 0, so every l
 - `class-level/fighter`
 - `class-level/gunslinger`
 - `class-level/kineticist`
+- `class-level/medium`
 - `class-level/monk`
 - `class-level/ninja`
 - `class-level/paladin`

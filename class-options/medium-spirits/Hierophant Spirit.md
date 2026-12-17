@@ -6,6 +6,44 @@ class: ["Medium"]
 tags: [option-type/medium-spirit]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: hierophant-spirit
+    name: "Hierophant Spirit"
+    tags: [option-type/medium-spirit]
+    decks:
+      - id: medium-spirit-power-lesser
+        name: "Lesser Spirit Power"
+        cards: [hierophant-spirit-divine-surge]
+      - medium-spirit-power-intermediate
+      - medium-spirit-power-greater
+      - medium-spirit-power-supreme
+  - id: hierophant-spirit-divine-surge
+    name: "Divine Surge"
+    tags: [medium-spirit-power/lesser]
+  - id: hierophant-spirit-energy-font
+    name: "Energy Font"
+    tags: [medium-spirit-power/intermediate]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: hierophant-spirit-divine-surge
+        count: 1
+  - id: hierophant-spirit-overflowing-grace
+    name: "Overflowing Grace"
+    tags: [medium-spirit-power/greater]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: hierophant-spirit-energy-font
+        count: 1
+  - id: hierophant-spirit-legendary-hierophant
+    name: "Legendary Hierophant"
+    tags: [medium-spirit-power/supreme]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: hierophant-spirit-overflowing-grace
+        count: 1
 ---
 
 # Hierophant Spirit
