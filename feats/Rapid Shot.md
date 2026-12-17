@@ -5,6 +5,17 @@ prerequisites: "Dex 13, Point Blank Shot."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+cards:
+  - id: rapid-shot
+    name: "Rapid Shot"
+    tags: [combat-style/archery, feat, fighter-bonus, unique] # the extra attack waits on the full attack (workshop #989)
+    prerequisites:
+      - query: query-dexterity
+        minimum: 13
+      - query: query-card-by-id
+        query-params:
+          id: point-blank-shot
+        count: 1
 ---
 
 # Rapid Shot
