@@ -6,6 +6,25 @@ class: ["Warpriest"]
 tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: liberation-blessing
+    name: "Liberation Blessing"
+    tags: [option-type/blessing, unique]
+    decks:
+      - id: liberation-blessing-minor
+        name: "Minor Power"
+        cards: [liberation-blessing-liberation]
+      - id: liberation-blessing-major
+        name: "Major Power"
+        capacity:
+          - tag: blessing-power/liberation
+            value: query-warpriest-major-blessing
+  - id: liberation-blessing-liberation
+    name: "Liberation"
+    tags: [blessing-power]
+  - id: liberation-blessing-freedoms-shout
+    name: "Freedom’s Shout"
+    tags: [blessing-power, blessing-power/liberation]
 ---
 
 # Liberation Blessing

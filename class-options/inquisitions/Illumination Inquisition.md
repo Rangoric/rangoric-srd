@@ -6,6 +6,25 @@ class: ["Inquisitor"]
 tags: [option-type/inquisition]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: illumination-inquisition
+    name: "Illumination Inquisition"
+    tags: [option-type/inquisition, cleric-domain, unique]
+    decks:
+      - id: illumination-inquisition-powers
+        name: "Granted Powers"
+        cards: [illumination-inquisition-illuminating-touch]
+      - id: illumination-inquisition-power-4
+        name: "Granted Power"
+        capacity:
+          - tag: inquisition-power/aura-of-enlightenment
+            value: query-domain-power-4
+  - id: illumination-inquisition-illuminating-touch
+    name: "Illuminating Touch"
+    tags: [inquisition-power]
+  - id: illumination-inquisition-aura-of-enlightenment
+    name: "Aura of Enlightenment"
+    tags: [inquisition-power, inquisition-power/aura-of-enlightenment]
 ---
 
 # Illumination Inquisition

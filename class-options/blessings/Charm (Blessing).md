@@ -6,6 +6,25 @@ class: ["Warpriest"]
 tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: charm-blessing
+    name: "Charm Blessing"
+    tags: [option-type/blessing, unique]
+    decks:
+      - id: charm-blessing-minor
+        name: "Minor Power"
+        cards: [charm-blessing-charming-presence]
+      - id: charm-blessing-major
+        name: "Major Power"
+        capacity:
+          - tag: blessing-power/charm
+            value: query-warpriest-major-blessing
+  - id: charm-blessing-charming-presence
+    name: "Charming Presence"
+    tags: [blessing-power]
+  - id: charm-blessing-dominance-aura
+    name: "Dominance Aura"
+    tags: [blessing-power, blessing-power/charm]
 ---
 
 # Charm Blessing

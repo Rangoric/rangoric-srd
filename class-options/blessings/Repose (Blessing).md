@@ -6,6 +6,25 @@ class: ["Warpriest"]
 tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: repose-blessing
+    name: "Repose Blessing"
+    tags: [option-type/blessing, unique]
+    decks:
+      - id: repose-blessing-minor
+        name: "Minor Power"
+        cards: [repose-blessing-gentle-rest]
+      - id: repose-blessing-major
+        name: "Major Power"
+        capacity:
+          - tag: blessing-power/repose
+            value: query-warpriest-major-blessing
+  - id: repose-blessing-gentle-rest
+    name: "Gentle Rest"
+    tags: [blessing-power]
+  - id: repose-blessing-back-to-the-grave
+    name: "Back to the Grave"
+    tags: [blessing-power, blessing-power/repose]
 ---
 
 # Repose Blessing

@@ -6,6 +6,10 @@ class: ["Inquisitor"]
 tags: [option-type/inquisition]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spellkiller-inquisition
+    name: "Spellkiller Inquisition"
+    tags: [option-type/inquisition, cleric-domain, unique]
 ---
 
 # Spellkiller Inquisition

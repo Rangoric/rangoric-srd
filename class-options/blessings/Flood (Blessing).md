@@ -6,6 +6,25 @@ class: ["Warpriest"]
 tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: flood-blessing
+    name: "Flood Blessing"
+    tags: [option-type/blessing, unique]
+    decks:
+      - id: flood-blessing-minor
+        name: "Minor Power"
+        cards: [flood-blessing-lasting-breath]
+      - id: flood-blessing-major
+        name: "Major Power"
+        capacity:
+          - tag: blessing-power/flood
+            value: query-warpriest-major-blessing
+  - id: flood-blessing-lasting-breath
+    name: "Lasting Breath"
+    tags: [blessing-power]
+  - id: flood-blessing-tsunami-burst
+    name: "Tsunami Burst"
+    tags: [blessing-power, blessing-power/flood]
 ---
 
 # Flood Blessing

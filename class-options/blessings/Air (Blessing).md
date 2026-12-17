@@ -6,6 +6,25 @@ class: ["Warpriest"]
 tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: air-blessing
+    name: "Air Blessing"
+    tags: [option-type/blessing, unique]
+    decks:
+      - id: air-blessing-minor
+        name: "Minor Power"
+        cards: [air-blessing-zephyrs-gift]
+      - id: air-blessing-major
+        name: "Major Power"
+        capacity:
+          - tag: blessing-power/air
+            value: query-warpriest-major-blessing
+  - id: air-blessing-zephyrs-gift
+    name: "Zephyr’s Gift"
+    tags: [blessing-power]
+  - id: air-blessing-soaring-assault
+    name: "Soaring Assault"
+    tags: [blessing-power, blessing-power/air]
 ---
 
 # Air Blessing

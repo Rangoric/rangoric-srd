@@ -6,6 +6,25 @@ class: ["Warpriest"]
 tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: law-blessing
+    name: "Law Blessing"
+    tags: [option-type/blessing, unique]
+    decks:
+      - id: law-blessing-minor
+        name: "Minor Power"
+        cards: [law-blessing-axiomatic-strike]
+      - id: law-blessing-major
+        name: "Major Power"
+        capacity:
+          - tag: blessing-power/law
+            value: query-warpriest-major-blessing
+  - id: law-blessing-axiomatic-strike
+    name: "Axiomatic Strike"
+    tags: [blessing-power]
+  - id: law-blessing-battle-companion
+    name: "Battle Companion"
+    tags: [blessing-power, blessing-power/law]
 ---
 
 # Law Blessing

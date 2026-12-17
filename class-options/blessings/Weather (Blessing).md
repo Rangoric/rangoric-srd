@@ -6,6 +6,25 @@ class: ["Warpriest"]
 tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: weather-blessing
+    name: "Weather Blessing"
+    tags: [option-type/blessing, unique]
+    decks:
+      - id: weather-blessing-minor
+        name: "Minor Power"
+        cards: [weather-blessing-storm-strike]
+      - id: weather-blessing-major
+        name: "Major Power"
+        capacity:
+          - tag: blessing-power/weather
+            value: query-warpriest-major-blessing
+  - id: weather-blessing-storm-strike
+    name: "Storm Strike"
+    tags: [blessing-power]
+  - id: weather-blessing-wind-barrier
+    name: "Wind Barrier"
+    tags: [blessing-power, blessing-power/weather]
 ---
 
 # Weather Blessing

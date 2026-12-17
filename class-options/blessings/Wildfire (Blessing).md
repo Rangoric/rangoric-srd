@@ -6,6 +6,25 @@ class: ["Warpriest"]
 tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: wildfire-blessing
+    name: "Wildfire Blessing"
+    tags: [option-type/blessing, unique]
+    decks:
+      - id: wildfire-blessing-minor
+        name: "Minor Power"
+        cards: [wildfire-blessing-leaping-flames]
+      - id: wildfire-blessing-major
+        name: "Major Power"
+        capacity:
+          - tag: blessing-power/wildfire
+            value: query-warpriest-major-blessing
+  - id: wildfire-blessing-leaping-flames
+    name: "Leaping Flames"
+    tags: [blessing-power]
+  - id: wildfire-blessing-fiery-wake
+    name: "Fiery Wake"
+    tags: [blessing-power, blessing-power/wildfire]
 ---
 
 # Wildfire Blessing

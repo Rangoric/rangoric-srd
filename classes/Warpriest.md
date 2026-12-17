@@ -16,6 +16,14 @@ decks:
     capacity:
       - tag: spellcasting/warpriest
         value: 1
+  - id: warpriest-features
+    name: "Class Features"
+    cards: [hit-die-d8, bab-medium, fortitude-good, reflex-poor, will-good, skill-points-2, warpriest-level-point]
+  - id: warpriest-bonus-feat
+    name: "Bonus Feat"
+    capacity:
+      - tag: fighter-bonus
+        value: 1
 cards:
   - id: warpriest-bonus-languages
     name: "Bonus Languages"
@@ -344,6 +352,729 @@ cards:
       - on: Warpriest Spells per Day (6th)
         type: base
         magnitude: 5
+  - id: warpriest-level-0
+    name: "Warpriest"
+    tags: [class-level, class-level/warpriest, level-slot, abstract, unique]
+    decks: [warpriest-features, warpriest-spellcasting-level]
+  - id: warpriest-level-1
+    base: warpriest-level-0
+    name: "Warpriest 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: warpriest-features
+        cards: [fortitude-good-bonus, will-good-bonus, warpriest-bonus-languages, warpriest-aura, warpriest-blessings, warpriest-favored-weapon, warpriest-focus-weapon, warpriest-orisons, warpriest-sacred-weapon, warpriest-spontaneous-casting]
+      - id: warpriest-class-skills
+        name: "Class Skills"
+        cards: [class-skill-arcana, class-skill-athletics, class-skill-engineering, class-skill-fieldcraft, class-skill-intimidation, class-skill-medicine, class-skill-mysticism, class-skill-persuasion, class-skill-sense-motive, class-skill-theology]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, martial-weapon-proficiency, armor-proficiency-light, armor-proficiency-medium, armor-proficiency-heavy, shield-proficiency]
+  - id: warpriest-level-2
+    base: warpriest-level-0
+    name: "Warpriest 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        maximum: 1
+        as-of: levels
+    decks:
+      - id: warpriest-features
+        cards: [warpriest-fervor]
+  - id: warpriest-level-3
+    base: warpriest-level-0
+    name: "Warpriest 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        maximum: 2
+        as-of: levels
+    decks:
+      - warpriest-bonus-feat
+  - id: warpriest-level-4
+    base: warpriest-level-0
+    name: "Warpriest 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        minimum: 3
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        maximum: 3
+        as-of: levels
+    decks:
+      - id: warpriest-features
+        cards: [warpriest-channel-energy, warpriest-sacred-weapon-enhancement]
+  - id: warpriest-level-5
+    base: warpriest-level-0
+    name: "Warpriest 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        minimum: 4
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        maximum: 4
+        as-of: levels
+  - id: warpriest-level-6
+    base: warpriest-level-0
+    name: "Warpriest 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        minimum: 5
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        maximum: 5
+        as-of: levels
+    decks:
+      - warpriest-bonus-feat
+  - id: warpriest-level-7
+    base: warpriest-level-0
+    name: "Warpriest 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        minimum: 6
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        maximum: 6
+        as-of: levels
+    decks:
+      - id: warpriest-features
+        cards: [warpriest-sacred-armor]
+  - id: warpriest-level-8
+    base: warpriest-level-0
+    name: "Warpriest 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        minimum: 7
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        maximum: 7
+        as-of: levels
+  - id: warpriest-level-9
+    base: warpriest-level-0
+    name: "Warpriest 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        minimum: 8
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        maximum: 8
+        as-of: levels
+    decks:
+      - warpriest-bonus-feat
+  - id: warpriest-level-10
+    base: warpriest-level-0
+    name: "Warpriest 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        minimum: 9
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        maximum: 9
+        as-of: levels
+  - id: warpriest-level-11
+    base: warpriest-level-0
+    name: "Warpriest 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        minimum: 10
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        maximum: 10
+        as-of: levels
+  - id: warpriest-level-12
+    base: warpriest-level-0
+    name: "Warpriest 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        minimum: 11
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        maximum: 11
+        as-of: levels
+    decks:
+      - warpriest-bonus-feat
+  - id: warpriest-level-13
+    base: warpriest-level-0
+    name: "Warpriest 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        minimum: 12
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        maximum: 12
+        as-of: levels
+  - id: warpriest-level-14
+    base: warpriest-level-0
+    name: "Warpriest 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        minimum: 13
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        maximum: 13
+        as-of: levels
+  - id: warpriest-level-15
+    base: warpriest-level-0
+    name: "Warpriest 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        minimum: 14
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        maximum: 14
+        as-of: levels
+    decks:
+      - warpriest-bonus-feat
+  - id: warpriest-level-16
+    base: warpriest-level-0
+    name: "Warpriest 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        minimum: 15
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        maximum: 15
+        as-of: levels
+  - id: warpriest-level-17
+    base: warpriest-level-0
+    name: "Warpriest 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        minimum: 16
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        maximum: 16
+        as-of: levels
+  - id: warpriest-level-18
+    base: warpriest-level-0
+    name: "Warpriest 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        minimum: 17
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        maximum: 17
+        as-of: levels
+    decks:
+      - warpriest-bonus-feat
+  - id: warpriest-level-19
+    base: warpriest-level-0
+    name: "Warpriest 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        minimum: 18
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        maximum: 18
+        as-of: levels
+  - id: warpriest-level-20
+    base: warpriest-level-0
+    name: "Warpriest 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        minimum: 19
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        maximum: 19
+        as-of: levels
+    decks:
+      - id: warpriest-features
+        cards: [warpriest-aspect-of-war]
+  - id: warpriest-level-point
+    name: "Warpriest Level +1"
+    on: Warpriest Level
+    type: levels
+    magnitude: 1
+  - id: query-warpriest-level
+    name: "Warpriest Level"
+    tags: [query]
+    steps:
+      - add-value: Warpriest Level
+        sum-of: [levels]
+  - id: warpriest-aura
+    name: "Aura"
+  - id: warpriest-blessings
+    name: "Blessings"
+    scalars:
+      - id: uses-spent
+        max: query-warpriest-blessing-uses
+    decks:
+      - id: warpriest-blessings-chosen
+        name: "Blessings"
+        capacity:
+          - tag: option-type/blessing
+            value: 2
+  - id: query-warpriest-blessing-uses
+    name: "Blessing Uses"
+    tags: [query]
+    steps:
+      - add-query: query-warpriest-level
+      - divide: 2
+      - add: 3
+  - id: query-warpriest-major-blessing
+    name: "Major Blessing from 10th Level"
+    tags: [query]
+    steps:
+      - add-query: query-warpriest-level
+      - subtract: 9
+      - at-least: 0
+      - at-most: 1
+  - id: warpriest-favored-weapon
+    name: "Favored Weapon"
+    pick-tags: [weapon]
+    effects:
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: pick
+      - on: Favored Weapon
+        type: base
+        magnitude: 1
+        for: pick
+  - id: query-favored-weapon
+    name: "Favored Weapon"
+    tags: [query]
+    steps:
+      - add-value: Favored Weapon
+        best-of: [base]
+  - id: warpriest-focus-weapon
+    name: "Focus Weapon"
+    pick-tags: [weapon]
+    effects:
+      - on: Attack
+        type: weapon-focus
+        magnitude: 1
+        for: pick
+      - on: Weapon Focus
+        type: base
+        magnitude: 1
+        for: pick
+  - id: warpriest-orisons
+    name: "Orisons"
+  - id: warpriest-sacred-weapon
+    name: "Sacred Weapon"
+    effects:
+      - on: Base Damage
+        die-count: 1
+        die-sides: 6
+        for-query: query-warpriest-sacred-weapon
+      - on: Base Damage
+        die-count: 1
+        die-sides: 8
+        for-query: query-warpriest-sacred-weapon
+        conditional-when-query: query-warpriest-level
+        conditional-minimum: 5
+      - on: Base Damage
+        die-count: 1
+        die-sides: 10
+        for-query: query-warpriest-sacred-weapon
+        conditional-when-query: query-warpriest-level
+        conditional-minimum: 10
+      - on: Base Damage
+        die-count: 2
+        die-sides: 6
+        for-query: query-warpriest-sacred-weapon
+        conditional-when-query: query-warpriest-level
+        conditional-minimum: 15
+      - on: Base Damage
+        die-count: 2
+        die-sides: 8
+        for-query: query-warpriest-sacred-weapon
+        conditional-when-query: query-warpriest-level
+        conditional-minimum: 20
+  - id: query-warpriest-sacred-weapon
+    name: "Sacred Weapon"
+    tags: [query]
+    steps:
+      - add-query: query-weapon-focus
+      - add-query: query-favored-weapon
+      - at-most: 1
+  - id: warpriest-spontaneous-casting
+    name: "Spontaneous Casting"
+    decks:
+      - id: warpriest-spontaneous-casting-kind
+        name: "Cure or Inflict"
+        capacity:
+          - tag: warpriest-choice/spontaneous-casting
+            value: 1
+  - id: warpriest-spontaneous-cure
+    name: "Cure Spells"
+    tags: [warpriest-choice/spontaneous-casting]
+  - id: warpriest-spontaneous-inflict
+    name: "Inflict Spells"
+    tags: [warpriest-choice/spontaneous-casting]
+  - id: warpriest-fervor
+    name: "Fervor"
+    scalars:
+      - id: uses-spent
+        max: query-warpriest-fervor-uses
+    decks:
+      - id: warpriest-fervor-kind
+        name: "Energy"
+        capacity:
+          - tag: warpriest-choice/fervor
+            value: 1
+  - id: query-warpriest-fervor-uses
+    name: "Fervor Uses"
+    tags: [query]
+    steps:
+      - add-query: query-warpriest-level
+      - divide: 2
+      - add-query: query-wisdom-modifier
+      - at-least: 0
+  - id: query-warpriest-fervor-dice
+    name: "Fervor Dice"
+    tags: [query]
+    steps:
+      - add-query: query-warpriest-level
+      - add: 1
+      - divide: 3
+  - id: warpriest-fervor-positive
+    name: "Fervor: Positive Energy"
+    tags: [warpriest-choice/fervor]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: warpriest-spontaneous-cure
+        minimum: 1
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [warpriest-fervor-heal-living]
+  - id: warpriest-fervor-negative
+    name: "Fervor: Negative Energy"
+    tags: [warpriest-choice/fervor]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: warpriest-spontaneous-inflict
+        minimum: 1
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [warpriest-fervor-heal-undead]
+  - id: warpriest-fervor-heal-living
+    name: "Fervor: Heal the Living"
+    tags: [action]
+    target-prerequisites:
+      - query: query-channel-living
+        minimum: 1
+    do:
+      - id: dice
+        roll: query-warpriest-fervor-dice
+        die-sides: 6
+    apply:
+      - heal: dice
+    recoil:
+      - spend: uses-spent
+        of: warpriest-fervor
+  - id: warpriest-fervor-heal-undead
+    name: "Fervor: Heal Undead"
+    tags: [action]
+    target-prerequisites:
+      - query: query-channel-undead
+        minimum: 1
+    do:
+      - id: dice
+        roll: query-warpriest-fervor-dice
+        die-sides: 6
+    apply:
+      - heal: dice
+    recoil:
+      - spend: uses-spent
+        of: warpriest-fervor
+  - id: warpriest-channel-energy
+    name: "Channel Energy"
+    decks:
+      - id: warpriest-channel-energy-kind
+        name: "Energy"
+        capacity:
+          - tag: channel-energy-kind/warpriest
+            value: 1
+  - id: warpriest-channel-positive-energy
+    base: channel-positive-energy
+    name: "Channel Positive Energy"
+    tags: [channel-energy-kind/warpriest]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: warpriest-spontaneous-cure
+        minimum: 1
+    scalars:
+      - id: uses-spent
+        max: query-warpriest-channel-uses
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [warpriest-channel-positive-energy-heal, warpriest-channel-positive-energy-harm, warpriest-channel-positive-energy-heal-fervor, warpriest-channel-positive-energy-harm-fervor]
+  - id: warpriest-channel-positive-energy-heal
+    name: "Channel Positive Energy: Heal the Living"
+    tags: [action]
+    target-prerequisites:
+      - query: query-channel-living
+        minimum: 1
+    do:
+      - id: dice
+        roll: query-warpriest-fervor-dice
+        die-sides: 6
+    apply:
+      - heal: dice
+    recoil:
+      - spend: uses-spent
+        of: warpriest-channel-positive-energy
+  - id: warpriest-channel-positive-energy-harm
+    name: "Channel Positive Energy: Harm Undead"
+    tags: [action]
+    target-prerequisites:
+      - query: query-channel-undead
+        minimum: 1
+    do:
+      - id: dice
+        roll: query-warpriest-fervor-dice
+        die-sides: 6
+      - id: will
+        attack-defense: query-will
+        attack-query: query-warpriest-channel-attack
+    apply:
+      - damage: dice
+        half-on-miss: will
+    recoil:
+      - spend: uses-spent
+        of: warpriest-channel-positive-energy
+  - id: warpriest-channel-positive-energy-heal-fervor
+    name: "Channel Positive Energy: Heal the Living (Fervor)"
+    tags: [action]
+    target-prerequisites:
+      - query: query-channel-living
+        minimum: 1
+    do:
+      - id: dice
+        roll: query-warpriest-fervor-dice
+        die-sides: 6
+    apply:
+      - heal: dice
+    recoil:
+      - spend: uses-spent
+        of: warpriest-fervor
+        amount: 2
+  - id: warpriest-channel-positive-energy-harm-fervor
+    name: "Channel Positive Energy: Harm Undead (Fervor)"
+    tags: [action]
+    target-prerequisites:
+      - query: query-channel-undead
+        minimum: 1
+    do:
+      - id: dice
+        roll: query-warpriest-fervor-dice
+        die-sides: 6
+      - id: will
+        attack-defense: query-will
+        attack-query: query-warpriest-channel-attack
+    apply:
+      - damage: dice
+        half-on-miss: will
+    recoil:
+      - spend: uses-spent
+        of: warpriest-fervor
+        amount: 2
+  - id: warpriest-channel-negative-energy
+    base: channel-negative-energy
+    name: "Channel Negative Energy"
+    tags: [channel-energy-kind/warpriest]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: warpriest-spontaneous-inflict
+        minimum: 1
+    scalars:
+      - id: uses-spent
+        max: query-warpriest-channel-uses
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [warpriest-channel-negative-energy-harm, warpriest-channel-negative-energy-heal, warpriest-channel-negative-energy-harm-fervor, warpriest-channel-negative-energy-heal-fervor]
+  - id: warpriest-channel-negative-energy-harm
+    name: "Channel Negative Energy: Harm the Living"
+    tags: [action]
+    target-prerequisites:
+      - query: query-channel-living
+        minimum: 1
+    do:
+      - id: dice
+        roll: query-warpriest-fervor-dice
+        die-sides: 6
+      - id: will
+        attack-defense: query-will
+        attack-query: query-warpriest-channel-attack
+    apply:
+      - damage: dice
+        half-on-miss: will
+    recoil:
+      - spend: uses-spent
+        of: warpriest-channel-negative-energy
+  - id: warpriest-channel-negative-energy-heal
+    name: "Channel Negative Energy: Heal Undead"
+    tags: [action]
+    target-prerequisites:
+      - query: query-channel-undead
+        minimum: 1
+    do:
+      - id: dice
+        roll: query-warpriest-fervor-dice
+        die-sides: 6
+    apply:
+      - heal: dice
+    recoil:
+      - spend: uses-spent
+        of: warpriest-channel-negative-energy
+  - id: warpriest-channel-negative-energy-harm-fervor
+    name: "Channel Negative Energy: Harm the Living (Fervor)"
+    tags: [action]
+    target-prerequisites:
+      - query: query-channel-living
+        minimum: 1
+    do:
+      - id: dice
+        roll: query-warpriest-fervor-dice
+        die-sides: 6
+      - id: will
+        attack-defense: query-will
+        attack-query: query-warpriest-channel-attack
+    apply:
+      - damage: dice
+        half-on-miss: will
+    recoil:
+      - spend: uses-spent
+        of: warpriest-fervor
+        amount: 2
+  - id: warpriest-channel-negative-energy-heal-fervor
+    name: "Channel Negative Energy: Heal Undead (Fervor)"
+    tags: [action]
+    target-prerequisites:
+      - query: query-channel-undead
+        minimum: 1
+    do:
+      - id: dice
+        roll: query-warpriest-fervor-dice
+        die-sides: 6
+    apply:
+      - heal: dice
+    recoil:
+      - spend: uses-spent
+        of: warpriest-fervor
+        amount: 2
+  - id: query-warpriest-channel-uses
+    name: "Warpriest Channel Energy Uses"
+    tags: [query]
+    steps:
+      - add-value: Channel Energy Uses
+        sum-of: [untyped]
+      - at-least: 0
+  - id: query-warpriest-channel-attack
+    name: "Warpriest Channel Energy Attack"
+    tags: [query]
+    steps:
+      - add-query: query-warpriest-level
+      - divide: 2
+      - add-query: query-wisdom-modifier
+      - add-value: Channel Energy Attack
+        sum-of: [untyped]
+  - id: warpriest-sacred-weapon-enhancement
+    name: "Sacred Weapon Enhancement"
+    scalars:
+      - id: rounds-spent
+        max: query-warpriest-level
+  - id: warpriest-sacred-armor
+    name: "Sacred Armor"
+    scalars:
+      - id: minutes-spent
+        max: query-warpriest-level
+  - id: warpriest-aspect-of-war
+    name: "Aspect of War"
 ---
 
 ## Character Classes

@@ -6,6 +6,25 @@ class: ["Warpriest"]
 tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: earth-blessing
+    name: "Earth Blessing"
+    tags: [option-type/blessing, unique]
+    decks:
+      - id: earth-blessing-minor
+        name: "Minor Power"
+        cards: [earth-blessing-acid-strike]
+      - id: earth-blessing-major
+        name: "Major Power"
+        capacity:
+          - tag: blessing-power/earth
+            value: query-warpriest-major-blessing
+  - id: earth-blessing-acid-strike
+    name: "Acid Strike"
+    tags: [blessing-power]
+  - id: earth-blessing-armor-of-earth
+    name: "Armor of Earth"
+    tags: [blessing-power, blessing-power/earth]
 ---
 
 # Earth Blessing

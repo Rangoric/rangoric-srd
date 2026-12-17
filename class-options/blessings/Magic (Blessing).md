@@ -6,6 +6,25 @@ class: ["Warpriest"]
 tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: magic-blessing
+    name: "Magic Blessing"
+    tags: [option-type/blessing, unique]
+    decks:
+      - id: magic-blessing-minor
+        name: "Minor Power"
+        cards: [magic-blessing-hand-of-the-acolyte]
+      - id: magic-blessing-major
+        name: "Major Power"
+        capacity:
+          - tag: blessing-power/magic
+            value: query-warpriest-major-blessing
+  - id: magic-blessing-hand-of-the-acolyte
+    name: "Hand of the Acolyte"
+    tags: [blessing-power]
+  - id: magic-blessing-blessed-magic
+    name: "Blessed Magic"
+    tags: [blessing-power, blessing-power/magic]
 ---
 
 # Magic Blessing

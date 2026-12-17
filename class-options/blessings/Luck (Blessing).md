@@ -6,6 +6,25 @@ class: ["Warpriest"]
 tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: luck-blessing
+    name: "Luck Blessing"
+    tags: [option-type/blessing, unique]
+    decks:
+      - id: luck-blessing-minor
+        name: "Minor Power"
+        cards: [luck-blessing-lucky-presence]
+      - id: luck-blessing-major
+        name: "Major Power"
+        capacity:
+          - tag: blessing-power/luck
+            value: query-warpriest-major-blessing
+  - id: luck-blessing-lucky-presence
+    name: "Lucky Presence"
+    tags: [blessing-power]
+  - id: luck-blessing-unlucky-enemy
+    name: "Unlucky Enemy"
+    tags: [blessing-power, blessing-power/luck]
 ---
 
 # Luck Blessing

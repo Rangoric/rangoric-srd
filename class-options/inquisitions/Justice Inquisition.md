@@ -6,6 +6,25 @@ class: ["Inquisitor"]
 tags: [option-type/inquisition]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: justice-inquisition
+    name: "Justice Inquisition"
+    tags: [option-type/inquisition, cleric-domain, unique]
+    decks:
+      - id: justice-inquisition-powers
+        name: "Granted Powers"
+        cards: [justice-inquisition-judicious-force]
+      - id: justice-inquisition-power-6
+        name: "Granted Power"
+        capacity:
+          - tag: inquisition-power/chains-of-justice
+            value: query-domain-power-6
+  - id: justice-inquisition-judicious-force
+    name: "Judicious Force"
+    tags: [inquisition-power]
+  - id: justice-inquisition-chains-of-justice
+    name: "Chains of Justice"
+    tags: [inquisition-power, inquisition-power/chains-of-justice]
 ---
 
 # Justice Inquisition

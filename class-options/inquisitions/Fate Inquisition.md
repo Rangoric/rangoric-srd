@@ -6,6 +6,25 @@ class: ["Inquisitor"]
 tags: [option-type/inquisition]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: fate-inquisition
+    name: "Fate Inquisition"
+    tags: [option-type/inquisition, cleric-domain, unique]
+    decks:
+      - id: fate-inquisition-powers
+        name: "Granted Powers"
+        cards: [fate-inquisition-augury]
+      - id: fate-inquisition-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: inquisition-power/agent-of-fate
+            value: query-domain-power-8
+  - id: fate-inquisition-augury
+    name: "Augury"
+    tags: [inquisition-power]
+  - id: fate-inquisition-agent-of-fate
+    name: "Agent of Fate"
+    tags: [inquisition-power, inquisition-power/agent-of-fate]
 ---
 
 # Fate Inquisition

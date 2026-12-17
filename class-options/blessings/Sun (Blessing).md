@@ -6,6 +6,25 @@ class: ["Warpriest"]
 tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: sun-blessing
+    name: "Sun Blessing"
+    tags: [option-type/blessing, unique]
+    decks:
+      - id: sun-blessing-minor
+        name: "Minor Power"
+        cards: [sun-blessing-blinding-strike]
+      - id: sun-blessing-major
+        name: "Major Power"
+        capacity:
+          - tag: blessing-power/sun
+            value: query-warpriest-major-blessing
+  - id: sun-blessing-blinding-strike
+    name: "Blinding Strike"
+    tags: [blessing-power]
+  - id: sun-blessing-cleansing-fire
+    name: "Cleansing Fire"
+    tags: [blessing-power, blessing-power/sun]
 ---
 
 # Sun Blessing
