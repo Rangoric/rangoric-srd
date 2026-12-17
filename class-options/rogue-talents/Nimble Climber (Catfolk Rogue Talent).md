@@ -14,9 +14,14 @@ cards:
   - id: rogue-talent-nimble-climber-catfolk
     name: "Nimble Climber (Catfolk)"
     tags: [option-type/rogue-talent, unique]
-    on: Athletics to climb
-    type: untyped
-    magnitude: 4
+    effects:
+      - on: Athletics to climb
+        type: untyped
+        magnitude: 4
+      - on: Athletics to climb Take 10 Under Stress
+        type: base
+        magnitude: 1
+        conditional-when-card: catfolk-climber
 ---
 
 # Nimble Climber

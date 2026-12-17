@@ -1275,6 +1275,49 @@ cards:
     scalars:
       - id: uses-spent
         max: query-bard-lore-master-uses
+    effects:
+      - on: Arcana Take 10 Under Stress
+        type: base
+        magnitude: 1
+        conditional-when-query: query-skill-arcana-trained
+      - on: Dungeoneering Take 10 Under Stress
+        type: base
+        magnitude: 1
+        conditional-when-query: query-skill-dungeoneering-trained
+      - on: Nature Take 10 Under Stress
+        type: base
+        magnitude: 1
+        conditional-when-query: query-skill-nature-trained
+      - on: Psionics Take 10 Under Stress
+        type: base
+        magnitude: 1
+        conditional-when-query: query-skill-psionics-trained
+      - on: Psychic Take 10 Under Stress
+        type: base
+        magnitude: 1
+        conditional-when-query: query-skill-psychic-trained
+      - on: Society Take 10 Under Stress
+        type: base
+        magnitude: 1
+        conditional-when-query: query-skill-society-trained
+      - on: Tactics Take 10 Under Stress
+        type: base
+        magnitude: 1
+        conditional-when-query: query-skill-tactics-trained
+      - on: Theology Take 10 Under Stress
+        type: base
+        magnitude: 1
+        conditional-when-query: query-skill-theology-trained
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [bard-lore-master-take-20]
+  - id: bard-lore-master-take-20
+    name: "Lore Master: Take 20"
+    tags: [action]
+    recoil:
+      - spend: uses-spent
+        of: bard-lore-master
   - id: query-bard-lore-master-uses
     name: "Lore Master Uses"
     tags: [query]
@@ -1318,6 +1361,13 @@ cards:
         cards: [class-skill-acrobatics, class-skill-alchemy, class-skill-animal-handling, class-skill-appraise, class-skill-arcana, class-skill-athletics, class-skill-background, class-skill-computers, class-skill-deception, class-skill-dungeoneering, class-skill-emulation, class-skill-engineering, class-skill-escape-artist, class-skill-fieldcraft, class-skill-imitation, class-skill-intimidation, class-skill-investigation, class-skill-linguistics, class-skill-medicine, class-skill-meditation, class-skill-mysticism, class-skill-nature, class-skill-perception, class-skill-performance, class-skill-persuasion, class-skill-piloting, class-skill-psionics, class-skill-psychic, class-skill-sense-motive, class-skill-sleight-of-hand, class-skill-society, class-skill-stealth, class-skill-tactics, class-skill-theology]
   - id: bard-jack-of-all-trades-take-10
     name: "Jack-of-All-Trades: Take 10"
+    effects:
+      - on: Take 10 Under Stress
+        type: base
+        magnitude: 1
+      - on: Take 10 Where Not Allowed
+        type: base
+        magnitude: 1
   - id: query-versatile-performance-act-deception
     name: "Deception by Performance (act)"
     tags: [query]

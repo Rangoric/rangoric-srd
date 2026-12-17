@@ -9,6 +9,9 @@ cards:
   - id: elf-spirit-of-the-waters
     name: "Spirit of the Waters"
     tags: [ancestry-slot/elf-weapon-familiarity, ancestry-slot/elf-elven-magic]
+    on: Athletics to swim Take 10 Under Stress
+    type: base
+    magnitude: 1
 ---
 
 # Spirit of the Waters
