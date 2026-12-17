@@ -8,6 +8,15 @@ level: 16
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: discovery-eternal-potion
+    name: "Eternal Potion"
+    tags: [option-type/discovery, discovery-level/16, investigator-discovery, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: discovery-extend-potion
+        minimum: 1
 ---
 
 # Eternal Potion

@@ -7,6 +7,10 @@ bomb: false
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: discovery-chameleon
+    name: "Chameleon"
+    tags: [option-type/discovery, unique]
 ---
 
 # Chameleon

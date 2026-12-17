@@ -16,6 +16,112 @@ decks:
     capacity:
       - tag: spellcasting/alchemist
         value: 1
+  - id: alchemist-features
+    name: "Class Features"
+    cards: [hit-die-d8, bab-medium, fortitude-good, reflex-good, will-poor, skill-points-4, alchemist-level-point]
+  - id: alchemist-discovery-2
+    name: "Discovery"
+    capacity:
+      - tag: option-type/discovery
+        value: 1
+      - tag: discovery-level/3
+        value: 0
+      - tag: discovery-level/4
+        value: 0
+      - tag: discovery-level/6
+        value: 0
+      - tag: discovery-level/8
+        value: 0
+      - tag: discovery-level/10
+        value: 0
+      - tag: discovery-level/12
+        value: 0
+      - tag: discovery-level/14
+        value: 0
+      - tag: discovery-level/16
+        value: 0
+  - id: alchemist-discovery-4
+    name: "Discovery"
+    capacity:
+      - tag: option-type/discovery
+        value: 1
+      - tag: discovery-level/6
+        value: 0
+      - tag: discovery-level/8
+        value: 0
+      - tag: discovery-level/10
+        value: 0
+      - tag: discovery-level/12
+        value: 0
+      - tag: discovery-level/14
+        value: 0
+      - tag: discovery-level/16
+        value: 0
+  - id: alchemist-discovery-6
+    name: "Discovery"
+    capacity:
+      - tag: option-type/discovery
+        value: 1
+      - tag: discovery-level/8
+        value: 0
+      - tag: discovery-level/10
+        value: 0
+      - tag: discovery-level/12
+        value: 0
+      - tag: discovery-level/14
+        value: 0
+      - tag: discovery-level/16
+        value: 0
+  - id: alchemist-discovery-8
+    name: "Discovery"
+    capacity:
+      - tag: option-type/discovery
+        value: 1
+      - tag: discovery-level/10
+        value: 0
+      - tag: discovery-level/12
+        value: 0
+      - tag: discovery-level/14
+        value: 0
+      - tag: discovery-level/16
+        value: 0
+  - id: alchemist-discovery-10
+    name: "Discovery"
+    capacity:
+      - tag: option-type/discovery
+        value: 1
+      - tag: discovery-level/12
+        value: 0
+      - tag: discovery-level/14
+        value: 0
+      - tag: discovery-level/16
+        value: 0
+  - id: alchemist-discovery-12
+    name: "Discovery"
+    capacity:
+      - tag: option-type/discovery
+        value: 1
+      - tag: discovery-level/14
+        value: 0
+      - tag: discovery-level/16
+        value: 0
+  - id: alchemist-discovery-14
+    name: "Discovery"
+    capacity:
+      - tag: option-type/discovery
+        value: 1
+      - tag: discovery-level/16
+        value: 0
+  - id: alchemist-discovery-16
+    name: "Discovery"
+    capacity:
+      - tag: option-type/discovery
+        value: 1
+  - id: alchemist-discovery-18
+    name: "Discovery"
+    capacity:
+      - tag: option-type/discovery
+        value: 1
 cards:
   - id: alchemist-spellcasting
     name: "Alchemist Spellcasting"
@@ -320,6 +426,604 @@ cards:
       - on: Alchemist Extracts per Day (6th)
         type: base
         magnitude: 5
+  - id: alchemist-level-0
+    name: "Alchemist"
+    tags: [class-level, class-level/alchemist, level-slot, abstract, unique]
+    decks: [alchemist-features, alchemist-spellcasting-level]
+  - id: alchemist-level-1
+    base: alchemist-level-0
+    name: "Alchemist 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: alchemist-features
+        cards: [fortitude-good-bonus, reflex-good-bonus, alchemist-alchemy, alchemist-bomb, alchemist-bomb-die, alchemist-brew-potion, alchemist-mutagen, alchemist-throw-anything]
+      - id: alchemist-class-skills
+        name: "Class Skills"
+        cards: [class-skill-acrobatics, class-skill-alchemy, class-skill-arcana, class-skill-emulation, class-skill-engineering, class-skill-fieldcraft, class-skill-investigation, class-skill-medicine, class-skill-mysticism, class-skill-nature, class-skill-perception, class-skill-sleight-of-hand]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, armor-proficiency-light]
+      - id: alchemist-throw-anything-feat
+        name: "Throw Anything"
+        granted: true # its cards need no prerequisites; its starting cards come even when already held
+        cards: [throw-anything]
+  - id: alchemist-level-2
+    base: alchemist-level-0
+    name: "Alchemist 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        maximum: 1
+        as-of: levels
+    decks:
+      - alchemist-discovery-2
+      - id: alchemist-features
+        cards: [alchemist-poison-resistance, alchemist-poison-use]
+  - id: alchemist-level-3
+    base: alchemist-level-0
+    name: "Alchemist 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        maximum: 2
+        as-of: levels
+    decks:
+      - id: alchemist-features
+        cards: [alchemist-bomb-die, alchemist-swift-alchemy]
+  - id: alchemist-level-4
+    base: alchemist-level-0
+    name: "Alchemist 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        minimum: 3
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        maximum: 3
+        as-of: levels
+    decks:
+      - alchemist-discovery-4
+  - id: alchemist-level-5
+    base: alchemist-level-0
+    name: "Alchemist 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        minimum: 4
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        maximum: 4
+        as-of: levels
+    decks:
+      - id: alchemist-features
+        cards: [alchemist-bomb-die]
+  - id: alchemist-level-6
+    base: alchemist-level-0
+    name: "Alchemist 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        minimum: 5
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        maximum: 5
+        as-of: levels
+    decks:
+      - alchemist-discovery-6
+      - id: alchemist-features
+        cards: [alchemist-swift-poisoning]
+  - id: alchemist-level-7
+    base: alchemist-level-0
+    name: "Alchemist 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        minimum: 6
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        maximum: 6
+        as-of: levels
+    decks:
+      - id: alchemist-features
+        cards: [alchemist-bomb-die]
+  - id: alchemist-level-8
+    base: alchemist-level-0
+    name: "Alchemist 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        minimum: 7
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        maximum: 7
+        as-of: levels
+    decks:
+      - alchemist-discovery-8
+  - id: alchemist-level-9
+    base: alchemist-level-0
+    name: "Alchemist 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        minimum: 8
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        maximum: 8
+        as-of: levels
+    decks:
+      - id: alchemist-features
+        cards: [alchemist-bomb-die]
+  - id: alchemist-level-10
+    base: alchemist-level-0
+    name: "Alchemist 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        minimum: 9
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        maximum: 9
+        as-of: levels
+    decks:
+      - alchemist-discovery-10
+      - id: alchemist-features
+        cards: [alchemist-poison-immunity]
+  - id: alchemist-level-11
+    base: alchemist-level-0
+    name: "Alchemist 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        minimum: 10
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        maximum: 10
+        as-of: levels
+    decks:
+      - id: alchemist-features
+        cards: [alchemist-bomb-die]
+  - id: alchemist-level-12
+    base: alchemist-level-0
+    name: "Alchemist 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        minimum: 11
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        maximum: 11
+        as-of: levels
+    decks:
+      - alchemist-discovery-12
+  - id: alchemist-level-13
+    base: alchemist-level-0
+    name: "Alchemist 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        minimum: 12
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        maximum: 12
+        as-of: levels
+    decks:
+      - id: alchemist-features
+        cards: [alchemist-bomb-die]
+  - id: alchemist-level-14
+    base: alchemist-level-0
+    name: "Alchemist 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        minimum: 13
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        maximum: 13
+        as-of: levels
+    decks:
+      - alchemist-discovery-14
+      - id: alchemist-features
+        cards: [alchemist-persistent-mutagen]
+  - id: alchemist-level-15
+    base: alchemist-level-0
+    name: "Alchemist 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        minimum: 14
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        maximum: 14
+        as-of: levels
+    decks:
+      - id: alchemist-features
+        cards: [alchemist-bomb-die]
+  - id: alchemist-level-16
+    base: alchemist-level-0
+    name: "Alchemist 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        minimum: 15
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        maximum: 15
+        as-of: levels
+    decks:
+      - alchemist-discovery-16
+  - id: alchemist-level-17
+    base: alchemist-level-0
+    name: "Alchemist 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        minimum: 16
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        maximum: 16
+        as-of: levels
+    decks:
+      - id: alchemist-features
+        cards: [alchemist-bomb-die]
+  - id: alchemist-level-18
+    base: alchemist-level-0
+    name: "Alchemist 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        minimum: 17
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        maximum: 17
+        as-of: levels
+    decks:
+      - alchemist-discovery-18
+      - id: alchemist-features
+        cards: [alchemist-instant-alchemy]
+  - id: alchemist-level-19
+    base: alchemist-level-0
+    name: "Alchemist 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        minimum: 18
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        maximum: 18
+        as-of: levels
+    decks:
+      - id: alchemist-features
+        cards: [alchemist-bomb-die]
+  - id: alchemist-level-20
+    base: alchemist-level-0
+    name: "Alchemist 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        minimum: 19
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        maximum: 19
+        as-of: levels
+    decks:
+      - id: alchemist-features
+        cards: [alchemist-grand-discovery]
+  - id: alchemist-level-point
+    name: "Alchemist Level +1"
+    on: Alchemist Level
+    type: levels
+    magnitude: 1
+  - id: query-alchemist-level
+    name: "Alchemist Level"
+    tags: [query]
+    steps:
+      - add-value: Alchemist Level
+        sum-of: [levels]
+  - id: alchemist-alchemy
+    name: "Alchemy"
+    effects:
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 1
+        conditional-when-query: query-alchemist-level
+        conditional-minimum: 1
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 2
+        conditional-when-query: query-alchemist-level
+        conditional-minimum: 2
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 3
+        conditional-when-query: query-alchemist-level
+        conditional-minimum: 3
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 4
+        conditional-when-query: query-alchemist-level
+        conditional-minimum: 4
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 5
+        conditional-when-query: query-alchemist-level
+        conditional-minimum: 5
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 6
+        conditional-when-query: query-alchemist-level
+        conditional-minimum: 6
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 7
+        conditional-when-query: query-alchemist-level
+        conditional-minimum: 7
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 8
+        conditional-when-query: query-alchemist-level
+        conditional-minimum: 8
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 9
+        conditional-when-query: query-alchemist-level
+        conditional-minimum: 9
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 10
+        conditional-when-query: query-alchemist-level
+        conditional-minimum: 10
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 11
+        conditional-when-query: query-alchemist-level
+        conditional-minimum: 11
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 12
+        conditional-when-query: query-alchemist-level
+        conditional-minimum: 12
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 13
+        conditional-when-query: query-alchemist-level
+        conditional-minimum: 13
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 14
+        conditional-when-query: query-alchemist-level
+        conditional-minimum: 14
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 15
+        conditional-when-query: query-alchemist-level
+        conditional-minimum: 15
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 16
+        conditional-when-query: query-alchemist-level
+        conditional-minimum: 16
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 17
+        conditional-when-query: query-alchemist-level
+        conditional-minimum: 17
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 18
+        conditional-when-query: query-alchemist-level
+        conditional-minimum: 18
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 19
+        conditional-when-query: query-alchemist-level
+        conditional-minimum: 19
+      - on: Alchemy to make alchemical items
+        type: competence
+        magnitude: 20
+        conditional-when-query: query-alchemist-level
+        conditional-minimum: 20
+  - id: alchemist-brew-potion
+    name: "Brew Potion"
+  - id: alchemist-bomb
+    name: "Bomb"
+    tags: [bomb-pool]
+    scalars:
+      - id: uses-spent
+        max: query-alchemist-bombs
+  - id: query-alchemist-bombs
+    name: "Bombs per Day"
+    tags: [query]
+    steps:
+      - add-query: query-alchemist-level
+      - add-query: query-intelligence-modifier
+      - add-value: Bombs per Day
+        sum-of: [untyped]
+      - at-least: 0
+  - id: query-bomb-pool
+    name: "Bombs"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: bomb-pool
+  - id: alchemist-bomb-die
+    name: "Bomb +1d6"
+    on: Bomb Dice
+    type: levels
+    magnitude: 1
+  - id: query-bomb-dice
+    name: "Bomb Dice"
+    tags: [query]
+    steps:
+      - add-value: Bomb Dice
+        sum-of: [levels]
+  - id: alchemist-mutagen
+    name: "Mutagen"
+  - id: alchemist-throw-anything
+    name: "Throw Anything"
+  - id: alchemist-poison-resistance
+    name: "Poison Resistance"
+  - id: alchemist-poison-use
+    name: "Poison Use"
+  - id: alchemist-swift-alchemy
+    name: "Swift Alchemy"
+  - id: alchemist-swift-poisoning
+    name: "Swift Poisoning"
+  - id: alchemist-poison-immunity
+    name: "Poison Immunity"
+  - id: alchemist-persistent-mutagen
+    name: "Persistent Mutagen"
+  - id: alchemist-instant-alchemy
+    name: "Instant Alchemy"
+  - id: alchemist-grand-discovery
+    name: "Grand Discovery"
+    decks:
+      - id: alchemist-grand-discovery-discoveries
+        name: "Discoveries"
+        capacity:
+          - tag: option-type/discovery
+            value: 2
+      - id: alchemist-grand-discovery-grand
+        name: "Grand Discovery"
+        capacity:
+          - tag: option-type/grand-discovery
+            value: 1
+  - id: query-discovery-level
+    name: "Alchemist Level for Discoveries"
+    tags: [query]
+    steps:
+      - add-query: query-alchemist-level
+      - add-query: query-investigator-level
+  - id: query-discovery-level-3
+    name: "Discoveries of 3rd Level"
+    tags: [query]
+    steps:
+      - add-query: query-discovery-level
+      - subtract: 2
+      - at-least: 0
+      - at-most: 1
+  - id: query-discovery-level-4
+    name: "Discoveries of 4th Level"
+    tags: [query]
+    steps:
+      - add-query: query-discovery-level
+      - subtract: 3
+      - at-least: 0
+      - at-most: 1
+  - id: query-discovery-level-6
+    name: "Discoveries of 6th Level"
+    tags: [query]
+    steps:
+      - add-query: query-discovery-level
+      - subtract: 5
+      - at-least: 0
+      - at-most: 1
+  - id: query-discovery-level-8
+    name: "Discoveries of 8th Level"
+    tags: [query]
+    steps:
+      - add-query: query-discovery-level
+      - subtract: 7
+      - at-least: 0
+      - at-most: 1
+  - id: query-discovery-level-10
+    name: "Discoveries of 10th Level"
+    tags: [query]
+    steps:
+      - add-query: query-discovery-level
+      - subtract: 9
+      - at-least: 0
+      - at-most: 1
+  - id: query-discovery-level-12
+    name: "Discoveries of 12th Level"
+    tags: [query]
+    steps:
+      - add-query: query-discovery-level
+      - subtract: 11
+      - at-least: 0
+      - at-most: 1
+  - id: query-discovery-level-14
+    name: "Discoveries of 14th Level"
+    tags: [query]
+    steps:
+      - add-query: query-discovery-level
+      - subtract: 13
+      - at-least: 0
+      - at-most: 1
+  - id: query-discovery-level-16
+    name: "Discoveries of 16th Level"
+    tags: [query]
+    steps:
+      - add-query: query-discovery-level
+      - subtract: 15
+      - at-least: 0
+      - at-most: 1
 ---
 
 ## Character Classes

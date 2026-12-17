@@ -7,6 +7,10 @@ studied: false
 tags: [option-type/investigator-talent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: investigator-talent-device-talent
+    name: "Device Talent"
+    tags: [option-type/investigator-talent, unique]
 ---
 
 # Device Talent

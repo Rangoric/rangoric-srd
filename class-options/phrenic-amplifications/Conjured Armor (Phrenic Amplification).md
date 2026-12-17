@@ -9,6 +9,10 @@ ability-type: "Su"
 tags: [option-type/phrenic-amplification, ability-type/su]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: phrenic-amplification-conjured-armor
+    name: "Conjured Armor (Phrenic Amplification)"
+    tags: [option-type/phrenic-amplification, unique]
 ---
 
 # Conjured Armor

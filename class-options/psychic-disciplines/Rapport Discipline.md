@@ -7,6 +7,55 @@ phrenic-pool-ability: "Charisma"
 tags: [option-type/psychic-discipline]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: rapport-discipline
+    name: "Rapport Discipline"
+    tags: [option-type/psychic-discipline]
+    decks:
+      - id: rapport-discipline-powers
+        name: "Discipline Powers"
+        cards: [rapport-discipline-emotional-bond, rapport-discipline-emotional-push]
+      - id: rapport-discipline-power-share-memory
+        name: "Discipline Power"
+        capacity:
+          - tag: psychic-discipline-power/share-memory
+            value: query-psychic-discipline-power-5
+      - id: rapport-discipline-power-team-player
+        name: "Discipline Power"
+        capacity:
+          - tag: psychic-discipline-power/team-player
+            value: query-psychic-discipline-power-5
+      - id: rapport-discipline-power-shared-skill
+        name: "Discipline Power"
+        capacity:
+          - tag: psychic-discipline-power/shared-skill
+            value: query-psychic-discipline-power-13
+  - id: rapport-discipline-emotional-bond
+    name: "Emotional Bond"
+    tags: [psychic-discipline-power]
+  - id: rapport-discipline-emotional-push
+    name: "Emotional Push"
+    tags: [psychic-discipline-power]
+  - id: rapport-discipline-share-memory
+    name: "Share Memory"
+    tags: [psychic-discipline-power, psychic-discipline-power/share-memory]
+  - id: rapport-discipline-team-player
+    name: "Team Player"
+    tags: [psychic-discipline-power, psychic-discipline-power/team-player]
+    decks:
+      - id: rapport-discipline-team-player-feat-5
+        name: "Teamwork Feat"
+        capacity:
+          - tag: teamwork
+            value: 1
+      - id: rapport-discipline-team-player-feat-13
+        name: "Teamwork Feat"
+        capacity:
+          - tag: teamwork
+            value: query-psychic-discipline-power-13
+  - id: rapport-discipline-shared-skill
+    name: "Shared Skill"
+    tags: [psychic-discipline-power, psychic-discipline-power/shared-skill]
 ---
 
 # Rapport Discipline

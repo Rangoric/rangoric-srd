@@ -8,6 +8,10 @@ level: 9
 tags: [option-type/investigator-talent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: investigator-talent-studied-defense
+    name: "Studied Defense"
+    tags: [option-type/investigator-talent, investigator-talent-level/9, unique]
 ---
 
 # Studied Defense

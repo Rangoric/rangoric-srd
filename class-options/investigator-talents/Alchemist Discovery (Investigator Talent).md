@@ -7,6 +7,24 @@ studied: false
 tags: [option-type/investigator-talent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: investigator-talent-alchemist-discovery
+    name: "Alchemist Discovery"
+    tags: [option-type/investigator-talent]
+    decks:
+      - id: investigator-talent-alchemist-discovery-pick
+        name: "Alchemist Discovery"
+        capacity:
+          - tag: investigator-discovery
+            value: 1
+          - tag: discovery-level/6
+            value: query-discovery-level-6
+          - tag: discovery-level/8
+            value: query-discovery-level-8
+          - tag: discovery-level/12
+            value: query-discovery-level-12
+          - tag: discovery-level/16
+            value: query-discovery-level-16
 ---
 
 # Alchemist Discovery

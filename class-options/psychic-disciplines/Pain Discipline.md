@@ -7,6 +7,36 @@ phrenic-pool-ability: "Charisma"
 tags: [option-type/psychic-discipline]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: pain-discipline
+    name: "Pain Discipline"
+    tags: [option-type/psychic-discipline]
+    decks:
+      - id: pain-discipline-powers
+        name: "Discipline Powers"
+        cards: [pain-discipline-painful-reminder, pain-discipline-power-from-pain]
+      - id: pain-discipline-power-live-on
+        name: "Discipline Power"
+        capacity:
+          - tag: psychic-discipline-power/live-on
+            value: query-psychic-discipline-power-5
+      - id: pain-discipline-power-agonizing-wound
+        name: "Discipline Power"
+        capacity:
+          - tag: psychic-discipline-power/agonizing-wound
+            value: query-psychic-discipline-power-13
+  - id: pain-discipline-painful-reminder
+    name: "Painful Reminder"
+    tags: [psychic-discipline-power]
+  - id: pain-discipline-power-from-pain
+    name: "Power from Pain"
+    tags: [psychic-discipline-power]
+  - id: pain-discipline-live-on
+    name: "Live On"
+    tags: [psychic-discipline-power, psychic-discipline-power/live-on]
+  - id: pain-discipline-agonizing-wound
+    name: "Agonizing Wound"
+    tags: [psychic-discipline-power, psychic-discipline-power/agonizing-wound]
 ---
 
 # Pain Discipline

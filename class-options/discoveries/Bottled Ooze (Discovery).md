@@ -8,6 +8,10 @@ level: 6
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: discovery-bottled-ooze
+    name: "Bottled Ooze"
+    tags: [option-type/discovery, discovery-level/6, unique]
 ---
 
 # Bottled Ooze

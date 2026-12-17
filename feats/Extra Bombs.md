@@ -4,6 +4,18 @@ section: "Feats"
 prerequisites: "Bomb class feature."
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: extra-bombs
+    name: "Extra Bombs"
+    tags: [feat]
+    pick-tags: [bomb-pool]
+    prerequisites:
+      - query: query-bomb-pool
+        minimum: 1
+    on: Bombs per Day
+    type: untyped
+    magnitude: 2
+    for: pick
 ---
 
 # Extra Bombs

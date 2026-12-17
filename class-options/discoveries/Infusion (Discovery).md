@@ -7,6 +7,10 @@ bomb: false
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: discovery-infusion
+    name: "Infusion"
+    tags: [option-type/discovery, investigator-discovery, unique]
 ---
 
 # Infusion

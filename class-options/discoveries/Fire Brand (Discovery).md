@@ -8,6 +8,15 @@ ancestry: "Goblin"
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: discovery-fire-brand
+    name: "Fire Brand"
+    tags: [option-type/discovery, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: goblin
+        minimum: 1
 ---
 
 # Fire Brand

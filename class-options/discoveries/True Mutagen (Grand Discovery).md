@@ -7,6 +7,15 @@ level: 20
 tags: [option-type/grand-discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: grand-discovery-true-mutagen
+    name: "True Mutagen"
+    tags: [option-type/grand-discovery, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: discovery-grand-mutagen
+        minimum: 1
 ---
 
 # True Mutagen

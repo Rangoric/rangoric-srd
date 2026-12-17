@@ -8,6 +8,19 @@ level: 16
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: discovery-greater-plague-bomb
+    name: "Greater Plague Bomb"
+    tags: [option-type/discovery, discovery-level/16, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: discovery-plague-bomb
+        minimum: 1
+      - query: query-card-by-id
+        query-params:
+          id: discovery-smoke-bomb
+        minimum: 1
 ---
 
 # Greater Plague Bomb

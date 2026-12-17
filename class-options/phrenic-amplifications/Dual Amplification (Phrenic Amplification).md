@@ -9,6 +9,10 @@ ability-type: "Ex"
 tags: [option-type/phrenic-amplification, ability-type/ex]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: phrenic-amplification-dual-amplification
+    name: "Dual Amplification (Phrenic Amplification)"
+    tags: [option-type/phrenic-amplification, phrenic-amplification-level/11, unique]
 ---
 
 # Dual Amplification

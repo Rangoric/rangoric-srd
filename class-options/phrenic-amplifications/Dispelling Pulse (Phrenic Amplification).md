@@ -9,6 +9,10 @@ ability-type: "Su"
 tags: [option-type/phrenic-amplification, ability-type/su]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: phrenic-amplification-dispelling-pulse
+    name: "Dispelling Pulse (Phrenic Amplification)"
+    tags: [option-type/phrenic-amplification, phrenic-amplification-level/11, unique]
 ---
 
 # Dispelling Pulse

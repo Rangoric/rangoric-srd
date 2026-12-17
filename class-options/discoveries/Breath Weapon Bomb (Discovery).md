@@ -8,6 +8,10 @@ level: 6
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: discovery-breath-weapon-bomb
+    name: "Breath Weapon Bomb"
+    tags: [option-type/discovery, discovery-level/6, unique]
 ---
 
 # Breath Weapon Bomb

@@ -8,6 +8,10 @@ level: 6
 tags: [option-type/discovery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: discovery-poison-conversion
+    name: "Poison Conversion"
+    tags: [option-type/discovery, discovery-level/6, investigator-discovery, unique]
 ---
 
 # Poison Conversion
