@@ -16,7 +16,7 @@ cards:
     tags: [query]
     steps:
       - add: 4
-      - subtract-query: query-armor-limits-run
+      - subtract-query: query-run-limited
       - add-value: Run Multiplier
         sum-of: [untyped]
   - id: query-running-speed
@@ -42,7 +42,7 @@ cards:
     steps:
       - add-query: query-speed-before-armor
       - divide: 15
-      - multiply-query: query-armor-slows
+      - multiply-query: query-slowed
   - id: query-speed-after-first-armor-step
     name: "Speed After First Armor Step"
     tags: [query]
@@ -57,6 +57,294 @@ cards:
       - add-query: query-speed-after-first-armor-step
       - divide: 15
       - multiply-query: query-armor-slows-twice
+  - id: query-gear-carried # Basic Equipment and Inventory, carried contents included; never Dropped Items
+    name: "Gear Carried"
+    tags: [query]
+    include-carried: true
+    find:
+      - cards-by-template: basic-equipment
+      - cards-by-template: inventory
+  - id: query-weight-carried # the weight worn and carried, in tenths of a pound, each item by the size it was made for
+    name: "Weight Carried"
+    tags: [query]
+    within: query-gear-carried
+    steps:
+      - count-weight-by-tags: item
+        size-weights: [1, 1, 1, 5, 10, 20, 50, 80, 120] # tenths of the Medium weight, fine to colossal
+      - divide: 10
+  - id: query-carrying-strength # the Strength Table: Carrying Capacity reads
+    name: "Carrying Strength"
+    tags: [query]
+    steps:
+      - add-query: query-strength
+  - id: query-carrying-fours # tens of Strength above 20 (Tremendous Strength)
+    name: "Carrying Strength Fours"
+    tags: [query]
+    steps:
+      - add-query: query-carrying-strength
+      - subtract: 20
+      - divide: 10
+      - at-least: 0
+  - id: query-carrying-ramp # the row less from, at least 0, at most span, times times: what a stretch of rows adds
+    name: "Carrying Capacity Ramp"
+    tags: [query]
+    params: [from, span, times]
+    steps:
+      - add-query: query-carrying-fours
+      - multiply: -10
+      - add-query: query-carrying-strength # the row of the table: Strength less 10 for each ten above 20
+      - subtract: $from
+      - at-least: 0
+      - at-most: $span
+      - multiply: $times
+  - id: query-carrying-row-thirds # thirds of the row's heavy load, in pounds, rounded down: 1 the light load, 2 the medium, 3 the heavy
+    name: "Carrying Capacity Row Thirds"
+    tags: [query]
+    params: [thirds]
+    steps: # what each row adds to the one before, as ramps: the heavy load of the row
+      - add-query: query-carrying-ramp
+        query-params:
+          from: 0
+          span: 10
+          times: 10
+      - add-query: query-carrying-ramp
+        query-params:
+          from: 10
+          span: 2
+          times: 15
+      - add-query: query-carrying-ramp
+        query-params:
+          from: 12
+          span: 1
+          times: 20
+      - add-query: query-carrying-ramp
+        query-params:
+          from: 13
+          span: 2
+          times: 25
+      - add-query: query-carrying-ramp
+        query-params:
+          from: 15
+          span: 2
+          times: 30
+      - add-query: query-carrying-ramp
+        query-params:
+          from: 17
+          span: 1
+          times: 40
+      - add-query: query-carrying-ramp
+        query-params:
+          from: 18
+          span: 2
+          times: 50
+      - add-query: query-carrying-ramp
+        query-params:
+          from: 20
+          span: 2
+          times: 60
+      - add-query: query-carrying-ramp
+        query-params:
+          from: 22
+          span: 1
+          times: 80
+      - add-query: query-carrying-ramp
+        query-params:
+          from: 23
+          span: 2
+          times: 100
+      - add-query: query-carrying-ramp
+        query-params:
+          from: 25
+          span: 2
+          times: 120
+      - add-query: query-carrying-ramp
+        query-params:
+          from: 27
+          span: 1
+          times: 160
+      - add-query: query-carrying-ramp
+        query-params:
+          from: 28
+          span: 1
+          times: 200
+      - multiply: $thirds
+      - divide: 3
+  - id: query-carrying-fours-factor # 4 when the tens above 20 are more than past, else 1
+    name: "Carrying Capacity Fours Factor"
+    tags: [query]
+    params: [past]
+    steps:
+      - add-query: query-carrying-fours
+      - subtract: $past
+      - at-least: 0
+      - at-most: 1
+      - multiply: 3
+      - add: 1
+  - id: query-carrying-size-larger # times when the size is more than past steps larger than Medium, else 0
+    name: "Carrying Capacity Size Larger"
+    tags: [query]
+    params: [past, times]
+    steps:
+      - add-query: query-size-steps-larger
+        query-params:
+          past: $past
+      - at-most: 1
+      - multiply: $times
+  - id: query-carrying-size-smaller # times when the size is more than past steps smaller than Medium, else 0
+    name: "Carrying Capacity Size Smaller"
+    tags: [query]
+    params: [past, times]
+    steps:
+      - add-query: query-size-steps-smaller
+        query-params:
+          past: $past
+      - at-most: 1
+      - multiply: $times
+  - id: query-carrying-multiplier-eighths # the size's multiplier in eighths (Large 16, Small 6), times 4 for each ten above 20
+    name: "Carrying Capacity Multiplier"
+    tags: [query]
+    steps:
+      - add: 8
+      - add-query: query-carrying-size-larger
+        query-params:
+          past: 0
+          times: 8
+      - add-query: query-carrying-size-larger
+        query-params:
+          past: 1
+          times: 16
+      - add-query: query-carrying-size-larger
+        query-params:
+          past: 2
+          times: 32
+      - add-query: query-carrying-size-larger
+        query-params:
+          past: 3
+          times: 64
+      - add-query: query-carrying-size-smaller
+        query-params:
+          past: 0
+          times: -2
+      - add-query: query-carrying-size-smaller
+        query-params:
+          past: 1
+          times: -2
+      - add-query: query-carrying-size-smaller
+        query-params:
+          past: 2
+          times: -2
+      - add-query: query-carrying-size-smaller
+        query-params:
+          past: 3
+          times: -1
+      - multiply-query: query-carrying-fours-factor
+        query-params:
+          past: 0
+      - multiply-query: query-carrying-fours-factor
+        query-params:
+          past: 1
+      - multiply-query: query-carrying-fours-factor
+        query-params:
+          past: 2
+      - multiply-query: query-carrying-fours-factor
+        query-params:
+          past: 3
+  - id: query-light-load-limit # the heaviest light load, in tenths of a pound
+    name: "Light Load Limit"
+    tags: [query]
+    steps:
+      - add-query: query-carrying-row-thirds
+        query-params:
+          thirds: 1
+      - multiply-query: query-carrying-multiplier-eighths
+      - multiply: 10
+      - divide: 8
+  - id: query-medium-load-limit # the heaviest medium load, in tenths of a pound
+    name: "Medium Load Limit"
+    tags: [query]
+    steps:
+      - add-query: query-carrying-row-thirds
+        query-params:
+          thirds: 2
+      - multiply-query: query-carrying-multiplier-eighths
+      - multiply: 10
+      - divide: 8
+  - id: query-medium-or-heavy-load # 1 over the light load limit, else 0
+    name: "Medium or Heavy Load"
+    tags: [query]
+    steps:
+      - add-query: query-weight-carried
+      - subtract-query: query-light-load-limit
+      - at-least: 0
+      - at-most: 1
+  - id: query-heavy-load # 1 over the medium load limit, else 0
+    name: "Heavy Load"
+    tags: [query]
+    steps:
+      - add-query: query-weight-carried
+      - subtract-query: query-medium-load-limit
+      - at-least: 0
+      - at-most: 1
+  - id: query-load # 0 light, 1 medium, 2 heavy
+    name: "Load"
+    tags: [query]
+    steps:
+      - add-query: query-medium-or-heavy-load
+      - add-query: query-heavy-load
+  - id: carrying-load # a medium load caps Dexterity to AC at +3, a heavy one at +1 (the lowest cap wins)
+    name: "Carrying Load"
+    effects:
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 3
+        conditional-when-query: query-load
+        conditional-minimum: 1
+      - on: AC
+        limit: query-dexterity-modifier
+        to: 1
+        conditional-when-query: query-load
+        conditional-minimum: 2
+  - id: query-load-check-penalty # 0, -3, -6
+    name: "Load Check Penalty"
+    tags: [query]
+    steps:
+      - add-query: query-load
+      - multiply: -3
+  - id: query-load-check-penalty-past-armor # how much worse than the suit's penalty the load's is, else 0
+    name: "Load Check Penalty Past Armor"
+    tags: [query]
+    steps:
+      - add-query: query-load-check-penalty
+      - subtract-query: query-body-armor-check-penalty
+      - at-most: 0
+  - id: query-skill-load-check-penalty-past-armor # the same for one skill's penalty, which may ignore the suit's part
+    name: "Skill Load Check Penalty Past Armor"
+    tags: [query]
+    params: [ignored]
+    steps:
+      - add-query: query-load-check-penalty
+      - subtract-query: query-skill-body-armor-check-penalty
+        query-params:
+          ignored: $ignored
+      - at-most: 0
+  - id: query-slowed # the worse figure: slowed once by armor or load (a load slows past Normal Speed Under Load)
+    name: "Slowed by Armor or Load"
+    tags: [query]
+    steps:
+      - add-query: query-medium-or-heavy-load
+      - add-query: query-heavy-load
+      - subtract-value: Normal Speed Under Load
+        best-of: [base]
+      - at-least: 0
+      - add-query: query-armor-slows
+      - at-most: 1
+  - id: query-run-limited # x3: heavy armor or a heavy load
+    name: "Run Limited by Armor or Load"
+    tags: [query]
+    steps:
+      - add-query: query-armor-limits-run
+      - add-query: query-heavy-load
+      - at-most: 1
 ---
 
 # Carrying, Movement, and Exploration

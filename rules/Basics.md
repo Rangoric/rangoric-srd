@@ -32,7 +32,7 @@ cards:
             value: 6
       - id: defenses
         name: "Defenses"
-        cards: [base-armor-class]
+        cards: [base-armor-class, carrying-load]
       - id: gear
         name: "Gear"
         capacity:

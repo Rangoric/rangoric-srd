@@ -9,6 +9,7 @@ cards:
     tags: [query]
     steps:
       - add-query: query-body-armor-check-penalty
+      - add-query: query-load-check-penalty-past-armor # the worse figure of the suit's and the load's
       - add-query: query-shield-check-penalty
   - id: query-body-armor-check-penalty
     name: "Body Armor Check Penalty"
@@ -54,11 +55,22 @@ cards:
     tags: [query]
     params: [ignored] # the skill's "<Skill> Armor Check Penalty Ignored" value
     steps:
+      - add-query: query-skill-body-armor-check-penalty
+        query-params:
+          ignored: $ignored
+      - add-query: query-skill-load-check-penalty-past-armor # the load's, past the suit's part
+        query-params:
+          ignored: $ignored
+      - add-query: query-shield-check-penalty # a shield's penalty always applies
+  - id: query-skill-body-armor-check-penalty # the suit's part of one skill's penalty
+    name: "Skill Body Armor Check Penalty"
+    tags: [query]
+    params: [ignored]
+    steps:
       - add-query: query-body-armor-check-penalty
       - multiply-query: query-body-armor-check-penalty-applies
         query-params:
           ignored: $ignored
-      - add-query: query-shield-check-penalty # a shield's penalty always applies
   - id: query-body-armor-check-penalty-applies # 1 while the worn armor is heavier than the skill ignores, else 0
     name: "Body Armor Check Penalty Applies"
     tags: [query]
@@ -153,11 +165,13 @@ cards:
       - subtract: 1
       - at-least: 0
       - multiply-query: query-armor-slows
-  - id: query-no-heavy-armor
+  - id: query-no-heavy-armor # a heavy load counts as heavy armor
     name: "Not in Heavy Armor"
     tags: [query]
     steps:
       - count-cards-by-tags: heavy-armor
+      - add-query: query-heavy-load
+      - at-most: 1
       - multiply: -1
       - add: 1
   - id: query-armor-limits-run
@@ -169,8 +183,18 @@ cards:
         best-of: [base]
       - at-least: 0
       - at-most: 1
-  - id: query-light-or-no-armor
+  - id: query-light-or-no-armor # a medium or heavy load counts as medium or heavy armor
     name: "In Light or No Armor"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: medium-armor
+      - count-cards-by-tags: heavy-armor
+      - add-query: query-medium-or-heavy-load
+      - at-most: 1
+      - multiply: -1
+      - add: 1
+  - id: query-light-or-no-armor-worn # the suit worn only, for the feats that pick a suit
+    name: "In Light or No Armor Worn"
     tags: [query]
     steps:
       - count-cards-by-tags: medium-armor
