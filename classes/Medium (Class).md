@@ -18,6 +18,29 @@ decks:
     capacity:
       - tag: spellcasting/medium
         value: 1
+  - id: medium-features
+    name: "Class Features"
+    cards: [hit-die-d8, bab-medium, fortitude-poor, reflex-poor, will-good, skill-points-4, medium-level-point]
+  - id: medium-spirit
+    name: "Spirit"
+    capacity:
+      - tag: option-type/medium-spirit
+        value: 1
+  - id: medium-spirit-power-intermediate
+    name: "Intermediate Spirit Power"
+    capacity:
+      - tag: medium-spirit-power/intermediate
+        value: query-medium-spirit-power-6
+  - id: medium-spirit-power-greater
+    name: "Greater Spirit Power"
+    capacity:
+      - tag: medium-spirit-power/greater
+        value: query-medium-spirit-power-11
+  - id: medium-spirit-power-supreme
+    name: "Supreme Spirit Power"
+    capacity:
+      - tag: medium-spirit-power/supreme
+        value: query-medium-spirit-power-17
 cards:
   - id: medium-spellcasting
     name: "Medium Spellcasting"
@@ -337,6 +360,422 @@ cards:
       - on: Medium Spells per Day (2nd)
         type: base
         magnitude: 4
+  - id: medium-level-0
+    name: "Medium"
+    tags: [class-level, class-level/medium, level-slot, abstract, unique]
+    decks: [medium-features, medium-spellcasting-level]
+  - id: medium-level-1
+    base: medium-level-0
+    name: "Medium 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: medium-features
+        cards: [will-good-bonus, medium-knacks, medium-spirit-bonus-1, medium-spirit-surge-1d6]
+      - id: medium-class-skills
+        name: "Class Skills"
+        cards: [class-skill-acrobatics, class-skill-arcana, class-skill-deception, class-skill-emulation, class-skill-intimidation, class-skill-investigation, class-skill-medicine, class-skill-mysticism, class-skill-perception, class-skill-persuasion, class-skill-sense-motive, class-skill-theology]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, armor-proficiency-light, armor-proficiency-medium]
+      - medium-spirit
+  - id: medium-level-2
+    base: medium-level-0
+    name: "Medium 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        maximum: 1
+        as-of: levels
+    decks:
+      - id: medium-features
+        cards: [medium-shared-seance, medium-taboo]
+  - id: medium-level-3
+    base: medium-level-0
+    name: "Medium 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        maximum: 2
+        as-of: levels
+    decks:
+      - id: medium-features
+        cards: [medium-haunt-channeler]
+  - id: medium-level-4
+    base: medium-level-0
+    name: "Medium 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        minimum: 3
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        maximum: 3
+        as-of: levels
+    decks:
+      - id: medium-features
+        cards: [medium-spirit-bonus-2]
+  - id: medium-level-5
+    base: medium-level-0
+    name: "Medium 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        minimum: 4
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        maximum: 4
+        as-of: levels
+    decks:
+      - id: medium-features
+        cards: [medium-location-channel]
+  - id: medium-level-6
+    base: medium-level-0
+    name: "Medium 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        minimum: 5
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        maximum: 5
+        as-of: levels
+  - id: medium-level-7
+    base: medium-level-0
+    name: "Medium 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        minimum: 6
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        maximum: 6
+        as-of: levels
+    decks:
+      - id: medium-features
+        cards: [medium-connection-channel]
+  - id: medium-level-8
+    base: medium-level-0
+    name: "Medium 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        minimum: 7
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        maximum: 7
+        as-of: levels
+    decks:
+      - id: medium-features
+        cards: [medium-spirit-bonus-3]
+  - id: medium-level-9
+    base: medium-level-0
+    name: "Medium 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        minimum: 8
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        maximum: 8
+        as-of: levels
+    decks:
+      - id: medium-features
+        cards: [medium-propitiation]
+  - id: medium-level-10
+    base: medium-level-0
+    name: "Medium 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        minimum: 9
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        maximum: 9
+        as-of: levels
+    decks:
+      - id: medium-features
+        cards: [medium-spirit-surge-1d8]
+  - id: medium-level-11
+    base: medium-level-0
+    name: "Medium 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        minimum: 10
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        maximum: 10
+        as-of: levels
+  - id: medium-level-12
+    base: medium-level-0
+    name: "Medium 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        minimum: 11
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        maximum: 11
+        as-of: levels
+    decks:
+      - id: medium-features
+        cards: [medium-spirit-bonus-4]
+  - id: medium-level-13
+    base: medium-level-0
+    name: "Medium 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        minimum: 12
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        maximum: 12
+        as-of: levels
+    decks:
+      - id: medium-features
+        cards: [medium-ask-the-spirits]
+  - id: medium-level-14
+    base: medium-level-0
+    name: "Medium 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        minimum: 13
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        maximum: 13
+        as-of: levels
+    decks:
+      - id: medium-features
+        cards: [medium-astral-journey]
+  - id: medium-level-15
+    base: medium-level-0
+    name: "Medium 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        minimum: 14
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        maximum: 14
+        as-of: levels
+    decks:
+      - id: medium-features
+        cards: [medium-trance-of-three]
+  - id: medium-level-16
+    base: medium-level-0
+    name: "Medium 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        minimum: 15
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        maximum: 15
+        as-of: levels
+    decks:
+      - id: medium-features
+        cards: [medium-spirit-bonus-5]
+  - id: medium-level-17
+    base: medium-level-0
+    name: "Medium 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        minimum: 16
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        maximum: 16
+        as-of: levels
+  - id: medium-level-18
+    base: medium-level-0
+    name: "Medium 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        minimum: 17
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        maximum: 17
+        as-of: levels
+    decks:
+      - id: medium-features
+        cards: [medium-spacious-soul]
+  - id: medium-level-19
+    base: medium-level-0
+    name: "Medium 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        minimum: 18
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        maximum: 18
+        as-of: levels
+    decks:
+      - id: medium-features
+        cards: [medium-spirit-mastery]
+  - id: medium-level-20
+    base: medium-level-0
+    name: "Medium 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        minimum: 19
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/medium
+        maximum: 19
+        as-of: levels
+    decks:
+      - id: medium-features
+        cards: [medium-astral-beacon, medium-spirit-bonus-6, medium-spirit-surge-1d10]
+  - id: medium-level-point
+    name: "Medium Level +1"
+    on: Medium Level
+    type: levels
+    magnitude: 1
+  - id: query-medium-level
+    name: "Medium Level"
+    tags: [query]
+    steps:
+      - add-value: Medium Level
+        sum-of: [levels]
+  - id: medium-knacks
+    name: "Knacks"
+  - id: medium-shared-seance
+    name: "Shared Seance"
+  - id: medium-taboo
+    name: "Taboo"
+  - id: medium-haunt-channeler
+    name: "Haunt Channeler"
+  - id: medium-location-channel
+    name: "Location Channel"
+  - id: medium-connection-channel
+    name: "Connection Channel"
+  - id: medium-propitiation
+    name: "Propitiation"
+  - id: medium-ask-the-spirits
+    name: "Ask the Spirits"
+  - id: medium-astral-journey
+    name: "Astral Journey"
+  - id: medium-trance-of-three
+    name: "Trance of Three"
+  - id: medium-spacious-soul
+    name: "Spacious Soul"
+  - id: medium-spirit-mastery
+    name: "Spirit Mastery"
+  - id: medium-astral-beacon
+    name: "Astral Beacon"
+  - id: medium-spirit-bonus-1
+    name: "Spirit Bonus +1"
+  - id: medium-spirit-bonus-2
+    name: "Spirit Bonus +2"
+  - id: medium-spirit-bonus-3
+    name: "Spirit Bonus +3"
+  - id: medium-spirit-bonus-4
+    name: "Spirit Bonus +4"
+  - id: medium-spirit-bonus-5
+    name: "Spirit Bonus +5"
+  - id: medium-spirit-bonus-6
+    name: "Spirit Bonus +6"
+  - id: medium-spirit-surge-1d6
+    name: "Spirit Surge 1d6"
+  - id: medium-spirit-surge-1d8
+    name: "Spirit Surge 1d8"
+  - id: medium-spirit-surge-1d10
+    name: "Spirit Surge 1d10"
+  - id: query-medium-spirit-power-6
+    name: "Spirit Power from 6th Level"
+    tags: [query]
+    steps:
+      - add-query: query-medium-level
+      - subtract: 5
+      - at-least: 0
+      - at-most: 1
+  - id: query-medium-spirit-power-11
+    name: "Spirit Power from 11th Level"
+    tags: [query]
+    steps:
+      - add-query: query-medium-level
+      - subtract: 10
+      - at-least: 0
+      - at-most: 1
+  - id: query-medium-spirit-power-17
+    name: "Spirit Power from 17th Level"
+    tags: [query]
+    steps:
+      - add-query: query-medium-level
+      - subtract: 16
+      - at-least: 0
+      - at-most: 1
 ---
 
 ## Character Classes
