@@ -9,6 +9,42 @@ cards:
   - id: kobold-dragon-scaled
     name: "Dragon-Scaled"
     tags: [ancestry-slot/kobold-armor]
+    decks:
+      - id: kobold-scale-color
+        name: "Scale Color"
+        capacity:
+          - tag: ancestry-choice/kobold-scale-color
+            value: 1
+  - id: kobold-dragon-scaled-black
+    name: "Black Scales"
+    tags: [ancestry-choice/kobold-scale-color]
+    on: acid
+    type: resistance
+    magnitude: 5
+  - id: kobold-dragon-scaled-blue
+    name: "Blue Scales"
+    tags: [ancestry-choice/kobold-scale-color]
+    on: electricity
+    type: resistance
+    magnitude: 5
+  - id: kobold-dragon-scaled-green
+    name: "Green Scales"
+    tags: [ancestry-choice/kobold-scale-color]
+    on: acid
+    type: resistance
+    magnitude: 5
+  - id: kobold-dragon-scaled-red
+    name: "Red Scales"
+    tags: [ancestry-choice/kobold-scale-color]
+    on: fire
+    type: resistance
+    magnitude: 5
+  - id: kobold-dragon-scaled-white
+    name: "White Scales"
+    tags: [ancestry-choice/kobold-scale-color]
+    on: cold
+    type: resistance
+    magnitude: 5
 ---
 
 # Dragon-Scaled
