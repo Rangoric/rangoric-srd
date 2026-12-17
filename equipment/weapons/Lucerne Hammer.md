@@ -33,7 +33,7 @@ cards:
             reach: 10
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: lucerne-hammer-piercing
             name: "Piercing"
             die-count: 1
@@ -41,7 +41,7 @@ cards:
             reach: 10
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-lucerne-hammer
     name: "Weapon Proficiency (Lucerne Hammer)"
     tags: [proficiency, weapon-proficiency/martial]

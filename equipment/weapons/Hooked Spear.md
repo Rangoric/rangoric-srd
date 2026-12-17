@@ -35,7 +35,7 @@ cards:
             multiplier: 3
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: hooked-spear-thrown
             name: "Thrown"
             tags: [ranged, thrown]
@@ -45,7 +45,7 @@ cards:
             range: 20
             damage-types: [piercing]
             attack-query: query-weapon-ranged-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-hooked-spear
     name: "Weapon Proficiency (Hooked Spear)"
     tags: [proficiency, weapon-proficiency/martial]

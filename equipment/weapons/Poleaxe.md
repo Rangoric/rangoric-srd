@@ -31,21 +31,21 @@ cards:
             die-sides: 8
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: poleaxe-piercing
             name: "Piercing"
             die-count: 1
             die-sides: 8
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: poleaxe-slashing
             name: "Slashing"
             die-count: 1
             die-sides: 8
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-poleaxe
     name: "Weapon Proficiency (Poleaxe)"
     tags: [proficiency, weapon-proficiency/martial]

@@ -34,7 +34,7 @@ cards:
             reach: 10
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: mother-and-son-hammer-second-end
             name: "Second end"
             die-count: 1
@@ -43,7 +43,7 @@ cards:
             reach: 10
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-mother-and-son-hammer
     name: "Weapon Proficiency (Mother and Son Hammer)"
     tags: [proficiency, weapon-proficiency/exotic]

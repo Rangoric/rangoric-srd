@@ -26,7 +26,7 @@ cards:
     multiplier: 3
     damage-types: [bludgeoning]
     attack-query: query-weapon-melee-attack
-    damage-query: query-weapon-two-handed-damage
+    damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-golden-melon-hammer
     name: "Weapon Proficiency (Golden Melon Hammer)"
     tags: [proficiency, weapon-proficiency/simple]

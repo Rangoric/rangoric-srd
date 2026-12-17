@@ -33,7 +33,7 @@ cards:
             multiplier: 3
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: ogre-maul-piercing
             name: "Piercing"
             die-count: 2
@@ -42,7 +42,7 @@ cards:
             multiplier: 3
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-ogre-maul
     name: "Weapon Proficiency (Ogre Maul)"
     tags: [proficiency, weapon-proficiency/martial]

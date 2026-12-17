@@ -78,6 +78,15 @@ cards:
         query-params:
           id: order-of-the-beast
         count: 1
+    effects:
+      - override: query-wild-empathy-by-animal-handling
+      - override: query-wild-empathy-animal-companion-by-animal-handling
+  - id: query-wild-empathy-level-order-of-the-beast
+    name: "Wild Empathy Level (Order of the Beast)"
+    tags: [query]
+    steps:
+      - count-cards-by-template: order-of-the-beast-wild-empathy
+      - multiply-query: query-cavalier-level
   - id: order-of-the-beast-wild-mount-shape
     name: "Wild Mount Shape"
     tags: [order-ability/8]

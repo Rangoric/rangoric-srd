@@ -33,7 +33,7 @@ cards:
             multiplier: 3
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: double-chained-axe-second-end
             name: "Second end"
             die-count: 1
@@ -41,7 +41,7 @@ cards:
             multiplier: 3
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-double-chained-axe
     name: "Weapon Proficiency (Double-Chained Axe)"
     tags: [proficiency, weapon-proficiency/exotic]

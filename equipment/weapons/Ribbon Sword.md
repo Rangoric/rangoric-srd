@@ -27,7 +27,7 @@ cards:
     multiplier: 3
     damage-types: [slashing]
     attack-query: query-weapon-melee-attack
-    damage-query: query-weapon-two-handed-damage
+    damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-ribbon-sword
     name: "Weapon Proficiency (Ribbon Sword)"
     tags: [proficiency, weapon-proficiency/exotic]

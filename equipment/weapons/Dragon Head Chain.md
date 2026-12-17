@@ -32,14 +32,14 @@ cards:
             die-sides: 4
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: dragon-head-chain-second-end
             name: "Second end"
             die-count: 1
             die-sides: 4
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-dragon-head-chain
     name: "Weapon Proficiency (Dragon Head Chain)"
     tags: [proficiency, weapon-proficiency/exotic]

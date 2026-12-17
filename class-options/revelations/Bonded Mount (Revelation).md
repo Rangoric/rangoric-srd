@@ -16,6 +16,10 @@ cards:
         query-params:
           id: nature-mystery
         count: 1
+    effects:
+      - on: Animal Companion Link
+        type: base
+        magnitude: 1
 ---
 
 # Bonded Mount

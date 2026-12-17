@@ -32,14 +32,14 @@ cards:
             die-sides: 6
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: telescopic-staff-second-end
             name: "Second end"
             die-count: 1
             die-sides: 6
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-telescopic-staff
     name: "Weapon Proficiency (Telescopic Staff)"
     tags: [proficiency, weapon-proficiency/simple]

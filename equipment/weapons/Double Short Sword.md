@@ -33,7 +33,7 @@ cards:
             threat: 2
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: double-short-sword-second-end
             name: "Second end"
             die-count: 1
@@ -41,7 +41,7 @@ cards:
             threat: 2
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-double-short-sword
     name: "Weapon Proficiency (Double Short Sword)"
     tags: [proficiency, weapon-proficiency/exotic]

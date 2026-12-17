@@ -34,7 +34,7 @@ cards:
             reach: 10
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: tepoztopilli-slashing
             name: "Slashing"
             die-count: 1
@@ -43,7 +43,7 @@ cards:
             reach: 10
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-tepoztopilli
     name: "Weapon Proficiency (Tepoztopilli)"
     tags: [proficiency, weapon-proficiency/martial]

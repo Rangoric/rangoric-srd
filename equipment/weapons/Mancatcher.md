@@ -26,7 +26,7 @@ cards:
     reach: 10
     damage-types: [piercing]
     attack-query: query-weapon-melee-attack
-    damage-query: query-weapon-two-handed-damage
+    damage-query: query-weapon-strength-damage
     defense: query-ac-touch
   - id: weapon-proficiency-mancatcher
     name: "Weapon Proficiency (Mancatcher)"

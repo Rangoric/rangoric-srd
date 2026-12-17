@@ -34,7 +34,7 @@ cards:
             reach: 10
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: bec-de-corbin-piercing
             name: "Piercing"
             die-count: 1
@@ -43,7 +43,7 @@ cards:
             reach: 10
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-bec-de-corbin
     name: "Weapon Proficiency (Bec de Corbin)"
     tags: [proficiency, weapon-proficiency/martial]

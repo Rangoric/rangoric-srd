@@ -33,7 +33,7 @@ cards:
             reach: 10
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: kusarigama-second-end
             name: "Second end"
             die-count: 1
@@ -41,7 +41,7 @@ cards:
             reach: 10
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-kusarigama
     name: "Weapon Proficiency (Kusarigama)"
     tags: [proficiency, weapon-proficiency/exotic]

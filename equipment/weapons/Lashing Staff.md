@@ -25,7 +25,7 @@ cards:
     die-sides: 8
     damage-types: [bludgeoning]
     attack-query: query-weapon-melee-attack
-    damage-query: query-weapon-two-handed-damage
+    damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-lashing-staff
     name: "Weapon Proficiency (Lashing Staff)"
     tags: [proficiency, weapon-proficiency/simple]

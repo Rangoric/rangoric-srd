@@ -26,7 +26,7 @@ cards:
     multiplier: 3
     damage-types: [slashing]
     attack-query: query-weapon-melee-attack
-    damage-query: query-weapon-two-handed-damage
+    damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-greataxe
     name: "Weapon Proficiency (Greataxe)"
     tags: [proficiency, weapon-proficiency/martial]

@@ -33,7 +33,7 @@ cards:
             multiplier: 3
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: halberd-slashing
             name: "Slashing"
             die-count: 1
@@ -41,7 +41,7 @@ cards:
             multiplier: 3
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-halberd
     name: "Weapon Proficiency (Halberd)"
     tags: [proficiency, weapon-proficiency/martial]

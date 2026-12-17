@@ -27,7 +27,7 @@ cards:
     multiplier: 3
     damage-types: [slashing]
     attack-query: query-weapon-melee-attack
-    damage-query: query-weapon-two-handed-damage
+    damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-widowmaker-axe
     name: "Weapon Proficiency (Widowmaker Axe)"
     tags: [proficiency, weapon-proficiency/martial]

@@ -31,14 +31,14 @@ cards:
             die-sides: 8
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: battle-staff-second-end
             name: "Second end"
             die-count: 1
             die-sides: 8
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-battle-staff
     name: "Weapon Proficiency (Battle Staff)"
     tags: [proficiency, weapon-proficiency/martial]

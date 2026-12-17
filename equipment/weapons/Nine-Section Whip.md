@@ -44,7 +44,7 @@ cards:
             threat: 2
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-nine-section-whip
     name: "Weapon Proficiency (Nine-Section Whip)"
     tags: [proficiency, weapon-proficiency/exotic]

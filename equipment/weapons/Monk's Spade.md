@@ -32,42 +32,42 @@ cards:
             die-sides: 10
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: monks-spade-first-end-piercing
             name: "First end, piercing"
             die-count: 1
             die-sides: 10
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: monks-spade-first-end-slashing
             name: "First end, slashing"
             die-count: 1
             die-sides: 10
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: monks-spade-second-end-bludgeoning
             name: "Second end, bludgeoning"
             die-count: 2
             die-sides: 4
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: monks-spade-second-end-piercing
             name: "Second end, piercing"
             die-count: 2
             die-sides: 4
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: monks-spade-second-end-slashing
             name: "Second end, slashing"
             die-count: 2
             die-sides: 4
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-monks-spade
     name: "Weapon Proficiency (Monk's Spade)"
     tags: [proficiency, weapon-proficiency/exotic]

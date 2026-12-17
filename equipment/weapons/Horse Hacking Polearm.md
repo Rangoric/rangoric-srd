@@ -32,14 +32,14 @@ cards:
             die-sides: 6
             damage-types: [bludgeoning, slashing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: horse-hacking-polearm-second-end
             name: "Second end"
             die-count: 1
             die-sides: 4
             damage-types: [bludgeoning, slashing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-horse-hacking-polearm
     name: "Weapon Proficiency (Horse Hacking Polearm)"
     tags: [proficiency, weapon-proficiency/exotic]

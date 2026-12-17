@@ -21,6 +21,8 @@ cards:
             value: 1
           - tag: waist
             value: 1
+          - tag: hands # one pair of gloves or gauntlets
+            value: 1
           - tag: ring
             value: 2
           - tag: slotless

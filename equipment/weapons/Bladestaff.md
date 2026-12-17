@@ -31,14 +31,14 @@ cards:
             die-sides: 6
             damage-types: [bludgeoning]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
           - id: bladestaff-slashing
             name: "Slashing"
             die-count: 2
             die-sides: 4
             damage-types: [slashing]
             attack-query: query-weapon-melee-attack
-            damage-query: query-weapon-two-handed-damage
+            damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-bladestaff
     name: "Weapon Proficiency (Bladestaff)"
     tags: [proficiency, weapon-proficiency/exotic]
