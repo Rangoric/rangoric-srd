@@ -86,6 +86,13 @@ cards:
   - id: sprite-fly-speed
     name: "Fly 40 ft."
     tags: [ancestry-slot/sprite-fly-speed]
+    effects:
+      - on: Fly Maneuverability
+        type: base
+        magnitude: 0
+      - on: Acrobatics Class Skill
+        type: base
+        magnitude: 1
   - id: sprite-fey-blood
     name: "Fey Blood"
     tags: [ancestry-slot/sprite-fey-blood]

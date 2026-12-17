@@ -30,6 +30,32 @@ cards:
   - id: air-air-supremacy
     name: "Air Supremacy"
     tags: [arcane-school-power]
+    effects:
+      - on: Acrobatics to fly
+        type: enhancement
+        magnitude: 2
+        conditional-when-query: query-wizard-level
+        conditional-minimum: 1
+      - on: Acrobatics to fly
+        type: enhancement
+        magnitude: 3
+        conditional-when-query: query-wizard-level
+        conditional-minimum: 5
+      - on: Acrobatics to fly
+        type: enhancement
+        magnitude: 4
+        conditional-when-query: query-wizard-level
+        conditional-minimum: 10
+      - on: Acrobatics to fly
+        type: enhancement
+        magnitude: 5
+        conditional-when-query: query-wizard-level
+        conditional-minimum: 15
+      - on: Acrobatics to fly
+        type: enhancement
+        magnitude: 6
+        conditional-when-query: query-wizard-level
+        conditional-minimum: 20
   - id: air-lightning-flash
     name: "Lightning Flash"
     tags: [arcane-school-power]

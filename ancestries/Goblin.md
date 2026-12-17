@@ -240,6 +240,26 @@ cards:
     on: Animal Handling
     type: ancestry
     magnitude: 4
+  - id: goblin-oversized-goblin
+    name: "Oversized Goblin"
+    tags: [ancestry-slot/goblin-dexterity, ancestry-slot/goblin-extra-dexterity, ancestry-slot/goblin-strength, ancestry-slot/goblin-charisma, ancestry-variant/goblin]
+    effects:
+      - on: Strength
+        type: ancestry
+        magnitude: 2
+      - on: Dexterity
+        type: ancestry
+        magnitude: 2
+      - on: Charisma
+        type: ancestry
+        magnitude: -2
+      - override: query-size-steps-oversized-goblin
+  - id: query-size-steps-oversized-goblin
+    name: "Size (Oversized Goblin: Medium)"
+    tags: [query]
+    overrides: query-size-steps
+    steps:
+      - add: 0
 ---
 
 ## Goblins

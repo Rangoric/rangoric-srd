@@ -45,7 +45,7 @@ cards:
       - multiply: -1
       - add-query: query-weapon-held-two-handed
       - at-least: 0
-  - id: shield-hand-used # the rest of the round after the shield's hand used a weapon or bashed: no shield bonus to AC
+  - id: shield-hand-used # the rest of the round after the shield's hand used a weapon, or bashed or threw: no shield bonus to AC
     name: "Shield Hand Used"
     tags: [penalty, unique]
     on: AC
@@ -56,7 +56,7 @@ cards:
         start: 1
     each-round:
       - count-down: rounds
-  - id: query-weapon-shield-hand-loses-ac # 1 for an attack or a bash that costs the shield's AC for the round
+  - id: query-weapon-shield-hand-loses-ac # 1 for an attack, a bash or a throw that costs the shield's AC for the round
     name: "Shield Hand Loses AC"
     tags: [query]
     steps:
@@ -67,6 +67,7 @@ cards:
       - at-most: 1
       - multiply-query: query-weapon-held-two-handed
       - add-query: query-weapon-shield-bash-loses-ac # Improved Shield Bash keeps it
+      - add-query: query-weapon-shield-thrown # a thrown shield is gone from the arm: Improved Shield Bash doesn't keep it
       - at-most: 1
 ---
 

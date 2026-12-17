@@ -21,6 +21,26 @@ cards:
         cards:
           - light-shield-bash
           - light-spiked-shield-bash
+          - id: lastthrow-shield-throw # thrown by a wielder proficient with shields who can wield Medium martial weapons in one hand
+            name: "Lastthrow Shield (Thrown)"
+            tags: [weapon, ranged, thrown]
+            die-count: 1
+            die-sides: 6
+            range: 10
+            damage-types: [slashing]
+            attack-query: query-weapon-ranged-attack
+            damage-query: query-weapon-strength-damage
+            effects:
+              - on: Attack Barred # only for a wielder proficient with it (Shield Proficiency writes that)
+                type: base
+                magnitude: 1
+                for: self
+                for-query: query-weapon-not-proficient
+              - on: Attack Barred # only for a wielder who can wield Medium martial weapons in one hand
+                type: base
+                magnitude: 1
+                for: self
+                for-query: query-wielder-smaller-than-medium
     weight: 40
     cost: 9500
     effects:
@@ -30,6 +50,18 @@ cards:
       - on: Armor Check Penalty
         type: shield
         magnitude: -1
+  - id: query-wielder-smaller-than-medium # 1 for a Small or smaller character
+    name: "Smaller than Medium"
+    tags: [query]
+    steps:
+      - subtract-query: query-size-steps
+      - at-least: 0
+      - at-most: 1
+  - id: query-weapon-shield-thrown # 1 for a thrown shield: its AC is gone, Improved Shield Bash or not
+    name: "Shield Thrown"
+    tags: [query]
+    steps:
+      - count-subject-tags: [shield, thrown]
 ---
 
 # Lastthrow Shield

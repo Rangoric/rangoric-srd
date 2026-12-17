@@ -179,6 +179,12 @@ cards:
       - add-query: query-weapon-proficient
       - multiply: 4
       - subtract: 4
+  - id: query-weapon-not-proficient # 1 for an attack the character isn't proficient with
+    name: "Not Proficient"
+    tags: [query]
+    steps:
+      - add: 1
+      - subtract-query: query-weapon-proficient
   - id: query-weapon-proficient
     name: "Proficient"
     tags: [query]
