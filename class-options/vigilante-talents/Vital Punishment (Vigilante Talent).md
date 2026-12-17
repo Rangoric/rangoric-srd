@@ -10,6 +10,11 @@ cards:
   - id: vigilante-talent-vital-punishment
     name: "Vital Punishment"
     tags: [option-type/vigilante-talent, vigilante-talent-level/6, unique]
+    decks:
+      - id: vigilante-talent-vital-punishment-feat
+        name: "Bonus Feat"
+        granted: true
+        cards: [vital-strike]
 ---
 
 # Vital Punishment

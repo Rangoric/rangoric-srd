@@ -13,6 +13,11 @@ cards:
   - id: rogue-talent-combat-swipe
     name: "Combat Swipe"
     tags: [option-type/rogue-talent, investigator-rogue-talent, unique]
+    decks:
+      - id: rogue-talent-combat-swipe-feat
+        name: "Bonus Feat"
+        granted: true
+        cards: [improved-steal]
 ---
 
 # Combat Swipe

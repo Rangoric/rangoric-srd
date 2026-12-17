@@ -5,6 +5,17 @@ prerequisites: "Int 13, Combat Expertise."
 status: draft
 pi-review: 2026-11-02
 tags: [fighter-bonus]
+cards:
+  - id: improved-steal
+    name: "Improved Steal"
+    tags: [combat-style/underhanded, feat, fighter-bonus, magus-bonus, unique]
+    prerequisites:
+      - query: query-intelligence
+        minimum: 13
+      - query: query-card-by-id
+        query-params:
+          id: combat-expertise
+        count: 1
 ---
 
 # Improved Steal

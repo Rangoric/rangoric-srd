@@ -3,6 +3,10 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: psychic-sensitivity
+    name: "Psychic Sensitivity"
+    tags: [feat, unique]
 ---
 
 # Psychic Sensitivity

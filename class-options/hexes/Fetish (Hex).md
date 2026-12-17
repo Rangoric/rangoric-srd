@@ -11,6 +11,11 @@ cards:
   - id: fetish-hex
     name: "Fetish (Hex)"
     tags: [option-type/hex, shaman-hex, unique]
+    decks:
+      - id: fetish-hex-feat
+        name: "Bonus Feat"
+        granted: true
+        cards: [craft-wondrous-item]
 ---
 
 # Fetish

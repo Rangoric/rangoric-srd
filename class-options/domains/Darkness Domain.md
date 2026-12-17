@@ -19,9 +19,18 @@ cards:
         capacity:
           - tag: domain-power/eyes-of-darkness
             value: query-domain-power-8
+      - id: darkness-domain-feat
+        name: "Bonus Feat"
+        granted: true
+        cards: [blind-fight]
   - id: darkness-domain-granted-power
     name: "Darkness Domain (Granted Power)"
     tags: [option-type/domain, cleric-domain, domain/darkness, unique]
+    decks:
+      - id: darkness-domain-granted-power-feat
+        name: "Bonus Feat"
+        granted: true
+        cards: [blind-fight]
   - id: darkness-domain-touch-of-darkness
     name: "Touch of Darkness"
     tags: [domain-power]

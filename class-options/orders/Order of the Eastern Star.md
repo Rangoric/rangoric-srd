@@ -24,6 +24,10 @@ cards:
       - id: order-of-the-eastern-star-features
         name: "Order Features"
         cards: [order-of-the-eastern-star-challenge]
+      - id: order-of-the-eastern-star-feat
+        name: "Bonus Feat"
+        granted: true
+        cards: [psychic-sensitivity]
   - id: order-of-the-eastern-star-challenge
     name: "Order of the Eastern Star Challenge"
   - id: order-of-the-eastern-star-guarded

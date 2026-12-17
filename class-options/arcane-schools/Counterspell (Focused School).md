@@ -43,6 +43,11 @@ cards:
     scalars:
       - id: uses-spent
         max: query-counterspell-counterspell-mastery-uses
+    decks:
+      - id: counterspell-counterspell-mastery-feat
+        name: "Bonus Feat"
+        granted: true
+        cards: [improved-counterspell]
   - id: query-counterspell-counterspell-mastery-uses
     name: "Counterspell Mastery Uses"
     tags: [query]

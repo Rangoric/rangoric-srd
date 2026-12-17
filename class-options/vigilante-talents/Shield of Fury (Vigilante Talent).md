@@ -10,6 +10,11 @@ cards:
   - id: vigilante-talent-shield-of-fury
     name: "Shield of Fury"
     tags: [option-type/vigilante-talent, unique]
+    decks:
+      - id: vigilante-talent-shield-of-fury-feat
+        name: "Bonus Feat"
+        granted: true
+        cards: [improved-shield-bash]
 ---
 
 # Shield of Fury

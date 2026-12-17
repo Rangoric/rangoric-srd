@@ -16,6 +16,11 @@ cards:
         query-params:
           id: bones-mystery
         count: 1
+    decks:
+      - id: revelation-undead-servitude-feat
+        name: "Bonus Feat"
+        granted: true
+        cards: [command-undead-feat]
 ---
 
 # Undead Servitude

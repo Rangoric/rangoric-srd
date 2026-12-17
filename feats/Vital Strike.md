@@ -5,6 +5,13 @@ prerequisites: "Base attack bonus +6."
 status: draft
 pi-review: 2026-11-06
 tags: [fighter-bonus]
+cards:
+  - id: vital-strike
+    name: "Vital Strike"
+    tags: [combat-style-level/natural-weapon-6, combat-style/natural-weapon, feat, fighter-bonus, magus-bonus, unique]
+    prerequisites:
+      - query: query-base-attack-bonus
+        minimum: 6
 ---
 
 # Vital Strike
