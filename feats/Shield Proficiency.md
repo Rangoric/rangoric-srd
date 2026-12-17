@@ -7,9 +7,14 @@ cards:
   - id: shield-proficiency
     name: "Shields"
     tags: [proficiency]
-    on: Shield Proficiency
-    type: base
-    magnitude: 1
+    effects:
+      - on: Shield Proficiency
+        type: base
+        magnitude: 1
+      - on: Proficient # throwing a lastthrow shield (equipment/armor/Lastthrow Shield)
+        type: base
+        magnitude: 1
+        for: lastthrow-shield-throw
   - id: shield-proficiency-feat
     name: "Shield Proficiency"
     tags: [feat, unique]

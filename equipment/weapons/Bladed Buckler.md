@@ -14,17 +14,41 @@ status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/close]
 cards:
-  - id: bladed-buckler
+  - id: bladed-buckler # a buckler a proficient wielder bashes with
     name: "Bladed Buckler"
-    tags: [item, weapon, held, exotic, one-handed, melee, weapon-group/close]
-    settable-values: [size, uses]
+    tags: [item, shield, arms, buckler, weapon, weapon-group/close]
+    settable-values: [size]
     weight: 60
     cost: 2000
-    die-count: 1
-    die-sides: 6
-    damage-types: [slashing]
-    attack-query: query-weapon-melee-attack
-    damage-query: query-weapon-strength-damage
+    decks:
+      - id: attacks
+        name: Attacks
+        cards:
+          - id: bladed-buckler-bash
+            name: "Bash"
+            tags: [exotic, one-handed, melee]
+            die-count: 1
+            die-sides: 6
+            damage-types: [slashing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+            effects:
+              - on: Attack Barred # nonproficient: only a buckler
+                type: base
+                magnitude: 1
+                for: self
+                for-query: query-weapon-not-proficient
+    effects: # the buckler's three, as equipment/armor/Buckler writes them
+      - on: Shield
+        type: base
+        magnitude: 1
+      - on: Armor Check Penalty
+        type: shield
+        magnitude: -1
+      - on: Attack # the shield arm helping wield a weapon
+        type: penalty
+        magnitude: -1
+        for-query: query-buckler-arm-attack
   - id: weapon-proficiency-bladed-buckler
     name: "Weapon Proficiency (Bladed Buckler)"
     tags: [proficiency, weapon-proficiency/exotic]
