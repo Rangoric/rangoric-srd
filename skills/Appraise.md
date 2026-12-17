@@ -39,6 +39,7 @@ cards:
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-intelligence-modifier
       - add-query: query-skill-appraise-class-bonus
+      - add-query: query-negative-level-penalty
   - id: class-skill-appraise
     name: "Class Skill: Appraise"
     tags: [flavor-class-skill]

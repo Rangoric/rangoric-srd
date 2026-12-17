@@ -52,6 +52,8 @@ cards:
     steps:
       - add-value: Mesmerist Caster Level
         sum-of: [levels, untyped]
+      - add-query: query-negative-level-penalty
+      - at-least: 0
   - id: mesmerist-spellcasting-1
     base: mesmerist-spellcasting
     name: "Mesmerist Spellcasting 1"

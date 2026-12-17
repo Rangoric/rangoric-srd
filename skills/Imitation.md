@@ -41,6 +41,7 @@ cards:
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-intelligence-modifier
       - add-query: query-skill-imitation-class-bonus
+      - add-query: query-negative-level-penalty
   - id: class-skill-imitation
     name: "Class Skill: Imitation"
     tags: [class-skill]

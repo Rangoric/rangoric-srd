@@ -11,6 +11,7 @@ cards:
       - add-value: Hit Points
         sum-of: [hit-dice, untyped, penalty]
       - add-query: query-constitution-hit-points
+      - add-query: query-negative-level-hit-points
   - id: query-constitution-hit-points
     name: "Hit Points from Constitution"
     tags: [query]
@@ -133,6 +134,7 @@ cards:
         best-of: [enhancement, luck, morale]
         sum-of: [untyped, penalty]
       - add-query: query-nonproficiency-penalty
+      - add-query: query-negative-level-penalty
   - id: query-ranged
     name: "Ranged"
     tags: [query]
@@ -144,6 +146,7 @@ cards:
         best-of: [enhancement, luck, morale]
         sum-of: [untyped, penalty]
       - add-query: query-nonproficiency-penalty
+      - add-query: query-negative-level-penalty
   - id: query-weapon-melee-attack
     name: "Melee Attack"
     tags: [query]

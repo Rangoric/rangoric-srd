@@ -135,6 +135,8 @@ cards:
     steps:
       - add-value: Cleric Caster Level
         sum-of: [levels, untyped]
+      - add-query: query-negative-level-penalty
+      - at-least: 0
   - id: cleric-spellcasting-1
     base: cleric-spellcasting
     name: "Cleric Spellcasting 1"

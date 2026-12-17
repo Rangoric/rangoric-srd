@@ -105,6 +105,8 @@ cards:
     steps:
       - add-value: Occultist Caster Level
         sum-of: [levels, untyped]
+      - add-query: query-negative-level-penalty
+      - at-least: 0
   - id: occultist-spellcasting-1
     base: occultist-spellcasting
     name: "Occultist Spellcasting 1"

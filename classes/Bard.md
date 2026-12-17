@@ -40,6 +40,8 @@ cards:
     steps:
       - add-value: Bard Caster Level
         sum-of: [levels, untyped]
+      - add-query: query-negative-level-penalty
+      - at-least: 0
   - id: bard-spellcasting-1
     base: bard-spellcasting
     name: "Bard Spellcasting 1"
@@ -1200,6 +1202,7 @@ cards:
     steps:
       - add-query: query-bard-level
       - add-query: query-intelligence-modifier
+      - add-query: query-negative-level-penalty
   - id: bard-bardic-performance
     name: "Bardic Performance"
     tags: [bardic-performance]

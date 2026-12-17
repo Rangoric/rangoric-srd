@@ -41,6 +41,7 @@ cards:
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-intelligence-modifier
       - add-query: query-skill-investigation-class-bonus
+      - add-query: query-negative-level-penalty
   - id: query-skill-investigation-find-traps
     name: "Investigation to find traps"
     tags: [query]
@@ -50,6 +51,7 @@ cards:
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-intelligence-modifier
       - add-query: query-skill-investigation-class-bonus
+      - add-query: query-negative-level-penalty
   - id: class-skill-investigation
     name: "Class Skill: Investigation"
     tags: [class-skill]

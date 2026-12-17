@@ -45,6 +45,8 @@ cards:
     steps:
       - add-value: Inquisitor Caster Level
         sum-of: [levels, untyped]
+      - add-query: query-negative-level-penalty
+      - at-least: 0
   - id: inquisitor-spellcasting-1
     base: inquisitor-spellcasting
     name: "Inquisitor Spellcasting 1"

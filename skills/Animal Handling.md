@@ -39,6 +39,7 @@ cards:
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-charisma-modifier
       - add-query: query-skill-animal-handling-class-bonus
+      - add-query: query-negative-level-penalty
   - id: query-skill-animal-handling-animal-companion
     name: "Animal Handling with an animal companion"
     tags: [query]
@@ -49,6 +50,7 @@ cards:
       - add-query: query-charisma-modifier
       - add-query: query-skill-animal-handling-class-bonus
       - add-query: query-animal-companion-link-bonus
+      - add-query: query-negative-level-penalty
   - id: class-skill-animal-handling
     name: "Class Skill: Animal Handling"
     tags: [flavor-class-skill]

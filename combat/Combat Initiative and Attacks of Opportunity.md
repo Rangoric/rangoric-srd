@@ -15,6 +15,7 @@ cards:
       - add-query: query-nonproficiency-penalty
       - add-query: query-sprightly-armor-initiative
       - add-query: query-wisdom-to-initiative
+      - add-query: query-negative-level-penalty
 ---
 
 ## Combat
