@@ -18,6 +18,14 @@ decks:
     capacity:
       - tag: spellcasting/spiritualist
         value: 1
+  - id: spiritualist-features
+    name: "Class Features"
+    cards: [hit-die-d8, bab-medium, fortitude-good, reflex-poor, will-good, skill-points-4, spiritualist-level-point]
+  - id: spiritualist-emotional-focus
+    name: "Emotional Focus"
+    capacity:
+      - tag: option-type/emotional-focus
+        value: 1
 cards:
   - id: spiritualist-spellcasting
     name: "Spiritualist Spellcasting"
@@ -415,6 +423,420 @@ cards:
       - on: Spiritualist Spells Known (6th)
         type: base
         magnitude: 5
+  - id: spiritualist-level-0
+    name: "Spiritualist"
+    tags: [class-level, class-level/spiritualist, level-slot, abstract, unique]
+    decks: [spiritualist-features, spiritualist-spellcasting-level]
+  - id: spiritualist-level-1
+    base: spiritualist-level-0
+    name: "Spiritualist 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: spiritualist-features
+        cards: [fortitude-good-bonus, will-good-bonus, spiritualist-etheric-tether, spiritualist-knacks, spiritualist-phantom, spiritualist-shared-consciousness]
+      - id: spiritualist-class-skills
+        name: "Class Skills"
+        cards: [class-skill-acrobatics, class-skill-deception, class-skill-emulation, class-skill-engineering, class-skill-fieldcraft, class-skill-intimidation, class-skill-knowledge-all, class-skill-medicine, class-skill-mysticism, class-skill-sense-motive]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, weapon-proficiency-kukri, weapon-proficiency-sap, weapon-proficiency-scythe, armor-proficiency-light]
+      - spiritualist-emotional-focus
+  - id: spiritualist-level-2
+    base: spiritualist-level-0
+    name: "Spiritualist 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        maximum: 1
+        as-of: levels
+    decks:
+      - id: spiritualist-features
+        cards: [spiritualist-bonded-senses]
+  - id: spiritualist-level-3
+    base: spiritualist-level-0
+    name: "Spiritualist 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        maximum: 2
+        as-of: levels
+    decks:
+      - id: spiritualist-features
+        cards: [spiritualist-bonded-manifestation]
+  - id: spiritualist-level-4
+    base: spiritualist-level-0
+    name: "Spiritualist 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        minimum: 3
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        maximum: 3
+        as-of: levels
+    decks:
+      - id: spiritualist-features
+        cards: [spiritualist-spiritual-interference]
+  - id: spiritualist-level-5
+    base: spiritualist-level-0
+    name: "Spiritualist 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        minimum: 4
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        maximum: 4
+        as-of: levels
+    decks:
+      - id: spiritualist-features
+        cards: [spiritualist-detect-undead]
+  - id: spiritualist-level-6
+    base: spiritualist-level-0
+    name: "Spiritualist 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        minimum: 5
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        maximum: 5
+        as-of: levels
+    decks:
+      - id: spiritualist-features
+        cards: [spiritualist-phantom-recall]
+  - id: spiritualist-level-7
+    base: spiritualist-level-0
+    name: "Spiritualist 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        minimum: 6
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        maximum: 6
+        as-of: levels
+    decks:
+      - id: spiritualist-features
+        cards: [spiritualist-calm-spirit]
+  - id: spiritualist-level-8
+    base: spiritualist-level-0
+    name: "Spiritualist 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        minimum: 7
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        maximum: 7
+        as-of: levels
+  - id: spiritualist-level-9
+    base: spiritualist-level-0
+    name: "Spiritualist 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        minimum: 8
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        maximum: 8
+        as-of: levels
+    decks:
+      - id: spiritualist-features
+        cards: [spiritualist-see-invisibility]
+  - id: spiritualist-level-10
+    base: spiritualist-level-0
+    name: "Spiritualist 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        minimum: 9
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        maximum: 9
+        as-of: levels
+    decks:
+      - id: spiritualist-features
+        cards: [spiritualist-fused-consciousness]
+  - id: spiritualist-level-11
+    base: spiritualist-level-0
+    name: "Spiritualist 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        minimum: 10
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        maximum: 10
+        as-of: levels
+  - id: spiritualist-level-12
+    base: spiritualist-level-0
+    name: "Spiritualist 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        minimum: 11
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        maximum: 11
+        as-of: levels
+    decks:
+      - id: spiritualist-features
+        cards: [spiritualist-greater-spiritual-interference]
+  - id: spiritualist-level-13
+    base: spiritualist-level-0
+    name: "Spiritualist 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        minimum: 12
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        maximum: 12
+        as-of: levels
+  - id: spiritualist-level-14
+    base: spiritualist-level-0
+    name: "Spiritualist 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        minimum: 13
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        maximum: 13
+        as-of: levels
+    decks:
+      - id: spiritualist-features
+        cards: [spiritualist-spiritual-bond]
+  - id: spiritualist-level-15
+    base: spiritualist-level-0
+    name: "Spiritualist 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        minimum: 14
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        maximum: 14
+        as-of: levels
+  - id: spiritualist-level-16
+    base: spiritualist-level-0
+    name: "Spiritualist 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        minimum: 15
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        maximum: 15
+        as-of: levels
+    decks:
+      - id: spiritualist-features
+        cards: [spiritualist-call-spirit]
+  - id: spiritualist-level-17
+    base: spiritualist-level-0
+    name: "Spiritualist 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        minimum: 16
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        maximum: 16
+        as-of: levels
+    decks:
+      - id: spiritualist-features
+        cards: [spiritualist-dual-bond]
+  - id: spiritualist-level-18
+    base: spiritualist-level-0
+    name: "Spiritualist 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        minimum: 17
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        maximum: 17
+        as-of: levels
+  - id: spiritualist-level-19
+    base: spiritualist-level-0
+    name: "Spiritualist 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        minimum: 18
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        maximum: 18
+        as-of: levels
+  - id: spiritualist-level-20
+    base: spiritualist-level-0
+    name: "Spiritualist 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        minimum: 19
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        maximum: 19
+        as-of: levels
+    decks:
+      - id: spiritualist-features
+        cards: [spiritualist-empowered-consciousness]
+  - id: spiritualist-level-point
+    name: "Spiritualist Level +1"
+    on: Spiritualist Level
+    type: levels
+    magnitude: 1
+  - id: query-spiritualist-level
+    name: "Spiritualist Level"
+    tags: [query]
+    steps:
+      - add-value: Spiritualist Level
+        sum-of: [levels]
+  - id: spiritualist-etheric-tether
+    name: "Etheric Tether"
+  - id: spiritualist-knacks
+    name: "Knacks"
+  - id: spiritualist-phantom
+    name: "Phantom"
+  - id: spiritualist-shared-consciousness
+    name: "Shared Consciousness"
+  - id: spiritualist-bonded-senses
+    name: "Bonded Senses"
+    scalars:
+      - id: rounds-spent
+        max: query-spiritualist-level
+  - id: spiritualist-bonded-manifestation
+    name: "Bonded Manifestation"
+    on: Bonded Manifestation Rounds per Level
+    type: base
+    magnitude: 1
+    scalars:
+      - id: rounds-spent
+        max: query-spiritualist-bonded-manifestation-rounds
+  - id: spiritualist-spiritual-interference
+    name: "Spiritual Interference"
+  - id: spiritualist-detect-undead
+    name: "Detect Undead"
+  - id: spiritualist-phantom-recall
+    name: "Phantom Recall"
+    scalars:
+      - id: uses-spent
+        max: query-spiritualist-phantom-recall-uses
+  - id: spiritualist-calm-spirit
+    name: "Calm Spirit"
+    scalars:
+      - id: uses-spent
+        max: query-spiritualist-calm-spirit-uses
+  - id: spiritualist-see-invisibility
+    name: "See Invisibility"
+  - id: spiritualist-fused-consciousness
+    name: "Fused Consciousness"
+  - id: spiritualist-greater-spiritual-interference
+    name: "Greater Spiritual Interference"
+  - id: spiritualist-spiritual-bond
+    name: "Spiritual Bond"
+  - id: spiritualist-call-spirit
+    name: "Call Spirit"
+  - id: spiritualist-dual-bond
+    name: "Dual Bond"
+    on: Bonded Manifestation Rounds per Level
+    type: base
+    magnitude: 2
+  - id: spiritualist-empowered-consciousness
+    name: "Empowered Consciousness"
+  - id: query-spiritualist-bonded-manifestation-rounds
+    name: "Bonded Manifestation Rounds per Day"
+    tags: [query]
+    steps:
+      - add-query: query-spiritualist-level
+      - multiply-value: Bonded Manifestation Rounds per Level
+        best-of: [base]
+      - add: 3
+  - id: query-spiritualist-phantom-recall-uses
+    name: "Phantom Recall Uses"
+    tags: [query]
+    steps:
+      - add-query: query-spiritualist-level
+      - subtract: 2
+      - divide: 4
+  - id: query-spiritualist-calm-spirit-uses
+    name: "Calm Spirit Uses"
+    tags: [query]
+    steps:
+      - add-query: query-spiritualist-level
+      - subtract: 3
+      - divide: 4
+      - at-most: 4
 ---
 
 ## Character Classes

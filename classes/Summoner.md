@@ -16,6 +16,14 @@ decks:
     capacity:
       - tag: spellcasting/summoner
         value: 1
+  - id: summoner-features
+    name: "Class Features"
+    cards: [hit-die-d8, bab-medium, fortitude-poor, reflex-poor, will-good, skill-points-2, summoner-level-point]
+  - id: summoner-eidolon-subtype
+    name: "Eidolon Subtype"
+    capacity:
+      - tag: option-type/eidolon-subtype
+        value: 1
 cards:
   - id: summoner-spellcasting
     name: "Summoner Spellcasting"
@@ -413,6 +421,404 @@ cards:
       - on: Summoner Spells Known (6th)
         type: base
         magnitude: 5
+  - id: summoner-level-0
+    name: "Summoner"
+    tags: [class-level, class-level/summoner, level-slot, abstract, unique]
+    decks: [summoner-features, summoner-spellcasting-level]
+  - id: summoner-level-1
+    base: summoner-level-0
+    name: "Summoner 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: summoner-features
+        cards: [will-good-bonus, summoner-cantrips, summoner-eidolon, summoner-life-link, summoner-summon-monster]
+      - id: summoner-class-skills
+        name: "Class Skills"
+        cards: [class-skill-acrobatics, class-skill-emulation, class-skill-engineering, class-skill-knowledge-all, class-skill-mysticism]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, armor-proficiency-light]
+      - summoner-eidolon-subtype
+  - id: summoner-level-2
+    base: summoner-level-0
+    name: "Summoner 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        maximum: 1
+        as-of: levels
+    decks:
+      - id: summoner-features
+        cards: [summoner-bond-senses]
+  - id: summoner-level-3
+    base: summoner-level-0
+    name: "Summoner 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        maximum: 2
+        as-of: levels
+  - id: summoner-level-4
+    base: summoner-level-0
+    name: "Summoner 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        minimum: 3
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        maximum: 3
+        as-of: levels
+    decks:
+      - id: summoner-features
+        cards: [summoner-shield-ally]
+  - id: summoner-level-5
+    base: summoner-level-0
+    name: "Summoner 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        minimum: 4
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        maximum: 4
+        as-of: levels
+  - id: summoner-level-6
+    base: summoner-level-0
+    name: "Summoner 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        minimum: 5
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        maximum: 5
+        as-of: levels
+    decks:
+      - id: summoner-features
+        cards: [summoner-makers-call]
+  - id: summoner-level-7
+    base: summoner-level-0
+    name: "Summoner 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        minimum: 6
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        maximum: 6
+        as-of: levels
+  - id: summoner-level-8
+    base: summoner-level-0
+    name: "Summoner 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        minimum: 7
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        maximum: 7
+        as-of: levels
+    decks:
+      - id: summoner-features
+        cards: [summoner-transposition]
+  - id: summoner-level-9
+    base: summoner-level-0
+    name: "Summoner 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        minimum: 8
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        maximum: 8
+        as-of: levels
+  - id: summoner-level-10
+    base: summoner-level-0
+    name: "Summoner 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        minimum: 9
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        maximum: 9
+        as-of: levels
+    decks:
+      - id: summoner-features
+        cards: [summoner-aspect]
+  - id: summoner-level-11
+    base: summoner-level-0
+    name: "Summoner 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        minimum: 10
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        maximum: 10
+        as-of: levels
+  - id: summoner-level-12
+    base: summoner-level-0
+    name: "Summoner 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        minimum: 11
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        maximum: 11
+        as-of: levels
+    decks:
+      - id: summoner-features
+        cards: [summoner-greater-shield-ally]
+  - id: summoner-level-13
+    base: summoner-level-0
+    name: "Summoner 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        minimum: 12
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        maximum: 12
+        as-of: levels
+  - id: summoner-level-14
+    base: summoner-level-0
+    name: "Summoner 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        minimum: 13
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        maximum: 13
+        as-of: levels
+    decks:
+      - id: summoner-features
+        cards: [summoner-life-bond]
+  - id: summoner-level-15
+    base: summoner-level-0
+    name: "Summoner 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        minimum: 14
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        maximum: 14
+        as-of: levels
+  - id: summoner-level-16
+    base: summoner-level-0
+    name: "Summoner 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        minimum: 15
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        maximum: 15
+        as-of: levels
+    decks:
+      - id: summoner-features
+        cards: [summoner-merge-forms]
+  - id: summoner-level-17
+    base: summoner-level-0
+    name: "Summoner 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        minimum: 16
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        maximum: 16
+        as-of: levels
+  - id: summoner-level-18
+    base: summoner-level-0
+    name: "Summoner 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        minimum: 17
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        maximum: 17
+        as-of: levels
+    decks:
+      - id: summoner-features
+        cards: [summoner-greater-aspect]
+  - id: summoner-level-19
+    base: summoner-level-0
+    name: "Summoner 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        minimum: 18
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        maximum: 18
+        as-of: levels
+  - id: summoner-level-20
+    base: summoner-level-0
+    name: "Summoner 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        minimum: 19
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/summoner
+        maximum: 19
+        as-of: levels
+    decks:
+      - id: summoner-features
+        cards: [summoner-twin-eidolon]
+  - id: summoner-level-point
+    name: "Summoner Level +1"
+    on: Summoner Level
+    type: levels
+    magnitude: 1
+  - id: query-summoner-level
+    name: "Summoner Level"
+    tags: [query]
+    steps:
+      - add-value: Summoner Level
+        sum-of: [levels]
+  - id: summoner-cantrips
+    name: "Cantrips"
+  - id: summoner-eidolon
+    name: "Eidolon"
+  - id: summoner-life-link
+    name: "Life Link"
+  - id: summoner-summon-monster
+    name: "Summon Monster"
+    tags: [summon-monster-pool]
+    scalars:
+      - id: uses-spent
+        max: query-summoner-summon-monster-uses
+  - id: summoner-bond-senses
+    name: "Bond Senses"
+    scalars:
+      - id: rounds-spent
+        max: query-summoner-level
+  - id: summoner-shield-ally
+    name: "Shield Ally"
+  - id: summoner-makers-call
+    name: "Maker's Call"
+    scalars:
+      - id: uses-spent
+        max: query-summoner-makers-call-uses
+  - id: summoner-transposition
+    name: "Transposition"
+  - id: summoner-aspect
+    name: "Aspect"
+  - id: summoner-greater-shield-ally
+    name: "Greater Shield Ally"
+  - id: summoner-life-bond
+    name: "Life Bond"
+  - id: summoner-merge-forms
+    name: "Merge Forms"
+    scalars:
+      - id: rounds-spent
+        max: query-summoner-level
+  - id: summoner-greater-aspect
+    name: "Greater Aspect"
+  - id: summoner-twin-eidolon
+    name: "Twin Eidolon"
+    scalars:
+      - id: minutes-spent
+        max: query-summoner-level
+  - id: query-summoner-summon-monster-uses
+    name: "Summon Monster Uses per Day"
+    tags: [query]
+    steps:
+      - add: 3
+      - add-query: query-charisma-modifier
+      - add-value: Summon Monster Uses
+        sum-of: [untyped]
+      - at-least: 0
+  - id: query-summon-monster-pool
+    name: "Summon Monster Pools"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: summon-monster-pool
+  - id: query-summoner-makers-call-uses
+    name: "Maker's Call Uses"
+    tags: [query]
+    steps:
+      - add-query: query-summoner-level
+      - subtract: 2
+      - divide: 4
+  - id: eidolon-without-a-subtype
+    name: "Eidolon Without a Subtype"
+    tags: [option-type/eidolon-subtype, unique]
 ---
 
 ## Character Classes
