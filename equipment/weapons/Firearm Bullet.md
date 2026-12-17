@@ -19,6 +19,8 @@ cards:
     scalars:
       - id: quantity
         start: 1
+    decks:
+      - round-loading # holds Loaded Nonproficiently while a nonproficient character's round is in a gun
 ---
 
 # Firearm Bullet

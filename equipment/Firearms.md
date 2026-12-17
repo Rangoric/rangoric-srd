@@ -11,6 +11,13 @@ cards:
     type: base
     magnitude: 1
     for-tags: [weapon-group/firearms]
+  - id: nonproficient-load # inside a round a nonproficient character loaded: +4 on the misfire value of the shot that fires it
+    name: "Loaded Nonproficiently"
+    tags: [nonproficient-load]
+    on: Misfire
+    type: untyped
+    magnitude: 4
+    for: self
   - id: firearm # what every firearm shares: a deck of the rounds loaded in it, up to its capacity (each card writes its own), a Conditions deck, and a broken firearm's higher misfire value
     tags: [abstract]
     decks:
@@ -63,6 +70,9 @@ cards:
     tags: [action]
     recoil:
       - load-rounds: 1 # one round of the picked ammunition, from its stack into this firearm's loaded deck
+        round-card: nonproficient-load # inside each round loaded, when the loader isn't proficient with this firearm
+        round-deck: round-loading
+        round-query: query-weapon-not-proficient
         prerequisites:
           - query: query-hands-full-for-loading # the pistol in one hand, nothing that fills the other
             maximum: 1
@@ -71,6 +81,9 @@ cards:
     tags: [action]
     recoil:
       - load-rounds: 1
+        round-card: nonproficient-load
+        round-deck: round-loading
+        round-query: query-weapon-not-proficient
         prerequisites:
           - query: query-hands-full-for-loading # held in one hand, loaded with the other: the gun's two hands and nothing else
             maximum: 2
@@ -79,6 +92,9 @@ cards:
     tags: [action]
     recoil:
       - load-rounds: full # as many rounds of the picked ammunition as the gun has room for
+        round-card: nonproficient-load
+        round-deck: round-loading
+        round-query: query-weapon-not-proficient
         prerequisites:
           - query: query-hands-full-for-loading
             maximum: 1
@@ -87,6 +103,9 @@ cards:
     tags: [action]
     recoil:
       - load-rounds: full
+        round-card: nonproficient-load
+        round-deck: round-loading
+        round-query: query-weapon-not-proficient
         prerequisites:
           - query: query-hands-full-for-loading
             maximum: 2
@@ -122,6 +141,12 @@ cards:
       - count-uses-by-tags: held
       - count-cards-by-tags: [shield, arms]
       - subtract-query: query-shield-hand-holds-firearm
+decks:
+  - id: round-loading # how a round in a gun was loaded: a nonproficient loader's mark
+    name: "Loading"
+    capacity:
+      - tag: nonproficient-load
+        value: 1
 ---
 
 # Firearms

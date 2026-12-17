@@ -57,6 +57,7 @@ cards:
       - add-query: query-cmd-bonuses
       - add-query: query-dodge-in-light-or-no-armor
       - add-query: query-monk-ac-bonus
+      - add-query: query-defensive-instinct
 ---
 
 # Combat Maneuvers

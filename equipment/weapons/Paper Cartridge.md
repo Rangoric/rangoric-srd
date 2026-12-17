@@ -16,6 +16,8 @@ cards:
     scalars:
       - id: quantity
         start: 1
+    decks:
+      - round-loading # holds Loaded Nonproficiently while a nonproficient character's round is in a gun
     effects:
       - on: Misfire # increases the misfire value of the firearm it is fired from by 1
         type: untyped
