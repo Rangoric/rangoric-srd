@@ -48,7 +48,7 @@ cards:
             value: 1
           - tag: ancestry-slot/bogie-languages
             value: 1
-        cards: [bogie-base-speed, bogie-strength, bogie-intelligence, bogie-dexterity, bogie-charisma, darkvision, bogie-fey-blood, bogie-spell-like-abilities, bogie-ageless, bogie-faerie-traits, bogie-languages]
+        cards: [bogie-base-speed, bogie-strength, bogie-intelligence, bogie-dexterity, bogie-charisma, bogie-darkvision, bogie-fey-blood, bogie-spell-like-abilities, bogie-ageless, bogie-faerie-traits, bogie-languages]
   - id: bogie-base-speed
     name: "Base Speed 20 ft."
     tags: [ancestry-slot/bogie-base-speed]
@@ -79,6 +79,13 @@ cards:
     on: Charisma
     type: ancestry
     magnitude: -1
+  - id: bogie-darkvision # a bogie's dark eyes: it takes no Eyes faerie trait
+    name: "Darkvision 90 ft."
+    tags: [ancestry-slot/darkvision, faerie-part/eyes]
+    decks:
+      - id: bogie-darkvision-vision
+        name: "Darkvision"
+        cards: [darkvision]
   - id: bogie-fey-blood
     name: "Fey Blood"
     tags: [ancestry-slot/bogie-fey-blood]
