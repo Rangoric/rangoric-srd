@@ -37,6 +37,9 @@ cards:
   - id: life-share-essence
     name: "Share Essence"
     tags: [arcane-school-power]
+    scalars:
+      - id: uses-spent
+        max: query-arcane-school-power-uses
 ---
 
 # Life (Focused School)

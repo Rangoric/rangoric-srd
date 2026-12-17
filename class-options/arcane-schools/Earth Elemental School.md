@@ -33,9 +33,15 @@ cards:
   - id: earth-acid-cloud
     name: "Acid Cloud"
     tags: [arcane-school-power]
+    scalars:
+      - id: uses-spent
+        max: query-arcane-school-power-uses
   - id: earth-earth-glide
     name: "Earth Glide"
     tags: [arcane-school-power, arcane-school-power/earth-glide]
+    scalars:
+      - id: rounds-spent
+        max: query-arcane-school-level
 ---
 
 # Earth Elemental School

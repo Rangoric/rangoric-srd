@@ -23,12 +23,12 @@ cards:
         name: "Opposition School"
         cards: [opposition-school-fire]
       - id: metal-elemental-school-power-8
-        name: "School Power"
+        name: "School Power (8th)"
         capacity:
           - tag: arcane-school-power/shrapnel-burst
             value: query-wizard-school-power-8
       - id: metal-elemental-school-power-20
-        name: "School Power"
+        name: "School Power (20th)"
         capacity:
           - tag: arcane-school-power/metal-rending
             value: query-wizard-school-power-20
@@ -40,10 +40,86 @@ cards:
     tags: [arcane-school-power, arcane-school-power/metal-rending]
   - id: metal-iron-skin
     name: "Iron Skin"
-    tags: [arcane-school-power]
+    tags: [arcane-school-power, action]
+    scalars:
+      - id: uses-spent
+        max: query-metal-iron-skin-uses
+    recoil:
+      - spend: uses-spent
+      - add-card: metal-iron-skin-active
+        deck: buffs
+  - id: metal-iron-skin-active
+    name: "Iron Skin (armor bonus)"
+    tags: [buff, unique]
+    scalars:
+      - id: duration-remaining
+        start: 100
+    each-round:
+      - count-down: duration-remaining
+    effects:
+      - on: Armor
+        type: base
+        magnitude: 2
+        conditional-when-query: query-caster-level
+        conditional-minimum: 1
+      - on: Armor
+        type: base
+        magnitude: 3
+        conditional-when-query: query-caster-level
+        conditional-minimum: 5
+      - on: Armor
+        type: base
+        magnitude: 4
+        conditional-when-query: query-caster-level
+        conditional-minimum: 10
+      - on: Armor
+        type: base
+        magnitude: 5
+        conditional-when-query: query-caster-level
+        conditional-minimum: 15
+      - on: Armor
+        type: base
+        magnitude: 6
+        conditional-when-query: query-caster-level
+        conditional-minimum: 20
+  - id: query-metal-iron-skin-uses
+    name: "Iron Skin Uses"
+    tags: [query]
+    steps:
+      - add-query: query-intelligence-modifier
+      - at-least: 0
+      - add: 3
   - id: metal-shrapnel-burst
     name: "Shrapnel Burst"
-    tags: [arcane-school-power, arcane-school-power/shrapnel-burst]
+    tags: [arcane-school-power, arcane-school-power/shrapnel-burst, action]
+    scalars:
+      - id: uses-spent
+        max: query-metal-shrapnel-burst-uses
+    do:
+      - id: dice
+        roll: query-metal-shrapnel-burst-dice
+        die-sides: 6
+      - id: reflex
+        attack-defense: query-reflex
+        attack-query: query-arcane-school-power-attack
+    apply:
+      - damage: dice
+        half-on-miss: reflex
+    recoil:
+      - spend: uses-spent
+  - id: query-metal-shrapnel-burst-uses
+    name: "Shrapnel Burst Uses"
+    tags: [query]
+    steps:
+      - add-query: query-arcane-school-level
+      - divide: 5
+      - at-least: 1
+  - id: query-metal-shrapnel-burst-dice
+    name: "Shrapnel Burst Dice"
+    tags: [query]
+    steps:
+      - add-query: query-arcane-school-half-level
+      - at-least: 1
 ---
 
 # Metal Elemental School

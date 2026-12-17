@@ -33,9 +33,15 @@ cards:
   - id: fire-fire-jet
     name: "Fire Jet"
     tags: [arcane-school-power]
+    scalars:
+      - id: uses-spent
+        max: query-arcane-school-power-uses
   - id: fire-dancing-flame
     name: "Dancing Flame"
     tags: [arcane-school-power, arcane-school-power/dancing-flame]
+    scalars:
+      - id: uses-spent
+        max: query-arcane-school-half-level
 ---
 
 # Fire Elemental School

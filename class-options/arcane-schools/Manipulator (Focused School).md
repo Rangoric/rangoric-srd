@@ -34,9 +34,15 @@ cards:
   - id: manipulator-beguiling-touch
     name: "Beguiling Touch"
     tags: [arcane-school-power]
+    scalars:
+      - id: uses-spent
+        max: query-arcane-school-power-uses
   - id: manipulator-shape-emotions
     name: "Shape Emotions"
     tags: [arcane-school-power, arcane-school-power/shape-emotions]
+    scalars:
+      - id: rounds-spent
+        max: query-arcane-school-level
 ---
 
 # Manipulator (Focused School)

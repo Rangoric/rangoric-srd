@@ -37,7 +37,7 @@ cards:
     tags: [query]
     steps:
       - add-value: Deception
-        best-of: [competence, insight, skill-focus, trait]
+        best-of: [competence, enhancement, insight, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-charisma-modifier
       - add-query: query-skill-deception-class-bonus

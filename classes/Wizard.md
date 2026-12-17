@@ -869,7 +869,7 @@ cards:
     name: "School Power from 6th Level"
     tags: [query]
     steps:
-      - add-query: query-wizard-level
+      - add-query: query-arcane-school-level
       - subtract: 5
       - at-least: 0
       - at-most: 1
@@ -877,7 +877,7 @@ cards:
     name: "School Power from 8th Level"
     tags: [query]
     steps:
-      - add-query: query-wizard-level
+      - add-query: query-arcane-school-level
       - subtract: 7
       - at-least: 0
       - at-most: 1
@@ -885,10 +885,40 @@ cards:
     name: "School Power from 20th Level"
     tags: [query]
     steps:
-      - add-query: query-wizard-level
+      - add-query: query-arcane-school-level
       - subtract: 19
       - at-least: 0
       - at-most: 1
+  - id: query-arcane-school-level
+    name: "Arcane School Level"
+    tags: [query]
+    steps:
+      - add-query: query-wizard-level
+  - id: query-arcane-school-half-level
+    name: "Half Arcane School Level"
+    tags: [query]
+    steps:
+      - add-query: query-arcane-school-level
+      - divide: 2
+  - id: query-arcane-school-power-uses
+    name: "Arcane School Power Uses"
+    tags: [query]
+    steps:
+      - add: 3
+      - add-query: query-intelligence-modifier
+      - at-least: 0
+  - id: query-arcane-school-power-attack
+    name: "Arcane School Power Attack"
+    tags: [query]
+    steps:
+      - add-query: query-arcane-school-half-level
+      - add-query: query-intelligence-modifier
+  - id: query-arcane-school-ability-choices
+    name: "Arcane School Ability Choices"
+    tags: [query]
+    steps:
+      - add: 1
+      - add-query: query-wizard-school-power-20
 ---
 
 ## Character Classes

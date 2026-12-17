@@ -37,6 +37,9 @@ cards:
   - id: controller-irresistible-demand
     name: "Irresistible Demand"
     tags: [arcane-school-power, arcane-school-power/irresistible-demand]
+    scalars:
+      - id: rounds-spent
+        max: query-arcane-school-level
 ---
 
 # Controller (Focused School)
