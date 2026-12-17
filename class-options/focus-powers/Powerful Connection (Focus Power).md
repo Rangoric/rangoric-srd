@@ -9,6 +9,15 @@ ability-type: "Su"
 tags: [option-type/focus-power, ability-type/su]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: focus-power-powerful-connection
+    name: "Powerful Connection (Focus Power)"
+    tags: [option-type/focus-power, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: divination-implements
+        count: 1
 ---
 
 # Powerful Connection

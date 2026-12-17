@@ -6,6 +6,18 @@ class: ["Occultist"]
 tags: [option-type/implement-school]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: illusion-implements
+    name: "Illusion Implements"
+    tags: [option-type/implement-school]
+    decks:
+      - id: illusion-implements-base-focus-power
+        name: "Base Focus Power"
+        granted: true
+        cards: [focus-power-minor-figment]
+  - id: focus-power-minor-figment
+    name: "Minor Figment (Focus Power)"
+    tags: [unique]
 ---
 
 # Illusion Implements

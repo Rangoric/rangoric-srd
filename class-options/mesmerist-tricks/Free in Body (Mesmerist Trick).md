@@ -9,6 +9,10 @@ ability-type: "Su"
 tags: [option-type/mesmerist-trick, ability-type/su]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: mesmerist-trick-free-in-body
+    name: "Free in Body (Mesmerist Trick)"
+    tags: [option-type/mesmerist-trick, mesmerist-trick-level/12, unique]
 ---
 
 # Free in Body

@@ -9,6 +9,10 @@ ability-type: "Su"
 tags: [option-type/mesmerist-trick, ability-type/su]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: mesmerist-trick-gift-of-will
+    name: "Gift of Will (Mesmerist Trick)"
+    tags: [option-type/mesmerist-trick, unique]
 ---
 
 # Gift of Will

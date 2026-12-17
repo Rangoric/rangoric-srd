@@ -6,6 +6,18 @@ class: ["Occultist"]
 tags: [option-type/implement-school]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: enchantment-implements
+    name: "Enchantment Implements"
+    tags: [option-type/implement-school]
+    decks:
+      - id: enchantment-implements-base-focus-power
+        name: "Base Focus Power"
+        granted: true
+        cards: [focus-power-cloud-mind]
+  - id: focus-power-cloud-mind
+    name: "Cloud Mind (Focus Power)"
+    tags: [unique]
 ---
 
 # Enchantment Implements
