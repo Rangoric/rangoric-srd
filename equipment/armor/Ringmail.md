@@ -18,7 +18,7 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: ringmail
-    tags: [item, armor, medium-armor]
+    tags: [item, armor, medium-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
     decks:
       - id: attacks

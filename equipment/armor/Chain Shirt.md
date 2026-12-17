@@ -16,7 +16,7 @@ pi-review: scanned 2026-10-15
 tags: [item]
 cards:
   - id: chain-shirt
-    tags: [item, armor, light-armor]
+    tags: [item, armor, light-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
     decks:
       - id: attacks

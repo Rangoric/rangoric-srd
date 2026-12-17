@@ -16,7 +16,7 @@ tags: [item, weapon-group/close, eastern]
 cards:
   - id: tekko-kagi # a buckler on the forearm whose blades strike with its hand
     name: "Tekko-Kagi"
-    tags: [item, shield, arms, buckler, weapon, weapon-group/close]
+    tags: [item, shield, arms, buckler, weapon, weapon-group/close, material/metal]
     settable-values: [size]
     decks:
       - id: attacks

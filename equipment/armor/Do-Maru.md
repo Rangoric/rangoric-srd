@@ -16,7 +16,7 @@ pi-review: 2026-11-23
 tags: [item]
 cards:
   - id: do-maru
-    tags: [item, armor, medium-armor]
+    tags: [item, armor, medium-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
     decks:
       - id: attacks

@@ -383,10 +383,13 @@ cards:
         sum-of: [levels]
   - id: shifter-aspect
     name: "Shifter Aspect"
+    applies-when-query: query-no-forbidden-armor
   - id: shifter-claws
     name: "Shifter Claws"
+    applies-when-query: query-no-forbidden-armor
   - id: shifter-claw-damage-1d4
     name: "Claw Damage 1d4"
+    applies-when-query: query-no-forbidden-armor
   - id: shifter-wild-empathy
     name: "Wild Empathy"
     effects:
@@ -446,6 +449,42 @@ cards:
       - add-query: query-defensive-instinct-bonus
       - subtract-query: query-monk-ac-bonus
       - at-least: 0
+  - id: query-defensive-instinct-metal # 1 with metal armor or a metal shield worn, else 0
+    name: "Defensive Instinct Metal"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: [armor, material/metal]
+      - count-cards-by-tags: [shield, material/metal]
+      - at-most: 1
+  - id: query-defensive-instinct-nonmetal # 1 in armor or with a shield, none of it metal, and no medium or heavy load
+    name: "Defensive Instinct Nonmetal"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: armor
+      - count-cards-by-tags: shield
+      - at-most: 1
+      - subtract-query: query-defensive-instinct-metal
+      - subtract-query: query-medium-or-heavy-load
+      - at-least: 0
+  - id: query-defensive-instinct-half-wisdom
+    name: "Defensive Instinct Half Wisdom"
+    tags: [query]
+    steps:
+      - add-query: query-wisdom-bonus
+      - divide: 2
+      - multiply-value: Defensive Instinct Wisdom
+        best-of: [base]
+      - multiply-query: query-defensive-instinct-nonmetal
+      - multiply-query: query-defensive-instinct-conscious
+  - id: query-defensive-instinct-nonmetal-ac # what half Wisdom adds to AC beyond query-defensive-instinct: no stacking with the monk
+    name: "Defensive Instinct Nonmetal AC"
+    tags: [query]
+    steps:
+      - add-query: query-defensive-instinct-bonus
+      - add-query: query-defensive-instinct-half-wisdom
+      - subtract-query: query-monk-ac-bonus
+      - at-least: 0
+      - subtract-query: query-defensive-instinct
   - id: shifter-defensive-instinct
     name: "Defensive Instinct (Wisdom)"
     on: Defensive Instinct Wisdom
@@ -508,8 +547,10 @@ cards:
     name: "Woodland Stride"
   - id: shifter-claws-cold-iron-magic-silver
     name: "Shifter Claws (Cold Iron, Magic, Silver)"
+    applies-when-query: query-no-forbidden-armor
   - id: shifter-wild-shape
     name: "Wild Shape"
+    applies-when-query: query-no-forbidden-armor
   - id: shifter-defensive-instinct-1
     name: "Defensive Instinct +1"
     on: Defensive Instinct Bonus
@@ -521,6 +562,7 @@ cards:
     name: "Shifter's Fury (2 Attacks)"
   - id: shifter-claw-damage-1d6
     name: "Claw Damage 1d6"
+    applies-when-query: query-no-forbidden-armor
   - id: shifter-defensive-instinct-2
     name: "Defensive Instinct +2"
     on: Defensive Instinct Bonus
@@ -528,8 +570,10 @@ cards:
     magnitude: 1
   - id: shifter-chimeric-aspect
     name: "Chimeric Aspect"
+    applies-when-query: query-no-forbidden-armor
   - id: shifter-claw-damage-1d8
     name: "Claw Damage 1d8"
+    applies-when-query: query-no-forbidden-armor
   - id: shifter-fury-3
     name: "Shifter's Fury (3 Attacks)"
   - id: shifter-defensive-instinct-3
@@ -539,8 +583,10 @@ cards:
     magnitude: 1
   - id: shifter-claw-damage-1d10
     name: "Claw Damage 1d10"
+    applies-when-query: query-no-forbidden-armor
   - id: shifter-greater-chimeric-aspect
     name: "Greater Chimeric Aspect"
+    applies-when-query: query-no-forbidden-armor
   - id: shifter-defensive-instinct-4
     name: "Defensive Instinct +4"
     on: Defensive Instinct Bonus
@@ -550,12 +596,15 @@ cards:
     name: "Shifter's Fury (4 Attacks)"
   - id: shifter-claws-critical-x3
     name: "Shifter Claws (x3 Critical)"
+    applies-when-query: query-no-forbidden-armor
   - id: shifter-a-thousand-faces
     name: "A Thousand Faces"
+    applies-when-query: query-no-forbidden-armor
   - id: shifter-timeless-body
     name: "Timeless Body"
   - id: shifter-claws-adamantine
     name: "Shifter Claws (Adamantine, —)"
+    applies-when-query: query-no-forbidden-armor
   - id: shifter-defensive-instinct-5
     name: "Defensive Instinct +5"
     on: Defensive Instinct Bonus
@@ -563,6 +612,7 @@ cards:
     magnitude: 1
   - id: shifter-final-aspect
     name: "Final Aspect"
+    applies-when-query: query-no-forbidden-armor
 ---
 
 ## Character Classes

@@ -13,7 +13,7 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: targe
-    tags: [item, shield, arms]
+    tags: [item, shield, arms, material/wood]
     settable-values: [size]
     spiked: 1
     decks:
