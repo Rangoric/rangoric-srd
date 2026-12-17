@@ -6,6 +6,62 @@ class: ["Bloodrager"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-09
+cards:
+  - id: bloodrager-fey-bloodline
+    name: "Fey Bloodline (Bloodrager)"
+    tags: [bloodrager-choice/bloodline]
+    decks:
+      - id: bloodrager-fey-bloodline-features
+        name: "Bloodline Features"
+        cards: [bloodrager-fey-bloodline-confusing-critical]
+      - id: bloodrager-fey-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: bloodrager-bonus/fey
+            value: query-bloodrager-bloodline-feats
+  - id: bloodrager-fey-bloodline-confusing-critical
+    name: "Confusing Critical"
+    tags: [bloodrager-bloodline-power/1]
+  - id: bloodrager-fey-bloodline-leaping-charger
+    name: "Leaping Charger"
+    tags: [bloodrager-bloodline-power/4]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-fey-bloodline
+        count: 1
+  - id: bloodrager-fey-bloodline-blurring-movement
+    name: "Blurring Movement"
+    tags: [bloodrager-bloodline-power/8]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-fey-bloodline
+        count: 1
+  - id: bloodrager-fey-bloodline-quickling-bloodrage
+    name: "Quickling Bloodrage"
+    tags: [bloodrager-bloodline-power/12]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-fey-bloodline
+        count: 1
+  - id: bloodrager-fey-bloodline-one-with-nature
+    name: "One with Nature"
+    tags: [bloodrager-bloodline-power/16]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-fey-bloodline
+        count: 1
+  - id: bloodrager-fey-bloodline-fury-of-the-fey
+    name: "Fury of the Fey"
+    tags: [bloodrager-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-fey-bloodline
+        count: 1
 ---
 
 # Fey Bloodline (Bloodrager)

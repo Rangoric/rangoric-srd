@@ -6,6 +6,62 @@ class: ["Bloodrager"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-09
+cards:
+  - id: bloodrager-undead-bloodline
+    name: "Undead Bloodline (Bloodrager)"
+    tags: [bloodrager-choice/bloodline]
+    decks:
+      - id: bloodrager-undead-bloodline-features
+        name: "Bloodline Features"
+        cards: [bloodrager-undead-bloodline-frightful-charger]
+      - id: bloodrager-undead-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: bloodrager-bonus/undead
+            value: query-bloodrager-bloodline-feats
+  - id: bloodrager-undead-bloodline-frightful-charger
+    name: "Frightful Charger"
+    tags: [bloodrager-bloodline-power/1]
+  - id: bloodrager-undead-bloodline-ghost-strike
+    name: "Ghost Strike"
+    tags: [bloodrager-bloodline-power/4]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-undead-bloodline
+        count: 1
+  - id: bloodrager-undead-bloodline-deaths-gift
+    name: "Death’s Gift"
+    tags: [bloodrager-bloodline-power/8]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-undead-bloodline
+        count: 1
+  - id: bloodrager-undead-bloodline-frightful-strikes
+    name: "Frightful Strikes"
+    tags: [bloodrager-bloodline-power/12]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-undead-bloodline
+        count: 1
+  - id: bloodrager-undead-bloodline-incorporeal-bloodrager
+    name: "Incorporeal Bloodrager"
+    tags: [bloodrager-bloodline-power/16]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-undead-bloodline
+        count: 1
+  - id: bloodrager-undead-bloodline-one-foot-in-the-grave
+    name: "One Foot in the Grave"
+    tags: [bloodrager-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-undead-bloodline
+        count: 1
 ---
 
 # Undead Bloodline (Bloodrager)

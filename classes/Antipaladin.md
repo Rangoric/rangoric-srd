@@ -16,6 +16,41 @@ decks:
     capacity:
       - tag: spellcasting/antipaladin
         value: 1
+  - id: antipaladin-features
+    name: "Class Features"
+    cards: [hit-die-d10, bab-full, fortitude-good, reflex-poor, will-good, skill-points-2, antipaladin-level-point]
+  - id: antipaladin-cruelty-3
+    name: "Cruelty"
+    capacity:
+      - tag: option-type/cruelty
+        value: 1
+      - tag: cruelty-level/6
+        value: 0
+      - tag: cruelty-level/9
+        value: 0
+      - tag: cruelty-level/12
+        value: 0
+  - id: antipaladin-cruelty-6
+    name: "Cruelty"
+    capacity:
+      - tag: option-type/cruelty
+        value: 1
+      - tag: cruelty-level/9
+        value: 0
+      - tag: cruelty-level/12
+        value: 0
+  - id: antipaladin-cruelty-9
+    name: "Cruelty"
+    capacity:
+      - tag: option-type/cruelty
+        value: 1
+      - tag: cruelty-level/12
+        value: 0
+  - id: antipaladin-cruelty
+    name: "Cruelty"
+    capacity:
+      - tag: option-type/cruelty
+        value: 1
 cards:
   - id: antipaladin-spellcasting
     name: "Antipaladin Spellcasting"
@@ -238,6 +273,556 @@ cards:
       - on: Antipaladin Spells per Day (4th)
         type: base
         magnitude: 3
+  - id: antipaladin-level-0
+    name: "Antipaladin"
+    tags: [class-level, class-level/antipaladin, level-slot, abstract, unique]
+    decks: [antipaladin-features]
+  - id: antipaladin-level-1
+    base: antipaladin-level-0
+    name: "Antipaladin 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: antipaladin-features
+        cards: [fortitude-good-bonus, will-good-bonus, antipaladin-aura-of-evil, antipaladin-detect-good, antipaladin-smite-good]
+      - id: antipaladin-class-skills
+        name: "Class Skills"
+        cards: [class-skill-arcana, class-skill-deception, class-skill-imitation, class-skill-intimidation, class-skill-mysticism, class-skill-sense-motive, class-skill-stealth, class-skill-theology]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, martial-weapon-proficiency, armor-proficiency-light, armor-proficiency-medium, armor-proficiency-heavy, shield-proficiency]
+  - id: antipaladin-level-2
+    base: antipaladin-level-0
+    name: "Antipaladin 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        maximum: 1
+        as-of: levels
+    decks:
+      - id: antipaladin-features
+        cards: [antipaladin-touch-of-corruption, antipaladin-unholy-resilience]
+  - id: antipaladin-level-3
+    base: antipaladin-level-0
+    name: "Antipaladin 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        maximum: 2
+        as-of: levels
+    decks:
+      - antipaladin-cruelty-3
+      - id: antipaladin-features
+        cards: [antipaladin-aura-of-cowardice, antipaladin-plague-bringer]
+  - id: antipaladin-level-4
+    base: antipaladin-level-0
+    name: "Antipaladin 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        minimum: 3
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        maximum: 3
+        as-of: levels
+    decks:
+      - antipaladin-spellcasting-level
+      - id: antipaladin-features
+        cards: [antipaladin-channel-negative-energy]
+  - id: antipaladin-level-5
+    base: antipaladin-level-0
+    name: "Antipaladin 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        minimum: 4
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        maximum: 4
+        as-of: levels
+    decks:
+      - antipaladin-spellcasting-level
+      - id: antipaladin-features
+        cards: [antipaladin-fiendish-boon]
+  - id: antipaladin-level-6
+    base: antipaladin-level-0
+    name: "Antipaladin 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        minimum: 5
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        maximum: 5
+        as-of: levels
+    decks:
+      - antipaladin-spellcasting-level
+      - antipaladin-cruelty-6
+  - id: antipaladin-level-7
+    base: antipaladin-level-0
+    name: "Antipaladin 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        minimum: 6
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        maximum: 6
+        as-of: levels
+    decks:
+      - antipaladin-spellcasting-level
+  - id: antipaladin-level-8
+    base: antipaladin-level-0
+    name: "Antipaladin 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        minimum: 7
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        maximum: 7
+        as-of: levels
+    decks:
+      - antipaladin-spellcasting-level
+      - id: antipaladin-features
+        cards: [antipaladin-aura-of-despair]
+  - id: antipaladin-level-9
+    base: antipaladin-level-0
+    name: "Antipaladin 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        minimum: 8
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        maximum: 8
+        as-of: levels
+    decks:
+      - antipaladin-spellcasting-level
+      - antipaladin-cruelty-9
+  - id: antipaladin-level-10
+    base: antipaladin-level-0
+    name: "Antipaladin 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        minimum: 9
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        maximum: 9
+        as-of: levels
+    decks:
+      - antipaladin-spellcasting-level
+  - id: antipaladin-level-11
+    base: antipaladin-level-0
+    name: "Antipaladin 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        minimum: 10
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        maximum: 10
+        as-of: levels
+    decks:
+      - antipaladin-spellcasting-level
+      - id: antipaladin-features
+        cards: [antipaladin-aura-of-vengeance]
+  - id: antipaladin-level-12
+    base: antipaladin-level-0
+    name: "Antipaladin 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        minimum: 11
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        maximum: 11
+        as-of: levels
+    decks:
+      - antipaladin-spellcasting-level
+      - antipaladin-cruelty
+  - id: antipaladin-level-13
+    base: antipaladin-level-0
+    name: "Antipaladin 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        minimum: 12
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        maximum: 12
+        as-of: levels
+    decks:
+      - antipaladin-spellcasting-level
+  - id: antipaladin-level-14
+    base: antipaladin-level-0
+    name: "Antipaladin 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        minimum: 13
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        maximum: 13
+        as-of: levels
+    decks:
+      - antipaladin-spellcasting-level
+      - id: antipaladin-features
+        cards: [antipaladin-aura-of-sin]
+  - id: antipaladin-level-15
+    base: antipaladin-level-0
+    name: "Antipaladin 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        minimum: 14
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        maximum: 14
+        as-of: levels
+    decks:
+      - antipaladin-spellcasting-level
+      - antipaladin-cruelty
+  - id: antipaladin-level-16
+    base: antipaladin-level-0
+    name: "Antipaladin 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        minimum: 15
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        maximum: 15
+        as-of: levels
+    decks:
+      - antipaladin-spellcasting-level
+  - id: antipaladin-level-17
+    base: antipaladin-level-0
+    name: "Antipaladin 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        minimum: 16
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        maximum: 16
+        as-of: levels
+    decks:
+      - antipaladin-spellcasting-level
+      - id: antipaladin-features
+        cards: [antipaladin-aura-of-depravity]
+  - id: antipaladin-level-18
+    base: antipaladin-level-0
+    name: "Antipaladin 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        minimum: 17
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        maximum: 17
+        as-of: levels
+    decks:
+      - antipaladin-spellcasting-level
+      - antipaladin-cruelty
+  - id: antipaladin-level-19
+    base: antipaladin-level-0
+    name: "Antipaladin 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        minimum: 18
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        maximum: 18
+        as-of: levels
+    decks:
+      - antipaladin-spellcasting-level
+  - id: antipaladin-level-20
+    base: antipaladin-level-0
+    name: "Antipaladin 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        minimum: 19
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        maximum: 19
+        as-of: levels
+    decks:
+      - antipaladin-spellcasting-level
+      - id: antipaladin-features
+        cards: [antipaladin-unholy-champion]
+  - id: antipaladin-level-point
+    name: "Antipaladin Level +1"
+    on: Antipaladin Level
+    type: levels
+    magnitude: 1
+  - id: query-antipaladin-level
+    name: "Antipaladin Level"
+    tags: [query]
+    steps:
+      - add-value: Antipaladin Level
+        sum-of: [levels]
+  - id: antipaladin-aura-of-evil
+    name: "Aura of Evil"
+  - id: antipaladin-detect-good
+    name: "Detect Good"
+  - id: antipaladin-smite-good
+    name: "Smite Good"
+    scalars:
+      - id: uses-spent
+        max: query-antipaladin-smite-good-uses
+  - id: query-antipaladin-smite-good-uses
+    name: "Smite Good Uses"
+    tags: [query]
+    steps:
+      - add-query: query-antipaladin-level
+      - add: 2
+      - divide: 3
+  - id: antipaladin-unholy-resilience
+    name: "Unholy Resilience"
+    on: Charisma To Defenses
+    type: base
+    magnitude: 1
+  - id: antipaladin-touch-of-corruption
+    name: "Touch of Corruption"
+    scalars:
+      - id: uses-spent
+        max: query-antipaladin-touch-of-corruption-uses
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [antipaladin-touch-of-corruption-heal]
+  - id: antipaladin-touch-of-corruption-heal
+    name: "Touch of Corruption: Heal Undead"
+    tags: [action]
+    target-prerequisites:
+      - query: query-channel-undead
+        minimum: 1
+    do:
+      - id: dice
+        roll: query-antipaladin-touch-of-corruption-dice
+        die-sides: 6
+    apply:
+      - heal: dice
+    recoil:
+      - spend: uses-spent
+        of: antipaladin-touch-of-corruption
+  - id: query-antipaladin-touch-of-corruption-uses
+    name: "Touch of Corruption Uses"
+    tags: [query]
+    steps:
+      - add-query: query-antipaladin-level
+      - divide: 2
+      - add-query: query-charisma-modifier
+      - at-least: 0
+  - id: query-antipaladin-touch-of-corruption-dice
+    name: "Touch of Corruption Dice"
+    tags: [query]
+    steps:
+      - add-query: query-antipaladin-level
+      - divide: 2
+  - id: antipaladin-aura-of-cowardice
+    name: "Aura of Cowardice"
+  - id: antipaladin-plague-bringer
+    name: "Plague Bringer"
+  - id: antipaladin-channel-negative-energy
+    base: channel-negative-energy
+    name: "Channel Negative Energy"
+    tags: [channel-energy-kind/antipaladin]
+    scalars:
+      - id: uses-spent
+        max: query-antipaladin-channel-uses
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [antipaladin-channel-negative-energy-harm, antipaladin-channel-negative-energy-heal, antipaladin-channel-negative-energy-harm-touch-of-corruption, antipaladin-channel-negative-energy-heal-touch-of-corruption]
+  - id: antipaladin-channel-negative-energy-harm
+    name: "Channel Negative Energy: Harm the Living"
+    tags: [action]
+    target-prerequisites:
+      - query: query-channel-living
+        minimum: 1
+    do:
+      - id: dice
+        roll: query-antipaladin-channel-dice
+        die-sides: 6
+      - id: will
+        attack-defense: query-will
+        attack-query: query-antipaladin-channel-attack
+    apply:
+      - damage: dice
+        half-on-miss: will
+    recoil:
+      - spend: uses-spent
+        of: antipaladin-channel-negative-energy
+  - id: antipaladin-channel-negative-energy-heal
+    name: "Channel Negative Energy: Heal Undead"
+    tags: [action]
+    target-prerequisites:
+      - query: query-channel-undead
+        minimum: 1
+    do:
+      - id: dice
+        roll: query-antipaladin-channel-dice
+        die-sides: 6
+    apply:
+      - heal: dice
+    recoil:
+      - spend: uses-spent
+        of: antipaladin-channel-negative-energy
+  - id: antipaladin-channel-negative-energy-harm-touch-of-corruption
+    name: "Channel Negative Energy: Harm the Living (Touch of Corruption)"
+    tags: [action]
+    target-prerequisites:
+      - query: query-channel-living
+        minimum: 1
+    do:
+      - id: dice
+        roll: query-antipaladin-channel-dice
+        die-sides: 6
+      - id: will
+        attack-defense: query-will
+        attack-query: query-antipaladin-channel-attack
+    apply:
+      - damage: dice
+        half-on-miss: will
+    recoil:
+      - spend: uses-spent
+        of: antipaladin-touch-of-corruption
+        amount: 2
+  - id: antipaladin-channel-negative-energy-heal-touch-of-corruption
+    name: "Channel Negative Energy: Heal Undead (Touch of Corruption)"
+    tags: [action]
+    target-prerequisites:
+      - query: query-channel-undead
+        minimum: 1
+    do:
+      - id: dice
+        roll: query-antipaladin-channel-dice
+        die-sides: 6
+    apply:
+      - heal: dice
+    recoil:
+      - spend: uses-spent
+        of: antipaladin-touch-of-corruption
+        amount: 2
+  - id: query-antipaladin-channel-uses
+    name: "Antipaladin Channel Energy Uses"
+    tags: [query]
+    steps:
+      - add-value: Channel Energy Uses
+        sum-of: [untyped]
+      - at-least: 0
+  - id: query-antipaladin-channel-dice
+    name: "Antipaladin Channel Energy Dice"
+    tags: [query]
+    steps:
+      - add-query: query-antipaladin-level
+      - add: 1
+      - divide: 2
+  - id: query-antipaladin-channel-attack
+    name: "Antipaladin Channel Energy Attack"
+    tags: [query]
+    steps:
+      - add-query: query-antipaladin-level
+      - divide: 2
+      - add-query: query-charisma-modifier
+      - add-value: Channel Energy Attack
+        sum-of: [untyped]
+  - id: antipaladin-fiendish-boon
+    name: "Fiendish Boon"
+    decks:
+      - id: antipaladin-fiendish-boon-form
+        name: "Boon"
+        capacity:
+          - tag: antipaladin-choice/fiendish-boon
+            value: 1
+  - id: antipaladin-fiendish-boon-weapon
+    name: "Fiendish Spirit"
+    tags: [antipaladin-choice/fiendish-boon]
+  - id: antipaladin-fiendish-boon-servant
+    name: "Fiendish Servant"
+    tags: [antipaladin-choice/fiendish-boon]
+  - id: antipaladin-aura-of-despair
+    name: "Aura of Despair"
+  - id: antipaladin-aura-of-vengeance
+    name: "Aura of Vengeance"
+  - id: antipaladin-aura-of-sin
+    name: "Aura of Sin"
+  - id: antipaladin-aura-of-depravity
+    name: "Aura of Depravity"
+  - id: antipaladin-unholy-champion
+    name: "Unholy Champion"
 ---
 
 ## Character Classes

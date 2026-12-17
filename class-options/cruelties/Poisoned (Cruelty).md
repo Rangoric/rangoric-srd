@@ -7,6 +7,10 @@ level: 9
 tags: [option-type/cruelty]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: cruelty-poisoned
+    name: "Poisoned"
+    tags: [option-type/cruelty, cruelty-level/9, unique]
 ---
 
 # Poisoned

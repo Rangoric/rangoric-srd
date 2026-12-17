@@ -6,6 +6,62 @@ class: ["Bloodrager"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-09
+cards:
+  - id: bloodrager-destined-bloodline
+    name: "Destined Bloodline (Bloodrager)"
+    tags: [bloodrager-choice/bloodline]
+    decks:
+      - id: bloodrager-destined-bloodline-features
+        name: "Bloodline Features"
+        cards: [bloodrager-destined-bloodline-destined-strike]
+      - id: bloodrager-destined-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: bloodrager-bonus/destined
+            value: query-bloodrager-bloodline-feats
+  - id: bloodrager-destined-bloodline-destined-strike
+    name: "Destined Strike"
+    tags: [bloodrager-bloodline-power/1]
+  - id: bloodrager-destined-bloodline-fated-bloodrager
+    name: "Fated Bloodrager"
+    tags: [bloodrager-bloodline-power/4]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-destined-bloodline
+        count: 1
+  - id: bloodrager-destined-bloodline-certain-strike
+    name: "Certain Strike"
+    tags: [bloodrager-bloodline-power/8]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-destined-bloodline
+        count: 1
+  - id: bloodrager-destined-bloodline-defy-death
+    name: "Defy Death"
+    tags: [bloodrager-bloodline-power/12]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-destined-bloodline
+        count: 1
+  - id: bloodrager-destined-bloodline-unstoppable
+    name: "Unstoppable"
+    tags: [bloodrager-bloodline-power/16]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-destined-bloodline
+        count: 1
+  - id: bloodrager-destined-bloodline-victory-or-death
+    name: "Victory or Death"
+    tags: [bloodrager-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-destined-bloodline
+        count: 1
 ---
 
 # Destined Bloodline (Bloodrager)

@@ -6,6 +6,62 @@ class: ["Bloodrager"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-09
+cards:
+  - id: bloodrager-celestial-bloodline
+    name: "Celestial Bloodline (Bloodrager)"
+    tags: [bloodrager-choice/bloodline]
+    decks:
+      - id: bloodrager-celestial-bloodline-features
+        name: "Bloodline Features"
+        cards: [bloodrager-celestial-bloodline-angelic-attacks]
+      - id: bloodrager-celestial-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: bloodrager-bonus/celestial
+            value: query-bloodrager-bloodline-feats
+  - id: bloodrager-celestial-bloodline-angelic-attacks
+    name: "Angelic Attacks"
+    tags: [bloodrager-bloodline-power/1]
+  - id: bloodrager-celestial-bloodline-celestial-resistances
+    name: "Celestial Resistances"
+    tags: [bloodrager-bloodline-power/4]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-celestial-bloodline
+        count: 1
+  - id: bloodrager-celestial-bloodline-conviction
+    name: "Conviction"
+    tags: [bloodrager-bloodline-power/8]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-celestial-bloodline
+        count: 1
+  - id: bloodrager-celestial-bloodline-wings-of-heaven
+    name: "Wings of Heaven"
+    tags: [bloodrager-bloodline-power/12]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-celestial-bloodline
+        count: 1
+  - id: bloodrager-celestial-bloodline-angelic-protection
+    name: "Angelic Protection"
+    tags: [bloodrager-bloodline-power/16]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-celestial-bloodline
+        count: 1
+  - id: bloodrager-celestial-bloodline-ascension
+    name: "Ascension"
+    tags: [bloodrager-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-celestial-bloodline
+        count: 1
 ---
 
 # Celestial Bloodline (Bloodrager)

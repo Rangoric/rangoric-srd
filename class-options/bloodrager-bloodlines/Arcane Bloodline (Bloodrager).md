@@ -6,6 +6,62 @@ class: ["Bloodrager"]
 tags: [option-type/bloodline]
 status: draft
 pi-review: 2026-11-09
+cards:
+  - id: bloodrager-arcane-bloodline
+    name: "Arcane Bloodline (Bloodrager)"
+    tags: [bloodrager-choice/bloodline]
+    decks:
+      - id: bloodrager-arcane-bloodline-features
+        name: "Bloodline Features"
+        cards: [bloodrager-arcane-bloodline-disruptive-bloodrage]
+      - id: bloodrager-arcane-bloodline-feats
+        name: "Bloodline Feats"
+        capacity:
+          - tag: bloodrager-bonus/arcane
+            value: query-bloodrager-bloodline-feats
+  - id: bloodrager-arcane-bloodline-disruptive-bloodrage
+    name: "Disruptive Bloodrage"
+    tags: [bloodrager-bloodline-power/1]
+  - id: bloodrager-arcane-bloodline-arcane-bloodrage
+    name: "Arcane Bloodrage"
+    tags: [bloodrager-bloodline-power/4]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-arcane-bloodline
+        count: 1
+  - id: bloodrager-arcane-bloodline-greater-arcane-bloodrage
+    name: "Greater Arcane Bloodrage"
+    tags: [bloodrager-bloodline-power/8]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-arcane-bloodline
+        count: 1
+  - id: bloodrager-arcane-bloodline-casters-scourge
+    name: "Caster’s Scourge"
+    tags: [bloodrager-bloodline-power/12]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-arcane-bloodline
+        count: 1
+  - id: bloodrager-arcane-bloodline-true-arcane-bloodrage
+    name: "True Arcane Bloodrage"
+    tags: [bloodrager-bloodline-power/16]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-arcane-bloodline
+        count: 1
+  - id: bloodrager-arcane-bloodline-casters-bane
+    name: "Caster’s Bane"
+    tags: [bloodrager-bloodline-power/20]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-arcane-bloodline
+        count: 1
 ---
 
 # Arcane Bloodline (Bloodrager)
