@@ -7,6 +7,7 @@ cards:
   - id: query-fortitude
     name: "Fortitude Defense"
     tags: [query]
+    evasion-query: query-fortitude-evasion # 1 or more: a half-on-miss attack that misses deals nothing
     steps:
       - add-value: Fortitude Fraction
         sum-of: [sixths]
@@ -35,6 +36,7 @@ cards:
   - id: query-will
     name: "Will Defense"
     tags: [query]
+    evasion-query: query-will-evasion # 1 or more: a half-on-miss attack that misses deals nothing
     steps:
       - add-value: Will Fraction
         sum-of: [sixths]

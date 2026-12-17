@@ -23,6 +23,22 @@ cards:
         best-of: [base]
       - at-least: 0
       - at-most: 1
+  - id: query-fortitude-evasion # 1 while the character has evasion on Fortitude (stalwart)
+    name: "Evasion on Fortitude"
+    tags: [query]
+    steps:
+      - add-value: Fortitude Evasion
+        best-of: [base]
+      - at-least: 0
+      - at-most: 1
+  - id: query-will-evasion # 1 while the character has evasion on Will (stalwart)
+    name: "Evasion on Will"
+    tags: [query]
+    steps:
+      - add-value: Will Evasion
+        best-of: [base]
+      - at-least: 0
+      - at-most: 1
   - id: exhausted
     name: "Exhausted"
     tags: [penalty, exhausted]
