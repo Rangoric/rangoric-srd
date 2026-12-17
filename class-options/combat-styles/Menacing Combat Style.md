@@ -13,6 +13,7 @@ cards:
     decks:
       - id: menacing-combat-style-feats
         name: "Combat Style Feats"
+        granted: true
         capacity:
           - tag: combat-style/menacing
             value: query-ranger-combat-style-feats

@@ -13,6 +13,7 @@ cards:
     decks:
       - id: thrown-weapon-combat-style-feats
         name: "Combat Style Feats"
+        granted: true
         capacity:
           - tag: combat-style/thrown-weapon
             value: query-ranger-combat-style-feats

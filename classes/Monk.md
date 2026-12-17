@@ -16,6 +16,7 @@ decks:
     cards: [hit-die-d10, bab-full, fortitude-good, reflex-good, will-poor, skill-points-4, monk-level-point]
   - id: monk-bonus-feat-1
     name: "Monk Bonus Feat"
+    granted: true
     capacity:
       - tag: monk-bonus
         value: 1
@@ -25,6 +26,7 @@ decks:
         value: 0
   - id: monk-bonus-feat-6
     name: "Monk Bonus Feat"
+    granted: true
     capacity:
       - tag: monk-bonus
         value: 1
@@ -32,6 +34,7 @@ decks:
         value: 0
   - id: monk-bonus-feat-10
     name: "Monk Bonus Feat"
+    granted: true
     capacity:
       - tag: monk-bonus
         value: 1

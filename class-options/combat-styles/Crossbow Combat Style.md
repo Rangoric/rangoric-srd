@@ -13,6 +13,7 @@ cards:
     decks:
       - id: crossbow-combat-style-feats
         name: "Combat Style Feats"
+        granted: true
         capacity:
           - tag: combat-style/crossbow
             value: query-ranger-combat-style-feats

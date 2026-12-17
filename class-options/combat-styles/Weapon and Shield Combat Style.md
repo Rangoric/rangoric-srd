@@ -13,6 +13,7 @@ cards:
     decks:
       - id: weapon-and-shield-combat-style-feats
         name: "Combat Style Feats"
+        granted: true
         capacity:
           - tag: combat-style/weapon-and-shield
             value: query-ranger-combat-style-feats

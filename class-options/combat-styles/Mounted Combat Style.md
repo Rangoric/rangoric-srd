@@ -13,6 +13,7 @@ cards:
     decks:
       - id: mounted-combat-style-feats
         name: "Combat Style Feats"
+        granted: true
         capacity:
           - tag: combat-style/mounted
             value: query-ranger-combat-style-feats

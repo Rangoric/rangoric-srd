@@ -364,9 +364,13 @@ cards:
         cards: [swashbuckler-weapon-mastery]
   - id: swashbuckler-level-point
     name: "Swashbuckler Level +1"
-    on: Swashbuckler Level
-    type: levels
-    magnitude: 1
+    effects:
+      - on: Swashbuckler Level
+        type: levels
+        magnitude: 1
+      - on: Fighter Level for Feats # swashbuckler levels are fighter levels for combat feat prerequisites
+        type: levels
+        magnitude: 1
   - id: query-swashbuckler-level
     name: "Swashbuckler Level"
     tags: [query]
@@ -385,8 +389,10 @@ cards:
       - multiply-query: query-weapon-light-or-one-handed
   - id: swashbuckler-finesse
     name: "Swashbuckler Finesse"
-    override: query-weapon-melee-attack-finesse
-    for-query: query-weapon-light-or-one-handed-piercing-melee
+    counts-as: weapon-finesse # counts as having Weapon Finesse for feat prerequisites
+    effects:
+      - override: query-weapon-melee-attack-finesse
+        for-query: query-weapon-light-or-one-handed-piercing-melee
   - id: swashbuckler-charmed-life-3
     name: "Charmed Life 3/day"
   - id: swashbuckler-charmed-life-4

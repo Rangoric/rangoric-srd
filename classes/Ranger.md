@@ -317,8 +317,10 @@ cards:
         as-of: levels
     decks:
       - ranger-favored-terrain
-      - id: ranger-features
-        cards: [ranger-endurance]
+      - id: ranger-endurance-feat
+        name: "Endurance"
+        granted: true
+        cards: [endurance]
   - id: ranger-level-4
     base: ranger-level-0
     name: "Ranger 4"
@@ -721,8 +723,6 @@ cards:
       - add-query: query-ranger-combat-style-feats
       - subtract: 2
       - at-least: 0
-  - id: ranger-endurance
-    name: "Endurance (Ranger)"
   - id: ranger-hunters-bond
     name: "Hunter’s Bond"
     decks:

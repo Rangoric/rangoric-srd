@@ -28,7 +28,7 @@ cards:
     tags: [query]
     params: [attack, fighter]
     steps:
-      - add-query: query-fighter-level
+      - add-query: query-feat-fighter-level
       - subtract: $fighter
       - subtract-query: query-armor-mastery-attack-bonus
       - add: $attack
@@ -73,7 +73,7 @@ cards:
     tags: [query]
     params: [attack, fighter]
     steps:
-      - add-query: query-fighter-level
+      - add-query: query-feat-fighter-level
       - subtract: $fighter
       - subtract-query: query-shield-mastery-attack-bonus
       - add: $attack

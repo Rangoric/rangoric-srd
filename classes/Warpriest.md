@@ -367,7 +367,11 @@ cards:
         as-of: levels
     decks:
       - id: warpriest-features
-        cards: [fortitude-good-bonus, will-good-bonus, warpriest-bonus-languages, warpriest-aura, warpriest-blessings, warpriest-favored-weapon, warpriest-focus-weapon, warpriest-orisons, warpriest-sacred-weapon, warpriest-spontaneous-casting]
+        cards: [fortitude-good-bonus, will-good-bonus, warpriest-bonus-languages, warpriest-aura, warpriest-blessings, warpriest-favored-weapon, warpriest-orisons, warpriest-sacred-weapon, warpriest-spontaneous-casting]
+      - id: warpriest-focus-weapon-feat
+        name: "Focus Weapon"
+        granted: true
+        cards: [weapon-focus]
       - id: warpriest-class-skills
         name: "Class Skills"
         cards: [class-skill-arcana, class-skill-athletics, class-skill-engineering, class-skill-fieldcraft, class-skill-intimidation, class-skill-medicine, class-skill-mysticism, class-skill-persuasion, class-skill-sense-motive, class-skill-theology]
@@ -721,18 +725,6 @@ cards:
     steps:
       - add-value: Favored Weapon
         best-of: [base]
-  - id: warpriest-focus-weapon
-    name: "Focus Weapon"
-    pick-tags: [weapon]
-    effects:
-      - on: Attack
-        type: weapon-focus
-        magnitude: 1
-        for: pick
-      - on: Weapon Focus
-        type: base
-        magnitude: 1
-        for: pick
   - id: warpriest-orisons
     name: "Orisons"
   - id: warpriest-sacred-weapon

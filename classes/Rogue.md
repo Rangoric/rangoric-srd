@@ -47,7 +47,11 @@ cards:
         as-of: levels
     decks:
       - id: rogue-features
-        cards: [reflex-good-bonus, rogue-sneak-attack-die, rogue-finesse-training-weapon-finesse, rogue-trapfinding]
+        cards: [reflex-good-bonus, rogue-sneak-attack-die, rogue-trapfinding]
+      - id: rogue-finesse-training-feat
+        name: "Finesse Training"
+        granted: true # its cards need no prerequisites; its starting cards come even when already held
+        cards: [weapon-finesse]
       - id: rogue-class-skills
         name: "Class Skills"
         cards: [class-skill-acrobatics, class-skill-athletics, class-skill-deception, class-skill-dungeoneering, class-skill-emulation, class-skill-engineering, class-skill-escape-artist, class-skill-fieldcraft, class-skill-imitation, class-skill-intimidation, class-skill-investigation, class-skill-perception, class-skill-persuasion, class-skill-sense-motive, class-skill-sleight-of-hand, class-skill-society, class-skill-stealth]
@@ -410,13 +414,6 @@ cards:
     on: Trap Sense
     type: levels
     magnitude: 1
-  - id: rogue-finesse-training-weapon-finesse
-    name: "Weapon Finesse (Finesse Training)"
-    effects:
-      - override: query-weapon-melee-attack-finesse
-        for-tags: [light-weapon]
-      - override: query-weapon-melee-attack-finesse
-        for-tags: [finesse]
   - id: rogue-trapfinding
     name: "Trapfinding"
     effects:
