@@ -1282,6 +1282,7 @@ cards:
       - add-query: query-bard-level
       - add: 1
       - divide: 6
+      - at-most: 3
   - id: bard-jack-of-all-trades
     name: "Jack-of-All-Trades"
     effects:
