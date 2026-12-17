@@ -16,6 +16,11 @@ cards:
         query-params:
           id: ascetic-mystery
         count: 1
+    decks:
+      - id: revelation-martial-discipline-feat
+        name: "Bonus Feat"
+        granted: true
+        cards: [improved-unarmed-strike]
 ---
 
 # Martial Discipline

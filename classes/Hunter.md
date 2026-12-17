@@ -460,6 +460,10 @@ cards:
     decks:
       - id: hunter-features
         cards: [hunter-precise-companion, hunter-track]
+      - id: hunter-track-feat
+        name: "Track"
+        granted: true
+        cards: [track]
   - id: hunter-level-3
     base: hunter-level-0
     name: "Hunter 3"

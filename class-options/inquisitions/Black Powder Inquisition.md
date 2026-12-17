@@ -10,6 +10,11 @@ cards:
   - id: black-powder-inquisition
     name: "Black Powder Inquisition"
     tags: [option-type/inquisition, cleric-domain, unique]
+    decks:
+      - id: black-powder-inquisition-feat
+        name: "Bonus Feats"
+        granted: true
+        cards: [exotic-weapon-proficiency-firearms, gunsmithing]
 ---
 
 # Black Powder Inquisition

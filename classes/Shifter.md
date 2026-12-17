@@ -60,6 +60,10 @@ cards:
     decks:
       - id: shifter-features
         cards: [shifter-defensive-instinct, shifter-track]
+      - id: shifter-track-feat
+        name: "Track"
+        granted: true
+        cards: [track]
   - id: shifter-level-3
     base: shifter-level-0
     name: "Shifter 3"

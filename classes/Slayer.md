@@ -52,6 +52,10 @@ cards:
     decks:
       - id: slayer-features
         cards: [fortitude-good-bonus, reflex-good-bonus, slayer-studied-target-1, slayer-track]
+      - id: slayer-track-feat
+        name: "Track"
+        granted: true
+        cards: [track]
       - id: slayer-class-skills
         name: "Class Skills"
         cards: [class-skill-acrobatics, class-skill-athletics, class-skill-deception, class-skill-dungeoneering, class-skill-fieldcraft, class-skill-imitation, class-skill-intimidation, class-skill-investigation, class-skill-medicine, class-skill-perception, class-skill-sense-motive, class-skill-society, class-skill-stealth]

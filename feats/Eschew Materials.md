@@ -3,6 +3,10 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: eschew-materials
+    name: "Eschew Materials"
+    tags: [feat, unique]
 ---
 
 # Eschew Materials

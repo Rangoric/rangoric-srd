@@ -5,6 +5,21 @@ prerequisites: "Dex 15, Deflect Arrows, Improved Unarmed Strike."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+cards:
+  - id: snatch-arrows
+    name: "Snatch Arrows"
+    tags: [feat, fighter-bonus, monk-bonus, monk-bonus-level/10, unique]
+    prerequisites:
+      - query: query-dexterity
+        minimum: 15
+      - query: query-card-by-id
+        query-params:
+          id: deflect-arrows
+        count: 1
+      - query: query-card-by-id
+        query-params:
+          id: improved-unarmed-strike
+        count: 1
 ---
 
 # Snatch Arrows

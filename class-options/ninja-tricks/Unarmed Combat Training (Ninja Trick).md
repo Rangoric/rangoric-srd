@@ -13,6 +13,11 @@ cards:
   - id: ninja-trick-unarmed-combat-training
     name: "Unarmed Combat Training"
     tags: [option-type/ninja-trick, unique]
+    decks:
+      - id: ninja-trick-unarmed-combat-training-feat
+        name: "Bonus Feat"
+        granted: true
+        cards: [improved-unarmed-strike]
 ---
 
 # Unarmed Combat Training
