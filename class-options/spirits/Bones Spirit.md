@@ -6,6 +6,58 @@ class: ["Shaman"]
 tags: [option-type/spirit]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: bones-spirit
+    name: "Bones Spirit"
+    tags: [option-type/spirit]
+    decks:
+      - id: bones-spirit-features
+        name: "Spirit Features"
+        cards: [bones-spirit-touch-of-the-grave, bones-spirit-animal]
+  - id: bones-spirit-touch-of-the-grave
+    name: "Touch of the Grave"
+  - id: bones-spirit-animal
+    name: "Spirit Animal (Bones)"
+  - id: bones-spirit-shard-soul
+    name: "Shard Soul"
+    tags: [shaman-spirit-power/greater]
+    prerequisites:
+      - query: query-shaman-spirit-greater-bond
+        query-params:
+          spirit: bones-spirit
+          wandering: bones-wandering-spirit
+        minimum: 1
+  - id: bones-spirit-shedding-form
+    name: "Shedding Form"
+    tags: [shaman-spirit-power/true]
+    prerequisites:
+      - query: query-shaman-spirit-true-bond
+        query-params:
+          spirit: bones-spirit
+          wandering: bones-wandering-spirit
+        minimum: 1
+  - id: bones-spirit-manifestation
+    name: "Manifestation (Bones)"
+    tags: [shaman-spirit-power/manifestation]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bones-spirit
+        count: 1
+  - id: bones-wandering-spirit
+    name: "Bones Spirit (Wandering)"
+    tags: [shaman-wandering-spirit]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bones-spirit
+        maximum: 0
+    decks:
+      - id: bones-wandering-spirit-features
+        name: "Spirit Ability"
+        cards: [bones-spirit-touch-of-the-grave]
+      - shaman-wandering-spirit-greater
+      - shaman-wandering-spirit-true
 ---
 
 # Bones Spirit

@@ -6,6 +6,58 @@ class: ["Shaman"]
 tags: [option-type/spirit]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: waves-spirit
+    name: "Waves Spirit"
+    tags: [option-type/spirit]
+    decks:
+      - id: waves-spirit-features
+        name: "Spirit Features"
+        cards: [waves-spirit-wave-strike, waves-spirit-animal]
+  - id: waves-spirit-wave-strike
+    name: "Wave Strike"
+  - id: waves-spirit-animal
+    name: "Spirit Animal (Waves)"
+  - id: waves-spirit-fluid-mastery
+    name: "Fluid Mastery"
+    tags: [shaman-spirit-power/greater]
+    prerequisites:
+      - query: query-shaman-spirit-greater-bond
+        query-params:
+          spirit: waves-spirit
+          wandering: waves-wandering-spirit
+        minimum: 1
+  - id: waves-spirit-elemental-form
+    name: "Elemental Form"
+    tags: [shaman-spirit-power/true]
+    prerequisites:
+      - query: query-shaman-spirit-true-bond
+        query-params:
+          spirit: waves-spirit
+          wandering: waves-wandering-spirit
+        minimum: 1
+  - id: waves-spirit-manifestation
+    name: "Manifestation (Waves)"
+    tags: [shaman-spirit-power/manifestation]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: waves-spirit
+        count: 1
+  - id: waves-wandering-spirit
+    name: "Waves Spirit (Wandering)"
+    tags: [shaman-wandering-spirit]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: waves-spirit
+        maximum: 0
+    decks:
+      - id: waves-wandering-spirit-features
+        name: "Spirit Ability"
+        cards: [waves-spirit-wave-strike]
+      - shaman-wandering-spirit-greater
+      - shaman-wandering-spirit-true
 ---
 
 # Waves Spirit

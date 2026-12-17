@@ -7,6 +7,10 @@ class: ["Shaman"]
 tags: [option-type/hex]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: fetish-hex
+    name: "Fetish (Hex)"
+    tags: [option-type/hex, shaman-hex, unique]
 ---
 
 # Fetish

@@ -7,6 +7,10 @@ class: ["Witch"]
 tags: [option-type/hex]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: cauldron-hex
+    name: "Cauldron (Hex)"
+    tags: [option-type/hex, witch-hex, unique]
 ---
 
 # Cauldron

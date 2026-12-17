@@ -8,6 +8,15 @@ spirit: ["Heavens"]
 tags: [option-type/hex]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: heavens-leap-hex
+    name: "Heaven's Leap (Hex)"
+    tags: [option-type/hex, shaman-hex, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: heavens-spirit
+        count: 1
 ---
 
 # Heaven's Leap

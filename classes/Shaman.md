@@ -16,6 +16,49 @@ decks:
     capacity:
       - tag: spellcasting/shaman
         value: 1
+  - id: shaman-features
+    name: "Class Features"
+    cards: [hit-die-d8, bab-medium, fortitude-poor, reflex-poor, will-good, skill-points-4, shaman-level-point]
+  - id: shaman-spirit
+    name: "Spirit"
+    capacity:
+      - tag: option-type/spirit
+        value: 1
+  - id: shaman-hex-slot
+    name: "Hex"
+    capacity:
+      - tag: shaman-hex
+        value: 1
+  - id: shaman-wandering-spirit
+    name: "Wandering Spirit"
+    capacity:
+      - tag: shaman-wandering-spirit
+        value: 1
+  - id: shaman-wandering-spirit-greater
+    name: "Wandering Spirit (Greater)"
+    capacity:
+      - tag: shaman-spirit-power/greater
+        value: query-shaman-wandering-spirit-greater
+  - id: shaman-wandering-spirit-true
+    name: "Wandering Spirit (True)"
+    capacity:
+      - tag: shaman-spirit-power/true
+        value: query-shaman-wandering-spirit-true
+  - id: shaman-spirit-greater
+    name: "Spirit (Greater)"
+    capacity:
+      - tag: shaman-spirit-power/greater
+        value: 1
+  - id: shaman-spirit-true
+    name: "Spirit (True)"
+    capacity:
+      - tag: shaman-spirit-power/true
+        value: 1
+  - id: shaman-manifestation
+    name: "Manifestation"
+    capacity:
+      - tag: shaman-spirit-power/manifestation
+        value: 1
 cards:
   - id: shaman-spellcasting
     name: "Shaman Spellcasting"
@@ -353,6 +396,374 @@ cards:
       - on: Shaman Spells per Day (9th)
         type: base
         magnitude: 4
+  - id: shaman-level-0
+    name: "Shaman"
+    tags: [class-level, class-level/shaman, level-slot, abstract, unique]
+    decks: [shaman-features, shaman-spellcasting-level]
+  - id: shaman-level-1
+    base: shaman-level-0
+    name: "Shaman 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: shaman-features
+        cards: [will-good-bonus, shaman-orisons, shaman-spirit-animal, shaman-spirit-magic]
+      - id: shaman-class-skills
+        name: "Class Skills"
+        cards: [class-skill-acrobatics, class-skill-arcana, class-skill-fieldcraft, class-skill-medicine, class-skill-mysticism, class-skill-nature, class-skill-persuasion, class-skill-theology]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, armor-proficiency-light, armor-proficiency-medium]
+      - shaman-spirit
+  - id: shaman-level-2
+    base: shaman-level-0
+    name: "Shaman 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        maximum: 1
+        as-of: levels
+    decks:
+      - shaman-hex-slot
+  - id: shaman-level-3
+    base: shaman-level-0
+    name: "Shaman 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        maximum: 2
+        as-of: levels
+  - id: shaman-level-4
+    base: shaman-level-0
+    name: "Shaman 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        minimum: 3
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        maximum: 3
+        as-of: levels
+    decks:
+      - shaman-hex-slot
+      - shaman-wandering-spirit
+  - id: shaman-level-5
+    base: shaman-level-0
+    name: "Shaman 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        minimum: 4
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        maximum: 4
+        as-of: levels
+  - id: shaman-level-6
+    base: shaman-level-0
+    name: "Shaman 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        minimum: 5
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        maximum: 5
+        as-of: levels
+    decks:
+      - id: shaman-features
+        cards: [shaman-wandering-hex]
+  - id: shaman-level-7
+    base: shaman-level-0
+    name: "Shaman 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        minimum: 6
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        maximum: 6
+        as-of: levels
+  - id: shaman-level-8
+    base: shaman-level-0
+    name: "Shaman 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        minimum: 7
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        maximum: 7
+        as-of: levels
+    decks:
+      - shaman-hex-slot
+      - shaman-spirit-greater
+  - id: shaman-level-9
+    base: shaman-level-0
+    name: "Shaman 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        minimum: 8
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        maximum: 8
+        as-of: levels
+  - id: shaman-level-10
+    base: shaman-level-0
+    name: "Shaman 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        minimum: 9
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        maximum: 9
+        as-of: levels
+    decks:
+      - shaman-hex-slot
+  - id: shaman-level-11
+    base: shaman-level-0
+    name: "Shaman 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        minimum: 10
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        maximum: 10
+        as-of: levels
+  - id: shaman-level-12
+    base: shaman-level-0
+    name: "Shaman 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        minimum: 11
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        maximum: 11
+        as-of: levels
+    decks:
+      - shaman-hex-slot
+  - id: shaman-level-13
+    base: shaman-level-0
+    name: "Shaman 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        minimum: 12
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        maximum: 12
+        as-of: levels
+  - id: shaman-level-14
+    base: shaman-level-0
+    name: "Shaman 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        minimum: 13
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        maximum: 13
+        as-of: levels
+    decks:
+      - id: shaman-features
+        cards: [shaman-wandering-hex-2]
+  - id: shaman-level-15
+    base: shaman-level-0
+    name: "Shaman 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        minimum: 14
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        maximum: 14
+        as-of: levels
+  - id: shaman-level-16
+    base: shaman-level-0
+    name: "Shaman 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        minimum: 15
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        maximum: 15
+        as-of: levels
+    decks:
+      - shaman-hex-slot
+      - shaman-spirit-true
+  - id: shaman-level-17
+    base: shaman-level-0
+    name: "Shaman 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        minimum: 16
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        maximum: 16
+        as-of: levels
+  - id: shaman-level-18
+    base: shaman-level-0
+    name: "Shaman 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        minimum: 17
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        maximum: 17
+        as-of: levels
+    decks:
+      - shaman-hex-slot
+  - id: shaman-level-19
+    base: shaman-level-0
+    name: "Shaman 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        minimum: 18
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        maximum: 18
+        as-of: levels
+  - id: shaman-level-20
+    base: shaman-level-0
+    name: "Shaman 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        minimum: 19
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/shaman
+        maximum: 19
+        as-of: levels
+    decks:
+      - shaman-hex-slot
+      - shaman-manifestation
+  - id: shaman-level-point
+    name: "Shaman Level +1"
+    on: Shaman Level
+    type: levels
+    magnitude: 1
+  - id: query-shaman-level
+    name: "Shaman Level"
+    tags: [query]
+    steps:
+      - add-value: Shaman Level
+        sum-of: [levels]
+  - id: shaman-orisons
+    name: "Orisons"
+  - id: shaman-spirit-animal
+    name: "Spirit Animal"
+  - id: shaman-spirit-magic
+    name: "Spirit Magic"
+  - id: shaman-wandering-hex
+    name: "Wandering Hex"
+  - id: shaman-wandering-hex-2
+    name: "Wandering Hex (Two Hexes)"
+  - id: query-shaman-wandering-spirit-greater
+    name: "Wandering Spirit (Greater)"
+    tags: [query]
+    steps:
+      - add-query: query-shaman-level
+      - subtract: 11
+      - at-least: 0
+      - at-most: 1
+  - id: query-shaman-wandering-spirit-true
+    name: "Wandering Spirit (True)"
+    tags: [query]
+    steps:
+      - add-query: query-shaman-level
+      - subtract: 19
+      - at-least: 0
+      - at-most: 1
+  - id: query-shaman-spirit-greater-bond
+    name: "Greater Spirit Bond"
+    tags: [query]
+    params: [spirit, wandering]
+    steps:
+      - count-cards-by-template: $wandering
+      - multiply-query: query-shaman-wandering-spirit-greater
+      - count-cards-by-template: $spirit
+  - id: query-shaman-spirit-true-bond
+    name: "True Spirit Bond"
+    tags: [query]
+    params: [spirit, wandering]
+    steps:
+      - count-cards-by-template: $wandering
+      - multiply-query: query-shaman-wandering-spirit-true
+      - count-cards-by-template: $spirit
 ---
 
 ## Character Classes

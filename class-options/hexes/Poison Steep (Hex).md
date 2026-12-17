@@ -7,6 +7,15 @@ class: ["Witch"]
 tags: [option-type/hex]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: poison-steep-hex
+    name: "Poison Steep (Hex)"
+    tags: [option-type/hex, witch-hex, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: cauldron-hex
+        count: 1
 ---
 
 # Poison Steep

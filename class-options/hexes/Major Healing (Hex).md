@@ -7,6 +7,10 @@ class: ["Witch"]
 tags: [option-type/hex]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: major-healing-hex
+    name: "Major Healing (Hex)"
+    tags: [option-type/hex, witch-hex, witch-hex/major, unique]
 ---
 
 # Major Healing

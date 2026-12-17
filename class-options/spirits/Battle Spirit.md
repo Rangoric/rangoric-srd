@@ -6,6 +6,58 @@ class: ["Shaman"]
 tags: [option-type/spirit]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: battle-spirit
+    name: "Battle Spirit"
+    tags: [option-type/spirit]
+    decks:
+      - id: battle-spirit-features
+        name: "Spirit Features"
+        cards: [battle-spirit-battle-spirit, battle-spirit-animal]
+  - id: battle-spirit-battle-spirit
+    name: "Battle Spirit (Ability)"
+  - id: battle-spirit-animal
+    name: "Spirit Animal (Battle)"
+  - id: battle-spirit-enemies-bane
+    name: "Enemies' Bane"
+    tags: [shaman-spirit-power/greater]
+    prerequisites:
+      - query: query-shaman-spirit-greater-bond
+        query-params:
+          spirit: battle-spirit
+          wandering: battle-wandering-spirit
+        minimum: 1
+  - id: battle-spirit-paragon-of-battle
+    name: "Paragon of Battle"
+    tags: [shaman-spirit-power/true]
+    prerequisites:
+      - query: query-shaman-spirit-true-bond
+        query-params:
+          spirit: battle-spirit
+          wandering: battle-wandering-spirit
+        minimum: 1
+  - id: battle-spirit-manifestation
+    name: "Manifestation (Battle)"
+    tags: [shaman-spirit-power/manifestation]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: battle-spirit
+        count: 1
+  - id: battle-wandering-spirit
+    name: "Battle Spirit (Wandering)"
+    tags: [shaman-wandering-spirit]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: battle-spirit
+        maximum: 0
+    decks:
+      - id: battle-wandering-spirit-features
+        name: "Spirit Ability"
+        cards: [battle-spirit-battle-spirit]
+      - shaman-wandering-spirit-greater
+      - shaman-wandering-spirit-true
 ---
 
 # Battle Spirit

@@ -8,6 +8,15 @@ spirit: ["Bones"]
 tags: [option-type/hex]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: bone-ward-hex
+    name: "Bone Ward (Hex)"
+    tags: [option-type/hex, shaman-hex, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bones-spirit
+        count: 1
 ---
 
 # Bone Ward

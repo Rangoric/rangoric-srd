@@ -6,6 +6,58 @@ class: ["Shaman"]
 tags: [option-type/spirit]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: wind-spirit
+    name: "Wind Spirit"
+    tags: [option-type/spirit]
+    decks:
+      - id: wind-spirit-features
+        name: "Spirit Features"
+        cards: [wind-spirit-shocking-touch, wind-spirit-animal]
+  - id: wind-spirit-shocking-touch
+    name: "Shocking Touch"
+  - id: wind-spirit-animal
+    name: "Spirit Animal (Wind)"
+  - id: wind-spirit-spark-soul
+    name: "Spark Soul"
+    tags: [shaman-spirit-power/greater]
+    prerequisites:
+      - query: query-shaman-spirit-greater-bond
+        query-params:
+          spirit: wind-spirit
+          wandering: wind-wandering-spirit
+        minimum: 1
+  - id: wind-spirit-elemental-form
+    name: "Elemental Form"
+    tags: [shaman-spirit-power/true]
+    prerequisites:
+      - query: query-shaman-spirit-true-bond
+        query-params:
+          spirit: wind-spirit
+          wandering: wind-wandering-spirit
+        minimum: 1
+  - id: wind-spirit-manifestation
+    name: "Manifestation (Wind)"
+    tags: [shaman-spirit-power/manifestation]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: wind-spirit
+        count: 1
+  - id: wind-wandering-spirit
+    name: "Wind Spirit (Wandering)"
+    tags: [shaman-wandering-spirit]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: wind-spirit
+        maximum: 0
+    decks:
+      - id: wind-wandering-spirit-features
+        name: "Spirit Ability"
+        cards: [wind-spirit-shocking-touch]
+      - shaman-wandering-spirit-greater
+      - shaman-wandering-spirit-true
 ---
 
 # Wind Spirit

@@ -7,6 +7,15 @@ class: ["Witch"]
 tags: [option-type/hex]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: witchs-brew-hex
+    name: "Witch's Brew (Hex)"
+    tags: [option-type/hex, witch-hex, witch-hex/major, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: cauldron-hex
+        count: 1
 ---
 
 # Witch's Brew

@@ -8,6 +8,15 @@ spirit: ["Waves"]
 tags: [option-type/hex]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: water-sight-hex
+    name: "Water Sight (Hex)"
+    tags: [option-type/hex, shaman-hex, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: waves-spirit
+        count: 1
 ---
 
 # Water Sight

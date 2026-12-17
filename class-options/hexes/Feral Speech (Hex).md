@@ -7,6 +7,10 @@ class: ["Witch"]
 tags: [option-type/hex]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: feral-speech-hex
+    name: "Feral Speech (Hex)"
+    tags: [option-type/hex, witch-hex, unique]
 ---
 
 # Feral Speech

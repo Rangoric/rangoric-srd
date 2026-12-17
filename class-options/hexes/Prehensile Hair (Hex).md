@@ -7,6 +7,10 @@ class: ["Witch"]
 tags: [option-type/hex]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: prehensile-hair-hex
+    name: "Prehensile Hair (Hex)"
+    tags: [option-type/hex, witch-hex, unique]
 ---
 
 # Prehensile Hair

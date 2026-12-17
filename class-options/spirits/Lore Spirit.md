@@ -6,6 +6,58 @@ class: ["Shaman"]
 tags: [option-type/spirit]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: lore-spirit
+    name: "Lore Spirit"
+    tags: [option-type/spirit]
+    decks:
+      - id: lore-spirit-features
+        name: "Spirit Features"
+        cards: [lore-spirit-monstrous-insight, lore-spirit-animal]
+  - id: lore-spirit-monstrous-insight
+    name: "Monstrous Insight"
+  - id: lore-spirit-animal
+    name: "Spirit Animal (Lore)"
+  - id: lore-spirit-automatic-writing
+    name: "Automatic Writing"
+    tags: [shaman-spirit-power/greater]
+    prerequisites:
+      - query: query-shaman-spirit-greater-bond
+        query-params:
+          spirit: lore-spirit
+          wandering: lore-wandering-spirit
+        minimum: 1
+  - id: lore-spirit-perfect-knowledge
+    name: "Perfect Knowledge"
+    tags: [shaman-spirit-power/true]
+    prerequisites:
+      - query: query-shaman-spirit-true-bond
+        query-params:
+          spirit: lore-spirit
+          wandering: lore-wandering-spirit
+        minimum: 1
+  - id: lore-spirit-manifestation
+    name: "Manifestation (Lore)"
+    tags: [shaman-spirit-power/manifestation]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: lore-spirit
+        count: 1
+  - id: lore-wandering-spirit
+    name: "Lore Spirit (Wandering)"
+    tags: [shaman-wandering-spirit]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: lore-spirit
+        maximum: 0
+    decks:
+      - id: lore-wandering-spirit-features
+        name: "Spirit Ability"
+        cards: [lore-spirit-monstrous-insight]
+      - shaman-wandering-spirit-greater
+      - shaman-wandering-spirit-true
 ---
 
 # Lore Spirit

@@ -6,6 +6,58 @@ class: ["Shaman"]
 tags: [option-type/spirit]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: heavens-spirit
+    name: "Heavens Spirit"
+    tags: [option-type/spirit]
+    decks:
+      - id: heavens-spirit-features
+        name: "Spirit Features"
+        cards: [heavens-spirit-stardust, heavens-spirit-animal]
+  - id: heavens-spirit-stardust
+    name: "Stardust"
+  - id: heavens-spirit-animal
+    name: "Spirit Animal (Heavens)"
+  - id: heavens-spirit-void-adaptation
+    name: "Void Adaptation"
+    tags: [shaman-spirit-power/greater]
+    prerequisites:
+      - query: query-shaman-spirit-greater-bond
+        query-params:
+          spirit: heavens-spirit
+          wandering: heavens-wandering-spirit
+        minimum: 1
+  - id: heavens-spirit-phantasmagoric-display
+    name: "Phantasmagoric Display"
+    tags: [shaman-spirit-power/true]
+    prerequisites:
+      - query: query-shaman-spirit-true-bond
+        query-params:
+          spirit: heavens-spirit
+          wandering: heavens-wandering-spirit
+        minimum: 1
+  - id: heavens-spirit-manifestation
+    name: "Manifestation (Heavens)"
+    tags: [shaman-spirit-power/manifestation]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: heavens-spirit
+        count: 1
+  - id: heavens-wandering-spirit
+    name: "Heavens Spirit (Wandering)"
+    tags: [shaman-wandering-spirit]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: heavens-spirit
+        maximum: 0
+    decks:
+      - id: heavens-wandering-spirit-features
+        name: "Spirit Ability"
+        cards: [heavens-spirit-stardust]
+      - shaman-wandering-spirit-greater
+      - shaman-wandering-spirit-true
 ---
 
 # Heavens Spirit
