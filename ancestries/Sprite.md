@@ -108,6 +108,14 @@ cards:
   - id: sprite-faerie-traits
     name: "Faerie Traits"
     tags: [ancestry-slot/sprite-faerie-traits]
+    decks:
+      - id: later-faerie-traits # picked from 3rd level; their ECL is paid from the room, not the level adjustment
+        name: "Later Faerie Traits"
+        capacity:
+          - tag: faerie-trait
+            value: query-faerie-later-trait-room-every-3
+          - tag: faerie-size
+            value: 0
   - id: sprite-languages
     name: "Languages"
     tags: [ancestry-slot/sprite-languages]

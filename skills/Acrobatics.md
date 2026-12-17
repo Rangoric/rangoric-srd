@@ -45,6 +45,18 @@ cards:
       - add-query: query-skill-armor-check-penalty
         query-params:
           ignored: Acrobatics Armor Check Penalty Ignored
+  - id: query-skill-acrobatics-balance
+    name: "Acrobatics to balance"
+    tags: [query]
+    steps:
+      - add-value: [Acrobatics, Acrobatics to balance]
+        best-of: [competence, enhancement, insight, skill-focus, trait]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-dexterity-modifier
+      - add-query: query-skill-acrobatics-class-bonus
+      - add-query: query-skill-armor-check-penalty
+        query-params:
+          ignored: Acrobatics Armor Check Penalty Ignored
   - id: query-skill-acrobatics-fly
     name: "Acrobatics to fly"
     tags: [query]

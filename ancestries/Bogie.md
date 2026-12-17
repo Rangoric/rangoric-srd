@@ -91,6 +91,14 @@ cards:
   - id: bogie-faerie-traits
     name: "Faerie Traits"
     tags: [ancestry-slot/bogie-faerie-traits]
+    decks:
+      - id: later-faerie-traits # picked from 3rd level; their ECL is paid from the room, not the level adjustment
+        name: "Later Faerie Traits"
+        capacity:
+          - tag: faerie-trait
+            value: query-faerie-later-trait-room-every-4
+          - tag: faerie-size
+            value: 0
   - id: bogie-languages
     name: "Languages"
     tags: [ancestry-slot/bogie-languages]

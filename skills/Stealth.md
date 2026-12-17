@@ -52,6 +52,19 @@ cards:
       - add-query: query-skill-armor-check-penalty
         query-params:
           ignored: Stealth Armor Check Penalty Ignored
+  - id: query-skill-stealth-move-silently
+    name: "Stealth to move silently"
+    tags: [query]
+    steps:
+      - add-value: [Stealth, Stealth to move silently]
+        best-of: [competence, insight, skill-focus, trait]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-dexterity-modifier
+      - add-query: query-skill-stealth-class-bonus
+      - add-query: query-skill-stealth-size
+      - add-query: query-skill-armor-check-penalty
+        query-params:
+          ignored: Stealth Armor Check Penalty Ignored
   - id: class-skill-stealth
     name: "Class Skill: Stealth"
     tags: [class-skill]

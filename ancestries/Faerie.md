@@ -49,12 +49,22 @@ cards:
           - tag: ancestry-slot/faerie-languages
             value: 1
         cards: [faerie-base-speed, faerie-dexterity, faerie-charisma, faerie-wisdom, faerie-strength, low-light-vision, faerie-fey-blood, faerie-weapon-familiarity, faerie-ageless, faerie-faerie-traits, faerie-languages]
+      - id: faerie-traits # the traits the faerie is built from; their ECL is its level adjustment
+        name: "Faerie Traits"
+        capacity:
+          - tag: faerie-trait
+            value: unlimited
   - id: faerie-base-speed
-    name: "Base Speed 30 ft."
+    name: "Base Speed 30 ft. (20 ft. Small or Tiny)"
     tags: [ancestry-slot/faerie-base-speed]
-    on: Speed
-    type: base
-    magnitude: 30
+    effects:
+      - on: Speed
+        type: base
+        magnitude: 20
+      - on: Speed # 30ft for Medium and Large faeries
+        type: base
+        magnitude: 30
+        conditional-when-query: query-size-medium-or-larger
   - id: faerie-dexterity
     name: "Faerie Dexterity +2"
     tags: [ancestry-slot/faerie-dexterity]
@@ -100,6 +110,14 @@ cards:
   - id: faerie-faerie-traits
     name: "Faerie Traits"
     tags: [ancestry-slot/faerie-faerie-traits]
+    decks:
+      - id: later-faerie-traits # picked from 3rd level; their ECL is paid from the room, not the level adjustment
+        name: "Later Faerie Traits"
+        capacity:
+          - tag: faerie-trait
+            value: query-faerie-later-trait-room-every-3
+          - tag: faerie-size
+            value: 0
   - id: faerie-languages
     name: "Languages"
     tags: [ancestry-slot/faerie-languages]
@@ -107,6 +125,325 @@ cards:
       - id: languages
         name: "Languages"
         cards: [language-common, language-fae, language-sylvan]
+  - id: faerie-antennae
+    name: "Antennae"
+    tags: [faerie-trait, unique]
+    uses: 1 # ECL +0.25
+    effects:
+      - on: Perception to see
+        type: ancestry
+        magnitude: 4
+  - id: faerie-body-snake-like
+    name: "Body, Snake-Like"
+    tags: [faerie-trait, unique]
+    uses: 3 # ECL +0.75
+    effects:
+      - on: Speed
+        type: base
+        magnitude: 30
+      - on: AC
+        type: natural-armor
+        magnitude: 3
+  - id: faerie-body-unusual
+    name: "Body, Unusual"
+    tags: [faerie-trait, unique]
+    uses: 1 # ECL +0.25
+    settable-values: [uses] # +0.25 to +1 ECL, at the GM's discretion
+  - id: faerie-claws
+    name: "Claws"
+    tags: [faerie-trait, unique]
+    uses: 2 # ECL +0.5
+  - id: faerie-claws-retractable
+    name: "Claws, Retractable"
+    tags: [faerie-trait, unique]
+    uses: 2 # ECL +0.5
+  - id: faerie-ears-long
+    name: "Ears, Long"
+    tags: [faerie-trait, unique]
+    uses: 1 # ECL +0.25
+    effects:
+      - on: Perception to hear
+        type: ancestry
+        magnitude: 4
+  - id: faerie-eyes-big
+    name: "Eyes, Big"
+    tags: [faerie-trait, unique]
+    uses: 1 # ECL +0.25
+    effects:
+      - on: Perception to see
+        type: ancestry
+        magnitude: 1
+  - id: faerie-eyes-dark
+    name: "Eyes, Dark"
+    tags: [faerie-trait, unique]
+    uses: 1 # ECL +0.25
+    decks:
+      - id: faerie-eyes-dark-vision
+        name: "Darkvision"
+        cards: [darkvision]
+  - id: faerie-eyes-distance
+    name: "Eyes, Distance"
+    tags: [faerie-trait, unique]
+    uses: 1 # ECL +0.25
+  - id: faerie-fangs
+    name: "Fangs"
+    tags: [faerie-trait, unique]
+    uses: 1 # ECL +0.25
+  - id: faerie-fangs-drugged
+    name: "Fangs, Drugged"
+    tags: [faerie-trait, unique]
+    uses: 2 # ECL +0.5
+  - id: faerie-fangs-poisoned
+    name: "Fangs, Poisoned"
+    tags: [faerie-trait, unique]
+    uses: 3 # ECL +0.75
+  - id: faerie-horns-blunt
+    name: "Horns, Blunt"
+    tags: [faerie-trait, unique]
+    uses: 2 # ECL +0.5
+  - id: faerie-horns-sharp
+    name: "Horns, Sharp"
+    tags: [faerie-trait, unique]
+    uses: 2 # ECL +0.5
+  - id: faerie-legs-goat
+    name: "Legs, Goat"
+    tags: [faerie-trait, unique]
+    uses: 3 # ECL +0.75
+    prerequisites:
+      - query: query-size-steps # size Small and bigger
+        minimum: -1
+    decks:
+      - id: faerie-legs-goat-feats
+        name: "Feats"
+        granted: true
+        cards: [run, dodge]
+    effects:
+      - on: Speed
+        type: base
+        magnitude: 40
+      - on: Stealth to move silently
+        type: ancestry
+        magnitude: 4
+  - id: faerie-legs-grasshopper
+    name: "Legs, Grasshopper"
+    tags: [faerie-trait, unique]
+    uses: 1 # ECL +0.25
+    prerequisites:
+      - query: query-size-tiny-or-smaller # size Tiny and smaller
+        minimum: 1
+    effects:
+      - on: Always Running Start
+        type: base
+        magnitude: 1
+  - id: faerie-nose-long
+    name: "Nose, Long"
+    tags: [faerie-trait, unique]
+    uses: 1 # ECL +0.25
+  - id: faerie-size-large
+    name: "Size, Large"
+    tags: [faerie-trait, faerie-size, unique]
+    uses: 2 # ECL +0.5
+    size: large # AC and attack -1 come from the size modifier
+    prerequisites:
+      - query: query-faerie-size-traits
+        maximum: 0
+    effects:
+      - on: Strength
+        type: ancestry
+        magnitude: 1
+      - on: Constitution
+        type: ancestry
+        magnitude: 1
+      - on: Dexterity
+        type: ancestry
+        magnitude: -1
+  - id: faerie-size-small
+    name: "Size, Small"
+    tags: [faerie-trait, faerie-size, unique]
+    uses: 1 # ECL +0.25
+    size: small # AC and attack +1 come from the size modifier
+    prerequisites:
+      - query: query-faerie-size-traits
+        maximum: 0
+    effects:
+      - on: Dexterity
+        type: ancestry
+        magnitude: 2
+      - on: Strength
+        type: ancestry
+        magnitude: -2
+  - id: faerie-size-tiny
+    name: "Size, Tiny"
+    tags: [faerie-trait, faerie-size, unique]
+    uses: 3 # ECL +0.75
+    size: tiny # AC and attack +2 come from the size modifier
+    prerequisites:
+      - query: query-faerie-size-traits
+        maximum: 0
+    effects:
+      - on: Dexterity
+        type: ancestry
+        magnitude: 4
+      - on: Strength
+        type: ancestry
+        magnitude: -4
+  - id: faerie-skin-furred
+    name: "Skin, Furred"
+    tags: [faerie-trait, unique]
+    uses: 2 # ECL +0.5
+    effects:
+      - on: AC
+        type: natural-armor
+        magnitude: 2
+      - on: cold
+        type: resistance
+        magnitude: 5
+  - id: faerie-skin-leafy
+    name: "Skin, Leafy"
+    tags: [faerie-trait, unique]
+    uses: 1 # ECL +0.25
+    effects:
+      - on: AC
+        type: natural-armor
+        magnitude: 2
+  - id: faerie-tail
+    name: "Tail"
+    tags: [faerie-trait, unique]
+    uses: 1 # ECL +0.25
+    effects:
+      - on: Acrobatics to balance
+        type: ancestry
+        magnitude: 2
+  - id: faerie-tail-prehensile
+    name: "Tail, Prehensile"
+    tags: [faerie-trait, unique]
+    uses: 3 # ECL +0.75
+    effects:
+      - on: Acrobatics to balance
+        type: ancestry
+        magnitude: 2
+  - id: faerie-wings-butterfly
+    name: "Wings, Butterfly"
+    tags: [faerie-trait, unique]
+    uses: 2 # ECL +0.5
+    effects:
+      - on: Fly Maneuverability # average
+        type: base
+        magnitude: 0
+      - on: Acrobatics Class Skill
+        type: base
+        magnitude: 1
+  - id: faerie-wings-gossamer
+    name: "Wings, Gossamer"
+    tags: [faerie-trait, unique]
+    uses: 3 # ECL +0.75
+    effects:
+      - on: Fly Maneuverability # good
+        type: base
+        magnitude: 4
+      - on: Acrobatics Class Skill
+        type: base
+        magnitude: 1
+  - id: faerie-wings-bat
+    name: "Wings, Bat"
+    tags: [faerie-trait, unique]
+    uses: 3 # ECL +0.75
+    effects:
+      - on: Fly Maneuverability # perfect
+        type: base
+        magnitude: 8
+      - on: Acrobatics Class Skill
+        type: base
+        magnitude: 1
+      - on: Charisma
+        type: ancestry
+        magnitude: -2
+  - id: faerie-wings-bird
+    name: "Wings, Bird"
+    tags: [faerie-trait, unique]
+    uses: 3 # ECL +0.75
+    effects:
+      - on: Fly Maneuverability # perfect
+        type: base
+        magnitude: 8
+      - on: Acrobatics Class Skill
+        type: base
+        magnitude: 1
+  - id: faerie-wings-furred-flaps
+    name: "Wings, Furred Flaps"
+    tags: [faerie-trait, unique]
+    uses: 2 # ECL +0.5
+  - id: query-size-medium-or-larger # 1 while Medium or larger: a faerie's base speed 30 ft.
+    name: "Medium or Larger"
+    tags: [query]
+    steps:
+      - add-query: query-size-steps
+      - add: 1
+      - at-least: 0
+      - at-most: 1
+  - id: query-faerie-size-traits # size traits held: a faerie takes one at most
+    name: "Faerie Size Traits"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: faerie-size
+  - id: query-faerie-later-traits-from-3rd # 1 from 3rd level
+    name: "Faerie Traits from 3rd Level"
+    tags: [query]
+    steps:
+      - add-query: query-character-level
+      - subtract: 2
+      - at-least: 0
+      - at-most: 1
+  - id: query-faerie-later-trait-steps-every-3 # 2 at 3rd level, 1 more every three levels after
+    name: "Faerie Trait Steps (Every Three Levels)"
+    tags: [query]
+    steps:
+      - add-query: query-character-level
+      - add: 3
+      - divide: 3
+  - id: query-faerie-later-trait-steps-every-4 # 2 at 3rd level, 1 more every four levels after
+    name: "Faerie Trait Steps (Every Four Levels)"
+    tags: [query]
+    steps:
+      - add-query: query-character-level
+      - add: 5
+      - divide: 4
+  - id: query-faerie-later-trait-room-every-3 # in quarter ECL: 1 ECL at 3rd level, +1/2 every three levels after
+    name: "Later Faerie Traits (Every Three Levels)"
+    tags: [query]
+    steps:
+      - add-query: query-faerie-later-trait-steps-every-3
+      - multiply: 2
+      - multiply-query: query-faerie-later-traits-from-3rd
+  - id: query-faerie-later-trait-room-every-4 # in quarter ECL: 1 ECL at 3rd level, +1/2 every four levels after
+    name: "Later Faerie Traits (Every Four Levels)"
+    tags: [query]
+    steps:
+      - add-query: query-faerie-later-trait-steps-every-4
+      - multiply: 2
+      - multiply-query: query-faerie-later-traits-from-3rd
+  - id: query-faerie-later-trait-holders # the four Faerie Traits ancestry traits holding later picks
+    name: "Later Faerie Trait Decks"
+    tags: [query]
+    find:
+      - cards-by-template: faerie-faerie-traits
+      - cards-by-template: sprite-faerie-traits
+      - cards-by-template: feeorin-faerie-traits
+      - cards-by-template: bogie-faerie-traits
+  - id: query-faerie-later-trait-ecl # quarter ECL of the traits picked later
+    name: "Later Faerie Traits ECL"
+    tags: [query]
+    within: query-faerie-later-trait-holders
+    steps:
+      - count-uses-by-tags: faerie-trait
+  - id: query-faerie-level-adjustment # the ECL of the traits a faerie is built from, added up and rounded up
+    name: "Faerie Level Adjustment"
+    tags: [query]
+    steps:
+      - count-uses-by-tags: faerie-trait
+      - subtract-query: query-faerie-later-trait-ecl
+      - add: 3
+      - divide: 4
 ---
 
 ## Faeries
