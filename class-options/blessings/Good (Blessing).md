@@ -6,6 +6,25 @@ class: ["Warpriest"]
 tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: good-blessing
+    name: "Good Blessing"
+    tags: [option-type/blessing, unique]
+    decks:
+      - id: good-blessing-minor
+        name: "Minor Power"
+        cards: [good-blessing-holy-strike]
+      - id: good-blessing-major
+        name: "Major Power"
+        capacity:
+          - tag: blessing-power/good
+            value: query-warpriest-major-blessing
+  - id: good-blessing-holy-strike
+    name: "Holy Strike"
+    tags: [blessing-power]
+  - id: good-blessing-battle-companion
+    name: "Battle Companion"
+    tags: [blessing-power, blessing-power/good]
 ---
 
 # Good Blessing

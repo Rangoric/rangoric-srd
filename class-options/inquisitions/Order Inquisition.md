@@ -6,6 +6,25 @@ class: ["Inquisitor"]
 tags: [option-type/inquisition]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: order-inquisition
+    name: "Order Inquisition"
+    tags: [option-type/inquisition, cleric-domain, unique]
+    decks:
+      - id: order-inquisition-powers
+        name: "Granted Powers"
+        cards: [order-inquisition-mantle-against-chaos]
+      - id: order-inquisition-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: inquisition-power/commanding-order
+            value: query-domain-power-8
+  - id: order-inquisition-mantle-against-chaos
+    name: "Mantle against Chaos"
+    tags: [inquisition-power]
+  - id: order-inquisition-commanding-order
+    name: "Commanding Order"
+    tags: [inquisition-power, inquisition-power/commanding-order]
 ---
 
 # Order Inquisition

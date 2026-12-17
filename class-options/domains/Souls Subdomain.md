@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: souls-subdomain
     name: "Souls Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/repose]
+    tags: [option-type/subdomain, cleric-domain, domain/repose, unique]
     decks:
       - id: souls-subdomain-powers
         name: "Granted Powers"

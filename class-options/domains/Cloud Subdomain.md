@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: cloud-subdomain
     name: "Cloud Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/air]
+    tags: [option-type/subdomain, cleric-domain, domain/air, unique]
     decks:
       - id: cloud-subdomain-powers
         name: "Granted Powers"

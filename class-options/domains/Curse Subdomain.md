@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: curse-subdomain
     name: "Curse Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/luck]
+    tags: [option-type/subdomain, cleric-domain, domain/luck, unique]
     decks:
       - id: curse-subdomain-powers
         name: "Granted Powers"

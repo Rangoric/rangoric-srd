@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: archon-subdomain-good
     name: "Archon Subdomain (Good)"
-    tags: [option-type/subdomain, cleric-domain, domain/good]
+    tags: [option-type/subdomain, cleric-domain, domain/good, unique]
     prerequisites:
       - query: query-card-by-id
         query-params:
@@ -27,7 +27,7 @@ cards:
             value: query-domain-power-8
   - id: archon-subdomain-law
     name: "Archon Subdomain (Law)"
-    tags: [option-type/subdomain, cleric-domain, domain/law]
+    tags: [option-type/subdomain, cleric-domain, domain/law, unique]
     prerequisites:
       - query: query-card-by-id
         query-params:

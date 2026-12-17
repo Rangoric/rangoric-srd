@@ -9,7 +9,7 @@ pi-review: 2026-11-07
 cards:
   - id: artifice-domain
     name: "Artifice Domain"
-    tags: [option-type/domain, cleric-domain, domain/artifice]
+    tags: [option-type/domain, cleric-domain, domain/artifice, unique]
     decks:
       - id: artifice-domain-powers
         name: "Granted Powers"
@@ -21,7 +21,7 @@ cards:
             value: query-domain-power-8
   - id: artifice-domain-granted-power
     name: "Artifice Domain (Granted Power)"
-    tags: [option-type/domain, cleric-domain, domain/artifice]
+    tags: [option-type/domain, cleric-domain, domain/artifice, unique]
   - id: artifice-domain-artificers-touch
     name: "Artificer's Touch"
     tags: [domain-power]

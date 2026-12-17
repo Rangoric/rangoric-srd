@@ -9,7 +9,7 @@ pi-review: 2026-11-07
 cards:
   - id: magic-domain
     name: "Magic Domain"
-    tags: [option-type/domain, cleric-domain, domain/magic]
+    tags: [option-type/domain, cleric-domain, domain/magic, unique]
     decks:
       - id: magic-domain-powers
         name: "Granted Powers"
@@ -21,7 +21,7 @@ cards:
             value: query-domain-power-8
   - id: magic-domain-granted-power
     name: "Magic Domain (Granted Power)"
-    tags: [option-type/domain, cleric-domain, domain/magic]
+    tags: [option-type/domain, cleric-domain, domain/magic, unique]
   - id: magic-domain-hand-of-the-acolyte
     name: "Hand of the Acolyte"
     tags: [domain-power]

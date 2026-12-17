@@ -6,6 +6,25 @@ class: ["Warpriest"]
 tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: tornado-blessing
+    name: "Tornado Blessing"
+    tags: [option-type/blessing, unique]
+    decks:
+      - id: tornado-blessing-minor
+        name: "Minor Power"
+        cards: [tornado-blessing-dust-devil]
+      - id: tornado-blessing-major
+        name: "Major Power"
+        capacity:
+          - tag: blessing-power/tornado
+            value: query-warpriest-major-blessing
+  - id: tornado-blessing-dust-devil
+    name: "Dust Devil"
+    tags: [blessing-power]
+  - id: tornado-blessing-howling-gale
+    name: "Howling Gale"
+    tags: [blessing-power, blessing-power/tornado]
 ---
 
 # Tornado Blessing

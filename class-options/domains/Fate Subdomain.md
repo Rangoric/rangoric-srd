@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: fate-subdomain
     name: "Fate Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/luck]
+    tags: [option-type/subdomain, cleric-domain, domain/luck, unique]
     decks:
       - id: fate-subdomain-powers
         name: "Granted Powers"

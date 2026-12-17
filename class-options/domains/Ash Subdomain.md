@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: ash-subdomain
     name: "Ash Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/fire]
+    tags: [option-type/subdomain, cleric-domain, domain/fire, unique]
     decks:
       - id: ash-subdomain-powers
         name: "Granted Powers"

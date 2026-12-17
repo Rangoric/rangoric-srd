@@ -6,6 +6,25 @@ class: ["Warpriest"]
 tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: destruction-blessing
+    name: "Destruction Blessing"
+    tags: [option-type/blessing, unique]
+    decks:
+      - id: destruction-blessing-minor
+        name: "Minor Power"
+        cards: [destruction-blessing-destructive-attacks]
+      - id: destruction-blessing-major
+        name: "Major Power"
+        capacity:
+          - tag: blessing-power/destruction
+            value: query-warpriest-major-blessing
+  - id: destruction-blessing-destructive-attacks
+    name: "Destructive Attacks"
+    tags: [blessing-power]
+  - id: destruction-blessing-heart-of-carnage
+    name: "Heart of Carnage"
+    tags: [blessing-power, blessing-power/destruction]
 ---
 
 # Destruction Blessing

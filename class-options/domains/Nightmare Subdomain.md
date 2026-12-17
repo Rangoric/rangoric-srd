@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: nightmare-subdomain
     name: "Nightmare Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/madness]
+    tags: [option-type/subdomain, cleric-domain, domain/madness, unique]
     decks:
       - id: nightmare-subdomain-powers
         name: "Granted Powers"

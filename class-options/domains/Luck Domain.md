@@ -9,7 +9,7 @@ pi-review: 2026-11-07
 cards:
   - id: luck-domain
     name: "Luck Domain"
-    tags: [option-type/domain, cleric-domain, domain/luck]
+    tags: [option-type/domain, cleric-domain, domain/luck, unique]
     decks:
       - id: luck-domain-powers
         name: "Granted Powers"
@@ -21,7 +21,7 @@ cards:
             value: query-domain-power-6
   - id: luck-domain-granted-power
     name: "Luck Domain (Granted Power)"
-    tags: [option-type/domain, cleric-domain, domain/luck]
+    tags: [option-type/domain, cleric-domain, domain/luck, unique]
   - id: luck-domain-bit-of-luck
     name: "Bit of Luck"
     tags: [domain-power]

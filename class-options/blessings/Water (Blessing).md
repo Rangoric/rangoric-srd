@@ -6,6 +6,25 @@ class: ["Warpriest"]
 tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: water-blessing
+    name: "Water Blessing"
+    tags: [option-type/blessing, unique]
+    decks:
+      - id: water-blessing-minor
+        name: "Minor Power"
+        cards: [water-blessing-ice-strike]
+      - id: water-blessing-major
+        name: "Major Power"
+        capacity:
+          - tag: blessing-power/water
+            value: query-warpriest-major-blessing
+  - id: water-blessing-ice-strike
+    name: "Ice Strike"
+    tags: [blessing-power]
+  - id: water-blessing-armor-of-ice
+    name: "Armor of Ice"
+    tags: [blessing-power, blessing-power/water]
 ---
 
 # Water Blessing

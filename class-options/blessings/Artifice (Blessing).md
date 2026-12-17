@@ -6,6 +6,25 @@ class: ["Warpriest"]
 tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: artifice-blessing
+    name: "Artifice Blessing"
+    tags: [option-type/blessing, unique]
+    decks:
+      - id: artifice-blessing-minor
+        name: "Minor Power"
+        cards: [artifice-blessing-crafters-wrath]
+      - id: artifice-blessing-major
+        name: "Major Power"
+        capacity:
+          - tag: blessing-power/artifice
+            value: query-warpriest-major-blessing
+  - id: artifice-blessing-crafters-wrath
+    name: "Crafter’s Wrath"
+    tags: [blessing-power]
+  - id: artifice-blessing-transfer-magic
+    name: "Transfer Magic"
+    tags: [blessing-power, blessing-power/artifice]
 ---
 
 # Artifice Blessing

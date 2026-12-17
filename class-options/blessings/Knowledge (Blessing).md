@@ -6,6 +6,25 @@ class: ["Warpriest"]
 tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: knowledge-blessing
+    name: "Knowledge Blessing"
+    tags: [option-type/blessing, unique]
+    decks:
+      - id: knowledge-blessing-minor
+        name: "Minor Power"
+        cards: [knowledge-blessing-lore-keeper]
+      - id: knowledge-blessing-major
+        name: "Major Power"
+        capacity:
+          - tag: blessing-power/knowledge
+            value: query-warpriest-major-blessing
+  - id: knowledge-blessing-lore-keeper
+    name: "Lore Keeper"
+    tags: [blessing-power]
+  - id: knowledge-blessing-monster-lore
+    name: "Monster Lore"
+    tags: [blessing-power, blessing-power/knowledge]
 ---
 
 # Knowledge Blessing

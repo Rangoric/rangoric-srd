@@ -9,7 +9,7 @@ pi-review: 2026-11-07
 cards:
   - id: war-domain
     name: "War Domain"
-    tags: [option-type/domain, cleric-domain, domain/war]
+    tags: [option-type/domain, cleric-domain, domain/war, unique]
     decks:
       - id: war-domain-powers
         name: "Granted Powers"
@@ -21,7 +21,7 @@ cards:
             value: query-domain-power-8
   - id: war-domain-granted-power
     name: "War Domain (Granted Power)"
-    tags: [option-type/domain, cleric-domain, domain/war]
+    tags: [option-type/domain, cleric-domain, domain/war, unique]
   - id: war-domain-battle-rage
     name: "Battle Rage"
     tags: [domain-power]

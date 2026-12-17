@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: home-subdomain
     name: "Home Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/community]
+    tags: [option-type/subdomain, cleric-domain, domain/community, unique]
     decks:
       - id: home-subdomain-powers
         name: "Granted Powers"

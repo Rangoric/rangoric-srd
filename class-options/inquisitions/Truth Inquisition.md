@@ -6,6 +6,25 @@ class: ["Inquisitor"]
 tags: [option-type/inquisition]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: truth-inquisition
+    name: "Truth Inquisition"
+    tags: [option-type/inquisition, cleric-domain, unique]
+    decks:
+      - id: truth-inquisition-powers
+        name: "Granted Powers"
+        cards: [truth-inquisition-justices-true-path]
+      - id: truth-inquisition-power-8
+        name: "Granted Power"
+        capacity:
+          - tag: inquisition-power/grasp-of-honesty
+            value: query-domain-power-8
+  - id: truth-inquisition-justices-true-path
+    name: "Justice's True Path"
+    tags: [inquisition-power]
+  - id: truth-inquisition-grasp-of-honesty
+    name: "Grasp of Honesty"
+    tags: [inquisition-power, inquisition-power/grasp-of-honesty]
 ---
 
 # Truth Inquisition

@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: smoke-subdomain
     name: "Smoke Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/fire]
+    tags: [option-type/subdomain, cleric-domain, domain/fire, unique]
     decks:
       - id: smoke-subdomain-powers
         name: "Granted Powers"

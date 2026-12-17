@@ -9,7 +9,7 @@ pi-review: 2026-11-07
 cards:
   - id: chaos-domain
     name: "Chaos Domain"
-    tags: [option-type/domain, cleric-domain, domain/chaos]
+    tags: [option-type/domain, cleric-domain, domain/chaos, unique]
     decks:
       - id: chaos-domain-powers
         name: "Granted Powers"
@@ -21,7 +21,7 @@ cards:
             value: query-domain-power-8
   - id: chaos-domain-granted-power
     name: "Chaos Domain (Granted Power)"
-    tags: [option-type/domain, cleric-domain, domain/chaos]
+    tags: [option-type/domain, cleric-domain, domain/chaos, unique]
   - id: chaos-domain-touch-of-chaos
     name: "Touch of Chaos"
     tags: [domain-power]

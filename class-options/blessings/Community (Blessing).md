@@ -6,6 +6,25 @@ class: ["Warpriest"]
 tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: community-blessing
+    name: "Community Blessing"
+    tags: [option-type/blessing, unique]
+    decks:
+      - id: community-blessing-minor
+        name: "Minor Power"
+        cards: [community-blessing-communal-aid]
+      - id: community-blessing-major
+        name: "Major Power"
+        capacity:
+          - tag: blessing-power/community
+            value: query-warpriest-major-blessing
+  - id: community-blessing-communal-aid
+    name: "Communal Aid"
+    tags: [blessing-power]
+  - id: community-blessing-fight-as-one
+    name: "Fight as One"
+    tags: [blessing-power, blessing-power/community]
 ---
 
 # Community Blessing

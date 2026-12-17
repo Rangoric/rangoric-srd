@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: purity-subdomain
     name: "Purity Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/protection]
+    tags: [option-type/subdomain, cleric-domain, domain/protection, unique]
     decks:
       - id: purity-subdomain-powers
         name: "Granted Powers"

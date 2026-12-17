@@ -6,6 +6,10 @@ class: ["Inquisitor"]
 tags: [option-type/inquisition]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: black-powder-inquisition
+    name: "Black Powder Inquisition"
+    tags: [option-type/inquisition, cleric-domain, unique]
 ---
 
 # Black Powder Inquisition

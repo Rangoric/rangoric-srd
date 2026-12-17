@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: devil-subdomain-evil
     name: "Devil Subdomain (Evil)"
-    tags: [option-type/subdomain, cleric-domain, domain/evil]
+    tags: [option-type/subdomain, cleric-domain, domain/evil, unique]
     prerequisites:
       - query: query-card-by-id
         query-params:
@@ -27,7 +27,7 @@ cards:
             value: query-domain-power-8
   - id: devil-subdomain-law
     name: "Devil Subdomain (Law)"
-    tags: [option-type/subdomain, cleric-domain, domain/law]
+    tags: [option-type/subdomain, cleric-domain, domain/law, unique]
     prerequisites:
       - query: query-card-by-id
         query-params:

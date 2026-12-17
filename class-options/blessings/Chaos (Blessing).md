@@ -6,6 +6,25 @@ class: ["Warpriest"]
 tags: [option-type/blessing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: chaos-blessing
+    name: "Chaos Blessing"
+    tags: [option-type/blessing, unique]
+    decks:
+      - id: chaos-blessing-minor
+        name: "Minor Power"
+        cards: [chaos-blessing-anarchic-strike]
+      - id: chaos-blessing-major
+        name: "Major Power"
+        capacity:
+          - tag: blessing-power/chaos
+            value: query-warpriest-major-blessing
+  - id: chaos-blessing-anarchic-strike
+    name: "Anarchic Strike"
+    tags: [blessing-power]
+  - id: chaos-blessing-battle-companion
+    name: "Battle Companion"
+    tags: [blessing-power, blessing-power/chaos]
 ---
 
 # Chaos Blessing

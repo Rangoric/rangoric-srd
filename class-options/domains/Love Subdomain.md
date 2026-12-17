@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: love-subdomain
     name: "Love Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/charm]
+    tags: [option-type/subdomain, cleric-domain, domain/charm, unique]
     decks:
       - id: love-subdomain-powers
         name: "Granted Powers"

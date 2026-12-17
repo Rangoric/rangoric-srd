@@ -9,7 +9,7 @@ pi-review: 2026-11-07
 cards:
   - id: plant-domain
     name: "Plant Domain"
-    tags: [option-type/domain, cleric-domain, domain/plant]
+    tags: [option-type/domain, cleric-domain, domain/plant, unique]
     decks:
       - id: plant-domain-powers
         name: "Granted Powers"
@@ -21,7 +21,7 @@ cards:
             value: query-domain-power-6
   - id: plant-domain-granted-power
     name: "Plant Domain (Granted Power)"
-    tags: [option-type/domain, cleric-domain, domain/plant]
+    tags: [option-type/domain, cleric-domain, domain/plant, unique]
   - id: plant-domain-wooden-fist
     name: "Wooden Fist"
     tags: [domain-power]

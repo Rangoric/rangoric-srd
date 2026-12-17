@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: caves-subdomain
     name: "Caves Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/earth]
+    tags: [option-type/subdomain, cleric-domain, domain/earth, unique]
     decks:
       - id: caves-subdomain-powers
         name: "Granted Powers"

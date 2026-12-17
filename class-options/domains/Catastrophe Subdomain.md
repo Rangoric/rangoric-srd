@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: catastrophe-subdomain
     name: "Catastrophe Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/destruction]
+    tags: [option-type/subdomain, cleric-domain, domain/destruction, unique]
     decks:
       - id: catastrophe-subdomain-powers
         name: "Granted Powers"

@@ -10,7 +10,7 @@ pi-review: 2026-11-07
 cards:
   - id: heroism-subdomain
     name: "Heroism Subdomain"
-    tags: [option-type/subdomain, cleric-domain, domain/glory]
+    tags: [option-type/subdomain, cleric-domain, domain/glory, unique]
     decks:
       - id: heroism-subdomain-powers
         name: "Granted Powers"
