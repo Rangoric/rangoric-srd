@@ -83,9 +83,9 @@ cards:
     on: Intelligence
     type: ancestry
     magnitude: -1
-  - id: sprite-fly-speed
+  - id: sprite-fly-speed # a sprite's gossamer wings: it takes no Wings faerie trait
     name: "Fly 40 ft."
-    tags: [ancestry-slot/sprite-fly-speed]
+    tags: [ancestry-slot/sprite-fly-speed, faerie-part/wings]
     effects:
       - on: Fly Maneuverability
         type: base
