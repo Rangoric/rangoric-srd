@@ -739,6 +739,7 @@ cards:
       - id: dice
         roll: query-paladin-channel-dice
         die-sides: 6
+        damage-types: positive-energy
       - id: will
         attack-defense: query-will
         attack-query: query-paladin-channel-attack
@@ -774,6 +775,7 @@ cards:
       - id: dice
         roll: query-paladin-channel-dice
         die-sides: 6
+        damage-types: positive-energy
       - id: will
         attack-defense: query-will
         attack-query: query-paladin-channel-attack

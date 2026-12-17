@@ -908,6 +908,7 @@ cards:
       - id: dice
         roll: query-warpriest-fervor-dice
         die-sides: 6
+        damage-types: positive-energy
       - id: will
         attack-defense: query-will
         attack-query: query-warpriest-channel-attack
@@ -943,6 +944,7 @@ cards:
       - id: dice
         roll: query-warpriest-fervor-dice
         die-sides: 6
+        damage-types: positive-energy
       - id: will
         attack-defense: query-will
         attack-query: query-warpriest-channel-attack
@@ -979,6 +981,7 @@ cards:
       - id: dice
         roll: query-warpriest-fervor-dice
         die-sides: 6
+        damage-types: negative-energy
       - id: will
         attack-defense: query-will
         attack-query: query-warpriest-channel-attack
@@ -1013,6 +1016,7 @@ cards:
       - id: dice
         roll: query-warpriest-fervor-dice
         die-sides: 6
+        damage-types: negative-energy
       - id: will
         attack-defense: query-will
         attack-query: query-warpriest-channel-attack
