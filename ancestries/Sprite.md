@@ -87,9 +87,9 @@ cards:
     name: "Fly 40 ft."
     tags: [ancestry-slot/sprite-fly-speed, faerie-part/wings]
     effects:
-      - on: Fly Maneuverability
+      - on: Fly Maneuverability # good
         type: base
-        magnitude: 0
+        magnitude: 4
       - on: Acrobatics Class Skill
         type: base
         magnitude: 1
