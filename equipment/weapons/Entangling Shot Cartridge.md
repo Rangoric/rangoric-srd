@@ -16,6 +16,11 @@ cards:
     scalars:
       - id: quantity
         start: 1
+    effects:
+      - on: Misfire # increases the misfire value of the firearm it is fired from by 2; no launcher takes it yet
+        type: untyped
+        magnitude: 2
+        for: self
 ---
 
 # Entangling Shot Cartridge

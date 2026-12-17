@@ -6,6 +6,25 @@ class: ["Druid"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: monkey-domain
+    name: "Monkey Domain"
+    tags: [option-type/domain, druid-domain, domain/monkey, unique]
+    decks:
+      - id: monkey-domain-powers
+        name: "Granted Powers"
+        cards: [monkey-domain-monkey-athletics]
+      - id: monkey-domain-power-6
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/ranged-legerdemain
+            value: query-domain-power-6
+  - id: monkey-domain-monkey-athletics
+    name: "Monkey Athletics"
+    tags: [domain-power]
+  - id: monkey-domain-ranged-legerdemain
+    name: "Ranged Legerdemain"
+    tags: [domain-power, domain-power/ranged-legerdemain]
 ---
 
 # Monkey Domain

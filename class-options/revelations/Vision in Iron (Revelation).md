@@ -7,6 +7,15 @@ mystery: ["Metal"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-vision-in-iron
+    name: "Vision in Iron (Revelation)"
+    tags: [option-type/revelation, oracle-revelation-level/7, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: metal-mystery
+        count: 1
 ---
 
 # Vision in Iron

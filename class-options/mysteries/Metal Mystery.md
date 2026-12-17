@@ -6,6 +6,22 @@ class: ["Oracle"]
 tags: [option-type/mystery]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: metal-mystery
+    name: "Metal Mystery"
+    tags: [option-type/mystery]
+    decks:
+      - id: metal-mystery-class-skills
+        name: "Class Skills"
+        cards: [class-skill-deception, class-skill-engineering, class-skill-intimidation, class-skill-sleight-of-hand]
+      - id: metal-mystery-final
+        name: "Final Revelation"
+        capacity:
+          - tag: oracle-final-revelation/metal
+            value: query-oracle-final-revelation
+  - id: metal-final-revelation
+    name: "Final Revelation (Metal)"
+    tags: [oracle-final-revelation/metal]
 ---
 
 # Metal Mystery

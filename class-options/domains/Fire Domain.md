@@ -9,7 +9,7 @@ pi-review: 2026-11-07
 cards:
   - id: fire-domain
     name: "Fire Domain"
-    tags: [option-type/domain, cleric-domain, domain/fire, unique]
+    tags: [option-type/domain, cleric-domain, druid-domain, domain/fire, unique]
     decks:
       - id: fire-domain-powers
         name: "Granted Powers"
@@ -21,7 +21,7 @@ cards:
             value: query-domain-power-6
   - id: fire-domain-granted-power
     name: "Fire Domain (Granted Power)"
-    tags: [option-type/domain, cleric-domain, domain/fire, unique]
+    tags: [option-type/domain, cleric-domain, druid-domain, domain/fire, unique]
   - id: fire-domain-fire-bolt
     name: "Fire Bolt"
     tags: [domain-power]

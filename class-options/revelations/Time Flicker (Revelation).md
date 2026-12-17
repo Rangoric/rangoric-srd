@@ -7,6 +7,15 @@ mystery: ["Time"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-time-flicker
+    name: "Time Flicker (Revelation)"
+    tags: [option-type/revelation, oracle-revelation-level/3, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: time-mystery
+        count: 1
 ---
 
 # Time Flicker

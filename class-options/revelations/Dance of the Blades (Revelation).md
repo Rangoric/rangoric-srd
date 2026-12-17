@@ -7,6 +7,15 @@ mystery: ["Metal"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-dance-of-the-blades
+    name: "Dance of the Blades (Revelation)"
+    tags: [option-type/revelation, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: metal-mystery
+        count: 1
 ---
 
 # Dance of the Blades

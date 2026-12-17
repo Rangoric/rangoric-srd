@@ -7,6 +7,15 @@ mystery: ["Intrigue"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-hidden-magic
+    name: "Hidden Magic (Revelation)"
+    tags: [option-type/revelation, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: intrigue-mystery
+        count: 1
 ---
 
 # Hidden Magic

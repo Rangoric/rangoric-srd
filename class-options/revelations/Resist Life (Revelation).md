@@ -7,6 +7,15 @@ mystery: ["Bones"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-resist-life
+    name: "Resist Life (Revelation)"
+    tags: [option-type/revelation, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: bones-mystery
+        count: 1
 ---
 
 # Resist Life

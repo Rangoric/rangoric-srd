@@ -7,6 +7,15 @@ mystery: ["Nature"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-natures-whispers
+    name: "Nature's Whispers (Revelation)"
+    tags: [option-type/revelation, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: nature-mystery
+        count: 1
 ---
 
 # Nature's Whispers

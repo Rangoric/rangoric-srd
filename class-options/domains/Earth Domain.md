@@ -9,7 +9,7 @@ pi-review: 2026-11-07
 cards:
   - id: earth-domain
     name: "Earth Domain"
-    tags: [option-type/domain, cleric-domain, domain/earth, unique]
+    tags: [option-type/domain, cleric-domain, druid-domain, domain/earth, unique]
     decks:
       - id: earth-domain-powers
         name: "Granted Powers"
@@ -21,7 +21,7 @@ cards:
             value: query-domain-power-6
   - id: earth-domain-granted-power
     name: "Earth Domain (Granted Power)"
-    tags: [option-type/domain, cleric-domain, domain/earth, unique]
+    tags: [option-type/domain, cleric-domain, druid-domain, domain/earth, unique]
   - id: earth-domain-acid-dart
     name: "Acid Dart"
     tags: [domain-power]

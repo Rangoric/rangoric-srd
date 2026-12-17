@@ -6,6 +6,10 @@ class: ["Oracle"]
 tags: [option-type/curse]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: deaf-curse
+    name: "Deaf Curse"
+    tags: [option-type/curse]
 ---
 
 # Deaf Curse

@@ -7,6 +7,15 @@ mystery: ["Heavens"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-awesome-display
+    name: "Awesome Display (Revelation)"
+    tags: [option-type/revelation, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: heavens-mystery
+        count: 1
 ---
 
 # Awesome Display

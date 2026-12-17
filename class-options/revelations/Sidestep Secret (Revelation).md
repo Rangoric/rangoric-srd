@@ -7,6 +7,15 @@ mystery: ["Lore"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-sidestep-secret
+    name: "Sidestep Secret (Revelation)"
+    tags: [option-type/revelation, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: lore-mystery
+        count: 1
 ---
 
 # Sidestep Secret

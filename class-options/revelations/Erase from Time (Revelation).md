@@ -7,6 +7,15 @@ mystery: ["Time"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-erase-from-time
+    name: "Erase from Time (Revelation)"
+    tags: [option-type/revelation, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: time-mystery
+        count: 1
 ---
 
 # Erase from Time

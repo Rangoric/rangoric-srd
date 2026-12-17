@@ -6,6 +6,10 @@ class: ["Oracle"]
 tags: [option-type/curse]
 status: draft
 pi-review: 2026-11-24
+cards:
+  - id: cold-blooded-curse
+    name: "Cold-Blooded Curse"
+    tags: [option-type/curse]
 ---
 
 # Cold-Blooded Curse

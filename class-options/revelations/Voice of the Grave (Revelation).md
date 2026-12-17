@@ -7,6 +7,16 @@ mystery: ["Bones", "Ancestor"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-voice-of-the-grave
+    name: "Voice of the Grave (Revelation)"
+    tags: [option-type/revelation, unique]
+    prerequisites:
+      - query: query-either-card-by-id
+        query-params:
+          first: bones-mystery
+          second: ancestor-mystery
+        minimum: 1
 ---
 
 # Voice of the Grave

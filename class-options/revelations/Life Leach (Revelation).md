@@ -7,6 +7,15 @@ mystery: ["Nature"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-life-leach
+    name: "Life Leach (Revelation)"
+    tags: [option-type/revelation, oracle-revelation-level/7, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: nature-mystery
+        count: 1
 ---
 
 # Life Leach

@@ -7,6 +7,15 @@ mystery: ["Ascetic"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-spell-deflection
+    name: "Spell Deflection (Revelation)"
+    tags: [option-type/revelation, oracle-revelation-level/11, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: ascetic-mystery
+        count: 1
 ---
 
 # Spell Deflection

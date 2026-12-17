@@ -9,7 +9,7 @@ pi-review: 2026-11-07
 cards:
   - id: air-domain
     name: "Air Domain"
-    tags: [option-type/domain, cleric-domain, domain/air, unique]
+    tags: [option-type/domain, cleric-domain, druid-domain, domain/air, unique]
     decks:
       - id: air-domain-powers
         name: "Granted Powers"
@@ -21,7 +21,7 @@ cards:
             value: query-domain-power-6
   - id: air-domain-granted-power
     name: "Air Domain (Granted Power)"
-    tags: [option-type/domain, cleric-domain, domain/air, unique]
+    tags: [option-type/domain, cleric-domain, druid-domain, domain/air, unique]
   - id: air-domain-lightning-arc
     name: "Lightning Arc"
     tags: [domain-power]

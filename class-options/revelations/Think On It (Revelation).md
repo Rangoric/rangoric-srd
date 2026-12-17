@@ -7,6 +7,15 @@ mystery: ["Lore"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-think-on-it
+    name: "Think On It (Revelation)"
+    tags: [option-type/revelation, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: lore-mystery
+        count: 1
 ---
 
 # Think On It

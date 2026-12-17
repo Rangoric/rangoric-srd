@@ -7,6 +7,15 @@ mystery: ["Ascetic"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-absence-of-body
+    name: "Absence of Body (Revelation)"
+    tags: [option-type/revelation, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: ascetic-mystery
+        count: 1
 ---
 
 # Absence of Body

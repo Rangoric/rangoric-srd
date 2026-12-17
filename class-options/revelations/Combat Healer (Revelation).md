@@ -7,6 +7,16 @@ mystery: ["Battle", "Life"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-combat-healer
+    name: "Combat Healer (Revelation)"
+    tags: [option-type/revelation, oracle-revelation-level/7, unique]
+    prerequisites:
+      - query: query-either-card-by-id
+        query-params:
+          first: battle-mystery
+          second: life-mystery
+        minimum: 1
 ---
 
 # Combat Healer

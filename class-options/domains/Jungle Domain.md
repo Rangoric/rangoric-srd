@@ -6,6 +6,25 @@ class: ["Druid"]
 tags: [option-type/domain]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: jungle-domain
+    name: "Jungle Domain"
+    tags: [option-type/domain, druid-domain, domain/jungle, unique]
+    decks:
+      - id: jungle-domain-powers
+        name: "Granted Powers"
+        cards: [jungle-domain-brachiation]
+      - id: jungle-domain-power-3
+        name: "Granted Power"
+        capacity:
+          - tag: domain-power/trap-sense
+            value: query-domain-power-3
+  - id: jungle-domain-brachiation
+    name: "Brachiation"
+    tags: [domain-power]
+  - id: jungle-domain-trap-sense
+    name: "Trap Sense"
+    tags: [domain-power, domain-power/trap-sense]
 ---
 
 # Jungle Domain

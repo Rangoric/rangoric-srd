@@ -7,6 +7,15 @@ mystery: ["Waves"]
 tags: [option-type/revelation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: revelation-blizzard
+    name: "Blizzard (Revelation)"
+    tags: [option-type/revelation, oracle-revelation-level/11, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: waves-mystery
+        count: 1
 ---
 
 # Blizzard
