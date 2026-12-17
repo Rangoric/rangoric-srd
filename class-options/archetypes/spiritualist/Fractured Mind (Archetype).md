@@ -12,6 +12,10 @@ replaces:
 tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: fractured-mind-emotional-spellcasting
+    name: "Emotional Spellcasting"
+    tags: [spellcasting-ability-for/spiritualist, spellcasting-ability/charisma]
 ---
 
 # Fractured Mind

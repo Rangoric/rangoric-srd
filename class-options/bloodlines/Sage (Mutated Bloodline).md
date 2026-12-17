@@ -7,6 +7,17 @@ associated-bloodline: "[[rangoric-srd/class-options/bloodlines/Arcane Bloodline|
 tags: [option-type/mutated-bloodline]
 status: draft
 pi-review: 2026-11-15
+cards:
+  - id: sage-bloodline-arcana
+    name: "Sage Bloodline Arcana"
+    tags: [spellcasting-ability-for/sorcerer, spellcasting-ability/intelligence]
+    effects:
+      - on: Arcana
+        type: untyped
+        magnitude: 2
+      - on: Mysticism
+        type: untyped
+        magnitude: 2
 ---
 
 # Sage
