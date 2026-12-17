@@ -14,13 +14,13 @@ A feat on a bloodrager bloodline's bonus feat list, on the feat's card, one valu
 
 Written `bloodrager-bonus/<bloodline>`, the bloodline's name less "Bloodline (Bloodrager)". The values:
 
-- `bloodrager-bonus/aberrant`: Combat Reflexes, Improved Initiative, Iron Will
-- `bloodrager-bonus/abyssal`: Cleave, Power Attack, Toughness
-- `bloodrager-bonus/arcane`: Combat Reflexes, Improved Initiative, Iron Will, Power Attack, Quick Draw
+- `bloodrager-bonus/aberrant`: Combat Reflexes, Improved Initiative, Improved Unarmed Strike, Iron Will
+- `bloodrager-bonus/abyssal`: Cleave, Intimidating Prowess, Power Attack, Toughness
+- `bloodrager-bonus/arcane`: Combat Reflexes, Disruptive, Improved Initiative, Iron Will, Power Attack, Quick Draw, Spellbreaker
 - `bloodrager-bonus/celestial`: Dodge, Improved Initiative, Iron Will, Mounted Combat, Weapon Focus
-- `bloodrager-bonus/destined`: Endurance, Improved Initiative, Weapon Focus
-- `bloodrager-bonus/draconic`: Cleave, Improved Initiative, Power Attack, Toughness
+- `bloodrager-bonus/destined`: Diehard, Endurance, Improved Initiative, Intimidating Prowess, Weapon Focus
+- `bloodrager-bonus/draconic`: Blind-Fight, Cleave, Improved Initiative, Power Attack, Toughness
 - `bloodrager-bonus/elemental`: Cleave, Dodge, Improved Initiative, Power Attack, Weapon Focus
-- `bloodrager-bonus/fey`: Combat Reflexes, Dodge, Improved Initiative, Step Up
-- `bloodrager-bonus/infernal`: Combat Reflexes, Iron Will
-- `bloodrager-bonus/undead`: Dodge, Endurance, Iron Will, Toughness
+- `bloodrager-bonus/fey`: Combat Reflexes, Dodge, Improved Initiative, Intimidating Prowess, Step Up
+- `bloodrager-bonus/infernal`: Blind-Fight, Combat Reflexes, Intimidating Prowess, Iron Will
+- `bloodrager-bonus/undead`: Diehard, Dodge, Endurance, Intimidating Prowess, Iron Will, Toughness
