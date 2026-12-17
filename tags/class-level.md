@@ -14,6 +14,7 @@ One level in a class, which goes in a character level's slot. Character level co
 
 Written `class-level/<value>` for the class, on that class's level 0, so every level in the class carries it and `query-class-levels` (in [[rangoric-srd/classes/PC Classes|PC Classes]]) can count a class's levels. The values:
 
+- `class-level/adept`
 - `class-level/alchemist`
 - `class-level/antipaladin`
 - `class-level/arcanist`
@@ -49,6 +50,8 @@ Written `class-level/<value>` for the class, on that class's level 0, so every l
 - `class-level/skald`
 - `class-level/slayer`
 - `class-level/sorcerer`
+- `class-level/spiritualist`
+- `class-level/summoner`
 - `class-level/swashbuckler`
 - `class-level/vigilante`
 - `class-level/warpriest`
