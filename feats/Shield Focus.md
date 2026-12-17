@@ -8,7 +8,7 @@ tags: [fighter-bonus]
 cards:
   - id: shield-focus
     name: "Shield Focus"
-    tags: [combat-style/weapon-and-shield, feat, fighter-bonus, unique]
+    tags: [combat-style/weapon-and-shield, feat, fighter-bonus, magus-bonus, unique]
     prerequisites:
       - query: query-card-by-id
         query-params:

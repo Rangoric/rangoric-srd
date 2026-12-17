@@ -8,7 +8,7 @@ tags: [fighter-bonus]
 cards:
   - id: armor-focus
     name: "Armor Focus"
-    tags: [feat, fighter-bonus, unique]
+    tags: [feat, fighter-bonus, magus-bonus, unique]
     pick-tags: [armor]
     prerequisites:
       - query: query-armor-proficient

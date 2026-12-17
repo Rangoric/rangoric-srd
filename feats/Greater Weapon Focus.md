@@ -8,7 +8,7 @@ tags: [fighter-bonus]
 cards:
   - id: greater-weapon-focus
     name: "Greater Weapon Focus"
-    tags: [feat, fighter-bonus, unique]
+    tags: [feat, fighter-bonus, magus-bonus, unique]
     pick-tags: [weapon]
     prerequisites:
       - query: query-weapon-proficient

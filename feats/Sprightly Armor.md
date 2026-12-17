@@ -8,7 +8,7 @@ tags: [fighter-bonus, armor-mastery]
 cards:
   - id: sprightly-armor
     name: "Sprightly Armor"
-    tags: [feat, fighter-bonus, armor-mastery, unique]
+    tags: [feat, fighter-bonus, armor-mastery, magus-bonus, unique]
     prerequisites:
       - query: query-dexterity
         minimum: 13

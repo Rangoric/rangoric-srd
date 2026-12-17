@@ -13,3 +13,5 @@ home: ["[[rangoric-srd/feats/Feats Overview#Item Creation Feats|Feats Overview]]
 An item creation feat: lets its owner make a kind of magic or psionic item.
 
 On an item creation feat's card too: an arcanist's Item Crafting exploit holds one by this tag ([[rangoric-srd/classes/Arcanist#^arcanist-exploits|Arcanist Exploits]]).
+
+An item creation feat's card carries [[rangoric-srd/tags/magus-bonus|magus-bonus]] too, for the magus's Bonus Feat slot, unless it is also a [[rangoric-srd/tags/psionic-item-creation|psionic-item-creation]] feat.

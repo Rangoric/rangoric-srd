@@ -8,7 +8,7 @@ tags: [fighter-bonus]
 cards:
   - id: weapon-finesse
     name: "Weapon Finesse"
-    tags: [feat, fighter-bonus, sorcerer-bonus/celestial, sorcerer-bonus/djinni, sorcerer-bonus/efreeti, sorcerer-bonus/elemental, sorcerer-bonus/ghoul, sorcerer-bonus/marid, sorcerer-bonus/shadow, sorcerer-bonus/shaitan, unique]
+    tags: [feat, fighter-bonus, magus-bonus, sorcerer-bonus/celestial, sorcerer-bonus/djinni, sorcerer-bonus/efreeti, sorcerer-bonus/elemental, sorcerer-bonus/ghoul, sorcerer-bonus/marid, sorcerer-bonus/shadow, sorcerer-bonus/shaitan, unique]
     prerequisites:
       - query: query-base-attack-bonus
         minimum: 1

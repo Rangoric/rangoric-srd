@@ -8,7 +8,7 @@ tags: [fighter-bonus]
 cards:
   - id: improved-shield-focus
     name: "Improved Shield Focus"
-    tags: [feat, fighter-bonus, unique]
+    tags: [feat, fighter-bonus, magus-bonus, unique]
     prerequisites:
       - query: query-card-by-id
         query-params:

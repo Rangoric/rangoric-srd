@@ -8,7 +8,7 @@ tags: [fighter-bonus, ancestry-feat]
 cards:
   - id: goblin-gunslinger
     name: "Goblin Gunslinger"
-    tags: [feat, fighter-bonus, ancestry-feat, unique]
+    tags: [feat, fighter-bonus, ancestry-feat, magus-bonus, unique]
     prerequisites:
       - query: query-card-by-id
         query-params:

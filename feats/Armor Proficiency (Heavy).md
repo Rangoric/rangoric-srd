@@ -14,7 +14,7 @@ cards:
     magnitude: 3
   - id: armor-proficiency-heavy-feat
     name: "Armor Proficiency (Heavy)"
-    tags: [feat, fighter-bonus, unique]
+    tags: [feat, fighter-bonus, magus-bonus, unique]
     prerequisites:
       - query: query-card-by-id
         query-params:
