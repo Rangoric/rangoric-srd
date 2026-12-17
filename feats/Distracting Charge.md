@@ -4,6 +4,10 @@ section: "Feats"
 status: draft
 pi-review: 2026-11-09
 tags: [fighter-bonus, teamwork]
+cards:
+  - id: distracting-charge
+    name: "Distracting Charge"
+    tags: [feat, fighter-bonus, magus-bonus, teamwork, unique]
 ---
 
 # Distracting Charge

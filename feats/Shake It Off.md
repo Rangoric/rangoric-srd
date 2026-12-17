@@ -4,6 +4,10 @@ section: "Feats"
 status: draft
 pi-review: 2026-11-09
 tags: [teamwork]
+cards:
+  - id: shake-it-off
+    name: "Shake It Off"
+    tags: [feat, teamwork, unique]
 ---
 
 # Shake It Off

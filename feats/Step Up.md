@@ -5,6 +5,13 @@ prerequisites: "Base attack bonus +1."
 status: draft
 pi-review: 2026-11-02
 tags: [fighter-bonus]
+cards:
+  - id: step-up
+    name: "Step Up"
+    tags: [bloodrager-bonus/fey, feat, fighter-bonus, magus-bonus, unique]
+    prerequisites:
+      - query: query-base-attack-bonus
+        minimum: 1
 ---
 
 # Step Up

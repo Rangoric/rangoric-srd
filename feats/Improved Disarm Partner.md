@@ -5,6 +5,17 @@ prerequisites: "Disarm Partner, base attack bonus +5."
 status: draft
 pi-review: 2026-11-09
 tags: [fighter-bonus, teamwork]
+cards:
+  - id: improved-disarm-partner
+    name: "Improved Disarm Partner"
+    tags: [feat, fighter-bonus, magus-bonus, teamwork, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: disarm-partner
+        count: 1
+      - query: query-base-attack-bonus
+        minimum: 5
 ---
 
 # Improved Disarm Partner

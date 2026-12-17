@@ -4,6 +4,10 @@ section: "Feats"
 status: draft
 pi-review: 2026-11-09
 tags: [teamwork]
+cards:
+  - id: scarred-legion
+    name: "Scarred Legion"
+    tags: [feat, teamwork, unique]
 ---
 
 # Scarred Legion

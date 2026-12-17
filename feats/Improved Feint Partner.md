@@ -5,6 +5,25 @@ prerequisites: "Deception 1 rank, Combat Reflexes, Feint Partner, base attack bo
 status: draft
 pi-review: 2026-11-09
 tags: [fighter-bonus, teamwork]
+cards:
+  - id: improved-feint-partner
+    name: "Improved Feint Partner"
+    tags: [feat, fighter-bonus, magus-bonus, teamwork, unique]
+    prerequisites:
+      - query: query-skill-ranks
+        query-params:
+          skill: Deception
+        minimum: 1
+      - query: query-card-by-id
+        query-params:
+          id: combat-reflexes
+        count: 1
+      - query: query-card-by-id
+        query-params:
+          id: feint-partner
+        count: 1
+      - query: query-base-attack-bonus
+        minimum: 6
 ---
 
 # Improved Feint Partner

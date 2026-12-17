@@ -107,6 +107,12 @@ cards:
       - id: hobgoblin-fire-hobgoblin-traits
         name: "Fire Hobgoblin Traits"
         cards: [fire-ancestry-traits, low-light-vision]
+  - id: query-ancestry-hobgoblin
+    name: "Hobgoblin Ancestry"
+    tags: [query]
+    find:
+      - cards-by-template: hobgoblin
+      - cards-by-tags: counts-as-ancestry/hobgoblin
 ---
 
 ## Hobgoblins

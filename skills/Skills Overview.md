@@ -37,6 +37,23 @@ cards:
       - count-cards-by-template: $rank
       - multiply: -1
       - add-query: query-character-level
+  - id: query-skill-ranks # ranks in one skill, the value its rank cards write
+    name: "Skill Ranks"
+    tags: [query]
+    params: [skill]
+    steps:
+      - add-value: $skill
+        sum-of: [ranks]
+  - id: query-skill-ranks-at-least # 1 with at least `ranks` ranks in the skill, else 0
+    name: "Skill Ranks at Least"
+    tags: [query]
+    params: [skill, ranks]
+    steps:
+      - add-query: query-skill-ranks
+        query-params:
+          skill: $skill
+      - divide: $ranks
+      - at-most: 1
   - id: skill-points-4
     name: "Skill Points (4 + Int)"
     decks:

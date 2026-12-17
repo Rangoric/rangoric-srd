@@ -5,6 +5,15 @@ prerequisites: "Mounted Combat."
 status: draft
 pi-review: 2026-11-09
 tags: [fighter-bonus, teamwork]
+cards:
+  - id: cavalry-formation
+    name: "Cavalry Formation"
+    tags: [feat, fighter-bonus, magus-bonus, teamwork, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: mounted-combat
+        count: 1
 ---
 
 # Cavalry Formation

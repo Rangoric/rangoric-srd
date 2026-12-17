@@ -4,6 +4,10 @@ section: "Feats"
 status: draft
 pi-review: 2026-11-09
 tags: [teamwork]
+cards:
+  - id: shielded-caster
+    name: "Shielded Caster"
+    tags: [feat, teamwork, unique]
 ---
 
 # Shielded Caster

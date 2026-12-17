@@ -726,6 +726,7 @@ cards:
     name: "Orisons"
   - id: shaman-spirit-animal
     name: "Spirit Animal"
+    tags: [familiar]
   - id: shaman-spirit-magic
     name: "Spirit Magic"
   - id: shaman-wandering-hex

@@ -5,6 +5,19 @@ prerequisites: "Combat Reflexes, Improved Critical."
 status: draft
 pi-review: 2026-11-09
 tags: [fighter-bonus, teamwork]
+cards:
+  - id: seize-the-moment
+    name: "Seize the Moment"
+    tags: [feat, fighter-bonus, magus-bonus, teamwork, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: combat-reflexes
+        count: 1
+      - query: query-card-by-id
+        query-params:
+          id: improved-critical
+        count: 1
 ---
 
 # Seize the Moment

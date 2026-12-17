@@ -5,6 +5,19 @@ prerequisites: "Deception 3 ranks, Stealth 3 ranks."
 status: draft
 pi-review: 2026-11-09
 tags: [teamwork]
+cards:
+  - id: out-of-the-sun
+    name: "Out of the Sun"
+    tags: [feat, teamwork, unique]
+    prerequisites:
+      - query: query-skill-ranks
+        query-params:
+          skill: Deception
+        minimum: 3
+      - query: query-skill-ranks
+        query-params:
+          skill: Stealth
+        minimum: 3
 ---
 
 # Out of the Sun

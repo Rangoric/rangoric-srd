@@ -43,6 +43,48 @@ cards:
     tags: [query]
     find:
       - cards-by-tags: skill-subject/performance
+  - id: query-performance-ranks-at-least # 1 with at least `ranks` ranks in any one Performance category
+    name: "Performance Ranks at Least"
+    tags: [query]
+    params: [ranks]
+    steps:
+      - add-query: query-skill-ranks-at-least
+        query-params:
+          skill: Performance (act)
+          ranks: $ranks
+      - add-query: query-skill-ranks-at-least
+        query-params:
+          skill: Performance (comedy)
+          ranks: $ranks
+      - add-query: query-skill-ranks-at-least
+        query-params:
+          skill: Performance (dance)
+          ranks: $ranks
+      - add-query: query-skill-ranks-at-least
+        query-params:
+          skill: Performance (keyboard instruments)
+          ranks: $ranks
+      - add-query: query-skill-ranks-at-least
+        query-params:
+          skill: Performance (oratory)
+          ranks: $ranks
+      - add-query: query-skill-ranks-at-least
+        query-params:
+          skill: Performance (percussion instruments)
+          ranks: $ranks
+      - add-query: query-skill-ranks-at-least
+        query-params:
+          skill: Performance (string instruments)
+          ranks: $ranks
+      - add-query: query-skill-ranks-at-least
+        query-params:
+          skill: Performance (wind instruments)
+          ranks: $ranks
+      - add-query: query-skill-ranks-at-least
+        query-params:
+          skill: Performance (sing)
+          ranks: $ranks
+      - at-most: 1
   - id: class-skill-performance
     name: "Class Skill: Performance"
     tags: [flavor-class-skill]

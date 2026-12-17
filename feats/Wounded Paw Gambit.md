@@ -5,6 +5,19 @@ prerequisites: "Broken Wing Gambit, Deception 5 ranks."
 status: draft
 pi-review: 2026-11-09
 tags: [fighter-bonus, teamwork]
+cards:
+  - id: wounded-paw-gambit
+    name: "Wounded Paw Gambit"
+    tags: [feat, fighter-bonus, magus-bonus, teamwork, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: broken-wing-gambit
+        count: 1
+      - query: query-skill-ranks
+        query-params:
+          skill: Deception
+        minimum: 5
 ---
 
 # Wounded Paw Gambit

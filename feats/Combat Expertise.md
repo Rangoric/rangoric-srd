@@ -5,6 +5,13 @@ prerequisites: "Int 13."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+cards:
+  - id: combat-expertise
+    name: "Combat Expertise"
+    tags: [combat-style/underhanded, feat, fighter-bonus, magus-bonus, sorcerer-bonus/dreamspun, sorcerer-bonus/infernal, unique]
+    prerequisites:
+      - query: query-intelligence
+        minimum: 13
 ---
 
 # Combat Expertise
