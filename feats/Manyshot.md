@@ -5,6 +5,119 @@ prerequisites: "Dex 17, Point Blank Shot, Rapid Shot, base attack bonus +6"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+cards:
+  - id: manyshot
+    name: "Manyshot"
+    tags: [combat-style-level/archery-6, combat-style/archery, feat, fighter-bonus, unique]
+    prerequisites:
+      - query: query-dexterity
+        minimum: 17
+      - query: query-card-by-id
+        query-params:
+          id: point-blank-shot
+        count: 1
+      - query: query-card-by-id
+        query-params:
+          id: rapid-shot
+        count: 1
+      - query: query-base-attack-bonus
+        minimum: 6
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [manyshot-two-arrows, manyshot-three-arrows, manyshot-four-arrows]
+  - id: manyshot-two-arrows # one attack roll at -4; a hit deals its damage once per arrow, a critical only the first
+    base: action-attack
+    name: "Manyshot: 2 Arrows"
+    effects:
+      - on: Attack
+        type: penalty
+        magnitude: -4
+        for: self
+      - on: Damage Rolls # one more arrow than the bow's one
+        type: untyped
+        magnitude: 1
+        for: self
+      - on: Attack Barred # arrows: a bow only
+        type: base
+        magnitude: 1
+        for: self
+        for-query: query-weapon-not-bow
+    do:
+      - id: hit
+        attack: equipped
+        threat-query: query-weapon-threat
+        multiplier-query: query-weapon-multiplier
+        confirm-query: query-weapon-automatic-confirmation
+        hands-query: query-weapon-hands
+        nonlethal-query: query-weapon-nonlethal
+        misfire-query: query-weapon-misfire
+        damage-rolls-query: query-weapon-damage-rolls
+  - id: manyshot-three-arrows # from base attack bonus +11; -6 in all
+    base: manyshot-two-arrows
+    name: "Manyshot: 3 Arrows"
+    effects:
+      - on: Attack
+        type: penalty
+        magnitude: -2
+        for: self
+      - on: Damage Rolls
+        type: untyped
+        magnitude: 1
+        for: self
+      - on: Attack Barred
+        type: base
+        magnitude: 1
+        for: self
+        conditional-when-query: query-manyshot-below-11
+  - id: manyshot-four-arrows # from base attack bonus +16; -8 in all
+    base: manyshot-three-arrows
+    name: "Manyshot: 4 Arrows"
+    effects:
+      - on: Attack
+        type: penalty
+        magnitude: -2
+        for: self
+      - on: Damage Rolls
+        type: untyped
+        magnitude: 1
+        for: self
+      - on: Attack Barred
+        type: base
+        magnitude: 1
+        for: self
+        conditional-when-query: query-manyshot-below-16
+  - id: query-weapon-damage-rolls
+    name: "Damage Rolls"
+    tags: [query]
+    steps:
+      - add-subject: damage-rolls
+      - at-least: 1
+      - add-value: Damage Rolls
+        sum-of: [untyped]
+  - id: query-weapon-not-bow # 0 for a bow, 1 for anything else
+    name: "Not a Bow"
+    tags: [query]
+    steps:
+      - count-subject-tags: weapon-group/bows
+      - multiply: -1
+      - add: 1
+  - id: query-manyshot-below-11 # 1 while base attack bonus is below +11
+    name: "Base Attack Bonus Below +11"
+    tags: [query]
+    steps:
+      - add: 11
+      - subtract-query: query-base-attack-bonus
+      - at-least: 0
+      - at-most: 1
+  - id: query-manyshot-below-16 # 1 while base attack bonus is below +16
+    name: "Base Attack Bonus Below +16"
+    tags: [query]
+    steps:
+      - add: 16
+      - subtract-query: query-base-attack-bonus
+      - at-least: 0
+      - at-most: 1
 ---
 
 # Manyshot
