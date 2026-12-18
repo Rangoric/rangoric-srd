@@ -10,7 +10,7 @@ cards:
     decks:
       - id: character
         name: "Character"
-        cards: [row-class, row-character-level, row-effective-character-level, row-ancestry, row-experience]
+        cards: [row-class, row-character-level, row-effective-character-level, row-ancestry, row-templates, row-experience]
       - id: abilities
         name: "Abilities"
         cards: [row-strength, row-strength-modifier, row-dexterity, row-dexterity-modifier, row-constitution, row-constitution-modifier, row-intelligence, row-intelligence-modifier, row-wisdom, row-wisdom-modifier, row-charisma, row-charisma-modifier]
@@ -75,6 +75,10 @@ cards:
     name: "Ancestry"
     row: deck
     deck: ancestry
+  - id: row-templates
+    name: "Templates"
+    row: deck
+    deck: templates
   - id: row-experience
     name: "Experience"
     row: value
