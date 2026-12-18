@@ -22,7 +22,7 @@ cards:
     cost: 2500
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: battle-gauntlet-strike
             name: "Strike"

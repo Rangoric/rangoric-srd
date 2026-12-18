@@ -18,11 +18,12 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: double-plate
+    name: "Double Plate"
     tags: [item, armor, heavy-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - spiked-armor-bash
     weight: 1000

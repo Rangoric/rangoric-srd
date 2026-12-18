@@ -17,11 +17,12 @@ pi-review: 2026-11-22
 tags: [item]
 cards:
   - id: agile-half-plate
+    name: "Agile Half-Plate"
     tags: [item, armor, heavy-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - spiked-armor-bash
     weight: 550

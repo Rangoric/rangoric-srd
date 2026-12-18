@@ -23,7 +23,7 @@ cards:
     cost: 4500
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: triple-bladed-dagger-piercing
             name: "Piercing"

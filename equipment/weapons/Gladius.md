@@ -23,7 +23,7 @@ cards:
     cost: 1500
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: gladius-piercing
             name: "Piercing"

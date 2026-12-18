@@ -23,7 +23,7 @@ cards:
     cost: 12000
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: rang-blade-melee
             name: "Melee"

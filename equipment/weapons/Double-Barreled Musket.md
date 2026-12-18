@@ -30,12 +30,12 @@ cards:
     cost: 250000
     decks:
       - id: loaded
-        name: Loaded
+        name: "Loaded"
         capacity:
           - tag: ammunition
             value: 2
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: double-barreled-musket-near
             name: "Near"

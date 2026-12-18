@@ -29,12 +29,12 @@ cards:
     cost: 400000
     decks:
       - id: loaded
-        name: Loaded
+        name: "Loaded"
         capacity:
           - tag: ammunition
             value: 6
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: revolver-near
             name: "Near"

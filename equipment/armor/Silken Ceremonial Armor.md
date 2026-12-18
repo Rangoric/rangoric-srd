@@ -17,11 +17,12 @@ pi-review: 2026-11-22
 tags: [item]
 cards:
   - id: silken-ceremonial-armor
+    name: "Silken Ceremonial Armor"
     tags: [item, armor, light-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - spiked-armor-bash
     on: Armor

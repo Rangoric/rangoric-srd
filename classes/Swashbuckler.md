@@ -414,9 +414,8 @@ cards:
   - id: swashbuckler-finesse
     name: "Swashbuckler Finesse"
     counts-as: weapon-finesse # counts as having Weapon Finesse for feat prerequisites
-    effects:
-      - override: query-weapon-melee-attack-finesse
-        for-query: query-weapon-light-or-one-handed-piercing-melee
+    override: query-weapon-melee-attack-finesse
+    for-query: query-weapon-light-or-one-handed-piercing-melee
   - id: swashbuckler-charmed-life-3
     name: "Charmed Life 3/day"
   - id: swashbuckler-charmed-life-4

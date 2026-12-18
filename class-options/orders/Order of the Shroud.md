@@ -10,10 +10,9 @@ cards:
   - id: order-of-the-shroud
     name: "Order of the Shroud"
     tags: [option-type/order]
-    effects:
-      - on: Theology Untrained Use
-        type: base
-        magnitude: 1
+    on: Theology Untrained Use
+    type: base
+    magnitude: 1
     decks:
       - id: order-of-the-shroud-class-skills
         name: "Class Skills"

@@ -13,12 +13,13 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: dust-shield
+    name: "Dust Shield"
     tags: [item, shield, held, material/metal]
     settable-values: [size]
     spiked: 1
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - heavy-spiked-shield-bash
     weight: 150

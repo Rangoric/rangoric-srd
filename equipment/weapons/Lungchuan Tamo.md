@@ -24,7 +24,7 @@ cards:
     cost: 500
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: lungchuan-tamo-melee-piercing
             name: "Melee, piercing"

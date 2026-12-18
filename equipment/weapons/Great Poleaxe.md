@@ -24,7 +24,7 @@ cards:
     cost: 5000
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: great-poleaxe-piercing
             name: "Piercing"

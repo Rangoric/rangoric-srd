@@ -11,10 +11,9 @@ cards:
   - id: banishment-focused-school
     name: "Banishment (Focused School)"
     tags: [option-type/arcane-school]
-    effects:
-      - on: Wizard School Slots
-        type: base
-        magnitude: 1
+    on: Wizard School Slots
+    type: base
+    magnitude: 1
     decks:
       - id: banishment-focused-school-powers
         name: "School Powers"

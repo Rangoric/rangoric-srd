@@ -13,12 +13,13 @@ pi-review: 2026-11-22
 tags: [item]
 cards:
   - id: klar
+    name: "Klar"
     tags: [item, shield, held, material/wood]
     settable-values: [size]
     spiked: 1
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - light-spiked-shield-bash
     weight: 60

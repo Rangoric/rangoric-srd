@@ -12,7 +12,7 @@ cards:
       - id: near-wall # 1 while a wall or other surface is within arm's reach for the fall, else 0
     decks:
       - id: actions
-        name: Actions
+        name: "Actions"
         cards: [falling-land]
   - id: falling-land
     name: "Land"

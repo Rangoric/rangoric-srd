@@ -23,7 +23,7 @@ cards:
     cost: 7000
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: ogre-maul-bludgeoning
             name: "Bludgeoning"

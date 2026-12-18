@@ -170,10 +170,9 @@ cards:
     name: "Ears, Long"
     tags: [faerie-trait, unique]
     uses: 1 # ECL +0.25
-    effects:
-      - on: Perception to hear
-        type: ancestry
-        magnitude: 4
+    on: Perception to hear
+    type: ancestry
+    magnitude: 4
   - id: faerie-eyes-big
     name: "Eyes, Big"
     tags: [faerie-trait, faerie-part/eyes, unique]
@@ -183,10 +182,9 @@ cards:
         query-params:
           part: faerie-part/eyes
         maximum: 0
-    effects:
-      - on: Perception to see
-        type: ancestry
-        magnitude: 1
+    on: Perception to see
+    type: ancestry
+    magnitude: 1
   - id: faerie-eyes-dark
     name: "Eyes, Dark"
     tags: [faerie-trait, faerie-part/eyes, unique]
@@ -375,10 +373,9 @@ cards:
         query-params:
           part: faerie-part/skin
         maximum: 0
-    effects:
-      - on: AC
-        type: natural-armor
-        magnitude: 2
+    on: AC
+    type: natural-armor
+    magnitude: 2
   - id: faerie-tail
     name: "Tail"
     tags: [faerie-trait, faerie-part/tail, unique]
@@ -388,10 +385,9 @@ cards:
         query-params:
           part: faerie-part/tail
         maximum: 0
-    effects:
-      - on: Acrobatics to balance
-        type: ancestry
-        magnitude: 2
+    on: Acrobatics to balance
+    type: ancestry
+    magnitude: 2
   - id: faerie-tail-prehensile
     name: "Tail, Prehensile"
     tags: [faerie-trait, faerie-part/tail, unique]
@@ -401,10 +397,9 @@ cards:
         query-params:
           part: faerie-part/tail
         maximum: 0
-    effects:
-      - on: Acrobatics to balance
-        type: ancestry
-        magnitude: 2
+    on: Acrobatics to balance
+    type: ancestry
+    magnitude: 2
   - id: faerie-wings-butterfly
     name: "Wings, Butterfly"
     tags: [faerie-trait, faerie-part/wings, unique]

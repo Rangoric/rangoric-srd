@@ -18,11 +18,12 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: fine-leather
+    name: "Fine Leather"
     tags: [item, armor, light-armor]
     settable-values: [size, spiked, cost, weight]
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - spiked-armor-bash
     weight: 50

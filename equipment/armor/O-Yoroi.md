@@ -16,11 +16,12 @@ pi-review: 2026-11-23
 tags: [item]
 cards:
   - id: o-yoroi
+    name: "O-Yoroi"
     tags: [item, armor, heavy-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - spiked-armor-bash
     weight: 450

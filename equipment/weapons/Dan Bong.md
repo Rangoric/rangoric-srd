@@ -22,7 +22,7 @@ cards:
     cost: 10
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: dan-bong-melee
             name: "Melee"

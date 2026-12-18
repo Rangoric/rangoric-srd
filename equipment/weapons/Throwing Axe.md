@@ -23,7 +23,7 @@ cards:
     cost: 800
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: throwing-axe-melee
             name: "Melee"

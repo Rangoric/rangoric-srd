@@ -19,7 +19,7 @@ cards:
     cost: 1500
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: dueling-cloak-thrown
             name: "Thrown"

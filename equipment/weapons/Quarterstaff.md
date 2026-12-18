@@ -22,7 +22,7 @@ cards:
     weight: 40
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: quarterstaff-first-end
             name: "First end"

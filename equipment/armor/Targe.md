@@ -13,12 +13,13 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: targe
+    name: "Targe"
     tags: [item, shield, arms, material/wood]
     settable-values: [size]
     spiked: 1
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - light-spiked-shield-bash
     weight: 50

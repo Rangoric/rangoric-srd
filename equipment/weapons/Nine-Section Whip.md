@@ -23,7 +23,7 @@ cards:
     cost: 800
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: nine-section-whip-one-handed
             name: "One-handed"

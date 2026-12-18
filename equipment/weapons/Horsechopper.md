@@ -24,7 +24,7 @@ cards:
     cost: 1000
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: horsechopper-piercing
             name: "Piercing"

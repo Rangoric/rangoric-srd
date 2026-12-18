@@ -11,10 +11,9 @@ cards:
   - id: admixture-focused-school
     name: "Admixture (Focused School)"
     tags: [option-type/arcane-school]
-    effects:
-      - on: Wizard School Slots
-        type: base
-        magnitude: 1
+    on: Wizard School Slots
+    type: base
+    magnitude: 1
     decks:
       - id: admixture-focused-school-powers
         name: "School Powers"

@@ -24,7 +24,7 @@ cards:
     cost: 1500
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: chain-spear-first-end
             name: "First end"

@@ -534,10 +534,9 @@ cards:
       - query: query-weapon-finesse-usable
         about: pick
         minimum: 1
-    effects:
-      - override: query-weapon-dexterity-damage
-        for: pick
-        for-tags: [melee]
+    override: query-weapon-dexterity-damage
+    for: pick
+    for-tags: [melee]
   - id: rogue-evasion
     name: "Evasion"
     on: Evasion

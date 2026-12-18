@@ -19,10 +19,11 @@ cards:
     magnitude: 4
     for: self
   - id: firearm # what every firearm shares: a deck of the rounds loaded in it, up to its capacity (each card writes its own), a Conditions deck, and a broken firearm's higher misfire value
+    name: "Firearm"
     tags: [abstract]
     decks:
       - id: loaded
-        name: Loaded
+        name: "Loaded"
         capacity:
           - tag: ammunition
             value: 1
@@ -39,7 +40,7 @@ cards:
     takes-ammunition: ammunition-kind/early-firearm
     decks:
       - id: actions
-        name: Actions
+        name: "Actions"
         cards: [action-load-early-one-handed-firearm]
   - id: firearm-early-two-handed
     base: firearm
@@ -47,7 +48,7 @@ cards:
     takes-ammunition: ammunition-kind/early-firearm
     decks:
       - id: actions
-        name: Actions
+        name: "Actions"
         cards: [action-load-early-two-handed-firearm]
   - id: firearm-advanced-one-handed
     base: firearm
@@ -55,7 +56,7 @@ cards:
     takes-ammunition: ammunition-kind/advanced-firearm
     decks:
       - id: actions
-        name: Actions
+        name: "Actions"
         cards: [action-load-advanced-one-handed-firearm]
   - id: firearm-advanced-two-handed
     base: firearm
@@ -63,7 +64,7 @@ cards:
     takes-ammunition: ammunition-kind/advanced-firearm
     decks:
       - id: actions
-        name: Actions
+        name: "Actions"
         cards: [action-load-advanced-two-handed-firearm]
   - id: action-load-early-one-handed-firearm # a standard action for each barrel, and it provokes (neither is carded yet)
     name: "Load One Barrel"
@@ -113,6 +114,7 @@ cards:
     name: "Broken (Misfire)"
     base: broken
   - id: query-weapon-can-misfire # 1 for a shot whose card (or gun) has a misfire value, else 0 (a melee attack writes none)
+    name: "Can Misfire"
     tags: [query]
     steps:
       - add-subject: misfire

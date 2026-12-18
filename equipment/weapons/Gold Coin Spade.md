@@ -23,7 +23,7 @@ cards:
     cost: 2000
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: gold-coin-spade-bludgeoning
             name: "Bludgeoning"

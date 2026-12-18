@@ -18,11 +18,12 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: bone-plate
+    name: "Bone Plate"
     tags: [item, armor, medium-armor]
     settable-values: [size, spiked, cost, weight]
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - spiked-armor-bash
     weight: 220

@@ -23,7 +23,7 @@ cards:
     cost: 200
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: pilam-melee
             name: "Melee"

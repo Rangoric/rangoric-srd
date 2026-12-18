@@ -11,10 +11,9 @@ cards:
   - id: creation-focused-school
     name: "Creation (Focused School)"
     tags: [option-type/arcane-school]
-    effects:
-      - on: Wizard School Slots
-        type: base
-        magnitude: 1
+    on: Wizard School Slots
+    type: base
+    magnitude: 1
     decks:
       - id: creation-focused-school-powers
         name: "School Powers"
