@@ -530,6 +530,11 @@ cards:
     tags: [query]
     steps:
       - count-cards-by-tags: rage-state
+  - id: query-raging
+    name: "Raging"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: raging
   - id: query-rage
     name: "Rage"
     tags: [query]
