@@ -22,7 +22,7 @@ cards:
     cost: 3000
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: buckler-blade-blade
             name: "Blade"

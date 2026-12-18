@@ -38,12 +38,11 @@ cards:
         query-params:
           id: bloodrager-undead-bloodline
         count: 1
-    effects:
-      - on: cold
-        type: resistance
-        magnitude: 10
-        conditional-when-query: query-bloodrager-bloodraging-level
-        conditional-minimum: 8
+    on: cold
+    type: resistance
+    magnitude: 10
+    conditional-when-query: query-bloodrager-bloodraging-level
+    conditional-minimum: 8
   - id: bloodrager-undead-bloodline-frightful-strikes
     name: "Frightful Strikes"
     tags: [bloodrager-bloodline-power/12]

@@ -26,7 +26,7 @@ cards:
     cost: 800
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: double-chained-kama-first-end
             name: "First end"

@@ -23,7 +23,7 @@ cards:
     cost: 5000
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: katana-one-handed
             name: "One-handed"

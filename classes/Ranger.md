@@ -802,10 +802,9 @@ cards:
   - id: ranger-hunters-bond-animal-companion
     name: "Animal Companion"
     tags: [ranger-choice/hunters-bond]
-    effects:
-      - on: Animal Companion Link
-        type: base
-        magnitude: 1
+    on: Animal Companion Link
+    type: base
+    magnitude: 1
   - id: ranger-woodland-stride
     name: "Woodland Stride"
   - id: ranger-swift-tracker

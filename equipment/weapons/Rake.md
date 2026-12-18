@@ -23,7 +23,7 @@ cards:
     cost: 1000
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: rake-bludgeoning
             name: "Bludgeoning"

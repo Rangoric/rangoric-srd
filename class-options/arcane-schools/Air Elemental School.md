@@ -11,10 +11,9 @@ cards:
   - id: air-elemental-school
     name: "Air Elemental School"
     tags: [option-type/arcane-school]
-    effects:
-      - on: Wizard School Slots
-        type: base
-        magnitude: 1
+    on: Wizard School Slots
+    type: base
+    magnitude: 1
     decks:
       - id: air-elemental-school-powers
         name: "School Powers"

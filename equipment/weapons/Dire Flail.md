@@ -24,7 +24,7 @@ cards:
     cost: 9000
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: dire-flail-first-end
             name: "First end"

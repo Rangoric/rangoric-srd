@@ -23,7 +23,7 @@ cards:
     cost: 4000
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: elven-long-knife-melee-piercing
             name: "Melee, piercing"

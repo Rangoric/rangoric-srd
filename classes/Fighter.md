@@ -533,11 +533,10 @@ cards:
         query-params:
           group: fighter-weapon-group/axes
         maximum: 0
-    effects:
-      - on: Weapon Training
-        type: weapon-training
-        magnitude: 1
-        for-tags: weapon-group/axes
+    on: Weapon Training
+    type: weapon-training
+    magnitude: 1
+    for-tags: weapon-group/axes
   - id: fighter-weapon-group-bows
     name: "Weapon Training: Bows"
     tags: [abstract, fighter-weapon-group/bows]
@@ -546,11 +545,10 @@ cards:
         query-params:
           group: fighter-weapon-group/bows
         maximum: 0
-    effects:
-      - on: Weapon Training
-        type: weapon-training
-        magnitude: 1
-        for-tags: weapon-group/bows
+    on: Weapon Training
+    type: weapon-training
+    magnitude: 1
+    for-tags: weapon-group/bows
   - id: fighter-weapon-group-close
     name: "Weapon Training: Close"
     tags: [abstract, fighter-weapon-group/close]
@@ -559,11 +557,10 @@ cards:
         query-params:
           group: fighter-weapon-group/close
         maximum: 0
-    effects:
-      - on: Weapon Training
-        type: weapon-training
-        magnitude: 1
-        for-tags: weapon-group/close
+    on: Weapon Training
+    type: weapon-training
+    magnitude: 1
+    for-tags: weapon-group/close
   - id: fighter-weapon-group-crossbows
     name: "Weapon Training: Crossbows"
     tags: [abstract, fighter-weapon-group/crossbows]
@@ -572,11 +569,10 @@ cards:
         query-params:
           group: fighter-weapon-group/crossbows
         maximum: 0
-    effects:
-      - on: Weapon Training
-        type: weapon-training
-        magnitude: 1
-        for-tags: weapon-group/crossbows
+    on: Weapon Training
+    type: weapon-training
+    magnitude: 1
+    for-tags: weapon-group/crossbows
   - id: fighter-weapon-group-double
     name: "Weapon Training: Double"
     tags: [abstract, fighter-weapon-group/double]
@@ -585,11 +581,10 @@ cards:
         query-params:
           group: fighter-weapon-group/double
         maximum: 0
-    effects:
-      - on: Weapon Training
-        type: weapon-training
-        magnitude: 1
-        for-tags: weapon-group/double
+    on: Weapon Training
+    type: weapon-training
+    magnitude: 1
+    for-tags: weapon-group/double
   - id: fighter-weapon-group-firearms
     name: "Weapon Training: Firearms"
     tags: [abstract, fighter-weapon-group/firearms]
@@ -598,11 +593,10 @@ cards:
         query-params:
           group: fighter-weapon-group/firearms
         maximum: 0
-    effects:
-      - on: Weapon Training
-        type: weapon-training
-        magnitude: 1
-        for-tags: weapon-group/firearms
+    on: Weapon Training
+    type: weapon-training
+    magnitude: 1
+    for-tags: weapon-group/firearms
   - id: fighter-weapon-group-flails
     name: "Weapon Training: Flails"
     tags: [abstract, fighter-weapon-group/flails]
@@ -611,11 +605,10 @@ cards:
         query-params:
           group: fighter-weapon-group/flails
         maximum: 0
-    effects:
-      - on: Weapon Training
-        type: weapon-training
-        magnitude: 1
-        for-tags: weapon-group/flails
+    on: Weapon Training
+    type: weapon-training
+    magnitude: 1
+    for-tags: weapon-group/flails
   - id: fighter-weapon-group-hammers
     name: "Weapon Training: Hammers"
     tags: [abstract, fighter-weapon-group/hammers]
@@ -624,11 +617,10 @@ cards:
         query-params:
           group: fighter-weapon-group/hammers
         maximum: 0
-    effects:
-      - on: Weapon Training
-        type: weapon-training
-        magnitude: 1
-        for-tags: weapon-group/hammers
+    on: Weapon Training
+    type: weapon-training
+    magnitude: 1
+    for-tags: weapon-group/hammers
   - id: fighter-weapon-group-heavy-blades
     name: "Weapon Training: Blades, Heavy"
     tags: [abstract, fighter-weapon-group/heavy-blades]
@@ -637,11 +629,10 @@ cards:
         query-params:
           group: fighter-weapon-group/heavy-blades
         maximum: 0
-    effects:
-      - on: Weapon Training
-        type: weapon-training
-        magnitude: 1
-        for-tags: weapon-group/heavy-blades
+    on: Weapon Training
+    type: weapon-training
+    magnitude: 1
+    for-tags: weapon-group/heavy-blades
   - id: fighter-weapon-group-kobold-tail-attachments
     name: "Weapon Training: Kobold Tail Attachments"
     tags: [abstract, fighter-weapon-group/kobold-tail-attachments]
@@ -650,11 +641,10 @@ cards:
         query-params:
           group: fighter-weapon-group/kobold-tail-attachments
         maximum: 0
-    effects:
-      - on: Weapon Training
-        type: weapon-training
-        magnitude: 1
-        for-tags: weapon-group/kobold-tail-attachments
+    on: Weapon Training
+    type: weapon-training
+    magnitude: 1
+    for-tags: weapon-group/kobold-tail-attachments
   - id: fighter-weapon-group-light-blades
     name: "Weapon Training: Blades, Light"
     tags: [abstract, fighter-weapon-group/light-blades]
@@ -663,11 +653,10 @@ cards:
         query-params:
           group: fighter-weapon-group/light-blades
         maximum: 0
-    effects:
-      - on: Weapon Training
-        type: weapon-training
-        magnitude: 1
-        for-tags: weapon-group/light-blades
+    on: Weapon Training
+    type: weapon-training
+    magnitude: 1
+    for-tags: weapon-group/light-blades
   - id: fighter-weapon-group-monk
     name: "Weapon Training: Monk"
     tags: [abstract, fighter-weapon-group/monk]
@@ -676,11 +665,10 @@ cards:
         query-params:
           group: fighter-weapon-group/monk
         maximum: 0
-    effects:
-      - on: Weapon Training
-        type: weapon-training
-        magnitude: 1
-        for-tags: weapon-group/monk
+    on: Weapon Training
+    type: weapon-training
+    magnitude: 1
+    for-tags: weapon-group/monk
   - id: fighter-weapon-group-natural
     name: "Weapon Training: Natural"
     tags: [abstract, fighter-weapon-group/natural]
@@ -689,11 +677,10 @@ cards:
         query-params:
           group: fighter-weapon-group/natural
         maximum: 0
-    effects:
-      - on: Weapon Training
-        type: weapon-training
-        magnitude: 1
-        for-tags: weapon-group/natural
+    on: Weapon Training
+    type: weapon-training
+    magnitude: 1
+    for-tags: weapon-group/natural
   - id: fighter-weapon-group-pole-arms
     name: "Weapon Training: Pole Arms"
     tags: [abstract, fighter-weapon-group/pole-arms]
@@ -702,11 +689,10 @@ cards:
         query-params:
           group: fighter-weapon-group/pole-arms
         maximum: 0
-    effects:
-      - on: Weapon Training
-        type: weapon-training
-        magnitude: 1
-        for-tags: weapon-group/pole-arms
+    on: Weapon Training
+    type: weapon-training
+    magnitude: 1
+    for-tags: weapon-group/pole-arms
   - id: fighter-weapon-group-siege-engines
     name: "Weapon Training: Siege Engines"
     tags: [abstract, fighter-weapon-group/siege-engines]
@@ -715,11 +701,10 @@ cards:
         query-params:
           group: fighter-weapon-group/siege-engines
         maximum: 0
-    effects:
-      - on: Weapon Training
-        type: weapon-training
-        magnitude: 1
-        for-tags: weapon-group/siege-engines
+    on: Weapon Training
+    type: weapon-training
+    magnitude: 1
+    for-tags: weapon-group/siege-engines
   - id: fighter-weapon-group-spears
     name: "Weapon Training: Spears"
     tags: [abstract, fighter-weapon-group/spears]
@@ -728,11 +713,10 @@ cards:
         query-params:
           group: fighter-weapon-group/spears
         maximum: 0
-    effects:
-      - on: Weapon Training
-        type: weapon-training
-        magnitude: 1
-        for-tags: weapon-group/spears
+    on: Weapon Training
+    type: weapon-training
+    magnitude: 1
+    for-tags: weapon-group/spears
   - id: fighter-weapon-group-thrown
     name: "Weapon Training: Thrown"
     tags: [abstract, fighter-weapon-group/thrown]
@@ -741,11 +725,10 @@ cards:
         query-params:
           group: fighter-weapon-group/thrown
         maximum: 0
-    effects:
-      - on: Weapon Training
-        type: weapon-training
-        magnitude: 1
-        for-tags: weapon-group/thrown
+    on: Weapon Training
+    type: weapon-training
+    magnitude: 1
+    for-tags: weapon-group/thrown
   - id: fighter-weapon-training-1-axes
     base: fighter-weapon-group-axes
     tags: [fighter-weapon-training/1]

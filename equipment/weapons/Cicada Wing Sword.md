@@ -24,7 +24,7 @@ cards:
     cost: 12000
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: cicada-wing-sword-first-end
             name: "First end"

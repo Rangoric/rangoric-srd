@@ -11,10 +11,9 @@ cards:
   - id: metal-elemental-school
     name: "Metal Elemental School"
     tags: [option-type/arcane-school]
-    effects:
-      - on: Wizard School Slots
-        type: base
-        magnitude: 1
+    on: Wizard School Slots
+    type: base
+    magnitude: 1
     decks:
       - id: metal-elemental-school-powers
         name: "School Powers"

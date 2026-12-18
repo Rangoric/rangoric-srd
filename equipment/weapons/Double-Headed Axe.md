@@ -23,7 +23,7 @@ cards:
     cost: 4000
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: double-headed-axe-one-handed
             name: "One-handed"

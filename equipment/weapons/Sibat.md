@@ -24,7 +24,7 @@ cards:
     cost: 200
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: sibat-melee-piercing
             name: "Melee, piercing"

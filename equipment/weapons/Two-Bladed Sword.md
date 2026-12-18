@@ -24,7 +24,7 @@ cards:
     cost: 10000
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: two-bladed-sword-first-end
             name: "First end"

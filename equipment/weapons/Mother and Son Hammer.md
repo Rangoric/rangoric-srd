@@ -24,7 +24,7 @@ cards:
     cost: 700
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: mother-and-son-hammer-first-end
             name: "First end"

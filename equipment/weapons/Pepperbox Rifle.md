@@ -30,12 +30,12 @@ cards:
     cost: 700000
     decks:
       - id: loaded
-        name: Loaded
+        name: "Loaded"
         capacity:
           - tag: ammunition
             value: 4
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: pepperbox-rifle-near
             name: "Near"

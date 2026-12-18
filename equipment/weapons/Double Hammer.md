@@ -24,7 +24,7 @@ cards:
     cost: 15000
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: double-hammer-first-end
             name: "First end"

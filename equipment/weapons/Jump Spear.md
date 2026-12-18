@@ -23,7 +23,7 @@ cards:
     cost: 800
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: jump-spear-jump
             name: "Jump"

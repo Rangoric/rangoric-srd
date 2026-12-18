@@ -25,11 +25,10 @@ decks:
 cards:
   - id: druid-bonus-languages
     name: "Bonus Languages"
-    effects:
-      - on: Bonus Language Option
-        type: base
-        magnitude: 1
-        for: language-sylvan
+    on: Bonus Language Option
+    type: base
+    magnitude: 1
+    for: language-sylvan
   - id: query-no-forbidden-armor # 1 with no metal armor worn and no shield but wooden ones, else 0: druid and shifter
     name: "Not in Metal Armor or a Nonwooden Shield"
     tags: [query]
@@ -777,10 +776,9 @@ cards:
     name: "Domain"
     applies-when-query: query-no-forbidden-armor
     tags: [druid-choice/nature-bond]
-    effects:
-      - on: Druid Domain Slots
-        type: base
-        magnitude: 1
+    on: Druid Domain Slots
+    type: base
+    magnitude: 1
     decks:
       - id: druid-nature-bond-domain-choice
         name: "Domain"
@@ -790,10 +788,9 @@ cards:
   - id: druid-nature-bond-animal-companion
     name: "Animal Companion"
     tags: [druid-choice/nature-bond]
-    effects:
-      - on: Animal Companion Link
-        type: base
-        magnitude: 1
+    on: Animal Companion Link
+    type: base
+    magnitude: 1
   - id: query-animal-companion-link
     name: "Animal Companion Link"
     tags: [query]

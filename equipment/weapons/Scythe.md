@@ -24,7 +24,7 @@ cards:
     cost: 1800
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: scythe-piercing
             name: "Piercing"

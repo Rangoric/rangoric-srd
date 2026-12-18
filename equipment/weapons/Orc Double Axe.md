@@ -24,7 +24,7 @@ cards:
     cost: 6000
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: orc-double-axe-first-end
             name: "First end"

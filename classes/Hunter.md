@@ -811,10 +811,9 @@ cards:
         sum-of: [levels]
   - id: hunter-animal-companion
     name: "Animal Companion"
-    effects:
-      - on: Animal Companion Link
-        type: base
-        magnitude: 1
+    on: Animal Companion Link
+    type: base
+    magnitude: 1
   - id: hunter-animal-focus
     name: "Animal Focus"
     scalars:

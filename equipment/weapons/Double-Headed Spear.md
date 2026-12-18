@@ -24,7 +24,7 @@ cards:
     cost: 500
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: double-headed-spear-first-end-melee
             name: "First end, melee"

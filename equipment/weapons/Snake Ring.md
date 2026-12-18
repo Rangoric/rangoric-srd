@@ -22,7 +22,7 @@ cards:
     cost: 1400
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: snake-ring-piercing
             name: "Piercing"

@@ -18,11 +18,12 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: soft-leather-half-armor
+    name: "Soft Leather Half Armor"
     tags: [item, armor, light-armor]
     settable-values: [size, spiked, cost, weight]
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - spiked-armor-bash
     weight: 50

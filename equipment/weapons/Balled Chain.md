@@ -24,7 +24,7 @@ cards:
     cost: 2000
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: balled-chain-first-end
             name: "First end"

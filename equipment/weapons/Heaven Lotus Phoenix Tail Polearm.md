@@ -25,7 +25,7 @@ cards:
     cost: 15000
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: heaven-lotus-phoenix-tail-polearm-first-end-melee
             name: "First end, melee"

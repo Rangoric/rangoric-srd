@@ -24,7 +24,7 @@ cards:
     cost: 300
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: wahaika-melee
             name: "Melee"

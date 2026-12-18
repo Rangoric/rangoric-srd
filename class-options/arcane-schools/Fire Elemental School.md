@@ -11,10 +11,9 @@ cards:
   - id: fire-elemental-school
     name: "Fire Elemental School"
     tags: [option-type/arcane-school]
-    effects:
-      - on: Wizard School Slots
-        type: base
-        magnitude: 1
+    on: Wizard School Slots
+    type: base
+    magnitude: 1
     decks:
       - id: fire-elemental-school-powers
         name: "School Powers"

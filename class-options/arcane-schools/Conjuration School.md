@@ -11,10 +11,9 @@ cards:
   - id: conjuration-school
     name: "Conjuration School"
     tags: [option-type/arcane-school]
-    effects:
-      - on: Wizard School Slots
-        type: base
-        magnitude: 1
+    on: Wizard School Slots
+    type: base
+    magnitude: 1
     decks:
       - id: conjuration-school-powers
         name: "School Powers"
