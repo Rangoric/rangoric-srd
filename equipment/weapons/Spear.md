@@ -25,7 +25,7 @@ cards:
     cost: 200
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: spear-melee
             name: "Melee"

@@ -16,11 +16,12 @@ pi-review: 2026-11-23
 tags: [item]
 cards:
   - id: stone-coat
+    name: "Stone Coat"
     tags: [item, armor, heavy-armor]
     settable-values: [size, spiked, cost, weight]
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - spiked-armor-bash
     weight: 450

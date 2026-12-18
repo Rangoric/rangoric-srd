@@ -18,11 +18,12 @@ pi-review: 2026-11-22
 tags: [item]
 cards:
   - id: mountain-pattern-armor
+    name: "Mountain Pattern Armor"
     tags: [item, armor, medium-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - spiked-armor-bash
     weight: 400

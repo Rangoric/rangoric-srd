@@ -24,7 +24,7 @@ cards:
     cost: 3000
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: horse-hacking-polearm-first-end
             name: "First end"

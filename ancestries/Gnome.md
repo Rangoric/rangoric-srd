@@ -102,11 +102,10 @@ cards:
   - id: gnome-weapon-familiarity
     name: "Weapon Familiarity"
     tags: [ancestry-slot/gnome-weapon-familiarity]
-    effects:
-      - on: Familiar
-        type: base
-        magnitude: 1
-        for-tags: [weapon-familiarity/gnome]
+    on: Familiar
+    type: base
+    magnitude: 1
+    for-tags: [weapon-familiarity/gnome]
   - id: gnome-keen-senses
     name: "Keen Senses"
     tags: [ancestry-slot/gnome-keen-senses]

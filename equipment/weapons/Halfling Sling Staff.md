@@ -26,7 +26,7 @@ cards:
     cost: 2000
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: halfling-sling-staff-sling
             name: "Sling"

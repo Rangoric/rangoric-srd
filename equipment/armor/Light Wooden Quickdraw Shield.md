@@ -13,11 +13,12 @@ pi-review: 2026-11-22
 tags: [item]
 cards:
   - id: light-wooden-quickdraw-shield
+    name: "Light Wooden Quickdraw Shield"
     tags: [item, shield, held, material/wood]
     settable-values: [size, spiked, cost, weight]
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - light-shield-bash
           - light-spiked-shield-bash

@@ -23,7 +23,7 @@ cards:
     cost: 200
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: dagger-melee-piercing
             name: "Melee, piercing"

@@ -22,7 +22,7 @@ cards:
     cost: 3000
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: dwarven-waraxe-one-handed
             name: "One-handed"

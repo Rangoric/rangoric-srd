@@ -18,11 +18,12 @@ pi-review: 2026-12-01
 tags: [item]
 cards:
   - id: elven-chain
+    name: "Elven Chain"
     tags: [item, armor, light-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - spiked-armor-bash
     weight: 200

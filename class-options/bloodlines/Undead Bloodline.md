@@ -59,10 +59,9 @@ cards:
         query-params:
           id: undead-bloodline
         count: 1
-    effects:
-      - on: Nonlethal Immunity # not subject to nonlethal damage (query-nonlethal-immune)
-        type: base
-        magnitude: 1
+    on: Nonlethal Immunity # not subject to nonlethal damage (query-nonlethal-immune)
+    type: base
+    magnitude: 1
 ---
 
 # Undead Bloodline

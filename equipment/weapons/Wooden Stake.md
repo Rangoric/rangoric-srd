@@ -21,7 +21,7 @@ cards:
     weight: 10
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: wooden-stake-melee
             name: "Melee"

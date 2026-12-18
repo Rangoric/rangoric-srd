@@ -26,7 +26,7 @@ cards:
     cost: 15000
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: dual-crossbow-one-bolt
             name: "One bolt"

@@ -14,8 +14,7 @@ cards:
     prerequisites:
       - query: query-skill-perception-trained
         minimum: 1
-    effects:
-      - override: query-perceptive-tracking-follow-tracks
+    override: query-perceptive-tracking-follow-tracks
   - id: query-perceptive-tracking-follow-tracks
     name: "Fieldcraft to follow tracks by Perception"
     tags: [query]

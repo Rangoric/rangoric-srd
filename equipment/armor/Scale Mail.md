@@ -16,11 +16,12 @@ pi-review: scanned 2026-10-15
 tags: [item]
 cards:
   - id: scale-mail
+    name: "Scale Mail"
     tags: [item, armor, medium-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - spiked-armor-bash
     weight: 300

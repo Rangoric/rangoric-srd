@@ -87,11 +87,10 @@ cards:
   - id: grippli-weapon-familiarity
     name: "Weapon Familiarity"
     tags: [ancestry-slot/grippli-weapon-familiarity]
-    effects:
-      - on: Proficient
-        type: base
-        magnitude: 1
-        for: net
+    on: Proficient
+    type: base
+    magnitude: 1
+    for: net
   - id: grippli-climb-speed
     name: "Climb Speed"
     tags: [ancestry-slot/grippli-climb-speed]

@@ -18,11 +18,12 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: blue-bone-mail
+    name: "Blue Bone Mail"
     tags: [item, armor, heavy-armor]
     settable-values: [size, spiked, cost, weight]
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - spiked-armor-bash
     weight: 350

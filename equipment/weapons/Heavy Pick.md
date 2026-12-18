@@ -22,7 +22,7 @@ cards:
     cost: 800
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: heavy-pick-one-handed
             name: "One-handed"

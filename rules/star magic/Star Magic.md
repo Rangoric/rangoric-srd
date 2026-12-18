@@ -7,10 +7,9 @@ cards:
   - id: star-magic-school
     name: "Star Magic School"
     tags: [option-type/arcane-school]
-    effects:
-      - on: Wizard School Slots
-        type: base
-        magnitude: 1
+    on: Wizard School Slots
+    type: base
+    magnitude: 1
     decks:
       - id: star-magic-school-opposition
         name: "Opposition Schools"

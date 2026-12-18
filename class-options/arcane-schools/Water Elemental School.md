@@ -11,10 +11,9 @@ cards:
   - id: water-elemental-school
     name: "Water Elemental School"
     tags: [option-type/arcane-school]
-    effects:
-      - on: Wizard School Slots
-        type: base
-        magnitude: 1
+    on: Wizard School Slots
+    type: base
+    magnitude: 1
     decks:
       - id: water-elemental-school-powers
         name: "School Powers"

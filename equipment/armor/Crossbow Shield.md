@@ -13,11 +13,12 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: crossbow-shield
+    name: "Crossbow Shield"
     tags: [item, shield, held, material/wood]
     settable-values: [size, spiked, cost, weight]
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - light-shield-bash
           - light-spiked-shield-bash

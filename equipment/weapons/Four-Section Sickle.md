@@ -24,7 +24,7 @@ cards:
     cost: 1200
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: four-section-sickle-bludgeoning
             name: "Bludgeoning"

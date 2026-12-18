@@ -15,11 +15,12 @@ pi-review: 2026-11-23
 tags: [item]
 cards:
   - id: haramaki
+    name: "Haramaki"
     tags: [item, armor, light-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - spiked-armor-bash
     on: Armor

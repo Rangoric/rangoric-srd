@@ -13,11 +13,12 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: contoured-shield
+    name: "Contoured Shield"
     tags: [item, shield, arms]
     settable-values: [size, spiked, cost, weight]
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - heavy-shield-bash
           - heavy-spiked-shield-bash

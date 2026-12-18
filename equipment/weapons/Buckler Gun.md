@@ -30,12 +30,12 @@ cards:
     cost: 75000
     decks:
       - id: loaded
-        name: Loaded
+        name: "Loaded"
         capacity:
           - tag: ammunition
             value: 2
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: buckler-gun-near
             name: "Near"

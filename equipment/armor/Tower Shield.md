@@ -15,6 +15,7 @@ pi-review: scanned 2026-10-15
 tags: [item]
 cards:
   - id: tower-shield
+    name: "Tower Shield"
     tags: [item, shield, held, tower-shield, material/wood]
     settable-values: [size]
     weight: 450

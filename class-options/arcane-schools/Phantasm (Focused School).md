@@ -11,10 +11,9 @@ cards:
   - id: phantasm-focused-school
     name: "Phantasm (Focused School)"
     tags: [option-type/arcane-school]
-    effects:
-      - on: Wizard School Slots
-        type: base
-        magnitude: 1
+    on: Wizard School Slots
+    type: base
+    magnitude: 1
     decks:
       - id: phantasm-focused-school-powers
         name: "School Powers"

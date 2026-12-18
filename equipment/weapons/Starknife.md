@@ -23,7 +23,7 @@ cards:
     cost: 2400
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: starknife-melee
             name: "Melee"

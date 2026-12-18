@@ -26,7 +26,7 @@ cards:
         start: 5
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: wushu-dart-melee
             name: "Melee"

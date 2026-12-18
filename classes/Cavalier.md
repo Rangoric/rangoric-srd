@@ -397,10 +397,9 @@ cards:
     name: "Challenge 7/day"
   - id: cavalier-mount
     name: "Mount"
-    effects:
-      - on: Animal Companion Link
-        type: base
-        magnitude: 1
+    on: Animal Companion Link
+    type: base
+    magnitude: 1
   - id: cavalier-tactician
     name: "Tactician"
   - id: cavalier-cavaliers-charge

@@ -24,7 +24,7 @@ cards:
     cost: 7000
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: double-mace-first-end
             name: "First end"

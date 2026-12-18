@@ -22,7 +22,7 @@ cards:
     cost: 1200
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: terbutje-great-one-handed
             name: "One-handed"

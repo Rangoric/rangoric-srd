@@ -13,11 +13,12 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: mountain-kite-shield
+    name: "Mountain Kite Shield"
     tags: [item, shield, held, material/metal]
     settable-values: [size, spiked, cost, weight]
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - heavy-shield-bash
           - heavy-spiked-shield-bash

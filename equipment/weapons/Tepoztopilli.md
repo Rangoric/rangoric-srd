@@ -24,7 +24,7 @@ cards:
     cost: 800
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: tepoztopilli-piercing
             name: "Piercing"

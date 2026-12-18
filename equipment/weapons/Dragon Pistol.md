@@ -30,12 +30,12 @@ cards:
     cost: 100000
     decks:
       - id: loaded
-        name: Loaded
+        name: "Loaded"
         capacity:
           - tag: ammunition
             value: 1
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: dragon-pistol-near
             name: "Near"

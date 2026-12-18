@@ -152,10 +152,9 @@ cards:
   - id: sickened # -2 on attack rolls, defenses, skill checks and ability checks (query-condition-penalty), and on weapon damage rolls
     name: "Sickened"
     tags: [penalty, sickened]
-    effects:
-      - on: Damage # weapon damage rolls; its own type, so two count once
-        type: sickened
-        magnitude: -2
+    on: Damage # weapon damage rolls; its own type, so two count once
+    type: sickened
+    magnitude: -2
   - id: staggered # a single move or standard action a round; query-is-staggered (combat/Injury and Death) reads it
     name: "Staggered"
     tags: [penalty, staggered]

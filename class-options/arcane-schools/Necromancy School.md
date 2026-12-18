@@ -11,10 +11,9 @@ cards:
   - id: necromancy-school
     name: "Necromancy School"
     tags: [option-type/arcane-school]
-    effects:
-      - on: Wizard School Slots
-        type: base
-        magnitude: 1
+    on: Wizard School Slots
+    type: base
+    magnitude: 1
     decks:
       - id: necromancy-school-powers
         name: "School Powers"
