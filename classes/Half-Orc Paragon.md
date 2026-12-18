@@ -85,39 +85,49 @@ cards:
     type: ancestry
     magnitude: 2
     conditional-when-card: half-orc-intimidating
-  - id: half-orc-paragon-rage # 4 + Con rounds as a 1st-level barbarian (2 + Con + these 2); with barbarian levels, 4 more on his own rage
+  - id: half-orc-paragon-rage # the barbarian's rage as a 1st-level barbarian; with it from another source, 4 more rounds on it (query-rage-rounds-half-orc-paragon)
     name: "Rage"
-    effects:
-      - on: Rage Rounds
-        type: untyped
-        magnitude: 2
-        for: barbarian-rage
-      - on: Rage Rounds
-        type: untyped
-        magnitude: 2
-        for: barbarian-rage
-        conditional-when-query: query-barbarian-level
     decks:
       - id: half-orc-paragon-rage-ability
         name: "Rage"
         cards: [half-orc-paragon-rage-without-barbarian]
-  - id: half-orc-paragon-rage-without-barbarian
-    name: "Rage (no barbarian levels)"
+  - id: half-orc-paragon-rage-without-barbarian # gives the barbarian's rage only while he has it from no other source
+    name: "Rage (no other source)"
     tags: [conditional-grant]
-    applies-when-query: query-no-barbarian-levels
+    applies-when-query: query-no-barbarian-rage-elsewhere
     decks:
       - id: half-orc-paragon-rage-granted
         name: "Rage"
         granted: true
         cards: [barbarian-rage]
-  - id: query-no-barbarian-levels
-    name: "No Barbarian Levels"
+  - id: query-barbarian-rage-elsewhere # 1 when he has the barbarian's rage from another source: a barbarian level, Rage Subdomain's Rage or Divine Anger
+    name: "Barbarian's Rage from Another Source"
     tags: [query]
     steps:
-      - add-query: query-barbarian-level
+      - add-query: query-has-barbarian-level
+      - count-cards-by-template: rage-subdomain-rage
+      - count-cards-by-template: anger-inquisition-divine-anger
       - at-most: 1
+  - id: query-no-barbarian-rage-elsewhere # 1 when he has the barbarian's rage from no other source, else 0
+    name: "No Barbarian's Rage from Another Source"
+    tags: [query]
+    steps:
+      - add-query: query-barbarian-rage-elsewhere
       - multiply: -1
       - add: 1
+  - id: query-rage-rounds-half-orc-paragon # 4 + Con as a 1st-level barbarian while his rage is the paragon's alone, else 4 more
+    name: "Rage Rounds from Half-Orc Paragon"
+    tags: [query]
+    steps:
+      - count-cards-by-template: half-orc-paragon-rage
+      - multiply: 4
+      - add-query: query-rage-rounds-half-orc-paragon-constitution
+  - id: query-rage-rounds-half-orc-paragon-constitution # his Con modifier while the paragon's own grant applies, else 0
+    name: "Constitution Rounds from Half-Orc Paragon"
+    tags: [query]
+    steps:
+      - count-cards-by-template: half-orc-paragon-rage-without-barbarian
+      - multiply-query: query-rage-constitution-modifier
   - id: half-orc-paragon-ability-boost
     name: "Ability Boost (Str +2)"
     on: Strength

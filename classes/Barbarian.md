@@ -470,9 +470,9 @@ cards:
     on: Speed Without Heavy Armor
     type: untyped
     magnitude: 10
-  - id: barbarian-rage
+  - id: barbarian-rage # one card however many features give it (Half-Orc Paragon, Rage Subdomain, Divine Anger: each a conditional-grant), so one pool of rounds
     name: "Rage"
-    tags: [action, rage]
+    tags: [action, rage, unique]
     scalars:
       - id: rounds-spent
         max: query-rage-rounds
@@ -480,16 +480,31 @@ cards:
       - add-card: barbarian-raging
         deck: buffs
       - spend: rounds-spent
-  - id: query-rage-rounds
+  - id: query-rage-rounds # every source's rounds on the one rage card
     name: "Rage Rounds per Day"
+    tags: [query]
+    steps:
+      - add-query: query-rage-rounds-barbarian
+      - add-query: query-rage-rounds-half-orc-paragon
+      - add-query: query-rage-rounds-rage-subdomain
+      - add-query: query-rage-rounds-divine-anger
+      - add-value: Rage Rounds
+        sum-of: [untyped]
+  - id: query-rage-rounds-barbarian # 4 + Con at 1st level, 2 more each level after; none without a barbarian level
+    name: "Rage Rounds from Barbarian Levels"
     tags: [query]
     steps:
       - add-query: query-barbarian-level
       - multiply: 2
       - add: 2
       - add-query: query-rage-constitution-modifier
-      - add-value: Rage Rounds
-        sum-of: [untyped]
+      - multiply-query: query-has-barbarian-level
+  - id: query-has-barbarian-level # 1 with a barbarian level, else 0
+    name: "Has a Barbarian Level"
+    tags: [query]
+    steps:
+      - add-query: query-barbarian-level
+      - at-most: 1
   - id: query-rage-constitution-modifier
     name: "Constitution Modifier for Rage Rounds"
     tags: [query]
