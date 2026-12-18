@@ -77,11 +77,26 @@ cards:
       - id: reflex
         attack-defense: query-reflex
         attack-query: query-arcane-school-power-attack
+      - id: rounds # the rounds each creature it hits is dazzled, rolled once
+        roll: 1
+        die-sides: 4
     apply:
       - damage: dice
         half-on-miss: reflex
+      - add-card: air-lightning-flash-dazzled # dazzled for 1d4 rounds: a miss negates it
+        deck: penalties
+        on-hit: reflex
+        scalars:
+          duration-remaining: rounds
     recoil:
       - spend: uses-spent
+  - id: air-lightning-flash-dazzled
+    name: "Lightning Flash (Dazzled)"
+    base: dazzled
+    scalars:
+      - id: duration-remaining
+    each-round:
+      - count-down: duration-remaining
   - id: air-cyclone
     name: "Cyclone"
     tags: [arcane-school-power, arcane-school-power/cyclone]

@@ -178,6 +178,50 @@ cards:
       - add-query: query-shaken
       - add-query: query-sickened
       - multiply: -2
+  - id: blinded # -2 AC (and CMD), -4 on Investigation, half speed; its own type, so two count once (the lost Dexterity bonus, the other skills and the miss chance aren't read yet)
+    name: "Blinded"
+    tags: [penalty, blinded, half-speed]
+    effects:
+      - on: AC
+        type: blinded
+        magnitude: -2
+      - on: Investigation
+        type: blinded
+        magnitude: -4
+  - id: dazed # can take no actions: query-dazed reads it (what a character may do isn't read yet)
+    name: "Dazed"
+    tags: [penalty, dazed]
+  - id: dazzled # -1 on attack rolls, Investigation and Perception; its own type, so two count once
+    name: "Dazzled"
+    tags: [penalty, dazzled]
+    effects:
+      - on: Melee # combat maneuver checks through #1298, as Entangled's
+        type: dazzled
+        magnitude: -1
+      - on: Ranged
+        type: dazzled
+        magnitude: -1
+      - on: Investigation
+        type: dazzled
+        magnitude: -1
+      - on: Perception
+        type: dazzled
+        magnitude: -1
+  - id: frightened # shaken (query-shaken counts it, so the -2 counts once), and flees: query-frightened reads it
+    name: "Frightened"
+    tags: [penalty, shaken, frightened]
+  - id: query-dazed # 1 while the character is dazed, however many cards say so
+    name: "Dazed"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: dazed
+      - at-most: 1
+  - id: query-frightened # 1 while the character is frightened, however many cards say so
+    name: "Frightened"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: frightened
+      - at-most: 1
   - id: negative-level # one temporary negative level (Energy Drain and Negative Levels)
     name: "Negative Level"
     tags: [penalty, negative-level]
