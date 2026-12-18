@@ -621,7 +621,7 @@ The rules above say what a card may hold. This section says how to write one, so
 - **Enforce with tags when tags can**: a rule that capacity rows by tag, `uses` or `unique` can enforce is enforced that way, not left to the note's text or to new code. A class's bonus feats are a deck with a `fighter-bonus` capacity row, not a sentence a character has to remember.
 - **One effect, or a list**: a card with one effect writes it at the top level (`monk-ac-bonus-1`: `on`, `type`, `magnitude`); a card with two or more writes `effects`. Three cases write `effects` even for one:
   - a weapon, an attack card or ammunition, or the base of one, because the card's own values are attack values and would be read as the effect;
-  - a dice effect (`die-count`, `die-sides`), because those are not top-level effect keys, and a base's top-level dice would not carry into a child's list (`monk-unarmed-damage-1d8`);
+  - a dice effect (`die-count`, `die-sides`), because those are not top-level effect keys, and a base's top-level dice would not carry into a child's list (`brawler-unarmed-damage-1d8`);
   - a card on a base that adds an effect to the base's (`adept-spellcasting-3`): the loader needs the list when the base lists `effects`, and when the base's effect is top level, top-level keys would replace its values instead of adding one.
 
   A card on a base writes top-level effect keys only to change its base's one effect, such as a bigger `magnitude`. The top-level form is the short one, and the only one a game can change in play (`settable-values`); the exceptions are the cases where it would mean something else.
