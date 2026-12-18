@@ -16,7 +16,7 @@ tags: [item, weapon-group/light-blades]
 cards:
   - id: short-sword
     name: "Short Sword"
-    tags: [item, weapon, held, martial, light-weapon, melee, weapon-group/light-blades]
+    tags: [item, weapon, held, martial, light-weapon, melee, elf-paragon-focus-weapon, weapon-group/light-blades]
     settable-values: [size, uses]
     weight: 20
     cost: 1000

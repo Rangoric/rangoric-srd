@@ -17,7 +17,7 @@ tags: [item, weapon-group/spears, weapon-group/thrown]
 cards:
   - id: elven-light-spear
     name: "Elven Light Spear"
-    tags: [item, weapon, held, exotic, one-handed, finesse, weapon-familiarity/elven, weapon-group/spears, weapon-group/thrown]
+    tags: [item, weapon, held, exotic, one-handed, finesse, elf-paragon-focus-weapon, weapon-familiarity/elven, weapon-group/spears, weapon-group/thrown]
     settable-values: [size, uses]
     weight: 40
     cost: 1500

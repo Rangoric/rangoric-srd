@@ -11,6 +11,110 @@ skill-points: "4 + Int modifier"
 ancestry: "[[rangoric-srd/ancestries/Drow|drow]]"
 status: draft
 pi-review: 2026-11-09
+decks:
+  - id: drow-paragon-features
+    name: "Class Features"
+    cards: [hit-die-d6, bab-medium, fortitude-poor, reflex-good, will-poor, skill-points-4]
+  - id: drow-paragon-spellcasting-level
+    name: "Spellcasting"
+    capacity:
+      - tag: spellcasting/cleric
+        value: query-card-by-id
+        query-params:
+          id: drow-paragon-spells-per-day-cleric
+      - tag: spellcasting/wizard
+        value: query-card-by-id
+        query-params:
+          id: drow-paragon-spells-per-day-wizard
+cards:
+  - id: drow-paragon-level-0
+    name: "Drow Paragon"
+    tags: [class-level, class-level/drow-paragon, level-slot, abstract, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: drow
+        minimum: 1
+    decks: [drow-paragon-features]
+  - id: drow-paragon-level-1
+    base: drow-paragon-level-0
+    name: "Drow Paragon 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/drow-paragon
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: drow-paragon-features
+        cards: [reflex-good-bonus, drow-paragon-spells-per-day, drow-paragon-improved-spell-like-abilities]
+      - id: drow-paragon-class-skills
+        name: "Class Skills"
+        cards: [class-skill-athletics, class-skill-fieldcraft, class-skill-intimidation, class-skill-knowledge-all, class-skill-mysticism, class-skill-perception, class-skill-stealth]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, weapon-proficiency-rapier, weapon-proficiency-longsword, weapon-proficiency-hand-crossbow, armor-proficiency-light]
+      - drow-paragon-spellcasting-level
+  - id: drow-paragon-level-2
+    base: drow-paragon-level-0
+    name: "Drow Paragon 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/drow-paragon
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/drow-paragon
+        maximum: 1
+        as-of: levels
+    decks:
+      - id: drow-paragon-features
+        cards: [drow-paragon-improved-darkvision, drow-paragon-light-sensitivity]
+  - id: drow-paragon-level-3
+    base: drow-paragon-level-0
+    name: "Drow Paragon 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/drow-paragon
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/drow-paragon
+        maximum: 2
+        as-of: levels
+    decks:
+      - id: drow-paragon-features
+        cards: [drow-paragon-ability-boost]
+      - drow-paragon-spellcasting-level
+  - id: drow-paragon-spells-per-day
+    name: "Spells per Day"
+    decks:
+      - id: drow-paragon-spells-per-day-class
+        name: "Class"
+        capacity:
+          - tag: drow-paragon-choice/spells-per-day
+            value: 1
+  - id: drow-paragon-spells-per-day-cleric
+    name: "Cleric"
+    tags: [drow-paragon-choice/spells-per-day]
+  - id: drow-paragon-spells-per-day-wizard
+    name: "Wizard"
+    tags: [drow-paragon-choice/spells-per-day]
+  - id: drow-paragon-improved-spell-like-abilities
+    name: "Improved Spell-Like Abilities"
+  - id: drow-paragon-improved-darkvision
+    name: "Improved Darkvision (+30 ft.)"
+  - id: drow-paragon-light-sensitivity
+    name: "Light Sensitivity"
+  - id: drow-paragon-ability-boost
+    name: "Ability Boost (Dex +2)"
+    on: Dexterity
+    type: untyped
+    magnitude: 2
 ---
 
 ## Character Classes
