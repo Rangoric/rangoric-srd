@@ -112,7 +112,7 @@ cards:
         query-params:
           first: halfling-sure-footed-stealth
           second: halfling-desert-halfling
-  - id: halfling-paragon-save-bonus # Halfling Luck's +1 on each defense to +2
+  - id: halfling-paragon-save-bonus # Halfling Luck's +1 on each defense to +2; Fearless's +2 against fear has no effect yet (workshop #916) and rises with this card when it does
     name: "Defense Bonus"
     effects:
       - on: Fortitude

@@ -86,11 +86,11 @@ cards:
     decks:
       - id: orc-paragon-features
         cards: [orc-paragon-ability-boost]
-  - id: orc-paragon-improved-darkvision
+  - id: orc-paragon-improved-darkvision # no effect yet: vision ranges, workshop #1656; an arctic orc has no darkvision to improve
     name: "Improved Darkvision (+30 ft.)"
-  - id: orc-paragon-no-light-sensitivity
+  - id: orc-paragon-no-light-sensitivity # no effect yet: bonuses and penalties in some surroundings, workshop #1020; it must switch light-sensitivity off once that has its effect
     name: "No Light Sensitivity"
-  - id: orc-paragon-elf-slayer
+  - id: orc-paragon-elf-slayer # no effect yet: +2 on weapon damage rolls against elves, a bonus against a target, workshop #1020
     name: "Elf Slayer"
   - id: orc-paragon-ability-boost
     name: "Ability Boost (Str +2)"
