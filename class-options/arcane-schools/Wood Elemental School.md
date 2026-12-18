@@ -128,10 +128,116 @@ cards:
         conditional-minimum: 20
   - id: wood-splintered-spear
     name: "Splintered Spear"
-    tags: [arcane-school-power]
+    tags: [arcane-school-power, action]
     scalars:
       - id: uses-spent
         max: query-arcane-school-power-uses
+    decks:
+      - id: wood-splintered-spear-weapon
+        name: "Spear"
+        cards: [wood-splintered-spear-shortspear]
+    do:
+      - id: hit
+        attack: wood-splintered-spear-weapon
+        threat-query: query-weapon-threat
+        multiplier-query: query-weapon-multiplier
+        confirm-query: query-weapon-automatic-confirmation
+    apply:
+      - damage: hit
+    recoil:
+      - spend: uses-spent
+  - id: wood-splintered-spear-shortspear
+    name: "Wooden Shortspear"
+    tags: [weapon, simple, ranged, thrown, weapon-group/spears, weapon-group/thrown]
+    counts-as: shortspear
+    die-count: 1
+    die-sides: 3
+    range: 20
+    range-max: 100
+    damage-types: [piercing]
+    attack-query: query-wood-splintered-spear-attack
+    damage-query: query-wood-splintered-spear-damage
+    effects: # the dice of a shortspear of the wizard's size: 1d3 Tiny, then 1d4 Small, 1d6 Medium, 1d8 Large, 2d6 Huge
+      - on: Base Damage
+        die-count: 1
+        die-sides: 4
+        for: self
+        conditional-when-query: query-size-steps
+        conditional-minimum: -1
+      - on: Base Damage
+        die-count: 1
+        die-sides: 6
+        for: self
+        conditional-when-query: query-size-steps
+        conditional-minimum: 0
+      - on: Base Damage
+        die-count: 1
+        die-sides: 8
+        for: self
+        conditional-when-query: query-size-steps
+        conditional-minimum: 1
+      - on: Base Damage
+        die-count: 2
+        die-sides: 6
+        for: self
+        conditional-when-query: query-size-steps
+        conditional-minimum: 2
+      - on: Attack
+        type: enhancement
+        magnitude: 1
+        for: self
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 6
+      - on: Attack
+        type: enhancement
+        magnitude: 2
+        for: self
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 12
+      - on: Attack
+        type: enhancement
+        magnitude: 3
+        for: self
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 18
+      - on: Damage
+        type: enhancement
+        magnitude: 1
+        for: self
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 6
+      - on: Damage
+        type: enhancement
+        magnitude: 2
+        for: self
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 12
+      - on: Damage
+        type: enhancement
+        magnitude: 3
+        for: self
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 18
+  - id: query-wood-splintered-spear-attack
+    name: "Splintered Spear Attack"
+    tags: [query]
+    steps:
+      - add-query: query-ranged
+      - subtract-query: query-dexterity-modifier
+      - add-query: query-intelligence-modifier
+      - add-value: Attack
+        best-of: [enhancement, luck, morale, weapon-focus, greater-weapon-focus]
+        sum-of: [untyped, penalty]
+      - add-query: query-weapon-training
+  - id: query-wood-splintered-spear-damage
+    name: "Splintered Spear Damage"
+    tags: [query]
+    steps:
+      - add-query: query-intelligence-modifier
+      - add-value: Damage
+        best-of: [enhancement, weapon-specialization, greater-weapon-specialization]
+        sum-of: [untyped, penalty]
+      - add-query: query-weapon-training
   - id: wood-cooperative-defense
     name: "Cooperative Defense"
     tags: [arcane-school-power, arcane-school-power/cooperative-defense]

@@ -22,10 +22,36 @@ cards:
             value: query-wizard-school-power-8
   - id: universalist-hand-of-the-apprentice
     name: "Hand of the Apprentice"
-    tags: [arcane-school-power]
+    tags: [arcane-school-power, action]
     scalars:
       - id: uses-spent
         max: query-arcane-school-power-uses
+    do:
+      - id: hit
+        attack: equipped
+        attack-query: query-universalist-hand-of-the-apprentice-attack
+        attack-tags: [ranged, thrown]
+        threat-query: query-weapon-threat
+        multiplier-query: query-weapon-multiplier
+        confirm-query: query-weapon-automatic-confirmation
+        hands-query: query-universalist-hand-of-the-apprentice-hands
+    apply:
+      - damage: hit
+    recoil:
+      - spend: uses-spent
+  - id: query-universalist-hand-of-the-apprentice-attack
+    name: "Hand of the Apprentice Attack"
+    tags: [query]
+    steps:
+      - add-query: query-weapon-ranged-attack
+      - subtract-query: query-dexterity-modifier
+      - add-query: query-intelligence-modifier
+  - id: query-universalist-hand-of-the-apprentice-hands # the hands a held weapon's melee attack takes; 0 for any other
+    name: "Hand of the Apprentice Hands"
+    tags: [query]
+    steps:
+      - count-subject-tags: [held, melee]
+      - multiply-query: query-weapon-hands
   - id: universalist-metamagic-mastery
     name: "Metamagic Mastery"
     tags: [arcane-school-power, arcane-school-power/metamagic-mastery]
