@@ -33,10 +33,46 @@ cards:
             value: query-wizard-school-power-8
   - id: shadow-binding-darkness
     name: "Binding Darkness"
-    tags: [arcane-school-power]
+    tags: [arcane-school-power, action]
     scalars:
       - id: uses-spent
         max: query-arcane-school-power-uses
+    decks:
+      - id: shadow-binding-darkness-attack
+        name: "Shadows"
+        cards: [shadow-binding-darkness-shadows]
+    do:
+      - id: hit
+        attack: shadow-binding-darkness-attack
+    apply:
+      - add-card: shadow-binding-darkness-entangled # the foe it hits is entangled for 1 round, +1 for every five wizard levels
+        deck: penalties
+        on-hit: hit
+        scalars:
+          duration-remaining: query-shadow-binding-darkness-rounds
+    recoil:
+      - spend: uses-spent
+  - id: shadow-binding-darkness-shadows # a ranged touch attack within 30 feet; it deals no damage
+    name: "Binding Darkness"
+    tags: [ranged]
+    range: 30
+    range-max: 30
+    attack-query: query-ranged-touch-attack
+    defense: query-ac-touch
+  - id: shadow-binding-darkness-entangled # no escape numbers: none are written (0)
+    name: "Binding Darkness (Entangled)"
+    base: entangled
+    scalars:
+      - id: duration-remaining
+    each-round:
+      - count-down: duration-remaining
+  - id: query-shadow-binding-darkness-rounds
+    name: "Binding Darkness Rounds"
+    tags: [query]
+    steps:
+      - add-query: query-arcane-school-level
+      - divide: 5
+      - add: 1
   - id: shadow-shadow-step
     name: "Shadow Step"
     tags: [arcane-school-power, arcane-school-power/shadow-step]

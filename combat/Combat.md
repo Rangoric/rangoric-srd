@@ -148,6 +148,14 @@ cards:
         sum-of: [untyped, penalty]
       - add-query: query-nonproficiency-penalty
       - add-query: query-negative-level-penalty
+  - id: query-melee-touch-attack # a melee touch attack made without a weapon (Touch Attacks, under Armor Class)
+    name: "Melee Touch Attack"
+    tags: [query]
+    steps:
+      - add-query: query-melee
+      - add-value: Attack
+        best-of: [enhancement, luck, morale]
+        sum-of: [untyped, penalty]
   - id: query-ranged-touch-attack # a ranged touch attack made without a weapon (Touch Attacks, under Armor Class)
     name: "Ranged Touch Attack"
     tags: [query]
@@ -231,7 +239,7 @@ cards:
       - add-query: query-strength-modifier
       - add-query: query-weapon-two-handed-strength
       - add-value: Damage
-        best-of: [enhancement, weapon-specialization, greater-weapon-specialization]
+        best-of: [enhancement, weapon-specialization, greater-weapon-specialization, sickened]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
   - id: query-weapon-dexterity-damage
@@ -241,7 +249,7 @@ cards:
     steps:
       - add-query: query-dexterity-modifier
       - add-value: Damage
-        best-of: [enhancement, weapon-specialization, greater-weapon-specialization]
+        best-of: [enhancement, weapon-specialization, greater-weapon-specialization, sickened]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
   - id: query-weapon-dexterity-damage-hand-free
@@ -283,7 +291,7 @@ cards:
       - add-query: query-strength-modifier
       - at-most-subject: strength-rating
       - add-value: Damage
-        best-of: [enhancement, weapon-specialization, greater-weapon-specialization]
+        best-of: [enhancement, weapon-specialization, greater-weapon-specialization, sickened]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
   - id: query-weapon-bow-damage
@@ -292,7 +300,7 @@ cards:
     steps:
       - add-query: query-strength-penalty
       - add-value: Damage
-        best-of: [enhancement, weapon-specialization, greater-weapon-specialization]
+        best-of: [enhancement, weapon-specialization, greater-weapon-specialization, sickened]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
   - id: query-weapon-no-strength-damage
@@ -300,7 +308,7 @@ cards:
     tags: [query]
     steps:
       - add-value: Damage
-        best-of: [enhancement, weapon-specialization, greater-weapon-specialization]
+        best-of: [enhancement, weapon-specialization, greater-weapon-specialization, sickened]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
   - id: query-weapon-no-strength-dexterity-damage
@@ -310,7 +318,7 @@ cards:
     steps:
       - add-query: query-dexterity-modifier
       - add-value: Damage
-        best-of: [enhancement, weapon-specialization, greater-weapon-specialization]
+        best-of: [enhancement, weapon-specialization, greater-weapon-specialization, sickened]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
   - id: query-weapon-threat

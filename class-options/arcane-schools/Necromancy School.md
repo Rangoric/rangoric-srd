@@ -43,10 +43,40 @@ cards:
             value: 1
   - id: necromancy-grave-touch
     name: "Grave Touch"
-    tags: [arcane-school-power]
+    tags: [arcane-school-power, action]
     scalars:
       - id: uses-spent
         max: query-arcane-school-power-uses
+    decks:
+      - id: necromancy-grave-touch-attack
+        name: "Touch"
+        cards: [necromancy-grave-touch-touch]
+    do:
+      - id: hit
+        attack: necromancy-grave-touch-attack
+    apply:
+      - add-card: necromancy-grave-touch-shaken # a living creature it hits is shaken for 1/2 the wizard level in rounds (minimum 1)
+        deck: penalties
+        on-hit: hit
+        scalars:
+          duration-remaining: query-arcane-school-half-level-minimum-1
+        prerequisites:
+          - query: query-living
+            minimum: 1
+    recoil:
+      - spend: uses-spent
+  - id: necromancy-grave-touch-touch # a melee touch attack; it deals no damage
+    name: "Grave Touch"
+    tags: [melee]
+    attack-query: query-melee-touch-attack
+    defense: query-ac-touch
+  - id: necromancy-grave-touch-shaken
+    name: "Grave Touch (Shaken)"
+    base: shaken
+    scalars:
+      - id: duration-remaining
+    each-round:
+      - count-down: duration-remaining
   - id: necromancy-life-sight
     name: "Life Sight"
     tags: [arcane-school-power, arcane-school-power/life-sight]

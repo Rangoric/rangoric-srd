@@ -146,6 +146,38 @@ cards:
       - on: Dexterity
         type: entangled
         magnitude: -4
+  - id: shaken # -2 on attack rolls, defenses, skill checks and ability checks (query-condition-penalty); two count once
+    name: "Shaken"
+    tags: [penalty, shaken]
+  - id: sickened # -2 on attack rolls, defenses, skill checks and ability checks (query-condition-penalty), and on weapon damage rolls
+    name: "Sickened"
+    tags: [penalty, sickened]
+    effects:
+      - on: Damage # weapon damage rolls; its own type, so two count once
+        type: sickened
+        magnitude: -2
+  - id: staggered # a single move or standard action a round; query-is-staggered (combat/Injury and Death) reads it
+    name: "Staggered"
+    tags: [penalty, staggered]
+  - id: query-shaken # 1 while the character is shaken, however many cards say so
+    name: "Shaken"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: shaken
+      - at-most: 1
+  - id: query-sickened # 1 while the character is sickened, however many cards say so
+    name: "Sickened"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: sickened
+      - at-most: 1
+  - id: query-condition-penalty # -2 while shaken and -2 while sickened, on attack rolls, defenses, skill checks and ability checks
+    name: "Condition Penalty"
+    tags: [query]
+    steps:
+      - add-query: query-shaken
+      - add-query: query-sickened
+      - multiply: -2
   - id: negative-level # one temporary negative level (Energy Drain and Negative Levels)
     name: "Negative Level"
     tags: [penalty, negative-level]

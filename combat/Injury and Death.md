@@ -197,13 +197,16 @@ cards:
       - at-most: 1
       - subtract-query: query-is-dead
       - at-least: 0
-  - id: query-is-staggered # nonlethal damage equal to current hit points; 0 and 0 is disabled, also staggered
+  - id: query-is-staggered # nonlethal damage equal to current hit points (0 and 0 is disabled, also staggered), or a staggered card
     name: "Staggered"
     tags: [query]
     steps:
       - add: 1
-      - subtract-query: query-is-unconscious
       - subtract-query: query-hit-points-above-nonlethal
+      - at-least: 0
+      - count-cards-by-tags: staggered # the Staggered condition (rules/Special Abilities and Conditions)
+      - at-most: 1
+      - subtract-query: query-is-unconscious
       - subtract-query: query-is-dead
       - at-least: 0
   - id: query-temporary-hit-point-cards # each card holding temporary hit points is one source of them
