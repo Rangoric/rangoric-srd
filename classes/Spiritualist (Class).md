@@ -32,12 +32,14 @@ decks:
 cards:
   - id: spiritualist-spellcasting
     name: "Spiritualist Spellcasting"
-    tags: [spellcasting, spellcasting/spiritualist, spellcasting-ability/wisdom, unique, abstract]
+    tags: [spellcasting, spellcasting/spiritualist, spellcasting-ability/wisdom, spell-type/psychic, unique, abstract]
     effects:
       - on: Spiritualist Caster Level
         type: levels
         magnitude: 1
       - override: query-spiritualist-caster-level
+      - override: query-spiritualist-caster-level-for
+      - override: query-spiritualist-casts-spell-level
   - id: query-spiritualist-caster-level
     name: "Spiritualist Caster Level"
     tags: [query]
@@ -47,6 +49,33 @@ cards:
         sum-of: [levels, untyped]
       - add-query: query-negative-level-penalty
       - at-least: 0
+  - id: query-spiritualist-caster-level-for
+    name: "Spiritualist Caster Level For"
+    tags: [query]
+    overrides: query-caster-level-for
+    params: [casting]
+    steps:
+      - count-cards-by-tags: [spellcasting/spiritualist, $casting]
+      - at-most: 1
+      - multiply-query: query-spiritualist-caster-level
+  - id: query-spiritualist-casts-spell-level
+    name: "Spiritualist Casts Spell Level"
+    tags: [query]
+    overrides: query-casts-spell-level
+    params: [casting, spell-level]
+    steps:
+      - count-cards-by-tags: [spellcasting/spiritualist, $casting]
+      - at-most: 1
+      - multiply-query: query-spell-level-reached
+        query-params:
+          highest-spell-level: Spiritualist Highest Spell Level
+          lowest-spell-level: 0
+          spell-level: $spell-level
+      - multiply-query: query-spell-level-score-met
+        query-params:
+          class: spellcasting/spiritualist
+          ability-for: spellcasting-ability-for/spiritualist
+          spell-level: $spell-level
   - id: spiritualist-spellcasting-1
     base: spiritualist-spellcasting
     name: "Spiritualist Spellcasting 1"

@@ -4,6 +4,19 @@ section: "Feats"
 prerequisites: "Detect alignment class feature, caster level 6th."
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: eyes-of-judgment
+    name: "Eyes of Judgment"
+    tags: [feat, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: inquisitor-detect-alignment
+        count: 1
+        as-of: levels
+      - query: query-caster-level
+        minimum: 6
+        as-of: levels
 ---
 
 # Eyes of Judgment

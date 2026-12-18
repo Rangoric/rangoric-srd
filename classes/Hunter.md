@@ -30,12 +30,14 @@ decks:
 cards:
   - id: hunter-spellcasting
     name: "Hunter Spellcasting"
-    tags: [spellcasting, spellcasting/hunter, spellcasting-ability/wisdom, unique, abstract]
+    tags: [spellcasting, spellcasting/hunter, spellcasting-ability/wisdom, spell-type/divine, unique, abstract]
     effects:
       - on: Hunter Caster Level
         type: levels
         magnitude: 1
       - override: query-hunter-caster-level
+      - override: query-hunter-caster-level-for
+      - override: query-hunter-casts-spell-level
   - id: query-hunter-caster-level
     name: "Hunter Caster Level"
     tags: [query]
@@ -45,6 +47,33 @@ cards:
         sum-of: [levels, untyped]
       - add-query: query-negative-level-penalty
       - at-least: 0
+  - id: query-hunter-caster-level-for
+    name: "Hunter Caster Level For"
+    tags: [query]
+    overrides: query-caster-level-for
+    params: [casting]
+    steps:
+      - count-cards-by-tags: [spellcasting/hunter, $casting]
+      - at-most: 1
+      - multiply-query: query-hunter-caster-level
+  - id: query-hunter-casts-spell-level
+    name: "Hunter Casts Spell Level"
+    tags: [query]
+    overrides: query-casts-spell-level
+    params: [casting, spell-level]
+    steps:
+      - count-cards-by-tags: [spellcasting/hunter, $casting]
+      - at-most: 1
+      - multiply-query: query-spell-level-reached
+        query-params:
+          highest-spell-level: Hunter Highest Spell Level
+          lowest-spell-level: 0
+          spell-level: $spell-level
+      - multiply-query: query-spell-level-score-met
+        query-params:
+          class: spellcasting/hunter
+          ability-for: spellcasting-ability-for/hunter
+          spell-level: $spell-level
   - id: hunter-spellcasting-1
     base: hunter-spellcasting
     name: "Hunter Spellcasting 1"

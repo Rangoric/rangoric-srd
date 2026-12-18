@@ -4,6 +4,19 @@ section: "Feats"
 prerequisites: "Blighted Critical, caster level 9th."
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: blighted-critical-mastery
+    name: "Blighted Critical Mastery"
+    tags: [feat, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: blighted-critical
+        count: 1
+        as-of: levels
+      - query: query-caster-level
+        minimum: 9
+        as-of: levels
 ---
 
 # Blighted Critical Mastery

@@ -125,12 +125,14 @@ cards:
         for: language-infernal
   - id: cleric-spellcasting
     name: "Cleric Spellcasting"
-    tags: [spellcasting, spellcasting/cleric, spellcasting-ability/wisdom, unique, abstract]
+    tags: [spellcasting, spellcasting/cleric, spellcasting-ability/wisdom, spell-type/divine, unique, abstract]
     effects:
       - on: Cleric Caster Level
         type: levels
         magnitude: 1
       - override: query-cleric-caster-level
+      - override: query-cleric-caster-level-for
+      - override: query-cleric-casts-spell-level
   - id: query-cleric-caster-level
     name: "Cleric Caster Level"
     tags: [query]
@@ -140,6 +142,33 @@ cards:
         sum-of: [levels, untyped]
       - add-query: query-negative-level-penalty
       - at-least: 0
+  - id: query-cleric-caster-level-for
+    name: "Cleric Caster Level For"
+    tags: [query]
+    overrides: query-caster-level-for
+    params: [casting]
+    steps:
+      - count-cards-by-tags: [spellcasting/cleric, $casting]
+      - at-most: 1
+      - multiply-query: query-cleric-caster-level
+  - id: query-cleric-casts-spell-level
+    name: "Cleric Casts Spell Level"
+    tags: [query]
+    overrides: query-casts-spell-level
+    params: [casting, spell-level]
+    steps:
+      - count-cards-by-tags: [spellcasting/cleric, $casting]
+      - at-most: 1
+      - multiply-query: query-spell-level-reached
+        query-params:
+          highest-spell-level: Cleric Highest Spell Level
+          lowest-spell-level: 0
+          spell-level: $spell-level
+      - multiply-query: query-spell-level-score-met
+        query-params:
+          class: spellcasting/cleric
+          ability-for: spellcasting-ability-for/cleric
+          spell-level: $spell-level
   - id: cleric-spellcasting-1
     base: cleric-spellcasting
     name: "Cleric Spellcasting 1"

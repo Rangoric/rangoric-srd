@@ -4,6 +4,14 @@ section: "Feats"
 prerequisites: "Witch level 10th."
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: split-hex
+    name: "Split Hex"
+    tags: [feat, unique]
+    prerequisites:
+      - query: query-witch-level
+        minimum: 10
+        as-of: levels
 ---
 
 # Split Hex

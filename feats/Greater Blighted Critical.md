@@ -5,6 +5,19 @@ prerequisites: "Blighted Critical, caster level 12th."
 status: draft
 pi-review: 2026-11-10
 tags: [critical]
+cards:
+  - id: greater-blighted-critical
+    name: "Greater Blighted Critical"
+    tags: [feat, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: blighted-critical
+        count: 1
+        as-of: levels
+      - query: query-caster-level
+        minimum: 12
+        as-of: levels
 ---
 
 # Greater Blighted Critical

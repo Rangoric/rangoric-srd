@@ -131,6 +131,8 @@ cards:
         type: levels
         magnitude: 1
       - override: query-alchemist-caster-level
+      - override: query-alchemist-caster-level-for
+      - override: query-alchemist-casts-spell-level
   - id: query-alchemist-caster-level
     name: "Alchemist Caster Level"
     tags: [query]
@@ -140,6 +142,33 @@ cards:
         sum-of: [levels, untyped]
       - add-query: query-negative-level-penalty
       - at-least: 0
+  - id: query-alchemist-caster-level-for
+    name: "Alchemist Caster Level For"
+    tags: [query]
+    overrides: query-caster-level-for
+    params: [casting]
+    steps:
+      - count-cards-by-tags: [spellcasting/alchemist, $casting]
+      - at-most: 1
+      - multiply-query: query-alchemist-caster-level
+  - id: query-alchemist-casts-spell-level
+    name: "Alchemist Casts Spell Level"
+    tags: [query]
+    overrides: query-casts-spell-level
+    params: [casting, spell-level]
+    steps:
+      - count-cards-by-tags: [spellcasting/alchemist, $casting]
+      - at-most: 1
+      - multiply-query: query-spell-level-reached
+        query-params:
+          highest-spell-level: Alchemist Highest Spell Level
+          lowest-spell-level: 1
+          spell-level: $spell-level
+      - multiply-query: query-spell-level-score-met
+        query-params:
+          class: spellcasting/alchemist
+          ability-for: spellcasting-ability-for/alchemist
+          spell-level: $spell-level
   - id: alchemist-spellcasting-1
     base: alchemist-spellcasting
     name: "Alchemist Spellcasting 1"

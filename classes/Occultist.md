@@ -92,12 +92,14 @@ decks:
 cards:
   - id: occultist-spellcasting
     name: "Occultist Spellcasting"
-    tags: [spellcasting, spellcasting/occultist, spellcasting-ability/intelligence, unique, abstract]
+    tags: [spellcasting, spellcasting/occultist, spellcasting-ability/intelligence, spell-type/psychic, unique, abstract]
     effects:
       - on: Occultist Caster Level
         type: levels
         magnitude: 1
       - override: query-occultist-caster-level
+      - override: query-occultist-caster-level-for
+      - override: query-occultist-casts-spell-level
   - id: query-occultist-caster-level
     name: "Occultist Caster Level"
     tags: [query]
@@ -107,6 +109,33 @@ cards:
         sum-of: [levels, untyped]
       - add-query: query-negative-level-penalty
       - at-least: 0
+  - id: query-occultist-caster-level-for
+    name: "Occultist Caster Level For"
+    tags: [query]
+    overrides: query-caster-level-for
+    params: [casting]
+    steps:
+      - count-cards-by-tags: [spellcasting/occultist, $casting]
+      - at-most: 1
+      - multiply-query: query-occultist-caster-level
+  - id: query-occultist-casts-spell-level
+    name: "Occultist Casts Spell Level"
+    tags: [query]
+    overrides: query-casts-spell-level
+    params: [casting, spell-level]
+    steps:
+      - count-cards-by-tags: [spellcasting/occultist, $casting]
+      - at-most: 1
+      - multiply-query: query-spell-level-reached
+        query-params:
+          highest-spell-level: Occultist Highest Spell Level
+          lowest-spell-level: 0
+          spell-level: $spell-level
+      - multiply-query: query-spell-level-score-met
+        query-params:
+          class: spellcasting/occultist
+          ability-for: spellcasting-ability-for/occultist
+          spell-level: $spell-level
   - id: occultist-spellcasting-1
     base: occultist-spellcasting
     name: "Occultist Spellcasting 1"

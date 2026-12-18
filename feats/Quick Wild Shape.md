@@ -5,6 +5,20 @@ prerequisites: "Wild shape class feature, caster level 8th."
 status: draft
 pi-review: 2026-11-08
 tags: [wild]
+cards:
+  - id: quick-wild-shape
+    name: "Quick Wild Shape"
+    tags: [feat, unique]
+    prerequisites:
+      - query: query-either-card-by-id
+        query-params:
+          first: druid-wild-shape
+          second: shifter-wild-shape
+        minimum: 1
+        as-of: levels
+      - query: query-caster-level
+        minimum: 8
+        as-of: levels
 ---
 
 # Quick Wild Shape
