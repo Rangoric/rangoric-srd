@@ -71,7 +71,7 @@ cards:
     tags: [query]
     steps:
       - add-value: Dexterity
-        best-of: [base, enhancement, morale]
+        best-of: [base, enhancement, morale, entangled]
         sum-of: [ancestry, untyped, penalty]
   - id: query-dexterity-modifier
     name: "Dexterity Modifier"

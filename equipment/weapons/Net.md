@@ -13,7 +13,7 @@ tags: [item, weapon-group/thrown]
 cards:
   - id: net
     name: "Net"
-    tags: [item, weapon, held, exotic, ranged, thrown, weapon-group/thrown]
+    tags: [item, weapon, held, exotic, ranged, thrown, entangles, weapon-group/thrown] # a hit entangles the target
     settable-values: [size]
     weight: 60
     cost: 2000
@@ -21,6 +21,19 @@ cards:
     range-max: 10
     attack-query: query-weapon-ranged-attack
     defense: query-ac-touch
+    effects:
+      - on: Entangle Escape DC # Escape Artist DC 20, Strength DC 25 to burst it, 5 hit points
+        type: base
+        magnitude: 20
+        for: self
+      - on: Entangle Burst DC
+        type: base
+        magnitude: 25
+        for: self
+      - on: Entangle Hit Points
+        type: base
+        magnitude: 5
+        for: self
   - id: weapon-proficiency-net
     name: "Weapon Proficiency (Net)"
     tags: [proficiency, weapon-proficiency/exotic]
@@ -28,6 +41,29 @@ cards:
     type: base
     magnitude: 1
     for: net
+  - id: query-weapon-entangles # 1 for an attack whose hit entangles its target (a net, lasso, snag net or dueling cloak)
+    name: "Entangles"
+    tags: [query]
+    steps:
+      - count-subject-tags: entangles
+  - id: query-weapon-entangle-escape-dc # the Escape Artist DC to slip free of what this attack entangles with
+    name: "Entangle Escape DC"
+    tags: [query]
+    steps:
+      - add-value: Entangle Escape DC
+        best-of: [base]
+  - id: query-weapon-entangle-burst-dc # the Strength DC to burst or break what this attack entangles with
+    name: "Entangle Burst DC"
+    tags: [query]
+    steps:
+      - add-value: Entangle Burst DC
+        best-of: [base]
+  - id: query-weapon-entangle-hit-points # the hit points of what this attack entangles with
+    name: "Entangle Hit Points"
+    tags: [query]
+    steps:
+      - add-value: Entangle Hit Points
+        best-of: [base]
 ---
 
 # Net

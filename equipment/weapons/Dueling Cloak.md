@@ -23,12 +23,24 @@ cards:
         cards:
           - id: dueling-cloak-thrown
             name: "Thrown"
-            tags: [exotic, ranged, thrown]
+            tags: [exotic, ranged, thrown, entangles] # thrown like a net, a hit entangles
             range: 10
             range-max: 10
             attack-query: query-weapon-ranged-attack
             defense: query-ac-touch
             effects:
+              - on: Entangle Escape DC # Escape Artist DC 10, Strength DC 20, 3 hit points
+                type: base
+                magnitude: 10
+                for: self
+              - on: Entangle Burst DC
+                type: base
+                magnitude: 20
+                for: self
+              - on: Entangle Hit Points
+                type: base
+                magnitude: 3
+                for: self
               - on: Attack # the throw is made with the buckler arm (equipment/armor/Buckler); this note waives no -1
                 type: penalty
                 magnitude: -1

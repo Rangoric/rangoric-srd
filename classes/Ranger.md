@@ -89,7 +89,7 @@ cards:
           class: spellcasting/ranger
           ability-for: spellcasting-ability-for/ranger
           spell-level: $spell-level
-  - id: ranger-spellcasting-4
+  - id: ranger-spellcasting-4 # 3 ranger levels, not 4: only a level that adds a level of an existing class (Half-Elf Paragon 2) holds it before Ranger 4, whose own Spellcasting deck is the first
     base: ranger-spellcasting
     name: "Ranger Spellcasting 4"
     decks: [ranger-spell-levels]
@@ -97,7 +97,7 @@ cards:
       - query: query-class-levels
         query-params:
           class: class-level/ranger
-        minimum: 4
+        minimum: 3
     effects:
       - on: Ranger Highest Spell Level
         type: base

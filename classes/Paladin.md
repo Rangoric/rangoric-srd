@@ -101,7 +101,7 @@ cards:
           class: spellcasting/paladin
           ability-for: spellcasting-ability-for/paladin
           spell-level: $spell-level
-  - id: paladin-spellcasting-4
+  - id: paladin-spellcasting-4 # 3 paladin levels, not 4: only a level that adds a level of an existing class (Half-Elf Paragon 2) holds it before Paladin 4, whose own Spellcasting deck is the first
     base: paladin-spellcasting
     name: "Paladin Spellcasting 4"
     decks: [paladin-spell-levels]
@@ -109,7 +109,7 @@ cards:
       - query: query-class-levels
         query-params:
           class: class-level/paladin
-        minimum: 4
+        minimum: 3
     effects:
       - on: Paladin Highest Spell Level
         type: base

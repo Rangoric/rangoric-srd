@@ -11,6 +11,280 @@ skill-points: "4 + Int modifier"
 ancestry: "[[rangoric-srd/ancestries/Half-Elf|half-elves]]"
 status: draft
 pi-review: 2026-11-09
+decks:
+  - id: half-elf-paragon-features
+    name: "Class Features"
+    cards: [hit-die-d8, bab-medium, fortitude-poor, reflex-good, will-poor, skill-points-4]
+cards:
+  - id: half-elf-paragon-level-0
+    name: "Half-Elf Paragon"
+    tags: [class-level, class-level/half-elf-paragon, level-slot, abstract, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: half-elf
+        minimum: 1
+    decks: [half-elf-paragon-features]
+  - id: half-elf-paragon-level-1
+    base: half-elf-paragon-level-0
+    name: "Half-Elf Paragon 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/half-elf-paragon
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: half-elf-paragon-features
+        cards: [reflex-good-bonus, half-elf-paragon-bonus-feat, half-elf-paragon-divided-ancestry, half-elf-paragon-elven-vision]
+      - id: half-elf-paragon-class-skills
+        name: "Class Skills"
+        cards: [class-skill-athletics, class-skill-deception, class-skill-mysticism, class-skill-perception, class-skill-persuasion, class-skill-stealth]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, armor-proficiency-light]
+  - id: half-elf-paragon-level-2
+    base: half-elf-paragon-level-0
+    name: "Half-Elf Paragon 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/half-elf-paragon
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/half-elf-paragon
+        maximum: 1
+        as-of: levels
+    decks:
+      - id: half-elf-paragon-features
+        cards: [half-elf-paragon-persuasion]
+      - id: half-elf-paragon-spellcasting-level # one row of a class she cast in before this level: the first row any class, the others the classes she had a level in as of it
+        name: "Spellcasting"
+        capacity:
+          - tag: spellcasting
+            value: 1
+          - tag: spellcasting/adept
+            value: query-class-levels
+            query-params:
+              class: class-level/adept
+            as-of: levels
+          - tag: spellcasting/alchemist
+            value: query-class-levels
+            query-params:
+              class: class-level/alchemist
+            as-of: levels
+          - tag: spellcasting/antipaladin
+            value: query-class-levels
+            query-params:
+              class: class-level/antipaladin
+            as-of: levels
+          - tag: spellcasting/arcanist
+            value: query-class-levels
+            query-params:
+              class: class-level/arcanist
+            as-of: levels
+          - tag: spellcasting/bard
+            value: query-class-levels
+            query-params:
+              class: class-level/bard
+            as-of: levels
+          - tag: spellcasting/bloodrager
+            value: query-class-levels
+            query-params:
+              class: class-level/bloodrager
+            as-of: levels
+          - tag: spellcasting/cleric
+            value: query-class-levels
+            query-params:
+              class: class-level/cleric
+            as-of: levels
+          - tag: spellcasting/druid
+            value: query-class-levels
+            query-params:
+              class: class-level/druid
+            as-of: levels
+          - tag: spellcasting/hunter
+            value: query-class-levels
+            query-params:
+              class: class-level/hunter
+            as-of: levels
+          - tag: spellcasting/inquisitor
+            value: query-class-levels
+            query-params:
+              class: class-level/inquisitor
+            as-of: levels
+          - tag: spellcasting/investigator
+            value: query-class-levels
+            query-params:
+              class: class-level/investigator
+            as-of: levels
+          - tag: spellcasting/magus
+            value: query-class-levels
+            query-params:
+              class: class-level/magus
+            as-of: levels
+          - tag: spellcasting/medium
+            value: query-class-levels
+            query-params:
+              class: class-level/medium
+            as-of: levels
+          - tag: spellcasting/mesmerist
+            value: query-class-levels
+            query-params:
+              class: class-level/mesmerist
+            as-of: levels
+          - tag: spellcasting/occultist
+            value: query-class-levels
+            query-params:
+              class: class-level/occultist
+            as-of: levels
+          - tag: spellcasting/oracle
+            value: query-class-levels
+            query-params:
+              class: class-level/oracle
+            as-of: levels
+          - tag: spellcasting/paladin
+            value: query-class-levels
+            query-params:
+              class: class-level/paladin
+            as-of: levels
+          - tag: spellcasting/psychic
+            value: query-class-levels
+            query-params:
+              class: class-level/psychic
+            as-of: levels
+          - tag: spellcasting/ranger
+            value: query-class-levels
+            query-params:
+              class: class-level/ranger
+            as-of: levels
+          - tag: spellcasting/shaman
+            value: query-class-levels
+            query-params:
+              class: class-level/shaman
+            as-of: levels
+          - tag: spellcasting/skald
+            value: query-class-levels
+            query-params:
+              class: class-level/skald
+            as-of: levels
+          - tag: spellcasting/sorcerer
+            value: query-class-levels
+            query-params:
+              class: class-level/sorcerer
+            as-of: levels
+          - tag: spellcasting/spiritualist
+            value: query-class-levels
+            query-params:
+              class: class-level/spiritualist
+            as-of: levels
+          - tag: spellcasting/summoner
+            value: query-class-levels
+            query-params:
+              class: class-level/summoner
+            as-of: levels
+          - tag: spellcasting/warpriest
+            value: query-class-levels
+            query-params:
+              class: class-level/warpriest
+            as-of: levels
+          - tag: spellcasting/witch
+            value: query-class-levels
+            query-params:
+              class: class-level/witch
+            as-of: levels
+          - tag: spellcasting/wizard
+            value: query-class-levels
+            query-params:
+              class: class-level/wizard
+            as-of: levels
+  - id: half-elf-paragon-level-3
+    base: half-elf-paragon-level-0
+    name: "Half-Elf Paragon 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/half-elf-paragon
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/half-elf-paragon
+        maximum: 2
+        as-of: levels
+    decks:
+      - id: half-elf-paragon-features
+        cards: [half-elf-paragon-ability-boost]
+  - id: half-elf-paragon-bonus-feat
+    name: "Bonus Feat"
+    decks:
+      - id: bonus-feat
+        name: "Bonus Feat"
+        capacity:
+          - tag: feat
+            value: 1
+          - tag: option-type/arcane-discovery
+            value: 0
+  - id: half-elf-paragon-divided-ancestry
+    name: "Divided Ancestry"
+  - id: half-elf-paragon-elven-vision
+    name: "Elven Vision"
+    effects:
+      - on: Perception
+        type: ancestry
+        magnitude: 2
+        conditional-when-card: half-elf-keen-senses
+      - on: Investigation
+        type: ancestry
+        magnitude: 2
+        conditional-when-card: half-elf-keen-senses
+      - on: Investigation
+        type: ancestry
+        magnitude: 2
+        conditional-when-card: half-elf-desert-half-elf-keen-senses
+  - id: half-elf-paragon-persuasion
+    name: "Persuasion"
+    effects:
+      - on: Animal Handling
+        type: ancestry
+        magnitude: 2
+      - on: Deception
+        type: ancestry
+        magnitude: 2
+      - on: Emulation
+        type: ancestry
+        magnitude: 2
+      - on: Intimidation
+        type: ancestry
+        magnitude: 2
+      - on: Performance
+        type: ancestry
+        magnitude: 2
+      - on: Persuasion
+        type: ancestry
+        magnitude: 2
+  - id: half-elf-paragon-ability-boost
+    name: "Ability Boost (+2)"
+    decks:
+      - id: half-elf-paragon-ability-boost-choice
+        name: "Ability Score +2"
+        capacity:
+          - tag: ability-increase
+            value: 3
+          - tag: ability-increase/strength
+            value: 0
+          - tag: ability-increase/dexterity
+            value: 0
+          - tag: ability-increase/constitution
+            value: 0
+          - tag: ability-increase/intelligence
+            value: 0
+          - tag: ability-increase/wisdom
+            value: 0
+          - tag: ability-increase/charisma
+            value: 0
 ---
 
 ## Character Classes

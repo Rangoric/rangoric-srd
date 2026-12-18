@@ -129,6 +129,23 @@ cards:
       - multiply: -1
       - count-subject-tags: ranged
       - at-least: 0
+  - id: entangled # ensnared: -2 on attack rolls and -4 Dexterity, half speed, no running; its own type, so two count once
+    name: "Entangled"
+    tags: [penalty, half-speed, cannot-run]
+    scalars: # what it takes to get free, from the item that entangles (equipment/weapons/Net); 0 where none is written
+      - id: escape-dc # the Escape Artist DC to slip free (a full action)
+      - id: burst-dc # the Strength DC to burst or break it (a full action)
+      - id: hit-points # the item's hit points
+    effects:
+      - on: Melee # -2 on all attack rolls (not combat maneuver checks)
+        type: entangled
+        magnitude: -2
+      - on: Ranged
+        type: entangled
+        magnitude: -2
+      - on: Dexterity
+        type: entangled
+        magnitude: -4
   - id: negative-level # one temporary negative level (Energy Drain and Negative Levels)
     name: "Negative Level"
     tags: [penalty, negative-level]

@@ -15,13 +15,26 @@ tags: [item, weapon-group/thrown]
 cards:
   - id: snag-net
     name: "Snag Net"
-    tags: [item, weapon, held, exotic, ranged, thrown, trip, weapon-group/thrown]
+    tags: [item, weapon, held, exotic, ranged, thrown, trip, entangles, weapon-group/thrown] # a hit entangles as a net does
     settable-values: [size]
     weight: 100
     cost: 3000
     range: 10
     attack-query: query-weapon-ranged-attack
     defense: query-ac-touch
+    effects:
+      - on: Entangle Escape DC # Escape Artist DC 22; otherwise a net's: Strength DC 25, 5 hit points
+        type: base
+        magnitude: 22
+        for: self
+      - on: Entangle Burst DC
+        type: base
+        magnitude: 25
+        for: self
+      - on: Entangle Hit Points
+        type: base
+        magnitude: 5
+        for: self
   - id: weapon-proficiency-snag-net
     name: "Weapon Proficiency (Snag Net)"
     tags: [proficiency, weapon-proficiency/exotic]
