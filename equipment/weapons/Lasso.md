@@ -12,12 +12,25 @@ tags: [item, weapon-group/thrown]
 cards:
   - id: lasso
     name: "Lasso"
-    tags: [item, weapon, held, exotic, ranged, thrown, weapon-group/thrown]
+    tags: [item, weapon, held, exotic, ranged, thrown, entangles, weapon-group/thrown] # a hit entangles as a net does
     settable-values: [size]
     weight: 50
     cost: 10
     attack-query: query-weapon-ranged-attack
     defense: query-ac-touch
+    effects:
+      - on: Entangle Escape DC # Escape Artist DC 15, Strength DC 23 to break it, 2 hit points
+        type: base
+        magnitude: 15
+        for: self
+      - on: Entangle Burst DC
+        type: base
+        magnitude: 23
+        for: self
+      - on: Entangle Hit Points
+        type: base
+        magnitude: 2
+        for: self
   - id: weapon-proficiency-lasso
     name: "Weapon Proficiency (Lasso)"
     tags: [proficiency, weapon-proficiency/exotic]

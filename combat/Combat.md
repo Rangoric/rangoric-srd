@@ -132,7 +132,7 @@ cards:
       - add-query: query-strength-modifier
       - add-query: query-size-modifier
       - add-value: Melee
-        best-of: [enhancement, luck, morale]
+        best-of: [enhancement, luck, morale, entangled]
         sum-of: [untyped, penalty]
       - add-query: query-nonproficiency-penalty
       - add-query: query-negative-level-penalty
@@ -144,7 +144,7 @@ cards:
       - add-query: query-dexterity-modifier
       - add-query: query-size-modifier
       - add-value: Ranged
-        best-of: [enhancement, luck, morale]
+        best-of: [enhancement, luck, morale, entangled]
         sum-of: [untyped, penalty]
       - add-query: query-nonproficiency-penalty
       - add-query: query-negative-level-penalty
