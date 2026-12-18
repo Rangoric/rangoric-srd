@@ -15,13 +15,19 @@ cards:
           id: shield-proficiency
         count: 1
         as-of: levels
-  - id: query-weapon-shield-bash-loses-ac # 1 for a bash with a shield: its AC is gone until the next action
-    name: "Shield Bash Loses AC"
+  - id: query-weapon-shield-bash # 1 for a bash with a shield, whatever feats the basher has
+    name: "Shield Bash"
     tags: [query]
     steps:
       - count-subject-tags: shield
       - subtract-query: query-weapon-shield-hand-weapon # a weapon fitted to a buckler is no bash
       - subtract-query: query-weapon-shield-thrown # a thrown shield is no bash: the throw takes it off the arm
+      - at-least: 0
+  - id: query-weapon-shield-bash-loses-ac # 1 for a bash with a shield: its AC is gone until the next action
+    name: "Shield Bash Loses AC"
+    tags: [query]
+    steps:
+      - add-query: query-weapon-shield-bash
       - subtract-query: query-card-by-id
         query-params:
           id: improved-shield-bash

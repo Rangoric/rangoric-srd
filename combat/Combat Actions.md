@@ -32,6 +32,18 @@ cards:
             minimum: 1
           - query: query-shield # asked of the target: it has a shield bonus to lose
             minimum: 1
+      - add-card: stumbling-bash-penalty # Stumbling Bash: a creature the shield bash hit takes -2 to AC for a round
+        deck: penalties
+        on-hit: hit
+        prerequisites:
+          - query: query-weapon-shield-bash
+            about: hit
+            minimum: 1
+          - query: query-card-by-id # asked about the attack, so of the basher, not the target
+            query-params:
+              id: stumbling-bash
+            about: hit
+            minimum: 1
     recoil:
       - count-down: quantity
         of-ammunition: hit # one round per damage roll of the ammunition the attack was fired with; the last removes the stack (a loaded round is 1)

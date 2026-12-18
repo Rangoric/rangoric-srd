@@ -24,6 +24,17 @@ cards:
           fighter: 4
         minimum: 1
         as-of: levels
+  - id: stumbling-bash-penalty # on a creature the shield bash hit, until the end of the basher's next turn: one round of the basher's (workshop #1845)
+    name: "Stumbling Bash Penalty"
+    tags: [penalty] # not unique: each hit leaves its own, with its own time (workshop #1846)
+    on: AC
+    type: stumbling-bash # its own type, read best-of: two hits are -2, not -4
+    magnitude: -2
+    scalars:
+      - id: rounds
+        start: 1
+    each-round:
+      - count-down: rounds
 ---
 
 # Stumbling Bash
