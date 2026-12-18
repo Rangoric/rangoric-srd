@@ -19,6 +19,11 @@ spell-resistance: "Yes (object)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-kinetic-reverberation
+    base: spell
+    name: "Kinetic Reverberation"
+    tags: [spell-level/alchemist-2, spell-level/psychic-2, spell-level/sorcerer-wizard-2, school/transmutation]
 ---
 
 # Kinetic Reverberation

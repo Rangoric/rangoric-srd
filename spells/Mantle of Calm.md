@@ -22,6 +22,11 @@ spell-resistance: "No and yes (see text)"
 tags: [school/enchantment, subschool/compulsion]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-mantle-of-calm
+    base: spell
+    name: "Mantle of Calm"
+    tags: [spell-level/cleric-3, spell-level/inquisitor-3, spell-level/mesmerist-2, spell-level/paladin-3, spell-level/psychic-3, spell-level/shaman-3, school/enchantment, subschool/compulsion]
 ---
 
 # Mantle of Calm

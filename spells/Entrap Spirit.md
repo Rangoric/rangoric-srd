@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-entrap-spirit
+    base: spell
+    name: "Entrap Spirit"
+    tags: [spell-level/medium-4, spell-level/occultist-5, spell-level/psychic-5, spell-level/spiritualist-4, school/necromancy]
 ---
 
 # Entrap Spirit

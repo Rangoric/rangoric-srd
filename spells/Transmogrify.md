@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-transmogrify
+    base: spell
+    name: "Transmogrify"
+    tags: [spell-level/summoner-4, school/transmutation]
 ---
 
 # Transmogrify

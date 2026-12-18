@@ -25,6 +25,11 @@ duration: "10 minutes/level or until discharged"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-investigative-mind
+    base: spell
+    name: "Investigative Mind"
+    tags: [spell-level/alchemist-2, spell-level/bard-2, spell-level/medium-2, spell-level/mesmerist-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Investigative Mind

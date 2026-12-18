@@ -39,6 +39,9 @@ decks:
     capacity:
       - tag: ranger-choice/favored-terrain-bonus
         value: 1
+  - id: ranger-spell-levels
+    name: "Spell Levels"
+    cards: [ranger-spells-1, ranger-spells-2, ranger-spells-3, ranger-spells-4]
 cards:
   - id: ranger-spellcasting
     name: "Ranger Spellcasting"
@@ -60,6 +63,7 @@ cards:
   - id: ranger-spellcasting-4
     base: ranger-spellcasting
     name: "Ranger Spellcasting 4"
+    decks: [ranger-spell-levels]
     prerequisites:
       - query: query-class-levels
         query-params:
@@ -1041,6 +1045,142 @@ cards:
     name: "Favored Terrain +2"
     pick-tags: ranger-choice/favored-terrain
     tags: [ranger-choice/favored-terrain-bonus]
+  - id: ranger-spells-1
+    name: "Ranger Spells (1st)"
+    tags: [action]
+    decks:
+      - id: ranger-prepared-1
+        name: "Prepared (1st)"
+        capacity:
+          - tag: spell-level/ranger-1
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/ranger
+              ability-for: spellcasting-ability-for/ranger
+              spells-per-day: Ranger Spells per Day (1st)
+              highest-spell-level: Ranger Highest Spell Level
+              spell-level: 1
+    do:
+      - id: cast
+        cast: ranger-prepared-1
+        spell-levels:
+          - level: 1
+            tag: spell-level/ranger-1
+        caster-level: query-ranger-caster-level
+        query-params:
+          class: spellcasting/ranger
+          ability-for: spellcasting-ability-for/ranger
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: ranger-spells-2
+    name: "Ranger Spells (2nd)"
+    tags: [action]
+    decks:
+      - id: ranger-prepared-2
+        name: "Prepared (2nd)"
+        capacity:
+          - tag: [spell-level/ranger-1, spell-level/ranger-2]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/ranger
+              ability-for: spellcasting-ability-for/ranger
+              spells-per-day: Ranger Spells per Day (2nd)
+              highest-spell-level: Ranger Highest Spell Level
+              spell-level: 2
+    do:
+      - id: cast
+        cast: ranger-prepared-2
+        spell-levels:
+          - level: 1
+            tag: spell-level/ranger-1
+          - level: 2
+            tag: spell-level/ranger-2
+        caster-level: query-ranger-caster-level
+        query-params:
+          class: spellcasting/ranger
+          ability-for: spellcasting-ability-for/ranger
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: ranger-spells-3
+    name: "Ranger Spells (3rd)"
+    tags: [action]
+    decks:
+      - id: ranger-prepared-3
+        name: "Prepared (3rd)"
+        capacity:
+          - tag: [spell-level/ranger-1, spell-level/ranger-2, spell-level/ranger-3]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/ranger
+              ability-for: spellcasting-ability-for/ranger
+              spells-per-day: Ranger Spells per Day (3rd)
+              highest-spell-level: Ranger Highest Spell Level
+              spell-level: 3
+    do:
+      - id: cast
+        cast: ranger-prepared-3
+        spell-levels:
+          - level: 1
+            tag: spell-level/ranger-1
+          - level: 2
+            tag: spell-level/ranger-2
+          - level: 3
+            tag: spell-level/ranger-3
+        caster-level: query-ranger-caster-level
+        query-params:
+          class: spellcasting/ranger
+          ability-for: spellcasting-ability-for/ranger
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: ranger-spells-4
+    name: "Ranger Spells (4th)"
+    tags: [action]
+    decks:
+      - id: ranger-prepared-4
+        name: "Prepared (4th)"
+        capacity:
+          - tag: [spell-level/ranger-1, spell-level/ranger-2, spell-level/ranger-3, spell-level/ranger-4]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/ranger
+              ability-for: spellcasting-ability-for/ranger
+              spells-per-day: Ranger Spells per Day (4th)
+              highest-spell-level: Ranger Highest Spell Level
+              spell-level: 4
+    do:
+      - id: cast
+        cast: ranger-prepared-4
+        spell-levels:
+          - level: 1
+            tag: spell-level/ranger-1
+          - level: 2
+            tag: spell-level/ranger-2
+          - level: 3
+            tag: spell-level/ranger-3
+          - level: 4
+            tag: spell-level/ranger-4
+        caster-level: query-ranger-caster-level
+        query-params:
+          class: spellcasting/ranger
+          ability-for: spellcasting-ability-for/ranger
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
 ---
 
 ## Character Classes

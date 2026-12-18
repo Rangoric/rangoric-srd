@@ -27,6 +27,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, emotion, fear]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-they-know
+    base: spell
+    name: "They Know"
+    tags: [spell-level/bard-3, spell-level/inquisitor-3, spell-level/mesmerist-3, spell-level/paladin-3, spell-level/psychic-4, spell-level/skald-3, spell-level/witch-4, school/enchantment, subschool/compulsion, emotion, fear]
 ---
 
 # They Know

@@ -26,6 +26,11 @@ spell-resistance: "Yes"
 tags: [school/conjuration, subschool/creation, disease]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-touch-of-slime
+    base: spell
+    name: "Touch of Slime"
+    tags: [spell-level/alchemist-4, spell-level/bloodrager-4, spell-level/druid-4, spell-level/hunter-4, spell-level/psychic-4, spell-level/sorcerer-wizard-4, spell-level/witch-4, school/conjuration, subschool/creation, disease]
 ---
 
 # Touch of Slime

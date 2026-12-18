@@ -27,6 +27,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, emotion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-euphoric-tranquility
+    base: spell
+    name: "Euphoric Tranquility"
+    tags: [spell-level/bard-6, spell-level/cleric-8, spell-level/druid-8, spell-level/mesmerist-6, spell-level/psychic-8, spell-level/skald-6, spell-level/sorcerer-wizard-8, school/enchantment, subschool/compulsion, emotion, mind-affecting]
 ---
 
 # Euphoric Tranquility

@@ -32,6 +32,11 @@ spell-resistance: "Yes (harmless, object)"
 tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-nondetection
+    base: spell
+    name: "Nondetection"
+    tags: [spell-level/alchemist-3, spell-level/antipaladin-3, spell-level/faerie-hunter-4, spell-level/fey-prankster-4, spell-level/hunter-4, spell-level/inquisitor-3, spell-level/medium-2, spell-level/mesmerist-3, spell-level/mortal-slayer-4, spell-level/occultist-3, spell-level/psychic-3, spell-level/ranger-4, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, spell-level/summoner-3, school/abjuration]
 ---
 
 # Nondetection

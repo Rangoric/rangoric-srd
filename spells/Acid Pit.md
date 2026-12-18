@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation, acid]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-acid-pit
+    base: spell
+    name: "Acid Pit"
+    tags: [spell-level/sorcerer-wizard-4, spell-level/summoner-4, school/conjuration, subschool/creation, acid]
 ---
 
 # Acid Pit

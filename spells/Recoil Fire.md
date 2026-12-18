@@ -18,6 +18,11 @@ spell-resistance: "Yes (object)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-recoil-fire
+    base: spell
+    name: "Recoil Fire"
+    tags: [spell-level/sorcerer-wizard-2, spell-level/witch-2, school/transmutation]
 ---
 
 # Recoil Fire

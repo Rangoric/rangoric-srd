@@ -19,6 +19,11 @@ duration: "1 minute/level (D)"
 tags: [school/conjuration, subschool/creation, force]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-instant-armor
+    base: spell
+    name: "Instant Armor"
+    tags: [spell-level/cleric-2, spell-level/paladin-2, spell-level/psychic-2, school/conjuration, subschool/creation, force]
 ---
 
 # Instant Armor

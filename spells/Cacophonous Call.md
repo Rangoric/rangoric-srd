@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-cacophonous-call
+    base: spell
+    name: "Cacophonous Call"
+    tags: [spell-level/bard-2, spell-level/skald-2, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Cacophonous Call

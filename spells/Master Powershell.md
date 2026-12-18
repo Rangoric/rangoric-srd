@@ -8,6 +8,11 @@ duration: "5 rounds/level (D)"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-master-powershell
+    base: spell
+    name: "Master Powershell"
+    tags: [spell-level/sorcerer-wizard-7, school/abjuration]
 ---
 
 # Master Powershell

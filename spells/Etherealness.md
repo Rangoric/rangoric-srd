@@ -14,6 +14,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-etherealness
+    base: spell
+    name: "Etherealness"
+    tags: [spell-level/cleric-9, spell-level/psychic-8, spell-level/shaman-9, spell-level/sorcerer-wizard-9, school/transmutation]
 ---
 
 # Etherealness

@@ -22,6 +22,11 @@ spell-resistance: "Yes (object)"
 tags: [school/transmutation, fire]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-heat-metal
+    base: spell
+    name: "Heat Metal"
+    tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/occultist-2, spell-level/psychic-2, school/transmutation, fire]
 ---
 
 # Heat Metal

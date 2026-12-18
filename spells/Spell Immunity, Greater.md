@@ -8,6 +8,11 @@ level:
 tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-spell-immunity-greater
+    base: spell
+    name: "Spell Immunity, Greater"
+    tags: [spell-level/cleric-8, spell-level/psychic-8, school/abjuration]
 ---
 
 # Spell Immunity, Greater

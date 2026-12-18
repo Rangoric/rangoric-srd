@@ -18,6 +18,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-wandering-weather
+    base: spell
+    name: "Wandering Weather"
+    tags: [spell-level/cleric-8, spell-level/druid-8, spell-level/sorcerer-wizard-8, spell-level/witch-8, school/transmutation]
 ---
 
 # Wandering Weather

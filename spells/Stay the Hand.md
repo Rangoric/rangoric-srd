@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-stay-the-hand
+    base: spell
+    name: "Stay the Hand"
+    tags: [spell-level/paladin-4, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Stay the Hand

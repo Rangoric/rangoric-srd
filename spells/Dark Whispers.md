@@ -26,6 +26,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/shadow, language-dependent, shadow]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-dark-whispers
+    base: spell
+    name: "Dark Whispers"
+    tags: [spell-level/antipaladin-1, spell-level/bard-2, spell-level/cleric-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/summoner-2, spell-level/witch-2, school/illusion, subschool/shadow, language-dependent, shadow]
 ---
 
 # Dark Whispers

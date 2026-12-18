@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-enemy-scourge
+    base: spell
+    name: "Enemy Scourge"
+    tags: [spell-level/hunter-3, spell-level/ranger-3, school/abjuration]
 ---
 
 # Enemy Scourge

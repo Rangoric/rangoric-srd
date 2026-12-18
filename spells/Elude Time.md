@@ -16,6 +16,11 @@ duration: "Up to 1 minute/level; see text"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-elude-time
+    base: spell
+    name: "Elude Time"
+    tags: [spell-level/alchemist-5, spell-level/psychic-7, school/transmutation]
 ---
 
 # Elude Time

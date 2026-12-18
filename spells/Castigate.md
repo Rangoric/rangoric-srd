@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, emotion, fear, language-dependent, mind-affecting]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-castigate
+    base: spell
+    name: "Castigate"
+    tags: [spell-level/inquisitor-2, spell-level/mesmerist-2, school/enchantment, subschool/compulsion, emotion, fear, language-dependent, mind-affecting]
 ---
 
 # Castigate

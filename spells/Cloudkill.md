@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-cloudkill
+    base: spell
+    name: "Cloudkill"
+    tags: [spell-level/magus-5, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, spell-level/summoner-5, spell-level/witch-5, school/conjuration, subschool/creation]
 ---
 
 # Cloudkill

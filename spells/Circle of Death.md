@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy, death]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-circle-of-death
+    base: spell
+    name: "Circle of Death"
+    tags: [spell-level/inquisitor-6, spell-level/sorcerer-wizard-6, spell-level/spiritualist-6, school/necromancy, death]
 ---
 
 # Circle of Death

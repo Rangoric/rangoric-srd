@@ -17,6 +17,11 @@ duration: "1 minute/level"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-aspect-of-the-bear
+    base: spell
+    name: "Aspect of the Bear"
+    tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/ranger-2, school/transmutation, subschool/polymorph]
 ---
 
 # Aspect of the Bear

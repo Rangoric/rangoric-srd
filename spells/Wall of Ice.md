@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, cold]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-wall-of-ice
+    base: spell
+    name: "Wall of Ice"
+    tags: [spell-level/bloodrager-4, spell-level/magus-4, spell-level/occultist-4, spell-level/sorcerer-wizard-4, spell-level/summoner-4, school/evocation, cold]
 ---
 
 # Wall of Ice

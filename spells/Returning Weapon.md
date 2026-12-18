@@ -28,6 +28,11 @@ spell-resistance: "Yes (harmless, object)"
 tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-returning-weapon
+    base: spell
+    name: "Returning Weapon"
+    tags: [spell-level/bard-2, spell-level/bloodrager-1, spell-level/cleric-2, spell-level/hunter-1, spell-level/inquisitor-1, spell-level/magus-1, spell-level/occultist-1, spell-level/psychic-2, spell-level/ranger-1, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/conjuration, subschool/teleportation]
 ---
 
 # Returning Weapon

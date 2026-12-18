@@ -21,6 +21,11 @@ spell-resistance: "Yes (harmless, object)"
 tags: [school/evocation, light]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-daybreak-arrow
+    base: spell
+    name: "Daybreak Arrow"
+    tags: [spell-level/cleric-3, spell-level/inquisitor-3, spell-level/occultist-3, spell-level/paladin-3, school/evocation, light]
 ---
 
 # Daybreak Arrow

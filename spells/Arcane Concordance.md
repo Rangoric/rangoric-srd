@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/evocation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-arcane-concordance
+    base: spell
+    name: "Arcane Concordance"
+    tags: [spell-level/bard-3, spell-level/skald-3, school/evocation]
 ---
 
 # Arcane Concordance

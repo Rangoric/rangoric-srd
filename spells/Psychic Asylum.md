@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/illusion, subschool/phantasm, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-psychic-asylum
+    base: spell
+    name: "Psychic Asylum"
+    tags: [spell-level/mesmerist-5, spell-level/psychic-5, spell-level/sorcerer-wizard-6, school/illusion, subschool/phantasm, mind-affecting]
 ---
 
 # Psychic Asylum

@@ -14,6 +14,11 @@ level:
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-summon-monster-viii
+    base: spell
+    name: "Summon Monster VIII"
+    tags: [spell-level/cleric-8, spell-level/psychic-8, spell-level/sorcerer-wizard-8, spell-level/summoner-6, spell-level/witch-8, school/conjuration, subschool/summoning]
 ---
 
 # Summon Monster VIII

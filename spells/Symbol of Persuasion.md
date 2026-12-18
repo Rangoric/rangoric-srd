@@ -15,6 +15,11 @@ defense: "Will"
 tags: [school/enchantment, subschool/charm, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-symbol-of-persuasion
+    base: spell
+    name: "Symbol of Persuasion"
+    tags: [spell-level/cleric-6, spell-level/mesmerist-6, spell-level/occultist-4, spell-level/sorcerer-wizard-6, spell-level/witch-6, school/enchantment, subschool/charm, mind-affecting]
 ---
 
 # Symbol of Persuasion

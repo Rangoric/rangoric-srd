@@ -30,6 +30,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-animal-purpose-training
+    base: spell
+    name: "Animal Purpose Training"
+    tags: [spell-level/antipaladin-1, spell-level/bard-2, spell-level/druid-2, spell-level/hunter-1, spell-level/inquisitor-1, spell-level/paladin-1, spell-level/psychic-1, spell-level/ranger-1, spell-level/shaman-2, spell-level/skald-2, spell-level/witch-1, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Animal Purpose Training

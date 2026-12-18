@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/conjuration, subschool/creation, cold-iron]
 status: draft
 pi-review: 2026-11-11
+cards:
+  - id: spell-iron-shower
+    base: spell
+    name: "Iron Shower"
+    tags: [spell-level/sorcerer-wizard-6, school/conjuration, subschool/creation, cold-iron]
 ---
 
 # Iron Shower

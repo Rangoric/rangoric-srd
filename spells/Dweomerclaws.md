@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/evocation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-dweomerclaws
+    base: spell
+    name: "Dweomerclaws"
+    tags: [spell-level/sorcerer-wizard-3, school/evocation]
 ---
 
 # Dweomerclaws

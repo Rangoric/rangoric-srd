@@ -74,6 +74,9 @@ decks:
     capacity:
       - tag: magus-bonus
         value: 1
+  - id: magus-spell-levels
+    name: "Spell Levels"
+    cards: [magus-spells-0, magus-spells-1, magus-spells-2, magus-spells-3, magus-spells-4, magus-spells-5, magus-spells-6]
 cards:
   - id: magus-spellcasting
     name: "Magus Spellcasting"
@@ -95,6 +98,7 @@ cards:
   - id: magus-spellcasting-1
     base: magus-spellcasting
     name: "Magus Spellcasting 1"
+    decks: [magus-spell-levels]
     prerequisites:
       - query: query-class-levels
         query-params:
@@ -838,6 +842,262 @@ cards:
       - subtract: 18
       - at-least: 0
       - at-most: 1
+  - id: magus-spells-0
+    name: "Magus Spells (0)"
+    tags: [action]
+    decks:
+      - id: magus-prepared-0
+        name: "Prepared (0)"
+        capacity:
+          - tag: spell-level/magus-0
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/magus
+              ability-for: spellcasting-ability-for/magus
+              spells-per-day: Magus Spells per Day (0)
+              highest-spell-level: Magus Highest Spell Level
+              spell-level: 0
+    do:
+      - id: cast
+        cast: magus-prepared-0
+        spell-levels:
+          - level: 0
+            tag: spell-level/magus-0
+        caster-level: query-magus-caster-level
+        query-params:
+          class: spellcasting/magus
+          ability-for: spellcasting-ability-for/magus
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+  - id: magus-spells-1
+    name: "Magus Spells (1st)"
+    tags: [action]
+    decks:
+      - id: magus-prepared-1
+        name: "Prepared (1st)"
+        capacity:
+          - tag: [spell-level/magus-0, spell-level/magus-1]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/magus
+              ability-for: spellcasting-ability-for/magus
+              spells-per-day: Magus Spells per Day (1st)
+              highest-spell-level: Magus Highest Spell Level
+              spell-level: 1
+    do:
+      - id: cast
+        cast: magus-prepared-1
+        spell-levels:
+          - level: 0
+            tag: spell-level/magus-0
+          - level: 1
+            tag: spell-level/magus-1
+        caster-level: query-magus-caster-level
+        query-params:
+          class: spellcasting/magus
+          ability-for: spellcasting-ability-for/magus
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: magus-spells-2
+    name: "Magus Spells (2nd)"
+    tags: [action]
+    decks:
+      - id: magus-prepared-2
+        name: "Prepared (2nd)"
+        capacity:
+          - tag: [spell-level/magus-0, spell-level/magus-1, spell-level/magus-2]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/magus
+              ability-for: spellcasting-ability-for/magus
+              spells-per-day: Magus Spells per Day (2nd)
+              highest-spell-level: Magus Highest Spell Level
+              spell-level: 2
+    do:
+      - id: cast
+        cast: magus-prepared-2
+        spell-levels:
+          - level: 0
+            tag: spell-level/magus-0
+          - level: 1
+            tag: spell-level/magus-1
+          - level: 2
+            tag: spell-level/magus-2
+        caster-level: query-magus-caster-level
+        query-params:
+          class: spellcasting/magus
+          ability-for: spellcasting-ability-for/magus
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: magus-spells-3
+    name: "Magus Spells (3rd)"
+    tags: [action]
+    decks:
+      - id: magus-prepared-3
+        name: "Prepared (3rd)"
+        capacity:
+          - tag: [spell-level/magus-0, spell-level/magus-1, spell-level/magus-2, spell-level/magus-3]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/magus
+              ability-for: spellcasting-ability-for/magus
+              spells-per-day: Magus Spells per Day (3rd)
+              highest-spell-level: Magus Highest Spell Level
+              spell-level: 3
+    do:
+      - id: cast
+        cast: magus-prepared-3
+        spell-levels:
+          - level: 0
+            tag: spell-level/magus-0
+          - level: 1
+            tag: spell-level/magus-1
+          - level: 2
+            tag: spell-level/magus-2
+          - level: 3
+            tag: spell-level/magus-3
+        caster-level: query-magus-caster-level
+        query-params:
+          class: spellcasting/magus
+          ability-for: spellcasting-ability-for/magus
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: magus-spells-4
+    name: "Magus Spells (4th)"
+    tags: [action]
+    decks:
+      - id: magus-prepared-4
+        name: "Prepared (4th)"
+        capacity:
+          - tag: [spell-level/magus-0, spell-level/magus-1, spell-level/magus-2, spell-level/magus-3, spell-level/magus-4]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/magus
+              ability-for: spellcasting-ability-for/magus
+              spells-per-day: Magus Spells per Day (4th)
+              highest-spell-level: Magus Highest Spell Level
+              spell-level: 4
+    do:
+      - id: cast
+        cast: magus-prepared-4
+        spell-levels:
+          - level: 0
+            tag: spell-level/magus-0
+          - level: 1
+            tag: spell-level/magus-1
+          - level: 2
+            tag: spell-level/magus-2
+          - level: 3
+            tag: spell-level/magus-3
+          - level: 4
+            tag: spell-level/magus-4
+        caster-level: query-magus-caster-level
+        query-params:
+          class: spellcasting/magus
+          ability-for: spellcasting-ability-for/magus
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: magus-spells-5
+    name: "Magus Spells (5th)"
+    tags: [action]
+    decks:
+      - id: magus-prepared-5
+        name: "Prepared (5th)"
+        capacity:
+          - tag: [spell-level/magus-0, spell-level/magus-1, spell-level/magus-2, spell-level/magus-3, spell-level/magus-4, spell-level/magus-5]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/magus
+              ability-for: spellcasting-ability-for/magus
+              spells-per-day: Magus Spells per Day (5th)
+              highest-spell-level: Magus Highest Spell Level
+              spell-level: 5
+    do:
+      - id: cast
+        cast: magus-prepared-5
+        spell-levels:
+          - level: 0
+            tag: spell-level/magus-0
+          - level: 1
+            tag: spell-level/magus-1
+          - level: 2
+            tag: spell-level/magus-2
+          - level: 3
+            tag: spell-level/magus-3
+          - level: 4
+            tag: spell-level/magus-4
+          - level: 5
+            tag: spell-level/magus-5
+        caster-level: query-magus-caster-level
+        query-params:
+          class: spellcasting/magus
+          ability-for: spellcasting-ability-for/magus
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: magus-spells-6
+    name: "Magus Spells (6th)"
+    tags: [action]
+    decks:
+      - id: magus-prepared-6
+        name: "Prepared (6th)"
+        capacity:
+          - tag: [spell-level/magus-0, spell-level/magus-1, spell-level/magus-2, spell-level/magus-3, spell-level/magus-4, spell-level/magus-5, spell-level/magus-6]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/magus
+              ability-for: spellcasting-ability-for/magus
+              spells-per-day: Magus Spells per Day (6th)
+              highest-spell-level: Magus Highest Spell Level
+              spell-level: 6
+    do:
+      - id: cast
+        cast: magus-prepared-6
+        spell-levels:
+          - level: 0
+            tag: spell-level/magus-0
+          - level: 1
+            tag: spell-level/magus-1
+          - level: 2
+            tag: spell-level/magus-2
+          - level: 3
+            tag: spell-level/magus-3
+          - level: 4
+            tag: spell-level/magus-4
+          - level: 5
+            tag: spell-level/magus-5
+          - level: 6
+            tag: spell-level/magus-6
+        caster-level: query-magus-caster-level
+        query-params:
+          class: spellcasting/magus
+          ability-for: spellcasting-ability-for/magus
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
 ---
 
 ## Character Classes

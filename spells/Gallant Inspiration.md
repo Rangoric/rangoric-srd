@@ -16,6 +16,11 @@ spell-resistance: "Yes"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-gallant-inspiration
+    base: spell
+    name: "Gallant Inspiration"
+    tags: [spell-level/bard-2, spell-level/skald-2, school/divination]
 ---
 
 # Gallant Inspiration

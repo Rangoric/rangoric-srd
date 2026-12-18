@@ -20,6 +20,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-circle-of-clarity
+    base: spell
+    name: "Circle of Clarity"
+    tags: [spell-level/cleric-7, spell-level/psychic-7, spell-level/shaman-8, spell-level/sorcerer-wizard-7, school/abjuration]
 ---
 
 # Circle of Clarity

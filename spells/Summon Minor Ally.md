@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-summon-minor-ally
+    base: spell
+    name: "Summon Minor Ally"
+    tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/ranger-1, school/conjuration, subschool/summoning]
 ---
 
 # Summon Minor Ally

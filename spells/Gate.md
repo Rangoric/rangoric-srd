@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation, subschool/calling]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-gate
+    base: spell
+    name: "Gate"
+    tags: [spell-level/cleric-9, spell-level/psychic-9, spell-level/sorcerer-wizard-9, school/conjuration, subschool/creation, subschool/calling]
 ---
 
 # Gate

@@ -12,6 +12,11 @@ duration: "See text"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-spellbore
+    base: spell
+    name: "Spellbore"
+    tags: [spell-level/sorcerer-wizard-8, school/abjuration]
 ---
 
 # Spellbore

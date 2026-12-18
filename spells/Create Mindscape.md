@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/phantasm, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-create-mindscape
+    base: spell
+    name: "Create Mindscape"
+    tags: [spell-level/medium-4, spell-level/mesmerist-4, spell-level/psychic-4, spell-level/sorcerer-wizard-5, school/illusion, subschool/phantasm, mind-affecting]
 ---
 
 # Create Mindscape

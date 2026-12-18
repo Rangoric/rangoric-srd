@@ -17,6 +17,11 @@ defense: "None"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-veil-of-cobwebs
+    base: spell
+    name: "Veil of Cobwebs"
+    tags: [spell-level/sorcerer-wizard-1, school/conjuration, subschool/creation]
 ---
 
 # Veil of Cobwebs

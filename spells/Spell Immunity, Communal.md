@@ -19,6 +19,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-spell-immunity-communal
+    base: spell
+    name: "Spell Immunity, Communal"
+    tags: [spell-level/cleric-5, spell-level/inquisitor-5, spell-level/occultist-5, spell-level/psychic-5, school/abjuration]
 ---
 
 # Spell Immunity, Communal

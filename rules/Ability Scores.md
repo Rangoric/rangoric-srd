@@ -357,6 +357,67 @@ cards:
         query-params:
           class: $class
           ability-for: $ability-for
+  - id: query-spellcasting-score-intelligence
+    name: "Spellcasting Score (Intelligence)"
+    tags: [query]
+    params: [class, ability-for]
+    steps:
+      - add-query: query-intelligence
+      - multiply-query: query-spellcasting-ability
+        query-params:
+          class: $class
+          ability-for: $ability-for
+          ability: spellcasting-ability/intelligence
+  - id: query-spellcasting-score-wisdom
+    name: "Spellcasting Score (Wisdom)"
+    tags: [query]
+    params: [class, ability-for]
+    steps:
+      - add-query: query-wisdom
+      - multiply-query: query-spellcasting-ability
+        query-params:
+          class: $class
+          ability-for: $ability-for
+          ability: spellcasting-ability/wisdom
+  - id: query-spellcasting-score-charisma
+    name: "Spellcasting Score (Charisma)"
+    tags: [query]
+    params: [class, ability-for]
+    steps:
+      - add-query: query-charisma
+      - multiply-query: query-spellcasting-ability
+        query-params:
+          class: $class
+          ability-for: $ability-for
+          ability: spellcasting-ability/charisma
+  - id: query-spellcasting-score
+    name: "Spellcasting Score"
+    tags: [query]
+    params: [class, ability-for]
+    steps:
+      - add-query: query-spellcasting-score-intelligence
+        query-params:
+          class: $class
+          ability-for: $ability-for
+      - add-query: query-spellcasting-score-wisdom
+        query-params:
+          class: $class
+          ability-for: $ability-for
+      - add-query: query-spellcasting-score-charisma
+        query-params:
+          class: $class
+          ability-for: $ability-for
+  - id: query-spell-level-castable # the casting score less 10 and the spell's level: 0 or more casts it
+    name: "Spell Level Castable"
+    tags: [query]
+    params: [class, ability-for, spell-level]
+    steps:
+      - add-query: query-spellcasting-score
+        query-params:
+          class: $class
+          ability-for: $ability-for
+      - subtract: 10
+      - subtract: $spell-level
 ---
 
 # Ability Scores

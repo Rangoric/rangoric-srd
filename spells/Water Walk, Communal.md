@@ -21,6 +21,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation, water]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-water-walk-communal
+    base: spell
+    name: "Water Walk, Communal"
+    tags: [spell-level/cleric-4, spell-level/hunter-4, spell-level/psychic-4, spell-level/ranger-4, school/transmutation, water]
 ---
 
 # Water Walk, Communal

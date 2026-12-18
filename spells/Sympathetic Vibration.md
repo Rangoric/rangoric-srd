@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, sonic]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-sympathetic-vibration
+    base: spell
+    name: "Sympathetic Vibration"
+    tags: [spell-level/bard-6, spell-level/skald-6, school/evocation, sonic]
 ---
 
 # Sympathetic Vibration

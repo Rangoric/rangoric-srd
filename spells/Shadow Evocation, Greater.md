@@ -8,6 +8,11 @@ level:
 tags: [school/illusion, subschool/shadow]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-shadow-evocation-greater
+    base: spell
+    name: "Shadow Evocation, Greater"
+    tags: [spell-level/sorcerer-wizard-8, school/illusion, subschool/shadow]
 ---
 
 # Shadow Evocation, Greater

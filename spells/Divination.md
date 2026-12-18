@@ -22,6 +22,11 @@ duration: "Instantaneous"
 tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-divination
+    base: spell
+    name: "Divination"
+    tags: [spell-level/cleric-4, spell-level/inquisitor-4, spell-level/medium-3, spell-level/psychic-4, spell-level/shaman-4, spell-level/spiritualist-4, spell-level/witch-4, school/divination]
 ---
 
 # Divination

@@ -23,6 +23,11 @@ spell-resistance: "Yes (harmless) (see text)"
 tags: [school/conjuration, subschool/healing, death]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-symbol-of-healing
+    base: spell
+    name: "Symbol of Healing"
+    tags: [spell-level/cleric-3, spell-level/occultist-3, spell-level/paladin-4, spell-level/witch-4, school/conjuration, subschool/healing, death]
 ---
 
 # Symbol of Healing

@@ -24,6 +24,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-second-sight
+    base: spell
+    name: "Second Sight"
+    tags: [spell-level/bard-2, spell-level/cleric-3, spell-level/druid-3, spell-level/faerie-hunter-3, spell-level/hunter-3, spell-level/ranger-4, spell-level/skald-2, spell-level/sorcerer-wizard-2, school/divination]
 ---
 
 # Second Sight

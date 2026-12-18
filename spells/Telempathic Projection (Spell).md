@@ -24,6 +24,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, emotion, mind-affecting]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-telempathic-projection
+    base: spell
+    name: "Telempathic Projection"
+    tags: [spell-level/mesmerist-1, spell-level/psychic-1, spell-level/spiritualist-1, school/enchantment, subschool/compulsion, emotion, mind-affecting]
 ---
 
 # Telempathic Projection

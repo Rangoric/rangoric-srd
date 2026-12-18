@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-modify-memory
+    base: spell
+    name: "Modify Memory"
+    tags: [spell-level/bard-4, spell-level/medium-4, spell-level/mesmerist-4, spell-level/psychic-5, spell-level/skald-4, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Modify Memory

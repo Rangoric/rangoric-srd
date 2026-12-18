@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-rending-mist
+    base: spell
+    name: "Rending Mist"
+    tags: [spell-level/sorcerer-wizard-7, school/necromancy]
 ---
 
 # Rending Mist

@@ -25,6 +25,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-aura-of-the-unremarkable
+    base: spell
+    name: "Aura of the Unremarkable"
+    tags: [spell-level/bard-3, spell-level/medium-2, spell-level/mesmerist-3, spell-level/psychic-3, spell-level/skald-3, spell-level/sorcerer-wizard-4, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Aura of the Unremarkable

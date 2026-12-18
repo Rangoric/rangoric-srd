@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion]
 status: draft
 pi-review: 2026-11-11
+cards:
+  - id: spell-faerie-dance
+    base: spell
+    name: "Faerie Dance"
+    tags: [spell-level/sorcerer-wizard-2, school/enchantment, subschool/compulsion]
 ---
 
 # Faerie Dance

@@ -18,6 +18,11 @@ spell-resistance: "No"
 status: draft
 pi-review: 2026-11-06
 tags: [good, school/transmutation]
+cards:
+  - id: spell-divine-arrow
+    base: spell
+    name: "Divine Arrow"
+    tags: [spell-level/paladin-2, good, school/transmutation]
 ---
 
 # Divine Arrow

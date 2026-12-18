@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-severed-fate
+    base: spell
+    name: "Severed Fate"
+    tags: [spell-level/cleric-3, spell-level/witch-2, school/enchantment]
 ---
 
 # Severed Fate

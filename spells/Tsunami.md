@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation, water]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-tsunami
+    base: spell
+    name: "Tsunami"
+    tags: [spell-level/druid-9, spell-level/shaman-9, spell-level/sorcerer-wizard-9, school/conjuration, subschool/creation, water]
 ---
 
 # Tsunami

@@ -45,6 +45,9 @@ decks:
     capacity:
       - tag: witch-hex
         value: 1
+  - id: witch-spell-levels
+    name: "Spell Levels"
+    cards: [witch-spells-0, witch-spells-1, witch-spells-2, witch-spells-3, witch-spells-4, witch-spells-5, witch-spells-6, witch-spells-7, witch-spells-8, witch-spells-9]
 cards:
   - id: witch-spellcasting
     name: "Witch Spellcasting"
@@ -66,6 +69,7 @@ cards:
   - id: witch-spellcasting-1
     base: witch-spellcasting
     name: "Witch Spellcasting 1"
+    decks: [witch-spell-levels]
     prerequisites:
       - query: query-class-levels
         query-params:
@@ -710,6 +714,403 @@ cards:
   - id: witch-familiar
     name: "Witch's Familiar"
     tags: [familiar]
+  - id: witch-spells-0
+    name: "Witch Spells (0)"
+    tags: [action]
+    decks:
+      - id: witch-prepared-0
+        name: "Prepared (0)"
+        capacity:
+          - tag: spell-level/witch-0
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/witch
+              ability-for: spellcasting-ability-for/witch
+              spells-per-day: Witch Spells per Day (0)
+              highest-spell-level: Witch Highest Spell Level
+              spell-level: 0
+    do:
+      - id: cast
+        cast: witch-prepared-0
+        spell-levels:
+          - level: 0
+            tag: spell-level/witch-0
+        caster-level: query-witch-caster-level
+        query-params:
+          class: spellcasting/witch
+          ability-for: spellcasting-ability-for/witch
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+  - id: witch-spells-1
+    name: "Witch Spells (1st)"
+    tags: [action]
+    decks:
+      - id: witch-prepared-1
+        name: "Prepared (1st)"
+        capacity:
+          - tag: [spell-level/witch-0, spell-level/witch-1]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/witch
+              ability-for: spellcasting-ability-for/witch
+              spells-per-day: Witch Spells per Day (1st)
+              highest-spell-level: Witch Highest Spell Level
+              spell-level: 1
+    do:
+      - id: cast
+        cast: witch-prepared-1
+        spell-levels:
+          - level: 0
+            tag: spell-level/witch-0
+          - level: 1
+            tag: spell-level/witch-1
+        caster-level: query-witch-caster-level
+        query-params:
+          class: spellcasting/witch
+          ability-for: spellcasting-ability-for/witch
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: witch-spells-2
+    name: "Witch Spells (2nd)"
+    tags: [action]
+    decks:
+      - id: witch-prepared-2
+        name: "Prepared (2nd)"
+        capacity:
+          - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/witch
+              ability-for: spellcasting-ability-for/witch
+              spells-per-day: Witch Spells per Day (2nd)
+              highest-spell-level: Witch Highest Spell Level
+              spell-level: 2
+    do:
+      - id: cast
+        cast: witch-prepared-2
+        spell-levels:
+          - level: 0
+            tag: spell-level/witch-0
+          - level: 1
+            tag: spell-level/witch-1
+          - level: 2
+            tag: spell-level/witch-2
+        caster-level: query-witch-caster-level
+        query-params:
+          class: spellcasting/witch
+          ability-for: spellcasting-ability-for/witch
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: witch-spells-3
+    name: "Witch Spells (3rd)"
+    tags: [action]
+    decks:
+      - id: witch-prepared-3
+        name: "Prepared (3rd)"
+        capacity:
+          - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2, spell-level/witch-3]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/witch
+              ability-for: spellcasting-ability-for/witch
+              spells-per-day: Witch Spells per Day (3rd)
+              highest-spell-level: Witch Highest Spell Level
+              spell-level: 3
+    do:
+      - id: cast
+        cast: witch-prepared-3
+        spell-levels:
+          - level: 0
+            tag: spell-level/witch-0
+          - level: 1
+            tag: spell-level/witch-1
+          - level: 2
+            tag: spell-level/witch-2
+          - level: 3
+            tag: spell-level/witch-3
+        caster-level: query-witch-caster-level
+        query-params:
+          class: spellcasting/witch
+          ability-for: spellcasting-ability-for/witch
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: witch-spells-4
+    name: "Witch Spells (4th)"
+    tags: [action]
+    decks:
+      - id: witch-prepared-4
+        name: "Prepared (4th)"
+        capacity:
+          - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2, spell-level/witch-3, spell-level/witch-4]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/witch
+              ability-for: spellcasting-ability-for/witch
+              spells-per-day: Witch Spells per Day (4th)
+              highest-spell-level: Witch Highest Spell Level
+              spell-level: 4
+    do:
+      - id: cast
+        cast: witch-prepared-4
+        spell-levels:
+          - level: 0
+            tag: spell-level/witch-0
+          - level: 1
+            tag: spell-level/witch-1
+          - level: 2
+            tag: spell-level/witch-2
+          - level: 3
+            tag: spell-level/witch-3
+          - level: 4
+            tag: spell-level/witch-4
+        caster-level: query-witch-caster-level
+        query-params:
+          class: spellcasting/witch
+          ability-for: spellcasting-ability-for/witch
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: witch-spells-5
+    name: "Witch Spells (5th)"
+    tags: [action]
+    decks:
+      - id: witch-prepared-5
+        name: "Prepared (5th)"
+        capacity:
+          - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2, spell-level/witch-3, spell-level/witch-4, spell-level/witch-5]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/witch
+              ability-for: spellcasting-ability-for/witch
+              spells-per-day: Witch Spells per Day (5th)
+              highest-spell-level: Witch Highest Spell Level
+              spell-level: 5
+    do:
+      - id: cast
+        cast: witch-prepared-5
+        spell-levels:
+          - level: 0
+            tag: spell-level/witch-0
+          - level: 1
+            tag: spell-level/witch-1
+          - level: 2
+            tag: spell-level/witch-2
+          - level: 3
+            tag: spell-level/witch-3
+          - level: 4
+            tag: spell-level/witch-4
+          - level: 5
+            tag: spell-level/witch-5
+        caster-level: query-witch-caster-level
+        query-params:
+          class: spellcasting/witch
+          ability-for: spellcasting-ability-for/witch
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: witch-spells-6
+    name: "Witch Spells (6th)"
+    tags: [action]
+    decks:
+      - id: witch-prepared-6
+        name: "Prepared (6th)"
+        capacity:
+          - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2, spell-level/witch-3, spell-level/witch-4, spell-level/witch-5, spell-level/witch-6]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/witch
+              ability-for: spellcasting-ability-for/witch
+              spells-per-day: Witch Spells per Day (6th)
+              highest-spell-level: Witch Highest Spell Level
+              spell-level: 6
+    do:
+      - id: cast
+        cast: witch-prepared-6
+        spell-levels:
+          - level: 0
+            tag: spell-level/witch-0
+          - level: 1
+            tag: spell-level/witch-1
+          - level: 2
+            tag: spell-level/witch-2
+          - level: 3
+            tag: spell-level/witch-3
+          - level: 4
+            tag: spell-level/witch-4
+          - level: 5
+            tag: spell-level/witch-5
+          - level: 6
+            tag: spell-level/witch-6
+        caster-level: query-witch-caster-level
+        query-params:
+          class: spellcasting/witch
+          ability-for: spellcasting-ability-for/witch
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: witch-spells-7
+    name: "Witch Spells (7th)"
+    tags: [action]
+    decks:
+      - id: witch-prepared-7
+        name: "Prepared (7th)"
+        capacity:
+          - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2, spell-level/witch-3, spell-level/witch-4, spell-level/witch-5, spell-level/witch-6, spell-level/witch-7]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/witch
+              ability-for: spellcasting-ability-for/witch
+              spells-per-day: Witch Spells per Day (7th)
+              highest-spell-level: Witch Highest Spell Level
+              spell-level: 7
+    do:
+      - id: cast
+        cast: witch-prepared-7
+        spell-levels:
+          - level: 0
+            tag: spell-level/witch-0
+          - level: 1
+            tag: spell-level/witch-1
+          - level: 2
+            tag: spell-level/witch-2
+          - level: 3
+            tag: spell-level/witch-3
+          - level: 4
+            tag: spell-level/witch-4
+          - level: 5
+            tag: spell-level/witch-5
+          - level: 6
+            tag: spell-level/witch-6
+          - level: 7
+            tag: spell-level/witch-7
+        caster-level: query-witch-caster-level
+        query-params:
+          class: spellcasting/witch
+          ability-for: spellcasting-ability-for/witch
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: witch-spells-8
+    name: "Witch Spells (8th)"
+    tags: [action]
+    decks:
+      - id: witch-prepared-8
+        name: "Prepared (8th)"
+        capacity:
+          - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2, spell-level/witch-3, spell-level/witch-4, spell-level/witch-5, spell-level/witch-6, spell-level/witch-7, spell-level/witch-8]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/witch
+              ability-for: spellcasting-ability-for/witch
+              spells-per-day: Witch Spells per Day (8th)
+              highest-spell-level: Witch Highest Spell Level
+              spell-level: 8
+    do:
+      - id: cast
+        cast: witch-prepared-8
+        spell-levels:
+          - level: 0
+            tag: spell-level/witch-0
+          - level: 1
+            tag: spell-level/witch-1
+          - level: 2
+            tag: spell-level/witch-2
+          - level: 3
+            tag: spell-level/witch-3
+          - level: 4
+            tag: spell-level/witch-4
+          - level: 5
+            tag: spell-level/witch-5
+          - level: 6
+            tag: spell-level/witch-6
+          - level: 7
+            tag: spell-level/witch-7
+          - level: 8
+            tag: spell-level/witch-8
+        caster-level: query-witch-caster-level
+        query-params:
+          class: spellcasting/witch
+          ability-for: spellcasting-ability-for/witch
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: witch-spells-9
+    name: "Witch Spells (9th)"
+    tags: [action]
+    decks:
+      - id: witch-prepared-9
+        name: "Prepared (9th)"
+        capacity:
+          - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2, spell-level/witch-3, spell-level/witch-4, spell-level/witch-5, spell-level/witch-6, spell-level/witch-7, spell-level/witch-8, spell-level/witch-9]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/witch
+              ability-for: spellcasting-ability-for/witch
+              spells-per-day: Witch Spells per Day (9th)
+              highest-spell-level: Witch Highest Spell Level
+              spell-level: 9
+    do:
+      - id: cast
+        cast: witch-prepared-9
+        spell-levels:
+          - level: 0
+            tag: spell-level/witch-0
+          - level: 1
+            tag: spell-level/witch-1
+          - level: 2
+            tag: spell-level/witch-2
+          - level: 3
+            tag: spell-level/witch-3
+          - level: 4
+            tag: spell-level/witch-4
+          - level: 5
+            tag: spell-level/witch-5
+          - level: 6
+            tag: spell-level/witch-6
+          - level: 7
+            tag: spell-level/witch-7
+          - level: 8
+            tag: spell-level/witch-8
+          - level: 9
+            tag: spell-level/witch-9
+        caster-level: query-witch-caster-level
+        query-params:
+          class: spellcasting/witch
+          ability-for: spellcasting-ability-for/witch
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
 ---
 
 ## Character Classes

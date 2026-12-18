@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, force]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-telekinetic-storm
+    base: spell
+    name: "Telekinetic Storm"
+    tags: [spell-level/psychic-9, school/evocation, force]
 ---
 
 # Telekinetic Storm

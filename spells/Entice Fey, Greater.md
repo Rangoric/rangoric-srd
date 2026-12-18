@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/calling]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-entice-fey-greater
+    base: spell
+    name: "Entice Fey, Greater"
+    tags: [spell-level/druid-9, school/conjuration, subschool/calling]
 ---
 
 # Entice Fey, Greater

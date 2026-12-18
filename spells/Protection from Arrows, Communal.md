@@ -20,6 +20,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-protection-from-arrows-communal
+    base: spell
+    name: "Protection from Arrows, Communal"
+    tags: [spell-level/alchemist-3, spell-level/psychic-3, spell-level/sorcerer-wizard-3, spell-level/summoner-3, school/abjuration]
 ---
 
 # Protection from Arrows, Communal

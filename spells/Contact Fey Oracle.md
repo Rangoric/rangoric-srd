@@ -17,6 +17,11 @@ duration: "Concentration"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-11
+cards:
+  - id: spell-contact-fey-oracle
+    base: spell
+    name: "Contact Fey Oracle"
+    tags: [spell-level/bard-5, spell-level/skald-5, spell-level/sorcerer-wizard-5, school/divination]
 ---
 
 # Contact Fey Oracle

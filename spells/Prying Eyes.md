@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-prying-eyes
+    base: spell
+    name: "Prying Eyes"
+    tags: [spell-level/mesmerist-5, spell-level/occultist-5, spell-level/psychic-5, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, spell-level/witch-5, school/divination]
 ---
 
 # Prying Eyes

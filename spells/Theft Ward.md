@@ -18,6 +18,11 @@ duration: "1 day"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-theft-ward
+    base: spell
+    name: "Theft Ward"
+    tags: [spell-level/cleric-1, spell-level/inquisitor-1, spell-level/mesmerist-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/abjuration]
 ---
 
 # Theft Ward

@@ -22,6 +22,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-protection-from-arrows
+    base: spell
+    name: "Protection from Arrows"
+    tags: [spell-level/alchemist-2, spell-level/bloodrager-2, spell-level/psychic-2, spell-level/sorcerer-wizard-2, spell-level/spiritualist-2, spell-level/summoner-2, school/abjuration]
 ---
 
 # Protection from Arrows

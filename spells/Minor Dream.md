@@ -26,6 +26,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/figment, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-minor-dream
+    base: spell
+    name: "Minor Dream"
+    tags: [spell-level/alchemist-2, spell-level/bard-3, spell-level/medium-2, spell-level/mesmerist-3, spell-level/psychic-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, spell-level/witch-2, school/illusion, subschool/figment, mind-affecting]
 ---
 
 # Minor Dream

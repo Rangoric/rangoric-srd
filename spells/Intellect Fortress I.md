@@ -15,6 +15,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-intellect-fortress-i
+    base: spell
+    name: "Intellect Fortress I"
+    tags: [spell-level/psychic-4, school/abjuration]
 ---
 
 # Intellect Fortress I

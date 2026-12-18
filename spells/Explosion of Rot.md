@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-explosion-of-rot
+    base: spell
+    name: "Explosion of Rot"
+    tags: [spell-level/druid-4, spell-level/hunter-4, school/necromancy]
 ---
 
 # Explosion of Rot

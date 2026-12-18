@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-plant-growth
+    base: spell
+    name: "Plant Growth"
+    tags: [spell-level/druid-3, spell-level/hunter-3, spell-level/ranger-3, school/transmutation]
 ---
 
 # Plant Growth

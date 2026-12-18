@@ -17,6 +17,11 @@ duration: "1 minute/level"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-aspect-of-the-wolf
+    base: spell
+    name: "Aspect of the Wolf"
+    tags: [spell-level/druid-5, spell-level/hunter-4, spell-level/ranger-4, school/transmutation, subschool/polymorph]
 ---
 
 # Aspect of the Wolf

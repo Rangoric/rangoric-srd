@@ -18,6 +18,11 @@ spell-resistance: "No"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-judgment-undone
+    base: spell
+    name: "Judgment Undone"
+    tags: [spell-level/cleric-9, spell-level/psychic-9, school/necromancy]
 ---
 
 # Judgment Undone

@@ -22,6 +22,11 @@ duration: "1 hour/level"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-youthful-appearance
+    base: spell
+    name: "Youthful Appearance"
+    tags: [spell-level/alchemist-1, spell-level/bard-1, spell-level/medium-1, spell-level/occultist-1, spell-level/psychic-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/transmutation, subschool/polymorph]
 ---
 
 # Youthful Appearance

@@ -19,6 +19,11 @@ duration: "1 minute/level (D), special see below"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-blessing-of-luck-and-resolve
+    base: spell
+    name: "Blessing of Luck and Resolve"
+    tags: [spell-level/cleric-2, spell-level/inquisitor-2, spell-level/paladin-2, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Blessing of Luck and Resolve

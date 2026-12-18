@@ -16,6 +16,11 @@ duration: "1 min./level (D)"
 tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-entropic-shield
+    base: spell
+    name: "Entropic Shield"
+    tags: [spell-level/cleric-1, spell-level/psychic-1, school/abjuration]
 ---
 
 # Entropic Shield

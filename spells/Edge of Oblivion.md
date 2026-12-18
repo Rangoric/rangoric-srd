@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-edge-of-oblivion
+    base: spell
+    name: "Edge of Oblivion"
+    tags: [spell-level/cleric-8, school/enchantment]
 ---
 
 # Edge of Oblivion

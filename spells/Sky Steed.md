@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-sky-steed
+    base: spell
+    name: "Sky Steed"
+    tags: [spell-level/paladin-3, school/transmutation, subschool/polymorph]
 ---
 
 # Sky Steed

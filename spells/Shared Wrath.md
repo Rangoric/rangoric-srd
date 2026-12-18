@@ -21,6 +21,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/enchantment, subschool/compulsion, emotion, mind-affecting]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-shared-wrath
+    base: spell
+    name: "Shared Wrath"
+    tags: [spell-level/inquisitor-4, school/enchantment, subschool/compulsion, emotion, mind-affecting]
 ---
 
 # Shared Wrath

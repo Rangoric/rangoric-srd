@@ -18,6 +18,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-scent-trail
+    base: spell
+    name: "Scent Trail"
+    tags: [spell-level/druid-2, spell-level/hunter-2, school/transmutation]
 ---
 
 # Scent Trail

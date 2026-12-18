@@ -23,6 +23,11 @@ spell-resistance: "No"
 status: draft
 pi-review: 2026-11-06
 tags: [good, school/evocation]
+cards:
+  - id: spell-sanctify-corpse
+    base: spell
+    name: "Sanctify Corpse"
+    tags: [spell-level/cleric-1, spell-level/inquisitor-1, spell-level/paladin-1, spell-level/spiritualist-1, spell-level/witch-1, good, school/evocation]
 ---
 
 # Sanctify Corpse

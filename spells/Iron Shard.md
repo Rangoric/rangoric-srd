@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/conjuration, subschool/creation, cold-iron]
 status: draft
 pi-review: 2026-11-11
+cards:
+  - id: spell-iron-shard
+    base: spell
+    name: "Iron Shard"
+    tags: [spell-level/bard-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, school/conjuration, subschool/creation, cold-iron]
 ---
 
 # Iron Shard

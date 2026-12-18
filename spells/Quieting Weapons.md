@@ -26,6 +26,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-quieting-weapons
+    base: spell
+    name: "Quieting Weapons"
+    tags: [spell-level/bard-4, spell-level/cleric-4, spell-level/hunter-3, spell-level/inquisitor-4, spell-level/magus-4, spell-level/occultist-4, spell-level/psychic-4, spell-level/ranger-3, spell-level/skald-4, spell-level/sorcerer-wizard-4, spell-level/spiritualist-4, school/illusion, subschool/glamer]
 ---
 
 # Quieting Weapons

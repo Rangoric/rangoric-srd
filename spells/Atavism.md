@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-atavism
+    base: spell
+    name: "Atavism"
+    tags: [spell-level/druid-4, spell-level/hunter-4, school/transmutation]
 ---
 
 # Atavism

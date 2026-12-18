@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [lawful, school/evocation]
+cards:
+  - id: spell-orders-wrath
+    base: spell
+    name: "Order’s Wrath"
+    tags: [spell-level/inquisitor-4, lawful, school/evocation]
 ---
 
 # Order’s Wrath

@@ -44,6 +44,9 @@ decks:
     capacity:
       - tag: sorcerer-bloodline-power/20
         value: 1
+  - id: sorcerer-spell-levels
+    name: "Spell Levels"
+    cards: [sorcerer-spells-0, sorcerer-spells-1, sorcerer-spells-2, sorcerer-spells-3, sorcerer-spells-4, sorcerer-spells-5, sorcerer-spells-6, sorcerer-spells-7, sorcerer-spells-8, sorcerer-spells-9]
 cards:
   - id: sorcerer-spellcasting
     name: "Sorcerer Spellcasting"
@@ -65,6 +68,7 @@ cards:
   - id: sorcerer-spellcasting-1
     base: sorcerer-spellcasting
     name: "Sorcerer Spellcasting 1"
+    decks: [sorcerer-spell-levels]
     prerequisites:
       - query: query-class-levels
         query-params:
@@ -814,6 +818,435 @@ cards:
       - at-most: 3
   - id: sorcerer-cantrips
     name: "Cantrips"
+  - id: sorcerer-spells-0
+    name: "Sorcerer Spells (0)"
+    tags: [action]
+    decks:
+      - id: sorcerer-known-0
+        name: "Known (0)"
+        capacity:
+          - tag: spell-level/sorcerer-wizard-0
+            value: query-spells-known
+            query-params:
+              spells-known: Sorcerer Spells Known (0)
+    do:
+      - id: cast
+        cast: sorcerer-known-0
+        spell-levels:
+          - level: 0
+            tag: spell-level/sorcerer-wizard-0
+        caster-level: query-sorcerer-caster-level
+        query-params:
+          class: spellcasting/sorcerer
+          ability-for: spellcasting-ability-for/sorcerer
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+  - id: sorcerer-spells-1
+    name: "Sorcerer Spells (1st)"
+    tags: [action]
+    decks:
+      - id: sorcerer-known-1
+        name: "Known (1st)"
+        capacity:
+          - tag: spell-level/sorcerer-wizard-1
+            value: query-spells-known
+            query-params:
+              spells-known: Sorcerer Spells Known (1st)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/sorcerer
+          ability-for: spellcasting-ability-for/sorcerer
+          spells-per-day: Sorcerer Spells per Day (1st)
+          highest-spell-level: Sorcerer Highest Spell Level
+          spell-level: 1
+    do:
+      - id: cast
+        cast: [sorcerer-known-0, sorcerer-known-1]
+        spell-levels:
+          - level: 0
+            tag: spell-level/sorcerer-wizard-0
+          - level: 1
+            tag: spell-level/sorcerer-wizard-1
+        caster-level: query-sorcerer-caster-level
+        query-params:
+          class: spellcasting/sorcerer
+          ability-for: spellcasting-ability-for/sorcerer
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: sorcerer-spells-2
+    name: "Sorcerer Spells (2nd)"
+    tags: [action]
+    decks:
+      - id: sorcerer-known-2
+        name: "Known (2nd)"
+        capacity:
+          - tag: spell-level/sorcerer-wizard-2
+            value: query-spells-known
+            query-params:
+              spells-known: Sorcerer Spells Known (2nd)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/sorcerer
+          ability-for: spellcasting-ability-for/sorcerer
+          spells-per-day: Sorcerer Spells per Day (2nd)
+          highest-spell-level: Sorcerer Highest Spell Level
+          spell-level: 2
+    do:
+      - id: cast
+        cast: [sorcerer-known-0, sorcerer-known-1, sorcerer-known-2]
+        spell-levels:
+          - level: 0
+            tag: spell-level/sorcerer-wizard-0
+          - level: 1
+            tag: spell-level/sorcerer-wizard-1
+          - level: 2
+            tag: spell-level/sorcerer-wizard-2
+        caster-level: query-sorcerer-caster-level
+        query-params:
+          class: spellcasting/sorcerer
+          ability-for: spellcasting-ability-for/sorcerer
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: sorcerer-spells-3
+    name: "Sorcerer Spells (3rd)"
+    tags: [action]
+    decks:
+      - id: sorcerer-known-3
+        name: "Known (3rd)"
+        capacity:
+          - tag: spell-level/sorcerer-wizard-3
+            value: query-spells-known
+            query-params:
+              spells-known: Sorcerer Spells Known (3rd)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/sorcerer
+          ability-for: spellcasting-ability-for/sorcerer
+          spells-per-day: Sorcerer Spells per Day (3rd)
+          highest-spell-level: Sorcerer Highest Spell Level
+          spell-level: 3
+    do:
+      - id: cast
+        cast: [sorcerer-known-0, sorcerer-known-1, sorcerer-known-2, sorcerer-known-3]
+        spell-levels:
+          - level: 0
+            tag: spell-level/sorcerer-wizard-0
+          - level: 1
+            tag: spell-level/sorcerer-wizard-1
+          - level: 2
+            tag: spell-level/sorcerer-wizard-2
+          - level: 3
+            tag: spell-level/sorcerer-wizard-3
+        caster-level: query-sorcerer-caster-level
+        query-params:
+          class: spellcasting/sorcerer
+          ability-for: spellcasting-ability-for/sorcerer
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: sorcerer-spells-4
+    name: "Sorcerer Spells (4th)"
+    tags: [action]
+    decks:
+      - id: sorcerer-known-4
+        name: "Known (4th)"
+        capacity:
+          - tag: spell-level/sorcerer-wizard-4
+            value: query-spells-known
+            query-params:
+              spells-known: Sorcerer Spells Known (4th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/sorcerer
+          ability-for: spellcasting-ability-for/sorcerer
+          spells-per-day: Sorcerer Spells per Day (4th)
+          highest-spell-level: Sorcerer Highest Spell Level
+          spell-level: 4
+    do:
+      - id: cast
+        cast: [sorcerer-known-0, sorcerer-known-1, sorcerer-known-2, sorcerer-known-3, sorcerer-known-4]
+        spell-levels:
+          - level: 0
+            tag: spell-level/sorcerer-wizard-0
+          - level: 1
+            tag: spell-level/sorcerer-wizard-1
+          - level: 2
+            tag: spell-level/sorcerer-wizard-2
+          - level: 3
+            tag: spell-level/sorcerer-wizard-3
+          - level: 4
+            tag: spell-level/sorcerer-wizard-4
+        caster-level: query-sorcerer-caster-level
+        query-params:
+          class: spellcasting/sorcerer
+          ability-for: spellcasting-ability-for/sorcerer
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: sorcerer-spells-5
+    name: "Sorcerer Spells (5th)"
+    tags: [action]
+    decks:
+      - id: sorcerer-known-5
+        name: "Known (5th)"
+        capacity:
+          - tag: spell-level/sorcerer-wizard-5
+            value: query-spells-known
+            query-params:
+              spells-known: Sorcerer Spells Known (5th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/sorcerer
+          ability-for: spellcasting-ability-for/sorcerer
+          spells-per-day: Sorcerer Spells per Day (5th)
+          highest-spell-level: Sorcerer Highest Spell Level
+          spell-level: 5
+    do:
+      - id: cast
+        cast: [sorcerer-known-0, sorcerer-known-1, sorcerer-known-2, sorcerer-known-3, sorcerer-known-4, sorcerer-known-5]
+        spell-levels:
+          - level: 0
+            tag: spell-level/sorcerer-wizard-0
+          - level: 1
+            tag: spell-level/sorcerer-wizard-1
+          - level: 2
+            tag: spell-level/sorcerer-wizard-2
+          - level: 3
+            tag: spell-level/sorcerer-wizard-3
+          - level: 4
+            tag: spell-level/sorcerer-wizard-4
+          - level: 5
+            tag: spell-level/sorcerer-wizard-5
+        caster-level: query-sorcerer-caster-level
+        query-params:
+          class: spellcasting/sorcerer
+          ability-for: spellcasting-ability-for/sorcerer
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: sorcerer-spells-6
+    name: "Sorcerer Spells (6th)"
+    tags: [action]
+    decks:
+      - id: sorcerer-known-6
+        name: "Known (6th)"
+        capacity:
+          - tag: spell-level/sorcerer-wizard-6
+            value: query-spells-known
+            query-params:
+              spells-known: Sorcerer Spells Known (6th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/sorcerer
+          ability-for: spellcasting-ability-for/sorcerer
+          spells-per-day: Sorcerer Spells per Day (6th)
+          highest-spell-level: Sorcerer Highest Spell Level
+          spell-level: 6
+    do:
+      - id: cast
+        cast: [sorcerer-known-0, sorcerer-known-1, sorcerer-known-2, sorcerer-known-3, sorcerer-known-4, sorcerer-known-5, sorcerer-known-6]
+        spell-levels:
+          - level: 0
+            tag: spell-level/sorcerer-wizard-0
+          - level: 1
+            tag: spell-level/sorcerer-wizard-1
+          - level: 2
+            tag: spell-level/sorcerer-wizard-2
+          - level: 3
+            tag: spell-level/sorcerer-wizard-3
+          - level: 4
+            tag: spell-level/sorcerer-wizard-4
+          - level: 5
+            tag: spell-level/sorcerer-wizard-5
+          - level: 6
+            tag: spell-level/sorcerer-wizard-6
+        caster-level: query-sorcerer-caster-level
+        query-params:
+          class: spellcasting/sorcerer
+          ability-for: spellcasting-ability-for/sorcerer
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: sorcerer-spells-7
+    name: "Sorcerer Spells (7th)"
+    tags: [action]
+    decks:
+      - id: sorcerer-known-7
+        name: "Known (7th)"
+        capacity:
+          - tag: spell-level/sorcerer-wizard-7
+            value: query-spells-known
+            query-params:
+              spells-known: Sorcerer Spells Known (7th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/sorcerer
+          ability-for: spellcasting-ability-for/sorcerer
+          spells-per-day: Sorcerer Spells per Day (7th)
+          highest-spell-level: Sorcerer Highest Spell Level
+          spell-level: 7
+    do:
+      - id: cast
+        cast: [sorcerer-known-0, sorcerer-known-1, sorcerer-known-2, sorcerer-known-3, sorcerer-known-4, sorcerer-known-5, sorcerer-known-6, sorcerer-known-7]
+        spell-levels:
+          - level: 0
+            tag: spell-level/sorcerer-wizard-0
+          - level: 1
+            tag: spell-level/sorcerer-wizard-1
+          - level: 2
+            tag: spell-level/sorcerer-wizard-2
+          - level: 3
+            tag: spell-level/sorcerer-wizard-3
+          - level: 4
+            tag: spell-level/sorcerer-wizard-4
+          - level: 5
+            tag: spell-level/sorcerer-wizard-5
+          - level: 6
+            tag: spell-level/sorcerer-wizard-6
+          - level: 7
+            tag: spell-level/sorcerer-wizard-7
+        caster-level: query-sorcerer-caster-level
+        query-params:
+          class: spellcasting/sorcerer
+          ability-for: spellcasting-ability-for/sorcerer
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: sorcerer-spells-8
+    name: "Sorcerer Spells (8th)"
+    tags: [action]
+    decks:
+      - id: sorcerer-known-8
+        name: "Known (8th)"
+        capacity:
+          - tag: spell-level/sorcerer-wizard-8
+            value: query-spells-known
+            query-params:
+              spells-known: Sorcerer Spells Known (8th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/sorcerer
+          ability-for: spellcasting-ability-for/sorcerer
+          spells-per-day: Sorcerer Spells per Day (8th)
+          highest-spell-level: Sorcerer Highest Spell Level
+          spell-level: 8
+    do:
+      - id: cast
+        cast: [sorcerer-known-0, sorcerer-known-1, sorcerer-known-2, sorcerer-known-3, sorcerer-known-4, sorcerer-known-5, sorcerer-known-6, sorcerer-known-7, sorcerer-known-8]
+        spell-levels:
+          - level: 0
+            tag: spell-level/sorcerer-wizard-0
+          - level: 1
+            tag: spell-level/sorcerer-wizard-1
+          - level: 2
+            tag: spell-level/sorcerer-wizard-2
+          - level: 3
+            tag: spell-level/sorcerer-wizard-3
+          - level: 4
+            tag: spell-level/sorcerer-wizard-4
+          - level: 5
+            tag: spell-level/sorcerer-wizard-5
+          - level: 6
+            tag: spell-level/sorcerer-wizard-6
+          - level: 7
+            tag: spell-level/sorcerer-wizard-7
+          - level: 8
+            tag: spell-level/sorcerer-wizard-8
+        caster-level: query-sorcerer-caster-level
+        query-params:
+          class: spellcasting/sorcerer
+          ability-for: spellcasting-ability-for/sorcerer
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: sorcerer-spells-9
+    name: "Sorcerer Spells (9th)"
+    tags: [action]
+    decks:
+      - id: sorcerer-known-9
+        name: "Known (9th)"
+        capacity:
+          - tag: spell-level/sorcerer-wizard-9
+            value: query-spells-known
+            query-params:
+              spells-known: Sorcerer Spells Known (9th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/sorcerer
+          ability-for: spellcasting-ability-for/sorcerer
+          spells-per-day: Sorcerer Spells per Day (9th)
+          highest-spell-level: Sorcerer Highest Spell Level
+          spell-level: 9
+    do:
+      - id: cast
+        cast: [sorcerer-known-0, sorcerer-known-1, sorcerer-known-2, sorcerer-known-3, sorcerer-known-4, sorcerer-known-5, sorcerer-known-6, sorcerer-known-7, sorcerer-known-8, sorcerer-known-9]
+        spell-levels:
+          - level: 0
+            tag: spell-level/sorcerer-wizard-0
+          - level: 1
+            tag: spell-level/sorcerer-wizard-1
+          - level: 2
+            tag: spell-level/sorcerer-wizard-2
+          - level: 3
+            tag: spell-level/sorcerer-wizard-3
+          - level: 4
+            tag: spell-level/sorcerer-wizard-4
+          - level: 5
+            tag: spell-level/sorcerer-wizard-5
+          - level: 6
+            tag: spell-level/sorcerer-wizard-6
+          - level: 7
+            tag: spell-level/sorcerer-wizard-7
+          - level: 8
+            tag: spell-level/sorcerer-wizard-8
+          - level: 9
+            tag: spell-level/sorcerer-wizard-9
+        caster-level: query-sorcerer-caster-level
+        query-params:
+          class: spellcasting/sorcerer
+          ability-for: spellcasting-ability-for/sorcerer
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
 ---
 
 ## Character Classes

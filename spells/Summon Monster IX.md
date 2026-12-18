@@ -17,6 +17,11 @@ level:
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-summon-monster-ix
+    base: spell
+    name: "Summon Monster IX"
+    tags: [spell-level/cleric-9, spell-level/psychic-9, spell-level/sorcerer-wizard-9, spell-level/witch-9, school/conjuration, subschool/summoning]
 ---
 
 # Summon Monster IX

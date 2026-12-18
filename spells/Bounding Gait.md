@@ -17,6 +17,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-bounding-gait
+    base: spell
+    name: "Bounding Gait"
+    tags: [spell-level/sorcerer-wizard-2, school/transmutation]
 ---
 
 # Bounding Gait

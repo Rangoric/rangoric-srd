@@ -15,6 +15,11 @@ targets: "One or more creatures, no two of which can be more than 30 ft. apart"
 tags: [school/evocation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-heroic-fortune-mass
+    base: spell
+    name: "Heroic Fortune, Mass"
+    tags: [spell-level/bard-4, spell-level/cleric-5, spell-level/skald-4, school/evocation]
 ---
 
 # Heroic Fortune, Mass

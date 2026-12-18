@@ -28,6 +28,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-sleep
+    base: spell
+    name: "Sleep"
+    tags: [spell-level/bard-1, spell-level/mesmerist-1, spell-level/occultist-1, spell-level/psychic-1, spell-level/shaman-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Sleep

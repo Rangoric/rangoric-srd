@@ -12,6 +12,11 @@ targets: "Up to ten creatures, no two of which can be more than 30 ft. apart"
 tags: [school/evocation, force]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-superior-magic-missile
+    base: spell
+    name: "Superior Magic Missile"
+    tags: [spell-level/sorcerer-wizard-6, school/evocation, force]
 ---
 
 # Superior Magic Missile

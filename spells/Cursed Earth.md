@@ -22,6 +22,11 @@ spell-resistance: "No"
 status: draft
 pi-review: 2026-11-06
 tags: [evil, school/necromancy, curse]
+cards:
+  - id: spell-cursed-earth
+    base: spell
+    name: "Cursed Earth"
+    tags: [spell-level/cleric-9, spell-level/sorcerer-wizard-9, spell-level/witch-9, evil, school/necromancy, curse]
 ---
 
 # Cursed Earth

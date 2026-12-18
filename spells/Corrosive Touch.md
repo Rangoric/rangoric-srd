@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/conjuration, subschool/creation, acid]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-corrosive-touch
+    base: spell
+    name: "Corrosive Touch"
+    tags: [spell-level/bloodrager-1, spell-level/magus-1, spell-level/sorcerer-wizard-1, spell-level/summoner-1, school/conjuration, subschool/creation, acid]
 ---
 
 # Corrosive Touch

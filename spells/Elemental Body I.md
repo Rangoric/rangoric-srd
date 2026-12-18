@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: spell-elemental-body-i
+    base: spell
+    name: "Elemental Body I"
+    tags: [spell-level/alchemist-4, spell-level/bloodrager-4, spell-level/magus-4, spell-level/sorcerer-wizard-4, school/transmutation, subschool/polymorph]
 ---
 
 # Elemental Body I

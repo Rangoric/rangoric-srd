@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
 tags: [good, school/conjuration, subschool/healing, mind-affecting]
+cards:
+  - id: spell-blaze-of-glory
+    base: spell
+    name: "Blaze of Glory"
+    tags: [spell-level/paladin-4, good, school/conjuration, subschool/healing, mind-affecting]
 ---
 
 # Blaze of Glory

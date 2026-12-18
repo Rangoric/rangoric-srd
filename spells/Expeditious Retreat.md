@@ -26,6 +26,11 @@ duration: "1 min./level (D)"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-expeditious-retreat
+    base: spell
+    name: "Expeditious Retreat"
+    tags: [spell-level/alchemist-1, spell-level/bard-1, spell-level/bloodrager-1, spell-level/inquisitor-1, spell-level/magus-1, spell-level/medium-1, spell-level/mesmerist-1, spell-level/occultist-1, spell-level/psychic-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, spell-level/spiritualist-1, spell-level/summoner-1, school/transmutation]
 ---
 
 # Expeditious Retreat

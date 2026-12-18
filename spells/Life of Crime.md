@@ -26,6 +26,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, curse, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-life-of-crime
+    base: spell
+    name: "Life of Crime"
+    tags: [spell-level/antipaladin-4, spell-level/bard-6, spell-level/mesmerist-6, spell-level/psychic-8, spell-level/skald-6, spell-level/sorcerer-wizard-8, school/enchantment, subschool/compulsion, curse, mind-affecting]
 ---
 
 # Life of Crime

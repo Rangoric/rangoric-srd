@@ -15,6 +15,11 @@ duration: "Instantaneous; see text"
 tags: [school/evocation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-borrow-fortune
+    base: spell
+    name: "Borrow Fortune"
+    tags: [spell-level/medium-3, spell-level/oracle-3, spell-level/psychic-3, school/evocation]
 ---
 
 # Borrow Fortune

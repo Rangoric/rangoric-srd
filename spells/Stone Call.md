@@ -24,6 +24,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation, earth]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-stone-call
+    base: spell
+    name: "Stone Call"
+    tags: [spell-level/bloodrager-2, spell-level/druid-2, spell-level/hunter-2, spell-level/magus-2, spell-level/ranger-2, spell-level/sorcerer-wizard-2, school/conjuration, subschool/creation, earth]
 ---
 
 # Stone Call

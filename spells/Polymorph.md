@@ -19,6 +19,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-polymorph
+    base: spell
+    name: "Polymorph"
+    tags: [spell-level/alchemist-5, spell-level/sorcerer-wizard-5, school/transmutation, subschool/polymorph]
 ---
 
 # Polymorph

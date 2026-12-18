@@ -19,6 +19,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-polymorph-familiar
+    base: spell
+    name: "Polymorph Familiar"
+    tags: [spell-level/shaman-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/transmutation, subschool/polymorph]
 ---
 
 # Polymorph Familiar

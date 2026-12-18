@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation, earth]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-calcific-touch
+    base: spell
+    name: "Calcific Touch"
+    tags: [spell-level/bloodrager-4, spell-level/psychic-4, spell-level/sorcerer-wizard-4, school/transmutation, earth]
 ---
 
 # Calcific Touch

@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, water]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-vortex
+    base: spell
+    name: "Vortex"
+    tags: [spell-level/druid-7, spell-level/shaman-7, spell-level/sorcerer-wizard-7, school/evocation, water]
 ---
 
 # Vortex

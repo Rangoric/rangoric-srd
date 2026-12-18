@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
 tags: [good, school/evocation]
+cards:
+  - id: spell-wake-of-light
+    base: spell
+    name: "Wake of Light"
+    tags: [spell-level/paladin-2, good, school/evocation]
 ---
 
 # Wake of Light

@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation, language-dependent]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-litany-of-vengeance
+    base: spell
+    name: "Litany of Vengeance"
+    tags: [spell-level/antipaladin-4, spell-level/inquisitor-5, spell-level/paladin-4, school/transmutation, language-dependent]
 ---
 
 # Litany of Vengeance

@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-cultural-adaptation
+    base: spell
+    name: "Cultural Adaptation"
+    tags: [spell-level/bard-1, spell-level/cleric-1, spell-level/medium-1, spell-level/occultist-1, spell-level/psychic-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, school/divination]
 ---
 
 # Cultural Adaptation

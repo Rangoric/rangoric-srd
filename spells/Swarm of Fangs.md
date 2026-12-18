@@ -23,6 +23,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-swarm-of-fangs
+    base: spell
+    name: "Swarm of Fangs"
+    tags: [spell-level/druid-3, spell-level/hunter-3, spell-level/psychic-3, spell-level/sorcerer-wizard-3, spell-level/summoner-3, spell-level/witch-3, school/conjuration, subschool/summoning]
 ---
 
 # Swarm of Fangs

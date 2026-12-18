@@ -24,6 +24,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [evil, school/necromancy]
+cards:
+  - id: spell-eyebite
+    base: spell
+    name: "Eyebite"
+    tags: [spell-level/alchemist-6, spell-level/bard-6, spell-level/mesmerist-6, spell-level/skald-6, spell-level/sorcerer-wizard-6, spell-level/spiritualist-6, spell-level/witch-6, evil, school/necromancy]
 ---
 
 # Eyebite

@@ -16,6 +16,11 @@ spell-resistance: "No"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-ward-the-faithful
+    base: spell
+    name: "Ward the Faithful"
+    tags: [spell-level/inquisitor-3, school/abjuration]
 ---
 
 # Ward the Faithful

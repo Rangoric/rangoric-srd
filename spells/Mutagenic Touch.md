@@ -17,6 +17,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-mutagenic-touch
+    base: spell
+    name: "Mutagenic Touch"
+    tags: [spell-level/alchemist-4, school/transmutation]
 ---
 
 # Mutagenic Touch

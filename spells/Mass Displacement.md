@@ -18,6 +18,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-11
+cards:
+  - id: spell-mass-displacement
+    base: spell
+    name: "Mass Displacement"
+    tags: [spell-level/sorcerer-wizard-8, school/conjuration, subschool/creation]
 ---
 
 # Mass Displacement

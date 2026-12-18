@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, air]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-whirlwind
+    base: spell
+    name: "Whirlwind"
+    tags: [spell-level/druid-8, spell-level/shaman-8, school/evocation, air]
 ---
 
 # Whirlwind

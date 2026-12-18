@@ -18,6 +18,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-rapid-repair
+    base: spell
+    name: "Rapid Repair"
+    tags: [spell-level/cleric-5, spell-level/occultist-4, spell-level/sorcerer-wizard-5, school/transmutation]
 ---
 
 # Rapid Repair

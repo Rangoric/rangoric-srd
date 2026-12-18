@@ -15,6 +15,11 @@ duration: "1 hour/level (D)"
 status: draft
 pi-review: 2026-11-06
 tags: [evil, school/necromancy]
+cards:
+  - id: spell-shadow-projection
+    base: spell
+    name: "Shadow Projection"
+    tags: [spell-level/sorcerer-wizard-4, evil, school/necromancy]
 ---
 
 # Shadow Projection

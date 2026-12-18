@@ -18,6 +18,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-repel-wood
+    base: spell
+    name: "Repel Wood"
+    tags: [spell-level/druid-6, spell-level/hunter-6, school/transmutation]
 ---
 
 # Repel Wood

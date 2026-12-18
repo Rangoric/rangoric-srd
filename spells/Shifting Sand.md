@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/transmutation, earth]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: spell-shifting-sand
+    base: spell
+    name: "Shifting Sand"
+    tags: [spell-level/druid-3, spell-level/hunter-3, spell-level/sorcerer-wizard-3, school/transmutation, earth]
 ---
 
 # Shifting Sand

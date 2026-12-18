@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, emotion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-forced-repentance
+    base: spell
+    name: "Forced Repentance"
+    tags: [spell-level/inquisitor-4, spell-level/paladin-4, school/enchantment, subschool/compulsion, emotion, mind-affecting]
 ---
 
 # Forced Repentance

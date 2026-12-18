@@ -16,6 +16,11 @@ duration: "See text"
 status: draft
 pi-review: 2026-11-10
 tags: [good, evil, school/evocation]
+cards:
+  - id: spell-expunge
+    base: spell
+    name: "Expunge"
+    tags: [spell-level/cleric-4, spell-level/paladin-2, good, evil, school/evocation]
 ---
 
 # Expunge

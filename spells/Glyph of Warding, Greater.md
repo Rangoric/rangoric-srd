@@ -8,6 +8,11 @@ level:
 tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-glyph-of-warding-greater
+    base: spell
+    name: "Glyph of Warding, Greater"
+    tags: [spell-level/cleric-6, spell-level/inquisitor-6, school/abjuration]
 ---
 
 # Glyph of Warding, Greater

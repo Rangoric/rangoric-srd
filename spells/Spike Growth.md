@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-spike-growth
+    base: spell
+    name: "Spike Growth"
+    tags: [spell-level/druid-3, spell-level/hunter-2, spell-level/ranger-2, school/transmutation]
 ---
 
 # Spike Growth

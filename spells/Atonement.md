@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-atonement
+    base: spell
+    name: "Atonement"
+    tags: [spell-level/cleric-5, spell-level/druid-5, spell-level/hunter-5, spell-level/inquisitor-5, school/abjuration]
 ---
 
 # Atonement

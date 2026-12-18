@@ -27,6 +27,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-restoration-lesser
+    base: spell
+    name: "Restoration, Lesser"
+    tags: [spell-level/alchemist-2, spell-level/apothecary-2, spell-level/cleric-2, spell-level/druid-2, spell-level/hunter-2, spell-level/inquisitor-2, spell-level/mesmerist-2, spell-level/paladin-1, spell-level/shaman-2, spell-level/spiritualist-2, spell-level/totem-mage-2, school/conjuration, subschool/healing]
 ---
 
 # Restoration, Lesser

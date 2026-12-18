@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, pain, sonic]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-piercing-shriek
+    base: spell
+    name: "Piercing Shriek"
+    tags: [spell-level/bard-2, spell-level/psychic-2, spell-level/skald-2, school/evocation, pain, sonic]
 ---
 
 # Piercing Shriek

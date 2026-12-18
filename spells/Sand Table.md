@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-sand-table
+    base: spell
+    name: "Sand Table"
+    tags: [spell-level/bard-3, spell-level/hunter-3, spell-level/medium-3, spell-level/ranger-3, spell-level/skald-3, spell-level/sorcerer-wizard-4, school/divination]
 ---
 
 # Sand Table

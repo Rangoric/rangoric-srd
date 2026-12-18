@@ -20,6 +20,11 @@ spell-resistance: "Yes (harmless)"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [good, school/abjuration]
+cards:
+  - id: spell-holy-aura
+    base: spell
+    name: "Holy Aura"
+    tags: [spell-level/cleric-8, good, school/abjuration]
 ---
 
 # Holy Aura

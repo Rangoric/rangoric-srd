@@ -18,6 +18,11 @@ duration: "See text"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-mirror-strike
+    base: spell
+    name: "Mirror Strike"
+    tags: [spell-level/bloodrager-1, spell-level/magus-1, spell-level/psychic-1, spell-level/sorcerer-wizard-1, school/transmutation]
 ---
 
 # Mirror Strike

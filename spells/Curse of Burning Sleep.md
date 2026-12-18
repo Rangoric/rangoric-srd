@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation, curse, fire]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-curse-of-burning-sleep
+    base: spell
+    name: "Curse of Burning Sleep"
+    tags: [spell-level/psychic-4, spell-level/shaman-4, spell-level/sorcerer-wizard-4, spell-level/witch-4, school/transmutation, curse, fire]
 ---
 
 # Curse of Burning Sleep

@@ -18,6 +18,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-stumble-gap
+    base: spell
+    name: "Stumble Gap"
+    tags: [spell-level/sorcerer-wizard-1, school/conjuration, subschool/creation]
 ---
 
 # Stumble Gap

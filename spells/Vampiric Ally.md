@@ -17,6 +17,11 @@ spell-resistance: "Yes A familiar enchanted with *vampiric ally* becomes a valua
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-vampiric-ally
+    base: spell
+    name: "Vampiric Ally"
+    tags: [spell-level/sorcerer-wizard-3, school/necromancy]
 ---
 
 # Vampiric Ally

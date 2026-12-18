@@ -25,6 +25,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [evil, school/necromancy, disease]
+cards:
+  - id: spell-contagion
+    base: spell
+    name: "Contagion"
+    tags: [spell-level/antipaladin-3, spell-level/bloodrager-4, spell-level/cleric-3, spell-level/druid-3, spell-level/hunter-3, spell-level/sorcerer-wizard-4, evil, school/necromancy, disease]
 ---
 
 # Contagion

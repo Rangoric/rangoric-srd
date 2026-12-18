@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation, air]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-wind-blades
+    base: spell
+    name: "Wind Blades"
+    tags: [spell-level/druid-5, spell-level/hunter-5, spell-level/magus-5, spell-level/sorcerer-wizard-5, spell-level/witch-5, school/transmutation, air]
 ---
 
 # Wind Blades

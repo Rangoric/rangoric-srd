@@ -20,6 +20,11 @@ spell-resistance: "Yes (object), see text"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-thunder-fire
+    base: spell
+    name: "Thunder Fire"
+    tags: [spell-level/bard-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/transmutation]
 ---
 
 # Thunder Fire

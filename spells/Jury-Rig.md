@@ -24,6 +24,11 @@ spell-resistance: "Yes (harmless, object)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-jury-rig
+    base: spell
+    name: "Jury-Rig"
+    tags: [spell-level/bard-1, spell-level/magus-1, spell-level/occultist-1, spell-level/psychic-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, spell-level/summoner-1, spell-level/witch-1, school/transmutation]
 ---
 
 # Jury-Rig

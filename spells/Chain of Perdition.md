@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, force]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-chain-of-perdition
+    base: spell
+    name: "Chain of Perdition"
+    tags: [spell-level/bloodrager-3, spell-level/cleric-3, spell-level/psychic-3, spell-level/sorcerer-wizard-3, school/evocation, force]
 ---
 
 # Chain of Perdition

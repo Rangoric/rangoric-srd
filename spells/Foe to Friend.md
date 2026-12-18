@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-foe-to-friend
+    base: spell
+    name: "Foe to Friend"
+    tags: [spell-level/bard-5, spell-level/mesmerist-5, spell-level/psychic-7, spell-level/skald-5, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Foe to Friend

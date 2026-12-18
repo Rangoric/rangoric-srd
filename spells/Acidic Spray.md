@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/conjuration, subschool/creation, acid]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-acidic-spray
+    base: spell
+    name: "Acidic Spray"
+    tags: [spell-level/magus-5, spell-level/sorcerer-wizard-5, school/conjuration, subschool/creation, acid]
 ---
 
 # Acidic Spray

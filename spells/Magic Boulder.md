@@ -12,6 +12,11 @@ target: "Up to three boulders touched"
 tags: [school/transmutation, earth]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-magic-boulder
+    base: spell
+    name: "Magic Boulder"
+    tags: [spell-level/cleric-2, spell-level/druid-2, spell-level/hunter-2, school/transmutation, earth]
 ---
 
 # Magic Boulder

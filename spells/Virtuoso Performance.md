@@ -14,6 +14,11 @@ duration: "1 round/level"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-virtuoso-performance
+    base: spell
+    name: "Virtuoso Performance"
+    tags: [spell-level/bard-4, spell-level/skald-4, school/transmutation]
 ---
 
 # Virtuoso Performance

@@ -24,6 +24,11 @@ spell-resistance: "No or Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-12
+cards:
+  - id: spell-nap
+    base: spell
+    name: "Nap"
+    tags: [spell-level/hunter-3, spell-level/ranger-3, spell-level/sorcerer-wizard-4, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Nap

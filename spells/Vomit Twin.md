@@ -19,6 +19,11 @@ duration: "1 round/level"
 tags: [school/conjuration, subschool/creation, subschool/teleportation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-vomit-twin
+    base: spell
+    name: "Vomit Twin"
+    tags: [spell-level/alchemist-3, spell-level/magus-3, spell-level/psychic-4, spell-level/sorcerer-wizard-4, spell-level/summoner-3, school/conjuration, subschool/creation, subschool/teleportation]
 ---
 
 # Vomit Twin

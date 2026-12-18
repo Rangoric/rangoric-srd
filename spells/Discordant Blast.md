@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, sonic]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-discordant-blast
+    base: spell
+    name: "Discordant Blast"
+    tags: [spell-level/bard-4, spell-level/skald-4, school/evocation, sonic]
 ---
 
 # Discordant Blast

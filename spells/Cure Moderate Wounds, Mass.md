@@ -15,6 +15,11 @@ level:
 tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-cure-moderate-wounds-mass
+    base: spell
+    name: "Cure Moderate Wounds, Mass"
+    tags: [spell-level/bard-6, spell-level/cleric-6, spell-level/druid-7, spell-level/inquisitor-6, spell-level/occultist-6, spell-level/shaman-6, spell-level/skald-6, spell-level/witch-7, school/conjuration, subschool/healing]
 ---
 
 # Cure Moderate Wounds, Mass

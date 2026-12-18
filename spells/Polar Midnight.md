@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation, cold, darkness]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-polar-midnight
+    base: spell
+    name: "Polar Midnight"
+    tags: [spell-level/cleric-9, spell-level/druid-9, spell-level/shaman-9, spell-level/witch-9, school/transmutation, cold, darkness]
 ---
 
 # Polar Midnight

@@ -21,6 +21,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-bullet-shield
+    base: spell
+    name: "Bullet Shield"
+    tags: [spell-level/alchemist-2, spell-level/bloodrager-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/sorcerer-wizard-2, school/abjuration]
 ---
 
 # Bullet Shield

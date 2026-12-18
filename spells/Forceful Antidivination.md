@@ -8,6 +8,11 @@ defense: "None"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-forceful-antidivination
+    base: spell
+    name: "Forceful Antidivination"
+    tags: [spell-level/sorcerer-wizard-8, school/abjuration]
 ---
 
 # Forceful Antidivination

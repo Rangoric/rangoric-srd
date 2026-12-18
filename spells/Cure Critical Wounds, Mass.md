@@ -12,6 +12,11 @@ level:
 tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-cure-critical-wounds-mass
+    base: spell
+    name: "Cure Critical Wounds, Mass"
+    tags: [spell-level/cleric-8, spell-level/druid-9, spell-level/shaman-8, spell-level/witch-9, school/conjuration, subschool/healing]
 ---
 
 # Cure Critical Wounds, Mass

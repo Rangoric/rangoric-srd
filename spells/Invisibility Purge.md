@@ -17,6 +17,11 @@ duration: "1 min./level (D)"
 tags: [school/evocation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-invisibility-purge
+    base: spell
+    name: "Invisibility Purge"
+    tags: [spell-level/cleric-3, spell-level/inquisitor-3, spell-level/occultist-3, spell-level/spiritualist-3, school/evocation]
 ---
 
 # Invisibility Purge

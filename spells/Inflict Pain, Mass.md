@@ -27,6 +27,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, mind-affecting, pain]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-inflict-pain-mass
+    base: spell
+    name: "Inflict Pain, Mass"
+    tags: [spell-level/antipaladin-4, spell-level/inquisitor-5, spell-level/medium-4, spell-level/mesmerist-5, spell-level/occultist-5, spell-level/psychic-6, spell-level/sorcerer-wizard-7, spell-level/spiritualist-5, spell-level/witch-7, school/enchantment, mind-affecting, pain]
 ---
 
 # Inflict Pain, Mass

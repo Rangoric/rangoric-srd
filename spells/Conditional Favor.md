@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-conditional-favor
+    base: spell
+    name: "Conditional Favor"
+    tags: [spell-level/antipaladin-1, spell-level/bard-2, spell-level/cleric-2, spell-level/inquisitor-2, spell-level/mesmerist-2, spell-level/occultist-2, spell-level/paladin-1, spell-level/skald-2, spell-level/witch-2, school/abjuration]
 ---
 
 # Conditional Favor

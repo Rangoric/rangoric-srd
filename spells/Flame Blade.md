@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, fire]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-flame-blade
+    base: spell
+    name: "Flame Blade"
+    tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/shaman-2, school/evocation, fire]
 ---
 
 # Flame Blade

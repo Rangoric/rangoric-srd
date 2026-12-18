@@ -19,6 +19,11 @@ duration: "1 minute/level"
 tags: [school/evocation, air]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-winds-of-vengeance
+    base: spell
+    name: "Winds of Vengeance"
+    tags: [spell-level/cleric-9, spell-level/druid-9, spell-level/shaman-9, spell-level/sorcerer-wizard-9, school/evocation, air]
 ---
 
 # Winds of Vengeance

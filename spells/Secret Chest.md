@@ -23,6 +23,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-secret-chest
+    base: spell
+    name: "Secret Chest"
+    tags: [spell-level/mesmerist-5, spell-level/occultist-5, spell-level/psychic-5, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, spell-level/witch-5, school/conjuration, subschool/summoning]
 ---
 
 # Secret Chest

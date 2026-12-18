@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-mages-private-sanctum
+    base: spell
+    name: "Mage’s Private Sanctum"
+    tags: [spell-level/medium-4, spell-level/mesmerist-5, spell-level/psychic-5, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, school/abjuration]
 ---
 
 # Mage’s Private Sanctum

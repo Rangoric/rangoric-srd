@@ -18,6 +18,11 @@ duration: "1 round/level"
 tags: [school/abjuration, mind-affecting, sonic]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-primal-scream
+    base: spell
+    name: "Primal Scream"
+    tags: [spell-level/bard-4, spell-level/mesmerist-4, spell-level/skald-4, school/abjuration, mind-affecting, sonic]
 ---
 
 # Primal Scream

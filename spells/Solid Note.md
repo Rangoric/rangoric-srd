@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-solid-note
+    base: spell
+    name: "Solid Note"
+    tags: [spell-level/bard-1, spell-level/skald-1, school/conjuration, subschool/creation]
 ---
 
 # Solid Note

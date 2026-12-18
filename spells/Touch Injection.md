@@ -18,6 +18,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-15
+cards:
+  - id: spell-touch-injection
+    base: spell
+    name: "Touch Injection"
+    tags: [spell-level/alchemist-2, spell-level/psychic-3, spell-level/sorcerer-wizard-3, school/transmutation]
 ---
 
 # Touch Injection

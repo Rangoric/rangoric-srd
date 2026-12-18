@@ -18,6 +18,11 @@ spell-resistance: "Yes (harmless, object)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-stabilize-powder
+    base: spell
+    name: "Stabilize Powder"
+    tags: [spell-level/sorcerer-wizard-2, spell-level/witch-2, school/transmutation]
 ---
 
 # Stabilize Powder

@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy, curse]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-old-salts-curse
+    base: spell
+    name: "Old Salt’s Curse"
+    tags: [spell-level/druid-5, spell-level/hunter-5, spell-level/mesmerist-4, spell-level/witch-5, school/necromancy, curse]
 ---
 
 # Old Salt’s Curse

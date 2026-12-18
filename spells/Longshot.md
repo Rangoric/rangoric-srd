@@ -24,6 +24,11 @@ duration: "1 minute/level"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-longshot
+    base: spell
+    name: "Longshot"
+    tags: [spell-level/alchemist-1, spell-level/antipaladin-1, spell-level/hunter-1, spell-level/inquisitor-1, spell-level/magus-1, spell-level/occultist-1, spell-level/paladin-1, spell-level/psychic-1, spell-level/ranger-1, spell-level/sorcerer-wizard-1, school/transmutation]
 ---
 
 # Longshot

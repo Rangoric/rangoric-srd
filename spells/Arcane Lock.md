@@ -18,6 +18,11 @@ spell-resistance: "No"
 tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-arcane-lock
+    base: spell
+    name: "Arcane Lock"
+    tags: [spell-level/occultist-2, spell-level/sorcerer-wizard-2, school/abjuration]
 ---
 
 # Arcane Lock

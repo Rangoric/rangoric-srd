@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-forest-friend
+    base: spell
+    name: "Forest Friend"
+    tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/ranger-2, school/abjuration]
 ---
 
 # Forest Friend

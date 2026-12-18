@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/illusion, subschool/pattern, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-wall-of-nausea
+    base: spell
+    name: "Wall of Nausea"
+    tags: [spell-level/bard-3, spell-level/psychic-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, school/illusion, subschool/pattern, mind-affecting]
 ---
 
 # Wall of Nausea

@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy, curse, fear]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-black-mark
+    base: spell
+    name: "Black Mark"
+    tags: [spell-level/druid-7, spell-level/witch-7, school/necromancy, curse, fear]
 ---
 
 # Black Mark

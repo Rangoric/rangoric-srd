@@ -25,6 +25,11 @@ duration: "1 round/level (D)"
 tags: [school/evocation, fire, cold]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-fire-shield
+    base: spell
+    name: "Fire Shield"
+    tags: [spell-level/alchemist-4, spell-level/bloodrager-4, spell-level/magus-4, spell-level/occultist-4, spell-level/sorcerer-wizard-4, spell-level/summoner-4, school/evocation, fire, cold]
 ---
 
 # Fire Shield

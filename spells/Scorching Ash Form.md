@@ -16,6 +16,11 @@ spell-resistance: "No"
 tags: [school/transmutation, fire]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-scorching-ash-form
+    base: spell
+    name: "Scorching Ash Form"
+    tags: [spell-level/alchemist-4, spell-level/sorcerer-wizard-4, school/transmutation, fire]
 ---
 
 # Scorching Ash Form

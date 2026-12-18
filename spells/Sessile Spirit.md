@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-sessile-spirit
+    base: spell
+    name: "Sessile Spirit"
+    tags: [spell-level/cleric-5, spell-level/inquisitor-4, spell-level/medium-2, spell-level/occultist-3, spell-level/spiritualist-3, spell-level/witch-5, school/necromancy]
 ---
 
 # Sessile Spirit

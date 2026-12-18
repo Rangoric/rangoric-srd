@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-resilient-reservoir
+    base: spell
+    name: "Resilient Reservoir"
+    tags: [spell-level/magus-3, spell-level/mesmerist-3, spell-level/paladin-3, spell-level/psychic-4, spell-level/sorcerer-wizard-4, spell-level/witch-4, school/transmutation]
 ---
 
 # Resilient Reservoir

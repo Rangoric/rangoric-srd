@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-false-belief
+    base: spell
+    name: "False Belief"
+    tags: [spell-level/bard-2, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/skald-2, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # False Belief

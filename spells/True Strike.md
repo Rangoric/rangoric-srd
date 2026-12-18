@@ -20,6 +20,11 @@ duration: "See text"
 tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-true-strike
+    base: spell
+    name: "True Strike"
+    tags: [spell-level/alchemist-1, spell-level/bloodrager-1, spell-level/inquisitor-1, spell-level/magus-1, spell-level/medium-1, spell-level/psychic-1, spell-level/sorcerer-wizard-1, school/divination]
 ---
 
 # True Strike

@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, force]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-incorporeal-chains
+    base: spell
+    name: "Incorporeal Chains"
+    tags: [spell-level/psychic-6, spell-level/spiritualist-5, school/evocation, force]
 ---
 
 # Incorporeal Chains

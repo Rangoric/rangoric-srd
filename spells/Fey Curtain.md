@@ -21,6 +21,11 @@ spell-resistance: "No or Yes (harmless, object)"
 tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-12
+cards:
+  - id: spell-fey-curtain
+    base: spell
+    name: "Fey Curtain"
+    tags: [spell-level/cleric-8, spell-level/druid-8, spell-level/sorcerer-wizard-8, school/illusion, subschool/glamer]
 ---
 
 # Fey Curtain

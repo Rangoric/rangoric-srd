@@ -21,6 +21,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-pass-without-trace
+    base: spell
+    name: "Pass without Trace"
+    tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/occultist-1, spell-level/ranger-1, spell-level/shaman-1, spell-level/totem-mage-1, school/transmutation]
 ---
 
 # Pass without Trace

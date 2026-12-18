@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-wing-bounty
+    base: spell
+    name: "Wing Bounty"
+    tags: [spell-level/druid-2, spell-level/hunter-2, school/conjuration, subschool/creation]
 ---
 
 # Wing Bounty

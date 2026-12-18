@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-challenge-evil
+    base: spell
+    name: "Challenge Evil"
+    tags: [spell-level/paladin-1, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Challenge Evil

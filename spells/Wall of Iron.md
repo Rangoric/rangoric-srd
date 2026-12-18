@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-wall-of-iron
+    base: spell
+    name: "Wall of Iron"
+    tags: [spell-level/magus-6, spell-level/occultist-6, spell-level/sorcerer-wizard-6, spell-level/summoner-6, school/conjuration, subschool/creation]
 ---
 
 # Wall of Iron

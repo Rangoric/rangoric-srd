@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [chaotic, school/evocation]
+cards:
+  - id: spell-chaos-hammer
+    base: spell
+    name: "Chaos Hammer"
+    tags: [spell-level/inquisitor-4, chaotic, school/evocation]
 ---
 
 # Chaos Hammer

@@ -25,6 +25,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-feeblemind
+    base: spell
+    name: "Feeblemind"
+    tags: [spell-level/medium-4, spell-level/mesmerist-5, spell-level/psychic-5, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, spell-level/witch-5, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Feeblemind

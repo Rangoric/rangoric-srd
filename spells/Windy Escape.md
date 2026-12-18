@@ -22,6 +22,11 @@ duration: "Instantaneous"
 tags: [school/transmutation, air]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-windy-escape
+    base: spell
+    name: "Windy Escape"
+    tags: [spell-level/bard-1, spell-level/bloodrager-1, spell-level/druid-1, spell-level/hunter-1, spell-level/magus-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, school/transmutation, air]
 ---
 
 # Windy Escape

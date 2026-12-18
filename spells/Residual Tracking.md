@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-residual-tracking
+    base: spell
+    name: "Residual Tracking"
+    tags: [spell-level/hunter-1, spell-level/occultist-2, spell-level/ranger-1, school/divination]
 ---
 
 # Residual Tracking

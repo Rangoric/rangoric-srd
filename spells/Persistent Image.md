@@ -15,6 +15,11 @@ duration: "1 min./level (D)"
 tags: [school/illusion, subschool/figment]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-persistent-image
+    base: spell
+    name: "Persistent Image"
+    tags: [spell-level/bard-5, spell-level/medium-4, spell-level/mesmerist-5, spell-level/occultist-5, spell-level/psychic-5, spell-level/skald-5, spell-level/sorcerer-wizard-5, school/illusion, subschool/figment]
 ---
 
 # Persistent Image

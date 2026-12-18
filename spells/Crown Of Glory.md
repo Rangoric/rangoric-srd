@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/evocation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-crown-of-glory
+    base: spell
+    name: "Crown Of Glory"
+    tags: [school/evocation]
 ---
 
 # Crown Of Glory

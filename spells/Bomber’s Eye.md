@@ -13,6 +13,11 @@ duration: "1 round/level"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-bombers-eye
+    base: spell
+    name: "Bomber’s Eye"
+    tags: [spell-level/alchemist-1, school/transmutation]
 ---
 
 # Bomber’s Eye

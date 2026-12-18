@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-amnesia
+    base: spell
+    name: "Amnesia"
+    tags: [spell-level/bard-4, spell-level/medium-3, spell-level/psychic-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Amnesia

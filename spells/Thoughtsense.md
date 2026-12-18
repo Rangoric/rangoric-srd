@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/divination, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-thoughtsense
+    base: spell
+    name: "Thoughtsense"
+    tags: [spell-level/medium-4, spell-level/mesmerist-4, spell-level/psychic-4, spell-level/sorcerer-wizard-5, spell-level/spiritualist-4, school/divination, mind-affecting]
 ---
 
 # Thoughtsense

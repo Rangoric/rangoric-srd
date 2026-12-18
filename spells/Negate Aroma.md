@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-negate-aroma
+    base: spell
+    name: "Negate Aroma"
+    tags: [spell-level/alchemist-1, spell-level/druid-1, spell-level/hunter-1, spell-level/occultist-1, spell-level/ranger-1, school/transmutation]
 ---
 
 # Negate Aroma

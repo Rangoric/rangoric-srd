@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
 tags: [evil, school/necromancy]
+cards:
+  - id: spell-undines-curse
+    base: spell
+    name: "Undine’s Curse"
+    tags: [spell-level/sorcerer-wizard-1, spell-level/witch-1, evil, school/necromancy]
 ---
 
 # Undine’s Curse

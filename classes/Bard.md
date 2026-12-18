@@ -24,6 +24,9 @@ decks:
     capacity:
       - tag: versatile-performance
         value: 1
+  - id: bard-spell-levels
+    name: "Spell Levels"
+    cards: [bard-spells-0, bard-spells-1, bard-spells-2, bard-spells-3, bard-spells-4, bard-spells-5, bard-spells-6]
 cards:
   - id: bard-spellcasting
     name: "Bard Spellcasting"
@@ -45,6 +48,7 @@ cards:
   - id: bard-spellcasting-1
     base: bard-spellcasting
     name: "Bard Spellcasting 1"
+    decks: [bard-spell-levels]
     prerequisites:
       - query: query-class-levels
         query-params:
@@ -1571,6 +1575,282 @@ cards:
     effects:
       - override: query-versatile-performance-wind-instruments-animal-handling
       - override: query-versatile-performance-wind-instruments-persuasion
+  - id: bard-spells-0
+    name: "Bard Spells (0)"
+    tags: [action]
+    decks:
+      - id: bard-known-0
+        name: "Known (0)"
+        capacity:
+          - tag: spell-level/bard-0
+            value: query-spells-known
+            query-params:
+              spells-known: Bard Spells Known (0)
+    do:
+      - id: cast
+        cast: bard-known-0
+        spell-levels:
+          - level: 0
+            tag: spell-level/bard-0
+        caster-level: query-bard-caster-level
+        query-params:
+          class: spellcasting/bard
+          ability-for: spellcasting-ability-for/bard
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+  - id: bard-spells-1
+    name: "Bard Spells (1st)"
+    tags: [action]
+    decks:
+      - id: bard-known-1
+        name: "Known (1st)"
+        capacity:
+          - tag: spell-level/bard-1
+            value: query-spells-known
+            query-params:
+              spells-known: Bard Spells Known (1st)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/bard
+          ability-for: spellcasting-ability-for/bard
+          spells-per-day: Bard Spells per Day (1st)
+          highest-spell-level: Bard Highest Spell Level
+          spell-level: 1
+    do:
+      - id: cast
+        cast: [bard-known-0, bard-known-1]
+        spell-levels:
+          - level: 0
+            tag: spell-level/bard-0
+          - level: 1
+            tag: spell-level/bard-1
+        caster-level: query-bard-caster-level
+        query-params:
+          class: spellcasting/bard
+          ability-for: spellcasting-ability-for/bard
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: bard-spells-2
+    name: "Bard Spells (2nd)"
+    tags: [action]
+    decks:
+      - id: bard-known-2
+        name: "Known (2nd)"
+        capacity:
+          - tag: spell-level/bard-2
+            value: query-spells-known
+            query-params:
+              spells-known: Bard Spells Known (2nd)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/bard
+          ability-for: spellcasting-ability-for/bard
+          spells-per-day: Bard Spells per Day (2nd)
+          highest-spell-level: Bard Highest Spell Level
+          spell-level: 2
+    do:
+      - id: cast
+        cast: [bard-known-0, bard-known-1, bard-known-2]
+        spell-levels:
+          - level: 0
+            tag: spell-level/bard-0
+          - level: 1
+            tag: spell-level/bard-1
+          - level: 2
+            tag: spell-level/bard-2
+        caster-level: query-bard-caster-level
+        query-params:
+          class: spellcasting/bard
+          ability-for: spellcasting-ability-for/bard
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: bard-spells-3
+    name: "Bard Spells (3rd)"
+    tags: [action]
+    decks:
+      - id: bard-known-3
+        name: "Known (3rd)"
+        capacity:
+          - tag: spell-level/bard-3
+            value: query-spells-known
+            query-params:
+              spells-known: Bard Spells Known (3rd)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/bard
+          ability-for: spellcasting-ability-for/bard
+          spells-per-day: Bard Spells per Day (3rd)
+          highest-spell-level: Bard Highest Spell Level
+          spell-level: 3
+    do:
+      - id: cast
+        cast: [bard-known-0, bard-known-1, bard-known-2, bard-known-3]
+        spell-levels:
+          - level: 0
+            tag: spell-level/bard-0
+          - level: 1
+            tag: spell-level/bard-1
+          - level: 2
+            tag: spell-level/bard-2
+          - level: 3
+            tag: spell-level/bard-3
+        caster-level: query-bard-caster-level
+        query-params:
+          class: spellcasting/bard
+          ability-for: spellcasting-ability-for/bard
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: bard-spells-4
+    name: "Bard Spells (4th)"
+    tags: [action]
+    decks:
+      - id: bard-known-4
+        name: "Known (4th)"
+        capacity:
+          - tag: spell-level/bard-4
+            value: query-spells-known
+            query-params:
+              spells-known: Bard Spells Known (4th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/bard
+          ability-for: spellcasting-ability-for/bard
+          spells-per-day: Bard Spells per Day (4th)
+          highest-spell-level: Bard Highest Spell Level
+          spell-level: 4
+    do:
+      - id: cast
+        cast: [bard-known-0, bard-known-1, bard-known-2, bard-known-3, bard-known-4]
+        spell-levels:
+          - level: 0
+            tag: spell-level/bard-0
+          - level: 1
+            tag: spell-level/bard-1
+          - level: 2
+            tag: spell-level/bard-2
+          - level: 3
+            tag: spell-level/bard-3
+          - level: 4
+            tag: spell-level/bard-4
+        caster-level: query-bard-caster-level
+        query-params:
+          class: spellcasting/bard
+          ability-for: spellcasting-ability-for/bard
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: bard-spells-5
+    name: "Bard Spells (5th)"
+    tags: [action]
+    decks:
+      - id: bard-known-5
+        name: "Known (5th)"
+        capacity:
+          - tag: spell-level/bard-5
+            value: query-spells-known
+            query-params:
+              spells-known: Bard Spells Known (5th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/bard
+          ability-for: spellcasting-ability-for/bard
+          spells-per-day: Bard Spells per Day (5th)
+          highest-spell-level: Bard Highest Spell Level
+          spell-level: 5
+    do:
+      - id: cast
+        cast: [bard-known-0, bard-known-1, bard-known-2, bard-known-3, bard-known-4, bard-known-5]
+        spell-levels:
+          - level: 0
+            tag: spell-level/bard-0
+          - level: 1
+            tag: spell-level/bard-1
+          - level: 2
+            tag: spell-level/bard-2
+          - level: 3
+            tag: spell-level/bard-3
+          - level: 4
+            tag: spell-level/bard-4
+          - level: 5
+            tag: spell-level/bard-5
+        caster-level: query-bard-caster-level
+        query-params:
+          class: spellcasting/bard
+          ability-for: spellcasting-ability-for/bard
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: bard-spells-6
+    name: "Bard Spells (6th)"
+    tags: [action]
+    decks:
+      - id: bard-known-6
+        name: "Known (6th)"
+        capacity:
+          - tag: spell-level/bard-6
+            value: query-spells-known
+            query-params:
+              spells-known: Bard Spells Known (6th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/bard
+          ability-for: spellcasting-ability-for/bard
+          spells-per-day: Bard Spells per Day (6th)
+          highest-spell-level: Bard Highest Spell Level
+          spell-level: 6
+    do:
+      - id: cast
+        cast: [bard-known-0, bard-known-1, bard-known-2, bard-known-3, bard-known-4, bard-known-5, bard-known-6]
+        spell-levels:
+          - level: 0
+            tag: spell-level/bard-0
+          - level: 1
+            tag: spell-level/bard-1
+          - level: 2
+            tag: spell-level/bard-2
+          - level: 3
+            tag: spell-level/bard-3
+          - level: 4
+            tag: spell-level/bard-4
+          - level: 5
+            tag: spell-level/bard-5
+          - level: 6
+            tag: spell-level/bard-6
+        caster-level: query-bard-caster-level
+        query-params:
+          class: spellcasting/bard
+          ability-for: spellcasting-ability-for/bard
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
 ---
 
 ## Character Classes

@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-create-food-and-water
+    base: spell
+    name: "Create Food and Water"
+    tags: [spell-level/cleric-3, spell-level/occultist-3, spell-level/shaman-3, school/conjuration, subschool/creation]
 ---
 
 # Create Food and Water

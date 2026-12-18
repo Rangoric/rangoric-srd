@@ -18,6 +18,11 @@ effect: "One or more summoned creatures, no two of which can be more than 30 ft.
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-summon-monster-iii
+    base: spell
+    name: "Summon Monster III"
+    tags: [spell-level/antipaladin-3, spell-level/bard-3, spell-level/cleric-3, spell-level/psychic-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, spell-level/witch-3, school/conjuration, subschool/summoning]
 ---
 
 # Summon Monster III

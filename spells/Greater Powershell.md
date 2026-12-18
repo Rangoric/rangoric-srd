@@ -8,6 +8,11 @@ duration: "3 rounds/level (D)"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-greater-powershell
+    base: spell
+    name: "Greater Powershell"
+    tags: [spell-level/sorcerer-wizard-5, school/abjuration]
 ---
 
 # Greater Powershell

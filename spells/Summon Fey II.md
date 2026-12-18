@@ -26,6 +26,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-11
+cards:
+  - id: spell-summon-fey-ii
+    base: spell
+    name: "Summon Fey II"
+    tags: [spell-level/bard-2, spell-level/cleric-2, spell-level/druid-2, spell-level/hunter-2, spell-level/ranger-3, spell-level/skald-2, spell-level/sorcerer-wizard-2, school/conjuration, subschool/summoning]
 ---
 
 # Summon Fey II

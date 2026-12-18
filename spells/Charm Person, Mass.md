@@ -25,6 +25,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/charm, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-charm-person-mass
+    base: spell
+    name: "Charm Person, Mass"
+    tags: [spell-level/bard-4, spell-level/mesmerist-4, spell-level/occultist-4, spell-level/psychic-5, spell-level/skald-4, spell-level/sorcerer-wizard-5, spell-level/witch-5, school/enchantment, subschool/charm, mind-affecting]
 ---
 
 # Charm Person, Mass

@@ -19,6 +19,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-statue
+    base: spell
+    name: "Statue"
+    tags: [spell-level/alchemist-6, spell-level/occultist-6, spell-level/sorcerer-wizard-7, school/transmutation]
 ---
 
 # Statue

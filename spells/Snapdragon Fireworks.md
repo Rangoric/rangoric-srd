@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation, fire, light]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-snapdragon-fireworks
+    base: spell
+    name: "Snapdragon Fireworks"
+    tags: [spell-level/bard-2, spell-level/skald-2, spell-level/sorcerer-wizard-1, school/transmutation, fire, light]
 ---
 
 # Snapdragon Fireworks

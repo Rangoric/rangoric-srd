@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-open-and-shut
+    base: spell
+    name: "Open and Shut"
+    tags: [spell-level/bard-1, spell-level/inquisitor-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/illusion, subschool/glamer]
 ---
 
 # Open and Shut

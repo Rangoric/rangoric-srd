@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-meticulous-match
+    base: spell
+    name: "Meticulous Match"
+    tags: [spell-level/bard-3, spell-level/hunter-3, spell-level/inquisitor-3, spell-level/occultist-3, spell-level/ranger-3, spell-level/skald-3, spell-level/sorcerer-wizard-4, spell-level/witch-4, school/divination]
 ---
 
 # Meticulous Match

@@ -15,6 +15,11 @@ duration: "1 round/level or until discharged (D)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-twin-form
+    base: spell
+    name: "Twin Form"
+    tags: [spell-level/alchemist-6, school/transmutation]
 ---
 
 # Twin Form

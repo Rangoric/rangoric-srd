@@ -18,6 +18,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration, emotion]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-aura-of-greater-courage
+    base: spell
+    name: "Aura of Greater Courage"
+    tags: [spell-level/paladin-2, school/abjuration, emotion]
 ---
 
 # Aura of Greater Courage

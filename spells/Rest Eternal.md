@@ -23,6 +23,11 @@ spell-resistance: "No"
 tags: [school/necromancy, curse]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-rest-eternal
+    base: spell
+    name: "Rest Eternal"
+    tags: [spell-level/cleric-4, spell-level/druid-5, spell-level/hunter-5, spell-level/shaman-5, spell-level/witch-5, school/necromancy, curse]
 ---
 
 # Rest Eternal

@@ -21,6 +21,11 @@ spell-resistance: "Yes (harmless, object)"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-nondetection-communal
+    base: spell
+    name: "Nondetection, Communal"
+    tags: [spell-level/antipaladin-4, spell-level/mesmerist-4, spell-level/occultist-4, spell-level/psychic-4, spell-level/sorcerer-wizard-4, school/abjuration]
 ---
 
 # Nondetection, Communal

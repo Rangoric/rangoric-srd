@@ -21,6 +21,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-heroic-invocation
+    base: spell
+    name: "Heroic Invocation"
+    tags: [spell-level/psychic-9, spell-level/sorcerer-wizard-9, spell-level/witch-9, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Heroic Invocation

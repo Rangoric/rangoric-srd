@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/charm, language-dependent, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-litany-of-eloquence
+    base: spell
+    name: "Litany of Eloquence"
+    tags: [spell-level/antipaladin-2, spell-level/inquisitor-3, spell-level/paladin-2, school/enchantment, subschool/charm, language-dependent, mind-affecting]
 ---
 
 # Litany of Eloquence

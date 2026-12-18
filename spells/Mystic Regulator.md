@@ -12,6 +12,11 @@ duration: "See text"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-mystic-regulator
+    base: spell
+    name: "Mystic Regulator"
+    tags: [spell-level/sorcerer-wizard-3, school/transmutation]
 ---
 
 # Mystic Regulator

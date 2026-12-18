@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/figment, death]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-symbol-of-mirroring
+    base: spell
+    name: "Symbol of Mirroring"
+    tags: [spell-level/mesmerist-2, spell-level/occultist-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/illusion, subschool/figment, death]
 ---
 
 # Symbol of Mirroring

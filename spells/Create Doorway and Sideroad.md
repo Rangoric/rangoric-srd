@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-12
+cards:
+  - id: spell-create-doorway-and-sideroad
+    base: spell
+    name: "Create Doorway and Sideroad"
+    tags: [spell-level/druid-8, spell-level/sorcerer-wizard-9, school/conjuration, subschool/creation]
 ---
 
 # Create Doorway and Sideroad

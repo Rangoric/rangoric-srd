@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, force]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-blade-barrier
+    base: spell
+    name: "Blade Barrier"
+    tags: [spell-level/cleric-6, spell-level/inquisitor-6, spell-level/occultist-6, spell-level/psychic-6, school/evocation, force]
 ---
 
 # Blade Barrier

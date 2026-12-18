@@ -20,6 +20,11 @@ spell-resistance: "Yes (object)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-buoyancy
+    base: spell
+    name: "Buoyancy"
+    tags: [spell-level/bard-2, spell-level/psychic-2, spell-level/shaman-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/transmutation]
 ---
 
 # Buoyancy

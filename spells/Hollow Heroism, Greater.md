@@ -24,6 +24,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting, ruse]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-hollow-heroism-greater
+    base: spell
+    name: "Hollow Heroism, Greater"
+    tags: [spell-level/bard-6, spell-level/psychic-7, spell-level/skald-6, spell-level/sorcerer-wizard-7, spell-level/witch-7, school/enchantment, subschool/compulsion, mind-affecting, ruse]
 ---
 
 # Hollow Heroism, Greater

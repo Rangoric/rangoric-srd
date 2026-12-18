@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-seed-spies
+    base: spell
+    name: "Seed Spies"
+    tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/occultist-2, spell-level/ranger-2, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/divination]
 ---
 
 # Seed Spies

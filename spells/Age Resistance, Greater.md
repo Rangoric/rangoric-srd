@@ -19,6 +19,11 @@ duration: "24 hours"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-age-resistance-greater
+    base: spell
+    name: "Age Resistance, Greater"
+    tags: [spell-level/alchemist-5, spell-level/druid-7, spell-level/occultist-5, spell-level/psychic-7, spell-level/sorcerer-wizard-7, spell-level/witch-7, school/transmutation]
 ---
 
 # Age Resistance, Greater

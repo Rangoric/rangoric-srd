@@ -15,6 +15,11 @@ duration: "2d6 rounds plus 1 round/level"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-necrotic-claws
+    base: spell
+    name: "Necrotic Claws"
+    tags: [spell-level/cleric-3, spell-level/sorcerer-wizard-2, school/necromancy]
 ---
 
 # Necrotic Claws

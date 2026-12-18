@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-detect-animals-or-plants
+    base: spell
+    name: "Detect Animals or Plants"
+    tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/psychic-1, spell-level/ranger-1, spell-level/shaman-1, school/divination]
 ---
 
 # Detect Animals or Plants

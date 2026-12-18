@@ -30,6 +30,10 @@ cards:
     on: No Falling Damage
     type: base
     magnitude: 1
+  - id: spell-feather-fall
+    base: spell
+    name: "Feather Fall"
+    tags: [spell-level/bard-1, spell-level/bloodrager-1, spell-level/magus-1, spell-level/occultist-1, spell-level/psychic-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, spell-level/spiritualist-1, spell-level/summoner-1, school/transmutation]
 ---
 
 # Feather Fall

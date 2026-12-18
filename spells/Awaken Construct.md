@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-awaken-construct
+    base: spell
+    name: "Awaken Construct"
+    tags: [spell-level/cleric-7, spell-level/occultist-5, spell-level/psychic-6, spell-level/sorcerer-wizard-7, school/transmutation]
 ---
 
 # Awaken Construct

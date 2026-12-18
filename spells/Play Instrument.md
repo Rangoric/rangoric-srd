@@ -15,6 +15,11 @@ duration: "10 minute/level"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-play-instrument
+    base: spell
+    name: "Play Instrument"
+    tags: [spell-level/bard-1, spell-level/skald-1, school/divination]
 ---
 
 # Play Instrument

@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: spell-banish-seeming
+    base: spell
+    name: "Banish Seeming"
+    tags: [spell-level/inquisitor-3, spell-level/psychic-5, spell-level/witch-5, school/abjuration]
 ---
 
 # Banish Seeming

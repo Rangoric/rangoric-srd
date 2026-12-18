@@ -21,6 +21,11 @@ duration: "1 round/level or until discharged"
 tags: [school/abjuration, force]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-adjuring-step
+    base: spell
+    name: "Adjuring Step"
+    tags: [spell-level/alchemist-1, spell-level/bard-1, spell-level/magus-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, school/abjuration, force]
 ---
 
 # Adjuring Step

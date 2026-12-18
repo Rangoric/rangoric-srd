@@ -12,6 +12,11 @@ targets: "One or more creatures, no two of which can be more than 30 ft. apart"
 tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-heal-mass
+    base: spell
+    name: "Heal, Mass"
+    tags: [spell-level/cleric-9, spell-level/shaman-9, school/conjuration, subschool/healing]
 ---
 
 # Heal, Mass

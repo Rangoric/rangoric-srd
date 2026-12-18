@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation, curse]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-crafters-curse
+    base: spell
+    name: "Crafter’s Curse"
+    tags: [spell-level/occultist-1, spell-level/sorcerer-wizard-1, school/transmutation, curse]
 ---
 
 # Crafter’s Curse

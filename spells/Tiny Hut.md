@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/evocation, force]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-tiny-hut
+    base: spell
+    name: "Tiny Hut"
+    tags: [spell-level/bard-3, spell-level/occultist-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, school/evocation, force]
 ---
 
 # Tiny Hut

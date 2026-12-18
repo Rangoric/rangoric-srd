@@ -14,6 +14,11 @@ targets: "One creature/level, no two of which can be more than 30 ft. apart"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-blessing-of-luck-and-resolve-mass
+    base: spell
+    name: "Blessing of Luck and Resolve, Mass"
+    tags: [spell-level/cleric-6, spell-level/inquisitor-6, spell-level/paladin-4, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Blessing of Luck and Resolve, Mass

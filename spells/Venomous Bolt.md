@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy, poison]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-venomous-bolt
+    base: spell
+    name: "Venomous Bolt"
+    tags: [spell-level/hunter-3, spell-level/ranger-3, school/necromancy, poison]
 ---
 
 # Venomous Bolt

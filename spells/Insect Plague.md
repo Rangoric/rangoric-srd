@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-insect-plague
+    base: spell
+    name: "Insect Plague"
+    tags: [spell-level/cleric-5, spell-level/druid-5, spell-level/hunter-5, spell-level/shaman-5, spell-level/summoner-5, school/conjuration, subschool/summoning]
 ---
 
 # Insect Plague

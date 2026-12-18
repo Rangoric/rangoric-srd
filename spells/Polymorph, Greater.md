@@ -18,6 +18,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: spell-polymorph-greater
+    base: spell
+    name: "Polymorph, Greater"
+    tags: [spell-level/sorcerer-wizard-7, school/transmutation, subschool/polymorph]
 ---
 
 # Polymorph, Greater

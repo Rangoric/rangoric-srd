@@ -26,6 +26,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/phantasm, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-dream
+    base: spell
+    name: "Dream"
+    tags: [spell-level/alchemist-5, spell-level/bard-5, spell-level/medium-3, spell-level/mesmerist-4, spell-level/psychic-4, spell-level/skald-5, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, school/illusion, subschool/phantasm, mind-affecting]
 ---
 
 # Dream

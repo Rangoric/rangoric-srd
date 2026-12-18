@@ -51,6 +51,9 @@ decks:
     capacity:
       - tag: option-type/mercy
         value: 1
+  - id: paladin-spell-levels
+    name: "Spell Levels"
+    cards: [paladin-spells-1, paladin-spells-2, paladin-spells-3, paladin-spells-4]
 cards:
   - id: paladin-spellcasting
     name: "Paladin Spellcasting"
@@ -72,6 +75,7 @@ cards:
   - id: paladin-spellcasting-4
     base: paladin-spellcasting
     name: "Paladin Spellcasting 4"
+    decks: [paladin-spell-levels]
     prerequisites:
       - query: query-class-levels
         query-params:
@@ -845,6 +849,142 @@ cards:
     name: "Aura of Righteousness"
   - id: paladin-holy-champion
     name: "Holy Champion"
+  - id: paladin-spells-1
+    name: "Paladin Spells (1st)"
+    tags: [action]
+    decks:
+      - id: paladin-prepared-1
+        name: "Prepared (1st)"
+        capacity:
+          - tag: spell-level/paladin-1
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/paladin
+              ability-for: spellcasting-ability-for/paladin
+              spells-per-day: Paladin Spells per Day (1st)
+              highest-spell-level: Paladin Highest Spell Level
+              spell-level: 1
+    do:
+      - id: cast
+        cast: paladin-prepared-1
+        spell-levels:
+          - level: 1
+            tag: spell-level/paladin-1
+        caster-level: query-paladin-caster-level
+        query-params:
+          class: spellcasting/paladin
+          ability-for: spellcasting-ability-for/paladin
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: paladin-spells-2
+    name: "Paladin Spells (2nd)"
+    tags: [action]
+    decks:
+      - id: paladin-prepared-2
+        name: "Prepared (2nd)"
+        capacity:
+          - tag: [spell-level/paladin-1, spell-level/paladin-2]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/paladin
+              ability-for: spellcasting-ability-for/paladin
+              spells-per-day: Paladin Spells per Day (2nd)
+              highest-spell-level: Paladin Highest Spell Level
+              spell-level: 2
+    do:
+      - id: cast
+        cast: paladin-prepared-2
+        spell-levels:
+          - level: 1
+            tag: spell-level/paladin-1
+          - level: 2
+            tag: spell-level/paladin-2
+        caster-level: query-paladin-caster-level
+        query-params:
+          class: spellcasting/paladin
+          ability-for: spellcasting-ability-for/paladin
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: paladin-spells-3
+    name: "Paladin Spells (3rd)"
+    tags: [action]
+    decks:
+      - id: paladin-prepared-3
+        name: "Prepared (3rd)"
+        capacity:
+          - tag: [spell-level/paladin-1, spell-level/paladin-2, spell-level/paladin-3]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/paladin
+              ability-for: spellcasting-ability-for/paladin
+              spells-per-day: Paladin Spells per Day (3rd)
+              highest-spell-level: Paladin Highest Spell Level
+              spell-level: 3
+    do:
+      - id: cast
+        cast: paladin-prepared-3
+        spell-levels:
+          - level: 1
+            tag: spell-level/paladin-1
+          - level: 2
+            tag: spell-level/paladin-2
+          - level: 3
+            tag: spell-level/paladin-3
+        caster-level: query-paladin-caster-level
+        query-params:
+          class: spellcasting/paladin
+          ability-for: spellcasting-ability-for/paladin
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: paladin-spells-4
+    name: "Paladin Spells (4th)"
+    tags: [action]
+    decks:
+      - id: paladin-prepared-4
+        name: "Prepared (4th)"
+        capacity:
+          - tag: [spell-level/paladin-1, spell-level/paladin-2, spell-level/paladin-3, spell-level/paladin-4]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/paladin
+              ability-for: spellcasting-ability-for/paladin
+              spells-per-day: Paladin Spells per Day (4th)
+              highest-spell-level: Paladin Highest Spell Level
+              spell-level: 4
+    do:
+      - id: cast
+        cast: paladin-prepared-4
+        spell-levels:
+          - level: 1
+            tag: spell-level/paladin-1
+          - level: 2
+            tag: spell-level/paladin-2
+          - level: 3
+            tag: spell-level/paladin-3
+          - level: 4
+            tag: spell-level/paladin-4
+        caster-level: query-paladin-caster-level
+        query-params:
+          class: spellcasting/paladin
+          ability-for: spellcasting-ability-for/paladin
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
 ---
 
 ## Character Classes

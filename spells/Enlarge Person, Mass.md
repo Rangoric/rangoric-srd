@@ -12,6 +12,11 @@ target: "One humanoid creature/level, no two of which can be more than 30 ft. ap
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-enlarge-person-mass
+    base: spell
+    name: "Enlarge Person, Mass"
+    tags: [spell-level/bloodrager-4, spell-level/magus-4, spell-level/psychic-4, spell-level/sorcerer-wizard-4, spell-level/summoner-4, school/transmutation]
 ---
 
 # Enlarge Person, Mass

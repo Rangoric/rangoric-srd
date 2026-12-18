@@ -18,6 +18,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-purging-finale
+    base: spell
+    name: "Purging Finale"
+    tags: [spell-level/bard-3, spell-level/skald-3, school/conjuration, subschool/healing]
 ---
 
 # Purging Finale

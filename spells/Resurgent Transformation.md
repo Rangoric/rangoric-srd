@@ -16,6 +16,11 @@ duration: "1 hour/level or until triggered, then 1 round/level"
 tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-resurgent-transformation
+    base: spell
+    name: "Resurgent Transformation"
+    tags: [spell-level/alchemist-5, school/conjuration, subschool/healing]
 ---
 
 # Resurgent Transformation

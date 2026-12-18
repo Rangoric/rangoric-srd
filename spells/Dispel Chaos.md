@@ -13,6 +13,11 @@ level:
 status: draft
 pi-review: scanned 2026-10-15
 tags: [lawful, school/abjuration]
+cards:
+  - id: spell-dispel-chaos
+    base: spell
+    name: "Dispel Chaos"
+    tags: [spell-level/cleric-5, spell-level/inquisitor-5, spell-level/paladin-4, spell-level/shaman-5, lawful, school/abjuration]
 ---
 
 # Dispel Chaos

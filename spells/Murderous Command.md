@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-murderous-command
+    base: spell
+    name: "Murderous Command"
+    tags: [spell-level/antipaladin-1, spell-level/cleric-1, spell-level/medium-1, spell-level/mesmerist-1, spell-level/occultist-1, spell-level/psychic-1, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Murderous Command

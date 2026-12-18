@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, fire]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-fire-storm
+    base: spell
+    name: "Fire Storm"
+    tags: [spell-level/cleric-8, spell-level/druid-7, spell-level/shaman-8, school/evocation, fire]
 ---
 
 # Fire Storm

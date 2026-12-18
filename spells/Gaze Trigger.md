@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-gaze-trigger
+    base: spell
+    name: "Gaze Trigger"
+    tags: [spell-level/bard-5, spell-level/cleric-5, spell-level/druid-5, spell-level/hunter-5, spell-level/skald-5, spell-level/sorcerer-wizard-5, school/divination]
 ---
 
 # Gaze Trigger

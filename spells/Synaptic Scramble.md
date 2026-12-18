@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-synaptic-scramble
+    base: spell
+    name: "Synaptic Scramble"
+    tags: [spell-level/mesmerist-3, spell-level/psychic-4, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Synaptic Scramble

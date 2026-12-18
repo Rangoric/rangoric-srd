@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-signs-of-the-land
+    base: spell
+    name: "Signs of the Land"
+    tags: [spell-level/druid-3, spell-level/hunter-3, spell-level/ranger-3, school/divination]
 ---
 
 # Signs of the Land

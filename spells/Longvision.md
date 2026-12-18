@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-longvision
+    base: spell
+    name: "Longvision"
+    tags: [spell-level/faerie-hunter-2, spell-level/hunter-1, spell-level/mortal-slayer-2, spell-level/ranger-1, spell-level/sorcerer-wizard-2, school/transmutation]
 ---
 
 # Longvision

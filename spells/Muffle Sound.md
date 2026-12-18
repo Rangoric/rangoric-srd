@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-muffle-sound
+    base: spell
+    name: "Muffle Sound"
+    tags: [spell-level/bard-2, spell-level/cleric-2, spell-level/inquisitor-2, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/skald-2, school/illusion, subschool/glamer]
 ---
 
 # Muffle Sound

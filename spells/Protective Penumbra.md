@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, darkness]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-protective-penumbra
+    base: spell
+    name: "Protective Penumbra"
+    tags: [spell-level/cleric-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/sorcerer-wizard-2, spell-level/spiritualist-2, spell-level/witch-2, school/evocation, darkness]
 ---
 
 # Protective Penumbra

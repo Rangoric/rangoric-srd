@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-antiplant-shell
+    base: spell
+    name: "Antiplant Shell"
+    tags: [spell-level/druid-4, spell-level/hunter-4, school/abjuration]
 ---
 
 # Antiplant Shell

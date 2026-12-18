@@ -23,6 +23,11 @@ spell-resistance: "No"
 tags: [school/necromancy, poison]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-overwhelming-poison
+    base: spell
+    name: "Overwhelming Poison"
+    tags: [spell-level/antipaladin-4, spell-level/cleric-6, spell-level/druid-6, spell-level/hunter-4, spell-level/ranger-4, spell-level/witch-6, school/necromancy, poison]
 ---
 
 # Overwhelming Poison

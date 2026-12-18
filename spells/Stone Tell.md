@@ -17,6 +17,11 @@ duration: "1 min./level"
 tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-stone-tell
+    base: spell
+    name: "Stone Tell"
+    tags: [spell-level/druid-6, spell-level/hunter-6, spell-level/psychic-6, spell-level/shaman-7, school/divination]
 ---
 
 # Stone Tell

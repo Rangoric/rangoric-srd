@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/illusion, subschool/shadow, shadow]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-exquisite-accompaniment
+    base: spell
+    name: "Exquisite Accompaniment"
+    tags: [spell-level/bard-3, spell-level/skald-3, school/illusion, subschool/shadow, shadow]
 ---
 
 # Exquisite Accompaniment

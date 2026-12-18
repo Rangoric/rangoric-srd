@@ -11,6 +11,11 @@ target: "Object touched"
 tags: [school/transmutation, teleportation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-dimensional-manipulation
+    base: spell
+    name: "Dimensional Manipulation"
+    tags: [spell-level/sorcerer-wizard-3, school/transmutation, teleportation]
 ---
 
 # Dimensional Manipulation

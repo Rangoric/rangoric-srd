@@ -24,6 +24,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, curse, mind-affecting]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: spell-ill-omen
+    base: spell
+    name: "Ill Omen"
+    tags: [spell-level/medium-1, spell-level/mesmerist-1, spell-level/psychic-1, spell-level/witch-1, school/enchantment, subschool/compulsion, curse, mind-affecting]
 ---
 
 # Ill Omen

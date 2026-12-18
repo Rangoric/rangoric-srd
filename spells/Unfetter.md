@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-unfetter
+    base: spell
+    name: "Unfetter"
+    tags: [spell-level/summoner-1, school/transmutation]
 ---
 
 # Unfetter

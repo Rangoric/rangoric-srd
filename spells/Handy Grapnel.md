@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-handy-grapnel
+    base: spell
+    name: "Handy Grapnel"
+    tags: [spell-level/hunter-1, spell-level/inquisitor-1, spell-level/ranger-1, spell-level/sorcerer-wizard-1, school/transmutation]
 ---
 
 # Handy Grapnel

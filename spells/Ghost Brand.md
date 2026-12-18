@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/transmutation, shadow]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-ghost-brand
+    base: spell
+    name: "Ghost Brand"
+    tags: [spell-level/bard-4, spell-level/occultist-3, spell-level/skald-4, spell-level/spiritualist-4, spell-level/witch-4, school/transmutation, shadow]
 ---
 
 # Ghost Brand

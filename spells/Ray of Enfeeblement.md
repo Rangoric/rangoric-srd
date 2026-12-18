@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-ray-of-enfeeblement
+    base: spell
+    name: "Ray of Enfeeblement"
+    tags: [spell-level/bloodrager-1, spell-level/magus-1, spell-level/mesmerist-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/necromancy]
 ---
 
 # Ray of Enfeeblement

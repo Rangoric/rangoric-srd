@@ -18,6 +18,11 @@ spell-resistance: "Yes (object)"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-shrink-item
+    base: spell
+    name: "Shrink Item"
+    tags: [spell-level/occultist-3, spell-level/psychic-3, spell-level/sorcerer-wizard-3, school/transmutation]
 ---
 
 # Shrink Item

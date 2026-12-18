@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/evocation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-avatar
+    base: spell
+    name: "Avatar"
+    tags: [spell-level/cleric-9, school/evocation]
 ---
 
 # Avatar

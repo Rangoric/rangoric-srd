@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, language-dependent, sonic]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-litany-of-thunder
+    base: spell
+    name: "Litany of Thunder"
+    tags: [spell-level/antipaladin-4, spell-level/inquisitor-5, spell-level/paladin-4, school/evocation, language-dependent, sonic]
 ---
 
 # Litany of Thunder

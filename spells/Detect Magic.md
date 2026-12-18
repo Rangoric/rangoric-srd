@@ -31,6 +31,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-detect-magic
+    base: spell
+    name: "Detect Magic"
+    tags: [spell-level/bard-0, spell-level/cleric-0, spell-level/druid-0, spell-level/hunter-0, spell-level/inquisitor-0, spell-level/magus-0, spell-level/medium-0, spell-level/mesmerist-0, spell-level/occultist-0, spell-level/psychic-0, spell-level/shaman-0, spell-level/skald-0, spell-level/sorcerer-wizard-0, spell-level/spiritualist-0, spell-level/summoner-0, spell-level/witch-0, school/divination]
 ---
 
 # Detect Magic

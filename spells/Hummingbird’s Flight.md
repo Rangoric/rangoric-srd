@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-hummingbirds-flight
+    base: spell
+    name: "Hummingbird’s Flight"
+    tags: [spell-level/sorcerer-wizard-3, school/transmutation]
 ---
 
 # Hummingbird’s Flight

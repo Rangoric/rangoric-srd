@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
 tags: [evil, school/evocation]
+cards:
+  - id: spell-dread-bolt
+    base: spell
+    name: "Dread Bolt"
+    tags: [spell-level/cleric-2, evil, school/evocation]
 ---
 
 # Dread Bolt

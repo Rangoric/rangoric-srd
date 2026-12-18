@@ -21,6 +21,11 @@ spell-resistance: "No"
 status: draft
 pi-review: 2026-11-06
 tags: [evil, school/divination]
+cards:
+  - id: spell-blood-transcription
+    base: spell
+    name: "Blood Transcription"
+    tags: [spell-level/alchemist-2, spell-level/magus-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, evil, school/divination]
 ---
 
 # Blood Transcription

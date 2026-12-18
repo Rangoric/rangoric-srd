@@ -15,6 +15,11 @@ duration: "1 round/level"
 tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-life-conduit
+    base: spell
+    name: "Life Conduit"
+    tags: [spell-level/summoner-1, school/conjuration, subschool/healing]
 ---
 
 # Life Conduit

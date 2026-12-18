@@ -15,6 +15,11 @@ components:
 tags: [school/evocation, force]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-clenched-fist
+    base: spell
+    name: "Clenched Fist"
+    tags: [spell-level/psychic-8, spell-level/sorcerer-wizard-8, school/evocation, force]
 ---
 
 # Clenched Fist

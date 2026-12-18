@@ -17,6 +17,11 @@ duration: "1 hour/level (D)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-tireless-pursuit
+    base: spell
+    name: "Tireless Pursuit"
+    tags: [spell-level/hunter-1, spell-level/inquisitor-1, spell-level/ranger-1, school/transmutation]
 ---
 
 # Tireless Pursuit

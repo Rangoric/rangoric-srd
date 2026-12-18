@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, electricity]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-stormbolts
+    base: spell
+    name: "Stormbolts"
+    tags: [spell-level/cleric-8, spell-level/druid-8, spell-level/shaman-8, spell-level/sorcerer-wizard-8, spell-level/witch-8, school/evocation, electricity]
 ---
 
 # Stormbolts

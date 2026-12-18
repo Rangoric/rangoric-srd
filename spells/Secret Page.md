@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-secret-page
+    base: spell
+    name: "Secret Page"
+    tags: [spell-level/bard-3, spell-level/mesmerist-3, spell-level/occultist-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, school/transmutation]
 ---
 
 # Secret Page

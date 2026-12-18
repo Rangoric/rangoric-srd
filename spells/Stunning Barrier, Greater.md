@@ -20,6 +20,11 @@ spell-resistance: "No and yes (see text)"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-stunning-barrier-greater
+    base: spell
+    name: "Stunning Barrier, Greater"
+    tags: [spell-level/cleric-3, spell-level/inquisitor-3, spell-level/paladin-3, spell-level/psychic-3, spell-level/sorcerer-wizard-3, school/abjuration]
 ---
 
 # Stunning Barrier, Greater

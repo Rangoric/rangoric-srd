@@ -26,6 +26,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-11
+cards:
+  - id: spell-summon-fey-iii
+    base: spell
+    name: "Summon Fey III"
+    tags: [spell-level/bard-3, spell-level/cleric-3, spell-level/druid-3, spell-level/hunter-3, spell-level/ranger-4, spell-level/skald-3, spell-level/sorcerer-wizard-3, school/conjuration, subschool/summoning]
 ---
 
 # Summon Fey III

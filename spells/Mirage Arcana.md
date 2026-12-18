@@ -18,6 +18,11 @@ duration: "Concentration +1 hour/ level (D)"
 tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-mirage-arcana
+    base: spell
+    name: "Mirage Arcana"
+    tags: [spell-level/bard-5, spell-level/mesmerist-5, spell-level/psychic-5, spell-level/skald-5, spell-level/sorcerer-wizard-5, school/illusion, subschool/glamer]
 ---
 
 # Mirage Arcana

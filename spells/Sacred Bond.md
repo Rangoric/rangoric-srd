@@ -20,6 +20,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-sacred-bond
+    base: spell
+    name: "Sacred Bond"
+    tags: [spell-level/cleric-3, spell-level/inquisitor-2, spell-level/paladin-2, school/conjuration, subschool/healing]
 ---
 
 # Sacred Bond

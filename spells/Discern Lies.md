@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-discern-lies
+    base: spell
+    name: "Discern Lies"
+    tags: [spell-level/alchemist-4, spell-level/cleric-4, spell-level/inquisitor-4, spell-level/medium-3, spell-level/paladin-3, spell-level/psychic-4, spell-level/witch-4, school/divination]
 ---
 
 # Discern Lies

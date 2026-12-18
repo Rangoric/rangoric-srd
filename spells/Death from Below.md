@@ -19,6 +19,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-death-from-below
+    base: spell
+    name: "Death from Below"
+    tags: [spell-level/bard-3, spell-level/bloodrager-2, spell-level/skald-3, spell-level/sorcerer-wizard-2, school/abjuration]
 ---
 
 # Death from Below

@@ -20,6 +20,11 @@ spell-resistance: "Yes (harmless)"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [evil, school/abjuration]
+cards:
+  - id: spell-unholy-aura
+    base: spell
+    name: "Unholy Aura"
+    tags: [spell-level/cleric-8, evil, school/abjuration]
 ---
 
 # Unholy Aura

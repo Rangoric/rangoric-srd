@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-awakening
+    base: spell
+    name: "Awakening"
+    tags: [spell-level/cleric-1, spell-level/druid-2, spell-level/hunter-2, spell-level/sorcerer-wizard-2, school/enchantment]
 ---
 
 # Awakening

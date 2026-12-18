@@ -23,6 +23,11 @@ duration: "1 minute/level"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-locate-weakness
+    base: spell
+    name: "Locate Weakness"
+    tags: [spell-level/bloodrager-3, spell-level/hunter-2, spell-level/inquisitor-3, spell-level/magus-3, spell-level/occultist-3, spell-level/psychic-3, spell-level/ranger-2, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/divination]
 ---
 
 # Locate Weakness

@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, cold]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-freezing-sphere
+    base: spell
+    name: "Freezing Sphere"
+    tags: [spell-level/magus-6, spell-level/occultist-6, spell-level/sorcerer-wizard-6, school/evocation, cold]
 ---
 
 # Freezing Sphere

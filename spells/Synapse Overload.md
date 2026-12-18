@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/divination, mind-affecting]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-synapse-overload
+    base: spell
+    name: "Synapse Overload"
+    tags: [spell-level/mesmerist-4, spell-level/psychic-5, school/divination, mind-affecting]
 ---
 
 # Synapse Overload

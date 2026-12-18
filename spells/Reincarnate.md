@@ -22,6 +22,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-reincarnate
+    base: spell
+    name: "Reincarnate"
+    tags: [spell-level/druid-4, spell-level/hunter-4, spell-level/medium-4, spell-level/shaman-4, spell-level/totem-mage-4, spell-level/witch-5, school/transmutation]
 ---
 
 # Reincarnate

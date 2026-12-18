@@ -18,6 +18,11 @@ duration: "1 round/level"
 tags: [school/abjuration, force]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-deflection
+    base: spell
+    name: "Deflection"
+    tags: [spell-level/psychic-7, spell-level/sorcerer-wizard-7, school/abjuration, force]
 ---
 
 # Deflection

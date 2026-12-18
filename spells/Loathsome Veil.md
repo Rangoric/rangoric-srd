@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/pattern, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-loathsome-veil
+    base: spell
+    name: "Loathsome Veil"
+    tags: [spell-level/mesmerist-3, spell-level/psychic-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/illusion, subschool/pattern, mind-affecting]
 ---
 
 # Loathsome Veil

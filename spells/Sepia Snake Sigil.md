@@ -24,6 +24,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation, force]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-sepia-snake-sigil
+    base: spell
+    name: "Sepia Snake Sigil"
+    tags: [spell-level/bard-3, spell-level/occultist-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/conjuration, subschool/creation, force]
 ---
 
 # Sepia Snake Sigil

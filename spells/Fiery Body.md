@@ -15,6 +15,11 @@ duration: "1 minute/level"
 tags: [school/transmutation, fire]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-fiery-body
+    base: spell
+    name: "Fiery Body"
+    tags: [spell-level/sorcerer-wizard-9, school/transmutation, fire]
 ---
 
 # Fiery Body

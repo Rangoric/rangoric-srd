@@ -27,6 +27,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, curse, emotion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-curse-of-the-outcast
+    base: spell
+    name: "Curse of the Outcast"
+    tags: [spell-level/bard-4, spell-level/cleric-6, spell-level/inquisitor-4, spell-level/mesmerist-4, spell-level/skald-4, spell-level/witch-6, school/enchantment, subschool/compulsion, curse, emotion, mind-affecting]
 ---
 
 # Curse of the Outcast

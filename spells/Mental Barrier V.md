@@ -15,6 +15,11 @@ spell-resistance: "No"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-mental-barrier-v
+    base: spell
+    name: "Mental Barrier V"
+    tags: [spell-level/psychic-6, school/abjuration]
 ---
 
 # Mental Barrier V

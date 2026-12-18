@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/abjuration, mind-affecting]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-node-of-blasting
+    base: spell
+    name: "Node of Blasting"
+    tags: [spell-level/medium-3, spell-level/mesmerist-3, spell-level/occultist-2, spell-level/psychic-3, school/abjuration, mind-affecting]
 ---
 
 # Node of Blasting

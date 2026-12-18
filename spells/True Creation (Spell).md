@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-true-creation
+    base: spell
+    name: "True Creation"
+    tags: [school/conjuration, subschool/creation]
 ---
 
 # True Creation

@@ -10,6 +10,11 @@ level:
 tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-symbol-of-weakness
+    base: spell
+    name: "Symbol of Weakness"
+    tags: [spell-level/cleric-7, spell-level/occultist-5, spell-level/sorcerer-wizard-7, spell-level/witch-7, school/necromancy]
 ---
 
 # Symbol of Weakness

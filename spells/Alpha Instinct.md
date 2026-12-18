@@ -25,6 +25,11 @@ spell-resistance: "No"
 tags: [school/enchantment, subschool/charm, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-alpha-instinct
+    base: spell
+    name: "Alpha Instinct"
+    tags: [spell-level/bard-3, spell-level/druid-2, spell-level/hunter-2, spell-level/medium-2, spell-level/mesmerist-3, spell-level/ranger-2, spell-level/skald-3, school/enchantment, subschool/charm, mind-affecting]
 ---
 
 # Alpha Instinct

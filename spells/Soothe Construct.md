@@ -18,6 +18,11 @@ spell-resistance: "No"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-soothe-construct
+    base: spell
+    name: "Soothe Construct"
+    tags: [spell-level/cleric-4, spell-level/occultist-4, spell-level/sorcerer-wizard-5, school/abjuration]
 ---
 
 # Soothe Construct

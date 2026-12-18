@@ -18,6 +18,11 @@ spell-resistance: "None"
 status: draft
 pi-review: 2026-11-06
 tags: [good, school/abjuration]
+cards:
+  - id: spell-veil-of-heaven
+    base: spell
+    name: "Veil of Heaven"
+    tags: [spell-level/paladin-1, good, school/abjuration]
 ---
 
 # Veil of Heaven

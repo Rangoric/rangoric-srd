@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-unliving-rage
+    base: spell
+    name: "Unliving Rage"
+    tags: [spell-level/cleric-2, spell-level/mesmerist-2, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, spell-level/witch-3, school/necromancy]
 ---
 
 # Unliving Rage

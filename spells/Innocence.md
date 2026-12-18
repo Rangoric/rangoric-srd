@@ -16,6 +16,11 @@ duration: "1 minute/level (D)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-innocence
+    base: spell
+    name: "Innocence"
+    tags: [spell-level/bard-1, spell-level/mesmerist-1, spell-level/skald-1, school/transmutation]
 ---
 
 # Innocence

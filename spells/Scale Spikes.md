@@ -23,6 +23,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-scale-spikes
+    base: spell
+    name: "Scale Spikes"
+    tags: [spell-level/alchemist-2, spell-level/bloodrager-2, spell-level/druid-2, spell-level/hunter-2, spell-level/ranger-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/transmutation]
 ---
 
 # Scale Spikes

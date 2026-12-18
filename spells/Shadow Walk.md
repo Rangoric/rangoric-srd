@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/shadow]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-shadow-walk
+    base: spell
+    name: "Shadow Walk"
+    tags: [spell-level/alchemist-6, spell-level/bard-5, spell-level/mesmerist-5, spell-level/skald-5, spell-level/sorcerer-wizard-6, spell-level/spiritualist-6, school/illusion, subschool/shadow]
 ---
 
 # Shadow Walk

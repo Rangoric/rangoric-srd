@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-anonymous-interaction
+    base: spell
+    name: "Anonymous Interaction"
+    tags: [spell-level/bard-2, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/skald-2, spell-level/witch-2, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Anonymous Interaction

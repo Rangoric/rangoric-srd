@@ -27,6 +27,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-demand-offering
+    base: spell
+    name: "Demand Offering"
+    tags: [spell-level/antipaladin-1, spell-level/bard-2, spell-level/inquisitor-2, spell-level/mesmerist-1, spell-level/occultist-2, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Demand Offering

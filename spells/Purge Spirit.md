@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-purge-spirit
+    base: spell
+    name: "Purge Spirit"
+    tags: [spell-level/medium-2, spell-level/occultist-2, spell-level/psychic-3, spell-level/sorcerer-wizard-4, spell-level/spiritualist-2, spell-level/witch-4, school/necromancy]
 ---
 
 # Purge Spirit

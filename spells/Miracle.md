@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/evocation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-miracle
+    base: spell
+    name: "Miracle"
+    tags: [spell-level/cleric-9, school/evocation]
 ---
 
 # Miracle

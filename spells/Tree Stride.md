@@ -17,6 +17,11 @@ duration: "1 hour/level or until expended; see text"
 tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-tree-stride
+    base: spell
+    name: "Tree Stride"
+    tags: [spell-level/druid-5, spell-level/hunter-4, spell-level/ranger-4, school/conjuration, subschool/teleportation]
 ---
 
 # Tree Stride

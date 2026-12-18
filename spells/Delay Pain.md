@@ -26,6 +26,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, emotion]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-delay-pain
+    base: spell
+    name: "Delay Pain"
+    tags: [spell-level/bard-2, spell-level/bloodrager-2, spell-level/cleric-2, spell-level/inquisitor-2, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/enchantment, emotion]
 ---
 
 # Delay Pain

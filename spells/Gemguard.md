@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-gemguard
+    base: spell
+    name: "Gemguard"
+    tags: [spell-level/cleric-7, spell-level/sorcerer-wizard-6, school/transmutation]
 ---
 
 # Gemguard

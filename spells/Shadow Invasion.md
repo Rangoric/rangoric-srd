@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-shadow-invasion
+    base: spell
+    name: "Shadow Invasion"
+    tags: [spell-level/magus-4, spell-level/sorcerer-wizard-4, spell-level/summoner-4, school/conjuration, subschool/summoning]
 ---
 
 # Shadow Invasion

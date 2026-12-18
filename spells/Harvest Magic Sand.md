@@ -15,6 +15,11 @@ duration: "Instantaneous"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-11
+cards:
+  - id: spell-harvest-magic-sand
+    base: spell
+    name: "Harvest Magic Sand"
+    tags: [spell-level/sorcerer-wizard-1, school/transmutation]
 ---
 
 # Harvest Magic Sand

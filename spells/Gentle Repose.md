@@ -23,6 +23,11 @@ spell-resistance: "Yes (object)"
 tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-gentle-repose
+    base: spell
+    name: "Gentle Repose"
+    tags: [spell-level/cleric-2, spell-level/medium-2, spell-level/occultist-3, spell-level/shaman-2, spell-level/sorcerer-wizard-3, spell-level/spiritualist-2, spell-level/witch-2, school/necromancy]
 ---
 
 # Gentle Repose

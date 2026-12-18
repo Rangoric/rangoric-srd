@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation, water]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-river-whip
+    base: spell
+    name: "River Whip"
+    tags: [spell-level/magus-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/conjuration, subschool/creation, water]
 ---
 
 # River Whip

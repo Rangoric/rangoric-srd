@@ -8,6 +8,11 @@ level:
 tags: [school/illusion, subschool/shadow]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: spell-familiar-double
+    base: spell
+    name: "Familiar Double"
+    tags: [spell-level/witch-7, school/illusion, subschool/shadow]
 ---
 
 # Familiar Double

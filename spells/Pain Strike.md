@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
 tags: [evil, school/evocation, pain]
+cards:
+  - id: spell-pain-strike
+    base: spell
+    name: "Pain Strike"
+    tags: [spell-level/bloodrager-3, spell-level/psychic-2, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, spell-level/witch-3, evil, school/evocation, pain]
 ---
 
 # Pain Strike

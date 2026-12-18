@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-litany-of-defense
+    base: spell
+    name: "Litany of Defense"
+    tags: [spell-level/antipaladin-2, spell-level/inquisitor-2, spell-level/paladin-2, school/transmutation]
 ---
 
 # Litany of Defense

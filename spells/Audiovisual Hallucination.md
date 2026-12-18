@@ -25,6 +25,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/phantasm, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-audiovisual-hallucination
+    base: spell
+    name: "Audiovisual Hallucination"
+    tags: [spell-level/bard-3, spell-level/magus-3, spell-level/medium-2, spell-level/mesmerist-3, spell-level/occultist-3, spell-level/psychic-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, school/illusion, subschool/phantasm, mind-affecting]
 ---
 
 # Audiovisual Hallucination

@@ -26,6 +26,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/phantasm, mind-affecting]
 status: draft
 pi-review: 2026-11-12
+cards:
+  - id: spell-sleepless-curse
+    base: spell
+    name: "Sleepless Curse"
+    tags: [spell-level/bard-5, spell-level/cleric-5, spell-level/druid-5, spell-level/hunter-5, spell-level/skald-5, spell-level/sorcerer-wizard-5, school/illusion, subschool/phantasm, mind-affecting]
 ---
 
 # Sleepless Curse

@@ -25,6 +25,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-swift-journey
+    base: spell
+    name: "Swift Journey"
+    tags: [spell-level/bard-4, spell-level/cleric-4, spell-level/druid-4, spell-level/hunter-4, spell-level/mortal-slayer-4, spell-level/ranger-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, school/transmutation]
 ---
 
 # Swift Journey

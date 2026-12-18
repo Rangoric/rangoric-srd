@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-pellet-blast
+    base: spell
+    name: "Pellet Blast"
+    tags: [spell-level/bloodrager-4, spell-level/magus-4, spell-level/psychic-3, spell-level/sorcerer-wizard-3, spell-level/summoner-3, school/conjuration, subschool/creation]
 ---
 
 # Pellet Blast

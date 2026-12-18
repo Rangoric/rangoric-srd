@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [lawful, school/evocation, sonic]
+cards:
+  - id: spell-dictum
+    base: spell
+    name: "Dictum"
+    tags: [spell-level/cleric-7, spell-level/inquisitor-6, lawful, school/evocation, sonic]
 ---
 
 # Dictum

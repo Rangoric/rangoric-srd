@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-clone
+    base: spell
+    name: "Clone"
+    tags: [spell-level/sorcerer-wizard-8, spell-level/witch-8, school/necromancy]
 ---
 
 # Clone

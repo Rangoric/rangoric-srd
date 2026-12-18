@@ -8,6 +8,11 @@ targets: "One creature or object, plus one creature or object/5 levels"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-precision-dispel-magic
+    base: spell
+    name: "Precision Dispel Magic"
+    tags: [spell-level/sorcerer-wizard-4, school/abjuration]
 ---
 
 # Precision Dispel Magic

@@ -18,6 +18,11 @@ components:
 tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-restoration
+    base: spell
+    name: "Restoration"
+    tags: [spell-level/alchemist-4, spell-level/cleric-4, spell-level/inquisitor-4, spell-level/mesmerist-4, spell-level/paladin-4, spell-level/shaman-4, spell-level/spiritualist-4, school/conjuration, subschool/healing]
 ---
 
 # Restoration

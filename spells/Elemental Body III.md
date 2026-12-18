@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: spell-elemental-body-iii
+    base: spell
+    name: "Elemental Body III"
+    tags: [spell-level/alchemist-6, spell-level/magus-6, spell-level/sorcerer-wizard-6, school/transmutation, subschool/polymorph]
 ---
 
 # Elemental Body III

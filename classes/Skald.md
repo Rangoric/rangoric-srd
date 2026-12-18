@@ -99,6 +99,9 @@ decks:
     capacity:
       - tag: skald-rage-power
         value: 1
+  - id: skald-spell-levels
+    name: "Spell Levels"
+    cards: [skald-spells-0, skald-spells-1, skald-spells-2, skald-spells-3, skald-spells-4, skald-spells-5, skald-spells-6]
 cards:
   - id: skald-spellcasting
     name: "Skald Spellcasting"
@@ -120,6 +123,7 @@ cards:
   - id: skald-spellcasting-1
     base: skald-spellcasting
     name: "Skald Spellcasting 1"
+    decks: [skald-spell-levels]
     prerequisites:
       - query: query-class-levels
         query-params:
@@ -1406,6 +1410,282 @@ cards:
       - subtract: 15
       - at-least: 0
       - at-most: 1
+  - id: skald-spells-0
+    name: "Skald Spells (0)"
+    tags: [action]
+    decks:
+      - id: skald-known-0
+        name: "Known (0)"
+        capacity:
+          - tag: spell-level/skald-0
+            value: query-spells-known
+            query-params:
+              spells-known: Skald Spells Known (0)
+    do:
+      - id: cast
+        cast: skald-known-0
+        spell-levels:
+          - level: 0
+            tag: spell-level/skald-0
+        caster-level: query-skald-caster-level
+        query-params:
+          class: spellcasting/skald
+          ability-for: spellcasting-ability-for/skald
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+  - id: skald-spells-1
+    name: "Skald Spells (1st)"
+    tags: [action]
+    decks:
+      - id: skald-known-1
+        name: "Known (1st)"
+        capacity:
+          - tag: spell-level/skald-1
+            value: query-spells-known
+            query-params:
+              spells-known: Skald Spells Known (1st)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/skald
+          ability-for: spellcasting-ability-for/skald
+          spells-per-day: Skald Spells per Day (1st)
+          highest-spell-level: Skald Highest Spell Level
+          spell-level: 1
+    do:
+      - id: cast
+        cast: [skald-known-0, skald-known-1]
+        spell-levels:
+          - level: 0
+            tag: spell-level/skald-0
+          - level: 1
+            tag: spell-level/skald-1
+        caster-level: query-skald-caster-level
+        query-params:
+          class: spellcasting/skald
+          ability-for: spellcasting-ability-for/skald
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: skald-spells-2
+    name: "Skald Spells (2nd)"
+    tags: [action]
+    decks:
+      - id: skald-known-2
+        name: "Known (2nd)"
+        capacity:
+          - tag: spell-level/skald-2
+            value: query-spells-known
+            query-params:
+              spells-known: Skald Spells Known (2nd)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/skald
+          ability-for: spellcasting-ability-for/skald
+          spells-per-day: Skald Spells per Day (2nd)
+          highest-spell-level: Skald Highest Spell Level
+          spell-level: 2
+    do:
+      - id: cast
+        cast: [skald-known-0, skald-known-1, skald-known-2]
+        spell-levels:
+          - level: 0
+            tag: spell-level/skald-0
+          - level: 1
+            tag: spell-level/skald-1
+          - level: 2
+            tag: spell-level/skald-2
+        caster-level: query-skald-caster-level
+        query-params:
+          class: spellcasting/skald
+          ability-for: spellcasting-ability-for/skald
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: skald-spells-3
+    name: "Skald Spells (3rd)"
+    tags: [action]
+    decks:
+      - id: skald-known-3
+        name: "Known (3rd)"
+        capacity:
+          - tag: spell-level/skald-3
+            value: query-spells-known
+            query-params:
+              spells-known: Skald Spells Known (3rd)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/skald
+          ability-for: spellcasting-ability-for/skald
+          spells-per-day: Skald Spells per Day (3rd)
+          highest-spell-level: Skald Highest Spell Level
+          spell-level: 3
+    do:
+      - id: cast
+        cast: [skald-known-0, skald-known-1, skald-known-2, skald-known-3]
+        spell-levels:
+          - level: 0
+            tag: spell-level/skald-0
+          - level: 1
+            tag: spell-level/skald-1
+          - level: 2
+            tag: spell-level/skald-2
+          - level: 3
+            tag: spell-level/skald-3
+        caster-level: query-skald-caster-level
+        query-params:
+          class: spellcasting/skald
+          ability-for: spellcasting-ability-for/skald
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: skald-spells-4
+    name: "Skald Spells (4th)"
+    tags: [action]
+    decks:
+      - id: skald-known-4
+        name: "Known (4th)"
+        capacity:
+          - tag: spell-level/skald-4
+            value: query-spells-known
+            query-params:
+              spells-known: Skald Spells Known (4th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/skald
+          ability-for: spellcasting-ability-for/skald
+          spells-per-day: Skald Spells per Day (4th)
+          highest-spell-level: Skald Highest Spell Level
+          spell-level: 4
+    do:
+      - id: cast
+        cast: [skald-known-0, skald-known-1, skald-known-2, skald-known-3, skald-known-4]
+        spell-levels:
+          - level: 0
+            tag: spell-level/skald-0
+          - level: 1
+            tag: spell-level/skald-1
+          - level: 2
+            tag: spell-level/skald-2
+          - level: 3
+            tag: spell-level/skald-3
+          - level: 4
+            tag: spell-level/skald-4
+        caster-level: query-skald-caster-level
+        query-params:
+          class: spellcasting/skald
+          ability-for: spellcasting-ability-for/skald
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: skald-spells-5
+    name: "Skald Spells (5th)"
+    tags: [action]
+    decks:
+      - id: skald-known-5
+        name: "Known (5th)"
+        capacity:
+          - tag: spell-level/skald-5
+            value: query-spells-known
+            query-params:
+              spells-known: Skald Spells Known (5th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/skald
+          ability-for: spellcasting-ability-for/skald
+          spells-per-day: Skald Spells per Day (5th)
+          highest-spell-level: Skald Highest Spell Level
+          spell-level: 5
+    do:
+      - id: cast
+        cast: [skald-known-0, skald-known-1, skald-known-2, skald-known-3, skald-known-4, skald-known-5]
+        spell-levels:
+          - level: 0
+            tag: spell-level/skald-0
+          - level: 1
+            tag: spell-level/skald-1
+          - level: 2
+            tag: spell-level/skald-2
+          - level: 3
+            tag: spell-level/skald-3
+          - level: 4
+            tag: spell-level/skald-4
+          - level: 5
+            tag: spell-level/skald-5
+        caster-level: query-skald-caster-level
+        query-params:
+          class: spellcasting/skald
+          ability-for: spellcasting-ability-for/skald
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: skald-spells-6
+    name: "Skald Spells (6th)"
+    tags: [action]
+    decks:
+      - id: skald-known-6
+        name: "Known (6th)"
+        capacity:
+          - tag: spell-level/skald-6
+            value: query-spells-known
+            query-params:
+              spells-known: Skald Spells Known (6th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/skald
+          ability-for: spellcasting-ability-for/skald
+          spells-per-day: Skald Spells per Day (6th)
+          highest-spell-level: Skald Highest Spell Level
+          spell-level: 6
+    do:
+      - id: cast
+        cast: [skald-known-0, skald-known-1, skald-known-2, skald-known-3, skald-known-4, skald-known-5, skald-known-6]
+        spell-levels:
+          - level: 0
+            tag: spell-level/skald-0
+          - level: 1
+            tag: spell-level/skald-1
+          - level: 2
+            tag: spell-level/skald-2
+          - level: 3
+            tag: spell-level/skald-3
+          - level: 4
+            tag: spell-level/skald-4
+          - level: 5
+            tag: spell-level/skald-5
+          - level: 6
+            tag: spell-level/skald-6
+        caster-level: query-skald-caster-level
+        query-params:
+          class: spellcasting/skald
+          ability-for: spellcasting-ability-for/skald
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
 ---
 
 ## Character Classes

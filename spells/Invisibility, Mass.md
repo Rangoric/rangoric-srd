@@ -18,6 +18,11 @@ targets: "Any number of creatures, no two of which can be more than 180 ft. apar
 tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-invisibility-mass
+    base: spell
+    name: "Invisibility, Mass"
+    tags: [spell-level/mesmerist-6, spell-level/psychic-7, spell-level/sorcerer-wizard-7, spell-level/summoner-6, school/illusion, subschool/glamer]
 ---
 
 # Invisibility, Mass

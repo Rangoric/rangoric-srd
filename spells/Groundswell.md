@@ -22,6 +22,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation, earth]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-groundswell
+    base: spell
+    name: "Groundswell"
+    tags: [spell-level/cleric-2, spell-level/druid-2, spell-level/hunter-2, spell-level/magus-2, spell-level/ranger-2, school/transmutation, earth]
 ---
 
 # Groundswell

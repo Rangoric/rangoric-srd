@@ -16,6 +16,11 @@ spell-resistance: "Yes"
 tags: [school/evocation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-prismatic-helix
+    base: spell
+    name: "Prismatic Helix"
+    tags: [spell-level/sorcerer-wizard-9, school/evocation]
 ---
 
 # Prismatic Helix

@@ -26,6 +26,11 @@ duration: "1 minute"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-12
+cards:
+  - id: spell-discern-route
+    base: spell
+    name: "Discern Route"
+    tags: [spell-level/bard-4, spell-level/cleric-4, spell-level/druid-4, spell-level/faerie-hunter-4, spell-level/fey-prankster-4, spell-level/hunter-4, spell-level/mortal-slayer-4, spell-level/ranger-4, spell-level/skald-4, spell-level/sorcerer-wizard-5, school/divination]
 ---
 
 # Discern Route

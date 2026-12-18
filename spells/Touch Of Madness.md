@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-touch-of-madness
+    base: spell
+    name: "Touch Of Madness"
+    tags: [school/enchantment, mind-affecting]
 ---
 
 # Touch Of Madness

@@ -26,6 +26,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, emotion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-battle-trance
+    base: spell
+    name: "Battle Trance"
+    tags: [spell-level/alchemist-3, spell-level/antipaladin-3, spell-level/cleric-4, spell-level/hunter-3, spell-level/inquisitor-3, spell-level/ranger-3, spell-level/witch-4, school/enchantment, subschool/compulsion, emotion, mind-affecting]
 ---
 
 # Battle Trance

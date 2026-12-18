@@ -21,6 +21,11 @@ spell-resistance: "Yes (harmless, object)"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-keen-edge
+    base: spell
+    name: "Keen Edge"
+    tags: [spell-level/bloodrager-3, spell-level/inquisitor-3, spell-level/magus-3, spell-level/mortal-slayer-3, spell-level/occultist-3, spell-level/sorcerer-wizard-3, school/transmutation]
 ---
 
 # Keen Edge

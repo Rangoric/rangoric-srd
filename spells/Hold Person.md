@@ -34,6 +34,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-hold-person
+    base: spell
+    name: "Hold Person"
+    tags: [spell-level/antipaladin-2, spell-level/bard-2, spell-level/bloodrager-3, spell-level/cleric-2, spell-level/inquisitor-2, spell-level/medium-2, spell-level/mesmerist-2, spell-level/mortal-slayer-2, spell-level/occultist-3, spell-level/psychic-2, spell-level/shaman-2, spell-level/skald-2, spell-level/sorcerer-wizard-3, spell-level/witch-2, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Hold Person

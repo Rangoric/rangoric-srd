@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion]
 status: draft
 pi-review: 2026-11-12
+cards:
+  - id: spell-snooze
+    base: spell
+    name: "Snooze"
+    tags: [spell-level/bard-0, spell-level/hunter-1, spell-level/ranger-1, spell-level/skald-0, spell-level/sorcerer-wizard-0, school/enchantment, subschool/compulsion]
 ---
 
 # Snooze

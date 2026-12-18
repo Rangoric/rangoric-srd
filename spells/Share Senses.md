@@ -21,6 +21,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/divination, subschool/scrying]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-share-senses
+    base: spell
+    name: "Share Senses"
+    tags: [spell-level/medium-3, spell-level/psychic-3, spell-level/sorcerer-wizard-4, spell-level/witch-3, school/divination, subschool/scrying]
 ---
 
 # Share Senses

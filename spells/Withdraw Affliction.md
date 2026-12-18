@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: spell-withdraw-affliction
+    base: spell
+    name: "Withdraw Affliction"
+    tags: [spell-level/psychic-6, spell-level/spiritualist-5, spell-level/witch-7, school/necromancy]
 ---
 
 # Withdraw Affliction

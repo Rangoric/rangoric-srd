@@ -21,6 +21,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-strong-wings
+    base: spell
+    name: "Strong Wings"
+    tags: [spell-level/bloodrager-1, spell-level/druid-1, spell-level/hunter-1, spell-level/ranger-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/transmutation]
 ---
 
 # Strong Wings

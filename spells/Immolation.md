@@ -8,6 +8,11 @@ area: "a cylinder 10 ft. high and 15 ft. diameter centered on the caster"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-immolation
+    base: spell
+    name: "Immolation"
+    tags: [spell-level/sorcerer-wizard-6, school/transmutation]
 ---
 
 # Immolation

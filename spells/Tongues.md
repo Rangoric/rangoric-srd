@@ -28,6 +28,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-tongues
+    base: spell
+    name: "Tongues"
+    tags: [spell-level/alchemist-3, spell-level/bard-2, spell-level/cleric-4, spell-level/inquisitor-2, spell-level/medium-2, spell-level/mesmerist-2, spell-level/psychic-3, spell-level/shaman-4, spell-level/skald-2, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, spell-level/summoner-3, spell-level/witch-3, school/divination]
 ---
 
 # Tongues

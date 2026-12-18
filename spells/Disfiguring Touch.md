@@ -25,6 +25,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation, curse]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-disfiguring-touch
+    base: spell
+    name: "Disfiguring Touch"
+    tags: [spell-level/bloodrager-2, spell-level/cleric-2, spell-level/mesmerist-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/sorcerer-wizard-2, spell-level/spiritualist-2, spell-level/witch-2, school/transmutation, curse]
 ---
 
 # Disfiguring Touch

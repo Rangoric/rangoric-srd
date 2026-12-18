@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-analyze-aura
+    base: spell
+    name: "Analyze Aura"
+    tags: [spell-level/medium-2, spell-level/mesmerist-3, spell-level/occultist-2, spell-level/psychic-3, spell-level/spiritualist-3, school/divination]
 ---
 
 # Analyze Aura

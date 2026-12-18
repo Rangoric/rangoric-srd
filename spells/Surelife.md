@@ -15,6 +15,11 @@ duration: "1 minute/2 levels"
 tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-surelife
+    base: spell
+    name: "Surelife"
+    tags: [school/abjuration]
 ---
 
 # Surelife

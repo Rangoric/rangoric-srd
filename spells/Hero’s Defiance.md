@@ -14,6 +14,11 @@ duration: "Instantaneous"
 tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-heros-defiance
+    base: spell
+    name: "Hero’s Defiance"
+    tags: [spell-level/paladin-1, school/conjuration, subschool/healing]
 ---
 
 # Hero’s Defiance

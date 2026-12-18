@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-mount-communal
+    base: spell
+    name: "Mount, Communal"
+    tags: [spell-level/magus-2, spell-level/occultist-2, spell-level/sorcerer-wizard-2, spell-level/summoner-2, spell-level/witch-2, school/conjuration, subschool/summoning]
 ---
 
 # Mount, Communal

@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, cold]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-icy-prison-mass
+    base: spell
+    name: "Icy Prison, Mass"
+    tags: [spell-level/sorcerer-wizard-9, school/evocation, cold]
 ---
 
 # Icy Prison, Mass

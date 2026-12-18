@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-telekinetic-maneuver
+    base: spell
+    name: "Telekinetic Maneuver"
+    tags: [spell-level/magus-4, spell-level/psychic-3, spell-level/sorcerer-wizard-4, spell-level/spiritualist-4, school/transmutation]
 ---
 
 # Telekinetic Maneuver

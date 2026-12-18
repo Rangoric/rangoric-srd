@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-resinous-skin
+    base: spell
+    name: "Resinous Skin"
+    tags: [spell-level/alchemist-3, spell-level/bloodrager-3, spell-level/druid-3, spell-level/hunter-3, spell-level/psychic-3, spell-level/sorcerer-wizard-3, school/transmutation]
 ---
 
 # Resinous Skin

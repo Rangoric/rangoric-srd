@@ -26,6 +26,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, curse, language-dependent, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-covetous-urge
+    base: spell
+    name: "Covetous Urge"
+    tags: [spell-level/bard-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/summoner-2, spell-level/witch-2, school/enchantment, subschool/compulsion, curse, language-dependent, mind-affecting]
 ---
 
 # Covetous Urge

@@ -8,6 +8,11 @@ level:
 tags: [school/illusion, subschool/shadow]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-shadow-conjuration-greater
+    base: spell
+    name: "Shadow Conjuration, Greater"
+    tags: [spell-level/sorcerer-wizard-7, school/illusion, subschool/shadow]
 ---
 
 # Shadow Conjuration, Greater

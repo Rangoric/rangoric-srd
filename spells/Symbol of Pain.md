@@ -14,6 +14,11 @@ level:
 status: draft
 pi-review: scanned 2026-10-15
 tags: [evil, pain, school/necromancy]
+cards:
+  - id: spell-symbol-of-pain
+    base: spell
+    name: "Symbol of Pain"
+    tags: [spell-level/cleric-5, spell-level/mesmerist-5, spell-level/occultist-4, spell-level/sorcerer-wizard-5, spell-level/witch-5, evil, pain, school/necromancy]
 ---
 
 # Symbol of Pain

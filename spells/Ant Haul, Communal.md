@@ -25,6 +25,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-ant-haul-communal
+    base: spell
+    name: "Ant Haul, Communal"
+    tags: [spell-level/alchemist-2, spell-level/cleric-2, spell-level/druid-2, spell-level/hunter-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/ranger-2, spell-level/sorcerer-wizard-2, spell-level/summoner-2, school/transmutation]
 ---
 
 # Ant Haul, Communal

@@ -3,8 +3,8 @@ srd-type: "tag"
 section: "Tags"
 status: draft
 pi-review: 2026-12-05
-used-as: [note tag]
-goes-on: [spells, occult rituals, stars and constellations, words of power]
+used-as: [note tag, card tag]
+goes-on: [spells, occult rituals, stars and constellations, words of power, spell cards]
 home: ["[[rangoric-srd/spells/Schools of Magic|Schools of Magic]]", "[[rangoric-srd/spells/Magic Overview#^spell-tags|Magic Overview]]"]
 ---
 
@@ -24,3 +24,5 @@ Written `school/<value>`. The values:
 - `school/star`
 - `school/transmutation`
 - `school/universal`
+
+On a spell card, `school/<value>` says which school the spell is, as its note does.

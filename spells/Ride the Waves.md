@@ -24,6 +24,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation, water]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-ride-the-waves
+    base: spell
+    name: "Ride the Waves"
+    tags: [spell-level/bloodrager-4, spell-level/cleric-4, spell-level/druid-4, spell-level/hunter-4, spell-level/shaman-4, spell-level/sorcerer-wizard-4, spell-level/witch-4, school/transmutation, water]
 ---
 
 # Ride the Waves

@@ -17,6 +17,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-kings-castle
+    base: spell
+    name: "King’s Castle"
+    tags: [spell-level/paladin-4, school/conjuration, subschool/teleportation]
 ---
 
 # King’s Castle

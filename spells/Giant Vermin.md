@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-giant-vermin
+    base: spell
+    name: "Giant Vermin"
+    tags: [spell-level/cleric-4, spell-level/druid-4, spell-level/hunter-4, spell-level/shaman-4, spell-level/totem-mage-4, school/transmutation]
 ---
 
 # Giant Vermin

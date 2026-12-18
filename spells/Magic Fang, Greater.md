@@ -15,6 +15,11 @@ duration: "1 hour/level"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-magic-fang-greater
+    base: spell
+    name: "Magic Fang, Greater"
+    tags: [spell-level/druid-3, spell-level/hunter-3, spell-level/ranger-3, spell-level/spiritualist-3, spell-level/summoner-3, spell-level/totem-mage-3, school/transmutation]
 ---
 
 # Magic Fang, Greater

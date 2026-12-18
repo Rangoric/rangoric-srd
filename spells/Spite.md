@@ -16,6 +16,11 @@ duration: "1 hour/level (D) or until discharged"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: spell-spite
+    base: spell
+    name: "Spite"
+    tags: [spell-level/mesmerist-3, spell-level/witch-4, school/abjuration]
 ---
 
 # Spite

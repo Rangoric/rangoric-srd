@@ -20,6 +20,11 @@ spell-resistance: "Yes (harmless)"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [lawful, school/abjuration]
+cards:
+  - id: spell-shield-of-law
+    base: spell
+    name: "Shield of Law"
+    tags: [spell-level/cleric-8, lawful, school/abjuration]
 ---
 
 # Shield of Law

@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation, poison]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-thorn-javelin
+    base: spell
+    name: "Thorn Javelin"
+    tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/ranger-1, spell-level/shaman-1, school/conjuration, subschool/creation, poison]
 ---
 
 # Thorn Javelin

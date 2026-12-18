@@ -15,6 +15,11 @@ spell-resistance: "Yes"
 tags: [school/evocation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-burst-bonds
+    base: spell
+    name: "Burst Bonds"
+    tags: [spell-level/inquisitor-1, school/evocation]
 ---
 
 # Burst Bonds

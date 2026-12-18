@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-arrow-eruption
+    base: spell
+    name: "Arrow Eruption"
+    tags: [spell-level/hunter-2, spell-level/ranger-2, spell-level/sorcerer-wizard-2, school/conjuration, subschool/creation]
 ---
 
 # Arrow Eruption

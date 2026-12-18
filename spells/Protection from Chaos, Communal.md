@@ -14,6 +14,11 @@ target: "Creatures touched"
 status: draft
 pi-review: 2026-11-06
 tags: [lawful, school/abjuration]
+cards:
+  - id: spell-protection-from-chaos-communal
+    base: spell
+    name: "Protection from Chaos, Communal"
+    tags: [spell-level/cleric-2, spell-level/inquisitor-2, spell-level/paladin-2, spell-level/sorcerer-wizard-2, spell-level/summoner-2, lawful, school/abjuration]
 ---
 
 # Protection from Chaos, Communal

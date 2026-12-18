@@ -25,6 +25,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-animal-aspect-greater
+    base: spell
+    name: "Animal Aspect, Greater"
+    tags: [spell-level/alchemist-3, spell-level/bloodrager-3, spell-level/druid-3, spell-level/hunter-3, spell-level/magus-3, spell-level/psychic-4, spell-level/ranger-3, spell-level/sorcerer-wizard-4, school/transmutation, subschool/polymorph]
 ---
 
 # Animal Aspect, Greater

@@ -13,6 +13,11 @@ effect: "One or two called elementals or outsiders, totaling no more than 12 HD,
 tags: [school/conjuration, subschool/calling]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-planar-ally
+    base: spell
+    name: "Planar Ally"
+    tags: [spell-level/cleric-6, spell-level/psychic-6, spell-level/shaman-6, school/conjuration, subschool/calling]
 ---
 
 # Planar Ally

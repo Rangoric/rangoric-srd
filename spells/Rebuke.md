@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, sonic]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-rebuke
+    base: spell
+    name: "Rebuke"
+    tags: [spell-level/inquisitor-4, school/evocation, sonic]
 ---
 
 # Rebuke

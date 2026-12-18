@@ -18,6 +18,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-shadowy-haven
+    base: spell
+    name: "Shadowy Haven"
+    tags: [spell-level/psychic-4, spell-level/sorcerer-wizard-4, school/transmutation]
 ---
 
 # Shadowy Haven

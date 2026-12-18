@@ -16,6 +16,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-bestow-grace
+    base: spell
+    name: "Bestow Grace"
+    tags: [spell-level/paladin-2, school/abjuration]
 ---
 
 # Bestow Grace

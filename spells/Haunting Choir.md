@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy, mind-affecting, pain]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-haunting-choir
+    base: spell
+    name: "Haunting Choir"
+    tags: [spell-level/bard-3, spell-level/mesmerist-3, spell-level/skald-3, school/necromancy, mind-affecting, pain]
 ---
 
 # Haunting Choir

@@ -24,6 +24,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/pattern, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-rainbow-pattern
+    base: spell
+    name: "Rainbow Pattern"
+    tags: [spell-level/bard-4, spell-level/psychic-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, school/illusion, subschool/pattern, mind-affecting]
 ---
 
 # Rainbow Pattern

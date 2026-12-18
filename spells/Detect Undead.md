@@ -26,6 +26,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-detect-undead
+    base: spell
+    name: "Detect Undead"
+    tags: [spell-level/alchemist-1, spell-level/cleric-1, spell-level/inquisitor-1, spell-level/medium-1, spell-level/mesmerist-1, spell-level/paladin-1, spell-level/psychic-1, spell-level/shaman-1, spell-level/sorcerer-wizard-1, spell-level/spiritualist-1, school/divination]
 ---
 
 # Detect Undead

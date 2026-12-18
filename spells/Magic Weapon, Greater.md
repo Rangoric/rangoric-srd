@@ -26,6 +26,11 @@ spell-resistance: "Yes (harmless, object)"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-magic-weapon-greater
+    base: spell
+    name: "Magic Weapon, Greater"
+    tags: [spell-level/antipaladin-3, spell-level/bloodrager-3, spell-level/cleric-4, spell-level/inquisitor-3, spell-level/magus-3, spell-level/mortal-slayer-3, spell-level/occultist-3, spell-level/paladin-3, spell-level/shaman-4, spell-level/sorcerer-wizard-3, school/transmutation]
 ---
 
 # Magic Weapon, Greater

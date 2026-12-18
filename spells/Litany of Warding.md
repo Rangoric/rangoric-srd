@@ -16,6 +16,11 @@ duration: "1 round"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-litany-of-warding
+    base: spell
+    name: "Litany of Warding"
+    tags: [spell-level/antipaladin-2, spell-level/inquisitor-3, spell-level/paladin-2, school/transmutation]
 ---
 
 # Litany of Warding

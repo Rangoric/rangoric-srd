@@ -21,6 +21,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/necromancy, emotion]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-blood-in-the-water
+    base: spell
+    name: "Blood in the Water"
+    tags: [spell-level/cleric-2, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/sorcerer-wizard-2, school/necromancy, emotion]
 ---
 
 # Blood in the Water

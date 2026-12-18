@@ -24,6 +24,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, fire]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-flame-strike
+    base: spell
+    name: "Flame Strike"
+    tags: [spell-level/cleric-5, spell-level/druid-4, spell-level/hunter-4, spell-level/inquisitor-5, spell-level/shaman-5, school/evocation, fire]
 ---
 
 # Flame Strike

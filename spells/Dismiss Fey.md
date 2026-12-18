@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-dismiss-fey
+    base: spell
+    name: "Dismiss Fey"
+    tags: [spell-level/faerie-hunter-4, spell-level/fey-prankster-4, spell-level/mortal-slayer-4, spell-level/sorcerer-wizard-4, school/abjuration]
 ---
 
 # Dismiss Fey

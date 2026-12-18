@@ -30,6 +30,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-displacement
+    base: spell
+    name: "Displacement"
+    tags: [spell-level/alchemist-3, spell-level/bard-3, spell-level/fey-prankster-3, spell-level/magus-3, spell-level/medium-3, spell-level/mesmerist-3, spell-level/mortal-slayer-3, spell-level/occultist-3, spell-level/psychic-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, spell-level/summoner-3, school/illusion, subschool/glamer]
 ---
 
 # Displacement

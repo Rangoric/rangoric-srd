@@ -18,6 +18,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-borrow-skill
+    base: spell
+    name: "Borrow Skill"
+    tags: [spell-level/bard-1, spell-level/medium-1, spell-level/psychic-1, spell-level/skald-1, school/transmutation]
 ---
 
 # Borrow Skill

@@ -19,6 +19,11 @@ duration: "1 hour/2 levels (D)"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-terrain-bond
+    base: spell
+    name: "Terrain Bond"
+    tags: [spell-level/hunter-4, spell-level/ranger-4, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Terrain Bond

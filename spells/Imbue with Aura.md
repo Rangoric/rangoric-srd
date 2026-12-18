@@ -16,6 +16,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-imbue-with-aura
+    base: spell
+    name: "Imbue with Aura"
+    tags: [spell-level/cleric-2, school/transmutation]
 ---
 
 # Imbue with Aura

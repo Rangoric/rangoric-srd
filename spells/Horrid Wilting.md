@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-horrid-wilting
+    base: spell
+    name: "Horrid Wilting"
+    tags: [spell-level/shaman-8, spell-level/sorcerer-wizard-8, spell-level/witch-8, school/necromancy]
 ---
 
 # Horrid Wilting

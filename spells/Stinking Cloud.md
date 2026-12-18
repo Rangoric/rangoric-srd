@@ -23,6 +23,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-stinking-cloud
+    base: spell
+    name: "Stinking Cloud"
+    tags: [spell-level/bloodrager-3, spell-level/magus-3, spell-level/shaman-3, spell-level/sorcerer-wizard-3, spell-level/summoner-3, spell-level/witch-3, school/conjuration, subschool/creation]
 ---
 
 # Stinking Cloud

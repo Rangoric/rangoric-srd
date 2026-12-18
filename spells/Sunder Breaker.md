@@ -20,6 +20,11 @@ spell-resistance: "Yes (harmless) and see text"
 tags: [school/abjuration, force]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-sunder-breaker
+    base: spell
+    name: "Sunder Breaker"
+    tags: [spell-level/magus-1, spell-level/psychic-1, spell-level/sorcerer-wizard-1, school/abjuration, force]
 ---
 
 # Sunder Breaker

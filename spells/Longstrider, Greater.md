@@ -17,6 +17,11 @@ duration: "1 hour/level (D)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-longstrider-greater
+    base: spell
+    name: "Longstrider, Greater"
+    tags: [spell-level/druid-3, spell-level/hunter-3, spell-level/ranger-3, school/transmutation]
 ---
 
 # Longstrider, Greater

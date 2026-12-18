@@ -21,6 +21,11 @@ spell-resistance: "Yes (object)"
 tags: [school/transmutation, fire]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-sun-metal
+    base: spell
+    name: "Sun Metal"
+    tags: [spell-level/cleric-1, spell-level/hunter-1, spell-level/paladin-1, spell-level/ranger-1, school/transmutation, fire]
 ---
 
 # Sun Metal

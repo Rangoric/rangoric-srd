@@ -24,6 +24,11 @@ spell-resistance: "No"
 tags: [school/necromancy, language-dependent]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-speak-with-dead
+    base: spell
+    name: "Speak with Dead"
+    tags: [spell-level/cleric-3, spell-level/inquisitor-3, spell-level/medium-2, spell-level/psychic-3, spell-level/shaman-3, spell-level/spiritualist-3, spell-level/witch-3, school/necromancy, language-dependent]
 ---
 
 # Speak with Dead

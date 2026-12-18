@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/figment]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-illusion-of-treachery-greater
+    base: spell
+    name: "Illusion of Treachery, Greater"
+    tags: [spell-level/antipaladin-4, spell-level/magus-6, spell-level/mesmerist-4, spell-level/occultist-5, spell-level/psychic-5, spell-level/sorcerer-wizard-6, school/illusion, subschool/figment]
 ---
 
 # Illusion of Treachery, Greater

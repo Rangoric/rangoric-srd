@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/evocation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-bestow-planar-infusion-iii
+    base: spell
+    name: "Bestow Planar Infusion III"
+    tags: [spell-level/cleric-7, spell-level/psychic-7, spell-level/sorcerer-wizard-7, spell-level/witch-7, school/evocation]
 ---
 
 # Bestow Planar Infusion III

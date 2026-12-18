@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-fey-gate
+    base: spell
+    name: "Fey Gate"
+    tags: [spell-level/bard-6, spell-level/cleric-8, spell-level/druid-8, spell-level/skald-6, spell-level/sorcerer-wizard-8, spell-level/summoner-6, spell-level/witch-8, school/conjuration, subschool/creation]
 ---
 
 # Fey Gate

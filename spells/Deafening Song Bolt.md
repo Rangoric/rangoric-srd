@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/evocation, sonic]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-deafening-song-bolt
+    base: spell
+    name: "Deafening Song Bolt"
+    tags: [spell-level/bard-5, spell-level/skald-5, school/evocation, sonic]
 ---
 
 # Deafening Song Bolt

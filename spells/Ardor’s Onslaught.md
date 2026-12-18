@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/evocation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-ardors-onslaught
+    base: spell
+    name: "Ardor’s Onslaught"
+    tags: [spell-level/cleric-4, spell-level/inquisitor-4, school/evocation]
 ---
 
 # Ardor’s Onslaught

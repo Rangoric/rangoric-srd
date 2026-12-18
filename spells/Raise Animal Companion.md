@@ -21,6 +21,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-raise-animal-companion
+    base: spell
+    name: "Raise Animal Companion"
+    tags: [spell-level/druid-5, spell-level/hunter-4, spell-level/paladin-4, spell-level/ranger-4, school/conjuration, subschool/healing]
 ---
 
 # Raise Animal Companion

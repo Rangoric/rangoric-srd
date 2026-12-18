@@ -19,6 +19,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-tireless-pursuers
+    base: spell
+    name: "Tireless Pursuers"
+    tags: [spell-level/hunter-3, spell-level/inquisitor-4, spell-level/ranger-3, school/transmutation]
 ---
 
 # Tireless Pursuers

@@ -27,6 +27,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, curse, emotion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-curse-of-disgust
+    base: spell
+    name: "Curse of Disgust"
+    tags: [spell-level/bard-3, spell-level/mesmerist-3, spell-level/occultist-4, spell-level/psychic-6, spell-level/skald-3, spell-level/sorcerer-wizard-5, spell-level/witch-5, school/enchantment, subschool/compulsion, curse, emotion, mind-affecting]
 ---
 
 # Curse of Disgust

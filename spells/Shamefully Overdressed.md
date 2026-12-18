@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-shamefully-overdressed
+    base: spell
+    name: "Shamefully Overdressed"
+    tags: [spell-level/bard-2, spell-level/inquisitor-2, spell-level/mesmerist-2, spell-level/psychic-3, spell-level/skald-2, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Shamefully Overdressed

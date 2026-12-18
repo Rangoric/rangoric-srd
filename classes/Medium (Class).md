@@ -41,6 +41,9 @@ decks:
     capacity:
       - tag: medium-spirit-power/supreme
         value: query-medium-spirit-power-17
+  - id: medium-spell-levels
+    name: "Spell Levels"
+    cards: [medium-spells-0, medium-spells-1, medium-spells-2, medium-spells-3, medium-spells-4]
 cards:
   - id: medium-spellcasting
     name: "Medium Spellcasting"
@@ -62,6 +65,7 @@ cards:
   - id: medium-spellcasting-1
     base: medium-spellcasting
     name: "Medium Spellcasting 1"
+    decks: [medium-spell-levels]
     prerequisites:
       - query: query-class-levels
         query-params:
@@ -778,6 +782,190 @@ cards:
       - subtract: 16
       - at-least: 0
       - at-most: 1
+  - id: medium-spells-0
+    name: "Medium Spells (0)"
+    tags: [action]
+    decks:
+      - id: medium-known-0
+        name: "Known (0)"
+        capacity:
+          - tag: spell-level/medium-0
+            value: query-spells-known
+            query-params:
+              spells-known: Medium Spells Known (0)
+    do:
+      - id: cast
+        cast: medium-known-0
+        spell-levels:
+          - level: 0
+            tag: spell-level/medium-0
+        caster-level: query-medium-caster-level
+        query-params:
+          class: spellcasting/medium
+          ability-for: spellcasting-ability-for/medium
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+  - id: medium-spells-1
+    name: "Medium Spells (1st)"
+    tags: [action]
+    decks:
+      - id: medium-known-1
+        name: "Known (1st)"
+        capacity:
+          - tag: spell-level/medium-1
+            value: query-spells-known
+            query-params:
+              spells-known: Medium Spells Known (1st)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/medium
+          ability-for: spellcasting-ability-for/medium
+          spells-per-day: Medium Spells per Day (1st)
+          highest-spell-level: Medium Highest Spell Level
+          spell-level: 1
+    do:
+      - id: cast
+        cast: [medium-known-0, medium-known-1]
+        spell-levels:
+          - level: 0
+            tag: spell-level/medium-0
+          - level: 1
+            tag: spell-level/medium-1
+        caster-level: query-medium-caster-level
+        query-params:
+          class: spellcasting/medium
+          ability-for: spellcasting-ability-for/medium
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: medium-spells-2
+    name: "Medium Spells (2nd)"
+    tags: [action]
+    decks:
+      - id: medium-known-2
+        name: "Known (2nd)"
+        capacity:
+          - tag: spell-level/medium-2
+            value: query-spells-known
+            query-params:
+              spells-known: Medium Spells Known (2nd)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/medium
+          ability-for: spellcasting-ability-for/medium
+          spells-per-day: Medium Spells per Day (2nd)
+          highest-spell-level: Medium Highest Spell Level
+          spell-level: 2
+    do:
+      - id: cast
+        cast: [medium-known-0, medium-known-1, medium-known-2]
+        spell-levels:
+          - level: 0
+            tag: spell-level/medium-0
+          - level: 1
+            tag: spell-level/medium-1
+          - level: 2
+            tag: spell-level/medium-2
+        caster-level: query-medium-caster-level
+        query-params:
+          class: spellcasting/medium
+          ability-for: spellcasting-ability-for/medium
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: medium-spells-3
+    name: "Medium Spells (3rd)"
+    tags: [action]
+    decks:
+      - id: medium-known-3
+        name: "Known (3rd)"
+        capacity:
+          - tag: spell-level/medium-3
+            value: query-spells-known
+            query-params:
+              spells-known: Medium Spells Known (3rd)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/medium
+          ability-for: spellcasting-ability-for/medium
+          spells-per-day: Medium Spells per Day (3rd)
+          highest-spell-level: Medium Highest Spell Level
+          spell-level: 3
+    do:
+      - id: cast
+        cast: [medium-known-0, medium-known-1, medium-known-2, medium-known-3]
+        spell-levels:
+          - level: 0
+            tag: spell-level/medium-0
+          - level: 1
+            tag: spell-level/medium-1
+          - level: 2
+            tag: spell-level/medium-2
+          - level: 3
+            tag: spell-level/medium-3
+        caster-level: query-medium-caster-level
+        query-params:
+          class: spellcasting/medium
+          ability-for: spellcasting-ability-for/medium
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: medium-spells-4
+    name: "Medium Spells (4th)"
+    tags: [action]
+    decks:
+      - id: medium-known-4
+        name: "Known (4th)"
+        capacity:
+          - tag: spell-level/medium-4
+            value: query-spells-known
+            query-params:
+              spells-known: Medium Spells Known (4th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/medium
+          ability-for: spellcasting-ability-for/medium
+          spells-per-day: Medium Spells per Day (4th)
+          highest-spell-level: Medium Highest Spell Level
+          spell-level: 4
+    do:
+      - id: cast
+        cast: [medium-known-0, medium-known-1, medium-known-2, medium-known-3, medium-known-4]
+        spell-levels:
+          - level: 0
+            tag: spell-level/medium-0
+          - level: 1
+            tag: spell-level/medium-1
+          - level: 2
+            tag: spell-level/medium-2
+          - level: 3
+            tag: spell-level/medium-3
+          - level: 4
+            tag: spell-level/medium-4
+        caster-level: query-medium-caster-level
+        query-params:
+          class: spellcasting/medium
+          ability-for: spellcasting-ability-for/medium
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
 ---
 
 ## Character Classes

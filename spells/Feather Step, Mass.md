@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-feather-step-mass
+    base: spell
+    name: "Feather Step, Mass"
+    tags: [spell-level/bard-3, spell-level/druid-3, spell-level/hunter-3, spell-level/psychic-3, spell-level/ranger-3, spell-level/skald-3, school/transmutation]
 ---
 
 # Feather Step, Mass

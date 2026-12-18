@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/phantasm, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-permanent-hallucination
+    base: spell
+    name: "Permanent Hallucination"
+    tags: [spell-level/psychic-7, spell-level/sorcerer-wizard-7, school/illusion, subschool/phantasm, mind-affecting]
 ---
 
 # Permanent Hallucination

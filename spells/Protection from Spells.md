@@ -21,6 +21,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-protection-from-spells
+    base: spell
+    name: "Protection from Spells"
+    tags: [spell-level/psychic-8, spell-level/sorcerer-wizard-8, spell-level/summoner-6, school/abjuration]
 ---
 
 # Protection from Spells

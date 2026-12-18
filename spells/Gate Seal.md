@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-12
+cards:
+  - id: spell-gate-seal
+    base: spell
+    name: "Gate Seal"
+    tags: [spell-level/bard-6, spell-level/cleric-6, spell-level/druid-6, spell-level/hunter-6, spell-level/skald-6, spell-level/sorcerer-wizard-6, school/abjuration]
 ---
 
 # Gate Seal

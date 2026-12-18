@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: spell-hungry-earth
+    base: spell
+    name: "Hungry Earth"
+    tags: [spell-level/druid-5, spell-level/hunter-5, spell-level/sorcerer-wizard-5, spell-level/witch-5, school/transmutation]
 ---
 
 # Hungry Earth

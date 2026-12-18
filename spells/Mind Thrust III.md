@@ -15,6 +15,11 @@ spell-resistance: "Yes"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-mind-thrust-iii
+    base: spell
+    name: "Mind Thrust III"
+    tags: [spell-level/psychic-3, school/divination]
 ---
 
 # Mind Thrust III

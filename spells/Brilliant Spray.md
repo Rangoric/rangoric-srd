@@ -11,6 +11,11 @@ area: "5 ft. wide to each target"
 tags: [school/evocation, electricity]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-brilliant-spray
+    base: spell
+    name: "Brilliant Spray"
+    tags: [spell-level/sorcerer-wizard-2, school/evocation, electricity]
 ---
 
 # Brilliant Spray

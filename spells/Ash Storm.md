@@ -23,6 +23,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation, fire]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-ash-storm
+    base: spell
+    name: "Ash Storm"
+    tags: [spell-level/druid-3, spell-level/hunter-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/conjuration, subschool/creation, fire]
 ---
 
 # Ash Storm

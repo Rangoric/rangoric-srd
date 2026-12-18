@@ -17,6 +17,11 @@ spell-resistance: "Yes (harmless, object)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-align-weapon-communal
+    base: spell
+    name: "Align Weapon, Communal"
+    tags: [spell-level/cleric-3, spell-level/inquisitor-3, school/transmutation]
 ---
 
 # Align Weapon, Communal

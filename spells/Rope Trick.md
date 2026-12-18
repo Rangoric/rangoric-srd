@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-rope-trick
+    base: spell
+    name: "Rope Trick"
+    tags: [spell-level/medium-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/sorcerer-wizard-2, school/transmutation]
 ---
 
 # Rope Trick

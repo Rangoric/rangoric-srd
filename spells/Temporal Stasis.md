@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-temporal-stasis
+    base: spell
+    name: "Temporal Stasis"
+    tags: [spell-level/psychic-8, spell-level/sorcerer-wizard-8, school/transmutation]
 ---
 
 # Temporal Stasis

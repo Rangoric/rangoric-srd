@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/evocation, force]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-floating-disk
+    base: spell
+    name: "Floating Disk"
+    tags: [spell-level/magus-1, spell-level/occultist-1, spell-level/psychic-1, spell-level/sorcerer-wizard-1, school/evocation, force]
 ---
 
 # Floating Disk

@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-counterbalancing-aura
+    base: spell
+    name: "Counterbalancing Aura"
+    tags: [spell-level/cleric-8, school/abjuration]
 ---
 
 # Counterbalancing Aura
