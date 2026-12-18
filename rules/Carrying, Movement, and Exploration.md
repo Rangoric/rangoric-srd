@@ -11,6 +11,14 @@ cards:
       - add-query: query-armor-speed-second-step
       - multiply: -5
       - add-query: query-speed-after-first-armor-step
+      - divide-query: query-speed-divisor # half speed (entangled), rounded down
+  - id: query-speed-divisor # 2 while a card halves the character's speed, else 1
+    name: "Speed Divisor"
+    tags: [query]
+    steps:
+      - add: 1
+      - count-cards-by-tags: half-speed
+      - at-most: 2
   - id: query-run-multiplier
     name: "Run Multiplier"
     tags: [query]
@@ -21,6 +29,15 @@ cards:
         sum-of: [untyped]
       - multiply-query: query-not-overloaded # overloaded, 5 feet a round is all it moves
       - add-query: query-overloaded
+      - multiply-query: query-can-run # no running at all while entangled
+  - id: query-can-run # 0 while a card says the character can't run, else 1
+    name: "Can Run"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: cannot-run
+      - at-most: 1
+      - multiply: -1
+      - add: 1
   - id: query-running-speed
     name: "Running Speed"
     tags: [query]
