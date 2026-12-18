@@ -24,6 +24,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-babble
+    base: spell
+    name: "Babble"
+    tags: [spell-level/bard-2, spell-level/mesmerist-2, spell-level/psychic-3, spell-level/skald-2, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Babble

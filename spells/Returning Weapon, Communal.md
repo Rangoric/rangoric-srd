@@ -27,6 +27,11 @@ spell-resistance: "Yes (harmless, object)"
 tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-returning-weapon-communal
+    base: spell
+    name: "Returning Weapon, Communal"
+    tags: [spell-level/bard-3, spell-level/cleric-3, spell-level/hunter-2, spell-level/inquisitor-2, spell-level/magus-2, spell-level/occultist-2, spell-level/psychic-3, spell-level/ranger-2, spell-level/skald-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/conjuration, subschool/teleportation]
 ---
 
 # Returning Weapon, Communal

@@ -23,6 +23,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-minor-creation
+    base: spell
+    name: "Minor Creation"
+    tags: [spell-level/occultist-3, spell-level/psychic-4, spell-level/sorcerer-wizard-4, spell-level/spiritualist-3, spell-level/summoner-3, spell-level/witch-4, school/conjuration, subschool/creation]
 ---
 
 # Minor Creation

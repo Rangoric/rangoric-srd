@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
 tags: [lawful, school/evocation]
+cards:
+  - id: spell-arrow-of-law
+    base: spell
+    name: "Arrow of Law"
+    tags: [spell-level/cleric-2, spell-level/paladin-2, lawful, school/evocation]
 ---
 
 # Arrow of Law

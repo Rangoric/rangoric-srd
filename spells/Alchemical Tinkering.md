@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-alchemical-tinkering
+    base: spell
+    name: "Alchemical Tinkering"
+    tags: [spell-level/cleric-2, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/transmutation]
 ---
 
 # Alchemical Tinkering

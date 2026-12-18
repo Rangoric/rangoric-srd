@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-bountiful-banquet
+    base: spell
+    name: "Bountiful Banquet"
+    tags: [spell-level/bard-4, spell-level/cleric-4, spell-level/druid-4, spell-level/hunter-4, spell-level/skald-4, school/conjuration, subschool/creation]
 ---
 
 # Bountiful Banquet

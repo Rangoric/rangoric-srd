@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [chaotic, school/evocation, sonic]
+cards:
+  - id: spell-word-of-chaos
+    base: spell
+    name: "Word of Chaos"
+    tags: [spell-level/cleric-7, spell-level/inquisitor-6, chaotic, school/evocation, sonic]
 ---
 
 # Word of Chaos

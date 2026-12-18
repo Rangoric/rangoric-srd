@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-11
+cards:
+  - id: spell-feyform
+    base: spell
+    name: "Feyform"
+    tags: [spell-level/sorcerer-wizard-7, school/transmutation]
 ---
 
 # Feyform

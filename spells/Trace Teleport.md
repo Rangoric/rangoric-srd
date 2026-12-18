@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-trace-teleport
+    base: spell
+    name: "Trace Teleport"
+    tags: [spell-level/psychic-4, spell-level/sorcerer-wizard-5, school/divination]
 ---
 
 # Trace Teleport

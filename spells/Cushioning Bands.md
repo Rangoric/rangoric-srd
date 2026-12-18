@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/conjuration, subschool/creation, force]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-cushioning-bands
+    base: spell
+    name: "Cushioning Bands"
+    tags: [spell-level/psychic-2, spell-level/sorcerer-wizard-2, spell-level/summoner-2, school/conjuration, subschool/creation, force]
 ---
 
 # Cushioning Bands

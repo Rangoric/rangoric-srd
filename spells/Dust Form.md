@@ -21,6 +21,11 @@ duration: "1 round/level"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-dust-form
+    base: spell
+    name: "Dust Form"
+    tags: [spell-level/alchemist-5, spell-level/cleric-6, spell-level/druid-6, spell-level/hunter-6, spell-level/psychic-6, spell-level/witch-6, school/transmutation, subschool/polymorph]
 ---
 
 # Dust Form

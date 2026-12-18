@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, fire]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-spontaneous-immolation
+    base: spell
+    name: "Spontaneous Immolation"
+    tags: [spell-level/psychic-2, spell-level/sorcerer-wizard-2, school/evocation, fire]
 ---
 
 # Spontaneous Immolation

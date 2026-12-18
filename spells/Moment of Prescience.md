@@ -17,6 +17,11 @@ duration: "1 hour/level or until discharged"
 tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-moment-of-prescience
+    base: spell
+    name: "Moment of Prescience"
+    tags: [spell-level/psychic-8, spell-level/sorcerer-wizard-8, spell-level/witch-8, school/divination]
 ---
 
 # Moment of Prescience

@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-pup-shape
+    base: spell
+    name: "Pup Shape"
+    tags: [spell-level/druid-3, spell-level/hunter-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/transmutation, subschool/polymorph]
 ---
 
 # Pup Shape

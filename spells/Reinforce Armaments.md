@@ -21,6 +21,11 @@ spell-resistance: "Yes (harmless, object)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-reinforce-armaments
+    base: spell
+    name: "Reinforce Armaments"
+    tags: [spell-level/cleric-1, spell-level/magus-1, spell-level/occultist-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/transmutation]
 ---
 
 # Reinforce Armaments

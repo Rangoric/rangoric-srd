@@ -9,6 +9,11 @@ level:
 tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-inflict-critical-wounds-mass
+    base: spell
+    name: "Inflict Critical Wounds, Mass"
+    tags: [spell-level/cleric-8, spell-level/shaman-8, spell-level/witch-9, school/necromancy]
 ---
 
 # Inflict Critical Wounds, Mass

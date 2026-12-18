@@ -19,6 +19,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/illusion, subschool/figment]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-invigorate-mass
+    base: spell
+    name: "Invigorate, Mass"
+    tags: [spell-level/bard-3, spell-level/mesmerist-3, spell-level/psychic-4, spell-level/skald-3, school/illusion, subschool/figment]
 ---
 
 # Invigorate, Mass

@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-hungry-pit
+    base: spell
+    name: "Hungry Pit"
+    tags: [spell-level/sorcerer-wizard-5, spell-level/summoner-5, school/conjuration, subschool/creation]
 ---
 
 # Hungry Pit

@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/transmutation, water]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-sea-of-dust
+    base: spell
+    name: "Sea of Dust"
+    tags: [spell-level/druid-9, school/transmutation, water]
 ---
 
 # Sea of Dust

@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-homeward-bound
+    base: spell
+    name: "Homeward Bound"
+    tags: [spell-level/cleric-3, spell-level/sorcerer-wizard-4, school/abjuration]
 ---
 
 # Homeward Bound

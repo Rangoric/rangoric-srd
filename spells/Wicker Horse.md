@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: spell-wicker-horse
+    base: spell
+    name: "Wicker Horse"
+    tags: [spell-level/occultist-2, spell-level/summoner-2, spell-level/witch-2, school/conjuration, subschool/creation]
 ---
 
 # Wicker Horse

@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-control-weather
+    base: spell
+    name: "Control Weather"
+    tags: [spell-level/cleric-7, spell-level/druid-7, spell-level/shaman-7, spell-level/sorcerer-wizard-7, spell-level/witch-7, school/transmutation]
 ---
 
 # Control Weather

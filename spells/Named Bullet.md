@@ -22,6 +22,11 @@ spell-resistance: "Yes (harmless, object)"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-named-bullet
+    base: spell
+    name: "Named Bullet"
+    tags: [spell-level/hunter-3, spell-level/inquisitor-4, spell-level/psychic-4, spell-level/ranger-3, spell-level/sorcerer-wizard-4, spell-level/witch-4, school/divination]
 ---
 
 # Named Bullet

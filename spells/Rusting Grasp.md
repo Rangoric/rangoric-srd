@@ -18,6 +18,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-rusting-grasp
+    base: spell
+    name: "Rusting Grasp"
+    tags: [spell-level/druid-4, spell-level/hunter-4, spell-level/occultist-4, school/transmutation]
 ---
 
 # Rusting Grasp

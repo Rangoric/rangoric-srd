@@ -18,6 +18,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-summon-eidolon
+    base: spell
+    name: "Summon Eidolon"
+    tags: [spell-level/summoner-2, school/conjuration, subschool/summoning]
 ---
 
 # Summon Eidolon

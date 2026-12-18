@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-time-shudder
+    base: spell
+    name: "Time Shudder"
+    tags: [spell-level/magus-2, spell-level/psychic-2, spell-level/sorcerer-wizard-2, spell-level/summoner-2, school/transmutation]
 ---
 
 # Time Shudder

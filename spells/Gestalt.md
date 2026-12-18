@@ -16,6 +16,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-gestalt
+    base: spell
+    name: "Gestalt"
+    tags: [spell-level/sorcerer-wizard-7, school/transmutation]
 ---
 
 # Gestalt

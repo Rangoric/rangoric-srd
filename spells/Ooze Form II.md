@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-ooze-form-ii
+    base: spell
+    name: "Ooze Form II"
+    tags: [spell-level/alchemist-6, spell-level/magus-6, spell-level/sorcerer-wizard-6, school/transmutation, subschool/polymorph]
 ---
 
 # Ooze Form II

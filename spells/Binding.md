@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-binding
+    base: spell
+    name: "Binding"
+    tags: [spell-level/psychic-8, spell-level/sorcerer-wizard-8, spell-level/summoner-6, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Binding

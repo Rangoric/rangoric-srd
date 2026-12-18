@@ -19,6 +19,11 @@ duration: "1 minute/level (D)"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-monstrous-physique-i
+    base: spell
+    name: "Monstrous Physique I"
+    tags: [spell-level/alchemist-3, spell-level/bloodrager-3, spell-level/magus-3, spell-level/sorcerer-wizard-3, school/transmutation, subschool/polymorph]
 ---
 
 # Monstrous Physique I

@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-control-plants
+    base: spell
+    name: "Control Plants"
+    tags: [spell-level/druid-8, school/transmutation]
 ---
 
 # Control Plants

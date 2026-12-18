@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-crimson-confession
+    base: spell
+    name: "Crimson Confession"
+    tags: [spell-level/occultist-2, spell-level/psychic-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/abjuration]
 ---
 
 # Crimson Confession

@@ -13,6 +13,11 @@ duration: "1 day/level (D) or until discharged"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-delayed-consumption
+    base: spell
+    name: "Delayed Consumption"
+    tags: [spell-level/alchemist-5, school/transmutation]
 ---
 
 # Delayed Consumption

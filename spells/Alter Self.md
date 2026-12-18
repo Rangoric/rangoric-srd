@@ -26,6 +26,11 @@ duration: "1 min./level (D)"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-alter-self
+    base: spell
+    name: "Alter Self"
+    tags: [spell-level/alchemist-2, spell-level/bard-2, spell-level/magus-2, spell-level/medium-2, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/shaman-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/summoner-2, spell-level/witch-2, school/transmutation, subschool/polymorph]
 ---
 
 # Alter Self

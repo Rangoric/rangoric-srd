@@ -15,6 +15,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-familiar-faces
+    base: spell
+    name: "Familiar Faces"
+    tags: [spell-level/sorcerer-wizard-7, school/transmutation]
 ---
 
 # Familiar Faces

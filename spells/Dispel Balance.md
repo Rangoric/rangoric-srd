@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-dispel-balance
+    base: spell
+    name: "Dispel Balance"
+    tags: [spell-level/cleric-5, spell-level/inquisitor-5, school/abjuration]
 ---
 
 # Dispel Balance

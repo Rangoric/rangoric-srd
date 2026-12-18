@@ -20,6 +20,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-planar-adaptation-mass
+    base: spell
+    name: "Planar Adaptation, Mass"
+    tags: [spell-level/cleric-6, spell-level/occultist-6, spell-level/psychic-6, spell-level/sorcerer-wizard-7, spell-level/summoner-6, school/transmutation]
 ---
 
 # Planar Adaptation, Mass

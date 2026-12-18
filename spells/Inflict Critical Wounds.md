@@ -13,6 +13,11 @@ level:
 tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-inflict-critical-wounds
+    base: spell
+    name: "Inflict Critical Wounds"
+    tags: [spell-level/cleric-4, spell-level/inquisitor-4, spell-level/occultist-4, spell-level/shaman-4, spell-level/spiritualist-4, spell-level/witch-5, school/necromancy]
 ---
 
 # Inflict Critical Wounds

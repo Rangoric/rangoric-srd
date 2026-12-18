@@ -24,6 +24,11 @@ spell-resistance: "No"
 tags: [school/transmutation, water]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-control-water
+    base: spell
+    name: "Control Water"
+    tags: [spell-level/cleric-4, spell-level/druid-4, spell-level/hunter-4, spell-level/shaman-4, spell-level/sorcerer-wizard-6, school/transmutation, water]
 ---
 
 # Control Water

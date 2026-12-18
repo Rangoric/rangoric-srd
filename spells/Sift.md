@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-sift
+    base: spell
+    name: "Sift"
+    tags: [spell-level/bard-0, spell-level/inquisitor-0, spell-level/medium-0, spell-level/occultist-0, spell-level/psychic-0, spell-level/skald-0, school/divination]
 ---
 
 # Sift

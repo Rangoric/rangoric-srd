@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [evil, school/evocation]
+cards:
+  - id: spell-desecrate
+    base: spell
+    name: "Desecrate"
+    tags: [spell-level/antipaladin-2, spell-level/cleric-2, spell-level/inquisitor-2, evil, school/evocation]
 ---
 
 # Desecrate

@@ -20,6 +20,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/evocation, force, light]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-wrathful-mantle
+    base: spell
+    name: "Wrathful Mantle"
+    tags: [spell-level/cleric-3, spell-level/paladin-3, school/evocation, force, light]
 ---
 
 # Wrathful Mantle

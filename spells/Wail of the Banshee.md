@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy, death, sonic]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-wail-of-the-banshee
+    base: spell
+    name: "Wail of the Banshee"
+    tags: [spell-level/psychic-9, spell-level/shaman-9, spell-level/sorcerer-wizard-9, spell-level/witch-9, school/necromancy, death, sonic]
 ---
 
 # Wail of the Banshee

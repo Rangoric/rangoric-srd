@@ -14,6 +14,11 @@ targets: "One or more humanoid creatures, no two of which can be more than 30 ft
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-hold-person-mass
+    base: spell
+    name: "Hold Person, Mass"
+    tags: [spell-level/mesmerist-6, spell-level/psychic-7, spell-level/sorcerer-wizard-7, spell-level/witch-7, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Hold Person, Mass

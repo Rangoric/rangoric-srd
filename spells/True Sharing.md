@@ -16,6 +16,11 @@ spell-resistance: "Yes"
 tags: [school/evocation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-true-sharing
+    base: spell
+    name: "True Sharing"
+    tags: [spell-level/sorcerer-wizard-2, school/evocation]
 ---
 
 # True Sharing

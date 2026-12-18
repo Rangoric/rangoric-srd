@@ -21,6 +21,11 @@ duration: "1 minute/level"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-paragon-surge
+    base: spell
+    name: "Paragon Surge"
+    tags: [spell-level/alchemist-3, spell-level/bloodrager-3, spell-level/cleric-3, spell-level/magus-4, spell-level/medium-3, spell-level/paladin-4, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/transmutation, subschool/polymorph]
 ---
 
 # Paragon Surge

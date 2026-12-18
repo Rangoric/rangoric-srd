@@ -36,6 +36,9 @@ decks:
     capacity:
       - tag: option-type/bold-stare
         value: 1
+  - id: mesmerist-spell-levels
+    name: "Spell Levels"
+    cards: [mesmerist-spells-0, mesmerist-spells-1, mesmerist-spells-2, mesmerist-spells-3, mesmerist-spells-4, mesmerist-spells-5, mesmerist-spells-6]
 cards:
   - id: mesmerist-spellcasting
     name: "Mesmerist Spellcasting"
@@ -57,6 +60,7 @@ cards:
   - id: mesmerist-spellcasting-1
     base: mesmerist-spellcasting
     name: "Mesmerist Spellcasting 1"
+    decks: [mesmerist-spell-levels]
     prerequisites:
       - query: query-class-levels
         query-params:
@@ -900,6 +904,282 @@ cards:
     tags: [query]
     steps:
       - count-cards-by-tags: touch-treatment-pool
+  - id: mesmerist-spells-0
+    name: "Mesmerist Spells (0)"
+    tags: [action]
+    decks:
+      - id: mesmerist-known-0
+        name: "Known (0)"
+        capacity:
+          - tag: spell-level/mesmerist-0
+            value: query-spells-known
+            query-params:
+              spells-known: Mesmerist Spells Known (0)
+    do:
+      - id: cast
+        cast: mesmerist-known-0
+        spell-levels:
+          - level: 0
+            tag: spell-level/mesmerist-0
+        caster-level: query-mesmerist-caster-level
+        query-params:
+          class: spellcasting/mesmerist
+          ability-for: spellcasting-ability-for/mesmerist
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+  - id: mesmerist-spells-1
+    name: "Mesmerist Spells (1st)"
+    tags: [action]
+    decks:
+      - id: mesmerist-known-1
+        name: "Known (1st)"
+        capacity:
+          - tag: spell-level/mesmerist-1
+            value: query-spells-known
+            query-params:
+              spells-known: Mesmerist Spells Known (1st)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/mesmerist
+          ability-for: spellcasting-ability-for/mesmerist
+          spells-per-day: Mesmerist Spells per Day (1st)
+          highest-spell-level: Mesmerist Highest Spell Level
+          spell-level: 1
+    do:
+      - id: cast
+        cast: [mesmerist-known-0, mesmerist-known-1]
+        spell-levels:
+          - level: 0
+            tag: spell-level/mesmerist-0
+          - level: 1
+            tag: spell-level/mesmerist-1
+        caster-level: query-mesmerist-caster-level
+        query-params:
+          class: spellcasting/mesmerist
+          ability-for: spellcasting-ability-for/mesmerist
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: mesmerist-spells-2
+    name: "Mesmerist Spells (2nd)"
+    tags: [action]
+    decks:
+      - id: mesmerist-known-2
+        name: "Known (2nd)"
+        capacity:
+          - tag: spell-level/mesmerist-2
+            value: query-spells-known
+            query-params:
+              spells-known: Mesmerist Spells Known (2nd)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/mesmerist
+          ability-for: spellcasting-ability-for/mesmerist
+          spells-per-day: Mesmerist Spells per Day (2nd)
+          highest-spell-level: Mesmerist Highest Spell Level
+          spell-level: 2
+    do:
+      - id: cast
+        cast: [mesmerist-known-0, mesmerist-known-1, mesmerist-known-2]
+        spell-levels:
+          - level: 0
+            tag: spell-level/mesmerist-0
+          - level: 1
+            tag: spell-level/mesmerist-1
+          - level: 2
+            tag: spell-level/mesmerist-2
+        caster-level: query-mesmerist-caster-level
+        query-params:
+          class: spellcasting/mesmerist
+          ability-for: spellcasting-ability-for/mesmerist
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: mesmerist-spells-3
+    name: "Mesmerist Spells (3rd)"
+    tags: [action]
+    decks:
+      - id: mesmerist-known-3
+        name: "Known (3rd)"
+        capacity:
+          - tag: spell-level/mesmerist-3
+            value: query-spells-known
+            query-params:
+              spells-known: Mesmerist Spells Known (3rd)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/mesmerist
+          ability-for: spellcasting-ability-for/mesmerist
+          spells-per-day: Mesmerist Spells per Day (3rd)
+          highest-spell-level: Mesmerist Highest Spell Level
+          spell-level: 3
+    do:
+      - id: cast
+        cast: [mesmerist-known-0, mesmerist-known-1, mesmerist-known-2, mesmerist-known-3]
+        spell-levels:
+          - level: 0
+            tag: spell-level/mesmerist-0
+          - level: 1
+            tag: spell-level/mesmerist-1
+          - level: 2
+            tag: spell-level/mesmerist-2
+          - level: 3
+            tag: spell-level/mesmerist-3
+        caster-level: query-mesmerist-caster-level
+        query-params:
+          class: spellcasting/mesmerist
+          ability-for: spellcasting-ability-for/mesmerist
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: mesmerist-spells-4
+    name: "Mesmerist Spells (4th)"
+    tags: [action]
+    decks:
+      - id: mesmerist-known-4
+        name: "Known (4th)"
+        capacity:
+          - tag: spell-level/mesmerist-4
+            value: query-spells-known
+            query-params:
+              spells-known: Mesmerist Spells Known (4th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/mesmerist
+          ability-for: spellcasting-ability-for/mesmerist
+          spells-per-day: Mesmerist Spells per Day (4th)
+          highest-spell-level: Mesmerist Highest Spell Level
+          spell-level: 4
+    do:
+      - id: cast
+        cast: [mesmerist-known-0, mesmerist-known-1, mesmerist-known-2, mesmerist-known-3, mesmerist-known-4]
+        spell-levels:
+          - level: 0
+            tag: spell-level/mesmerist-0
+          - level: 1
+            tag: spell-level/mesmerist-1
+          - level: 2
+            tag: spell-level/mesmerist-2
+          - level: 3
+            tag: spell-level/mesmerist-3
+          - level: 4
+            tag: spell-level/mesmerist-4
+        caster-level: query-mesmerist-caster-level
+        query-params:
+          class: spellcasting/mesmerist
+          ability-for: spellcasting-ability-for/mesmerist
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: mesmerist-spells-5
+    name: "Mesmerist Spells (5th)"
+    tags: [action]
+    decks:
+      - id: mesmerist-known-5
+        name: "Known (5th)"
+        capacity:
+          - tag: spell-level/mesmerist-5
+            value: query-spells-known
+            query-params:
+              spells-known: Mesmerist Spells Known (5th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/mesmerist
+          ability-for: spellcasting-ability-for/mesmerist
+          spells-per-day: Mesmerist Spells per Day (5th)
+          highest-spell-level: Mesmerist Highest Spell Level
+          spell-level: 5
+    do:
+      - id: cast
+        cast: [mesmerist-known-0, mesmerist-known-1, mesmerist-known-2, mesmerist-known-3, mesmerist-known-4, mesmerist-known-5]
+        spell-levels:
+          - level: 0
+            tag: spell-level/mesmerist-0
+          - level: 1
+            tag: spell-level/mesmerist-1
+          - level: 2
+            tag: spell-level/mesmerist-2
+          - level: 3
+            tag: spell-level/mesmerist-3
+          - level: 4
+            tag: spell-level/mesmerist-4
+          - level: 5
+            tag: spell-level/mesmerist-5
+        caster-level: query-mesmerist-caster-level
+        query-params:
+          class: spellcasting/mesmerist
+          ability-for: spellcasting-ability-for/mesmerist
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: mesmerist-spells-6
+    name: "Mesmerist Spells (6th)"
+    tags: [action]
+    decks:
+      - id: mesmerist-known-6
+        name: "Known (6th)"
+        capacity:
+          - tag: spell-level/mesmerist-6
+            value: query-spells-known
+            query-params:
+              spells-known: Mesmerist Spells Known (6th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/mesmerist
+          ability-for: spellcasting-ability-for/mesmerist
+          spells-per-day: Mesmerist Spells per Day (6th)
+          highest-spell-level: Mesmerist Highest Spell Level
+          spell-level: 6
+    do:
+      - id: cast
+        cast: [mesmerist-known-0, mesmerist-known-1, mesmerist-known-2, mesmerist-known-3, mesmerist-known-4, mesmerist-known-5, mesmerist-known-6]
+        spell-levels:
+          - level: 0
+            tag: spell-level/mesmerist-0
+          - level: 1
+            tag: spell-level/mesmerist-1
+          - level: 2
+            tag: spell-level/mesmerist-2
+          - level: 3
+            tag: spell-level/mesmerist-3
+          - level: 4
+            tag: spell-level/mesmerist-4
+          - level: 5
+            tag: spell-level/mesmerist-5
+          - level: 6
+            tag: spell-level/mesmerist-6
+        caster-level: query-mesmerist-caster-level
+        query-params:
+          class: spellcasting/mesmerist
+          ability-for: spellcasting-ability-for/mesmerist
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
 ---
 
 ## Character Classes

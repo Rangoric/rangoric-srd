@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/abjuration, fire]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-fire-trap
+    base: spell
+    name: "Fire Trap"
+    tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/occultist-4, spell-level/sorcerer-wizard-4, school/abjuration, fire]
 ---
 
 # Fire Trap

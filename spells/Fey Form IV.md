@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-fey-form-iv
+    base: spell
+    name: "Fey Form IV"
+    tags: [spell-level/druid-8, spell-level/sorcerer-wizard-9, spell-level/witch-9, school/transmutation, subschool/polymorph]
 ---
 
 # Fey Form IV

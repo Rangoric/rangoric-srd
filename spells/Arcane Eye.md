@@ -23,6 +23,11 @@ spell-resistance: "No"
 tags: [school/divination, subschool/scrying]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-arcane-eye
+    base: spell
+    name: "Arcane Eye"
+    tags: [spell-level/alchemist-4, spell-level/mesmerist-4, spell-level/occultist-4, spell-level/psychic-4, spell-level/sorcerer-wizard-4, spell-level/witch-4, school/divination, subschool/scrying]
 ---
 
 # Arcane Eye

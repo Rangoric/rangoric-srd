@@ -22,6 +22,11 @@ duration: "Instantaneous"
 tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-augury
+    base: spell
+    name: "Augury"
+    tags: [spell-level/cleric-2, spell-level/medium-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/shaman-2, spell-level/spiritualist-2, spell-level/witch-2, school/divination]
 ---
 
 # Augury

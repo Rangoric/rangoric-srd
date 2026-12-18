@@ -15,6 +15,11 @@ duration: "Instantaneous"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-universal-formula
+    base: spell
+    name: "Universal Formula"
+    tags: [spell-level/alchemist-4, school/transmutation]
 ---
 
 # Universal Formula

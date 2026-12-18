@@ -25,6 +25,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-dominate-animal
+    base: spell
+    name: "Dominate Animal"
+    tags: [spell-level/druid-3, spell-level/hunter-3, spell-level/mesmerist-3, spell-level/psychic-4, spell-level/shaman-3, spell-level/totem-mage-3, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Dominate Animal

@@ -17,6 +17,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-thought-echo
+    base: spell
+    name: "Thought Echo"
+    tags: [spell-level/mesmerist-1, spell-level/psychic-1, school/illusion, subschool/glamer]
 ---
 
 # Thought Echo

@@ -19,6 +19,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-animal-shapes
+    base: spell
+    name: "Animal Shapes"
+    tags: [spell-level/druid-8, spell-level/shaman-8, school/transmutation, subschool/polymorph]
 ---
 
 # Animal Shapes

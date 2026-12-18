@@ -26,6 +26,9 @@ decks:
     capacity:
       - tag: option-type/emotional-focus
         value: 1
+  - id: spiritualist-spell-levels
+    name: "Spell Levels"
+    cards: [spiritualist-spells-0, spiritualist-spells-1, spiritualist-spells-2, spiritualist-spells-3, spiritualist-spells-4, spiritualist-spells-5, spiritualist-spells-6]
 cards:
   - id: spiritualist-spellcasting
     name: "Spiritualist Spellcasting"
@@ -47,6 +50,7 @@ cards:
   - id: spiritualist-spellcasting-1
     base: spiritualist-spellcasting
     name: "Spiritualist Spellcasting 1"
+    decks: [spiritualist-spell-levels]
     prerequisites:
       - query: query-class-levels
         query-params:
@@ -839,6 +843,282 @@ cards:
       - subtract: 3
       - divide: 4
       - at-most: 4
+  - id: spiritualist-spells-0
+    name: "Spiritualist Spells (0)"
+    tags: [action]
+    decks:
+      - id: spiritualist-known-0
+        name: "Known (0)"
+        capacity:
+          - tag: spell-level/spiritualist-0
+            value: query-spells-known
+            query-params:
+              spells-known: Spiritualist Spells Known (0)
+    do:
+      - id: cast
+        cast: spiritualist-known-0
+        spell-levels:
+          - level: 0
+            tag: spell-level/spiritualist-0
+        caster-level: query-spiritualist-caster-level
+        query-params:
+          class: spellcasting/spiritualist
+          ability-for: spellcasting-ability-for/spiritualist
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+  - id: spiritualist-spells-1
+    name: "Spiritualist Spells (1st)"
+    tags: [action]
+    decks:
+      - id: spiritualist-known-1
+        name: "Known (1st)"
+        capacity:
+          - tag: spell-level/spiritualist-1
+            value: query-spells-known
+            query-params:
+              spells-known: Spiritualist Spells Known (1st)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/spiritualist
+          ability-for: spellcasting-ability-for/spiritualist
+          spells-per-day: Spiritualist Spells per Day (1st)
+          highest-spell-level: Spiritualist Highest Spell Level
+          spell-level: 1
+    do:
+      - id: cast
+        cast: [spiritualist-known-0, spiritualist-known-1]
+        spell-levels:
+          - level: 0
+            tag: spell-level/spiritualist-0
+          - level: 1
+            tag: spell-level/spiritualist-1
+        caster-level: query-spiritualist-caster-level
+        query-params:
+          class: spellcasting/spiritualist
+          ability-for: spellcasting-ability-for/spiritualist
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: spiritualist-spells-2
+    name: "Spiritualist Spells (2nd)"
+    tags: [action]
+    decks:
+      - id: spiritualist-known-2
+        name: "Known (2nd)"
+        capacity:
+          - tag: spell-level/spiritualist-2
+            value: query-spells-known
+            query-params:
+              spells-known: Spiritualist Spells Known (2nd)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/spiritualist
+          ability-for: spellcasting-ability-for/spiritualist
+          spells-per-day: Spiritualist Spells per Day (2nd)
+          highest-spell-level: Spiritualist Highest Spell Level
+          spell-level: 2
+    do:
+      - id: cast
+        cast: [spiritualist-known-0, spiritualist-known-1, spiritualist-known-2]
+        spell-levels:
+          - level: 0
+            tag: spell-level/spiritualist-0
+          - level: 1
+            tag: spell-level/spiritualist-1
+          - level: 2
+            tag: spell-level/spiritualist-2
+        caster-level: query-spiritualist-caster-level
+        query-params:
+          class: spellcasting/spiritualist
+          ability-for: spellcasting-ability-for/spiritualist
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: spiritualist-spells-3
+    name: "Spiritualist Spells (3rd)"
+    tags: [action]
+    decks:
+      - id: spiritualist-known-3
+        name: "Known (3rd)"
+        capacity:
+          - tag: spell-level/spiritualist-3
+            value: query-spells-known
+            query-params:
+              spells-known: Spiritualist Spells Known (3rd)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/spiritualist
+          ability-for: spellcasting-ability-for/spiritualist
+          spells-per-day: Spiritualist Spells per Day (3rd)
+          highest-spell-level: Spiritualist Highest Spell Level
+          spell-level: 3
+    do:
+      - id: cast
+        cast: [spiritualist-known-0, spiritualist-known-1, spiritualist-known-2, spiritualist-known-3]
+        spell-levels:
+          - level: 0
+            tag: spell-level/spiritualist-0
+          - level: 1
+            tag: spell-level/spiritualist-1
+          - level: 2
+            tag: spell-level/spiritualist-2
+          - level: 3
+            tag: spell-level/spiritualist-3
+        caster-level: query-spiritualist-caster-level
+        query-params:
+          class: spellcasting/spiritualist
+          ability-for: spellcasting-ability-for/spiritualist
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: spiritualist-spells-4
+    name: "Spiritualist Spells (4th)"
+    tags: [action]
+    decks:
+      - id: spiritualist-known-4
+        name: "Known (4th)"
+        capacity:
+          - tag: spell-level/spiritualist-4
+            value: query-spells-known
+            query-params:
+              spells-known: Spiritualist Spells Known (4th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/spiritualist
+          ability-for: spellcasting-ability-for/spiritualist
+          spells-per-day: Spiritualist Spells per Day (4th)
+          highest-spell-level: Spiritualist Highest Spell Level
+          spell-level: 4
+    do:
+      - id: cast
+        cast: [spiritualist-known-0, spiritualist-known-1, spiritualist-known-2, spiritualist-known-3, spiritualist-known-4]
+        spell-levels:
+          - level: 0
+            tag: spell-level/spiritualist-0
+          - level: 1
+            tag: spell-level/spiritualist-1
+          - level: 2
+            tag: spell-level/spiritualist-2
+          - level: 3
+            tag: spell-level/spiritualist-3
+          - level: 4
+            tag: spell-level/spiritualist-4
+        caster-level: query-spiritualist-caster-level
+        query-params:
+          class: spellcasting/spiritualist
+          ability-for: spellcasting-ability-for/spiritualist
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: spiritualist-spells-5
+    name: "Spiritualist Spells (5th)"
+    tags: [action]
+    decks:
+      - id: spiritualist-known-5
+        name: "Known (5th)"
+        capacity:
+          - tag: spell-level/spiritualist-5
+            value: query-spells-known
+            query-params:
+              spells-known: Spiritualist Spells Known (5th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/spiritualist
+          ability-for: spellcasting-ability-for/spiritualist
+          spells-per-day: Spiritualist Spells per Day (5th)
+          highest-spell-level: Spiritualist Highest Spell Level
+          spell-level: 5
+    do:
+      - id: cast
+        cast: [spiritualist-known-0, spiritualist-known-1, spiritualist-known-2, spiritualist-known-3, spiritualist-known-4, spiritualist-known-5]
+        spell-levels:
+          - level: 0
+            tag: spell-level/spiritualist-0
+          - level: 1
+            tag: spell-level/spiritualist-1
+          - level: 2
+            tag: spell-level/spiritualist-2
+          - level: 3
+            tag: spell-level/spiritualist-3
+          - level: 4
+            tag: spell-level/spiritualist-4
+          - level: 5
+            tag: spell-level/spiritualist-5
+        caster-level: query-spiritualist-caster-level
+        query-params:
+          class: spellcasting/spiritualist
+          ability-for: spellcasting-ability-for/spiritualist
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: spiritualist-spells-6
+    name: "Spiritualist Spells (6th)"
+    tags: [action]
+    decks:
+      - id: spiritualist-known-6
+        name: "Known (6th)"
+        capacity:
+          - tag: spell-level/spiritualist-6
+            value: query-spells-known
+            query-params:
+              spells-known: Spiritualist Spells Known (6th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/spiritualist
+          ability-for: spellcasting-ability-for/spiritualist
+          spells-per-day: Spiritualist Spells per Day (6th)
+          highest-spell-level: Spiritualist Highest Spell Level
+          spell-level: 6
+    do:
+      - id: cast
+        cast: [spiritualist-known-0, spiritualist-known-1, spiritualist-known-2, spiritualist-known-3, spiritualist-known-4, spiritualist-known-5, spiritualist-known-6]
+        spell-levels:
+          - level: 0
+            tag: spell-level/spiritualist-0
+          - level: 1
+            tag: spell-level/spiritualist-1
+          - level: 2
+            tag: spell-level/spiritualist-2
+          - level: 3
+            tag: spell-level/spiritualist-3
+          - level: 4
+            tag: spell-level/spiritualist-4
+          - level: 5
+            tag: spell-level/spiritualist-5
+          - level: 6
+            tag: spell-level/spiritualist-6
+        caster-level: query-spiritualist-caster-level
+        query-params:
+          class: spellcasting/spiritualist
+          ability-for: spellcasting-ability-for/spiritualist
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
 ---
 
 ## Character Classes

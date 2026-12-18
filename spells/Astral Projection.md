@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-astral-projection
+    base: spell
+    name: "Astral Projection"
+    tags: [spell-level/cleric-9, spell-level/psychic-9, spell-level/sorcerer-wizard-9, spell-level/witch-9, school/necromancy]
 ---
 
 # Astral Projection

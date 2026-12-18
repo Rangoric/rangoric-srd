@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/divination, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-mental-block
+    base: spell
+    name: "Mental Block"
+    tags: [spell-level/bard-2, spell-level/mesmerist-1, spell-level/psychic-2, spell-level/skald-2, school/divination, mind-affecting]
 ---
 
 # Mental Block

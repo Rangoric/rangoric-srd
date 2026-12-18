@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-anti-incorporeal-shell
+    base: spell
+    name: "Anti-Incorporeal Shell"
+    tags: [spell-level/cleric-4, spell-level/psychic-4, spell-level/shaman-4, spell-level/spiritualist-4, spell-level/witch-4, school/abjuration]
 ---
 
 # Anti-Incorporeal Shell

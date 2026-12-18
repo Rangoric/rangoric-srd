@@ -26,6 +26,11 @@ spell-resistance: "No"
 tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-misdirection
+    base: spell
+    name: "Misdirection"
+    tags: [spell-level/bard-2, spell-level/fey-prankster-2, spell-level/medium-2, spell-level/mesmerist-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/spiritualist-2, spell-level/summoner-2, school/illusion, subschool/glamer]
 ---
 
 # Misdirection

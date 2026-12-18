@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-summoner-conduit
+    base: spell
+    name: "Summoner Conduit"
+    tags: [spell-level/cleric-4, spell-level/occultist-4, spell-level/psychic-5, spell-level/sorcerer-wizard-5, spell-level/summoner-4, spell-level/witch-5, school/necromancy]
 ---
 
 # Summoner Conduit

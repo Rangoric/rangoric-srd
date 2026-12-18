@@ -24,6 +24,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation, water]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-marids-mastery
+    base: spell
+    name: "Marid’s Mastery"
+    tags: [spell-level/bloodrager-1, spell-level/cleric-1, spell-level/druid-1, spell-level/hunter-1, spell-level/ranger-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/transmutation, water]
 ---
 
 # Marid’s Mastery

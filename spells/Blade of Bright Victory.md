@@ -18,6 +18,11 @@ spell-resistance: "No"
 status: draft
 pi-review: 2026-11-06
 tags: [good, school/transmutation]
+cards:
+  - id: spell-blade-of-bright-victory
+    base: spell
+    name: "Blade of Bright Victory"
+    tags: [spell-level/paladin-3, good, school/transmutation]
 ---
 
 # Blade of Bright Victory

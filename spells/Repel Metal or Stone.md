@@ -18,6 +18,11 @@ spell-resistance: "No"
 tags: [school/abjuration, earth]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-repel-metal-or-stone
+    base: spell
+    name: "Repel Metal or Stone"
+    tags: [spell-level/druid-8, school/abjuration, earth]
 ---
 
 # Repel Metal or Stone

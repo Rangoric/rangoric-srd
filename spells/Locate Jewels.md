@@ -15,6 +15,11 @@ duration: "1 minute/level"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-locate-jewels
+    base: spell
+    name: "Locate Jewels"
+    tags: [spell-level/sorcerer-wizard-3, school/divination]
 ---
 
 # Locate Jewels

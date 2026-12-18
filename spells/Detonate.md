@@ -25,6 +25,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, acid, cold, electricity, fire]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-detonate
+    base: spell
+    name: "Detonate"
+    tags: [spell-level/alchemist-4, spell-level/bloodrager-4, spell-level/magus-4, spell-level/sorcerer-wizard-4, school/evocation, acid, cold, electricity, fire]
 ---
 
 # Detonate

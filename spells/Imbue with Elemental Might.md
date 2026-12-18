@@ -17,6 +17,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/evocation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-imbue-with-elemental-might
+    base: spell
+    name: "Imbue with Elemental Might"
+    tags: [spell-level/bloodrager-2, spell-level/cleric-2, spell-level/magus-2, spell-level/shaman-2, spell-level/sorcerer-wizard-2, school/evocation]
 ---
 
 # Imbue with Elemental Might

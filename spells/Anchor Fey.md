@@ -17,6 +17,11 @@ spell-resistance: "Yes (object)"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-anchor-fey
+    base: spell
+    name: "Anchor Fey"
+    tags: [spell-level/faerie-hunter-3, spell-level/sorcerer-wizard-3, school/abjuration]
 ---
 
 # Anchor Fey

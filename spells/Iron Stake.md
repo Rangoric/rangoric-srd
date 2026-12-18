@@ -23,6 +23,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-iron-stake
+    base: spell
+    name: "Iron Stake"
+    tags: [spell-level/cleric-3, spell-level/druid-3, spell-level/hunter-2, spell-level/inquisitor-2, spell-level/ranger-2, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/conjuration, subschool/creation]
 ---
 
 # Iron Stake

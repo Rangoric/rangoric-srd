@@ -19,6 +19,11 @@ duration: "1 minute/level (D)"
 status: draft
 pi-review: 2026-11-06
 tags: [evil, school/necromancy]
+cards:
+  - id: spell-ki-leech
+    base: spell
+    name: "Ki Leech"
+    tags: [spell-level/cleric-3, spell-level/psychic-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, evil, school/necromancy]
 ---
 
 # Ki Leech

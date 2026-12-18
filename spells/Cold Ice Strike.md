@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, cold]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-cold-ice-strike
+    base: spell
+    name: "Cold Ice Strike"
+    tags: [spell-level/cleric-6, spell-level/occultist-6, spell-level/sorcerer-wizard-6, school/evocation, cold]
 ---
 
 # Cold Ice Strike

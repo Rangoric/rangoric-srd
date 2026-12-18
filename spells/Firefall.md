@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/transmutation, fire]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-firefall
+    base: spell
+    name: "Firefall"
+    tags: [spell-level/bloodrager-4, spell-level/magus-4, spell-level/sorcerer-wizard-4, school/transmutation, fire]
 ---
 
 # Firefall

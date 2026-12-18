@@ -17,6 +17,11 @@ spell-resistance: "Yes (object, harmless)"
 tags: [school/transmutation, fire]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-flames-of-the-faithful
+    base: spell
+    name: "Flames of the Faithful"
+    tags: [spell-level/inquisitor-2, school/transmutation, fire]
 ---
 
 # Flames of the Faithful

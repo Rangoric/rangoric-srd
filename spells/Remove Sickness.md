@@ -22,6 +22,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-remove-sickness
+    base: spell
+    name: "Remove Sickness"
+    tags: [spell-level/cleric-1, spell-level/druid-1, spell-level/hunter-1, spell-level/mesmerist-1, spell-level/spiritualist-1, spell-level/witch-1, school/conjuration, subschool/healing]
 ---
 
 # Remove Sickness

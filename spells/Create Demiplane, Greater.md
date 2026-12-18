@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-create-demiplane-greater
+    base: spell
+    name: "Create Demiplane, Greater"
+    tags: [spell-level/cleric-9, spell-level/psychic-9, spell-level/sorcerer-wizard-9, spell-level/witch-9, school/conjuration, subschool/creation]
 ---
 
 # Create Demiplane, Greater

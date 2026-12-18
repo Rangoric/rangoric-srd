@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-suffocation-mass
+    base: spell
+    name: "Suffocation, Mass"
+    tags: [spell-level/psychic-9, spell-level/sorcerer-wizard-9, spell-level/witch-9, school/necromancy]
 ---
 
 # Suffocation, Mass

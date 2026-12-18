@@ -17,6 +17,11 @@ duration: "1 min./level (D)"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-iron-body
+    base: spell
+    name: "Iron Body"
+    tags: [spell-level/psychic-8, spell-level/sorcerer-wizard-8, school/transmutation]
 ---
 
 # Iron Body

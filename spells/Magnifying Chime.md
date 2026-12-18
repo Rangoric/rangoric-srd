@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation, sonic]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-magnifying-chime
+    base: spell
+    name: "Magnifying Chime"
+    tags: [spell-level/bard-6, spell-level/skald-6, school/transmutation, sonic]
 ---
 
 # Magnifying Chime

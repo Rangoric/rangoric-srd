@@ -16,6 +16,11 @@ duration: "1 round then 1 minute/level; see text"
 tags: [school/transmutation, poison]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-transmute-potion-to-poison
+    base: spell
+    name: "Transmute Potion to Poison"
+    tags: [spell-level/alchemist-2, school/transmutation, poison]
 ---
 
 # Transmute Potion to Poison

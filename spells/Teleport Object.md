@@ -14,6 +14,11 @@ spell-resistance: "Yes (object)"
 tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-teleport-object
+    base: spell
+    name: "Teleport Object"
+    tags: [spell-level/psychic-7, spell-level/sorcerer-wizard-7, spell-level/witch-7, school/conjuration, subschool/teleportation]
 ---
 
 # Teleport Object

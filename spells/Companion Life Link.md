@@ -21,6 +21,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-companion-life-link
+    base: spell
+    name: "Companion Life Link"
+    tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/ranger-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/necromancy]
 ---
 
 # Companion Life Link

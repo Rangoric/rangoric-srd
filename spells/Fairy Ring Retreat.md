@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-fairy-ring-retreat
+    base: spell
+    name: "Fairy Ring Retreat"
+    tags: [spell-level/druid-7, spell-level/shaman-7, spell-level/witch-7, school/conjuration, subschool/creation]
 ---
 
 # Fairy Ring Retreat

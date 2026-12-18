@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-object-possession
+    base: spell
+    name: "Object Possession"
+    tags: [spell-level/medium-4, spell-level/mesmerist-5, spell-level/occultist-4, spell-level/psychic-5, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, spell-level/witch-5, school/necromancy]
 ---
 
 # Object Possession

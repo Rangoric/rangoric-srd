@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-call-construct
+    base: spell
+    name: "Call Construct"
+    tags: [spell-level/cleric-8, spell-level/occultist-6, spell-level/psychic-8, spell-level/sorcerer-wizard-8, school/conjuration, subschool/teleportation]
 ---
 
 # Call Construct

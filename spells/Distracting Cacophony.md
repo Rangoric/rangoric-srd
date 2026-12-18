@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, sonic]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-distracting-cacophony
+    base: spell
+    name: "Distracting Cacophony"
+    tags: [spell-level/bard-2, spell-level/psychic-3, spell-level/skald-2, spell-level/sorcerer-wizard-3, school/evocation, sonic]
 ---
 
 # Distracting Cacophony

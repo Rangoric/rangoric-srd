@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [evil, school/evocation]
+cards:
+  - id: spell-unholy-blight
+    base: spell
+    name: "Unholy Blight"
+    tags: [spell-level/inquisitor-4, evil, school/evocation]
 ---
 
 # Unholy Blight

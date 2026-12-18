@@ -16,6 +16,11 @@ duration: "24 hours (D)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-threefold-aspect
+    base: spell
+    name: "Threefold Aspect"
+    tags: [spell-level/druid-5, spell-level/hunter-5, spell-level/witch-4, school/transmutation]
 ---
 
 # Threefold Aspect

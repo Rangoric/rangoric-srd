@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
 tags: [good, school/evocation, light]
+cards:
+  - id: spell-blinding-ray
+    base: spell
+    name: "Blinding Ray"
+    tags: [spell-level/cleric-2, spell-level/inquisitor-3, spell-level/paladin-2, good, school/evocation, light]
 ---
 
 # Blinding Ray

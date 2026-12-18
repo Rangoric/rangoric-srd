@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-halt-undead
+    base: spell
+    name: "Halt Undead"
+    tags: [spell-level/inquisitor-3, spell-level/sorcerer-wizard-3, school/necromancy]
 ---
 
 # Halt Undead

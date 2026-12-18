@@ -18,6 +18,11 @@ spell-resistance: "No"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-dress-corpse
+    base: spell
+    name: "Dress Corpse"
+    tags: [spell-level/cleric-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/necromancy]
 ---
 
 # Dress Corpse

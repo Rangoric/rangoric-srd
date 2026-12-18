@@ -9,6 +9,11 @@ level:
 tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-arcane-sight-greater
+    base: spell
+    name: "Arcane Sight, Greater"
+    tags: [spell-level/psychic-7, spell-level/sorcerer-wizard-7, spell-level/witch-7, school/divination]
 ---
 
 # Arcane Sight, Greater

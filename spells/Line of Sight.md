@@ -13,6 +13,11 @@ duration: "See text"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-line-of-sight
+    base: spell
+    name: "Line of Sight"
+    tags: [spell-level/sorcerer-wizard-8, school/transmutation]
 ---
 
 # Line of Sight

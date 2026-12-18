@@ -21,6 +21,11 @@ spell-resistance: "Yes (harmless)"
 status: draft
 pi-review: 2026-11-06
 tags: [good, school/enchantment, subschool/compulsion, emotion, mind-affecting]
+cards:
+  - id: spell-rally-point
+    base: spell
+    name: "Rally Point"
+    tags: [spell-level/paladin-1, good, school/enchantment, subschool/compulsion, emotion, mind-affecting]
 ---
 
 # Rally Point

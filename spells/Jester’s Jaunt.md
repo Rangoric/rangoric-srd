@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-jesters-jaunt
+    base: spell
+    name: "Jester’s Jaunt"
+    tags: [spell-level/bard-3, spell-level/mesmerist-3, spell-level/skald-3, school/conjuration, subschool/teleportation]
 ---
 
 # Jester’s Jaunt

@@ -16,6 +16,11 @@ spell-resistance: "No"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-holy-shield
+    base: spell
+    name: "Holy Shield"
+    tags: [spell-level/paladin-2, school/abjuration]
 ---
 
 # Holy Shield

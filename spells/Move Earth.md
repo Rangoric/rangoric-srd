@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/transmutation, earth]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-move-earth
+    base: spell
+    name: "Move Earth"
+    tags: [spell-level/druid-6, spell-level/hunter-6, spell-level/sorcerer-wizard-6, school/transmutation, earth]
 ---
 
 # Move Earth

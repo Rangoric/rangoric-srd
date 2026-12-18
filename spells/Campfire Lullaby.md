@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-campfire-lullaby
+    base: spell
+    name: "Campfire Lullaby"
+    tags: [spell-level/bard-5, spell-level/skald-5, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Campfire Lullaby

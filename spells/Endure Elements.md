@@ -31,6 +31,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-endure-elements
+    base: spell
+    name: "Endure Elements"
+    tags: [spell-level/alchemist-1, spell-level/bloodrager-1, spell-level/cleric-1, spell-level/druid-1, spell-level/faerie-hunter-1, spell-level/hunter-1, spell-level/mortal-slayer-1, spell-level/paladin-1, spell-level/psychic-1, spell-level/ranger-1, spell-level/shaman-1, spell-level/sorcerer-wizard-1, spell-level/spiritualist-1, spell-level/summoner-1, spell-level/totem-mage-1, school/abjuration]
 ---
 
 # Endure Elements

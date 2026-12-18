@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/conjuration, subschool/creation, cold-iron]
 status: draft
 pi-review: 2026-11-11
+cards:
+  - id: spell-iron-splinter
+    base: spell
+    name: "Iron Splinter"
+    tags: [spell-level/sorcerer-wizard-0, school/conjuration, subschool/creation, cold-iron]
 ---
 
 # Iron Splinter

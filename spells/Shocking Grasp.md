@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, electricity]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-shocking-grasp
+    base: spell
+    name: "Shocking Grasp"
+    tags: [spell-level/bloodrager-1, spell-level/magus-1, spell-level/occultist-1, spell-level/sorcerer-wizard-1, school/evocation, electricity]
 ---
 
 # Shocking Grasp

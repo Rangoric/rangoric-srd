@@ -15,6 +15,11 @@ spell-resistance: "No"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-thought-shield-iv
+    base: spell
+    name: "Thought Shield IV"
+    tags: [spell-level/psychic-5, school/abjuration]
 ---
 
 # Thought Shield IV

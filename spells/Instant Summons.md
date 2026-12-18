@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-instant-summons
+    base: spell
+    name: "Instant Summons"
+    tags: [spell-level/psychic-7, spell-level/sorcerer-wizard-7, spell-level/witch-7, school/conjuration, subschool/summoning]
 ---
 
 # Instant Summons

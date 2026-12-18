@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/transmutation, teleportation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-corresponding-resonance
+    base: spell
+    name: "Corresponding Resonance"
+    tags: [spell-level/bard-6, spell-level/skald-6, school/transmutation, teleportation]
 ---
 
 # Corresponding Resonance

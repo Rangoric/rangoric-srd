@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-acute-senses
+    base: spell
+    name: "Acute Senses"
+    tags: [spell-level/alchemist-2, spell-level/bard-2, spell-level/hunter-2, spell-level/inquisitor-2, spell-level/psychic-2, spell-level/ranger-2, spell-level/skald-2, school/transmutation]
 ---
 
 # Acute Senses

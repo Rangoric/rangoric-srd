@@ -20,6 +20,11 @@ duration: "1 hour/level"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-deadeyes-lore
+    base: spell
+    name: "Deadeye’s Lore"
+    tags: [spell-level/bard-1, spell-level/cleric-1, spell-level/druid-1, spell-level/hunter-1, spell-level/inquisitor-1, spell-level/ranger-1, spell-level/skald-1, school/divination]
 ---
 
 # Deadeye’s Lore

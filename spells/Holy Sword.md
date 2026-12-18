@@ -18,6 +18,11 @@ spell-resistance: "No"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [good, school/evocation]
+cards:
+  - id: spell-holy-sword
+    base: spell
+    name: "Holy Sword"
+    tags: [spell-level/paladin-4, good, school/evocation]
 ---
 
 # Holy Sword

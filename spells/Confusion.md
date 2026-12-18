@@ -29,6 +29,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-confusion
+    base: spell
+    name: "Confusion"
+    tags: [spell-level/bard-3, spell-level/bloodrager-4, spell-level/mesmerist-3, spell-level/occultist-4, spell-level/psychic-4, spell-level/skald-3, spell-level/sorcerer-wizard-4, spell-level/spiritualist-4, spell-level/witch-4, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Confusion

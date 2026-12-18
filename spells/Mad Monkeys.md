@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-mad-monkeys
+    base: spell
+    name: "Mad Monkeys"
+    tags: [spell-level/bard-3, spell-level/druid-3, spell-level/hunter-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, spell-level/summoner-3, school/conjuration, subschool/summoning]
 ---
 
 # Mad Monkeys

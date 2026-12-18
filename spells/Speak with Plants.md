@@ -18,6 +18,11 @@ duration: "1 min./level"
 tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-speak-with-plants
+    base: spell
+    name: "Speak with Plants"
+    tags: [spell-level/bard-4, spell-level/druid-3, spell-level/hunter-2, spell-level/ranger-2, spell-level/skald-4, school/divination]
 ---
 
 # Speak with Plants

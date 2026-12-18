@@ -22,6 +22,11 @@ duration: "See text"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-burst-of-speed
+    base: spell
+    name: "Burst of Speed"
+    tags: [spell-level/alchemist-3, spell-level/antipaladin-3, spell-level/bloodrager-3, spell-level/hunter-3, spell-level/inquisitor-3, spell-level/magus-3, spell-level/medium-3, spell-level/paladin-3, spell-level/psychic-3, spell-level/ranger-3, school/transmutation]
 ---
 
 # Burst of Speed

@@ -17,6 +17,11 @@ spell-resistance: "Yes (object)"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-shillelagh
+    base: spell
+    name: "Shillelagh"
+    tags: [spell-level/druid-1, spell-level/hunter-1, school/transmutation]
 ---
 
 # Shillelagh

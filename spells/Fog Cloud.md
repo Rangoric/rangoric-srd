@@ -24,6 +24,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-fog-cloud
+    base: spell
+    name: "Fog Cloud"
+    tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/magus-2, spell-level/shaman-2, spell-level/sorcerer-wizard-2, spell-level/summoner-2, spell-level/witch-2, school/conjuration, subschool/creation]
 ---
 
 # Fog Cloud

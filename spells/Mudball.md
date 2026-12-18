@@ -23,6 +23,11 @@ spell-resistance: "No"
 tags: [school/conjuration, earth]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-mudball
+    base: spell
+    name: "Mudball"
+    tags: [spell-level/bloodrager-1, spell-level/druid-1, spell-level/hunter-1, spell-level/magus-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/conjuration, earth]
 ---
 
 # Mudball

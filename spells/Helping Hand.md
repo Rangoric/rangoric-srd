@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/evocation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-helping-hand
+    base: spell
+    name: "Helping Hand"
+    tags: [spell-level/cleric-3, spell-level/medium-2, spell-level/psychic-3, spell-level/spiritualist-3, school/evocation]
 ---
 
 # Helping Hand

@@ -26,6 +26,11 @@ spell-resistance: "Yes (harmless) or Yes; see text"
 tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-cure-light-wounds-mass
+    base: spell
+    name: "Cure Light Wounds, Mass"
+    tags: [spell-level/bard-5, spell-level/cleric-5, spell-level/druid-6, spell-level/hunter-6, spell-level/inquisitor-5, spell-level/occultist-5, spell-level/shaman-5, spell-level/skald-5, spell-level/witch-6, school/conjuration, subschool/healing]
 ---
 
 # Cure Light Wounds, Mass

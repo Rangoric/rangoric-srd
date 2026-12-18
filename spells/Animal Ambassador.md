@@ -24,6 +24,11 @@ spell-resistance: "No"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-animal-ambassador
+    base: spell
+    name: "Animal Ambassador"
+    tags: [spell-level/bard-4, spell-level/druid-4, spell-level/hunter-3, spell-level/ranger-3, spell-level/skald-4, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Animal Ambassador

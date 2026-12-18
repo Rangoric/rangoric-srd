@@ -8,6 +8,11 @@ defense: "Will"
 tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-inflict-minor-wounds
+    base: spell
+    name: "Inflict Minor Wounds"
+    tags: [spell-level/cleric-0, school/necromancy]
 ---
 
 # Inflict Minor Wounds

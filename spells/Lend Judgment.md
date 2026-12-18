@@ -15,6 +15,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-lend-judgment
+    base: spell
+    name: "Lend Judgment"
+    tags: [spell-level/inquisitor-1, school/divination]
 ---
 
 # Lend Judgment

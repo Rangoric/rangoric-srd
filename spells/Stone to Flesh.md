@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-stone-to-flesh
+    base: spell
+    name: "Stone to Flesh"
+    tags: [spell-level/magus-6, spell-level/shaman-6, spell-level/sorcerer-wizard-6, spell-level/witch-6, school/transmutation]
 ---
 
 # Stone to Flesh

@@ -24,6 +24,11 @@ spell-resistance: "No"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-half-blood-extraction
+    base: spell
+    name: "Half-Blood Extraction"
+    tags: [spell-level/alchemist-5, spell-level/cleric-5, spell-level/druid-5, spell-level/hunter-5, spell-level/psychic-5, spell-level/sorcerer-wizard-5, spell-level/witch-5, school/transmutation, subschool/polymorph]
 ---
 
 # Half-Blood Extraction

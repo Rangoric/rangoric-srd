@@ -19,6 +19,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration, darkness]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-armor-of-darkness
+    base: spell
+    name: "Armor Of Darkness"
+    tags: [school/abjuration, darkness]
 ---
 
 # Armor Of Darkness

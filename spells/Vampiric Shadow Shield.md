@@ -16,6 +16,11 @@ duration: "1 round/level (D)"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-vampiric-shadow-shield
+    base: spell
+    name: "Vampiric Shadow Shield"
+    tags: [spell-level/magus-5, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, school/necromancy]
 ---
 
 # Vampiric Shadow Shield

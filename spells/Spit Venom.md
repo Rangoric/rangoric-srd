@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/transmutation, poison]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-spit-venom
+    base: spell
+    name: "Spit Venom"
+    tags: [spell-level/cleric-4, spell-level/druid-3, spell-level/hunter-3, spell-level/shaman-4, spell-level/witch-3, school/transmutation, poison]
 ---
 
 # Spit Venom

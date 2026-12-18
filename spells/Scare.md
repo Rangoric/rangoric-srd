@@ -30,6 +30,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy, fear, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-scare
+    base: spell
+    name: "Scare"
+    tags: [spell-level/antipaladin-2, spell-level/bard-2, spell-level/medium-2, spell-level/mesmerist-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/shaman-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/spiritualist-2, spell-level/witch-2, school/necromancy, fear, mind-affecting]
 ---
 
 # Scare

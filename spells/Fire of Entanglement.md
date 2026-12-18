@@ -16,6 +16,11 @@ spell-resistance: "Yes"
 tags: [school/evocation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-fire-of-entanglement
+    base: spell
+    name: "Fire of Entanglement"
+    tags: [spell-level/paladin-2, school/evocation]
 ---
 
 # Fire of Entanglement

@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/summoning, acid]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-conjure-black-pudding
+    base: spell
+    name: "Conjure Black Pudding"
+    tags: [spell-level/psychic-6, spell-level/sorcerer-wizard-6, spell-level/summoner-5, school/conjuration, subschool/summoning, acid]
 ---
 
 # Conjure Black Pudding

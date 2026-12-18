@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-positive-pulse
+    base: spell
+    name: "Positive Pulse"
+    tags: [spell-level/cleric-1, spell-level/inquisitor-1, spell-level/paladin-1, spell-level/sorcerer-wizard-1, spell-level/spiritualist-1, spell-level/summoner-1, spell-level/witch-1, school/necromancy]
 ---
 
 # Positive Pulse

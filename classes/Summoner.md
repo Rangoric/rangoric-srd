@@ -24,6 +24,9 @@ decks:
     capacity:
       - tag: option-type/eidolon-subtype
         value: 1
+  - id: summoner-spell-levels
+    name: "Spell Levels"
+    cards: [summoner-spells-0, summoner-spells-1, summoner-spells-2, summoner-spells-3, summoner-spells-4, summoner-spells-5, summoner-spells-6]
 cards:
   - id: summoner-spellcasting
     name: "Summoner Spellcasting"
@@ -45,6 +48,7 @@ cards:
   - id: summoner-spellcasting-1
     base: summoner-spellcasting
     name: "Summoner Spellcasting 1"
+    decks: [summoner-spell-levels]
     prerequisites:
       - query: query-class-levels
         query-params:
@@ -821,6 +825,282 @@ cards:
   - id: eidolon-without-a-subtype
     name: "Eidolon Without a Subtype"
     tags: [option-type/eidolon-subtype, unique]
+  - id: summoner-spells-0
+    name: "Summoner Spells (0)"
+    tags: [action]
+    decks:
+      - id: summoner-known-0
+        name: "Known (0)"
+        capacity:
+          - tag: spell-level/summoner-0
+            value: query-spells-known
+            query-params:
+              spells-known: Summoner Spells Known (0)
+    do:
+      - id: cast
+        cast: summoner-known-0
+        spell-levels:
+          - level: 0
+            tag: spell-level/summoner-0
+        caster-level: query-summoner-caster-level
+        query-params:
+          class: spellcasting/summoner
+          ability-for: spellcasting-ability-for/summoner
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+  - id: summoner-spells-1
+    name: "Summoner Spells (1st)"
+    tags: [action]
+    decks:
+      - id: summoner-known-1
+        name: "Known (1st)"
+        capacity:
+          - tag: spell-level/summoner-1
+            value: query-spells-known
+            query-params:
+              spells-known: Summoner Spells Known (1st)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/summoner
+          ability-for: spellcasting-ability-for/summoner
+          spells-per-day: Summoner Spells per Day (1st)
+          highest-spell-level: Summoner Highest Spell Level
+          spell-level: 1
+    do:
+      - id: cast
+        cast: [summoner-known-0, summoner-known-1]
+        spell-levels:
+          - level: 0
+            tag: spell-level/summoner-0
+          - level: 1
+            tag: spell-level/summoner-1
+        caster-level: query-summoner-caster-level
+        query-params:
+          class: spellcasting/summoner
+          ability-for: spellcasting-ability-for/summoner
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: summoner-spells-2
+    name: "Summoner Spells (2nd)"
+    tags: [action]
+    decks:
+      - id: summoner-known-2
+        name: "Known (2nd)"
+        capacity:
+          - tag: spell-level/summoner-2
+            value: query-spells-known
+            query-params:
+              spells-known: Summoner Spells Known (2nd)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/summoner
+          ability-for: spellcasting-ability-for/summoner
+          spells-per-day: Summoner Spells per Day (2nd)
+          highest-spell-level: Summoner Highest Spell Level
+          spell-level: 2
+    do:
+      - id: cast
+        cast: [summoner-known-0, summoner-known-1, summoner-known-2]
+        spell-levels:
+          - level: 0
+            tag: spell-level/summoner-0
+          - level: 1
+            tag: spell-level/summoner-1
+          - level: 2
+            tag: spell-level/summoner-2
+        caster-level: query-summoner-caster-level
+        query-params:
+          class: spellcasting/summoner
+          ability-for: spellcasting-ability-for/summoner
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: summoner-spells-3
+    name: "Summoner Spells (3rd)"
+    tags: [action]
+    decks:
+      - id: summoner-known-3
+        name: "Known (3rd)"
+        capacity:
+          - tag: spell-level/summoner-3
+            value: query-spells-known
+            query-params:
+              spells-known: Summoner Spells Known (3rd)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/summoner
+          ability-for: spellcasting-ability-for/summoner
+          spells-per-day: Summoner Spells per Day (3rd)
+          highest-spell-level: Summoner Highest Spell Level
+          spell-level: 3
+    do:
+      - id: cast
+        cast: [summoner-known-0, summoner-known-1, summoner-known-2, summoner-known-3]
+        spell-levels:
+          - level: 0
+            tag: spell-level/summoner-0
+          - level: 1
+            tag: spell-level/summoner-1
+          - level: 2
+            tag: spell-level/summoner-2
+          - level: 3
+            tag: spell-level/summoner-3
+        caster-level: query-summoner-caster-level
+        query-params:
+          class: spellcasting/summoner
+          ability-for: spellcasting-ability-for/summoner
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: summoner-spells-4
+    name: "Summoner Spells (4th)"
+    tags: [action]
+    decks:
+      - id: summoner-known-4
+        name: "Known (4th)"
+        capacity:
+          - tag: spell-level/summoner-4
+            value: query-spells-known
+            query-params:
+              spells-known: Summoner Spells Known (4th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/summoner
+          ability-for: spellcasting-ability-for/summoner
+          spells-per-day: Summoner Spells per Day (4th)
+          highest-spell-level: Summoner Highest Spell Level
+          spell-level: 4
+    do:
+      - id: cast
+        cast: [summoner-known-0, summoner-known-1, summoner-known-2, summoner-known-3, summoner-known-4]
+        spell-levels:
+          - level: 0
+            tag: spell-level/summoner-0
+          - level: 1
+            tag: spell-level/summoner-1
+          - level: 2
+            tag: spell-level/summoner-2
+          - level: 3
+            tag: spell-level/summoner-3
+          - level: 4
+            tag: spell-level/summoner-4
+        caster-level: query-summoner-caster-level
+        query-params:
+          class: spellcasting/summoner
+          ability-for: spellcasting-ability-for/summoner
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: summoner-spells-5
+    name: "Summoner Spells (5th)"
+    tags: [action]
+    decks:
+      - id: summoner-known-5
+        name: "Known (5th)"
+        capacity:
+          - tag: spell-level/summoner-5
+            value: query-spells-known
+            query-params:
+              spells-known: Summoner Spells Known (5th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/summoner
+          ability-for: spellcasting-ability-for/summoner
+          spells-per-day: Summoner Spells per Day (5th)
+          highest-spell-level: Summoner Highest Spell Level
+          spell-level: 5
+    do:
+      - id: cast
+        cast: [summoner-known-0, summoner-known-1, summoner-known-2, summoner-known-3, summoner-known-4, summoner-known-5]
+        spell-levels:
+          - level: 0
+            tag: spell-level/summoner-0
+          - level: 1
+            tag: spell-level/summoner-1
+          - level: 2
+            tag: spell-level/summoner-2
+          - level: 3
+            tag: spell-level/summoner-3
+          - level: 4
+            tag: spell-level/summoner-4
+          - level: 5
+            tag: spell-level/summoner-5
+        caster-level: query-summoner-caster-level
+        query-params:
+          class: spellcasting/summoner
+          ability-for: spellcasting-ability-for/summoner
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: summoner-spells-6
+    name: "Summoner Spells (6th)"
+    tags: [action]
+    decks:
+      - id: summoner-known-6
+        name: "Known (6th)"
+        capacity:
+          - tag: spell-level/summoner-6
+            value: query-spells-known
+            query-params:
+              spells-known: Summoner Spells Known (6th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/summoner
+          ability-for: spellcasting-ability-for/summoner
+          spells-per-day: Summoner Spells per Day (6th)
+          highest-spell-level: Summoner Highest Spell Level
+          spell-level: 6
+    do:
+      - id: cast
+        cast: [summoner-known-0, summoner-known-1, summoner-known-2, summoner-known-3, summoner-known-4, summoner-known-5, summoner-known-6]
+        spell-levels:
+          - level: 0
+            tag: spell-level/summoner-0
+          - level: 1
+            tag: spell-level/summoner-1
+          - level: 2
+            tag: spell-level/summoner-2
+          - level: 3
+            tag: spell-level/summoner-3
+          - level: 4
+            tag: spell-level/summoner-4
+          - level: 5
+            tag: spell-level/summoner-5
+          - level: 6
+            tag: spell-level/summoner-6
+        caster-level: query-summoner-caster-level
+        query-params:
+          class: spellcasting/summoner
+          ability-for: spellcasting-ability-for/summoner
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
 ---
 
 ## Character Classes

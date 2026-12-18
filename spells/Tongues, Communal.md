@@ -24,6 +24,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-tongues-communal
+    base: spell
+    name: "Tongues, Communal"
+    tags: [spell-level/alchemist-4, spell-level/bard-3, spell-level/cleric-5, spell-level/mesmerist-3, spell-level/psychic-4, spell-level/skald-3, spell-level/sorcerer-wizard-4, spell-level/summoner-4, spell-level/witch-4, school/divination]
 ---
 
 # Tongues, Communal

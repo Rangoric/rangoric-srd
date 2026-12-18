@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-detect-evil
+    base: spell
+    name: "Detect Evil"
+    tags: [spell-level/cleric-1, spell-level/inquisitor-1, spell-level/mortal-slayer-1, spell-level/shaman-1, spell-level/spiritualist-1, school/divination]
 ---
 
 # Detect Evil

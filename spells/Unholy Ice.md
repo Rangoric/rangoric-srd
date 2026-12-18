@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
 tags: [evil, school/transmutation, cold, water]
+cards:
+  - id: spell-unholy-ice
+    base: spell
+    name: "Unholy Ice"
+    tags: [spell-level/cleric-5, evil, school/transmutation, cold, water]
 ---
 
 # Unholy Ice

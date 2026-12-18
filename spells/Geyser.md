@@ -24,6 +24,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation, fire, water]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: spell-geyser
+    base: spell
+    name: "Geyser"
+    tags: [spell-level/druid-4, spell-level/hunter-4, spell-level/magus-5, spell-level/sorcerer-wizard-5, school/conjuration, subschool/creation, fire, water]
 ---
 
 # Geyser

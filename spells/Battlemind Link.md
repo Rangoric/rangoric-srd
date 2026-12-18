@@ -23,6 +23,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/divination, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-battlemind-link
+    base: spell
+    name: "Battlemind Link"
+    tags: [spell-level/inquisitor-4, spell-level/medium-4, spell-level/mesmerist-4, spell-level/occultist-5, spell-level/psychic-6, spell-level/sorcerer-wizard-6, school/divination, mind-affecting]
 ---
 
 # Battlemind Link

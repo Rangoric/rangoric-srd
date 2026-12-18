@@ -18,6 +18,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-condensed-ether
+    base: spell
+    name: "Condensed Ether"
+    tags: [spell-level/psychic-4, spell-level/sorcerer-wizard-5, spell-level/spiritualist-3, school/transmutation]
 ---
 
 # Condensed Ether

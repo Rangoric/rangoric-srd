@@ -15,6 +15,11 @@ spell-resistance: "Yes"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-intellect-fortress-ii
+    base: spell
+    name: "Intellect Fortress II"
+    tags: [spell-level/psychic-5, school/abjuration]
 ---
 
 # Intellect Fortress II

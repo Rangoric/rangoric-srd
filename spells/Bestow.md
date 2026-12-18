@@ -7,6 +7,11 @@ level:
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-bestow
+    base: spell
+    name: "Bestow"
+    tags: [spell-level/sorcerer-wizard-6, school/transmutation]
 ---
 
 # Bestow

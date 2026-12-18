@@ -14,6 +14,11 @@ target: "Creatures touched"
 status: draft
 pi-review: 2026-11-06
 tags: [evil, school/abjuration]
+cards:
+  - id: spell-protection-from-good-communal
+    base: spell
+    name: "Protection from Good, Communal"
+    tags: [spell-level/antipaladin-2, spell-level/cleric-2, spell-level/inquisitor-2, spell-level/sorcerer-wizard-2, spell-level/summoner-2, evil, school/abjuration]
 ---
 
 # Protection from Good, Communal

@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/evocation]
 status: draft
 pi-review: 2026-11-11
+cards:
+  - id: spell-lesser-ring-dance
+    base: spell
+    name: "Lesser Ring Dance"
+    tags: [spell-level/bard-4, spell-level/cleric-4, spell-level/druid-4, spell-level/hunter-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, school/evocation]
 ---
 
 # Lesser Ring Dance

@@ -22,6 +22,11 @@ duration: "1 hour/level"
 tags: [school/divination, subschool/scrying]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-scrying-greater
+    base: spell
+    name: "Scrying, Greater"
+    tags: [spell-level/bard-6, spell-level/cleric-7, spell-level/druid-7, spell-level/mesmerist-6, spell-level/occultist-6, spell-level/psychic-7, spell-level/shaman-7, spell-level/skald-6, spell-level/sorcerer-wizard-7, spell-level/witch-7, school/divination, subschool/scrying]
 ---
 
 # Scrying, Greater

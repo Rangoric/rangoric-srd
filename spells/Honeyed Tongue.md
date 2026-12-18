@@ -18,6 +18,11 @@ duration: "10 minutes/level"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-honeyed-tongue
+    base: spell
+    name: "Honeyed Tongue"
+    tags: [spell-level/bard-2, spell-level/inquisitor-2, spell-level/mesmerist-2, spell-level/paladin-1, spell-level/skald-2, school/transmutation]
 ---
 
 # Honeyed Tongue

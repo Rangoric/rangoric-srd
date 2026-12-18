@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-reincarnate-spy
+    base: spell
+    name: "Reincarnate Spy"
+    tags: [spell-level/druid-6, spell-level/hunter-6, spell-level/witch-7, school/conjuration, subschool/healing]
 ---
 
 # Reincarnate Spy

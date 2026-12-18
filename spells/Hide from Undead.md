@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-hide-from-undead
+    base: spell
+    name: "Hide from Undead"
+    tags: [spell-level/cleric-1, spell-level/inquisitor-1, school/abjuration]
 ---
 
 # Hide from Undead

@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/divination, air]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-aerial-tracks
+    base: spell
+    name: "Aerial Tracks"
+    tags: [spell-level/druid-4, spell-level/hunter-3, spell-level/inquisitor-4, spell-level/ranger-3, school/divination, air]
 ---
 
 # Aerial Tracks

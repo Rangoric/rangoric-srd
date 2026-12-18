@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-hide-campsite
+    base: spell
+    name: "Hide Campsite"
+    tags: [spell-level/druid-3, spell-level/hunter-2, spell-level/ranger-2, school/illusion, subschool/glamer]
 ---
 
 # Hide Campsite

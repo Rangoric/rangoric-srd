@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-antilife-filter
+    base: spell
+    name: "Antilife Filter"
+    tags: [spell-level/cleric-4, spell-level/druid-4, spell-level/faerie-hunter-4, spell-level/hunter-4, spell-level/sorcerer-wizard-4, school/abjuration]
 ---
 
 # Antilife Filter

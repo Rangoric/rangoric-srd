@@ -85,6 +85,10 @@ cards:
       - query: query-caster-level
         minimum: 20
     magnitude: 5
+  - id: spell-effortless-armor
+    base: spell
+    name: "Effortless Armor"
+    tags: [spell-level/cleric-2, spell-level/hunter-2, spell-level/inquisitor-2, spell-level/magus-2, spell-level/occultist-2, spell-level/paladin-2, spell-level/psychic-2, spell-level/ranger-2, school/transmutation]
 ---
 
 # Effortless Armor

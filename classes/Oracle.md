@@ -65,6 +65,9 @@ decks:
     capacity:
       - tag: option-type/revelation
         value: 1
+  - id: oracle-spell-levels
+    name: "Spell Levels"
+    cards: [oracle-spells-0, oracle-spells-1, oracle-spells-2, oracle-spells-3, oracle-spells-4, oracle-spells-5, oracle-spells-6, oracle-spells-7, oracle-spells-8, oracle-spells-9]
 cards:
   - id: oracle-spellcasting
     name: "Oracle Spellcasting"
@@ -86,6 +89,7 @@ cards:
   - id: oracle-spellcasting-1
     base: oracle-spellcasting
     name: "Oracle Spellcasting 1"
+    decks: [oracle-spell-levels]
     prerequisites:
       - query: query-class-levels
         query-params:
@@ -848,6 +852,435 @@ cards:
   - id: oracle-inflict-spells
     name: "Inflict Spells"
     tags: [oracle-choice/cure-inflict]
+  - id: oracle-spells-0
+    name: "Oracle Spells (0)"
+    tags: [action]
+    decks:
+      - id: oracle-known-0
+        name: "Known (0)"
+        capacity:
+          - tag: [spell-level/cleric-0, spell-level/oracle-0]
+            value: query-spells-known
+            query-params:
+              spells-known: Oracle Spells Known (0)
+    do:
+      - id: cast
+        cast: oracle-known-0
+        spell-levels:
+          - level: 0
+            tag: [spell-level/cleric-0, spell-level/oracle-0]
+        caster-level: query-oracle-caster-level
+        query-params:
+          class: spellcasting/oracle
+          ability-for: spellcasting-ability-for/oracle
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+  - id: oracle-spells-1
+    name: "Oracle Spells (1st)"
+    tags: [action]
+    decks:
+      - id: oracle-known-1
+        name: "Known (1st)"
+        capacity:
+          - tag: [spell-level/cleric-1, spell-level/oracle-1]
+            value: query-spells-known
+            query-params:
+              spells-known: Oracle Spells Known (1st)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/oracle
+          ability-for: spellcasting-ability-for/oracle
+          spells-per-day: Oracle Spells per Day (1st)
+          highest-spell-level: Oracle Highest Spell Level
+          spell-level: 1
+    do:
+      - id: cast
+        cast: [oracle-known-0, oracle-known-1]
+        spell-levels:
+          - level: 0
+            tag: [spell-level/cleric-0, spell-level/oracle-0]
+          - level: 1
+            tag: [spell-level/cleric-1, spell-level/oracle-1]
+        caster-level: query-oracle-caster-level
+        query-params:
+          class: spellcasting/oracle
+          ability-for: spellcasting-ability-for/oracle
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: oracle-spells-2
+    name: "Oracle Spells (2nd)"
+    tags: [action]
+    decks:
+      - id: oracle-known-2
+        name: "Known (2nd)"
+        capacity:
+          - tag: [spell-level/cleric-2, spell-level/oracle-2]
+            value: query-spells-known
+            query-params:
+              spells-known: Oracle Spells Known (2nd)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/oracle
+          ability-for: spellcasting-ability-for/oracle
+          spells-per-day: Oracle Spells per Day (2nd)
+          highest-spell-level: Oracle Highest Spell Level
+          spell-level: 2
+    do:
+      - id: cast
+        cast: [oracle-known-0, oracle-known-1, oracle-known-2]
+        spell-levels:
+          - level: 0
+            tag: [spell-level/cleric-0, spell-level/oracle-0]
+          - level: 1
+            tag: [spell-level/cleric-1, spell-level/oracle-1]
+          - level: 2
+            tag: [spell-level/cleric-2, spell-level/oracle-2]
+        caster-level: query-oracle-caster-level
+        query-params:
+          class: spellcasting/oracle
+          ability-for: spellcasting-ability-for/oracle
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: oracle-spells-3
+    name: "Oracle Spells (3rd)"
+    tags: [action]
+    decks:
+      - id: oracle-known-3
+        name: "Known (3rd)"
+        capacity:
+          - tag: [spell-level/cleric-3, spell-level/oracle-3]
+            value: query-spells-known
+            query-params:
+              spells-known: Oracle Spells Known (3rd)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/oracle
+          ability-for: spellcasting-ability-for/oracle
+          spells-per-day: Oracle Spells per Day (3rd)
+          highest-spell-level: Oracle Highest Spell Level
+          spell-level: 3
+    do:
+      - id: cast
+        cast: [oracle-known-0, oracle-known-1, oracle-known-2, oracle-known-3]
+        spell-levels:
+          - level: 0
+            tag: [spell-level/cleric-0, spell-level/oracle-0]
+          - level: 1
+            tag: [spell-level/cleric-1, spell-level/oracle-1]
+          - level: 2
+            tag: [spell-level/cleric-2, spell-level/oracle-2]
+          - level: 3
+            tag: [spell-level/cleric-3, spell-level/oracle-3]
+        caster-level: query-oracle-caster-level
+        query-params:
+          class: spellcasting/oracle
+          ability-for: spellcasting-ability-for/oracle
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: oracle-spells-4
+    name: "Oracle Spells (4th)"
+    tags: [action]
+    decks:
+      - id: oracle-known-4
+        name: "Known (4th)"
+        capacity:
+          - tag: [spell-level/cleric-4, spell-level/oracle-4]
+            value: query-spells-known
+            query-params:
+              spells-known: Oracle Spells Known (4th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/oracle
+          ability-for: spellcasting-ability-for/oracle
+          spells-per-day: Oracle Spells per Day (4th)
+          highest-spell-level: Oracle Highest Spell Level
+          spell-level: 4
+    do:
+      - id: cast
+        cast: [oracle-known-0, oracle-known-1, oracle-known-2, oracle-known-3, oracle-known-4]
+        spell-levels:
+          - level: 0
+            tag: [spell-level/cleric-0, spell-level/oracle-0]
+          - level: 1
+            tag: [spell-level/cleric-1, spell-level/oracle-1]
+          - level: 2
+            tag: [spell-level/cleric-2, spell-level/oracle-2]
+          - level: 3
+            tag: [spell-level/cleric-3, spell-level/oracle-3]
+          - level: 4
+            tag: [spell-level/cleric-4, spell-level/oracle-4]
+        caster-level: query-oracle-caster-level
+        query-params:
+          class: spellcasting/oracle
+          ability-for: spellcasting-ability-for/oracle
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: oracle-spells-5
+    name: "Oracle Spells (5th)"
+    tags: [action]
+    decks:
+      - id: oracle-known-5
+        name: "Known (5th)"
+        capacity:
+          - tag: [spell-level/cleric-5, spell-level/oracle-5]
+            value: query-spells-known
+            query-params:
+              spells-known: Oracle Spells Known (5th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/oracle
+          ability-for: spellcasting-ability-for/oracle
+          spells-per-day: Oracle Spells per Day (5th)
+          highest-spell-level: Oracle Highest Spell Level
+          spell-level: 5
+    do:
+      - id: cast
+        cast: [oracle-known-0, oracle-known-1, oracle-known-2, oracle-known-3, oracle-known-4, oracle-known-5]
+        spell-levels:
+          - level: 0
+            tag: [spell-level/cleric-0, spell-level/oracle-0]
+          - level: 1
+            tag: [spell-level/cleric-1, spell-level/oracle-1]
+          - level: 2
+            tag: [spell-level/cleric-2, spell-level/oracle-2]
+          - level: 3
+            tag: [spell-level/cleric-3, spell-level/oracle-3]
+          - level: 4
+            tag: [spell-level/cleric-4, spell-level/oracle-4]
+          - level: 5
+            tag: [spell-level/cleric-5, spell-level/oracle-5]
+        caster-level: query-oracle-caster-level
+        query-params:
+          class: spellcasting/oracle
+          ability-for: spellcasting-ability-for/oracle
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: oracle-spells-6
+    name: "Oracle Spells (6th)"
+    tags: [action]
+    decks:
+      - id: oracle-known-6
+        name: "Known (6th)"
+        capacity:
+          - tag: [spell-level/cleric-6, spell-level/oracle-6]
+            value: query-spells-known
+            query-params:
+              spells-known: Oracle Spells Known (6th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/oracle
+          ability-for: spellcasting-ability-for/oracle
+          spells-per-day: Oracle Spells per Day (6th)
+          highest-spell-level: Oracle Highest Spell Level
+          spell-level: 6
+    do:
+      - id: cast
+        cast: [oracle-known-0, oracle-known-1, oracle-known-2, oracle-known-3, oracle-known-4, oracle-known-5, oracle-known-6]
+        spell-levels:
+          - level: 0
+            tag: [spell-level/cleric-0, spell-level/oracle-0]
+          - level: 1
+            tag: [spell-level/cleric-1, spell-level/oracle-1]
+          - level: 2
+            tag: [spell-level/cleric-2, spell-level/oracle-2]
+          - level: 3
+            tag: [spell-level/cleric-3, spell-level/oracle-3]
+          - level: 4
+            tag: [spell-level/cleric-4, spell-level/oracle-4]
+          - level: 5
+            tag: [spell-level/cleric-5, spell-level/oracle-5]
+          - level: 6
+            tag: [spell-level/cleric-6, spell-level/oracle-6]
+        caster-level: query-oracle-caster-level
+        query-params:
+          class: spellcasting/oracle
+          ability-for: spellcasting-ability-for/oracle
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: oracle-spells-7
+    name: "Oracle Spells (7th)"
+    tags: [action]
+    decks:
+      - id: oracle-known-7
+        name: "Known (7th)"
+        capacity:
+          - tag: [spell-level/cleric-7, spell-level/oracle-7]
+            value: query-spells-known
+            query-params:
+              spells-known: Oracle Spells Known (7th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/oracle
+          ability-for: spellcasting-ability-for/oracle
+          spells-per-day: Oracle Spells per Day (7th)
+          highest-spell-level: Oracle Highest Spell Level
+          spell-level: 7
+    do:
+      - id: cast
+        cast: [oracle-known-0, oracle-known-1, oracle-known-2, oracle-known-3, oracle-known-4, oracle-known-5, oracle-known-6, oracle-known-7]
+        spell-levels:
+          - level: 0
+            tag: [spell-level/cleric-0, spell-level/oracle-0]
+          - level: 1
+            tag: [spell-level/cleric-1, spell-level/oracle-1]
+          - level: 2
+            tag: [spell-level/cleric-2, spell-level/oracle-2]
+          - level: 3
+            tag: [spell-level/cleric-3, spell-level/oracle-3]
+          - level: 4
+            tag: [spell-level/cleric-4, spell-level/oracle-4]
+          - level: 5
+            tag: [spell-level/cleric-5, spell-level/oracle-5]
+          - level: 6
+            tag: [spell-level/cleric-6, spell-level/oracle-6]
+          - level: 7
+            tag: [spell-level/cleric-7, spell-level/oracle-7]
+        caster-level: query-oracle-caster-level
+        query-params:
+          class: spellcasting/oracle
+          ability-for: spellcasting-ability-for/oracle
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: oracle-spells-8
+    name: "Oracle Spells (8th)"
+    tags: [action]
+    decks:
+      - id: oracle-known-8
+        name: "Known (8th)"
+        capacity:
+          - tag: [spell-level/cleric-8, spell-level/oracle-8]
+            value: query-spells-known
+            query-params:
+              spells-known: Oracle Spells Known (8th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/oracle
+          ability-for: spellcasting-ability-for/oracle
+          spells-per-day: Oracle Spells per Day (8th)
+          highest-spell-level: Oracle Highest Spell Level
+          spell-level: 8
+    do:
+      - id: cast
+        cast: [oracle-known-0, oracle-known-1, oracle-known-2, oracle-known-3, oracle-known-4, oracle-known-5, oracle-known-6, oracle-known-7, oracle-known-8]
+        spell-levels:
+          - level: 0
+            tag: [spell-level/cleric-0, spell-level/oracle-0]
+          - level: 1
+            tag: [spell-level/cleric-1, spell-level/oracle-1]
+          - level: 2
+            tag: [spell-level/cleric-2, spell-level/oracle-2]
+          - level: 3
+            tag: [spell-level/cleric-3, spell-level/oracle-3]
+          - level: 4
+            tag: [spell-level/cleric-4, spell-level/oracle-4]
+          - level: 5
+            tag: [spell-level/cleric-5, spell-level/oracle-5]
+          - level: 6
+            tag: [spell-level/cleric-6, spell-level/oracle-6]
+          - level: 7
+            tag: [spell-level/cleric-7, spell-level/oracle-7]
+          - level: 8
+            tag: [spell-level/cleric-8, spell-level/oracle-8]
+        caster-level: query-oracle-caster-level
+        query-params:
+          class: spellcasting/oracle
+          ability-for: spellcasting-ability-for/oracle
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: oracle-spells-9
+    name: "Oracle Spells (9th)"
+    tags: [action]
+    decks:
+      - id: oracle-known-9
+        name: "Known (9th)"
+        capacity:
+          - tag: [spell-level/cleric-9, spell-level/oracle-9]
+            value: query-spells-known
+            query-params:
+              spells-known: Oracle Spells Known (9th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/oracle
+          ability-for: spellcasting-ability-for/oracle
+          spells-per-day: Oracle Spells per Day (9th)
+          highest-spell-level: Oracle Highest Spell Level
+          spell-level: 9
+    do:
+      - id: cast
+        cast: [oracle-known-0, oracle-known-1, oracle-known-2, oracle-known-3, oracle-known-4, oracle-known-5, oracle-known-6, oracle-known-7, oracle-known-8, oracle-known-9]
+        spell-levels:
+          - level: 0
+            tag: [spell-level/cleric-0, spell-level/oracle-0]
+          - level: 1
+            tag: [spell-level/cleric-1, spell-level/oracle-1]
+          - level: 2
+            tag: [spell-level/cleric-2, spell-level/oracle-2]
+          - level: 3
+            tag: [spell-level/cleric-3, spell-level/oracle-3]
+          - level: 4
+            tag: [spell-level/cleric-4, spell-level/oracle-4]
+          - level: 5
+            tag: [spell-level/cleric-5, spell-level/oracle-5]
+          - level: 6
+            tag: [spell-level/cleric-6, spell-level/oracle-6]
+          - level: 7
+            tag: [spell-level/cleric-7, spell-level/oracle-7]
+          - level: 8
+            tag: [spell-level/cleric-8, spell-level/oracle-8]
+          - level: 9
+            tag: [spell-level/cleric-9, spell-level/oracle-9]
+        caster-level: query-oracle-caster-level
+        query-params:
+          class: spellcasting/oracle
+          ability-for: spellcasting-ability-for/oracle
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
 ---
 
 ## Character Classes

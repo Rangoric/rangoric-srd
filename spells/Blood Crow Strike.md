@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, fire]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-blood-crow-strike
+    base: spell
+    name: "Blood Crow Strike"
+    tags: [spell-level/cleric-4, school/evocation, fire]
 ---
 
 # Blood Crow Strike

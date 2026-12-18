@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-imprisonment
+    base: spell
+    name: "Imprisonment"
+    tags: [spell-level/psychic-9, spell-level/sorcerer-wizard-9, school/abjuration]
 ---
 
 # Imprisonment

@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/conjuration, subschool/teleportation, cold]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-ice-crystal-teleport
+    base: spell
+    name: "Ice Crystal Teleport"
+    tags: [spell-level/sorcerer-wizard-6, spell-level/summoner-6, spell-level/witch-6, school/conjuration, subschool/teleportation, cold]
 ---
 
 # Ice Crystal Teleport

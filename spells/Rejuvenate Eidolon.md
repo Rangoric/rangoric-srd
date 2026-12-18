@@ -18,6 +18,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-rejuvenate-eidolon
+    base: spell
+    name: "Rejuvenate Eidolon"
+    tags: [spell-level/summoner-3, school/conjuration, subschool/healing]
 ---
 
 # Rejuvenate Eidolon

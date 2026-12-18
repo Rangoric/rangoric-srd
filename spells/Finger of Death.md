@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy, death]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-finger-of-death
+    base: spell
+    name: "Finger of Death"
+    tags: [spell-level/druid-8, spell-level/psychic-7, spell-level/sorcerer-wizard-7, school/necromancy, death]
 ---
 
 # Finger of Death

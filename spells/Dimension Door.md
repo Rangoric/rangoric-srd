@@ -27,6 +27,11 @@ spell-resistance: "No and Yes (object)"
 tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-dimension-door
+    base: spell
+    name: "Dimension Door"
+    tags: [spell-level/bard-4, spell-level/magus-4, spell-level/medium-3, spell-level/mesmerist-4, spell-level/occultist-4, spell-level/psychic-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, spell-level/spiritualist-4, spell-level/summoner-4, spell-level/witch-4, school/conjuration, subschool/teleportation]
 ---
 
 # Dimension Door

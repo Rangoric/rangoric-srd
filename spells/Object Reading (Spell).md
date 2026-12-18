@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-object-reading
+    base: spell
+    name: "Object Reading"
+    tags: [spell-level/medium-1, spell-level/mesmerist-2, spell-level/occultist-1, spell-level/psychic-2, spell-level/spiritualist-2, school/divination]
 ---
 
 # Object Reading

@@ -17,6 +17,11 @@ duration: "1 minute/level (D)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-gravity-bow
+    base: spell
+    name: "Gravity Bow"
+    tags: [spell-level/hunter-1, spell-level/occultist-1, spell-level/ranger-1, spell-level/sorcerer-wizard-1, school/transmutation]
 ---
 
 # Gravity Bow

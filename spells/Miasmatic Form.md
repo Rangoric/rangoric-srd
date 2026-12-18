@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/transmutation, air, poison]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-miasmatic-form
+    base: spell
+    name: "Miasmatic Form"
+    tags: [spell-level/alchemist-4, spell-level/sorcerer-wizard-4, school/transmutation, air, poison]
 ---
 
 # Miasmatic Form

@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-forbid-action-greater
+    base: spell
+    name: "Forbid Action, Greater"
+    tags: [spell-level/cleric-5, spell-level/inquisitor-5, spell-level/mesmerist-4, spell-level/occultist-5, spell-level/psychic-5, school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
 ---
 
 # Forbid Action, Greater

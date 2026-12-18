@@ -21,6 +21,11 @@ spell-resistance: "No or Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-12
+cards:
+  - id: spell-improved-nap
+    base: spell
+    name: "Improved Nap"
+    tags: [spell-level/sorcerer-wizard-6, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Improved Nap

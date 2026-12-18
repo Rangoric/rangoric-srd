@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-spellsteal
+    base: spell
+    name: "Spellsteal"
+    tags: [spell-level/cleric-5, spell-level/psychic-5, spell-level/sorcerer-wizard-5, spell-level/witch-5, school/abjuration]
 ---
 
 # Spellsteal

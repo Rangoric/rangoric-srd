@@ -21,6 +21,11 @@ spell-resistance: "Yes; see text"
 tags: [school/illusion, subschool/shadow]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-shadow-conjuration
+    base: spell
+    name: "Shadow Conjuration"
+    tags: [spell-level/bard-4, spell-level/mesmerist-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, spell-level/spiritualist-4, school/illusion, subschool/shadow]
 ---
 
 # Shadow Conjuration

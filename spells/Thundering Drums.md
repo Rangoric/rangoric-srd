@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, sonic]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-thundering-drums
+    base: spell
+    name: "Thundering Drums"
+    tags: [spell-level/bard-3, spell-level/skald-3, school/evocation, sonic]
 ---
 
 # Thundering Drums

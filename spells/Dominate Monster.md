@@ -14,6 +14,11 @@ target: "One creature"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-dominate-monster
+    base: spell
+    name: "Dominate Monster"
+    tags: [spell-level/psychic-9, spell-level/sorcerer-wizard-9, spell-level/summoner-6, spell-level/witch-9, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Dominate Monster

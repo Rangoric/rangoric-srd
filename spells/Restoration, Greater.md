@@ -14,6 +14,11 @@ casting-time: "3 rounds"
 tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-restoration-greater
+    base: spell
+    name: "Restoration, Greater"
+    tags: [spell-level/cleric-7, spell-level/shaman-7, school/conjuration, subschool/healing]
 ---
 
 # Restoration, Greater

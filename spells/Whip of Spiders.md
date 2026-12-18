@@ -24,6 +24,11 @@ spell-resistance: "Yes"
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-whip-of-spiders
+    base: spell
+    name: "Whip of Spiders"
+    tags: [spell-level/bard-2, spell-level/druid-2, spell-level/hunter-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/summoner-2, spell-level/witch-2, school/conjuration, subschool/summoning]
 ---
 
 # Whip of Spiders

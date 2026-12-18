@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
 tags: [evil, school/necromancy]
+cards:
+  - id: spell-aura-of-cannibalism
+    base: spell
+    name: "Aura of Cannibalism"
+    tags: [spell-level/cleric-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, evil, school/necromancy]
 ---
 
 # Aura of Cannibalism

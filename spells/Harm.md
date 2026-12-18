@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-harm
+    base: spell
+    name: "Harm"
+    tags: [spell-level/cleric-6, spell-level/inquisitor-6, spell-level/occultist-6, spell-level/shaman-7, spell-level/spiritualist-6, spell-level/witch-7, school/necromancy]
 ---
 
 # Harm

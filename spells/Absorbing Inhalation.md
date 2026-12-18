@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/transmutation, air]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-absorbing-inhalation
+    base: spell
+    name: "Absorbing Inhalation"
+    tags: [spell-level/alchemist-4, spell-level/bloodrager-4, spell-level/druid-4, spell-level/hunter-4, spell-level/sorcerer-wizard-4, school/transmutation, air]
 ---
 
 # Absorbing Inhalation

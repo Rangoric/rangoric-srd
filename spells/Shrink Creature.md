@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-11
+cards:
+  - id: spell-shrink-creature
+    base: spell
+    name: "Shrink Creature"
+    tags: [spell-level/sorcerer-wizard-3, school/transmutation]
 ---
 
 # Shrink Creature

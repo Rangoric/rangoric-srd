@@ -8,6 +8,11 @@ duration: "1 minute/level"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-antimagic-fog
+    base: spell
+    name: "Antimagic Fog"
+    tags: [spell-level/sorcerer-wizard-7, school/abjuration]
 ---
 
 # Antimagic Fog

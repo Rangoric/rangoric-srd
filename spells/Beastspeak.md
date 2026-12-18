@@ -16,6 +16,11 @@ duration: "10 minutes/level"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-beastspeak
+    base: spell
+    name: "Beastspeak"
+    tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/shaman-2, spell-level/witch-2, school/divination]
 ---
 
 # Beastspeak

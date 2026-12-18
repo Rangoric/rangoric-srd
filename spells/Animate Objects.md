@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-animate-objects
+    base: spell
+    name: "Animate Objects"
+    tags: [spell-level/bard-6, spell-level/cleric-6, spell-level/occultist-6, spell-level/psychic-6, spell-level/skald-6, spell-level/witch-6, school/transmutation]
 ---
 
 # Animate Objects

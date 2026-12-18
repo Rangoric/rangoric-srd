@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/transmutation, earth]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: spell-expeditious-excavation
+    base: spell
+    name: "Expeditious Excavation"
+    tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/sorcerer-wizard-1, school/transmutation, earth]
 ---
 
 # Expeditious Excavation

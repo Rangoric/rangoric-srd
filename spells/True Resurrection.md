@@ -9,6 +9,11 @@ casting-time: "10 minutes"
 tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-true-resurrection
+    base: spell
+    name: "True Resurrection"
+    tags: [spell-level/cleric-9, school/conjuration, subschool/healing]
 ---
 
 # True Resurrection

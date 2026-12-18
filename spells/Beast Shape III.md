@@ -18,6 +18,11 @@ duration: "1 min./level (D)"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: spell-beast-shape-iii
+    base: spell
+    name: "Beast Shape III"
+    tags: [spell-level/alchemist-5, spell-level/magus-5, spell-level/sorcerer-wizard-5, school/transmutation, subschool/polymorph]
 ---
 
 # Beast Shape III

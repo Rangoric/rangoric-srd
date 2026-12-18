@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-glob-of-sap
+    base: spell
+    name: "Glob of Sap"
+    tags: [spell-level/fey-prankster-2, spell-level/sorcerer-wizard-2, school/conjuration, subschool/creation]
 ---
 
 # Glob of Sap

@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy, mind-affecting]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-psychic-crush-iii
+    base: spell
+    name: "Psychic Crush III"
+    tags: [spell-level/psychic-7, school/necromancy, mind-affecting]
 ---
 
 # Psychic Crush III

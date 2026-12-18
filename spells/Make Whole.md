@@ -13,6 +13,11 @@ target: "One object of up to 10 cu. ft./level or one construct creature of any s
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-make-whole
+    base: spell
+    name: "Make Whole"
+    tags: [spell-level/cleric-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/sorcerer-wizard-2, school/transmutation]
 ---
 
 # Make Whole

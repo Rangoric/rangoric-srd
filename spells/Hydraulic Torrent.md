@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, water]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-hydraulic-torrent
+    base: spell
+    name: "Hydraulic Torrent"
+    tags: [spell-level/bloodrager-3, spell-level/druid-3, spell-level/hunter-3, spell-level/magus-3, spell-level/sorcerer-wizard-3, school/evocation, water]
 ---
 
 # Hydraulic Torrent

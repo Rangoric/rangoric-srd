@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-sea-steed
+    base: spell
+    name: "Sea Steed"
+    tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/paladin-2, spell-level/ranger-2, school/transmutation, subschool/polymorph]
 ---
 
 # Sea Steed

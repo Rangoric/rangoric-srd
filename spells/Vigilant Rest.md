@@ -28,6 +28,11 @@ spell-resistance: "Yes"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-vigilant-rest
+    base: spell
+    name: "Vigilant Rest"
+    tags: [spell-level/antipaladin-3, spell-level/bard-4, spell-level/hunter-3, spell-level/medium-3, spell-level/mesmerist-4, spell-level/occultist-3, spell-level/paladin-3, spell-level/psychic-4, spell-level/ranger-3, spell-level/skald-4, spell-level/spiritualist-4, spell-level/witch-4, school/abjuration]
 ---
 
 # Vigilant Rest

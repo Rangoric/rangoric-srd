@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
 tags: [good, school/evocation, language-dependent]
+cards:
+  - id: spell-litany-of-righteousness
+    base: spell
+    name: "Litany of Righteousness"
+    tags: [spell-level/inquisitor-3, spell-level/paladin-2, good, school/evocation, language-dependent]
 ---
 
 # Litany of Righteousness

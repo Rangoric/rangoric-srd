@@ -20,6 +20,11 @@ duration: "Instantaneous"
 tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-commune-with-nature
+    base: spell
+    name: "Commune with Nature"
+    tags: [spell-level/druid-5, spell-level/hunter-4, spell-level/psychic-5, spell-level/ranger-4, spell-level/shaman-5, spell-level/totem-mage-5, school/divination]
 ---
 
 # Commune with Nature

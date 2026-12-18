@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-implant-false-reading
+    base: spell
+    name: "Implant False Reading"
+    tags: [spell-level/mesmerist-2, spell-level/occultist-2, spell-level/psychic-2, school/illusion, subschool/glamer]
 ---
 
 # Implant False Reading

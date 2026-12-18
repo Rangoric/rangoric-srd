@@ -23,6 +23,11 @@ spell-resistance: "Yes or No; see text"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-pyrotechnics
+    base: spell
+    name: "Pyrotechnics"
+    tags: [spell-level/bard-2, spell-level/bloodrager-2, spell-level/magus-2, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, school/transmutation]
 ---
 
 # Pyrotechnics

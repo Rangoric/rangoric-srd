@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-entangle
+    base: spell
+    name: "Entangle"
+    tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/ranger-1, spell-level/shaman-1, school/transmutation]
 ---
 
 # Entangle

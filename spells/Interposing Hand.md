@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, force]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-interposing-hand
+    base: spell
+    name: "Interposing Hand"
+    tags: [spell-level/magus-5, spell-level/occultist-5, spell-level/psychic-5, spell-level/sorcerer-wizard-5, school/evocation, force]
 ---
 
 # Interposing Hand

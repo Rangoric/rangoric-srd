@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-underbrush-decoy
+    base: spell
+    name: "Underbrush Decoy"
+    tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/ranger-1, school/transmutation]
 ---
 
 # Underbrush Decoy

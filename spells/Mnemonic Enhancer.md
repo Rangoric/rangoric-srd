@@ -16,6 +16,11 @@ duration: "Instantaneous"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-mnemonic-enhancer
+    base: spell
+    name: "Mnemonic Enhancer"
+    tags: [spell-level/sorcerer-wizard-4, school/transmutation]
 ---
 
 # Mnemonic Enhancer

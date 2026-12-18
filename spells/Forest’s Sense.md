@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/divination, subschool/scrying]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-forests-sense
+    base: spell
+    name: "Forest’s Sense"
+    tags: [spell-level/druid-4, spell-level/hunter-3, spell-level/ranger-3, school/divination, subschool/scrying]
 ---
 
 # Forest’s Sense

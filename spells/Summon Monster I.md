@@ -29,6 +29,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-12-04
+cards:
+  - id: spell-summon-monster-i
+    base: spell
+    name: "Summon Monster I"
+    tags: [spell-level/antipaladin-1, spell-level/bard-1, spell-level/cleric-1, spell-level/medium-1, spell-level/psychic-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, spell-level/spiritualist-1, spell-level/summoner-1, spell-level/witch-1, school/conjuration, subschool/summoning]
 ---
 
 # Summon Monster I

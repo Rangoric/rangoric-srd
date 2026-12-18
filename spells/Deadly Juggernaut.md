@@ -19,6 +19,11 @@ duration: "1 minute/level"
 tags: [school/necromancy, death]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-deadly-juggernaut
+    base: spell
+    name: "Deadly Juggernaut"
+    tags: [spell-level/antipaladin-3, spell-level/cleric-3, spell-level/inquisitor-3, spell-level/paladin-3, school/necromancy, death]
 ---
 
 # Deadly Juggernaut

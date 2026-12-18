@@ -25,6 +25,11 @@ spell-resistance: "Yes"
 tags: [school/abjuration, air]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-with-the-wind
+    base: spell
+    name: "With the Wind"
+    tags: [spell-level/bloodrager-2, spell-level/druid-2, spell-level/hunter-2, spell-level/magus-2, spell-level/occultist-2, spell-level/ranger-2, spell-level/sorcerer-wizard-2, spell-level/spiritualist-2, school/abjuration, air]
 ---
 
 # With the Wind

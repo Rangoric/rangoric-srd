@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, fire]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-contagious-flame
+    base: spell
+    name: "Contagious Flame"
+    tags: [spell-level/magus-6, spell-level/occultist-6, spell-level/sorcerer-wizard-6, school/evocation, fire]
 ---
 
 # Contagious Flame

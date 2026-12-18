@@ -20,6 +20,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/conjuration, subschool/healing, emotion]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-blessing-of-courage-and-life
+    base: spell
+    name: "Blessing of Courage and Life"
+    tags: [spell-level/cleric-2, spell-level/paladin-2, school/conjuration, subschool/healing, emotion]
 ---
 
 # Blessing of Courage and Life

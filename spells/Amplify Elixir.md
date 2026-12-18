@@ -13,6 +13,11 @@ duration: "1 round/level"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-amplify-elixir
+    base: spell
+    name: "Amplify Elixir"
+    tags: [spell-level/alchemist-3, school/transmutation]
 ---
 
 # Amplify Elixir

@@ -24,6 +24,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, emotion]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-utter-contempt
+    base: spell
+    name: "Utter Contempt"
+    tags: [spell-level/antipaladin-3, spell-level/bard-4, spell-level/mesmerist-4, spell-level/psychic-5, spell-level/skald-4, spell-level/sorcerer-wizard-6, school/enchantment, emotion]
 ---
 
 # Utter Contempt

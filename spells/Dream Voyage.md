@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/conjuration, subschool/teleportation, mind-affecting]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-dream-voyage
+    base: spell
+    name: "Dream Voyage"
+    tags: [spell-level/psychic-9, school/conjuration, subschool/teleportation, mind-affecting]
 ---
 
 # Dream Voyage

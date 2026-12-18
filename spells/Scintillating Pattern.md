@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/pattern, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-scintillating-pattern
+    base: spell
+    name: "Scintillating Pattern"
+    tags: [spell-level/psychic-8, spell-level/sorcerer-wizard-8, school/illusion, subschool/pattern, mind-affecting]
 ---
 
 # Scintillating Pattern

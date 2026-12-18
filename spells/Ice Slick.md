@@ -23,6 +23,11 @@ spell-resistance: "See text"
 tags: [school/evocation, cold]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-ice-slick
+    base: spell
+    name: "Ice Slick"
+    tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/magus-2, spell-level/ranger-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/evocation, cold]
 ---
 
 # Ice Slick

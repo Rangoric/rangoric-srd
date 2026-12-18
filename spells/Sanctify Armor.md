@@ -19,6 +19,11 @@ spell-resistance: "Yes (harmless, object)"
 status: draft
 pi-review: 2026-11-06
 tags: [good, school/abjuration]
+cards:
+  - id: spell-sanctify-armor
+    base: spell
+    name: "Sanctify Armor"
+    tags: [spell-level/inquisitor-4, spell-level/paladin-3, good, school/abjuration]
 ---
 
 # Sanctify Armor

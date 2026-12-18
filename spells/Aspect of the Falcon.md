@@ -17,6 +17,11 @@ duration: "1 minute/level"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-aspect-of-the-falcon
+    base: spell
+    name: "Aspect of the Falcon"
+    tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/ranger-1, school/transmutation, subschool/polymorph]
 ---
 
 # Aspect of the Falcon

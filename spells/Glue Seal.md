@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-glue-seal
+    base: spell
+    name: "Glue Seal"
+    tags: [spell-level/bard-1, spell-level/magus-1, spell-level/psychic-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, spell-level/summoner-1, school/conjuration, subschool/creation]
 ---
 
 # Glue Seal

@@ -18,6 +18,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-summon-instrument
+    base: spell
+    name: "Summon Instrument"
+    tags: [spell-level/bard-0, spell-level/skald-0, school/conjuration, subschool/summoning]
 ---
 
 # Summon Instrument

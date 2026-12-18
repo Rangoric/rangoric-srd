@@ -26,6 +26,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-rain-of-frogs
+    base: spell
+    name: "Rain of Frogs"
+    tags: [spell-level/bard-3, spell-level/druid-3, spell-level/hunter-3, spell-level/psychic-3, spell-level/shaman-4, spell-level/skald-3, spell-level/sorcerer-wizard-3, spell-level/summoner-3, spell-level/witch-3, school/conjuration, subschool/summoning]
 ---
 
 # Rain of Frogs

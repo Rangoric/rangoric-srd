@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/evocation, force]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-wall-of-force
+    base: spell
+    name: "Wall of Force"
+    tags: [spell-level/magus-5, spell-level/occultist-5, spell-level/psychic-5, spell-level/sorcerer-wizard-5, school/evocation, force]
 ---
 
 # Wall of Force

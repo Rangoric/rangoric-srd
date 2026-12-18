@@ -16,6 +16,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-siege-of-trees
+    base: spell
+    name: "Siege of Trees"
+    tags: [spell-level/druid-7, school/transmutation]
 ---
 
 # Siege of Trees

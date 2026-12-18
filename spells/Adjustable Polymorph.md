@@ -25,6 +25,11 @@ duration: "1 minute/level (D)"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-adjustable-polymorph
+    base: spell
+    name: "Adjustable Polymorph"
+    tags: [spell-level/alchemist-4, spell-level/bard-4, spell-level/magus-4, spell-level/medium-4, spell-level/psychic-4, spell-level/shaman-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, spell-level/summoner-4, spell-level/witch-4, school/transmutation, subschool/polymorph]
 ---
 
 # Adjustable Polymorph

@@ -19,6 +19,11 @@ spell-resistance: "No or Yes (object)"
 tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-sequester
+    base: spell
+    name: "Sequester"
+    tags: [spell-level/psychic-7, spell-level/sorcerer-wizard-7, spell-level/summoner-6, school/abjuration]
 ---
 
 # Sequester

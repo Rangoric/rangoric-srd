@@ -15,6 +15,11 @@ spell-resistance: "Yes"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-sealed-life-greater
+    base: spell
+    name: "Sealed Life, Greater"
+    tags: [spell-level/spiritualist-6, school/abjuration]
 ---
 
 # Sealed Life, Greater

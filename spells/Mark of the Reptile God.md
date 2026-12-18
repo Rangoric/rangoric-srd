@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation, curse]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-mark-of-the-reptile-god
+    base: spell
+    name: "Mark of the Reptile God"
+    tags: [spell-level/antipaladin-4, spell-level/cleric-4, spell-level/inquisitor-4, school/transmutation, curse]
 ---
 
 # Mark of the Reptile God

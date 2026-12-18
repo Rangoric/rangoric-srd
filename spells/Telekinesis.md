@@ -19,6 +19,11 @@ spell-resistance: "Yes (object); see text"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-telekinesis
+    base: spell
+    name: "Telekinesis"
+    tags: [spell-level/magus-5, spell-level/occultist-5, spell-level/psychic-4, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, school/transmutation]
 ---
 
 # Telekinesis

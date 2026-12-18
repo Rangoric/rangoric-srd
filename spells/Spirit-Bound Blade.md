@@ -18,6 +18,11 @@ spell-resistance: "No"
 tags: [school/evocation]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-spirit-bound-blade
+    base: spell
+    name: "Spirit-Bound Blade"
+    tags: [spell-level/medium-4, spell-level/occultist-4, spell-level/shaman-4, spell-level/spiritualist-3, school/evocation]
 ---
 
 # Spirit-Bound Blade

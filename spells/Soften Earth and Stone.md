@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/transmutation, earth]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-soften-earth-and-stone
+    base: spell
+    name: "Soften Earth and Stone"
+    tags: [spell-level/druid-2, spell-level/hunter-2, school/transmutation, earth]
 ---
 
 # Soften Earth and Stone

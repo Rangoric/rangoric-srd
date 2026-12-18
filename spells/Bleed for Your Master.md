@@ -23,6 +23,11 @@ spell-resistance: "No"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-bleed-for-your-master
+    base: spell
+    name: "Bleed for Your Master"
+    tags: [spell-level/antipaladin-2, spell-level/druid-3, spell-level/hunter-3, spell-level/ranger-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Bleed for Your Master

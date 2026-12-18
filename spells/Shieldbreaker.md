@@ -10,6 +10,11 @@ defense: "Fortitude (object, see text)"
 tags: [school/evocation, force]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-shieldbreaker
+    base: spell
+    name: "Shieldbreaker"
+    tags: [spell-level/sorcerer-wizard-5, school/evocation, force]
 ---
 
 # Shieldbreaker

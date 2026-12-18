@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/charm, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-symbol-of-laughter
+    base: spell
+    name: "Symbol of Laughter"
+    tags: [spell-level/mesmerist-3, spell-level/occultist-3, spell-level/sorcerer-wizard-4, spell-level/witch-4, school/enchantment, subschool/charm, mind-affecting]
 ---
 
 # Symbol of Laughter

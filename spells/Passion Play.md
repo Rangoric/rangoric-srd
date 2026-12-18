@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-passion-play
+    base: spell
+    name: "Passion Play"
+    tags: [spell-level/bard-4, spell-level/skald-4, school/divination]
 ---
 
 # Passion Play

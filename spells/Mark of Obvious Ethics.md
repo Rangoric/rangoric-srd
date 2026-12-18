@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/divination, curse]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-mark-of-obvious-ethics
+    base: spell
+    name: "Mark of Obvious Ethics"
+    tags: [spell-level/cleric-3, school/divination, curse]
 ---
 
 # Mark of Obvious Ethics

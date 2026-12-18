@@ -29,6 +29,11 @@ spell-resistance: "No"
 tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-break-enchantment
+    base: spell
+    name: "Break Enchantment"
+    tags: [spell-level/bard-4, spell-level/cleric-5, spell-level/inquisitor-5, spell-level/medium-4, spell-level/mesmerist-4, spell-level/occultist-4, spell-level/paladin-4, spell-level/psychic-4, spell-level/shaman-5, spell-level/skald-4, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, spell-level/witch-5, school/abjuration]
 ---
 
 # Break Enchantment

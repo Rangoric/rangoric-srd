@@ -18,6 +18,11 @@ duration: "1 minute/level (D)"
 tags: [school/transmutation, cold]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-ice-body
+    base: spell
+    name: "Ice Body"
+    tags: [spell-level/shaman-7, spell-level/sorcerer-wizard-7, spell-level/witch-7, school/transmutation, cold]
 ---
 
 # Ice Body

@@ -28,6 +28,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, curse, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-pox-of-rumors
+    base: spell
+    name: "Pox of Rumors"
+    tags: [spell-level/bard-5, spell-level/cleric-7, spell-level/mesmerist-5, spell-level/psychic-7, spell-level/skald-5, spell-level/sorcerer-wizard-7, spell-level/spiritualist-5, spell-level/witch-7, school/enchantment, subschool/compulsion, curse, mind-affecting]
 ---
 
 # Pox of Rumors

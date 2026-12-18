@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
 tags: [evil, lawful, school/conjuration, subschool/calling, ruse]
+cards:
+  - id: spell-false-resurrection-greater
+    base: spell
+    name: "False Resurrection, Greater"
+    tags: [spell-level/cleric-9, evil, lawful, school/conjuration, subschool/calling, ruse]
 ---
 
 # False Resurrection, Greater

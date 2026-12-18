@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-greensight
+    base: spell
+    name: "Greensight"
+    tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/ranger-2, spell-level/sorcerer-wizard-2, school/transmutation]
 ---
 
 # Greensight

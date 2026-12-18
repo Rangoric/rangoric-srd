@@ -16,6 +16,11 @@ spell-resistance: "Yes"
 tags: [school/evocation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-fire-of-judgment
+    base: spell
+    name: "Fire of Judgment"
+    tags: [spell-level/paladin-3, school/evocation]
 ---
 
 # Fire of Judgment

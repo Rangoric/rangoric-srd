@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/phantasm, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-create-mindscape-greater
+    base: spell
+    name: "Create Mindscape, Greater"
+    tags: [spell-level/mesmerist-6, spell-level/psychic-6, spell-level/sorcerer-wizard-7, school/illusion, subschool/phantasm, mind-affecting]
 ---
 
 # Create Mindscape, Greater

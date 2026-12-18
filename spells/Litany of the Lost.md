@@ -21,6 +21,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/enchantment, subschool/compulsion, mind-affecting, language-dependent]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-litany-of-the-lost
+    base: spell
+    name: "Litany of the Lost"
+    tags: [spell-level/bard-5, spell-level/skald-5, school/enchantment, subschool/compulsion, mind-affecting, language-dependent]
 ---
 
 # Litany of the Lost

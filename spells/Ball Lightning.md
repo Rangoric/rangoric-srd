@@ -26,6 +26,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, air, electricity]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-ball-lightning
+    base: spell
+    name: "Ball Lightning"
+    tags: [spell-level/bloodrager-4, spell-level/druid-4, spell-level/hunter-4, spell-level/magus-4, spell-level/occultist-4, spell-level/shaman-4, spell-level/sorcerer-wizard-4, school/evocation, air, electricity]
 ---
 
 # Ball Lightning

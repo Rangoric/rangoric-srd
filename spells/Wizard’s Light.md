@@ -12,6 +12,11 @@ components:
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-wizards-light
+    base: spell
+    name: "Wizard’s Light"
+    tags: [spell-level/bard-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, school/divination]
 ---
 
 # Wizard’s Light

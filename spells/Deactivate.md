@@ -12,6 +12,11 @@ level:
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-deactivate
+    base: spell
+    name: "Deactivate"
+    tags: [spell-level/bard-1, spell-level/cleric-1, spell-level/druid-1, spell-level/hunter-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, school/abjuration]
 ---
 
 # Deactivate

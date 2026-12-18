@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/shadow]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-shadow-evocation
+    base: spell
+    name: "Shadow Evocation"
+    tags: [spell-level/bard-5, spell-level/mesmerist-5, spell-level/skald-5, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, school/illusion, subschool/shadow]
 ---
 
 # Shadow Evocation

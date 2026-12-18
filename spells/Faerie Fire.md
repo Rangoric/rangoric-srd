@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, light]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-faerie-fire
+    base: spell
+    name: "Faerie Fire"
+    tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/mesmerist-1, school/evocation, light]
 ---
 
 # Faerie Fire

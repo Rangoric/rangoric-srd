@@ -22,6 +22,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-bless
+    base: spell
+    name: "Bless"
+    tags: [spell-level/cleric-1, spell-level/inquisitor-1, spell-level/paladin-1, spell-level/shaman-1, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Bless

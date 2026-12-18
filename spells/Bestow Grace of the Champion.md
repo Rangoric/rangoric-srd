@@ -20,6 +20,11 @@ spell-resistance: "Yes (harmless)"
 status: draft
 pi-review: 2026-11-06
 tags: [good, lawful, school/transmutation]
+cards:
+  - id: spell-bestow-grace-of-the-champion
+    base: spell
+    name: "Bestow Grace of the Champion"
+    tags: [spell-level/cleric-7, spell-level/paladin-4, good, lawful, school/transmutation]
 ---
 
 # Bestow Grace of the Champion

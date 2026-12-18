@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-calm-spirit
+    base: spell
+    name: "Calm Spirit"
+    tags: [spell-level/cleric-2, spell-level/medium-1, spell-level/spiritualist-2, school/necromancy]
 ---
 
 # Calm Spirit

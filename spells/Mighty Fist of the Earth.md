@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/conjuration, subschool/creation, earth]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-mighty-fist-of-the-earth
+    base: spell
+    name: "Mighty Fist of the Earth"
+    tags: [spell-level/cleric-1, spell-level/druid-1, spell-level/hunter-1, school/conjuration, subschool/creation, earth]
 ---
 
 # Mighty Fist of the Earth

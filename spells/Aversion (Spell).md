@@ -29,6 +29,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-aversion
+    base: spell
+    name: "Aversion"
+    tags: [spell-level/bard-2, spell-level/druid-3, spell-level/hunter-3, spell-level/mesmerist-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Aversion

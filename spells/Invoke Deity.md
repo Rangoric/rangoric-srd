@@ -27,6 +27,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-invoke-deity
+    base: spell
+    name: "Invoke Deity"
+    tags: [spell-level/antipaladin-4, spell-level/cleric-6, spell-level/hunter-4, spell-level/inquisitor-6, spell-level/medium-4, spell-level/occultist-6, spell-level/paladin-4, spell-level/ranger-4, spell-level/witch-6, school/transmutation]
 ---
 
 # Invoke Deity

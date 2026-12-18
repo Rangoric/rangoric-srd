@@ -15,6 +15,11 @@ spell-resistance: "No"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-mental-barrier-i
+    base: spell
+    name: "Mental Barrier I"
+    tags: [spell-level/psychic-2, school/abjuration]
 ---
 
 # Mental Barrier I

@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/enchantment, mind-affecting]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-divide-mind
+    base: spell
+    name: "Divide Mind"
+    tags: [spell-level/psychic-9, school/enchantment, mind-affecting]
 ---
 
 # Divide Mind

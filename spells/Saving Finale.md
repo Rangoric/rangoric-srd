@@ -19,6 +19,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/evocation, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-saving-finale
+    base: spell
+    name: "Saving Finale"
+    tags: [spell-level/bard-1, spell-level/skald-1, school/evocation, mind-affecting]
 ---
 
 # Saving Finale

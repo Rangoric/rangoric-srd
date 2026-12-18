@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, cold]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-creeping-ice
+    base: spell
+    name: "Creeping Ice"
+    tags: [spell-level/druid-4, spell-level/hunter-4, spell-level/sorcerer-wizard-4, spell-level/summoner-4, school/evocation, cold]
 ---
 
 # Creeping Ice

@@ -15,6 +15,11 @@ level:
 tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-inflict-serious-wounds
+    base: spell
+    name: "Inflict Serious Wounds"
+    tags: [spell-level/antipaladin-4, spell-level/cleric-3, spell-level/faerie-hunter-4, spell-level/fey-prankster-4, spell-level/inquisitor-3, spell-level/occultist-3, spell-level/shaman-3, spell-level/spiritualist-3, spell-level/witch-4, school/necromancy]
 ---
 
 # Inflict Serious Wounds

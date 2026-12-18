@@ -16,6 +16,11 @@ spell-resistance: "No"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-active-antidivination
+    base: spell
+    name: "Active Antidivination"
+    tags: [spell-level/sorcerer-wizard-6, school/abjuration]
 ---
 
 # Active Antidivination

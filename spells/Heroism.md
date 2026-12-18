@@ -29,6 +29,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-heroism
+    base: spell
+    name: "Heroism"
+    tags: [spell-level/alchemist-3, spell-level/bard-2, spell-level/bloodrager-3, spell-level/inquisitor-3, spell-level/medium-2, spell-level/psychic-3, spell-level/skald-2, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, spell-level/summoner-3, spell-level/witch-3, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Heroism

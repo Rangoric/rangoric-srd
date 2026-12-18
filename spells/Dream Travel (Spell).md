@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/conjuration, subschool/teleportation, mind-affecting]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-dream-travel
+    base: spell
+    name: "Dream Travel"
+    tags: [spell-level/mesmerist-6, spell-level/psychic-6, school/conjuration, subschool/teleportation, mind-affecting]
 ---
 
 # Dream Travel

@@ -18,6 +18,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-web-cloud
+    base: spell
+    name: "Web Cloud"
+    tags: [spell-level/sorcerer-wizard-4, spell-level/witch-4, school/conjuration, subschool/creation]
 ---
 
 # Web Cloud

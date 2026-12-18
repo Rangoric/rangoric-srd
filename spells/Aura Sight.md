@@ -22,6 +22,11 @@ duration: "1 minute/level (D)"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-aura-sight
+    base: spell
+    name: "Aura Sight"
+    tags: [spell-level/alchemist-3, spell-level/cleric-3, spell-level/inquisitor-4, spell-level/mesmerist-3, spell-level/psychic-3, spell-level/shaman-3, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, spell-level/witch-3, school/divination]
 ---
 
 # Aura Sight

@@ -23,6 +23,11 @@ spell-resistance: "No"
 tags: [school/transmutation, earth, fire]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-obsidian-flow
+    base: spell
+    name: "Obsidian Flow"
+    tags: [spell-level/druid-4, spell-level/hunter-4, spell-level/sorcerer-wizard-4, spell-level/summoner-4, school/transmutation, earth, fire]
 ---
 
 # Obsidian Flow

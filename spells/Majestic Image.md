@@ -24,6 +24,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-majestic-image
+    base: spell
+    name: "Majestic Image"
+    tags: [spell-level/bard-4, spell-level/cleric-4, spell-level/medium-4, spell-level/mesmerist-4, spell-level/occultist-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, spell-level/spiritualist-4, school/transmutation]
 ---
 
 # Majestic Image

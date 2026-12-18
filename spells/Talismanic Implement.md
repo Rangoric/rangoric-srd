@@ -15,6 +15,11 @@ spell-resistance: "No"
 tags: [school/evocation]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-talismanic-implement
+    base: spell
+    name: "Talismanic Implement"
+    tags: [spell-level/occultist-3, school/evocation]
 ---
 
 # Talismanic Implement

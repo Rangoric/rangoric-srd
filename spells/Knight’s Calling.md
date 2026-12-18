@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-knights-calling
+    base: spell
+    name: "Knight’s Calling"
+    tags: [spell-level/paladin-1, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Knight’s Calling

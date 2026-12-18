@@ -24,6 +24,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, fire]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-flaming-sphere
+    base: spell
+    name: "Flaming Sphere"
+    tags: [spell-level/bloodrager-2, spell-level/druid-2, spell-level/hunter-2, spell-level/magus-2, spell-level/occultist-2, spell-level/sorcerer-wizard-2, school/evocation, fire]
 ---
 
 # Flaming Sphere

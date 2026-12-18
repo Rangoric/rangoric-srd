@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-aquatic-cavalry
+    base: spell
+    name: "Aquatic Cavalry"
+    tags: [spell-level/antipaladin-2, spell-level/druid-2, spell-level/hunter-2, spell-level/paladin-2, spell-level/ranger-2, spell-level/summoner-2, school/conjuration, subschool/summoning]
 ---
 
 # Aquatic Cavalry

@@ -25,6 +25,11 @@ spell-resistance: "Yes."
 tags: [school/illusion, subschool/phantasm, emotion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-agonizing-rebuke
+    base: spell
+    name: "Agonizing Rebuke"
+    tags: [spell-level/antipaladin-2, spell-level/cleric-3, spell-level/inquisitor-3, spell-level/mesmerist-2, spell-level/psychic-3, spell-level/witch-3, school/illusion, subschool/phantasm, emotion, mind-affecting]
 ---
 
 # Agonizing Rebuke

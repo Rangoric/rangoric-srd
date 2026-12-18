@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-phantom-chariot
+    base: spell
+    name: "Phantom Chariot"
+    tags: [spell-level/occultist-4, spell-level/sorcerer-wizard-4, spell-level/spiritualist-4, spell-level/summoner-3, school/conjuration, subschool/creation]
 ---
 
 # Phantom Chariot

@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy, pain]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-persuasive-goad
+    base: spell
+    name: "Persuasive Goad"
+    tags: [spell-level/inquisitor-1, school/necromancy, pain]
 ---
 
 # Persuasive Goad

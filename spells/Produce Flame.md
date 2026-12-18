@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, fire]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-produce-flame
+    base: spell
+    name: "Produce Flame"
+    tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/shaman-1, school/evocation, fire]
 ---
 
 # Produce Flame

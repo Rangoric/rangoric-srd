@@ -25,6 +25,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-elemental-swarm
+    base: spell
+    name: "Elemental Swarm"
+    tags: [spell-level/druid-9, spell-level/shaman-9, spell-level/witch-9, school/conjuration, subschool/summoning]
 ---
 
 # Elemental Swarm

@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-maze
+    base: spell
+    name: "Maze"
+    tags: [spell-level/psychic-8, spell-level/sorcerer-wizard-8, spell-level/summoner-6, spell-level/witch-8, school/conjuration, subschool/teleportation]
 ---
 
 # Maze

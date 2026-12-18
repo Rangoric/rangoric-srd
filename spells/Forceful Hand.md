@@ -16,6 +16,11 @@ components:
 tags: [school/evocation, force]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-forceful-hand
+    base: spell
+    name: "Forceful Hand"
+    tags: [spell-level/magus-6, spell-level/occultist-6, spell-level/psychic-6, spell-level/sorcerer-wizard-6, school/evocation, force]
 ---
 
 # Forceful Hand

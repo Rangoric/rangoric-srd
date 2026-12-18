@@ -17,6 +17,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-heal-mount
+    base: spell
+    name: "Heal Mount"
+    tags: [spell-level/paladin-3, school/conjuration, subschool/healing]
 ---
 
 # Heal Mount

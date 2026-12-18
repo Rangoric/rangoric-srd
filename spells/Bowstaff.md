@@ -19,6 +19,11 @@ spell-resistance: "Yes (harmless, object)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-bowstaff
+    base: spell
+    name: "Bowstaff"
+    tags: [spell-level/hunter-1, spell-level/inquisitor-1, spell-level/occultist-2, spell-level/paladin-1, spell-level/ranger-1, school/transmutation]
 ---
 
 # Bowstaff

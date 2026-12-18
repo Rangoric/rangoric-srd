@@ -18,6 +18,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-11
+cards:
+  - id: spell-greater-iron-ward
+    base: spell
+    name: "Greater Iron Ward"
+    tags: [spell-level/sorcerer-wizard-7, school/abjuration]
 ---
 
 # Greater Iron Ward

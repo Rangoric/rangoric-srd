@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation, sonic]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-forced-quiet
+    base: spell
+    name: "Forced Quiet"
+    tags: [spell-level/bard-1, spell-level/inquisitor-1, spell-level/mesmerist-1, spell-level/psychic-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/transmutation, sonic]
 ---
 
 # Forced Quiet

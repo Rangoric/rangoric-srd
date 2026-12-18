@@ -23,6 +23,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/calling]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-planar-ally-lesser
+    base: spell
+    name: "Planar Ally, Lesser"
+    tags: [spell-level/cleric-4, spell-level/medium-3, spell-level/psychic-4, spell-level/shaman-4, school/conjuration, subschool/calling]
 ---
 
 # Planar Ally, Lesser

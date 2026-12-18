@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-bristle
+    base: spell
+    name: "Bristle"
+    tags: [spell-level/druid-1, spell-level/hunter-1, school/transmutation]
 ---
 
 # Bristle

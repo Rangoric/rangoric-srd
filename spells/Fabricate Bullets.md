@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-fabricate-bullets
+    base: spell
+    name: "Fabricate Bullets"
+    tags: [spell-level/sorcerer-wizard-1, school/transmutation]
 ---
 
 # Fabricate Bullets

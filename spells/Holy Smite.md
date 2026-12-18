@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [good, school/evocation]
+cards:
+  - id: spell-holy-smite
+    base: spell
+    name: "Holy Smite"
+    tags: [spell-level/inquisitor-4, good, school/evocation]
 ---
 
 # Holy Smite

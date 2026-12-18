@@ -29,6 +29,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-bears-endurance
+    base: spell
+    name: "Bear’s Endurance"
+    tags: [spell-level/alchemist-2, spell-level/bloodrager-2, spell-level/cleric-2, spell-level/druid-2, spell-level/faerie-hunter-2, spell-level/hunter-2, spell-level/magus-2, spell-level/medium-2, spell-level/mortal-slayer-2, spell-level/psychic-2, spell-level/ranger-2, spell-level/shaman-2, spell-level/sorcerer-wizard-2, spell-level/summoner-2, school/transmutation]
 ---
 
 # Bear’s Endurance

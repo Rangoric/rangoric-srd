@@ -14,6 +14,11 @@ duration: "1 minute/level (D)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-widen-auras
+    base: spell
+    name: "Widen Auras"
+    tags: [spell-level/antipaladin-2, spell-level/paladin-2, school/transmutation]
 ---
 
 # Widen Auras

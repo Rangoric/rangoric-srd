@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-riding-possession
+    base: spell
+    name: "Riding Possession"
+    tags: [spell-level/medium-2, spell-level/mesmerist-4, spell-level/occultist-3, spell-level/psychic-4, spell-level/sorcerer-wizard-4, spell-level/spiritualist-3, spell-level/summoner-4, spell-level/witch-4, school/necromancy]
 ---
 
 # Riding Possession

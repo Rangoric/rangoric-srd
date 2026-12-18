@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
 tags: [good, school/transmutation]
+cards:
+  - id: spell-blessed-fist
+    base: spell
+    name: "Blessed Fist"
+    tags: [spell-level/cleric-1, spell-level/paladin-1, good, school/transmutation]
 ---
 
 # Blessed Fist

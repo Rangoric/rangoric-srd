@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-command-undead
+    base: spell
+    name: "Command Undead"
+    tags: [spell-level/sorcerer-wizard-2, school/necromancy]
 ---
 
 # Command Undead

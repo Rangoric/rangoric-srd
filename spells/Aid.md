@@ -26,6 +26,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-aid
+    base: spell
+    name: "Aid"
+    tags: [spell-level/alchemist-2, spell-level/cleric-2, spell-level/inquisitor-2, spell-level/medium-2, spell-level/shaman-2, spell-level/spiritualist-2, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Aid

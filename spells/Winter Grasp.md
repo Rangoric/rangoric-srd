@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation, cold, water]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-winter-grasp
+    base: spell
+    name: "Winter Grasp"
+    tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/witch-2, school/conjuration, subschool/creation, cold, water]
 ---
 
 # Winter Grasp

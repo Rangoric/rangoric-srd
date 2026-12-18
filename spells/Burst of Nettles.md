@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/conjuration, acid]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-burst-of-nettles
+    base: spell
+    name: "Burst of Nettles"
+    tags: [spell-level/druid-3, spell-level/hunter-3, school/conjuration, acid]
 ---
 
 # Burst of Nettles

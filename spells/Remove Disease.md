@@ -25,6 +25,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-remove-disease
+    base: spell
+    name: "Remove Disease"
+    tags: [spell-level/alchemist-3, spell-level/cleric-3, spell-level/druid-3, spell-level/hunter-3, spell-level/inquisitor-3, spell-level/ranger-3, spell-level/spiritualist-3, spell-level/totem-mage-3, spell-level/witch-3, school/conjuration, subschool/healing]
 ---
 
 # Remove Disease

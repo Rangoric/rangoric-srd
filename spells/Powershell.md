@@ -13,6 +13,11 @@ duration: "2 rounds/level (D)"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-powershell
+    base: spell
+    name: "Powershell"
+    tags: [spell-level/sorcerer-wizard-2, school/abjuration]
 ---
 
 # Powershell

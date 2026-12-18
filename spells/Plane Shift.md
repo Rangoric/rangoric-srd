@@ -25,6 +25,11 @@ spell-resistance: "Yes"
 tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-plane-shift
+    base: spell
+    name: "Plane Shift"
+    tags: [spell-level/cleric-5, spell-level/medium-4, spell-level/psychic-5, spell-level/shaman-7, spell-level/sorcerer-wizard-7, spell-level/spiritualist-5, spell-level/summoner-6, spell-level/witch-7, school/conjuration, subschool/teleportation]
 ---
 
 # Plane Shift

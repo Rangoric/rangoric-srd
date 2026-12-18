@@ -18,6 +18,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-fly-mass
+    base: spell
+    name: "Fly, Mass"
+    tags: [spell-level/psychic-7, spell-level/sorcerer-wizard-7, school/transmutation]
 ---
 
 # Fly, Mass

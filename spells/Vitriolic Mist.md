@@ -20,6 +20,11 @@ duration: "1 round/level (D)"
 tags: [school/evocation, acid]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-vitriolic-mist
+    base: spell
+    name: "Vitriolic Mist"
+    tags: [spell-level/alchemist-4, spell-level/bloodrager-4, spell-level/sorcerer-wizard-4, spell-level/summoner-4, school/evocation, acid]
 ---
 
 # Vitriolic Mist

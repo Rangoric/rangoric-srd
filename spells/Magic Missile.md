@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, force]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-magic-missile
+    base: spell
+    name: "Magic Missile"
+    tags: [spell-level/bloodrager-1, spell-level/magus-1, spell-level/psychic-1, spell-level/sorcerer-wizard-1, school/evocation, force]
 ---
 
 # Magic Missile

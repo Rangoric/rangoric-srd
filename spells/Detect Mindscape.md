@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-detect-mindscape
+    base: spell
+    name: "Detect Mindscape"
+    tags: [spell-level/medium-2, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/sorcerer-wizard-3, school/divination]
 ---
 
 # Detect Mindscape

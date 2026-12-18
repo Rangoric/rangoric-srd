@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-inflict-light-wounds-mass
+    base: spell
+    name: "Inflict Light Wounds, Mass"
+    tags: [spell-level/cleric-5, spell-level/inquisitor-5, spell-level/occultist-5, spell-level/shaman-5, spell-level/witch-6, school/necromancy]
 ---
 
 # Inflict Light Wounds, Mass

@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/illusion, subschool/shadow]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-simulacrum-lesser
+    base: spell
+    name: "Simulacrum, Lesser"
+    tags: [spell-level/psychic-4, spell-level/sorcerer-wizard-4, school/illusion, subschool/shadow]
 ---
 
 # Simulacrum, Lesser

@@ -16,6 +16,11 @@ targets: "One creature/level, no two of which can be more than 30 ft. apart"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-bears-endurance-mass
+    base: spell
+    name: "Bear’s Endurance, Mass"
+    tags: [spell-level/cleric-6, spell-level/druid-6, spell-level/hunter-6, spell-level/magus-6, spell-level/psychic-6, spell-level/shaman-6, spell-level/sorcerer-wizard-6, spell-level/summoner-6, school/transmutation]
 ---
 
 # Bear’s Endurance, Mass

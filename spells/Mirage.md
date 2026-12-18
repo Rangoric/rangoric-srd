@@ -24,6 +24,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/figment]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-mirage
+    base: spell
+    name: "Mirage"
+    tags: [spell-level/bard-3, spell-level/druid-3, spell-level/hunter-3, spell-level/occultist-3, spell-level/psychic-3, spell-level/ranger-3, spell-level/skald-3, school/illusion, subschool/figment]
 ---
 
 # Mirage

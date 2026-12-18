@@ -19,6 +19,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-cloak-of-shade
+    base: spell
+    name: "Cloak of Shade"
+    tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/ranger-1, school/abjuration]
 ---
 
 # Cloak of Shade

@@ -24,6 +24,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy, death]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-stricken-heart
+    base: spell
+    name: "Stricken Heart"
+    tags: [spell-level/inquisitor-2, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/shaman-3, spell-level/sorcerer-wizard-2, spell-level/spiritualist-2, spell-level/witch-2, school/necromancy, death]
 ---
 
 # Stricken Heart

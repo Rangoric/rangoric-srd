@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting, sonic]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-pied-piping
+    base: spell
+    name: "Pied Piping"
+    tags: [spell-level/bard-6, spell-level/skald-6, school/enchantment, subschool/compulsion, mind-affecting, sonic]
 ---
 
 # Pied Piping

@@ -15,6 +15,11 @@ duration: "1 round/level"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-viper-bomb-admixture
+    base: spell
+    name: "Viper Bomb Admixture"
+    tags: [spell-level/alchemist-4, school/conjuration, subschool/creation]
 ---
 
 # Viper Bomb Admixture

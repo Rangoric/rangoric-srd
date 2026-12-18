@@ -18,6 +18,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-shield-of-faith
+    base: spell
+    name: "Shield of Faith"
+    tags: [spell-level/cleric-1, spell-level/inquisitor-1, school/abjuration]
 ---
 
 # Shield of Faith

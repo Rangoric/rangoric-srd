@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation, curse]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-brand-greater
+    base: spell
+    name: "Brand, Greater"
+    tags: [spell-level/inquisitor-4, school/transmutation, curse]
 ---
 
 # Brand, Greater

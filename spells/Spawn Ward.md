@@ -17,6 +17,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-spawn-ward
+    base: spell
+    name: "Spawn Ward"
+    tags: [spell-level/cleric-5, spell-level/inquisitor-5, school/necromancy]
 ---
 
 # Spawn Ward

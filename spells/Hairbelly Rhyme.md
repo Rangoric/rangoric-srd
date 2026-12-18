@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-hairbelly-rhyme
+    base: spell
+    name: "Hairbelly Rhyme"
+    tags: [spell-level/bard-3, spell-level/skald-3, school/transmutation]
 ---
 
 # Hairbelly Rhyme

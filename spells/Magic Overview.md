@@ -17,6 +17,12 @@ cards:
       - add-value: $spells-known
         best-of: [base]
         sum-of: [untyped]
+  - id: spell
+    name: "Spell"
+    tags: [spell, abstract]
+    scalars:
+      - id: prepared # 1 while a prepared copy is uncast; a cast that expends it spends it
+        start: 1
 ---
 
 ## Magic Overview

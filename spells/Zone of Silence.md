@@ -17,6 +17,11 @@ duration: "1 hour/level (D)"
 tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-zone-of-silence
+    base: spell
+    name: "Zone of Silence"
+    tags: [spell-level/bard-4, spell-level/mesmerist-4, spell-level/skald-4, school/illusion, subschool/glamer]
 ---
 
 # Zone of Silence

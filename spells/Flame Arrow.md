@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/transmutation, fire]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-flame-arrow
+    base: spell
+    name: "Flame Arrow"
+    tags: [spell-level/bloodrager-3, spell-level/magus-3, spell-level/occultist-3, spell-level/sorcerer-wizard-3, school/transmutation, fire]
 ---
 
 # Flame Arrow

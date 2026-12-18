@@ -27,6 +27,11 @@ spell-resistance: "No"
 tags: [school/illusion, subschool/figment, subschool/glamer]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-mislead
+    base: spell
+    name: "Mislead"
+    tags: [spell-level/alchemist-6, spell-level/bard-5, spell-level/magus-6, spell-level/mesmerist-5, spell-level/occultist-5, spell-level/psychic-6, spell-level/skald-5, spell-level/sorcerer-wizard-6, spell-level/spiritualist-6, school/illusion, subschool/figment, subschool/glamer]
 ---
 
 # Mislead

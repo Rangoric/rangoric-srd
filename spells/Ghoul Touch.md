@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-ghoul-touch
+    base: spell
+    name: "Ghoul Touch"
+    tags: [spell-level/bloodrager-2, spell-level/sorcerer-wizard-2, spell-level/spiritualist-2, school/necromancy]
 ---
 
 # Ghoul Touch

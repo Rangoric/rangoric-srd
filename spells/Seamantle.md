@@ -19,6 +19,11 @@ duration: "1 minute/level"
 tags: [school/conjuration, subschool/creation, water]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: spell-seamantle
+    base: spell
+    name: "Seamantle"
+    tags: [spell-level/druid-8, spell-level/sorcerer-wizard-8, school/conjuration, subschool/creation, water]
 ---
 
 # Seamantle

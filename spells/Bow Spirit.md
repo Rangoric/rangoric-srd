@@ -16,6 +16,11 @@ duration: "1 round/level"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-bow-spirit
+    base: spell
+    name: "Bow Spirit"
+    tags: [spell-level/hunter-4, spell-level/ranger-4, school/conjuration, subschool/creation]
 ---
 
 # Bow Spirit

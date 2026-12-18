@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/transmutation, earth]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-heart-of-the-metal
+    base: spell
+    name: "Heart of the Metal"
+    tags: [spell-level/magus-3, spell-level/occultist-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/transmutation, earth]
 ---
 
 # Heart of the Metal

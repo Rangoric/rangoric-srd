@@ -18,6 +18,11 @@ level:
 status: draft
 pi-review: scanned 2026-10-15
 tags: [lawful, school/abjuration]
+cards:
+  - id: spell-protection-from-chaos
+    base: spell
+    name: "Protection from Chaos"
+    tags: [spell-level/bloodrager-1, spell-level/cleric-1, spell-level/inquisitor-1, spell-level/medium-1, spell-level/paladin-1, spell-level/shaman-1, spell-level/sorcerer-wizard-1, spell-level/spiritualist-1, spell-level/summoner-1, lawful, school/abjuration]
 ---
 
 # Protection from Chaos

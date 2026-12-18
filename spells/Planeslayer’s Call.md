@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-planeslayers-call
+    base: spell
+    name: "Planeslayer’s Call"
+    tags: [spell-level/cleric-5, spell-level/inquisitor-4, spell-level/occultist-4, spell-level/paladin-4, school/enchantment, subschool/compulsion]
 ---
 
 # Planeslayer’s Call

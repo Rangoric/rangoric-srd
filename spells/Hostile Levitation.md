@@ -24,6 +24,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-hostile-levitation
+    base: spell
+    name: "Hostile Levitation"
+    tags: [spell-level/bloodrager-3, spell-level/medium-2, spell-level/mesmerist-3, spell-level/occultist-3, spell-level/psychic-3, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, spell-level/witch-3, school/transmutation]
 ---
 
 # Hostile Levitation

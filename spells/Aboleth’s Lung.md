@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-aboleths-lung
+    base: spell
+    name: "Aboleth’s Lung"
+    tags: [spell-level/cleric-2, spell-level/druid-2, spell-level/hunter-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/transmutation]
 ---
 
 # Aboleth’s Lung

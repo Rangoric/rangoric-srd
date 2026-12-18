@@ -24,6 +24,9 @@ decks:
     capacity:
       - tag: fighter-bonus
         value: 1
+  - id: warpriest-spell-levels
+    name: "Spell Levels"
+    cards: [warpriest-spells-0, warpriest-spells-1, warpriest-spells-2, warpriest-spells-3, warpriest-spells-4, warpriest-spells-5, warpriest-spells-6]
 cards:
   - id: warpriest-bonus-languages
     name: "Bonus Languages"
@@ -60,6 +63,7 @@ cards:
   - id: warpriest-spellcasting-1
     base: warpriest-spellcasting
     name: "Warpriest Spellcasting 1"
+    decks: [warpriest-spell-levels]
     prerequisites:
       - query: query-class-levels
         query-params:
@@ -1089,6 +1093,262 @@ cards:
         max: query-warpriest-level
   - id: warpriest-aspect-of-war
     name: "Aspect of War"
+  - id: warpriest-spells-0
+    name: "Warpriest Spells (0)"
+    tags: [action]
+    decks:
+      - id: warpriest-prepared-0
+        name: "Prepared (0)"
+        capacity:
+          - tag: spell-level/cleric-0
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/warpriest
+              ability-for: spellcasting-ability-for/warpriest
+              spells-per-day: Warpriest Spells per Day (0)
+              highest-spell-level: Warpriest Highest Spell Level
+              spell-level: 0
+    do:
+      - id: cast
+        cast: warpriest-prepared-0
+        spell-levels:
+          - level: 0
+            tag: spell-level/cleric-0
+        caster-level: query-warpriest-caster-level
+        query-params:
+          class: spellcasting/warpriest
+          ability-for: spellcasting-ability-for/warpriest
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+  - id: warpriest-spells-1
+    name: "Warpriest Spells (1st)"
+    tags: [action]
+    decks:
+      - id: warpriest-prepared-1
+        name: "Prepared (1st)"
+        capacity:
+          - tag: [spell-level/cleric-0, spell-level/cleric-1]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/warpriest
+              ability-for: spellcasting-ability-for/warpriest
+              spells-per-day: Warpriest Spells per Day (1st)
+              highest-spell-level: Warpriest Highest Spell Level
+              spell-level: 1
+    do:
+      - id: cast
+        cast: warpriest-prepared-1
+        spell-levels:
+          - level: 0
+            tag: spell-level/cleric-0
+          - level: 1
+            tag: spell-level/cleric-1
+        caster-level: query-warpriest-caster-level
+        query-params:
+          class: spellcasting/warpriest
+          ability-for: spellcasting-ability-for/warpriest
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: warpriest-spells-2
+    name: "Warpriest Spells (2nd)"
+    tags: [action]
+    decks:
+      - id: warpriest-prepared-2
+        name: "Prepared (2nd)"
+        capacity:
+          - tag: [spell-level/cleric-0, spell-level/cleric-1, spell-level/cleric-2]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/warpriest
+              ability-for: spellcasting-ability-for/warpriest
+              spells-per-day: Warpriest Spells per Day (2nd)
+              highest-spell-level: Warpriest Highest Spell Level
+              spell-level: 2
+    do:
+      - id: cast
+        cast: warpriest-prepared-2
+        spell-levels:
+          - level: 0
+            tag: spell-level/cleric-0
+          - level: 1
+            tag: spell-level/cleric-1
+          - level: 2
+            tag: spell-level/cleric-2
+        caster-level: query-warpriest-caster-level
+        query-params:
+          class: spellcasting/warpriest
+          ability-for: spellcasting-ability-for/warpriest
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: warpriest-spells-3
+    name: "Warpriest Spells (3rd)"
+    tags: [action]
+    decks:
+      - id: warpriest-prepared-3
+        name: "Prepared (3rd)"
+        capacity:
+          - tag: [spell-level/cleric-0, spell-level/cleric-1, spell-level/cleric-2, spell-level/cleric-3]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/warpriest
+              ability-for: spellcasting-ability-for/warpriest
+              spells-per-day: Warpriest Spells per Day (3rd)
+              highest-spell-level: Warpriest Highest Spell Level
+              spell-level: 3
+    do:
+      - id: cast
+        cast: warpriest-prepared-3
+        spell-levels:
+          - level: 0
+            tag: spell-level/cleric-0
+          - level: 1
+            tag: spell-level/cleric-1
+          - level: 2
+            tag: spell-level/cleric-2
+          - level: 3
+            tag: spell-level/cleric-3
+        caster-level: query-warpriest-caster-level
+        query-params:
+          class: spellcasting/warpriest
+          ability-for: spellcasting-ability-for/warpriest
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: warpriest-spells-4
+    name: "Warpriest Spells (4th)"
+    tags: [action]
+    decks:
+      - id: warpriest-prepared-4
+        name: "Prepared (4th)"
+        capacity:
+          - tag: [spell-level/cleric-0, spell-level/cleric-1, spell-level/cleric-2, spell-level/cleric-3, spell-level/cleric-4]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/warpriest
+              ability-for: spellcasting-ability-for/warpriest
+              spells-per-day: Warpriest Spells per Day (4th)
+              highest-spell-level: Warpriest Highest Spell Level
+              spell-level: 4
+    do:
+      - id: cast
+        cast: warpriest-prepared-4
+        spell-levels:
+          - level: 0
+            tag: spell-level/cleric-0
+          - level: 1
+            tag: spell-level/cleric-1
+          - level: 2
+            tag: spell-level/cleric-2
+          - level: 3
+            tag: spell-level/cleric-3
+          - level: 4
+            tag: spell-level/cleric-4
+        caster-level: query-warpriest-caster-level
+        query-params:
+          class: spellcasting/warpriest
+          ability-for: spellcasting-ability-for/warpriest
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: warpriest-spells-5
+    name: "Warpriest Spells (5th)"
+    tags: [action]
+    decks:
+      - id: warpriest-prepared-5
+        name: "Prepared (5th)"
+        capacity:
+          - tag: [spell-level/cleric-0, spell-level/cleric-1, spell-level/cleric-2, spell-level/cleric-3, spell-level/cleric-4, spell-level/cleric-5]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/warpriest
+              ability-for: spellcasting-ability-for/warpriest
+              spells-per-day: Warpriest Spells per Day (5th)
+              highest-spell-level: Warpriest Highest Spell Level
+              spell-level: 5
+    do:
+      - id: cast
+        cast: warpriest-prepared-5
+        spell-levels:
+          - level: 0
+            tag: spell-level/cleric-0
+          - level: 1
+            tag: spell-level/cleric-1
+          - level: 2
+            tag: spell-level/cleric-2
+          - level: 3
+            tag: spell-level/cleric-3
+          - level: 4
+            tag: spell-level/cleric-4
+          - level: 5
+            tag: spell-level/cleric-5
+        caster-level: query-warpriest-caster-level
+        query-params:
+          class: spellcasting/warpriest
+          ability-for: spellcasting-ability-for/warpriest
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: warpriest-spells-6
+    name: "Warpriest Spells (6th)"
+    tags: [action]
+    decks:
+      - id: warpriest-prepared-6
+        name: "Prepared (6th)"
+        capacity:
+          - tag: [spell-level/cleric-0, spell-level/cleric-1, spell-level/cleric-2, spell-level/cleric-3, spell-level/cleric-4, spell-level/cleric-5, spell-level/cleric-6]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/warpriest
+              ability-for: spellcasting-ability-for/warpriest
+              spells-per-day: Warpriest Spells per Day (6th)
+              highest-spell-level: Warpriest Highest Spell Level
+              spell-level: 6
+    do:
+      - id: cast
+        cast: warpriest-prepared-6
+        spell-levels:
+          - level: 0
+            tag: spell-level/cleric-0
+          - level: 1
+            tag: spell-level/cleric-1
+          - level: 2
+            tag: spell-level/cleric-2
+          - level: 3
+            tag: spell-level/cleric-3
+          - level: 4
+            tag: spell-level/cleric-4
+          - level: 5
+            tag: spell-level/cleric-5
+          - level: 6
+            tag: spell-level/cleric-6
+        caster-level: query-warpriest-caster-level
+        query-params:
+          class: spellcasting/warpriest
+          ability-for: spellcasting-ability-for/warpriest
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
 ---
 
 ## Character Classes

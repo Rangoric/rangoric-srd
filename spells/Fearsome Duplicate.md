@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/figment]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-fearsome-duplicate
+    base: spell
+    name: "Fearsome Duplicate"
+    tags: [spell-level/bard-3, spell-level/inquisitor-3, spell-level/mesmerist-3, spell-level/psychic-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/illusion, subschool/figment]
 ---
 
 # Fearsome Duplicate

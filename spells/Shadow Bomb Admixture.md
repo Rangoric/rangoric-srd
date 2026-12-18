@@ -17,6 +17,11 @@ spell-resistance: "Special, see below"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-shadow-bomb-admixture
+    base: spell
+    name: "Shadow Bomb Admixture"
+    tags: [spell-level/alchemist-2, school/conjuration, subschool/creation]
 ---
 
 # Shadow Bomb Admixture

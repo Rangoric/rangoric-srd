@@ -34,6 +34,9 @@ decks:
     capacity:
       - tag: wizard-bonus
         value: 1
+  - id: wizard-spell-levels
+    name: "Spell Levels"
+    cards: [wizard-spells-0, wizard-spells-1, wizard-spells-2, wizard-spells-3, wizard-spells-4, wizard-spells-5, wizard-spells-6, wizard-spells-7, wizard-spells-8, wizard-spells-9]
 cards:
   - id: wizard-bonus-languages
     name: "Bonus Languages"
@@ -62,6 +65,7 @@ cards:
   - id: wizard-spellcasting-1
     base: wizard-spellcasting
     name: "Wizard Spellcasting 1"
+    decks: [wizard-spell-levels]
     prerequisites:
       - query: query-class-levels
         query-params:
@@ -923,6 +927,403 @@ cards:
     steps:
       - add: 1
       - add-query: query-wizard-school-power-20
+  - id: wizard-spells-0
+    name: "Wizard Spells (0)"
+    tags: [action]
+    decks:
+      - id: wizard-prepared-0
+        name: "Prepared (0)"
+        capacity:
+          - tag: spell-level/sorcerer-wizard-0
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/wizard
+              ability-for: spellcasting-ability-for/wizard
+              spells-per-day: Wizard Spells per Day (0)
+              highest-spell-level: Wizard Highest Spell Level
+              spell-level: 0
+    do:
+      - id: cast
+        cast: wizard-prepared-0
+        spell-levels:
+          - level: 0
+            tag: spell-level/sorcerer-wizard-0
+        caster-level: query-wizard-caster-level
+        query-params:
+          class: spellcasting/wizard
+          ability-for: spellcasting-ability-for/wizard
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+  - id: wizard-spells-1
+    name: "Wizard Spells (1st)"
+    tags: [action]
+    decks:
+      - id: wizard-prepared-1
+        name: "Prepared (1st)"
+        capacity:
+          - tag: [spell-level/sorcerer-wizard-0, spell-level/sorcerer-wizard-1]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/wizard
+              ability-for: spellcasting-ability-for/wizard
+              spells-per-day: Wizard Spells per Day (1st)
+              highest-spell-level: Wizard Highest Spell Level
+              spell-level: 1
+    do:
+      - id: cast
+        cast: wizard-prepared-1
+        spell-levels:
+          - level: 0
+            tag: spell-level/sorcerer-wizard-0
+          - level: 1
+            tag: spell-level/sorcerer-wizard-1
+        caster-level: query-wizard-caster-level
+        query-params:
+          class: spellcasting/wizard
+          ability-for: spellcasting-ability-for/wizard
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: wizard-spells-2
+    name: "Wizard Spells (2nd)"
+    tags: [action]
+    decks:
+      - id: wizard-prepared-2
+        name: "Prepared (2nd)"
+        capacity:
+          - tag: [spell-level/sorcerer-wizard-0, spell-level/sorcerer-wizard-1, spell-level/sorcerer-wizard-2]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/wizard
+              ability-for: spellcasting-ability-for/wizard
+              spells-per-day: Wizard Spells per Day (2nd)
+              highest-spell-level: Wizard Highest Spell Level
+              spell-level: 2
+    do:
+      - id: cast
+        cast: wizard-prepared-2
+        spell-levels:
+          - level: 0
+            tag: spell-level/sorcerer-wizard-0
+          - level: 1
+            tag: spell-level/sorcerer-wizard-1
+          - level: 2
+            tag: spell-level/sorcerer-wizard-2
+        caster-level: query-wizard-caster-level
+        query-params:
+          class: spellcasting/wizard
+          ability-for: spellcasting-ability-for/wizard
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: wizard-spells-3
+    name: "Wizard Spells (3rd)"
+    tags: [action]
+    decks:
+      - id: wizard-prepared-3
+        name: "Prepared (3rd)"
+        capacity:
+          - tag: [spell-level/sorcerer-wizard-0, spell-level/sorcerer-wizard-1, spell-level/sorcerer-wizard-2, spell-level/sorcerer-wizard-3]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/wizard
+              ability-for: spellcasting-ability-for/wizard
+              spells-per-day: Wizard Spells per Day (3rd)
+              highest-spell-level: Wizard Highest Spell Level
+              spell-level: 3
+    do:
+      - id: cast
+        cast: wizard-prepared-3
+        spell-levels:
+          - level: 0
+            tag: spell-level/sorcerer-wizard-0
+          - level: 1
+            tag: spell-level/sorcerer-wizard-1
+          - level: 2
+            tag: spell-level/sorcerer-wizard-2
+          - level: 3
+            tag: spell-level/sorcerer-wizard-3
+        caster-level: query-wizard-caster-level
+        query-params:
+          class: spellcasting/wizard
+          ability-for: spellcasting-ability-for/wizard
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: wizard-spells-4
+    name: "Wizard Spells (4th)"
+    tags: [action]
+    decks:
+      - id: wizard-prepared-4
+        name: "Prepared (4th)"
+        capacity:
+          - tag: [spell-level/sorcerer-wizard-0, spell-level/sorcerer-wizard-1, spell-level/sorcerer-wizard-2, spell-level/sorcerer-wizard-3, spell-level/sorcerer-wizard-4]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/wizard
+              ability-for: spellcasting-ability-for/wizard
+              spells-per-day: Wizard Spells per Day (4th)
+              highest-spell-level: Wizard Highest Spell Level
+              spell-level: 4
+    do:
+      - id: cast
+        cast: wizard-prepared-4
+        spell-levels:
+          - level: 0
+            tag: spell-level/sorcerer-wizard-0
+          - level: 1
+            tag: spell-level/sorcerer-wizard-1
+          - level: 2
+            tag: spell-level/sorcerer-wizard-2
+          - level: 3
+            tag: spell-level/sorcerer-wizard-3
+          - level: 4
+            tag: spell-level/sorcerer-wizard-4
+        caster-level: query-wizard-caster-level
+        query-params:
+          class: spellcasting/wizard
+          ability-for: spellcasting-ability-for/wizard
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: wizard-spells-5
+    name: "Wizard Spells (5th)"
+    tags: [action]
+    decks:
+      - id: wizard-prepared-5
+        name: "Prepared (5th)"
+        capacity:
+          - tag: [spell-level/sorcerer-wizard-0, spell-level/sorcerer-wizard-1, spell-level/sorcerer-wizard-2, spell-level/sorcerer-wizard-3, spell-level/sorcerer-wizard-4, spell-level/sorcerer-wizard-5]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/wizard
+              ability-for: spellcasting-ability-for/wizard
+              spells-per-day: Wizard Spells per Day (5th)
+              highest-spell-level: Wizard Highest Spell Level
+              spell-level: 5
+    do:
+      - id: cast
+        cast: wizard-prepared-5
+        spell-levels:
+          - level: 0
+            tag: spell-level/sorcerer-wizard-0
+          - level: 1
+            tag: spell-level/sorcerer-wizard-1
+          - level: 2
+            tag: spell-level/sorcerer-wizard-2
+          - level: 3
+            tag: spell-level/sorcerer-wizard-3
+          - level: 4
+            tag: spell-level/sorcerer-wizard-4
+          - level: 5
+            tag: spell-level/sorcerer-wizard-5
+        caster-level: query-wizard-caster-level
+        query-params:
+          class: spellcasting/wizard
+          ability-for: spellcasting-ability-for/wizard
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: wizard-spells-6
+    name: "Wizard Spells (6th)"
+    tags: [action]
+    decks:
+      - id: wizard-prepared-6
+        name: "Prepared (6th)"
+        capacity:
+          - tag: [spell-level/sorcerer-wizard-0, spell-level/sorcerer-wizard-1, spell-level/sorcerer-wizard-2, spell-level/sorcerer-wizard-3, spell-level/sorcerer-wizard-4, spell-level/sorcerer-wizard-5, spell-level/sorcerer-wizard-6]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/wizard
+              ability-for: spellcasting-ability-for/wizard
+              spells-per-day: Wizard Spells per Day (6th)
+              highest-spell-level: Wizard Highest Spell Level
+              spell-level: 6
+    do:
+      - id: cast
+        cast: wizard-prepared-6
+        spell-levels:
+          - level: 0
+            tag: spell-level/sorcerer-wizard-0
+          - level: 1
+            tag: spell-level/sorcerer-wizard-1
+          - level: 2
+            tag: spell-level/sorcerer-wizard-2
+          - level: 3
+            tag: spell-level/sorcerer-wizard-3
+          - level: 4
+            tag: spell-level/sorcerer-wizard-4
+          - level: 5
+            tag: spell-level/sorcerer-wizard-5
+          - level: 6
+            tag: spell-level/sorcerer-wizard-6
+        caster-level: query-wizard-caster-level
+        query-params:
+          class: spellcasting/wizard
+          ability-for: spellcasting-ability-for/wizard
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: wizard-spells-7
+    name: "Wizard Spells (7th)"
+    tags: [action]
+    decks:
+      - id: wizard-prepared-7
+        name: "Prepared (7th)"
+        capacity:
+          - tag: [spell-level/sorcerer-wizard-0, spell-level/sorcerer-wizard-1, spell-level/sorcerer-wizard-2, spell-level/sorcerer-wizard-3, spell-level/sorcerer-wizard-4, spell-level/sorcerer-wizard-5, spell-level/sorcerer-wizard-6, spell-level/sorcerer-wizard-7]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/wizard
+              ability-for: spellcasting-ability-for/wizard
+              spells-per-day: Wizard Spells per Day (7th)
+              highest-spell-level: Wizard Highest Spell Level
+              spell-level: 7
+    do:
+      - id: cast
+        cast: wizard-prepared-7
+        spell-levels:
+          - level: 0
+            tag: spell-level/sorcerer-wizard-0
+          - level: 1
+            tag: spell-level/sorcerer-wizard-1
+          - level: 2
+            tag: spell-level/sorcerer-wizard-2
+          - level: 3
+            tag: spell-level/sorcerer-wizard-3
+          - level: 4
+            tag: spell-level/sorcerer-wizard-4
+          - level: 5
+            tag: spell-level/sorcerer-wizard-5
+          - level: 6
+            tag: spell-level/sorcerer-wizard-6
+          - level: 7
+            tag: spell-level/sorcerer-wizard-7
+        caster-level: query-wizard-caster-level
+        query-params:
+          class: spellcasting/wizard
+          ability-for: spellcasting-ability-for/wizard
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: wizard-spells-8
+    name: "Wizard Spells (8th)"
+    tags: [action]
+    decks:
+      - id: wizard-prepared-8
+        name: "Prepared (8th)"
+        capacity:
+          - tag: [spell-level/sorcerer-wizard-0, spell-level/sorcerer-wizard-1, spell-level/sorcerer-wizard-2, spell-level/sorcerer-wizard-3, spell-level/sorcerer-wizard-4, spell-level/sorcerer-wizard-5, spell-level/sorcerer-wizard-6, spell-level/sorcerer-wizard-7, spell-level/sorcerer-wizard-8]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/wizard
+              ability-for: spellcasting-ability-for/wizard
+              spells-per-day: Wizard Spells per Day (8th)
+              highest-spell-level: Wizard Highest Spell Level
+              spell-level: 8
+    do:
+      - id: cast
+        cast: wizard-prepared-8
+        spell-levels:
+          - level: 0
+            tag: spell-level/sorcerer-wizard-0
+          - level: 1
+            tag: spell-level/sorcerer-wizard-1
+          - level: 2
+            tag: spell-level/sorcerer-wizard-2
+          - level: 3
+            tag: spell-level/sorcerer-wizard-3
+          - level: 4
+            tag: spell-level/sorcerer-wizard-4
+          - level: 5
+            tag: spell-level/sorcerer-wizard-5
+          - level: 6
+            tag: spell-level/sorcerer-wizard-6
+          - level: 7
+            tag: spell-level/sorcerer-wizard-7
+          - level: 8
+            tag: spell-level/sorcerer-wizard-8
+        caster-level: query-wizard-caster-level
+        query-params:
+          class: spellcasting/wizard
+          ability-for: spellcasting-ability-for/wizard
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: wizard-spells-9
+    name: "Wizard Spells (9th)"
+    tags: [action]
+    decks:
+      - id: wizard-prepared-9
+        name: "Prepared (9th)"
+        capacity:
+          - tag: [spell-level/sorcerer-wizard-0, spell-level/sorcerer-wizard-1, spell-level/sorcerer-wizard-2, spell-level/sorcerer-wizard-3, spell-level/sorcerer-wizard-4, spell-level/sorcerer-wizard-5, spell-level/sorcerer-wizard-6, spell-level/sorcerer-wizard-7, spell-level/sorcerer-wizard-8, spell-level/sorcerer-wizard-9]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/wizard
+              ability-for: spellcasting-ability-for/wizard
+              spells-per-day: Wizard Spells per Day (9th)
+              highest-spell-level: Wizard Highest Spell Level
+              spell-level: 9
+    do:
+      - id: cast
+        cast: wizard-prepared-9
+        spell-levels:
+          - level: 0
+            tag: spell-level/sorcerer-wizard-0
+          - level: 1
+            tag: spell-level/sorcerer-wizard-1
+          - level: 2
+            tag: spell-level/sorcerer-wizard-2
+          - level: 3
+            tag: spell-level/sorcerer-wizard-3
+          - level: 4
+            tag: spell-level/sorcerer-wizard-4
+          - level: 5
+            tag: spell-level/sorcerer-wizard-5
+          - level: 6
+            tag: spell-level/sorcerer-wizard-6
+          - level: 7
+            tag: spell-level/sorcerer-wizard-7
+          - level: 8
+            tag: spell-level/sorcerer-wizard-8
+          - level: 9
+            tag: spell-level/sorcerer-wizard-9
+        caster-level: query-wizard-caster-level
+        query-params:
+          class: spellcasting/wizard
+          ability-for: spellcasting-ability-for/wizard
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
 ---
 
 ## Character Classes

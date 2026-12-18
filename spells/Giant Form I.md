@@ -17,6 +17,11 @@ duration: "1 min./level (D)"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: spell-giant-form-i
+    base: spell
+    name: "Giant Form I"
+    tags: [spell-level/alchemist-6, spell-level/sorcerer-wizard-7, school/transmutation, subschool/polymorph]
 ---
 
 # Giant Form I

@@ -21,6 +21,11 @@ spell-resistance: "Yes (harmless, object)"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-magic-vestment
+    base: spell
+    name: "Magic Vestment"
+    tags: [spell-level/cleric-3, spell-level/inquisitor-3, spell-level/occultist-3, spell-level/shaman-3, school/transmutation]
 ---
 
 # Magic Vestment

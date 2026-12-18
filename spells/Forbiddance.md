@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-forbiddance
+    base: spell
+    name: "Forbiddance"
+    tags: [spell-level/cleric-6, spell-level/inquisitor-6, spell-level/occultist-6, school/abjuration]
 ---
 
 # Forbiddance

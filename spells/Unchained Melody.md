@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-unchained-melody
+    base: spell
+    name: "Unchained Melody"
+    tags: [spell-level/bard-1, spell-level/skald-1, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Unchained Melody

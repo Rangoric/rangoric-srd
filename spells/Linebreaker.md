@@ -20,6 +20,11 @@ duration: "1 minute/level"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-linebreaker
+    base: spell
+    name: "Linebreaker"
+    tags: [spell-level/alchemist-1, spell-level/antipaladin-1, spell-level/hunter-1, spell-level/inquisitor-1, spell-level/magus-1, spell-level/paladin-1, spell-level/ranger-1, school/transmutation]
 ---
 
 # Linebreaker

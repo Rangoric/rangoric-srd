@@ -26,6 +26,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, emotion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-contagious-zeal
+    base: spell
+    name: "Contagious Zeal"
+    tags: [spell-level/bard-2, spell-level/cleric-3, spell-level/inquisitor-3, spell-level/psychic-3, spell-level/skald-2, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, school/enchantment, subschool/compulsion, emotion, mind-affecting]
 ---
 
 # Contagious Zeal

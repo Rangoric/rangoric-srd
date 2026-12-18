@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, electricity]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-lightning-bolt
+    base: spell
+    name: "Lightning Bolt"
+    tags: [spell-level/bloodrager-3, spell-level/magus-3, spell-level/occultist-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/evocation, electricity]
 ---
 
 # Lightning Bolt

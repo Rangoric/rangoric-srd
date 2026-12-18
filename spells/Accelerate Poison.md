@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation, poison]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-accelerate-poison
+    base: spell
+    name: "Accelerate Poison"
+    tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/occultist-2, spell-level/ranger-2, spell-level/sorcerer-wizard-2, school/transmutation, poison]
 ---
 
 # Accelerate Poison

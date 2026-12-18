@@ -15,6 +15,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-paladins-sacrifice
+    base: spell
+    name: "Paladin’s Sacrifice"
+    tags: [spell-level/paladin-2, school/abjuration]
 ---
 
 # Paladin’s Sacrifice

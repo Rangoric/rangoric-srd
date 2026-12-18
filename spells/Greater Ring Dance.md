@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/evocation]
 status: draft
 pi-review: 2026-11-11
+cards:
+  - id: spell-greater-ring-dance
+    base: spell
+    name: "Greater Ring Dance"
+    tags: [spell-level/cleric-7, spell-level/druid-7, spell-level/sorcerer-wizard-7, school/evocation]
 ---
 
 # Greater Ring Dance

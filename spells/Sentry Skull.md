@@ -22,6 +22,11 @@ spell-resistance: "No"
 status: draft
 pi-review: 2026-11-06
 tags: [evil, school/necromancy]
+cards:
+  - id: spell-sentry-skull
+    base: spell
+    name: "Sentry Skull"
+    tags: [spell-level/antipaladin-1, spell-level/cleric-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, evil, school/necromancy]
 ---
 
 # Sentry Skull

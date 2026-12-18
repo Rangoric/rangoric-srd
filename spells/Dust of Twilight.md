@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/conjuration, darkness]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-dust-of-twilight
+    base: spell
+    name: "Dust of Twilight"
+    tags: [spell-level/bard-2, spell-level/bloodrager-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, school/conjuration, darkness]
 ---
 
 # Dust of Twilight

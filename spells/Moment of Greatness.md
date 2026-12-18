@@ -24,6 +24,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-moment-of-greatness
+    base: spell
+    name: "Moment of Greatness"
+    tags: [spell-level/bard-1, spell-level/cleric-1, spell-level/psychic-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Moment of Greatness

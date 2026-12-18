@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation, curse, fire]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-fury-of-the-sun
+    base: spell
+    name: "Fury of the Sun"
+    tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/witch-2, school/transmutation, curse, fire]
 ---
 
 # Fury of the Sun

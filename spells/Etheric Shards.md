@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/evocation, force]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-etheric-shards
+    base: spell
+    name: "Etheric Shards"
+    tags: [spell-level/occultist-4, spell-level/psychic-5, spell-level/spiritualist-4, school/evocation, force]
 ---
 
 # Etheric Shards

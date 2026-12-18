@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-arcane-cannon
+    base: spell
+    name: "Arcane Cannon"
+    tags: [spell-level/sorcerer-wizard-7, school/transmutation]
 ---
 
 # Arcane Cannon

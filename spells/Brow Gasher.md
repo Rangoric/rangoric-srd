@@ -22,6 +22,11 @@ spell-resistance: "Yes (harmless, object)"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-brow-gasher
+    base: spell
+    name: "Brow Gasher"
+    tags: [spell-level/bloodrager-2, spell-level/hunter-2, spell-level/inquisitor-2, spell-level/magus-2, spell-level/occultist-2, spell-level/ranger-2, spell-level/sorcerer-wizard-2, school/necromancy]
 ---
 
 # Brow Gasher

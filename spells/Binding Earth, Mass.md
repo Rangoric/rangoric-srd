@@ -12,6 +12,11 @@ target: "One creature or object/level, no two of which can be more than 30 ft. a
 tags: [school/transmutation, earth]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-binding-earth-mass
+    base: spell
+    name: "Binding Earth, Mass"
+    tags: [spell-level/druid-6, spell-level/hunter-6, spell-level/witch-6, school/transmutation, earth]
 ---
 
 # Binding Earth, Mass

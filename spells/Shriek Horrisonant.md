@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy, sonic]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-shriek-horrisonant
+    base: spell
+    name: "Shriek Horrisonant"
+    tags: [spell-level/cleric-6, school/necromancy, sonic]
 ---
 
 # Shriek Horrisonant

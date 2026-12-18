@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/abjuration, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-fools-forbiddance
+    base: spell
+    name: "Fool’s Forbiddance"
+    tags: [spell-level/bard-6, spell-level/psychic-8, spell-level/skald-6, school/abjuration, mind-affecting]
 ---
 
 # Fool’s Forbiddance

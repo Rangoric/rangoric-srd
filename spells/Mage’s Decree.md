@@ -24,6 +24,11 @@ spell-resistance: "No"
 tags: [school/evocation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-mages-decree
+    base: spell
+    name: "Mage’s Decree"
+    tags: [spell-level/bard-5, spell-level/cleric-6, spell-level/inquisitor-5, spell-level/mesmerist-5, spell-level/psychic-6, spell-level/skald-5, spell-level/sorcerer-wizard-6, spell-level/summoner-5, spell-level/witch-6, school/evocation]
 ---
 
 # Mage’s Decree

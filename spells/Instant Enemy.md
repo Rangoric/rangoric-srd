@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/enchantment]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-instant-enemy
+    base: spell
+    name: "Instant Enemy"
+    tags: [spell-level/hunter-3, spell-level/ranger-3, school/enchantment]
 ---
 
 # Instant Enemy

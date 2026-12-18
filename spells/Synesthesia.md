@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/phantasm, mind-affecting]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-synesthesia
+    base: spell
+    name: "Synesthesia"
+    tags: [spell-level/mesmerist-3, spell-level/psychic-3, school/illusion, subschool/phantasm, mind-affecting]
 ---
 
 # Synesthesia

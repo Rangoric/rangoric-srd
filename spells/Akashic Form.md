@@ -16,6 +16,11 @@ spell-resistance: "No"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-akashic-form
+    base: spell
+    name: "Akashic Form"
+    tags: [spell-level/psychic-9, school/necromancy]
 ---
 
 # Akashic Form

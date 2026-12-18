@@ -27,6 +27,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-water-breathing
+    base: spell
+    name: "Water Breathing"
+    tags: [spell-level/alchemist-3, spell-level/bloodrager-3, spell-level/cleric-3, spell-level/druid-3, spell-level/hunter-3, spell-level/magus-3, spell-level/psychic-3, spell-level/shaman-3, spell-level/sorcerer-wizard-3, spell-level/summoner-3, school/transmutation]
 ---
 
 # Water Breathing

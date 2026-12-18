@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-languid-bomb-admixture
+    base: spell
+    name: "Languid Bomb Admixture"
+    tags: [spell-level/alchemist-5, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Languid Bomb Admixture

@@ -21,6 +21,11 @@ spell-resistance: "Yes (object)"
 tags: [school/transmutation, cold]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-chill-metal
+    base: spell
+    name: "Chill Metal"
+    tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/occultist-2, spell-level/psychic-2, school/transmutation, cold]
 ---
 
 # Chill Metal

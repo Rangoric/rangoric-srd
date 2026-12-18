@@ -23,6 +23,11 @@ spell-resistance: "No"
 tags: [school/illusion, subschool/shadow, darkness]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-twilight-haze
+    base: spell
+    name: "Twilight Haze"
+    tags: [spell-level/mesmerist-2, spell-level/psychic-2, spell-level/sorcerer-wizard-2, spell-level/spiritualist-2, spell-level/witch-2, school/illusion, subschool/shadow, darkness]
 ---
 
 # Twilight Haze
