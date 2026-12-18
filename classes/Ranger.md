@@ -717,6 +717,8 @@ cards:
         capacity:
           - tag: option-type/combat-style
             value: 1
+          - tag: slayer-combat-style
+            value: 0
   - id: query-ranger-combat-style-feats
     name: "Ranger Combat Style Feats"
     tags: [query]

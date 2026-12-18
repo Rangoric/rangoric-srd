@@ -21,6 +21,21 @@ decks:
         value: 1
       - tag: slayer-talent-level/4
         value: 0
+      - tag: slayer-talent-level/6
+        value: 0
+      - tag: slayer-talent-level/10
+        value: 0
+      - tag: advanced-slayer-talent
+        value: 0
+  - id: slayer-talent-4
+    name: "Slayer Talent"
+    capacity:
+      - tag: option-type/slayer-talent
+        value: 1
+      - tag: slayer-talent-level/6
+        value: 0
+      - tag: slayer-talent-level/10
+        value: 0
       - tag: advanced-slayer-talent
         value: 0
   - id: slayer-talent
@@ -28,6 +43,8 @@ decks:
     capacity:
       - tag: option-type/slayer-talent
         value: 1
+      - tag: slayer-talent-level/10
+        value: 0
       - tag: advanced-slayer-talent
         value: 0
   - id: slayer-advanced-talent
@@ -110,7 +127,7 @@ cards:
         maximum: 3
         as-of: levels
     decks:
-      - slayer-talent
+      - slayer-talent-4
   - id: slayer-level-5
     base: slayer-level-0
     name: "Slayer 5"

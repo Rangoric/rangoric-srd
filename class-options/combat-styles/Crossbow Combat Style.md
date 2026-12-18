@@ -21,6 +21,19 @@ cards:
             value: query-ranger-combat-style-feats-from-6
           - tag: combat-style-level/crossbow-10
             value: query-ranger-combat-style-feats-from-10
+  - id: crossbow-combat-style-slayer
+    base: crossbow-combat-style
+    name: "Crossbow Combat Style (Slayer)"
+    tags: [slayer-combat-style]
+    decks:
+      - id: crossbow-combat-style-feats
+        capacity:
+          - tag: combat-style/crossbow
+            value: query-slayer-combat-style-feats
+          - tag: combat-style-level/crossbow-6
+            value: query-slayer-combat-style-feats-from-6
+          - tag: combat-style-level/crossbow-10
+            value: query-slayer-combat-style-feats-from-10
 ---
 
 # Crossbow Combat Style

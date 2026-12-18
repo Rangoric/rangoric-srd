@@ -21,6 +21,19 @@ cards:
             value: query-ranger-combat-style-feats-from-6
           - tag: combat-style-level/two-handed-weapon-10
             value: query-ranger-combat-style-feats-from-10
+  - id: two-handed-weapon-combat-style-slayer
+    base: two-handed-weapon-combat-style
+    name: "Two-Handed Weapon Combat Style (Slayer)"
+    tags: [slayer-combat-style]
+    decks:
+      - id: two-handed-weapon-combat-style-feats
+        capacity:
+          - tag: combat-style/two-handed-weapon
+            value: query-slayer-combat-style-feats
+          - tag: combat-style-level/two-handed-weapon-6
+            value: query-slayer-combat-style-feats-from-6
+          - tag: combat-style-level/two-handed-weapon-10
+            value: query-slayer-combat-style-feats-from-10
 ---
 
 # Two-Handed Weapon Combat Style

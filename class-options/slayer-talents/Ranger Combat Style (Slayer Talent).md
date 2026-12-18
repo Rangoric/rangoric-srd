@@ -12,7 +12,50 @@ pi-review: 2026-11-08
 cards:
   - id: slayer-talent-ranger-combat-style
     name: "Ranger Combat Style"
-    tags: [option-type/slayer-talent]
+    tags: [option-type/slayer-talent, unique]
+    decks:
+      - id: slayer-talent-ranger-combat-style-choice
+        name: "Combat Style"
+        capacity:
+          - tag: slayer-combat-style
+            value: 1
+  - id: slayer-talent-ranger-combat-style-6
+    name: "Ranger Combat Style (6th Level)"
+    tags: [option-type/slayer-talent, slayer-talent-level/6, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: slayer-talent-ranger-combat-style
+        count: 1
+  - id: slayer-talent-ranger-combat-style-10
+    name: "Ranger Combat Style (10th Level)"
+    tags: [option-type/slayer-talent, slayer-talent-level/10, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: slayer-talent-ranger-combat-style-6
+        count: 1
+  - id: query-slayer-combat-style-feats
+    name: "Slayer Combat Style Feats"
+    tags: [query]
+    steps:
+      - count-cards-by-template: slayer-talent-ranger-combat-style
+      - count-cards-by-template: slayer-talent-ranger-combat-style-6
+      - count-cards-by-template: slayer-talent-ranger-combat-style-10
+  - id: query-slayer-combat-style-feats-from-6
+    name: "Slayer Combat Style Feats from 6th Level"
+    tags: [query]
+    steps:
+      - add-query: query-slayer-combat-style-feats
+      - subtract: 1
+      - at-least: 0
+  - id: query-slayer-combat-style-feats-from-10
+    name: "Slayer Combat Style Feats from 10th Level"
+    tags: [query]
+    steps:
+      - add-query: query-slayer-combat-style-feats
+      - subtract: 2
+      - at-least: 0
 ---
 
 # Ranger Combat Style
