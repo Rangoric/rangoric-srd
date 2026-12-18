@@ -14,12 +14,15 @@ cards:
     prerequisites:
       - query: query-strength
         minimum: 13
+        as-of: levels
       - query: query-base-attack-bonus
         minimum: 1
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: power-attack
         count: 1
+        as-of: levels
 ---
 
 # Cleave

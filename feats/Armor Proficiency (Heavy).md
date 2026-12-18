@@ -20,10 +20,12 @@ cards:
         query-params:
           id: armor-proficiency-light
         count: 1
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: armor-proficiency-medium
         count: 1
+        as-of: levels
     decks:
       - id: proficiency
         cards: [armor-proficiency-heavy]

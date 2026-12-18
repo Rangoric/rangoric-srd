@@ -12,8 +12,10 @@ cards:
     prerequisites:
       - query: query-base-attack-bonus
         minimum: 1
+        as-of: levels
       - query: query-horde-charge-ancestry
         minimum: 1
+        as-of: levels
   - id: query-horde-charge-ancestry # 1 as a half-orc or an orc
     name: "Half-Orc or Orc"
     tags: [query]

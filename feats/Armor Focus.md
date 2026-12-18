@@ -14,8 +14,10 @@ cards:
       - query: query-armor-proficient
         about: pick
         minimum: 1
+        as-of: levels
       - query: query-base-attack-bonus
         minimum: 1
+        as-of: levels
     effects:
       - on: Armor # "The AC bonus granted by the selected armor increases by 1"
         type: untyped

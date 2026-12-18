@@ -14,8 +14,10 @@ cards:
         query-params:
           id: disruptive
         count: 1
+        as-of: levels
       - query: query-feat-fighter-level
         minimum: 10
+        as-of: levels
 ---
 
 # Spellbreaker

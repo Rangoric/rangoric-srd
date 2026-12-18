@@ -12,6 +12,7 @@ cards:
     prerequisites:
       - query: query-ancestry-human
         count: 1
+        as-of: levels
     decks:
       - id: ancestral-heritage-ancestry
         name: "Ancestral Heritage"

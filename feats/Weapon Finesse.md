@@ -12,6 +12,7 @@ cards:
     prerequisites:
       - query: query-base-attack-bonus
         minimum: 1
+        as-of: levels
     effects:
       - override: query-weapon-melee-attack-finesse
         for-tags: [light-weapon]

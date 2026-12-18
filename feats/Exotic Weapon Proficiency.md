@@ -13,6 +13,7 @@ cards:
     prerequisites:
       - query: query-base-attack-bonus
         minimum: 1
+        as-of: levels
       - query: query-exotic-weapon-strength-short
         about: pick
         maximum: 0
@@ -33,6 +34,7 @@ cards:
     prerequisites:
       - query: query-base-attack-bonus
         minimum: 1
+        as-of: levels
     decks:
       - id: proficiency
         cards: [weapon-proficiency-firearms]

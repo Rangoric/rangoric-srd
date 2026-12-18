@@ -12,6 +12,7 @@ cards:
     prerequisites:
       - query: query-base-attack-bonus
         minimum: 4
+        as-of: levels
 ---
 
 # Outflank

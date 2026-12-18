@@ -11,6 +11,7 @@ cards:
     prerequisites:
       - query: query-alchemist-level
         minimum: 2
+        as-of: levels
     decks:
       - id: extra-discovery-pick
         name: "Discovery"

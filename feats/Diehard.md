@@ -13,6 +13,7 @@ cards:
         query-params:
           id: endurance
         count: 1
+        as-of: levels
 ---
 
 # Diehard

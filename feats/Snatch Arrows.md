@@ -12,14 +12,17 @@ cards:
     prerequisites:
       - query: query-dexterity
         minimum: 15
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: deflect-arrows
         count: 1
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: improved-unarmed-strike
         count: 1
+        as-of: levels
 ---
 
 # Snatch Arrows

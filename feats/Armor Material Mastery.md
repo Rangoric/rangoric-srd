@@ -14,13 +14,16 @@ cards:
         query-params:
           id: armor-material-expertise
         count: 1
+        as-of: levels
       - query: query-armor-mastery-attack-or-fighter-level
         query-params:
           attack: 11
           fighter: 8
         minimum: 1
+        as-of: levels
       - query: query-armor-mastery-training
         minimum: 1
+        as-of: levels
 ---
 
 # Armor Material Mastery

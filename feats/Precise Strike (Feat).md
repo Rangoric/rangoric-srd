@@ -12,8 +12,10 @@ cards:
     prerequisites:
       - query: query-dexterity
         minimum: 13
+        as-of: levels
       - query: query-base-attack-bonus
         minimum: 1
+        as-of: levels
 ---
 
 # Precise Strike

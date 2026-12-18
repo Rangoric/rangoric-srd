@@ -12,8 +12,10 @@ cards:
     prerequisites:
       - query: query-base-attack-bonus
         minimum: 1
+        as-of: levels
       - query: query-ancestry-hobgoblin
         count: 1
+        as-of: levels
 ---
 
 # Hobgoblin Discipline

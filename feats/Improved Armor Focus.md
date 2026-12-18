@@ -15,11 +15,14 @@ cards:
         query-params:
           id: armor-focus
         count: 1
+        as-of: levels
       - query: query-base-attack-bonus
         minimum: 6
+        as-of: levels
       - query: query-armor-proficient
         about: pick
         minimum: 1
+        as-of: levels
     on: Armor Check Penalty
     type: armor-reduction
     magnitude: 1

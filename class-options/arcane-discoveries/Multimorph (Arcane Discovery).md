@@ -14,6 +14,7 @@ cards:
     prerequisites:
       - query: query-wizard-level
         minimum: 5
+        as-of: levels
 ---
 
 # Multimorph

@@ -13,16 +13,20 @@ cards:
     prerequisites:
       - query: query-dexterity
         minimum: 13
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: weapon-finesse
         count: 1
+        as-of: levels
       - query: query-weapon-focus
         about: pick
         minimum: 1
+        as-of: levels
       - query: query-weapon-slashing-grace-usable
         about: pick
         minimum: 1
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: slashing-grace

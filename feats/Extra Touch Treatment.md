@@ -12,6 +12,7 @@ cards:
     prerequisites:
       - query: query-touch-treatment-pool
         minimum: 1
+        as-of: levels
     on: Touch Treatment Uses
     type: untyped
     magnitude: 2

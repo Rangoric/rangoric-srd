@@ -12,12 +12,15 @@ cards:
     prerequisites:
       - query: query-intelligence
         minimum: 13
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: combat-expertise
         count: 1
+        as-of: levels
       - query: query-animal-companion-link
         minimum: 1
+        as-of: levels
 ---
 
 # Pack Flanking

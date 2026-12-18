@@ -15,12 +15,15 @@ cards:
           attack: 6
           fighter: 4
         minimum: 1
+        as-of: levels
       - query: query-armor-mastery-training
         minimum: 1
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: armor-proficiency-medium
         count: 1
+        as-of: levels
 ---
 
 # Ironclad Reactions

@@ -12,6 +12,7 @@ cards:
     prerequisites:
       - query: query-rage
         minimum: 1
+        as-of: levels
     on: Rage Rounds
     type: untyped
     magnitude: 6

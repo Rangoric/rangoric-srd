@@ -14,8 +14,10 @@ cards:
         query-params:
           id: hobgoblin-discipline
         count: 1
+        as-of: levels
       - query: query-ancestry-hobgoblin
         count: 1
+        as-of: levels
 ---
 
 # Focusing Blow

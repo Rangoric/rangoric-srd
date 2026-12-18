@@ -11,6 +11,7 @@ cards:
     prerequisites:
       - query: query-slow-faller-prerequisite
         minimum: 1
+        as-of: levels
     on: Fall Distance # "as if the fall were 10 feet shorter"; it stacks with itself
     type: untyped
     magnitude: -10

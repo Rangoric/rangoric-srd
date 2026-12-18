@@ -19,6 +19,7 @@ cards:
         query-params:
           id: shield-proficiency
         count: 1
+        as-of: levels
     decks:
       - id: proficiency
         cards: [tower-shield-proficiency]

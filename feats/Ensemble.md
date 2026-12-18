@@ -14,6 +14,7 @@ cards:
         query-params:
           ranks: 5
         minimum: 1
+        as-of: levels
 ---
 
 # Ensemble

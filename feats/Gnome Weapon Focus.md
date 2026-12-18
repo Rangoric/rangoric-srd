@@ -12,12 +12,15 @@ cards:
     prerequisites:
       - query: query-base-attack-bonus
         minimum: 1
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: gnome
         count: 1
+        as-of: levels
       - query: query-has-martial-proficiency
         minimum: 1
+        as-of: levels
     on: Attack
     type: untyped
     magnitude: 1

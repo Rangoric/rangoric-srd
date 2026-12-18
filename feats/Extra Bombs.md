@@ -12,6 +12,7 @@ cards:
     prerequisites:
       - query: query-bomb-pool
         minimum: 1
+        as-of: levels
     on: Bombs per Day
     type: untyped
     magnitude: 2

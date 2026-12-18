@@ -12,12 +12,15 @@ cards:
     prerequisites:
       - query: query-summon-monster-pool
         minimum: 1
+        as-of: levels
       - query: query-class-levels
         query-params:
           class: class-level/summoner
         minimum: 1
+        as-of: levels
       - query: query-extra-summons-room
         minimum: 1
+        as-of: levels
     on: Summon Monster Uses
     type: untyped
     magnitude: 1

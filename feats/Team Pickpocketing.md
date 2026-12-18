@@ -14,10 +14,12 @@ cards:
         query-params:
           skill: Deception
         minimum: 1
+        as-of: levels
       - query: query-skill-ranks
         query-params:
           skill: Sleight of Hand
         minimum: 1
+        as-of: levels
 ---
 
 # Team Pickpocketing

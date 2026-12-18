@@ -11,6 +11,7 @@ cards:
     prerequisites:
       - query: query-ki-pools
         minimum: 1
+        as-of: levels
     on: Ki Points
     type: untyped
     magnitude: 2

@@ -14,12 +14,15 @@ cards:
         query-params:
           id: point-blank-shot
         count: 1
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: precise-shot
         count: 1
+        as-of: levels
       - query: query-teamwork-feats
         minimum: 1
+        as-of: levels
 ---
 
 # Enfilading Fire

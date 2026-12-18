@@ -12,25 +12,31 @@ cards:
     prerequisites:
       - query: query-strength
         minimum: 13
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: intense-blows
         count: 1
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: power-attack
         count: 1
+        as-of: levels
       - query: query-armor-mastery-attack-or-fighter-level
         query-params:
           attack: 11
           fighter: 8
         minimum: 1
+        as-of: levels
       - query: query-armor-mastery-training
         minimum: 1
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: armor-proficiency-heavy
         count: 1
+        as-of: levels
 ---
 
 # Knocking Blows

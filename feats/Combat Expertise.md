@@ -12,6 +12,7 @@ cards:
     prerequisites:
       - query: query-intelligence
         minimum: 13
+        as-of: levels
 ---
 
 # Combat Expertise

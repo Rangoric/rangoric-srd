@@ -12,8 +12,10 @@ cards:
     prerequisites:
       - query: query-inspiration-pool
         minimum: 1
+        as-of: levels
       - query: query-extra-inspiration-room
         minimum: 1
+        as-of: levels
     on: Inspiration Uses
     type: untyped
     magnitude: 3

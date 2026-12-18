@@ -12,6 +12,7 @@ cards:
     prerequisites:
       - query: query-base-attack-bonus
         minimum: 6
+        as-of: levels
 ---
 
 # Vital Strike

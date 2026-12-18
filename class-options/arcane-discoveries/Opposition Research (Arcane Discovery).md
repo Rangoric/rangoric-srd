@@ -14,6 +14,7 @@ cards:
     prerequisites:
       - query: query-wizard-level
         minimum: 9
+        as-of: levels
 ---
 
 # Opposition Research

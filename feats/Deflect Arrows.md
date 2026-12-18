@@ -12,10 +12,12 @@ cards:
     prerequisites:
       - query: query-dexterity
         minimum: 13
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: improved-unarmed-strike
         count: 1
+        as-of: levels
 ---
 
 # Deflect Arrows
