@@ -16,7 +16,7 @@ cards:
         cards: [row-strength, row-strength-modifier, row-dexterity, row-dexterity-modifier, row-constitution, row-constitution-modifier, row-intelligence, row-intelligence-modifier, row-wisdom, row-wisdom-modifier, row-charisma, row-charisma-modifier]
       - id: hit-points
         name: "Hit Points"
-        cards: [row-hit-points, row-current-hit-points, row-nonlethal-damage]
+        cards: [row-hit-points, row-current-hit-points, row-temporary-hit-points, row-nonlethal-damage]
       - id: armor-class
         name: "Armor Class"
         cards: [row-ac, row-ac-touch, row-ac-flat-footed]
@@ -131,6 +131,10 @@ cards:
     name: "Current HP"
     row: value
     query: query-current-hit-points
+  - id: row-temporary-hit-points
+    name: "Temp HP"
+    row: value
+    query: query-temporary-hit-points
   - id: row-nonlethal-damage
     name: "Nonlethal"
     row: value
