@@ -33,10 +33,56 @@ cards:
             value: query-wizard-school-power-8
   - id: banishment-unstable-bonds
     name: "Unstable Bonds"
-    tags: [arcane-school-power]
+    tags: [arcane-school-power, action]
     scalars:
       - id: uses-spent
         max: query-arcane-school-power-uses
+    decks:
+      - id: banishment-unstable-bonds-attack
+        name: "Touch"
+        cards: [banishment-unstable-bonds-touch]
+    do:
+      - id: hit
+        attack: banishment-unstable-bonds-attack
+    apply:
+      - damage: hit # deals 0; records the attacked event, hit or miss
+      - add-card: banishment-unstable-bonds-shaken # a summoned or called creature it hits is shaken for 1/2 the wizard level in rounds (minimum 1)
+        deck: penalties
+        on-hit: hit
+        scalars:
+          duration-remaining: query-arcane-school-half-level-minimum-1
+        prerequisites:
+          - query: query-summoned-or-called
+            minimum: 1
+      - add-card: banishment-unstable-bonds-staggered # and staggered for as long
+        deck: penalties
+        on-hit: hit
+        scalars:
+          duration-remaining: query-arcane-school-half-level-minimum-1
+        prerequisites:
+          - query: query-summoned-or-called
+            minimum: 1
+    recoil:
+      - spend: uses-spent
+  - id: banishment-unstable-bonds-touch # a melee touch attack; it deals no damage
+    name: "Unstable Bonds"
+    tags: [melee]
+    attack-query: query-melee-touch-attack
+    defense: query-ac-touch
+  - id: banishment-unstable-bonds-shaken
+    name: "Unstable Bonds (Shaken)"
+    base: shaken
+    scalars:
+      - id: duration-remaining
+    each-round:
+      - count-down: duration-remaining
+  - id: banishment-unstable-bonds-staggered
+    name: "Unstable Bonds (Staggered)"
+    base: staggered
+    scalars:
+      - id: duration-remaining
+    each-round:
+      - count-down: duration-remaining
   - id: banishment-aura-of-banishment
     name: "Aura of Banishment"
     tags: [arcane-school-power, arcane-school-power/aura-of-banishment]
