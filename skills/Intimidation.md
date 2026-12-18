@@ -40,6 +40,7 @@ cards:
         best-of: [competence, enhancement, insight, morale, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-charisma-modifier
+      - add-query: query-intimidating-prowess-strength
       - add-query: query-skill-intimidation-class-bonus
       - add-query: query-negative-level-penalty
   - id: class-skill-intimidation

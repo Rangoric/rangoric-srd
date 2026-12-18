@@ -17,10 +17,12 @@ cards:
         query-params:
           id: discovery-plague-bomb
         minimum: 1
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: discovery-smoke-bomb
         minimum: 1
+        as-of: levels
 ---
 
 # Greater Plague Bomb

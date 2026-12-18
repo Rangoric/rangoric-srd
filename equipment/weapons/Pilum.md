@@ -17,7 +17,7 @@ tags: [item, weapon-group/spears, weapon-group/thrown]
 cards:
   - id: pilum
     name: "Pilum"
-    tags: [item, weapon, held, martial, ranged, thrown, destroyed-on-hit, weapon-group/spears, weapon-group/thrown] # a thrown pilum that hits its target is destroyed
+    tags: [item, weapon, held, martial, ranged, thrown, destroyed-on-hit, lodges-in-shield, weapon-group/spears, weapon-group/thrown] # a thrown pilum that hits its target is destroyed, its remnants in a shield
     settable-values: [size]
     weight: 40
     cost: 500
@@ -34,6 +34,26 @@ cards:
     type: base
     magnitude: 1
     for: pilum
+  - id: query-weapon-lodges-in-shield # 1 for an attack whose weapon lodges in a shield-using foe's shield on a hit (a pilum)
+    name: "Lodges in Shield"
+    tags: [query]
+    steps:
+      - count-subject-tags: lodges-in-shield
+  - id: pilum-in-shield # a pilum's remnants in the shield: none of its AC bonuses until pried out
+    name: "Pilum in Shield"
+    tags: [penalty]
+    on: AC
+    limit: query-shield
+    to: 0
+    decks:
+      - id: actions
+        name: Actions
+        cards: [action-pry-pilum]
+  - id: action-pry-pilum # a standard action (action types aren't carded yet)
+    name: "Pry Pilum from Shield"
+    tags: [action]
+    recoil:
+      - remove-card: pilum-in-shield
 ---
 
 # Pilum

@@ -17,6 +17,7 @@ cards:
         query-params:
           id: investigator-talent-combat-inspiration
         minimum: 1
+        as-of: levels
 ---
 
 # Greater Combat Inspiration

@@ -16,6 +16,7 @@ cards:
         query-params:
           id: cruelty-shaken
         count: 1
+        as-of: levels
 ---
 
 # Frightened

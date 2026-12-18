@@ -23,6 +23,7 @@ cards:
         query-params:
           id: wild-talent-eyes-of-the-void
         count: 1
+        as-of: levels
 ---
 
 # Eyes of the Void, Greater

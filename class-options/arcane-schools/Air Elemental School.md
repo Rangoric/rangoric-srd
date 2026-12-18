@@ -59,6 +59,7 @@ cards:
   - id: air-lightning-flash
     name: "Lightning Flash"
     tags: [arcane-school-power, action]
+    target: area
     scalars:
       - id: uses-spent
         max: query-arcane-school-power-uses

@@ -19,6 +19,7 @@ cards:
         query-params:
           id: wild-talent-gravity-blast
         count: 1
+        as-of: levels
       - query: query-physical-simple-blasts
         minimum: 2
 ---

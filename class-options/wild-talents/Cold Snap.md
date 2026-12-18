@@ -23,10 +23,12 @@ cards:
         query-params:
           id: wild-talent-cold-adaptation
         count: 1
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: wild-talent-shroud-of-water
         count: 1
+        as-of: levels
 ---
 
 # Cold Snap

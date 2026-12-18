@@ -23,6 +23,7 @@ cards:
         query-params:
           id: wild-talent-flesh-of-wood
         count: 1
+        as-of: levels
 ---
 
 # Thorn Flesh

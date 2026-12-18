@@ -23,6 +23,7 @@ cards:
         query-params:
           id: wild-talent-basic-telekinesis
         count: 1
+        as-of: levels
 ---
 
 # Telekinetic Haul

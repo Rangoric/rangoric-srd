@@ -21,6 +21,7 @@ cards:
         query-params:
           id: discovery-void-bomb
         minimum: 1
+        as-of: levels
 ---
 
 # Blackstar Bomb

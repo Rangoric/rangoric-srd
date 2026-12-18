@@ -16,6 +16,7 @@ cards:
         query-params:
           id: discovery-vestigial-arm
         minimum: 2
+        as-of: levels
 ---
 
 # Parasitic Twin

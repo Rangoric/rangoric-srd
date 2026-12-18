@@ -23,6 +23,7 @@ cards:
         query-params:
           id: wild-talent-flash-infusion
         count: 1
+        as-of: levels
 ---
 
 # Brilliant Infusion

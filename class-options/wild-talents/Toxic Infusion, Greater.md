@@ -23,6 +23,7 @@ cards:
         query-params:
           id: wild-talent-toxic-infusion
         count: 1
+        as-of: levels
 ---
 
 # Toxic Infusion, Greater

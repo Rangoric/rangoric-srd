@@ -15,6 +15,7 @@ cards:
         query-params:
           id: social-talent-great-renown
         count: 1
+        as-of: levels
 ---
 
 # Incredible Renown

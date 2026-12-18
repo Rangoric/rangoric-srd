@@ -16,6 +16,7 @@ cards:
         query-params:
           id: discovery-grand-mutagen
         minimum: 1
+        as-of: levels
 ---
 
 # True Mutagen

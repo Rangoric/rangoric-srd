@@ -17,6 +17,7 @@ cards:
         query-params:
           id: swamp-hag-hex
         count: 1
+        as-of: levels
 ---
 
 # Mud Witch

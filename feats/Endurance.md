@@ -6,7 +6,7 @@ pi-review: scanned 2026-10-15
 cards:
   - id: endurance
     name: "Endurance"
-    tags: [bloodrager-bonus/destined, bloodrager-bonus/undead, feat, unique]
+    tags: [bloodrager-bonus/destined, bloodrager-bonus/undead, feat, sorcerer-bonus/accursed, sorcerer-bonus/boreal, sorcerer-bonus/destined, sorcerer-bonus/imperious, sorcerer-bonus/starsoul, sorcerer-bonus/undead, sorcerer-bonus/verdant, unique]
 ---
 
 # Endurance

@@ -15,6 +15,7 @@ cards:
         query-params:
           id: social-talent-renown
         count: 1
+        as-of: levels
 ---
 
 # Feign Innocence

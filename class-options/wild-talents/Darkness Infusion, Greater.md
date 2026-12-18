@@ -23,6 +23,7 @@ cards:
         query-params:
           id: wild-talent-darkness-infusion
         count: 1
+        as-of: levels
 ---
 
 # Darkness Infusion, Greater

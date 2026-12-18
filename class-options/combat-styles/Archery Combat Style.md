@@ -21,6 +21,19 @@ cards:
             value: query-ranger-combat-style-feats-from-6
           - tag: combat-style-level/archery-10
             value: query-ranger-combat-style-feats-from-10
+  - id: archery-combat-style-slayer
+    base: archery-combat-style
+    name: "Archery Combat Style (Slayer)"
+    tags: [slayer-combat-style]
+    decks:
+      - id: archery-combat-style-feats
+        capacity:
+          - tag: combat-style/archery
+            value: query-slayer-combat-style-feats
+          - tag: combat-style-level/archery-6
+            value: query-slayer-combat-style-feats-from-6
+          - tag: combat-style-level/archery-10
+            value: query-slayer-combat-style-feats-from-10
 ---
 
 # Archery Combat Style
