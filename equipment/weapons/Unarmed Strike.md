@@ -15,8 +15,8 @@ tags: [item, weapon-group/close, weapon-group/monk, weapon-group/natural]
 cards:
   - id: unarmed-strike
     name: "Unarmed Strike"
-    tags: [weapon, simple, light-weapon, melee, finesse, nonlethal, weapon-group/close, weapon-group/monk, weapon-group/natural]
-    settable-values: [size]
+    tags: [weapon, simple, light-weapon, melee, finesse, nonlethal, slotless, unique, weapon-group/close, weapon-group/monk, weapon-group/natural]
+    size-query: query-size-steps
     die-count: 1
     die-sides: 3
     damage-types: [bludgeoning]
