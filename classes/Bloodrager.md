@@ -99,14 +99,12 @@ cards:
           class: spellcasting/bloodrager
           ability-for: spellcasting-ability-for/bloodrager
           spell-level: $spell-level
-  - id: bloodrager-spellcasting-4 # 3 bloodrager levels, not 4: only a level that adds a level of an existing class (Half-Elf Paragon 2) holds it before Bloodrager 4, whose own Spellcasting deck is the first
+  - id: bloodrager-spellcasting-4 # 3 levels, not 4, counting bloodrager levels and the levels a paragon added to the bloodrager before it had a row (its placeholder): only a level that adds a level of an existing class holds it before Bloodrager 4, whose own Spellcasting deck is the first
     base: bloodrager-spellcasting
     name: "Bloodrager Spellcasting 4"
     decks: [bloodrager-spell-levels]
     prerequisites:
-      - query: query-class-levels
-        query-params:
-          class: class-level/bloodrager
+      - query: query-bloodrager-spellcasting-levels
         minimum: 3
     effects:
       - on: Bloodrager Highest Spell Level
@@ -118,6 +116,23 @@ cards:
       - on: Bloodrager Spells Known (1st)
         type: base
         magnitude: 2
+  - id: bloodrager-spellcasting-placeholder # a level a paragon added to the bloodrager while it had too few levels for its first row: no spells and no caster level, sharing the row's room; swapped for a row once one fits
+    name: "Bloodrager Spellcasting (No Spells Yet)"
+    tags: [spellcasting]
+    prerequisites:
+      - query: query-class-levels # a class he had before adding the level
+        query-params:
+          class: class-level/bloodrager
+        minimum: 1
+        as-of: levels
+      - query: query-bloodrager-spellcasting-levels # only while the first row couldn't take its place
+        maximum: 2
+  - id: query-bloodrager-spellcasting-levels
+    name: "Bloodrager Levels for Spellcasting"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: [class-level/bloodrager]
+      - count-cards-by-template: bloodrager-spellcasting-placeholder
   - id: bloodrager-spellcasting-5
     base: bloodrager-spellcasting
     name: "Bloodrager Spellcasting 5"

@@ -15,7 +15,7 @@ decks:
   - id: human-paragon-features
     name: "Class Features"
     cards: [hit-die-d8, bab-medium, fortitude-poor, reflex-poor, will-good, skill-points-4]
-  - id: human-paragon-spellcasting-level # one row of a class he cast in before this level: the first row any class, the others the classes he had a level in as of it
+  - id: human-paragon-spellcasting-level # one row of a class he cast in before this level: the first row any class, the others the classes he had a level in as of it; or a class's placeholder, for a level it has no row for yet
     name: "Spellcasting"
     capacity:
       - tag: spellcasting
