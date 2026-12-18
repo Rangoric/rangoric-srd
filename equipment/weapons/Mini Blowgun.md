@@ -16,6 +16,7 @@ cards:
   - id: mini-blowgun
     name: "Mini Blowgun"
     tags: [item, weapon, held, exotic, weapon-group/thrown]
+    settable-values: [size]
     weight: 3
     cost: 50
   - id: weapon-proficiency-mini-blowgun

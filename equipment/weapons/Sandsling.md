@@ -14,6 +14,7 @@ cards:
   - id: sandsling
     name: "Sandsling"
     tags: [item, weapon, held, simple, weapon-group/thrown]
+    settable-values: [size]
     weight: 10
     cost: 200
   - id: weapon-proficiency-sandsling

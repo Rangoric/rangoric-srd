@@ -20,6 +20,7 @@ cards:
   - id: lung-puncture-arrows
     name: "Lung Puncture Arrows"
     tags: [item, weapon, ammunition, ammunition-kind/arrows]
+    settable-values: [size]
     weight: 20
     weight-per: 20
     cost: 400

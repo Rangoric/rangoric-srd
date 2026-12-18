@@ -17,6 +17,7 @@ cards:
   - id: blunt-arrows
     name: "Blunt Arrows"
     tags: [item, weapon, ammunition, ammunition-kind/arrows]
+    settable-values: [size]
     weight: 30
     weight-per: 20
     cost: 200

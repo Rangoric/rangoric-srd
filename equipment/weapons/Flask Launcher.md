@@ -17,6 +17,7 @@ cards:
     name: "Flask Launcher"
     tags: [item, weapon, held, martial, weapon-group/crossbows]
     uses: 2
+    settable-values: [size]
     weight: 80
     cost: 5000
   - id: weapon-proficiency-flask-launcher

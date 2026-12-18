@@ -15,6 +15,7 @@ cards:
   - id: flutegun
     name: "Flutegun"
     tags: [item, weapon, held, exotic, weapon-group/thrown]
+    settable-values: [size]
     weight: 30
     cost: 1500
   - id: weapon-proficiency-flutegun

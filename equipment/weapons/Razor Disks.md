@@ -13,6 +13,7 @@ cards:
   - id: razor-disks
     name: "Razor Disks"
     tags: [item, weapon, ammunition, ammunition-kind/razor-disks]
+    settable-values: [size]
     weight: 10
     weight-per: 5
     cost: 500

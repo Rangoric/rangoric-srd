@@ -16,6 +16,7 @@ cards:
   - id: heartstake-bolts
     name: "Heartstake Bolts"
     tags: [item, weapon, ammunition, ammunition-kind/crossbow-bolts]
+    settable-values: [size]
     weight: 30
     weight-per: 5
     cost: 10000

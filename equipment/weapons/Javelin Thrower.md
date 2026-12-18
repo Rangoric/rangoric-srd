@@ -13,6 +13,7 @@ cards:
   - id: javelin-thrower
     name: "Javelin Thrower"
     tags: [item, weapon, held, simple, weapon-group/thrown]
+    settable-values: [size]
     weight: 20
     cost: 200
   - id: weapon-proficiency-javelin-thrower

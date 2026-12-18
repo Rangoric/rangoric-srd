@@ -13,6 +13,7 @@ cards:
   - id: kestros-dart
     name: "Kestros Dart"
     tags: [item, weapon, ammunition, ammunition-kind/kestros-darts]
+    settable-values: [size]
     weight: 50
     weight-per: 10
     cost: 500

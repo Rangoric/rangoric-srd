@@ -20,6 +20,7 @@ cards:
   - id: ironshod-arrows
     name: "Ironshod Arrows"
     tags: [item, weapon, ammunition, ammunition-kind/arrows]
+    settable-values: [size]
     weight: 200
     weight-per: 20
     cost: 1000

@@ -19,6 +19,7 @@ cards:
   - id: hollow-crossbow-bolts
     name: "Hollow Crossbow Bolts"
     tags: [item, weapon, ammunition, ammunition-kind/crossbow-bolts]
+    settable-values: [size]
     weight: 10
     weight-per: 10
     cost: 2500
