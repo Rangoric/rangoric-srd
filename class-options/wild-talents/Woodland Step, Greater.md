@@ -23,6 +23,7 @@ cards:
         query-params:
           id: wild-talent-woodland-step
         count: 1
+        as-of: levels
 ---
 
 # Woodland Step, Greater

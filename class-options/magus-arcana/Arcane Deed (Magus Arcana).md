@@ -15,6 +15,7 @@ cards:
         query-params:
           id: magus-arcana-flamboyant-arcana
         minimum: 1
+        as-of: levels
     decks:
       - id: arcane-deed-pick
         name: "Deed"

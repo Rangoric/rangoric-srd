@@ -23,6 +23,7 @@ cards:
         query-params:
           id: wild-talent-enveloping-winds
         count: 1
+        as-of: levels
 ---
 
 # Aerial Evasion

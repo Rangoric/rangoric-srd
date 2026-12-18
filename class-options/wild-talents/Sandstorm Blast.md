@@ -19,10 +19,12 @@ cards:
         query-params:
           id: wild-talent-air-blast
         count: 1
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: wild-talent-earth-blast
         count: 1
+        as-of: levels
 ---
 
 # Sandstorm Blast

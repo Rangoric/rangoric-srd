@@ -23,6 +23,7 @@ cards:
         query-params:
           id: wild-talent-windsight
         count: 1
+        as-of: levels
 ---
 
 # Windsight, Greater

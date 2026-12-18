@@ -16,6 +16,7 @@ cards:
         query-params:
           id: cauldron-hex
         count: 1
+        as-of: levels
 ---
 
 # Poison Steep

@@ -19,6 +19,7 @@ cards:
         query-params:
           id: earth-element
         count: 1
+        as-of: levels
       - query: query-expanded-element-primary
         minimum: 1
 ---

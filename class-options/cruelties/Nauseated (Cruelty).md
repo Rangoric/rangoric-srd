@@ -16,6 +16,7 @@ cards:
         query-params:
           id: cruelty-sickened
         count: 1
+        as-of: levels
 ---
 
 # Nauseated

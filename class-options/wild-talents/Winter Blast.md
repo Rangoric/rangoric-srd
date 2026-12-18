@@ -19,10 +19,12 @@ cards:
         query-params:
           id: wild-talent-cold-blast
         count: 1
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: wild-talent-wood-blast
         count: 1
+        as-of: levels
 ---
 
 # Winter Blast

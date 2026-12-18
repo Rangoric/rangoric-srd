@@ -23,6 +23,7 @@ cards:
         query-params:
           id: wild-talent-searing-flesh
         count: 1
+        as-of: levels
 ---
 
 # Flame Shield

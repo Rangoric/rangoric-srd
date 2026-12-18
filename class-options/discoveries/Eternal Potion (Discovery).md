@@ -17,6 +17,7 @@ cards:
         query-params:
           id: discovery-extend-potion
         minimum: 1
+        as-of: levels
 ---
 
 # Eternal Potion

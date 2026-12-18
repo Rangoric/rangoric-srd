@@ -23,6 +23,7 @@ cards:
         query-params:
           id: wild-talent-flame-jet
         count: 1
+        as-of: levels
 ---
 
 # Flame Jet, Greater

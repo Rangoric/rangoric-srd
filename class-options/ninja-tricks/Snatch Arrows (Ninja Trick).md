@@ -18,10 +18,12 @@ cards:
         query-params:
           id: improved-unarmed-strike
         count: 1
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: deflect-arrows
         count: 1
+        as-of: levels
     decks:
       - id: ninja-trick-snatch-arrows-feat
         name: "Bonus Feat"

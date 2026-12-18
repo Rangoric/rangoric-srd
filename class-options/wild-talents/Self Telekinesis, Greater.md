@@ -23,6 +23,7 @@ cards:
         query-params:
           id: wild-talent-self-telekinesis
         count: 1
+        as-of: levels
 ---
 
 # Self Telekinesis, Greater

@@ -17,6 +17,7 @@ cards:
         query-params:
           id: discovery-blinding-bomb
         minimum: 1
+        as-of: levels
 ---
 
 # Sunlight Bomb
