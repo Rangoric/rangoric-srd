@@ -9,6 +9,76 @@ weight: "1 lb"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, wondrous-item, waist, belt]
+cards:
+  - id: monks-belt
+    name: "Monk's Belt"
+    tags: [item, magic-item, waist]
+    weight: 10
+    effects:
+      - on: Base Damage
+        die-count: 1
+        die-sides: 6
+        for: unarmed-strike
+        conditional-when-query: query-monks-robe-monk-level
+      - on: Base Damage
+        die-count: 1
+        die-sides: 8
+        for: unarmed-strike
+        conditional-when-query: query-monks-robe-monk-level
+        conditional-minimum: 4
+      - on: Base Damage
+        die-count: 1
+        die-sides: 10
+        for: unarmed-strike
+        conditional-when-query: query-monks-robe-monk-level
+        conditional-minimum: 8
+      - on: Base Damage
+        die-count: 2
+        die-sides: 6
+        for: unarmed-strike
+        conditional-when-query: query-monks-robe-monk-level
+        conditional-minimum: 12
+      - on: Base Damage
+        die-count: 2
+        die-sides: 8
+        for: unarmed-strike
+        conditional-when-query: query-monks-robe-monk-level
+        conditional-minimum: 16
+      - on: Base Damage
+        die-count: 2
+        die-sides: 10
+        for: unarmed-strike
+        conditional-when-query: query-monks-robe-monk-level
+        conditional-minimum: 20
+      - on: Base Damage
+        die-count: 1
+        die-sides: 8
+        for: brass-knuckles
+        conditional-when-query: query-monk-level
+      - on: Base Damage
+        die-count: 1
+        die-sides: 10
+        for: brass-knuckles
+        conditional-when-query: query-monk-level
+        conditional-minimum: 3
+      - on: Base Damage
+        die-count: 2
+        die-sides: 6
+        for: brass-knuckles
+        conditional-when-query: query-monk-level
+        conditional-minimum: 7
+      - on: Base Damage
+        die-count: 2
+        die-sides: 8
+        for: brass-knuckles
+        conditional-when-query: query-monk-level
+        conditional-minimum: 11
+      - on: Base Damage
+        die-count: 2
+        die-sides: 10
+        for: brass-knuckles
+        conditional-when-query: query-monk-level
+        conditional-minimum: 15
 ---
 
 # Belt, Monk’s
