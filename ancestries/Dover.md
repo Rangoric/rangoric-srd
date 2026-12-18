@@ -39,6 +39,9 @@ cards:
         type: base
         magnitude: 1
         for: language-vogel
+      - on: Level Adjustment # monsters/Monsters as Ancestries
+        type: untyped
+        magnitude: 1
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
