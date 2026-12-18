@@ -12,6 +12,7 @@ cards:
     prerequisites:
       - query: query-familiar
         minimum: 1
+        as-of: levels
 ---
 
 # Group Shared Spells

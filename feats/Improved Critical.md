@@ -14,8 +14,10 @@ cards:
       - query: query-weapon-proficient
         about: pick
         minimum: 1
+        as-of: levels
       - query: query-base-attack-bonus
         minimum: 8
+        as-of: levels
     on: Threat
     type: doubling
     magnitude: 1

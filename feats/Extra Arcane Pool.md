@@ -12,6 +12,7 @@ cards:
     prerequisites:
       - query: query-arcane-pool
         minimum: 1
+        as-of: levels
     on: Arcane Pool Points
     type: untyped
     magnitude: 2

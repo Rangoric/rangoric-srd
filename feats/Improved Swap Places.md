@@ -14,6 +14,7 @@ cards:
         query-params:
           id: swap-places
         count: 1
+        as-of: levels
 ---
 
 # Improved Swap Places

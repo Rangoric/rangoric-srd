@@ -12,6 +12,7 @@ cards:
     prerequisites:
       - query: query-feat-fighter-level
         minimum: 6
+        as-of: levels
 ---
 
 # Disruptive

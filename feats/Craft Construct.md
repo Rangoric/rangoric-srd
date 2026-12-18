@@ -14,10 +14,12 @@ cards:
         query-params:
           id: craft-magic-arms-and-armor
         count: 1
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: craft-wondrous-item
         count: 1
+        as-of: levels
 ---
 
 # Craft Construct

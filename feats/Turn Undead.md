@@ -11,6 +11,7 @@ cards:
     prerequisites:
       - query: query-channel-positive-energy
         minimum: 1
+        as-of: levels
 ---
 
 # Turn Undead

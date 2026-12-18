@@ -14,8 +14,10 @@ cards:
         query-params:
           skill: Engineering
         minimum: 1
+        as-of: levels
       - query: query-trapfinding
         minimum: 1
+        as-of: levels
 ---
 
 # Cooperative Disabling

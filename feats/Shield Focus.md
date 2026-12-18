@@ -14,8 +14,10 @@ cards:
         query-params:
           id: shield-proficiency
         count: 1
+        as-of: levels
       - query: query-base-attack-bonus
         minimum: 1
+        as-of: levels
     on: Shield
     type: untyped
     magnitude: 1

@@ -14,6 +14,7 @@ cards:
         query-params:
           skill: Animal Handling
         minimum: 1
+        as-of: levels
 ---
 
 # Mounted Combat

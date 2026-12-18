@@ -14,6 +14,7 @@ cards:
     prerequisites:
       - query: query-wizard-level
         minimum: 1
+        as-of: levels
 ---
 
 # Arcane Builder

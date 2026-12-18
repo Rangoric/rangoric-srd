@@ -12,6 +12,7 @@ cards:
     prerequisites:
       - query: query-mesmerist-trick-pool
         minimum: 1
+        as-of: levels
     on: Mesmerist Trick Uses
     type: untyped
     magnitude: 2

@@ -14,6 +14,7 @@ cards:
         query-params:
           id: sylph
         count: 1
+        as-of: levels
     on: Fall Distance # "ignore the first 30 feet of any fall"
     type: untyped
     magnitude: -30

@@ -14,6 +14,7 @@ cards:
         query-params:
           id: point-blank-shot
         count: 1
+        as-of: levels
 ---
 
 # Precise Shot

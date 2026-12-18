@@ -10,6 +10,7 @@ cards:
     prerequisites:
       - query: query-strength
         minimum: 13
+        as-of: levels
 ---
 
 # Stand Still

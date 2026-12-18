@@ -11,8 +11,10 @@ cards:
     prerequisites:
       - query: query-charisma
         minimum: 13
+        as-of: levels
       - query: query-channel-energy
         minimum: 1
+        as-of: levels
 ---
 
 # Selective Channeling

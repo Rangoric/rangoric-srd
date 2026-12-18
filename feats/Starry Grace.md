@@ -12,13 +12,16 @@ cards:
     prerequisites:
       - query: query-dexterity
         minimum: 13
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: weapon-finesse
         count: 1
+        as-of: levels
       - query: query-weapon-focus
         about: starknife
         minimum: 1
+        as-of: levels
     override: query-weapon-dexterity-damage-hand-free
     for: starknife
 ---

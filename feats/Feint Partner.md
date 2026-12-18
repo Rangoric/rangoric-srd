@@ -14,6 +14,7 @@ cards:
         query-params:
           skill: Deception
         minimum: 1
+        as-of: levels
 ---
 
 # Feint Partner

@@ -14,10 +14,12 @@ cards:
         query-params:
           id: combat-reflexes
         count: 1
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: improved-critical
         count: 1
+        as-of: levels
 ---
 
 # Seize the Moment

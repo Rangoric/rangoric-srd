@@ -14,6 +14,7 @@ cards:
     prerequisites:
       - query: query-caster-level
         minimum: 1
+        as-of: levels
 ---
 
 # Allied Spellcaster

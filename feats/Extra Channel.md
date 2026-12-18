@@ -12,6 +12,7 @@ cards:
     prerequisites:
       - query: query-channel-energy
         minimum: 1
+        as-of: levels
     on: Channel Energy Uses
     type: untyped
     magnitude: 4

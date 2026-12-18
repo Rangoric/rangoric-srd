@@ -14,8 +14,10 @@ cards:
         query-params:
           id: disarm-partner
         count: 1
+        as-of: levels
       - query: query-base-attack-bonus
         minimum: 5
+        as-of: levels
 ---
 
 # Improved Disarm Partner

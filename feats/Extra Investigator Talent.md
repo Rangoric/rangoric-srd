@@ -11,6 +11,7 @@ cards:
     prerequisites:
       - query: query-investigator-level
         minimum: 3
+        as-of: levels
     decks:
       - id: extra-investigator-talent-pick
         name: "Investigator Talent"

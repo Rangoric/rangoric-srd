@@ -12,11 +12,13 @@ cards:
     prerequisites:
       - query: query-shield-mastery-focus
         minimum: 1
+        as-of: levels
       - query: query-shield-mastery-attack-or-fighter-level
         query-params:
           attack: 3
           fighter: 1
         minimum: 1
+        as-of: levels
 ---
 
 # Shielded Mage

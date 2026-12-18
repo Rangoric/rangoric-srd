@@ -14,11 +14,14 @@ cards:
       - query: query-weapon-proficient
         about: pick
         minimum: 1
+        as-of: levels
       - query: query-weapon-focus
         about: pick
         minimum: 1
+        as-of: levels
       - query: query-feat-fighter-level
         minimum: 4
+        as-of: levels
     effects:
       - on: Damage
         type: weapon-specialization

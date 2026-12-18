@@ -12,10 +12,12 @@ cards:
     prerequisites:
       - query: query-dexterity
         minimum: 13
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: point-blank-shot
         count: 1
+        as-of: levels
 ---
 
 # Rapid Shot

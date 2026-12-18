@@ -13,6 +13,7 @@ cards:
         query-params:
           id: inquisitor-monster-lore
         count: 1
+        as-of: levels
     effects:
       - on: Identify Creatures
         type: sacred

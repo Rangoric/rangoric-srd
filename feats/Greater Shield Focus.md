@@ -14,14 +14,18 @@ cards:
         query-params:
           id: shield-focus
         count: 1
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: shield-proficiency
         count: 1
+        as-of: levels
       - query: query-base-attack-bonus
         minimum: 1
+        as-of: levels
       - query: query-feat-fighter-level
         minimum: 8
+        as-of: levels
     on: Shield
     type: untyped
     magnitude: 1

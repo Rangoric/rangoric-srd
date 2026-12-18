@@ -12,6 +12,7 @@ cards:
     prerequisites:
       - query: query-companion-creature
         minimum: 1
+        as-of: levels
   - id: query-companion-creature # 1 with an animal companion, eidolon, familiar or special mount
     name: "Companion or Familiar"
     tags: [query]

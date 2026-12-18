@@ -12,16 +12,20 @@ cards:
     prerequisites:
       - query: query-strength
         minimum: 13
+        as-of: levels
       - query: query-intelligence
         minimum: 13
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: combat-expertise
         count: 1
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: power-attack
         count: 1
+        as-of: levels
 ---
 
 # Harder They Fall

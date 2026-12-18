@@ -20,6 +20,7 @@ cards:
         query-params:
           id: armor-proficiency-light
         count: 1
+        as-of: levels
     decks:
       - id: proficiency
         cards: [armor-proficiency-medium]

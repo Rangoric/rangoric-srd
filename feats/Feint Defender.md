@@ -12,13 +12,16 @@ cards:
     prerequisites:
       - query: query-shield-mastery-focus
         minimum: 1
+        as-of: levels
       - query: query-shield-mastery-attack-or-fighter-level
         query-params:
           attack: 6
           fighter: 4
         minimum: 1
+        as-of: levels
       - query: query-skill-sense-motive-trained
         minimum: 1
+        as-of: levels
 ---
 
 # Feint Defender

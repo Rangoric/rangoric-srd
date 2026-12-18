@@ -14,6 +14,7 @@ cards:
     prerequisites:
       - query: query-wizard-level
         minimum: 11
+        as-of: levels
 ---
 
 # True Name

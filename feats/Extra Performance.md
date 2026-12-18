@@ -12,6 +12,7 @@ cards:
     prerequisites:
       - query: query-bardic-performance
         minimum: 1
+        as-of: levels
     on: Bardic Performance Rounds
     type: untyped
     magnitude: 6

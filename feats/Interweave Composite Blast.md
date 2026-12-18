@@ -14,6 +14,7 @@ cards:
         query-params:
           id: kineticist-kinetic-blast
         count: 1
+        as-of: levels
 ---
 
 # Interweave Composite Blast

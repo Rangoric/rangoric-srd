@@ -12,6 +12,7 @@ cards:
     prerequisites:
       - query: query-caster-level
         minimum: 3
+        as-of: levels
 ---
 
 # Brew Potion

@@ -14,6 +14,7 @@ cards:
     prerequisites:
       - query: query-wizard-level
         minimum: 20
+        as-of: levels
 ---
 
 # Immortality

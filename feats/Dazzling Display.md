@@ -14,6 +14,7 @@ cards:
         query-params:
           id: weapon-focus
         count: 1
+        as-of: levels
 ---
 
 # Dazzling Display

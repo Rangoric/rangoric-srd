@@ -15,13 +15,16 @@ cards:
           attack: 11
           fighter: 8
         minimum: 1
+        as-of: levels
       - query: query-armor-mastery-training
         minimum: 1
+        as-of: levels
       - query: query-either-card-by-id
         query-params:
           first: armor-proficiency-medium
           second: armor-proficiency-heavy
         minimum: 1
+        as-of: levels
 ---
 
 # Secured Armor

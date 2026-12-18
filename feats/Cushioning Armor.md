@@ -12,11 +12,13 @@ cards:
     prerequisites:
       - query: query-armor-mastery-training
         minimum: 1
+        as-of: levels
       - query: query-either-card-by-id
         query-params:
           first: armor-proficiency-medium
           second: armor-proficiency-heavy
         minimum: 1
+        as-of: levels
     on: Falling Halvings # half the damage directed to the armor
     type: untyped
     magnitude: 1

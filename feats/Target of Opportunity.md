@@ -14,8 +14,10 @@ cards:
         query-params:
           id: point-blank-shot
         count: 1
+        as-of: levels
       - query: query-base-attack-bonus
         minimum: 6
+        as-of: levels
 ---
 
 # Target of Opportunity

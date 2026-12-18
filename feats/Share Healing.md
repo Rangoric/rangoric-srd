@@ -12,6 +12,7 @@ cards:
     prerequisites:
       - query: query-companion-creature
         minimum: 1
+        as-of: levels
 ---
 
 # Share Healing
