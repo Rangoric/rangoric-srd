@@ -44,6 +44,17 @@ cards:
               id: stumbling-bash
             about: hit
             minimum: 1
+      - add-card: entangled # a net, lasso, snag net or dueling cloak that hits entangles its target, with its escape numbers
+        deck: penalties
+        on-hit: hit
+        scalars:
+          escape-dc: query-weapon-entangle-escape-dc
+          burst-dc: query-weapon-entangle-burst-dc
+          hit-points: query-weapon-entangle-hit-points
+        prerequisites:
+          - query: query-weapon-entangles
+            about: hit
+            minimum: 1
     recoil:
       - count-down: quantity
         of-ammunition: hit # one round per damage roll of the ammunition the attack was fired with; the last removes the stack (a loaded round is 1)
