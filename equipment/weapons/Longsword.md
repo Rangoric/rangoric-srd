@@ -16,7 +16,7 @@ tags: [item, weapon-group/heavy-blades]
 cards:
   - id: longsword
     name: "Longsword"
-    tags: [item, weapon, held, martial, one-handed, melee, weapon-group/heavy-blades]
+    tags: [item, weapon, held, martial, one-handed, melee, elf-paragon-focus-weapon, weapon-group/heavy-blades]
     settable-values: [size, uses]
     weight: 40
     cost: 1500

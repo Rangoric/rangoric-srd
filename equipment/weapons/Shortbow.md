@@ -18,7 +18,7 @@ tags: [item, weapon-group/bows]
 cards:
   - id: shortbow
     name: "Shortbow"
-    tags: [item, weapon, held, martial, ranged, projectile, weapon-group/bows]
+    tags: [item, weapon, held, martial, ranged, projectile, elf-paragon-focus-weapon, weapon-group/bows]
     uses: 2
     settable-values: [size]
     takes-ammunition: ammunition-kind/arrows

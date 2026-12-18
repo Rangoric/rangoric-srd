@@ -26,7 +26,10 @@ Written `class-level/<value>` for the class, on that class's level 0, so every l
 - `class-level/cavalier`
 - `class-level/cleric`
 - `class-level/commoner`
+- `class-level/drow-paragon`
 - `class-level/druid`
+- `class-level/dwarf-paragon`
+- `class-level/elf-paragon`
 - `class-level/expert`
 - `class-level/fighter`
 - `class-level/gunslinger`
