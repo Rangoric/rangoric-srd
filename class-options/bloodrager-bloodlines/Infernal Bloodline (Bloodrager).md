@@ -22,19 +22,16 @@ cards:
   - id: bloodrager-infernal-bloodline-hellfire-strike
     name: "Hellfire Strike"
     tags: [bloodrager-bloodline-power/1, action]
+    actor-prerequisites:
+      - query: query-bloodrager-bloodraging-level
+        minimum: 1
     scalars:
       - id: uses-spent
         max: query-bloodrager-infernal-bloodline-hellfire-strike-uses
     recoil:
       - spend: uses-spent
-        prerequisites:
-          - query: query-bloodrager-bloodraging-level
-            minimum: 1
       - add-card: bloodrager-infernal-bloodline-hellfire-strike-active
         deck: buffs
-        prerequisites:
-          - query: query-bloodrager-bloodraging-level
-            minimum: 1
   - id: query-bloodrager-infernal-bloodline-hellfire-strike-uses
     name: "Hellfire Strike Uses"
     tags: [query]

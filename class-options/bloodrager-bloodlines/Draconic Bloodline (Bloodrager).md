@@ -241,6 +241,10 @@ cards:
   - id: bloodrager-draconic-bloodline-breath-weapon-acid
     name: "Breath Weapon (Acid)"
     tags: [action]
+    target: area
+    actor-prerequisites:
+      - query: query-bloodrager-breath-weapon-level
+        minimum: 1
     do:
       - id: dice
         roll: query-bloodrager-breath-weapon-level
@@ -255,12 +259,13 @@ cards:
     recoil:
       - spend: uses-spent
         of: bloodrager-draconic-bloodline-breath-weapon
-        prerequisites:
-          - query: query-bloodrager-breath-weapon-level
-            minimum: 1
   - id: bloodrager-draconic-bloodline-breath-weapon-cold
     name: "Breath Weapon (Cold)"
     tags: [action]
+    target: area
+    actor-prerequisites:
+      - query: query-bloodrager-breath-weapon-level
+        minimum: 1
     do:
       - id: dice
         roll: query-bloodrager-breath-weapon-level
@@ -275,12 +280,13 @@ cards:
     recoil:
       - spend: uses-spent
         of: bloodrager-draconic-bloodline-breath-weapon
-        prerequisites:
-          - query: query-bloodrager-breath-weapon-level
-            minimum: 1
   - id: bloodrager-draconic-bloodline-breath-weapon-electricity
     name: "Breath Weapon (Electricity)"
     tags: [action]
+    target: area
+    actor-prerequisites:
+      - query: query-bloodrager-breath-weapon-level
+        minimum: 1
     do:
       - id: dice
         roll: query-bloodrager-breath-weapon-level
@@ -295,12 +301,13 @@ cards:
     recoil:
       - spend: uses-spent
         of: bloodrager-draconic-bloodline-breath-weapon
-        prerequisites:
-          - query: query-bloodrager-breath-weapon-level
-            minimum: 1
   - id: bloodrager-draconic-bloodline-breath-weapon-fire
     name: "Breath Weapon (Fire)"
     tags: [action]
+    target: area
+    actor-prerequisites:
+      - query: query-bloodrager-breath-weapon-level
+        minimum: 1
     do:
       - id: dice
         roll: query-bloodrager-breath-weapon-level
@@ -315,9 +322,6 @@ cards:
     recoil:
       - spend: uses-spent
         of: bloodrager-draconic-bloodline-breath-weapon
-        prerequisites:
-          - query: query-bloodrager-breath-weapon-level
-            minimum: 1
 ---
 
 # Draconic Bloodline (Bloodrager)

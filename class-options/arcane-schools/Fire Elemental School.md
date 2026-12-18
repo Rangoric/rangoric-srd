@@ -49,6 +49,7 @@ cards:
   - id: fire-fire-jet
     name: "Fire Jet"
     tags: [arcane-school-power, action]
+    target: area
     scalars:
       - id: uses-spent
         max: query-arcane-school-power-uses

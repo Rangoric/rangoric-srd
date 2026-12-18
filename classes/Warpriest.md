@@ -888,6 +888,8 @@ cards:
   - id: warpriest-channel-positive-energy-heal
     name: "Channel Positive Energy: Heal the Living"
     tags: [action]
+    target: area
+    actor-may-be-target: true
     target-prerequisites:
       - query: query-channel-living
         minimum: 1
@@ -903,6 +905,8 @@ cards:
   - id: warpriest-channel-positive-energy-harm
     name: "Channel Positive Energy: Harm Undead"
     tags: [action]
+    target: area
+    actor-may-be-target: true
     target-prerequisites:
       - query: query-channel-undead
         minimum: 1
@@ -923,6 +927,8 @@ cards:
   - id: warpriest-channel-positive-energy-heal-fervor
     name: "Channel Positive Energy: Heal the Living (Fervor)"
     tags: [action]
+    target: area
+    actor-may-be-target: true
     target-prerequisites:
       - query: query-channel-living
         minimum: 1
@@ -939,6 +945,8 @@ cards:
   - id: warpriest-channel-positive-energy-harm-fervor
     name: "Channel Positive Energy: Harm Undead (Fervor)"
     tags: [action]
+    target: area
+    actor-may-be-target: true
     target-prerequisites:
       - query: query-channel-undead
         minimum: 1
@@ -976,6 +984,8 @@ cards:
   - id: warpriest-channel-negative-energy-harm
     name: "Channel Negative Energy: Harm the Living"
     tags: [action]
+    target: area
+    actor-may-be-target: true
     target-prerequisites:
       - query: query-channel-living
         minimum: 1
@@ -996,6 +1006,8 @@ cards:
   - id: warpriest-channel-negative-energy-heal
     name: "Channel Negative Energy: Heal Undead"
     tags: [action]
+    target: area
+    actor-may-be-target: true
     target-prerequisites:
       - query: query-channel-undead
         minimum: 1
@@ -1011,6 +1023,8 @@ cards:
   - id: warpriest-channel-negative-energy-harm-fervor
     name: "Channel Negative Energy: Harm the Living (Fervor)"
     tags: [action]
+    target: area
+    actor-may-be-target: true
     target-prerequisites:
       - query: query-channel-living
         minimum: 1
@@ -1032,6 +1046,8 @@ cards:
   - id: warpriest-channel-negative-energy-heal-fervor
     name: "Channel Negative Energy: Heal Undead (Fervor)"
     tags: [action]
+    target: area
+    actor-may-be-target: true
     target-prerequisites:
       - query: query-channel-undead
         minimum: 1

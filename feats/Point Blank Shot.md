@@ -7,7 +7,7 @@ tags: [fighter-bonus]
 cards:
   - id: point-blank-shot
     name: "Point Blank Shot"
-    tags: [combat-style/archery, feat, fighter-bonus, magus-bonus, sorcerer-bonus/fey, sorcerer-bonus/stormborn, unique] # the +1 within 30 feet waits on targeting (workshop #989)
+    tags: [combat-style/archery, feat, fighter-bonus, magus-bonus, sorcerer-bonus/fey, sorcerer-bonus/stormborn, unique] # the +1 within 30 feet waits on ranges in targeting (workshop #1725)
 ---
 
 # Point Blank Shot
