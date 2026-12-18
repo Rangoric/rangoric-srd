@@ -32,10 +32,44 @@ cards:
             value: query-wizard-school-power-6
   - id: counterspell-disruption
     name: "Disruption"
-    tags: [arcane-school-power]
+    tags: [arcane-school-power, action]
     scalars:
       - id: uses-spent
         max: query-arcane-school-power-uses
+    decks:
+      - id: counterspell-disruption-attack
+        name: "Touch"
+        cards: [counterspell-disruption-touch]
+    do:
+      - id: hit
+        attack: counterspell-disruption-attack
+    apply:
+      - damage: hit # deals 0; records the attacked event, hit or miss
+      - add-card: counterspell-disruption-field # a creature it hits holds the field for 1/2 the wizard level in rounds (minimum 1)
+        deck: penalties
+        on-hit: hit
+        scalars:
+          duration-remaining: query-arcane-school-half-level-minimum-1
+    recoil:
+      - spend: uses-spent
+  - id: counterspell-disruption-touch # a melee touch attack; it deals no damage
+    name: "Disruption"
+    tags: [melee]
+    attack-query: query-melee-touch-attack
+    defense: query-ac-touch
+  - id: counterspell-disruption-field # the extra concentration check to cast (DC 15 + twice the spell level) is #1888's; query-disruption-field reads it
+    name: "Disruption (Field)"
+    tags: [penalty]
+    scalars:
+      - id: duration-remaining
+    each-round:
+      - count-down: duration-remaining
+  - id: query-disruption-field # 1 while the character is inside a Disruption field, however many
+    name: "Disruption Field"
+    tags: [query]
+    steps:
+      - count-cards-by-template: counterspell-disruption-field
+      - at-most: 1
   - id: counterspell-counterspell-mastery
     name: "Counterspell Mastery"
     tags: [arcane-school-power, arcane-school-power/counterspell-mastery]
