@@ -3,6 +3,20 @@ srd-type: "overview"
 section: "Spells"
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: summoned # a host adds it to a creature a summoning brought (Conjuration, Summoning); query-summoned-or-called reads it
+    name: "Summoned"
+    tags: [penalty, summoned, unique]
+  - id: called # a host adds it to a creature a calling brought from another plane (Conjuration, Calling); query-summoned-or-called reads it
+    name: "Called"
+    tags: [penalty, called, unique]
+  - id: query-summoned-or-called # 1 while the creature is summoned or called, however many cards say so
+    name: "Summoned or Called"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: summoned
+      - count-cards-by-tags: called
+      - at-most: 1
 ---
 
 ## Magic Overview
