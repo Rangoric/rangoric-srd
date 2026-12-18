@@ -3,6 +3,20 @@ srd-type: "overview"
 section: "Monsters"
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: query-level-adjustment # every level adjustment the character holds, added up
+    name: "Level Adjustment"
+    tags: [query]
+    steps:
+      - add-value: Level Adjustment
+        sum-of: [untyped]
+      - add-query: query-faerie-level-adjustment # ancestries/Faerie: a faerie's comes from its traits
+  - id: query-effective-character-level # ECL: character level plus level adjustment
+    name: "Effective Character Level"
+    tags: [query]
+    steps:
+      - add-query: query-character-level
+      - add-query: query-level-adjustment
 ---
 
 ## Monsters as Ancestries
