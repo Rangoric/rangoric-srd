@@ -83,6 +83,7 @@ cards:
   - id: necromancy-grave-touch-shaken
     name: "Grave Touch (Shaken)"
     base: shaken
+    when-added: [] # Grave Touch's own text decides (rules call)
     scalars:
       - id: duration-remaining
     each-round:
@@ -90,6 +91,7 @@ cards:
   - id: necromancy-grave-touch-frightened
     name: "Grave Touch (Frightened)"
     base: frightened
+    when-added: [] # Grave Touch's own text decides (rules call)
     scalars:
       - id: duration-remaining
         start: 1
