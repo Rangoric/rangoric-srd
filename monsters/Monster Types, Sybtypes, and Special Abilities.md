@@ -3,6 +3,16 @@ srd-type: "overview"
 section: "Monsters"
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: query-living # 1 for a living creature: not undead and not a construct (creature-type tags, ^monster-tags)
+    name: "Living"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: creature-type/undead
+      - count-cards-by-tags: creature-type/construct
+      - multiply: -1
+      - add: 1
+      - at-least: 0
 ---
 
 ## Monsters

@@ -42,6 +42,7 @@ cards:
       - add-query: query-wisdom-modifier
       - add-query: query-skill-meditation-class-bonus
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: class-skill-meditation
     name: "Class Skill: Meditation"
     tags: [class-skill]

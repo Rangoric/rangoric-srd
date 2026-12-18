@@ -42,6 +42,7 @@ cards:
       - add-query: query-charisma-modifier
       - add-query: query-skill-persuasion-class-bonus
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: class-skill-persuasion
     name: "Class Skill: Persuasion"
     tags: [class-skill]

@@ -15,6 +15,7 @@ cards:
       - add-query: query-skill-arcana-class-bonus
       - add-query: query-wisdom-to-identify-creatures
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: query-skill-computers-identify-creatures
     name: "Computers to identify creatures"
     tags: [query]
@@ -25,6 +26,7 @@ cards:
       - add-query: query-intelligence-modifier
       - add-query: query-skill-computers-class-bonus
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: query-skill-dungeoneering-identify-creatures
     name: "Dungeoneering to identify creatures"
     tags: [query]
@@ -36,6 +38,7 @@ cards:
       - add-query: query-skill-dungeoneering-class-bonus
       - add-query: query-wisdom-to-identify-creatures
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: query-skill-nature-identify-creatures
     name: "Nature to identify creatures"
     tags: [query]
@@ -47,6 +50,7 @@ cards:
       - add-query: query-skill-nature-class-bonus
       - add-query: query-wisdom-to-identify-creatures
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: query-skill-psionics-identify-creatures
     name: "Psionics to identify creatures"
     tags: [query]
@@ -58,6 +62,7 @@ cards:
       - add-query: query-skill-psionics-class-bonus
       - add-query: query-wisdom-to-identify-creatures
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: query-skill-society-identify-creatures
     name: "Society to identify creatures"
     tags: [query]
@@ -69,6 +74,7 @@ cards:
       - add-query: query-skill-society-class-bonus
       - add-query: query-wisdom-to-identify-creatures
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: query-skill-theology-identify-creatures
     name: "Theology to identify creatures"
     tags: [query]
@@ -80,6 +86,7 @@ cards:
       - add-query: query-skill-theology-class-bonus
       - add-query: query-wisdom-to-identify-creatures
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: query-skill-background-identify-creatures
     name: "Background to identify creatures"
     tags: [query]
@@ -97,6 +104,7 @@ cards:
           skill: $skill
       - add-query: query-wisdom-to-identify-creatures
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
 ---
 
 # Identifying Creatures

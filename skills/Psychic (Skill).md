@@ -42,6 +42,7 @@ cards:
       - add-query: query-intelligence-modifier
       - add-query: query-skill-psychic-class-bonus
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: query-skill-psychic-untrained-use
     name: "Psychic Untrained Use"
     tags: [query]

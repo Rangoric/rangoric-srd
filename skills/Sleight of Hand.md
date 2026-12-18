@@ -44,6 +44,7 @@ cards:
       - add-query: query-skill-sleight-of-hand-class-bonus
       - add-query: query-armor-check-penalty
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: query-skill-sleight-of-hand-open-locks
     name: "Sleight of Hand to open locks"
     tags: [query]
@@ -55,6 +56,7 @@ cards:
       - add-query: query-skill-sleight-of-hand-class-bonus
       - add-query: query-armor-check-penalty
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: class-skill-sleight-of-hand
     name: "Class Skill: Sleight of Hand"
     tags: [class-skill]
