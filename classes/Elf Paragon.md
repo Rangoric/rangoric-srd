@@ -93,10 +93,26 @@ cards:
         type: ancestry
         magnitude: 2
         conditional-when-card: elf-keen-senses
+      - on: Perception
+        type: ancestry
+        magnitude: 2
+        conditional-when-card: elf-jungle-elf-keen-senses
+      - on: Perception
+        type: ancestry
+        magnitude: 2
+        conditional-when-card: elf-arctic-elf-keen-senses
       - on: Investigation
         type: ancestry
         magnitude: 2
         conditional-when-card: elf-keen-senses
+      - on: Investigation
+        type: ancestry
+        magnitude: 2
+        conditional-when-card: elf-jungle-elf-keen-senses
+      - on: Investigation
+        type: ancestry
+        magnitude: 2
+        conditional-when-card: elf-desert-elf-keen-senses
   - id: elf-paragon-resist-enchantments
     name: "Resist Enchantments"
   - id: elf-paragon-weapon-focus
