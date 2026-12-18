@@ -42,6 +42,7 @@ cards:
       - add-query: query-charisma-modifier
       - add-query: query-skill-emulation-class-bonus
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: class-skill-emulation
     name: "Class Skill: Emulation"
     tags: [class-skill]

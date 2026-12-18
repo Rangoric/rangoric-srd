@@ -42,6 +42,7 @@ cards:
       - add-query: query-intelligence-modifier
       - add-query: query-skill-arcana-class-bonus
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: query-skill-arcana-untrained-use
     name: "Arcana Untrained Use"
     tags: [query]

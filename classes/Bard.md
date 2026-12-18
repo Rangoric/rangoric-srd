@@ -1236,6 +1236,7 @@ cards:
       - add-query: query-bard-level
       - add-query: query-intelligence-modifier
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: bard-bardic-performance
     name: "Bardic Performance"
     tags: [bardic-performance]

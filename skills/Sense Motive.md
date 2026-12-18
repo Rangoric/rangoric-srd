@@ -42,6 +42,7 @@ cards:
       - add-query: query-wisdom-modifier
       - add-query: query-skill-sense-motive-class-bonus
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: class-skill-sense-motive
     name: "Class Skill: Sense Motive"
     tags: [class-skill]

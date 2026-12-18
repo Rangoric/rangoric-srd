@@ -49,8 +49,19 @@ cards:
     apply:
       - damage: dice
         half-on-miss: fortitude
+      - add-card: earth-acid-cloud-sickened
+        deck: penalties
+        on-hit: fortitude
     recoil:
       - spend: uses-spent
+  - id: earth-acid-cloud-sickened # 1 round
+    name: "Acid Cloud (Sickened)"
+    base: sickened
+    scalars:
+      - id: duration-remaining
+        start: 1
+    each-round:
+      - count-down: duration-remaining
   - id: earth-earth-glide
     name: "Earth Glide"
     tags: [arcane-school-power, arcane-school-power/earth-glide]

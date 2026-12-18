@@ -42,6 +42,7 @@ cards:
       - add-query: query-intelligence-modifier
       - add-query: query-skill-dungeoneering-class-bonus
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: query-skill-dungeoneering-untrained-use
     name: "Dungeoneering Untrained Use"
     tags: [query]

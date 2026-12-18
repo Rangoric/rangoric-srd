@@ -53,6 +53,7 @@ cards:
         query-params:
           ignored: Stealth Armor Check Penalty Ignored
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: query-skill-stealth-move-silently
     name: "Stealth to move silently"
     tags: [query]
@@ -67,6 +68,7 @@ cards:
         query-params:
           ignored: Stealth Armor Check Penalty Ignored
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: class-skill-stealth
     name: "Class Skill: Stealth"
     tags: [class-skill]

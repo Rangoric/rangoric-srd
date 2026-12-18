@@ -16,6 +16,7 @@ cards:
       - add-query: query-sprightly-armor-initiative
       - add-query: query-wisdom-to-initiative
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: query-initiative-natural-20
     name: "Initiative Natural 20"
     tags: [query]

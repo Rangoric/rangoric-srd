@@ -236,7 +236,7 @@ cards:
     steps:
       - add-query: query-intelligence-modifier
       - add-value: Damage
-        best-of: [enhancement, weapon-specialization, greater-weapon-specialization]
+        best-of: [enhancement, weapon-specialization, greater-weapon-specialization, sickened]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
   - id: wood-cooperative-defense

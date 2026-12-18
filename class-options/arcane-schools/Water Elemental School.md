@@ -80,8 +80,19 @@ cards:
     apply:
       - damage: dice
         half-on-miss: reflex
+      - add-card: water-cold-blast-staggered
+        deck: penalties
+        on-hit: reflex
     recoil:
       - spend: uses-spent
+  - id: water-cold-blast-staggered # 1 round
+    name: "Cold Blast (Staggered)"
+    base: staggered
+    scalars:
+      - id: duration-remaining
+        start: 1
+    each-round:
+      - count-down: duration-remaining
   - id: water-wave
     name: "Wave"
     tags: [arcane-school-power, arcane-school-power/wave]

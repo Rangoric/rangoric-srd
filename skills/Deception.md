@@ -42,6 +42,7 @@ cards:
       - add-query: query-charisma-modifier
       - add-query: query-skill-deception-class-bonus
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: class-skill-deception
     name: "Class Skill: Deception"
     tags: [class-skill]
