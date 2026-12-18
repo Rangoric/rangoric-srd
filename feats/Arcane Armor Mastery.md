@@ -5,6 +5,24 @@ prerequisites: "Arcane Armor Training, Armor Proficiency (Medium), caster level 
 status: draft
 pi-review: 2026-11-08
 tags: [fighter-bonus]
+cards:
+  - id: arcane-armor-mastery
+    name: "Arcane Armor Mastery"
+    tags: [feat, fighter-bonus, magus-bonus, sorcerer-bonus/rakshasa, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: arcane-armor-training
+        count: 1
+        as-of: levels
+      - query: query-card-by-id
+        query-params:
+          id: armor-proficiency-medium
+        count: 1
+        as-of: levels
+      - query: query-caster-level
+        minimum: 7
+        as-of: levels
 ---
 
 # Arcane Armor Mastery

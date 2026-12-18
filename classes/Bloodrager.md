@@ -55,12 +55,14 @@ decks:
 cards:
   - id: bloodrager-spellcasting
     name: "Bloodrager Spellcasting"
-    tags: [spellcasting, spellcasting/bloodrager, spellcasting-ability/charisma, unique, abstract]
+    tags: [spellcasting, spellcasting/bloodrager, spellcasting-ability/charisma, spell-type/arcane, unique, abstract]
     effects:
       - on: Bloodrager Caster Level
         type: levels
         magnitude: 1
       - override: query-bloodrager-caster-level
+      - override: query-bloodrager-caster-level-for
+      - override: query-bloodrager-casts-spell-level
   - id: query-bloodrager-caster-level
     name: "Bloodrager Caster Level"
     tags: [query]
@@ -70,6 +72,33 @@ cards:
         sum-of: [levels, untyped]
       - add-query: query-negative-level-penalty
       - at-least: 0
+  - id: query-bloodrager-caster-level-for
+    name: "Bloodrager Caster Level For"
+    tags: [query]
+    overrides: query-caster-level-for
+    params: [casting]
+    steps:
+      - count-cards-by-tags: [spellcasting/bloodrager, $casting]
+      - at-most: 1
+      - multiply-query: query-bloodrager-caster-level
+  - id: query-bloodrager-casts-spell-level
+    name: "Bloodrager Casts Spell Level"
+    tags: [query]
+    overrides: query-casts-spell-level
+    params: [casting, spell-level]
+    steps:
+      - count-cards-by-tags: [spellcasting/bloodrager, $casting]
+      - at-most: 1
+      - multiply-query: query-spell-level-reached
+        query-params:
+          highest-spell-level: Bloodrager Highest Spell Level
+          lowest-spell-level: 1
+          spell-level: $spell-level
+      - multiply-query: query-spell-level-score-met
+        query-params:
+          class: spellcasting/bloodrager
+          ability-for: spellcasting-ability-for/bloodrager
+          spell-level: $spell-level
   - id: bloodrager-spellcasting-4
     base: bloodrager-spellcasting
     name: "Bloodrager Spellcasting 4"

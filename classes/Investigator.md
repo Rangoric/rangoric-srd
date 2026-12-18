@@ -145,6 +145,8 @@ cards:
         type: levels
         magnitude: 1
       - override: query-investigator-caster-level
+      - override: query-investigator-caster-level-for
+      - override: query-investigator-casts-spell-level
   - id: query-investigator-caster-level
     name: "Investigator Caster Level"
     tags: [query]
@@ -154,6 +156,33 @@ cards:
         sum-of: [levels, untyped]
       - add-query: query-negative-level-penalty
       - at-least: 0
+  - id: query-investigator-caster-level-for
+    name: "Investigator Caster Level For"
+    tags: [query]
+    overrides: query-caster-level-for
+    params: [casting]
+    steps:
+      - count-cards-by-tags: [spellcasting/investigator, $casting]
+      - at-most: 1
+      - multiply-query: query-investigator-caster-level
+  - id: query-investigator-casts-spell-level
+    name: "Investigator Casts Spell Level"
+    tags: [query]
+    overrides: query-casts-spell-level
+    params: [casting, spell-level]
+    steps:
+      - count-cards-by-tags: [spellcasting/investigator, $casting]
+      - at-most: 1
+      - multiply-query: query-spell-level-reached
+        query-params:
+          highest-spell-level: Investigator Highest Spell Level
+          lowest-spell-level: 1
+          spell-level: $spell-level
+      - multiply-query: query-spell-level-score-met
+        query-params:
+          class: spellcasting/investigator
+          ability-for: spellcasting-ability-for/investigator
+          spell-level: $spell-level
   - id: investigator-spellcasting-1
     base: investigator-spellcasting
     name: "Investigator Spellcasting 1"

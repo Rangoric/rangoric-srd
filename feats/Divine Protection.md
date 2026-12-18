@@ -4,6 +4,35 @@ section: "Feats"
 prerequisites: "Cha 13, Theology 5 ranks, ability to cast 2nd-level divine spells; blessings, domains or mystery class feature."
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: divine-protection
+    name: "Divine Protection"
+    tags: [feat, unique]
+    prerequisites:
+      - query: query-charisma
+        minimum: 13
+        as-of: levels
+      - query: query-skill-ranks
+        query-params:
+          skill: Theology
+        minimum: 5
+        as-of: levels
+      - query: query-casts-spell-level
+        query-params:
+          casting: spell-type/divine
+          spell-level: 2
+        minimum: 1
+        as-of: levels
+      - query: query-divine-protection-feature
+        minimum: 1
+        as-of: levels
+  - id: query-divine-protection-feature # 1 with blessings, a domain or a mystery
+    name: "Divine Protection Feature"
+    tags: [query]
+    steps:
+      - add-query: query-domain-or-mystery
+      - count-cards-by-tags: option-type/blessing
+      - at-most: 1
 ---
 
 # Divine Protection

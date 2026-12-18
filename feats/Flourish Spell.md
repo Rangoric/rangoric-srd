@@ -5,6 +5,22 @@ prerequisites: "Background (herbalist) 9 ranks, ability to cast 3rd-level spells
 status: draft
 pi-review: 2026-11-10
 tags: [metamagic]
+cards:
+  - id: flourish-spell
+    name: "Flourish Spell"
+    tags: [feat, magus-bonus, metamagic, unique, wizard-bonus]
+    prerequisites:
+      - query: query-skill-ranks
+        query-params:
+          skill: Background (herbalist)
+        minimum: 9
+        as-of: levels
+      - query: query-casts-spell-level
+        query-params:
+          casting: spellcasting
+          spell-level: 3
+        minimum: 1
+        as-of: levels
 ---
 
 # Flourish Spell

@@ -30,12 +30,14 @@ decks:
 cards:
   - id: bard-spellcasting
     name: "Bard Spellcasting"
-    tags: [spellcasting, spellcasting/bard, spellcasting-ability/charisma, unique, abstract]
+    tags: [spellcasting, spellcasting/bard, spellcasting-ability/charisma, spell-type/arcane, unique, abstract]
     effects:
       - on: Bard Caster Level
         type: levels
         magnitude: 1
       - override: query-bard-caster-level
+      - override: query-bard-caster-level-for
+      - override: query-bard-casts-spell-level
   - id: query-bard-caster-level
     name: "Bard Caster Level"
     tags: [query]
@@ -45,6 +47,33 @@ cards:
         sum-of: [levels, untyped]
       - add-query: query-negative-level-penalty
       - at-least: 0
+  - id: query-bard-caster-level-for
+    name: "Bard Caster Level For"
+    tags: [query]
+    overrides: query-caster-level-for
+    params: [casting]
+    steps:
+      - count-cards-by-tags: [spellcasting/bard, $casting]
+      - at-most: 1
+      - multiply-query: query-bard-caster-level
+  - id: query-bard-casts-spell-level
+    name: "Bard Casts Spell Level"
+    tags: [query]
+    overrides: query-casts-spell-level
+    params: [casting, spell-level]
+    steps:
+      - count-cards-by-tags: [spellcasting/bard, $casting]
+      - at-most: 1
+      - multiply-query: query-spell-level-reached
+        query-params:
+          highest-spell-level: Bard Highest Spell Level
+          lowest-spell-level: 0
+          spell-level: $spell-level
+      - multiply-query: query-spell-level-score-met
+        query-params:
+          class: spellcasting/bard
+          ability-for: spellcasting-ability-for/bard
+          spell-level: $spell-level
   - id: bard-spellcasting-1
     base: bard-spellcasting
     name: "Bard Spellcasting 1"

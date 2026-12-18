@@ -57,12 +57,14 @@ decks:
 cards:
   - id: paladin-spellcasting
     name: "Paladin Spellcasting"
-    tags: [spellcasting, spellcasting/paladin, spellcasting-ability/charisma, unique, abstract]
+    tags: [spellcasting, spellcasting/paladin, spellcasting-ability/charisma, spell-type/divine, unique, abstract]
     effects:
       - on: Paladin Caster Level
         type: levels
         magnitude: 1
       - override: query-paladin-caster-level
+      - override: query-paladin-caster-level-for
+      - override: query-paladin-casts-spell-level
   - id: query-paladin-caster-level
     name: "Paladin Caster Level"
     tags: [query]
@@ -72,6 +74,33 @@ cards:
         sum-of: [levels, untyped]
       - add-query: query-negative-level-penalty
       - at-least: 0
+  - id: query-paladin-caster-level-for
+    name: "Paladin Caster Level For"
+    tags: [query]
+    overrides: query-caster-level-for
+    params: [casting]
+    steps:
+      - count-cards-by-tags: [spellcasting/paladin, $casting]
+      - at-most: 1
+      - multiply-query: query-paladin-caster-level
+  - id: query-paladin-casts-spell-level
+    name: "Paladin Casts Spell Level"
+    tags: [query]
+    overrides: query-casts-spell-level
+    params: [casting, spell-level]
+    steps:
+      - count-cards-by-tags: [spellcasting/paladin, $casting]
+      - at-most: 1
+      - multiply-query: query-spell-level-reached
+        query-params:
+          highest-spell-level: Paladin Highest Spell Level
+          lowest-spell-level: 1
+          spell-level: $spell-level
+      - multiply-query: query-spell-level-score-met
+        query-params:
+          class: spellcasting/paladin
+          ability-for: spellcasting-ability-for/paladin
+          spell-level: $spell-level
   - id: paladin-spellcasting-4
     base: paladin-spellcasting
     name: "Paladin Spellcasting 4"

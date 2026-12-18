@@ -4,6 +4,22 @@ section: "Feats"
 prerequisites: "Minor Spell Expertise, ability to cast 9th-level spells."
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: major-spell-expertise
+    name: "Major Spell Expertise"
+    tags: [feat]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: minor-spell-expertise
+        count: 1
+        as-of: levels
+      - query: query-casts-spell-level
+        query-params:
+          casting: spellcasting
+          spell-level: 9
+        minimum: 1
+        as-of: levels
 ---
 
 # Major Spell Expertise

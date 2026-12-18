@@ -7,6 +7,15 @@ cards:
   - id: psychic-sensitivity
     name: "Psychic Sensitivity"
     tags: [feat, unique]
+  - id: query-psychic-sensitivity-or-psychic-spells # 1 with Psychic Sensitivity or the ability to cast psychic spells
+    name: "Psychic Sensitivity or Psychic Spells"
+    tags: [query]
+    steps:
+      - count-cards-by-template: psychic-sensitivity
+      - add-query: query-casts-spells
+        query-params:
+          casting: spell-type/psychic
+      - at-most: 1
 ---
 
 # Psychic Sensitivity

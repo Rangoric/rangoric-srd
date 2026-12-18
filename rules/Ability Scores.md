@@ -178,6 +178,26 @@ cards:
     steps:
       - add-query: query-charisma-modifier
       - at-most: 0
+  - id: query-charisma-at-least # 1 with a Charisma score of at least `score`, else 0
+    name: "Charisma at Least"
+    tags: [query]
+    params: [score]
+    steps:
+      - add-query: query-charisma
+      - divide: $score
+      - at-most: 1
+  - id: query-intelligence-or-charisma-at-least # 1 with an Intelligence or Charisma score of at least `score`
+    name: "Intelligence or Charisma at Least"
+    tags: [query]
+    params: [score]
+    steps:
+      - add-query: query-intelligence
+      - divide: $score
+      - at-most: 1
+      - add-query: query-charisma-at-least
+        query-params:
+          score: $score
+      - at-most: 1
   - id: query-bonus-spells-intelligence
     name: "Bonus Spells (Intelligence)"
     tags: [query]
@@ -418,6 +438,44 @@ cards:
           ability-for: $ability-for
       - subtract: 10
       - subtract: $spell-level
+  - id: query-spell-level-reached # 1 when the class has reached the spell level, from its lowest, else 0
+    name: "Spell Level Reached"
+    tags: [query]
+    params: [highest-spell-level, lowest-spell-level, spell-level]
+    steps:
+      - add-value: $highest-spell-level
+        best-of: [base]
+      - subtract: $spell-level
+      - add: 1
+      - at-least: 0
+      - at-most: 1
+      - multiply-query: query-spell-level-not-below
+        query-params:
+          lowest-spell-level: $lowest-spell-level
+          spell-level: $spell-level
+  - id: query-spell-level-not-below # 1 when the spell level is the class's lowest or higher, else 0
+    name: "Spell Level Not Below"
+    tags: [query]
+    params: [lowest-spell-level, spell-level]
+    steps:
+      - add: $spell-level
+      - subtract: $lowest-spell-level
+      - add: 1
+      - at-least: 0
+      - at-most: 1
+  - id: query-spell-level-score-met # 1 when the casting score is at least 10 plus the spell level, else 0
+    name: "Spell Level Score Met"
+    tags: [query]
+    params: [class, ability-for, spell-level]
+    steps:
+      - add-query: query-spell-level-castable
+        query-params:
+          class: $class
+          ability-for: $ability-for
+          spell-level: $spell-level
+      - add: 1
+      - at-least: 0
+      - at-most: 1
 ---
 
 # Ability Scores

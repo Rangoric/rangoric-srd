@@ -65,12 +65,14 @@ decks:
 cards:
   - id: shaman-spellcasting
     name: "Shaman Spellcasting"
-    tags: [spellcasting, spellcasting/shaman, spellcasting-ability/wisdom, unique, abstract]
+    tags: [spellcasting, spellcasting/shaman, spellcasting-ability/wisdom, spell-type/divine, unique, abstract]
     effects:
       - on: Shaman Caster Level
         type: levels
         magnitude: 1
       - override: query-shaman-caster-level
+      - override: query-shaman-caster-level-for
+      - override: query-shaman-casts-spell-level
   - id: query-shaman-caster-level
     name: "Shaman Caster Level"
     tags: [query]
@@ -80,6 +82,33 @@ cards:
         sum-of: [levels, untyped]
       - add-query: query-negative-level-penalty
       - at-least: 0
+  - id: query-shaman-caster-level-for
+    name: "Shaman Caster Level For"
+    tags: [query]
+    overrides: query-caster-level-for
+    params: [casting]
+    steps:
+      - count-cards-by-tags: [spellcasting/shaman, $casting]
+      - at-most: 1
+      - multiply-query: query-shaman-caster-level
+  - id: query-shaman-casts-spell-level
+    name: "Shaman Casts Spell Level"
+    tags: [query]
+    overrides: query-casts-spell-level
+    params: [casting, spell-level]
+    steps:
+      - count-cards-by-tags: [spellcasting/shaman, $casting]
+      - at-most: 1
+      - multiply-query: query-spell-level-reached
+        query-params:
+          highest-spell-level: Shaman Highest Spell Level
+          lowest-spell-level: 0
+          spell-level: $spell-level
+      - multiply-query: query-spell-level-score-met
+        query-params:
+          class: spellcasting/shaman
+          ability-for: spellcasting-ability-for/shaman
+          spell-level: $spell-level
   - id: shaman-spellcasting-1
     base: shaman-spellcasting
     name: "Shaman Spellcasting 1"

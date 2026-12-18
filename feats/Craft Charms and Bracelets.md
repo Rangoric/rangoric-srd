@@ -5,6 +5,19 @@ prerequisites: "Caster level 7th, Craft Wondrous Item."
 status: draft
 pi-review: 2026-11-10
 tags: [item-creation]
+cards:
+  - id: craft-charms-and-bracelets
+    name: "Craft Charms and Bracelets"
+    tags: [feat, item-creation, magus-bonus, unique, wizard-bonus]
+    prerequisites:
+      - query: query-caster-level
+        minimum: 7
+        as-of: levels
+      - query: query-card-by-id
+        query-params:
+          id: craft-wondrous-item
+        count: 1
+        as-of: levels
 ---
 
 # Craft Charms and Bracelets

@@ -35,12 +35,14 @@ decks:
 cards:
   - id: inquisitor-spellcasting
     name: "Inquisitor Spellcasting"
-    tags: [spellcasting, spellcasting/inquisitor, spellcasting-ability/wisdom, unique, abstract]
+    tags: [spellcasting, spellcasting/inquisitor, spellcasting-ability/wisdom, spell-type/divine, unique, abstract]
     effects:
       - on: Inquisitor Caster Level
         type: levels
         magnitude: 1
       - override: query-inquisitor-caster-level
+      - override: query-inquisitor-caster-level-for
+      - override: query-inquisitor-casts-spell-level
   - id: query-inquisitor-caster-level
     name: "Inquisitor Caster Level"
     tags: [query]
@@ -50,6 +52,33 @@ cards:
         sum-of: [levels, untyped]
       - add-query: query-negative-level-penalty
       - at-least: 0
+  - id: query-inquisitor-caster-level-for
+    name: "Inquisitor Caster Level For"
+    tags: [query]
+    overrides: query-caster-level-for
+    params: [casting]
+    steps:
+      - count-cards-by-tags: [spellcasting/inquisitor, $casting]
+      - at-most: 1
+      - multiply-query: query-inquisitor-caster-level
+  - id: query-inquisitor-casts-spell-level
+    name: "Inquisitor Casts Spell Level"
+    tags: [query]
+    overrides: query-casts-spell-level
+    params: [casting, spell-level]
+    steps:
+      - count-cards-by-tags: [spellcasting/inquisitor, $casting]
+      - at-most: 1
+      - multiply-query: query-spell-level-reached
+        query-params:
+          highest-spell-level: Inquisitor Highest Spell Level
+          lowest-spell-level: 0
+          spell-level: $spell-level
+      - multiply-query: query-spell-level-score-met
+        query-params:
+          class: spellcasting/inquisitor
+          ability-for: spellcasting-ability-for/inquisitor
+          spell-level: $spell-level
   - id: inquisitor-spellcasting-1
     base: inquisitor-spellcasting
     name: "Inquisitor Spellcasting 1"

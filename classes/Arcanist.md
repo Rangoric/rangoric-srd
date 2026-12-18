@@ -37,12 +37,14 @@ decks:
 cards:
   - id: arcanist-spellcasting
     name: "Arcanist Spellcasting"
-    tags: [spellcasting, spellcasting/arcanist, spellcasting-ability/intelligence, unique, abstract]
+    tags: [spellcasting, spellcasting/arcanist, spellcasting-ability/intelligence, spell-type/arcane, unique, abstract]
     effects:
       - on: Arcanist Caster Level
         type: levels
         magnitude: 1
       - override: query-arcanist-caster-level
+      - override: query-arcanist-caster-level-for
+      - override: query-arcanist-casts-spell-level
   - id: query-arcanist-caster-level
     name: "Arcanist Caster Level"
     tags: [query]
@@ -52,6 +54,33 @@ cards:
         sum-of: [levels, untyped]
       - add-query: query-negative-level-penalty
       - at-least: 0
+  - id: query-arcanist-caster-level-for
+    name: "Arcanist Caster Level For"
+    tags: [query]
+    overrides: query-caster-level-for
+    params: [casting]
+    steps:
+      - count-cards-by-tags: [spellcasting/arcanist, $casting]
+      - at-most: 1
+      - multiply-query: query-arcanist-caster-level
+  - id: query-arcanist-casts-spell-level
+    name: "Arcanist Casts Spell Level"
+    tags: [query]
+    overrides: query-casts-spell-level
+    params: [casting, spell-level]
+    steps:
+      - count-cards-by-tags: [spellcasting/arcanist, $casting]
+      - at-most: 1
+      - multiply-query: query-spell-level-reached
+        query-params:
+          highest-spell-level: Arcanist Highest Spell Level
+          lowest-spell-level: 0
+          spell-level: $spell-level
+      - multiply-query: query-spell-level-score-met
+        query-params:
+          class: spellcasting/arcanist
+          ability-for: spellcasting-ability-for/arcanist
+          spell-level: $spell-level
   - id: arcanist-spellcasting-1
     base: arcanist-spellcasting
     name: "Arcanist Spellcasting 1"

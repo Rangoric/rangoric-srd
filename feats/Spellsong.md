@@ -4,6 +4,23 @@ section: "Feats"
 prerequisites: "Cha 13, bardic performance class feature, able to cast 1st-level spells."
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: spellsong
+    name: "Spellsong"
+    tags: [feat, sorcerer-bonus/maestro, unique]
+    prerequisites:
+      - query: query-charisma
+        minimum: 13
+        as-of: levels
+      - query: query-bardic-performance
+        minimum: 1
+        as-of: levels
+      - query: query-casts-spell-level
+        query-params:
+          casting: spellcasting
+          spell-level: 1
+        minimum: 1
+        as-of: levels
 ---
 
 # Spellsong

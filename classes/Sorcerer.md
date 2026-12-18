@@ -50,12 +50,14 @@ decks:
 cards:
   - id: sorcerer-spellcasting
     name: "Sorcerer Spellcasting"
-    tags: [spellcasting, spellcasting/sorcerer, spellcasting-ability/charisma, unique, abstract]
+    tags: [spellcasting, spellcasting/sorcerer, spellcasting-ability/charisma, spell-type/arcane, unique, abstract]
     effects:
       - on: Sorcerer Caster Level
         type: levels
         magnitude: 1
       - override: query-sorcerer-caster-level
+      - override: query-sorcerer-caster-level-for
+      - override: query-sorcerer-casts-spell-level
   - id: query-sorcerer-caster-level
     name: "Sorcerer Caster Level"
     tags: [query]
@@ -65,6 +67,33 @@ cards:
         sum-of: [levels, untyped]
       - add-query: query-negative-level-penalty
       - at-least: 0
+  - id: query-sorcerer-caster-level-for
+    name: "Sorcerer Caster Level For"
+    tags: [query]
+    overrides: query-caster-level-for
+    params: [casting]
+    steps:
+      - count-cards-by-tags: [spellcasting/sorcerer, $casting]
+      - at-most: 1
+      - multiply-query: query-sorcerer-caster-level
+  - id: query-sorcerer-casts-spell-level
+    name: "Sorcerer Casts Spell Level"
+    tags: [query]
+    overrides: query-casts-spell-level
+    params: [casting, spell-level]
+    steps:
+      - count-cards-by-tags: [spellcasting/sorcerer, $casting]
+      - at-most: 1
+      - multiply-query: query-spell-level-reached
+        query-params:
+          highest-spell-level: Sorcerer Highest Spell Level
+          lowest-spell-level: 0
+          spell-level: $spell-level
+      - multiply-query: query-spell-level-score-met
+        query-params:
+          class: spellcasting/sorcerer
+          ability-for: spellcasting-ability-for/sorcerer
+          spell-level: $spell-level
   - id: sorcerer-spellcasting-1
     base: sorcerer-spellcasting
     name: "Sorcerer Spellcasting 1"

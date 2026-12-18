@@ -4,6 +4,30 @@ section: "Feats"
 prerequisites: "Psychic Sensitivity or ability to cast psychic spells, Perception 1 rank or Sense Motive 1 rank."
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: empath
+    name: "Empath"
+    tags: [feat, unique]
+    prerequisites:
+      - query: query-psychic-sensitivity-or-psychic-spells
+        minimum: 1
+        as-of: levels
+      - query: query-empath-ranks
+        minimum: 1
+        as-of: levels
+  - id: query-empath-ranks # 1 with 1 rank in Perception or in Sense Motive
+    name: "Empath Ranks"
+    tags: [query]
+    steps:
+      - add-query: query-skill-ranks-at-least
+        query-params:
+          skill: Perception
+          ranks: 1
+      - add-query: query-skill-ranks-at-least
+        query-params:
+          skill: Sense Motive
+          ranks: 1
+      - at-most: 1
 ---
 
 # Empath

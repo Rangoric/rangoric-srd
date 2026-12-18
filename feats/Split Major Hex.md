@@ -4,6 +4,19 @@ section: "Feats"
 prerequisites: "Split Hex, caster level 18th."
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: split-major-hex
+    name: "Split Major Hex"
+    tags: [feat, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: split-hex
+        count: 1
+        as-of: levels
+      - query: query-caster-level
+        minimum: 18
+        as-of: levels
 ---
 
 # Split Major Hex
