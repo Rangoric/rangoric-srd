@@ -55,6 +55,7 @@ cards:
       - id: hit
         attack: necromancy-grave-touch-attack
     apply:
+      - damage: hit # deals 0; records the attacked event, hit or miss
       - add-card: necromancy-grave-touch-shaken # a living creature it hits is shaken for 1/2 the wizard level in rounds (minimum 1)
         deck: penalties
         on-hit: hit

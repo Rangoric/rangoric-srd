@@ -137,7 +137,7 @@ cards:
       - id: burst-dc # the Strength DC to burst or break it (a full action)
       - id: hit-points # the item's hit points
     effects:
-      - on: Melee # -2 on all attack rolls (not combat maneuver checks)
+      - on: Melee # -2 on all attack rolls (combat maneuver checks through #1298)
         type: entangled
         magnitude: -2
       - on: Ranged

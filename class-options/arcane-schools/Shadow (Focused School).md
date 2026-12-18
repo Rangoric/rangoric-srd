@@ -45,6 +45,7 @@ cards:
       - id: hit
         attack: shadow-binding-darkness-attack
     apply:
+      - damage: hit # deals 0; records the attacked event, hit or miss
       - add-card: shadow-binding-darkness-entangled # the foe it hits is entangled for 1 round, +1 for every five wizard levels
         deck: penalties
         on-hit: hit
