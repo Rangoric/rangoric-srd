@@ -10,7 +10,7 @@ home: ["[[rangoric-srd/class-options/combat-styles/Combat Styles|Combat Styles]]
 
 # combat-style-level
 
-How late a combat style's list adds a feat, on the feat's card, so the style's deck holds no more of its later feats than the ranger's level allows. A feat added from 6th level carries the style's `-6` value, and a feat added from 10th level both the `-6` and the `-10` value, so the `-6` room counts every later feat. A feat on the list from 2nd level carries neither.
+How late a combat style's list adds a feat, on the feat's card, so the style's deck holds no more of its later feats than the ranger's level allows, or, in a slayer's copy of the style, than his selections of the Ranger Combat Style talent allow. A feat added from 6th level carries the style's `-6` value, and a feat added from 10th level both the `-6` and the `-10` value, so the `-6` room counts every later feat. A feat on the list from 2nd level carries neither.
 
 Written `combat-style-level/<style>-<level>`. The values:
 

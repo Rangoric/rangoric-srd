@@ -21,6 +21,19 @@ cards:
             value: query-ranger-combat-style-feats-from-6
           - tag: combat-style-level/underhanded-10
             value: query-ranger-combat-style-feats-from-10
+  - id: underhanded-combat-style-slayer
+    base: underhanded-combat-style
+    name: "Underhanded Combat Style (Slayer)"
+    tags: [slayer-combat-style]
+    decks:
+      - id: underhanded-combat-style-feats
+        capacity:
+          - tag: combat-style/underhanded
+            value: query-slayer-combat-style-feats
+          - tag: combat-style-level/underhanded-6
+            value: query-slayer-combat-style-feats-from-6
+          - tag: combat-style-level/underhanded-10
+            value: query-slayer-combat-style-feats-from-10
 ---
 
 # Underhanded Combat Style

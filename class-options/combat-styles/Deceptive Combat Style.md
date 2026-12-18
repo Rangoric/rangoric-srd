@@ -21,6 +21,19 @@ cards:
             value: query-ranger-combat-style-feats-from-6
           - tag: combat-style-level/deceptive-10
             value: query-ranger-combat-style-feats-from-10
+  - id: deceptive-combat-style-slayer
+    base: deceptive-combat-style
+    name: "Deceptive Combat Style (Slayer)"
+    tags: [slayer-combat-style]
+    decks:
+      - id: deceptive-combat-style-feats
+        capacity:
+          - tag: combat-style/deceptive
+            value: query-slayer-combat-style-feats
+          - tag: combat-style-level/deceptive-6
+            value: query-slayer-combat-style-feats-from-6
+          - tag: combat-style-level/deceptive-10
+            value: query-slayer-combat-style-feats-from-10
 ---
 
 # Deceptive Combat Style
