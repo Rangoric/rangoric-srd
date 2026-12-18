@@ -129,12 +129,44 @@ cards:
   - id: dwarf-craftsman
     name: "Craftsman"
     tags: [ancestry-slot/dwarf-craftsman]
+    on: Background to make things of stone or metal
+    type: ancestry
+    magnitude: 2
   - id: dwarf-greed
     name: "Greed"
     tags: [ancestry-slot/dwarf-greed]
   - id: dwarf-stonecunning
     name: "Stonecunning"
     tags: [ancestry-slot/dwarf-stonecunning]
+    on: Investigation to notice unusual stonework
+    type: ancestry
+    magnitude: 2
+  - id: query-skill-investigation-notice-stonework # stonecunning's kind of check: Investigation, and bonuses to notice unusual stonework
+    name: "Investigation to notice unusual stonework"
+    tags: [query]
+    steps:
+      - add-value: [Investigation, Investigation to notice unusual stonework]
+        best-of: [competence, insight, skill-focus, trait]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-intelligence-modifier
+      - add-query: query-skill-investigation-class-bonus
+      - add-query: query-negative-level-penalty
+  - id: query-skill-background-stone-or-metal # craftsman's kind of check: a Background skill, and bonuses to make things of stone or metal
+    name: "Background to make things of stone or metal"
+    tags: [query]
+    params: [skill]
+    steps:
+      - add-value: $skill
+        best-of: [competence, flavor-class-skill, insight, skill-focus, trait]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-value: [Background, Background to make things of stone or metal]
+        best-of: [competence, insight, skill-focus, trait]
+        sum-of: [ancestry, circumstance, untyped, penalty]
+      - add-query: query-intelligence-modifier
+      - add-query: query-skill-background-class-bonus
+        query-params:
+          skill: $skill
+      - add-query: query-negative-level-penalty
   - id: dwarf-languages
     name: "Languages"
     tags: [ancestry-slot/dwarf-languages]
@@ -171,6 +203,9 @@ cards:
     name: "Hardy (Earth Dwarf)"
   - id: dwarf-earth-dwarf-craftsman
     name: "Craftsman (Earth Dwarf)"
+    on: Background to make things of stone or metal
+    type: ancestry
+    magnitude: 4
   - id: dwarf-earth-dwarf-greed
     name: "Greed (Earth Dwarf)"
   - id: dwarf-aquatic-dwarf
