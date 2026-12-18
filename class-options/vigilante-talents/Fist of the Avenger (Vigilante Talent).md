@@ -20,6 +20,63 @@ cards:
         name: "Bonus Feat"
         granted: true
         cards: [improved-unarmed-strike]
+    effects:
+      - on: Damage
+        type: untyped
+        magnitude: 1
+        for: unarmed-strike
+      - on: Damage
+        type: untyped
+        magnitude: 1
+        for: unarmed-strike
+        conditional-when-query: query-vigilante-level
+        conditional-minimum: 4
+      - on: Damage
+        type: untyped
+        magnitude: 1
+        for: unarmed-strike
+        conditional-when-query: query-vigilante-level
+        conditional-minimum: 6
+      - on: Damage
+        type: untyped
+        magnitude: 1
+        for: unarmed-strike
+        conditional-when-query: query-vigilante-level
+        conditional-minimum: 8
+      - on: Damage
+        type: untyped
+        magnitude: 1
+        for: unarmed-strike
+        conditional-when-query: query-vigilante-level
+        conditional-minimum: 10
+      - on: Damage
+        type: untyped
+        magnitude: 1
+        for: gauntlet
+      - on: Damage
+        type: untyped
+        magnitude: 1
+        for: gauntlet
+        conditional-when-query: query-vigilante-level
+        conditional-minimum: 4
+      - on: Damage
+        type: untyped
+        magnitude: 1
+        for: gauntlet
+        conditional-when-query: query-vigilante-level
+        conditional-minimum: 6
+      - on: Damage
+        type: untyped
+        magnitude: 1
+        for: gauntlet
+        conditional-when-query: query-vigilante-level
+        conditional-minimum: 8
+      - on: Damage
+        type: untyped
+        magnitude: 1
+        for: gauntlet
+        conditional-when-query: query-vigilante-level
+        conditional-minimum: 10
 ---
 
 # Fist of the Avenger

@@ -550,6 +550,14 @@ cards:
     name: "Flurry of Blows (1 Bonus Attack)"
   - id: monk-stunning-fist
     name: "Stunning Fist (Monk)"
+  - id: query-unarmed-damage-monk-level # monk level + what Martial Discipline, Monastic Legacy and Unarmed Combat Mastery add, while held
+    name: "Unarmed Damage Monk Level"
+    tags: [query]
+    steps:
+      - add-query: query-monk-level
+      - add-query: query-martial-discipline-levels
+      - add-query: query-monastic-legacy-levels
+      - add-query: query-unarmed-combat-mastery-levels
   - id: monk-unarmed-strike
     name: "Unarmed Strike"
   - id: monk-unarmed-damage-1d6
