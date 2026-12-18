@@ -17,6 +17,7 @@ cards:
         query-params:
           id: discovery-cognatogen
         minimum: 1
+        as-of: levels
 ---
 
 # Greater Cognatogen

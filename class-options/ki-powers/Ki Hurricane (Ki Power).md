@@ -16,6 +16,7 @@ cards:
         query-params:
           id: ki-power-sudden-speed
         count: 1
+        as-of: levels
 ---
 
 # Ki Hurricane

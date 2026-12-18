@@ -23,6 +23,7 @@ cards:
         query-params:
           id: wild-talent-burning-infusion
         count: 1
+        as-of: levels
 ---
 
 # Searing Flame

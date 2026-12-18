@@ -17,6 +17,7 @@ cards:
         query-params:
           id: discovery-spontaneous-healing
         minimum: 1
+        as-of: levels
 ---
 
 # Healing Touch

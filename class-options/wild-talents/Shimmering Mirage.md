@@ -23,6 +23,7 @@ cards:
         query-params:
           id: wild-talent-shroud-of-water
         count: 1
+        as-of: levels
 ---
 
 # Shimmering Mirage

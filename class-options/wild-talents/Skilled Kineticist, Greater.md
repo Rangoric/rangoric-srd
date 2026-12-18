@@ -19,6 +19,7 @@ cards:
         query-params:
           id: wild-talent-skilled-kineticist
         count: 1
+        as-of: levels
 ---
 
 # Skilled Kineticist, Greater

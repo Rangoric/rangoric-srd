@@ -23,10 +23,12 @@ cards:
         query-params:
           id: wild-talent-woodland-step-greater
         count: 1
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: wild-talent-woodland-step
         count: 1
+        as-of: levels
 ---
 
 # Tree Step

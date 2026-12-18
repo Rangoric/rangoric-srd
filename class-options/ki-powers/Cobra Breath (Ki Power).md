@@ -16,6 +16,7 @@ cards:
         query-params:
           id: ki-power-diamond-body
         count: 1
+        as-of: levels
 ---
 
 # Cobra Breath

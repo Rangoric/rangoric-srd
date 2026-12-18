@@ -15,6 +15,7 @@ cards:
         query-params:
           id: social-talent-feign-innocence
         count: 1
+        as-of: levels
 ---
 
 # Subjective Truth

@@ -23,6 +23,7 @@ cards:
         query-params:
           id: wild-talent-engulfing-winds
         count: 1
+        as-of: levels
 ---
 
 # Wind Manipulator

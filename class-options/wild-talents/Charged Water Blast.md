@@ -19,10 +19,12 @@ cards:
         query-params:
           id: wild-talent-electric-blast
         count: 1
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: wild-talent-water-blast
         count: 1
+        as-of: levels
 ---
 
 # Charged Water Blast

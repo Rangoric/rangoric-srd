@@ -23,10 +23,12 @@ cards:
         query-params:
           id: wild-talent-force-barrier
         count: 1
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: wild-talent-force-ward
         count: 1
+        as-of: levels
 ---
 
 # Telekinetic Globe

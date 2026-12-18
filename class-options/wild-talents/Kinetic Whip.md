@@ -19,6 +19,7 @@ cards:
         query-params:
           id: wild-talent-kinetic-blade
         count: 1
+        as-of: levels
 ---
 
 # Kinetic Whip

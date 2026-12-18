@@ -18,6 +18,7 @@ cards:
         query-params:
           id: illusion-implements
         count: 1
+        as-of: levels
 ---
 
 # Shadow Beast

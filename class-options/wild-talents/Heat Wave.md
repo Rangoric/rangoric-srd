@@ -23,10 +23,12 @@ cards:
         query-params:
           id: wild-talent-heat-adaptation
         count: 1
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: wild-talent-searing-flesh
         count: 1
+        as-of: levels
 ---
 
 # Heat Wave

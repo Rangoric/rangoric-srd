@@ -15,10 +15,12 @@ cards:
         query-params:
           id: social-talent-incredible-renown
         count: 1
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: social-talent-triumphant-return
         count: 1
+        as-of: levels
 ---
 
 # Instant Recognition

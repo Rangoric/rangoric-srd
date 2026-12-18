@@ -23,6 +23,7 @@ cards:
         query-params:
           id: wild-talent-air-shroud
         count: 1
+        as-of: levels
 ---
 
 # Air Shroud, Greater

@@ -23,6 +23,7 @@ cards:
         query-params:
           id: wild-talent-touchsight
         count: 1
+        as-of: levels
 ---
 
 # Spying Touchsight

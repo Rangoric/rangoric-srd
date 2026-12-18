@@ -16,6 +16,7 @@ cards:
         query-params:
           id: mercy-shaken
         count: 1
+        as-of: levels
 ---
 
 # Frightened

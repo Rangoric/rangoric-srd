@@ -15,6 +15,7 @@ cards:
         query-params:
           id: social-talent-everyman
         count: 1
+        as-of: levels
 ---
 
 # Any Guise

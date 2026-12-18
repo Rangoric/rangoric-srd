@@ -17,6 +17,7 @@ cards:
         query-params:
           id: discovery-preserve-organs
         minimum: 1
+        as-of: levels
 ---
 
 # Mummification

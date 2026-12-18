@@ -23,6 +23,7 @@ cards:
         query-params:
           id: wild-talent-tremorsense
         count: 1
+        as-of: levels
 ---
 
 # Tremorsense, Greater

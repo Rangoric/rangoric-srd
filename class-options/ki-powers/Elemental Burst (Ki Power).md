@@ -16,6 +16,7 @@ cards:
         query-params:
           id: ki-power-elemental-fury
         count: 1
+        as-of: levels
     recoil:
       - spend: ki-spent
         of-tags: ki-pool

@@ -23,10 +23,12 @@ cards:
         query-params:
           id: wild-talent-gravity-control
         count: 1
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: wild-talent-gravity-control-greater
         count: 1
+        as-of: levels
 ---
 
 # Gravity Master

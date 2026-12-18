@@ -18,6 +18,7 @@ cards:
         query-params:
           id: improved-unarmed-strike
         count: 1
+        as-of: levels
     decks:
       - id: ninja-trick-deflect-arrows-feat
         name: "Bonus Feat"

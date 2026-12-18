@@ -18,6 +18,7 @@ cards:
         query-params:
           id: transmutation-implements
         count: 1
+        as-of: levels
 ---
 
 # Sudden Speed

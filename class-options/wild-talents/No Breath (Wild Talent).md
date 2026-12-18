@@ -23,6 +23,7 @@ cards:
         query-params:
           id: wild-talent-emptiness
         count: 1
+        as-of: levels
 ---
 
 # No Breath

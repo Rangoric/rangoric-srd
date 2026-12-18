@@ -18,6 +18,7 @@ cards:
         query-params:
           id: evocation-implements
         count: 1
+        as-of: levels
 ---
 
 # Wall of Power

@@ -16,6 +16,7 @@ cards:
         query-params:
           id: mercy-fatigued
         count: 1
+        as-of: levels
 ---
 
 # Exhausted

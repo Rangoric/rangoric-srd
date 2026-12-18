@@ -18,6 +18,7 @@ cards:
         query-params:
           id: mesmerist-trick-mask-misery
         count: 1
+        as-of: levels
 ---
 
 # Greater Mask Misery
