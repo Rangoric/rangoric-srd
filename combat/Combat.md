@@ -51,7 +51,7 @@ cards:
       - add-query: query-armor
       - add-query: query-shield
       - add-value: AC
-        best-of: [base, natural-armor, deflection, insight, luck, morale, profane, sacred]
+        best-of: [base, natural-armor, deflection, insight, luck, morale, profane, sacred, stumbling-bash]
         sum-of: [circumstance, dodge, untyped, penalty]
       - add-query: query-dexterity-modifier
       - add-query: query-size-modifier
@@ -64,7 +64,7 @@ cards:
     tags: [query]
     steps:
       - add-value: AC
-        best-of: [base, deflection, insight, luck, morale, profane, sacred]
+        best-of: [base, deflection, insight, luck, morale, profane, sacred, stumbling-bash]
         sum-of: [circumstance, dodge, untyped, penalty]
       - add-query: query-dexterity-modifier
       - add-query: query-size-modifier
@@ -79,7 +79,7 @@ cards:
       - add-query: query-armor
       - add-query: query-shield
       - add-value: AC
-        best-of: [base, natural-armor, deflection, insight, luck, morale, profane, sacred]
+        best-of: [base, natural-armor, deflection, insight, luck, morale, profane, sacred, stumbling-bash]
         sum-of: [circumstance, untyped, penalty]
       - add-query: query-dexterity-penalty
       - add-query: query-size-modifier
