@@ -36,10 +36,32 @@ cards:
     tags: [arcane-school-power]
   - id: conjuration-acid-dart
     name: "Acid Dart"
-    tags: [arcane-school-power]
+    tags: [arcane-school-power, action]
     scalars:
       - id: uses-spent
         max: query-arcane-school-power-uses
+    decks:
+      - id: conjuration-acid-dart-attack
+        name: "Dart"
+        cards: [conjuration-acid-dart-dart]
+    do:
+      - id: hit
+        attack: conjuration-acid-dart-attack
+    apply:
+      - damage: hit
+    recoil:
+      - spend: uses-spent
+  - id: conjuration-acid-dart-dart # a ranged touch attack within 30 feet; threatens on a 20, x2 (combat/Combat Actions)
+    name: "Acid Dart"
+    tags: [ranged]
+    die-count: 1
+    die-sides: 6
+    range: 30
+    range-max: 30
+    damage-types: [acid]
+    attack-query: query-ranged-touch-attack
+    damage-query: query-arcane-school-half-level
+    defense: query-ac-touch
   - id: conjuration-dimensional-steps
     name: "Dimensional Steps"
     tags: [arcane-school-power, arcane-school-power/dimensional-steps]
