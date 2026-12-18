@@ -34,6 +34,7 @@ Written `class-level/<value>` for the class, on that class's level 0, so every l
 - `class-level/fighter`
 - `class-level/gnome-paragon`
 - `class-level/gunslinger`
+- `class-level/half-dragon-paragon`
 - `class-level/half-elf-paragon`
 - `class-level/half-orc-paragon`
 - `class-level/halfling-paragon`

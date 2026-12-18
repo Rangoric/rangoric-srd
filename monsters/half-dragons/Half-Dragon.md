@@ -91,11 +91,13 @@ cards:
     scalars:
       - id: uses-spent
         max: query-half-dragon-breath-weapon-uses
-  - id: query-half-dragon-breath-weapon-uses
+  - id: query-half-dragon-breath-weapon-uses # once a day, and any more uses other cards give (Half-Dragon Paragon's Breath Weapon)
     name: "Breath Weapon Uses"
     tags: [query]
     steps:
       - add: 1
+      - add-value: Half-Dragon Breath Weapon Uses
+        sum-of: [untyped]
   - id: query-half-dragon-breath-weapon-attack # 1/2 ancestry Hit Dice + Con modifier; no ancestry Hit Dice are carded yet, so a PC ancestry's 0
     name: "Breath Weapon Attack"
     tags: [query]
