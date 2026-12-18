@@ -19,6 +19,7 @@ cards:
   - id: grappling-arrows
     name: "Grappling Arrows"
     tags: [item, weapon, ammunition, ammunition-kind/arrows]
+    settable-values: [size]
     weight: 30
     weight-per: 5
     cost: 5000

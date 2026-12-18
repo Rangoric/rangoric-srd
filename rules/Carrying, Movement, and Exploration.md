@@ -73,9 +73,14 @@ cards:
     tags: [query]
     within: query-gear-carried
     steps:
+      - count-weight-by-tags: gear # gear, at the item table: taken off, then added back at its own
+        size-weights: [2, 2, 2, 10, 20, 40, 100, 160, 240]
+      - multiply: -1
       - count-weight-by-tags: item
-        size-weights: [1, 1, 1, 5, 10, 20, 50, 80, 120] # tenths of the Medium weight, fine to colossal
-      - divide: 10
+        size-weights: [2, 2, 2, 10, 20, 40, 100, 160, 240] # twentieths of the Medium weight, fine to colossal (Armor for Unusual Creatures)
+      - count-weight-by-tags: gear
+        size-weights: [2, 2, 2, 5, 20, 40, 100, 160, 240] # gear: one-quarter made for Small (Equipment Goods and Services, Weights)
+      - divide: 20
   - id: query-carrying-fours # tens of Strength above 20 (Tremendous Strength)
     name: "Carrying Strength Fours"
     tags: [query]

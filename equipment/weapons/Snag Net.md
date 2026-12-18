@@ -16,6 +16,7 @@ cards:
   - id: snag-net
     name: "Snag Net"
     tags: [item, weapon, held, exotic, ranged, thrown, trip, weapon-group/thrown]
+    settable-values: [size]
     weight: 100
     cost: 3000
     range: 10

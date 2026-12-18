@@ -16,6 +16,7 @@ tags: [item]
 cards:
   - id: tower-shield
     tags: [item, shield, held, tower-shield, material/wood]
+    settable-values: [size]
     weight: 450
     cost: 3000
     effects:

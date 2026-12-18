@@ -14,6 +14,7 @@ tags: [item]
 cards:
   - id: buckler
     tags: [item, shield, arms, buckler, material/metal]
+    settable-values: [size]
     weight: 50
     cost: 500
     effects:

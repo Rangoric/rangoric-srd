@@ -10,8 +10,9 @@ tags: [item]
 cards:
   - id: backpack
     name: "Backpack"
-    tags: [item]
+    tags: [item, gear]
     applies-to-parent: false
+    settable-values: [size]
     weight: 20
     cost: 200
     decks:

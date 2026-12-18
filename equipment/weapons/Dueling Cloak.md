@@ -14,6 +14,7 @@ cards:
   - id: dueling-cloak # a buckler wound round the arm, thrown off it like a net
     name: "Dueling Cloak"
     tags: [item, shield, arms, buckler, weapon, weapon-group/thrown]
+    settable-values: [size]
     weight: 30
     cost: 1500
     decks:

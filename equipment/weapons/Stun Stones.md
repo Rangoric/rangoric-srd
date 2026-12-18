@@ -18,6 +18,7 @@ cards:
   - id: stun-stones
     name: "Stun Stones"
     tags: [item, weapon, ammunition, ammunition-kind/sling-bullets]
+    settable-values: [size]
     weight: 50
     weight-per: 20
     cost: 100

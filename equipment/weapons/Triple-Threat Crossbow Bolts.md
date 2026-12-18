@@ -13,6 +13,7 @@ cards:
   - id: triple-threat-crossbow-bolts
     name: "Triple-Threat Crossbow Bolts"
     tags: [item, weapon, ammunition, ammunition-kind/crossbow-bolts]
+    settable-values: [size]
     weight: 10
     weight-per: 12
     cost: 300

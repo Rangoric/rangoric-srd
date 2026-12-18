@@ -13,6 +13,7 @@ cards:
   - id: lasso
     name: "Lasso"
     tags: [item, weapon, held, exotic, ranged, thrown, weapon-group/thrown]
+    settable-values: [size]
     weight: 50
     cost: 10
     attack-query: query-weapon-ranged-attack
