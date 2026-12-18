@@ -225,6 +225,7 @@ cards:
       - add-query: query-ranged
       - subtract-query: query-dexterity-modifier
       - add-query: query-intelligence-modifier
+      - add-query: query-weapon-nonproficient
       - add-value: Attack
         best-of: [enhancement, luck, morale, weapon-focus, greater-weapon-focus]
         sum-of: [untyped, penalty]

@@ -26,6 +26,12 @@ cards:
     scalars:
       - id: uses-spent
         max: query-arcane-school-power-uses
+    effects:
+      - on: Attack Barred # a thrown weapon: none while prone (rules/Special Abilities and Conditions)
+        type: base
+        magnitude: 1
+        for: self
+        conditional-when-card: prone
     do:
       - id: hit
         attack: equipped
