@@ -11,6 +11,25 @@ cards:
   - id: rage-power-disruptive
     name: "Disruptive"
     tags: [option-type/rage-power, rage-power-level/8, skald-rage-power, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: rage-power-superstition
+        minimum: 1
+        as-of: levels
+    decks:
+      - id: rage-power-disruptive-raging
+        name: "When Raging"
+        cards:
+          - id: rage-power-disruptive-when-raging
+            name: "Disruptive (when raging)"
+            tags: [conditional-grant]
+            applies-when-query: query-raging
+            decks:
+              - id: rage-power-disruptive-feat
+                name: "Bonus Feat"
+                granted: true
+                cards: [disruptive]
 ---
 
 # Disruptive

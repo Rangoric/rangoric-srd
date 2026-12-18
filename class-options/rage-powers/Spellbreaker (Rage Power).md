@@ -11,6 +11,25 @@ cards:
   - id: rage-power-spellbreaker
     name: "Spellbreaker"
     tags: [option-type/rage-power, rage-power-level/12, skald-rage-power, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: rage-power-disruptive
+        minimum: 1
+        as-of: levels
+    decks:
+      - id: rage-power-spellbreaker-raging
+        name: "When Raging"
+        cards:
+          - id: rage-power-spellbreaker-when-raging
+            name: "Spellbreaker (when raging)"
+            tags: [conditional-grant]
+            applies-when-query: query-raging
+            decks:
+              - id: rage-power-spellbreaker-feat
+                name: "Bonus Feat"
+                granted: true
+                cards: [spellbreaker]
 ---
 
 # Spellbreaker
