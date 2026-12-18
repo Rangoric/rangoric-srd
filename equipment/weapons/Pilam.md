@@ -56,6 +56,26 @@ cards:
     tags: [query]
     steps:
       - count-subject-tags: lodges-in-shield-on-critical
+  - id: pilam-in-shield # a pilam imbedded in a shield: none of its AC bonuses until pulled out
+    name: "Pilam in Shield"
+    tags: [penalty]
+    on: AC
+    limit: query-shield
+    to: 0
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [action-extract-pilam]
+  - id: action-extract-pilam # a Strength check (DC 15); provokes, but attacks of opportunity and action types aren't carded yet
+    name: "Extract Pilam from Shield"
+    tags: [action]
+    do:
+      - id: strength
+        check: query-strength-check
+        dc: 15
+    recoil:
+      - remove-card: pilam-in-shield
+        on-success: strength
 ---
 
 # Pilam
