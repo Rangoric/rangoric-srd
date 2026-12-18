@@ -146,7 +146,7 @@ cards:
     tags: [query]
     steps:
       - add-value: [Investigation, Investigation to notice unusual stonework]
-        best-of: [competence, insight, skill-focus, trait]
+        best-of: [competence, insight, skill-focus, trait, dazzled, blinded]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-intelligence-modifier
       - add-query: query-skill-investigation-class-bonus

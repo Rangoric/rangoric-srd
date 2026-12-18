@@ -36,10 +36,56 @@ cards:
     tags: [arcane-school-power]
   - id: illusion-blinding-ray
     name: "Blinding Ray"
-    tags: [arcane-school-power]
+    tags: [arcane-school-power, action]
     scalars:
       - id: uses-spent
         max: query-arcane-school-power-uses
+    decks:
+      - id: illusion-blinding-ray-attack
+        name: "Ray"
+        cards: [illusion-blinding-ray-ray]
+    do:
+      - id: hit
+        attack: illusion-blinding-ray-attack
+    apply:
+      - damage: hit # deals 0; records the attacked event, hit or miss
+      - add-card: illusion-blinding-ray-blinded # no more Hit Dice than the wizard level: blinded for 1 round
+        deck: penalties
+        on-hit: hit
+        prerequisites:
+          - query: query-hit-dice
+            maximum-query: query-arcane-school-level
+      - add-card: illusion-blinding-ray-dazzled # more Hit Dice than the wizard level: dazzled for 1 round instead
+        deck: penalties
+        on-hit: hit
+        prerequisites:
+          - query: query-hit-dice-minus-1
+            minimum-query: query-arcane-school-level
+    recoil:
+      - spend: uses-spent
+  - id: illusion-blinding-ray-ray # a ranged touch attack within 30 feet; it deals no damage
+    name: "Blinding Ray"
+    tags: [ranged]
+    range: 30
+    range-max: 30
+    attack-query: query-ranged-touch-attack
+    defense: query-ac-touch
+  - id: illusion-blinding-ray-blinded
+    name: "Blinding Ray (Blinded)"
+    base: blinded
+    scalars:
+      - id: duration-remaining
+        start: 1
+    each-round:
+      - count-down: duration-remaining
+  - id: illusion-blinding-ray-dazzled
+    name: "Blinding Ray (Dazzled)"
+    base: dazzled
+    scalars:
+      - id: duration-remaining
+        start: 1
+    each-round:
+      - count-down: duration-remaining
   - id: illusion-invisibility-field
     name: "Invisibility Field"
     tags: [arcane-school-power, arcane-school-power/invisibility-field]

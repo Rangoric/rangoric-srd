@@ -112,10 +112,42 @@ cards:
         conditional-minimum: 20
   - id: enchantment-dazing-touch
     name: "Dazing Touch"
-    tags: [arcane-school-power]
+    tags: [arcane-school-power, action]
     scalars:
       - id: uses-spent
         max: query-arcane-school-power-uses
+    decks:
+      - id: enchantment-dazing-touch-attack
+        name: "Touch"
+        cards: [enchantment-dazing-touch-touch]
+    do:
+      - id: hit
+        attack: enchantment-dazing-touch-attack
+    apply:
+      - damage: hit # deals 0; records the attacked event, hit or miss
+      - add-card: enchantment-dazing-touch-dazed # a living creature it hits with no more Hit Dice than the wizard level is dazed for 1 round
+        deck: penalties
+        on-hit: hit
+        prerequisites:
+          - query: query-living
+            minimum: 1
+          - query: query-hit-dice
+            maximum-query: query-arcane-school-level
+    recoil:
+      - spend: uses-spent
+  - id: enchantment-dazing-touch-touch # a melee touch attack; it deals no damage
+    name: "Dazing Touch"
+    tags: [melee]
+    attack-query: query-melee-touch-attack
+    defense: query-ac-touch
+  - id: enchantment-dazing-touch-dazed
+    name: "Dazing Touch (Dazed)"
+    base: dazed
+    scalars:
+      - id: duration-remaining
+        start: 1
+    each-round:
+      - count-down: duration-remaining
   - id: enchantment-aura-of-despair
     name: "Aura of Despair"
     tags: [arcane-school-power, arcane-school-power/aura-of-despair]

@@ -43,7 +43,7 @@ cards:
     tags: [query]
     steps:
       - add-value: [CMD, AC]
-        best-of: [deflection, insight, luck, morale, profane, sacred, stumbling-bash]
+        best-of: [deflection, insight, luck, morale, profane, sacred, stumbling-bash, blinded]
         sum-of: [circumstance, dodge, penalty]
   - id: query-cmd
     name: "CMD"
