@@ -14,6 +14,7 @@ cards:
         query-params:
           id: duck-and-cover
         count: 1
+        as-of: levels
 ---
 
 # Improved Duck and Cover

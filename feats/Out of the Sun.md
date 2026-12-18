@@ -14,10 +14,12 @@ cards:
         query-params:
           skill: Deception
         minimum: 3
+        as-of: levels
       - query: query-skill-ranks
         query-params:
           skill: Stealth
         minimum: 3
+        as-of: levels
 ---
 
 # Out of the Sun

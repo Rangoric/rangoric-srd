@@ -14,6 +14,7 @@ cards:
     prerequisites:
       - query: query-base-attack-bonus
         minimum: 9
+        as-of: levels
 ---
 
 # Snapping Flank

@@ -14,16 +14,20 @@ cards:
         query-params:
           id: quick-draw
         count: 1
+        as-of: levels
       - query: query-base-attack-bonus
         minimum: 1
+        as-of: levels
       - query: query-skill-ranks
         query-params:
           skill: Sleight of Hand
         minimum: 1
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: ratfolk-swarming
         count: 1
+        as-of: levels
 ---
 
 # Shared Stash

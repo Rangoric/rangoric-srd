@@ -11,6 +11,7 @@ cards:
     prerequisites:
       - query: query-channel-negative-energy
         minimum: 1
+        as-of: levels
 ---
 
 # Command Undead (Feat)

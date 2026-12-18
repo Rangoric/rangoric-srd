@@ -14,10 +14,12 @@ cards:
         query-params:
           id: back-to-back
         count: 1
+        as-of: levels
       - query: query-skill-ranks
         query-params:
           skill: Perception
         minimum: 5
+        as-of: levels
 ---
 
 # Improved Back to Back

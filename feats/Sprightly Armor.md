@@ -12,17 +12,21 @@ cards:
     prerequisites:
       - query: query-dexterity
         minimum: 13
+        as-of: levels
       - query: query-armor-mastery-attack-or-fighter-level
         query-params:
           attack: 11
           fighter: 8
         minimum: 1
+        as-of: levels
       - query: query-armor-mastery-training
         minimum: 1
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: armor-proficiency-light
         count: 1
+        as-of: levels
   - id: query-sprightly-armor-initiative # the armor's enhancement bonus, in light armor armor mastery can use
     name: "Sprightly Armor"
     tags: [query]

@@ -12,6 +12,7 @@ cards:
     prerequisites:
       - query: query-caster-level
         minimum: 5
+        as-of: levels
 ---
 
 # Craft Magic Arms and Armor

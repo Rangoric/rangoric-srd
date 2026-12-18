@@ -12,21 +12,26 @@ cards:
     prerequisites:
       - query: query-strength
         minimum: 13
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: power-attack
         count: 1
+        as-of: levels
       - query: query-armor-mastery-attack-or-fighter-level
         query-params:
           attack: 6
           fighter: 4
         minimum: 1
+        as-of: levels
       - query: query-armor-mastery-training
         minimum: 1
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: armor-proficiency-heavy
         count: 1
+        as-of: levels
 ---
 
 # Intense Blows

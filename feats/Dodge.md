@@ -12,6 +12,7 @@ cards:
     prerequisites:
       - query: query-dexterity
         minimum: 13
+        as-of: levels
     on: AC
     type: dodge
     magnitude: 1

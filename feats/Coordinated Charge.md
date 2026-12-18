@@ -12,8 +12,10 @@ cards:
     prerequisites:
       - query: query-teamwork-feats
         minimum: 2
+        as-of: levels
       - query: query-base-attack-bonus
         minimum: 10
+        as-of: levels
 ---
 
 # Coordinated Charge

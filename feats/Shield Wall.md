@@ -14,6 +14,7 @@ cards:
         query-params:
           id: shield-proficiency
         count: 1
+        as-of: levels
 ---
 
 # Shield Wall

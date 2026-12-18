@@ -14,6 +14,7 @@ cards:
         query-params:
           id: goblin
         count: 1
+        as-of: levels
     on: Inappropriately Sized Weapon
     type: size-reduction
     magnitude: 8 # all of it: a Medium firearm is at most 4 steps from any wielder (-8)

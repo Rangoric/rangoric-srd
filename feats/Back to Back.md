@@ -14,6 +14,7 @@ cards:
         query-params:
           skill: Perception
         minimum: 3
+        as-of: levels
 ---
 
 # Back to Back

@@ -14,13 +14,16 @@ cards:
         query-params:
           id: improved-shield-bash
         count: 1
+        as-of: levels
       - query: query-shield-mastery-focus
         minimum: 1
+        as-of: levels
       - query: query-shield-mastery-attack-or-fighter-level
         query-params:
           attack: 6
           fighter: 4
         minimum: 1
+        as-of: levels
 ---
 
 # Stumbling Bash

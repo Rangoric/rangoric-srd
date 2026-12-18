@@ -14,8 +14,10 @@ cards:
         query-params:
           id: shield-focus
         count: 1
+        as-of: levels
       - query: query-base-attack-bonus
         minimum: 6
+        as-of: levels
     on: Armor Check Penalty
     type: shield-reduction
     magnitude: 1

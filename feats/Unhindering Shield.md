@@ -12,16 +12,19 @@ cards:
     prerequisites:
       - query: query-shield-mastery-focus
         minimum: 1
+        as-of: levels
       - query: query-shield-mastery-attack-or-fighter-level
         query-params:
           attack: 6
           fighter: 4
         minimum: 1
+        as-of: levels
       - query: query-either-card-by-id
         query-params:
           first: shield-proficiency
           second: shield-proficiency-buckler
         minimum: 1
+        as-of: levels
     on: Monk Ignores Shield
     type: base
     magnitude: 1

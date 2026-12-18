@@ -14,6 +14,7 @@ cards:
         query-params:
           id: step-up
         count: 1
+        as-of: levels
 ---
 
 # Coordinated Reposition

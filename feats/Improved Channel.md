@@ -11,6 +11,7 @@ cards:
     prerequisites:
       - query: query-channel-energy
         minimum: 1
+        as-of: levels
     on: Channel Energy Attack
     type: untyped
     magnitude: 2

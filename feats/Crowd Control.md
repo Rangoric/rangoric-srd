@@ -12,6 +12,7 @@ cards:
     prerequisites:
       - query: query-base-attack-bonus
         minimum: 3
+        as-of: levels
 ---
 
 # Crowd Control

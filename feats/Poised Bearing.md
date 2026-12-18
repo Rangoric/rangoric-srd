@@ -15,13 +15,16 @@ cards:
           attack: 6
           fighter: 4
         minimum: 1
+        as-of: levels
       - query: query-armor-mastery-training
         minimum: 1
+        as-of: levels
       - query: query-either-card-by-id
         query-params:
           first: armor-proficiency-medium
           second: armor-proficiency-heavy
         minimum: 1
+        as-of: levels
 ---
 
 # Poised Bearing

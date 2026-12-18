@@ -12,6 +12,7 @@ cards:
     prerequisites:
       - query: query-mental-focus-pool
         minimum: 1
+        as-of: levels
     on: Mental Focus Points
     type: untyped
     magnitude: 2

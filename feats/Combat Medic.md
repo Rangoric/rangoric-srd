@@ -12,6 +12,7 @@ cards:
     prerequisites:
       - query: query-combat-medic-ranks
         minimum: 1
+        as-of: levels
   - id: query-combat-medic-ranks # 1 with 5 ranks in Fieldcraft or in Medicine
     name: "Combat Medic Ranks"
     tags: [query]

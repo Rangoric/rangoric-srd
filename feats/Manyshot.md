@@ -12,16 +12,20 @@ cards:
     prerequisites:
       - query: query-dexterity
         minimum: 17
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: point-blank-shot
         count: 1
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: rapid-shot
         count: 1
+        as-of: levels
       - query: query-base-attack-bonus
         minimum: 6
+        as-of: levels
     decks:
       - id: actions
         name: "Actions"

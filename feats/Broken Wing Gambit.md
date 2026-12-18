@@ -14,6 +14,7 @@ cards:
         query-params:
           skill: Deception
         minimum: 5
+        as-of: levels
 ---
 
 # Broken Wing Gambit

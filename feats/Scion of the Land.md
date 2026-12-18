@@ -14,6 +14,7 @@ cards:
         query-params:
           skill: Fieldcraft
         minimum: 1
+        as-of: levels
 ---
 
 # Scion of the Land

@@ -12,15 +12,18 @@ cards:
     prerequisites:
       - query: query-shield-mastery-focus
         minimum: 1
+        as-of: levels
       - query: query-shield-mastery-attack-or-fighter-level
         query-params:
           attack: 3
           fighter: 1
         minimum: 1
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: shield-proficiency
         count: 1
+        as-of: levels
   - id: query-shield-brace-shield # 1 with Shield Brace and a proficient light, heavy or tower shield held
     name: "Shield Brace Shield"
     tags: [query]

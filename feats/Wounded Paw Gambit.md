@@ -14,10 +14,12 @@ cards:
         query-params:
           id: broken-wing-gambit
         count: 1
+        as-of: levels
       - query: query-skill-ranks
         query-params:
           skill: Deception
         minimum: 5
+        as-of: levels
 ---
 
 # Wounded Paw Gambit

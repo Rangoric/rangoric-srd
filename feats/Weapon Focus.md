@@ -14,8 +14,10 @@ cards:
       - query: query-weapon-proficient
         about: pick
         minimum: 1
+        as-of: levels
       - query: query-base-attack-bonus
         minimum: 1
+        as-of: levels
     effects:
       - on: Attack
         type: weapon-focus

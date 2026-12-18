@@ -14,6 +14,7 @@ cards:
         query-params:
           id: oread
         count: 1
+        as-of: levels
     decks:
       - id: traits
         name: "Ancestry Traits"

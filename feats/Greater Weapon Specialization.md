@@ -14,17 +14,22 @@ cards:
       - query: query-weapon-proficient
         about: pick
         minimum: 1
+        as-of: levels
       - query: query-greater-weapon-focus
         about: pick
         minimum: 1
+        as-of: levels
       - query: query-weapon-focus
         about: pick
         minimum: 1
+        as-of: levels
       - query: query-weapon-specialization
         about: pick
         minimum: 1
+        as-of: levels
       - query: query-feat-fighter-level
         minimum: 12
+        as-of: levels
     on: Damage
     type: greater-weapon-specialization
     magnitude: 2

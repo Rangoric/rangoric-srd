@@ -14,16 +14,20 @@ cards:
         query-params:
           skill: Deception
         minimum: 1
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: combat-reflexes
         count: 1
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: feint-partner
         count: 1
+        as-of: levels
       - query: query-base-attack-bonus
         minimum: 6
+        as-of: levels
 ---
 
 # Improved Feint Partner

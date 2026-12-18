@@ -14,6 +14,7 @@ cards:
         query-params:
           id: mounted-combat
         count: 1
+        as-of: levels
 ---
 
 # Cavalry Formation
