@@ -206,6 +206,18 @@ cards:
       - subtract-query: query-hit-points-above-nonlethal
       - subtract-query: query-is-dead
       - at-least: 0
+  - id: query-temporary-hit-point-cards # each card holding temporary hit points is one source of them
+    name: "Temporary Hit Point Cards"
+    tags: [query]
+    find:
+      - cards-by-tags: temporary-hit-points
+  - id: query-temporary-hit-points # part of current hit points; lethal damage comes off them first, newest first
+    name: "Temporary Hit Points"
+    tags: [query]
+    within: query-temporary-hit-point-cards
+    steps:
+      - add-scalar: temporary-hit-points
+      - at-least: 0 # a source started below 0 never lowers current hit points
 ---
 
 ## Combat

@@ -24,6 +24,7 @@ cards:
     steps:
       - add-query: query-hit-points
       - subtract-scalar: damage
+      - add-query: query-temporary-hit-points # combat/Injury and Death
   - id: base-armor-class
     name: "Base Armor Class"
     of: AC
