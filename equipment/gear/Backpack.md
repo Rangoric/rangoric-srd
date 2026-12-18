@@ -20,7 +20,10 @@ cards:
         name: "Inventory"
         capacity:
           - tag: item
-            value: 10
+            value: query-container-room
+            query-params:
+              room: 10
+            about: holder
 ---
 
 # Backpack
