@@ -6,7 +6,7 @@ tags: [overview]
 
 How a note says what game cards it defines. The games read only a note's `cards` key and its top-level `decks` ([[#Top-level decks]]); everything else in its frontmatter (`srd-type`, `tags`, `status`, ...) is for Obsidian and the website. So tidying a note for Obsidian or the website can't break a character, and the other way round.
 
-Any note can carry `cards`, and a note can define several cards (Bull's Armor has a +2 and a +4 version). A note without `cards` has no way into the Shared Core or the other games.
+Any note can carry `cards`, and a note can define several cards (Bull's Armor has a +2 and a +4 version). A note without `cards` has no way into the Shared Core or the other games. How to write a card, so that every card is written the same way, is in [[#Writing cards]].
 
 A query card works out a number, such as a character's Strength modifier, from steps; the games change a card's values in play, the values its template lets them set (`settable-values`), without changing its template.
 
@@ -20,7 +20,7 @@ srd-type: "magic-item" # Obsidian and website data
 tags: [item, armor-ability]
 cards:
   - id: bulls-armor-2 # required: what saved characters store
-    name: "Bull's Armor +2" # optional: defaults to the note's file name
+    name: "Bull's Armor +2" # the name the sheet shows; defaults to the note's file name
     tags: [armor-ability, buff] # optional: tags from the Tag Register
     on: Strength # every other key is a card value
     type: enhancement
@@ -42,7 +42,7 @@ cards:
     cost: 200 # 2 gp
     decks:
       - id: inventory
-        name: Inventory
+        name: "Inventory"
         capacity: # missing: only its starting cards; a number or unlimited: any card; 0 holds nothing; rows: by tag
           - tag: item
             value: 10
@@ -68,11 +68,11 @@ cards:
 ## Rules
 
 - **Plural keys hold lists** (`cards`, `tags`, `decks`, `effects`, `steps`, `find`, `prerequisites`, `target-prerequisites`, `actor-prerequisites`, `scalars`, `params`); every other key holds one value, except `query-params`, a map on a prerequisite, a `-query` step (below) or a `capacity` row, and an `add-card` step's `scalars`, a map ([[#Actions]]). Only `tags`, `decks`, `effects`, `steps`, `find`, `prerequisites`, `target-prerequisites`, `actor-prerequisites`, `scalars`, `params`, a deck's `cards`, a deck's `capacity` rows, a step's `best-of`, `sum-of` and `size-weights`, a `-value` step's target, `count-cards-by-tags`, `count-uses-by-tags`, `count-size-by-tags`, `count-weight-by-tags`, `cards-by-tags` and `count-subject-tags`, a scalar's `absorbs`, and `damage-types` (on a card, an effect or a `roll` step) and `for-tags` (on a card or an effect), `conditional-when-tags` (on an effect), `creature-subtype` (on an ancestry card), and `pick-tags`, `settable-values` and `takes-ammunition` (on a card) may be lists. Items of `absorbs`, `damage-types`, `for-tags`, `conditional-when-tags`, `creature-subtype`, `pick-tags`, `settable-values` and `takes-ammunition` are words (text without spaces, not a number), and one word may be written without a list (`damage-types: fire`); anything else, such as `damage-types: bludgeoning or piercing`, is `unsupported_value` on a card (`bad_pick` for `pick-tags`, `bad_settable` for `settable-values`) and `bad_effects` on an effect.
-- **`id`**: lowercase letters, digits and `-`, unique across the whole SRD. Saved characters store it, so it stays the same when a note is renamed or moved. Every card needs one, inline starting cards too, so a saved character's ids don't move when a deck's cards are added to or reordered; an inline card without one is `missing_id`, and the card holding it is skipped. By convention, an inline card's id starts with its top card's: `belt-of-physical-might-str-con-2-strength`.
-- **`name`**: optional; defaults to the note's file name.
+- **`id`**: lowercase letters, digits and `-`, unique across the whole SRD. Saved characters store it, so it stays the same when a note is renamed or moved. Every card needs one, inline starting cards too, so a saved character's ids don't move when a deck's cards are added to or reordered; an inline card without one is `missing_id`, and the card holding it is skipped. How to write one (an inline card's starts with its top card's: `belt-of-physical-might-str-con-2-strength`) is in [[#Writing cards]].
+- **`name`**: optional; defaults to the note's file name, or to its base's name for a card on a base. Write it anyway ([[#Writing cards]]).
 - **`tags`**: optional list, from the [[Tag Register]], which card tags share with note tags: a name means the same thing on a card as on a note (a `feat` card is a feat).
 - **Tags match exactly**, case and spelling: `held` and `Held` are different tags.
-- **`effects`**: optional list of maps, one per thing the card does: a bonus (`on` or `of`, `type`, `magnitude`), a limit (`on`, `limit`, `to`), a raise to limits (`on`, `limit`, `raise`, optional `raise-tags`) or an override (`override`, see `overrides` below). A card with one effect may write it at the top level instead, but not both: any of `on`, `of`, `type`, `magnitude`, `limit`, `to`, `raise`, `raise-tags`, `for`, `for-tags`, `for-query`, `conditional-when-tags`, `conditional-when-card`, `conditional-when-query`, `conditional-minimum` or `override` at the top level beside `effects` is `bad_effects`. Changing a card's values in play overrides only the top-level form. An effect may add dice instead of a `magnitude` (`die-count`, `die-sides`, optional `damage-types`), or on `Base Damage` give an attack's base dice when they are more, and `for`, `for-tags` or `for-query` makes it count only for some attacks ([[#Weapons]]). `conditional-when-tags` (a tag or a list) makes an effect count only while the character holds a card, among those queries see, with all of those tags: Greater Rage's higher morale bonus counts only while a `raging` card is there ([[#States and rounds]]). `conditional-when-card: <card id>` makes an effect count only while the character holds a card, among those queries see, made from that card or with that `counts-as` (the match `for: <card id>` makes on an attack), and `conditional-when-card: pick` only while it holds the card's own pick (nothing while it has none; the card needs `pick-tags`, its own or its base's, else it is `bad_effects`): Armor Focus's +1 `Armor` counts only while the suit it picked is worn, not while it is carried. Unlike `for: pick`, it counts in every query, about an attack or not, and on every kind of effect. With `conditional-minimum: N` beside it, the effect counts only while the character holds N or more such cards, by the same match: Skill Focus's +6 is `conditional-when-card: pick`, `conditional-minimum: 10`, counting from the 10th rank card of the picked skill. There N is a whole number from 1 up. A value that isn't one card id or `pick` is `bad_effects`; a card id naming no card is `unknown_template`, and that effect never counts. `conditional-when-query: <query card id>` makes an effect count only while that number query, asked of the character, answers `conditional-minimum` (a whole number; 1 when left out) or more: Armor Skin's full speed in medium armor is `conditional-when-query: query-vigilante-level`, `conditional-minimum: 8` ("at 8th level"), and a class option's level is its class's level query. It works on every kind of effect (bonuses, limits, raises, dice, `Base Damage`, overrides). It is asked of the character, never about the attack being worked out (that is `for-query`), with the same cards left out as the query reading the effect; it is checked after `for`, `for-tags`, `for-query`, `conditional-when-tags` and `conditional-when-card`, and an effect with more than one conditional key must meet each. Two conditions on different cards are one query card multiplying their answers (Heavy Training's `query-heavy-training-armor-skin`: vigilante level times holding Armor Skin), and "while not" is a query answering 0 or 1 (`query-no-heavy-armor`). A number that rises with level is one effect per step, each waiting for the level it starts at (Shadow's Speed: +10 feet, and +10 more from 10th). `on: pick` (or `of: pick`) on an effect of a card that takes a pick adds to the value its pick names: the picked card's own top-level `on`, as every skill rank card writes it, so Skill Focus picking `stealth-rank` adds its +3 to `Stealth`, and picking `background-cook-rank` to `Background (cook)` alone. With no pick, or a pick whose card writes `effects`, has no `on` or writes `on: pick` itself, the effect counts nowhere. It is a bonus only: `on: pick` with `limit`, `raise`, `raise-tags`, dice or `override`, beside `for-query` or `conditional-when-query`, or on a card with no `pick-tags` (its own or its base's) is `bad_effects`. A `conditional-when-query` that isn't a card id, or a `conditional-minimum` that isn't a whole number, stands without `conditional-when-query` or `conditional-when-card`, is below 1 beside `conditional-when-card`, or stands beside both, is `bad_effects`; one naming no usable query card is `unknown_query`, a list query `bad_step`, one taking `params` `missing_param`: the card loads and that effect never counts. A query that reads the effect, through its own steps or any it reads, is `query_cycle`, as for `for-query` ([[#Weapons]]).
+- **`effects`**: optional list of maps, one per thing the card does: a bonus (`on` or `of`, `type`, `magnitude`), a limit (`on`, `limit`, `to`), a raise to limits (`on`, `limit`, `raise`, optional `raise-tags`) or an override (`override`, see `overrides` below). A card with one effect may write it at the top level instead ([[#Writing cards]] says which to write), but not both: any of `on`, `of`, `type`, `magnitude`, `limit`, `to`, `raise`, `raise-tags`, `for`, `for-tags`, `for-query`, `conditional-when-tags`, `conditional-when-card`, `conditional-when-query`, `conditional-minimum` or `override` at the top level beside `effects` is `bad_effects`. Changing a card's values in play overrides only the top-level form. An effect may add dice instead of a `magnitude` (`die-count`, `die-sides`, optional `damage-types`), or on `Base Damage` give an attack's base dice when they are more, and `for`, `for-tags` or `for-query` makes it count only for some attacks ([[#Weapons]]). `conditional-when-tags` (a tag or a list) makes an effect count only while the character holds a card, among those queries see, with all of those tags: Greater Rage's higher morale bonus counts only while a `raging` card is there ([[#States and rounds]]). `conditional-when-card: <card id>` makes an effect count only while the character holds a card, among those queries see, made from that card or with that `counts-as` (the match `for: <card id>` makes on an attack), and `conditional-when-card: pick` only while it holds the card's own pick (nothing while it has none; the card needs `pick-tags`, its own or its base's, else it is `bad_effects`): Armor Focus's +1 `Armor` counts only while the suit it picked is worn, not while it is carried. Unlike `for: pick`, it counts in every query, about an attack or not, and on every kind of effect. With `conditional-minimum: N` beside it, the effect counts only while the character holds N or more such cards, by the same match: Skill Focus's +6 is `conditional-when-card: pick`, `conditional-minimum: 10`, counting from the 10th rank card of the picked skill. There N is a whole number from 1 up. A value that isn't one card id or `pick` is `bad_effects`; a card id naming no card is `unknown_template`, and that effect never counts. `conditional-when-query: <query card id>` makes an effect count only while that number query, asked of the character, answers `conditional-minimum` (a whole number; 1 when left out) or more: Armor Skin's full speed in medium armor is `conditional-when-query: query-vigilante-level`, `conditional-minimum: 8` ("at 8th level"), and a class option's level is its class's level query. It works on every kind of effect (bonuses, limits, raises, dice, `Base Damage`, overrides). It is asked of the character, never about the attack being worked out (that is `for-query`), with the same cards left out as the query reading the effect; it is checked after `for`, `for-tags`, `for-query`, `conditional-when-tags` and `conditional-when-card`, and an effect with more than one conditional key must meet each. Two conditions on different cards are one query card multiplying their answers (Heavy Training's `query-heavy-training-armor-skin`: vigilante level times holding Armor Skin), and "while not" is a query answering 0 or 1 (`query-no-heavy-armor`). A number that rises with level is one effect per step, each waiting for the level it starts at (Shadow's Speed: +10 feet, and +10 more from 10th). `on: pick` (or `of: pick`) on an effect of a card that takes a pick adds to the value its pick names: the picked card's own top-level `on`, as every skill rank card writes it, so Skill Focus picking `stealth-rank` adds its +3 to `Stealth`, and picking `background-cook-rank` to `Background (cook)` alone. With no pick, or a pick whose card writes `effects`, has no `on` or writes `on: pick` itself, the effect counts nowhere. It is a bonus only: `on: pick` with `limit`, `raise`, `raise-tags`, dice or `override`, beside `for-query` or `conditional-when-query`, or on a card with no `pick-tags` (its own or its base's) is `bad_effects`. A `conditional-when-query` that isn't a card id, or a `conditional-minimum` that isn't a whole number, stands without `conditional-when-query` or `conditional-when-card`, is below 1 beside `conditional-when-card`, or stands beside both, is `bad_effects`; one naming no usable query card is `unknown_query`, a list query `bad_step`, one taking `params` `missing_param`: the card loads and that effect never counts. A query that reads the effect, through its own steps or any it reads, is `query_cycle`, as for `for-query` ([[#Weapons]]).
 - **`steps`**: a query card's list of steps, each a map with one key naming its action and where its number comes from:
   - `add`, `subtract`, `multiply` or `divide` a whole number (`add: 10`);
   - the same with `-query` and a query card's id (`add-query: query-dexterity`);
@@ -173,7 +173,7 @@ cards:
 - **What a deck takes** is said by its `capacity` ([[#Equipped and carried]]). A deck with no `capacity` is **closed**: it holds only its starting cards (`cards`), and an Add or a move into it is refused (`not_accepted`), except a card made from one of its starting cards' templates while it holds fewer of that template than it starts with (one put back after it was taken out). Every character has a Buffs deck (`buffs`) and a Penalties deck (`penalties`), where actions and the host put states by id ([[#States and rounds]]). New Character writes both, Buffs taking only cards tagged `buff` and Penalties only cards tagged `penalty`; either one a character's card doesn't write comes from Shared Core, taking any card. Neither is ever closed: written with no `capacity`, it takes any card. A deck with rows takes only cards with one of its tags, and a tag at `value: unlimited` takes any number. A number or `unlimited` with no rows takes any card, up to the number; write it only for a deck meant to take anything. The decks of the card a character is built from say, the same way, what each character deck takes.
 - **A character's card**: a character is built from one card, named when it is created: that card's decks, with their starting cards, and its scalars become the character's own. A card tagged `new-character` is the shell any character or monster is built on, and what an editor offers for a new character.
 - **A deck's `cards`**: each entry is either an inline card (a map, with the same keys as any card) or the id of a card defined elsewhere. A card can't end up inside itself, and a deck can't start with more cards than its capacity, nor with cards its tag limits would refuse (none of its tags, or a tag over its value; a row naming a query checks the tag only, see [[#Equipped and carried]]); both are `over_capacity`.
-- **`base`**: optional, one card id. The card is built on that card and writes only what it adds; the full card is built when the SRD loads, and a character only ever sees the built card. The base may sit in any note, and may have a `base` itself, up to 32 bases deep (`too_deep`). A `base` naming no card, or a card that was skipped, is `unknown_card`; a chain that leads back to itself, a card on itself included, is `card_cycle` for every card on it. Building only adds, never removes; a card that needs less builds on a smaller base. The built card keeps its own `id` and line, and takes:
+- **`base`**: optional, one card id. The card is built on that card and writes only what it adds ([[#Writing cards]] says when to build on one); the full card is built when the SRD loads, and a character only ever sees the built card. The base may sit in any note, and may have a `base` itself, up to 32 bases deep (`too_deep`). A `base` naming no card, or a card that was skipped, is `unknown_card`; a chain that leads back to itself, a card on itself included, is `card_cycle` for every card on it. Building only adds, never removes; a card that needs less builds on a smaller base. The built card keeps its own `id` and line, and takes:
   - `name`, `applies-to-parent`, `applies-when-query` and every single value (`magnitude`, `weight`, `uses`, `damage-types`, `for-tags`, `pick-tags`): the card's where it writes one, else the base's. An unwritten `name` is the base's, not the note's file name.
   - `tags`: the base's, then the card's own not already there. A base's `new-character` and `abstract` tags are never carried over.
   - `settable-values`: the base's, then the card's own, as `tags`: a card built on a base takes what the base takes.
@@ -184,32 +184,34 @@ cards:
   - effects: when neither writes `effects`, the top-level effect keys are single values like any other. When the card writes `effects`, the built list is the base's entries, then the card's, and a base's top-level effect becomes its first entry. Top-level effect keys on a card whose base lists `effects` are `bad_effects`.
   - `decks`: merged by id. A deck with a new id is added after the base's. A deck written out with the id of one on the base adds to it, in its place: its `cards` go after the base deck's (so the base's starting cards keep their ids on a character), and a `name` or `capacity` it writes replaces the base deck's, except that `capacity` rows merge by their tags, as a set (a row for the same tags, in any order, replaces that row's `value`, new tags add a row, the rest stay; a row sharing some of a base row's tags but not all of them is `bad_capacity`). A number or `unlimited` replaces rows, and rows replace a number. This works on a deck the base got from a top-level deck too ([[#Top-level decks]]). Naming by id a top-level deck the base already has is `bad_decks`: write the deck out to add to it. A deck that writes no `capacity` keeps its base deck's, closed included, and one that writes no `granted` keeps its base deck's.
 
-  The checks on a whole card (`params`, `uses`, attacks, actions, effects) run on the built card, and their messages say which base it was built on:
+  The checks on a whole card (`params`, `uses`, attacks, actions, effects) run on the built card, and their messages say which base it was built on. A base holds what its cards share, as Ki Pool's scalar and deck, and the Monk's Ki Pool adds its tags and an override to them; a class level adds to the level 0 it is built on:
 
   ```yaml
-  - id: bulls-armor-2
-    name: "Bull's Armor +2"
-    on: Strength
-    type: enhancement
-    magnitude: 2
-  - id: bulls-armor-4 # Strength +4
-    base: bulls-armor-2
-    name: "Bull's Armor +4"
-    magnitude: 4
-  - id: bulls-armor-str-con-2 # Strength +2 and Constitution +2
-    base: bulls-armor-2
-    name: "Bull's Armor (Str, Con +2)"
-    effects:
-      - on: Constitution
-        type: enhancement
-        magnitude: 2
+  - id: ki-pool
+    name: "Ki Pool"
+    tags: [ki-pool, abstract] # a base only: what every ki pool shares
+    scalars:
+      - id: ki-spent
+        max: query-ki-points
+        pool-tag: ki-pool
+    decks:
+      - id: ki-ability-choice
+        name: "Ki Pool Ability"
+        capacity:
+          - tag: ki-ability-choice
+            value: query-ki-ability-room
+  - id: monk-ki-pool
+    base: ki-pool # takes the scalar and the deck
+    name: "Ki Pool"
+    tags: [ki-pool/class, ki-pool/monk] # added to the base's
+    override: query-ki-ability-wisdom
   - id: fighter-level-0
-    name: Fighter
+    name: "Fighter"
     tags: [abstract] # a base only
     decks: [fighter-features, fighter-bonus-feat] # top-level decks
   - id: fighter-level-3
     base: fighter-level-0
-    name: Fighter 3
+    name: "Fighter 3"
     decks:
       - id: fighter-features # added to the base's deck
         cards: [fighter-armor-training-1]
@@ -231,7 +233,7 @@ A deck several cards share, such as the bonus feat slot each Fighter level has, 
 ```yaml
 decks:
   - id: fighter-bonus-feat
-    name: Fighter Bonus Feat
+    name: "Fighter Bonus Feat"
     capacity:
       - tag: fighter-bonus
         value: 1
@@ -261,7 +263,7 @@ A card can also apply only while a query holds: `applies-when-query: <query card
 
 ```yaml
 - id: ranger-combat-style
-  name: Combat Style
+  name: "Combat Style"
   applies-when-query: query-no-heavy-armor
   decks:
     - id: ranger-combat-style-choice
@@ -271,11 +273,11 @@ Slots are tags, not decks: a deck's `capacity` may be a list of rows, each a `ta
 
 ```yaml
 - id: basic-equipment
-  name: Basic Equipment
+  name: "Basic Equipment"
   tags: [container]
   decks:
     - id: equipped
-      name: Equipped
+      name: "Equipped"
       capacity:
         - tag: held
           value: 2
@@ -284,19 +286,19 @@ Slots are tags, not decks: a deck's `capacity` may be a list of rows, each a `ta
         - tag: slotless
           value: unlimited
 - id: inventory
-  name: Inventory
+  name: "Inventory"
   tags: [container]
   applies-to-parent: false
   decks:
     - id: carried
-      name: Carried
+      name: "Carried"
 - id: dropped-items # a thrown weapon lands here (combat/Combat Actions)
-  name: Dropped Items
+  name: "Dropped Items"
   tags: [container]
   applies-to-parent: false
   decks:
     - id: dropped
-      name: Dropped
+      name: "Dropped"
       capacity:
         - tag: item
           value: unlimited
@@ -347,7 +349,8 @@ A weapon is an item card with one or more attacks. Each attack is a card in the 
   decks:
     - id: attacks
       cards: # piercing shown; a dagger deals piercing or slashing, so it also has Melee and Thrown slashing cards
-        - name: Melee
+        - id: dagger-melee-piercing
+          name: "Melee, piercing"
           tags: [melee]
           die-count: 1
           die-sides: 4
@@ -355,7 +358,8 @@ A weapon is an item card with one or more attacks. Each attack is a card in the 
           damage-types: [piercing]
           attack-query: query-weapon-melee-attack
           damage-query: query-weapon-strength-damage
-        - name: Thrown
+        - id: dagger-thrown-piercing
+          name: "Thrown, piercing"
           tags: [ranged, thrown]
           die-count: 1
           die-sides: 4
@@ -426,7 +430,7 @@ Any Recoil step may have `prerequisites`, written as on a card ([[#Rules]]), che
 
 ```yaml
 - id: barbarian-end-rage
-  name: End Rage
+  name: "End Rage"
   tags: [action]
   recoil:
     - add-card: barbarian-rage-fatigue
@@ -537,7 +541,7 @@ A card that holds temporary hit points is tagged `temporary-hit-points`, goes in
 
 ```yaml
 - id: barbarian-raging
-  name: Raging
+  name: "Raging"
   tags: [buff, raging, unique]
   prerequisites:
     - query: query-fatigued
@@ -552,7 +556,7 @@ A card that holds temporary hit points is tagged `temporary-hit-points`, goes in
   ends-with: barbarian-end-rage
   decks:
     - id: actions
-      name: Actions
+      name: "Actions"
       cards: [barbarian-end-rage]
 - id: barbarian-rage-fatigue
   base: fatigued
@@ -572,42 +576,68 @@ A card tagged `sheet` says what a character sheet shows, in order: each of its d
 
 ```yaml
 - id: character-sheet
-  name: Character Sheet
+  name: "Character Sheet"
   tags: [sheet]
   decks:
     - id: abilities
-      name: Abilities
+      name: "Abilities"
       cards: [row-strength, row-strength-modifier]
     - id: feats
-      name: Feats
+      name: "Feats"
       cards: [row-feats]
     - id: languages
-      name: Languages
+      name: "Languages"
       cards: [row-languages]
 - id: row-strength
-  name: STR
+  name: "STR"
   row: value
   query: query-strength
 - id: row-strength-modifier
-  name: STR mod
+  name: "STR mod"
   row: value
   query: query-strength-modifier
 - id: row-feats
-  name: Feats
+  name: "Feats"
   row: list
   query: query-feats
 - id: query-feats
-  name: Feats
+  name: "Feats"
   tags: [query]
   find:
     - cards-by-tags: feat
 - id: row-languages
-  name: Languages
+  name: "Languages"
   row: deck
   deck: languages
 ```
 
 A row whose `row` is anything else, a value or list row without `query` or a deck or attacks row without `deck` is left off the sheet and reported; a `query` naming no query card is reported too (`unknown_query`), but the row stays and shows 0 (a list row shows nothing). A list row naming a number query is `not_a_list`, and stays empty. A `threat-query`, `multiplier-query`, `confirm-query`, `hands-query` or `nonlethal-query` naming no query card is reported the same way; the row stays, uses each attack's own values, confirms no threat automatically, lists attacks by their grip alone and marks no attack as nonlethal.
+
+## Writing cards
+
+The rules above say what a card may hold. This section says how to write one, so a card writer (a person, an import, a script) writes each choice one way and a reviewer can point at the rule. Nothing here is loader behavior: every rule is one the loader already accepts.
+
+- **Where a card goes**: in the note that holds the rule text it follows, beside that rule's block, so the rule and its cards are as close together as they can be. A shared piece (a query several notes use) goes with the rule that defines it. Ki Pool's base card and its queries sit in [[rangoric-srd/rules/Ki Pool|Ki Pool]], and the Monk's own `monk-ki-pool` sits in the Monk note.
+- **Enforce with tags when tags can**: a rule that capacity rows by tag, `uses` or `unique` can enforce is enforced that way, not left to the note's text or to new code. A class's bonus feats are a deck with a `fighter-bonus` capacity row, not a sentence a character has to remember.
+- **One effect, or a list**: a card with one effect writes it at the top level (`monk-ac-bonus-1`: `on`, `type`, `magnitude`); a card with two or more writes `effects`. Three cases write `effects` even for one:
+  - a weapon, an attack card or ammunition, or the base of one, because the card's own values are attack values and would be read as the effect;
+  - a dice effect (`die-count`, `die-sides`), because those are not top-level effect keys, and a base's top-level dice would not carry into a child's list (`monk-unarmed-damage-1d8`);
+  - a card on a base that adds an effect to the base's (`adept-spellcasting-3`): the loader needs the list when the base lists `effects`, and when the base's effect is top level, top-level keys would replace its values instead of adding one.
+
+  A card on a base writes top-level effect keys only to change its base's one effect, such as a bigger `magnitude`. The top-level form is the short one, and the only one a game can change in play (`settable-values`); the exceptions are the cases where it would mean something else.
+
+- **A base, or a full card**: build on a base when cards share more than their one effect and name: decks, steps, an action's lists, scalars, prerequisites (class levels on an `abstract` level 0, spells on `spell`, ki pools on `ki-pool`, an action's variants on the action). Tiers that differ only in their effect's values (`monk-fast-movement-10`, `monk-fast-movement-20`, ...) are full cards, each beside its line of the rule: a tier reads alone, and no tier depends on another. A shared part that isn't a card a character holds goes on an `abstract` base. Never build a tier on another tier.
+- **Ids**: lowercase words of the rule's own name, joined by `-`, in the family the card belongs to:
+  - a query card starts `query-`, and every card starting `query-` is a query card;
+  - `spell-<spell>`, `<class>-level-N`, `<class>-spellcasting`, `trait-<trait>`, `<skill>-rank`, `language-<language>`, `class-skill-<skill>`;
+  - a feat is the feat's name with no prefix, and a class feature is `<class>-<feature>`;
+  - a tier ends in its value or its step (`monk-fast-movement-10`, `monk-unarmed-damage-1d6`);
+  - a weapon's attack card is `<weapon>-<mode>-<damage type>` (`dagger-thrown-piercing`);
+  - an inline card's id starts with its top card's.
+
+  An id never changes once written, even when it breaks a pattern, since saved characters store it: the patterns are for new cards.
+
+- **Names**: every card writes `name`, in double quotes, as the sheet should show it, unless it is on a base whose name it shares (the cards of a weapon-training group). A deck's `name` is quoted too. A level card is "Fighter 3" on a base named "Fighter"; a tier carries its value ("Fast Movement +10 ft.", "Unarmed Damage 1d6"); a variant, or a name another card also has, adds what tells it apart in parentheses ("Stunning Fist (Fatigued)", "Stunning Fist (Monk)").
 
 ## Keys and units
 
