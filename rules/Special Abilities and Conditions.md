@@ -3,6 +3,12 @@ srd-type: "overview"
 section: "Rules"
 status: draft
 pi-review: scanned 2026-10-15
+decks: # top-level
+  - id: becoming-even-more-fearful # the stronger condition a fear effect made, held inside that effect's card
+    name: "Becoming Even More Fearful"
+    capacity:
+      - tag: [frightened, panicked]
+        value: 1
 cards:
   - id: darkvision
     name: "Darkvision"
@@ -149,6 +155,29 @@ cards:
   - id: shaken # -2 on attack rolls, defenses, skill checks and ability checks (query-condition-penalty); two count once
     name: "Shaken"
     tags: [penalty, shaken]
+    decks: [becoming-even-more-fearful]
+    when-added: # made shaken while shaken: frightened; while frightened or panicked: panicked (Becoming Even More Fearful)
+      - add-card: frightened
+        deck: becoming-even-more-fearful
+        prerequisites:
+          - query: query-shaken
+            minimum: 1
+          - query: query-frightened
+            maximum: 0
+          - query: query-panicked
+            maximum: 0
+      - add-card: panicked
+        deck: becoming-even-more-fearful
+        prerequisites:
+          - query: query-frightened
+            minimum: 1
+      - add-card: panicked # a panicked creature counts as at least frightened (rules call)
+        deck: becoming-even-more-fearful
+        prerequisites:
+          - query: query-panicked
+            minimum: 1
+          - query: query-frightened
+            maximum: 0
   - id: sickened # -2 on attack rolls, defenses, skill checks and ability checks (query-condition-penalty), and on weapon damage rolls
     name: "Sickened"
     tags: [penalty, sickened]
@@ -209,6 +238,16 @@ cards:
   - id: frightened # shaken (query-shaken counts it, so the -2 counts once), and flees: query-frightened reads it
     name: "Frightened"
     tags: [penalty, shaken, frightened]
+    decks: [becoming-even-more-fearful]
+    when-added: # made frightened while shaken or frightened: panicked
+      - add-card: panicked
+        deck: becoming-even-more-fearful
+        prerequisites:
+          - query: query-shaken
+            minimum: 1
+  - id: panicked # flees and can take no other actions; shaken (query-shaken counts it, so the -2 counts once): query-panicked reads it
+    name: "Panicked"
+    tags: [penalty, shaken, panicked]
   - id: query-dazed # 1 while the character is dazed, however many cards say so
     name: "Dazed"
     tags: [query]
@@ -220,6 +259,12 @@ cards:
     tags: [query]
     steps:
       - count-cards-by-tags: frightened
+      - at-most: 1
+  - id: query-panicked # 1 while the character is panicked, however many cards say so
+    name: "Panicked"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: panicked
       - at-most: 1
   - id: negative-level # one temporary negative level (Energy Drain and Negative Levels)
     name: "Negative Level"
