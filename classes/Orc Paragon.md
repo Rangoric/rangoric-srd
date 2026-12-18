@@ -11,6 +11,92 @@ skill-points: "2 + Int modifier"
 ancestry: "[[rangoric-srd/ancestries/Orc|orcs]]"
 status: draft
 pi-review: 2026-11-09
+decks:
+  - id: orc-paragon-features
+    name: "Class Features"
+    cards: [hit-die-d10, bab-full, fortitude-good, reflex-poor, will-poor, skill-points-2]
+cards:
+  - id: orc-paragon-level-0
+    name: "Orc Paragon"
+    tags: [class-level, class-level/orc-paragon, level-slot, abstract, unique]
+    prerequisites:
+      - query: query-orc-paragon-ancestry
+        count: 1
+        as-of: levels
+      - query: query-class-levels # Divided Ancestry: orc paragon or human paragon levels, not both
+        query-params:
+          class: class-level/human-paragon
+        maximum: 0
+    decks: [orc-paragon-features]
+  - id: query-orc-paragon-ancestry # who may take orc paragon levels: an orc, or a half-orc after a half-orc paragon level (Half-Orc Paragon's Divided Ancestry)
+    name: "Orc Paragon Ancestry"
+    tags: [query]
+    find:
+      - cards-by-template: orc
+      - cards-by-template: half-orc-paragon-divided-ancestry
+  - id: orc-paragon-level-1
+    base: orc-paragon-level-0
+    name: "Orc Paragon 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/orc-paragon
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: orc-paragon-features
+        cards: [fortitude-good-bonus, orc-paragon-improved-darkvision, orc-paragon-no-light-sensitivity]
+      - id: orc-paragon-class-skills
+        name: "Class Skills"
+        cards: [class-skill-athletics, class-skill-fieldcraft, class-skill-intimidation, class-skill-perception]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, martial-weapon-proficiency, armor-proficiency-light, armor-proficiency-medium]
+  - id: orc-paragon-level-2
+    base: orc-paragon-level-0
+    name: "Orc Paragon 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/orc-paragon
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/orc-paragon
+        maximum: 1
+        as-of: levels
+    decks:
+      - id: orc-paragon-features
+        cards: [orc-paragon-elf-slayer]
+  - id: orc-paragon-level-3
+    base: orc-paragon-level-0
+    name: "Orc Paragon 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/orc-paragon
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/orc-paragon
+        maximum: 2
+        as-of: levels
+    decks:
+      - id: orc-paragon-features
+        cards: [orc-paragon-ability-boost]
+  - id: orc-paragon-improved-darkvision # no effect yet: vision ranges, workshop #1656; an arctic orc has no darkvision to improve
+    name: "Improved Darkvision (+30 ft.)"
+  - id: orc-paragon-no-light-sensitivity # no effect yet: bonuses and penalties in some surroundings, workshop #1020; it must switch light-sensitivity off once that has its effect
+    name: "No Light Sensitivity"
+  - id: orc-paragon-elf-slayer # no effect yet: +2 on weapon damage rolls against elves, a bonus against a target, workshop #1020
+    name: "Elf Slayer"
+  - id: orc-paragon-ability-boost
+    name: "Ability Boost (Str +2)"
+    on: Strength
+    type: untyped
+    magnitude: 2
 ---
 
 ## Character Classes

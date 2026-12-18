@@ -878,9 +878,17 @@ cards:
   - id: oracle-cure-spells
     name: "Cure Spells"
     tags: [oracle-choice/cure-inflict]
+    decks:
+      - id: oracle-cure-or-inflict-known
+        name: "Known Cure Spells"
+        cards: [spell-cure-minor-wounds, spell-cure-light-wounds, spell-cure-moderate-wounds, spell-cure-serious-wounds, spell-cure-critical-wounds, spell-cure-light-wounds-mass, spell-cure-moderate-wounds-mass, spell-cure-serious-wounds-mass, spell-cure-critical-wounds-mass]
   - id: oracle-inflict-spells
     name: "Inflict Spells"
     tags: [oracle-choice/cure-inflict]
+    decks:
+      - id: oracle-cure-or-inflict-known
+        name: "Known Inflict Spells"
+        cards: [spell-inflict-minor-wounds, spell-inflict-light-wounds, spell-inflict-moderate-wounds, spell-inflict-serious-wounds, spell-inflict-critical-wounds, spell-inflict-light-wounds-mass, spell-inflict-moderate-wounds-mass, spell-inflict-serious-wounds-mass, spell-inflict-critical-wounds-mass]
   - id: oracle-spells-0
     name: "Oracle Spells (0)"
     tags: [action]
@@ -894,7 +902,7 @@ cards:
               spells-known: Oracle Spells Known (0)
     do:
       - id: cast
-        cast: oracle-known-0
+        cast: [oracle-known-0, oracle-cure-or-inflict-known]
         spell-levels:
           - level: 0
             tag: [spell-level/cleric-0, spell-level/oracle-0]
@@ -927,7 +935,7 @@ cards:
           spell-level: 1
     do:
       - id: cast
-        cast: [oracle-known-0, oracle-known-1]
+        cast: [oracle-known-0, oracle-known-1, oracle-cure-or-inflict-known]
         spell-levels:
           - level: 0
             tag: [spell-level/cleric-0, spell-level/oracle-0]
@@ -964,7 +972,7 @@ cards:
           spell-level: 2
     do:
       - id: cast
-        cast: [oracle-known-0, oracle-known-1, oracle-known-2]
+        cast: [oracle-known-0, oracle-known-1, oracle-known-2, oracle-cure-or-inflict-known]
         spell-levels:
           - level: 0
             tag: [spell-level/cleric-0, spell-level/oracle-0]
@@ -1003,7 +1011,7 @@ cards:
           spell-level: 3
     do:
       - id: cast
-        cast: [oracle-known-0, oracle-known-1, oracle-known-2, oracle-known-3]
+        cast: [oracle-known-0, oracle-known-1, oracle-known-2, oracle-known-3, oracle-cure-or-inflict-known]
         spell-levels:
           - level: 0
             tag: [spell-level/cleric-0, spell-level/oracle-0]
@@ -1044,7 +1052,7 @@ cards:
           spell-level: 4
     do:
       - id: cast
-        cast: [oracle-known-0, oracle-known-1, oracle-known-2, oracle-known-3, oracle-known-4]
+        cast: [oracle-known-0, oracle-known-1, oracle-known-2, oracle-known-3, oracle-known-4, oracle-cure-or-inflict-known]
         spell-levels:
           - level: 0
             tag: [spell-level/cleric-0, spell-level/oracle-0]
@@ -1087,7 +1095,7 @@ cards:
           spell-level: 5
     do:
       - id: cast
-        cast: [oracle-known-0, oracle-known-1, oracle-known-2, oracle-known-3, oracle-known-4, oracle-known-5]
+        cast: [oracle-known-0, oracle-known-1, oracle-known-2, oracle-known-3, oracle-known-4, oracle-known-5, oracle-cure-or-inflict-known]
         spell-levels:
           - level: 0
             tag: [spell-level/cleric-0, spell-level/oracle-0]
@@ -1132,7 +1140,7 @@ cards:
           spell-level: 6
     do:
       - id: cast
-        cast: [oracle-known-0, oracle-known-1, oracle-known-2, oracle-known-3, oracle-known-4, oracle-known-5, oracle-known-6]
+        cast: [oracle-known-0, oracle-known-1, oracle-known-2, oracle-known-3, oracle-known-4, oracle-known-5, oracle-known-6, oracle-cure-or-inflict-known]
         spell-levels:
           - level: 0
             tag: [spell-level/cleric-0, spell-level/oracle-0]
@@ -1179,7 +1187,7 @@ cards:
           spell-level: 7
     do:
       - id: cast
-        cast: [oracle-known-0, oracle-known-1, oracle-known-2, oracle-known-3, oracle-known-4, oracle-known-5, oracle-known-6, oracle-known-7]
+        cast: [oracle-known-0, oracle-known-1, oracle-known-2, oracle-known-3, oracle-known-4, oracle-known-5, oracle-known-6, oracle-known-7, oracle-cure-or-inflict-known]
         spell-levels:
           - level: 0
             tag: [spell-level/cleric-0, spell-level/oracle-0]
@@ -1228,7 +1236,7 @@ cards:
           spell-level: 8
     do:
       - id: cast
-        cast: [oracle-known-0, oracle-known-1, oracle-known-2, oracle-known-3, oracle-known-4, oracle-known-5, oracle-known-6, oracle-known-7, oracle-known-8]
+        cast: [oracle-known-0, oracle-known-1, oracle-known-2, oracle-known-3, oracle-known-4, oracle-known-5, oracle-known-6, oracle-known-7, oracle-known-8, oracle-cure-or-inflict-known]
         spell-levels:
           - level: 0
             tag: [spell-level/cleric-0, spell-level/oracle-0]
@@ -1279,7 +1287,7 @@ cards:
           spell-level: 9
     do:
       - id: cast
-        cast: [oracle-known-0, oracle-known-1, oracle-known-2, oracle-known-3, oracle-known-4, oracle-known-5, oracle-known-6, oracle-known-7, oracle-known-8, oracle-known-9]
+        cast: [oracle-known-0, oracle-known-1, oracle-known-2, oracle-known-3, oracle-known-4, oracle-known-5, oracle-known-6, oracle-known-7, oracle-known-8, oracle-known-9, oracle-cure-or-inflict-known]
         spell-levels:
           - level: 0
             tag: [spell-level/cleric-0, spell-level/oracle-0]

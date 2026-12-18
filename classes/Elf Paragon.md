@@ -28,6 +28,10 @@ cards:
       - query: query-elf-paragon-ancestry
         count: 1
         as-of: levels
+      - query: query-class-levels # Divided Ancestry: elf paragon or human paragon levels, not both
+        query-params:
+          class: class-level/human-paragon
+        maximum: 0
     decks: [elf-paragon-features]
   - id: query-elf-paragon-ancestry # who may take elf paragon levels: an elf, or a half-elf after a half-elf paragon level (Half-Elf Paragon's Divided Ancestry)
     name: "Elf Paragon Ancestry"
