@@ -11,6 +11,89 @@ skill-points: "2 + Int modifier"
 ancestry: "[[rangoric-srd/ancestries/Dwarf|dwarves]]"
 status: draft
 pi-review: 2026-11-09
+decks:
+  - id: dwarf-paragon-features
+    name: "Class Features"
+    cards: [hit-die-d10, bab-full, fortitude-good, reflex-poor, will-poor, skill-points-2]
+cards:
+  - id: dwarf-paragon-level-0
+    name: "Dwarf Paragon"
+    tags: [class-level, class-level/dwarf-paragon, level-slot, abstract, unique]
+    prerequisites:
+      - query: query-dwarf-paragon-ancestry
+        count: 1
+    decks: [dwarf-paragon-features]
+  - id: dwarf-paragon-level-1
+    base: dwarf-paragon-level-0
+    name: "Dwarf Paragon 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/dwarf-paragon
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: dwarf-paragon-features
+        cards: [fortitude-good-bonus, dwarf-paragon-craft-expertise, dwarf-paragon-improved-stonecunning]
+      - id: dwarf-paragon-class-skills
+        name: "Class Skills"
+        cards: [class-skill-athletics, class-skill-dungeoneering, class-skill-fieldcraft, class-skill-intimidation, class-skill-sense-motive]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, martial-weapon-proficiency, armor-proficiency-light, armor-proficiency-medium, armor-proficiency-heavy, shield-proficiency]
+  - id: dwarf-paragon-level-2
+    base: dwarf-paragon-level-0
+    name: "Dwarf Paragon 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/dwarf-paragon
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/dwarf-paragon
+        maximum: 1
+        as-of: levels
+    decks:
+      - id: dwarf-paragon-features
+        cards: [dwarf-paragon-improved-darkvision, dwarf-paragon-save-bonus]
+  - id: dwarf-paragon-level-3
+    base: dwarf-paragon-level-0
+    name: "Dwarf Paragon 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/dwarf-paragon
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/dwarf-paragon
+        maximum: 2
+        as-of: levels
+    decks:
+      - id: dwarf-paragon-features
+        cards: [dwarf-paragon-ability-boost]
+  - id: dwarf-paragon-craft-expertise
+    name: "Craft Expertise"
+  - id: dwarf-paragon-improved-stonecunning
+    name: "Improved Stonecunning"
+  - id: dwarf-paragon-improved-darkvision
+    name: "Improved Darkvision (+30 ft.)"
+  - id: dwarf-paragon-save-bonus
+    name: "Defense Bonus"
+  - id: dwarf-paragon-ability-boost
+    name: "Ability Boost (Con +2)"
+    on: Constitution
+    type: untyped
+    magnitude: 2
+  - id: query-dwarf-paragon-ancestry
+    name: "Dwarf Paragon Ancestry"
+    tags: [query]
+    find:
+      - cards-by-template: dwarf
+      - cards-by-template: duergar
 ---
 
 ## Character Classes

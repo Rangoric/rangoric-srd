@@ -11,6 +11,112 @@ skill-points: "2 + Int modifier"
 ancestry: "[[rangoric-srd/ancestries/Elf|elves]]"
 status: draft
 pi-review: 2026-11-09
+decks:
+  - id: elf-paragon-features
+    name: "Class Features"
+    cards: [hit-die-d8, bab-medium, fortitude-poor, reflex-good, will-poor, skill-points-2]
+  - id: elf-paragon-spellcasting-level
+    name: "Spellcasting"
+    capacity:
+      - tag: spellcasting/wizard
+        value: 1
+cards:
+  - id: elf-paragon-level-0
+    name: "Elf Paragon"
+    tags: [class-level, class-level/elf-paragon, level-slot, abstract, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: elf
+        minimum: 1
+    decks: [elf-paragon-features]
+  - id: elf-paragon-level-1
+    base: elf-paragon-level-0
+    name: "Elf Paragon 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/elf-paragon
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: elf-paragon-features
+        cards: [reflex-good-bonus, elf-paragon-elfsight, elf-paragon-resist-enchantments]
+      - id: elf-paragon-class-skills
+        name: "Class Skills"
+        cards: [class-skill-athletics, class-skill-fieldcraft, class-skill-knowledge-all, class-skill-mysticism, class-skill-perception, class-skill-persuasion, class-skill-stealth]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, weapon-proficiency-rapier, weapon-proficiency-longsword, weapon-proficiency-shortbow, weapon-proficiency-longbow, armor-proficiency-light]
+  - id: elf-paragon-level-2
+    base: elf-paragon-level-0
+    name: "Elf Paragon 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/elf-paragon
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/elf-paragon
+        maximum: 1
+        as-of: levels
+    decks:
+      - id: elf-paragon-weapon-focus-feat
+        name: "Weapon Focus"
+        granted: true
+        cards: [elf-paragon-weapon-focus]
+      - elf-paragon-spellcasting-level
+  - id: elf-paragon-level-3
+    base: elf-paragon-level-0
+    name: "Elf Paragon 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/elf-paragon
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/elf-paragon
+        maximum: 2
+        as-of: levels
+    decks:
+      - id: elf-paragon-features
+        cards: [elf-paragon-ability-boost]
+      - elf-paragon-spellcasting-level
+  - id: elf-paragon-elfsight
+    name: "Elfsight"
+    effects:
+      - on: Perception
+        type: ancestry
+        magnitude: 2
+        conditional-when-card: elf-keen-senses
+      - on: Investigation
+        type: ancestry
+        magnitude: 2
+        conditional-when-card: elf-keen-senses
+  - id: elf-paragon-resist-enchantments
+    name: "Resist Enchantments"
+  - id: elf-paragon-weapon-focus
+    name: "Weapon Focus"
+    counts-as: weapon-focus
+    pick-tags: [weapon, elf-paragon-focus-weapon]
+    effects:
+      - on: Attack
+        type: weapon-focus
+        magnitude: 1
+        for: pick
+      - on: Weapon Focus
+        type: base
+        magnitude: 1
+        for: pick
+  - id: elf-paragon-ability-boost
+    name: "Ability Boost (Int +2)"
+    on: Intelligence
+    type: untyped
+    magnitude: 2
 ---
 
 ## Character Classes
