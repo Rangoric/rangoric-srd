@@ -6,10 +6,11 @@ pi-review: scanned 2026-10-15
 cards:
   - id: basic-equipment
     name: "Basic Equipment"
-    tags: [container]
+    tags: [container, unique]
     decks:
       - id: equipped
         name: "Equipped"
+        cards: [unarmed-strike]
         capacity:
           - tag: held
             value: 2
