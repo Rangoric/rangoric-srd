@@ -11,6 +11,118 @@ skill-points: "4 + Int modifier"
 ancestry: "[[rangoric-srd/ancestries/Half-Orc|half-orcs]]"
 status: draft
 pi-review: 2026-11-09
+decks:
+  - id: half-orc-paragon-features
+    name: "Class Features"
+    cards: [hit-die-d8, bab-full, fortitude-good, reflex-poor, will-poor, skill-points-4]
+cards:
+  - id: half-orc-paragon-level-0
+    name: "Half-Orc Paragon"
+    tags: [class-level, class-level/half-orc-paragon, level-slot, abstract, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: half-orc
+        minimum: 1
+    decks: [half-orc-paragon-features]
+  - id: half-orc-paragon-level-1
+    base: half-orc-paragon-level-0
+    name: "Half-Orc Paragon 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/half-orc-paragon
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: half-orc-paragon-features
+        cards: [fortitude-good-bonus, half-orc-paragon-divided-ancestry, half-orc-paragon-monstrous-mien]
+      - id: half-orc-paragon-class-skills
+        name: "Class Skills"
+        cards: [class-skill-athletics, class-skill-fieldcraft, class-skill-intimidation]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, martial-weapon-proficiency, armor-proficiency-light, armor-proficiency-medium]
+  - id: half-orc-paragon-level-2
+    base: half-orc-paragon-level-0
+    name: "Half-Orc Paragon 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/half-orc-paragon
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/half-orc-paragon
+        maximum: 1
+        as-of: levels
+    decks:
+      - id: half-orc-paragon-features
+        cards: [half-orc-paragon-rage]
+  - id: half-orc-paragon-level-3
+    base: half-orc-paragon-level-0
+    name: "Half-Orc Paragon 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/half-orc-paragon
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/half-orc-paragon
+        maximum: 2
+        as-of: levels
+    decks:
+      - id: half-orc-paragon-features
+        cards: [half-orc-paragon-ability-boost]
+  - id: half-orc-paragon-divided-ancestry
+    name: "Divided Ancestry"
+  - id: half-orc-paragon-monstrous-mien
+    name: "Monstrous Mien"
+    on: Intimidation
+    type: ancestry
+    magnitude: 2
+    conditional-when-card: half-orc-intimidating
+  - id: half-orc-paragon-rage # 4 + Con rounds as a 1st-level barbarian (2 + Con + these 2); with barbarian levels, 4 more on his own rage
+    name: "Rage"
+    effects:
+      - on: Rage Rounds
+        type: untyped
+        magnitude: 2
+        for: barbarian-rage
+      - on: Rage Rounds
+        type: untyped
+        magnitude: 2
+        for: barbarian-rage
+        conditional-when-query: query-barbarian-level
+    decks:
+      - id: half-orc-paragon-rage-ability
+        name: "Rage"
+        cards: [half-orc-paragon-rage-without-barbarian]
+  - id: half-orc-paragon-rage-without-barbarian
+    name: "Rage (no barbarian levels)"
+    tags: [conditional-grant]
+    applies-when-query: query-no-barbarian-levels
+    decks:
+      - id: half-orc-paragon-rage-granted
+        name: "Rage"
+        granted: true
+        cards: [barbarian-rage]
+  - id: query-no-barbarian-levels
+    name: "No Barbarian Levels"
+    tags: [query]
+    steps:
+      - add-query: query-barbarian-level
+      - at-most: 1
+      - multiply: -1
+      - add: 1
+  - id: half-orc-paragon-ability-boost
+    name: "Ability Boost (Str +2)"
+    on: Strength
+    type: untyped
+    magnitude: 2
 ---
 
 ## Character Classes

@@ -11,6 +11,98 @@ skill-points: "4 + Int modifier"
 ancestry: "[[rangoric-srd/ancestries/Gnome|gnomes]]"
 status: draft
 pi-review: 2026-11-09
+decks:
+  - id: gnome-paragon-features
+    name: "Class Features"
+    cards: [hit-die-d6, bab-medium, fortitude-good, reflex-poor, will-good, skill-points-4]
+  - id: gnome-paragon-spellcasting-level
+    name: "Spellcasting"
+    capacity:
+      - tag: spellcasting/bard
+        value: 1
+cards:
+  - id: gnome-paragon-level-0
+    name: "Gnome Paragon"
+    tags: [class-level, class-level/gnome-paragon, level-slot, abstract, unique]
+    prerequisites:
+      - query: query-gnome-paragon-ancestry
+        count: 1
+    decks: [gnome-paragon-features]
+  - id: query-gnome-paragon-ancestry # who may take gnome paragon levels: a gnome, or a svirfneblin (a gnome subtype with no paragon class of its own)
+    name: "Gnome Paragon Ancestry"
+    tags: [query]
+    find:
+      - cards-by-template: gnome
+      - cards-by-template: svirfneblin
+  - id: gnome-paragon-level-1
+    base: gnome-paragon-level-0
+    name: "Gnome Paragon 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/gnome-paragon
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: gnome-paragon-features
+        cards: [fortitude-good-bonus, will-good-bonus, gnome-paragon-illusion-aptitude, gnome-paragon-keen-senses]
+      - id: gnome-paragon-class-skills
+        name: "Class Skills"
+        cards: [class-skill-athletics, class-skill-deception, class-skill-knowledge-all, class-skill-mysticism, class-skill-perception, class-skill-persuasion, class-skill-stealth]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, armor-proficiency-light]
+  - id: gnome-paragon-level-2
+    base: gnome-paragon-level-0
+    name: "Gnome Paragon 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/gnome-paragon
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/gnome-paragon
+        maximum: 1
+        as-of: levels
+    decks:
+      - id: gnome-paragon-features
+        cards: [gnome-paragon-mirror-image]
+      - gnome-paragon-spellcasting-level
+  - id: gnome-paragon-level-3
+    base: gnome-paragon-level-0
+    name: "Gnome Paragon 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/gnome-paragon
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/gnome-paragon
+        maximum: 2
+        as-of: levels
+    decks:
+      - id: gnome-paragon-features
+        cards: [gnome-paragon-ability-boost]
+      - gnome-paragon-spellcasting-level
+  - id: gnome-paragon-illusion-aptitude
+    name: "Illusion Aptitude"
+  - id: gnome-paragon-keen-senses
+    name: "Keen Senses"
+    on: Perception
+    type: ancestry
+    magnitude: 2
+    conditional-when-card: gnome-keen-senses
+  - id: gnome-paragon-mirror-image
+    name: "Mirror Image"
+  - id: gnome-paragon-ability-boost
+    name: "Ability Boost (Cha +2)"
+    on: Charisma
+    type: untyped
+    magnitude: 2
 ---
 
 ## Character Classes
