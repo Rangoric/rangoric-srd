@@ -11,6 +11,267 @@ skill-points: "4 + Int modifier. (Does not include the human's bonus skill point
 ancestry: "[[rangoric-srd/ancestries/Human|humans]]"
 status: draft
 pi-review: 2026-11-09
+decks:
+  - id: human-paragon-features
+    name: "Class Features"
+    cards: [hit-die-d8, bab-medium, fortitude-poor, reflex-poor, will-good, skill-points-4]
+  - id: human-paragon-spellcasting-level # one row of a class he cast in before this level: the first row any class, the others the classes he had a level in as of it; or a class's placeholder, for a level it has no row for yet
+    name: "Spellcasting"
+    capacity:
+      - tag: spellcasting
+        value: 1
+      - tag: spellcasting/adept
+        value: query-class-levels
+        query-params:
+          class: class-level/adept
+        as-of: levels
+      - tag: spellcasting/alchemist
+        value: query-class-levels
+        query-params:
+          class: class-level/alchemist
+        as-of: levels
+      - tag: spellcasting/antipaladin
+        value: query-class-levels
+        query-params:
+          class: class-level/antipaladin
+        as-of: levels
+      - tag: spellcasting/arcanist
+        value: query-class-levels
+        query-params:
+          class: class-level/arcanist
+        as-of: levels
+      - tag: spellcasting/bard
+        value: query-class-levels
+        query-params:
+          class: class-level/bard
+        as-of: levels
+      - tag: spellcasting/bloodrager
+        value: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        as-of: levels
+      - tag: spellcasting/cleric
+        value: query-class-levels
+        query-params:
+          class: class-level/cleric
+        as-of: levels
+      - tag: spellcasting/druid
+        value: query-class-levels
+        query-params:
+          class: class-level/druid
+        as-of: levels
+      - tag: spellcasting/hunter
+        value: query-class-levels
+        query-params:
+          class: class-level/hunter
+        as-of: levels
+      - tag: spellcasting/inquisitor
+        value: query-class-levels
+        query-params:
+          class: class-level/inquisitor
+        as-of: levels
+      - tag: spellcasting/investigator
+        value: query-class-levels
+        query-params:
+          class: class-level/investigator
+        as-of: levels
+      - tag: spellcasting/magus
+        value: query-class-levels
+        query-params:
+          class: class-level/magus
+        as-of: levels
+      - tag: spellcasting/medium
+        value: query-class-levels
+        query-params:
+          class: class-level/medium
+        as-of: levels
+      - tag: spellcasting/mesmerist
+        value: query-class-levels
+        query-params:
+          class: class-level/mesmerist
+        as-of: levels
+      - tag: spellcasting/occultist
+        value: query-class-levels
+        query-params:
+          class: class-level/occultist
+        as-of: levels
+      - tag: spellcasting/oracle
+        value: query-class-levels
+        query-params:
+          class: class-level/oracle
+        as-of: levels
+      - tag: spellcasting/paladin
+        value: query-class-levels
+        query-params:
+          class: class-level/paladin
+        as-of: levels
+      - tag: spellcasting/psychic
+        value: query-class-levels
+        query-params:
+          class: class-level/psychic
+        as-of: levels
+      - tag: spellcasting/ranger
+        value: query-class-levels
+        query-params:
+          class: class-level/ranger
+        as-of: levels
+      - tag: spellcasting/shaman
+        value: query-class-levels
+        query-params:
+          class: class-level/shaman
+        as-of: levels
+      - tag: spellcasting/skald
+        value: query-class-levels
+        query-params:
+          class: class-level/skald
+        as-of: levels
+      - tag: spellcasting/sorcerer
+        value: query-class-levels
+        query-params:
+          class: class-level/sorcerer
+        as-of: levels
+      - tag: spellcasting/spiritualist
+        value: query-class-levels
+        query-params:
+          class: class-level/spiritualist
+        as-of: levels
+      - tag: spellcasting/summoner
+        value: query-class-levels
+        query-params:
+          class: class-level/summoner
+        as-of: levels
+      - tag: spellcasting/warpriest
+        value: query-class-levels
+        query-params:
+          class: class-level/warpriest
+        as-of: levels
+      - tag: spellcasting/witch
+        value: query-class-levels
+        query-params:
+          class: class-level/witch
+        as-of: levels
+      - tag: spellcasting/wizard
+        value: query-class-levels
+        query-params:
+          class: class-level/wizard
+        as-of: levels
+cards:
+  - id: human-paragon-level-0
+    name: "Human Paragon"
+    tags: [class-level, class-level/human-paragon, level-slot, abstract, unique]
+    prerequisites:
+      - query: query-human-paragon-ancestry
+        count: 1
+        as-of: levels
+      - query: query-class-levels # Divided Ancestry: elf or orc paragon levels, or human paragon levels, not both
+        query-params:
+          class: class-level/elf-paragon
+        maximum: 0
+      - query: query-class-levels
+        query-params:
+          class: class-level/orc-paragon
+        maximum: 0
+    decks: [human-paragon-features]
+  - id: query-human-paragon-ancestry # who may take human paragon levels: a human, or a half-elf or half-orc after a level of their own paragon class (Divided Ancestry)
+    name: "Human Paragon Ancestry"
+    tags: [query]
+    find:
+      - cards-by-template: human
+      - cards-by-template: half-elf-paragon-divided-ancestry
+      - cards-by-template: half-orc-paragon-divided-ancestry
+  - id: human-paragon-level-1
+    base: human-paragon-level-0
+    name: "Human Paragon 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/human-paragon
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: human-paragon-features
+        cards: [will-good-bonus, human-paragon-adaptive-learning]
+      - id: human-paragon-class-skills
+        name: "Class Skills (any ten)"
+        capacity:
+          - tag: class-skill
+            value: 10
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, armor-proficiency-light]
+      - id: human-paragon-martial-weapon
+        name: "Proficiency (one martial weapon)"
+        capacity:
+          - tag: weapon-proficiency/martial
+            value: 1
+  - id: human-paragon-level-2
+    base: human-paragon-level-0
+    name: "Human Paragon 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/human-paragon
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/human-paragon
+        maximum: 1
+        as-of: levels
+    decks:
+      - id: human-paragon-features
+        cards: [human-paragon-bonus-feat]
+      - human-paragon-spellcasting-level
+  - id: human-paragon-level-3
+    base: human-paragon-level-0
+    name: "Human Paragon 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/human-paragon
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/human-paragon
+        maximum: 2
+        as-of: levels
+    decks:
+      - id: human-paragon-features
+        cards: [human-paragon-ability-boost]
+      - human-paragon-spellcasting-level
+  - id: human-paragon-adaptive-learning # no effect: a class skill of any of his classes is already a class skill for all of them (skills/Skills Overview, Class Skills)
+    name: "Adaptive Learning"
+  - id: human-paragon-bonus-feat
+    name: "Bonus Feat"
+    decks:
+      - id: bonus-feat
+        name: "Bonus Feat"
+        capacity:
+          - tag: feat
+            value: 1
+          - tag: option-type/arcane-discovery
+            value: 0
+  - id: human-paragon-ability-boost
+    name: "Ability Boost (+2)"
+    decks:
+      - id: human-paragon-ability-boost-choice
+        name: "Ability Score +2"
+        capacity:
+          - tag: ability-increase
+            value: 3
+          - tag: ability-increase/strength
+            value: 0
+          - tag: ability-increase/dexterity
+            value: 0
+          - tag: ability-increase/constitution
+            value: 0
+          - tag: ability-increase/intelligence
+            value: 0
+          - tag: ability-increase/wisdom
+            value: 0
+          - tag: ability-increase/charisma
+            value: 0
 ---
 
 ## Character Classes

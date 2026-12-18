@@ -101,19 +101,34 @@ cards:
           class: spellcasting/paladin
           ability-for: spellcasting-ability-for/paladin
           spell-level: $spell-level
-  - id: paladin-spellcasting-4 # 3 paladin levels, not 4: only a level that adds a level of an existing class (Half-Elf Paragon 2) holds it before Paladin 4, whose own Spellcasting deck is the first
+  - id: paladin-spellcasting-4 # 3 levels, not 4, counting paladin levels and the levels a paragon added to the paladin before it had a row (its placeholder): only a level that adds a level of an existing class holds it before Paladin 4, whose own Spellcasting deck is the first
     base: paladin-spellcasting
     name: "Paladin Spellcasting 4"
     decks: [paladin-spell-levels]
     prerequisites:
-      - query: query-class-levels
-        query-params:
-          class: class-level/paladin
+      - query: query-paladin-spellcasting-levels
         minimum: 3
     effects:
       - on: Paladin Highest Spell Level
         type: base
         magnitude: 1
+  - id: paladin-spellcasting-placeholder # a level a paragon added to the paladin while it had too few levels for its first row: no spells and no caster level, sharing the row's room; swapped for a row once one fits
+    name: "Paladin Spellcasting (No Spells Yet)"
+    tags: [spellcasting]
+    prerequisites:
+      - query: query-class-levels # a class he had before adding the level
+        query-params:
+          class: class-level/paladin
+        minimum: 1
+        as-of: levels
+      - query: query-paladin-spellcasting-levels # only while the first row couldn't take its place
+        maximum: 2
+  - id: query-paladin-spellcasting-levels
+    name: "Paladin Levels for Spellcasting"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: [class-level/paladin]
+      - count-cards-by-template: paladin-spellcasting-placeholder
   - id: paladin-spellcasting-5
     base: paladin-spellcasting
     name: "Paladin Spellcasting 5"

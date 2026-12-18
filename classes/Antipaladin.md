@@ -101,19 +101,34 @@ cards:
           class: spellcasting/antipaladin
           ability-for: spellcasting-ability-for/antipaladin
           spell-level: $spell-level
-  - id: antipaladin-spellcasting-4 # 3 antipaladin levels, not 4: only a level that adds a level of an existing class (Half-Elf Paragon 2) holds it before Antipaladin 4, whose own Spellcasting deck is the first
+  - id: antipaladin-spellcasting-4 # 3 levels, not 4, counting antipaladin levels and the levels a paragon added to the antipaladin before it had a row (its placeholder): only a level that adds a level of an existing class holds it before Antipaladin 4, whose own Spellcasting deck is the first
     base: antipaladin-spellcasting
     name: "Antipaladin Spellcasting 4"
     decks: [antipaladin-spell-levels]
     prerequisites:
-      - query: query-class-levels
-        query-params:
-          class: class-level/antipaladin
+      - query: query-antipaladin-spellcasting-levels
         minimum: 3
     effects:
       - on: Antipaladin Highest Spell Level
         type: base
         magnitude: 1
+  - id: antipaladin-spellcasting-placeholder # a level a paragon added to the antipaladin while it had too few levels for its first row: no spells and no caster level, sharing the row's room; swapped for a row once one fits
+    name: "Antipaladin Spellcasting (No Spells Yet)"
+    tags: [spellcasting]
+    prerequisites:
+      - query: query-class-levels # a class he had before adding the level
+        query-params:
+          class: class-level/antipaladin
+        minimum: 1
+        as-of: levels
+      - query: query-antipaladin-spellcasting-levels # only while the first row couldn't take its place
+        maximum: 2
+  - id: query-antipaladin-spellcasting-levels
+    name: "Antipaladin Levels for Spellcasting"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: [class-level/antipaladin]
+      - count-cards-by-template: antipaladin-spellcasting-placeholder
   - id: antipaladin-spellcasting-5
     base: antipaladin-spellcasting
     name: "Antipaladin Spellcasting 5"

@@ -11,6 +11,138 @@ skill-points: "4 + Int modifier"
 ancestry: "[[rangoric-srd/ancestries/Halfling|halflings]]"
 status: draft
 pi-review: 2026-11-09
+decks:
+  - id: halfling-paragon-features
+    name: "Class Features"
+    cards: [hit-die-d6, bab-medium, fortitude-poor, reflex-good, will-poor, skill-points-4]
+cards:
+  - id: halfling-paragon-level-0
+    name: "Halfling Paragon"
+    tags: [class-level, class-level/halfling-paragon, level-slot, abstract, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: halfling
+        minimum: 1
+    decks: [halfling-paragon-features]
+  - id: halfling-paragon-level-1
+    base: halfling-paragon-level-0
+    name: "Halfling Paragon 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/halfling-paragon
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: halfling-paragon-features
+        cards: [reflex-good-bonus, halfling-paragon-athletic-prowess, halfling-paragon-save-bonus]
+      - id: halfling-paragon-class-skills
+        name: "Class Skills"
+        cards: [class-skill-athletics, class-skill-deception, class-skill-fieldcraft, class-skill-perception, class-skill-persuasion, class-skill-stealth]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, armor-proficiency-light]
+  - id: halfling-paragon-level-2
+    base: halfling-paragon-level-0
+    name: "Halfling Paragon 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/halfling-paragon
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/halfling-paragon
+        maximum: 1
+        as-of: levels
+    decks:
+      - id: halfling-paragon-features
+        cards: [halfling-paragon-thrown-weapon-mastery]
+  - id: halfling-paragon-level-3
+    base: halfling-paragon-level-0
+    name: "Halfling Paragon 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/halfling-paragon
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/halfling-paragon
+        maximum: 2
+        as-of: levels
+    decks:
+      - id: halfling-paragon-features
+        cards: [halfling-paragon-ability-boost]
+  - id: halfling-paragon-athletic-prowess # +1 on each of the three skills while he has an ancestry bonus on it: Sure-Footed's, or the arctic or desert halfling's own
+    name: "Athletic Prowess"
+    effects:
+      - on: Acrobatics
+        type: ancestry
+        magnitude: 1
+        conditional-when-card: halfling-sure-footed
+      - on: Acrobatics
+        type: ancestry
+        magnitude: 1
+        conditional-when-card: halfling-desert-halfling-sure-footed
+      - on: Athletics
+        type: ancestry
+        magnitude: 1
+        conditional-when-query: query-halfling-paragon-athletics-bonus
+      - on: Stealth
+        type: ancestry
+        magnitude: 1
+        conditional-when-query: query-halfling-paragon-stealth-bonus
+  - id: query-halfling-paragon-athletics-bonus # 1 or more while he has an ancestry bonus on Athletics: Sure-Footed's, the arctic halfling's, or both
+    name: "Halfling Ancestry Bonus on Athletics"
+    tags: [query]
+    steps:
+      - add-query: query-either-card-by-id
+        query-params:
+          first: halfling-sure-footed
+          second: halfling-arctic-halfling
+  - id: query-halfling-paragon-stealth-bonus # 1 or more while he has an ancestry bonus on Stealth: Sure-Footed's, the desert halfling's, or both
+    name: "Halfling Ancestry Bonus on Stealth"
+    tags: [query]
+    steps:
+      - add-query: query-either-card-by-id
+        query-params:
+          first: halfling-sure-footed-stealth
+          second: halfling-desert-halfling
+  - id: halfling-paragon-save-bonus # Halfling Luck's +1 on each defense to +2; Fearless's +2 against fear has no effect yet (workshop #916) and rises with this card when it does
+    name: "Defense Bonus"
+    effects:
+      - on: Fortitude
+        type: ancestry
+        magnitude: 1
+        conditional-when-card: halfling-halfling-luck
+      - on: Reflex
+        type: ancestry
+        magnitude: 1
+        conditional-when-card: halfling-halfling-luck
+      - on: Will
+        type: ancestry
+        magnitude: 1
+        conditional-when-card: halfling-halfling-luck
+  - id: halfling-paragon-thrown-weapon-mastery # +2 damage thrown (a thrown weapon, or a weapon's thrown attack) or with a sling
+    name: "Thrown Weapon Mastery"
+    effects:
+      - on: Damage
+        type: untyped
+        magnitude: 2
+        for-tags: thrown
+      - on: Damage
+        type: untyped
+        magnitude: 2
+        for: sling
+  - id: halfling-paragon-ability-boost
+    name: "Ability Boost (Dex +2)"
+    on: Dexterity
+    type: untyped
+    magnitude: 2
 ---
 
 ## Character Classes
