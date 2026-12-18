@@ -40,6 +40,7 @@ cards:
       - add-query: query-intelligence-modifier
       - add-query: query-skill-linguistics-class-bonus
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: class-skill-linguistics
     name: "Class Skill: Linguistics"
     tags: [flavor-class-skill]

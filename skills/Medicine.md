@@ -42,6 +42,7 @@ cards:
       - add-query: query-intelligence-modifier
       - add-query: query-skill-medicine-class-bonus
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: class-skill-medicine
     name: "Class Skill: Medicine"
     tags: [class-skill]

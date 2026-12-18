@@ -42,6 +42,7 @@ cards:
       - add-query: query-intelligence-modifier
       - add-query: query-skill-imitation-class-bonus
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: class-skill-imitation
     name: "Class Skill: Imitation"
     tags: [class-skill]

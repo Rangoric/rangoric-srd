@@ -45,6 +45,7 @@ cards:
       - add-query: query-armor-check-penalty
       - add-query: query-armor-check-penalty
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: query-skill-athletics-climb
     name: "Athletics to climb"
     tags: [query]
@@ -56,6 +57,7 @@ cards:
       - add-query: query-skill-athletics-class-bonus
       - add-query: query-athletics-climb-jump-armor-check-penalty
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: query-skill-athletics-jump
     name: "Athletics to jump"
     tags: [query]
@@ -68,6 +70,7 @@ cards:
       - add-query: query-athletics-climb-jump-armor-check-penalty
       - add-query: query-athletics-jump-speed-modifier
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: query-skill-athletics-jump-running-start
     name: "Athletics to jump after a running start"
     tags: [query]
@@ -80,6 +83,7 @@ cards:
       - add-query: query-athletics-climb-jump-armor-check-penalty
       - add-query: query-athletics-jump-speed-modifier
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: query-skill-athletics-swim
     name: "Athletics to swim"
     tags: [query]
@@ -91,6 +95,7 @@ cards:
       - add-query: query-skill-athletics-class-bonus
       - add-query: query-athletics-swim-armor-check-penalty
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: query-skill-athletics-swim-natural-20
     name: "Athletics to swim Natural 20"
     tags: [query]

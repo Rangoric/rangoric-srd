@@ -80,6 +80,9 @@ cards:
     apply:
       - damage: dice
         half-on-miss: reflex
+      - add-card: water-cold-blast-staggered
+        deck: penalties
+        on-hit: reflex
     recoil:
       - spend: uses-spent
   - id: water-cold-blast-staggered # 1 round

@@ -42,6 +42,7 @@ cards:
       - add-query: query-wisdom-modifier
       - add-query: query-skill-fieldcraft-class-bonus
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: query-skill-fieldcraft-follow-tracks
     name: "Fieldcraft to follow tracks"
     tags: [query]
@@ -52,6 +53,7 @@ cards:
       - add-query: query-wisdom-modifier
       - add-query: query-skill-fieldcraft-class-bonus
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: class-skill-fieldcraft
     name: "Class Skill: Fieldcraft"
     tags: [class-skill]

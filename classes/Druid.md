@@ -804,6 +804,7 @@ cards:
       - add-query: query-charisma-modifier
       - add-query: query-animal-companion-link-bonus
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: query-wild-empathy-animal-companion-by-animal-handling
     name: "Wild Empathy with an animal companion (Animal Handling)"
     tags: [query]
@@ -878,6 +879,7 @@ cards:
       - add-query: query-wild-empathy-level
       - add-query: query-charisma-modifier
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: query-wild-empathy-by-animal-handling
     name: "Wild Empathy (Animal Handling)"
     tags: [query]

@@ -42,6 +42,7 @@ cards:
       - add-query: query-intelligence-modifier
       - add-query: query-skill-investigation-class-bonus
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: query-skill-investigation-find-traps
     name: "Investigation to find traps"
     tags: [query]
@@ -52,6 +53,7 @@ cards:
       - add-query: query-intelligence-modifier
       - add-query: query-skill-investigation-class-bonus
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: class-skill-investigation
     name: "Class Skill: Investigation"
     tags: [class-skill]

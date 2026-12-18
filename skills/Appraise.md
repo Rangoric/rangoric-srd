@@ -40,6 +40,7 @@ cards:
       - add-query: query-intelligence-modifier
       - add-query: query-skill-appraise-class-bonus
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: class-skill-appraise
     name: "Class Skill: Appraise"
     tags: [flavor-class-skill]

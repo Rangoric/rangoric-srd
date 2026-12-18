@@ -43,6 +43,7 @@ cards:
       - add-query: query-skill-piloting-class-bonus
       - add-query: query-nonproficiency-penalty
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: class-skill-piloting
     name: "Class Skill: Piloting"
     tags: [class-skill]

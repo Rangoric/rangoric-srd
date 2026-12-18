@@ -151,6 +151,7 @@ cards:
       - add-query: query-intelligence-modifier
       - add-query: query-skill-investigation-class-bonus
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: query-skill-background-stone-or-metal # craftsman's kind of check: a Background skill, and bonuses to make things of stone or metal
     name: "Background to make things of stone or metal"
     tags: [query]
@@ -167,6 +168,7 @@ cards:
         query-params:
           skill: $skill
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: dwarf-languages
     name: "Languages"
     tags: [ancestry-slot/dwarf-languages]

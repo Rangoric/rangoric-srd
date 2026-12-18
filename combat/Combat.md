@@ -136,6 +136,7 @@ cards:
         sum-of: [untyped, penalty]
       - add-query: query-nonproficiency-penalty
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: query-ranged
     name: "Ranged"
     tags: [query]
@@ -148,6 +149,7 @@ cards:
         sum-of: [untyped, penalty]
       - add-query: query-nonproficiency-penalty
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: query-melee-touch-attack # a melee touch attack made without a weapon (Touch Attacks, under Armor Class)
     name: "Melee Touch Attack"
     tags: [query]

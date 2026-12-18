@@ -49,6 +49,9 @@ cards:
     apply:
       - damage: dice
         half-on-miss: fortitude
+      - add-card: earth-acid-cloud-sickened
+        deck: penalties
+        on-hit: fortitude
     recoil:
       - spend: uses-spent
   - id: earth-acid-cloud-sickened # 1 round

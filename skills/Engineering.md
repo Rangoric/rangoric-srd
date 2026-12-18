@@ -42,6 +42,7 @@ cards:
       - add-query: query-intelligence-modifier
       - add-query: query-skill-engineering-class-bonus
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: query-skill-engineering-disarm-traps
     name: "Engineering to disarm traps"
     tags: [query]
@@ -52,6 +53,7 @@ cards:
       - add-query: query-intelligence-modifier
       - add-query: query-skill-engineering-class-bonus
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: class-skill-engineering
     name: "Class Skill: Engineering"
     tags: [class-skill]
