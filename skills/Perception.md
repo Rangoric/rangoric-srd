@@ -37,7 +37,7 @@ cards:
     tags: [query]
     steps:
       - add-value: Perception
-        best-of: [competence, insight, skill-focus, trait]
+        best-of: [competence, insight, skill-focus, trait, dazzled]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-wisdom-modifier
       - add-query: query-skill-perception-class-bonus
@@ -48,7 +48,7 @@ cards:
     tags: [query]
     steps:
       - add-value: [Perception, Perception to see]
-        best-of: [competence, insight, skill-focus, trait]
+        best-of: [competence, insight, skill-focus, trait, dazzled]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-wisdom-modifier
       - add-query: query-skill-perception-class-bonus
@@ -59,7 +59,7 @@ cards:
     tags: [query]
     steps:
       - add-value: [Perception, Perception to hear]
-        best-of: [competence, insight, skill-focus, trait]
+        best-of: [competence, insight, skill-focus, trait, dazzled]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-wisdom-modifier
       - add-query: query-skill-perception-class-bonus
