@@ -129,10 +129,32 @@ cards:
         conditional-minimum: 20
   - id: transmutation-telekinetic-fist
     name: "Telekinetic Fist"
-    tags: [arcane-school-power]
+    tags: [arcane-school-power, action]
     scalars:
       - id: uses-spent
         max: query-arcane-school-power-uses
+    decks:
+      - id: transmutation-telekinetic-fist-attack
+        name: "Fist"
+        cards: [transmutation-telekinetic-fist-fist]
+    do:
+      - id: hit
+        attack: transmutation-telekinetic-fist-attack
+    apply:
+      - damage: hit
+    recoil:
+      - spend: uses-spent
+  - id: transmutation-telekinetic-fist-fist # a ranged touch attack within 30 feet; threatens on a 20, x2 (combat/Combat Actions)
+    name: "Telekinetic Fist"
+    tags: [ranged]
+    die-count: 1
+    die-sides: 4
+    range: 30
+    range-max: 30
+    damage-types: [bludgeoning]
+    attack-query: query-ranged-touch-attack
+    damage-query: query-arcane-school-half-level
+    defense: query-ac-touch
   - id: transmutation-change-shape
     name: "Change Shape"
     tags: [arcane-school-power, arcane-school-power/change-shape]
