@@ -85,6 +85,11 @@ cards:
         magnitude: 1
         conditional-when-query: query-arcane-school-level
         conditional-minimum: 20
+      - on: Initiative Natural 20
+        type: base
+        magnitude: 1
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 20
   - id: divination-diviners-fortune
     name: "Diviner's Fortune"
     tags: [arcane-school-power]

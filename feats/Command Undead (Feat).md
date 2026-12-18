@@ -7,7 +7,7 @@ pi-review: 2026-11-10
 cards:
   - id: command-undead-feat
     name: "Command Undead"
-    tags: [feat, unique]
+    tags: [arcane-school-choice/power-over-undead, feat, unique]
     prerequisites:
       - query: query-channel-negative-energy
         minimum: 1

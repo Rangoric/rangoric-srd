@@ -56,6 +56,11 @@ cards:
         magnitude: 6
         conditional-when-query: query-arcane-school-level
         conditional-minimum: 20
+      - on: Acrobatics to fly Natural 20
+        type: base
+        magnitude: 1
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 20
   - id: air-lightning-flash
     name: "Lightning Flash"
     tags: [arcane-school-power, action]

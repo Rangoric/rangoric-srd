@@ -56,6 +56,11 @@ cards:
         magnitude: 6
         conditional-when-query: query-arcane-school-level
         conditional-minimum: 20
+      - on: Athletics to swim Natural 20
+        type: base
+        magnitude: 1
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 20
   - id: water-cold-blast
     name: "Cold Blast"
     tags: [arcane-school-power, action]

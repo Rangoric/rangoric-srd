@@ -91,6 +91,13 @@ cards:
       - add-query: query-skill-athletics-class-bonus
       - add-query: query-athletics-swim-armor-check-penalty
       - add-query: query-negative-level-penalty
+  - id: query-skill-athletics-swim-natural-20
+    name: "Athletics to swim Natural 20"
+    tags: [query]
+    steps:
+      - add-value: Athletics to swim Natural 20
+        best-of: [base]
+      - at-most: 1
   - id: query-athletics-climb-jump-armor-check-penalty
     name: "Athletics Armor Check Penalty to Climb or Jump"
     tags: [query]

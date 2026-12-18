@@ -34,6 +34,13 @@ cards:
   - id: necromancy-power-over-undead
     name: "Power over Undead"
     tags: [arcane-school-power]
+    decks:
+      - id: necromancy-power-over-undead-feat
+        name: "Bonus Feat"
+        granted: true
+        capacity:
+          - tag: arcane-school-choice/power-over-undead
+            value: 1
   - id: necromancy-grave-touch
     name: "Grave Touch"
     tags: [arcane-school-power]
