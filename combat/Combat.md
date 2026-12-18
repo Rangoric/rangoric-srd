@@ -51,7 +51,7 @@ cards:
       - add-query: query-armor
       - add-query: query-shield
       - add-value: AC
-        best-of: [base, natural-armor, deflection, insight, luck, morale, profane, sacred, stumbling-bash]
+        best-of: [base, natural-armor, deflection, insight, luck, morale, profane, sacred, stumbling-bash, blinded]
         sum-of: [circumstance, dodge, untyped, penalty]
       - add-query: query-dexterity-modifier
       - add-query: query-size-modifier
@@ -64,7 +64,7 @@ cards:
     tags: [query]
     steps:
       - add-value: AC
-        best-of: [base, deflection, insight, luck, morale, profane, sacred, stumbling-bash]
+        best-of: [base, deflection, insight, luck, morale, profane, sacred, stumbling-bash, blinded]
         sum-of: [circumstance, dodge, untyped, penalty]
       - add-query: query-dexterity-modifier
       - add-query: query-size-modifier
@@ -79,7 +79,7 @@ cards:
       - add-query: query-armor
       - add-query: query-shield
       - add-value: AC
-        best-of: [base, natural-armor, deflection, insight, luck, morale, profane, sacred, stumbling-bash]
+        best-of: [base, natural-armor, deflection, insight, luck, morale, profane, sacred, stumbling-bash, blinded]
         sum-of: [circumstance, untyped, penalty]
       - add-query: query-dexterity-penalty
       - add-query: query-size-modifier
@@ -132,7 +132,7 @@ cards:
       - add-query: query-strength-modifier
       - add-query: query-size-modifier
       - add-value: Melee
-        best-of: [enhancement, luck, morale, entangled]
+        best-of: [enhancement, luck, morale, entangled, dazzled]
         sum-of: [untyped, penalty]
       - add-query: query-nonproficiency-penalty
       - add-query: query-negative-level-penalty
@@ -145,7 +145,7 @@ cards:
       - add-query: query-dexterity-modifier
       - add-query: query-size-modifier
       - add-value: Ranged
-        best-of: [enhancement, luck, morale, entangled]
+        best-of: [enhancement, luck, morale, entangled, dazzled]
         sum-of: [untyped, penalty]
       - add-query: query-nonproficiency-penalty
       - add-query: query-negative-level-penalty
@@ -390,6 +390,18 @@ cards:
     tags: [query]
     steps:
       - count-cards-by-tags: hit-die
+  - id: query-hit-dice-plus-1 # Hit Dice + 1: "fewer Hit Dice than your level" is this at most the level
+    name: "Hit Dice + 1"
+    tags: [query]
+    steps:
+      - add-query: query-hit-dice
+      - add: 1
+  - id: query-hit-dice-minus-1 # Hit Dice - 1: "more Hit Dice than your level" is this at least the level
+    name: "Hit Dice - 1"
+    tags: [query]
+    steps:
+      - add-query: query-hit-dice
+      - add: -1
 ---
 
 ## Combat

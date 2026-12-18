@@ -64,6 +64,16 @@ cards:
         prerequisites:
           - query: query-living
             minimum: 1
+      - add-card: necromancy-grave-touch-frightened # a shaken living creature (as handed, before this touch's shaken) with fewer Hit Dice than the wizard level is frightened for 1 round
+        deck: penalties
+        on-hit: hit
+        prerequisites:
+          - query: query-living
+            minimum: 1
+          - query: query-shaken
+            minimum: 1
+          - query: query-hit-dice-plus-1
+            maximum-query: query-arcane-school-level
     recoil:
       - spend: uses-spent
   - id: necromancy-grave-touch-touch # a melee touch attack; it deals no damage
@@ -76,6 +86,14 @@ cards:
     base: shaken
     scalars:
       - id: duration-remaining
+    each-round:
+      - count-down: duration-remaining
+  - id: necromancy-grave-touch-frightened
+    name: "Grave Touch (Frightened)"
+    base: frightened
+    scalars:
+      - id: duration-remaining
+        start: 1
     each-round:
       - count-down: duration-remaining
   - id: necromancy-life-sight
