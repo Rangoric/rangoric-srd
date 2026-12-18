@@ -8,6 +8,9 @@ pi-review: 2026-11-08
 cards:
   - id: dwarf-improved-stonecunning
     name: "Improved Stonecunning"
+    on: Investigation to notice unusual stonework
+    type: ancestry
+    magnitude: 4
 ---
 
 # Improved Stonecunning

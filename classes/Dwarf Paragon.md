@@ -14,7 +14,7 @@ pi-review: 2026-11-09
 decks:
   - id: dwarf-paragon-features
     name: "Class Features"
-    cards: [hit-die-d10, bab-full, fortitude-good, reflex-poor, will-poor, skill-points-2]
+    cards: [hit-die-d10, bab-full, fortitude-good, reflex-poor, will-poor, skill-points-2, dwarf-paragon-level-point]
 cards:
   - id: dwarf-paragon-level-0
     name: "Dwarf Paragon"
@@ -77,8 +77,37 @@ cards:
         cards: [dwarf-paragon-ability-boost]
   - id: dwarf-paragon-craft-expertise
     name: "Craft Expertise"
+    effects: # +1 for each dwarf paragon level, while he holds a Craftsman card
+      - on: Background to make things of stone or metal
+        type: ancestry
+        magnitude: 1
+        conditional-when-query: query-dwarf-paragon-craft-expertise
+        conditional-minimum: 1
+      - on: Background to make things of stone or metal
+        type: ancestry
+        magnitude: 1
+        conditional-when-query: query-dwarf-paragon-craft-expertise
+        conditional-minimum: 2
+      - on: Background to make things of stone or metal
+        type: ancestry
+        magnitude: 1
+        conditional-when-query: query-dwarf-paragon-craft-expertise
+        conditional-minimum: 3
+  - id: query-dwarf-paragon-craft-expertise # the dwarf paragon level while he holds a Craftsman card (the dwarf's or the earth dwarf's), else 0
+    name: "Dwarf Paragon Level with Craftsman"
+    tags: [query]
+    steps:
+      - add-query: query-either-card-by-id
+        query-params:
+          first: dwarf-craftsman
+          second: dwarf-earth-dwarf-craftsman
+      - multiply-query: query-dwarf-paragon-level
   - id: dwarf-paragon-improved-stonecunning
     name: "Improved Stonecunning"
+    on: Investigation to notice unusual stonework
+    type: ancestry
+    magnitude: 2 # +2 to +4; the earth dwarf's Improved Stonecunning is +4 already
+    conditional-when-card: dwarf-stonecunning
   - id: dwarf-paragon-improved-darkvision
     name: "Improved Darkvision (+30 ft.)"
   - id: dwarf-paragon-save-bonus
@@ -88,6 +117,17 @@ cards:
     on: Constitution
     type: untyped
     magnitude: 2
+  - id: dwarf-paragon-level-point
+    name: "Dwarf Paragon Level +1"
+    on: Dwarf Paragon Level
+    type: levels
+    magnitude: 1
+  - id: query-dwarf-paragon-level
+    name: "Dwarf Paragon Level"
+    tags: [query]
+    steps:
+      - add-value: Dwarf Paragon Level
+        sum-of: [levels]
   - id: query-dwarf-paragon-ancestry
     name: "Dwarf Paragon Ancestry"
     tags: [query]
