@@ -26,7 +26,6 @@ A card that switches the ability a class casts its spells with, such as a bloodl
 - `spellcasting-ability-for/magus`
 - `spellcasting-ability-for/medium`
 - `spellcasting-ability-for/mesmerist`
-- `spellcasting-ability-for/nymph`
 - `spellcasting-ability-for/occultist`
 - `spellcasting-ability-for/oracle`
 - `spellcasting-ability-for/paladin`
