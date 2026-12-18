@@ -376,6 +376,13 @@ cards:
       - add-value: Knowledge Take 20 Where Not Allowed
         best-of: [base]
       - at-most: 1
+  - id: query-strength-check # a Strength check's bonus (Ability Checks): the Strength modifier, less negative levels and the shaken and sickened penalties
+    name: "Strength Check"
+    tags: [query]
+    steps:
+      - add-query: query-strength-modifier
+      - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
 ---
 
 ## Skills

@@ -17,7 +17,7 @@ tags: [item, weapon-group/spears, weapon-group/thrown]
 cards:
   - id: pilam
     name: "Pilam"
-    tags: [item, weapon, held, simple, one-handed, weapon-group/spears, weapon-group/thrown]
+    tags: [item, weapon, held, simple, one-handed, lodges-in-shield-on-critical, weapon-group/spears, weapon-group/thrown] # a critical, melee or thrown, imbeds it in a shield-using foe's shield
     settable-values: [size, uses]
     weight: 40
     cost: 200
@@ -51,6 +51,11 @@ cards:
     type: base
     magnitude: 1
     for: pilam
+  - id: query-weapon-lodges-in-shield-on-critical # 1 for an attack whose weapon imbeds in a shield-using foe's shield on a critical hit (a pilam)
+    name: "Lodges in Shield on a Critical"
+    tags: [query]
+    steps:
+      - count-subject-tags: lodges-in-shield-on-critical
 ---
 
 # Pilam
