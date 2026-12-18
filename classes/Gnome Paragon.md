@@ -90,12 +90,17 @@ cards:
       - gnome-paragon-spellcasting-level
   - id: gnome-paragon-illusion-aptitude
     name: "Illusion Aptitude"
-  - id: gnome-paragon-keen-senses
+  - id: gnome-paragon-keen-senses # +2 on the Perception bonus he has: the gnome's Keen Senses, or the svirfneblin's Skilled (Perception only)
     name: "Keen Senses"
-    on: Perception
-    type: ancestry
-    magnitude: 2
-    conditional-when-card: gnome-keen-senses
+    effects:
+      - on: Perception
+        type: ancestry
+        magnitude: 2
+        conditional-when-card: gnome-keen-senses
+      - on: Perception
+        type: ancestry
+        magnitude: 2
+        conditional-when-card: svirfneblin-skilled
   - id: gnome-paragon-mirror-image
     name: "Mirror Image"
   - id: gnome-paragon-ability-boost

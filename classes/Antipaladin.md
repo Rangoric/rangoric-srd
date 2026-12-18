@@ -101,7 +101,7 @@ cards:
           class: spellcasting/antipaladin
           ability-for: spellcasting-ability-for/antipaladin
           spell-level: $spell-level
-  - id: antipaladin-spellcasting-4
+  - id: antipaladin-spellcasting-4 # 3 antipaladin levels, not 4: only a level that adds a level of an existing class (Half-Elf Paragon 2) holds it before Antipaladin 4, whose own Spellcasting deck is the first
     base: antipaladin-spellcasting
     name: "Antipaladin Spellcasting 4"
     decks: [antipaladin-spell-levels]
@@ -109,7 +109,7 @@ cards:
       - query: query-class-levels
         query-params:
           class: class-level/antipaladin
-        minimum: 4
+        minimum: 3
     effects:
       - on: Antipaladin Highest Spell Level
         type: base
