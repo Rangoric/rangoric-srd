@@ -7,7 +7,7 @@ pi-review: 2026-11-10
 cards:
   - id: turn-undead
     name: "Turn Undead"
-    tags: [feat, unique]
+    tags: [arcane-school-choice/power-over-undead, feat, unique]
     prerequisites:
       - query: query-channel-positive-energy
         minimum: 1

@@ -137,10 +137,53 @@ cards:
         conditional-minimum: 20
   - id: abjuration-protective-ward
     name: "Protective Ward"
-    tags: [arcane-school-power]
+    tags: [arcane-school-power, action]
     scalars:
       - id: uses-spent
         max: query-arcane-school-power-uses
+    actor-prerequisites:
+      - query: query-intelligence-modifier
+        minimum: 1
+    recoil:
+      - spend: uses-spent
+      - add-card: abjuration-protective-ward-active
+        deck: buffs
+        scalars:
+          duration-remaining: query-intelligence-modifier
+  - id: abjuration-protective-ward-active
+    name: "Protective Ward (deflection bonus)"
+    tags: [buff, unique]
+    scalars:
+      - id: duration-remaining
+        start: 1
+    each-round:
+      - count-down: duration-remaining
+    effects: # +1, +2, +3, +4, +5 waiting for Arcane School Level 1, 5, 10, 15, 20
+      - on: AC
+        type: deflection
+        magnitude: 1
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 1
+      - on: AC
+        type: deflection
+        magnitude: 2
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 5
+      - on: AC
+        type: deflection
+        magnitude: 3
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 10
+      - on: AC
+        type: deflection
+        magnitude: 4
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 15
+      - on: AC
+        type: deflection
+        magnitude: 5
+        conditional-when-query: query-arcane-school-level
+        conditional-minimum: 20
   - id: abjuration-energy-absorption
     name: "Energy Absorption"
     tags: [arcane-school-power, arcane-school-power/energy-absorption]
