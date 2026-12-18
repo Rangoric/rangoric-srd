@@ -15,6 +15,11 @@ duration: "10 min./level (D)"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-glibness
+    base: spell
+    name: "Glibness"
+    tags: [spell-level/bard-3, spell-level/mesmerist-3, spell-level/skald-3, school/transmutation]
 ---
 
 # Glibness

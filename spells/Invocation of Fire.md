@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, fire]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-invocation-of-fire
+    base: spell
+    name: "Invocation of Fire"
+    tags: [spell-level/sorcerer-wizard-8, school/evocation, fire]
 ---
 
 # Invocation of Fire

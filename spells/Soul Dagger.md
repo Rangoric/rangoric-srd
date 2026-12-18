@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-soul-dagger
+    base: spell
+    name: "Soul Dagger"
+    tags: [spell-level/sorcerer-wizard-9, school/necromancy]
 ---
 
 # Soul Dagger

@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-vestment-of-the-champion
+    base: spell
+    name: "Vestment of the Champion"
+    tags: [spell-level/antipaladin-2, spell-level/paladin-2, school/abjuration]
 ---
 
 # Vestment of the Champion

@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-sculpt-simulacrum
+    base: spell
+    name: "Sculpt Simulacrum"
+    tags: [spell-level/psychic-2, spell-level/sorcerer-wizard-2, school/transmutation]
 ---
 
 # Sculpt Simulacrum

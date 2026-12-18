@@ -16,6 +16,11 @@ duration: "1 minute"
 tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-purified-calling
+    base: spell
+    name: "Purified Calling"
+    tags: [spell-level/summoner-4, school/conjuration, subschool/healing]
 ---
 
 # Purified Calling

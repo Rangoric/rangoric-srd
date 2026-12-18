@@ -23,6 +23,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation, earth]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-earth-glide
+    base: spell
+    name: "Earth Glide"
+    tags: [spell-level/alchemist-4, spell-level/bloodrager-4, spell-level/druid-4, spell-level/hunter-4, spell-level/shaman-4, spell-level/sorcerer-wizard-4, school/transmutation, earth]
 ---
 
 # Earth Glide

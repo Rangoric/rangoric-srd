@@ -24,6 +24,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, acid, cold, electricity, fire]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: spell-elemental-aura
+    base: spell
+    name: "Elemental Aura"
+    tags: [spell-level/alchemist-3, spell-level/bloodrager-3, spell-level/magus-3, spell-level/sorcerer-wizard-3, school/evocation, acid, cold, electricity, fire]
 ---
 
 # Elemental Aura

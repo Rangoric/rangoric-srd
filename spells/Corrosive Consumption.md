@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/conjuration, subschool/creation, acid]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-corrosive-consumption
+    base: spell
+    name: "Corrosive Consumption"
+    tags: [spell-level/magus-5, spell-level/sorcerer-wizard-5, school/conjuration, subschool/creation, acid]
 ---
 
 # Corrosive Consumption

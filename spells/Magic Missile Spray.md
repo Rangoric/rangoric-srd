@@ -9,6 +9,11 @@ level:
 tags: [school/evocation, force]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-magic-missile-spray
+    base: spell
+    name: "Magic Missile Spray"
+    tags: [spell-level/sorcerer-wizard-4, school/evocation, force]
 ---
 
 # Magic Missile Spray

@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-ironwood
+    base: spell
+    name: "Ironwood"
+    tags: [spell-level/druid-6, spell-level/hunter-6, spell-level/occultist-6, school/transmutation]
 ---
 
 # Ironwood

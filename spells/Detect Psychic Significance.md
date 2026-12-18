@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-detect-psychic-significance
+    base: spell
+    name: "Detect Psychic Significance"
+    tags: [spell-level/medium-0, spell-level/mesmerist-0, spell-level/occultist-0, spell-level/psychic-0, spell-level/spiritualist-0, school/divination]
 ---
 
 # Detect Psychic Significance

@@ -17,6 +17,11 @@ duration: "1 min./level"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-heroism-greater
+    base: spell
+    name: "Heroism, Greater"
+    tags: [spell-level/bard-5, spell-level/psychic-6, spell-level/skald-5, spell-level/sorcerer-wizard-6, spell-level/spiritualist-6, spell-level/summoner-6, spell-level/witch-6, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Heroism, Greater

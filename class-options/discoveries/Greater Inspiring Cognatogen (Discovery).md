@@ -17,6 +17,7 @@ cards:
         query-params:
           id: discovery-inspiring-cognatogen
         minimum: 1
+        as-of: levels
 ---
 
 # Greater Inspiring Cognatogen

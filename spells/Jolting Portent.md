@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, electricity]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-jolting-portent
+    base: spell
+    name: "Jolting Portent"
+    tags: [spell-level/cleric-7, school/evocation, electricity]
 ---
 
 # Jolting Portent

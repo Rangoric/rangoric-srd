@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-changestaff
+    base: spell
+    name: "Changestaff"
+    tags: [spell-level/druid-7, school/transmutation]
 ---
 
 # Changestaff

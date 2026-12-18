@@ -16,6 +16,11 @@ components:
 status: draft
 pi-review: 2026-11-06
 tags: [evil, school/transmutation, cold, water]
+cards:
+  - id: spell-unholy-ice-weapon
+    base: spell
+    name: "Unholy Ice Weapon"
+    tags: [spell-level/cleric-2, spell-level/inquisitor-2, evil, school/transmutation, cold, water]
 ---
 
 # Unholy Ice Weapon

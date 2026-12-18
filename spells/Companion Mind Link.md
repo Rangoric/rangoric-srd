@@ -19,6 +19,11 @@ duration: "1 minute/level"
 tags: [school/enchantment, subschool/charm, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-companion-mind-link
+    base: spell
+    name: "Companion Mind Link"
+    tags: [spell-level/druid-3, spell-level/hunter-3, spell-level/ranger-3, school/enchantment, subschool/charm, mind-affecting]
 ---
 
 # Companion Mind Link

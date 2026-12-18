@@ -9,6 +9,11 @@ duration: "1 round/level"
 tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-complete-invisibility
+    base: spell
+    name: "Complete Invisibility"
+    tags: [spell-level/sorcerer-wizard-7, school/illusion, subschool/glamer]
 ---
 
 # Complete Invisibility

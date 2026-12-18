@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy, cold]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-unshakable-chill
+    base: spell
+    name: "Unshakable Chill"
+    tags: [spell-level/bloodrager-2, spell-level/druid-2, spell-level/hunter-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/necromancy, cold]
 ---
 
 # Unshakable Chill

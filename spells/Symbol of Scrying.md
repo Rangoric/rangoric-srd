@@ -23,6 +23,11 @@ spell-resistance: "No"
 tags: [school/divination, subschool/scrying, death]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-symbol-of-scrying
+    base: spell
+    name: "Symbol of Scrying"
+    tags: [spell-level/cleric-5, spell-level/occultist-4, spell-level/sorcerer-wizard-5, spell-level/witch-5, school/divination, subschool/scrying, death]
 ---
 
 # Symbol of Scrying

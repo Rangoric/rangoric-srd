@@ -16,6 +16,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-ether-step
+    base: spell
+    name: "Ether Step"
+    tags: [spell-level/magus-5, spell-level/sorcerer-wizard-6, spell-level/summoner-5, school/transmutation]
 ---
 
 # Ether Step

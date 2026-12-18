@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/phantasm]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-mad-hallucination
+    base: spell
+    name: "Mad Hallucination"
+    tags: [spell-level/bard-2, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/illusion, subschool/phantasm]
 ---
 
 # Mad Hallucination

@@ -29,6 +29,9 @@ decks:
     capacity:
       - tag: teamwork
         value: 1
+  - id: inquisitor-spell-levels
+    name: "Spell Levels"
+    cards: [inquisitor-spells-0, inquisitor-spells-1, inquisitor-spells-2, inquisitor-spells-3, inquisitor-spells-4, inquisitor-spells-5, inquisitor-spells-6]
 cards:
   - id: inquisitor-spellcasting
     name: "Inquisitor Spellcasting"
@@ -50,6 +53,7 @@ cards:
   - id: inquisitor-spellcasting-1
     base: inquisitor-spellcasting
     name: "Inquisitor Spellcasting 1"
+    decks: [inquisitor-spell-levels]
     prerequisites:
       - query: query-class-levels
         query-params:
@@ -1015,6 +1019,282 @@ cards:
     name: "Slayer"
   - id: inquisitor-true-judgment
     name: "True Judgment"
+  - id: inquisitor-spells-0
+    name: "Inquisitor Spells (0)"
+    tags: [action]
+    decks:
+      - id: inquisitor-known-0
+        name: "Known (0)"
+        capacity:
+          - tag: spell-level/inquisitor-0
+            value: query-spells-known
+            query-params:
+              spells-known: Inquisitor Spells Known (0)
+    do:
+      - id: cast
+        cast: inquisitor-known-0
+        spell-levels:
+          - level: 0
+            tag: spell-level/inquisitor-0
+        caster-level: query-inquisitor-caster-level
+        query-params:
+          class: spellcasting/inquisitor
+          ability-for: spellcasting-ability-for/inquisitor
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+  - id: inquisitor-spells-1
+    name: "Inquisitor Spells (1st)"
+    tags: [action]
+    decks:
+      - id: inquisitor-known-1
+        name: "Known (1st)"
+        capacity:
+          - tag: spell-level/inquisitor-1
+            value: query-spells-known
+            query-params:
+              spells-known: Inquisitor Spells Known (1st)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/inquisitor
+          ability-for: spellcasting-ability-for/inquisitor
+          spells-per-day: Inquisitor Spells per Day (1st)
+          highest-spell-level: Inquisitor Highest Spell Level
+          spell-level: 1
+    do:
+      - id: cast
+        cast: [inquisitor-known-0, inquisitor-known-1]
+        spell-levels:
+          - level: 0
+            tag: spell-level/inquisitor-0
+          - level: 1
+            tag: spell-level/inquisitor-1
+        caster-level: query-inquisitor-caster-level
+        query-params:
+          class: spellcasting/inquisitor
+          ability-for: spellcasting-ability-for/inquisitor
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: inquisitor-spells-2
+    name: "Inquisitor Spells (2nd)"
+    tags: [action]
+    decks:
+      - id: inquisitor-known-2
+        name: "Known (2nd)"
+        capacity:
+          - tag: spell-level/inquisitor-2
+            value: query-spells-known
+            query-params:
+              spells-known: Inquisitor Spells Known (2nd)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/inquisitor
+          ability-for: spellcasting-ability-for/inquisitor
+          spells-per-day: Inquisitor Spells per Day (2nd)
+          highest-spell-level: Inquisitor Highest Spell Level
+          spell-level: 2
+    do:
+      - id: cast
+        cast: [inquisitor-known-0, inquisitor-known-1, inquisitor-known-2]
+        spell-levels:
+          - level: 0
+            tag: spell-level/inquisitor-0
+          - level: 1
+            tag: spell-level/inquisitor-1
+          - level: 2
+            tag: spell-level/inquisitor-2
+        caster-level: query-inquisitor-caster-level
+        query-params:
+          class: spellcasting/inquisitor
+          ability-for: spellcasting-ability-for/inquisitor
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: inquisitor-spells-3
+    name: "Inquisitor Spells (3rd)"
+    tags: [action]
+    decks:
+      - id: inquisitor-known-3
+        name: "Known (3rd)"
+        capacity:
+          - tag: spell-level/inquisitor-3
+            value: query-spells-known
+            query-params:
+              spells-known: Inquisitor Spells Known (3rd)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/inquisitor
+          ability-for: spellcasting-ability-for/inquisitor
+          spells-per-day: Inquisitor Spells per Day (3rd)
+          highest-spell-level: Inquisitor Highest Spell Level
+          spell-level: 3
+    do:
+      - id: cast
+        cast: [inquisitor-known-0, inquisitor-known-1, inquisitor-known-2, inquisitor-known-3]
+        spell-levels:
+          - level: 0
+            tag: spell-level/inquisitor-0
+          - level: 1
+            tag: spell-level/inquisitor-1
+          - level: 2
+            tag: spell-level/inquisitor-2
+          - level: 3
+            tag: spell-level/inquisitor-3
+        caster-level: query-inquisitor-caster-level
+        query-params:
+          class: spellcasting/inquisitor
+          ability-for: spellcasting-ability-for/inquisitor
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: inquisitor-spells-4
+    name: "Inquisitor Spells (4th)"
+    tags: [action]
+    decks:
+      - id: inquisitor-known-4
+        name: "Known (4th)"
+        capacity:
+          - tag: spell-level/inquisitor-4
+            value: query-spells-known
+            query-params:
+              spells-known: Inquisitor Spells Known (4th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/inquisitor
+          ability-for: spellcasting-ability-for/inquisitor
+          spells-per-day: Inquisitor Spells per Day (4th)
+          highest-spell-level: Inquisitor Highest Spell Level
+          spell-level: 4
+    do:
+      - id: cast
+        cast: [inquisitor-known-0, inquisitor-known-1, inquisitor-known-2, inquisitor-known-3, inquisitor-known-4]
+        spell-levels:
+          - level: 0
+            tag: spell-level/inquisitor-0
+          - level: 1
+            tag: spell-level/inquisitor-1
+          - level: 2
+            tag: spell-level/inquisitor-2
+          - level: 3
+            tag: spell-level/inquisitor-3
+          - level: 4
+            tag: spell-level/inquisitor-4
+        caster-level: query-inquisitor-caster-level
+        query-params:
+          class: spellcasting/inquisitor
+          ability-for: spellcasting-ability-for/inquisitor
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: inquisitor-spells-5
+    name: "Inquisitor Spells (5th)"
+    tags: [action]
+    decks:
+      - id: inquisitor-known-5
+        name: "Known (5th)"
+        capacity:
+          - tag: spell-level/inquisitor-5
+            value: query-spells-known
+            query-params:
+              spells-known: Inquisitor Spells Known (5th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/inquisitor
+          ability-for: spellcasting-ability-for/inquisitor
+          spells-per-day: Inquisitor Spells per Day (5th)
+          highest-spell-level: Inquisitor Highest Spell Level
+          spell-level: 5
+    do:
+      - id: cast
+        cast: [inquisitor-known-0, inquisitor-known-1, inquisitor-known-2, inquisitor-known-3, inquisitor-known-4, inquisitor-known-5]
+        spell-levels:
+          - level: 0
+            tag: spell-level/inquisitor-0
+          - level: 1
+            tag: spell-level/inquisitor-1
+          - level: 2
+            tag: spell-level/inquisitor-2
+          - level: 3
+            tag: spell-level/inquisitor-3
+          - level: 4
+            tag: spell-level/inquisitor-4
+          - level: 5
+            tag: spell-level/inquisitor-5
+        caster-level: query-inquisitor-caster-level
+        query-params:
+          class: spellcasting/inquisitor
+          ability-for: spellcasting-ability-for/inquisitor
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: inquisitor-spells-6
+    name: "Inquisitor Spells (6th)"
+    tags: [action]
+    decks:
+      - id: inquisitor-known-6
+        name: "Known (6th)"
+        capacity:
+          - tag: spell-level/inquisitor-6
+            value: query-spells-known
+            query-params:
+              spells-known: Inquisitor Spells Known (6th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/inquisitor
+          ability-for: spellcasting-ability-for/inquisitor
+          spells-per-day: Inquisitor Spells per Day (6th)
+          highest-spell-level: Inquisitor Highest Spell Level
+          spell-level: 6
+    do:
+      - id: cast
+        cast: [inquisitor-known-0, inquisitor-known-1, inquisitor-known-2, inquisitor-known-3, inquisitor-known-4, inquisitor-known-5, inquisitor-known-6]
+        spell-levels:
+          - level: 0
+            tag: spell-level/inquisitor-0
+          - level: 1
+            tag: spell-level/inquisitor-1
+          - level: 2
+            tag: spell-level/inquisitor-2
+          - level: 3
+            tag: spell-level/inquisitor-3
+          - level: 4
+            tag: spell-level/inquisitor-4
+          - level: 5
+            tag: spell-level/inquisitor-5
+          - level: 6
+            tag: spell-level/inquisitor-6
+        caster-level: query-inquisitor-caster-level
+        query-params:
+          class: spellcasting/inquisitor
+          ability-for: spellcasting-ability-for/inquisitor
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
 ---
 
 ## Character Classes

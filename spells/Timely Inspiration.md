@@ -16,6 +16,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-timely-inspiration
+    base: spell
+    name: "Timely Inspiration"
+    tags: [spell-level/bard-1, spell-level/skald-1, school/divination]
 ---
 
 # Timely Inspiration

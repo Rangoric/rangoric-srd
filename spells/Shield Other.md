@@ -21,6 +21,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-shield-other
+    base: spell
+    name: "Shield Other"
+    tags: [spell-level/cleric-2, spell-level/inquisitor-2, spell-level/paladin-2, spell-level/psychic-2, school/abjuration]
 ---
 
 # Shield Other

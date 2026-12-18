@@ -14,6 +14,11 @@ duration: "1 round/level"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-oath-of-peace
+    base: spell
+    name: "Oath of Peace"
+    tags: [spell-level/paladin-4, school/abjuration]
 ---
 
 # Oath of Peace

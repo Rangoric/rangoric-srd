@@ -26,6 +26,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-virtue
+    base: spell
+    name: "Virtue"
+    tags: [spell-level/apothecary-0, spell-level/cleric-0, spell-level/druid-0, spell-level/hunter-0, spell-level/inquisitor-0, spell-level/medium-0, spell-level/paladin-1, spell-level/psychic-0, spell-level/shaman-0, spell-level/spiritualist-0, spell-level/totem-mage-0, school/transmutation]
 ---
 
 # Virtue

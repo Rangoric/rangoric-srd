@@ -20,6 +20,11 @@ effect: "One or more summoned creatures, no two of which can be more than 30 ft.
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-summon-monster-iv
+    base: spell
+    name: "Summon Monster IV"
+    tags: [spell-level/antipaladin-4, spell-level/bard-4, spell-level/cleric-4, spell-level/medium-3, spell-level/psychic-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, spell-level/spiritualist-4, spell-level/summoner-3, spell-level/witch-4, school/conjuration, subschool/summoning]
 ---
 
 # Summon Monster IV

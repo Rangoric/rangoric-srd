@@ -23,6 +23,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-life-bubble
+    base: spell
+    name: "Life Bubble"
+    tags: [spell-level/cleric-5, spell-level/druid-4, spell-level/hunter-3, spell-level/occultist-4, spell-level/psychic-5, spell-level/ranger-3, spell-level/sorcerer-wizard-5, school/abjuration]
 ---
 
 # Life Bubble

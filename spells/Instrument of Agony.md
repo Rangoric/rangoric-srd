@@ -17,6 +17,11 @@ spell-resistance: "Yes (harmless, object), see text"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-instrument-of-agony
+    base: spell
+    name: "Instrument of Agony"
+    tags: [spell-level/cleric-2, spell-level/inquisitor-2, school/transmutation]
 ---
 
 # Instrument of Agony

@@ -21,6 +21,11 @@ spell-resistance: "Yes (harmless, object)"
 tags: [school/transmutation, emotion]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-weapon-of-awe
+    base: spell
+    name: "Weapon of Awe"
+    tags: [spell-level/cleric-2, spell-level/inquisitor-2, spell-level/occultist-2, spell-level/paladin-2, school/transmutation, emotion]
 ---
 
 # Weapon of Awe

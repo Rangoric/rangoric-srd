@@ -16,6 +16,11 @@ spell-resistance: "Yes (object; see text)"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-transmute-metal-to-wood
+    base: spell
+    name: "Transmute Metal to Wood"
+    tags: [spell-level/druid-7, school/transmutation]
 ---
 
 # Transmute Metal to Wood

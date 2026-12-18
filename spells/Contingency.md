@@ -18,6 +18,11 @@ duration: "One day/level (D) or until discharged"
 tags: [school/evocation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-contingency
+    base: spell
+    name: "Contingency"
+    tags: [spell-level/occultist-6, spell-level/psychic-6, spell-level/sorcerer-wizard-6, school/evocation]
 ---
 
 # Contingency

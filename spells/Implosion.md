@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/evocation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-implosion
+    base: spell
+    name: "Implosion"
+    tags: [spell-level/cleric-9, spell-level/psychic-9, school/evocation]
 ---
 
 # Implosion

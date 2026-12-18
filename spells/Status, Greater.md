@@ -17,6 +17,11 @@ target: "Creature touched"
 tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-status-greater
+    base: spell
+    name: "Status, Greater"
+    tags: [school/divination]
 ---
 
 # Status, Greater

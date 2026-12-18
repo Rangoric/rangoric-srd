@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-repel-vermin
+    base: spell
+    name: "Repel Vermin"
+    tags: [spell-level/bard-4, spell-level/cleric-4, spell-level/druid-4, spell-level/hunter-3, spell-level/ranger-3, spell-level/shaman-4, spell-level/skald-4, spell-level/totem-mage-4, school/abjuration]
 ---
 
 # Repel Vermin

@@ -21,6 +21,11 @@ spell-resistance: "No"
 status: draft
 pi-review: 2026-11-06
 tags: [good, school/conjuration, subschool/summoning]
+cards:
+  - id: spell-eagle-aerie
+    base: spell
+    name: "Eagle Aerie"
+    tags: [spell-level/druid-6, spell-level/hunter-6, spell-level/summoner-6, good, school/conjuration, subschool/summoning]
 ---
 
 # Eagle Aerie

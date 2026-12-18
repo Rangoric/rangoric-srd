@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/phantasm, emotion, fear, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-phantasmal-revenge
+    base: spell
+    name: "Phantasmal Revenge"
+    tags: [spell-level/mesmerist-6, spell-level/psychic-7, spell-level/sorcerer-wizard-7, school/illusion, subschool/phantasm, emotion, fear, mind-affecting]
 ---
 
 # Phantasmal Revenge

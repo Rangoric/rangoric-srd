@@ -19,6 +19,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-blessing-of-the-salamander
+    base: spell
+    name: "Blessing of the Salamander"
+    tags: [spell-level/druid-5, spell-level/hunter-4, spell-level/ranger-4, school/transmutation, subschool/polymorph]
 ---
 
 # Blessing of the Salamander

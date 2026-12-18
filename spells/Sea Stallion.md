@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-sea-stallion
+    base: spell
+    name: "Sea Stallion"
+    tags: [spell-level/druid-4, spell-level/hunter-4, spell-level/paladin-4, spell-level/ranger-4, school/transmutation, subschool/polymorph]
 ---
 
 # Sea Stallion

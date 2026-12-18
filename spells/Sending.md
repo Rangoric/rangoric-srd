@@ -27,6 +27,11 @@ spell-resistance: "No"
 tags: [school/evocation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-sending
+    base: spell
+    name: "Sending"
+    tags: [spell-level/alchemist-5, spell-level/cleric-4, spell-level/inquisitor-4, spell-level/medium-3, spell-level/mesmerist-3, spell-level/occultist-4, spell-level/psychic-4, spell-level/shaman-4, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, spell-level/summoner-5, school/evocation]
 ---
 
 # Sending

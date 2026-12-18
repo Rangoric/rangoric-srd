@@ -21,6 +21,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/evocation, force]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-telekinetic-charge
+    base: spell
+    name: "Telekinetic Charge"
+    tags: [spell-level/bloodrager-4, spell-level/psychic-4, spell-level/sorcerer-wizard-4, spell-level/spiritualist-4, school/evocation, force]
 ---
 
 # Telekinetic Charge

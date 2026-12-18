@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/enchantment, mind-affecting]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-psychic-surgery
+    base: spell
+    name: "Psychic Surgery"
+    tags: [spell-level/mesmerist-5, spell-level/psychic-6, school/enchantment, mind-affecting]
 ---
 
 # Psychic Surgery

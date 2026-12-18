@@ -24,6 +24,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-analyze-dweomer
+    base: spell
+    name: "Analyze Dweomer"
+    tags: [spell-level/alchemist-6, spell-level/bard-6, spell-level/occultist-6, spell-level/psychic-6, spell-level/skald-6, spell-level/sorcerer-wizard-6, spell-level/spiritualist-6, spell-level/witch-6, school/divination]
 ---
 
 # Analyze Dweomer

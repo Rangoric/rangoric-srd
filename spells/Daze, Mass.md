@@ -28,6 +28,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-daze-mass
+    base: spell
+    name: "Daze, Mass"
+    tags: [spell-level/bard-4, spell-level/inquisitor-4, spell-level/medium-3, spell-level/mesmerist-4, spell-level/occultist-4, spell-level/psychic-3, spell-level/skald-4, spell-level/sorcerer-wizard-4, spell-level/summoner-4, spell-level/witch-4, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Daze, Mass

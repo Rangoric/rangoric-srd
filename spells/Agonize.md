@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
 tags: [evil, school/evocation, pain]
+cards:
+  - id: spell-agonize
+    base: spell
+    name: "Agonize"
+    tags: [spell-level/cleric-3, spell-level/occultist-3, spell-level/psychic-4, spell-level/sorcerer-wizard-4, spell-level/summoner-4, evil, school/evocation, pain]
 ---
 
 # Agonize

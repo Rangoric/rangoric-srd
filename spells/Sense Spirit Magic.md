@@ -16,6 +16,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: spell-sense-spirit-magic
+    base: spell
+    name: "Sense Spirit Magic"
+    tags: [spell-level/shaman-1, school/divination]
 ---
 
 # Sense Spirit Magic

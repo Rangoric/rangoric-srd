@@ -20,6 +20,11 @@ duration: "1 round/level (D)"
 tags: [school/transmutation, acid, electricity, fire]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-hellmouth-lash
+    base: spell
+    name: "Hellmouth Lash"
+    tags: [spell-level/bloodrager-4, spell-level/sorcerer-wizard-4, spell-level/witch-4, school/transmutation, acid, electricity, fire]
 ---
 
 # Hellmouth Lash

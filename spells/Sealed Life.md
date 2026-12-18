@@ -16,6 +16,11 @@ spell-resistance: "Yes"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-sealed-life
+    base: spell
+    name: "Sealed Life"
+    tags: [spell-level/medium-2, spell-level/spiritualist-3, school/abjuration]
 ---
 
 # Sealed Life

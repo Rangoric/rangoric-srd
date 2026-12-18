@@ -13,6 +13,11 @@ duration: "Instantaneous (see text)"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-minions-of-death
+    base: spell
+    name: "Minions of Death"
+    tags: [spell-level/sorcerer-wizard-8, school/necromancy]
 ---
 
 # Minions of Death

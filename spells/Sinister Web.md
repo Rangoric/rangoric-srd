@@ -9,6 +9,11 @@ spell-resistance: "No"
 tags: [school/conjuration]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-sinister-web
+    base: spell
+    name: "Sinister Web"
+    tags: [spell-level/sorcerer-wizard-4, school/conjuration]
 ---
 
 # Sinister Web

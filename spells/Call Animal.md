@@ -22,6 +22,11 @@ spell-resistance: "None"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-call-animal
+    base: spell
+    name: "Call Animal"
+    tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/mesmerist-1, spell-level/ranger-1, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Call Animal

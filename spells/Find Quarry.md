@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-find-quarry
+    base: spell
+    name: "Find Quarry"
+    tags: [spell-level/hunter-4, spell-level/inquisitor-4, spell-level/occultist-5, spell-level/ranger-4, school/divination]
 ---
 
 # Find Quarry

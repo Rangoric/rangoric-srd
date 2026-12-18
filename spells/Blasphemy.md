@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [evil, school/evocation, sonic]
+cards:
+  - id: spell-blasphemy
+    base: spell
+    name: "Blasphemy"
+    tags: [spell-level/cleric-7, spell-level/inquisitor-6, evil, school/evocation, sonic]
 ---
 
 # Blasphemy

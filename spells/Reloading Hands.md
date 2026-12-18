@@ -19,6 +19,11 @@ defense: "Will (object, harmless); Spell Resistance yes (object, harmless)"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-reloading-hands
+    base: spell
+    name: "Reloading Hands"
+    tags: [spell-level/hunter-2, spell-level/magus-2, spell-level/ranger-2, spell-level/sorcerer-wizard-2, school/conjuration, subschool/creation]
 ---
 
 # Reloading Hands

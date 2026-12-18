@@ -10,6 +10,11 @@ duration: "5 rounds or less; see text"
 tags: [school/evocation, fire]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-delayed-blast-fireball
+    base: spell
+    name: "Delayed Blast Fireball"
+    tags: [spell-level/sorcerer-wizard-7, school/evocation, fire]
 ---
 
 # Delayed Blast Fireball

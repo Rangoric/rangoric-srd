@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-false-vision-greater
+    base: spell
+    name: "False Vision, Greater"
+    tags: [spell-level/bard-6, spell-level/mesmerist-6, spell-level/psychic-7, spell-level/skald-6, spell-level/sorcerer-wizard-7, school/illusion, subschool/glamer]
 ---
 
 # False Vision, Greater

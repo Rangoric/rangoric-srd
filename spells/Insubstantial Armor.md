@@ -16,6 +16,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-insubstantial-armor
+    base: spell
+    name: "Insubstantial Armor"
+    tags: [spell-level/sorcerer-wizard-2, school/transmutation]
 ---
 
 # Insubstantial Armor

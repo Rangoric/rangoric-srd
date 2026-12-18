@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/conjuration, subschool/creation, cold-iron]
 status: draft
 pi-review: 2026-11-11
+cards:
+  - id: spell-greater-iron-shards
+    base: spell
+    name: "Greater Iron Shards"
+    tags: [spell-level/bard-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, school/conjuration, subschool/creation, cold-iron]
 ---
 
 # Greater Iron Shards

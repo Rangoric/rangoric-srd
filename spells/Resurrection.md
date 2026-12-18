@@ -11,6 +11,11 @@ casting-time: "10 minutes"
 tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-resurrection
+    base: spell
+    name: "Resurrection"
+    tags: [spell-level/cleric-7, spell-level/shaman-8, spell-level/witch-8, school/conjuration, subschool/healing]
 ---
 
 # Resurrection

@@ -25,6 +25,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/pattern, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-color-spray
+    base: spell
+    name: "Color Spray"
+    tags: [spell-level/bloodrager-1, spell-level/magus-1, spell-level/mesmerist-1, spell-level/psychic-1, spell-level/sorcerer-wizard-1, school/illusion, subschool/pattern, mind-affecting]
 ---
 
 # Color Spray

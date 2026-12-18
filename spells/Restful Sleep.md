@@ -18,6 +18,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-restful-sleep
+    base: spell
+    name: "Restful Sleep"
+    tags: [spell-level/bard-1, spell-level/skald-1, school/necromancy]
 ---
 
 # Restful Sleep

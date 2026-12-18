@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, electricity]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-brilliant-arc
+    base: spell
+    name: "Brilliant Arc"
+    tags: [spell-level/sorcerer-wizard-1, school/evocation, electricity]
 ---
 
 # Brilliant Arc

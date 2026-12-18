@@ -14,6 +14,11 @@ duration: "See text"
 tags: [school/abjuration, teleportation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-destination-dispel-magic
+    base: spell
+    name: "Destination Dispel Magic"
+    tags: [spell-level/sorcerer-wizard-4, school/abjuration, teleportation]
 ---
 
 # Destination Dispel Magic

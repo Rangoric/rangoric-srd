@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-trade-items
+    base: spell
+    name: "Trade Items"
+    tags: [spell-level/bard-3, spell-level/mesmerist-3, spell-level/skald-3, spell-level/sorcerer-wizard-4, spell-level/summoner-3, school/conjuration, subschool/teleportation]
 ---
 
 # Trade Items

@@ -24,6 +24,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-detect-fey
+    base: spell
+    name: "Detect Fey"
+    tags: [spell-level/bard-1, spell-level/cleric-1, spell-level/druid-1, spell-level/faerie-hunter-1, spell-level/hunter-1, spell-level/mortal-slayer-1, spell-level/ranger-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, school/divination]
 ---
 
 # Detect Fey

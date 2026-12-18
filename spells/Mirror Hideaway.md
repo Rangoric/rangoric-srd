@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-mirror-hideaway
+    base: spell
+    name: "Mirror Hideaway"
+    tags: [spell-level/occultist-2, spell-level/psychic-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/transmutation]
 ---
 
 # Mirror Hideaway

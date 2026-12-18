@@ -18,6 +18,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-retrocognition
+    base: spell
+    name: "Retrocognition"
+    tags: [spell-level/medium-3, spell-level/occultist-3, spell-level/psychic-5, spell-level/sorcerer-wizard-7, school/divination]
 ---
 
 # Retrocognition

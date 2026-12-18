@@ -17,6 +17,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-nap-stack
+    base: spell
+    name: "Nap Stack"
+    tags: [spell-level/cleric-3, school/necromancy]
 ---
 
 # Nap Stack

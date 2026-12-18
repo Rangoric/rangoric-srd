@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-sanctuary
+    base: spell
+    name: "Sanctuary"
+    tags: [spell-level/cleric-1, spell-level/inquisitor-1, spell-level/spiritualist-1, school/abjuration]
 ---
 
 # Sanctuary

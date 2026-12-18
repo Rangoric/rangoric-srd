@@ -24,6 +24,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-darkvision-greater
+    base: spell
+    name: "Darkvision, Greater"
+    tags: [spell-level/alchemist-4, spell-level/antipaladin-4, spell-level/hunter-4, spell-level/medium-4, spell-level/occultist-4, spell-level/psychic-4, spell-level/ranger-4, spell-level/sorcerer-wizard-4, school/transmutation]
 ---
 
 # Darkvision, Greater

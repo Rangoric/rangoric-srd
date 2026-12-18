@@ -18,6 +18,11 @@ duration: "10 minutes/level"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-phantom-blood
+    base: spell
+    name: "Phantom Blood"
+    tags: [spell-level/alchemist-1, spell-level/bloodrager-1, spell-level/magus-1, spell-level/sorcerer-wizard-1, spell-level/spiritualist-1, school/necromancy]
 ---
 
 # Phantom Blood

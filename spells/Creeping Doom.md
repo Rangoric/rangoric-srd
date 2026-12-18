@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-creeping-doom
+    base: spell
+    name: "Creeping Doom"
+    tags: [spell-level/druid-7, spell-level/shaman-7, spell-level/summoner-6, school/conjuration, subschool/summoning]
 ---
 
 # Creeping Doom

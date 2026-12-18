@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/evocation, sonic]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-resounding-blow
+    base: spell
+    name: "Resounding Blow"
+    tags: [spell-level/antipaladin-4, spell-level/inquisitor-5, spell-level/paladin-4, school/evocation, sonic]
 ---
 
 # Resounding Blow

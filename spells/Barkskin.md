@@ -22,6 +22,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-barkskin
+    base: spell
+    name: "Barkskin"
+    tags: [spell-level/alchemist-2, spell-level/druid-2, spell-level/hunter-2, spell-level/ranger-2, spell-level/shaman-2, spell-level/summoner-2, school/transmutation]
 ---
 
 # Barkskin

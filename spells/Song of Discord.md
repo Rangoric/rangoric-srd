@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting, sonic]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-song-of-discord
+    base: spell
+    name: "Song of Discord"
+    tags: [spell-level/bard-5, spell-level/psychic-5, spell-level/skald-5, school/enchantment, subschool/compulsion, mind-affecting, sonic]
 ---
 
 # Song of Discord

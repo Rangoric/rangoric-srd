@@ -14,6 +14,11 @@ duration: "1 minute/level; see text"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-divine-pursuit
+    base: spell
+    name: "Divine Pursuit"
+    tags: [spell-level/inquisitor-5, school/transmutation]
 ---
 
 # Divine Pursuit

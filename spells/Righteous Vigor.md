@@ -20,6 +20,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-righteous-vigor
+    base: spell
+    name: "Righteous Vigor"
+    tags: [spell-level/inquisitor-3, spell-level/paladin-2, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Righteous Vigor

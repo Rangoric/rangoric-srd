@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/calling]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-entice-fey-lesser
+    base: spell
+    name: "Entice Fey, Lesser"
+    tags: [spell-level/bard-4, spell-level/druid-5, spell-level/hunter-4, spell-level/medium-3, spell-level/ranger-4, spell-level/skald-4, school/conjuration, subschool/calling]
 ---
 
 # Entice Fey, Lesser

@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
 tags: [evil, school/transmutation, subschool/polymorph, pain]
+cards:
+  - id: spell-excruciating-deformation
+    base: spell
+    name: "Excruciating Deformation"
+    tags: [spell-level/bloodrager-3, spell-level/psychic-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, evil, school/transmutation, subschool/polymorph, pain]
 ---
 
 # Excruciating Deformation

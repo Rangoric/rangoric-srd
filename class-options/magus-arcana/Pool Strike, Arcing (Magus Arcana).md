@@ -15,6 +15,7 @@ cards:
         query-params:
           id: magus-arcana-pool-strike
         minimum: 1
+        as-of: levels
 ---
 
 # Pool Strike, Arcing

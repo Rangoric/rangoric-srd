@@ -17,6 +17,11 @@ duration: "1 minute/level"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-aspect-of-the-stag
+    base: spell
+    name: "Aspect of the Stag"
+    tags: [spell-level/druid-4, spell-level/hunter-3, spell-level/ranger-3, school/transmutation, subschool/polymorph]
 ---
 
 # Aspect of the Stag

@@ -10,6 +10,11 @@ level:
 tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-detect-chaos
+    base: spell
+    name: "Detect Chaos"
+    tags: [spell-level/cleric-1, spell-level/inquisitor-1, spell-level/shaman-1, spell-level/spiritualist-1, school/divination]
 ---
 
 # Detect Chaos

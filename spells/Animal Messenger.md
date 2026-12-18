@@ -28,6 +28,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-animal-messenger
+    base: spell
+    name: "Animal Messenger"
+    tags: [spell-level/bard-2, spell-level/druid-2, spell-level/hunter-1, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/ranger-1, spell-level/shaman-2, spell-level/skald-2, spell-level/totem-mage-2, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Animal Messenger

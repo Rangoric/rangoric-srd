@@ -26,6 +26,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-calm-animals
+    base: spell
+    name: "Calm Animals"
+    tags: [spell-level/apothecary-1, spell-level/druid-1, spell-level/hunter-1, spell-level/psychic-1, spell-level/ranger-1, spell-level/shaman-1, spell-level/totem-mage-1, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Calm Animals

@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-lash-fey
+    base: spell
+    name: "Lash Fey"
+    tags: [spell-level/sorcerer-wizard-1, school/necromancy]
 ---
 
 # Lash Fey

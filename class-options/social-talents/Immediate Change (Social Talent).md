@@ -15,6 +15,7 @@ cards:
         query-params:
           id: social-talent-quick-change
         count: 1
+        as-of: levels
 ---
 
 # Immediate Change

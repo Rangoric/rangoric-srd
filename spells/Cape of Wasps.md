@@ -17,6 +17,11 @@ duration: "1 round/level (D)"
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-cape-of-wasps
+    base: spell
+    name: "Cape of Wasps"
+    tags: [spell-level/druid-4, spell-level/hunter-4, spell-level/witch-4, school/conjuration, subschool/summoning]
 ---
 
 # Cape of Wasps

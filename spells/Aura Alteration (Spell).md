@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/illusion]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-aura-alteration
+    base: spell
+    name: "Aura Alteration"
+    tags: [spell-level/medium-3, spell-level/mesmerist-3, spell-level/occultist-3, spell-level/psychic-4, spell-level/spiritualist-4, school/illusion]
 ---
 
 # Aura Alteration

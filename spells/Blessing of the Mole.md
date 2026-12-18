@@ -20,6 +20,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-blessing-of-the-mole
+    base: spell
+    name: "Blessing of the Mole"
+    tags: [spell-level/cleric-3, spell-level/hunter-3, spell-level/inquisitor-3, spell-level/paladin-3, spell-level/ranger-3, school/transmutation]
 ---
 
 # Blessing of the Mole

@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-enemy-hammer
+    base: spell
+    name: "Enemy Hammer"
+    tags: [spell-level/occultist-6, spell-level/psychic-6, spell-level/sorcerer-wizard-6, spell-level/spiritualist-6, school/transmutation]
 ---
 
 # Enemy Hammer

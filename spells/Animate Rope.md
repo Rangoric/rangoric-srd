@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-animate-rope
+    base: spell
+    name: "Animate Rope"
+    tags: [spell-level/bard-1, spell-level/mesmerist-1, spell-level/psychic-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, school/transmutation]
 ---
 
 # Animate Rope

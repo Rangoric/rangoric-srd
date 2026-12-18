@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-coordinated-effort
+    base: spell
+    name: "Coordinated Effort"
+    tags: [spell-level/bard-3, spell-level/inquisitor-3, spell-level/psychic-4, spell-level/skald-3, school/divination]
 ---
 
 # Coordinated Effort

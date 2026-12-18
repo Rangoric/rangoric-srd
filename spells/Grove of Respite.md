@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-grove-of-respite
+    base: spell
+    name: "Grove of Respite"
+    tags: [spell-level/druid-4, spell-level/hunter-4, spell-level/ranger-4, spell-level/shaman-5, school/conjuration, subschool/creation]
 ---
 
 # Grove of Respite

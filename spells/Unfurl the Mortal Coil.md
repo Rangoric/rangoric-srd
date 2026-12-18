@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-unfurl-the-mortal-coil
+    base: spell
+    name: "Unfurl the Mortal Coil"
+    tags: [spell-level/cleric-7, spell-level/druid-7, spell-level/sorcerer-wizard-7, school/transmutation]
 ---
 
 # Unfurl the Mortal Coil

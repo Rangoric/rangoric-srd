@@ -24,6 +24,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/phantasm, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-oneiric-horror
+    base: spell
+    name: "Oneiric Horror"
+    tags: [spell-level/bard-2, spell-level/medium-1, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-3, school/illusion, subschool/phantasm, mind-affecting]
 ---
 
 # Oneiric Horror

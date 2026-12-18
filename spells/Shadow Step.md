@@ -24,6 +24,11 @@ spell-resistance: "No"
 tags: [school/illusion, subschool/shadow, shadow]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-shadow-step
+    base: spell
+    name: "Shadow Step"
+    tags: [spell-level/bard-4, spell-level/psychic-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, spell-level/spiritualist-4, spell-level/witch-4, school/illusion, subschool/shadow, shadow]
 ---
 
 # Shadow Step

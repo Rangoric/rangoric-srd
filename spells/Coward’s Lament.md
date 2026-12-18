@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-cowards-lament
+    base: spell
+    name: "Coward’s Lament"
+    tags: [spell-level/inquisitor-4, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Coward’s Lament

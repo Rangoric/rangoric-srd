@@ -24,6 +24,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, emotion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-unshakable-zeal
+    base: spell
+    name: "Unshakable Zeal"
+    tags: [spell-level/bard-5, spell-level/inquisitor-6, spell-level/psychic-7, spell-level/skald-5, spell-level/spiritualist-6, school/enchantment, subschool/compulsion, emotion, mind-affecting]
 ---
 
 # Unshakable Zeal

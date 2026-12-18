@@ -21,6 +21,11 @@ spell-resistance: "Yes (harmless, object)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-magic-siege-engine
+    base: spell
+    name: "Magic Siege Engine"
+    tags: [spell-level/antipaladin-2, spell-level/cleric-2, spell-level/inquisitor-2, spell-level/occultist-2, spell-level/paladin-2, spell-level/sorcerer-wizard-2, school/transmutation]
 ---
 
 # Magic Siege Engine

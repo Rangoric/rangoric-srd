@@ -25,6 +25,11 @@ spell-resistance: "No"
 tags: [school/evocation, acid, cold, electricity, fire]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-elemental-touch
+    base: spell
+    name: "Elemental Touch"
+    tags: [spell-level/alchemist-2, spell-level/bloodrager-2, spell-level/magus-2, spell-level/sorcerer-wizard-2, school/evocation, acid, cold, electricity, fire]
 ---
 
 # Elemental Touch

@@ -26,6 +26,11 @@ duration: "1 minute/level (D; see text)"
 tags: [school/transmutation, earth]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-ironskin
+    base: spell
+    name: "Ironskin"
+    tags: [spell-level/alchemist-2, spell-level/antipaladin-2, spell-level/bloodrager-2, spell-level/cleric-2, spell-level/druid-2, spell-level/hunter-2, spell-level/paladin-2, spell-level/psychic-2, spell-level/ranger-2, spell-level/witch-2, school/transmutation, earth]
 ---
 
 # Ironskin

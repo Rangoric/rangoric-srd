@@ -24,6 +24,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-deceitful-veneer
+    base: spell
+    name: "Deceitful Veneer"
+    tags: [spell-level/antipaladin-3, spell-level/bard-4, spell-level/inquisitor-4, spell-level/medium-3, spell-level/mesmerist-4, spell-level/psychic-4, spell-level/skald-4, spell-level/witch-5, school/illusion, subschool/glamer]
 ---
 
 # Deceitful Veneer

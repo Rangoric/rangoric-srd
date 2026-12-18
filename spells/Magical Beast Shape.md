@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-magical-beast-shape
+    base: spell
+    name: "Magical Beast Shape"
+    tags: [spell-level/sorcerer-wizard-7, school/transmutation, subschool/polymorph]
 ---
 
 # Magical Beast Shape

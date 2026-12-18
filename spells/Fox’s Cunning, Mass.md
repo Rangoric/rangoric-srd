@@ -13,6 +13,11 @@ target: "One creature/level, no two of which can be more than 30 ft. apart"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-foxs-cunning-mass
+    base: spell
+    name: "Fox’s Cunning, Mass"
+    tags: [spell-level/bard-6, spell-level/psychic-6, spell-level/skald-6, spell-level/sorcerer-wizard-6, spell-level/summoner-6, school/transmutation]
 ---
 
 # Fox’s Cunning, Mass

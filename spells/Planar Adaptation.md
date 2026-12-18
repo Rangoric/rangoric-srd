@@ -20,6 +20,11 @@ duration: "1 hour/level (D)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-planar-adaptation
+    base: spell
+    name: "Planar Adaptation"
+    tags: [spell-level/alchemist-5, spell-level/cleric-4, spell-level/medium-4, spell-level/occultist-4, spell-level/psychic-4, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, spell-level/summoner-5, school/transmutation]
 ---
 
 # Planar Adaptation

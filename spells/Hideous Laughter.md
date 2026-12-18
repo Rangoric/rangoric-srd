@@ -26,6 +26,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-hideous-laughter
+    base: spell
+    name: "Hideous Laughter"
+    tags: [spell-level/bard-1, spell-level/medium-2, spell-level/mesmerist-1, spell-level/psychic-2, spell-level/skald-1, spell-level/sorcerer-wizard-2, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Hideous Laughter

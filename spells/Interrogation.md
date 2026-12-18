@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
 tags: [evil, school/necromancy, pain]
+cards:
+  - id: spell-interrogation
+    base: spell
+    name: "Interrogation"
+    tags: [spell-level/inquisitor-1, spell-level/mesmerist-1, spell-level/psychic-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, evil, school/necromancy, pain]
 ---
 
 # Interrogation

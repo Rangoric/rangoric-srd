@@ -12,6 +12,11 @@ duration: "See text"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-penetrate-resistance
+    base: spell
+    name: "Penetrate Resistance"
+    tags: [spell-level/sorcerer-wizard-5, school/abjuration]
 ---
 
 # Penetrate Resistance

@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/illusion, subschool/phantasm, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-mindscape-door
+    base: spell
+    name: "Mindscape Door"
+    tags: [spell-level/medium-3, spell-level/mesmerist-3, spell-level/psychic-3, spell-level/sorcerer-wizard-4, school/illusion, subschool/phantasm, mind-affecting]
 ---
 
 # Mindscape Door

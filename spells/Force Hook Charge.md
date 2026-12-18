@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, force]
 status: draft
 pi-review: 2026-11-09
+cards:
+  - id: spell-force-hook-charge
+    base: spell
+    name: "Force Hook Charge"
+    tags: [spell-level/bloodrager-3, spell-level/magus-3, spell-level/psychic-4, school/evocation, force]
 ---
 
 # Force Hook Charge

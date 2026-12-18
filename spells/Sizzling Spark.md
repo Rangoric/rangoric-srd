@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, electricity, fire]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-sizzling-spark
+    base: spell
+    name: "Sizzling Spark"
+    tags: [spell-level/sorcerer-wizard-2, school/evocation, electricity, fire]
 ---
 
 # Sizzling Spark

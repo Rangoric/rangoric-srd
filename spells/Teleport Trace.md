@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-teleport-trace
+    base: spell
+    name: "Teleport Trace"
+    tags: [spell-level/bard-4, spell-level/cleric-5, spell-level/druid-5, spell-level/hunter-5, spell-level/skald-4, spell-level/sorcerer-wizard-5, school/divination]
 ---
 
 # Teleport Trace

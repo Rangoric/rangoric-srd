@@ -17,6 +17,11 @@ duration: "See text"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-swarm-skin
+    base: spell
+    name: "Swarm Skin"
+    tags: [spell-level/druid-6, spell-level/hunter-6, spell-level/witch-6, school/transmutation]
 ---
 
 # Swarm Skin

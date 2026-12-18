@@ -18,6 +18,11 @@ spell-resistance: "No"
 status: draft
 pi-review: 2026-11-08
 tags: [evil, school/evocation]
+cards:
+  - id: spell-unholy-sword
+    base: spell
+    name: "Unholy Sword"
+    tags: [spell-level/antipaladin-4, evil, school/evocation]
 ---
 
 # Unholy Sword

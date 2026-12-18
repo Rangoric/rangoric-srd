@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, emotion, mind-affecting]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-emotive-block
+    base: spell
+    name: "Emotive Block"
+    tags: [spell-level/mesmerist-2, spell-level/psychic-3, spell-level/spiritualist-2, school/enchantment, subschool/compulsion, emotion, mind-affecting]
 ---
 
 # Emotive Block

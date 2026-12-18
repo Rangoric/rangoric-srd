@@ -18,6 +18,11 @@ spell-resistance: "Yes (object)"
 tags: [school/transmutation, poison]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: spell-putrefy-food-and-drink
+    base: spell
+    name: "Putrefy Food and Drink"
+    tags: [spell-level/witch-0, school/transmutation, poison]
 ---
 
 # Putrefy Food and Drink

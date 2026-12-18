@@ -7,6 +7,11 @@ level:
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-dispel-antimagic
+    base: spell
+    name: "Dispel Antimagic"
+    tags: [spell-level/sorcerer-wizard-7, school/abjuration]
 ---
 
 # Dispel Antimagic

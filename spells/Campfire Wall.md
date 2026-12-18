@@ -26,6 +26,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, fire, light]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-campfire-wall
+    base: spell
+    name: "Campfire Wall"
+    tags: [spell-level/bard-3, spell-level/druid-2, spell-level/hunter-2, spell-level/occultist-2, spell-level/ranger-2, spell-level/skald-3, spell-level/sorcerer-wizard-3, school/evocation, fire, light]
 ---
 
 # Campfire Wall

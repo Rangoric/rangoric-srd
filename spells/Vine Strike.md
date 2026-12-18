@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-vine-strike
+    base: spell
+    name: "Vine Strike"
+    tags: [spell-level/alchemist-2, spell-level/antipaladin-2, spell-level/bloodrager-2, spell-level/druid-2, spell-level/hunter-2, spell-level/ranger-2, spell-level/sorcerer-wizard-2, school/conjuration, subschool/creation]
 ---
 
 # Vine Strike

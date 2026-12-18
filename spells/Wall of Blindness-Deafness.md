@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-wall-of-blindness-deafness
+    base: spell
+    name: "Wall of Blindness-Deafness"
+    tags: [spell-level/bard-4, spell-level/cleric-5, spell-level/psychic-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, spell-level/witch-4, school/necromancy]
 ---
 
 # Wall of Blindness-Deafness

@@ -21,6 +21,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-badgers-ferocity
+    base: spell
+    name: "Badger’s Ferocity"
+    tags: [spell-level/cleric-3, spell-level/druid-3, spell-level/hunter-2, spell-level/occultist-2, spell-level/ranger-2, spell-level/sorcerer-wizard-2, school/transmutation]
 ---
 
 # Badger’s Ferocity

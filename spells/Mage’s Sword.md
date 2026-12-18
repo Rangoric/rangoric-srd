@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, force]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-mages-sword
+    base: spell
+    name: "Mage’s Sword"
+    tags: [spell-level/psychic-7, spell-level/sorcerer-wizard-7, school/evocation, force]
 ---
 
 # Mage’s Sword

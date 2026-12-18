@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-touch-of-fatigue
+    base: spell
+    name: "Touch of Fatigue"
+    tags: [spell-level/mesmerist-0, spell-level/occultist-0, spell-level/shaman-0, spell-level/sorcerer-wizard-0, spell-level/witch-0, school/necromancy]
 ---
 
 # Touch of Fatigue

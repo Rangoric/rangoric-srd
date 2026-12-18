@@ -22,6 +22,11 @@ duration: "1 minute/level (D)"
 tags: [school/transmutation, earth]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-stone-fist
+    base: spell
+    name: "Stone Fist"
+    tags: [spell-level/alchemist-1, spell-level/bloodrager-1, spell-level/druid-1, spell-level/hunter-1, spell-level/magus-1, spell-level/sorcerer-wizard-1, school/transmutation, earth]
 ---
 
 # Stone Fist

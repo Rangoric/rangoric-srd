@@ -14,6 +14,11 @@ level:
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-summon-monster-vii
+    base: spell
+    name: "Summon Monster VII"
+    tags: [spell-level/cleric-7, spell-level/psychic-7, spell-level/sorcerer-wizard-7, spell-level/summoner-6, spell-level/witch-7, school/conjuration, subschool/summoning]
 ---
 
 # Summon Monster VII

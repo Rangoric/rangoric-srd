@@ -19,6 +19,7 @@ cards:
         query-params:
           id: wild-talent-positive-blast
         count: 1
+        as-of: levels
       - query: query-energy-simple-blasts
         minimum: 2
 ---

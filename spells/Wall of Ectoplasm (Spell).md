@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/evocation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-wall-of-ectoplasm
+    base: spell
+    name: "Wall of Ectoplasm"
+    tags: [spell-level/cleric-5, spell-level/psychic-5, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, school/evocation]
 ---
 
 # Wall of Ectoplasm

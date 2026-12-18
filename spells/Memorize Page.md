@@ -25,6 +25,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/enchantment, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-memorize-page
+    base: spell
+    name: "Memorize Page"
+    tags: [spell-level/bard-1, spell-level/mesmerist-1, spell-level/occultist-1, spell-level/psychic-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/enchantment, mind-affecting]
 ---
 
 # Memorize Page

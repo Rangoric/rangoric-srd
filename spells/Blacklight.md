@@ -20,6 +20,11 @@ spell-resistance: "Yes or no (object)"
 tags: [school/evocation, darkness]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-blacklight
+    base: spell
+    name: "Blacklight"
+    tags: [spell-level/sorcerer-wizard-3, school/evocation, darkness]
 ---
 
 # Blacklight

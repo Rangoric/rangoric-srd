@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-10
 tags: [chaotic, school/transmutation, sonic]
+cards:
+  - id: spell-cacophony
+    base: spell
+    name: "Cacophony"
+    tags: [spell-level/bard-3, spell-level/cleric-3, spell-level/skald-3, chaotic, school/transmutation, sonic]
 ---
 
 # Cacophony

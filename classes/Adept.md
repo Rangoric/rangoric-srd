@@ -18,6 +18,9 @@ decks:
   - id: adept-features
     name: "Class Features"
     cards: [hit-die-d6, bab-weak, fortitude-poor, reflex-poor, will-good, skill-points-2, adept-level-point]
+  - id: adept-spell-levels
+    name: "Spell Levels"
+    cards: [adept-spells-0, adept-spells-1, adept-spells-2, adept-spells-3, adept-spells-4, adept-spells-5]
 cards:
   - id: adept-spellcasting
     name: "Adept Spellcasting"
@@ -39,6 +42,7 @@ cards:
   - id: adept-spellcasting-1
     base: adept-spellcasting
     name: "Adept Spellcasting 1"
+    decks: [adept-spell-levels]
     prerequisites:
       - query: query-class-levels
         query-params:
@@ -575,6 +579,219 @@ cards:
   - id: adept-summon-familiar
     name: "Summon Familiar"
     tags: [familiar]
+  - id: adept-spells-0
+    name: "Adept Spells (0)"
+    tags: [action]
+    decks:
+      - id: adept-prepared-0
+        name: "Prepared (0)"
+        capacity:
+          - tag: spell-level/adept-0
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/adept
+              ability-for: spellcasting-ability-for/adept
+              spells-per-day: Adept Spells per Day (0)
+              highest-spell-level: Adept Highest Spell Level
+              spell-level: 0
+    do:
+      - id: cast
+        cast: adept-prepared-0
+        spell-levels:
+          - level: 0
+            tag: spell-level/adept-0
+        caster-level: query-adept-caster-level
+        query-params:
+          class: spellcasting/adept
+          ability-for: spellcasting-ability-for/adept
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+  - id: adept-spells-1
+    name: "Adept Spells (1st)"
+    tags: [action]
+    decks:
+      - id: adept-prepared-1
+        name: "Prepared (1st)"
+        capacity:
+          - tag: [spell-level/adept-0, spell-level/adept-1]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/adept
+              ability-for: spellcasting-ability-for/adept
+              spells-per-day: Adept Spells per Day (1st)
+              highest-spell-level: Adept Highest Spell Level
+              spell-level: 1
+    do:
+      - id: cast
+        cast: adept-prepared-1
+        spell-levels:
+          - level: 0
+            tag: spell-level/adept-0
+          - level: 1
+            tag: spell-level/adept-1
+        caster-level: query-adept-caster-level
+        query-params:
+          class: spellcasting/adept
+          ability-for: spellcasting-ability-for/adept
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: adept-spells-2
+    name: "Adept Spells (2nd)"
+    tags: [action]
+    decks:
+      - id: adept-prepared-2
+        name: "Prepared (2nd)"
+        capacity:
+          - tag: [spell-level/adept-0, spell-level/adept-1, spell-level/adept-2]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/adept
+              ability-for: spellcasting-ability-for/adept
+              spells-per-day: Adept Spells per Day (2nd)
+              highest-spell-level: Adept Highest Spell Level
+              spell-level: 2
+    do:
+      - id: cast
+        cast: adept-prepared-2
+        spell-levels:
+          - level: 0
+            tag: spell-level/adept-0
+          - level: 1
+            tag: spell-level/adept-1
+          - level: 2
+            tag: spell-level/adept-2
+        caster-level: query-adept-caster-level
+        query-params:
+          class: spellcasting/adept
+          ability-for: spellcasting-ability-for/adept
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: adept-spells-3
+    name: "Adept Spells (3rd)"
+    tags: [action]
+    decks:
+      - id: adept-prepared-3
+        name: "Prepared (3rd)"
+        capacity:
+          - tag: [spell-level/adept-0, spell-level/adept-1, spell-level/adept-2, spell-level/adept-3]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/adept
+              ability-for: spellcasting-ability-for/adept
+              spells-per-day: Adept Spells per Day (3rd)
+              highest-spell-level: Adept Highest Spell Level
+              spell-level: 3
+    do:
+      - id: cast
+        cast: adept-prepared-3
+        spell-levels:
+          - level: 0
+            tag: spell-level/adept-0
+          - level: 1
+            tag: spell-level/adept-1
+          - level: 2
+            tag: spell-level/adept-2
+          - level: 3
+            tag: spell-level/adept-3
+        caster-level: query-adept-caster-level
+        query-params:
+          class: spellcasting/adept
+          ability-for: spellcasting-ability-for/adept
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: adept-spells-4
+    name: "Adept Spells (4th)"
+    tags: [action]
+    decks:
+      - id: adept-prepared-4
+        name: "Prepared (4th)"
+        capacity:
+          - tag: [spell-level/adept-0, spell-level/adept-1, spell-level/adept-2, spell-level/adept-3, spell-level/adept-4]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/adept
+              ability-for: spellcasting-ability-for/adept
+              spells-per-day: Adept Spells per Day (4th)
+              highest-spell-level: Adept Highest Spell Level
+              spell-level: 4
+    do:
+      - id: cast
+        cast: adept-prepared-4
+        spell-levels:
+          - level: 0
+            tag: spell-level/adept-0
+          - level: 1
+            tag: spell-level/adept-1
+          - level: 2
+            tag: spell-level/adept-2
+          - level: 3
+            tag: spell-level/adept-3
+          - level: 4
+            tag: spell-level/adept-4
+        caster-level: query-adept-caster-level
+        query-params:
+          class: spellcasting/adept
+          ability-for: spellcasting-ability-for/adept
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: adept-spells-5
+    name: "Adept Spells (5th)"
+    tags: [action]
+    decks:
+      - id: adept-prepared-5
+        name: "Prepared (5th)"
+        capacity:
+          - tag: [spell-level/adept-0, spell-level/adept-1, spell-level/adept-2, spell-level/adept-3, spell-level/adept-4, spell-level/adept-5]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/adept
+              ability-for: spellcasting-ability-for/adept
+              spells-per-day: Adept Spells per Day (5th)
+              highest-spell-level: Adept Highest Spell Level
+              spell-level: 5
+    do:
+      - id: cast
+        cast: adept-prepared-5
+        spell-levels:
+          - level: 0
+            tag: spell-level/adept-0
+          - level: 1
+            tag: spell-level/adept-1
+          - level: 2
+            tag: spell-level/adept-2
+          - level: 3
+            tag: spell-level/adept-3
+          - level: 4
+            tag: spell-level/adept-4
+          - level: 5
+            tag: spell-level/adept-5
+        caster-level: query-adept-caster-level
+        query-params:
+          class: spellcasting/adept
+          ability-for: spellcasting-ability-for/adept
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
 ---
 
 # Adept

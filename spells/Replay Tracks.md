@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-replay-tracks
+    base: spell
+    name: "Replay Tracks"
+    tags: [spell-level/druid-5, spell-level/hunter-2, spell-level/inquisitor-4, spell-level/medium-3, spell-level/occultist-3, spell-level/psychic-5, spell-level/ranger-2, school/divination]
 ---
 
 # Replay Tracks

@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, electricity]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-call-lightning
+    base: spell
+    name: "Call Lightning"
+    tags: [spell-level/druid-3, spell-level/hunter-3, spell-level/occultist-3, spell-level/shaman-3, school/evocation, electricity]
 ---
 
 # Call Lightning

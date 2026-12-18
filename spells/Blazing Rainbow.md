@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/evocation, light]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-blazing-rainbow
+    base: spell
+    name: "Blazing Rainbow"
+    tags: [spell-level/druid-6, spell-level/hunter-6, school/evocation, light]
 ---
 
 # Blazing Rainbow

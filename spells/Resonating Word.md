@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation, sonic]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-resonating-word
+    base: spell
+    name: "Resonating Word"
+    tags: [spell-level/bard-5, spell-level/psychic-7, spell-level/skald-5, spell-level/sorcerer-wizard-7, school/transmutation, sonic]
 ---
 
 # Resonating Word

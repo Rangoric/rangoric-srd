@@ -17,6 +17,11 @@ defense: "Will and Fortitude (see text)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-11
+cards:
+  - id: spell-harvest-breath-of-life
+    base: spell
+    name: "Harvest Breath of Life"
+    tags: [spell-level/sorcerer-wizard-3, school/transmutation]
 ---
 
 # Harvest Breath of Life

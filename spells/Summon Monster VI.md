@@ -18,6 +18,11 @@ effect: "One or more summoned creatures, no two of which can be more than 30 ft.
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-summon-monster-vi
+    base: spell
+    name: "Summon Monster VI"
+    tags: [spell-level/bard-6, spell-level/cleric-6, spell-level/psychic-6, spell-level/skald-6, spell-level/sorcerer-wizard-6, spell-level/spiritualist-6, spell-level/summoner-5, spell-level/witch-6, school/conjuration, subschool/summoning]
 ---
 
 # Summon Monster VI

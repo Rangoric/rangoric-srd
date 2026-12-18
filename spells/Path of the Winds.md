@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, air]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-path-of-the-winds
+    base: spell
+    name: "Path of the Winds"
+    tags: [spell-level/druid-6, spell-level/hunter-6, spell-level/sorcerer-wizard-6, school/evocation, air]
 ---
 
 # Path of the Winds

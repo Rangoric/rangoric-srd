@@ -20,6 +20,11 @@ spell-resistance: "No"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [good, school/evocation]
+cards:
+  - id: spell-consecrate
+    base: spell
+    name: "Consecrate"
+    tags: [spell-level/cleric-2, spell-level/inquisitor-2, good, school/evocation]
 ---
 
 # Consecrate

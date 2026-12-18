@@ -24,6 +24,11 @@ spell-resistance: "No"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [evil, school/necromancy]
+cards:
+  - id: spell-create-undead
+    base: spell
+    name: "Create Undead"
+    tags: [spell-level/cleric-6, spell-level/shaman-6, spell-level/sorcerer-wizard-6, spell-level/spiritualist-6, evil, school/necromancy]
 ---
 
 # Create Undead

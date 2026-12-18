@@ -20,6 +20,11 @@ duration: "1 min./level (D)"
 tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-arcane-sight
+    base: spell
+    name: "Arcane Sight"
+    tags: [spell-level/alchemist-3, spell-level/inquisitor-3, spell-level/magus-3, spell-level/occultist-3, spell-level/psychic-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/divination]
 ---
 
 # Arcane Sight

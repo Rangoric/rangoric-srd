@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-bards-escape
+    base: spell
+    name: "Bard’s Escape"
+    tags: [spell-level/bard-5, spell-level/skald-5, school/conjuration, subschool/teleportation]
 ---
 
 # Bard’s Escape

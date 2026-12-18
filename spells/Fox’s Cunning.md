@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-foxs-cunning
+    base: spell
+    name: "Fox’s Cunning"
+    tags: [spell-level/alchemist-2, spell-level/bard-2, spell-level/medium-2, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/summoner-2, school/transmutation]
 ---
 
 # Fox’s Cunning

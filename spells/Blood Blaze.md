@@ -25,6 +25,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation, fire]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-blood-blaze
+    base: spell
+    name: "Blood Blaze"
+    tags: [spell-level/alchemist-2, spell-level/antipaladin-1, spell-level/bloodrager-2, spell-level/cleric-2, spell-level/magus-2, spell-level/psychic-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/transmutation, fire]
 ---
 
 # Blood Blaze

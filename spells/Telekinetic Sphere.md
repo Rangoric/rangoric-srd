@@ -20,6 +20,11 @@ spell-resistance: "Yes (object)"
 tags: [school/evocation, force]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-telekinetic-sphere
+    base: spell
+    name: "Telekinetic Sphere"
+    tags: [spell-level/psychic-7, spell-level/sorcerer-wizard-8, school/evocation, force]
 ---
 
 # Telekinetic Sphere

@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-maddening-scream
+    base: spell
+    name: "Maddening Scream"
+    tags: [spell-level/sorcerer-wizard-8, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Maddening Scream

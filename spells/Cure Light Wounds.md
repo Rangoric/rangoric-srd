@@ -34,6 +34,28 @@ spell-resistance: "Yes (harmless); see text"
 tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-cure-light-wounds
+    base: spell
+    name: "Cure Light Wounds"
+    tags: [spell-level/alchemist-1, spell-level/apothecary-1, spell-level/bard-1, spell-level/cleric-1, spell-level/druid-1, spell-level/faerie-hunter-1, spell-level/hunter-1, spell-level/inquisitor-1, spell-level/mortal-slayer-1, spell-level/occultist-1, spell-level/paladin-1, spell-level/ranger-2, spell-level/shaman-1, spell-level/skald-1, spell-level/spiritualist-1, spell-level/totem-mage-1, spell-level/witch-1, school/conjuration, subschool/healing]
+    do:
+      - id: cure
+        roll: 1
+        die-sides: 8
+        add-query: query-cure-light-wounds-bonus
+    apply:
+      - heal: cure
+    target-prerequisites:
+      - query: query-channel-undead # it heals the living; its harm to undead is a later issue
+        maximum: 0
+  - id: query-cure-light-wounds-bonus # +1 per caster level, at most +5
+    name: "Cure Light Wounds Bonus"
+    tags: [query]
+    params: [caster-level]
+    steps:
+      - add: $caster-level
+      - at-most: 5
 ---
 
 # Cure Light Wounds

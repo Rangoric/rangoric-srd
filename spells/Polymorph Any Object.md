@@ -19,6 +19,11 @@ spell-resistance: "Yes (object)"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-polymorph-any-object
+    base: spell
+    name: "Polymorph Any Object"
+    tags: [spell-level/sorcerer-wizard-8, school/transmutation, subschool/polymorph]
 ---
 
 # Polymorph Any Object

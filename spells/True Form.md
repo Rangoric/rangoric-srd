@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-true-form
+    base: spell
+    name: "True Form"
+    tags: [spell-level/druid-4, spell-level/hunter-4, spell-level/occultist-4, spell-level/psychic-4, spell-level/sorcerer-wizard-4, school/abjuration]
 ---
 
 # True Form

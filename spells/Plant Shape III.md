@@ -16,6 +16,11 @@ duration: "1 min./level (D)"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: spell-plant-shape-iii
+    base: spell
+    name: "Plant Shape III"
+    tags: [spell-level/sorcerer-wizard-7, school/transmutation, subschool/polymorph]
 ---
 
 # Plant Shape III

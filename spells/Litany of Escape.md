@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/conjuration, subschool/teleportation, language-dependent]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-litany-of-escape
+    base: spell
+    name: "Litany of Escape"
+    tags: [spell-level/antipaladin-3, spell-level/inquisitor-4, spell-level/paladin-3, school/conjuration, subschool/teleportation, language-dependent]
 ---
 
 # Litany of Escape

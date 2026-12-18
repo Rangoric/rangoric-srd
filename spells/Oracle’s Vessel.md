@@ -16,6 +16,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-oracles-vessel
+    base: spell
+    name: "Oracle’s Vessel"
+    tags: [spell-level/oracle-4, school/transmutation]
 ---
 
 # Oracle’s Vessel

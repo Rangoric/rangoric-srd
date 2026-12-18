@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/evocation]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-telekinetic-projectile
+    base: spell
+    name: "Telekinetic Projectile"
+    tags: [spell-level/occultist-0, spell-level/psychic-0, spell-level/spiritualist-0, school/evocation]
 ---
 
 # Telekinetic Projectile

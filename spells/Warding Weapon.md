@@ -20,6 +20,11 @@ duration: "1 round/level"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-warding-weapon
+    base: spell
+    name: "Warding Weapon"
+    tags: [spell-level/bloodrager-1, spell-level/magus-1, spell-level/occultist-1, spell-level/psychic-2, spell-level/sorcerer-wizard-2, spell-level/summoner-2, school/abjuration]
 ---
 
 # Warding Weapon

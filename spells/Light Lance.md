@@ -17,6 +17,11 @@ duration: "1 round + 1 round/level (D)"
 status: draft
 pi-review: 2026-11-06
 tags: [good, school/evocation, light]
+cards:
+  - id: spell-light-lance
+    base: spell
+    name: "Light Lance"
+    tags: [spell-level/paladin-2, good, school/evocation, light]
 ---
 
 # Light Lance

@@ -19,6 +19,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/evocation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-contingent-action
+    base: spell
+    name: "Contingent Action"
+    tags: [spell-level/bard-2, spell-level/psychic-3, spell-level/skald-2, spell-level/sorcerer-wizard-2, school/evocation]
 ---
 
 # Contingent Action

@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-bestow-auras
+    base: spell
+    name: "Bestow Auras"
+    tags: [spell-level/antipaladin-3, spell-level/paladin-3, school/abjuration]
 ---
 
 # Bestow Auras

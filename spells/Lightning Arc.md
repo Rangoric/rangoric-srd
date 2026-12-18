@@ -19,6 +19,11 @@ spell-resistance: "Yes (see text)"
 tags: [school/evocation, electricity]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-lightning-arc
+    base: spell
+    name: "Lightning Arc"
+    tags: [spell-level/sorcerer-wizard-5, school/evocation, electricity]
 ---
 
 # Lightning Arc

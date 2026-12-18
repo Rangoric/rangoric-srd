@@ -18,6 +18,7 @@ cards:
         query-params:
           id: enchantment-implements
         count: 1
+        as-of: levels
 ---
 
 # Binding Pattern

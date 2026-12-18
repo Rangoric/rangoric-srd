@@ -22,6 +22,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/enchantment, subschool/compulsion]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-bad-luck
+    base: spell
+    name: "Bad Luck"
+    tags: [spell-level/bard-1, spell-level/fey-prankster-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, school/enchantment, subschool/compulsion]
 ---
 
 # Bad Luck

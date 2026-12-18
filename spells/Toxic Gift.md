@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy, poison]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-toxic-gift
+    base: spell
+    name: "Toxic Gift"
+    tags: [spell-level/antipaladin-2, spell-level/occultist-3, spell-level/sorcerer-wizard-3, school/necromancy, poison]
 ---
 
 # Toxic Gift

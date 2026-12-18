@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-arboreal-hammer
+    base: spell
+    name: "Arboreal Hammer"
+    tags: [spell-level/druid-4, spell-level/hunter-4, school/transmutation]
 ---
 
 # Arboreal Hammer

@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-synaptic-pulse-greater
+    base: spell
+    name: "Synaptic Pulse, Greater"
+    tags: [spell-level/mesmerist-4, spell-level/psychic-5, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Synaptic Pulse, Greater

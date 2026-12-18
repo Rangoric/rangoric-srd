@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/divination, death]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-symbol-of-revelation
+    base: spell
+    name: "Symbol of Revelation"
+    tags: [spell-level/cleric-4, spell-level/occultist-3, spell-level/sorcerer-wizard-4, spell-level/witch-4, school/divination, death]
 ---
 
 # Symbol of Revelation

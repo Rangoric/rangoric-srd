@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, light]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-sunbeam
+    base: spell
+    name: "Sunbeam"
+    tags: [spell-level/druid-7, spell-level/shaman-7, school/evocation, light]
 ---
 
 # Sunbeam

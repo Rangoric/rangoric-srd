@@ -19,6 +19,11 @@ spell-resistance: "Yes (harmless, object)"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-align-weapon
+    base: spell
+    name: "Align Weapon"
+    tags: [spell-level/cleric-2, spell-level/inquisitor-2, school/transmutation]
 ---
 
 # Align Weapon

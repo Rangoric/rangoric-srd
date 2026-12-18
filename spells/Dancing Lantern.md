@@ -27,6 +27,11 @@ spell-resistance: "No"
 tags: [school/transmutation, fire, light]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-dancing-lantern
+    base: spell
+    name: "Dancing Lantern"
+    tags: [spell-level/bard-1, spell-level/cleric-1, spell-level/hunter-1, spell-level/ranger-1, spell-level/shaman-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/transmutation, fire, light]
 ---
 
 # Dancing Lantern

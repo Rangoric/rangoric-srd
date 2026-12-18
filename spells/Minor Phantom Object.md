@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/figment, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-minor-phantom-object
+    base: spell
+    name: "Minor Phantom Object"
+    tags: [spell-level/mesmerist-4, spell-level/psychic-4, spell-level/sorcerer-wizard-4, school/illusion, subschool/figment, mind-affecting]
 ---
 
 # Minor Phantom Object

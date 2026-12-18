@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-bolster-familiar
+    base: spell
+    name: "Bolster Familiar"
+    tags: [spell-level/sorcerer-wizard-4, school/necromancy]
 ---
 
 # Bolster Familiar

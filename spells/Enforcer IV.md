@@ -7,6 +7,11 @@ level:
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-enforcer-iv
+    base: spell
+    name: "Enforcer IV"
+    tags: [spell-level/sorcerer-wizard-9, school/transmutation]
 ---
 
 # Enforcer IV

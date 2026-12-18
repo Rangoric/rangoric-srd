@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: spell-sleepwalk
+    base: spell
+    name: "Sleepwalk"
+    tags: [spell-level/inquisitor-4, spell-level/mesmerist-4, spell-level/psychic-4, spell-level/witch-4, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Sleepwalk

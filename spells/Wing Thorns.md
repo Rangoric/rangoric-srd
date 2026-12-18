@@ -23,6 +23,11 @@ spell-resistance: "No"
 tags: [school/transmutation, poison]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-wing-thorns
+    base: spell
+    name: "Wing Thorns"
+    tags: [spell-level/alchemist-3, spell-level/antipaladin-3, spell-level/bloodrager-3, spell-level/druid-3, spell-level/hunter-3, spell-level/magus-4, spell-level/witch-3, school/transmutation, poison]
 ---
 
 # Wing Thorns

@@ -16,6 +16,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-ethereal-fists
+    base: spell
+    name: "Ethereal Fists"
+    tags: [spell-level/magus-4, spell-level/spiritualist-3, school/transmutation]
 ---
 
 # Ethereal Fists

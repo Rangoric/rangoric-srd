@@ -23,6 +23,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation, acid]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-acid-arrow
+    base: spell
+    name: "Acid Arrow"
+    tags: [spell-level/bloodrager-2, spell-level/magus-2, spell-level/sorcerer-wizard-2, school/conjuration, subschool/creation, acid]
 ---
 
 # Acid Arrow

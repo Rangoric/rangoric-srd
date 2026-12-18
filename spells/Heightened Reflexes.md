@@ -17,6 +17,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-heightened-reflexes
+    base: spell
+    name: "Heightened Reflexes"
+    tags: [spell-level/bard-2, spell-level/skald-2, school/transmutation]
 ---
 
 # Heightened Reflexes

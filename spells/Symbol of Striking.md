@@ -18,6 +18,11 @@ spell-resistance: "Yes, see text"
 tags: [school/illusion, subschool/shadow]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-symbol-of-striking
+    base: spell
+    name: "Symbol of Striking"
+    tags: [spell-level/cleric-5, spell-level/magus-5, spell-level/occultist-4, spell-level/sorcerer-wizard-5, spell-level/witch-5, school/illusion, subschool/shadow]
 ---
 
 # Symbol of Striking

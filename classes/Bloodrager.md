@@ -49,6 +49,9 @@ decks:
     capacity:
       - tag: bloodrager-bloodline-power/20
         value: 1
+  - id: bloodrager-spell-levels
+    name: "Spell Levels"
+    cards: [bloodrager-spells-1, bloodrager-spells-2, bloodrager-spells-3, bloodrager-spells-4]
 cards:
   - id: bloodrager-spellcasting
     name: "Bloodrager Spellcasting"
@@ -70,6 +73,7 @@ cards:
   - id: bloodrager-spellcasting-4
     base: bloodrager-spellcasting
     name: "Bloodrager Spellcasting 4"
+    decks: [bloodrager-spell-levels]
     prerequisites:
       - query: query-class-levels
         query-params:
@@ -829,6 +833,158 @@ cards:
       - add-query: query-bloodrager-bloodline-level
       - divide: 2
       - add-query: query-constitution-modifier
+  - id: bloodrager-spells-1
+    name: "Bloodrager Spells (1st)"
+    tags: [action]
+    decks:
+      - id: bloodrager-known-1
+        name: "Known (1st)"
+        capacity:
+          - tag: spell-level/bloodrager-1
+            value: query-spells-known
+            query-params:
+              spells-known: Bloodrager Spells Known (1st)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/bloodrager
+          ability-for: spellcasting-ability-for/bloodrager
+          spells-per-day: Bloodrager Spells per Day (1st)
+          highest-spell-level: Bloodrager Highest Spell Level
+          spell-level: 1
+    do:
+      - id: cast
+        cast: bloodrager-known-1
+        spell-levels:
+          - level: 1
+            tag: spell-level/bloodrager-1
+        caster-level: query-bloodrager-caster-level
+        query-params:
+          class: spellcasting/bloodrager
+          ability-for: spellcasting-ability-for/bloodrager
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: bloodrager-spells-2
+    name: "Bloodrager Spells (2nd)"
+    tags: [action]
+    decks:
+      - id: bloodrager-known-2
+        name: "Known (2nd)"
+        capacity:
+          - tag: spell-level/bloodrager-2
+            value: query-spells-known
+            query-params:
+              spells-known: Bloodrager Spells Known (2nd)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/bloodrager
+          ability-for: spellcasting-ability-for/bloodrager
+          spells-per-day: Bloodrager Spells per Day (2nd)
+          highest-spell-level: Bloodrager Highest Spell Level
+          spell-level: 2
+    do:
+      - id: cast
+        cast: [bloodrager-known-1, bloodrager-known-2]
+        spell-levels:
+          - level: 1
+            tag: spell-level/bloodrager-1
+          - level: 2
+            tag: spell-level/bloodrager-2
+        caster-level: query-bloodrager-caster-level
+        query-params:
+          class: spellcasting/bloodrager
+          ability-for: spellcasting-ability-for/bloodrager
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: bloodrager-spells-3
+    name: "Bloodrager Spells (3rd)"
+    tags: [action]
+    decks:
+      - id: bloodrager-known-3
+        name: "Known (3rd)"
+        capacity:
+          - tag: spell-level/bloodrager-3
+            value: query-spells-known
+            query-params:
+              spells-known: Bloodrager Spells Known (3rd)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/bloodrager
+          ability-for: spellcasting-ability-for/bloodrager
+          spells-per-day: Bloodrager Spells per Day (3rd)
+          highest-spell-level: Bloodrager Highest Spell Level
+          spell-level: 3
+    do:
+      - id: cast
+        cast: [bloodrager-known-1, bloodrager-known-2, bloodrager-known-3]
+        spell-levels:
+          - level: 1
+            tag: spell-level/bloodrager-1
+          - level: 2
+            tag: spell-level/bloodrager-2
+          - level: 3
+            tag: spell-level/bloodrager-3
+        caster-level: query-bloodrager-caster-level
+        query-params:
+          class: spellcasting/bloodrager
+          ability-for: spellcasting-ability-for/bloodrager
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: bloodrager-spells-4
+    name: "Bloodrager Spells (4th)"
+    tags: [action]
+    decks:
+      - id: bloodrager-known-4
+        name: "Known (4th)"
+        capacity:
+          - tag: spell-level/bloodrager-4
+            value: query-spells-known
+            query-params:
+              spells-known: Bloodrager Spells Known (4th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/bloodrager
+          ability-for: spellcasting-ability-for/bloodrager
+          spells-per-day: Bloodrager Spells per Day (4th)
+          highest-spell-level: Bloodrager Highest Spell Level
+          spell-level: 4
+    do:
+      - id: cast
+        cast: [bloodrager-known-1, bloodrager-known-2, bloodrager-known-3, bloodrager-known-4]
+        spell-levels:
+          - level: 1
+            tag: spell-level/bloodrager-1
+          - level: 2
+            tag: spell-level/bloodrager-2
+          - level: 3
+            tag: spell-level/bloodrager-3
+          - level: 4
+            tag: spell-level/bloodrager-4
+        caster-level: query-bloodrager-caster-level
+        query-params:
+          class: spellcasting/bloodrager
+          ability-for: spellcasting-ability-for/bloodrager
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
 ---
 
 ## Character Classes

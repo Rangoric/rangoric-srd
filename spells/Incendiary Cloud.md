@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation, fire]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-incendiary-cloud
+    base: spell
+    name: "Incendiary Cloud"
+    tags: [spell-level/sorcerer-wizard-8, spell-level/summoner-6, school/conjuration, subschool/creation, fire]
 ---
 
 # Incendiary Cloud

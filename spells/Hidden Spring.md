@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/transmutation, water]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-hidden-spring
+    base: spell
+    name: "Hidden Spring"
+    tags: [spell-level/cleric-1, spell-level/druid-1, spell-level/hunter-1, spell-level/ranger-1, spell-level/witch-1, school/transmutation, water]
 ---
 
 # Hidden Spring

@@ -24,6 +24,30 @@ spell-resistance: "Yes"
 tags: [school/evocation, fire]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-burning-hands
+    base: spell
+    name: "Burning Hands"
+    tags: [spell-level/bloodrager-1, spell-level/magus-1, spell-level/occultist-1, spell-level/shaman-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/evocation, fire]
+    target: area
+    do:
+      - id: burn
+        roll: query-burning-hands-dice
+        die-sides: 4
+        damage-types: fire
+      - id: burn-defense
+        attack-defense: query-reflex
+        attack-query: query-spell-attack
+    apply:
+      - damage: burn
+        half-on-miss: burn-defense
+  - id: query-burning-hands-dice # 1d4 per caster level, at most 5d4
+    name: "Burning Hands Dice"
+    tags: [query]
+    params: [caster-level]
+    steps:
+      - add: $caster-level
+      - at-most: 5
 ---
 
 # Burning Hands

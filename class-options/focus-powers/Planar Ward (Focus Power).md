@@ -18,6 +18,7 @@ cards:
         query-params:
           id: abjuration-implements
         count: 1
+        as-of: levels
 ---
 
 # Planar Ward

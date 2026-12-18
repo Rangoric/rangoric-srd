@@ -16,6 +16,11 @@ spell-resistance: "Yes"
 tags: [school/evocation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-prismatic-spray
+    base: spell
+    name: "Prismatic Spray"
+    tags: [spell-level/sorcerer-wizard-7, school/evocation]
 ---
 
 # Prismatic Spray

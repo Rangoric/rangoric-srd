@@ -16,6 +16,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-familiars-call
+    base: spell
+    name: "Familiar’s Call"
+    tags: [spell-level/sorcerer-wizard-5, school/transmutation]
 ---
 
 # Familiar’s Call

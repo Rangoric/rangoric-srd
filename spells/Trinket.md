@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-trinket
+    base: spell
+    name: "Trinket"
+    tags: [spell-level/bard-1, spell-level/fey-prankster-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, school/illusion, subschool/glamer]
 ---
 
 # Trinket

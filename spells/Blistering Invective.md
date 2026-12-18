@@ -23,6 +23,11 @@ spell-resistance: "Special, see below"
 tags: [school/evocation, fire, language-dependent]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-blistering-invective
+    base: spell
+    name: "Blistering Invective"
+    tags: [spell-level/alchemist-2, spell-level/bard-2, spell-level/inquisitor-2, spell-level/mesmerist-2, spell-level/skald-2, school/evocation, fire, language-dependent]
 ---
 
 # Blistering Invective

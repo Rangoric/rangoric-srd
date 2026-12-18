@@ -9,6 +9,11 @@ level:
 tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-prying-eyes-greater
+    base: spell
+    name: "Prying Eyes, Greater"
+    tags: [spell-level/psychic-8, spell-level/sorcerer-wizard-8, spell-level/witch-8, school/divination]
 ---
 
 # Prying Eyes, Greater

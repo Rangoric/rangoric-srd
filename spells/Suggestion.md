@@ -29,6 +29,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-suggestion
+    base: spell
+    name: "Suggestion"
+    tags: [spell-level/bard-2, spell-level/fey-prankster-3, spell-level/medium-2, spell-level/mesmerist-2, spell-level/occultist-3, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
 ---
 
 # Suggestion

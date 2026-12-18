@@ -26,6 +26,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/phantasm, mind-affecting]
 status: draft
 pi-review: 2026-11-12
+cards:
+  - id: spell-recurring-nightmare
+    base: spell
+    name: "Recurring Nightmare"
+    tags: [spell-level/bard-6, spell-level/cleric-6, spell-level/druid-6, spell-level/hunter-6, spell-level/skald-6, spell-level/sorcerer-wizard-6, school/illusion, subschool/phantasm, mind-affecting]
 ---
 
 # Recurring Nightmare

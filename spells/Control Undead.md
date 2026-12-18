@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-control-undead
+    base: spell
+    name: "Control Undead"
+    tags: [spell-level/sorcerer-wizard-7, school/necromancy]
 ---
 
 # Control Undead

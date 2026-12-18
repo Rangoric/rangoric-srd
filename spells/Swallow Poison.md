@@ -18,6 +18,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-swallow-poison
+    base: spell
+    name: "Swallow Poison"
+    tags: [spell-level/alchemist-5, spell-level/druid-5, spell-level/hunter-5, spell-level/witch-5, school/transmutation]
 ---
 
 # Swallow Poison

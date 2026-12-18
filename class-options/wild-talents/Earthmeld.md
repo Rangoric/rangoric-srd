@@ -23,6 +23,7 @@ cards:
         query-params:
           id: wild-talent-earth-climb
         count: 1
+        as-of: levels
 ---
 
 # Earthmeld

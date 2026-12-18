@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-denounce
+    base: spell
+    name: "Denounce"
+    tags: [spell-level/bard-4, spell-level/inquisitor-4, spell-level/mesmerist-4, spell-level/psychic-5, spell-level/skald-4, school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
 ---
 
 # Denounce

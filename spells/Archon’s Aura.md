@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
 tags: [good, lawful, school/evocation]
+cards:
+  - id: spell-archons-aura
+    base: spell
+    name: "Archon’s Aura"
+    tags: [spell-level/cleric-3, spell-level/paladin-3, good, lawful, school/evocation]
 ---
 
 # Archon’s Aura

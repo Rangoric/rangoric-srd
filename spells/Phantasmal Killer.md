@@ -27,6 +27,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/phantasm, fear, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-phantasmal-killer
+    base: spell
+    name: "Phantasmal Killer"
+    tags: [spell-level/bloodrager-4, spell-level/magus-4, spell-level/medium-3, spell-level/mesmerist-4, spell-level/psychic-4, spell-level/sorcerer-wizard-4, spell-level/spiritualist-4, spell-level/witch-4, school/illusion, subschool/phantasm, fear, mind-affecting]
 ---
 
 # Phantasmal Killer

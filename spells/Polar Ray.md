@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, cold]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-polar-ray
+    base: spell
+    name: "Polar Ray"
+    tags: [spell-level/sorcerer-wizard-8, school/evocation, cold]
 ---
 
 # Polar Ray

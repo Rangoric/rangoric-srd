@@ -14,6 +14,11 @@ duration: "1 round/level"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-targeted-bomb-admixture
+    base: spell
+    name: "Targeted Bomb Admixture"
+    tags: [spell-level/alchemist-1, school/transmutation]
 ---
 
 # Targeted Bomb Admixture

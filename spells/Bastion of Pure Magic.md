@@ -16,6 +16,11 @@ duration: "See text"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-bastion-of-pure-magic
+    base: spell
+    name: "Bastion of Pure Magic"
+    tags: [spell-level/sorcerer-wizard-8, school/abjuration]
 ---
 
 # Bastion of Pure Magic

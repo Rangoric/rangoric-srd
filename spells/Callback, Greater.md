@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-callback-greater
+    base: spell
+    name: "Callback, Greater"
+    tags: [spell-level/sorcerer-wizard-5, spell-level/witch-5, school/conjuration, subschool/teleportation]
 ---
 
 # Callback, Greater

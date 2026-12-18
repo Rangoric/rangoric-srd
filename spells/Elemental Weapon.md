@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-elemental-weapon
+    base: spell
+    name: "Elemental Weapon"
+    tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/sorcerer-wizard-1, school/transmutation]
 ---
 
 # Elemental Weapon

@@ -13,6 +13,11 @@ targets: "Any number of creatures, no two of which can be more than 30 ft. apart
 tags: [school/illusion, subschool/phantasm, fear, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-weird
+    base: spell
+    name: "Weird"
+    tags: [spell-level/psychic-9, spell-level/sorcerer-wizard-9, school/illusion, subschool/phantasm, fear, mind-affecting]
 ---
 
 # Weird

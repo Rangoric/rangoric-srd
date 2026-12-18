@@ -16,6 +16,11 @@ duration: "1 round/level (D)"
 tags: [school/evocation, electricity]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-ride-the-lightning
+    base: spell
+    name: "Ride the Lightning"
+    tags: [spell-level/sorcerer-wizard-9, school/evocation, electricity]
 ---
 
 # Ride the Lightning

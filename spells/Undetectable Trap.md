@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-undetectable-trap
+    base: spell
+    name: "Undetectable Trap"
+    tags: [spell-level/antipaladin-2, spell-level/hunter-2, spell-level/occultist-3, spell-level/ranger-2, school/illusion, subschool/glamer]
 ---
 
 # Undetectable Trap

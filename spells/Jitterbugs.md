@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/figment, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-jitterbugs
+    base: spell
+    name: "Jitterbugs"
+    tags: [spell-level/bard-1, spell-level/mesmerist-1, spell-level/psychic-2, spell-level/skald-1, spell-level/sorcerer-wizard-2, school/illusion, subschool/figment, mind-affecting]
 ---
 
 # Jitterbugs

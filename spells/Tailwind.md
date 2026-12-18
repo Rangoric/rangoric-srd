@@ -26,6 +26,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation, air]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-tailwind
+    base: spell
+    name: "Tailwind"
+    tags: [spell-level/bloodrager-4, spell-level/cleric-4, spell-level/druid-3, spell-level/hunter-3, spell-level/magus-4, spell-level/occultist-3, spell-level/ranger-3, spell-level/sorcerer-wizard-4, spell-level/spiritualist-3, school/transmutation, air]
 ---
 
 # Tailwind

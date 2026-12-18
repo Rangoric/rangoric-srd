@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation, earth]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-spike-stones
+    base: spell
+    name: "Spike Stones"
+    tags: [spell-level/druid-4, spell-level/hunter-4, spell-level/shaman-4, school/transmutation, earth]
 ---
 
 # Spike Stones

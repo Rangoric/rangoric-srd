@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/abjuration, force]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-explosive-runes
+    base: spell
+    name: "Explosive Runes"
+    tags: [spell-level/occultist-3, spell-level/sorcerer-wizard-3, school/abjuration, force]
 ---
 
 # Explosive Runes

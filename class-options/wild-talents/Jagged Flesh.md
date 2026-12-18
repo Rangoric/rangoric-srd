@@ -23,6 +23,7 @@ cards:
         query-params:
           id: wild-talent-flesh-of-stone
         count: 1
+        as-of: levels
 ---
 
 # Jagged Flesh

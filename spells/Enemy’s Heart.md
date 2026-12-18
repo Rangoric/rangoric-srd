@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-01
 tags: [evil, school/necromancy, death]
+cards:
+  - id: spell-enemys-heart
+    base: spell
+    name: "Enemy’s Heart"
+    tags: [spell-level/adept-2, spell-level/antipaladin-2, spell-level/cleric-2, spell-level/witch-2, evil, school/necromancy, death]
 ---
 
 # Enemy’s Heart

@@ -19,6 +19,11 @@ duration: "1 minute/level (D)"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-undead-anatomy-iii
+    base: spell
+    name: "Undead Anatomy III"
+    tags: [spell-level/alchemist-6, spell-level/magus-6, spell-level/sorcerer-wizard-6, spell-level/spiritualist-6, school/transmutation, subschool/polymorph]
 ---
 
 # Undead Anatomy III

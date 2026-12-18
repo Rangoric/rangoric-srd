@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, sonic]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-deadly-finale
+    base: spell
+    name: "Deadly Finale"
+    tags: [spell-level/bard-6, spell-level/skald-6, school/evocation, sonic]
 ---
 
 # Deadly Finale

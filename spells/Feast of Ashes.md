@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation, curse]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: spell-feast-of-ashes
+    base: spell
+    name: "Feast of Ashes"
+    tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/witch-2, school/transmutation, curse]
 ---
 
 # Feast of Ashes

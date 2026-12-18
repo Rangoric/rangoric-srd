@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, fire]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-fire-breath
+    base: spell
+    name: "Fire Breath"
+    tags: [spell-level/alchemist-2, spell-level/bloodrager-2, spell-level/magus-2, spell-level/sorcerer-wizard-2, school/evocation, fire]
 ---
 
 # Fire Breath

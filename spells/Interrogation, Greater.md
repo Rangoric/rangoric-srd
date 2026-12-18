@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-10
 tags: [evil, school/necromancy, pain]
+cards:
+  - id: spell-interrogation-greater
+    base: spell
+    name: "Interrogation, Greater"
+    tags: [spell-level/inquisitor-4, spell-level/psychic-4, evil, school/necromancy, pain]
 ---
 
 # Interrogation, Greater

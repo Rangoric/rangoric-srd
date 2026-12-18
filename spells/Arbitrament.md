@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, sonic]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-arbitrament
+    base: spell
+    name: "Arbitrament"
+    tags: [spell-level/cleric-7, spell-level/inquisitor-6, school/evocation, sonic]
 ---
 
 # Arbitrament

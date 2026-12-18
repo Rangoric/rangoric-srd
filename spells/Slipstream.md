@@ -24,6 +24,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation, water]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: spell-slipstream
+    base: spell
+    name: "Slipstream"
+    tags: [spell-level/bloodrager-2, spell-level/druid-2, spell-level/hunter-2, spell-level/ranger-2, spell-level/sorcerer-wizard-2, school/conjuration, subschool/creation, water]
 ---
 
 # Slipstream

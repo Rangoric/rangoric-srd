@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-peacebond-greater
+    base: spell
+    name: "Peacebond, Greater"
+    tags: [spell-level/inquisitor-4, spell-level/occultist-4, spell-level/psychic-5, spell-level/sorcerer-wizard-5, spell-level/witch-5, school/abjuration]
 ---
 
 # Peacebond, Greater

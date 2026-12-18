@@ -22,6 +22,11 @@ spell-resistance: "No"
 status: draft
 pi-review: 2026-11-06
 tags: [good, school/transmutation, cold, water]
+cards:
+  - id: spell-holy-ice-weapon
+    base: spell
+    name: "Holy Ice Weapon"
+    tags: [spell-level/cleric-2, spell-level/inquisitor-2, good, school/transmutation, cold, water]
 ---
 
 # Holy Ice Weapon

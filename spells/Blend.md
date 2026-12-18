@@ -23,6 +23,11 @@ duration: "10 minutes/level"
 tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-blend
+    base: spell
+    name: "Blend"
+    tags: [spell-level/alchemist-1, spell-level/druid-1, spell-level/hunter-1, spell-level/magus-1, spell-level/mesmerist-1, spell-level/psychic-1, spell-level/ranger-1, spell-level/shaman-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/illusion, subschool/glamer]
 ---
 
 # Blend

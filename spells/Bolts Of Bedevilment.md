@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-bolts-of-bedevilment
+    base: spell
+    name: "Bolts Of Bedevilment"
+    tags: [school/enchantment, mind-affecting]
 ---
 
 # Bolts Of Bedevilment

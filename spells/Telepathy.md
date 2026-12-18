@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/divination, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-telepathy
+    base: spell
+    name: "Telepathy"
+    tags: [spell-level/medium-4, spell-level/mesmerist-4, spell-level/psychic-5, spell-level/sorcerer-wizard-6, spell-level/spiritualist-6, school/divination, mind-affecting]
 ---
 
 # Telepathy

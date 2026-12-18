@@ -15,10 +15,12 @@ cards:
         query-params:
           id: social-talent-double-time
         count: 1
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: social-talent-social-grace
         count: 1
+        as-of: levels
 ---
 
 # In Vogue

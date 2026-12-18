@@ -23,6 +23,11 @@ spell-resistance: "No"
 status: draft
 pi-review: 2026-11-06
 tags: [evil, school/necromancy]
+cards:
+  - id: spell-animate-dead-lesser
+    base: spell
+    name: "Animate Dead, Lesser"
+    tags: [spell-level/cleric-2, spell-level/occultist-2, spell-level/shaman-2, spell-level/sorcerer-wizard-3, spell-level/spiritualist-2, evil, school/necromancy]
 ---
 
 # Animate Dead, Lesser

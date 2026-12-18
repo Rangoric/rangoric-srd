@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-summon-froghemoth
+    base: spell
+    name: "Summon Froghemoth"
+    tags: [spell-level/druid-9, school/conjuration, subschool/summoning]
 ---
 
 # Summon Froghemoth

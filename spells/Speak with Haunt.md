@@ -23,6 +23,11 @@ spell-resistance: "No"
 tags: [school/necromancy, language-dependent]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-speak-with-haunt
+    base: spell
+    name: "Speak with Haunt"
+    tags: [spell-level/cleric-4, spell-level/medium-2, spell-level/psychic-4, spell-level/shaman-3, spell-level/spiritualist-4, spell-level/witch-4, school/necromancy, language-dependent]
 ---
 
 # Speak with Haunt

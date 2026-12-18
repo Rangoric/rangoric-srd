@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation, subschool/calling]
 status: draft
 pi-review: 2026-11-12
+cards:
+  - id: spell-fork-path
+    base: spell
+    name: "Fork Path"
+    tags: [spell-level/sorcerer-wizard-6, school/conjuration, subschool/creation, subschool/calling]
 ---
 
 # Fork Path

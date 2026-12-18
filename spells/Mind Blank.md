@@ -20,6 +20,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-mind-blank
+    base: spell
+    name: "Mind Blank"
+    tags: [spell-level/psychic-7, spell-level/sorcerer-wizard-8, spell-level/witch-8, school/abjuration]
 ---
 
 # Mind Blank

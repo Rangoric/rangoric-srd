@@ -24,6 +24,11 @@ duration: "1 hour/level or until discharged; see text"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-false-life-greater
+    base: spell
+    name: "False Life, Greater"
+    tags: [spell-level/alchemist-4, spell-level/bloodrager-4, spell-level/medium-3, spell-level/mesmerist-3, spell-level/occultist-4, spell-level/psychic-4, spell-level/shaman-4, spell-level/sorcerer-wizard-4, spell-level/spiritualist-4, spell-level/witch-4, school/necromancy]
 ---
 
 # False Life, Greater

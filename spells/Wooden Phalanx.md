@@ -18,6 +18,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-wooden-phalanx
+    base: spell
+    name: "Wooden Phalanx"
+    tags: [spell-level/cleric-9, spell-level/sorcerer-wizard-9, school/conjuration, subschool/creation]
 ---
 
 # Wooden Phalanx

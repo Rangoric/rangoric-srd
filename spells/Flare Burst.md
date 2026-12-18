@@ -24,6 +24,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, light]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-flare-burst
+    base: spell
+    name: "Flare Burst"
+    tags: [spell-level/bard-1, spell-level/bloodrager-1, spell-level/druid-1, spell-level/hunter-1, spell-level/magus-1, spell-level/psychic-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, school/evocation, light]
 ---
 
 # Flare Burst

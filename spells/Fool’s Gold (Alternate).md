@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-fools-gold-alternate
+    base: spell
+    name: "Fool’s Gold (Alternate)"
+    tags: [spell-level/bard-2, spell-level/fey-prankster-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, school/illusion, subschool/glamer]
 ---
 
 # Fool’s Gold

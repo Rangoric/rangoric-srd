@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-virulent-miasma
+    base: spell
+    name: "Virulent Miasma"
+    tags: [spell-level/antipaladin-2, spell-level/bloodrager-3, spell-level/druid-3, spell-level/hunter-3, spell-level/sorcerer-wizard-3, school/necromancy]
 ---
 
 # Virulent Miasma

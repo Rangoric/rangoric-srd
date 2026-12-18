@@ -19,6 +19,11 @@ duration: "1 round/level"
 tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-commune
+    base: spell
+    name: "Commune"
+    tags: [spell-level/cleric-5, spell-level/inquisitor-5, spell-level/occultist-5, spell-level/shaman-5, school/divination]
 ---
 
 # Commune

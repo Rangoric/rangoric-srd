@@ -17,6 +17,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-matchless-power
+    base: spell
+    name: "Matchless Power"
+    tags: [spell-level/sorcerer-wizard-6, school/transmutation]
 ---
 
 # Matchless Power

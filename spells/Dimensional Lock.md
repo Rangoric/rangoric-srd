@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-dimensional-lock
+    base: spell
+    name: "Dimensional Lock"
+    tags: [spell-level/cleric-8, spell-level/psychic-8, spell-level/sorcerer-wizard-8, spell-level/summoner-6, school/abjuration]
 ---
 
 # Dimensional Lock

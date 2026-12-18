@@ -16,6 +16,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-bless-weapon
+    base: spell
+    name: "Bless Weapon"
+    tags: [spell-level/paladin-1, school/transmutation]
 ---
 
 # Bless Weapon

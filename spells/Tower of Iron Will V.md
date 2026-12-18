@@ -15,6 +15,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-tower-of-iron-will-v
+    base: spell
+    name: "Tower of Iron Will V"
+    tags: [spell-level/psychic-9, school/abjuration]
 ---
 
 # Tower of Iron Will V

@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, fire, ruse]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-controlled-fireball
+    base: spell
+    name: "Controlled Fireball"
+    tags: [spell-level/bloodrager-4, spell-level/magus-4, spell-level/occultist-4, spell-level/sorcerer-wizard-4, school/evocation, fire, ruse]
 ---
 
 # Controlled Fireball

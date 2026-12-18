@@ -23,6 +23,11 @@ duration: "1 hour/level (D)"
 tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-disguise-weapon
+    base: spell
+    name: "Disguise Weapon"
+    tags: [spell-level/bard-1, spell-level/magus-1, spell-level/medium-1, spell-level/mesmerist-1, spell-level/occultist-1, spell-level/psychic-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/illusion, subschool/glamer]
 ---
 
 # Disguise Weapon

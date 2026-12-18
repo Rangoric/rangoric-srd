@@ -21,6 +21,11 @@ duration: "1 hour/level"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-overland-flight
+    base: spell
+    name: "Overland Flight"
+    tags: [spell-level/alchemist-5, spell-level/magus-5, spell-level/occultist-5, spell-level/psychic-5, spell-level/shaman-5, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, spell-level/summoner-5, spell-level/witch-5, school/transmutation]
 ---
 
 # Overland Flight

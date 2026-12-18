@@ -25,6 +25,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/phantasm, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-illusory-script
+    base: spell
+    name: "Illusory Script"
+    tags: [spell-level/bard-3, spell-level/mesmerist-3, spell-level/occultist-3, spell-level/psychic-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, school/illusion, subschool/phantasm, mind-affecting]
 ---
 
 # Illusory Script

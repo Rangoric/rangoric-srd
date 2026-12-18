@@ -23,6 +23,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-abundant-ammunition
+    base: spell
+    name: "Abundant Ammunition"
+    tags: [spell-level/bard-1, spell-level/cleric-1, spell-level/hunter-1, spell-level/psychic-1, spell-level/ranger-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, school/conjuration, subschool/summoning]
 ---
 
 # Abundant Ammunition

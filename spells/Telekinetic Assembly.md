@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-telekinetic-assembly
+    base: spell
+    name: "Telekinetic Assembly"
+    tags: [spell-level/magus-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/sorcerer-wizard-2, school/transmutation]
 ---
 
 # Telekinetic Assembly

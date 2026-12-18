@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-hillsong
+    base: spell
+    name: "Hillsong"
+    tags: [spell-level/bard-3, spell-level/skald-3, school/transmutation]
 ---
 
 # Hillsong

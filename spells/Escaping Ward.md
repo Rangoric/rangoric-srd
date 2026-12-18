@@ -20,6 +20,11 @@ duration: "1 round/level"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-escaping-ward
+    base: spell
+    name: "Escaping Ward"
+    tags: [spell-level/bard-2, spell-level/hunter-2, spell-level/inquisitor-2, spell-level/magus-2, spell-level/ranger-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, school/abjuration]
 ---
 
 # Escaping Ward

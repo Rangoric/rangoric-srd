@@ -25,6 +25,11 @@ spell-resistance: "No"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-escape-alarm
+    base: spell
+    name: "Escape Alarm"
+    tags: [spell-level/bard-2, spell-level/hunter-2, spell-level/inquisitor-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/ranger-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/spiritualist-2, spell-level/summoner-2, school/abjuration]
 ---
 
 # Escape Alarm

@@ -19,6 +19,9 @@ decks:
   - id: druid-features
     name: "Class Features"
     cards: [hit-die-d8, bab-medium, fortitude-good, reflex-poor, will-good, skill-points-4, druid-level-point]
+  - id: druid-spell-levels
+    name: "Spell Levels"
+    cards: [druid-spells-0, druid-spells-1, druid-spells-2, druid-spells-3, druid-spells-4, druid-spells-5, druid-spells-6, druid-spells-7, druid-spells-8, druid-spells-9]
 cards:
   - id: druid-bonus-languages
     name: "Bonus Languages"
@@ -59,6 +62,7 @@ cards:
   - id: druid-spellcasting-1
     base: druid-spellcasting
     name: "Druid Spellcasting 1"
+    decks: [druid-spell-levels]
     prerequisites:
       - query: query-class-levels
         query-params:
@@ -896,6 +900,403 @@ cards:
     applies-when-query: query-no-forbidden-armor
   - id: druid-timeless-body
     name: "Timeless Body"
+  - id: druid-spells-0
+    name: "Druid Spells (0)"
+    tags: [action]
+    decks:
+      - id: druid-prepared-0
+        name: "Prepared (0)"
+        capacity:
+          - tag: spell-level/druid-0
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/druid
+              ability-for: spellcasting-ability-for/druid
+              spells-per-day: Druid Spells per Day (0)
+              highest-spell-level: Druid Highest Spell Level
+              spell-level: 0
+    do:
+      - id: cast
+        cast: druid-prepared-0
+        spell-levels:
+          - level: 0
+            tag: spell-level/druid-0
+        caster-level: query-druid-caster-level
+        query-params:
+          class: spellcasting/druid
+          ability-for: spellcasting-ability-for/druid
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+  - id: druid-spells-1
+    name: "Druid Spells (1st)"
+    tags: [action]
+    decks:
+      - id: druid-prepared-1
+        name: "Prepared (1st)"
+        capacity:
+          - tag: [spell-level/druid-0, spell-level/druid-1]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/druid
+              ability-for: spellcasting-ability-for/druid
+              spells-per-day: Druid Spells per Day (1st)
+              highest-spell-level: Druid Highest Spell Level
+              spell-level: 1
+    do:
+      - id: cast
+        cast: druid-prepared-1
+        spell-levels:
+          - level: 0
+            tag: spell-level/druid-0
+          - level: 1
+            tag: spell-level/druid-1
+        caster-level: query-druid-caster-level
+        query-params:
+          class: spellcasting/druid
+          ability-for: spellcasting-ability-for/druid
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: druid-spells-2
+    name: "Druid Spells (2nd)"
+    tags: [action]
+    decks:
+      - id: druid-prepared-2
+        name: "Prepared (2nd)"
+        capacity:
+          - tag: [spell-level/druid-0, spell-level/druid-1, spell-level/druid-2]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/druid
+              ability-for: spellcasting-ability-for/druid
+              spells-per-day: Druid Spells per Day (2nd)
+              highest-spell-level: Druid Highest Spell Level
+              spell-level: 2
+    do:
+      - id: cast
+        cast: druid-prepared-2
+        spell-levels:
+          - level: 0
+            tag: spell-level/druid-0
+          - level: 1
+            tag: spell-level/druid-1
+          - level: 2
+            tag: spell-level/druid-2
+        caster-level: query-druid-caster-level
+        query-params:
+          class: spellcasting/druid
+          ability-for: spellcasting-ability-for/druid
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: druid-spells-3
+    name: "Druid Spells (3rd)"
+    tags: [action]
+    decks:
+      - id: druid-prepared-3
+        name: "Prepared (3rd)"
+        capacity:
+          - tag: [spell-level/druid-0, spell-level/druid-1, spell-level/druid-2, spell-level/druid-3]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/druid
+              ability-for: spellcasting-ability-for/druid
+              spells-per-day: Druid Spells per Day (3rd)
+              highest-spell-level: Druid Highest Spell Level
+              spell-level: 3
+    do:
+      - id: cast
+        cast: druid-prepared-3
+        spell-levels:
+          - level: 0
+            tag: spell-level/druid-0
+          - level: 1
+            tag: spell-level/druid-1
+          - level: 2
+            tag: spell-level/druid-2
+          - level: 3
+            tag: spell-level/druid-3
+        caster-level: query-druid-caster-level
+        query-params:
+          class: spellcasting/druid
+          ability-for: spellcasting-ability-for/druid
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: druid-spells-4
+    name: "Druid Spells (4th)"
+    tags: [action]
+    decks:
+      - id: druid-prepared-4
+        name: "Prepared (4th)"
+        capacity:
+          - tag: [spell-level/druid-0, spell-level/druid-1, spell-level/druid-2, spell-level/druid-3, spell-level/druid-4]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/druid
+              ability-for: spellcasting-ability-for/druid
+              spells-per-day: Druid Spells per Day (4th)
+              highest-spell-level: Druid Highest Spell Level
+              spell-level: 4
+    do:
+      - id: cast
+        cast: druid-prepared-4
+        spell-levels:
+          - level: 0
+            tag: spell-level/druid-0
+          - level: 1
+            tag: spell-level/druid-1
+          - level: 2
+            tag: spell-level/druid-2
+          - level: 3
+            tag: spell-level/druid-3
+          - level: 4
+            tag: spell-level/druid-4
+        caster-level: query-druid-caster-level
+        query-params:
+          class: spellcasting/druid
+          ability-for: spellcasting-ability-for/druid
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: druid-spells-5
+    name: "Druid Spells (5th)"
+    tags: [action]
+    decks:
+      - id: druid-prepared-5
+        name: "Prepared (5th)"
+        capacity:
+          - tag: [spell-level/druid-0, spell-level/druid-1, spell-level/druid-2, spell-level/druid-3, spell-level/druid-4, spell-level/druid-5]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/druid
+              ability-for: spellcasting-ability-for/druid
+              spells-per-day: Druid Spells per Day (5th)
+              highest-spell-level: Druid Highest Spell Level
+              spell-level: 5
+    do:
+      - id: cast
+        cast: druid-prepared-5
+        spell-levels:
+          - level: 0
+            tag: spell-level/druid-0
+          - level: 1
+            tag: spell-level/druid-1
+          - level: 2
+            tag: spell-level/druid-2
+          - level: 3
+            tag: spell-level/druid-3
+          - level: 4
+            tag: spell-level/druid-4
+          - level: 5
+            tag: spell-level/druid-5
+        caster-level: query-druid-caster-level
+        query-params:
+          class: spellcasting/druid
+          ability-for: spellcasting-ability-for/druid
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: druid-spells-6
+    name: "Druid Spells (6th)"
+    tags: [action]
+    decks:
+      - id: druid-prepared-6
+        name: "Prepared (6th)"
+        capacity:
+          - tag: [spell-level/druid-0, spell-level/druid-1, spell-level/druid-2, spell-level/druid-3, spell-level/druid-4, spell-level/druid-5, spell-level/druid-6]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/druid
+              ability-for: spellcasting-ability-for/druid
+              spells-per-day: Druid Spells per Day (6th)
+              highest-spell-level: Druid Highest Spell Level
+              spell-level: 6
+    do:
+      - id: cast
+        cast: druid-prepared-6
+        spell-levels:
+          - level: 0
+            tag: spell-level/druid-0
+          - level: 1
+            tag: spell-level/druid-1
+          - level: 2
+            tag: spell-level/druid-2
+          - level: 3
+            tag: spell-level/druid-3
+          - level: 4
+            tag: spell-level/druid-4
+          - level: 5
+            tag: spell-level/druid-5
+          - level: 6
+            tag: spell-level/druid-6
+        caster-level: query-druid-caster-level
+        query-params:
+          class: spellcasting/druid
+          ability-for: spellcasting-ability-for/druid
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: druid-spells-7
+    name: "Druid Spells (7th)"
+    tags: [action]
+    decks:
+      - id: druid-prepared-7
+        name: "Prepared (7th)"
+        capacity:
+          - tag: [spell-level/druid-0, spell-level/druid-1, spell-level/druid-2, spell-level/druid-3, spell-level/druid-4, spell-level/druid-5, spell-level/druid-6, spell-level/druid-7]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/druid
+              ability-for: spellcasting-ability-for/druid
+              spells-per-day: Druid Spells per Day (7th)
+              highest-spell-level: Druid Highest Spell Level
+              spell-level: 7
+    do:
+      - id: cast
+        cast: druid-prepared-7
+        spell-levels:
+          - level: 0
+            tag: spell-level/druid-0
+          - level: 1
+            tag: spell-level/druid-1
+          - level: 2
+            tag: spell-level/druid-2
+          - level: 3
+            tag: spell-level/druid-3
+          - level: 4
+            tag: spell-level/druid-4
+          - level: 5
+            tag: spell-level/druid-5
+          - level: 6
+            tag: spell-level/druid-6
+          - level: 7
+            tag: spell-level/druid-7
+        caster-level: query-druid-caster-level
+        query-params:
+          class: spellcasting/druid
+          ability-for: spellcasting-ability-for/druid
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: druid-spells-8
+    name: "Druid Spells (8th)"
+    tags: [action]
+    decks:
+      - id: druid-prepared-8
+        name: "Prepared (8th)"
+        capacity:
+          - tag: [spell-level/druid-0, spell-level/druid-1, spell-level/druid-2, spell-level/druid-3, spell-level/druid-4, spell-level/druid-5, spell-level/druid-6, spell-level/druid-7, spell-level/druid-8]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/druid
+              ability-for: spellcasting-ability-for/druid
+              spells-per-day: Druid Spells per Day (8th)
+              highest-spell-level: Druid Highest Spell Level
+              spell-level: 8
+    do:
+      - id: cast
+        cast: druid-prepared-8
+        spell-levels:
+          - level: 0
+            tag: spell-level/druid-0
+          - level: 1
+            tag: spell-level/druid-1
+          - level: 2
+            tag: spell-level/druid-2
+          - level: 3
+            tag: spell-level/druid-3
+          - level: 4
+            tag: spell-level/druid-4
+          - level: 5
+            tag: spell-level/druid-5
+          - level: 6
+            tag: spell-level/druid-6
+          - level: 7
+            tag: spell-level/druid-7
+          - level: 8
+            tag: spell-level/druid-8
+        caster-level: query-druid-caster-level
+        query-params:
+          class: spellcasting/druid
+          ability-for: spellcasting-ability-for/druid
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: druid-spells-9
+    name: "Druid Spells (9th)"
+    tags: [action]
+    decks:
+      - id: druid-prepared-9
+        name: "Prepared (9th)"
+        capacity:
+          - tag: [spell-level/druid-0, spell-level/druid-1, spell-level/druid-2, spell-level/druid-3, spell-level/druid-4, spell-level/druid-5, spell-level/druid-6, spell-level/druid-7, spell-level/druid-8, spell-level/druid-9]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/druid
+              ability-for: spellcasting-ability-for/druid
+              spells-per-day: Druid Spells per Day (9th)
+              highest-spell-level: Druid Highest Spell Level
+              spell-level: 9
+    do:
+      - id: cast
+        cast: druid-prepared-9
+        spell-levels:
+          - level: 0
+            tag: spell-level/druid-0
+          - level: 1
+            tag: spell-level/druid-1
+          - level: 2
+            tag: spell-level/druid-2
+          - level: 3
+            tag: spell-level/druid-3
+          - level: 4
+            tag: spell-level/druid-4
+          - level: 5
+            tag: spell-level/druid-5
+          - level: 6
+            tag: spell-level/druid-6
+          - level: 7
+            tag: spell-level/druid-7
+          - level: 8
+            tag: spell-level/druid-8
+          - level: 9
+            tag: spell-level/druid-9
+        caster-level: query-druid-caster-level
+        query-params:
+          class: spellcasting/druid
+          ability-for: spellcasting-ability-for/druid
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
 ---
 
 ## Character Classes

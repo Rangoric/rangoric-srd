@@ -21,6 +21,11 @@ spell-resistance: "Yes (object) (see text)"
 tags: [school/evocation, sonic]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-sonic-thrust
+    base: spell
+    name: "Sonic Thrust"
+    tags: [spell-level/bard-4, spell-level/psychic-5, spell-level/skald-4, spell-level/sorcerer-wizard-5, school/evocation, sonic]
 ---
 
 # Sonic Thrust

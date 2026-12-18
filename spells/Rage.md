@@ -27,6 +27,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-rage
+    base: spell
+    name: "Rage"
+    tags: [spell-level/alchemist-3, spell-level/bard-2, spell-level/bloodrager-3, spell-level/mesmerist-2, spell-level/psychic-3, spell-level/skald-2, spell-level/sorcerer-wizard-3, spell-level/summoner-3, spell-level/witch-3, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Rage

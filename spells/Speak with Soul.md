@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-speak-with-soul
+    base: spell
+    name: "Speak with Soul"
+    tags: [spell-level/antipaladin-4, spell-level/cleric-6, spell-level/medium-4, spell-level/paladin-4, spell-level/spiritualist-6, school/necromancy]
 ---
 
 # Speak with Soul

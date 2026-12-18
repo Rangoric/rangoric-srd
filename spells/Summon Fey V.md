@@ -25,6 +25,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-11
+cards:
+  - id: spell-summon-fey-v
+    base: spell
+    name: "Summon Fey V"
+    tags: [spell-level/bard-5, spell-level/cleric-5, spell-level/druid-5, spell-level/hunter-5, spell-level/skald-5, spell-level/sorcerer-wizard-5, school/conjuration, subschool/summoning]
 ---
 
 # Summon Fey V

@@ -18,6 +18,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-summon-hateful-midges
+    base: spell
+    name: "Summon Hateful Midges"
+    tags: [spell-level/sorcerer-wizard-3, school/conjuration, subschool/summoning]
 ---
 
 # Summon Hateful Midges

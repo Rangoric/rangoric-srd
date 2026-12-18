@@ -25,6 +25,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/phantasm, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-scripted-hallucination
+    base: spell
+    name: "Scripted Hallucination"
+    tags: [spell-level/bard-5, spell-level/magus-5, spell-level/medium-4, spell-level/mesmerist-5, spell-level/occultist-5, spell-level/psychic-5, spell-level/skald-5, spell-level/sorcerer-wizard-5, school/illusion, subschool/phantasm, mind-affecting]
 ---
 
 # Scripted Hallucination

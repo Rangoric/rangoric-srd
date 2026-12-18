@@ -16,6 +16,7 @@ cards:
         query-params:
           id: discovery-smoke-bomb
         minimum: 1
+        as-of: levels
 ---
 
 # Stink Bomb

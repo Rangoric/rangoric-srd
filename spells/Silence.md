@@ -23,6 +23,11 @@ spell-resistance: "Yes; see text or no (object)"
 tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-silence
+    base: spell
+    name: "Silence"
+    tags: [spell-level/antipaladin-2, spell-level/bard-2, spell-level/cleric-2, spell-level/inquisitor-2, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/skald-2, school/illusion, subschool/glamer]
 ---
 
 # Silence

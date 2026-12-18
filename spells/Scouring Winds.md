@@ -21,6 +21,11 @@ spell-resistance: "Yes (see text)"
 tags: [school/evocation, air, earth]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-scouring-winds
+    base: spell
+    name: "Scouring Winds"
+    tags: [spell-level/druid-7, spell-level/sorcerer-wizard-7, spell-level/witch-7, school/evocation, air, earth]
 ---
 
 # Scouring Winds

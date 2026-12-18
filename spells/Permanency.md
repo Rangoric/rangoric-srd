@@ -18,6 +18,11 @@ spell-resistance: "No"
 tags: [school/universal]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-permanency
+    base: spell
+    name: "Permanency"
+    tags: [spell-level/psychic-5, spell-level/sorcerer-wizard-5, school/universal]
 ---
 
 # Permanency

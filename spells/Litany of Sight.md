@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-litany-of-sight
+    base: spell
+    name: "Litany of Sight"
+    tags: [spell-level/antipaladin-3, spell-level/inquisitor-4, spell-level/paladin-3, school/divination]
 ---
 
 # Litany of Sight

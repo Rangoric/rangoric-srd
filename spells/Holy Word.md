@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [good, school/evocation, sonic]
+cards:
+  - id: spell-holy-word
+    base: spell
+    name: "Holy Word"
+    tags: [spell-level/cleric-7, spell-level/inquisitor-6, good, school/evocation, sonic]
 ---
 
 # Holy Word

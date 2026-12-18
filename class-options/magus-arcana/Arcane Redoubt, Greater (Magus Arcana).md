@@ -15,6 +15,7 @@ cards:
         query-params:
           id: magus-arcana-arcane-redoubt
         minimum: 1
+        as-of: levels
 ---
 
 # Arcane Redoubt, Greater

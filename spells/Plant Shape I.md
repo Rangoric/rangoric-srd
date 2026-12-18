@@ -17,6 +17,11 @@ duration: "1 min./level (D)"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: spell-plant-shape-i
+    base: spell
+    name: "Plant Shape I"
+    tags: [spell-level/alchemist-5, spell-level/sorcerer-wizard-5, school/transmutation, subschool/polymorph]
 ---
 
 # Plant Shape I

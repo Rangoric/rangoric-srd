@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, cold]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-frigid-touch
+    base: spell
+    name: "Frigid Touch"
+    tags: [spell-level/bloodrager-2, spell-level/druid-2, spell-level/hunter-2, spell-level/magus-2, spell-level/sorcerer-wizard-2, school/evocation, cold]
 ---
 
 # Frigid Touch

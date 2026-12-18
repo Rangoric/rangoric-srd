@@ -14,6 +14,11 @@ duration: "1 round/level"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-dance-of-a-hundred-cuts
+    base: spell
+    name: "Dance of a Hundred Cuts"
+    tags: [spell-level/bard-4, spell-level/skald-4, school/transmutation]
 ---
 
 # Dance of a Hundred Cuts

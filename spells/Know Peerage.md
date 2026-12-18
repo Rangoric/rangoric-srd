@@ -28,6 +28,11 @@ spell-resistance: "Yes"
 tags: [school/divination, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-know-peerage
+    base: spell
+    name: "Know Peerage"
+    tags: [spell-level/bard-1, spell-level/cleric-2, spell-level/inquisitor-2, spell-level/medium-1, spell-level/mesmerist-2, spell-level/occultist-2, spell-level/paladin-1, spell-level/psychic-2, spell-level/skald-1, spell-level/sorcerer-wizard-2, school/divination, mind-affecting]
 ---
 
 # Know Peerage

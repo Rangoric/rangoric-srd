@@ -23,6 +23,7 @@ cards:
         query-params:
           id: wild-talent-watersense
         count: 1
+        as-of: levels
 ---
 
 # Watersense, Greater

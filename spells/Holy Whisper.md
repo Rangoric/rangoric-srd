@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
 tags: [good, school/evocation]
+cards:
+  - id: spell-holy-whisper
+    base: spell
+    name: "Holy Whisper"
+    tags: [spell-level/paladin-3, good, school/evocation]
 ---
 
 # Holy Whisper

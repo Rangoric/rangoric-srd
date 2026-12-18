@@ -19,6 +19,11 @@ duration: "1 minute/level"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-healing-warmth
+    base: spell
+    name: "Healing Warmth"
+    tags: [spell-level/alchemist-4, spell-level/cleric-4, spell-level/druid-4, spell-level/hunter-4, spell-level/inquisitor-4, spell-level/psychic-4, school/abjuration]
 ---
 
 # Healing Warmth

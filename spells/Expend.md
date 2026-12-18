@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-expend
+    base: spell
+    name: "Expend"
+    tags: [spell-level/sorcerer-wizard-7, school/abjuration]
 ---
 
 # Expend

@@ -18,6 +18,11 @@ duration: "1 min./level (D)"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: spell-beast-shape-iv
+    base: spell
+    name: "Beast Shape IV"
+    tags: [spell-level/alchemist-6, spell-level/magus-6, spell-level/sorcerer-wizard-6, school/transmutation, subschool/polymorph]
 ---
 
 # Beast Shape IV

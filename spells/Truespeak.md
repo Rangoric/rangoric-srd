@@ -19,6 +19,11 @@ duration: "1 minute/level"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-truespeak
+    base: spell
+    name: "Truespeak"
+    tags: [spell-level/bard-4, spell-level/cleric-6, spell-level/mesmerist-4, spell-level/psychic-5, spell-level/skald-4, spell-level/sorcerer-wizard-5, spell-level/witch-5, school/divination]
 ---
 
 # Truespeak

@@ -16,6 +16,11 @@ duration: "10 minutes/level (D)"
 status: draft
 pi-review: 2026-11-06
 tags: [good, school/abjuration]
+cards:
+  - id: spell-veil-of-positive-energy
+    base: spell
+    name: "Veil of Positive Energy"
+    tags: [spell-level/paladin-1, good, school/abjuration]
 ---
 
 # Veil of Positive Energy

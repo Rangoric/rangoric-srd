@@ -10,6 +10,11 @@ level:
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-spellcrash
+    base: spell
+    name: "Spellcrash"
+    tags: [spell-level/cleric-6, spell-level/psychic-6, spell-level/sorcerer-wizard-6, spell-level/witch-6, school/abjuration]
 ---
 
 # Spellcrash

@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/healing, light]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-pillar-of-life
+    base: spell
+    name: "Pillar of Life"
+    tags: [spell-level/cleric-5, school/conjuration, subschool/healing, light]
 ---
 
 # Pillar of Life

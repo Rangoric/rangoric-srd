@@ -16,6 +16,11 @@ spell-resistance: "Yes"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-second-shield
+    base: spell
+    name: "Second Shield"
+    tags: [spell-level/sorcerer-wizard-1, school/abjuration]
 ---
 
 # Second Shield

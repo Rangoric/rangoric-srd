@@ -12,6 +12,11 @@ duration: "1 round"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-spell-barrage
+    base: spell
+    name: "Spell Barrage"
+    tags: [spell-level/sorcerer-wizard-7, school/transmutation]
 ---
 
 # Spell Barrage

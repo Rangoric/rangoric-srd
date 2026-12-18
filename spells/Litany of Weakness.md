@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy, language-dependent]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: spell-litany-of-weakness
+    base: spell
+    name: "Litany of Weakness"
+    tags: [spell-level/antipaladin-1, spell-level/inquisitor-1, school/necromancy, language-dependent]
 ---
 
 # Litany of Weakness

@@ -21,6 +21,11 @@ spell-resistance: "No and Yes (harmless)"
 tags: [school/transmutation, air]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-wind-walk
+    base: spell
+    name: "Wind Walk"
+    tags: [spell-level/alchemist-6, spell-level/cleric-6, spell-level/druid-7, spell-level/shaman-7, school/transmutation, air]
 ---
 
 # Wind Walk

@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-screen
+    base: spell
+    name: "Screen"
+    tags: [spell-level/psychic-8, spell-level/sorcerer-wizard-8, school/illusion, subschool/glamer]
 ---
 
 # Screen

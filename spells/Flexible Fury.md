@@ -15,6 +15,11 @@ duration: "1 round/level"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-flexible-fury
+    base: spell
+    name: "Flexible Fury"
+    tags: [spell-level/bard-3, spell-level/skald-3, school/transmutation]
 ---
 
 # Flexible Fury

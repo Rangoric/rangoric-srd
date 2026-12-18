@@ -24,6 +24,7 @@ cards:
         query-params:
           id: wild-talent-extended-range
         count: 1
+        as-of: levels
 ---
 
 # Deadly Earth

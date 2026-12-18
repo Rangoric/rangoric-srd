@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/illusion, subschool/figment]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-illusory-wall
+    base: spell
+    name: "Illusory Wall"
+    tags: [spell-level/mesmerist-4, spell-level/occultist-4, spell-level/psychic-4, spell-level/sorcerer-wizard-4, school/illusion, subschool/figment]
 ---
 
 # Illusory Wall

@@ -23,6 +23,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-spider-climb-communal
+    base: spell
+    name: "Spider Climb, Communal"
+    tags: [spell-level/alchemist-3, spell-level/druid-3, spell-level/hunter-3, spell-level/occultist-3, spell-level/psychic-3, spell-level/sorcerer-wizard-3, spell-level/summoner-3, school/transmutation]
 ---
 
 # Spider Climb, Communal

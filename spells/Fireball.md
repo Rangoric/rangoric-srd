@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, fire]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-fireball
+    base: spell
+    name: "Fireball"
+    tags: [spell-level/bloodrager-3, spell-level/magus-3, spell-level/occultist-3, spell-level/sorcerer-wizard-3, school/evocation, fire]
 ---
 
 # Fireball

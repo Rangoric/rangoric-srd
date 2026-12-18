@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/evocation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-deadmans-contingency
+    base: spell
+    name: "Deadman’s Contingency"
+    tags: [spell-level/bard-4, spell-level/cleric-4, spell-level/psychic-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, spell-level/witch-4, school/evocation]
 ---
 
 # Deadman’s Contingency

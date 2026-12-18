@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-detect-snares-and-pits
+    base: spell
+    name: "Detect Snares and Pits"
+    tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/occultist-1, spell-level/ranger-1, school/divination]
 ---
 
 # Detect Snares and Pits

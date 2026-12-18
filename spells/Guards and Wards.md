@@ -19,6 +19,11 @@ spell-resistance: "See text"
 tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-guards-and-wards
+    base: spell
+    name: "Guards and Wards"
+    tags: [spell-level/sorcerer-wizard-6, spell-level/witch-6, school/abjuration]
 ---
 
 # Guards and Wards

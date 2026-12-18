@@ -16,6 +16,11 @@ target: "One animal"
 tags: [school/enchantment, subschool/charm, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-charm-animal
+    base: spell
+    name: "Charm Animal"
+    tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/psychic-1, spell-level/ranger-1, spell-level/shaman-1, spell-level/totem-mage-1, school/enchantment, subschool/charm, mind-affecting]
 ---
 
 # Charm Animal

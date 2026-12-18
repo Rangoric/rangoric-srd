@@ -36,6 +36,11 @@ spell-resistance: "No"
 tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-dispel-magic
+    base: spell
+    name: "Dispel Magic"
+    tags: [spell-level/antipaladin-3, spell-level/bard-3, spell-level/cleric-3, spell-level/druid-4, spell-level/hunter-4, spell-level/inquisitor-3, spell-level/magus-3, spell-level/medium-3, spell-level/mesmerist-3, spell-level/mortal-slayer-3, spell-level/occultist-3, spell-level/paladin-3, spell-level/psychic-3, spell-level/shaman-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, spell-level/summoner-3, spell-level/totem-mage-4, spell-level/witch-3, school/abjuration]
 ---
 
 # Dispel Magic

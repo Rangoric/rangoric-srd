@@ -18,6 +18,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-wooden-wing-shield
+    base: spell
+    name: "Wooden Wing Shield"
+    tags: [spell-level/bloodrager-4, spell-level/druid-4, spell-level/hunter-4, spell-level/magus-5, spell-level/summoner-4, school/transmutation]
 ---
 
 # Wooden Wing Shield

@@ -17,6 +17,11 @@ duration: "Instantaneous"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-climbing-beanstalk
+    base: spell
+    name: "Climbing Beanstalk"
+    tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/witch-2, school/conjuration, subschool/creation]
 ---
 
 # Climbing Beanstalk

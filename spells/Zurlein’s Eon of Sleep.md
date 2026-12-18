@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion]
 status: draft
 pi-review: 2026-11-11
+cards:
+  - id: spell-zurleins-eon-of-sleep
+    base: spell
+    name: "Zurlein’s Eon of Sleep"
+    tags: [spell-level/bard-5, spell-level/skald-5, spell-level/sorcerer-wizard-5, school/enchantment, subschool/compulsion]
 ---
 
 # Zurlein’s Eon of Sleep

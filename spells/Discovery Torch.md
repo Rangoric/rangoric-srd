@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/evocation, light]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-discovery-torch
+    base: spell
+    name: "Discovery Torch"
+    tags: [spell-level/bard-2, spell-level/cleric-3, spell-level/inquisitor-2, spell-level/skald-2, school/evocation, light]
 ---
 
 # Discovery Torch

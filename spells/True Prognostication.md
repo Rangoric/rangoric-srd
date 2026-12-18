@@ -16,6 +16,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-true-prognostication
+    base: spell
+    name: "True Prognostication"
+    tags: [spell-level/cleric-8, spell-level/psychic-8, spell-level/witch-8, school/divination]
 ---
 
 # True Prognostication

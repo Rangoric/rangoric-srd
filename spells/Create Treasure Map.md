@@ -25,6 +25,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-create-treasure-map
+    base: spell
+    name: "Create Treasure Map"
+    tags: [spell-level/bard-2, spell-level/druid-3, spell-level/hunter-2, spell-level/medium-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/ranger-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, school/divination]
 ---
 
 # Create Treasure Map

@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-power-word-blind
+    base: spell
+    name: "Power Word Blind"
+    tags: [spell-level/mesmerist-6, spell-level/psychic-7, spell-level/sorcerer-wizard-7, spell-level/witch-7, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Power Word Blind

@@ -14,6 +14,11 @@ spell-resistance: "No (object) and yes (see text)"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: spell-hex-glyph-greater
+    base: spell
+    name: "Hex Glyph, Greater"
+    tags: [spell-level/shaman-5, spell-level/witch-5, school/abjuration]
 ---
 
 # Hex Glyph, Greater

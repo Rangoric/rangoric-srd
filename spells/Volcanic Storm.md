@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, fire]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-volcanic-storm
+    base: spell
+    name: "Volcanic Storm"
+    tags: [spell-level/bloodrager-4, spell-level/druid-4, spell-level/hunter-4, spell-level/sorcerer-wizard-4, spell-level/witch-4, school/evocation, fire]
 ---
 
 # Volcanic Storm

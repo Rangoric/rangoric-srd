@@ -18,6 +18,7 @@ cards:
         query-params:
           id: conjuration-implements
         count: 1
+        as-of: levels
 ---
 
 # Purge Corruption

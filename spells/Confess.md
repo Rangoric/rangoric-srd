@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-confess
+    base: spell
+    name: "Confess"
+    tags: [spell-level/inquisitor-2, spell-level/mesmerist-2, spell-level/psychic-2, school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
 ---
 
 # Confess

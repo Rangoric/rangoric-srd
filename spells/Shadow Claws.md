@@ -24,6 +24,11 @@ spell-resistance: "No"
 tags: [school/illusion, subschool/shadow, shadow]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-shadow-claws
+    base: spell
+    name: "Shadow Claws"
+    tags: [spell-level/antipaladin-1, spell-level/bard-2, spell-level/bloodrager-2, spell-level/magus-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/spiritualist-2, school/illusion, subschool/shadow, shadow]
 ---
 
 # Shadow Claws

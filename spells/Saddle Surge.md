@@ -14,6 +14,11 @@ duration: "1 round/level (D); see text"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-saddle-surge
+    base: spell
+    name: "Saddle Surge"
+    tags: [spell-level/paladin-2, school/transmutation]
 ---
 
 # Saddle Surge

@@ -23,6 +23,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-mount
+    base: spell
+    name: "Mount"
+    tags: [spell-level/bloodrager-1, spell-level/magus-1, spell-level/occultist-1, spell-level/sorcerer-wizard-1, spell-level/summoner-1, spell-level/witch-1, school/conjuration, subschool/summoning]
 ---
 
 # Mount

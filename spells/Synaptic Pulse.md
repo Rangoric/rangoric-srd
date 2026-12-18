@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-synaptic-pulse
+    base: spell
+    name: "Synaptic Pulse"
+    tags: [spell-level/mesmerist-3, spell-level/psychic-3, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Synaptic Pulse

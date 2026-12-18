@@ -17,6 +17,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-11
+cards:
+  - id: spell-lesser-iron-ward
+    base: spell
+    name: "Lesser Iron Ward"
+    tags: [spell-level/sorcerer-wizard-5, school/abjuration]
 ---
 
 # Lesser Iron Ward

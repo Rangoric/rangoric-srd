@@ -16,6 +16,11 @@ casting-time: "1 standard action"
 tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-vision
+    base: spell
+    name: "Vision"
+    tags: [spell-level/psychic-7, spell-level/shaman-7, spell-level/sorcerer-wizard-7, spell-level/witch-7, school/divination]
 ---
 
 # Vision

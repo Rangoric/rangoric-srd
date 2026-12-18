@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-razor-wings
+    base: spell
+    name: "Razor Wings"
+    tags: [spell-level/sorcerer-wizard-4, school/transmutation]
 ---
 
 # Razor Wings

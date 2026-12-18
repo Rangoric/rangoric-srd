@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-waves-of-exhaustion
+    base: spell
+    name: "Waves of Exhaustion"
+    tags: [spell-level/mesmerist-6, spell-level/psychic-7, spell-level/sorcerer-wizard-7, spell-level/witch-7, school/necromancy]
 ---
 
 # Waves of Exhaustion

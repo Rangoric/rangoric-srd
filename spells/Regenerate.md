@@ -21,6 +21,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-regenerate
+    base: spell
+    name: "Regenerate"
+    tags: [spell-level/cleric-7, spell-level/druid-9, spell-level/shaman-7, spell-level/witch-7, school/conjuration, subschool/healing]
 ---
 
 # Regenerate

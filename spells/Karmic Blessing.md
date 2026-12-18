@@ -19,6 +19,11 @@ spell-resistance: "Yes (harmless)"
 status: draft
 pi-review: 2026-11-06
 tags: [good, school/divination]
+cards:
+  - id: spell-karmic-blessing
+    base: spell
+    name: "Karmic Blessing"
+    tags: [spell-level/cleric-1, spell-level/witch-1, good, school/divination]
 ---
 
 # Karmic Blessing

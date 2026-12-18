@@ -16,6 +16,11 @@ duration: "1 round/level"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-line-in-the-sand
+    base: spell
+    name: "Line in the Sand"
+    tags: [spell-level/bloodrager-1, spell-level/magus-1, spell-level/sorcerer-wizard-1, school/abjuration]
 ---
 
 # Line in the Sand

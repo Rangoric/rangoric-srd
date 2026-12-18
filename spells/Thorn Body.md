@@ -17,6 +17,11 @@ duration: "1 round/level"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-thorn-body
+    base: spell
+    name: "Thorn Body"
+    tags: [spell-level/alchemist-3, spell-level/druid-4, spell-level/hunter-4, spell-level/shaman-4, school/transmutation]
 ---
 
 # Thorn Body

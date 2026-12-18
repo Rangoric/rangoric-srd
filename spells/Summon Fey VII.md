@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-11
+cards:
+  - id: spell-summon-fey-vii
+    base: spell
+    name: "Summon Fey VII"
+    tags: [spell-level/cleric-7, spell-level/druid-7, spell-level/sorcerer-wizard-7, school/conjuration, subschool/summoning]
 ---
 
 # Summon Fey VII

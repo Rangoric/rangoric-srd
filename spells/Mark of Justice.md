@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-mark-of-justice
+    base: spell
+    name: "Mark of Justice"
+    tags: [spell-level/cleric-5, spell-level/inquisitor-5, spell-level/paladin-4, spell-level/witch-5, school/necromancy]
 ---
 
 # Mark of Justice

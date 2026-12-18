@@ -16,6 +16,11 @@ duration: "See below"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-polypurpose-panacea
+    base: spell
+    name: "Polypurpose Panacea"
+    tags: [spell-level/alchemist-1, spell-level/mesmerist-1, spell-level/psychic-1, spell-level/sorcerer-wizard-1, school/transmutation]
 ---
 
 # Polypurpose Panacea

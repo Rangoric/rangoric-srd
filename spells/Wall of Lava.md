@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation, earth, fire]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-wall-of-lava
+    base: spell
+    name: "Wall of Lava"
+    tags: [spell-level/druid-8, spell-level/sorcerer-wizard-8, school/conjuration, subschool/creation, earth, fire]
 ---
 
 # Wall of Lava

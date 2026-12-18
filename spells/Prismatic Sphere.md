@@ -13,6 +13,11 @@ effect: "10-ft.-radius sphere centered on you"
 tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-prismatic-sphere
+    base: spell
+    name: "Prismatic Sphere"
+    tags: [spell-level/sorcerer-wizard-9, school/abjuration]
 ---
 
 # Prismatic Sphere

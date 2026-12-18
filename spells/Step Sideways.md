@@ -16,6 +16,11 @@ duration: "1 round/level"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-12
+cards:
+  - id: spell-step-sideways
+    base: spell
+    name: "Step Sideways"
+    tags: [spell-level/hunter-4, spell-level/ranger-4, spell-level/sorcerer-wizard-3, school/transmutation]
 ---
 
 # Step Sideways

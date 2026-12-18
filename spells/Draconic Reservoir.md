@@ -24,6 +24,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/evocation, acid, cold, electricity, fire]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-draconic-reservoir
+    base: spell
+    name: "Draconic Reservoir"
+    tags: [spell-level/alchemist-3, spell-level/bloodrager-3, spell-level/sorcerer-wizard-3, school/evocation, acid, cold, electricity, fire]
 ---
 
 # Draconic Reservoir

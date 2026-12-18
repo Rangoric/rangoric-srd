@@ -31,6 +31,11 @@ spell-resistance: "Yes"
 tags: [school/divination, subschool/scrying]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-scrying
+    base: spell
+    name: "Scrying"
+    tags: [spell-level/bard-3, spell-level/cleric-5, spell-level/druid-4, spell-level/hunter-4, spell-level/medium-3, spell-level/mesmerist-3, spell-level/occultist-4, spell-level/psychic-4, spell-level/shaman-4, spell-level/skald-3, spell-level/sorcerer-wizard-4, spell-level/spiritualist-5, spell-level/witch-4, school/divination, subschool/scrying]
 ---
 
 # Scrying

@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/evocation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-righteous-radiance
+    base: spell
+    name: "Righteous Radiance"
+    tags: [spell-level/cleric-2, spell-level/paladin-2, school/evocation]
 ---
 
 # Righteous Radiance

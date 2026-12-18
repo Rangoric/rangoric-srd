@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: spell-fester-mass
+    base: spell
+    name: "Fester, Mass"
+    tags: [spell-level/inquisitor-6, spell-level/witch-6, school/necromancy]
 ---
 
 # Fester, Mass

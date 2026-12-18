@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation, earth]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: spell-clashing-rocks
+    base: spell
+    name: "Clashing Rocks"
+    tags: [spell-level/druid-9, spell-level/sorcerer-wizard-9, school/conjuration, subschool/creation, earth]
 ---
 
 # Clashing Rocks

@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy, emotion, fear, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-aura-of-doom
+    base: spell
+    name: "Aura of Doom"
+    tags: [spell-level/cleric-4, spell-level/psychic-4, spell-level/spiritualist-4, school/necromancy, emotion, fear, mind-affecting]
 ---
 
 # Aura of Doom

@@ -19,6 +19,11 @@ spell-resistance: "Yes (object)"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-warp-wood
+    base: spell
+    name: "Warp Wood"
+    tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/occultist-2, spell-level/shaman-2, school/transmutation]
 ---
 
 # Warp Wood

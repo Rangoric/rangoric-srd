@@ -13,6 +13,11 @@ effect: "Up to three called elementals or outsiders, totaling no more than 18 HD
 tags: [school/conjuration, subschool/calling]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-planar-ally-greater
+    base: spell
+    name: "Planar Ally, Greater"
+    tags: [spell-level/cleric-8, spell-level/psychic-8, spell-level/shaman-8, school/conjuration, subschool/calling]
 ---
 
 # Planar Ally, Greater

@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-cognitive-block
+    base: spell
+    name: "Cognitive Block"
+    tags: [spell-level/medium-2, spell-level/mesmerist-2, spell-level/psychic-3, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Cognitive Block

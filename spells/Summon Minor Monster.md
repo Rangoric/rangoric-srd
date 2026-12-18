@@ -26,6 +26,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-summon-minor-monster
+    base: spell
+    name: "Summon Minor Monster"
+    tags: [spell-level/antipaladin-1, spell-level/bard-1, spell-level/cleric-1, spell-level/medium-1, spell-level/psychic-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, spell-level/summoner-1, spell-level/witch-1, school/conjuration, subschool/summoning]
 ---
 
 # Summon Minor Monster

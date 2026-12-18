@@ -15,6 +15,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-absorbing-touch
+    base: spell
+    name: "Absorbing Touch"
+    tags: [spell-level/alchemist-3, school/transmutation]
 ---
 
 # Absorbing Touch

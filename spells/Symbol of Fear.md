@@ -14,6 +14,11 @@ defense: "Will"
 tags: [school/necromancy, fear, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-symbol-of-fear
+    base: spell
+    name: "Symbol of Fear"
+    tags: [spell-level/cleric-6, spell-level/occultist-4, spell-level/sorcerer-wizard-6, spell-level/witch-6, school/necromancy, fear, mind-affecting]
 ---
 
 # Symbol of Fear

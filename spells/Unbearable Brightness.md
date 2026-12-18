@@ -22,6 +22,11 @@ spell-resistance: "No and yes (see text)"
 tags: [school/evocation, light]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-unbearable-brightness
+    base: spell
+    name: "Unbearable Brightness"
+    tags: [spell-level/alchemist-4, spell-level/occultist-4, spell-level/psychic-4, spell-level/sorcerer-wizard-4, spell-level/witch-4, school/evocation, light]
 ---
 
 # Unbearable Brightness

@@ -9,6 +9,11 @@ level:
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-clairsentience
+    base: spell
+    name: "Clairsentience"
+    tags: [spell-level/bard-5, spell-level/skald-5, spell-level/sorcerer-wizard-5, school/divination]
 ---
 
 # Clairsentience

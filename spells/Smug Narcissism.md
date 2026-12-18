@@ -26,6 +26,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, emotion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-smug-narcissism
+    base: spell
+    name: "Smug Narcissism"
+    tags: [spell-level/bard-3, spell-level/mesmerist-3, spell-level/psychic-5, spell-level/skald-3, spell-level/sorcerer-wizard-5, spell-level/witch-5, school/enchantment, subschool/compulsion, emotion, mind-affecting]
 ---
 
 # Smug Narcissism

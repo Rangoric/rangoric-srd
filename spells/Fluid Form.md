@@ -18,6 +18,11 @@ duration: "1 minute/level"
 tags: [school/transmutation, water]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-fluid-form
+    base: spell
+    name: "Fluid Form"
+    tags: [spell-level/alchemist-4, spell-level/psychic-6, spell-level/sorcerer-wizard-6, school/transmutation, water]
 ---
 
 # Fluid Form

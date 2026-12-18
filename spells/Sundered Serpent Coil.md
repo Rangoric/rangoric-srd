@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-sundered-serpent-coil
+    base: spell
+    name: "Sundered Serpent Coil"
+    tags: [spell-level/magus-3, spell-level/sorcerer-wizard-3, spell-level/summoner-3, spell-level/witch-3, school/conjuration, subschool/creation]
 ---
 
 # Sundered Serpent Coil

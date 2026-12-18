@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, light]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-sunburst
+    base: spell
+    name: "Sunburst"
+    tags: [spell-level/druid-8, spell-level/shaman-8, spell-level/sorcerer-wizard-8, school/evocation, light]
 ---
 
 # Sunburst

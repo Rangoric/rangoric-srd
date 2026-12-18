@@ -23,6 +23,11 @@ duration: "10 minutes; see text"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-commune-with-birds
+    base: spell
+    name: "Commune with Birds"
+    tags: [spell-level/bard-2, spell-level/druid-1, spell-level/hunter-1, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/ranger-1, spell-level/shaman-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/divination]
 ---
 
 # Commune with Birds

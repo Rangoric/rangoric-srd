@@ -17,6 +17,11 @@ spell-resistance: "Yes (object)"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-sculpt-sound
+    base: spell
+    name: "Sculpt Sound"
+    tags: [spell-level/bard-3, spell-level/skald-3, school/transmutation]
 ---
 
 # Sculpt Sound

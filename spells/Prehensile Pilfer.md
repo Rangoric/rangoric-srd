@@ -20,6 +20,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-prehensile-pilfer
+    base: spell
+    name: "Prehensile Pilfer"
+    tags: [spell-level/alchemist-3, spell-level/bard-3, spell-level/magus-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, school/transmutation]
 ---
 
 # Prehensile Pilfer

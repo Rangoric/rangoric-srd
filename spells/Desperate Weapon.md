@@ -25,6 +25,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-desperate-weapon
+    base: spell
+    name: "Desperate Weapon"
+    tags: [spell-level/antipaladin-1, spell-level/bard-1, spell-level/bloodrager-1, spell-level/cleric-1, spell-level/hunter-1, spell-level/inquisitor-1, spell-level/magus-1, spell-level/occultist-1, spell-level/ranger-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, school/conjuration, subschool/creation]
 ---
 
 # Desperate Weapon

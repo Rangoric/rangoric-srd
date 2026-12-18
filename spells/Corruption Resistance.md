@@ -23,6 +23,11 @@ spell-resistance: "Yes (harmless)"
 status: draft
 pi-review: 2026-11-06
 tags: [chaotic, evil, good, lawful, school/abjuration]
+cards:
+  - id: spell-corruption-resistance
+    base: spell
+    name: "Corruption Resistance"
+    tags: [spell-level/antipaladin-2, spell-level/inquisitor-2, spell-level/paladin-2, chaotic, evil, good, lawful, school/abjuration]
 ---
 
 # Corruption Resistance

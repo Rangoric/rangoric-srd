@@ -7,6 +7,11 @@ level:
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-changeform
+    base: spell
+    name: "Changeform"
+    tags: [spell-level/sorcerer-wizard-7, school/transmutation]
 ---
 
 # Changeform

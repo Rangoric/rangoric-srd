@@ -13,6 +13,11 @@ duration: "1 round"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-alchemical-allocation
+    base: spell
+    name: "Alchemical Allocation"
+    tags: [spell-level/alchemist-2, school/transmutation]
 ---
 
 # Alchemical Allocation

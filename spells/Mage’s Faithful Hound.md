@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-mages-faithful-hound
+    base: spell
+    name: "Mage’s Faithful Hound"
+    tags: [spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, spell-level/summoner-5, school/conjuration, subschool/creation]
 ---
 
 # Mage’s Faithful Hound

@@ -16,6 +16,11 @@ defense: "Will"
 tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-undeath-to-death
+    base: spell
+    name: "Undeath to Death"
+    tags: [spell-level/cleric-6, spell-level/inquisitor-6, spell-level/sorcerer-wizard-6, spell-level/spiritualist-6, school/necromancy]
 ---
 
 # Undeath to Death

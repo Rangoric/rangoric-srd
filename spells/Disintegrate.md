@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-disintegrate
+    base: spell
+    name: "Disintegrate"
+    tags: [spell-level/magus-6, spell-level/occultist-6, spell-level/psychic-6, spell-level/sorcerer-wizard-6, spell-level/spiritualist-6, school/transmutation]
 ---
 
 # Disintegrate

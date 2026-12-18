@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy, disease]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-pox-pustules
+    base: spell
+    name: "Pox Pustules"
+    tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/witch-2, school/necromancy, disease]
 ---
 
 # Pox Pustules

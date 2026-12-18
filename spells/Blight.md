@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-blight
+    base: spell
+    name: "Blight"
+    tags: [spell-level/druid-4, spell-level/hunter-4, spell-level/shaman-5, spell-level/sorcerer-wizard-5, spell-level/witch-5, school/necromancy]
 ---
 
 # Blight

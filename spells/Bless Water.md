@@ -21,6 +21,11 @@ spell-resistance: "Yes (object)"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [good, school/transmutation]
+cards:
+  - id: spell-bless-water
+    base: spell
+    name: "Bless Water"
+    tags: [spell-level/cleric-1, spell-level/inquisitor-1, spell-level/paladin-1, good, school/transmutation]
 ---
 
 # Bless Water

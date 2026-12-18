@@ -7,6 +7,11 @@ level:
 tags: [school/conjuration]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-malignant-web
+    base: spell
+    name: "Malignant Web"
+    tags: [spell-level/sorcerer-wizard-7, school/conjuration]
 ---
 
 # Malignant Web

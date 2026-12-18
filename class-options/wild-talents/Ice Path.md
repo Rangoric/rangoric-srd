@@ -23,6 +23,7 @@ cards:
         query-params:
           id: wild-talent-icewalker
         count: 1
+        as-of: levels
 ---
 
 # Ice Path

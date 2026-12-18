@@ -20,6 +20,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-good-hope
+    base: spell
+    name: "Good Hope"
+    tags: [spell-level/bard-3, spell-level/skald-3, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Good Hope

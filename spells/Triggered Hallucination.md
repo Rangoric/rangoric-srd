@@ -26,6 +26,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/phantasm, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-triggered-hallucination
+    base: spell
+    name: "Triggered Hallucination"
+    tags: [spell-level/bard-6, spell-level/magus-6, spell-level/mesmerist-6, spell-level/occultist-6, spell-level/psychic-6, spell-level/skald-6, spell-level/sorcerer-wizard-6, school/illusion, subschool/phantasm, mind-affecting]
 ---
 
 # Triggered Hallucination

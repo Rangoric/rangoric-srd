@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, air]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-river-of-wind
+    base: spell
+    name: "River of Wind"
+    tags: [spell-level/bloodrager-4, spell-level/druid-4, spell-level/hunter-4, spell-level/magus-4, spell-level/occultist-4, spell-level/sorcerer-wizard-4, school/evocation, air]
 ---
 
 # River of Wind

@@ -25,6 +25,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration, air]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-cloak-of-winds
+    base: spell
+    name: "Cloak of Winds"
+    tags: [spell-level/bloodrager-3, spell-level/druid-3, spell-level/hunter-3, spell-level/magus-3, spell-level/occultist-3, spell-level/ranger-3, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, school/abjuration, air]
 ---
 
 # Cloak of Winds

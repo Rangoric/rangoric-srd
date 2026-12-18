@@ -16,6 +16,11 @@ duration: "1 round/level (D)"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-righteous-might
+    base: spell
+    name: "Righteous Might"
+    tags: [spell-level/cleric-5, spell-level/inquisitor-5, school/transmutation]
 ---
 
 # Righteous Might

@@ -15,6 +15,11 @@ defense: "Fortitude partial, Will Partial (see text)"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-oracles-glimpse
+    base: spell
+    name: "Oracle’s Glimpse"
+    tags: [spell-level/sorcerer-wizard-9, school/divination]
 ---
 
 # Oracle’s Glimpse

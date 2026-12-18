@@ -21,6 +21,11 @@ spell-resistance: "Yes (harmless/object)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-energy-siege-shot-greater
+    base: spell
+    name: "Energy Siege Shot, Greater"
+    tags: [spell-level/occultist-6, spell-level/sorcerer-wizard-6, spell-level/summoner-6, school/transmutation]
 ---
 
 # Energy Siege Shot, Greater

@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-path-of-glory
+    base: spell
+    name: "Path of Glory"
+    tags: [spell-level/bard-2, spell-level/cleric-2, spell-level/skald-2, school/conjuration, subschool/healing]
 ---
 
 # Path of Glory

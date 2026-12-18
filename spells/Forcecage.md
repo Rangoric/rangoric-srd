@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/evocation, force]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-forcecage
+    base: spell
+    name: "Forcecage"
+    tags: [spell-level/psychic-7, spell-level/sorcerer-wizard-7, school/evocation, force]
 ---
 
 # Forcecage

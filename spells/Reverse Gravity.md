@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-reverse-gravity
+    base: spell
+    name: "Reverse Gravity"
+    tags: [spell-level/druid-8, spell-level/psychic-7, spell-level/sorcerer-wizard-7, school/transmutation]
 ---
 
 # Reverse Gravity

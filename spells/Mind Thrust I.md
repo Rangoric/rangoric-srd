@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/divination, mind-affecting]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-mind-thrust-i
+    base: spell
+    name: "Mind Thrust I"
+    tags: [spell-level/psychic-1, school/divination, mind-affecting]
 ---
 
 # Mind Thrust I

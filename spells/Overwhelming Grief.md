@@ -24,6 +24,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, emotion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-overwhelming-grief
+    base: spell
+    name: "Overwhelming Grief"
+    tags: [spell-level/bard-3, spell-level/mesmerist-3, spell-level/psychic-4, spell-level/skald-3, spell-level/sorcerer-wizard-4, school/enchantment, subschool/compulsion, emotion, mind-affecting]
 ---
 
 # Overwhelming Grief

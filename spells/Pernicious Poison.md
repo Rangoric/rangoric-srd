@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy, poison]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-pernicious-poison
+    base: spell
+    name: "Pernicious Poison"
+    tags: [spell-level/antipaladin-2, spell-level/druid-2, spell-level/hunter-2, spell-level/occultist-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/necromancy, poison]
 ---
 
 # Pernicious Poison

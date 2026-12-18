@@ -14,6 +14,11 @@ duration: "Permanent until triggered, then 1 round/level"
 tags: [school/illusion, subschool/figment]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-programmed-image
+    base: spell
+    name: "Programmed Image"
+    tags: [spell-level/bard-6, spell-level/mesmerist-6, spell-level/psychic-6, spell-level/skald-6, spell-level/sorcerer-wizard-6, school/illusion, subschool/figment]
 ---
 
 # Programmed Image

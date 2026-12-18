@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-eagle-eye
+    base: spell
+    name: "Eagle Eye"
+    tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/psychic-2, spell-level/ranger-2, spell-level/shaman-2, school/divination]
 ---
 
 # Eagle Eye

@@ -17,6 +17,11 @@ spell-resistance: "Yes (object)"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-hardening
+    base: spell
+    name: "Hardening"
+    tags: [spell-level/sorcerer-wizard-6, school/transmutation]
 ---
 
 # Hardening

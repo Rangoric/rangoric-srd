@@ -25,6 +25,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, sonic]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-wall-of-sound
+    base: spell
+    name: "Wall of Sound"
+    tags: [spell-level/bard-4, spell-level/bloodrager-4, spell-level/magus-4, spell-level/psychic-5, spell-level/skald-4, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, school/evocation, sonic]
 ---
 
 # Wall of Sound

@@ -25,6 +25,11 @@ duration: "10 minutes/level (D)"
 tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-adjustable-disguise
+    base: spell
+    name: "Adjustable Disguise"
+    tags: [spell-level/alchemist-3, spell-level/antipaladin-3, spell-level/bard-3, spell-level/inquisitor-3, spell-level/medium-3, spell-level/mesmerist-3, spell-level/occultist-3, spell-level/psychic-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/illusion, subschool/glamer]
 ---
 
 # Adjustable Disguise

@@ -7,6 +7,11 @@ level:
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-enforcer-ii
+    base: spell
+    name: "Enforcer II"
+    tags: [spell-level/sorcerer-wizard-6, school/transmutation]
 ---
 
 # Enforcer II

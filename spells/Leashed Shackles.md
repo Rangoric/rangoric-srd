@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, force]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-leashed-shackles
+    base: spell
+    name: "Leashed Shackles"
+    tags: [spell-level/inquisitor-4, spell-level/psychic-6, spell-level/sorcerer-wizard-6, spell-level/spiritualist-6, school/evocation, force]
 ---
 
 # Leashed Shackles

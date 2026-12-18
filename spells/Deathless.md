@@ -22,6 +22,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-14
+cards:
+  - id: spell-deathless
+    base: spell
+    name: "Deathless"
+    tags: [spell-level/alchemist-4, spell-level/cleric-4, spell-level/inquisitor-4, spell-level/medium-4, spell-level/psychic-4, spell-level/sorcerer-wizard-4, spell-level/witch-4, school/necromancy]
 ---
 
 # Deathless

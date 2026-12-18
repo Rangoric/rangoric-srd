@@ -14,6 +14,11 @@ duration: "Instantaneous"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-mages-lucubration
+    base: spell
+    name: "Mage’s Lucubration"
+    tags: [spell-level/sorcerer-wizard-6, school/transmutation]
 ---
 
 # Mage’s Lucubration

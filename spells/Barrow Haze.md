@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-barrow-haze
+    base: spell
+    name: "Barrow Haze"
+    tags: [spell-level/sorcerer-wizard-3, spell-level/witch-3, school/necromancy]
 ---
 
 # Barrow Haze

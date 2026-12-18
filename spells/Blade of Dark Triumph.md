@@ -18,6 +18,11 @@ spell-resistance: "No"
 status: draft
 pi-review: 2026-11-08
 tags: [evil, school/transmutation]
+cards:
+  - id: spell-blade-of-dark-triumph
+    base: spell
+    name: "Blade of Dark Triumph"
+    tags: [spell-level/antipaladin-3, evil, school/transmutation]
 ---
 
 # Blade of Dark Triumph

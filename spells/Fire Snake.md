@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, fire]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-fire-snake
+    base: spell
+    name: "Fire Snake"
+    tags: [spell-level/druid-5, spell-level/hunter-5, spell-level/magus-5, spell-level/occultist-5, spell-level/sorcerer-wizard-5, school/evocation, fire]
 ---
 
 # Fire Snake
