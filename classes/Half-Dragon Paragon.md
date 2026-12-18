@@ -11,6 +11,265 @@ skill-points: "4 + Int modifier"
 ancestry: "[[rangoric-srd/monsters/half-dragons/Half-Dragon|half-dragons]]"
 status: draft
 pi-review: 2026-11-09
+decks:
+  - id: half-dragon-paragon-features
+    name: "Class Features"
+    cards: [hit-die-d12, bab-full, fortitude-good, reflex-poor, will-good, skill-points-4]
+cards:
+  - id: half-dragon-paragon-level-0 # only a character with the half-dragon template (its card in the Templates deck)
+    name: "Half-Dragon Paragon"
+    tags: [class-level, class-level/half-dragon-paragon, level-slot, abstract, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: half-dragon
+        minimum: 1
+    decks: [half-dragon-paragon-features]
+  - id: half-dragon-paragon-level-1
+    base: half-dragon-paragon-level-0
+    name: "Half-Dragon Paragon 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/half-dragon-paragon
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: half-dragon-paragon-features
+        cards: [fortitude-good-bonus, will-good-bonus, half-dragon-paragon-sorcerous-blood]
+      - id: half-dragon-paragon-class-skills
+        name: "Class Skills"
+        cards: [class-skill-intimidation, class-skill-investigation, class-skill-knowledge-all, class-skill-mysticism, class-skill-perception, class-skill-persuasion, class-skill-sense-motive, half-dragon-paragon-variety-class-skills]
+  - id: half-dragon-paragon-level-2
+    base: half-dragon-paragon-level-0
+    name: "Half-Dragon Paragon 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/half-dragon-paragon
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/half-dragon-paragon
+        maximum: 1
+        as-of: levels
+    decks:
+      - id: half-dragon-paragon-features
+        cards: [half-dragon-paragon-natural-armor-increase]
+  - id: half-dragon-paragon-level-3
+    base: half-dragon-paragon-level-0
+    name: "Half-Dragon Paragon 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/half-dragon-paragon
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/half-dragon-paragon
+        maximum: 2
+        as-of: levels
+    decks:
+      - id: half-dragon-paragon-features
+        cards: [half-dragon-paragon-breath-weapon]
+  - id: half-dragon-paragon-variety-class-skills # the class skills of the half-dragon template's dragon variety
+    name: "Class Skills by Dragon Variety"
+    effects:
+      - on: Stealth Class Skill
+        type: base
+        magnitude: 1
+        conditional-when-card: half-dragon-variety-black
+      - on: Athletics Class Skill
+        type: base
+        magnitude: 1
+        conditional-when-card: half-dragon-variety-black
+      - on: Deception Class Skill
+        type: base
+        magnitude: 1
+        conditional-when-card: half-dragon-variety-blue
+      - on: Stealth Class Skill
+        type: base
+        magnitude: 1
+        conditional-when-card: half-dragon-variety-blue
+      - on: Psionics Class Skill
+        type: base
+        magnitude: 1
+        conditional-when-card: half-dragon-variety-blue
+      - on: Deception Class Skill
+        type: base
+        magnitude: 1
+        conditional-when-card: half-dragon-variety-brass
+      - on: Persuasion Class Skill
+        type: base
+        magnitude: 1
+        conditional-when-card: half-dragon-variety-brass
+      - on: Fieldcraft Class Skill
+        type: base
+        magnitude: 1
+        conditional-when-card: half-dragon-variety-brass
+      - on: Imitation Class Skill
+        type: base
+        magnitude: 1
+        conditional-when-card: half-dragon-variety-bronze
+      - on: Fieldcraft Class Skill
+        type: base
+        magnitude: 1
+        conditional-when-card: half-dragon-variety-bronze
+      - on: Athletics Class Skill
+        type: base
+        magnitude: 1
+        conditional-when-card: half-dragon-variety-bronze
+      - on: Deception Class Skill
+        type: base
+        magnitude: 1
+        conditional-when-card: half-dragon-variety-copper
+      - on: Stealth Class Skill
+        type: base
+        magnitude: 1
+        conditional-when-card: half-dragon-variety-copper
+      - on: Athletics Class Skill
+        type: base
+        magnitude: 1
+        conditional-when-card: half-dragon-variety-copper
+      - on: Imitation Class Skill
+        type: base
+        magnitude: 1
+        conditional-when-card: half-dragon-variety-gold
+      - on: Fieldcraft Class Skill
+        type: base
+        magnitude: 1
+        conditional-when-card: half-dragon-variety-gold
+      - on: Athletics Class Skill
+        type: base
+        magnitude: 1
+        conditional-when-card: half-dragon-variety-gold
+      - on: Deception Class Skill
+        type: base
+        magnitude: 1
+        conditional-when-card: half-dragon-variety-green
+      - on: Stealth Class Skill
+        type: base
+        magnitude: 1
+        conditional-when-card: half-dragon-variety-green
+      - on: Deception Class Skill
+        type: base
+        magnitude: 1
+        conditional-when-card: half-dragon-variety-red
+      - on: Athletics Class Skill
+        type: base
+        magnitude: 1
+        conditional-when-card: half-dragon-variety-red
+      - on: Deception Class Skill
+        type: base
+        magnitude: 1
+        conditional-when-card: half-dragon-variety-silver
+      - on: Athletics Class Skill
+        type: base
+        magnitude: 1
+        conditional-when-card: half-dragon-variety-silver
+      - on: Stealth Class Skill
+        type: base
+        magnitude: 1
+        conditional-when-card: half-dragon-variety-white
+      - on: Athletics Class Skill
+        type: base
+        magnitude: 1
+        conditional-when-card: half-dragon-variety-white
+  - id: half-dragon-paragon-sorcerous-blood # each half-dragon paragon level adds 1 to the sorcerer caster level, only while she casts as a sorcerer
+    name: "Sorcerous Blood"
+    effects:
+      - on: Sorcerer Caster Level
+        type: levels
+        magnitude: 1
+        conditional-when-tags: spellcasting/sorcerer
+      - on: Sorcerer Caster Level
+        type: levels
+        magnitude: 1
+        conditional-when-tags: spellcasting/sorcerer
+        conditional-when-card: half-dragon-paragon-level-2
+      - on: Sorcerer Caster Level
+        type: levels
+        magnitude: 1
+        conditional-when-tags: spellcasting/sorcerer
+        conditional-when-card: half-dragon-paragon-level-3
+  - id: half-dragon-paragon-natural-armor-increase # the template's natural armor, 4 or each ancestry form + 4, improved by 1 (only the best natural armor counts)
+    name: "Natural Armor Increase (+1)"
+    effects:
+      - on: AC
+        type: natural-armor
+        magnitude: 5
+        conditional-when-card: half-dragon-natural-armor
+      - on: AC
+        type: natural-armor
+        magnitude: 8 # Ogre: +3
+        conditional-when-card: ogre-natural-armor
+      - on: AC
+        type: natural-armor
+        magnitude: 6 # Lizardfolk: +1
+        conditional-when-card: lizardfolk-natural-armor
+      - on: AC
+        type: natural-armor
+        magnitude: 7 # Knük: +2
+        conditional-when-card: knuk-natural-armor
+      - on: AC
+        type: natural-armor
+        magnitude: 7 # Merfolk: +2
+        conditional-when-card: merfolk-armor
+      - on: AC
+        type: natural-armor
+        magnitude: 6 # Kobold: +1
+        conditional-when-card: kobold-armor
+      - on: AC
+        type: natural-armor
+        magnitude: 6 # Changeling: +1
+        conditional-when-card: changeling-natural-armor
+      - on: AC
+        type: natural-armor
+        magnitude: 6 # Gnoll: +1
+        conditional-when-card: gnoll-natural-armor
+      - on: AC
+        type: natural-armor
+        magnitude: 6 # Valco: +1
+        conditional-when-card: valco-natural-armor
+      - on: AC
+        type: natural-armor
+        magnitude: 6 # Vogel: +1
+        conditional-when-card: vogel-natural-armor
+      - on: AC
+        type: natural-armor
+        magnitude: 6 # Deep One Hybrid: +1
+        conditional-when-card: deep-one-hybrid-natural-armor
+      - on: AC
+        type: natural-armor
+        magnitude: 8 # Faerie: +3
+        conditional-when-card: faerie-body-snake-like
+      - on: AC
+        type: natural-armor
+        magnitude: 7 # Faerie: +2
+        conditional-when-card: faerie-skin-furred
+      - on: AC
+        type: natural-armor
+        magnitude: 7 # Faerie: +2
+        conditional-when-card: faerie-skin-leafy
+      - on: AC
+        type: natural-armor
+        magnitude: 6 # Scarred: +1
+        conditional-when-card: hobgoblin-scarred
+      - on: AC
+        type: natural-armor
+        magnitude: 6 # Scaled Skin: +1
+        conditional-when-card: tiefling-scaled-skin
+      - on: AC
+        type: natural-armor
+        magnitude: 6 # Granite Skin: +1
+        conditional-when-card: oread-granite-skin
+  - id: half-dragon-paragon-breath-weapon # the template's breath weapon three times a day in place of once; once every 1d4 rounds is not carded yet
+    name: "Breath Weapon (3/day)"
+    on: Half-Dragon Breath Weapon Uses
+    type: untyped
+    magnitude: 2
 ---
 
 ## Character Classes
