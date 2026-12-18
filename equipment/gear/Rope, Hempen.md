@@ -10,7 +10,7 @@ tags: [item]
 cards:
   - id: rope-hempen
     name: "Rope, Hempen (50 ft.)"
-    tags: [item]
+    tags: [item, gear]
     weight: 100
     cost: 100
 ---

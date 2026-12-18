@@ -14,6 +14,7 @@ cards:
   - id: net
     name: "Net"
     tags: [item, weapon, held, exotic, ranged, thrown, weapon-group/thrown]
+    settable-values: [size]
     weight: 60
     cost: 2000
     range: 10
