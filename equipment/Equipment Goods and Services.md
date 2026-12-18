@@ -3,6 +3,16 @@ srd-type: "overview"
 section: "Equipment"
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: query-container-room # a container's room by the size it was made for: one-quarter made for Small (Weights)
+    name: "Container Room"
+    tags: [query]
+    params: [room]
+    steps:
+      - add: $room
+      - multiply-subject: size
+        size-weights: [2, 2, 2, 5, 20, 40, 100, 160, 240] # twentieths of the Medium room, fine to colossal
+      - divide: 20
 ---
 
 ## Equipment
