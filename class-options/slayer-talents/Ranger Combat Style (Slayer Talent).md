@@ -27,6 +27,7 @@ cards:
         query-params:
           id: slayer-talent-ranger-combat-style
         count: 1
+        as-of: levels
   - id: slayer-talent-ranger-combat-style-10
     name: "Ranger Combat Style (10th Level)"
     tags: [option-type/slayer-talent, slayer-talent-level/10, unique]
@@ -35,6 +36,7 @@ cards:
         query-params:
           id: slayer-talent-ranger-combat-style-6
         count: 1
+        as-of: levels
   - id: query-slayer-combat-style-feats
     name: "Slayer Combat Style Feats"
     tags: [query]
