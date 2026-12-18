@@ -19,6 +19,7 @@ cards:
         query-params:
           id: wild-talent-telekinetic-blast
         count: 1
+        as-of: levels
       - query: query-expanded-elements
         minimum: 1
 ---

@@ -23,6 +23,7 @@ cards:
         query-params:
           id: wild-talent-voice-of-the-wind
         count: 1
+        as-of: levels
 ---
 
 # Voice of the Wind, Greater

@@ -17,6 +17,7 @@ cards:
         query-params:
           id: discovery-explosive-bomb
         minimum: 1
+        as-of: levels
 ---
 
 # Siege Bomb

@@ -16,6 +16,7 @@ cards:
         query-params:
           id: ki-power-diamond-soul
         count: 1
+        as-of: levels
     recoil:
       - spend: ki-spent
         of-tags: ki-pool

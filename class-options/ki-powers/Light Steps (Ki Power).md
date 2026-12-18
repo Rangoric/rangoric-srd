@@ -16,6 +16,7 @@ cards:
         query-params:
           id: ki-power-feather-balance
         count: 1
+        as-of: levels
 ---
 
 # Light Steps

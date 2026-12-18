@@ -23,6 +23,7 @@ cards:
         query-params:
           id: wild-talent-waterdancer
         count: 1
+        as-of: levels
 ---
 
 # Waterdancer, Greater

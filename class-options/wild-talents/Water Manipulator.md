@@ -23,6 +23,7 @@ cards:
         query-params:
           id: wild-talent-kinetic-cover
         count: 1
+        as-of: levels
 ---
 
 # Water Manipulator

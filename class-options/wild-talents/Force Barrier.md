@@ -23,6 +23,7 @@ cards:
         query-params:
           id: wild-talent-force-ward
         count: 1
+        as-of: levels
 ---
 
 # Force Barrier

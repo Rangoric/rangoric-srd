@@ -18,6 +18,7 @@ cards:
         query-params:
           id: divination-implements
         count: 1
+        as-of: levels
 ---
 
 # Watchful Eye

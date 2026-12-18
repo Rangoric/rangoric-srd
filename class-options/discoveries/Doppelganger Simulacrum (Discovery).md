@@ -17,6 +17,7 @@ cards:
         query-params:
           id: discovery-alchemical-simulacrum
         minimum: 1
+        as-of: levels
 ---
 
 # Doppelganger Simulacrum

@@ -15,6 +15,7 @@ cards:
         query-params:
           id: social-talent-songbird
         count: 1
+        as-of: levels
 ---
 
 # Beast Speech
