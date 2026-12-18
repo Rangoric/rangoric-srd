@@ -74,6 +74,13 @@ cards:
       - add-query: query-acrobatics-fly-maneuverability
       - add-query: query-acrobatics-fly-size
       - add-query: query-negative-level-penalty
+  - id: query-skill-acrobatics-fly-natural-20
+    name: "Acrobatics to fly Natural 20"
+    tags: [query]
+    steps:
+      - add-value: Acrobatics to fly Natural 20
+        best-of: [base]
+      - at-most: 1
   - id: query-acrobatics-fly-maneuverability
     name: "Flying Maneuverability Modifier"
     tags: [query]
