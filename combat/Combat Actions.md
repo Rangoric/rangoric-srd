@@ -32,6 +32,16 @@ cards:
             minimum: 1
           - query: query-shield # asked of the target: it has a shield bonus to lose
             minimum: 1
+      - add-card: pilam-in-shield # a pilam's critical hit, melee or thrown, imbeds it in a shield-using foe's shield: no shield AC until pulled out
+        deck: penalties
+        on-hit: hit
+        when: critical
+        prerequisites:
+          - query: query-weapon-lodges-in-shield-on-critical
+            about: hit
+            minimum: 1
+          - query: query-shield # asked of the target: it has a shield bonus to lose
+            minimum: 1
       - add-card: stumbling-bash-penalty # Stumbling Bash: a creature the shield bash hit takes -2 to AC for a round
         deck: penalties
         on-hit: hit
@@ -74,6 +84,9 @@ cards:
           - query: query-weapon-thrown-destroyed-on-hit
             about: hit
             minimum: 1
+      - count-down: quantity # a pilam that imbedded in a shield is lost, melee or thrown, and never lands in Dropped below
+        of-weapon: hit
+        on-added: pilam-in-shield
       - move-weapon: hit # a thrown weapon leaves the hand: into the Dropped deck, off the sheet's attack lines (a rang blade or rope dart comes back); one of a stack (wushu darts) moves one
         deck: dropped
         one-of: quantity
