@@ -41,6 +41,7 @@ cards:
         multiplier-query: query-weapon-multiplier
         confirm-query: query-weapon-automatic-confirmation
         hands-query: query-universalist-hand-of-the-apprentice-hands
+        nonlethal-query: query-weapon-nonlethal
     apply:
       - damage: hit
     recoil:
