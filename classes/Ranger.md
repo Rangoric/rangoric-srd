@@ -89,19 +89,34 @@ cards:
           class: spellcasting/ranger
           ability-for: spellcasting-ability-for/ranger
           spell-level: $spell-level
-  - id: ranger-spellcasting-4 # 3 ranger levels, not 4: only a level that adds a level of an existing class (Half-Elf Paragon 2) holds it before Ranger 4, whose own Spellcasting deck is the first
+  - id: ranger-spellcasting-4 # 3 levels, not 4, counting ranger levels and the levels a paragon added to the ranger before it had a row (its placeholder): only a level that adds a level of an existing class holds it before Ranger 4, whose own Spellcasting deck is the first
     base: ranger-spellcasting
     name: "Ranger Spellcasting 4"
     decks: [ranger-spell-levels]
     prerequisites:
-      - query: query-class-levels
-        query-params:
-          class: class-level/ranger
+      - query: query-ranger-spellcasting-levels
         minimum: 3
     effects:
       - on: Ranger Highest Spell Level
         type: base
         magnitude: 1
+  - id: ranger-spellcasting-placeholder # a level a paragon added to the ranger while it had too few levels for its first row: no spells and no caster level, sharing the row's room; swapped for a row once one fits
+    name: "Ranger Spellcasting (No Spells Yet)"
+    tags: [spellcasting]
+    prerequisites:
+      - query: query-class-levels # a class he had before adding the level
+        query-params:
+          class: class-level/ranger
+        minimum: 1
+        as-of: levels
+      - query: query-ranger-spellcasting-levels # only while the first row couldn't take its place
+        maximum: 2
+  - id: query-ranger-spellcasting-levels
+    name: "Ranger Levels for Spellcasting"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: [class-level/ranger]
+      - count-cards-by-template: ranger-spellcasting-placeholder
   - id: ranger-spellcasting-5
     base: ranger-spellcasting
     name: "Ranger Spellcasting 5"
