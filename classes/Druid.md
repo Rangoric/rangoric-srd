@@ -41,9 +41,25 @@ cards:
       - at-most: 1
       - multiply: -1
       - add: 1
+  - id: query-druid-casting-armor # 1 unless she has a druid level and wears forbidden armor: a nymph's druid casting without druid levels keeps no armor rule
+    name: "Not in Metal Armor or a Nonwooden Shield, or No Druid Level"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: class-level/druid
+      - at-most: 1
+      - multiply: -1
+      - add: 1
+      - add-query: query-no-forbidden-armor
+      - at-most: 1
+  - id: query-druid-casting-levels # druid levels, plus 1 for a nymph casting as a druid (classes/Nymph (Ancestry Class), from Nymph 2)
+    name: "Druid Levels or Casting as a Druid"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: class-level/druid
+      - count-cards-by-template: nymph-level-2
   - id: druid-spellcasting
     name: "Druid Spellcasting"
-    applies-when-query: query-no-forbidden-armor
+    applies-when-query: query-druid-casting-armor
     tags: [spellcasting, spellcasting/druid, spellcasting-ability/wisdom, spell-type/divine, unique, abstract]
     effects:
       - on: Druid Caster Level
@@ -93,9 +109,7 @@ cards:
     name: "Druid Spellcasting 1"
     decks: [druid-spell-levels]
     prerequisites:
-      - query: query-class-levels
-        query-params:
-          class: class-level/druid
+      - query: query-druid-casting-levels
         minimum: 1
     effects:
       - on: Druid Highest Spell Level

@@ -11,6 +11,364 @@ progression: per-hit-die
 ancestry: "[[rangoric-srd/ancestries/Nymph|nymphs]]"
 status: draft
 pi-review: 2026-11-10
+decks:
+  - id: nymph-features
+    name: "Class Features"
+    cards: [skill-points-6]
+  - id: nymph-spellcasting-level # one druid row: she casts as a druid of the level the table shows, and druid levels add to it
+    name: "Spellcasting"
+    capacity:
+      - tag: spellcasting/druid
+        value: 1
+cards:
+  - id: nymph-level-0
+    name: "Nymph"
+    tags: [class-level, class-level/nymph, level-slot, abstract, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: nymph
+        minimum: 1
+    decks: [nymph-features]
+  - id: nymph-level-1 # gives a Hit Die: its hit die, base attack and defenses
+    base: nymph-level-0
+    name: "Nymph 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: nymph-features
+        cards: [hit-die-d6, bab-weak, fortitude-poor, reflex-good, will-good, reflex-good-bonus, will-good-bonus]
+      - id: nymph-class-skills
+        name: "Class Skills"
+        cards: [class-skill-athletics, class-skill-escape-artist, class-skill-fieldcraft, class-skill-mysticism, class-skill-perception, class-skill-persuasion, class-skill-sense-motive, class-skill-stealth]
+  - id: nymph-level-2
+    base: nymph-level-0
+    name: "Nymph 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 1
+        as-of: levels
+    decks:
+      - nymph-spellcasting-level
+  - id: nymph-level-3
+    base: nymph-level-0
+    name: "Nymph 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 2
+        as-of: levels
+    decks:
+      - nymph-spellcasting-level
+  - id: nymph-level-4
+    base: nymph-level-0
+    name: "Nymph 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 3
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 3
+        as-of: levels
+    decks:
+      - id: nymph-features
+        cards: [nymph-blinding-beauty]
+  - id: nymph-level-5
+    base: nymph-level-0
+    name: "Nymph 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 4
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 4
+        as-of: levels
+    decks:
+      - nymph-spellcasting-level
+  - id: nymph-level-6 # gives a Hit Die: its hit die, base attack and defenses
+    base: nymph-level-0
+    name: "Nymph 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 5
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 5
+        as-of: levels
+    decks:
+      - id: nymph-features
+        cards: [hit-die-d6, bab-weak, fortitude-poor, reflex-good, will-good]
+  - id: nymph-level-7
+    base: nymph-level-0
+    name: "Nymph 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 6
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 6
+        as-of: levels
+    decks:
+      - nymph-spellcasting-level
+  - id: nymph-level-8
+    base: nymph-level-0
+    name: "Nymph 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 7
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 7
+        as-of: levels
+    decks:
+      - nymph-spellcasting-level
+  - id: nymph-level-9 # gives a Hit Die: its hit die, base attack and defenses
+    base: nymph-level-0
+    name: "Nymph 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 8
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 8
+        as-of: levels
+    decks:
+      - id: nymph-features
+        cards: [hit-die-d6, bab-weak, fortitude-poor, reflex-good, will-good]
+  - id: nymph-level-10
+    base: nymph-level-0
+    name: "Nymph 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 9
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 9
+        as-of: levels
+    decks:
+      - nymph-spellcasting-level
+  - id: nymph-level-11
+    base: nymph-level-0
+    name: "Nymph 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 10
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 10
+        as-of: levels
+    decks:
+      - id: nymph-features
+        cards: [nymph-dimension-door]
+  - id: nymph-level-12
+    base: nymph-level-0
+    name: "Nymph 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 11
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 11
+        as-of: levels
+    decks:
+      - nymph-spellcasting-level
+  - id: nymph-level-13 # gives a Hit Die: its hit die, base attack and defenses
+    base: nymph-level-0
+    name: "Nymph 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 12
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 12
+        as-of: levels
+    decks:
+      - id: nymph-features
+        cards: [hit-die-d6, bab-weak, fortitude-poor, reflex-good, will-good]
+  - id: nymph-level-14 # gives a Hit Die: its hit die, base attack and defenses
+    base: nymph-level-0
+    name: "Nymph 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 13
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 13
+        as-of: levels
+    decks:
+      - id: nymph-features
+        cards: [hit-die-d6, bab-weak, fortitude-poor, reflex-good, will-good]
+      - nymph-spellcasting-level
+  - id: nymph-level-15
+    base: nymph-level-0
+    name: "Nymph 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 14
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 14
+        as-of: levels
+    decks:
+      - id: nymph-features
+        cards: [nymph-unearthly-beauty]
+  - id: nymph-level-16 # gives a Hit Die: its hit die, base attack and defenses
+    base: nymph-level-0
+    name: "Nymph 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 15
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 15
+        as-of: levels
+    decks:
+      - id: nymph-features
+        cards: [hit-die-d6, bab-weak, fortitude-poor, reflex-good, will-good]
+      - nymph-spellcasting-level
+  - id: nymph-level-17 # gives a Hit Die: its hit die, base attack and defenses
+    base: nymph-level-0
+    name: "Nymph 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 16
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 16
+        as-of: levels
+    decks:
+      - id: nymph-features
+        cards: [hit-die-d6, bab-weak, fortitude-poor, reflex-good, will-good]
+  - id: nymph-level-18 # gives a Hit Die: its hit die, base attack and defenses
+    base: nymph-level-0
+    name: "Nymph 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 17
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 17
+        as-of: levels
+    decks:
+      - id: nymph-features
+        cards: [hit-die-d6, bab-weak, fortitude-poor, reflex-good, will-good]
+      - nymph-spellcasting-level
+  - id: nymph-level-19
+    base: nymph-level-0
+    name: "Nymph 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 18
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 18
+        as-of: levels
+    decks:
+      - nymph-spellcasting-level
+  - id: nymph-level-20 # gives a Hit Die: its hit die, base attack and defenses
+    base: nymph-level-0
+    name: "Nymph 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 19
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 19
+        as-of: levels
+    decks:
+      - id: nymph-features
+        cards: [hit-die-d6, bab-weak, fortitude-poor, reflex-good, will-good]
+  - id: nymph-blinding-beauty # the monster nymph's blinding beauty; no effect yet
+    name: "Blinding Beauty"
+  - id: nymph-dimension-door # once a day; spell-like abilities are workshop #1790
+    name: "Dimension Door (1/day)"
+  - id: nymph-unearthly-beauty # once a day, for up to 10 minutes; no effect yet
+    name: "Unearthly Beauty"
 ---
 
 ## Character Classes
