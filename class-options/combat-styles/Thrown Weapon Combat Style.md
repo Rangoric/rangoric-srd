@@ -21,6 +21,19 @@ cards:
             value: query-ranger-combat-style-feats-from-6
           - tag: combat-style-level/thrown-weapon-10
             value: query-ranger-combat-style-feats-from-10
+  - id: thrown-weapon-combat-style-slayer
+    base: thrown-weapon-combat-style
+    name: "Thrown Weapon Combat Style (Slayer)"
+    tags: [slayer-combat-style]
+    decks:
+      - id: thrown-weapon-combat-style-feats
+        capacity:
+          - tag: combat-style/thrown-weapon
+            value: query-slayer-combat-style-feats
+          - tag: combat-style-level/thrown-weapon-6
+            value: query-slayer-combat-style-feats-from-6
+          - tag: combat-style-level/thrown-weapon-10
+            value: query-slayer-combat-style-feats-from-10
 ---
 
 # Thrown Weapon Combat Style
