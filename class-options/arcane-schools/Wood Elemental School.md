@@ -148,7 +148,7 @@ cards:
       - spend: uses-spent
   - id: wood-splintered-spear-shortspear
     name: "Wooden Shortspear"
-    tags: [weapon, simple, ranged, thrown, weapon-group/spears, weapon-group/thrown]
+    tags: [simple, ranged, thrown, weapon-group/spears, weapon-group/thrown] # not `weapon`: no weapon feat picks it
     counts-as: shortspear
     die-count: 1
     die-sides: 3
