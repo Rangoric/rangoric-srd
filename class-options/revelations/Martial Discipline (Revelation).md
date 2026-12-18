@@ -21,6 +21,48 @@ cards:
         name: "Bonus Feat"
         granted: true
         cards: [improved-unarmed-strike]
+    effects:
+      - on: Base Damage
+        die-count: 1
+        die-sides: 6
+        for: unarmed-strike
+        conditional-when-query: query-unarmed-damage-monk-level
+      - on: Base Damage
+        die-count: 1
+        die-sides: 8
+        for: unarmed-strike
+        conditional-when-query: query-unarmed-damage-monk-level
+        conditional-minimum: 4
+      - on: Base Damage
+        die-count: 1
+        die-sides: 10
+        for: unarmed-strike
+        conditional-when-query: query-unarmed-damage-monk-level
+        conditional-minimum: 8
+      - on: Base Damage
+        die-count: 2
+        die-sides: 6
+        for: unarmed-strike
+        conditional-when-query: query-unarmed-damage-monk-level
+        conditional-minimum: 12
+      - on: Base Damage
+        die-count: 2
+        die-sides: 8
+        for: unarmed-strike
+        conditional-when-query: query-unarmed-damage-monk-level
+        conditional-minimum: 16
+      - on: Base Damage
+        die-count: 2
+        die-sides: 10
+        for: unarmed-strike
+        conditional-when-query: query-unarmed-damage-monk-level
+        conditional-minimum: 20
+  - id: query-martial-discipline-levels # oracle level while Martial Discipline is held, else 0
+    name: "Martial Discipline Levels"
+    tags: [query]
+    steps:
+      - count-cards-by-template: revelation-martial-discipline
+      - multiply-query: query-oracle-level
 ---
 
 # Martial Discipline
