@@ -210,6 +210,9 @@ cards:
   - id: frightened # shaken (query-shaken counts it, so the -2 counts once), and flees: query-frightened reads it
     name: "Frightened"
     tags: [penalty, shaken, frightened]
+  - id: panicked # flees and can take no other actions; shaken (query-shaken counts it, so the -2 counts once): query-panicked reads it
+    name: "Panicked"
+    tags: [penalty, shaken, panicked]
   - id: query-dazed # 1 while the character is dazed, however many cards say so
     name: "Dazed"
     tags: [query]
@@ -221,6 +224,12 @@ cards:
     tags: [query]
     steps:
       - count-cards-by-tags: frightened
+      - at-most: 1
+  - id: query-panicked # 1 while the character is panicked, however many cards say so
+    name: "Panicked"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: panicked
       - at-most: 1
   - id: negative-level # one temporary negative level (Energy Drain and Negative Levels)
     name: "Negative Level"
