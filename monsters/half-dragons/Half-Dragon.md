@@ -3,6 +3,282 @@ srd-type: "monster"
 section: "Monsters"
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: half-dragon # the inherited template, in the character's Templates deck (rules/Basics); the rest of the template's lines are follow-up work
+    name: "Half-Dragon"
+    tags: [creature-template, unique]
+    decks:
+      - id: half-dragon-features
+        name: "Half-Dragon"
+        cards: [half-dragon-natural-armor, half-dragon-breath-weapon]
+      - id: half-dragon-variety
+        name: "Dragon Variety"
+        capacity:
+          - tag: creature-template-choice/half-dragon-variety
+            value: 1
+  - id: half-dragon-natural-armor # "Natural armor improves by +4": 4 over none, and each natural armor form an ancestry has, raised by 4 (only the best natural armor counts)
+    name: "Natural Armor (+4)"
+    effects:
+      - on: AC
+        type: natural-armor
+        magnitude: 4
+      - on: AC
+        type: natural-armor
+        magnitude: 7 # Ogre: +3
+        conditional-when-card: ogre-natural-armor
+      - on: AC
+        type: natural-armor
+        magnitude: 5 # Lizardfolk: +1
+        conditional-when-card: lizardfolk-natural-armor
+      - on: AC
+        type: natural-armor
+        magnitude: 6 # Knük: +2
+        conditional-when-card: knuk-natural-armor
+      - on: AC
+        type: natural-armor
+        magnitude: 6 # Merfolk: +2
+        conditional-when-card: merfolk-armor
+      - on: AC
+        type: natural-armor
+        magnitude: 5 # Kobold: +1
+        conditional-when-card: kobold-armor
+      - on: AC
+        type: natural-armor
+        magnitude: 5 # Changeling: +1
+        conditional-when-card: changeling-natural-armor
+      - on: AC
+        type: natural-armor
+        magnitude: 5 # Gnoll: +1
+        conditional-when-card: gnoll-natural-armor
+      - on: AC
+        type: natural-armor
+        magnitude: 5 # Valco: +1
+        conditional-when-card: valco-natural-armor
+      - on: AC
+        type: natural-armor
+        magnitude: 5 # Vogel: +1
+        conditional-when-card: vogel-natural-armor
+      - on: AC
+        type: natural-armor
+        magnitude: 5 # Deep One Hybrid: +1
+        conditional-when-card: deep-one-hybrid-natural-armor
+      - on: AC
+        type: natural-armor
+        magnitude: 7 # Faerie: +3
+        conditional-when-card: faerie-body-snake-like
+      - on: AC
+        type: natural-armor
+        magnitude: 6 # Faerie: +2
+        conditional-when-card: faerie-skin-furred
+      - on: AC
+        type: natural-armor
+        magnitude: 6 # Faerie: +2
+        conditional-when-card: faerie-skin-leafy
+      - on: AC
+        type: natural-armor
+        magnitude: 5 # Scarred: +1
+        conditional-when-card: hobgoblin-scarred
+      - on: AC
+        type: natural-armor
+        magnitude: 5 # Scaled Skin: +1
+        conditional-when-card: tiefling-scaled-skin
+      - on: AC
+        type: natural-armor
+        magnitude: 5 # Granite Skin: +1
+        conditional-when-card: oread-granite-skin
+  - id: half-dragon-breath-weapon # holds the once-a-day use the variety's breath spends
+    name: "Breath Weapon (1/day)"
+    scalars:
+      - id: uses-spent
+        max: query-half-dragon-breath-weapon-uses
+  - id: query-half-dragon-breath-weapon-uses
+    name: "Breath Weapon Uses"
+    tags: [query]
+    steps:
+      - add: 1
+  - id: query-half-dragon-breath-weapon-attack # 1/2 ancestry Hit Dice + Con modifier; no ancestry Hit Dice are carded yet, so a PC ancestry's 0
+    name: "Breath Weapon Attack"
+    tags: [query]
+    steps:
+      - add-query: query-constitution-modifier
+  - id: half-dragon-variety-black
+    name: "Dragon Variety (Black)"
+    tags: [creature-template-choice/half-dragon-variety]
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [half-dragon-breath-weapon-acid-line]
+  - id: half-dragon-variety-blue
+    name: "Dragon Variety (Blue)"
+    tags: [creature-template-choice/half-dragon-variety]
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [half-dragon-breath-weapon-electricity-line]
+  - id: half-dragon-variety-green
+    name: "Dragon Variety (Green)"
+    tags: [creature-template-choice/half-dragon-variety]
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [half-dragon-breath-weapon-acid-cone]
+  - id: half-dragon-variety-red
+    name: "Dragon Variety (Red)"
+    tags: [creature-template-choice/half-dragon-variety]
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [half-dragon-breath-weapon-fire-cone]
+  - id: half-dragon-variety-white
+    name: "Dragon Variety (White)"
+    tags: [creature-template-choice/half-dragon-variety]
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [half-dragon-breath-weapon-cold-cone]
+  - id: half-dragon-variety-brass
+    name: "Dragon Variety (Brass)"
+    tags: [creature-template-choice/half-dragon-variety]
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [half-dragon-breath-weapon-fire-line]
+  - id: half-dragon-variety-bronze
+    name: "Dragon Variety (Bronze)"
+    tags: [creature-template-choice/half-dragon-variety]
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [half-dragon-breath-weapon-electricity-line]
+  - id: half-dragon-variety-copper
+    name: "Dragon Variety (Copper)"
+    tags: [creature-template-choice/half-dragon-variety]
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [half-dragon-breath-weapon-acid-line]
+  - id: half-dragon-variety-gold
+    name: "Dragon Variety (Gold)"
+    tags: [creature-template-choice/half-dragon-variety]
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [half-dragon-breath-weapon-fire-cone]
+  - id: half-dragon-variety-silver
+    name: "Dragon Variety (Silver)"
+    tags: [creature-template-choice/half-dragon-variety]
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [half-dragon-breath-weapon-cold-cone]
+  - id: half-dragon-breath-weapon-acid-line
+    name: "Breath Weapon (60-foot line of acid)"
+    tags: [action]
+    target: area
+    do:
+      - id: dice
+        roll: 6
+        die-sides: 8
+        damage-types: acid
+      - id: reflex
+        attack-defense: query-reflex
+        attack-query: query-half-dragon-breath-weapon-attack
+    apply:
+      - damage: dice
+        half-on-miss: reflex
+    recoil:
+      - spend: uses-spent
+        of: half-dragon-breath-weapon
+  - id: half-dragon-breath-weapon-electricity-line
+    name: "Breath Weapon (60-foot line of lightning)"
+    tags: [action]
+    target: area
+    do:
+      - id: dice
+        roll: 6
+        die-sides: 8
+        damage-types: electricity
+      - id: reflex
+        attack-defense: query-reflex
+        attack-query: query-half-dragon-breath-weapon-attack
+    apply:
+      - damage: dice
+        half-on-miss: reflex
+    recoil:
+      - spend: uses-spent
+        of: half-dragon-breath-weapon
+  - id: half-dragon-breath-weapon-acid-cone
+    name: "Breath Weapon (30-foot cone of corrosive gas)"
+    tags: [action]
+    target: area
+    do:
+      - id: dice
+        roll: 6
+        die-sides: 8
+        damage-types: acid
+      - id: reflex
+        attack-defense: query-reflex
+        attack-query: query-half-dragon-breath-weapon-attack
+    apply:
+      - damage: dice
+        half-on-miss: reflex
+    recoil:
+      - spend: uses-spent
+        of: half-dragon-breath-weapon
+  - id: half-dragon-breath-weapon-fire-cone
+    name: "Breath Weapon (30-foot cone of fire)"
+    tags: [action]
+    target: area
+    do:
+      - id: dice
+        roll: 6
+        die-sides: 8
+        damage-types: fire
+      - id: reflex
+        attack-defense: query-reflex
+        attack-query: query-half-dragon-breath-weapon-attack
+    apply:
+      - damage: dice
+        half-on-miss: reflex
+    recoil:
+      - spend: uses-spent
+        of: half-dragon-breath-weapon
+  - id: half-dragon-breath-weapon-cold-cone
+    name: "Breath Weapon (30-foot cone of cold)"
+    tags: [action]
+    target: area
+    do:
+      - id: dice
+        roll: 6
+        die-sides: 8
+        damage-types: cold
+      - id: reflex
+        attack-defense: query-reflex
+        attack-query: query-half-dragon-breath-weapon-attack
+    apply:
+      - damage: dice
+        half-on-miss: reflex
+    recoil:
+      - spend: uses-spent
+        of: half-dragon-breath-weapon
+  - id: half-dragon-breath-weapon-fire-line
+    name: "Breath Weapon (60-foot line of fire)"
+    tags: [action]
+    target: area
+    do:
+      - id: dice
+        roll: 6
+        die-sides: 8
+        damage-types: fire
+      - id: reflex
+        attack-defense: query-reflex
+        attack-query: query-half-dragon-breath-weapon-attack
+    apply:
+      - damage: dice
+        half-on-miss: reflex
+    recoil:
+      - spend: uses-spent
+        of: half-dragon-breath-weapon
 ---
 
 # Half-Dragon

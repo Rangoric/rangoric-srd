@@ -23,6 +23,11 @@ cards:
         capacity:
           - tag: ancestry
             value: 1
+      - id: templates # inherited and acquired templates on the base creature (monsters/Improving Monsters, Templates)
+        name: "Templates"
+        capacity:
+          - tag: creature-template
+            value: unlimited
       - id: levels
         name: "Levels"
         capacity:
