@@ -10,4 +10,4 @@ home: ["[[Card Frontmatter]]"]
 
 # conditional-grant
 
-A card that gives the cards in its granted decks only while it applies (`applies-when-query`), such as the Disruptive rage power's "When raging, the barbarian gains Disruptive as a bonus feat." Those cards never count for `unique`, so the character can take the same feat herself.
+A card with an `applies-when-query` that gives the cards in its granted decks only while it applies, such as the Disruptive rage power's "When raging, the barbarian gains Disruptive as a bonus feat." Those cards never count for `unique`, so the character can take the same feat herself. The tag does nothing on a card with no `applies-when-query`.
