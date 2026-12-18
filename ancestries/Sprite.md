@@ -87,9 +87,9 @@ cards:
     name: "Fly 40 ft."
     tags: [ancestry-slot/sprite-fly-speed, faerie-part/wings]
     effects:
-      - on: Fly Maneuverability
+      - on: Fly Maneuverability # good
         type: base
-        magnitude: 0
+        magnitude: 4
       - on: Acrobatics Class Skill
         type: base
         magnitude: 1
@@ -127,7 +127,7 @@ cards:
 
 Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
 Size: [[rangoric-srd/ancestries/PC Ancestries#Small Characters|Small]]
-Base Speed: 20ft, fly 40ft
+Base Speed: 20ft, fly 40ft (good)
 Ability Scores: +2 Dexterity, +1 Charisma, -2 Strength, -1 Intelligence
 Ancestry Traits:
 
