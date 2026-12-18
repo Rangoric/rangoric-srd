@@ -74,6 +74,8 @@ cards:
         conditional-when-query: query-insanity
         conditional-minimum: 10
       - override: query-bonus-spells-wisdom-insanity
+      - override: query-spellcasting-score-wisdom-insanity
+      - override: query-spellcasting-modifier-wisdom-insanity
   - id: madness-domain-vision-of-madness
     name: "Vision of Madness"
     tags: [domain-power]
@@ -107,6 +109,32 @@ cards:
       - add: 4
       - at-least: 0
       - divide: 4
+  - id: query-spellcasting-score-wisdom-insanity
+    name: "Spellcasting Score (Wisdom, Insanity)"
+    tags: [query]
+    overrides: query-spellcasting-score-wisdom
+    params: [class, ability-for]
+    steps:
+      - add-query: query-wisdom
+      - add-query: query-insanity
+      - add-query: query-insanity
+      - multiply-query: query-spellcasting-ability
+        query-params:
+          class: $class
+          ability-for: $ability-for
+          ability: spellcasting-ability/wisdom
+  - id: query-spellcasting-modifier-wisdom-insanity
+    name: "Spellcasting Modifier (Wisdom, Insanity)"
+    tags: [query]
+    overrides: query-spellcasting-modifier-wisdom
+    params: [class, ability-for]
+    steps:
+      - add-query: query-wisdom-insanity-modifier
+      - multiply-query: query-spellcasting-ability
+        query-params:
+          class: $class
+          ability-for: $ability-for
+          ability: spellcasting-ability/wisdom
 ---
 
 # Madness Domain
