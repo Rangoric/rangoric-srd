@@ -22,9 +22,28 @@ cards:
   - id: anger-inquisition-hateful-retort
     name: "Hateful Retort"
     tags: [inquisition-power]
-  - id: anger-inquisition-divine-anger
+  - id: anger-inquisition-divine-anger # the barbarian's rage, one card with any other source's (unique); its rounds are query-rage-rounds-divine-anger
     name: "Divine Anger"
-    tags: [inquisition-power, inquisition-power/divine-anger]
+    tags: [inquisition-power, inquisition-power/divine-anger, conditional-grant]
+    applies-when-query: query-domain-power-6 # holds once the power is taken; a conditional grant's copy yields to any other copy of the rage
+    decks:
+      - id: anger-inquisition-divine-anger-granted
+        name: "Rage"
+        granted: true
+        cards: [barbarian-rage]
+  - id: query-rage-rounds-divine-anger # Wisdom bonus + 1 per inquisitor level (Domain Level) above 4th, added to any others on the one rage
+    name: "Rage Rounds from Divine Anger"
+    tags: [query]
+    steps:
+      - count-cards-by-template: anger-inquisition-divine-anger
+      - multiply-query: query-divine-anger-round-count
+  - id: query-divine-anger-round-count
+    name: "Divine Anger Rounds"
+    tags: [query]
+    steps:
+      - add-query: query-wisdom-bonus
+      - add-query: query-domain-level
+      - subtract: 4
 ---
 
 # Anger Inquisition
