@@ -47,6 +47,7 @@ Written `class-level/<value>` for the class, on that class's level 0, so every l
 - `class-level/mesmerist`
 - `class-level/monk`
 - `class-level/ninja`
+- `class-level/nymph`
 - `class-level/occultist`
 - `class-level/orc-paragon`
 - `class-level/oracle`
@@ -62,6 +63,7 @@ Written `class-level/<value>` for the class, on that class's level 0, so every l
 - `class-level/spiritualist`
 - `class-level/summoner`
 - `class-level/swashbuckler`
+- `class-level/tiefling-paragon`
 - `class-level/vigilante`
 - `class-level/warpriest`
 - `class-level/warrior`

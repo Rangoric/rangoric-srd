@@ -11,6 +11,119 @@ skill-points: "4 + Int modifier"
 ancestry: "[[rangoric-srd/ancestries/Tiefling|tieflings]]"
 status: draft
 pi-review: 2026-11-09
+decks:
+  - id: tiefling-paragon-features
+    name: "Class Features"
+    cards: [hit-die-d8, bab-medium, fortitude-good, reflex-good, will-good, skill-points-4]
+cards:
+  - id: tiefling-paragon-level-0
+    name: "Tiefling Paragon"
+    tags: [class-level, class-level/tiefling-paragon, level-slot, abstract, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: tiefling
+        minimum: 1
+    decks: [tiefling-paragon-features]
+  - id: tiefling-paragon-level-1
+    base: tiefling-paragon-level-0
+    name: "Tiefling Paragon 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/tiefling-paragon
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: tiefling-paragon-features
+        cards: [fortitude-good-bonus, reflex-good-bonus, will-good-bonus, tiefling-paragon-improved-resistance]
+      - id: tiefling-paragon-class-skills
+        name: "Class Skills"
+        cards: [class-skill-deception, class-skill-imitation, class-skill-perception, class-skill-sleight-of-hand, class-skill-stealth, class-skill-theology]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, armor-proficiency-light]
+  - id: tiefling-paragon-level-2
+    base: tiefling-paragon-level-0
+    name: "Tiefling Paragon 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/tiefling-paragon
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/tiefling-paragon
+        maximum: 1
+        as-of: levels
+    decks:
+      - id: tiefling-paragon-features
+        cards: [tiefling-paragon-darkness, tiefling-paragon-skill-bonus]
+  - id: tiefling-paragon-level-3
+    base: tiefling-paragon-level-0
+    name: "Tiefling Paragon 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/tiefling-paragon
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/tiefling-paragon
+        maximum: 2
+        as-of: levels
+    decks:
+      - id: tiefling-paragon-features
+        cards: [tiefling-paragon-ability-boost]
+  - id: tiefling-paragon-improved-resistance # one of Fiendish Resistance's three resistances from 5 to 10, chosen once
+    name: "Improved Resistance"
+    decks:
+      - id: tiefling-paragon-improved-resistance-energy
+        name: "Energy"
+        capacity:
+          - tag: tiefling-paragon-choice/improved-resistance
+            value: 1
+  - id: tiefling-paragon-improved-resistance-cold # only the best resistance counts, so 10 stands in for Fiendish Resistance's 5; nothing without it (Scaled Skin)
+    name: "Cold"
+    tags: [tiefling-paragon-choice/improved-resistance]
+    on: cold
+    type: resistance
+    magnitude: 10
+    conditional-when-card: tiefling-fiendish-resistance
+  - id: tiefling-paragon-improved-resistance-electricity
+    name: "Electricity"
+    tags: [tiefling-paragon-choice/improved-resistance]
+    on: electricity
+    type: resistance
+    magnitude: 10
+    conditional-when-card: tiefling-fiendish-resistance
+  - id: tiefling-paragon-improved-resistance-fire
+    name: "Fire"
+    tags: [tiefling-paragon-choice/improved-resistance]
+    on: fire
+    type: resistance
+    magnitude: 10
+    conditional-when-card: tiefling-fiendish-resistance
+  - id: tiefling-paragon-darkness # her darkness spell-like ability three times a day; spell-like abilities are workshop #1790
+    name: "Darkness (3/day)"
+  - id: tiefling-paragon-skill-bonus # Skilled's +2 on Deception and Stealth to +4; nothing for the traits that replace Skilled
+    name: "Skill Bonus"
+    effects:
+      - on: Deception
+        type: ancestry
+        magnitude: 2
+        conditional-when-card: tiefling-skilled
+      - on: Stealth
+        type: ancestry
+        magnitude: 2
+        conditional-when-card: tiefling-skilled
+  - id: tiefling-paragon-ability-boost
+    name: "Ability Boost (Dex +2)"
+    on: Dexterity
+    type: untyped
+    magnitude: 2
 ---
 
 ## Character Classes

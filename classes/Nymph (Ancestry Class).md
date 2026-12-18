@@ -11,6 +11,856 @@ progression: per-hit-die
 ancestry: "[[rangoric-srd/ancestries/Nymph|nymphs]]"
 status: draft
 pi-review: 2026-11-10
+decks:
+  - id: nymph-features
+    name: "Class Features"
+    cards: [skill-points-6]
+  - id: nymph-spellcasting-level
+    name: "Spellcasting"
+    capacity:
+      - tag: spellcasting/nymph
+        value: 1
+  - id: nymph-spell-levels
+    name: "Spell Levels"
+    cards: [nymph-spells-0, nymph-spells-1, nymph-spells-2, nymph-spells-3, nymph-spells-4, nymph-spells-5, nymph-spells-6]
+cards:
+  - id: nymph-level-0
+    name: "Nymph"
+    tags: [class-level, class-level/nymph, level-slot, abstract, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: nymph
+        minimum: 1
+    decks: [nymph-features]
+  - id: nymph-level-1 # gives a Hit Die: its hit die, base attack and defenses
+    base: nymph-level-0
+    name: "Nymph 1"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 0
+        as-of: levels
+    decks:
+      - id: nymph-features
+        cards: [hit-die-d6, bab-weak, fortitude-poor, reflex-good, will-good, reflex-good-bonus, will-good-bonus]
+      - id: nymph-class-skills
+        name: "Class Skills"
+        cards: [class-skill-athletics, class-skill-escape-artist, class-skill-fieldcraft, class-skill-mysticism, class-skill-perception, class-skill-persuasion, class-skill-sense-motive, class-skill-stealth]
+  - id: nymph-level-2
+    base: nymph-level-0
+    name: "Nymph 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 1
+        as-of: levels
+    decks:
+      - nymph-spellcasting-level
+  - id: nymph-level-3
+    base: nymph-level-0
+    name: "Nymph 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 2
+        as-of: levels
+    decks:
+      - nymph-spellcasting-level
+  - id: nymph-level-4
+    base: nymph-level-0
+    name: "Nymph 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 3
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 3
+        as-of: levels
+    decks:
+      - id: nymph-features
+        cards: [nymph-blinding-beauty]
+  - id: nymph-level-5
+    base: nymph-level-0
+    name: "Nymph 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 4
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 4
+        as-of: levels
+    decks:
+      - nymph-spellcasting-level
+  - id: nymph-level-6 # gives a Hit Die: its hit die, base attack and defenses
+    base: nymph-level-0
+    name: "Nymph 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 5
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 5
+        as-of: levels
+    decks:
+      - id: nymph-features
+        cards: [hit-die-d6, bab-weak, fortitude-poor, reflex-good, will-good]
+  - id: nymph-level-7
+    base: nymph-level-0
+    name: "Nymph 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 6
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 6
+        as-of: levels
+    decks:
+      - nymph-spellcasting-level
+  - id: nymph-level-8
+    base: nymph-level-0
+    name: "Nymph 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 7
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 7
+        as-of: levels
+    decks:
+      - nymph-spellcasting-level
+  - id: nymph-level-9 # gives a Hit Die: its hit die, base attack and defenses
+    base: nymph-level-0
+    name: "Nymph 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 8
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 8
+        as-of: levels
+    decks:
+      - id: nymph-features
+        cards: [hit-die-d6, bab-weak, fortitude-poor, reflex-good, will-good]
+  - id: nymph-level-10
+    base: nymph-level-0
+    name: "Nymph 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 9
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 9
+        as-of: levels
+    decks:
+      - nymph-spellcasting-level
+  - id: nymph-level-11
+    base: nymph-level-0
+    name: "Nymph 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 10
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 10
+        as-of: levels
+    decks:
+      - id: nymph-features
+        cards: [nymph-dimension-door]
+  - id: nymph-level-12
+    base: nymph-level-0
+    name: "Nymph 12"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 11
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 11
+        as-of: levels
+    decks:
+      - nymph-spellcasting-level
+  - id: nymph-level-13 # gives a Hit Die: its hit die, base attack and defenses
+    base: nymph-level-0
+    name: "Nymph 13"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 12
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 12
+        as-of: levels
+    decks:
+      - id: nymph-features
+        cards: [hit-die-d6, bab-weak, fortitude-poor, reflex-good, will-good]
+  - id: nymph-level-14 # gives a Hit Die: its hit die, base attack and defenses
+    base: nymph-level-0
+    name: "Nymph 14"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 13
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 13
+        as-of: levels
+    decks:
+      - id: nymph-features
+        cards: [hit-die-d6, bab-weak, fortitude-poor, reflex-good, will-good]
+      - nymph-spellcasting-level
+  - id: nymph-level-15
+    base: nymph-level-0
+    name: "Nymph 15"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 14
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 14
+        as-of: levels
+    decks:
+      - id: nymph-features
+        cards: [nymph-unearthly-beauty]
+  - id: nymph-level-16 # gives a Hit Die: its hit die, base attack and defenses
+    base: nymph-level-0
+    name: "Nymph 16"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 15
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 15
+        as-of: levels
+    decks:
+      - id: nymph-features
+        cards: [hit-die-d6, bab-weak, fortitude-poor, reflex-good, will-good]
+      - nymph-spellcasting-level
+  - id: nymph-level-17 # gives a Hit Die: its hit die, base attack and defenses
+    base: nymph-level-0
+    name: "Nymph 17"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 16
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 16
+        as-of: levels
+    decks:
+      - id: nymph-features
+        cards: [hit-die-d6, bab-weak, fortitude-poor, reflex-good, will-good]
+  - id: nymph-level-18 # gives a Hit Die: its hit die, base attack and defenses
+    base: nymph-level-0
+    name: "Nymph 18"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 17
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 17
+        as-of: levels
+    decks:
+      - id: nymph-features
+        cards: [hit-die-d6, bab-weak, fortitude-poor, reflex-good, will-good]
+      - nymph-spellcasting-level
+  - id: nymph-level-19
+    base: nymph-level-0
+    name: "Nymph 19"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 18
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 18
+        as-of: levels
+    decks:
+      - nymph-spellcasting-level
+  - id: nymph-level-20 # gives a Hit Die: its hit die, base attack and defenses
+    base: nymph-level-0
+    name: "Nymph 20"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 19
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        maximum: 19
+        as-of: levels
+    decks:
+      - id: nymph-features
+        cards: [hit-die-d6, bab-weak, fortitude-poor, reflex-good, will-good]
+  - id: nymph-spellcasting
+    name: "Nymph Spellcasting"
+    tags: [spellcasting, spellcasting/nymph, spellcasting-ability/wisdom, spell-type/divine, unique, abstract]
+    effects:
+      - on: Nymph Caster Level
+        type: levels
+        magnitude: 1
+      - override: query-nymph-caster-level
+      - override: query-nymph-caster-level-for
+      - override: query-nymph-casts-spell-level
+  - id: query-nymph-caster-level
+    name: "Nymph Caster Level"
+    tags: [query]
+    overrides: query-caster-level
+    steps:
+      - add-value: Nymph Caster Level
+        sum-of: [levels, untyped]
+      - add-query: query-negative-level-penalty
+      - at-least: 0
+  - id: query-nymph-caster-level-for
+    name: "Nymph Caster Level For"
+    tags: [query]
+    overrides: query-caster-level-for
+    params: [casting]
+    steps:
+      - count-cards-by-tags: [spellcasting/nymph, $casting]
+      - at-most: 1
+      - multiply-query: query-nymph-caster-level
+  - id: query-nymph-casts-spell-level
+    name: "Nymph Casts Spell Level"
+    tags: [query]
+    overrides: query-casts-spell-level
+    params: [casting, spell-level]
+    steps:
+      - count-cards-by-tags: [spellcasting/nymph, $casting]
+      - at-most: 1
+      - multiply-query: query-spell-level-reached
+        query-params:
+          highest-spell-level: Nymph Highest Spell Level
+          lowest-spell-level: 0
+          spell-level: $spell-level
+      - multiply-query: query-spell-level-score-met
+        query-params:
+          class: spellcasting/nymph
+          ability-for: spellcasting-ability-for/nymph
+          spell-level: $spell-level
+  - id: nymph-spellcasting-1
+    base: nymph-spellcasting
+    name: "Nymph Spellcasting 1"
+    decks: [nymph-spell-levels]
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/nymph
+        minimum: 1
+    effects:
+      - on: Nymph Highest Spell Level
+        type: base
+        magnitude: 1
+      - on: Nymph Spells per Day (0)
+        type: base
+        magnitude: 3
+      - on: Nymph Spells per Day (1st)
+        type: base
+        magnitude: 1
+  - id: nymph-spellcasting-2
+    base: nymph-spellcasting
+    name: "Nymph Spellcasting 2"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/nymph
+        minimum: 1
+    effects:
+      - on: Nymph Spells per Day (0)
+        type: base
+        magnitude: 4
+      - on: Nymph Spells per Day (1st)
+        type: base
+        magnitude: 2
+  - id: nymph-spellcasting-3
+    base: nymph-spellcasting
+    name: "Nymph Spellcasting 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/nymph
+        minimum: 2
+    effects:
+      - on: Nymph Highest Spell Level
+        type: base
+        magnitude: 2
+      - on: Nymph Spells per Day (2nd)
+        type: base
+        magnitude: 1
+  - id: nymph-spellcasting-4
+    base: nymph-spellcasting
+    name: "Nymph Spellcasting 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/nymph
+        minimum: 3
+    effects:
+      - on: Nymph Spells per Day (0)
+        type: base
+        magnitude: 5
+      - on: Nymph Spells per Day (1st)
+        type: base
+        magnitude: 3
+      - on: Nymph Spells per Day (2nd)
+        type: base
+        magnitude: 2
+  - id: nymph-spellcasting-5
+    base: nymph-spellcasting
+    name: "Nymph Spellcasting 5"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/nymph
+        minimum: 4
+    effects:
+      - on: Nymph Highest Spell Level
+        type: base
+        magnitude: 3
+      - on: Nymph Spells per Day (3rd)
+        type: base
+        magnitude: 1
+  - id: nymph-spellcasting-6
+    base: nymph-spellcasting
+    name: "Nymph Spellcasting 6"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/nymph
+        minimum: 5
+    effects:
+      - on: Nymph Spells per Day (2nd)
+        type: base
+        magnitude: 3
+      - on: Nymph Spells per Day (3rd)
+        type: base
+        magnitude: 2
+  - id: nymph-spellcasting-7
+    base: nymph-spellcasting
+    name: "Nymph Spellcasting 7"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/nymph
+        minimum: 6
+    effects:
+      - on: Nymph Highest Spell Level
+        type: base
+        magnitude: 4
+      - on: Nymph Spells per Day (0)
+        type: base
+        magnitude: 6
+      - on: Nymph Spells per Day (1st)
+        type: base
+        magnitude: 4
+      - on: Nymph Spells per Day (4th)
+        type: base
+        magnitude: 1
+  - id: nymph-spellcasting-8
+    base: nymph-spellcasting
+    name: "Nymph Spellcasting 8"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/nymph
+        minimum: 7
+    effects:
+      - on: Nymph Spells per Day (3rd)
+        type: base
+        magnitude: 3
+      - on: Nymph Spells per Day (4th)
+        type: base
+        magnitude: 2
+  - id: nymph-spellcasting-9
+    base: nymph-spellcasting
+    name: "Nymph Spellcasting 9"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/nymph
+        minimum: 8
+    effects:
+      - on: Nymph Highest Spell Level
+        type: base
+        magnitude: 5
+      - on: Nymph Spells per Day (2nd)
+        type: base
+        magnitude: 4
+      - on: Nymph Spells per Day (5th)
+        type: base
+        magnitude: 1
+  - id: nymph-spellcasting-10
+    base: nymph-spellcasting
+    name: "Nymph Spellcasting 10"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/nymph
+        minimum: 9
+    effects:
+      - on: Nymph Spells per Day (4th)
+        type: base
+        magnitude: 3
+      - on: Nymph Spells per Day (5th)
+        type: base
+        magnitude: 2
+  - id: nymph-spellcasting-11
+    base: nymph-spellcasting
+    name: "Nymph Spellcasting 11"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: spellcasting/nymph
+        minimum: 10
+    effects:
+      - on: Nymph Highest Spell Level
+        type: base
+        magnitude: 6
+      - on: Nymph Spells per Day (1st)
+        type: base
+        magnitude: 5
+      - on: Nymph Spells per Day (3rd)
+        type: base
+        magnitude: 4
+      - on: Nymph Spells per Day (6th)
+        type: base
+        magnitude: 1
+  - id: nymph-spells-0
+    name: "Nymph Spells (0)"
+    tags: [action]
+    decks:
+      - id: nymph-prepared-0
+        name: "Prepared (0)"
+        capacity:
+          - tag: spell-level/druid-0
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/nymph
+              ability-for: spellcasting-ability-for/nymph
+              spells-per-day: Nymph Spells per Day (0)
+              highest-spell-level: Nymph Highest Spell Level
+              spell-level: 0
+    do:
+      - id: cast
+        cast: nymph-prepared-0
+        spell-levels:
+          - level: 0
+            tag: spell-level/druid-0
+        caster-level: query-nymph-caster-level
+        query-params:
+          class: spellcasting/nymph
+          ability-for: spellcasting-ability-for/nymph
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+  - id: nymph-spells-1
+    name: "Nymph Spells (1st)"
+    tags: [action]
+    decks:
+      - id: nymph-prepared-1
+        name: "Prepared (1st)"
+        capacity:
+          - tag: [spell-level/druid-0, spell-level/druid-1]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/nymph
+              ability-for: spellcasting-ability-for/nymph
+              spells-per-day: Nymph Spells per Day (1st)
+              highest-spell-level: Nymph Highest Spell Level
+              spell-level: 1
+    do:
+      - id: cast
+        cast: nymph-prepared-1
+        spell-levels:
+          - level: 0
+            tag: spell-level/druid-0
+          - level: 1
+            tag: spell-level/druid-1
+        caster-level: query-nymph-caster-level
+        query-params:
+          class: spellcasting/nymph
+          ability-for: spellcasting-ability-for/nymph
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: nymph-spells-2
+    name: "Nymph Spells (2nd)"
+    tags: [action]
+    decks:
+      - id: nymph-prepared-2
+        name: "Prepared (2nd)"
+        capacity:
+          - tag: [spell-level/druid-0, spell-level/druid-1, spell-level/druid-2]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/nymph
+              ability-for: spellcasting-ability-for/nymph
+              spells-per-day: Nymph Spells per Day (2nd)
+              highest-spell-level: Nymph Highest Spell Level
+              spell-level: 2
+    do:
+      - id: cast
+        cast: nymph-prepared-2
+        spell-levels:
+          - level: 0
+            tag: spell-level/druid-0
+          - level: 1
+            tag: spell-level/druid-1
+          - level: 2
+            tag: spell-level/druid-2
+        caster-level: query-nymph-caster-level
+        query-params:
+          class: spellcasting/nymph
+          ability-for: spellcasting-ability-for/nymph
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: nymph-spells-3
+    name: "Nymph Spells (3rd)"
+    tags: [action]
+    decks:
+      - id: nymph-prepared-3
+        name: "Prepared (3rd)"
+        capacity:
+          - tag: [spell-level/druid-0, spell-level/druid-1, spell-level/druid-2, spell-level/druid-3]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/nymph
+              ability-for: spellcasting-ability-for/nymph
+              spells-per-day: Nymph Spells per Day (3rd)
+              highest-spell-level: Nymph Highest Spell Level
+              spell-level: 3
+    do:
+      - id: cast
+        cast: nymph-prepared-3
+        spell-levels:
+          - level: 0
+            tag: spell-level/druid-0
+          - level: 1
+            tag: spell-level/druid-1
+          - level: 2
+            tag: spell-level/druid-2
+          - level: 3
+            tag: spell-level/druid-3
+        caster-level: query-nymph-caster-level
+        query-params:
+          class: spellcasting/nymph
+          ability-for: spellcasting-ability-for/nymph
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: nymph-spells-4
+    name: "Nymph Spells (4th)"
+    tags: [action]
+    decks:
+      - id: nymph-prepared-4
+        name: "Prepared (4th)"
+        capacity:
+          - tag: [spell-level/druid-0, spell-level/druid-1, spell-level/druid-2, spell-level/druid-3, spell-level/druid-4]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/nymph
+              ability-for: spellcasting-ability-for/nymph
+              spells-per-day: Nymph Spells per Day (4th)
+              highest-spell-level: Nymph Highest Spell Level
+              spell-level: 4
+    do:
+      - id: cast
+        cast: nymph-prepared-4
+        spell-levels:
+          - level: 0
+            tag: spell-level/druid-0
+          - level: 1
+            tag: spell-level/druid-1
+          - level: 2
+            tag: spell-level/druid-2
+          - level: 3
+            tag: spell-level/druid-3
+          - level: 4
+            tag: spell-level/druid-4
+        caster-level: query-nymph-caster-level
+        query-params:
+          class: spellcasting/nymph
+          ability-for: spellcasting-ability-for/nymph
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: nymph-spells-5
+    name: "Nymph Spells (5th)"
+    tags: [action]
+    decks:
+      - id: nymph-prepared-5
+        name: "Prepared (5th)"
+        capacity:
+          - tag: [spell-level/druid-0, spell-level/druid-1, spell-level/druid-2, spell-level/druid-3, spell-level/druid-4, spell-level/druid-5]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/nymph
+              ability-for: spellcasting-ability-for/nymph
+              spells-per-day: Nymph Spells per Day (5th)
+              highest-spell-level: Nymph Highest Spell Level
+              spell-level: 5
+    do:
+      - id: cast
+        cast: nymph-prepared-5
+        spell-levels:
+          - level: 0
+            tag: spell-level/druid-0
+          - level: 1
+            tag: spell-level/druid-1
+          - level: 2
+            tag: spell-level/druid-2
+          - level: 3
+            tag: spell-level/druid-3
+          - level: 4
+            tag: spell-level/druid-4
+          - level: 5
+            tag: spell-level/druid-5
+        caster-level: query-nymph-caster-level
+        query-params:
+          class: spellcasting/nymph
+          ability-for: spellcasting-ability-for/nymph
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: nymph-spells-6
+    name: "Nymph Spells (6th)"
+    tags: [action]
+    decks:
+      - id: nymph-prepared-6
+        name: "Prepared (6th)"
+        capacity:
+          - tag: [spell-level/druid-0, spell-level/druid-1, spell-level/druid-2, spell-level/druid-3, spell-level/druid-4, spell-level/druid-5, spell-level/druid-6]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/nymph
+              ability-for: spellcasting-ability-for/nymph
+              spells-per-day: Nymph Spells per Day (6th)
+              highest-spell-level: Nymph Highest Spell Level
+              spell-level: 6
+    do:
+      - id: cast
+        cast: nymph-prepared-6
+        spell-levels:
+          - level: 0
+            tag: spell-level/druid-0
+          - level: 1
+            tag: spell-level/druid-1
+          - level: 2
+            tag: spell-level/druid-2
+          - level: 3
+            tag: spell-level/druid-3
+          - level: 4
+            tag: spell-level/druid-4
+          - level: 5
+            tag: spell-level/druid-5
+          - level: 6
+            tag: spell-level/druid-6
+        caster-level: query-nymph-caster-level
+        query-params:
+          class: spellcasting/nymph
+          ability-for: spellcasting-ability-for/nymph
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: nymph-blinding-beauty # the monster nymph's blinding beauty; no effect yet
+    name: "Blinding Beauty"
+  - id: nymph-dimension-door # once a day; spell-like abilities are workshop #1790
+    name: "Dimension Door (1/day)"
+  - id: nymph-unearthly-beauty # once a day, for up to 10 minutes; no effect yet
+    name: "Unearthly Beauty"
 ---
 
 ## Character Classes

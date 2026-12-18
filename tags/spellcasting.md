@@ -28,6 +28,7 @@ Written `spellcasting/<value>` for the class, on that class's Spellcasting card,
 - `spellcasting/magus`
 - `spellcasting/medium`
 - `spellcasting/mesmerist`
+- `spellcasting/nymph`
 - `spellcasting/occultist`
 - `spellcasting/oracle`
 - `spellcasting/paladin`
