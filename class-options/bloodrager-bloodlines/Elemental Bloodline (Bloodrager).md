@@ -27,23 +27,18 @@ cards:
   - id: bloodrager-elemental-bloodline-elemental-strikes
     name: "Elemental Strikes"
     tags: [bloodrager-bloodline-power/1, action]
+    actor-prerequisites:
+      - query: query-bloodrager-bloodraging-level
+        minimum: 1
+      - query: query-bloodrager-elemental-strikes-level
+        maximum: 19
     scalars:
       - id: uses-spent
         max: query-bloodrager-elemental-bloodline-elemental-strikes-uses
     recoil:
       - spend: uses-spent
-        prerequisites:
-          - query: query-bloodrager-bloodraging-level
-            minimum: 1
-          - query: query-bloodrager-elemental-strikes-level
-            maximum: 19
       - add-card: bloodrager-elemental-bloodline-elemental-strikes-active
         deck: buffs
-        prerequisites:
-          - query: query-bloodrager-bloodraging-level
-            minimum: 1
-          - query: query-bloodrager-elemental-strikes-level
-            maximum: 19
   - id: query-bloodrager-elemental-bloodline-elemental-strikes-uses
     name: "Elemental Strikes Uses"
     tags: [query]

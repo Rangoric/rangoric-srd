@@ -59,6 +59,7 @@ cards:
   - id: water-cold-blast
     name: "Cold Blast"
     tags: [arcane-school-power, action]
+    target: area
     scalars:
       - id: uses-spent
         max: query-arcane-school-power-uses
