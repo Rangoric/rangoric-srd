@@ -92,6 +92,7 @@ cards:
   - id: metal-shrapnel-burst
     name: "Shrapnel Burst"
     tags: [arcane-school-power, arcane-school-power/shrapnel-burst, action]
+    target: area
     scalars:
       - id: uses-spent
         max: query-metal-shrapnel-burst-uses
