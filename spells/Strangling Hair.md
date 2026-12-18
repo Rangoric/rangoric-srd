@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-strangling-hair
+    base: spell
+    name: "Strangling Hair"
+    tags: [spell-level/psychic-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/transmutation]
 ---
 
 # Strangling Hair

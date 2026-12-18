@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-shared-strike
+    base: spell
+    name: "Shared Strike"
+    tags: [spell-level/sorcerer-wizard-1, school/transmutation]
 ---
 
 # Shared Strike

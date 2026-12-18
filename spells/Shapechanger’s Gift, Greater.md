@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-shapechangers-gift-greater
+    base: spell
+    name: "Shapechanger’s Gift, Greater"
+    tags: [spell-level/sorcerer-wizard-7, school/transmutation, subschool/polymorph]
 ---
 
 # Shapechanger’s Gift, Greater

@@ -18,6 +18,11 @@ spell-resistance: "Yes (object); see text"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-flash-fire
+    base: spell
+    name: "Flash Fire"
+    tags: [spell-level/sorcerer-wizard-3, spell-level/witch-3, school/transmutation]
 ---
 
 # Flash Fire

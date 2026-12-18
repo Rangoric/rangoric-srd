@@ -24,6 +24,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation, poison]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-nauseating-trail
+    base: spell
+    name: "Nauseating Trail"
+    tags: [spell-level/alchemist-3, spell-level/magus-3, spell-level/shaman-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/conjuration, subschool/creation, poison]
 ---
 
 # Nauseating Trail

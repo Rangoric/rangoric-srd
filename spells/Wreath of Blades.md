@@ -24,6 +24,11 @@ spell-resistance: "No (special, see below)"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-wreath-of-blades
+    base: spell
+    name: "Wreath of Blades"
+    tags: [spell-level/bloodrager-4, spell-level/magus-4, spell-level/occultist-4, spell-level/psychic-5, spell-level/sorcerer-wizard-5, spell-level/summoner-5, spell-level/witch-5, school/abjuration]
 ---
 
 # Wreath of Blades

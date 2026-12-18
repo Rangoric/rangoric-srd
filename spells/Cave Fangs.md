@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation, earth]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-cave-fangs
+    base: spell
+    name: "Cave Fangs"
+    tags: [spell-level/druid-5, spell-level/hunter-5, spell-level/witch-5, school/conjuration, subschool/creation, earth]
 ---
 
 # Cave Fangs

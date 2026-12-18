@@ -23,6 +23,11 @@ spell-resistance: "No"
 tags: [school/evocation, acid, fire]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-trial-of-fire-and-acid
+    base: spell
+    name: "Trial of Fire and Acid"
+    tags: [spell-level/bloodrager-3, spell-level/cleric-3, spell-level/magus-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/evocation, acid, fire]
 ---
 
 # Trial of Fire and Acid

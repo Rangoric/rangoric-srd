@@ -19,6 +19,11 @@ duration: "Concentration"
 tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-contact-other-plane
+    base: spell
+    name: "Contact Other Plane"
+    tags: [spell-level/alchemist-5, spell-level/occultist-4, spell-level/psychic-5, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, spell-level/summoner-5, spell-level/witch-5, school/divination]
 ---
 
 # Contact Other Plane

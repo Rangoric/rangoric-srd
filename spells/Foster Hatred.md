@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, emotion]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: spell-foster-hatred
+    base: spell
+    name: "Foster Hatred"
+    tags: [spell-level/antipaladin-4, spell-level/inquisitor-5, spell-level/mesmerist-5, spell-level/psychic-6, spell-level/spiritualist-5, school/enchantment, subschool/compulsion, emotion]
 ---
 
 # Foster Hatred

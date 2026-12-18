@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, electricity]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-chain-lightning
+    base: spell
+    name: "Chain Lightning"
+    tags: [spell-level/magus-6, spell-level/occultist-6, spell-level/sorcerer-wizard-6, spell-level/witch-7, school/evocation, electricity]
 ---
 
 # Chain Lightning

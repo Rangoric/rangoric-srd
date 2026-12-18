@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-cast-out
+    base: spell
+    name: "Cast Out"
+    tags: [spell-level/inquisitor-3, spell-level/medium-2, spell-level/psychic-4, school/abjuration]
 ---
 
 # Cast Out

@@ -28,6 +28,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-red-hand-of-the-killer
+    base: spell
+    name: "Red Hand of the Killer"
+    tags: [spell-level/bard-4, spell-level/cleric-4, spell-level/inquisitor-4, spell-level/medium-3, spell-level/occultist-4, spell-level/paladin-4, spell-level/psychic-5, spell-level/skald-4, spell-level/sorcerer-wizard-5, spell-level/spiritualist-4, spell-level/witch-5, school/necromancy]
 ---
 
 # Red Hand of the Killer

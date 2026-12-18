@@ -14,6 +14,11 @@ duration: "Permanent"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-everlasting-wizards-light
+    base: spell
+    name: "Everlasting Wizard’s Light"
+    tags: [spell-level/sorcerer-wizard-3, school/divination]
 ---
 
 # Everlasting Wizard’s Light

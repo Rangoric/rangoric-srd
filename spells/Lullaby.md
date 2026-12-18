@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-lullaby
+    base: spell
+    name: "Lullaby"
+    tags: [spell-level/bard-0, spell-level/mesmerist-0, spell-level/psychic-0, spell-level/skald-0, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Lullaby

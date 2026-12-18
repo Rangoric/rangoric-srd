@@ -14,6 +14,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-nine-lives
+    base: spell
+    name: "Nine Lives"
+    tags: [spell-level/cleric-8, spell-level/witch-8, school/abjuration]
 ---
 
 # Nine Lives

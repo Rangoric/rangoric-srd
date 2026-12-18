@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
 tags: [evil, school/conjuration, subschool/summoning]
+cards:
+  - id: spell-fleshworm-infestation
+    base: spell
+    name: "Fleshworm Infestation"
+    tags: [spell-level/cleric-4, spell-level/inquisitor-4, spell-level/psychic-4, spell-level/sorcerer-wizard-4, spell-level/witch-4, evil, school/conjuration, subschool/summoning]
 ---
 
 # Fleshworm Infestation

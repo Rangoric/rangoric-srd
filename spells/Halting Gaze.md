@@ -15,6 +15,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-halting-gaze
+    base: spell
+    name: "Halting Gaze"
+    tags: [spell-level/sorcerer-wizard-3, school/enchantment]
 ---
 
 # Halting Gaze

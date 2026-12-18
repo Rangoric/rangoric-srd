@@ -8,6 +8,11 @@ level:
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-armor-of-faith
+    base: spell
+    name: "Armor of Faith"
+    tags: [spell-level/cleric-6, spell-level/paladin-4, school/abjuration]
 ---
 
 # Armor of Faith

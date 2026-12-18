@@ -15,6 +15,11 @@ duration: "1 round/level (D)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-crystalform
+    base: spell
+    name: "Crystalform"
+    tags: [spell-level/sorcerer-wizard-7, school/transmutation]
 ---
 
 # Crystalform

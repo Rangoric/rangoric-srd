@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-shadow-body
+    base: spell
+    name: "Shadow Body"
+    tags: [spell-level/sorcerer-wizard-7, spell-level/spiritualist-5, spell-level/witch-7, school/transmutation, subschool/polymorph]
 ---
 
 # Shadow Body

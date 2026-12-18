@@ -24,6 +24,11 @@ spell-resistance: "Yes"
 tags: [school/evocation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-bestow-planar-infusion-ii
+    base: spell
+    name: "Bestow Planar Infusion II"
+    tags: [spell-level/cleric-4, spell-level/inquisitor-4, spell-level/magus-4, spell-level/medium-4, spell-level/occultist-4, spell-level/psychic-4, spell-level/sorcerer-wizard-4, spell-level/summoner-4, spell-level/witch-4, school/evocation]
 ---
 
 # Bestow Planar Infusion II

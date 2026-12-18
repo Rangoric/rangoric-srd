@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-boiling-blood
+    base: spell
+    name: "Boiling Blood"
+    tags: [spell-level/bard-2, spell-level/bloodrager-2, spell-level/cleric-2, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/transmutation]
 ---
 
 # Boiling Blood

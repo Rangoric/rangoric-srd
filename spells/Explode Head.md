@@ -15,6 +15,11 @@ spell-resistance: "Yes"
 tags: [school/evocation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-explode-head
+    base: spell
+    name: "Explode Head"
+    tags: [spell-level/magus-6, spell-level/psychic-5, spell-level/sorcerer-wizard-6, school/evocation]
 ---
 
 # Explode Head

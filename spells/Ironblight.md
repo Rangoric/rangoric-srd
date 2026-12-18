@@ -21,6 +21,11 @@ spell-resistance: "Yes (object)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-12
+cards:
+  - id: spell-ironblight
+    base: spell
+    name: "Ironblight"
+    tags: [spell-level/cleric-5, spell-level/druid-5, spell-level/hunter-5, spell-level/sorcerer-wizard-5, school/transmutation]
 ---
 
 # Ironblight

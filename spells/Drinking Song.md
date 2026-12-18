@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, mind-affecting]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-drinking-song
+    base: spell
+    name: "Drinking Song"
+    tags: [spell-level/bard-4, spell-level/skald-4, school/enchantment, mind-affecting]
 ---
 
 # Drinking Song

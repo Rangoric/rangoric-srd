@@ -31,6 +31,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-delay-poison
+    base: spell
+    name: "Delay Poison"
+    tags: [spell-level/alchemist-2, spell-level/apothecary-2, spell-level/bard-2, spell-level/cleric-2, spell-level/druid-2, spell-level/hunter-1, spell-level/inquisitor-2, spell-level/mesmerist-2, spell-level/occultist-2, spell-level/paladin-2, spell-level/ranger-1, spell-level/shaman-2, spell-level/skald-2, spell-level/totem-mage-2, spell-level/witch-2, school/conjuration, subschool/healing]
 ---
 
 # Delay Poison

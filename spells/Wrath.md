@@ -19,6 +19,11 @@ duration: "1 minute"
 tags: [school/enchantment, subschool/compulsion, emotion, mind-affecting]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-wrath
+    base: spell
+    name: "Wrath"
+    tags: [spell-level/inquisitor-1, school/enchantment, subschool/compulsion, emotion, mind-affecting]
 ---
 
 # Wrath

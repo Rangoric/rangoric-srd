@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-grasping-vine
+    base: spell
+    name: "Grasping Vine"
+    tags: [spell-level/alchemist-2, spell-level/druid-2, spell-level/hunter-2, spell-level/occultist-2, spell-level/ranger-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/transmutation]
 ---
 
 # Grasping Vine

@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, sonic]
 status: draft
 pi-review: 2026-11-12
+cards:
+  - id: spell-fey-decree
+    base: spell
+    name: "Fey Decree"
+    tags: [spell-level/cleric-7, spell-level/druid-7, spell-level/sorcerer-wizard-8, school/evocation, sonic]
 ---
 
 # Fey Decree

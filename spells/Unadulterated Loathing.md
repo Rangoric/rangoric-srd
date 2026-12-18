@@ -27,6 +27,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, emotion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-unadulterated-loathing
+    base: spell
+    name: "Unadulterated Loathing"
+    tags: [spell-level/antipaladin-2, spell-level/bard-2, spell-level/mesmerist-2, spell-level/psychic-3, spell-level/skald-2, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/enchantment, subschool/compulsion, emotion, mind-affecting]
 ---
 
 # Unadulterated Loathing

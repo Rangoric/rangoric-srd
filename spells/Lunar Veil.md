@@ -23,6 +23,11 @@ spell-resistance: "No"
 tags: [school/illusion, subschool/shadow, darkness, shadow]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-lunar-veil
+    base: spell
+    name: "Lunar Veil"
+    tags: [spell-level/cleric-7, spell-level/psychic-7, spell-level/sorcerer-wizard-7, spell-level/witch-7, school/illusion, subschool/shadow, darkness, shadow]
 ---
 
 # Lunar Veil

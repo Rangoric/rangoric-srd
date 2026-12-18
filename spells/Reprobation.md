@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation, curse]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-reprobation
+    base: spell
+    name: "Reprobation"
+    tags: [spell-level/cleric-5, spell-level/druid-5, spell-level/hunter-5, spell-level/inquisitor-4, spell-level/paladin-4, school/transmutation, curse]
 ---
 
 # Reprobation

@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-poetic-justice
+    base: spell
+    name: "Poetic Justice"
+    tags: [spell-level/bard-4, spell-level/skald-4, school/transmutation]
 ---
 
 # Poetic Justice

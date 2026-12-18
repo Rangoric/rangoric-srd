@@ -24,6 +24,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-remove-fear
+    base: spell
+    name: "Remove Fear"
+    tags: [spell-level/bard-1, spell-level/cleric-1, spell-level/inquisitor-1, spell-level/medium-1, spell-level/mesmerist-1, spell-level/psychic-1, spell-level/shaman-1, spell-level/skald-1, spell-level/spiritualist-1, school/abjuration]
 ---
 
 # Remove Fear

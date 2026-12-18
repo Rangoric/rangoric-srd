@@ -12,6 +12,11 @@ duration: "See text"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-spellguard
+    base: spell
+    name: "Spellguard"
+    tags: [spell-level/sorcerer-wizard-3, school/abjuration]
 ---
 
 # Spellguard

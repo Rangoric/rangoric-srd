@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/conjuration]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: spell-font-of-spirit-magic
+    base: spell
+    name: "Font of Spirit Magic"
+    tags: [spell-level/shaman-3, school/conjuration]
 ---
 
 # Font of Spirit Magic

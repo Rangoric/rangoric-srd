@@ -30,6 +30,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, air]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-wind-wall
+    base: spell
+    name: "Wind Wall"
+    tags: [spell-level/bloodrager-3, spell-level/cleric-3, spell-level/druid-3, spell-level/hunter-2, spell-level/magus-3, spell-level/occultist-3, spell-level/ranger-2, spell-level/shaman-3, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, spell-level/summoner-3, school/evocation, air]
 ---
 
 # Wind Wall

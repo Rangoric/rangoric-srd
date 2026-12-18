@@ -18,6 +18,11 @@ spell-resistance: "No"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-wall-of-suppression
+    base: spell
+    name: "Wall of Suppression"
+    tags: [spell-level/psychic-9, spell-level/sorcerer-wizard-9, school/abjuration]
 ---
 
 # Wall of Suppression

@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, sonic]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: spell-screech
+    base: spell
+    name: "Screech"
+    tags: [spell-level/witch-3, school/evocation, sonic]
 ---
 
 # Screech

@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-erase
+    base: spell
+    name: "Erase"
+    tags: [spell-level/bard-1, spell-level/occultist-1, spell-level/psychic-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, school/transmutation]
 ---
 
 # Erase

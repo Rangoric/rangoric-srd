@@ -22,6 +22,11 @@ spell-resistance: "Yes (object)"
 tags: [school/illusion, subschool/figment]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-alter-musical-instrument
+    base: spell
+    name: "Alter Musical Instrument"
+    tags: [spell-level/bard-1, spell-level/occultist-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/illusion, subschool/figment]
 ---
 
 # Alter Musical Instrument

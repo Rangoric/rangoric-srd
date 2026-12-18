@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation, acid, pain]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-transmute-blood-to-acid
+    base: spell
+    name: "Transmute Blood to Acid"
+    tags: [spell-level/psychic-9, spell-level/sorcerer-wizard-9, school/transmutation, acid, pain]
 ---
 
 # Transmute Blood to Acid

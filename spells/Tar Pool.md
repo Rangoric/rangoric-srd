@@ -23,6 +23,11 @@ spell-resistance: "No"
 tags: [school/transmutation, earth, fire]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-tar-pool
+    base: spell
+    name: "Tar Pool"
+    tags: [spell-level/druid-6, spell-level/hunter-6, spell-level/sorcerer-wizard-6, spell-level/summoner-6, school/transmutation, earth, fire]
 ---
 
 # Tar Pool

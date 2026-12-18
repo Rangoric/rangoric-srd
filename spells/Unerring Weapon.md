@@ -23,6 +23,11 @@ spell-resistance: "Yes (harmless, object)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-unerring-weapon
+    base: spell
+    name: "Unerring Weapon"
+    tags: [spell-level/bloodrager-1, spell-level/inquisitor-1, spell-level/magus-1, spell-level/medium-1, spell-level/occultist-2, spell-level/psychic-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/transmutation]
 ---
 
 # Unerring Weapon

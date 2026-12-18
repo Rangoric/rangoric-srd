@@ -19,6 +19,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: spell-hex-ward
+    base: spell
+    name: "Hex Ward"
+    tags: [spell-level/inquisitor-1, spell-level/occultist-1, spell-level/shaman-1, spell-level/witch-1, school/abjuration]
 ---
 
 # Hex Ward

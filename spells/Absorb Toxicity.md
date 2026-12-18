@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-absorb-toxicity
+    base: spell
+    name: "Absorb Toxicity"
+    tags: [spell-level/alchemist-3, spell-level/druid-4, spell-level/hunter-4, spell-level/psychic-5, spell-level/sorcerer-wizard-5, spell-level/witch-4, school/necromancy]
 ---
 
 # Absorb Toxicity

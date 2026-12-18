@@ -16,6 +16,11 @@ duration: "1 round/level"
 tags: [school/evocation, force]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-caging-bomb-admixture
+    base: spell
+    name: "Caging Bomb Admixture"
+    tags: [spell-level/alchemist-6, school/evocation, force]
 ---
 
 # Caging Bomb Admixture

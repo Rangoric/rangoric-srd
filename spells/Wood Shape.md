@@ -19,6 +19,11 @@ spell-resistance: "Yes (object)"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-wood-shape
+    base: spell
+    name: "Wood Shape"
+    tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/occultist-2, spell-level/shaman-2, school/transmutation]
 ---
 
 # Wood Shape

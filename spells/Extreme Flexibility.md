@@ -20,6 +20,11 @@ duration: "1 minute/level"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-extreme-flexibility
+    base: spell
+    name: "Extreme Flexibility"
+    tags: [spell-level/alchemist-2, spell-level/bloodrager-2, spell-level/magus-2, spell-level/medium-2, spell-level/psychic-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/transmutation]
 ---
 
 # Extreme Flexibility

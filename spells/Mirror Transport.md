@@ -21,6 +21,11 @@ spell-resistance: "Yes (object)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-mirror-transport
+    base: spell
+    name: "Mirror Transport"
+    tags: [spell-level/occultist-4, spell-level/psychic-4, spell-level/sorcerer-wizard-4, spell-level/spiritualist-4, spell-level/witch-4, school/transmutation]
 ---
 
 # Mirror Transport

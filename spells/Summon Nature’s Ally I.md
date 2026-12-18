@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-12-04
+cards:
+  - id: spell-summon-natures-ally-i
+    base: spell
+    name: "Summon Nature’s Ally I"
+    tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/ranger-1, spell-level/totem-mage-1, school/conjuration, subschool/summoning]
 ---
 
 # Summon Nature’s Ally I

@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
 tags: [evil, school/necromancy, disease]
+cards:
+  - id: spell-epidemic
+    base: spell
+    name: "Epidemic"
+    tags: [spell-level/cleric-6, spell-level/druid-6, spell-level/hunter-6, spell-level/sorcerer-wizard-7, spell-level/witch-6, evil, school/necromancy, disease]
 ---
 
 # Epidemic

@@ -24,6 +24,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-stoneskin-communal
+    base: spell
+    name: "Stoneskin, Communal"
+    tags: [spell-level/alchemist-5, spell-level/druid-6, spell-level/hunter-6, spell-level/inquisitor-5, spell-level/occultist-5, spell-level/psychic-5, spell-level/sorcerer-wizard-5, spell-level/summoner-5, school/abjuration]
 ---
 
 # Stoneskin, Communal

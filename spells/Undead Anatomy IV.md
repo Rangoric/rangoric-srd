@@ -16,6 +16,11 @@ duration: "1 minute/level (D) (see text)"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-undead-anatomy-iv
+    base: spell
+    name: "Undead Anatomy IV"
+    tags: [spell-level/sorcerer-wizard-8, school/transmutation, subschool/polymorph]
 ---
 
 # Undead Anatomy IV

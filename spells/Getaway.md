@@ -24,6 +24,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-getaway
+    base: spell
+    name: "Getaway"
+    tags: [spell-level/bard-6, spell-level/mesmerist-6, spell-level/occultist-6, spell-level/psychic-6, spell-level/skald-6, spell-level/sorcerer-wizard-6, spell-level/spiritualist-6, school/conjuration, subschool/teleportation]
 ---
 
 # Getaway

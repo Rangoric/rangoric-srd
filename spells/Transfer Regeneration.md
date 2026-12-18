@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-transfer-regeneration
+    base: spell
+    name: "Transfer Regeneration"
+    tags: [spell-level/cleric-3, spell-level/druid-3, spell-level/hunter-3, spell-level/psychic-3, spell-level/witch-3, school/transmutation]
 ---
 
 # Transfer Regeneration

@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation, earth]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-binding-earth
+    base: spell
+    name: "Binding Earth"
+    tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/witch-2, school/transmutation, earth]
 ---
 
 # Binding Earth

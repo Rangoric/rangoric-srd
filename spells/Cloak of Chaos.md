@@ -20,6 +20,11 @@ spell-resistance: "Yes (harmless)"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [chaotic, school/abjuration]
+cards:
+  - id: spell-cloak-of-chaos
+    base: spell
+    name: "Cloak of Chaos"
+    tags: [spell-level/cleric-8, chaotic, school/abjuration]
 ---
 
 # Cloak of Chaos

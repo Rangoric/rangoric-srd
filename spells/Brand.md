@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation, curse]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-brand
+    base: spell
+    name: "Brand"
+    tags: [spell-level/inquisitor-0, school/transmutation, curse]
 ---
 
 # Brand

@@ -19,6 +19,11 @@ duration: "1 minute/level (D)"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-undead-anatomy-ii
+    base: spell
+    name: "Undead Anatomy II"
+    tags: [spell-level/alchemist-5, spell-level/magus-5, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, school/transmutation, subschool/polymorph]
 ---
 
 # Undead Anatomy II

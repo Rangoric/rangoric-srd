@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-absolution
+    base: spell
+    name: "Absolution"
+    tags: [spell-level/cleric-4, spell-level/paladin-4, school/abjuration]
 ---
 
 # Absolution

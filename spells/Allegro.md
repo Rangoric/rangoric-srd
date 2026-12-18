@@ -14,6 +14,11 @@ duration: "1 round/level (D) or until discharged"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-allegro
+    base: spell
+    name: "Allegro"
+    tags: [spell-level/bard-2, spell-level/skald-2, school/transmutation]
 ---
 
 # Allegro

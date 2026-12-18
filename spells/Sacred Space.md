@@ -20,6 +20,11 @@ spell-resistance: "No"
 status: draft
 pi-review: 2026-11-06
 tags: [good, school/evocation]
+cards:
+  - id: spell-sacred-space
+    base: spell
+    name: "Sacred Space"
+    tags: [spell-level/cleric-2, spell-level/paladin-2, good, school/evocation]
 ---
 
 # Sacred Space

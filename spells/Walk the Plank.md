@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-walk-the-plank
+    base: spell
+    name: "Walk the Plank"
+    tags: [spell-level/sorcerer-wizard-5, spell-level/summoner-5, school/conjuration, subschool/creation]
 ---
 
 # Walk the Plank

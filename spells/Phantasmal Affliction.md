@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/phantasm, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-phantasmal-affliction
+    base: spell
+    name: "Phantasmal Affliction"
+    tags: [spell-level/mesmerist-2, spell-level/psychic-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/illusion, subschool/phantasm, mind-affecting]
 ---
 
 # Phantasmal Affliction

@@ -23,6 +23,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-grease
+    base: spell
+    name: "Grease"
+    tags: [spell-level/bard-1, spell-level/magus-1, spell-level/mesmerist-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, spell-level/summoner-1, school/conjuration, subschool/creation]
 ---
 
 # Grease

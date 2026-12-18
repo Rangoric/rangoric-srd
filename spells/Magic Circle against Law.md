@@ -18,6 +18,11 @@ level:
 status: draft
 pi-review: scanned 2026-10-15
 tags: [chaotic, school/abjuration]
+cards:
+  - id: spell-magic-circle-against-law
+    base: spell
+    name: "Magic Circle against Law"
+    tags: [spell-level/antipaladin-3, spell-level/cleric-3, spell-level/inquisitor-3, spell-level/medium-3, spell-level/occultist-3, spell-level/shaman-3, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, spell-level/summoner-3, chaotic, school/abjuration]
 ---
 
 # Magic Circle against Law

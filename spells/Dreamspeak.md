@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-dreamspeak
+    base: spell
+    name: "Dreamspeak"
+    tags: [spell-level/faerie-hunter-2, spell-level/sorcerer-wizard-2, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Dreamspeak

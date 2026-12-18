@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-solid-fog
+    base: spell
+    name: "Solid Fog"
+    tags: [spell-level/magus-4, spell-level/mesmerist-4, spell-level/shaman-4, spell-level/sorcerer-wizard-4, spell-level/spiritualist-4, spell-level/summoner-4, spell-level/witch-4, school/conjuration, subschool/creation]
 ---
 
 # Solid Fog

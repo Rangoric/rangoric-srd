@@ -24,6 +24,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/shadow, shadow]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-shadow-anchor
+    base: spell
+    name: "Shadow Anchor"
+    tags: [spell-level/bard-2, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/illusion, subschool/shadow, shadow]
 ---
 
 # Shadow Anchor

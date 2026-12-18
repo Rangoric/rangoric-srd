@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-animate-plants
+    base: spell
+    name: "Animate Plants"
+    tags: [spell-level/druid-7, spell-level/shaman-7, school/transmutation]
 ---
 
 # Animate Plants

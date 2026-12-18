@@ -23,6 +23,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-create-demiplane-lesser
+    base: spell
+    name: "Create Demiplane, Lesser"
+    tags: [spell-level/cleric-7, spell-level/occultist-5, spell-level/psychic-7, spell-level/sorcerer-wizard-7, spell-level/summoner-6, spell-level/witch-7, school/conjuration, subschool/creation]
 ---
 
 # Create Demiplane, Lesser

@@ -24,6 +24,11 @@ spell-resistance: "See text"
 tags: [school/illusion, subschool/figment, electricity]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-shocking-image
+    base: spell
+    name: "Shocking Image"
+    tags: [spell-level/bard-4, spell-level/bloodrager-4, spell-level/mesmerist-4, spell-level/occultist-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, school/illusion, subschool/figment, electricity]
 ---
 
 # Shocking Image

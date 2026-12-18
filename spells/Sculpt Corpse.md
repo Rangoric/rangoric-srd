@@ -18,6 +18,11 @@ spell-resistance: "No"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-sculpt-corpse
+    base: spell
+    name: "Sculpt Corpse"
+    tags: [spell-level/occultist-1, spell-level/sorcerer-wizard-1, school/necromancy]
 ---
 
 # Sculpt Corpse

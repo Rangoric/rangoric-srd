@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/universal]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-wish
+    base: spell
+    name: "Wish"
+    tags: [spell-level/psychic-9, spell-level/sorcerer-wizard-9, school/universal]
 ---
 
 # Wish

@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-evolution-surge-greater
+    base: spell
+    name: "Evolution Surge, Greater"
+    tags: [spell-level/summoner-4, school/transmutation]
 ---
 
 # Evolution Surge, Greater

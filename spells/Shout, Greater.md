@@ -18,6 +18,11 @@ defense: "Fortitude partial or Reflex (object); see text"
 tags: [school/evocation, sonic]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-shout-greater
+    base: spell
+    name: "Shout, Greater"
+    tags: [spell-level/bard-6, spell-level/psychic-8, spell-level/skald-6, spell-level/sorcerer-wizard-8, school/evocation, sonic]
 ---
 
 # Shout, Greater

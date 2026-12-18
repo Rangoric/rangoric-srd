@@ -21,6 +21,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-shield-companion
+    base: spell
+    name: "Shield Companion"
+    tags: [spell-level/hunter-2, spell-level/paladin-2, spell-level/ranger-2, spell-level/shaman-2, spell-level/sorcerer-wizard-3, spell-level/summoner-3, school/abjuration]
 ---
 
 # Shield Companion

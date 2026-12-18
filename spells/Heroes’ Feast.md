@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-heroes-feast
+    base: spell
+    name: "Heroes’ Feast"
+    tags: [spell-level/bard-6, spell-level/cleric-6, spell-level/inquisitor-6, spell-level/skald-6, school/conjuration, subschool/creation]
 ---
 
 # Heroes’ Feast

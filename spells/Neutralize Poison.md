@@ -30,6 +30,11 @@ spell-resistance: "Yes (harmless, object)"
 tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-neutralize-poison
+    base: spell
+    name: "Neutralize Poison"
+    tags: [spell-level/alchemist-4, spell-level/bard-4, spell-level/cleric-4, spell-level/druid-3, spell-level/hunter-3, spell-level/inquisitor-4, spell-level/paladin-4, spell-level/ranger-3, spell-level/shaman-4, spell-level/skald-4, spell-level/spiritualist-4, spell-level/totem-mage-3, spell-level/witch-4, school/conjuration, subschool/healing]
 ---
 
 # Neutralize Poison

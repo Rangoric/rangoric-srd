@@ -19,6 +19,11 @@ duration: "10 min./level (D)"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-shapechange
+    base: spell
+    name: "Shapechange"
+    tags: [spell-level/druid-9, spell-level/shaman-9, spell-level/sorcerer-wizard-9, school/transmutation, subschool/polymorph]
 ---
 
 # Shapechange

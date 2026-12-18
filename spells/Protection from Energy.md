@@ -33,6 +33,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-protection-from-energy
+    base: spell
+    name: "Protection from Energy"
+    tags: [spell-level/alchemist-3, spell-level/bloodrager-3, spell-level/cleric-3, spell-level/druid-3, spell-level/faerie-hunter-3, spell-level/hunter-2, spell-level/inquisitor-3, spell-level/mortal-slayer-3, spell-level/occultist-3, spell-level/psychic-3, spell-level/ranger-2, spell-level/shaman-3, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, spell-level/summoner-3, spell-level/totem-mage-3, school/abjuration]
 ---
 
 # Protection from Energy

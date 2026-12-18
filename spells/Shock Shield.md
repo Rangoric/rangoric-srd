@@ -21,6 +21,11 @@ duration: "1 minute/level (D)"
 tags: [school/abjuration, electricity, force]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-shock-shield
+    base: spell
+    name: "Shock Shield"
+    tags: [spell-level/alchemist-1, spell-level/bloodrager-1, spell-level/magus-1, spell-level/occultist-1, spell-level/sorcerer-wizard-1, school/abjuration, electricity, force]
 ---
 
 # Shock Shield

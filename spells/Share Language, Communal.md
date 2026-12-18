@@ -25,6 +25,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-share-language-communal
+    base: spell
+    name: "Share Language, Communal"
+    tags: [spell-level/bard-2, spell-level/cleric-3, spell-level/druid-3, spell-level/hunter-3, spell-level/mesmerist-2, spell-level/occultist-3, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-3, school/divination]
 ---
 
 # Share Language, Communal

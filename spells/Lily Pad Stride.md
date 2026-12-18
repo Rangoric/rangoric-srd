@@ -18,6 +18,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-lily-pad-stride
+    base: spell
+    name: "Lily Pad Stride"
+    tags: [spell-level/druid-3, spell-level/hunter-3, school/transmutation]
 ---
 
 # Lily Pad Stride

@@ -18,6 +18,11 @@ spell-resistance: "No"
 tags: [school/evocation, fire]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-fire-of-vengeance
+    base: spell
+    name: "Fire of Vengeance"
+    tags: [spell-level/paladin-4, school/evocation, fire]
 ---
 
 # Fire of Vengeance

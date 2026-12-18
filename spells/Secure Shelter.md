@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-secure-shelter
+    base: spell
+    name: "Secure Shelter"
+    tags: [spell-level/bard-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, spell-level/witch-4, school/conjuration, subschool/creation]
 ---
 
 # Secure Shelter

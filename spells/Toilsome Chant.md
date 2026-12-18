@@ -20,6 +20,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-toilsome-chant
+    base: spell
+    name: "Toilsome Chant"
+    tags: [spell-level/bard-1, spell-level/skald-1, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Toilsome Chant

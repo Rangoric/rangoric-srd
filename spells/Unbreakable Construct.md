@@ -18,6 +18,11 @@ spell-resistance: "No"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-unbreakable-construct
+    base: spell
+    name: "Unbreakable Construct"
+    tags: [spell-level/occultist-4, spell-level/sorcerer-wizard-5, school/abjuration]
 ---
 
 # Unbreakable Construct

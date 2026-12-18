@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/conjuration, subschool/creation, cold-iron]
 status: draft
 pi-review: 2026-11-11
+cards:
+  - id: spell-iron-cloud
+    base: spell
+    name: "Iron Cloud"
+    tags: [spell-level/sorcerer-wizard-5, school/conjuration, subschool/creation, cold-iron]
 ---
 
 # Iron Cloud

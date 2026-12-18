@@ -16,6 +16,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-intractable-grip
+    base: spell
+    name: "Intractable Grip"
+    tags: [spell-level/sorcerer-wizard-3, school/enchantment]
 ---
 
 # Intractable Grip

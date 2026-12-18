@@ -25,6 +25,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-unwilling-shield
+    base: spell
+    name: "Unwilling Shield"
+    tags: [spell-level/bard-5, spell-level/inquisitor-5, spell-level/mesmerist-5, spell-level/occultist-5, spell-level/psychic-6, spell-level/skald-5, spell-level/sorcerer-wizard-6, spell-level/spiritualist-6, spell-level/witch-6, school/necromancy]
 ---
 
 # Unwilling Shield

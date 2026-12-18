@@ -19,6 +19,11 @@ duration: "1 minute/level"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-blood-armor
+    base: spell
+    name: "Blood Armor"
+    tags: [spell-level/alchemist-2, spell-level/bloodrager-2, spell-level/psychic-2, spell-level/sorcerer-wizard-2, spell-level/summoner-2, spell-level/witch-2, school/transmutation]
 ---
 
 # Blood Armor

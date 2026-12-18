@@ -24,6 +24,9 @@ decks:
     capacity:
       - tag: teamwork
         value: 1
+  - id: hunter-spell-levels
+    name: "Spell Levels"
+    cards: [hunter-spells-0, hunter-spells-1, hunter-spells-2, hunter-spells-3, hunter-spells-4, hunter-spells-5, hunter-spells-6]
 cards:
   - id: hunter-spellcasting
     name: "Hunter Spellcasting"
@@ -45,6 +48,7 @@ cards:
   - id: hunter-spellcasting-1
     base: hunter-spellcasting
     name: "Hunter Spellcasting 1"
+    decks: [hunter-spell-levels]
     prerequisites:
       - query: query-class-levels
         query-params:
@@ -901,6 +905,282 @@ cards:
         name: "Bonus Feat"
         granted: true
         cards: [outflank]
+  - id: hunter-spells-0
+    name: "Hunter Spells (0)"
+    tags: [action]
+    decks:
+      - id: hunter-known-0
+        name: "Known (0)"
+        capacity:
+          - tag: spell-level/hunter-0
+            value: query-spells-known
+            query-params:
+              spells-known: Hunter Spells Known (0)
+    do:
+      - id: cast
+        cast: hunter-known-0
+        spell-levels:
+          - level: 0
+            tag: spell-level/hunter-0
+        caster-level: query-hunter-caster-level
+        query-params:
+          class: spellcasting/hunter
+          ability-for: spellcasting-ability-for/hunter
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+  - id: hunter-spells-1
+    name: "Hunter Spells (1st)"
+    tags: [action]
+    decks:
+      - id: hunter-known-1
+        name: "Known (1st)"
+        capacity:
+          - tag: spell-level/hunter-1
+            value: query-spells-known
+            query-params:
+              spells-known: Hunter Spells Known (1st)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/hunter
+          ability-for: spellcasting-ability-for/hunter
+          spells-per-day: Hunter Spells per Day (1st)
+          highest-spell-level: Hunter Highest Spell Level
+          spell-level: 1
+    do:
+      - id: cast
+        cast: [hunter-known-0, hunter-known-1]
+        spell-levels:
+          - level: 0
+            tag: spell-level/hunter-0
+          - level: 1
+            tag: spell-level/hunter-1
+        caster-level: query-hunter-caster-level
+        query-params:
+          class: spellcasting/hunter
+          ability-for: spellcasting-ability-for/hunter
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: hunter-spells-2
+    name: "Hunter Spells (2nd)"
+    tags: [action]
+    decks:
+      - id: hunter-known-2
+        name: "Known (2nd)"
+        capacity:
+          - tag: spell-level/hunter-2
+            value: query-spells-known
+            query-params:
+              spells-known: Hunter Spells Known (2nd)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/hunter
+          ability-for: spellcasting-ability-for/hunter
+          spells-per-day: Hunter Spells per Day (2nd)
+          highest-spell-level: Hunter Highest Spell Level
+          spell-level: 2
+    do:
+      - id: cast
+        cast: [hunter-known-0, hunter-known-1, hunter-known-2]
+        spell-levels:
+          - level: 0
+            tag: spell-level/hunter-0
+          - level: 1
+            tag: spell-level/hunter-1
+          - level: 2
+            tag: spell-level/hunter-2
+        caster-level: query-hunter-caster-level
+        query-params:
+          class: spellcasting/hunter
+          ability-for: spellcasting-ability-for/hunter
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: hunter-spells-3
+    name: "Hunter Spells (3rd)"
+    tags: [action]
+    decks:
+      - id: hunter-known-3
+        name: "Known (3rd)"
+        capacity:
+          - tag: spell-level/hunter-3
+            value: query-spells-known
+            query-params:
+              spells-known: Hunter Spells Known (3rd)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/hunter
+          ability-for: spellcasting-ability-for/hunter
+          spells-per-day: Hunter Spells per Day (3rd)
+          highest-spell-level: Hunter Highest Spell Level
+          spell-level: 3
+    do:
+      - id: cast
+        cast: [hunter-known-0, hunter-known-1, hunter-known-2, hunter-known-3]
+        spell-levels:
+          - level: 0
+            tag: spell-level/hunter-0
+          - level: 1
+            tag: spell-level/hunter-1
+          - level: 2
+            tag: spell-level/hunter-2
+          - level: 3
+            tag: spell-level/hunter-3
+        caster-level: query-hunter-caster-level
+        query-params:
+          class: spellcasting/hunter
+          ability-for: spellcasting-ability-for/hunter
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: hunter-spells-4
+    name: "Hunter Spells (4th)"
+    tags: [action]
+    decks:
+      - id: hunter-known-4
+        name: "Known (4th)"
+        capacity:
+          - tag: spell-level/hunter-4
+            value: query-spells-known
+            query-params:
+              spells-known: Hunter Spells Known (4th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/hunter
+          ability-for: spellcasting-ability-for/hunter
+          spells-per-day: Hunter Spells per Day (4th)
+          highest-spell-level: Hunter Highest Spell Level
+          spell-level: 4
+    do:
+      - id: cast
+        cast: [hunter-known-0, hunter-known-1, hunter-known-2, hunter-known-3, hunter-known-4]
+        spell-levels:
+          - level: 0
+            tag: spell-level/hunter-0
+          - level: 1
+            tag: spell-level/hunter-1
+          - level: 2
+            tag: spell-level/hunter-2
+          - level: 3
+            tag: spell-level/hunter-3
+          - level: 4
+            tag: spell-level/hunter-4
+        caster-level: query-hunter-caster-level
+        query-params:
+          class: spellcasting/hunter
+          ability-for: spellcasting-ability-for/hunter
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: hunter-spells-5
+    name: "Hunter Spells (5th)"
+    tags: [action]
+    decks:
+      - id: hunter-known-5
+        name: "Known (5th)"
+        capacity:
+          - tag: spell-level/hunter-5
+            value: query-spells-known
+            query-params:
+              spells-known: Hunter Spells Known (5th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/hunter
+          ability-for: spellcasting-ability-for/hunter
+          spells-per-day: Hunter Spells per Day (5th)
+          highest-spell-level: Hunter Highest Spell Level
+          spell-level: 5
+    do:
+      - id: cast
+        cast: [hunter-known-0, hunter-known-1, hunter-known-2, hunter-known-3, hunter-known-4, hunter-known-5]
+        spell-levels:
+          - level: 0
+            tag: spell-level/hunter-0
+          - level: 1
+            tag: spell-level/hunter-1
+          - level: 2
+            tag: spell-level/hunter-2
+          - level: 3
+            tag: spell-level/hunter-3
+          - level: 4
+            tag: spell-level/hunter-4
+          - level: 5
+            tag: spell-level/hunter-5
+        caster-level: query-hunter-caster-level
+        query-params:
+          class: spellcasting/hunter
+          ability-for: spellcasting-ability-for/hunter
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: hunter-spells-6
+    name: "Hunter Spells (6th)"
+    tags: [action]
+    decks:
+      - id: hunter-known-6
+        name: "Known (6th)"
+        capacity:
+          - tag: spell-level/hunter-6
+            value: query-spells-known
+            query-params:
+              spells-known: Hunter Spells Known (6th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/hunter
+          ability-for: spellcasting-ability-for/hunter
+          spells-per-day: Hunter Spells per Day (6th)
+          highest-spell-level: Hunter Highest Spell Level
+          spell-level: 6
+    do:
+      - id: cast
+        cast: [hunter-known-0, hunter-known-1, hunter-known-2, hunter-known-3, hunter-known-4, hunter-known-5, hunter-known-6]
+        spell-levels:
+          - level: 0
+            tag: spell-level/hunter-0
+          - level: 1
+            tag: spell-level/hunter-1
+          - level: 2
+            tag: spell-level/hunter-2
+          - level: 3
+            tag: spell-level/hunter-3
+          - level: 4
+            tag: spell-level/hunter-4
+          - level: 5
+            tag: spell-level/hunter-5
+          - level: 6
+            tag: spell-level/hunter-6
+        caster-level: query-hunter-caster-level
+        query-params:
+          class: spellcasting/hunter
+          ability-for: spellcasting-ability-for/hunter
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
 ---
 
 ## Character Classes

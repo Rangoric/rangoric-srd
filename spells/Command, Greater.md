@@ -18,6 +18,11 @@ duration: "1 round/level"
 tags: [school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-command-greater
+    base: spell
+    name: "Command, Greater"
+    tags: [spell-level/cleric-5, spell-level/inquisitor-5, spell-level/medium-4, spell-level/mesmerist-4, spell-level/occultist-5, spell-level/psychic-5, school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
 ---
 
 # Command, Greater

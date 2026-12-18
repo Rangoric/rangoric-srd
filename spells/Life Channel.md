@@ -16,6 +16,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-life-channel
+    base: spell
+    name: "Life Channel"
+    tags: [spell-level/cleric-2, school/transmutation]
 ---
 
 # Life Channel

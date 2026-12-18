@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/illusion, subschool/shadow, shadow]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-shadowbard
+    base: spell
+    name: "Shadowbard"
+    tags: [spell-level/bard-5, spell-level/skald-5, school/illusion, subschool/shadow, shadow]
 ---
 
 # Shadowbard

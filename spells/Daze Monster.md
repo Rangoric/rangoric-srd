@@ -21,6 +21,11 @@ target: "One living creature of 6 HD or less"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-daze-monster
+    base: spell
+    name: "Daze Monster"
+    tags: [spell-level/bard-2, spell-level/bloodrager-2, spell-level/medium-2, spell-level/mesmerist-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/summoner-1, spell-level/witch-2, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Daze Monster

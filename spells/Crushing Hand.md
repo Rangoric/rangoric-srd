@@ -16,6 +16,11 @@ components:
 tags: [school/evocation, force]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-crushing-hand
+    base: spell
+    name: "Crushing Hand"
+    tags: [spell-level/psychic-9, spell-level/sorcerer-wizard-9, school/evocation, force]
 ---
 
 # Crushing Hand

@@ -26,6 +26,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-lock-gaze
+    base: spell
+    name: "Lock Gaze"
+    tags: [spell-level/bard-1, spell-level/inquisitor-1, spell-level/magus-1, spell-level/mesmerist-1, spell-level/psychic-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Lock Gaze

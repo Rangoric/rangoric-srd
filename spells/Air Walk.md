@@ -23,6 +23,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation, air]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-air-walk
+    base: spell
+    name: "Air Walk"
+    tags: [spell-level/alchemist-4, spell-level/cleric-4, spell-level/druid-4, spell-level/hunter-4, spell-level/occultist-4, school/transmutation, air]
 ---
 
 # Air Walk

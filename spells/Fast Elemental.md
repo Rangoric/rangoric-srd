@@ -14,6 +14,11 @@ effect: "One summoned creature"
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-fast-elemental
+    base: spell
+    name: "Fast Elemental"
+    tags: [spell-level/druid-7, spell-level/sorcerer-wizard-7, school/conjuration, subschool/summoning]
 ---
 
 # Fast Elemental

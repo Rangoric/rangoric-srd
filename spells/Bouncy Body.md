@@ -17,6 +17,11 @@ duration: "10 minutes/level"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-bouncy-body
+    base: spell
+    name: "Bouncy Body"
+    tags: [spell-level/alchemist-1, spell-level/bloodrager-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/transmutation]
 ---
 
 # Bouncy Body

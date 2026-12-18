@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy, death]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-symbol-of-death
+    base: spell
+    name: "Symbol of Death"
+    tags: [spell-level/cleric-8, spell-level/occultist-6, spell-level/sorcerer-wizard-8, spell-level/witch-8, school/necromancy, death]
 ---
 
 # Symbol of Death

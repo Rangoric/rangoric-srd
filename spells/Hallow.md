@@ -23,6 +23,11 @@ spell-resistance: "See text"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [good, school/evocation]
+cards:
+  - id: spell-hallow
+    base: spell
+    name: "Hallow"
+    tags: [spell-level/cleric-5, spell-level/druid-5, spell-level/hunter-5, spell-level/inquisitor-5, spell-level/totem-mage-5, good, school/evocation]
 ---
 
 # Hallow

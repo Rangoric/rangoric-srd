@@ -26,6 +26,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation, force]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-ablative-barrier
+    base: spell
+    name: "Ablative Barrier"
+    tags: [spell-level/alchemist-2, spell-level/bloodrager-2, spell-level/magus-2, spell-level/occultist-2, spell-level/psychic-3, spell-level/sorcerer-wizard-3, spell-level/summoner-3, school/conjuration, subschool/creation, force]
 ---
 
 # Ablative Barrier

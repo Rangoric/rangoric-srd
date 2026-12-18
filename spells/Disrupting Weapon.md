@@ -18,6 +18,11 @@ spell-resistance: "Yes (harmless, object)"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-disrupting-weapon
+    base: spell
+    name: "Disrupting Weapon"
+    tags: [spell-level/cleric-5, spell-level/inquisitor-5, spell-level/spiritualist-5, school/transmutation]
 ---
 
 # Disrupting Weapon

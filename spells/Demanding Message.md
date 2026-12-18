@@ -28,6 +28,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-demanding-message
+    base: spell
+    name: "Demanding Message"
+    tags: [spell-level/bard-3, spell-level/medium-3, spell-level/mesmerist-3, spell-level/occultist-4, spell-level/psychic-3, spell-level/skald-3, spell-level/sorcerer-wizard-4, spell-level/witch-4, school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
 ---
 
 # Demanding Message

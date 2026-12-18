@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation, fire]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-fire-trail
+    base: spell
+    name: "Fire Trail"
+    tags: [spell-level/alchemist-3, spell-level/bloodrager-3, spell-level/magus-3, spell-level/sorcerer-wizard-3, school/transmutation, fire]
 ---
 
 # Fire Trail

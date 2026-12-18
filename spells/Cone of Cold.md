@@ -24,6 +24,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, cold]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-cone-of-cold
+    base: spell
+    name: "Cone of Cold"
+    tags: [spell-level/magus-5, spell-level/occultist-5, spell-level/shaman-6, spell-level/sorcerer-wizard-5, spell-level/witch-6, school/evocation, cold]
 ---
 
 # Cone of Cold

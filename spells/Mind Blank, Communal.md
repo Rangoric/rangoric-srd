@@ -18,6 +18,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-mind-blank-communal
+    base: spell
+    name: "Mind Blank, Communal"
+    tags: [spell-level/psychic-8, spell-level/sorcerer-wizard-9, spell-level/witch-9, school/abjuration]
 ---
 
 # Mind Blank, Communal

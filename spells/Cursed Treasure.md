@@ -24,6 +24,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy, curse]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-cursed-treasure
+    base: spell
+    name: "Cursed Treasure"
+    tags: [spell-level/antipaladin-3, spell-level/bloodrager-4, spell-level/cleric-3, spell-level/sorcerer-wizard-4, spell-level/spiritualist-3, spell-level/witch-3, school/necromancy, curse]
 ---
 
 # Cursed Treasure

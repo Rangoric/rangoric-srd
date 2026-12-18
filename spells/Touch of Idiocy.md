@@ -25,6 +25,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-touch-of-idiocy
+    base: spell
+    name: "Touch of Idiocy"
+    tags: [spell-level/bloodrager-2, spell-level/medium-2, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/sorcerer-wizard-2, spell-level/spiritualist-2, spell-level/witch-2, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Touch of Idiocy

@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/evocation]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-ectoplasmic-eruption
+    base: spell
+    name: "Ectoplasmic Eruption"
+    tags: [spell-level/psychic-7, spell-level/spiritualist-6, school/evocation]
 ---
 
 # Ectoplasmic Eruption

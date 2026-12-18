@@ -16,6 +16,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-atavism-mass
+    base: spell
+    name: "Atavism, Mass"
+    tags: [spell-level/druid-8, school/transmutation]
 ---
 
 # Atavism, Mass

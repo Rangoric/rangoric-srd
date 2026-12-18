@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: spell-fester
+    base: spell
+    name: "Fester"
+    tags: [spell-level/inquisitor-3, spell-level/witch-2, school/necromancy]
 ---
 
 # Fester

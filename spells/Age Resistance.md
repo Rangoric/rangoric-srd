@@ -20,6 +20,11 @@ duration: "24 hours"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-age-resistance
+    base: spell
+    name: "Age Resistance"
+    tags: [spell-level/alchemist-4, spell-level/druid-6, spell-level/hunter-6, spell-level/occultist-4, spell-level/psychic-6, spell-level/sorcerer-wizard-6, spell-level/witch-6, school/transmutation]
 ---
 
 # Age Resistance

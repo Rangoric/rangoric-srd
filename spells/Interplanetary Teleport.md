@@ -18,6 +18,11 @@ spell-resistance: "No and yes (object)"
 tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-interplanetary-teleport
+    base: spell
+    name: "Interplanetary Teleport"
+    tags: [spell-level/cleric-9, spell-level/psychic-9, spell-level/sorcerer-wizard-9, school/conjuration, subschool/teleportation]
 ---
 
 # Interplanetary Teleport

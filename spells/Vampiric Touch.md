@@ -24,6 +24,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-vampiric-touch
+    base: spell
+    name: "Vampiric Touch"
+    tags: [spell-level/antipaladin-3, spell-level/bloodrager-3, spell-level/magus-3, spell-level/medium-3, spell-level/mesmerist-3, spell-level/psychic-3, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, spell-level/witch-3, school/necromancy]
 ---
 
 # Vampiric Touch

@@ -24,6 +24,11 @@ spell-resistance: "Yes"
 tags: [school/divination, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-mind-probe
+    base: spell
+    name: "Mind Probe"
+    tags: [spell-level/medium-3, spell-level/mesmerist-4, spell-level/occultist-4, spell-level/psychic-4, spell-level/sorcerer-wizard-5, school/divination, mind-affecting]
 ---
 
 # Mind Probe

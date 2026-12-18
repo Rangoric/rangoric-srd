@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-hallucinatory-terrain
+    base: spell
+    name: "Hallucinatory Terrain"
+    tags: [spell-level/bard-4, spell-level/mesmerist-4, spell-level/psychic-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, school/illusion, subschool/glamer]
 ---
 
 # Hallucinatory Terrain

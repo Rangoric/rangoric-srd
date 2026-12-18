@@ -29,6 +29,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-stoneskin
+    base: spell
+    name: "Stoneskin"
+    tags: [spell-level/alchemist-4, spell-level/bloodrager-4, spell-level/druid-5, spell-level/hunter-5, spell-level/inquisitor-4, spell-level/magus-4, spell-level/occultist-4, spell-level/psychic-4, spell-level/shaman-5, spell-level/sorcerer-wizard-4, spell-level/summoner-4, school/abjuration]
 ---
 
 # Stoneskin

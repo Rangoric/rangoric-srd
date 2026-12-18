@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-mind-swap-major
+    base: spell
+    name: "Mind Swap, Major"
+    tags: [spell-level/psychic-9, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Mind Swap, Major

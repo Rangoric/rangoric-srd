@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/calling]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-entice-fey
+    base: spell
+    name: "Entice Fey"
+    tags: [spell-level/bard-6, spell-level/druid-7, spell-level/skald-6, school/conjuration, subschool/calling]
 ---
 
 # Entice Fey

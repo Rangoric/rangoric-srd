@@ -29,6 +29,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-dominate-person
+    base: spell
+    name: "Dominate Person"
+    tags: [spell-level/bard-4, spell-level/mesmerist-4, spell-level/mortal-slayer-4, spell-level/occultist-5, spell-level/psychic-5, spell-level/shaman-5, spell-level/skald-4, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, spell-level/witch-5, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Dominate Person

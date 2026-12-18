@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-conjure-carriage
+    base: spell
+    name: "Conjure Carriage"
+    tags: [spell-level/bard-3, spell-level/magus-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, spell-level/summoner-3, spell-level/witch-3, school/conjuration, subschool/creation]
 ---
 
 # Conjure Carriage

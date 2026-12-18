@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-create-pit
+    base: spell
+    name: "Create Pit"
+    tags: [spell-level/sorcerer-wizard-2, spell-level/summoner-2, school/conjuration, subschool/creation]
 ---
 
 # Create Pit

@@ -16,6 +16,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-repair-undead
+    base: spell
+    name: "Repair Undead"
+    tags: [spell-level/sorcerer-wizard-1, school/necromancy]
 ---
 
 # Repair Undead

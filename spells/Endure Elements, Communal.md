@@ -23,6 +23,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-endure-elements-communal
+    base: spell
+    name: "Endure Elements, Communal"
+    tags: [spell-level/alchemist-3, spell-level/cleric-2, spell-level/druid-2, spell-level/hunter-2, spell-level/paladin-2, spell-level/psychic-2, spell-level/ranger-2, spell-level/sorcerer-wizard-2, school/abjuration]
 ---
 
 # Endure Elements, Communal

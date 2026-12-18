@@ -25,6 +25,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [evil, school/necromancy, death]
+cards:
+  - id: spell-death-knell
+    base: spell
+    name: "Death Knell"
+    tags: [spell-level/antipaladin-1, spell-level/cleric-2, spell-level/faerie-hunter-2, spell-level/inquisitor-2, spell-level/spiritualist-2, spell-level/witch-2, evil, school/necromancy, death]
 ---
 
 # Death Knell

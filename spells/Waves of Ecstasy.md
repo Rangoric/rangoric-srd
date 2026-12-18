@@ -26,6 +26,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, emotion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-waves-of-ecstasy
+    base: spell
+    name: "Waves of Ecstasy"
+    tags: [spell-level/bard-6, spell-level/cleric-7, spell-level/mesmerist-6, spell-level/psychic-7, spell-level/skald-6, spell-level/sorcerer-wizard-7, spell-level/witch-7, school/enchantment, subschool/compulsion, emotion, mind-affecting]
 ---
 
 # Waves of Ecstasy

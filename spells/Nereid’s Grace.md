@@ -19,6 +19,11 @@ duration: "1 round/level"
 tags: [school/enchantment, subschool/charm, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-nereids-grace
+    base: spell
+    name: "Nereid’s Grace"
+    tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/witch-1, school/enchantment, subschool/charm, mind-affecting]
 ---
 
 # Nereid’s Grace

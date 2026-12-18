@@ -16,6 +16,11 @@ spell-resistance: "No or Yes (object)"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-quench
+    base: spell
+    name: "Quench"
+    tags: [spell-level/druid-3, spell-level/hunter-3, school/transmutation]
 ---
 
 # Quench

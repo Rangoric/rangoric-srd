@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-trove-sacrifice
+    base: spell
+    name: "Trove Sacrifice"
+    tags: [spell-level/cleric-3, spell-level/sorcerer-wizard-3, school/abjuration]
 ---
 
 # Trove Sacrifice

@@ -14,6 +14,11 @@ level:
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-whip-of-ants
+    base: spell
+    name: "Whip of Ants"
+    tags: [spell-level/bard-6, spell-level/druid-6, spell-level/hunter-6, spell-level/skald-6, spell-level/sorcerer-wizard-6, spell-level/summoner-6, spell-level/witch-6, school/conjuration, subschool/summoning]
 ---
 
 # Whip of Ants

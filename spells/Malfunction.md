@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-malfunction
+    base: spell
+    name: "Malfunction"
+    tags: [spell-level/occultist-4, spell-level/sorcerer-wizard-4, school/transmutation]
 ---
 
 # Malfunction

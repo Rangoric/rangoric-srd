@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, force]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-spiritual-weapon
+    base: spell
+    name: "Spiritual Weapon"
+    tags: [spell-level/cleric-2, spell-level/inquisitor-2, spell-level/medium-2, spell-level/shaman-2, spell-level/spiritualist-2, school/evocation, force]
 ---
 
 # Spiritual Weapon

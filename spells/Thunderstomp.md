@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, earth]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-thunderstomp
+    base: spell
+    name: "Thunderstomp"
+    tags: [spell-level/bloodrager-1, spell-level/druid-1, spell-level/hunter-1, spell-level/magus-1, spell-level/ranger-1, spell-level/sorcerer-wizard-1, school/evocation, earth]
 ---
 
 # Thunderstomp

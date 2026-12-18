@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
 tags: [evil, school/necromancy, death, fire]
+cards:
+  - id: spell-death-candle
+    base: spell
+    name: "Death Candle"
+    tags: [spell-level/antipaladin-1, spell-level/cleric-2, spell-level/inquisitor-2, spell-level/witch-2, evil, school/necromancy, death, fire]
 ---
 
 # Death Candle

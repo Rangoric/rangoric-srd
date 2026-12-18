@@ -11,6 +11,11 @@ effect: "One or more creatures, no two of which can be more than 30 ft. apart"
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-summon-natures-ally-vii
+    base: spell
+    name: "Summon Nature’s Ally VII"
+    tags: [spell-level/druid-7, school/conjuration, subschool/summoning]
 ---
 
 # Summon Nature’s Ally VII

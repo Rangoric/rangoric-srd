@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-adhesive-spittle
+    base: spell
+    name: "Adhesive Spittle"
+    tags: [spell-level/alchemist-1, spell-level/psychic-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/conjuration, subschool/creation]
 ---
 
 # Adhesive Spittle

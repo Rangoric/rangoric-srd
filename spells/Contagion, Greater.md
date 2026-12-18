@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
 tags: [evil, school/necromancy, disease]
+cards:
+  - id: spell-contagion-greater
+    base: spell
+    name: "Contagion, Greater"
+    tags: [spell-level/cleric-5, spell-level/druid-5, spell-level/hunter-5, spell-level/sorcerer-wizard-6, spell-level/witch-5, evil, school/necromancy, disease]
 ---
 
 # Contagion, Greater

@@ -25,6 +25,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/pattern, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-hypnotic-pattern
+    base: spell
+    name: "Hypnotic Pattern"
+    tags: [spell-level/bard-2, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, school/illusion, subschool/pattern, mind-affecting]
 ---
 
 # Hypnotic Pattern

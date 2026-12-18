@@ -7,6 +7,11 @@ level:
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-infected-wound
+    base: spell
+    name: "Infected Wound"
+    tags: [spell-level/cleric-5, school/necromancy]
 ---
 
 # Infected Wound

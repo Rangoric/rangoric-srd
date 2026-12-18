@@ -18,6 +18,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-strong-jaw
+    base: spell
+    name: "Strong Jaw"
+    tags: [spell-level/druid-4, spell-level/hunter-3, spell-level/ranger-3, school/transmutation]
 ---
 
 # Strong Jaw

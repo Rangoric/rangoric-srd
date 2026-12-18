@@ -13,6 +13,11 @@ level:
 status: draft
 pi-review: scanned 2026-10-15
 tags: [evil, school/abjuration]
+cards:
+  - id: spell-dispel-good
+    base: spell
+    name: "Dispel Good"
+    tags: [spell-level/antipaladin-4, spell-level/cleric-5, spell-level/inquisitor-5, spell-level/shaman-5, evil, school/abjuration]
 ---
 
 # Dispel Good

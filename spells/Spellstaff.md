@@ -18,6 +18,11 @@ spell-resistance: "Yes (object)"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-spellstaff
+    base: spell
+    name: "Spellstaff"
+    tags: [spell-level/druid-6, spell-level/hunter-6, school/transmutation]
 ---
 
 # Spellstaff

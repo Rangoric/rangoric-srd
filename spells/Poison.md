@@ -25,6 +25,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy, poison]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-poison
+    base: spell
+    name: "Poison"
+    tags: [spell-level/antipaladin-4, spell-level/cleric-4, spell-level/druid-3, spell-level/hunter-3, spell-level/mesmerist-4, spell-level/occultist-4, spell-level/shaman-4, spell-level/witch-4, school/necromancy, poison]
 ---
 
 # Poison

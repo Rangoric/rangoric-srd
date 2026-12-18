@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-commune-with-plane
+    base: spell
+    name: "Commune with Plane"
+    tags: [spell-level/cleric-5, spell-level/hunter-4, spell-level/psychic-5, spell-level/ranger-4, spell-level/summoner-5, spell-level/witch-5, school/divination]
 ---
 
 # Commune with Plane

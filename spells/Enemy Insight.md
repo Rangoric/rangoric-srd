@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-enemy-insight
+    base: spell
+    name: "Enemy Insight"
+    tags: [spell-level/hunter-2, spell-level/ranger-2, school/divination]
 ---
 
 # Enemy Insight

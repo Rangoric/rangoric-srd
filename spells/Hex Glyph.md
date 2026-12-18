@@ -10,6 +10,11 @@ spell-resistance: "No (object) and yes (see text)"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: spell-hex-glyph
+    base: spell
+    name: "Hex Glyph"
+    tags: [spell-level/shaman-3, spell-level/witch-3, school/abjuration]
 ---
 
 # Hex Glyph

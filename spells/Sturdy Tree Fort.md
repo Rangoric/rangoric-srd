@@ -18,6 +18,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-sturdy-tree-fort
+    base: spell
+    name: "Sturdy Tree Fort"
+    tags: [spell-level/druid-5, spell-level/hunter-4, spell-level/ranger-4, school/transmutation]
 ---
 
 # Sturdy Tree Fort

@@ -21,6 +21,11 @@ spell-resistance: "None"
 tags: [school/necromancy, emotion, fear, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-hunters-howl
+    base: spell
+    name: "Hunter’s Howl"
+    tags: [spell-level/hunter-1, spell-level/ranger-1, school/necromancy, emotion, fear, mind-affecting]
 ---
 
 # Hunter’s Howl

@@ -18,6 +18,11 @@ duration: "1 minute/level or until discharged (see text)"
 tags: [school/transmutation, electricity]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-body-capacitance
+    base: spell
+    name: "Body Capacitance"
+    tags: [spell-level/alchemist-1, spell-level/sorcerer-wizard-1, school/transmutation, electricity]
 ---
 
 # Body Capacitance

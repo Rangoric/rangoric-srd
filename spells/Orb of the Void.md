@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-orb-of-the-void
+    base: spell
+    name: "Orb of the Void"
+    tags: [spell-level/cleric-8, spell-level/psychic-8, spell-level/sorcerer-wizard-8, school/necromancy]
 ---
 
 # Orb of the Void

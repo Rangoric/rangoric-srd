@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation, subschool/polymorph, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-delectable-flesh
+    base: spell
+    name: "Delectable Flesh"
+    tags: [spell-level/druid-7, spell-level/sorcerer-wizard-6, spell-level/witch-6, school/transmutation, subschool/polymorph, mind-affecting]
 ---
 
 # Delectable Flesh

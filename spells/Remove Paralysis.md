@@ -21,6 +21,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-remove-paralysis
+    base: spell
+    name: "Remove Paralysis"
+    tags: [spell-level/cleric-2, spell-level/inquisitor-2, spell-level/paladin-2, spell-level/shaman-2, spell-level/spiritualist-2, school/conjuration, subschool/healing]
 ---
 
 # Remove Paralysis

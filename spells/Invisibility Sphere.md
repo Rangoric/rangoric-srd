@@ -19,6 +19,11 @@ area: "10-ft.-radius emanation around the creature"
 tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-invisibility-sphere
+    base: spell
+    name: "Invisibility Sphere"
+    tags: [spell-level/bard-3, spell-level/mesmerist-3, spell-level/occultist-3, spell-level/psychic-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, spell-level/summoner-3, school/illusion, subschool/glamer]
 ---
 
 # Invisibility Sphere

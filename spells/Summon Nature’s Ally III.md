@@ -14,6 +14,11 @@ effect: "One or more creatures, no two of which can be more than 30 ft. apart"
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-summon-natures-ally-iii
+    base: spell
+    name: "Summon Nature’s Ally III"
+    tags: [spell-level/druid-3, spell-level/hunter-3, spell-level/ranger-3, spell-level/totem-mage-3, school/conjuration, subschool/summoning]
 ---
 
 # Summon Nature’s Ally III

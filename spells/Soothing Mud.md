@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/healing, earth, water]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-soothing-mud
+    base: spell
+    name: "Soothing Mud"
+    tags: [spell-level/druid-3, spell-level/hunter-3, spell-level/ranger-3, school/conjuration, subschool/healing, earth, water]
 ---
 
 # Soothing Mud

@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
 tags: [good, school/evocation]
+cards:
+  - id: spell-spear-of-purity
+    base: spell
+    name: "Spear of Purity"
+    tags: [spell-level/cleric-2, good, school/evocation]
 ---
 
 # Spear of Purity

@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, fire]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-flashfire
+    base: spell
+    name: "Flashfire"
+    tags: [spell-level/druid-3, spell-level/hunter-3, school/evocation, fire]
 ---
 
 # Flashfire

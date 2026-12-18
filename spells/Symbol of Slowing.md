@@ -14,6 +14,11 @@ components:
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-symbol-of-slowing
+    base: spell
+    name: "Symbol of Slowing"
+    tags: [spell-level/cleric-4, spell-level/occultist-3, spell-level/sorcerer-wizard-4, spell-level/witch-4, school/transmutation]
 ---
 
 # Symbol of Slowing

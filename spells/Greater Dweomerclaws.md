@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/evocation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-greater-dweomerclaws
+    base: spell
+    name: "Greater Dweomerclaws"
+    tags: [spell-level/sorcerer-wizard-5, school/evocation]
 ---
 
 # Greater Dweomerclaws

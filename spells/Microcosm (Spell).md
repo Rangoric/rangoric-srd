@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/phantasm, mind-affecting]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-microcosm
+    base: spell
+    name: "Microcosm"
+    tags: [spell-level/psychic-9, school/illusion, subschool/phantasm, mind-affecting]
 ---
 
 # Microcosm

@@ -17,6 +17,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-armor-of-deflection
+    base: spell
+    name: "Armor of Deflection"
+    tags: [spell-level/cleric-4, spell-level/paladin-3, school/abjuration]
 ---
 
 # Armor of Deflection

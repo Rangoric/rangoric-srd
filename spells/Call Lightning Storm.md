@@ -13,6 +13,11 @@ range: "Long (400 ft. + 40 ft./level)"
 tags: [school/evocation, electricity]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-call-lightning-storm
+    base: spell
+    name: "Call Lightning Storm"
+    tags: [spell-level/druid-5, spell-level/hunter-5, spell-level/occultist-5, spell-level/shaman-5, school/evocation, electricity]
 ---
 
 # Call Lightning Storm

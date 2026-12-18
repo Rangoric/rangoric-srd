@@ -25,6 +25,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-air-breathing
+    base: spell
+    name: "Air Breathing"
+    tags: [spell-level/alchemist-3, spell-level/bloodrager-3, spell-level/cleric-3, spell-level/druid-3, spell-level/hunter-3, spell-level/magus-3, spell-level/psychic-3, spell-level/sorcerer-wizard-3, spell-level/summoner-3, school/transmutation]
 ---
 
 # Air Breathing

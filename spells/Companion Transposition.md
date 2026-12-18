@@ -23,6 +23,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-companion-transposition
+    base: spell
+    name: "Companion Transposition"
+    tags: [spell-level/antipaladin-4, spell-level/druid-5, spell-level/hunter-4, spell-level/paladin-4, spell-level/ranger-4, spell-level/sorcerer-wizard-5, spell-level/witch-5, school/conjuration, subschool/teleportation]
 ---
 
 # Companion Transposition

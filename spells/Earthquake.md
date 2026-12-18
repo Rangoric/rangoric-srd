@@ -23,6 +23,11 @@ spell-resistance: "No"
 tags: [school/evocation, earth]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-earthquake
+    base: spell
+    name: "Earthquake"
+    tags: [spell-level/cleric-8, spell-level/druid-8, spell-level/psychic-8, spell-level/shaman-8, school/evocation, earth]
 ---
 
 # Earthquake

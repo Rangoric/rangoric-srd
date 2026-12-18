@@ -23,6 +23,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-protection-from-energy-communal
+    base: spell
+    name: "Protection from Energy, Communal"
+    tags: [spell-level/cleric-4, spell-level/druid-4, spell-level/hunter-3, spell-level/inquisitor-4, spell-level/psychic-4, spell-level/ranger-3, spell-level/sorcerer-wizard-4, spell-level/summoner-4, school/abjuration]
 ---
 
 # Protection from Energy, Communal

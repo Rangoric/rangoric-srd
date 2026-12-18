@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-hide-from-animals
+    base: spell
+    name: "Hide from Animals"
+    tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/ranger-1, spell-level/shaman-1, spell-level/totem-mage-1, school/abjuration]
 ---
 
 # Hide from Animals

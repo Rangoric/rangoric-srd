@@ -18,6 +18,11 @@ spell-resistance: "No (harmless)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-blood-sentinel
+    base: spell
+    name: "Blood Sentinel"
+    tags: [spell-level/alchemist-3, spell-level/sorcerer-wizard-3, school/transmutation]
 ---
 
 # Blood Sentinel

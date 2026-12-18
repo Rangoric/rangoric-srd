@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: spell-crime-of-opportunity
+    base: spell
+    name: "Crime of Opportunity"
+    tags: [spell-level/antipaladin-1, spell-level/mesmerist-1, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Crime of Opportunity

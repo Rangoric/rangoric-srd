@@ -26,6 +26,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-false-future
+    base: spell
+    name: "False Future"
+    tags: [spell-level/bard-3, spell-level/cleric-4, spell-level/medium-3, spell-level/mesmerist-3, spell-level/psychic-4, spell-level/skald-3, spell-level/sorcerer-wizard-5, spell-level/spiritualist-4, spell-level/witch-4, school/illusion, subschool/glamer]
 ---
 
 # False Future

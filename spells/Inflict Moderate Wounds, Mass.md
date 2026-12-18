@@ -11,6 +11,11 @@ level:
 tags: [school/necromancy]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-inflict-moderate-wounds-mass
+    base: spell
+    name: "Inflict Moderate Wounds, Mass"
+    tags: [spell-level/cleric-6, spell-level/inquisitor-6, spell-level/occultist-6, spell-level/shaman-6, spell-level/witch-7, school/necromancy]
 ---
 
 # Inflict Moderate Wounds, Mass

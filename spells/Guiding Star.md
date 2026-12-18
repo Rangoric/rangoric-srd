@@ -20,6 +20,11 @@ duration: "1 day/level (D)"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-guiding-star
+    base: spell
+    name: "Guiding Star"
+    tags: [spell-level/cleric-3, spell-level/hunter-2, spell-level/psychic-3, spell-level/ranger-2, spell-level/shaman-2, spell-level/witch-3, school/divination]
 ---
 
 # Guiding Star

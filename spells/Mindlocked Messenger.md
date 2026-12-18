@@ -27,6 +27,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-mindlocked-messenger
+    base: spell
+    name: "Mindlocked Messenger"
+    tags: [spell-level/bard-2, spell-level/mesmerist-2, spell-level/psychic-3, spell-level/shaman-3, spell-level/skald-2, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, spell-level/witch-3, school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
 ---
 
 # Mindlocked Messenger

@@ -22,6 +22,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation, air]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-air-walk-communal
+    base: spell
+    name: "Air Walk, Communal"
+    tags: [spell-level/alchemist-5, spell-level/cleric-5, spell-level/druid-5, spell-level/hunter-5, spell-level/occultist-5, school/transmutation, air]
 ---
 
 # Air Walk, Communal

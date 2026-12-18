@@ -15,6 +15,11 @@ duration: "10 minutes/level (D)"
 tags: [school/transmutation, air]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-cloud-shape
+    base: spell
+    name: "Cloud Shape"
+    tags: [spell-level/druid-4, spell-level/hunter-4, spell-level/ranger-4, spell-level/sorcerer-wizard-4, school/transmutation, air]
 ---
 
 # Cloud Shape

@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-fabricate
+    base: spell
+    name: "Fabricate"
+    tags: [spell-level/occultist-5, spell-level/psychic-5, spell-level/sorcerer-wizard-5, school/transmutation]
 ---
 
 # Fabricate

@@ -16,6 +16,11 @@ duration: "1 minute/level"
 tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-chameleon-stride
+    base: spell
+    name: "Chameleon Stride"
+    tags: [spell-level/hunter-2, spell-level/ranger-2, school/illusion, subschool/glamer]
 ---
 
 # Chameleon Stride

@@ -17,6 +17,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-restore-eidolon-lesser
+    base: spell
+    name: "Restore Eidolon, Lesser"
+    tags: [spell-level/summoner-2, school/conjuration, subschool/healing]
 ---
 
 # Restore Eidolon, Lesser

@@ -51,6 +51,9 @@ decks:
     capacity:
       - tag: option-type/cruelty
         value: 1
+  - id: antipaladin-spell-levels
+    name: "Spell Levels"
+    cards: [antipaladin-spells-1, antipaladin-spells-2, antipaladin-spells-3, antipaladin-spells-4]
 cards:
   - id: antipaladin-spellcasting
     name: "Antipaladin Spellcasting"
@@ -72,6 +75,7 @@ cards:
   - id: antipaladin-spellcasting-4
     base: antipaladin-spellcasting
     name: "Antipaladin Spellcasting 4"
+    decks: [antipaladin-spell-levels]
     prerequisites:
       - query: query-class-levels
         query-params:
@@ -835,6 +839,142 @@ cards:
     name: "Aura of Depravity"
   - id: antipaladin-unholy-champion
     name: "Unholy Champion"
+  - id: antipaladin-spells-1
+    name: "Antipaladin Spells (1st)"
+    tags: [action]
+    decks:
+      - id: antipaladin-prepared-1
+        name: "Prepared (1st)"
+        capacity:
+          - tag: spell-level/antipaladin-1
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/antipaladin
+              ability-for: spellcasting-ability-for/antipaladin
+              spells-per-day: Antipaladin Spells per Day (1st)
+              highest-spell-level: Antipaladin Highest Spell Level
+              spell-level: 1
+    do:
+      - id: cast
+        cast: antipaladin-prepared-1
+        spell-levels:
+          - level: 1
+            tag: spell-level/antipaladin-1
+        caster-level: query-antipaladin-caster-level
+        query-params:
+          class: spellcasting/antipaladin
+          ability-for: spellcasting-ability-for/antipaladin
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: antipaladin-spells-2
+    name: "Antipaladin Spells (2nd)"
+    tags: [action]
+    decks:
+      - id: antipaladin-prepared-2
+        name: "Prepared (2nd)"
+        capacity:
+          - tag: [spell-level/antipaladin-1, spell-level/antipaladin-2]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/antipaladin
+              ability-for: spellcasting-ability-for/antipaladin
+              spells-per-day: Antipaladin Spells per Day (2nd)
+              highest-spell-level: Antipaladin Highest Spell Level
+              spell-level: 2
+    do:
+      - id: cast
+        cast: antipaladin-prepared-2
+        spell-levels:
+          - level: 1
+            tag: spell-level/antipaladin-1
+          - level: 2
+            tag: spell-level/antipaladin-2
+        caster-level: query-antipaladin-caster-level
+        query-params:
+          class: spellcasting/antipaladin
+          ability-for: spellcasting-ability-for/antipaladin
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: antipaladin-spells-3
+    name: "Antipaladin Spells (3rd)"
+    tags: [action]
+    decks:
+      - id: antipaladin-prepared-3
+        name: "Prepared (3rd)"
+        capacity:
+          - tag: [spell-level/antipaladin-1, spell-level/antipaladin-2, spell-level/antipaladin-3]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/antipaladin
+              ability-for: spellcasting-ability-for/antipaladin
+              spells-per-day: Antipaladin Spells per Day (3rd)
+              highest-spell-level: Antipaladin Highest Spell Level
+              spell-level: 3
+    do:
+      - id: cast
+        cast: antipaladin-prepared-3
+        spell-levels:
+          - level: 1
+            tag: spell-level/antipaladin-1
+          - level: 2
+            tag: spell-level/antipaladin-2
+          - level: 3
+            tag: spell-level/antipaladin-3
+        caster-level: query-antipaladin-caster-level
+        query-params:
+          class: spellcasting/antipaladin
+          ability-for: spellcasting-ability-for/antipaladin
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: antipaladin-spells-4
+    name: "Antipaladin Spells (4th)"
+    tags: [action]
+    decks:
+      - id: antipaladin-prepared-4
+        name: "Prepared (4th)"
+        capacity:
+          - tag: [spell-level/antipaladin-1, spell-level/antipaladin-2, spell-level/antipaladin-3, spell-level/antipaladin-4]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/antipaladin
+              ability-for: spellcasting-ability-for/antipaladin
+              spells-per-day: Antipaladin Spells per Day (4th)
+              highest-spell-level: Antipaladin Highest Spell Level
+              spell-level: 4
+    do:
+      - id: cast
+        cast: antipaladin-prepared-4
+        spell-levels:
+          - level: 1
+            tag: spell-level/antipaladin-1
+          - level: 2
+            tag: spell-level/antipaladin-2
+          - level: 3
+            tag: spell-level/antipaladin-3
+          - level: 4
+            tag: spell-level/antipaladin-4
+        caster-level: query-antipaladin-caster-level
+        query-params:
+          class: spellcasting/antipaladin
+          ability-for: spellcasting-ability-for/antipaladin
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
 ---
 
 ## Character Classes

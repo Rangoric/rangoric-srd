@@ -26,6 +26,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy, death, pain]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-howling-agony
+    base: spell
+    name: "Howling Agony"
+    tags: [spell-level/bloodrager-3, spell-level/inquisitor-2, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, spell-level/witch-3, school/necromancy, death, pain]
 ---
 
 # Howling Agony

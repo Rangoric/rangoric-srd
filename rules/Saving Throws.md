@@ -96,6 +96,18 @@ cards:
     on: Will
     type: good-save
     magnitude: 2
+  - id: query-spell-attack
+    name: "Spell Attack"
+    tags: [query]
+    params: [class, ability-for, spell-level]
+    steps:
+      - add: $spell-level
+      - add-query: query-spellcasting-modifier
+        query-params:
+          class: $class
+          ability-for: $ability-for
+      - add-value: Spell Attack
+        sum-of: [untyped]
 ---
 
 # Saving Throws

@@ -20,6 +20,11 @@ duration: "1 round/level (D)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-persistent-vigor
+    base: spell
+    name: "Persistent Vigor"
+    tags: [spell-level/alchemist-4, spell-level/cleric-4, spell-level/inquisitor-4, spell-level/psychic-4, spell-level/shaman-4, spell-level/witch-4, school/transmutation]
 ---
 
 # Persistent Vigor

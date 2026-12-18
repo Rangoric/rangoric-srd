@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/figment, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-major-phantom-object
+    base: spell
+    name: "Major Phantom Object"
+    tags: [spell-level/mesmerist-5, spell-level/psychic-5, spell-level/sorcerer-wizard-5, school/illusion, subschool/figment, mind-affecting]
 ---
 
 # Major Phantom Object

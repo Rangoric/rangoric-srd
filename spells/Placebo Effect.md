@@ -21,6 +21,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/illusion, subschool/phantasm, mind-affecting]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-placebo-effect
+    base: spell
+    name: "Placebo Effect"
+    tags: [spell-level/medium-2, spell-level/mesmerist-2, spell-level/psychic-2, school/illusion, subschool/phantasm, mind-affecting]
 ---
 
 # Placebo Effect

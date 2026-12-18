@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-refracted-vision
+    base: spell
+    name: "Refracted Vision"
+    tags: [spell-level/bard-2, spell-level/cleric-2, spell-level/druid-2, spell-level/hunter-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, school/divination]
 ---
 
 # Refracted Vision

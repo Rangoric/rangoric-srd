@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/conjuration, subschool/creation, poison]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-blood-mist
+    base: spell
+    name: "Blood Mist"
+    tags: [spell-level/druid-8, spell-level/shaman-8, school/conjuration, subschool/creation, poison]
 ---
 
 # Blood Mist

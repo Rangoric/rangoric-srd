@@ -24,6 +24,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-black-tentacles
+    base: spell
+    name: "Black Tentacles"
+    tags: [spell-level/bloodrager-4, spell-level/magus-4, spell-level/psychic-4, spell-level/sorcerer-wizard-4, spell-level/spiritualist-4, spell-level/summoner-4, spell-level/witch-4, school/conjuration, subschool/creation]
 ---
 
 # Black Tentacles

@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-waft
+    base: spell
+    name: "Waft"
+    tags: [spell-level/cleric-5, spell-level/druid-5, spell-level/hunter-5, spell-level/magus-5, spell-level/occultist-5, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, school/transmutation]
 ---
 
 # Waft

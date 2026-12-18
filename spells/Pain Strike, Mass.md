@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
 tags: [evil, school/evocation, pain]
+cards:
+  - id: spell-pain-strike-mass
+    base: spell
+    name: "Pain Strike, Mass"
+    tags: [spell-level/psychic-4, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, spell-level/witch-5, evil, school/evocation, pain]
 ---
 
 # Pain Strike, Mass

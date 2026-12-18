@@ -15,6 +15,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-fire-damper
+    base: spell
+    name: "Fire Damper"
+    tags: [spell-level/sorcerer-wizard-6, school/transmutation]
 ---
 
 # Fire Damper

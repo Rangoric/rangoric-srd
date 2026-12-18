@@ -8,6 +8,11 @@ level:
 tags: [school/illusion, subschool/shadow]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-shades
+    base: spell
+    name: "Shades"
+    tags: [spell-level/sorcerer-wizard-9, school/illusion, subschool/shadow]
 ---
 
 # Shades

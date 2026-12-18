@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-phantom-driver
+    base: spell
+    name: "Phantom Driver"
+    tags: [spell-level/bard-3, spell-level/occultist-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, school/conjuration, subschool/creation]
 ---
 
 # Phantom Driver

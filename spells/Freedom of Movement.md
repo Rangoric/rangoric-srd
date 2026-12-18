@@ -30,6 +30,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-freedom-of-movement
+    base: spell
+    name: "Freedom of Movement"
+    tags: [spell-level/alchemist-4, spell-level/bard-4, spell-level/cleric-4, spell-level/druid-4, spell-level/hunter-4, spell-level/inquisitor-4, spell-level/medium-4, spell-level/mesmerist-4, spell-level/occultist-4, spell-level/psychic-4, spell-level/ranger-4, spell-level/skald-4, spell-level/spiritualist-4, school/abjuration]
 ---
 
 # Freedom of Movement

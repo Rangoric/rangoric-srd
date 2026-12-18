@@ -24,6 +24,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-detect-secret-doors
+    base: spell
+    name: "Detect Secret Doors"
+    tags: [spell-level/alchemist-1, spell-level/bard-1, spell-level/mesmerist-1, spell-level/occultist-1, spell-level/psychic-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/divination]
 ---
 
 # Detect Secret Doors

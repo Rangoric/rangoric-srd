@@ -59,6 +59,9 @@ decks:
     capacity:
       - tag: shaman-spirit-power/manifestation
         value: 1
+  - id: shaman-spell-levels
+    name: "Spell Levels"
+    cards: [shaman-spells-0, shaman-spells-1, shaman-spells-2, shaman-spells-3, shaman-spells-4, shaman-spells-5, shaman-spells-6, shaman-spells-7, shaman-spells-8, shaman-spells-9]
 cards:
   - id: shaman-spellcasting
     name: "Shaman Spellcasting"
@@ -80,6 +83,7 @@ cards:
   - id: shaman-spellcasting-1
     base: shaman-spellcasting
     name: "Shaman Spellcasting 1"
+    decks: [shaman-spell-levels]
     prerequisites:
       - query: query-class-levels
         query-params:
@@ -767,6 +771,403 @@ cards:
       - count-cards-by-template: $wandering
       - multiply-query: query-shaman-wandering-spirit-true
       - count-cards-by-template: $spirit
+  - id: shaman-spells-0
+    name: "Shaman Spells (0)"
+    tags: [action]
+    decks:
+      - id: shaman-prepared-0
+        name: "Prepared (0)"
+        capacity:
+          - tag: spell-level/shaman-0
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/shaman
+              ability-for: spellcasting-ability-for/shaman
+              spells-per-day: Shaman Spells per Day (0)
+              highest-spell-level: Shaman Highest Spell Level
+              spell-level: 0
+    do:
+      - id: cast
+        cast: shaman-prepared-0
+        spell-levels:
+          - level: 0
+            tag: spell-level/shaman-0
+        caster-level: query-shaman-caster-level
+        query-params:
+          class: spellcasting/shaman
+          ability-for: spellcasting-ability-for/shaman
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+  - id: shaman-spells-1
+    name: "Shaman Spells (1st)"
+    tags: [action]
+    decks:
+      - id: shaman-prepared-1
+        name: "Prepared (1st)"
+        capacity:
+          - tag: [spell-level/shaman-0, spell-level/shaman-1]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/shaman
+              ability-for: spellcasting-ability-for/shaman
+              spells-per-day: Shaman Spells per Day (1st)
+              highest-spell-level: Shaman Highest Spell Level
+              spell-level: 1
+    do:
+      - id: cast
+        cast: shaman-prepared-1
+        spell-levels:
+          - level: 0
+            tag: spell-level/shaman-0
+          - level: 1
+            tag: spell-level/shaman-1
+        caster-level: query-shaman-caster-level
+        query-params:
+          class: spellcasting/shaman
+          ability-for: spellcasting-ability-for/shaman
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: shaman-spells-2
+    name: "Shaman Spells (2nd)"
+    tags: [action]
+    decks:
+      - id: shaman-prepared-2
+        name: "Prepared (2nd)"
+        capacity:
+          - tag: [spell-level/shaman-0, spell-level/shaman-1, spell-level/shaman-2]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/shaman
+              ability-for: spellcasting-ability-for/shaman
+              spells-per-day: Shaman Spells per Day (2nd)
+              highest-spell-level: Shaman Highest Spell Level
+              spell-level: 2
+    do:
+      - id: cast
+        cast: shaman-prepared-2
+        spell-levels:
+          - level: 0
+            tag: spell-level/shaman-0
+          - level: 1
+            tag: spell-level/shaman-1
+          - level: 2
+            tag: spell-level/shaman-2
+        caster-level: query-shaman-caster-level
+        query-params:
+          class: spellcasting/shaman
+          ability-for: spellcasting-ability-for/shaman
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: shaman-spells-3
+    name: "Shaman Spells (3rd)"
+    tags: [action]
+    decks:
+      - id: shaman-prepared-3
+        name: "Prepared (3rd)"
+        capacity:
+          - tag: [spell-level/shaman-0, spell-level/shaman-1, spell-level/shaman-2, spell-level/shaman-3]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/shaman
+              ability-for: spellcasting-ability-for/shaman
+              spells-per-day: Shaman Spells per Day (3rd)
+              highest-spell-level: Shaman Highest Spell Level
+              spell-level: 3
+    do:
+      - id: cast
+        cast: shaman-prepared-3
+        spell-levels:
+          - level: 0
+            tag: spell-level/shaman-0
+          - level: 1
+            tag: spell-level/shaman-1
+          - level: 2
+            tag: spell-level/shaman-2
+          - level: 3
+            tag: spell-level/shaman-3
+        caster-level: query-shaman-caster-level
+        query-params:
+          class: spellcasting/shaman
+          ability-for: spellcasting-ability-for/shaman
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: shaman-spells-4
+    name: "Shaman Spells (4th)"
+    tags: [action]
+    decks:
+      - id: shaman-prepared-4
+        name: "Prepared (4th)"
+        capacity:
+          - tag: [spell-level/shaman-0, spell-level/shaman-1, spell-level/shaman-2, spell-level/shaman-3, spell-level/shaman-4]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/shaman
+              ability-for: spellcasting-ability-for/shaman
+              spells-per-day: Shaman Spells per Day (4th)
+              highest-spell-level: Shaman Highest Spell Level
+              spell-level: 4
+    do:
+      - id: cast
+        cast: shaman-prepared-4
+        spell-levels:
+          - level: 0
+            tag: spell-level/shaman-0
+          - level: 1
+            tag: spell-level/shaman-1
+          - level: 2
+            tag: spell-level/shaman-2
+          - level: 3
+            tag: spell-level/shaman-3
+          - level: 4
+            tag: spell-level/shaman-4
+        caster-level: query-shaman-caster-level
+        query-params:
+          class: spellcasting/shaman
+          ability-for: spellcasting-ability-for/shaman
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: shaman-spells-5
+    name: "Shaman Spells (5th)"
+    tags: [action]
+    decks:
+      - id: shaman-prepared-5
+        name: "Prepared (5th)"
+        capacity:
+          - tag: [spell-level/shaman-0, spell-level/shaman-1, spell-level/shaman-2, spell-level/shaman-3, spell-level/shaman-4, spell-level/shaman-5]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/shaman
+              ability-for: spellcasting-ability-for/shaman
+              spells-per-day: Shaman Spells per Day (5th)
+              highest-spell-level: Shaman Highest Spell Level
+              spell-level: 5
+    do:
+      - id: cast
+        cast: shaman-prepared-5
+        spell-levels:
+          - level: 0
+            tag: spell-level/shaman-0
+          - level: 1
+            tag: spell-level/shaman-1
+          - level: 2
+            tag: spell-level/shaman-2
+          - level: 3
+            tag: spell-level/shaman-3
+          - level: 4
+            tag: spell-level/shaman-4
+          - level: 5
+            tag: spell-level/shaman-5
+        caster-level: query-shaman-caster-level
+        query-params:
+          class: spellcasting/shaman
+          ability-for: spellcasting-ability-for/shaman
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: shaman-spells-6
+    name: "Shaman Spells (6th)"
+    tags: [action]
+    decks:
+      - id: shaman-prepared-6
+        name: "Prepared (6th)"
+        capacity:
+          - tag: [spell-level/shaman-0, spell-level/shaman-1, spell-level/shaman-2, spell-level/shaman-3, spell-level/shaman-4, spell-level/shaman-5, spell-level/shaman-6]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/shaman
+              ability-for: spellcasting-ability-for/shaman
+              spells-per-day: Shaman Spells per Day (6th)
+              highest-spell-level: Shaman Highest Spell Level
+              spell-level: 6
+    do:
+      - id: cast
+        cast: shaman-prepared-6
+        spell-levels:
+          - level: 0
+            tag: spell-level/shaman-0
+          - level: 1
+            tag: spell-level/shaman-1
+          - level: 2
+            tag: spell-level/shaman-2
+          - level: 3
+            tag: spell-level/shaman-3
+          - level: 4
+            tag: spell-level/shaman-4
+          - level: 5
+            tag: spell-level/shaman-5
+          - level: 6
+            tag: spell-level/shaman-6
+        caster-level: query-shaman-caster-level
+        query-params:
+          class: spellcasting/shaman
+          ability-for: spellcasting-ability-for/shaman
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: shaman-spells-7
+    name: "Shaman Spells (7th)"
+    tags: [action]
+    decks:
+      - id: shaman-prepared-7
+        name: "Prepared (7th)"
+        capacity:
+          - tag: [spell-level/shaman-0, spell-level/shaman-1, spell-level/shaman-2, spell-level/shaman-3, spell-level/shaman-4, spell-level/shaman-5, spell-level/shaman-6, spell-level/shaman-7]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/shaman
+              ability-for: spellcasting-ability-for/shaman
+              spells-per-day: Shaman Spells per Day (7th)
+              highest-spell-level: Shaman Highest Spell Level
+              spell-level: 7
+    do:
+      - id: cast
+        cast: shaman-prepared-7
+        spell-levels:
+          - level: 0
+            tag: spell-level/shaman-0
+          - level: 1
+            tag: spell-level/shaman-1
+          - level: 2
+            tag: spell-level/shaman-2
+          - level: 3
+            tag: spell-level/shaman-3
+          - level: 4
+            tag: spell-level/shaman-4
+          - level: 5
+            tag: spell-level/shaman-5
+          - level: 6
+            tag: spell-level/shaman-6
+          - level: 7
+            tag: spell-level/shaman-7
+        caster-level: query-shaman-caster-level
+        query-params:
+          class: spellcasting/shaman
+          ability-for: spellcasting-ability-for/shaman
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: shaman-spells-8
+    name: "Shaman Spells (8th)"
+    tags: [action]
+    decks:
+      - id: shaman-prepared-8
+        name: "Prepared (8th)"
+        capacity:
+          - tag: [spell-level/shaman-0, spell-level/shaman-1, spell-level/shaman-2, spell-level/shaman-3, spell-level/shaman-4, spell-level/shaman-5, spell-level/shaman-6, spell-level/shaman-7, spell-level/shaman-8]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/shaman
+              ability-for: spellcasting-ability-for/shaman
+              spells-per-day: Shaman Spells per Day (8th)
+              highest-spell-level: Shaman Highest Spell Level
+              spell-level: 8
+    do:
+      - id: cast
+        cast: shaman-prepared-8
+        spell-levels:
+          - level: 0
+            tag: spell-level/shaman-0
+          - level: 1
+            tag: spell-level/shaman-1
+          - level: 2
+            tag: spell-level/shaman-2
+          - level: 3
+            tag: spell-level/shaman-3
+          - level: 4
+            tag: spell-level/shaman-4
+          - level: 5
+            tag: spell-level/shaman-5
+          - level: 6
+            tag: spell-level/shaman-6
+          - level: 7
+            tag: spell-level/shaman-7
+          - level: 8
+            tag: spell-level/shaman-8
+        caster-level: query-shaman-caster-level
+        query-params:
+          class: spellcasting/shaman
+          ability-for: spellcasting-ability-for/shaman
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
+  - id: shaman-spells-9
+    name: "Shaman Spells (9th)"
+    tags: [action]
+    decks:
+      - id: shaman-prepared-9
+        name: "Prepared (9th)"
+        capacity:
+          - tag: [spell-level/shaman-0, spell-level/shaman-1, spell-level/shaman-2, spell-level/shaman-3, spell-level/shaman-4, spell-level/shaman-5, spell-level/shaman-6, spell-level/shaman-7, spell-level/shaman-8, spell-level/shaman-9]
+            value: query-spells-per-day
+            query-params:
+              class: spellcasting/shaman
+              ability-for: spellcasting-ability-for/shaman
+              spells-per-day: Shaman Spells per Day (9th)
+              highest-spell-level: Shaman Highest Spell Level
+              spell-level: 9
+    do:
+      - id: cast
+        cast: shaman-prepared-9
+        spell-levels:
+          - level: 0
+            tag: spell-level/shaman-0
+          - level: 1
+            tag: spell-level/shaman-1
+          - level: 2
+            tag: spell-level/shaman-2
+          - level: 3
+            tag: spell-level/shaman-3
+          - level: 4
+            tag: spell-level/shaman-4
+          - level: 5
+            tag: spell-level/shaman-5
+          - level: 6
+            tag: spell-level/shaman-6
+          - level: 7
+            tag: spell-level/shaman-7
+          - level: 8
+            tag: spell-level/shaman-8
+          - level: 9
+            tag: spell-level/shaman-9
+        caster-level: query-shaman-caster-level
+        query-params:
+          class: spellcasting/shaman
+          ability-for: spellcasting-ability-for/shaman
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: prepared
+        of-cast: cast
 ---
 
 ## Character Classes

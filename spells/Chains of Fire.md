@@ -15,6 +15,11 @@ range: "Medium (100 ft. + 10 ft./level)"
 tags: [school/evocation, fire]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-chains-of-fire
+    base: spell
+    name: "Chains of Fire"
+    tags: [spell-level/magus-6, spell-level/sorcerer-wizard-6, school/evocation, fire]
 ---
 
 # Chains of Fire

@@ -18,6 +18,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation, fire]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-firebrand
+    base: spell
+    name: "Firebrand"
+    tags: [spell-level/sorcerer-wizard-7, school/transmutation, fire]
 ---
 
 # Firebrand

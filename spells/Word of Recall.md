@@ -18,6 +18,11 @@ spell-resistance: "No or Yes (harmless, object)"
 tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-word-of-recall
+    base: spell
+    name: "Word of Recall"
+    tags: [spell-level/cleric-6, spell-level/druid-8, spell-level/psychic-7, school/conjuration, subschool/teleportation]
 ---
 
 # Word of Recall

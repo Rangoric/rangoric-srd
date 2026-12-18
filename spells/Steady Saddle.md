@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-steady-saddle
+    base: spell
+    name: "Steady Saddle"
+    tags: [spell-level/antipaladin-1, spell-level/druid-1, spell-level/hunter-1, spell-level/paladin-1, spell-level/ranger-1, school/transmutation]
 ---
 
 # Steady Saddle

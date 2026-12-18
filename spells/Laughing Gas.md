@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-laughing-gas
+    base: spell
+    name: "Laughing Gas"
+    tags: [spell-level/fey-prankster-4, spell-level/sorcerer-wizard-4, school/enchantment, subschool/compulsion]
 ---
 
 # Laughing Gas

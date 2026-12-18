@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-10
 tags: [good, school/evocation]
+cards:
+  - id: spell-cleansing
+    base: spell
+    name: "Cleansing"
+    tags: [spell-level/cleric-9, good, school/evocation]
 ---
 
 # Cleansing

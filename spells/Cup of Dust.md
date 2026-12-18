@@ -24,6 +24,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation, curse]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-cup-of-dust
+    base: spell
+    name: "Cup of Dust"
+    tags: [spell-level/druid-3, spell-level/hunter-3, spell-level/mesmerist-3, spell-level/occultist-3, spell-level/psychic-3, spell-level/witch-3, school/transmutation, curse]
 ---
 
 # Cup of Dust

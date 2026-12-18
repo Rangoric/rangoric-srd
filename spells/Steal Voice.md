@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-steal-voice
+    base: spell
+    name: "Steal Voice"
+    tags: [spell-level/bard-2, spell-level/medium-2, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/necromancy]
 ---
 
 # Steal Voice

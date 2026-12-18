@@ -18,6 +18,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-resplendent-mansion
+    base: spell
+    name: "Resplendent Mansion"
+    tags: [spell-level/psychic-9, spell-level/sorcerer-wizard-9, school/conjuration, subschool/creation]
 ---
 
 # Resplendent Mansion

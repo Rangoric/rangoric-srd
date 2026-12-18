@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, fire]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-blinding-gaze
+    base: spell
+    name: "Blinding Gaze"
+    tags: [spell-level/sorcerer-wizard-2, school/enchantment, fire]
 ---
 
 # Blinding Gaze

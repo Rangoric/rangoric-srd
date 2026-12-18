@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-debilitating-portent
+    base: spell
+    name: "Debilitating Portent"
+    tags: [spell-level/cleric-4, spell-level/psychic-4, spell-level/spiritualist-4, spell-level/witch-4, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Debilitating Portent

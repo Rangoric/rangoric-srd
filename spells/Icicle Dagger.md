@@ -23,6 +23,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation, cold]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-icicle-dagger
+    base: spell
+    name: "Icicle Dagger"
+    tags: [spell-level/bloodrager-1, spell-level/occultist-1, spell-level/sorcerer-wizard-1, spell-level/summoner-1, spell-level/witch-1, school/conjuration, subschool/creation, cold]
 ---
 
 # Icicle Dagger

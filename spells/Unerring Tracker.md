@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-unerring-tracker
+    base: spell
+    name: "Unerring Tracker"
+    tags: [spell-level/alchemist-5, spell-level/druid-6, spell-level/hunter-4, spell-level/occultist-4, spell-level/ranger-4, school/divination]
 ---
 
 # Unerring Tracker

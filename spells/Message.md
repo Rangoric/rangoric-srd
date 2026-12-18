@@ -28,6 +28,11 @@ spell-resistance: "No"
 tags: [school/transmutation, language-dependent]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-message
+    base: spell
+    name: "Message"
+    tags: [spell-level/bard-0, spell-level/medium-0, spell-level/mesmerist-0, spell-level/occultist-0, spell-level/psychic-0, spell-level/skald-0, spell-level/sorcerer-wizard-0, spell-level/spiritualist-0, spell-level/summoner-0, spell-level/witch-0, school/transmutation, language-dependent]
 ---
 
 # Message

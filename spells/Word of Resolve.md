@@ -15,6 +15,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-word-of-resolve
+    base: spell
+    name: "Word of Resolve"
+    tags: [spell-level/paladin-1, school/abjuration]
 ---
 
 # Word of Resolve

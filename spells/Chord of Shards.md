@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/evocation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-chord-of-shards
+    base: spell
+    name: "Chord of Shards"
+    tags: [spell-level/bard-1, spell-level/skald-1, school/evocation]
 ---
 
 # Chord of Shards

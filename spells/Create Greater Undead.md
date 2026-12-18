@@ -12,6 +12,11 @@ level:
 status: draft
 pi-review: scanned 2026-10-15
 tags: [evil, school/necromancy]
+cards:
+  - id: spell-create-greater-undead
+    base: spell
+    name: "Create Greater Undead"
+    tags: [spell-level/cleric-8, spell-level/shaman-8, spell-level/sorcerer-wizard-8, evil, school/necromancy]
 ---
 
 # Create Greater Undead

@@ -18,6 +18,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-gift-of-the-deep
+    base: spell
+    name: "Gift of the Deep"
+    tags: [spell-level/cleric-4, spell-level/sorcerer-wizard-5, school/transmutation, subschool/polymorph]
 ---
 
 # Gift of the Deep

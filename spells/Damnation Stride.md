@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/teleportation, fire]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-damnation-stride
+    base: spell
+    name: "Damnation Stride"
+    tags: [spell-level/sorcerer-wizard-5, spell-level/summoner-4, spell-level/witch-5, school/conjuration, subschool/teleportation, fire]
 ---
 
 # Damnation Stride

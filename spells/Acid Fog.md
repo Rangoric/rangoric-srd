@@ -23,6 +23,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation, acid]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-acid-fog
+    base: spell
+    name: "Acid Fog"
+    tags: [spell-level/magus-6, spell-level/sorcerer-wizard-6, spell-level/summoner-6, school/conjuration, subschool/creation, acid]
 ---
 
 # Acid Fog

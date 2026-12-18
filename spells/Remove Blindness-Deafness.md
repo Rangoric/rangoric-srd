@@ -23,6 +23,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-remove-blindness-deafness
+    base: spell
+    name: "Remove Blindness-Deafness"
+    tags: [spell-level/alchemist-3, spell-level/cleric-3, spell-level/mesmerist-3, spell-level/paladin-3, spell-level/shaman-3, spell-level/spiritualist-3, spell-level/witch-3, school/conjuration, subschool/healing]
 ---
 
 # Remove Blindness/Deafness

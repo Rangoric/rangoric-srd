@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-hunters-eye
+    base: spell
+    name: "Hunter’s Eye"
+    tags: [spell-level/hunter-2, spell-level/inquisitor-3, spell-level/ranger-2, school/divination]
 ---
 
 # Hunter’s Eye

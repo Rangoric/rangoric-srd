@@ -28,6 +28,11 @@ spell-resistance: "No; see text"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [good, school/abjuration]
+cards:
+  - id: spell-magic-circle-against-evil
+    base: spell
+    name: "Magic Circle against Evil"
+    tags: [spell-level/cleric-3, spell-level/inquisitor-3, spell-level/medium-3, spell-level/occultist-3, spell-level/paladin-3, spell-level/shaman-3, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, spell-level/summoner-3, good, school/abjuration]
 ---
 
 # Magic Circle against Evil

@@ -26,6 +26,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-blood-scent
+    base: spell
+    name: "Blood Scent"
+    tags: [spell-level/alchemist-3, spell-level/antipaladin-2, spell-level/bloodrager-3, spell-level/cleric-3, spell-level/druid-3, spell-level/hunter-2, spell-level/inquisitor-3, spell-level/psychic-3, spell-level/ranger-2, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/transmutation]
 ---
 
 # Blood Scent

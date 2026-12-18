@@ -15,6 +15,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-hidden-message
+    base: spell
+    name: "Hidden Message"
+    tags: [spell-level/sorcerer-wizard-3, school/transmutation]
 ---
 
 # Hidden Message

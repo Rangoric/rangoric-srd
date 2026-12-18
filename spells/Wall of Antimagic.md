@@ -16,6 +16,11 @@ spell-resistance: "No"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-wall-of-antimagic
+    base: spell
+    name: "Wall of Antimagic"
+    tags: [spell-level/sorcerer-wizard-8, school/abjuration]
 ---
 
 # Wall of Antimagic

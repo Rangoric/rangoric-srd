@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-parchment-swarm
+    base: spell
+    name: "Parchment Swarm"
+    tags: [spell-level/magus-5, spell-level/occultist-4, spell-level/sorcerer-wizard-5, school/transmutation]
 ---
 
 # Parchment Swarm

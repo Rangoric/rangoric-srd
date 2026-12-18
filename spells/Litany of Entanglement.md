@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/conjuration, subschool/calling, language-dependent]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-litany-of-entanglement
+    base: spell
+    name: "Litany of Entanglement"
+    tags: [spell-level/antipaladin-2, spell-level/inquisitor-3, spell-level/paladin-2, school/conjuration, subschool/calling, language-dependent]
 ---
 
 # Litany of Entanglement

@@ -25,6 +25,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-11
+cards:
+  - id: spell-summon-fey-iv
+    base: spell
+    name: "Summon Fey IV"
+    tags: [spell-level/bard-4, spell-level/cleric-4, spell-level/druid-4, spell-level/hunter-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, school/conjuration, subschool/summoning]
 ---
 
 # Summon Fey IV

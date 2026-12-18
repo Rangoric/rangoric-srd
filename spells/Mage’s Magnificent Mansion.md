@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-mages-magnificent-mansion
+    base: spell
+    name: "Mage’s Magnificent Mansion"
+    tags: [spell-level/psychic-7, spell-level/sorcerer-wizard-7, school/conjuration, subschool/creation]
 ---
 
 # Mage’s Magnificent Mansion

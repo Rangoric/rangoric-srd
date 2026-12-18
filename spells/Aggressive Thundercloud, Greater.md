@@ -24,6 +24,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, electricity, sonic]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-aggressive-thundercloud-greater
+    base: spell
+    name: "Aggressive Thundercloud, Greater"
+    tags: [spell-level/druid-4, spell-level/hunter-4, spell-level/magus-4, spell-level/sorcerer-wizard-4, spell-level/witch-4, school/evocation, electricity, sonic]
 ---
 
 # Aggressive Thundercloud, Greater

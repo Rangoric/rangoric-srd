@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-refuge
+    base: spell
+    name: "Refuge"
+    tags: [spell-level/cleric-7, spell-level/psychic-8, spell-level/sorcerer-wizard-9, spell-level/witch-9, school/conjuration, subschool/teleportation]
 ---
 
 # Refuge

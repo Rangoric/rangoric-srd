@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-urban-step
+    base: spell
+    name: "Urban Step"
+    tags: [spell-level/bard-2, spell-level/magus-3, spell-level/occultist-3, spell-level/skald-2, spell-level/sorcerer-wizard-3, spell-level/summoner-3, school/conjuration, subschool/teleportation]
 ---
 
 # Urban Step

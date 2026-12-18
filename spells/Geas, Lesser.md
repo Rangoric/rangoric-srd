@@ -26,6 +26,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-geas-lesser
+    base: spell
+    name: "Geas, Lesser"
+    tags: [spell-level/bard-3, spell-level/inquisitor-4, spell-level/mesmerist-3, spell-level/psychic-4, spell-level/skald-3, spell-level/sorcerer-wizard-4, spell-level/witch-4, school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
 ---
 
 # Geas, Lesser

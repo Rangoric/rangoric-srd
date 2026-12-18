@@ -16,6 +16,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-divine-eminence
+    base: spell
+    name: "Divine Eminence"
+    tags: [spell-level/cleric-4, school/transmutation]
 ---
 
 # Divine Eminence

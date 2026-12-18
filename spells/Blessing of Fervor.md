@@ -16,6 +16,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-blessing-of-fervor
+    base: spell
+    name: "Blessing of Fervor"
+    tags: [spell-level/cleric-4, school/transmutation]
 ---
 
 # Blessing of Fervor

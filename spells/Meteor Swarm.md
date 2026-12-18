@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, fire]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-meteor-swarm
+    base: spell
+    name: "Meteor Swarm"
+    tags: [spell-level/sorcerer-wizard-9, school/evocation, fire]
 ---
 
 # Meteor Swarm

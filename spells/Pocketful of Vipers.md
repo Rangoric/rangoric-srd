@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-pocketful-of-vipers
+    base: spell
+    name: "Pocketful of Vipers"
+    tags: [spell-level/druid-3, spell-level/hunter-3, spell-level/occultist-3, spell-level/ranger-3, spell-level/witch-3, school/conjuration, subschool/summoning]
 ---
 
 # Pocketful of Vipers

@@ -22,6 +22,11 @@ duration: "1 round/level"
 tags: [school/transmutation, subschool/polymorph, sonic]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-sonic-form
+    base: spell
+    name: "Sonic Form"
+    tags: [spell-level/alchemist-6, spell-level/bard-6, spell-level/psychic-6, spell-level/skald-6, spell-level/sorcerer-wizard-6, school/transmutation, subschool/polymorph, sonic]
 ---
 
 # Sonic Form

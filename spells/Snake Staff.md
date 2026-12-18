@@ -20,6 +20,11 @@ spell-resistance: "Yes (object)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-snake-staff
+    base: spell
+    name: "Snake Staff"
+    tags: [spell-level/cleric-5, spell-level/druid-5, spell-level/hunter-5, spell-level/shaman-6, school/transmutation]
 ---
 
 # Snake Staff

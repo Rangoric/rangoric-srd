@@ -14,6 +14,11 @@ duration: "One day/level (D)"
 tags: [school/evocation, darkness]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-deeper-darkness
+    base: spell
+    name: "Deeper Darkness"
+    tags: [spell-level/antipaladin-3, spell-level/cleric-3, spell-level/inquisitor-3, spell-level/occultist-3, spell-level/shaman-3, school/evocation, darkness]
 ---
 
 # Deeper Darkness

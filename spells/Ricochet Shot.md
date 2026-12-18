@@ -19,6 +19,11 @@ spell-resistance: "Yes (harmless, object)"
 tags: [school/evocation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-ricochet-shot
+    base: spell
+    name: "Ricochet Shot"
+    tags: [spell-level/hunter-2, spell-level/ranger-2, spell-level/sorcerer-wizard-2, school/evocation]
 ---
 
 # Ricochet Shot

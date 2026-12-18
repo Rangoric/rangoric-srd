@@ -22,6 +22,11 @@ spell-resistance: "No or Yes (harmless)"
 tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-foresight
+    base: spell
+    name: "Foresight"
+    tags: [spell-level/druid-9, spell-level/psychic-9, spell-level/shaman-9, spell-level/sorcerer-wizard-9, spell-level/witch-9, school/divination]
 ---
 
 # Foresight

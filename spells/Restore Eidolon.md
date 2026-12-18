@@ -18,6 +18,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-restore-eidolon
+    base: spell
+    name: "Restore Eidolon"
+    tags: [spell-level/summoner-3, school/conjuration, subschool/healing]
 ---
 
 # Restore Eidolon

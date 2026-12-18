@@ -26,6 +26,11 @@ spell-resistance: "Yes"
 tags: [school/divination, curse]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-open-book
+    base: spell
+    name: "Open Book"
+    tags: [spell-level/antipaladin-2, spell-level/bard-2, spell-level/inquisitor-2, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/divination, curse]
 ---
 
 # Open Book

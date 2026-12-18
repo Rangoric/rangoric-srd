@@ -19,6 +19,11 @@ spell-resistance: "Yes A rare and precious spell, *familiaform* grants a powerfu
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-familiaform
+    base: spell
+    name: "Familiaform"
+    tags: [spell-level/druid-4, spell-level/hunter-4, spell-level/sorcerer-wizard-5, school/transmutation]
 ---
 
 # Familiaform

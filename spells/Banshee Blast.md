@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy, death, fear, mind-affecting, sonic]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-banshee-blast
+    base: spell
+    name: "Banshee Blast"
+    tags: [spell-level/sorcerer-wizard-6, spell-level/spiritualist-6, spell-level/witch-6, school/necromancy, death, fear, mind-affecting, sonic]
 ---
 
 # Banshee Blast

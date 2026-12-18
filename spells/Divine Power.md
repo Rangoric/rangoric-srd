@@ -17,6 +17,11 @@ duration: "1 round/level"
 tags: [school/evocation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-divine-power
+    base: spell
+    name: "Divine Power"
+    tags: [spell-level/cleric-4, spell-level/inquisitor-4, spell-level/shaman-4, school/evocation]
 ---
 
 # Divine Power

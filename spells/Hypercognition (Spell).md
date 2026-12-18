@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-hypercognition
+    base: spell
+    name: "Hypercognition"
+    tags: [spell-level/alchemist-3, spell-level/bard-3, spell-level/medium-2, spell-level/psychic-2, spell-level/skald-3, spell-level/sorcerer-wizard-4, school/divination]
 ---
 
 # Hypercognition

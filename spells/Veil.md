@@ -21,6 +21,11 @@ spell-resistance: "Yes; see text"
 tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-veil
+    base: spell
+    name: "Veil"
+    tags: [spell-level/bard-6, spell-level/mesmerist-6, spell-level/psychic-6, spell-level/skald-6, spell-level/sorcerer-wizard-6, school/illusion, subschool/glamer]
 ---
 
 # Veil

@@ -24,6 +24,11 @@ spell-resistance: "Yes"
 tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-apport-animal
+    base: spell
+    name: "Apport Animal"
+    tags: [spell-level/druid-3, spell-level/hunter-3, spell-level/medium-3, spell-level/mesmerist-3, spell-level/psychic-3, spell-level/ranger-3, spell-level/sorcerer-wizard-3, spell-level/summoner-3, spell-level/witch-3, school/conjuration, subschool/teleportation]
 ---
 
 # Apport Animal

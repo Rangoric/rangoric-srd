@@ -3,8 +3,8 @@ srd-type: "tag"
 section: "Tags"
 status: draft
 pi-review: 2026-12-05
-used-as: [note tag]
-goes-on: [spells, powers, occult rituals, words of power]
+used-as: [note tag, card tag]
+goes-on: [spells, powers, occult rituals, words of power, spell cards]
 home: ["[[rangoric-srd/spells/Schools of Magic|Schools of Magic]]", "[[rangoric-srd/psionics/Power Description Format#Discipline (Subdiscipline)|Power Description Format]]", "[[rangoric-srd/spells/Magic Overview#^spell-tags|Magic Overview]]"]
 ---
 
@@ -28,3 +28,5 @@ Written `subschool/<value>`. The values:
 - `subschool/shadow`
 - `subschool/summoning`
 - `subschool/teleportation`
+
+On a spell card, `subschool/<value>` says which subschool the spell is, as its note does.

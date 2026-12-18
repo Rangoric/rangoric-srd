@@ -16,6 +16,11 @@ spell-resistance: "No"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-magical-deviation
+    base: spell
+    name: "Magical Deviation"
+    tags: [spell-level/sorcerer-wizard-7, school/abjuration]
 ---
 
 # Magical Deviation

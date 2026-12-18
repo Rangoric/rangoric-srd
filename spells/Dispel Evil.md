@@ -22,6 +22,11 @@ spell-resistance: "See text"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [good, school/abjuration]
+cards:
+  - id: spell-dispel-evil
+    base: spell
+    name: "Dispel Evil"
+    tags: [spell-level/cleric-5, spell-level/inquisitor-5, spell-level/paladin-4, spell-level/shaman-5, good, school/abjuration]
 ---
 
 # Dispel Evil

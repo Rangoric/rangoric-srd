@@ -18,6 +18,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-ropeweave
+    base: spell
+    name: "Ropeweave"
+    tags: [spell-level/hunter-2, spell-level/occultist-2, spell-level/ranger-2, school/transmutation]
 ---
 
 # Ropeweave

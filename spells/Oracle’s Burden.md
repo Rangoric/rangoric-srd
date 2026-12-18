@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy, curse]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-oracles-burden
+    base: spell
+    name: "Oracle’s Burden"
+    tags: [spell-level/oracle-2, school/necromancy, curse]
 ---
 
 # Oracle’s Burden

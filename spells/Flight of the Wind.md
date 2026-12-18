@@ -7,6 +7,11 @@ level:
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-flight-of-the-wind
+    base: spell
+    name: "Flight of the Wind"
+    tags: [spell-level/sorcerer-wizard-5, school/transmutation]
 ---
 
 # Flight of the Wind

@@ -38,6 +38,9 @@ decks:
     capacity:
       - tag: option-type/phrenic-amplification
         value: 1
+  - id: psychic-spell-levels
+    name: "Spell Levels"
+    cards: [psychic-spells-0, psychic-spells-1, psychic-spells-2, psychic-spells-3, psychic-spells-4, psychic-spells-5, psychic-spells-6, psychic-spells-7, psychic-spells-8, psychic-spells-9]
 cards:
   - id: psychic-spellcasting
     name: "Psychic Spellcasting"
@@ -59,6 +62,7 @@ cards:
   - id: psychic-spellcasting-1
     base: psychic-spellcasting
     name: "Psychic Spellcasting 1"
+    decks: [psychic-spell-levels]
     prerequisites:
       - query: query-class-levels
         query-params:
@@ -836,6 +840,435 @@ cards:
       - subtract: 12
       - at-least: 0
       - at-most: 1
+  - id: psychic-spells-0
+    name: "Psychic Spells (0)"
+    tags: [action]
+    decks:
+      - id: psychic-known-0
+        name: "Known (0)"
+        capacity:
+          - tag: spell-level/psychic-0
+            value: query-spells-known
+            query-params:
+              spells-known: Psychic Spells Known (0)
+    do:
+      - id: cast
+        cast: psychic-known-0
+        spell-levels:
+          - level: 0
+            tag: spell-level/psychic-0
+        caster-level: query-psychic-caster-level
+        query-params:
+          class: spellcasting/psychic
+          ability-for: spellcasting-ability-for/psychic
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+  - id: psychic-spells-1
+    name: "Psychic Spells (1st)"
+    tags: [action]
+    decks:
+      - id: psychic-known-1
+        name: "Known (1st)"
+        capacity:
+          - tag: spell-level/psychic-1
+            value: query-spells-known
+            query-params:
+              spells-known: Psychic Spells Known (1st)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/psychic
+          ability-for: spellcasting-ability-for/psychic
+          spells-per-day: Psychic Spells per Day (1st)
+          highest-spell-level: Psychic Highest Spell Level
+          spell-level: 1
+    do:
+      - id: cast
+        cast: [psychic-known-0, psychic-known-1]
+        spell-levels:
+          - level: 0
+            tag: spell-level/psychic-0
+          - level: 1
+            tag: spell-level/psychic-1
+        caster-level: query-psychic-caster-level
+        query-params:
+          class: spellcasting/psychic
+          ability-for: spellcasting-ability-for/psychic
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: psychic-spells-2
+    name: "Psychic Spells (2nd)"
+    tags: [action]
+    decks:
+      - id: psychic-known-2
+        name: "Known (2nd)"
+        capacity:
+          - tag: spell-level/psychic-2
+            value: query-spells-known
+            query-params:
+              spells-known: Psychic Spells Known (2nd)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/psychic
+          ability-for: spellcasting-ability-for/psychic
+          spells-per-day: Psychic Spells per Day (2nd)
+          highest-spell-level: Psychic Highest Spell Level
+          spell-level: 2
+    do:
+      - id: cast
+        cast: [psychic-known-0, psychic-known-1, psychic-known-2]
+        spell-levels:
+          - level: 0
+            tag: spell-level/psychic-0
+          - level: 1
+            tag: spell-level/psychic-1
+          - level: 2
+            tag: spell-level/psychic-2
+        caster-level: query-psychic-caster-level
+        query-params:
+          class: spellcasting/psychic
+          ability-for: spellcasting-ability-for/psychic
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: psychic-spells-3
+    name: "Psychic Spells (3rd)"
+    tags: [action]
+    decks:
+      - id: psychic-known-3
+        name: "Known (3rd)"
+        capacity:
+          - tag: spell-level/psychic-3
+            value: query-spells-known
+            query-params:
+              spells-known: Psychic Spells Known (3rd)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/psychic
+          ability-for: spellcasting-ability-for/psychic
+          spells-per-day: Psychic Spells per Day (3rd)
+          highest-spell-level: Psychic Highest Spell Level
+          spell-level: 3
+    do:
+      - id: cast
+        cast: [psychic-known-0, psychic-known-1, psychic-known-2, psychic-known-3]
+        spell-levels:
+          - level: 0
+            tag: spell-level/psychic-0
+          - level: 1
+            tag: spell-level/psychic-1
+          - level: 2
+            tag: spell-level/psychic-2
+          - level: 3
+            tag: spell-level/psychic-3
+        caster-level: query-psychic-caster-level
+        query-params:
+          class: spellcasting/psychic
+          ability-for: spellcasting-ability-for/psychic
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: psychic-spells-4
+    name: "Psychic Spells (4th)"
+    tags: [action]
+    decks:
+      - id: psychic-known-4
+        name: "Known (4th)"
+        capacity:
+          - tag: spell-level/psychic-4
+            value: query-spells-known
+            query-params:
+              spells-known: Psychic Spells Known (4th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/psychic
+          ability-for: spellcasting-ability-for/psychic
+          spells-per-day: Psychic Spells per Day (4th)
+          highest-spell-level: Psychic Highest Spell Level
+          spell-level: 4
+    do:
+      - id: cast
+        cast: [psychic-known-0, psychic-known-1, psychic-known-2, psychic-known-3, psychic-known-4]
+        spell-levels:
+          - level: 0
+            tag: spell-level/psychic-0
+          - level: 1
+            tag: spell-level/psychic-1
+          - level: 2
+            tag: spell-level/psychic-2
+          - level: 3
+            tag: spell-level/psychic-3
+          - level: 4
+            tag: spell-level/psychic-4
+        caster-level: query-psychic-caster-level
+        query-params:
+          class: spellcasting/psychic
+          ability-for: spellcasting-ability-for/psychic
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: psychic-spells-5
+    name: "Psychic Spells (5th)"
+    tags: [action]
+    decks:
+      - id: psychic-known-5
+        name: "Known (5th)"
+        capacity:
+          - tag: spell-level/psychic-5
+            value: query-spells-known
+            query-params:
+              spells-known: Psychic Spells Known (5th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/psychic
+          ability-for: spellcasting-ability-for/psychic
+          spells-per-day: Psychic Spells per Day (5th)
+          highest-spell-level: Psychic Highest Spell Level
+          spell-level: 5
+    do:
+      - id: cast
+        cast: [psychic-known-0, psychic-known-1, psychic-known-2, psychic-known-3, psychic-known-4, psychic-known-5]
+        spell-levels:
+          - level: 0
+            tag: spell-level/psychic-0
+          - level: 1
+            tag: spell-level/psychic-1
+          - level: 2
+            tag: spell-level/psychic-2
+          - level: 3
+            tag: spell-level/psychic-3
+          - level: 4
+            tag: spell-level/psychic-4
+          - level: 5
+            tag: spell-level/psychic-5
+        caster-level: query-psychic-caster-level
+        query-params:
+          class: spellcasting/psychic
+          ability-for: spellcasting-ability-for/psychic
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: psychic-spells-6
+    name: "Psychic Spells (6th)"
+    tags: [action]
+    decks:
+      - id: psychic-known-6
+        name: "Known (6th)"
+        capacity:
+          - tag: spell-level/psychic-6
+            value: query-spells-known
+            query-params:
+              spells-known: Psychic Spells Known (6th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/psychic
+          ability-for: spellcasting-ability-for/psychic
+          spells-per-day: Psychic Spells per Day (6th)
+          highest-spell-level: Psychic Highest Spell Level
+          spell-level: 6
+    do:
+      - id: cast
+        cast: [psychic-known-0, psychic-known-1, psychic-known-2, psychic-known-3, psychic-known-4, psychic-known-5, psychic-known-6]
+        spell-levels:
+          - level: 0
+            tag: spell-level/psychic-0
+          - level: 1
+            tag: spell-level/psychic-1
+          - level: 2
+            tag: spell-level/psychic-2
+          - level: 3
+            tag: spell-level/psychic-3
+          - level: 4
+            tag: spell-level/psychic-4
+          - level: 5
+            tag: spell-level/psychic-5
+          - level: 6
+            tag: spell-level/psychic-6
+        caster-level: query-psychic-caster-level
+        query-params:
+          class: spellcasting/psychic
+          ability-for: spellcasting-ability-for/psychic
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: psychic-spells-7
+    name: "Psychic Spells (7th)"
+    tags: [action]
+    decks:
+      - id: psychic-known-7
+        name: "Known (7th)"
+        capacity:
+          - tag: spell-level/psychic-7
+            value: query-spells-known
+            query-params:
+              spells-known: Psychic Spells Known (7th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/psychic
+          ability-for: spellcasting-ability-for/psychic
+          spells-per-day: Psychic Spells per Day (7th)
+          highest-spell-level: Psychic Highest Spell Level
+          spell-level: 7
+    do:
+      - id: cast
+        cast: [psychic-known-0, psychic-known-1, psychic-known-2, psychic-known-3, psychic-known-4, psychic-known-5, psychic-known-6, psychic-known-7]
+        spell-levels:
+          - level: 0
+            tag: spell-level/psychic-0
+          - level: 1
+            tag: spell-level/psychic-1
+          - level: 2
+            tag: spell-level/psychic-2
+          - level: 3
+            tag: spell-level/psychic-3
+          - level: 4
+            tag: spell-level/psychic-4
+          - level: 5
+            tag: spell-level/psychic-5
+          - level: 6
+            tag: spell-level/psychic-6
+          - level: 7
+            tag: spell-level/psychic-7
+        caster-level: query-psychic-caster-level
+        query-params:
+          class: spellcasting/psychic
+          ability-for: spellcasting-ability-for/psychic
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: psychic-spells-8
+    name: "Psychic Spells (8th)"
+    tags: [action]
+    decks:
+      - id: psychic-known-8
+        name: "Known (8th)"
+        capacity:
+          - tag: spell-level/psychic-8
+            value: query-spells-known
+            query-params:
+              spells-known: Psychic Spells Known (8th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/psychic
+          ability-for: spellcasting-ability-for/psychic
+          spells-per-day: Psychic Spells per Day (8th)
+          highest-spell-level: Psychic Highest Spell Level
+          spell-level: 8
+    do:
+      - id: cast
+        cast: [psychic-known-0, psychic-known-1, psychic-known-2, psychic-known-3, psychic-known-4, psychic-known-5, psychic-known-6, psychic-known-7, psychic-known-8]
+        spell-levels:
+          - level: 0
+            tag: spell-level/psychic-0
+          - level: 1
+            tag: spell-level/psychic-1
+          - level: 2
+            tag: spell-level/psychic-2
+          - level: 3
+            tag: spell-level/psychic-3
+          - level: 4
+            tag: spell-level/psychic-4
+          - level: 5
+            tag: spell-level/psychic-5
+          - level: 6
+            tag: spell-level/psychic-6
+          - level: 7
+            tag: spell-level/psychic-7
+          - level: 8
+            tag: spell-level/psychic-8
+        caster-level: query-psychic-caster-level
+        query-params:
+          class: spellcasting/psychic
+          ability-for: spellcasting-ability-for/psychic
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
+  - id: psychic-spells-9
+    name: "Psychic Spells (9th)"
+    tags: [action]
+    decks:
+      - id: psychic-known-9
+        name: "Known (9th)"
+        capacity:
+          - tag: spell-level/psychic-9
+            value: query-spells-known
+            query-params:
+              spells-known: Psychic Spells Known (9th)
+    scalars:
+      - id: spent
+        max: query-spells-per-day
+        query-params:
+          class: spellcasting/psychic
+          ability-for: spellcasting-ability-for/psychic
+          spells-per-day: Psychic Spells per Day (9th)
+          highest-spell-level: Psychic Highest Spell Level
+          spell-level: 9
+    do:
+      - id: cast
+        cast: [psychic-known-0, psychic-known-1, psychic-known-2, psychic-known-3, psychic-known-4, psychic-known-5, psychic-known-6, psychic-known-7, psychic-known-8, psychic-known-9]
+        spell-levels:
+          - level: 0
+            tag: spell-level/psychic-0
+          - level: 1
+            tag: spell-level/psychic-1
+          - level: 2
+            tag: spell-level/psychic-2
+          - level: 3
+            tag: spell-level/psychic-3
+          - level: 4
+            tag: spell-level/psychic-4
+          - level: 5
+            tag: spell-level/psychic-5
+          - level: 6
+            tag: spell-level/psychic-6
+          - level: 7
+            tag: spell-level/psychic-7
+          - level: 8
+            tag: spell-level/psychic-8
+          - level: 9
+            tag: spell-level/psychic-9
+        caster-level: query-psychic-caster-level
+        query-params:
+          class: spellcasting/psychic
+          ability-for: spellcasting-ability-for/psychic
+        prerequisites:
+          - query: query-spell-level-castable
+            minimum: 0
+    recoil:
+      - spend: spent
 ---
 
 ## Character Classes

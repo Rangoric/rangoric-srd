@@ -22,6 +22,11 @@ spell-resistance: "See text"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [evil, school/evocation]
+cards:
+  - id: spell-unhallow
+    base: spell
+    name: "Unhallow"
+    tags: [spell-level/cleric-5, spell-level/druid-5, spell-level/hunter-5, spell-level/inquisitor-5, evil, school/evocation]
 ---
 
 # Unhallow

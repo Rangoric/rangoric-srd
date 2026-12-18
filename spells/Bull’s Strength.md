@@ -39,6 +39,10 @@ cards:
     on: Strength
     type: enhancement
     magnitude: 4
+  - id: spell-bulls-strength
+    base: spell
+    name: "Bull’s Strength"
+    tags: [spell-level/alchemist-2, spell-level/antipaladin-2, spell-level/bloodrager-2, spell-level/cleric-2, spell-level/druid-2, spell-level/faerie-hunter-2, spell-level/hunter-2, spell-level/magus-2, spell-level/medium-2, spell-level/mortal-slayer-2, spell-level/paladin-2, spell-level/psychic-2, spell-level/shaman-2, spell-level/sorcerer-wizard-2, spell-level/summoner-2, school/transmutation]
 ---
 
 # Bull’s Strength

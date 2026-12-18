@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, force]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-resilient-sphere
+    base: spell
+    name: "Resilient Sphere"
+    tags: [spell-level/occultist-4, spell-level/psychic-4, spell-level/sorcerer-wizard-4, school/evocation, force]
 ---
 
 # Resilient Sphere

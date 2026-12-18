@@ -16,6 +16,11 @@ duration: "1 minute"
 tags: [school/evocation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-divine-favor
+    base: spell
+    name: "Divine Favor"
+    tags: [spell-level/cleric-1, spell-level/inquisitor-1, spell-level/paladin-1, school/evocation]
 ---
 
 # Divine Favor

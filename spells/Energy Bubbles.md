@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/evocation]
 status: draft
 pi-review: 2026-11-12
+cards:
+  - id: spell-energy-bubbles
+    base: spell
+    name: "Energy Bubbles"
+    tags: [spell-level/bard-5, spell-level/cleric-6, spell-level/skald-5, spell-level/sorcerer-wizard-5, school/evocation]
 ---
 
 # Energy Bubbles

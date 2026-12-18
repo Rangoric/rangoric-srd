@@ -21,6 +21,11 @@ duration: "10 minutes/level (D)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-anchored-step
+    base: spell
+    name: "Anchored Step"
+    tags: [spell-level/alchemist-3, spell-level/druid-3, spell-level/hunter-3, spell-level/psychic-3, spell-level/shaman-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/transmutation]
 ---
 
 # Anchored Step

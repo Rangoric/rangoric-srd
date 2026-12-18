@@ -18,6 +18,11 @@ duration: "1 hour/level (D)"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-skinsend
+    base: spell
+    name: "Skinsend"
+    tags: [spell-level/alchemist-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/necromancy]
 ---
 
 # Skinsend

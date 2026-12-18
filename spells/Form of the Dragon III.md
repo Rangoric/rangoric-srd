@@ -18,6 +18,11 @@ spell-resistance: "No"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: spell-form-of-the-dragon-iii
+    base: spell
+    name: "Form of the Dragon III"
+    tags: [spell-level/sorcerer-wizard-8, school/transmutation, subschool/polymorph]
 ---
 
 # Form of the Dragon III

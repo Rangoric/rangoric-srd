@@ -20,6 +20,11 @@ duration: "10 minutes/level (D)"
 status: draft
 pi-review: 2026-11-10
 tags: [chaotic, evil, good, lawful, school/divination]
+cards:
+  - id: spell-follow-aura
+    base: spell
+    name: "Follow Aura"
+    tags: [spell-level/inquisitor-2, spell-level/occultist-3, chaotic, evil, good, lawful, school/divination]
 ---
 
 # Follow Aura

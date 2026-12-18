@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-ethereal-envelopment
+    base: spell
+    name: "Ethereal Envelopment"
+    tags: [spell-level/psychic-7, spell-level/spiritualist-5, school/conjuration, subschool/teleportation]
 ---
 
 # Ethereal Envelopment

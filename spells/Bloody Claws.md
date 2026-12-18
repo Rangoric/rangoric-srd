@@ -18,6 +18,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-bloody-claws
+    base: spell
+    name: "Bloody Claws"
+    tags: [spell-level/druid-4, spell-level/hunter-3, spell-level/ranger-3, school/necromancy]
 ---
 
 # Bloody Claws

@@ -19,6 +19,11 @@ spell-resistance: "Yes (harmless) or yes, see text"
 tags: [school/conjuration, subschool/healing]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-breath-of-life
+    base: spell
+    name: "Breath of Life"
+    tags: [spell-level/cleric-5, spell-level/shaman-5, spell-level/spiritualist-5, school/conjuration, subschool/healing]
 ---
 
 # Breath of Life

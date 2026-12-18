@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, emotion, mind-affecting]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-ego-whip-iii
+    base: spell
+    name: "Ego Whip III"
+    tags: [spell-level/psychic-5, school/enchantment, subschool/compulsion, emotion, mind-affecting]
 ---
 
 # Ego Whip III

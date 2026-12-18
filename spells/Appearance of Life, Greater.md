@@ -24,6 +24,11 @@ spell-resistance: "No"
 tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-appearance-of-life-greater
+    base: spell
+    name: "Appearance of Life, Greater"
+    tags: [spell-level/cleric-5, spell-level/medium-4, spell-level/mesmerist-5, spell-level/psychic-5, spell-level/sorcerer-wizard-5, spell-level/spiritualist-4, spell-level/witch-5, school/illusion, subschool/glamer]
 ---
 
 # Appearance of Life, Greater

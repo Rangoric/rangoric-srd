@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-resist-starvation
+    base: spell
+    name: "Resist Starvation"
+    tags: [spell-level/antipaladin-1, spell-level/cleric-1, school/transmutation]
 ---
 
 # Resist Starvation

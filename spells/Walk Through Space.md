@@ -21,6 +21,11 @@ duration: "1 round/level"
 tags: [school/conjuration, subschool/teleportation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-walk-through-space
+    base: spell
+    name: "Walk Through Space"
+    tags: [spell-level/alchemist-6, spell-level/magus-6, spell-level/psychic-7, spell-level/sorcerer-wizard-7, spell-level/summoner-6, spell-level/witch-7, school/conjuration, subschool/teleportation]
 ---
 
 # Walk Through Space

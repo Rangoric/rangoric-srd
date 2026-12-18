@@ -14,6 +14,11 @@ duration: "See text"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-grace
+    base: spell
+    name: "Grace"
+    tags: [spell-level/cleric-2, spell-level/paladin-1, school/abjuration]
 ---
 
 # Grace

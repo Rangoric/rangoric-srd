@@ -20,6 +20,11 @@ spell-resistance: "No"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [evil, school/necromancy]
+cards:
+  - id: spell-deathwatch
+    base: spell
+    name: "Deathwatch"
+    tags: [spell-level/cleric-1, spell-level/medium-1, spell-level/spiritualist-1, evil, school/necromancy]
 ---
 
 # Deathwatch

@@ -24,6 +24,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-irresistible-dance
+    base: spell
+    name: "Irresistible Dance"
+    tags: [spell-level/bard-6, spell-level/mesmerist-6, spell-level/psychic-8, spell-level/shaman-8, spell-level/skald-6, spell-level/sorcerer-wizard-8, spell-level/witch-8, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Irresistible Dance

@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, cold]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-ray-of-frost
+    base: spell
+    name: "Ray of Frost"
+    tags: [spell-level/magus-0, spell-level/sorcerer-wizard-0, school/evocation, cold]
 ---
 
 # Ray of Frost

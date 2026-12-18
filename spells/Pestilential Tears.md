@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-10
 tags: [evil, school/necromancy]
+cards:
+  - id: spell-pestilential-tears
+    base: spell
+    name: "Pestilential Tears"
+    tags: [spell-level/cleric-7, evil, school/necromancy]
 ---
 
 # Pestilential Tears

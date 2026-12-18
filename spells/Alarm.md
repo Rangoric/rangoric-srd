@@ -28,6 +28,11 @@ spell-resistance: "No"
 tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-alarm
+    base: spell
+    name: "Alarm"
+    tags: [spell-level/bard-1, spell-level/faerie-hunter-1, spell-level/hunter-1, spell-level/inquisitor-1, spell-level/mortal-slayer-1, spell-level/occultist-1, spell-level/psychic-1, spell-level/ranger-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, spell-level/spiritualist-1, spell-level/summoner-1, school/abjuration]
 ---
 
 # Alarm

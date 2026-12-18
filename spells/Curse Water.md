@@ -21,6 +21,11 @@ spell-resistance: "Yes (object)"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [evil, school/necromancy]
+cards:
+  - id: spell-curse-water
+    base: spell
+    name: "Curse Water"
+    tags: [spell-level/antipaladin-1, spell-level/cleric-1, spell-level/inquisitor-1, evil, school/necromancy]
 ---
 
 # Curse Water

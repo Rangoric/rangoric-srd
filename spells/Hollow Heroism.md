@@ -29,6 +29,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting, ruse]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-hollow-heroism
+    base: spell
+    name: "Hollow Heroism"
+    tags: [spell-level/bard-3, spell-level/bloodrager-4, spell-level/inquisitor-4, spell-level/medium-3, spell-level/psychic-4, spell-level/skald-3, spell-level/sorcerer-wizard-4, spell-level/spiritualist-4, spell-level/summoner-4, spell-level/witch-4, school/enchantment, subschool/compulsion, mind-affecting, ruse]
 ---
 
 # Hollow Heroism

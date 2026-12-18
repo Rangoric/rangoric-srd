@@ -23,6 +23,11 @@ spell-resistance: "No and Yes; see text"
 tags: [school/conjuration, subschool/calling]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-planar-binding-lesser
+    base: spell
+    name: "Planar Binding, Lesser"
+    tags: [spell-level/medium-4, spell-level/occultist-5, spell-level/psychic-5, spell-level/sorcerer-wizard-5, spell-level/summoner-5, school/conjuration, subschool/calling]
 ---
 
 # Planar Binding, Lesser

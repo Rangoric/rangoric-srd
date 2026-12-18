@@ -22,6 +22,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-ancestral-regression
+    base: spell
+    name: "Ancestral Regression"
+    tags: [spell-level/alchemist-2, spell-level/antipaladin-3, spell-level/cleric-2, spell-level/psychic-2, spell-level/sorcerer-wizard-3, spell-level/witch-2, school/transmutation, subschool/polymorph]
 ---
 
 # Ancestral Regression

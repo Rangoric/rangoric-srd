@@ -15,6 +15,11 @@ spell-resistance: "No"
 tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-hold-portal
+    base: spell
+    name: "Hold Portal"
+    tags: [spell-level/occultist-1, spell-level/psychic-1, spell-level/sorcerer-wizard-1, school/abjuration]
 ---
 
 # Hold Portal

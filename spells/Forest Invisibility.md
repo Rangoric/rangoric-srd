@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-forest-invisibility
+    base: spell
+    name: "Forest Invisibility"
+    tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/ranger-2, school/illusion, subschool/glamer]
 ---
 
 # Forest Invisibility

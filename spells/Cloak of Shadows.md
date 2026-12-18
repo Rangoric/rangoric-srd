@@ -23,6 +23,11 @@ spell-resistance: "No"
 status: draft
 pi-review: 2026-11-06
 tags: [evil, school/illusion, subschool/shadow, shadow]
+cards:
+  - id: spell-cloak-of-shadows
+    base: spell
+    name: "Cloak of Shadows"
+    tags: [spell-level/antipaladin-4, spell-level/bard-5, spell-level/skald-5, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, evil, school/illusion, subschool/shadow, shadow]
 ---
 
 # Cloak of Shadows

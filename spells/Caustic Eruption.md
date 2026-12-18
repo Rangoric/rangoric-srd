@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation, acid]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-caustic-eruption
+    base: spell
+    name: "Caustic Eruption"
+    tags: [spell-level/sorcerer-wizard-7, school/conjuration, subschool/creation, acid]
 ---
 
 # Caustic Eruption

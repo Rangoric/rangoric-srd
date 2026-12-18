@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-devolution
+    base: spell
+    name: "Devolution"
+    tags: [spell-level/psychic-3, spell-level/sorcerer-wizard-3, spell-level/summoner-3, school/transmutation]
 ---
 
 # Devolution

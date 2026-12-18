@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, water]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: spell-hydraulic-push
+    base: spell
+    name: "Hydraulic Push"
+    tags: [spell-level/bloodrager-1, spell-level/druid-1, spell-level/hunter-1, spell-level/magus-1, spell-level/shaman-1, spell-level/sorcerer-wizard-1, school/evocation, water]
 ---
 
 # Hydraulic Push

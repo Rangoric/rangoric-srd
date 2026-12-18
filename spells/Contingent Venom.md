@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy, poison]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-contingent-venom
+    base: spell
+    name: "Contingent Venom"
+    tags: [spell-level/sorcerer-wizard-4, school/necromancy, poison]
 ---
 
 # Contingent Venom

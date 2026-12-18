@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
 tags: [chaotic, school/evocation]
+cards:
+  - id: spell-shard-of-chaos
+    base: spell
+    name: "Shard of Chaos"
+    tags: [spell-level/cleric-2, chaotic, school/evocation]
 ---
 
 # Shard of Chaos

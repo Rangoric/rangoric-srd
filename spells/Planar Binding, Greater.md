@@ -16,6 +16,11 @@ targets: "Up to three elementals or outsiders, totaling no more than 18 HD, no t
 tags: [school/conjuration, subschool/calling]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-planar-binding-greater
+    base: spell
+    name: "Planar Binding, Greater"
+    tags: [spell-level/psychic-8, spell-level/sorcerer-wizard-8, spell-level/summoner-6, school/conjuration, subschool/calling]
 ---
 
 # Planar Binding, Greater

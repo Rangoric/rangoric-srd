@@ -12,6 +12,11 @@ duration: "1 round"
 tags: [school/evocation, fire]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-repulsion-by-fire
+    base: spell
+    name: "Repulsion by Fire"
+    tags: [spell-level/sorcerer-wizard-3, school/evocation, fire]
 ---
 
 # Repulsion by Fire

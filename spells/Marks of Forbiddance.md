@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/abjuration, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-marks-of-forbiddance
+    base: spell
+    name: "Marks of Forbiddance"
+    tags: [spell-level/paladin-3, school/abjuration, mind-affecting]
 ---
 
 # Marks of Forbiddance

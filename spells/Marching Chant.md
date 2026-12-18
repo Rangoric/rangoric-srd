@@ -18,6 +18,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-marching-chant
+    base: spell
+    name: "Marching Chant"
+    tags: [spell-level/bard-2, spell-level/cleric-2, spell-level/skald-2, school/transmutation]
 ---
 
 # Marching Chant

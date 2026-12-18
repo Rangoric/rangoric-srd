@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation, air]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-alter-winds
+    base: spell
+    name: "Alter Winds"
+    tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/occultist-1, spell-level/sorcerer-wizard-1, spell-level/spiritualist-1, school/transmutation, air]
 ---
 
 # Alter Winds

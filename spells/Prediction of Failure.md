@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/divination, curse, fear, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-prediction-of-failure
+    base: spell
+    name: "Prediction of Failure"
+    tags: [spell-level/occultist-6, spell-level/psychic-8, spell-level/sorcerer-wizard-8, spell-level/witch-8, school/divination, curse, fear, mind-affecting]
 ---
 
 # Prediction of Failure

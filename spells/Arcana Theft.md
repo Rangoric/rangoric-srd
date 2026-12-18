@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-arcana-theft
+    base: spell
+    name: "Arcana Theft"
+    tags: [spell-level/magus-4, spell-level/psychic-5, school/abjuration]
 ---
 
 # Arcana Theft

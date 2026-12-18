@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-molten-orb
+    base: spell
+    name: "Molten Orb"
+    tags: [spell-level/bloodrager-2, spell-level/magus-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/transmutation]
 ---
 
 # Molten Orb

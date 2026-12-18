@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy, death]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-slay-living
+    base: spell
+    name: "Slay Living"
+    tags: [spell-level/antipaladin-4, spell-level/cleric-5, spell-level/shaman-6, spell-level/spiritualist-5, spell-level/witch-6, school/necromancy, death]
 ---
 
 # Slay Living

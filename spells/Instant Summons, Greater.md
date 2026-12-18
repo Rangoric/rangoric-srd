@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-instant-summons-greater
+    base: spell
+    name: "Instant Summons, Greater"
+    tags: [spell-level/psychic-8, spell-level/sorcerer-wizard-8, spell-level/witch-8, school/conjuration, subschool/summoning]
 ---
 
 # Instant Summons, Greater

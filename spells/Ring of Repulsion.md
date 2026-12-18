@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, force]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-ring-of-repulsion
+    base: spell
+    name: "Ring of Repulsion"
+    tags: [spell-level/sorcerer-wizard-5, school/evocation, force]
 ---
 
 # Ring of Repulsion

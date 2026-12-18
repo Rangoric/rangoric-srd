@@ -16,6 +16,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-bilocation
+    base: spell
+    name: "Bilocation"
+    tags: [spell-level/psychic-8, spell-level/sorcerer-wizard-9, school/conjuration, subschool/creation]
 ---
 
 # Bilocation

@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/calling]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-call-spirit
+    base: spell
+    name: "Call Spirit"
+    tags: [spell-level/cleric-5, spell-level/medium-3, spell-level/spiritualist-5, school/conjuration, subschool/calling]
 ---
 
 # Call Spirit

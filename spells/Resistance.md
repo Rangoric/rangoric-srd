@@ -32,6 +32,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-resistance
+    base: spell
+    name: "Resistance"
+    tags: [spell-level/bard-0, spell-level/cleric-0, spell-level/druid-0, spell-level/hunter-0, spell-level/inquisitor-0, spell-level/medium-0, spell-level/occultist-0, spell-level/paladin-1, spell-level/psychic-0, spell-level/shaman-0, spell-level/skald-0, spell-level/sorcerer-wizard-0, spell-level/spiritualist-0, spell-level/summoner-0, spell-level/totem-mage-0, spell-level/witch-0, school/abjuration]
 ---
 
 # Resistance

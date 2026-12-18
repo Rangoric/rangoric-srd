@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/conjuration, subschool/creation, fire]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-fiery-shuriken
+    base: spell
+    name: "Fiery Shuriken"
+    tags: [spell-level/sorcerer-wizard-2, school/conjuration, subschool/creation, fire]
 ---
 
 # Fiery Shuriken

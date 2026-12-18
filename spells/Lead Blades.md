@@ -16,6 +16,11 @@ duration: "1 minute/level (D)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-lead-blades
+    base: spell
+    name: "Lead Blades"
+    tags: [spell-level/hunter-1, spell-level/occultist-1, spell-level/ranger-1, school/transmutation]
 ---
 
 # Lead Blades

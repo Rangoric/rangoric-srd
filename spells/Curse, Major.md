@@ -25,6 +25,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy, curse]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-curse-major
+    base: spell
+    name: "Curse, Major"
+    tags: [spell-level/cleric-5, spell-level/mesmerist-4, spell-level/occultist-5, spell-level/psychic-6, spell-level/shaman-5, spell-level/sorcerer-wizard-6, spell-level/spiritualist-5, spell-level/witch-5, school/necromancy, curse]
 ---
 
 # Curse, Major

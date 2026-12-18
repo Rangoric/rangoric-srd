@@ -16,6 +16,11 @@ duration: "Instantaneous, see text"
 tags: [school/evocation, light]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-judgment-light
+    base: spell
+    name: "Judgment Light"
+    tags: [spell-level/inquisitor-4, school/evocation, light]
 ---
 
 # Judgment Light

@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-disrupt-silence
+    base: spell
+    name: "Disrupt Silence"
+    tags: [spell-level/bard-2, spell-level/cleric-3, spell-level/inquisitor-3, spell-level/psychic-3, spell-level/skald-2, school/abjuration]
 ---
 
 # Disrupt Silence

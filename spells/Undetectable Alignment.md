@@ -25,6 +25,11 @@ spell-resistance: "Yes (object)"
 tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-undetectable-alignment
+    base: spell
+    name: "Undetectable Alignment"
+    tags: [spell-level/alchemist-2, spell-level/antipaladin-2, spell-level/bard-1, spell-level/cleric-2, spell-level/faerie-hunter-2, spell-level/inquisitor-2, spell-level/mesmerist-1, spell-level/paladin-2, spell-level/psychic-2, spell-level/skald-1, school/abjuration]
 ---
 
 # Undetectable Alignment

@@ -24,6 +24,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-zone-of-truth
+    base: spell
+    name: "Zone of Truth"
+    tags: [spell-level/cleric-2, spell-level/inquisitor-2, spell-level/medium-2, spell-level/paladin-2, spell-level/psychic-2, spell-level/witch-2, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Zone of Truth

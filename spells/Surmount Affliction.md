@@ -16,6 +16,11 @@ duration: "1 round/level"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-surmount-affliction
+    base: spell
+    name: "Surmount Affliction"
+    tags: [spell-level/cleric-2, spell-level/inquisitor-2, spell-level/spiritualist-2, school/abjuration]
 ---
 
 # Surmount Affliction

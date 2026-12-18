@@ -30,6 +30,11 @@ spell-resistance: "No or Yes (harmless)"
 tags: [school/divination]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-find-the-path
+    base: spell
+    name: "Find the Path"
+    tags: [spell-level/bard-6, spell-level/cleric-6, spell-level/druid-6, spell-level/hunter-6, spell-level/inquisitor-6, spell-level/occultist-6, spell-level/psychic-6, spell-level/shaman-6, spell-level/skald-6, spell-level/spiritualist-6, spell-level/witch-6, school/divination]
 ---
 
 # Find the Path

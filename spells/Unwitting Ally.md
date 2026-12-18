@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/charm, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-unwitting-ally
+    base: spell
+    name: "Unwitting Ally"
+    tags: [spell-level/bard-0, spell-level/mesmerist-0, spell-level/psychic-1, spell-level/skald-0, school/enchantment, subschool/charm, mind-affecting]
 ---
 
 # Unwitting Ally

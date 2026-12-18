@@ -23,6 +23,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-air-bubble
+    base: spell
+    name: "Air Bubble"
+    tags: [spell-level/cleric-1, spell-level/druid-1, spell-level/hunter-1, spell-level/psychic-1, spell-level/ranger-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/conjuration, subschool/creation]
 ---
 
 # Air Bubble

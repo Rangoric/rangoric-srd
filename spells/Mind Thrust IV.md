@@ -15,6 +15,11 @@ spell-resistance: "Yes"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-mind-thrust-iv
+    base: spell
+    name: "Mind Thrust IV"
+    tags: [spell-level/psychic-4, school/divination]
 ---
 
 # Mind Thrust IV

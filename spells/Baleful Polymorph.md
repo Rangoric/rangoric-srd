@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-baleful-polymorph
+    base: spell
+    name: "Baleful Polymorph"
+    tags: [spell-level/druid-5, spell-level/hunter-5, spell-level/magus-5, spell-level/shaman-5, spell-level/sorcerer-wizard-5, spell-level/summoner-4, spell-level/witch-5, school/transmutation, subschool/polymorph]
 ---
 
 # Baleful Polymorph

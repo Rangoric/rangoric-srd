@@ -18,6 +18,11 @@ spell-resistance: "Special, see below"
 tags: [school/evocation, electricity]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-lightning-lash-bomb-admixture
+    base: spell
+    name: "Lightning Lash Bomb Admixture"
+    tags: [spell-level/alchemist-3, school/evocation, electricity]
 ---
 
 # Lightning Lash Bomb Admixture

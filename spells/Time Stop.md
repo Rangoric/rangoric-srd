@@ -15,6 +15,11 @@ duration: "1d4+1 rounds (apparent time); see text"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-time-stop
+    base: spell
+    name: "Time Stop"
+    tags: [spell-level/psychic-9, spell-level/sorcerer-wizard-9, school/transmutation]
 ---
 
 # Time Stop

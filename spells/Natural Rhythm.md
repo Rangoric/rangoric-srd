@@ -18,6 +18,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-natural-rhythm
+    base: spell
+    name: "Natural Rhythm"
+    tags: [spell-level/druid-2, spell-level/hunter-2, school/transmutation]
 ---
 
 # Natural Rhythm

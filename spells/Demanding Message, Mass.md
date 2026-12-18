@@ -27,6 +27,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-demanding-message-mass
+    base: spell
+    name: "Demanding Message, Mass"
+    tags: [spell-level/bard-6, spell-level/mesmerist-6, spell-level/occultist-6, spell-level/psychic-6, spell-level/skald-6, spell-level/sorcerer-wizard-7, spell-level/witch-7, school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
 ---
 
 # Demanding Message, Mass

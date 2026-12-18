@@ -24,6 +24,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-12
+cards:
+  - id: spell-detect-doorway
+    base: spell
+    name: "Detect Doorway"
+    tags: [spell-level/bard-0, spell-level/cleric-0, spell-level/druid-0, spell-level/faerie-hunter-1, spell-level/hunter-0, spell-level/ranger-1, spell-level/skald-0, spell-level/sorcerer-wizard-1, school/divination]
 ---
 
 # Detect Doorway

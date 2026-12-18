@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy, death]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-destruction
+    base: spell
+    name: "Destruction"
+    tags: [spell-level/cleric-7, spell-level/shaman-8, spell-level/witch-8, school/necromancy, death]
 ---
 
 # Destruction

@@ -25,6 +25,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-summon-swarm
+    base: spell
+    name: "Summon Swarm"
+    tags: [spell-level/bard-2, spell-level/druid-2, spell-level/hunter-2, spell-level/shaman-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/summoner-2, spell-level/witch-2, school/conjuration, subschool/summoning]
 ---
 
 # Summon Swarm

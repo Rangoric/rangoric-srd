@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-the-golden-bough
+    base: spell
+    name: "The Golden Bough"
+    tags: [spell-level/cleric-5, school/necromancy]
 ---
 
 # The Golden Bough

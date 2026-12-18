@@ -26,6 +26,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation, earth]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-stone-shield
+    base: spell
+    name: "Stone Shield"
+    tags: [spell-level/bloodrager-1, spell-level/cleric-1, spell-level/druid-1, spell-level/hunter-1, spell-level/magus-2, spell-level/shaman-1, spell-level/sorcerer-wizard-1, spell-level/summoner-1, school/conjuration, subschool/creation, earth]
 ---
 
 # Stone Shield

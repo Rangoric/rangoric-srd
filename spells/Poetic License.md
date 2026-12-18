@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-poetic-license
+    base: spell
+    name: "Poetic License"
+    tags: [spell-level/bard-2, spell-level/skald-2, school/transmutation]
 ---
 
 # Poetic License

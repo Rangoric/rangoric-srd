@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: 2026-11-06
 tags: [chaotic, evil, school/conjuration, subschool/calling, ruse]
+cards:
+  - id: spell-false-resurrection
+    base: spell
+    name: "False Resurrection"
+    tags: [spell-level/cleric-7, spell-level/witch-8, chaotic, evil, school/conjuration, subschool/calling, ruse]
 ---
 
 # False Resurrection

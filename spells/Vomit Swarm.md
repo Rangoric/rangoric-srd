@@ -15,6 +15,11 @@ duration: "1 round/level"
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: spell-vomit-swarm
+    base: spell
+    name: "Vomit Swarm"
+    tags: [spell-level/alchemist-2, spell-level/witch-2, school/conjuration, subschool/summoning]
 ---
 
 # Vomit Swarm

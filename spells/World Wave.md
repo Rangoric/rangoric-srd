@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation, earth, water]
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: spell-world-wave
+    base: spell
+    name: "World Wave"
+    tags: [spell-level/druid-9, spell-level/sorcerer-wizard-9, school/transmutation, earth, water]
 ---
 
 # World Wave

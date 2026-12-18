@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation, earth]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-rampart
+    base: spell
+    name: "Rampart"
+    tags: [spell-level/druid-7, spell-level/sorcerer-wizard-7, school/conjuration, subschool/creation, earth]
 ---
 
 # Rampart

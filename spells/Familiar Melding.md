@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-familiar-melding
+    base: spell
+    name: "Familiar Melding"
+    tags: [spell-level/shaman-4, spell-level/sorcerer-wizard-4, spell-level/witch-4, school/necromancy]
 ---
 
 # Familiar Melding

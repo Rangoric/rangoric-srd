@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-prayer
+    base: spell
+    name: "Prayer"
+    tags: [spell-level/cleric-3, spell-level/inquisitor-3, spell-level/paladin-3, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Prayer

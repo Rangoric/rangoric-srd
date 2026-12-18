@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-ghost-wolf
+    base: spell
+    name: "Ghost Wolf"
+    tags: [spell-level/bloodrager-4, spell-level/psychic-4, spell-level/sorcerer-wizard-4, spell-level/summoner-2, school/conjuration, subschool/creation]
 ---
 
 # Ghost Wolf

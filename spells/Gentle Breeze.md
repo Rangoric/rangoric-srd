@@ -22,6 +22,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/evocation, air]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-gentle-breeze
+    base: spell
+    name: "Gentle Breeze"
+    tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/shaman-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/evocation, air]
 ---
 
 # Gentle Breeze

@@ -22,6 +22,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-litany-of-sloth
+    base: spell
+    name: "Litany of Sloth"
+    tags: [spell-level/antipaladin-1, spell-level/inquisitor-1, spell-level/paladin-1, school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
 ---
 
 # Litany of Sloth

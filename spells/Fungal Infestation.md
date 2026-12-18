@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy, disease]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-fungal-infestation
+    base: spell
+    name: "Fungal Infestation"
+    tags: [spell-level/druid-3, spell-level/hunter-3, school/necromancy, disease]
 ---
 
 # Fungal Infestation

@@ -17,6 +17,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-control-construct
+    base: spell
+    name: "Control Construct"
+    tags: [spell-level/occultist-6, spell-level/sorcerer-wizard-7, school/transmutation]
 ---
 
 # Control Construct

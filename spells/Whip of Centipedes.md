@@ -14,6 +14,11 @@ level:
 tags: [school/conjuration, subschool/summoning]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-whip-of-centipedes
+    base: spell
+    name: "Whip of Centipedes"
+    tags: [spell-level/bard-5, spell-level/druid-5, spell-level/hunter-5, spell-level/skald-5, spell-level/sorcerer-wizard-5, spell-level/summoner-5, spell-level/witch-5, school/conjuration, subschool/summoning]
 ---
 
 # Whip of Centipedes

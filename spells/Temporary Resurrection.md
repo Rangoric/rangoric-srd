@@ -18,6 +18,11 @@ duration: "24 hours"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-temporary-resurrection
+    base: spell
+    name: "Temporary Resurrection"
+    tags: [spell-level/occultist-6, spell-level/psychic-7, spell-level/sorcerer-wizard-7, spell-level/witch-7, school/necromancy]
 ---
 
 # Temporary Resurrection

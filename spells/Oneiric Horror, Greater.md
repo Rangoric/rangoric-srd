@@ -24,6 +24,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/phantasm, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-oneiric-horror-greater
+    base: spell
+    name: "Oneiric Horror, Greater"
+    tags: [spell-level/bard-4, spell-level/medium-2, spell-level/mesmerist-3, spell-level/psychic-4, spell-level/skald-4, spell-level/sorcerer-wizard-5, school/illusion, subschool/phantasm, mind-affecting]
 ---
 
 # Oneiric Horror, Greater

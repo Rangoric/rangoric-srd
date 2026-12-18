@@ -22,6 +22,11 @@ spell-resistance: "No"
 tags: [school/abjuration, force]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-symbol-of-sealing
+    base: spell
+    name: "Symbol of Sealing"
+    tags: [spell-level/cleric-6, spell-level/occultist-4, spell-level/sorcerer-wizard-6, spell-level/witch-6, school/abjuration, force]
 ---
 
 # Symbol of Sealing

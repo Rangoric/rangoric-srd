@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: spell-mask-dweomer-communal
+    base: spell
+    name: "Mask Dweomer, Communal"
+    tags: [spell-level/occultist-2, spell-level/psychic-2, spell-level/witch-2, school/illusion, subschool/glamer]
 ---
 
 # Mask Dweomer, Communal

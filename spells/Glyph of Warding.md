@@ -19,6 +19,11 @@ spell-resistance: "No (object) and Yes; see text"
 tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-glyph-of-warding
+    base: spell
+    name: "Glyph of Warding"
+    tags: [spell-level/cleric-3, spell-level/inquisitor-3, spell-level/witch-3, school/abjuration]
 ---
 
 # Glyph of Warding

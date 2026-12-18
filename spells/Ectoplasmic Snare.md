@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/evocation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-ectoplasmic-snare
+    base: spell
+    name: "Ectoplasmic Snare"
+    tags: [spell-level/magus-3, spell-level/psychic-3, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, school/evocation]
 ---
 
 # Ectoplasmic Snare

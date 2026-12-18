@@ -29,6 +29,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy, curse]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-bestow-curse
+    base: spell
+    name: "Bestow Curse"
+    tags: [spell-level/antipaladin-3, spell-level/bloodrager-4, spell-level/cleric-3, spell-level/fey-prankster-3, spell-level/medium-2, spell-level/mesmerist-3, spell-level/mortal-slayer-3, spell-level/occultist-3, spell-level/shaman-3, spell-level/sorcerer-wizard-4, spell-level/spiritualist-3, spell-level/witch-3, school/necromancy, curse]
 ---
 
 # Bestow Curse

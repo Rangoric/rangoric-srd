@@ -23,6 +23,11 @@ spell-resistance: "No"
 tags: [school/evocation, light]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-glimmer-warning
+    base: spell
+    name: "Glimmer Warning"
+    tags: [spell-level/bard-1, spell-level/cleric-1, spell-level/druid-1, spell-level/hunter-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, school/evocation, light]
 ---
 
 # Glimmer Warning

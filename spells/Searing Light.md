@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/evocation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-searing-light
+    base: spell
+    name: "Searing Light"
+    tags: [spell-level/cleric-3, spell-level/inquisitor-3, school/evocation]
 ---
 
 # Searing Light

@@ -19,6 +19,11 @@ duration: "Until expended or 10 min./level"
 tags: [school/abjuration]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-spell-turning
+    base: spell
+    name: "Spell Turning"
+    tags: [spell-level/psychic-7, spell-level/sorcerer-wizard-7, spell-level/summoner-6, school/abjuration]
 ---
 
 # Spell Turning

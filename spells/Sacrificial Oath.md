@@ -16,6 +16,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-sacrificial-oath
+    base: spell
+    name: "Sacrificial Oath"
+    tags: [spell-level/paladin-4, school/abjuration]
 ---
 
 # Sacrificial Oath

@@ -19,6 +19,11 @@ spell-resistance: "Yes (harmless, object)"
 status: draft
 pi-review: 2026-11-08
 tags: [evil, school/abjuration]
+cards:
+  - id: spell-defile-armor
+    base: spell
+    name: "Defile Armor"
+    tags: [spell-level/antipaladin-3, spell-level/inquisitor-4, evil, school/abjuration]
 ---
 
 # Defile Armor

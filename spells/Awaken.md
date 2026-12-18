@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-awaken
+    base: spell
+    name: "Awaken"
+    tags: [spell-level/druid-5, spell-level/hunter-5, spell-level/shaman-6, spell-level/totem-mage-5, school/transmutation]
 ---
 
 # Awaken

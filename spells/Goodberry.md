@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-goodberry
+    base: spell
+    name: "Goodberry"
+    tags: [spell-level/apothecary-1, spell-level/druid-1, spell-level/hunter-1, spell-level/shaman-1, school/transmutation]
 ---
 
 # Goodberry

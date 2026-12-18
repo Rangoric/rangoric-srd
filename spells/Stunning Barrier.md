@@ -20,6 +20,11 @@ spell-resistance: "No and yes (see text)"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-stunning-barrier
+    base: spell
+    name: "Stunning Barrier"
+    tags: [spell-level/cleric-1, spell-level/inquisitor-1, spell-level/paladin-1, spell-level/psychic-1, spell-level/sorcerer-wizard-1, school/abjuration]
 ---
 
 # Stunning Barrier

@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/phantasm, mind-affecting]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-instigate-psychic-duel
+    base: spell
+    name: "Instigate Psychic Duel"
+    tags: [spell-level/medium-2, spell-level/mesmerist-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/spiritualist-2, school/illusion, subschool/phantasm, mind-affecting]
 ---
 
 # Instigate Psychic Duel

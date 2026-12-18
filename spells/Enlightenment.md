@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-enlightenment
+    base: spell
+    name: "Enlightenment"
+    tags: [spell-level/sorcerer-wizard-8, school/transmutation]
 ---
 
 # Enlightenment

@@ -16,6 +16,11 @@ duration: "1 round/level"
 tags: [school/conjuration, subschool/creation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-protective-spirit
+    base: spell
+    name: "Protective Spirit"
+    tags: [spell-level/hunter-2, spell-level/ranger-2, school/conjuration, subschool/creation]
 ---
 
 # Protective Spirit

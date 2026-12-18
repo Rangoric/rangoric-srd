@@ -22,6 +22,11 @@ duration: "1 minute/level"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-vermin-shape-ii
+    base: spell
+    name: "Vermin Shape II"
+    tags: [spell-level/alchemist-5, spell-level/bloodrager-4, spell-level/druid-4, spell-level/hunter-4, spell-level/magus-5, spell-level/sorcerer-wizard-5, spell-level/witch-4, school/transmutation, subschool/polymorph]
 ---
 
 # Vermin Shape II

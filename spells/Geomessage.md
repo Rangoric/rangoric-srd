@@ -23,6 +23,11 @@ spell-resistance: "No"
 tags: [school/illusion, subschool/figment]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-geomessage
+    base: spell
+    name: "Geomessage"
+    tags: [spell-level/bard-3, spell-level/hunter-3, spell-level/medium-3, spell-level/occultist-3, spell-level/ranger-3, spell-level/skald-3, spell-level/sorcerer-wizard-4, school/illusion, subschool/figment]
 ---
 
 # Geomessage

@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy, poison]
 status: draft
 pi-review: 2026-11-30
+cards:
+  - id: spell-languid-venom
+    base: spell
+    name: "Languid Venom"
+    tags: [spell-level/alchemist-2, spell-level/shaman-2, spell-level/sorcerer-wizard-2, school/necromancy, poison]
 ---
 
 # Languid Venom

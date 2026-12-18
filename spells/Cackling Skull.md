@@ -17,6 +17,11 @@ spell-resistance: "Yes"
 tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: 2026-11-07
+cards:
+  - id: spell-cackling-skull
+    base: spell
+    name: "Cackling Skull"
+    tags: [spell-level/witch-3, school/illusion, subschool/glamer]
 ---
 
 # Cackling Skull

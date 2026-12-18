@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-insect-spies-greater
+    base: spell
+    name: "Insect Spies, Greater"
+    tags: [spell-level/druid-6, spell-level/hunter-6, spell-level/sorcerer-wizard-7, spell-level/summoner-6, spell-level/witch-7, school/divination]
 ---
 
 # Insect Spies, Greater

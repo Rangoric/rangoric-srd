@@ -19,6 +19,11 @@ spell-resistance: "No"
 tags: [school/evocation, fire]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-bloodfire
+    base: spell
+    name: "Bloodfire"
+    tags: [spell-level/sorcerer-wizard-5, school/evocation, fire]
 ---
 
 # Bloodfire

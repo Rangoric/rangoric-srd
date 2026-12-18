@@ -19,6 +19,11 @@ spell-resistance: "Yes"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [good, school/evocation]
+cards:
+  - id: spell-bolt-of-glory
+    base: spell
+    name: "Bolt Of Glory"
+    tags: [good, school/evocation]
 ---
 
 # Bolt Of Glory

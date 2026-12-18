@@ -21,6 +21,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-ironbeard
+    base: spell
+    name: "Ironbeard"
+    tags: [spell-level/antipaladin-1, spell-level/cleric-1, spell-level/hunter-1, spell-level/magus-1, spell-level/paladin-1, spell-level/ranger-1, school/transmutation]
 ---
 
 # Ironbeard

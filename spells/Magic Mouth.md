@@ -25,6 +25,11 @@ spell-resistance: "Yes (object)"
 tags: [school/illusion, subschool/glamer]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-magic-mouth
+    base: spell
+    name: "Magic Mouth"
+    tags: [spell-level/bard-1, spell-level/medium-2, spell-level/mesmerist-1, spell-level/occultist-2, spell-level/psychic-2, spell-level/skald-1, spell-level/sorcerer-wizard-2, spell-level/summoner-1, school/illusion, subschool/glamer]
 ---
 
 # Magic Mouth

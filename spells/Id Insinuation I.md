@@ -18,6 +18,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: spell-id-insinuation-i
+    base: spell
+    name: "Id Insinuation I"
+    tags: [spell-level/psychic-2, school/enchantment, subschool/compulsion, mind-affecting]
 ---
 
 # Id Insinuation I

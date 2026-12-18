@@ -26,6 +26,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/compulsion, emotion, language-dependent, mind-affecting]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-vengeful-outrage
+    base: spell
+    name: "Vengeful Outrage"
+    tags: [spell-level/bard-5, spell-level/mesmerist-5, spell-level/psychic-6, spell-level/skald-5, spell-level/sorcerer-wizard-6, spell-level/witch-6, school/enchantment, subschool/compulsion, emotion, language-dependent, mind-affecting]
 ---
 
 # Vengeful Outrage

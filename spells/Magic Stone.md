@@ -20,6 +20,11 @@ spell-resistance: "Yes (harmless, object)"
 tags: [school/transmutation]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-magic-stone
+    base: spell
+    name: "Magic Stone"
+    tags: [spell-level/cleric-1, spell-level/druid-1, spell-level/hunter-1, spell-level/shaman-1, school/transmutation]
 ---
 
 # Magic Stone

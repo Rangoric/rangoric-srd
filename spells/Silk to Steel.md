@@ -20,6 +20,11 @@ spell-resistance: "No"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-silk-to-steel
+    base: spell
+    name: "Silk to Steel"
+    tags: [spell-level/bard-2, spell-level/occultist-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/transmutation]
 ---
 
 # Silk to Steel

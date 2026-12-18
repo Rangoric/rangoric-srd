@@ -24,6 +24,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/transmutation, water]
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: spell-water-walk
+    base: spell
+    name: "Water Walk"
+    tags: [spell-level/cleric-3, spell-level/hunter-3, spell-level/medium-2, spell-level/psychic-3, spell-level/ranger-3, spell-level/shaman-3, spell-level/witch-3, school/transmutation, water]
 ---
 
 # Water Walk

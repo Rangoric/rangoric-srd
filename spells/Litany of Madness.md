@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/enchantment, subschool/charm, language-dependent, mind-affecting]
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: spell-litany-of-madness
+    base: spell
+    name: "Litany of Madness"
+    tags: [spell-level/antipaladin-4, spell-level/inquisitor-6, school/enchantment, subschool/charm, language-dependent, mind-affecting]
 ---
 
 # Litany of Madness

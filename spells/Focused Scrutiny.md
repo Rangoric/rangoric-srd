@@ -21,6 +21,11 @@ duration: "10 minutes/level (D)"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-focused-scrutiny
+    base: spell
+    name: "Focused Scrutiny"
+    tags: [spell-level/alchemist-2, spell-level/bard-2, spell-level/inquisitor-2, spell-level/medium-2, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/shaman-2, spell-level/skald-2, school/divination]
 ---
 
 # Focused Scrutiny

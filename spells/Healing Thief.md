@@ -21,6 +21,11 @@ spell-resistance: "Yes"
 tags: [school/necromancy]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-healing-thief
+    base: spell
+    name: "Healing Thief"
+    tags: [spell-level/mesmerist-1, spell-level/occultist-3, spell-level/psychic-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/necromancy]
 ---
 
 # Healing Thief

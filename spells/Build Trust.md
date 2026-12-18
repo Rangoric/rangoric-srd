@@ -23,6 +23,11 @@ spell-resistance: "Yes"
 tags: [school/divination]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-build-trust
+    base: spell
+    name: "Build Trust"
+    tags: [spell-level/bard-2, spell-level/cleric-2, spell-level/inquisitor-2, spell-level/mesmerist-2, spell-level/paladin-1, spell-level/psychic-2, spell-level/skald-2, school/divination]
 ---
 
 # Build Trust

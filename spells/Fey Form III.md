@@ -21,6 +21,11 @@ spell-resistance: "No"
 tags: [school/transmutation, subschool/polymorph]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-fey-form-iii
+    base: spell
+    name: "Fey Form III"
+    tags: [spell-level/alchemist-6, spell-level/druid-6, spell-level/hunter-6, spell-level/sorcerer-wizard-7, spell-level/witch-7, school/transmutation, subschool/polymorph]
 ---
 
 # Fey Form III

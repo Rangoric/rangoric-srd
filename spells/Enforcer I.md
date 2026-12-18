@@ -12,6 +12,11 @@ duration: "See text"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: spell-enforcer-i
+    base: spell
+    name: "Enforcer I"
+    tags: [spell-level/sorcerer-wizard-4, school/transmutation]
 ---
 
 # Enforcer I

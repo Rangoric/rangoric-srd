@@ -23,6 +23,11 @@ spell-resistance: "No"
 tags: [school/transmutation, earth]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-earth-tremor
+    base: spell
+    name: "Earth Tremor"
+    tags: [spell-level/bloodrager-3, spell-level/druid-3, spell-level/hunter-3, spell-level/magus-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/transmutation, earth]
 ---
 
 # Earth Tremor

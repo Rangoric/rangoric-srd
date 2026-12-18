@@ -19,6 +19,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/abjuration]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-shield-of-fortification-greater
+    base: spell
+    name: "Shield of Fortification, Greater"
+    tags: [spell-level/cleric-4, spell-level/inquisitor-3, spell-level/paladin-3, spell-level/psychic-4, school/abjuration]
 ---
 
 # Shield of Fortification, Greater

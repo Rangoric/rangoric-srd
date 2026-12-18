@@ -15,6 +15,11 @@ duration: "Instantaneous"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-09
+cards:
+  - id: spell-blade-lash
+    base: spell
+    name: "Blade Lash"
+    tags: [spell-level/bloodrager-1, spell-level/magus-1, school/transmutation]
 ---
 
 # Blade Lash

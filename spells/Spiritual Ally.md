@@ -20,6 +20,11 @@ spell-resistance: "Yes"
 tags: [school/evocation, force]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-spiritual-ally
+    base: spell
+    name: "Spiritual Ally"
+    tags: [spell-level/cleric-4, spell-level/medium-4, spell-level/spiritualist-4, school/evocation, force]
 ---
 
 # Spiritual Ally

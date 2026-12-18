@@ -22,6 +22,11 @@ spell-resistance: "Yes (harmless)"
 tags: [school/evocation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-contingent-scroll
+    base: spell
+    name: "Contingent Scroll"
+    tags: [spell-level/bard-4, spell-level/occultist-4, spell-level/psychic-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, school/evocation]
 ---
 
 # Contingent Scroll

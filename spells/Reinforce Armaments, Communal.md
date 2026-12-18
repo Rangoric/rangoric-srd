@@ -21,6 +21,11 @@ spell-resistance: "Yes (harmless, object)"
 tags: [school/transmutation]
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: spell-reinforce-armaments-communal
+    base: spell
+    name: "Reinforce Armaments, Communal"
+    tags: [spell-level/cleric-2, spell-level/magus-2, spell-level/occultist-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/transmutation]
 ---
 
 # Reinforce Armaments, Communal
