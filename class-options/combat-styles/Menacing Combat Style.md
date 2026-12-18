@@ -21,6 +21,19 @@ cards:
             value: query-ranger-combat-style-feats-from-6
           - tag: combat-style-level/menacing-10
             value: query-ranger-combat-style-feats-from-10
+  - id: menacing-combat-style-slayer
+    base: menacing-combat-style
+    name: "Menacing Combat Style (Slayer)"
+    tags: [slayer-combat-style]
+    decks:
+      - id: menacing-combat-style-feats
+        capacity:
+          - tag: combat-style/menacing
+            value: query-slayer-combat-style-feats
+          - tag: combat-style-level/menacing-6
+            value: query-slayer-combat-style-feats-from-6
+          - tag: combat-style-level/menacing-10
+            value: query-slayer-combat-style-feats-from-10
 ---
 
 # Menacing Combat Style

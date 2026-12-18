@@ -21,6 +21,19 @@ cards:
             value: query-ranger-combat-style-feats-from-6
           - tag: combat-style-level/natural-weapon-10
             value: query-ranger-combat-style-feats-from-10
+  - id: natural-weapon-combat-style-slayer
+    base: natural-weapon-combat-style
+    name: "Natural Weapon Combat Style (Slayer)"
+    tags: [slayer-combat-style]
+    decks:
+      - id: natural-weapon-combat-style-feats
+        capacity:
+          - tag: combat-style/natural-weapon
+            value: query-slayer-combat-style-feats
+          - tag: combat-style-level/natural-weapon-6
+            value: query-slayer-combat-style-feats-from-6
+          - tag: combat-style-level/natural-weapon-10
+            value: query-slayer-combat-style-feats-from-10
 ---
 
 # Natural Weapon Combat Style

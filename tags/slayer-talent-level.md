@@ -10,8 +10,10 @@ home: ["[[rangoric-srd/classes/Slayer|Slayer]]"]
 
 # slayer-talent-level
 
-A slayer talent's minimum slayer level, on the talent's card when it is above 2nd and below the advanced talents' 10th. The slayer's 2nd-level talent slot holds none of it.
+A slayer talent's minimum slayer level, on the talent's card when it is above 2nd. Each of the slayer's talent slots holds none of the levels above its own, so a talent fits only a slot at or above its level.
 
 Written `slayer-talent-level/<value>`. The values:
 
 - `slayer-talent-level/4`
+- `slayer-talent-level/6`
+- `slayer-talent-level/10`

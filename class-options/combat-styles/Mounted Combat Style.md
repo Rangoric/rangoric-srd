@@ -21,6 +21,19 @@ cards:
             value: query-ranger-combat-style-feats-from-6
           - tag: combat-style-level/mounted-10
             value: query-ranger-combat-style-feats-from-10
+  - id: mounted-combat-style-slayer
+    base: mounted-combat-style
+    name: "Mounted Combat Style (Slayer)"
+    tags: [slayer-combat-style]
+    decks:
+      - id: mounted-combat-style-feats
+        capacity:
+          - tag: combat-style/mounted
+            value: query-slayer-combat-style-feats
+          - tag: combat-style-level/mounted-6
+            value: query-slayer-combat-style-feats-from-6
+          - tag: combat-style-level/mounted-10
+            value: query-slayer-combat-style-feats-from-10
 ---
 
 # Mounted Combat Style

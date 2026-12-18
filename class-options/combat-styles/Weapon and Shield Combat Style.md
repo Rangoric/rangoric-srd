@@ -21,6 +21,19 @@ cards:
             value: query-ranger-combat-style-feats-from-6
           - tag: combat-style-level/weapon-and-shield-10
             value: query-ranger-combat-style-feats-from-10
+  - id: weapon-and-shield-combat-style-slayer
+    base: weapon-and-shield-combat-style
+    name: "Weapon and Shield Combat Style (Slayer)"
+    tags: [slayer-combat-style]
+    decks:
+      - id: weapon-and-shield-combat-style-feats
+        capacity:
+          - tag: combat-style/weapon-and-shield
+            value: query-slayer-combat-style-feats
+          - tag: combat-style-level/weapon-and-shield-6
+            value: query-slayer-combat-style-feats-from-6
+          - tag: combat-style-level/weapon-and-shield-10
+            value: query-slayer-combat-style-feats-from-10
 ---
 
 # Weapon and Shield Combat Style
