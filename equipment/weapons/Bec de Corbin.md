@@ -24,7 +24,7 @@ cards:
     cost: 1500
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: bec-de-corbin-bludgeoning
             name: "Bludgeoning"

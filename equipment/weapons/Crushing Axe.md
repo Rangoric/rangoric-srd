@@ -24,7 +24,7 @@ cards:
     cost: 7500
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: crushing-axe-first-end
             name: "First end"

@@ -24,7 +24,7 @@ cards:
     cost: 8500
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: telescopic-staff-first-end
             name: "First end"

@@ -21,7 +21,7 @@ cards:
     weight: 30
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: club-melee
             name: "Melee"

@@ -23,7 +23,7 @@ cards:
     cost: 4000
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: beak-dagger-melee
             name: "Melee"

@@ -10,11 +10,10 @@ cards:
     size: medium
     creature-type: humanoid
     creature-subtype: tengu
-    effects:
-      - on: Bonus Language Option
-        type: base
-        magnitude: 1
-        for-tags: [language]
+    on: Bonus Language Option
+    type: base
+    magnitude: 1
+    for-tags: [language]
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"

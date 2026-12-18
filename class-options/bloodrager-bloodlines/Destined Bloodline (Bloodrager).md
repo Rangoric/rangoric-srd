@@ -176,12 +176,11 @@ cards:
         query-params:
           id: bloodrager-destined-bloodline
         count: 1
-    effects:
-      - on: Automatic Confirmation
-        type: untyped
-        magnitude: 1
-        conditional-when-query: query-bloodrager-bloodraging-level
-        conditional-minimum: 16
+    on: Automatic Confirmation
+    type: untyped
+    magnitude: 1
+    conditional-when-query: query-bloodrager-bloodraging-level
+    conditional-minimum: 16
   - id: bloodrager-destined-bloodline-victory-or-death
     name: "Victory or Death"
     tags: [bloodrager-bloodline-power/20]

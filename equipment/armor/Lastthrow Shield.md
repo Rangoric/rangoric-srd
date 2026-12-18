@@ -13,11 +13,12 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: lastthrow-shield
+    name: "Lastthrow Shield"
     tags: [item, shield, held]
     settable-values: [size, spiked, cost, weight]
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - light-shield-bash
           - light-spiked-shield-bash

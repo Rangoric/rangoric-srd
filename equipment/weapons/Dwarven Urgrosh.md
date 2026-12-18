@@ -24,7 +24,7 @@ cards:
     cost: 5000
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: dwarven-urgrosh-first-end
             name: "First end"

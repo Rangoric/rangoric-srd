@@ -23,7 +23,7 @@ cards:
     cost: 100
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: light-hammer-melee
             name: "Melee"

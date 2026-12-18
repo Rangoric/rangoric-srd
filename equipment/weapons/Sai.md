@@ -24,7 +24,7 @@ cards:
     cost: 100
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: sai-melee
             name: "Melee"

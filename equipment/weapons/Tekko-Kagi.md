@@ -20,7 +20,7 @@ cards:
     settable-values: [size]
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: tekko-kagi-blades
             name: "Blades"

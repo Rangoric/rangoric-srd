@@ -23,7 +23,7 @@ cards:
     cost: 3500
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: wakizashi-piercing
             name: "Piercing"

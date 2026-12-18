@@ -28,10 +28,9 @@ cards:
   - id: animal-domain-animal-companion
     name: "Animal Companion"
     tags: [domain-power, domain-power/animal-companion]
-    effects:
-      - on: Animal Companion Link
-        type: base
-        magnitude: 1
+    on: Animal Companion Link
+    type: base
+    magnitude: 1
 ---
 
 # Animal Domain

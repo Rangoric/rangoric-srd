@@ -22,7 +22,7 @@ cards:
     cost: 2000
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: bladed-buckler-bash
             name: "Bash"

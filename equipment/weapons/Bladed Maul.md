@@ -23,7 +23,7 @@ cards:
     cost: 900
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: bladed-maul-bludgeoning
             name: "Bludgeoning"

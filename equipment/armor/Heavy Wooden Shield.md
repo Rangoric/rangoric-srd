@@ -13,11 +13,12 @@ pi-review: scanned 2026-10-15
 tags: [item]
 cards:
   - id: heavy-wooden-shield
+    name: "Heavy Wooden Shield"
     tags: [item, shield, held, material/wood]
     settable-values: [size, spiked, cost, weight]
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - heavy-shield-bash
           - heavy-spiked-shield-bash

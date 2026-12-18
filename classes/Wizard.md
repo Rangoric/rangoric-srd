@@ -40,11 +40,10 @@ decks:
 cards:
   - id: wizard-bonus-languages
     name: "Bonus Languages"
-    effects:
-      - on: Bonus Language Option
-        type: base
-        magnitude: 1
-        for: language-draconic
+    on: Bonus Language Option
+    type: base
+    magnitude: 1
+    for: language-draconic
   - id: wizard-spellcasting
     name: "Wizard Spellcasting"
     tags: [spellcasting, spellcasting/wizard, spellcasting-ability/intelligence, spell-type/arcane, unique, abstract]

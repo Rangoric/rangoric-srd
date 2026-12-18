@@ -47,7 +47,7 @@ cards:
     to: 0
     decks:
       - id: actions
-        name: Actions
+        name: "Actions"
         cards: [action-pry-pilum]
   - id: action-pry-pilum # a standard action (action types aren't carded yet)
     name: "Pry Pilum from Shield"

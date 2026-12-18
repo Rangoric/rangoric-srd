@@ -24,7 +24,7 @@ cards:
     cost: 1200
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: kusarigama-first-end
             name: "First end"

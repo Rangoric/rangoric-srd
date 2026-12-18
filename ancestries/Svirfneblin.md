@@ -140,11 +140,10 @@ cards:
   - id: svirfneblin-weapon-familiarity
     name: "Weapon Familiarity"
     tags: [ancestry-slot/svirfneblin-weapon-familiarity]
-    effects:
-      - on: Familiar
-        type: base
-        magnitude: 1
-        for-tags: [weapon-familiarity/gnome]
+    on: Familiar
+    type: base
+    magnitude: 1
+    for-tags: [weapon-familiarity/gnome]
   - id: svirfneblin-skilled
     name: "Skilled"
     tags: [ancestry-slot/svirfneblin-skilled]

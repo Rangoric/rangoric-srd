@@ -36,7 +36,7 @@ cards:
         for-query: query-weapon-proficient
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - id: slave-catcher-first-end-melee
             name: "First end, melee"

@@ -16,11 +16,12 @@ pi-review: 2026-11-23
 tags: [item]
 cards:
   - id: do-maru
+    name: "Do-Maru"
     tags: [item, armor, medium-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
     decks:
       - id: attacks
-        name: Attacks
+        name: "Attacks"
         cards:
           - spiked-armor-bash
     weight: 300
