@@ -34,6 +34,16 @@ cards:
         die-sides: 6
         damage-types: [electricity]
         for: self
+      - on: Proficient # anyone proficient in darts can use a jolting dart: with all simple weapons
+        type: base
+        magnitude: 1
+        for: jolting-dart
+        conditional-when-card: simple-weapon-proficiency
+      - on: Proficient # or with the dart alone
+        type: base
+        magnitude: 1
+        for: jolting-dart
+        conditional-when-card: weapon-proficiency-dart
   - id: weapon-proficiency-jolting-dart
     name: "Weapon Proficiency (Jolting Dart)"
     tags: [proficiency, weapon-proficiency/martial]
