@@ -20,9 +20,21 @@ cards:
         capacity:
           - tag: domain-power/rage
             value: query-domain-power-8
-  - id: rage-subdomain-rage
+  - id: rage-subdomain-rage # the barbarian's rage, one card with any other source's (unique); its rounds are query-rage-rounds-rage-subdomain
     name: "Rage"
-    tags: [domain-power, domain-power/rage]
+    tags: [domain-power, domain-power/rage, conditional-grant]
+    applies-when-query: query-domain-power-8 # holds once the power is taken; a conditional grant's copy yields to any other copy of the rage
+    decks:
+      - id: rage-subdomain-rage-granted
+        name: "Rage"
+        granted: true
+        cards: [barbarian-rage]
+  - id: query-rage-rounds-rage-subdomain # rounds equal to the cleric level (Domain Level), added to any others on the one rage
+    name: "Rage Rounds from Rage Subdomain"
+    tags: [query]
+    steps:
+      - count-cards-by-template: rage-subdomain-rage
+      - multiply-query: query-domain-level
 ---
 
 # Rage Subdomain
