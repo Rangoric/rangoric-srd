@@ -937,6 +937,12 @@ cards:
     steps:
       - add-query: query-arcane-school-level
       - divide: 2
+  - id: query-arcane-school-half-level-minimum-1 # "a number of rounds equal to 1/2 your wizard level (minimum 1)"
+    name: "Half Arcane School Level (minimum 1)"
+    tags: [query]
+    steps:
+      - add-query: query-arcane-school-half-level
+      - at-least: 1
   - id: query-arcane-school-power-uses
     name: "Arcane School Power Uses"
     tags: [query]

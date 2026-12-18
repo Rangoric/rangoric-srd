@@ -42,6 +42,7 @@ cards:
       - add-query: query-intelligence-modifier
       - add-query: query-skill-alchemy-class-bonus
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: query-skill-alchemy-make-alchemical-items
     name: "Alchemy to make alchemical items"
     tags: [query]
@@ -52,6 +53,7 @@ cards:
       - add-query: query-intelligence-modifier
       - add-query: query-skill-alchemy-class-bonus
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: class-skill-alchemy
     name: "Class Skill: Alchemy"
     tags: [class-skill]

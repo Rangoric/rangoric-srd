@@ -42,6 +42,7 @@ cards:
       - add-query: query-wisdom-modifier
       - add-query: query-skill-perception-class-bonus
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: query-skill-perception-see
     name: "Perception to see"
     tags: [query]
@@ -52,6 +53,7 @@ cards:
       - add-query: query-wisdom-modifier
       - add-query: query-skill-perception-class-bonus
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: query-skill-perception-hear
     name: "Perception to hear"
     tags: [query]
@@ -62,6 +64,7 @@ cards:
       - add-query: query-wisdom-modifier
       - add-query: query-skill-perception-class-bonus
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: class-skill-perception
     name: "Class Skill: Perception"
     tags: [class-skill]

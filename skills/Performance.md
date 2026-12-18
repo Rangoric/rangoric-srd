@@ -39,6 +39,7 @@ cards:
         query-params:
           skill: $skill
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: query-skill-performance-subjects
     name: "Performance Subjects"
     tags: [query]

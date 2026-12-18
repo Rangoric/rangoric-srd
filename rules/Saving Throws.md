@@ -19,6 +19,7 @@ cards:
       - add-query: query-charisma-to-defenses
       - add: 10
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: query-reflex
     name: "Reflex Defense"
     tags: [query]
@@ -35,6 +36,7 @@ cards:
       - add-query: query-charisma-to-defenses
       - add: 10
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: query-will
     name: "Will Defense"
     tags: [query]
@@ -51,6 +53,7 @@ cards:
       - add-query: query-charisma-to-will
       - add: 10
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: fortitude-good
     name: "Fortitude (good)"
     on: Fortitude Fraction

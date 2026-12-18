@@ -43,6 +43,7 @@ cards:
       - add-query: query-intimidating-prowess-strength
       - add-query: query-skill-intimidation-class-bonus
       - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: class-skill-intimidation
     name: "Class Skill: Intimidation"
     tags: [class-skill]
