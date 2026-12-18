@@ -5,6 +5,14 @@ prerequisites: "Caster level 5th."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item-creation]
+cards:
+  - id: craft-wand
+    name: "Craft Wand"
+    tags: [feat, item-creation, magus-bonus, unique, wizard-bonus]
+    prerequisites:
+      - query: query-caster-level
+        minimum: 5
+        as-of: levels
 ---
 
 # Craft Wand

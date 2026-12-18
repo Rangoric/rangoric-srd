@@ -4,6 +4,20 @@ section: "Feats"
 prerequisites: "Ability to cast 1st-level spells, favored enemy class feature."
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: foebane-magic
+    name: "Foebane Magic"
+    tags: [feat, unique]
+    prerequisites:
+      - query: query-casts-spell-level
+        query-params:
+          casting: spellcasting
+          spell-level: 1
+        minimum: 1
+        as-of: levels
+      - query: query-favored-enemy
+        minimum: 1
+        as-of: levels
 ---
 
 # Foebane Magic

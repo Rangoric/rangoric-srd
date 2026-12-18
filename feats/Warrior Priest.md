@@ -4,6 +4,27 @@ section: "Feats"
 prerequisites: "Ability to cast divine spells, domain or mystery class feature."
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: warrior-priest
+    name: "Warrior Priest"
+    tags: [feat, unique]
+    prerequisites:
+      - query: query-casts-spells
+        query-params:
+          casting: spell-type/divine
+        minimum: 1
+        as-of: levels
+      - query: query-domain-or-mystery
+        minimum: 1
+        as-of: levels
+  - id: query-domain-or-mystery # 1 with a domain (or the subdomain in its place) or a mystery
+    name: "Domain or Mystery"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: option-type/domain
+      - count-cards-by-tags: option-type/subdomain
+      - count-cards-by-tags: option-type/mystery
+      - at-most: 1
 ---
 
 # Warrior Priest

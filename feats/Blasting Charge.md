@@ -4,6 +4,25 @@ section: "Feats"
 prerequisites: "Base attack bonus +7, ability to cast 2nd-level bloodrager spells, bloodrage class feature."
 status: draft
 pi-review: 2026-11-09
+cards:
+  - id: blasting-charge
+    name: "Blasting Charge"
+    tags: [feat, unique]
+    prerequisites:
+      - query: query-base-attack-bonus
+        minimum: 7
+        as-of: levels
+      - query: query-casts-spell-level
+        query-params:
+          casting: spellcasting/bloodrager
+          spell-level: 2
+        minimum: 1
+        as-of: levels
+      - query: query-card-by-id
+        query-params:
+          id: bloodrager-bloodrage
+        count: 1
+        as-of: levels
 ---
 
 # Blasting Charge

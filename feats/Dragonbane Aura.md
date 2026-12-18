@@ -4,6 +4,19 @@ section: "Feats"
 prerequisites: "Aura of courage class feature, caster level 8th."
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: dragonbane-aura
+    name: "Dragonbane Aura"
+    tags: [feat, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: paladin-aura-of-courage
+        count: 1
+        as-of: levels
+      - query: query-caster-level
+        minimum: 8
+        as-of: levels
 ---
 
 # Dragonbane Aura

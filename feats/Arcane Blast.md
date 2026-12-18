@@ -4,6 +4,16 @@ section: "Feats"
 prerequisites: "Arcane spellcaster, caster level 10th."
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: arcane-blast
+    name: "Arcane Blast"
+    tags: [feat, unique]
+    prerequisites:
+      - query: query-caster-level-for
+        query-params:
+          casting: spell-type/arcane
+        minimum: 10
+        as-of: levels
 ---
 
 # Arcane Blast

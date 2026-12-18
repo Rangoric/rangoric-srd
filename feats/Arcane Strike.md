@@ -5,6 +5,16 @@ prerequisites: "Ability to cast arcane spells."
 status: draft
 pi-review: 2026-11-02
 tags: [fighter-bonus]
+cards:
+  - id: arcane-strike
+    name: "Arcane Strike"
+    tags: [feat, fighter-bonus, magus-bonus, sorcerer-bonus/boreal, sorcerer-bonus/destined, sorcerer-bonus/ghoul, unique]
+    prerequisites:
+      - query: query-casts-spells
+        query-params:
+          casting: spell-type/arcane
+        minimum: 1
+        as-of: levels
 ---
 
 # Arcane Strike

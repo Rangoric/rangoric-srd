@@ -4,6 +4,17 @@ section: "Feats"
 prerequisites: "Ability to cast 4th-level spells."
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: minor-spell-expertise
+    name: "Minor Spell Expertise"
+    tags: [feat]
+    prerequisites:
+      - query: query-casts-spell-level
+        query-params:
+          casting: spellcasting
+          spell-level: 4
+        minimum: 1
+        as-of: levels
 ---
 
 # Minor Spell Expertise

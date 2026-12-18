@@ -42,12 +42,14 @@ decks:
 cards:
   - id: mesmerist-spellcasting
     name: "Mesmerist Spellcasting"
-    tags: [spellcasting, spellcasting/mesmerist, spellcasting-ability/charisma, unique, abstract]
+    tags: [spellcasting, spellcasting/mesmerist, spellcasting-ability/charisma, spell-type/psychic, unique, abstract]
     effects:
       - on: Mesmerist Caster Level
         type: levels
         magnitude: 1
       - override: query-mesmerist-caster-level
+      - override: query-mesmerist-caster-level-for
+      - override: query-mesmerist-casts-spell-level
   - id: query-mesmerist-caster-level
     name: "Mesmerist Caster Level"
     tags: [query]
@@ -57,6 +59,33 @@ cards:
         sum-of: [levels, untyped]
       - add-query: query-negative-level-penalty
       - at-least: 0
+  - id: query-mesmerist-caster-level-for
+    name: "Mesmerist Caster Level For"
+    tags: [query]
+    overrides: query-caster-level-for
+    params: [casting]
+    steps:
+      - count-cards-by-tags: [spellcasting/mesmerist, $casting]
+      - at-most: 1
+      - multiply-query: query-mesmerist-caster-level
+  - id: query-mesmerist-casts-spell-level
+    name: "Mesmerist Casts Spell Level"
+    tags: [query]
+    overrides: query-casts-spell-level
+    params: [casting, spell-level]
+    steps:
+      - count-cards-by-tags: [spellcasting/mesmerist, $casting]
+      - at-most: 1
+      - multiply-query: query-spell-level-reached
+        query-params:
+          highest-spell-level: Mesmerist Highest Spell Level
+          lowest-spell-level: 0
+          spell-level: $spell-level
+      - multiply-query: query-spell-level-score-met
+        query-params:
+          class: spellcasting/mesmerist
+          ability-for: spellcasting-ability-for/mesmerist
+          spell-level: $spell-level
   - id: mesmerist-spellcasting-1
     base: mesmerist-spellcasting
     name: "Mesmerist Spellcasting 1"

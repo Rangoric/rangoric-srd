@@ -80,12 +80,14 @@ decks:
 cards:
   - id: magus-spellcasting
     name: "Magus Spellcasting"
-    tags: [spellcasting, spellcasting/magus, spellcasting-ability/intelligence, unique, abstract]
+    tags: [spellcasting, spellcasting/magus, spellcasting-ability/intelligence, spell-type/arcane, unique, abstract]
     effects:
       - on: Magus Caster Level
         type: levels
         magnitude: 1
       - override: query-magus-caster-level
+      - override: query-magus-caster-level-for
+      - override: query-magus-casts-spell-level
   - id: query-magus-caster-level
     name: "Magus Caster Level"
     tags: [query]
@@ -95,6 +97,33 @@ cards:
         sum-of: [levels, untyped]
       - add-query: query-negative-level-penalty
       - at-least: 0
+  - id: query-magus-caster-level-for
+    name: "Magus Caster Level For"
+    tags: [query]
+    overrides: query-caster-level-for
+    params: [casting]
+    steps:
+      - count-cards-by-tags: [spellcasting/magus, $casting]
+      - at-most: 1
+      - multiply-query: query-magus-caster-level
+  - id: query-magus-casts-spell-level
+    name: "Magus Casts Spell Level"
+    tags: [query]
+    overrides: query-casts-spell-level
+    params: [casting, spell-level]
+    steps:
+      - count-cards-by-tags: [spellcasting/magus, $casting]
+      - at-most: 1
+      - multiply-query: query-spell-level-reached
+        query-params:
+          highest-spell-level: Magus Highest Spell Level
+          lowest-spell-level: 0
+          spell-level: $spell-level
+      - multiply-query: query-spell-level-score-met
+        query-params:
+          class: spellcasting/magus
+          ability-for: spellcasting-ability-for/magus
+          spell-level: $spell-level
   - id: magus-spellcasting-1
     base: magus-spellcasting
     name: "Magus Spellcasting 1"

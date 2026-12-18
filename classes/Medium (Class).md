@@ -47,12 +47,14 @@ decks:
 cards:
   - id: medium-spellcasting
     name: "Medium Spellcasting"
-    tags: [spellcasting, spellcasting/medium, spellcasting-ability/charisma, unique, abstract]
+    tags: [spellcasting, spellcasting/medium, spellcasting-ability/charisma, spell-type/psychic, unique, abstract]
     effects:
       - on: Medium Caster Level
         type: levels
         magnitude: 1
       - override: query-medium-caster-level
+      - override: query-medium-caster-level-for
+      - override: query-medium-casts-spell-level
   - id: query-medium-caster-level
     name: "Medium Caster Level"
     tags: [query]
@@ -62,6 +64,33 @@ cards:
         sum-of: [levels, untyped]
       - add-query: query-negative-level-penalty
       - at-least: 0
+  - id: query-medium-caster-level-for
+    name: "Medium Caster Level For"
+    tags: [query]
+    overrides: query-caster-level-for
+    params: [casting]
+    steps:
+      - count-cards-by-tags: [spellcasting/medium, $casting]
+      - at-most: 1
+      - multiply-query: query-medium-caster-level
+  - id: query-medium-casts-spell-level
+    name: "Medium Casts Spell Level"
+    tags: [query]
+    overrides: query-casts-spell-level
+    params: [casting, spell-level]
+    steps:
+      - count-cards-by-tags: [spellcasting/medium, $casting]
+      - at-most: 1
+      - multiply-query: query-spell-level-reached
+        query-params:
+          highest-spell-level: Medium Highest Spell Level
+          lowest-spell-level: 0
+          spell-level: $spell-level
+      - multiply-query: query-spell-level-score-met
+        query-params:
+          class: spellcasting/medium
+          ability-for: spellcasting-ability-for/medium
+          spell-level: $spell-level
   - id: medium-spellcasting-1
     base: medium-spellcasting
     name: "Medium Spellcasting 1"

@@ -4,6 +4,16 @@ section: "Feats"
 prerequisites: "Divine spellcaster, caster level 10th."
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: divine-interference
+    name: "Divine Interference"
+    tags: [feat, unique]
+    prerequisites:
+      - query: query-caster-level-for
+        query-params:
+          casting: spell-type/divine
+        minimum: 10
+        as-of: levels
 ---
 
 # Divine Interference

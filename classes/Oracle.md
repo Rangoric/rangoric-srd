@@ -71,12 +71,14 @@ decks:
 cards:
   - id: oracle-spellcasting
     name: "Oracle Spellcasting"
-    tags: [spellcasting, spellcasting/oracle, spellcasting-ability/charisma, unique, abstract]
+    tags: [spellcasting, spellcasting/oracle, spellcasting-ability/charisma, spell-type/divine, unique, abstract]
     effects:
       - on: Oracle Caster Level
         type: levels
         magnitude: 1
       - override: query-oracle-caster-level
+      - override: query-oracle-caster-level-for
+      - override: query-oracle-casts-spell-level
   - id: query-oracle-caster-level
     name: "Oracle Caster Level"
     tags: [query]
@@ -86,6 +88,33 @@ cards:
         sum-of: [levels, untyped]
       - add-query: query-negative-level-penalty
       - at-least: 0
+  - id: query-oracle-caster-level-for
+    name: "Oracle Caster Level For"
+    tags: [query]
+    overrides: query-caster-level-for
+    params: [casting]
+    steps:
+      - count-cards-by-tags: [spellcasting/oracle, $casting]
+      - at-most: 1
+      - multiply-query: query-oracle-caster-level
+  - id: query-oracle-casts-spell-level
+    name: "Oracle Casts Spell Level"
+    tags: [query]
+    overrides: query-casts-spell-level
+    params: [casting, spell-level]
+    steps:
+      - count-cards-by-tags: [spellcasting/oracle, $casting]
+      - at-most: 1
+      - multiply-query: query-spell-level-reached
+        query-params:
+          highest-spell-level: Oracle Highest Spell Level
+          lowest-spell-level: 0
+          spell-level: $spell-level
+      - multiply-query: query-spell-level-score-met
+        query-params:
+          class: spellcasting/oracle
+          ability-for: spellcasting-ability-for/oracle
+          spell-level: $spell-level
   - id: oracle-spellcasting-1
     base: oracle-spellcasting
     name: "Oracle Spellcasting 1"
