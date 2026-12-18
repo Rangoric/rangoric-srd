@@ -5,6 +5,21 @@ prerequisites: "Arcane Strike, ability to cast arcane spells."
 status: draft
 pi-review: 2026-11-06
 tags: [fighter-bonus]
+cards:
+  - id: riving-strike
+    name: "Riving Strike"
+    tags: [feat, fighter-bonus, magus-bonus, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: arcane-strike
+        count: 1
+        as-of: levels
+      - query: query-casts-spells
+        query-params:
+          casting: spell-type/arcane
+        minimum: 1
+        as-of: levels
 ---
 
 # Riving Strike

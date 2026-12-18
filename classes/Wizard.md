@@ -47,12 +47,14 @@ cards:
         for: language-draconic
   - id: wizard-spellcasting
     name: "Wizard Spellcasting"
-    tags: [spellcasting, spellcasting/wizard, spellcasting-ability/intelligence, unique, abstract]
+    tags: [spellcasting, spellcasting/wizard, spellcasting-ability/intelligence, spell-type/arcane, unique, abstract]
     effects:
       - on: Wizard Caster Level
         type: levels
         magnitude: 1
       - override: query-wizard-caster-level
+      - override: query-wizard-caster-level-for
+      - override: query-wizard-casts-spell-level
   - id: query-wizard-caster-level
     name: "Wizard Caster Level"
     tags: [query]
@@ -62,6 +64,33 @@ cards:
         sum-of: [levels, untyped]
       - add-query: query-negative-level-penalty
       - at-least: 0
+  - id: query-wizard-caster-level-for
+    name: "Wizard Caster Level For"
+    tags: [query]
+    overrides: query-caster-level-for
+    params: [casting]
+    steps:
+      - count-cards-by-tags: [spellcasting/wizard, $casting]
+      - at-most: 1
+      - multiply-query: query-wizard-caster-level
+  - id: query-wizard-casts-spell-level
+    name: "Wizard Casts Spell Level"
+    tags: [query]
+    overrides: query-casts-spell-level
+    params: [casting, spell-level]
+    steps:
+      - count-cards-by-tags: [spellcasting/wizard, $casting]
+      - at-most: 1
+      - multiply-query: query-spell-level-reached
+        query-params:
+          highest-spell-level: Wizard Highest Spell Level
+          lowest-spell-level: 0
+          spell-level: $spell-level
+      - multiply-query: query-spell-level-score-met
+        query-params:
+          class: spellcasting/wizard
+          ability-for: spellcasting-ability-for/wizard
+          spell-level: $spell-level
   - id: wizard-spellcasting-1
     base: wizard-spellcasting
     name: "Wizard Spellcasting 1"

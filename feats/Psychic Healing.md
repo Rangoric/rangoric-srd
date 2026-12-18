@@ -4,6 +4,22 @@ section: "Feats"
 prerequisites: "Cha 11, Psychic Sensitivity or the ability to cast psychic spells, Medicine 3 ranks."
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: psychic-healing
+    name: "Psychic Healing"
+    tags: [feat, unique]
+    prerequisites:
+      - query: query-charisma
+        minimum: 11
+        as-of: levels
+      - query: query-psychic-sensitivity-or-psychic-spells
+        minimum: 1
+        as-of: levels
+      - query: query-skill-ranks
+        query-params:
+          skill: Medicine
+        minimum: 3
+        as-of: levels
 ---
 
 # Psychic Healing

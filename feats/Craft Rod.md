@@ -5,6 +5,14 @@ prerequisites: "Caster level 9th."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item-creation]
+cards:
+  - id: craft-rod
+    name: "Craft Rod"
+    tags: [feat, item-creation, magus-bonus, sorcerer-bonus/starsoul, unique, wizard-bonus]
+    prerequisites:
+      - query: query-caster-level
+        minimum: 9
+        as-of: levels
 ---
 
 # Craft Rod

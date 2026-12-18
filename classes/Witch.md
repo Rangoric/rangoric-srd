@@ -51,12 +51,14 @@ decks:
 cards:
   - id: witch-spellcasting
     name: "Witch Spellcasting"
-    tags: [spellcasting, spellcasting/witch, spellcasting-ability/intelligence, unique, abstract]
+    tags: [spellcasting, spellcasting/witch, spellcasting-ability/intelligence, spell-type/arcane, unique, abstract]
     effects:
       - on: Witch Caster Level
         type: levels
         magnitude: 1
       - override: query-witch-caster-level
+      - override: query-witch-caster-level-for
+      - override: query-witch-casts-spell-level
   - id: query-witch-caster-level
     name: "Witch Caster Level"
     tags: [query]
@@ -66,6 +68,33 @@ cards:
         sum-of: [levels, untyped]
       - add-query: query-negative-level-penalty
       - at-least: 0
+  - id: query-witch-caster-level-for
+    name: "Witch Caster Level For"
+    tags: [query]
+    overrides: query-caster-level-for
+    params: [casting]
+    steps:
+      - count-cards-by-tags: [spellcasting/witch, $casting]
+      - at-most: 1
+      - multiply-query: query-witch-caster-level
+  - id: query-witch-casts-spell-level
+    name: "Witch Casts Spell Level"
+    tags: [query]
+    overrides: query-casts-spell-level
+    params: [casting, spell-level]
+    steps:
+      - count-cards-by-tags: [spellcasting/witch, $casting]
+      - at-most: 1
+      - multiply-query: query-spell-level-reached
+        query-params:
+          highest-spell-level: Witch Highest Spell Level
+          lowest-spell-level: 0
+          spell-level: $spell-level
+      - multiply-query: query-spell-level-score-met
+        query-params:
+          class: spellcasting/witch
+          ability-for: spellcasting-ability-for/witch
+          spell-level: $spell-level
   - id: witch-spellcasting-1
     base: witch-spellcasting
     name: "Witch Spellcasting 1"

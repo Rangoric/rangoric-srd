@@ -4,6 +4,17 @@ section: "Feats"
 prerequisites: "Caster level 5th, familiar class feature."
 status: draft
 pi-review: 2026-11-08
+cards:
+  - id: unfettered-familiar
+    name: "Unfettered Familiar"
+    tags: [feat]
+    prerequisites:
+      - query: query-caster-level
+        minimum: 5
+        as-of: levels
+      - query: query-familiar
+        minimum: 1
+        as-of: levels
 ---
 
 # Unfettered Familiar

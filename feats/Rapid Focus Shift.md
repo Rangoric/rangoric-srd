@@ -4,6 +4,17 @@ section: "Feats"
 prerequisites: "Caster level 5th, mental focus class feature."
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: rapid-focus-shift
+    name: "Rapid Focus Shift"
+    tags: [feat]
+    prerequisites:
+      - query: query-caster-level
+        minimum: 5
+        as-of: levels
+      - query: query-mental-focus-pool
+        minimum: 1
+        as-of: levels
 ---
 
 # Rapid Focus Shift

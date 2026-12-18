@@ -45,12 +45,14 @@ decks:
 cards:
   - id: ranger-spellcasting
     name: "Ranger Spellcasting"
-    tags: [spellcasting, spellcasting/ranger, spellcasting-ability/wisdom, unique, abstract]
+    tags: [spellcasting, spellcasting/ranger, spellcasting-ability/wisdom, spell-type/divine, unique, abstract]
     effects:
       - on: Ranger Caster Level
         type: levels
         magnitude: 1
       - override: query-ranger-caster-level
+      - override: query-ranger-caster-level-for
+      - override: query-ranger-casts-spell-level
   - id: query-ranger-caster-level
     name: "Ranger Caster Level"
     tags: [query]
@@ -60,6 +62,33 @@ cards:
         sum-of: [levels, untyped]
       - add-query: query-negative-level-penalty
       - at-least: 0
+  - id: query-ranger-caster-level-for
+    name: "Ranger Caster Level For"
+    tags: [query]
+    overrides: query-caster-level-for
+    params: [casting]
+    steps:
+      - count-cards-by-tags: [spellcasting/ranger, $casting]
+      - at-most: 1
+      - multiply-query: query-ranger-caster-level
+  - id: query-ranger-casts-spell-level
+    name: "Ranger Casts Spell Level"
+    tags: [query]
+    overrides: query-casts-spell-level
+    params: [casting, spell-level]
+    steps:
+      - count-cards-by-tags: [spellcasting/ranger, $casting]
+      - at-most: 1
+      - multiply-query: query-spell-level-reached
+        query-params:
+          highest-spell-level: Ranger Highest Spell Level
+          lowest-spell-level: 1
+          spell-level: $spell-level
+      - multiply-query: query-spell-level-score-met
+        query-params:
+          class: spellcasting/ranger
+          ability-for: spellcasting-ability-for/ranger
+          spell-level: $spell-level
   - id: ranger-spellcasting-4
     base: ranger-spellcasting
     name: "Ranger Spellcasting 4"
@@ -1037,6 +1066,16 @@ cards:
   - id: ranger-favored-terrain-water
     name: "Favored Terrain: Water"
     tags: [ranger-choice/favored-terrain, unique]
+  - id: query-favored-terrain # the favored terrains a ranger has chosen
+    name: "Favored Terrain"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: ranger-choice/favored-terrain
+  - id: query-favored-enemy # the favored enemies a ranger has chosen
+    name: "Favored Enemy"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: ranger-choice/favored-enemy
   - id: ranger-favored-enemy-bonus
     name: "Favored Enemy +2"
     pick-tags: ranger-choice/favored-enemy

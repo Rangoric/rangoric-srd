@@ -44,12 +44,14 @@ cards:
   - id: druid-spellcasting
     name: "Druid Spellcasting"
     applies-when-query: query-no-forbidden-armor
-    tags: [spellcasting, spellcasting/druid, spellcasting-ability/wisdom, unique, abstract]
+    tags: [spellcasting, spellcasting/druid, spellcasting-ability/wisdom, spell-type/divine, unique, abstract]
     effects:
       - on: Druid Caster Level
         type: levels
         magnitude: 1
       - override: query-druid-caster-level
+      - override: query-druid-caster-level-for
+      - override: query-druid-casts-spell-level
   - id: query-druid-caster-level
     name: "Druid Caster Level"
     tags: [query]
@@ -59,6 +61,33 @@ cards:
         sum-of: [levels, untyped]
       - add-query: query-negative-level-penalty
       - at-least: 0
+  - id: query-druid-caster-level-for
+    name: "Druid Caster Level For"
+    tags: [query]
+    overrides: query-caster-level-for
+    params: [casting]
+    steps:
+      - count-cards-by-tags: [spellcasting/druid, $casting]
+      - at-most: 1
+      - multiply-query: query-druid-caster-level
+  - id: query-druid-casts-spell-level
+    name: "Druid Casts Spell Level"
+    tags: [query]
+    overrides: query-casts-spell-level
+    params: [casting, spell-level]
+    steps:
+      - count-cards-by-tags: [spellcasting/druid, $casting]
+      - at-most: 1
+      - multiply-query: query-spell-level-reached
+        query-params:
+          highest-spell-level: Druid Highest Spell Level
+          lowest-spell-level: 0
+          spell-level: $spell-level
+      - multiply-query: query-spell-level-score-met
+        query-params:
+          class: spellcasting/druid
+          ability-for: spellcasting-ability-for/druid
+          spell-level: $spell-level
   - id: druid-spellcasting-1
     base: druid-spellcasting
     name: "Druid Spellcasting 1"

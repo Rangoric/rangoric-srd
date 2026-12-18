@@ -5,6 +5,19 @@ prerequisites: "Armor Proficiency (Light), caster level 3rd."
 status: draft
 pi-review: 2026-11-06
 tags: [fighter-bonus]
+cards:
+  - id: arcane-armor-training
+    name: "Arcane Armor Training"
+    tags: [feat, fighter-bonus, magus-bonus, sorcerer-bonus/rakshasa, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: armor-proficiency-light
+        count: 1
+        as-of: levels
+      - query: query-caster-level
+        minimum: 3
+        as-of: levels
 ---
 
 # Arcane Armor Training

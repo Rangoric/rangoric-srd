@@ -57,12 +57,14 @@ decks:
 cards:
   - id: antipaladin-spellcasting
     name: "Antipaladin Spellcasting"
-    tags: [spellcasting, spellcasting/antipaladin, spellcasting-ability/charisma, unique, abstract]
+    tags: [spellcasting, spellcasting/antipaladin, spellcasting-ability/charisma, spell-type/divine, unique, abstract]
     effects:
       - on: Antipaladin Caster Level
         type: levels
         magnitude: 1
       - override: query-antipaladin-caster-level
+      - override: query-antipaladin-caster-level-for
+      - override: query-antipaladin-casts-spell-level
   - id: query-antipaladin-caster-level
     name: "Antipaladin Caster Level"
     tags: [query]
@@ -72,6 +74,33 @@ cards:
         sum-of: [levels, untyped]
       - add-query: query-negative-level-penalty
       - at-least: 0
+  - id: query-antipaladin-caster-level-for
+    name: "Antipaladin Caster Level For"
+    tags: [query]
+    overrides: query-caster-level-for
+    params: [casting]
+    steps:
+      - count-cards-by-tags: [spellcasting/antipaladin, $casting]
+      - at-most: 1
+      - multiply-query: query-antipaladin-caster-level
+  - id: query-antipaladin-casts-spell-level
+    name: "Antipaladin Casts Spell Level"
+    tags: [query]
+    overrides: query-casts-spell-level
+    params: [casting, spell-level]
+    steps:
+      - count-cards-by-tags: [spellcasting/antipaladin, $casting]
+      - at-most: 1
+      - multiply-query: query-spell-level-reached
+        query-params:
+          highest-spell-level: Antipaladin Highest Spell Level
+          lowest-spell-level: 1
+          spell-level: $spell-level
+      - multiply-query: query-spell-level-score-met
+        query-params:
+          class: spellcasting/antipaladin
+          ability-for: spellcasting-ability-for/antipaladin
+          spell-level: $spell-level
   - id: antipaladin-spellcasting-4
     base: antipaladin-spellcasting
     name: "Antipaladin Spellcasting 4"

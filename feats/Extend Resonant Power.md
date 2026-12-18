@@ -4,6 +4,17 @@ section: "Feats"
 prerequisites: "Caster level 7th, mental focus class feature."
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: extend-resonant-power
+    name: "Extend Resonant Power"
+    tags: [feat]
+    prerequisites:
+      - query: query-caster-level
+        minimum: 7
+        as-of: levels
+      - query: query-mental-focus-pool
+        minimum: 1
+        as-of: levels
 ---
 
 # Extend Resonant Power

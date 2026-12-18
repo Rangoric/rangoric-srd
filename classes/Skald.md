@@ -105,12 +105,14 @@ decks:
 cards:
   - id: skald-spellcasting
     name: "Skald Spellcasting"
-    tags: [spellcasting, spellcasting/skald, spellcasting-ability/charisma, unique, abstract]
+    tags: [spellcasting, spellcasting/skald, spellcasting-ability/charisma, spell-type/arcane, unique, abstract]
     effects:
       - on: Skald Caster Level
         type: levels
         magnitude: 1
       - override: query-skald-caster-level
+      - override: query-skald-caster-level-for
+      - override: query-skald-casts-spell-level
   - id: query-skald-caster-level
     name: "Skald Caster Level"
     tags: [query]
@@ -120,6 +122,33 @@ cards:
         sum-of: [levels, untyped]
       - add-query: query-negative-level-penalty
       - at-least: 0
+  - id: query-skald-caster-level-for
+    name: "Skald Caster Level For"
+    tags: [query]
+    overrides: query-caster-level-for
+    params: [casting]
+    steps:
+      - count-cards-by-tags: [spellcasting/skald, $casting]
+      - at-most: 1
+      - multiply-query: query-skald-caster-level
+  - id: query-skald-casts-spell-level
+    name: "Skald Casts Spell Level"
+    tags: [query]
+    overrides: query-casts-spell-level
+    params: [casting, spell-level]
+    steps:
+      - count-cards-by-tags: [spellcasting/skald, $casting]
+      - at-most: 1
+      - multiply-query: query-spell-level-reached
+        query-params:
+          highest-spell-level: Skald Highest Spell Level
+          lowest-spell-level: 0
+          spell-level: $spell-level
+      - multiply-query: query-spell-level-score-met
+        query-params:
+          class: spellcasting/skald
+          ability-for: spellcasting-ability-for/skald
+          spell-level: $spell-level
   - id: skald-spellcasting-1
     base: skald-spellcasting
     name: "Skald Spellcasting 1"

@@ -5,6 +5,14 @@ prerequisites: "Caster level 5th."
 status: draft
 pi-review: 2026-11-10
 tags: [critical]
+cards:
+  - id: blighted-critical
+    name: "Blighted Critical"
+    tags: [feat, unique]
+    prerequisites:
+      - query: query-caster-level
+        minimum: 5
+        as-of: levels
 ---
 
 # Blighted Critical

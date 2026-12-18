@@ -4,6 +4,14 @@ section: "Feats"
 prerequisites: "Psychic Sensitivity or the ability to cast psychic spells."
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: third-eye
+    name: "Third Eye"
+    tags: [feat]
+    prerequisites:
+      - query: query-psychic-sensitivity-or-psychic-spells
+        minimum: 1
+        as-of: levels
 ---
 
 # Third Eye

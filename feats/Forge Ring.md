@@ -5,6 +5,14 @@ prerequisites: "Caster level 12th."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item-creation]
+cards:
+  - id: forge-ring
+    name: "Forge Ring"
+    tags: [feat, item-creation, magus-bonus, sorcerer-bonus/deep-earth, unique, wizard-bonus]
+    prerequisites:
+      - query: query-caster-level
+        minimum: 12
+        as-of: levels
 ---
 
 # Forge Ring

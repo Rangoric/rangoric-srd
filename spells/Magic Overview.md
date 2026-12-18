@@ -9,6 +9,32 @@ cards:
     tags: [query]
     steps:
       - add: 0
+  - id: query-caster-level-for # the best caster level among the classes whose rows carry `casting`
+    name: "Caster Level For"
+    tags: [query]
+    params: [casting]
+    steps:
+      - add: 0
+  - id: query-casts-spell-level # 1 when one of those classes can cast spells of `spell-level`, else 0
+    name: "Casts Spell Level"
+    tags: [query]
+    params: [casting, spell-level]
+    steps:
+      - add: 0
+  - id: query-casts-spells # 1 when one of those classes can cast any of its spells (its 0-level or its 1st-level)
+    name: "Casts Spells"
+    tags: [query]
+    params: [casting]
+    steps:
+      - add-query: query-casts-spell-level
+        query-params:
+          casting: $casting
+          spell-level: 0
+      - add-query: query-casts-spell-level
+        query-params:
+          casting: $casting
+          spell-level: 1
+      - at-most: 1
   - id: query-spells-known
     name: "Spells Known"
     tags: [query]

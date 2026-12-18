@@ -4,6 +4,14 @@ section: "Feats"
 prerequisites: "Psychic Sensitivity or ability to cast psychic spells."
 status: draft
 pi-review: 2026-11-17
+cards:
+  - id: spirit-sense
+    name: "Spirit Sense"
+    tags: [feat, unique]
+    prerequisites:
+      - query: query-psychic-sensitivity-or-psychic-spells
+        minimum: 1
+        as-of: levels
 ---
 
 # Spirit Sense

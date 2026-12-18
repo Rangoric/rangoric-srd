@@ -4,6 +4,20 @@ section: "Feats"
 prerequisites: "Int 13, ability to cast 1st-level paladin spells."
 status: draft
 pi-review: 2026-11-06
+cards:
+  - id: unsanctioned-knowledge
+    name: "Unsanctioned Knowledge"
+    tags: [feat, unique]
+    prerequisites:
+      - query: query-intelligence
+        minimum: 13
+        as-of: levels
+      - query: query-casts-spell-level
+        query-params:
+          casting: spellcasting/paladin
+          spell-level: 1
+        minimum: 1
+        as-of: levels
 ---
 
 # Unsanctioned Knowledge

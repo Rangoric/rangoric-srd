@@ -24,12 +24,14 @@ decks:
 cards:
   - id: adept-spellcasting
     name: "Adept Spellcasting"
-    tags: [spellcasting, spellcasting/adept, spellcasting-ability/wisdom, unique, abstract]
+    tags: [spellcasting, spellcasting/adept, spellcasting-ability/wisdom, spell-type/divine, unique, abstract]
     effects:
       - on: Adept Caster Level
         type: levels
         magnitude: 1
       - override: query-adept-caster-level
+      - override: query-adept-caster-level-for
+      - override: query-adept-casts-spell-level
   - id: query-adept-caster-level
     name: "Adept Caster Level"
     tags: [query]
@@ -39,6 +41,33 @@ cards:
         sum-of: [levels, untyped]
       - add-query: query-negative-level-penalty
       - at-least: 0
+  - id: query-adept-caster-level-for
+    name: "Adept Caster Level For"
+    tags: [query]
+    overrides: query-caster-level-for
+    params: [casting]
+    steps:
+      - count-cards-by-tags: [spellcasting/adept, $casting]
+      - at-most: 1
+      - multiply-query: query-adept-caster-level
+  - id: query-adept-casts-spell-level
+    name: "Adept Casts Spell Level"
+    tags: [query]
+    overrides: query-casts-spell-level
+    params: [casting, spell-level]
+    steps:
+      - count-cards-by-tags: [spellcasting/adept, $casting]
+      - at-most: 1
+      - multiply-query: query-spell-level-reached
+        query-params:
+          highest-spell-level: Adept Highest Spell Level
+          lowest-spell-level: 0
+          spell-level: $spell-level
+      - multiply-query: query-spell-level-score-met
+        query-params:
+          class: spellcasting/adept
+          ability-for: spellcasting-ability-for/adept
+          spell-level: $spell-level
   - id: adept-spellcasting-1
     base: adept-spellcasting
     name: "Adept Spellcasting 1"
