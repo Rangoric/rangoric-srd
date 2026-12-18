@@ -25,11 +25,16 @@ cards:
     name: "Elf Paragon"
     tags: [class-level, class-level/elf-paragon, level-slot, abstract, unique]
     prerequisites:
-      - query: query-card-by-id
-        query-params:
-          id: elf
-        minimum: 1
+      - query: query-elf-paragon-ancestry
+        count: 1
+        as-of: levels
     decks: [elf-paragon-features]
+  - id: query-elf-paragon-ancestry # who may take elf paragon levels: an elf, or a half-elf after a half-elf paragon level (Half-Elf Paragon's Divided Ancestry)
+    name: "Elf Paragon Ancestry"
+    tags: [query]
+    find:
+      - cards-by-template: elf
+      - cards-by-template: half-elf-paragon-divided-ancestry
   - id: elf-paragon-level-1
     base: elf-paragon-level-0
     name: "Elf Paragon 1"

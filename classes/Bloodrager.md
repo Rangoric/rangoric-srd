@@ -99,7 +99,7 @@ cards:
           class: spellcasting/bloodrager
           ability-for: spellcasting-ability-for/bloodrager
           spell-level: $spell-level
-  - id: bloodrager-spellcasting-4
+  - id: bloodrager-spellcasting-4 # 3 bloodrager levels, not 4: only a level that adds a level of an existing class (Half-Elf Paragon 2) holds it before Bloodrager 4, whose own Spellcasting deck is the first
     base: bloodrager-spellcasting
     name: "Bloodrager Spellcasting 4"
     decks: [bloodrager-spell-levels]
@@ -107,7 +107,7 @@ cards:
       - query: query-class-levels
         query-params:
           class: class-level/bloodrager
-        minimum: 4
+        minimum: 3
     effects:
       - on: Bloodrager Highest Spell Level
         type: base
