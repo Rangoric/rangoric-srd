@@ -25,7 +25,7 @@ cards:
         cards: [row-fortitude, row-reflex, row-will]
       - id: attacks
         name: "Attacks"
-        cards: [row-base-attack-bonus, row-melee, row-ranged, row-cmb, row-cmd]
+        cards: [row-base-attack-bonus, row-melee, row-ranged, row-cmb, row-cmd, row-weapon-attacks]
       - id: initiative
         name: "Initiative"
         cards: [row-initiative]
@@ -191,6 +191,15 @@ cards:
     name: "CMD"
     row: value
     query: query-cmd
+  - id: row-weapon-attacks
+    name: "Weapons"
+    row: attacks
+    deck: equipped
+    threat-query: query-weapon-threat
+    multiplier-query: query-weapon-multiplier
+    confirm-query: query-weapon-automatic-confirmation
+    hands-query: query-weapon-hands
+    nonlethal-query: query-weapon-nonlethal
   - id: row-initiative
     name: "Initiative"
     row: value
