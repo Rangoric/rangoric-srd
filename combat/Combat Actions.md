@@ -112,9 +112,112 @@ cards:
             query-params:
               id: shield-hand-used
             maximum: 0
+      - add-card: fighting-defensively # an attack made fighting defensively leaves its state for the round: the later attacks of a full attack and any attack of opportunity take it too
+        deck: buffs
+        prerequisites:
+          - query: query-weapon-fighting-defensively
+            about: hit
+            minimum: 1
+          - query: query-card-by-id
+            query-params:
+              id: fighting-defensively
+            maximum: 0
+      - add-card: rapid-shot-active # an attack made through Full Attack: Rapid Shot leaves its state for the round (feats/Rapid Shot)
+        deck: buffs
+        prerequisites:
+          - query: query-weapon-rapid-shot
+            about: hit
+            minimum: 1
+          - query: query-card-by-id
+            query-params:
+              id: rapid-shot-active
+            maximum: 0
   - id: action-attack
     base: action-attack-steps
+    tags: [starts-full-attack] # its attack can be a full attack's first
     action-type: standard
+  - id: action-full-attack-second # a later attack of a full attack, from base attack bonus +6, five lower than the one before
+    base: action-attack-steps
+    name: "Full Attack: Second Attack"
+    tags: [full-attack, iterative-attack]
+    action-type: full
+    effects:
+      - on: Attack
+        type: penalty
+        magnitude: -5
+        for: self
+    actor-prerequisites:
+      - query: query-base-attack-bonus
+        minimum: 6
+  - id: action-full-attack-third # from base attack bonus +11
+    base: action-attack-steps
+    name: "Full Attack: Third Attack"
+    tags: [full-attack, iterative-attack]
+    action-type: full
+    effects:
+      - on: Attack
+        type: penalty
+        magnitude: -10
+        for: self
+    actor-prerequisites:
+      - query: query-base-attack-bonus
+        minimum: 11
+  - id: action-full-attack-fourth # from base attack bonus +16
+    base: action-attack-steps
+    name: "Full Attack: Fourth Attack"
+    tags: [full-attack, iterative-attack]
+    action-type: full
+    effects:
+      - on: Attack
+        type: penalty
+        magnitude: -15
+        for: self
+    actor-prerequisites:
+      - query: query-base-attack-bonus
+        minimum: 16
+  - id: action-attack-fighting-defensively # an attack made fighting defensively, as a standard action or as a full attack's first
+    base: action-attack
+    name: "Attack: Fighting Defensively"
+    effects:
+      - on: Attack
+        type: penalty
+        magnitude: -4
+        for: self
+      - on: Fighting Defensively # the attack leaves Fighting Defensively (the Attack's Recoil)
+        type: base
+        magnitude: 1
+        for: self
+    actor-prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: fighting-defensively
+        maximum: 0
+  - id: fighting-defensively # until the start of the character's next turn: -4 on all attacks, +2 dodge to AC (+3 with 2 Acrobatics ranks)
+    name: "Fighting Defensively"
+    tags: [buff, unique]
+    effects:
+      - on: Attack
+        type: penalty
+        magnitude: -4
+      - on: AC
+        type: dodge
+        magnitude: 2
+      - on: AC # the 3rd point with 2 or more ranks in Acrobatics; dodge bonuses add up
+        type: dodge
+        magnitude: 1
+        conditional-when-query: query-acrobatics-fighting-defensively
+    scalars:
+      - id: duration-remaining
+        start: 1
+    each-round:
+      - count-down: duration-remaining
+  - id: query-weapon-fighting-defensively # 1 for an attack made through Attack: Fighting Defensively
+    name: "Fighting Defensively"
+    tags: [query]
+    steps:
+      - add-value: Fighting Defensively
+        best-of: [base]
+      - at-most: 1
   - id: action-move
     name: "Move"
     tags: [action]

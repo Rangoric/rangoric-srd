@@ -25,6 +25,14 @@ cards:
       - add-value: Acrobatics
         sum-of: [ranks]
       - at-most: 1
+  - id: query-acrobatics-fighting-defensively # 1 with 2 or more ranks in Acrobatics: the third point of dodge fighting defensively gives (a rank is a half, rounded down at the end)
+    name: "Acrobatics, Fighting Defensively"
+    tags: [query]
+    steps:
+      - add-value: Acrobatics
+        sum-of: [ranks]
+      - divide: 2
+      - at-most: 1
   - id: query-skill-acrobatics-class-bonus
     name: "Acrobatics Class Skill Bonus"
     tags: [query]
