@@ -851,7 +851,7 @@ cards:
     decks:
       - id: actions
         name: "Actions"
-        cards: [warpriest-fervor-heal-living]
+        cards: [warpriest-fervor-heal-living, warpriest-fervor-heal-living-self]
   - id: warpriest-fervor-negative
     name: "Fervor: Negative Energy"
     tags: [warpriest-choice/fervor]
@@ -863,11 +863,12 @@ cards:
     decks:
       - id: actions
         name: "Actions"
-        cards: [warpriest-fervor-heal-undead]
+        cards: [warpriest-fervor-heal-undead, warpriest-fervor-heal-undead-self]
   - id: warpriest-fervor-heal-living
     name: "Fervor: Heal the Living"
     tags: [action]
     action-type: standard
+    target: other # never the warpriest himself: healing himself is the swift card below
     target-prerequisites:
       - query: query-channel-living
         minimum: 1
@@ -884,6 +885,7 @@ cards:
     name: "Fervor: Heal Undead"
     tags: [action]
     action-type: standard
+    target: other # never the warpriest himself (an undead one): healing himself is the swift card below
     target-prerequisites:
       - query: query-channel-undead
         minimum: 1
@@ -896,6 +898,16 @@ cards:
     recoil:
       - spend: uses-spent
         of: warpriest-fervor
+  - id: warpriest-fervor-heal-living-self
+    base: warpriest-fervor-heal-living
+    name: "Fervor: Heal Yourself"
+    action-type: swift # a swift action when the warpriest targets himself
+    target: self
+  - id: warpriest-fervor-heal-undead-self
+    base: warpriest-fervor-heal-undead
+    name: "Fervor: Heal Yourself (Undead)"
+    action-type: swift # an evil warpriest who is himself undead
+    target: self
   - id: warpriest-channel-energy
     name: "Channel Energy"
     decks:

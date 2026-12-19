@@ -16,6 +16,11 @@ cards:
     scalars:
       - id: quantity
         start: 1
+    effects:
+      - on: Load Quicker # makes a Load one step quicker (a standard action becomes a move action, a move action a free action)
+        type: alchemical-cartridge
+        magnitude: 1
+        for: self
 ---
 
 # Dragon's Breath Cartridge

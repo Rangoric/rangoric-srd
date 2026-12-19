@@ -719,11 +719,12 @@ cards:
     decks:
       - id: actions
         name: "Actions"
-        cards: [paladin-lay-on-hands-heal]
+        cards: [paladin-lay-on-hands-heal, paladin-lay-on-hands-heal-self]
   - id: paladin-lay-on-hands-heal
     name: "Lay on Hands: Heal"
     tags: [action]
     action-type: standard
+    target: other # never the paladin herself: healing herself is the swift card below
     target-prerequisites:
       - query: query-channel-living
         minimum: 1
@@ -736,6 +737,11 @@ cards:
     recoil:
       - spend: uses-spent
         of: paladin-lay-on-hands
+  - id: paladin-lay-on-hands-heal-self
+    base: paladin-lay-on-hands-heal
+    name: "Lay on Hands: Heal Yourself"
+    action-type: swift # a swift action when the paladin targets herself
+    target: self
   - id: query-paladin-lay-on-hands-uses
     name: "Lay on Hands Uses"
     tags: [query]
