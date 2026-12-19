@@ -57,6 +57,11 @@ cards:
       - subtract-query: query-is-dying
       - subtract-query: query-is-dead
       - at-least: 0
+  - id: query-standard-action-damage # damage a standard action deals the character taking it, after the act: 1 while disabled
+    name: "Standard Action Damage"
+    tags: [query]
+    steps:
+      - add-query: query-is-disabled
   - id: query-nonlethal-damage
     name: "Nonlethal Damage"
     tags: [query]

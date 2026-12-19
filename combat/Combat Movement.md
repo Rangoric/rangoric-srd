@@ -15,6 +15,15 @@ cards:
       - add-value: Reach
         sum-of: [untyped] # a feature that lengthens it (Abnormal Reach)
       - at-least: 0
+  - id: query-default-base-speed # 30 feet while no card gives a base Speed (a character with no ancestry), else 0
+    name: "Default Base Speed"
+    tags: [query]
+    steps:
+      - add-value: Speed
+        best-of: [base] # an ancestry's base speed replaces the default
+      - at-most: 1
+      - multiply: -30
+      - add: 30
   - id: query-reach-by-size # 1, or 0 for a Tiny or smaller character
     name: "Has Natural Reach"
     tags: [query]
