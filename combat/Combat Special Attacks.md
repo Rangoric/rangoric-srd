@@ -45,6 +45,240 @@ cards:
       - multiply: -1
       - add: 1
       - at-least: 0
+  - id: attack-form-two-weapon # chosen with the round's first attack, whichever hand makes it: the full action, and the two-weapon penalties on it (Two-Weapon Fighting)
+    name: "Fight with Two Weapons"
+    tags: [attack-form]
+    action-type: full
+    action-tags: starts-full-attack
+    effects:
+      - on: Fighting With Two Weapons # this attack is made in a two-weapon round (query-weapon-two-weapon-round)
+        type: base
+        magnitude: 1
+        for: self
+      - on: Attack # the primary hand's penalty
+        type: penalty
+        magnitude: -6
+        for: self
+        for-query: query-weapon-two-weapon-primary
+      - on: Attack # the off hand's
+        type: penalty
+        magnitude: -10
+        for: self
+        for-query: query-weapon-off-hand
+      - on: Attack # a light off-hand weapon takes 2 off the off hand's
+        type: untyped
+        magnitude: 2
+        for: self
+        for-query: query-weapon-off-hand-light
+    actor-prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: two-weapon-fighting-active
+        maximum: 0
+    recoil:
+      - add-card: two-weapon-fighting-active
+        deck: buffs
+  - id: attack-form-light-off-hand # beside Fight with Two Weapons, when the off-hand weapon will be light: 2 off the primary hand's penalty
+    name: "Light Off-Hand Weapon"
+    tags: [attack-form]
+    action-tags: starts-full-attack
+    effects:
+      - on: Attack
+        type: untyped
+        magnitude: 2
+        for: self
+        for-query: query-weapon-two-weapon-primary
+      - on: Attack Barred # alone, it bars every attack: it is an addition to Fight with Two Weapons
+        type: base
+        magnitude: 1
+        for: self
+        for-query: query-weapon-not-two-weapon-round
+      - on: Attack Barred # an off-hand first attack must then be light
+        type: base
+        magnitude: 1
+        for: self
+        for-query: query-weapon-off-hand-not-light
+    recoil:
+      - add-card: light-off-hand-active
+        deck: buffs
+  - id: attack-form-double-as-one # beside Fight with Two Weapons, when the primary attacks use a double weapon in both hands and the off-hand attack takes no hand: it keeps Strength and a half
+    name: "Double Weapon as One"
+    tags: [attack-form]
+    action-tags: starts-full-attack
+    effects:
+      - on: Double As One
+        type: base
+        magnitude: 1
+        for: self
+      - on: Attack Barred # alone, it bars every attack: it is an addition to Fight with Two Weapons
+        type: base
+        magnitude: 1
+        for: self
+        for-query: query-weapon-not-two-weapon-round
+      - on: Attack Barred # the off hand is then not the double weapon's other end
+        type: base
+        magnitude: 1
+        for: self
+        for-query: query-weapon-off-hand-double
+    recoil:
+      - add-card: double-as-one-active
+        deck: buffs
+  - id: two-weapon-fighting-active # until the fighter's next round: -6 on every attack but the off hand's, which takes -10, 2 less for a light off-hand weapon
+    name: "Two-Weapon Fighting (active)"
+    tags: [buff, unique]
+    effects:
+      - on: Attack
+        type: penalty
+        magnitude: -6
+        for-query: query-weapon-two-weapon-primary
+      - on: Attack
+        type: penalty
+        magnitude: -10
+        for-query: query-weapon-off-hand
+      - on: Attack
+        type: untyped
+        magnitude: 2
+        for-query: query-weapon-off-hand-light
+    scalars:
+      - id: duration-remaining
+        start: 1
+    each-round:
+      - count-down: duration-remaining
+  - id: light-off-hand-active # until the fighter's next round: the off-hand weapon is light, as chosen
+    name: "Light Off-Hand Weapon (active)"
+    tags: [buff, unique]
+    effects:
+      - on: Attack
+        type: untyped
+        magnitude: 2
+        for-query: query-weapon-two-weapon-primary
+      - on: Attack Barred
+        type: base
+        magnitude: 1
+        for-query: query-weapon-off-hand-not-light
+    scalars:
+      - id: duration-remaining
+        start: 1
+    each-round:
+      - count-down: duration-remaining
+  - id: double-as-one-active # until the fighter's next round: the double weapon is one weapon with a no-hand off-hand attack
+    name: "Double Weapon as One (active)"
+    tags: [buff, unique]
+    effects:
+      - on: Attack Barred
+        type: base
+        magnitude: 1
+        for-query: query-weapon-off-hand-double
+    scalars:
+      - id: duration-remaining
+        start: 1
+    each-round:
+      - count-down: duration-remaining
+  - id: action-off-hand-attack-steps # what an off-hand attack is: an attack made in a two-weapon round with a weapon that is in an off hand; the base of every off-hand attack card
+    base: action-attack-steps
+    tags: [abstract, full-attack]
+    action-type: full
+    effects:
+      - on: Off-Hand
+        type: base
+        magnitude: 1
+        for: self
+      - on: Attack Barred # only in a two-weapon round: Two-Weapon Fighting (active) is on, or Fight with Two Weapons is named with this attack
+        type: base
+        magnitude: 1
+        for: self
+        for-query: query-weapon-not-two-weapon-round
+      - on: Attack Barred # a weapon held in two hands isn't in an off hand, but a double weapon's other end is
+        type: base
+        magnitude: 1
+        for: self
+        for-query: query-weapon-held-two-handed-not-double
+  - id: action-off-hand-attack # the one off-hand attack a full attack may start with ("you can strike with either weapon first")
+    base: action-off-hand-attack-steps
+    name: "Two-Weapon Fighting: Off-Hand Attack"
+    tags: [starts-full-attack]
+  - id: query-weapon-off-hand # 1 for an attack made through an off-hand attack card
+    name: "Off-Hand"
+    tags: [query]
+    steps:
+      - add-value: Off-Hand
+        best-of: [base]
+      - at-most: 1
+  - id: query-weapon-two-weapon-round # 1 for an attack made in a two-weapon round: Fight with Two Weapons' own, or while Two-Weapon Fighting (active) is on
+    name: "Two-Weapon Round"
+    tags: [query]
+    steps:
+      - add-value: Fighting With Two Weapons
+        best-of: [base]
+      - add-query: query-card-by-id
+        query-params:
+          id: two-weapon-fighting-active
+      - at-most: 1
+  - id: query-weapon-not-two-weapon-round # 1 for an attack made outside a two-weapon round
+    name: "Not a Two-Weapon Round"
+    tags: [query]
+    steps:
+      - add: 1
+      - subtract-query: query-weapon-two-weapon-round
+  - id: query-weapon-two-weapon-primary # 1 for an attack made in a two-weapon round with the primary hand
+    name: "Primary Hand in a Two-Weapon Round"
+    tags: [query]
+    steps:
+      - add-query: query-weapon-two-weapon-round
+      - subtract-query: query-weapon-off-hand
+      - at-least: 0
+  - id: query-weapon-off-hand-light # 1 for an off-hand attack with a light weapon: light for its wielder (an unarmed strike always is), a double weapon's other end, a dart or shuriken
+    name: "Off-Hand Weapon Is Light"
+    tags: [query]
+    steps:
+      - add: 1
+      - subtract-query: query-weapon-effort
+      - at-least: 0
+      - at-most: 1
+      - multiply-query: query-weapon-effort-shifts # a weapon with no effort tag isn't light by it
+      - count-subject-tags: double
+      - count-subject-tags: two-weapon-light
+      - at-most: 1
+      - multiply-query: query-weapon-off-hand
+  - id: query-weapon-off-hand-not-light # 1 for an off-hand attack with a weapon that isn't light
+    name: "Off-Hand Weapon Isn't Light"
+    tags: [query]
+    steps:
+      - add-query: query-weapon-off-hand
+      - subtract-query: query-weapon-off-hand-light
+      - at-least: 0
+  - id: query-weapon-held-two-handed-not-double # 1 for a weapon held in two hands that isn't a double weapon
+    name: "Held in Two Hands, Not Double"
+    tags: [query]
+    steps:
+      - count-subject-tags: double
+      - multiply: -1
+      - add-query: query-weapon-held-two-handed
+      - at-least: 0
+  - id: query-weapon-double-as-one # 1 for an attack made with Double Weapon as One: its own, or while its state is on
+    name: "Double Weapon as One"
+    tags: [query]
+    steps:
+      - add-value: Double As One
+        best-of: [base]
+      - add-query: query-card-by-id
+        query-params:
+          id: double-as-one-active
+      - at-most: 1
+  - id: query-weapon-off-hand-double # 1 for an off-hand attack with a double weapon
+    name: "Off Hand Is a Double Weapon"
+    tags: [query]
+    steps:
+      - count-subject-tags: double
+      - multiply-query: query-weapon-off-hand
+  - id: query-weapon-two-weapon-double # 1 for a double weapon in a two-weapon round that isn't one weapon: neither end is wielded two-handed
+    name: "Double Weapon as Two"
+    tags: [query]
+    steps:
+      - count-subject-tags: double
+      - multiply-query: query-weapon-two-weapon-round
+      - subtract-query: query-weapon-double-as-one
+      - at-least: 0
 ---
 
 ## Combat

@@ -5,6 +5,34 @@ prerequisites: "Dex 17, Two-Weapon Fighting, base attack bonus +6."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+cards:
+  - id: improved-two-weapon-fighting
+    name: "Improved Two-Weapon Fighting"
+    tags: [combat-style-level/two-weapon-6, combat-style/two-weapon, feat, fighter-bonus, magus-bonus, unique]
+    prerequisites:
+      - query: query-dexterity
+        minimum: 17
+        as-of: levels
+      - query: query-card-by-id
+        query-params:
+          id: two-weapon-fighting
+        count: 1
+        as-of: levels
+      - query: query-base-attack-bonus
+        minimum: 6
+        as-of: levels
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [improved-two-weapon-fighting-attack]
+  - id: improved-two-weapon-fighting-attack # the second attack with the off-hand weapon, five lower than the first
+    base: action-off-hand-attack-steps
+    name: "Two-Weapon Fighting: Second Off-Hand Attack"
+    effects:
+      - on: Attack
+        type: penalty
+        magnitude: -5
+        for: self
 ---
 
 # Improved Two-Weapon Fighting
