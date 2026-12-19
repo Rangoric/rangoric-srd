@@ -16,7 +16,7 @@ tags: [item, weapon-group/light-blades]
 cards:
   - id: fixed-razor
     name: "Fixed Razor"
-    tags: [item, weapon, held, simple, light-weapon, melee, weapon-group/light-blades]
+    tags: [item, weapon, held, simple, light-weapon, melee, unarmed, weapon-group/light-blades]
     settable-values: [size, uses]
     weight: 5
     cost: 30

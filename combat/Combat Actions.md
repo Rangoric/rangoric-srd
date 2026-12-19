@@ -9,10 +9,9 @@ cards:
     tags: [query]
     find:
       - cards-by-tags: action
-  - id: action-attack
+  - id: action-attack-steps # what an attack action does, shared by the Attack and the Attack of Opportunity (a card on the Attack would inherit its action type)
     name: "Attack"
-    tags: [action]
-    action-type: standard
+    tags: [action, abstract]
     do:
       - id: hit
         attack: equipped
@@ -113,6 +112,9 @@ cards:
             query-params:
               id: shield-hand-used
             maximum: 0
+  - id: action-attack
+    base: action-attack-steps
+    action-type: standard
   - id: action-move
     name: "Move"
     tags: [action]
@@ -140,6 +142,13 @@ cards:
         capacity:
           - tag: item
             value: unlimited
+  - id: query-weapon-considered-armed # 1 for an attack whose wielder is considered armed (Improved Unarmed Strike); asked about an attack
+    name: "Considered Armed"
+    tags: [query]
+    steps:
+      - add-value: Considered Armed
+        best-of: [base]
+      - at-most: 1
 ---
 
 ## Combat
