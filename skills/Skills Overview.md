@@ -383,6 +383,13 @@ cards:
       - add-query: query-strength-modifier
       - add-query: query-negative-level-penalty
       - add-query: query-condition-penalty
+  - id: query-constitution-check # a Constitution check's bonus (Ability Checks): the Constitution modifier, less negative levels and the shaken and sickened penalties
+    name: "Constitution Check"
+    tags: [query]
+    steps:
+      - add-query: query-constitution-modifier
+      - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
 ---
 
 ## Skills

@@ -7,6 +7,9 @@ cards:
   - id: endurance
     name: "Endurance"
     tags: [bloodrager-bonus/destined, bloodrager-bonus/undead, feat, sorcerer-bonus/accursed, sorcerer-bonus/boreal, sorcerer-bonus/destined, sorcerer-bonus/imperious, sorcerer-bonus/starsoul, sorcerer-bonus/undead, sorcerer-bonus/verdant, unique]
+    on: Constitution Check To Continue Running
+    type: untyped
+    magnitude: 4
 ---
 
 # Endurance
