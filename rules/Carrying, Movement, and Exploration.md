@@ -12,12 +12,13 @@ cards:
       - multiply: -5
       - add-query: query-speed-after-first-armor-step
       - divide-query: query-speed-divisor # half speed (entangled), rounded down
-  - id: query-speed-divisor # 2 while a card halves the character's speed, else 1
+  - id: query-speed-divisor # 2 while a card halves the character's speed or he is disabled, else 1
     name: "Speed Divisor"
     tags: [query]
     steps:
       - add: 1
       - count-cards-by-tags: half-speed
+      - add-query: query-is-disabled # a disabled character moves at half speed (rules/Special Abilities and Conditions)
       - at-most: 2
   - id: query-run-multiplier
     name: "Run Multiplier"
@@ -54,6 +55,7 @@ cards:
       - add-value: Speed
         best-of: [base, enhancement]
         sum-of: [untyped, penalty]
+      - add-query: query-default-base-speed # 30 feet with no ancestry (combat/Combat Movement)
       - add-query: query-monk-fast-movement
       - multiply-query: query-not-overloaded # overloaded, 5 feet whatever the base speed
       - add-query: query-overloaded-speed
