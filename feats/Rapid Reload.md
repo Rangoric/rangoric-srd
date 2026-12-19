@@ -5,6 +5,21 @@ prerequisites: "Weapon Proficiency (crossbow type chosen) or Exotic Weapon Profi
 status: draft
 pi-review: 2026-11-10
 tags: [fighter-bonus]
+cards:
+  - id: rapid-reload
+    name: "Rapid Reload"
+    tags: [feat, fighter-bonus, unique]
+    pick-tags: [weapon, weapon-group/firearms] # a type of firearm; crossbows join when their loading is carded
+    prerequisites:
+      - query: query-weapon-proficient
+        about: pick
+        minimum: 1
+        as-of: levels
+    effects:
+      - on: Load Quicker # a Load of the firearm picked is one step quicker: a one-handed firearm's move action, a two-handed firearm's standard action
+        type: rapid-reload
+        magnitude: 1
+        for: pick
 ---
 
 # Rapid Reload

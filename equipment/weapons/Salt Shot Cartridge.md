@@ -25,6 +25,10 @@ cards:
         type: untyped
         magnitude: 1
         for: self
+      - on: Load Quicker # makes a Load one step quicker (a standard action becomes a move action, a move action a free action)
+        type: alchemical-cartridge
+        magnitude: 1
+        for: self
 ---
 
 # Salt Shot Cartridge
