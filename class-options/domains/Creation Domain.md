@@ -10,11 +10,10 @@ cards:
   - id: creation-domain
     name: "Creation Domain"
     tags: [option-type/domain, cleric-domain, domain/creation, unique]
-    effects:
-      - on: Caster Level
-        type: untyped
-        magnitude: 2
-        for-tags: subschool/creation
+    on: Caster Level
+    type: untyped
+    magnitude: 2
+    for-tags: subschool/creation
 ---
 
 # Creation Domain

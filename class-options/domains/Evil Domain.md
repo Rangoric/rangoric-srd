@@ -22,11 +22,10 @@ cards:
   - id: evil-domain-granted-power
     name: "Evil Domain (Granted Power)"
     tags: [option-type/domain, cleric-domain, domain/evil, unique]
-    effects:
-      - on: Caster Level
-        type: untyped
-        magnitude: 1
-        for-tags: evil
+    on: Caster Level
+    type: untyped
+    magnitude: 1
+    for-tags: evil
   - id: evil-domain-touch-of-evil
     name: "Touch of Evil"
     tags: [domain-power]

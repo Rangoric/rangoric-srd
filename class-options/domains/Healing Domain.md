@@ -22,11 +22,10 @@ cards:
   - id: healing-domain-granted-power
     name: "Healing Domain (Granted Power)"
     tags: [option-type/domain, cleric-domain, domain/healing, unique]
-    effects:
-      - on: Caster Level
-        type: untyped
-        magnitude: 1
-        for-tags: subschool/healing
+    on: Caster Level
+    type: untyped
+    magnitude: 1
+    for-tags: subschool/healing
   - id: healing-domain-rebuke-death
     name: "Rebuke Death"
     tags: [domain-power]

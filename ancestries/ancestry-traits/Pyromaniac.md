@@ -11,11 +11,10 @@ cards:
   - id: gnome-pyromaniac # the spells part only: +1 caster level for fire spells; the powers part (Fire domain, fire elemental bloodline, flame revelations, fire bombs) is not carded yet
     name: "Pyromaniac"
     tags: [ancestry-slot/gnome-illusion-resistance, ancestry-slot/gnome-gnome-magic]
-    effects:
-      - on: Caster Level
-        type: untyped
-        magnitude: 1
-        for-tags: fire
+    on: Caster Level
+    type: untyped
+    magnitude: 1
+    for-tags: fire
 ---
 
 # Pyromaniac

@@ -22,11 +22,10 @@ cards:
   - id: ancestor-final-revelation
     name: "Final Revelation (Ancestor)"
     tags: [oracle-final-revelation/ancestor]
-    effects:
-      - on: Caster Level
-        type: untyped
-        magnitude: 4
-        for-tags: school/divination
+    on: Caster Level
+    type: untyped
+    magnitude: 4
+    for-tags: school/divination
 ---
 
 # Ancestor Mystery
