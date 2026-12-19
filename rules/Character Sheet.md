@@ -31,7 +31,7 @@ cards:
         cards: [row-initiative]
       - id: movement
         name: "Movement"
-        cards: [row-speed, row-running-speed, row-weight-carried, row-load, row-heavy-load-limit, row-lift-off-ground, row-push-or-drag]
+        cards: [row-speed, row-running-speed, row-reach, row-weight-carried, row-load, row-heavy-load-limit, row-lift-off-ground, row-push-or-drag]
       - id: skills
         name: "Skills"
         cards: [row-armor-check-penalty, row-skill-athletics, row-skill-perception, row-skill-stealth]
@@ -203,6 +203,10 @@ cards:
     name: "Running Speed"
     row: value
     query: query-running-speed
+  - id: row-reach
+    name: "Reach"
+    row: value
+    query: query-reach
   - id: row-weight-carried
     name: "Weight Carried (tenths of a lb.)"
     row: value

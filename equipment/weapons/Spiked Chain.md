@@ -17,7 +17,7 @@ tags: [item, weapon-group/flails]
 cards:
   - id: spiked-chain
     name: "Spiked Chain"
-    tags: [item, weapon, held, exotic, two-handed, melee, finesse, reach, disarm, trip, weapon-group/flails]
+    tags: [item, weapon, held, exotic, two-handed, melee, finesse, reach, reach-adjacent, disarm, trip, weapon-group/flails]
     uses: 2
     settable-values: [size, uses]
     weight: 100

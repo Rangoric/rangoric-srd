@@ -95,6 +95,9 @@ cards:
   - id: ogre-reach
     name: "Reach"
     tags: [ancestry-slot/ogre-reach]
+    on: Reach
+    type: base
+    magnitude: 10
   - id: ogre-languages
     name: "Languages"
     tags: [ancestry-slot/ogre-languages]
