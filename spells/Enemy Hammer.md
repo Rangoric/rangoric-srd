@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Enemy Hammer"
     tags: [spell-level/occultist-6, spell-level/psychic-6, spell-level/sorcerer-wizard-6, spell-level/spiritualist-6, school/transmutation]
+    action-type: standard
 ---
 
 # Enemy Hammer

@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Wall of Iron"
     tags: [spell-level/magus-6, spell-level/occultist-6, spell-level/sorcerer-wizard-6, spell-level/summoner-6, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Wall of Iron

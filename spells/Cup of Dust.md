@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Cup of Dust"
     tags: [spell-level/druid-3, spell-level/hunter-3, spell-level/mesmerist-3, spell-level/occultist-3, spell-level/psychic-3, spell-level/witch-3, school/transmutation, curse]
+    action-type: standard
 ---
 
 # Cup of Dust

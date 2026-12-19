@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Groundswell"
     tags: [spell-level/cleric-2, spell-level/druid-2, spell-level/hunter-2, spell-level/magus-2, spell-level/ranger-2, school/transmutation, earth]
+    action-type: standard
 ---
 
 # Groundswell

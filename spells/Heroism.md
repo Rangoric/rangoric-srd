@@ -34,6 +34,7 @@ cards:
     base: spell
     name: "Heroism"
     tags: [spell-level/alchemist-3, spell-level/bard-2, spell-level/bloodrager-3, spell-level/inquisitor-3, spell-level/medium-2, spell-level/psychic-3, spell-level/skald-2, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, spell-level/summoner-3, spell-level/witch-3, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Heroism

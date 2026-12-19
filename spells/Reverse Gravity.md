@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Reverse Gravity"
     tags: [spell-level/druid-8, spell-level/psychic-7, spell-level/sorcerer-wizard-7, school/transmutation]
+    action-type: standard
 ---
 
 # Reverse Gravity

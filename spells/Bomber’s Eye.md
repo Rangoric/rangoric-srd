@@ -18,6 +18,7 @@ cards:
     base: spell
     name: "Bomber’s Eye"
     tags: [spell-level/alchemist-1, school/transmutation]
+    action-type: standard
 ---
 
 # Bomber’s Eye

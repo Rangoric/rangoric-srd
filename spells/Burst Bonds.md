@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Burst Bonds"
     tags: [spell-level/inquisitor-1, school/evocation]
+    action-type: standard
 ---
 
 # Burst Bonds

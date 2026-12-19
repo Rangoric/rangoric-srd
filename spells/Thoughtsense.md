@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Thoughtsense"
     tags: [spell-level/medium-4, spell-level/mesmerist-4, spell-level/psychic-4, spell-level/sorcerer-wizard-5, spell-level/spiritualist-4, school/divination, mind-affecting]
+    action-type: standard
 ---
 
 # Thoughtsense

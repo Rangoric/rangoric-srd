@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Righteous Vigor"
     tags: [spell-level/inquisitor-3, spell-level/paladin-2, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Righteous Vigor

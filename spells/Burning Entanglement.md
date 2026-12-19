@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Burning Entanglement"
     tags: [spell-level/druid-3, spell-level/hunter-3, spell-level/ranger-3, spell-level/witch-3, school/evocation]
+    action-type: standard
 ---
 
 # Burning Entanglement

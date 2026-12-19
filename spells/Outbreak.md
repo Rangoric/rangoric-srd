@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Outbreak"
     tags: [spell-level/antipaladin-2, spell-level/bloodrager-3, spell-level/cleric-2, spell-level/druid-2, spell-level/hunter-2, spell-level/sorcerer-wizard-3, school/necromancy]
+    action-type: standard
 ---
 
 # Outbreak

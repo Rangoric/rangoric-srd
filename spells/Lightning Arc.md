@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Lightning Arc"
     tags: [spell-level/sorcerer-wizard-5, school/evocation, electricity]
+    action-type: standard
 ---
 
 # Lightning Arc

@@ -63,6 +63,7 @@ cards:
   - id: water-cold-blast
     name: "Cold Blast"
     tags: [arcane-school-power, action]
+    action-type: standard
     target: area
     scalars:
       - id: uses-spent

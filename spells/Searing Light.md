@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Searing Light"
     tags: [spell-level/cleric-3, spell-level/inquisitor-3, school/evocation]
+    action-type: standard
 ---
 
 # Searing Light

@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Hex Ward"
     tags: [spell-level/inquisitor-1, spell-level/occultist-1, spell-level/shaman-1, spell-level/witch-1, school/abjuration]
+    action-type: standard
 ---
 
 # Hex Ward

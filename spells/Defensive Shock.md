@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Defensive Shock"
     tags: [spell-level/alchemist-2, spell-level/bloodrager-2, spell-level/magus-2, spell-level/occultist-2, spell-level/sorcerer-wizard-2, school/evocation, electricity]
+    action-type: standard
 ---
 
 # Defensive Shock

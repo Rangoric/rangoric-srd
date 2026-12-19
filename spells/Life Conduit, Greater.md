@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Life Conduit, Greater"
     tags: [spell-level/summoner-5, school/conjuration, subschool/healing]
+    action-type: standard
 ---
 
 # Life Conduit, Greater

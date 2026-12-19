@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Unholy Ice"
     tags: [spell-level/cleric-5, evil, school/transmutation, cold, water]
+    action-type: standard
 ---
 
 # Unholy Ice

@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Ki Leech"
     tags: [spell-level/cleric-3, spell-level/psychic-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, evil, school/necromancy]
+    action-type: standard
 ---
 
 # Ki Leech

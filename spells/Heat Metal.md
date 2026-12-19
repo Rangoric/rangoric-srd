@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Heat Metal"
     tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/occultist-2, spell-level/psychic-2, school/transmutation, fire]
+    action-type: standard
 ---
 
 # Heat Metal

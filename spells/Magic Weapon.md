@@ -32,6 +32,7 @@ cards:
     base: spell
     name: "Magic Weapon"
     tags: [spell-level/antipaladin-1, spell-level/bloodrager-1, spell-level/cleric-1, spell-level/faerie-hunter-1, spell-level/inquisitor-1, spell-level/magus-1, spell-level/mortal-slayer-1, spell-level/occultist-1, spell-level/paladin-1, spell-level/shaman-1, spell-level/sorcerer-wizard-1, school/transmutation]
+    action-type: standard
 ---
 
 # Magic Weapon

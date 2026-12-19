@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Blade Barrier"
     tags: [spell-level/cleric-6, spell-level/inquisitor-6, spell-level/occultist-6, spell-level/psychic-6, school/evocation, force]
+    action-type: standard
 ---
 
 # Blade Barrier

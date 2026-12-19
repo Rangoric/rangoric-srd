@@ -27,6 +27,7 @@ cards:
   - id: revelation-channel-heal
     name: "Channel Positive Energy: Heal the Living"
     tags: [action]
+    action-type: standard
     target: area
     actor-may-be-target: true
     target-prerequisites:
@@ -44,6 +45,7 @@ cards:
   - id: revelation-channel-harm
     name: "Channel Positive Energy: Harm Undead"
     tags: [action]
+    action-type: standard
     target: area
     actor-may-be-target: true
     target-prerequisites:

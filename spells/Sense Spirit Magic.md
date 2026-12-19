@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Sense Spirit Magic"
     tags: [spell-level/shaman-1, school/divination]
+    action-type: standard
 ---
 
 # Sense Spirit Magic

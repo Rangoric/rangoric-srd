@@ -30,6 +30,7 @@ cards:
     base: spell
     name: "Contagion"
     tags: [spell-level/antipaladin-3, spell-level/bloodrager-4, spell-level/cleric-3, spell-level/druid-3, spell-level/hunter-3, spell-level/sorcerer-wizard-4, evil, school/necromancy, disease]
+    action-type: standard
 ---
 
 # Contagion

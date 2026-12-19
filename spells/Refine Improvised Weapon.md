@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Refine Improvised Weapon"
     tags: [spell-level/cleric-1, spell-level/hunter-1, spell-level/inquisitor-1, spell-level/occultist-1, spell-level/ranger-1, spell-level/sorcerer-wizard-1, school/transmutation]
+    action-type: standard
 ---
 
 # Refine Improvised Weapon

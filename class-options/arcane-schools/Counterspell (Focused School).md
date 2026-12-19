@@ -33,6 +33,7 @@ cards:
   - id: counterspell-disruption
     name: "Disruption"
     tags: [arcane-school-power, action]
+    action-type: standard
     scalars:
       - id: uses-spent
         max: query-arcane-school-power-uses

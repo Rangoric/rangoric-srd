@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Emotive Block"
     tags: [spell-level/mesmerist-2, spell-level/psychic-3, spell-level/spiritualist-2, school/enchantment, subschool/compulsion, emotion, mind-affecting]
+    action-type: standard
 ---
 
 # Emotive Block

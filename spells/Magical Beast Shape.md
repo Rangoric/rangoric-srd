@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Magical Beast Shape"
     tags: [spell-level/sorcerer-wizard-7, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Magical Beast Shape

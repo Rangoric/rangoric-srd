@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Ardor’s Onslaught"
     tags: [spell-level/cleric-4, spell-level/inquisitor-4, school/evocation]
+    action-type: standard
 ---
 
 # Ardor’s Onslaught

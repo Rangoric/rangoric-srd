@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Status, Greater"
     tags: [school/divination]
+    action-type: standard
 ---
 
 # Status, Greater

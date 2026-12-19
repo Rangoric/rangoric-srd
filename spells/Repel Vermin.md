@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Repel Vermin"
     tags: [spell-level/bard-4, spell-level/cleric-4, spell-level/druid-4, spell-level/hunter-3, spell-level/ranger-3, spell-level/shaman-4, spell-level/skald-4, spell-level/totem-mage-4, school/abjuration]
+    action-type: standard
 ---
 
 # Repel Vermin

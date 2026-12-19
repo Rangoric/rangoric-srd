@@ -31,6 +31,7 @@ cards:
     base: spell
     name: "Aid"
     tags: [spell-level/alchemist-2, spell-level/cleric-2, spell-level/inquisitor-2, spell-level/medium-2, spell-level/shaman-2, spell-level/spiritualist-2, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Aid

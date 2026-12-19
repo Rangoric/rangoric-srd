@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Blasphemy"
     tags: [spell-level/cleric-7, spell-level/inquisitor-6, evil, school/evocation, sonic]
+    action-type: standard
 ---
 
 # Blasphemy

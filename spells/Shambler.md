@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Shambler"
     tags: [spell-level/druid-9, spell-level/shaman-9, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Shambler

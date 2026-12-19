@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Dismissal"
     tags: [spell-level/cleric-4, spell-level/inquisitor-4, spell-level/medium-4, spell-level/occultist-4, spell-level/psychic-5, spell-level/shaman-4, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, spell-level/summoner-5, school/abjuration]
+    action-type: standard
 ---
 
 # Dismissal

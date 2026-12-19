@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Consecrate"
     tags: [spell-level/cleric-2, spell-level/inquisitor-2, good, school/evocation]
+    action-type: standard
 ---
 
 # Consecrate

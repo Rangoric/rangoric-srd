@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Explosion of Rot"
     tags: [spell-level/druid-4, spell-level/hunter-4, school/necromancy]
+    action-type: standard
 ---
 
 # Explosion of Rot

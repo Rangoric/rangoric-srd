@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Blessed Fist"
     tags: [spell-level/cleric-1, spell-level/paladin-1, good, school/transmutation]
+    action-type: standard
 ---
 
 # Blessed Fist

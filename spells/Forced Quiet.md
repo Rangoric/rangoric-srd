@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Forced Quiet"
     tags: [spell-level/bard-1, spell-level/inquisitor-1, spell-level/mesmerist-1, spell-level/psychic-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/transmutation, sonic]
+    action-type: standard
 ---
 
 # Forced Quiet

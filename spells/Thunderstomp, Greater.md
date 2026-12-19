@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Thunderstomp, Greater"
     tags: [spell-level/bloodrager-3, spell-level/druid-3, spell-level/hunter-3, spell-level/magus-3, spell-level/ranger-3, spell-level/sorcerer-wizard-3, school/evocation, earth]
+    action-type: standard
 ---
 
 # Thunderstomp, Greater

@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Cloak of Chaos"
     tags: [spell-level/cleric-8, chaotic, school/abjuration]
+    action-type: standard
 ---
 
 # Cloak of Chaos

@@ -32,6 +32,7 @@ cards:
     base: spell
     name: "Overwhelming Presence"
     tags: [spell-level/bard-6, spell-level/cleric-9, spell-level/inquisitor-6, spell-level/mesmerist-6, spell-level/psychic-4, spell-level/skald-6, spell-level/sorcerer-wizard-9, school/enchantment, subschool/compulsion, emotion, mind-affecting]
+    action-type: standard
 ---
 
 # Overwhelming Presence

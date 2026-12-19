@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Hypercognition"
     tags: [spell-level/alchemist-3, spell-level/bard-3, spell-level/medium-2, spell-level/psychic-2, spell-level/skald-3, spell-level/sorcerer-wizard-4, school/divination]
+    action-type: standard
 ---
 
 # Hypercognition

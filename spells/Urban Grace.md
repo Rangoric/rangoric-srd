@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Urban Grace"
     tags: [spell-level/alchemist-1, spell-level/bard-1, spell-level/hunter-1, spell-level/ranger-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/transmutation]
+    action-type: standard
 ---
 
 # Urban Grace

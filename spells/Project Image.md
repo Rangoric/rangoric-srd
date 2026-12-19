@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Project Image"
     tags: [spell-level/bard-6, spell-level/mesmerist-6, spell-level/occultist-6, spell-level/psychic-7, spell-level/skald-6, spell-level/sorcerer-wizard-7, school/illusion, subschool/shadow]
+    action-type: standard
 ---
 
 # Project Image

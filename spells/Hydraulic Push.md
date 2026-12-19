@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Hydraulic Push"
     tags: [spell-level/bloodrager-1, spell-level/druid-1, spell-level/hunter-1, spell-level/magus-1, spell-level/shaman-1, spell-level/sorcerer-wizard-1, school/evocation, water]
+    action-type: standard
 ---
 
 # Hydraulic Push

@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Transmute Mud to Rock"
     tags: [spell-level/druid-5, spell-level/hunter-5, spell-level/occultist-5, spell-level/sorcerer-wizard-5, school/transmutation, earth]
+    action-type: standard
 ---
 
 # Transmute Mud to Rock

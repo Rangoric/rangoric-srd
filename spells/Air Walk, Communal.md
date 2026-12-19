@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Air Walk, Communal"
     tags: [spell-level/alchemist-5, spell-level/cleric-5, spell-level/druid-5, spell-level/hunter-5, spell-level/occultist-5, school/transmutation, air]
+    action-type: standard
 ---
 
 # Air Walk, Communal

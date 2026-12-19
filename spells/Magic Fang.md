@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Magic Fang"
     tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/ranger-1, spell-level/spiritualist-1, spell-level/summoner-1, spell-level/totem-mage-1, school/transmutation]
+    action-type: standard
 ---
 
 # Magic Fang

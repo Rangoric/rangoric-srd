@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Arboreal Hammer"
     tags: [spell-level/druid-4, spell-level/hunter-4, school/transmutation]
+    action-type: standard
 ---
 
 # Arboreal Hammer

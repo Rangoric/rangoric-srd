@@ -32,6 +32,7 @@ cards:
     base: spell
     name: "Fitful Sleep"
     tags: [spell-level/bard-4, spell-level/cleric-3, spell-level/faerie-hunter-4, spell-level/fey-prankster-4, spell-level/mortal-slayer-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, school/illusion, subschool/phantasm, mind-affecting]
+    action-type: standard
 ---
 
 # Fitful Sleep

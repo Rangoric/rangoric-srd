@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Iron Shower"
     tags: [spell-level/sorcerer-wizard-6, school/conjuration, subschool/creation, cold-iron]
+    action-type: standard
 ---
 
 # Iron Shower

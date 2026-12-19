@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Armor of Deflection"
     tags: [spell-level/cleric-4, spell-level/paladin-3, school/abjuration]
+    action-type: standard
 ---
 
 # Armor of Deflection

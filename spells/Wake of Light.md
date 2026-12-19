@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Wake of Light"
     tags: [spell-level/paladin-2, good, school/evocation]
+    action-type: standard
 ---
 
 # Wake of Light

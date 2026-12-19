@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Shocking Image"
     tags: [spell-level/bard-4, spell-level/bloodrager-4, spell-level/mesmerist-4, spell-level/occultist-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, school/illusion, subschool/figment, electricity]
+    action-type: standard
 ---
 
 # Shocking Image

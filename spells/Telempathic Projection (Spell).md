@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Telempathic Projection"
     tags: [spell-level/mesmerist-1, spell-level/psychic-1, spell-level/spiritualist-1, school/enchantment, subschool/compulsion, emotion, mind-affecting]
+    action-type: standard
 ---
 
 # Telempathic Projection

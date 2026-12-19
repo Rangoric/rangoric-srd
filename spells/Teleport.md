@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Teleport"
     tags: [spell-level/magus-5, spell-level/medium-4, spell-level/occultist-5, spell-level/psychic-5, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, spell-level/summoner-5, spell-level/witch-5, school/conjuration, subschool/teleportation]
+    action-type: standard
 ---
 
 # Teleport

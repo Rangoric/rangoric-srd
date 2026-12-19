@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Eyes of the Void"
     tags: [spell-level/alchemist-4, spell-level/antipaladin-4, spell-level/psychic-4, spell-level/sorcerer-wizard-4, school/transmutation]
+    action-type: standard
 ---
 
 # Eyes of the Void

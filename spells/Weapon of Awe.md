@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Weapon of Awe"
     tags: [spell-level/cleric-2, spell-level/inquisitor-2, spell-level/occultist-2, spell-level/paladin-2, school/transmutation, emotion]
+    action-type: standard
 ---
 
 # Weapon of Awe

@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Overwhelming Grief"
     tags: [spell-level/bard-3, spell-level/mesmerist-3, spell-level/psychic-4, spell-level/skald-3, spell-level/sorcerer-wizard-4, school/enchantment, subschool/compulsion, emotion, mind-affecting]
+    action-type: standard
 ---
 
 # Overwhelming Grief

@@ -13,6 +13,7 @@ cards:
   - id: ninja-trick-smoke-bomb
     name: "Smoke Bomb"
     tags: [option-type/ninja-trick, unique, action]
+    action-type: standard
     recoil:
       - spend: ki-spent
         of-tags: ki-pool

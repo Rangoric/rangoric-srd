@@ -31,6 +31,7 @@ cards:
     base: spell
     name: "Elemental Speech"
     tags: [spell-level/bard-3, spell-level/cleric-3, spell-level/druid-2, spell-level/hunter-2, spell-level/mesmerist-3, spell-level/skald-3, spell-level/sorcerer-wizard-2, school/divination, air, earth, fire, water]
+    action-type: standard
 ---
 
 # Elemental Speech

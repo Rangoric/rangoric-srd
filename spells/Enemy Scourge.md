@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Enemy Scourge"
     tags: [spell-level/hunter-3, spell-level/ranger-3, school/abjuration]
+    action-type: standard
 ---
 
 # Enemy Scourge

@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Pierce Disguise"
     tags: [spell-level/bard-3, spell-level/medium-3, spell-level/occultist-3, spell-level/psychic-3, spell-level/shaman-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/divination]
+    action-type: standard
 ---
 
 # Pierce Disguise

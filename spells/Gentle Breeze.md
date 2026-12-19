@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Gentle Breeze"
     tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/shaman-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/evocation, air]
+    action-type: standard
 ---
 
 # Gentle Breeze

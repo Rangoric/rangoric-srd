@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Poetic License"
     tags: [spell-level/bard-2, spell-level/skald-2, school/transmutation]
+    action-type: standard
 ---
 
 # Poetic License

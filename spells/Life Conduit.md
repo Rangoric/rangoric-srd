@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Life Conduit"
     tags: [spell-level/summoner-1, school/conjuration, subschool/healing]
+    action-type: standard
 ---
 
 # Life Conduit

@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Marionette Possession"
     tags: [spell-level/alchemist-3, spell-level/mesmerist-3, spell-level/psychic-3, spell-level/sorcerer-wizard-3, spell-level/summoner-3, spell-level/witch-3, school/necromancy]
+    action-type: standard
 ---
 
 # Marionette Possession

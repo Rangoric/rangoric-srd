@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Sirocco"
     tags: [spell-level/druid-6, spell-level/hunter-6, spell-level/magus-6, spell-level/occultist-6, spell-level/sorcerer-wizard-6, school/evocation, air, fire]
+    action-type: standard
 ---
 
 # Sirocco

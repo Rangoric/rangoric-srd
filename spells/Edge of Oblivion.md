@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Edge of Oblivion"
     tags: [spell-level/cleric-8, school/enchantment]
+    action-type: standard
 ---
 
 # Edge of Oblivion

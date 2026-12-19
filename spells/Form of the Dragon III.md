@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Form of the Dragon III"
     tags: [spell-level/sorcerer-wizard-8, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Form of the Dragon III

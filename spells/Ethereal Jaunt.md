@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Ethereal Jaunt"
     tags: [spell-level/cleric-7, spell-level/psychic-6, spell-level/sorcerer-wizard-7, spell-level/summoner-6, school/transmutation]
+    action-type: standard
 ---
 
 # Ethereal Jaunt

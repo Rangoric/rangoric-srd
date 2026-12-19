@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Absorbing Touch"
     tags: [spell-level/alchemist-3, school/transmutation]
+    action-type: standard
 ---
 
 # Absorbing Touch

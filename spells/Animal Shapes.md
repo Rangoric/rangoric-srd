@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Animal Shapes"
     tags: [spell-level/druid-8, spell-level/shaman-8, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Animal Shapes

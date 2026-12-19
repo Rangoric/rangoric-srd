@@ -30,6 +30,7 @@ cards:
     base: spell
     name: "Share Language, Communal"
     tags: [spell-level/bard-2, spell-level/cleric-3, spell-level/druid-3, spell-level/hunter-3, spell-level/mesmerist-2, spell-level/occultist-3, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-3, school/divination]
+    action-type: standard
 ---
 
 # Share Language, Communal

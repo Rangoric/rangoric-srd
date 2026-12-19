@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Thorn Body"
     tags: [spell-level/alchemist-3, spell-level/druid-4, spell-level/hunter-4, spell-level/shaman-4, school/transmutation]
+    action-type: standard
 ---
 
 # Thorn Body

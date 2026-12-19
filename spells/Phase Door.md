@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Phase Door"
     tags: [spell-level/psychic-7, spell-level/sorcerer-wizard-7, spell-level/witch-7, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Phase Door

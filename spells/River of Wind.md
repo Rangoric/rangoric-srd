@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "River of Wind"
     tags: [spell-level/bloodrager-4, spell-level/druid-4, spell-level/hunter-4, spell-level/magus-4, spell-level/occultist-4, spell-level/sorcerer-wizard-4, school/evocation, air]
+    action-type: standard
 ---
 
 # River of Wind

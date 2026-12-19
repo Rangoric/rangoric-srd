@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Contagious Flame"
     tags: [spell-level/magus-6, spell-level/occultist-6, spell-level/sorcerer-wizard-6, school/evocation, fire]
+    action-type: standard
 ---
 
 # Contagious Flame

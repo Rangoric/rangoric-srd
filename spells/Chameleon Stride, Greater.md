@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Chameleon Stride, Greater"
     tags: [spell-level/hunter-3, spell-level/ranger-3, school/illusion, subschool/glamer]
+    action-type: standard
 ---
 
 # Chameleon Stride, Greater

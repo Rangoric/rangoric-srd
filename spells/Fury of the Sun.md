@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Fury of the Sun"
     tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/witch-2, school/transmutation, curse, fire]
+    action-type: standard
 ---
 
 # Fury of the Sun

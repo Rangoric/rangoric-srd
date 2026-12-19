@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Ward the Faithful"
     tags: [spell-level/inquisitor-3, school/abjuration]
+    action-type: standard
 ---
 
 # Ward the Faithful

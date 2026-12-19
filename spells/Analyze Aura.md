@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Analyze Aura"
     tags: [spell-level/medium-2, spell-level/mesmerist-3, spell-level/occultist-2, spell-level/psychic-3, spell-level/spiritualist-3, school/divination]
+    action-type: standard
 ---
 
 # Analyze Aura

@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Paragon Surge"
     tags: [spell-level/alchemist-3, spell-level/bloodrager-3, spell-level/cleric-3, spell-level/magus-4, spell-level/medium-3, spell-level/paladin-4, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Paragon Surge

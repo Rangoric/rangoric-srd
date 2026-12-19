@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "King’s Castle"
     tags: [spell-level/paladin-4, school/conjuration, subschool/teleportation]
+    action-type: standard
 ---
 
 # King’s Castle

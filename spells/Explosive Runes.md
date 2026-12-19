@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Explosive Runes"
     tags: [spell-level/occultist-3, spell-level/sorcerer-wizard-3, school/abjuration, force]
+    action-type: standard
 ---
 
 # Explosive Runes

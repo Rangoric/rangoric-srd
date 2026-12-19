@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Mark of the Reptile God"
     tags: [spell-level/antipaladin-4, spell-level/cleric-4, spell-level/inquisitor-4, school/transmutation, curse]
+    action-type: standard
 ---
 
 # Mark of the Reptile God

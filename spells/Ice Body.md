@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Ice Body"
     tags: [spell-level/shaman-7, spell-level/sorcerer-wizard-7, spell-level/witch-7, school/transmutation, cold]
+    action-type: standard
 ---
 
 # Ice Body

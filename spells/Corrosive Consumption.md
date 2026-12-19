@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Corrosive Consumption"
     tags: [spell-level/magus-5, spell-level/sorcerer-wizard-5, school/conjuration, subschool/creation, acid]
+    action-type: standard
 ---
 
 # Corrosive Consumption

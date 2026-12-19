@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Aerial Tracks"
     tags: [spell-level/druid-4, spell-level/hunter-3, spell-level/inquisitor-4, spell-level/ranger-3, school/divination, air]
+    action-type: standard
 ---
 
 # Aerial Tracks

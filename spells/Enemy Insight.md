@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Enemy Insight"
     tags: [spell-level/hunter-2, spell-level/ranger-2, school/divination]
+    action-type: standard
 ---
 
 # Enemy Insight

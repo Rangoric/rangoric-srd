@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Psychic Crush IV"
     tags: [spell-level/psychic-8, school/necromancy, mind-affecting]
+    action-type: standard
 ---
 
 # Psychic Crush IV

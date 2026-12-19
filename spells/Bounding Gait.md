@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Bounding Gait"
     tags: [spell-level/sorcerer-wizard-2, school/transmutation]
+    action-type: standard
 ---
 
 # Bounding Gait

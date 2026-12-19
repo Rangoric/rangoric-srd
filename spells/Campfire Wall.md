@@ -31,6 +31,7 @@ cards:
     base: spell
     name: "Campfire Wall"
     tags: [spell-level/bard-3, spell-level/druid-2, spell-level/hunter-2, spell-level/occultist-2, spell-level/ranger-2, spell-level/skald-3, spell-level/sorcerer-wizard-3, school/evocation, fire, light]
+    action-type: standard
 ---
 
 # Campfire Wall

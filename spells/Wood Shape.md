@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Wood Shape"
     tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/occultist-2, spell-level/shaman-2, school/transmutation]
+    action-type: standard
 ---
 
 # Wood Shape

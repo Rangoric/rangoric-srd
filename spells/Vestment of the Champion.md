@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Vestment of the Champion"
     tags: [spell-level/antipaladin-2, spell-level/paladin-2, school/abjuration]
+    action-type: standard
 ---
 
 # Vestment of the Champion

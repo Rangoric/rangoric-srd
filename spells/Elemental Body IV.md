@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Elemental Body IV"
     tags: [spell-level/sorcerer-wizard-7, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Elemental Body IV

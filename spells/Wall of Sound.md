@@ -30,6 +30,7 @@ cards:
     base: spell
     name: "Wall of Sound"
     tags: [spell-level/bard-4, spell-level/bloodrager-4, spell-level/magus-4, spell-level/psychic-5, spell-level/skald-4, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, school/evocation, sonic]
+    action-type: standard
 ---
 
 # Wall of Sound

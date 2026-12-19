@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Sunder Breaker"
     tags: [spell-level/magus-1, spell-level/psychic-1, spell-level/sorcerer-wizard-1, school/abjuration, force]
+    action-type: standard
 ---
 
 # Sunder Breaker

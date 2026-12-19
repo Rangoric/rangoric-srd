@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Frozen Note"
     tags: [spell-level/bard-5, spell-level/skald-5, school/enchantment, subschool/compulsion, mind-affecting, sonic]
+    action-type: standard
 ---
 
 # Frozen Note

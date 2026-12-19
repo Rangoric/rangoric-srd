@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Thunder Fire"
     tags: [spell-level/bard-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/transmutation]
+    action-type: standard
 ---
 
 # Thunder Fire

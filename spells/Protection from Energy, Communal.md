@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Protection from Energy, Communal"
     tags: [spell-level/cleric-4, spell-level/druid-4, spell-level/hunter-3, spell-level/inquisitor-4, spell-level/psychic-4, spell-level/ranger-3, spell-level/sorcerer-wizard-4, spell-level/summoner-4, school/abjuration]
+    action-type: standard
 ---
 
 # Protection from Energy, Communal

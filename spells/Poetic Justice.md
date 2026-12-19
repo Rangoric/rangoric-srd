@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Poetic Justice"
     tags: [spell-level/bard-4, spell-level/skald-4, school/transmutation]
+    action-type: standard
 ---
 
 # Poetic Justice

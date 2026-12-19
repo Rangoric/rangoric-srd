@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Bless Weapon"
     tags: [spell-level/paladin-1, school/transmutation]
+    action-type: standard
 ---
 
 # Bless Weapon

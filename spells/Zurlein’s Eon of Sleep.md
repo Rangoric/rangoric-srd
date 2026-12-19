@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Zurlein’s Eon of Sleep"
     tags: [spell-level/bard-5, spell-level/skald-5, spell-level/sorcerer-wizard-5, school/enchantment, subschool/compulsion]
+    action-type: standard
 ---
 
 # Zurlein’s Eon of Sleep

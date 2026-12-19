@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Thorn Javelin"
     tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/ranger-1, spell-level/shaman-1, school/conjuration, subschool/creation, poison]
+    action-type: standard
 ---
 
 # Thorn Javelin

@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Sacred Space"
     tags: [spell-level/cleric-2, spell-level/paladin-2, good, school/evocation]
+    action-type: standard
 ---
 
 # Sacred Space

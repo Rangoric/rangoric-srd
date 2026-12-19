@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Touch Of Madness"
     tags: [school/enchantment, mind-affecting]
+    action-type: standard
 ---
 
 # Touch Of Madness

@@ -32,6 +32,7 @@ cards:
     base: spell
     name: "Unadulterated Loathing"
     tags: [spell-level/antipaladin-2, spell-level/bard-2, spell-level/mesmerist-2, spell-level/psychic-3, spell-level/skald-2, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/enchantment, subschool/compulsion, emotion, mind-affecting]
+    action-type: standard
 ---
 
 # Unadulterated Loathing

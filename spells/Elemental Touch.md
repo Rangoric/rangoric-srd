@@ -30,6 +30,7 @@ cards:
     base: spell
     name: "Elemental Touch"
     tags: [spell-level/alchemist-2, spell-level/bloodrager-2, spell-level/magus-2, spell-level/sorcerer-wizard-2, school/evocation, acid, cold, electricity, fire]
+    action-type: standard
 ---
 
 # Elemental Touch

@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Align Weapon"
     tags: [spell-level/cleric-2, spell-level/inquisitor-2, school/transmutation]
+    action-type: standard
 ---
 
 # Align Weapon

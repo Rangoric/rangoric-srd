@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Incendiary Cloud"
     tags: [spell-level/sorcerer-wizard-8, spell-level/summoner-6, school/conjuration, subschool/creation, fire]
+    action-type: standard
 ---
 
 # Incendiary Cloud

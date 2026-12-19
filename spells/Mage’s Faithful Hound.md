@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Mage’s Faithful Hound"
     tags: [spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, spell-level/summoner-5, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Mage’s Faithful Hound

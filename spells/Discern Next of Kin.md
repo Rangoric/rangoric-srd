@@ -33,6 +33,7 @@ cards:
     base: spell
     name: "Discern Next of Kin"
     tags: [spell-level/bard-1, spell-level/medium-1, spell-level/mesmerist-1, spell-level/occultist-1, spell-level/psychic-1, spell-level/shaman-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, spell-level/spiritualist-1, spell-level/witch-1, school/divination, mind-affecting]
+    action-type: standard
 ---
 
 # Discern Next of Kin

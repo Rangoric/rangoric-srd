@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Absorbing Inhalation"
     tags: [spell-level/alchemist-4, spell-level/bloodrager-4, spell-level/druid-4, spell-level/hunter-4, spell-level/sorcerer-wizard-4, school/transmutation, air]
+    action-type: standard
 ---
 
 # Absorbing Inhalation

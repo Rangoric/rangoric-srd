@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Healing Warmth"
     tags: [spell-level/alchemist-4, spell-level/cleric-4, spell-level/druid-4, spell-level/hunter-4, spell-level/inquisitor-4, spell-level/psychic-4, school/abjuration]
+    action-type: standard
 ---
 
 # Healing Warmth

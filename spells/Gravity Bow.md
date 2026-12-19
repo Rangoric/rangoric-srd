@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Gravity Bow"
     tags: [spell-level/hunter-1, spell-level/occultist-1, spell-level/ranger-1, spell-level/sorcerer-wizard-1, school/transmutation]
+    action-type: standard
 ---
 
 # Gravity Bow

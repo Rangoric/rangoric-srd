@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Synesthesia, Mass"
     tags: [spell-level/mesmerist-5, spell-level/psychic-7, school/illusion, subschool/phantasm, mind-affecting]
+    action-type: standard
 ---
 
 # Synesthesia, Mass

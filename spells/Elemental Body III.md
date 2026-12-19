@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Elemental Body III"
     tags: [spell-level/alchemist-6, spell-level/magus-6, spell-level/sorcerer-wizard-6, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Elemental Body III

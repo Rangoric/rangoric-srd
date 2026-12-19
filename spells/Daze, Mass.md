@@ -33,6 +33,7 @@ cards:
     base: spell
     name: "Daze, Mass"
     tags: [spell-level/bard-4, spell-level/inquisitor-4, spell-level/medium-3, spell-level/mesmerist-4, spell-level/occultist-4, spell-level/psychic-3, spell-level/skald-4, spell-level/sorcerer-wizard-4, spell-level/summoner-4, spell-level/witch-4, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Daze, Mass

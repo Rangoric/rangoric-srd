@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Shadow Bomb Admixture"
     tags: [spell-level/alchemist-2, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Shadow Bomb Admixture

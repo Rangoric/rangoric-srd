@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Arcane Lock"
     tags: [spell-level/occultist-2, spell-level/sorcerer-wizard-2, school/abjuration]
+    action-type: standard
 ---
 
 # Arcane Lock

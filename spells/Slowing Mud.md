@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Slowing Mud"
     tags: [spell-level/druid-4, spell-level/hunter-4, spell-level/shaman-4, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Slowing Mud

@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Callback, Greater"
     tags: [spell-level/sorcerer-wizard-5, spell-level/witch-5, school/conjuration, subschool/teleportation]
+    action-type: standard
 ---
 
 # Callback, Greater

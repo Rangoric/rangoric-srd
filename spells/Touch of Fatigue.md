@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Touch of Fatigue"
     tags: [spell-level/mesmerist-0, spell-level/occultist-0, spell-level/shaman-0, spell-level/sorcerer-wizard-0, spell-level/witch-0, school/necromancy]
+    action-type: standard
 ---
 
 # Touch of Fatigue

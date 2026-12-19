@@ -43,6 +43,7 @@ cards:
   - id: necromancy-grave-touch
     name: "Grave Touch"
     tags: [arcane-school-power, action]
+    action-type: standard
     scalars:
       - id: uses-spent
         max: query-arcane-school-power-uses

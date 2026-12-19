@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Winds of Vengeance"
     tags: [spell-level/cleric-9, spell-level/druid-9, spell-level/shaman-9, spell-level/sorcerer-wizard-9, school/evocation, air]
+    action-type: standard
 ---
 
 # Winds of Vengeance

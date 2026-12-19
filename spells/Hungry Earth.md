@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Hungry Earth"
     tags: [spell-level/druid-5, spell-level/hunter-5, spell-level/sorcerer-wizard-5, spell-level/witch-5, school/transmutation]
+    action-type: standard
 ---
 
 # Hungry Earth

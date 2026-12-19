@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Protection from Spells"
     tags: [spell-level/psychic-8, spell-level/sorcerer-wizard-8, spell-level/summoner-6, school/abjuration]
+    action-type: standard
 ---
 
 # Protection from Spells

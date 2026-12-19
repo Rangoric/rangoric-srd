@@ -13,6 +13,7 @@ cards:
   - id: ninja-trick-shadow-clone
     name: "Shadow Clone"
     tags: [option-type/ninja-trick, unique, action]
+    action-type: standard
     recoil:
       - spend: ki-spent
         of-tags: ki-pool

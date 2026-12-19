@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Telekinesis"
     tags: [spell-level/magus-5, spell-level/occultist-5, spell-level/psychic-4, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, school/transmutation]
+    action-type: standard
 ---
 
 # Telekinesis

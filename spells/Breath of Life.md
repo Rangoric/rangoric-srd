@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Breath of Life"
     tags: [spell-level/cleric-5, spell-level/shaman-5, spell-level/spiritualist-5, school/conjuration, subschool/healing]
+    action-type: standard
 ---
 
 # Breath of Life

@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Shrink Item"
     tags: [spell-level/occultist-3, spell-level/psychic-3, spell-level/sorcerer-wizard-3, school/transmutation]
+    action-type: standard
 ---
 
 # Shrink Item

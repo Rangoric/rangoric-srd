@@ -34,6 +34,7 @@ cards:
     base: spell
     name: "See Invisibility"
     tags: [spell-level/alchemist-2, spell-level/bard-3, spell-level/bloodrager-2, spell-level/faerie-hunter-2, spell-level/fey-prankster-2, spell-level/inquisitor-2, spell-level/mesmerist-3, spell-level/mortal-slayer-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/skald-3, spell-level/sorcerer-wizard-2, spell-level/spiritualist-2, spell-level/summoner-2, spell-level/witch-2, school/divination]
+    action-type: standard
 ---
 
 # See Invisibility

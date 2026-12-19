@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Gift of the Deep"
     tags: [spell-level/cleric-4, spell-level/sorcerer-wizard-5, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Gift of the Deep

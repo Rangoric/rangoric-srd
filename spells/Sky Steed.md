@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Sky Steed"
     tags: [spell-level/paladin-3, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Sky Steed

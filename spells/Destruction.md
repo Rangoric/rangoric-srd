@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Destruction"
     tags: [spell-level/cleric-7, spell-level/shaman-8, spell-level/witch-8, school/necromancy, death]
+    action-type: standard
 ---
 
 # Destruction

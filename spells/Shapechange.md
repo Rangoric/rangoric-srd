@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Shapechange"
     tags: [spell-level/druid-9, spell-level/shaman-9, spell-level/sorcerer-wizard-9, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Shapechange

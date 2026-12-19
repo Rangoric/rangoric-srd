@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Sanctify Armor"
     tags: [spell-level/inquisitor-4, spell-level/paladin-3, good, school/abjuration]
+    action-type: standard
 ---
 
 # Sanctify Armor

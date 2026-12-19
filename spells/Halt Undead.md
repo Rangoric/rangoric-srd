@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Halt Undead"
     tags: [spell-level/inquisitor-3, spell-level/sorcerer-wizard-3, school/necromancy]
+    action-type: standard
 ---
 
 # Halt Undead

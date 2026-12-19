@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Moment of Greatness"
     tags: [spell-level/bard-1, spell-level/cleric-1, spell-level/psychic-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Moment of Greatness

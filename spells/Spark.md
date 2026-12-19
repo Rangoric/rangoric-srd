@@ -31,6 +31,7 @@ cards:
     base: spell
     name: "Spark"
     tags: [spell-level/bard-0, spell-level/cleric-0, spell-level/druid-0, spell-level/hunter-0, spell-level/magus-0, spell-level/occultist-0, spell-level/skald-0, spell-level/sorcerer-wizard-0, spell-level/witch-0, school/evocation, fire]
+    action-type: standard
 ---
 
 # Spark

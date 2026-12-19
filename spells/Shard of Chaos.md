@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Shard of Chaos"
     tags: [spell-level/cleric-2, chaotic, school/evocation]
+    action-type: standard
 ---
 
 # Shard of Chaos

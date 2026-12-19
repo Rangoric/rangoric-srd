@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Chaos Hammer"
     tags: [spell-level/inquisitor-4, chaotic, school/evocation]
+    action-type: standard
 ---
 
 # Chaos Hammer

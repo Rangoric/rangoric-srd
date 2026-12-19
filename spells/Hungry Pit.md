@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Hungry Pit"
     tags: [spell-level/sorcerer-wizard-5, spell-level/summoner-5, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Hungry Pit

@@ -31,6 +31,7 @@ cards:
     base: spell
     name: "Darkness"
     tags: [spell-level/antipaladin-2, spell-level/bard-2, spell-level/cleric-2, spell-level/inquisitor-2, spell-level/magus-2, spell-level/occultist-2, spell-level/shaman-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, school/evocation, darkness]
+    action-type: standard
 ---
 
 # Darkness

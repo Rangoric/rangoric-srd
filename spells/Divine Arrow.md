@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Divine Arrow"
     tags: [spell-level/paladin-2, good, school/transmutation]
+    action-type: standard
 ---
 
 # Divine Arrow

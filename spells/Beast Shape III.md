@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Beast Shape III"
     tags: [spell-level/alchemist-5, spell-level/magus-5, spell-level/sorcerer-wizard-5, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Beast Shape III

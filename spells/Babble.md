@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Babble"
     tags: [spell-level/bard-2, spell-level/mesmerist-2, spell-level/psychic-3, spell-level/skald-2, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Babble

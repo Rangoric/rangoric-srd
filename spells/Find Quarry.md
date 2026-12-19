@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Find Quarry"
     tags: [spell-level/hunter-4, spell-level/inquisitor-4, spell-level/occultist-5, spell-level/ranger-4, school/divination]
+    action-type: standard
 ---
 
 # Find Quarry

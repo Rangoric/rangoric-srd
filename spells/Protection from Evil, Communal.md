@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Protection from Evil, Communal"
     tags: [spell-level/cleric-2, spell-level/inquisitor-2, spell-level/paladin-2, spell-level/sorcerer-wizard-2, spell-level/summoner-2, good, school/abjuration]
+    action-type: standard
 ---
 
 # Protection from Evil, Communal

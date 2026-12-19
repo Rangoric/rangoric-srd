@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Mind Thrust III"
     tags: [spell-level/psychic-3, school/divination]
+    action-type: standard
 ---
 
 # Mind Thrust III

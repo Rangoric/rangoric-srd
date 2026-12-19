@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Defile Armor"
     tags: [spell-level/antipaladin-3, spell-level/inquisitor-4, evil, school/abjuration]
+    action-type: standard
 ---
 
 # Defile Armor

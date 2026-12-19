@@ -32,6 +32,7 @@ cards:
     base: spell
     name: "Enshroud Thoughts"
     tags: [spell-level/alchemist-2, spell-level/bard-2, spell-level/hunter-3, spell-level/inquisitor-2, spell-level/medium-2, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/ranger-3, spell-level/skald-2, spell-level/witch-2, school/abjuration, mind-affecting]
+    action-type: standard
 ---
 
 # Enshroud Thoughts

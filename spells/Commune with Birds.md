@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Commune with Birds"
     tags: [spell-level/bard-2, spell-level/druid-1, spell-level/hunter-1, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/ranger-1, spell-level/shaman-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/divination]
+    action-type: standard
 ---
 
 # Commune with Birds

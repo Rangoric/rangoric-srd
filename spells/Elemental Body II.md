@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Elemental Body II"
     tags: [spell-level/alchemist-5, spell-level/magus-5, spell-level/sorcerer-wizard-5, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Elemental Body II

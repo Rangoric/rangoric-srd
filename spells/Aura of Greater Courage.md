@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Aura of Greater Courage"
     tags: [spell-level/paladin-2, school/abjuration, emotion]
+    action-type: standard
 ---
 
 # Aura of Greater Courage

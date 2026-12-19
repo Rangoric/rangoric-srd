@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Joyful Rapture"
     tags: [spell-level/bard-5, spell-level/cleric-6, spell-level/mesmerist-5, spell-level/psychic-6, spell-level/skald-5, spell-level/sorcerer-wizard-7, school/conjuration, subschool/healing, emotion]
+    action-type: standard
 ---
 
 # Joyful Rapture

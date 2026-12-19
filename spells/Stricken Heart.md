@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Stricken Heart"
     tags: [spell-level/inquisitor-2, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/shaman-3, spell-level/sorcerer-wizard-2, spell-level/spiritualist-2, spell-level/witch-2, school/necromancy, death]
+    action-type: standard
 ---
 
 # Stricken Heart

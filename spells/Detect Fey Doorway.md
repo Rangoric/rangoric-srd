@@ -31,6 +31,7 @@ cards:
     base: spell
     name: "Detect Fey Doorway"
     tags: [spell-level/bard-1, spell-level/cleric-1, spell-level/druid-1, spell-level/faerie-hunter-2, spell-level/hunter-1, spell-level/mortal-slayer-2, spell-level/ranger-2, spell-level/skald-1, spell-level/sorcerer-wizard-2, school/divination]
+    action-type: standard
 ---
 
 # Detect Fey Doorway

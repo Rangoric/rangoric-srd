@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Follow Aura"
     tags: [spell-level/inquisitor-2, spell-level/occultist-3, chaotic, evil, good, lawful, school/divination]
+    action-type: standard
 ---
 
 # Follow Aura

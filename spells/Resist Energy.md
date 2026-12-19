@@ -36,6 +36,7 @@ cards:
     base: spell
     name: "Resist Energy"
     tags: [spell-level/alchemist-2, spell-level/bloodrager-2, spell-level/cleric-2, spell-level/druid-2, spell-level/hunter-1, spell-level/inquisitor-2, spell-level/mortal-slayer-2, spell-level/occultist-2, spell-level/paladin-2, spell-level/psychic-2, spell-level/ranger-1, spell-level/shaman-2, spell-level/sorcerer-wizard-2, spell-level/spiritualist-2, spell-level/summoner-2, school/abjuration]
+    action-type: standard
 ---
 
 # Resist Energy

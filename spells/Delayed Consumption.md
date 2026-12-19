@@ -18,6 +18,7 @@ cards:
     base: spell
     name: "Delayed Consumption"
     tags: [spell-level/alchemist-5, school/transmutation]
+    action-type: standard
 ---
 
 # Delayed Consumption

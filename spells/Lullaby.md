@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Lullaby"
     tags: [spell-level/bard-0, spell-level/mesmerist-0, spell-level/psychic-0, spell-level/skald-0, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Lullaby

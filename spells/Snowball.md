@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Snowball"
     tags: [spell-level/bloodrager-1, spell-level/druid-1, spell-level/hunter-1, spell-level/magus-1, spell-level/sorcerer-wizard-1, spell-level/summoner-1, spell-level/witch-1, school/evocation, cold, water]
+    action-type: standard
 ---
 
 # Snowball

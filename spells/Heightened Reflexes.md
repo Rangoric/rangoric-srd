@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Heightened Reflexes"
     tags: [spell-level/bard-2, spell-level/skald-2, school/transmutation]
+    action-type: standard
 ---
 
 # Heightened Reflexes

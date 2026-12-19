@@ -30,6 +30,7 @@ cards:
     base: spell
     name: "Gaseous Form"
     tags: [spell-level/alchemist-3, spell-level/bard-3, spell-level/magus-3, spell-level/medium-3, spell-level/occultist-3, spell-level/psychic-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, school/transmutation]
+    action-type: standard
 ---
 
 # Gaseous Form

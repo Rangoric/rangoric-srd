@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Psychic Reading"
     tags: [spell-level/bard-2, spell-level/inquisitor-2, spell-level/medium-1, spell-level/mesmerist-1, spell-level/occultist-1, spell-level/psychic-1, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/spiritualist-1, school/divination]
+    action-type: standard
 ---
 
 # Psychic Reading

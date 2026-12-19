@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Pillar of Life"
     tags: [spell-level/cleric-5, school/conjuration, subschool/healing, light]
+    action-type: standard
 ---
 
 # Pillar of Life

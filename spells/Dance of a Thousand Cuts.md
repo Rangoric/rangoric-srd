@@ -19,6 +19,7 @@ cards:
     base: spell
     name: "Dance of a Thousand Cuts"
     tags: [spell-level/bard-6, spell-level/skald-6, school/transmutation]
+    action-type: standard
 ---
 
 # Dance of a Thousand Cuts

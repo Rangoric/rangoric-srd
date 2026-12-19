@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Locate Jewels"
     tags: [spell-level/sorcerer-wizard-3, school/divination]
+    action-type: standard
 ---
 
 # Locate Jewels

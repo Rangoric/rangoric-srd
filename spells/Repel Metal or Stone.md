@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Repel Metal or Stone"
     tags: [spell-level/druid-8, school/abjuration, earth]
+    action-type: standard
 ---
 
 # Repel Metal or Stone

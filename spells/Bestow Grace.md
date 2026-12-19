@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Bestow Grace"
     tags: [spell-level/paladin-2, school/abjuration]
+    action-type: standard
 ---
 
 # Bestow Grace

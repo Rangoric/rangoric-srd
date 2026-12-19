@@ -32,6 +32,7 @@ cards:
   - id: earth-acid-cloud
     name: "Acid Cloud"
     tags: [arcane-school-power, action]
+    action-type: standard
     target: area
     scalars:
       - id: uses-spent

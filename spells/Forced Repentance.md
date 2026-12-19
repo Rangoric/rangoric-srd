@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Forced Repentance"
     tags: [spell-level/inquisitor-4, spell-level/paladin-4, school/enchantment, subschool/compulsion, emotion, mind-affecting]
+    action-type: standard
 ---
 
 # Forced Repentance

@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Arcane Mark"
     tags: [spell-level/magus-0, spell-level/psychic-0, spell-level/shaman-0, spell-level/sorcerer-wizard-0, spell-level/summoner-0, spell-level/witch-0, school/universal]
+    action-type: standard
 ---
 
 # Arcane Mark

@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Control Construct"
     tags: [spell-level/occultist-6, spell-level/sorcerer-wizard-7, school/transmutation]
+    action-type: standard
 ---
 
 # Control Construct

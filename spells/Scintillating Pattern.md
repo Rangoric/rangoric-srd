@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Scintillating Pattern"
     tags: [spell-level/psychic-8, spell-level/sorcerer-wizard-8, school/illusion, subschool/pattern, mind-affecting]
+    action-type: standard
 ---
 
 # Scintillating Pattern

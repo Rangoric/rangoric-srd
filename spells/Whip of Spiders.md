@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Whip of Spiders"
     tags: [spell-level/bard-2, spell-level/druid-2, spell-level/hunter-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/summoner-2, spell-level/witch-2, school/conjuration, subschool/summoning]
+    action-type: standard
 ---
 
 # Whip of Spiders

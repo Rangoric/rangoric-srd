@@ -31,6 +31,7 @@ cards:
     base: spell
     name: "Touch of Slime"
     tags: [spell-level/alchemist-4, spell-level/bloodrager-4, spell-level/druid-4, spell-level/hunter-4, spell-level/psychic-4, spell-level/sorcerer-wizard-4, spell-level/witch-4, school/conjuration, subschool/creation, disease]
+    action-type: standard
 ---
 
 # Touch of Slime

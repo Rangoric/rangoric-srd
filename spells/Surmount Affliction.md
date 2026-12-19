@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Surmount Affliction"
     tags: [spell-level/cleric-2, spell-level/inquisitor-2, spell-level/spiritualist-2, school/abjuration]
+    action-type: standard
 ---
 
 # Surmount Affliction

@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Align Weapon, Communal"
     tags: [spell-level/cleric-3, spell-level/inquisitor-3, school/transmutation]
+    action-type: standard
 ---
 
 # Align Weapon, Communal

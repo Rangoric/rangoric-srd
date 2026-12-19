@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Mental Block"
     tags: [spell-level/bard-2, spell-level/mesmerist-1, spell-level/psychic-2, spell-level/skald-2, school/divination, mind-affecting]
+    action-type: standard
 ---
 
 # Mental Block

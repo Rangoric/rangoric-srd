@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Barkskin"
     tags: [spell-level/alchemist-2, spell-level/druid-2, spell-level/hunter-2, spell-level/ranger-2, spell-level/shaman-2, spell-level/summoner-2, school/transmutation]
+    action-type: standard
 ---
 
 # Barkskin

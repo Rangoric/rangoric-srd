@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Thorny Entanglement"
     tags: [spell-level/druid-3, spell-level/hunter-3, spell-level/ranger-3, spell-level/shaman-3, spell-level/witch-3, school/transmutation]
+    action-type: standard
 ---
 
 # Thorny Entanglement

@@ -35,6 +35,7 @@ cards:
     base: spell
     name: "Seek Thoughts"
     tags: [spell-level/alchemist-3, spell-level/bard-3, spell-level/inquisitor-3, spell-level/medium-2, spell-level/mesmerist-3, spell-level/occultist-3, spell-level/psychic-2, spell-level/skald-3, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, spell-level/summoner-3, spell-level/witch-3, school/divination, mind-affecting]
+    action-type: standard
 ---
 
 # Seek Thoughts

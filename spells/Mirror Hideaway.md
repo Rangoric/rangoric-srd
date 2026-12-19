@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Mirror Hideaway"
     tags: [spell-level/occultist-2, spell-level/psychic-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/transmutation]
+    action-type: standard
 ---
 
 # Mirror Hideaway

@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Word of Recall"
     tags: [spell-level/cleric-6, spell-level/druid-8, spell-level/psychic-7, school/conjuration, subschool/teleportation]
+    action-type: standard
 ---
 
 # Word of Recall

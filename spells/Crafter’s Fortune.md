@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Crafter’s Fortune"
     tags: [spell-level/alchemist-1, spell-level/occultist-1, spell-level/sorcerer-wizard-1, school/transmutation]
+    action-type: standard
 ---
 
 # Crafter’s Fortune

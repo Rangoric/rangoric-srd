@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Frightful Aspect"
     tags: [spell-level/cleric-8, spell-level/druid-8, spell-level/psychic-8, spell-level/sorcerer-wizard-8, spell-level/witch-8, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Frightful Aspect

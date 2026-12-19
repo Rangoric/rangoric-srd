@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Air Bubble"
     tags: [spell-level/cleric-1, spell-level/druid-1, spell-level/hunter-1, spell-level/psychic-1, spell-level/ranger-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Air Bubble

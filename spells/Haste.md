@@ -33,6 +33,7 @@ cards:
     base: spell
     name: "Haste"
     tags: [spell-level/alchemist-3, spell-level/bard-3, spell-level/bloodrager-3, spell-level/magus-3, spell-level/medium-2, spell-level/mortal-slayer-3, spell-level/occultist-3, spell-level/psychic-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, spell-level/summoner-3, school/transmutation]
+    action-type: standard
 ---
 
 # Haste

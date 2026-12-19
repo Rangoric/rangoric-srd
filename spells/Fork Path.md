@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Fork Path"
     tags: [spell-level/sorcerer-wizard-6, school/conjuration, subschool/creation, subschool/calling]
+    action-type: standard
 ---
 
 # Fork Path

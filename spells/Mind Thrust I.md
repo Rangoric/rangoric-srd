@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Mind Thrust I"
     tags: [spell-level/psychic-1, school/divination, mind-affecting]
+    action-type: standard
 ---
 
 # Mind Thrust I

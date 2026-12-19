@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Flash Fire"
     tags: [spell-level/sorcerer-wizard-3, spell-level/witch-3, school/transmutation]
+    action-type: standard
 ---
 
 # Flash Fire

@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Rejuvenate Eidolon, Greater"
     tags: [spell-level/summoner-5, school/conjuration, subschool/healing]
+    action-type: standard
 ---
 
 # Rejuvenate Eidolon, Greater

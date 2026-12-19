@@ -11,6 +11,7 @@ cards:
   - id: ki-power-wholeness-of-body
     name: "Wholeness of Body"
     tags: [option-type/ki-power, unique, action]
+    action-type: standard
     recoil:
       - spend: ki-spent
         of-tags: ki-pool

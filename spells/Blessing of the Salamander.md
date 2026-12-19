@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Blessing of the Salamander"
     tags: [spell-level/druid-5, spell-level/hunter-4, spell-level/ranger-4, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Blessing of the Salamander

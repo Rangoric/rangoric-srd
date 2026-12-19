@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Fumbletongue"
     tags: [spell-level/bard-1, spell-level/mesmerist-1, spell-level/psychic-1, spell-level/skald-1, spell-level/witch-1, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Fumbletongue

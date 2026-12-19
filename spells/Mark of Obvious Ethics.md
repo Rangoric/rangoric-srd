@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Mark of Obvious Ethics"
     tags: [spell-level/cleric-3, school/divination, curse]
+    action-type: standard
 ---
 
 # Mark of Obvious Ethics

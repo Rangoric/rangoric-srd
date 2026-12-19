@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Path of Glory, Greater"
     tags: [spell-level/bard-4, spell-level/cleric-4, spell-level/skald-4, school/conjuration, subschool/healing]
+    action-type: standard
 ---
 
 # Path of Glory, Greater

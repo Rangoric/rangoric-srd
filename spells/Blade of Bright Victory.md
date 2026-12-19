@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Blade of Bright Victory"
     tags: [spell-level/paladin-3, good, school/transmutation]
+    action-type: standard
 ---
 
 # Blade of Bright Victory

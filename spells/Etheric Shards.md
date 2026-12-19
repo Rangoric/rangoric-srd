@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Etheric Shards"
     tags: [spell-level/occultist-4, spell-level/psychic-5, spell-level/spiritualist-4, school/evocation, force]
+    action-type: standard
 ---
 
 # Etheric Shards

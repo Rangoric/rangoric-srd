@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Telepathic Bond"
     tags: [spell-level/inquisitor-5, spell-level/medium-4, spell-level/mesmerist-4, spell-level/psychic-4, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, spell-level/witch-5, school/divination]
+    action-type: standard
 ---
 
 # Telepathic Bond

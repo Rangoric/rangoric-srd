@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Keen Edge"
     tags: [spell-level/bloodrager-3, spell-level/inquisitor-3, spell-level/magus-3, spell-level/mortal-slayer-3, spell-level/occultist-3, spell-level/sorcerer-wizard-3, school/transmutation]
+    action-type: standard
 ---
 
 # Keen Edge

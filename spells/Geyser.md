@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Geyser"
     tags: [spell-level/druid-4, spell-level/hunter-4, spell-level/magus-5, spell-level/sorcerer-wizard-5, school/conjuration, subschool/creation, fire, water]
+    action-type: standard
 ---
 
 # Geyser

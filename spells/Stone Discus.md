@@ -30,6 +30,7 @@ cards:
     base: spell
     name: "Stone Discus"
     tags: [spell-level/bloodrager-2, spell-level/druid-2, spell-level/hunter-2, spell-level/magus-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/conjuration, subschool/creation, earth]
+    action-type: standard
 ---
 
 # Stone Discus

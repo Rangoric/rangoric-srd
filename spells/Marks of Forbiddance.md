@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Marks of Forbiddance"
     tags: [spell-level/paladin-3, school/abjuration, mind-affecting]
+    action-type: standard
 ---
 
 # Marks of Forbiddance

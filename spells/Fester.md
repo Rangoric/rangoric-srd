@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Fester"
     tags: [spell-level/inquisitor-3, spell-level/witch-2, school/necromancy]
+    action-type: standard
 ---
 
 # Fester

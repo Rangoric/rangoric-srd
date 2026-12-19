@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Draconic Reservoir"
     tags: [spell-level/alchemist-3, spell-level/bloodrager-3, spell-level/sorcerer-wizard-3, school/evocation, acid, cold, electricity, fire]
+    action-type: standard
 ---
 
 # Draconic Reservoir

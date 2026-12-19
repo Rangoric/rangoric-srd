@@ -31,6 +31,7 @@ cards:
     base: spell
     name: "Steal Breath"
     tags: [spell-level/bard-2, spell-level/bloodrager-2, spell-level/druid-2, spell-level/hunter-2, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/transmutation, air]
+    action-type: standard
 ---
 
 # Steal Breath

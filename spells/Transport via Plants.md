@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Transport via Plants"
     tags: [spell-level/druid-6, spell-level/hunter-6, spell-level/shaman-7, school/conjuration, subschool/teleportation]
+    action-type: standard
 ---
 
 # Transport via Plants

@@ -31,6 +31,7 @@ cards:
     base: spell
     name: "Ablative Barrier"
     tags: [spell-level/alchemist-2, spell-level/bloodrager-2, spell-level/magus-2, spell-level/occultist-2, spell-level/psychic-3, spell-level/sorcerer-wizard-3, spell-level/summoner-3, school/conjuration, subschool/creation, force]
+    action-type: standard
 ---
 
 # Ablative Barrier

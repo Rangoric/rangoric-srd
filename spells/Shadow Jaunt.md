@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Shadow Jaunt"
     tags: [spell-level/antipaladin-3, spell-level/bard-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, spell-level/spiritualist-4, spell-level/summoner-4, school/illusion, subschool/shadow, shadow]
+    action-type: standard
 ---
 
 # Shadow Jaunt

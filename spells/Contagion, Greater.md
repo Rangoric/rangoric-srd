@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Contagion, Greater"
     tags: [spell-level/cleric-5, spell-level/druid-5, spell-level/hunter-5, spell-level/sorcerer-wizard-6, spell-level/witch-5, evil, school/necromancy, disease]
+    action-type: standard
 ---
 
 # Contagion, Greater

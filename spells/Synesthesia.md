@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Synesthesia"
     tags: [spell-level/mesmerist-3, spell-level/psychic-3, school/illusion, subschool/phantasm, mind-affecting]
+    action-type: standard
 ---
 
 # Synesthesia

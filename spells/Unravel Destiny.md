@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Unravel Destiny"
     tags: [spell-level/cleric-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/divination]
+    action-type: standard
 ---
 
 # Unravel Destiny

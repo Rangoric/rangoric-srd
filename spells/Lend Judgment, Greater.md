@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Lend Judgment, Greater"
     tags: [spell-level/inquisitor-5, school/divination]
+    action-type: standard
 ---
 
 # Lend Judgment, Greater

@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Implosion"
     tags: [spell-level/cleric-9, spell-level/psychic-9, school/evocation]
+    action-type: standard
 ---
 
 # Implosion

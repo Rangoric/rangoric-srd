@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Word of Chaos"
     tags: [spell-level/cleric-7, spell-level/inquisitor-6, chaotic, school/evocation, sonic]
+    action-type: standard
 ---
 
 # Word of Chaos

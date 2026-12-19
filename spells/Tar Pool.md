@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Tar Pool"
     tags: [spell-level/druid-6, spell-level/hunter-6, spell-level/sorcerer-wizard-6, spell-level/summoner-6, school/transmutation, earth, fire]
+    action-type: standard
 ---
 
 # Tar Pool

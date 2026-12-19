@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Control Water"
     tags: [spell-level/cleric-4, spell-level/druid-4, spell-level/hunter-4, spell-level/shaman-4, spell-level/sorcerer-wizard-6, school/transmutation, water]
+    action-type: standard
 ---
 
 # Control Water

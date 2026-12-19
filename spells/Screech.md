@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Screech"
     tags: [spell-level/witch-3, school/evocation, sonic]
+    action-type: standard
 ---
 
 # Screech

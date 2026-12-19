@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Firebrand"
     tags: [spell-level/sorcerer-wizard-7, school/transmutation, fire]
+    action-type: standard
 ---
 
 # Firebrand

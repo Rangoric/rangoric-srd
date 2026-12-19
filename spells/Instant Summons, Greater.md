@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Instant Summons, Greater"
     tags: [spell-level/psychic-8, spell-level/sorcerer-wizard-8, spell-level/witch-8, school/conjuration, subschool/summoning]
+    action-type: standard
 ---
 
 # Instant Summons, Greater

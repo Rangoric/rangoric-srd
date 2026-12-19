@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Withdraw Affliction"
     tags: [spell-level/psychic-6, spell-level/spiritualist-5, spell-level/witch-7, school/necromancy]
+    action-type: standard
 ---
 
 # Withdraw Affliction

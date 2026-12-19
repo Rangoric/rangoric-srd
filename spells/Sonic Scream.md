@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Sonic Scream"
     tags: [spell-level/bard-2, spell-level/bloodrager-2, spell-level/magus-2, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, school/evocation, sonic]
+    action-type: standard
 ---
 
 # Sonic Scream

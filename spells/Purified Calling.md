@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Purified Calling"
     tags: [spell-level/summoner-4, school/conjuration, subschool/healing]
+    action-type: standard
 ---
 
 # Purified Calling

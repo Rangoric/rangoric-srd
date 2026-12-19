@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Deafening Song Bolt"
     tags: [spell-level/bard-5, spell-level/skald-5, school/evocation, sonic]
+    action-type: standard
 ---
 
 # Deafening Song Bolt

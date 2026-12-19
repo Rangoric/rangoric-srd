@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Sands of Time"
     tags: [spell-level/cleric-3, spell-level/occultist-3, spell-level/psychic-3, spell-level/shaman-4, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, spell-level/witch-3, school/necromancy]
+    action-type: standard
 ---
 
 # Sands of Time

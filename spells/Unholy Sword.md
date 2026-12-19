@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Unholy Sword"
     tags: [spell-level/antipaladin-4, evil, school/evocation]
+    action-type: standard
 ---
 
 # Unholy Sword

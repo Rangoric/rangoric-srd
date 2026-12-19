@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Nature’s Aspect"
     tags: [spell-level/bard-1, spell-level/cleric-1, spell-level/druid-1, spell-level/hunter-1, spell-level/ranger-2, spell-level/skald-1, spell-level/sorcerer-wizard-1, school/transmutation]
+    action-type: standard
 ---
 
 # Nature’s Aspect

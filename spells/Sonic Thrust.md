@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Sonic Thrust"
     tags: [spell-level/bard-4, spell-level/psychic-5, spell-level/skald-4, spell-level/sorcerer-wizard-5, school/evocation, sonic]
+    action-type: standard
 ---
 
 # Sonic Thrust

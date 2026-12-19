@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Acute Senses"
     tags: [spell-level/alchemist-2, spell-level/bard-2, spell-level/hunter-2, spell-level/inquisitor-2, spell-level/psychic-2, spell-level/ranger-2, spell-level/skald-2, school/transmutation]
+    action-type: standard
 ---
 
 # Acute Senses

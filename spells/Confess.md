@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Confess"
     tags: [spell-level/inquisitor-2, spell-level/mesmerist-2, spell-level/psychic-2, school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
+    action-type: standard
 ---
 
 # Confess

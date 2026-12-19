@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Disrupt Silence"
     tags: [spell-level/bard-2, spell-level/cleric-3, spell-level/inquisitor-3, spell-level/psychic-3, spell-level/skald-2, school/abjuration]
+    action-type: standard
 ---
 
 # Disrupt Silence

@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Invisibility Purge"
     tags: [spell-level/cleric-3, spell-level/inquisitor-3, spell-level/occultist-3, spell-level/spiritualist-3, school/evocation]
+    action-type: standard
 ---
 
 # Invisibility Purge

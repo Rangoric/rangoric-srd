@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Stench of Prey"
     tags: [spell-level/druid-3, spell-level/hunter-3, spell-level/ranger-3, spell-level/shaman-3, school/transmutation]
+    action-type: standard
 ---
 
 # Stench of Prey

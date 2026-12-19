@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Dream Travel"
     tags: [spell-level/mesmerist-6, spell-level/psychic-6, school/conjuration, subschool/teleportation, mind-affecting]
+    action-type: standard
 ---
 
 # Dream Travel

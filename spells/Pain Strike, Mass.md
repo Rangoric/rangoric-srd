@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Pain Strike, Mass"
     tags: [spell-level/psychic-4, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, spell-level/witch-5, evil, school/evocation, pain]
+    action-type: standard
 ---
 
 # Pain Strike, Mass

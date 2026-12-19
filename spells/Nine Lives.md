@@ -19,6 +19,7 @@ cards:
     base: spell
     name: "Nine Lives"
     tags: [spell-level/cleric-8, spell-level/witch-8, school/abjuration]
+    action-type: standard
 ---
 
 # Nine Lives

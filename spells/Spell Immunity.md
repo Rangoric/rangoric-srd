@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Spell Immunity"
     tags: [spell-level/alchemist-4, spell-level/cleric-4, spell-level/inquisitor-4, spell-level/occultist-4, spell-level/psychic-4, spell-level/spiritualist-4, school/abjuration]
+    action-type: standard
 ---
 
 # Spell Immunity

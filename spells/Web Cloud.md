@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Web Cloud"
     tags: [spell-level/sorcerer-wizard-4, spell-level/witch-4, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Web Cloud

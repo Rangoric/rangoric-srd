@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Undead Anatomy I"
     tags: [spell-level/alchemist-3, spell-level/bloodrager-3, spell-level/magus-3, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Undead Anatomy I

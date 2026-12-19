@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Castigate"
     tags: [spell-level/inquisitor-2, spell-level/mesmerist-2, school/enchantment, subschool/compulsion, emotion, fear, language-dependent, mind-affecting]
+    action-type: standard
 ---
 
 # Castigate

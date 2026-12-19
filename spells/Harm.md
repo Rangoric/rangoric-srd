@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Harm"
     tags: [spell-level/cleric-6, spell-level/inquisitor-6, spell-level/occultist-6, spell-level/shaman-7, spell-level/spiritualist-6, spell-level/witch-7, school/necromancy]
+    action-type: standard
 ---
 
 # Harm

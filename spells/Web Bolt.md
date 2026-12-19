@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Web Bolt"
     tags: [spell-level/bloodrager-1, spell-level/magus-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Web Bolt

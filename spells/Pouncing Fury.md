@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Pouncing Fury"
     tags: [spell-level/alchemist-2, spell-level/bloodrager-2, spell-level/druid-2, spell-level/hunter-2, spell-level/magus-2, spell-level/ranger-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/transmutation]
+    action-type: standard
 ---
 
 # Pouncing Fury

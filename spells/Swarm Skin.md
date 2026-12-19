@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Swarm Skin"
     tags: [spell-level/druid-6, spell-level/hunter-6, spell-level/witch-6, school/transmutation]
+    action-type: standard
 ---
 
 # Swarm Skin

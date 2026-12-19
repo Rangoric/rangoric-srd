@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Control Plants"
     tags: [spell-level/druid-8, school/transmutation]
+    action-type: standard
 ---
 
 # Control Plants

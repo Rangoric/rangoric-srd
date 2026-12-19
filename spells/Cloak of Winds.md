@@ -30,6 +30,7 @@ cards:
     base: spell
     name: "Cloak of Winds"
     tags: [spell-level/bloodrager-3, spell-level/druid-3, spell-level/hunter-3, spell-level/magus-3, spell-level/occultist-3, spell-level/ranger-3, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, school/abjuration, air]
+    action-type: standard
 ---
 
 # Cloak of Winds

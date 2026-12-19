@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Tireless Pursuers"
     tags: [spell-level/hunter-3, spell-level/inquisitor-4, spell-level/ranger-3, school/transmutation]
+    action-type: standard
 ---
 
 # Tireless Pursuers

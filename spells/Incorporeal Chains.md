@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Incorporeal Chains"
     tags: [spell-level/psychic-6, spell-level/spiritualist-5, school/evocation, force]
+    action-type: standard
 ---
 
 # Incorporeal Chains

@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Path of Glory"
     tags: [spell-level/bard-2, spell-level/cleric-2, spell-level/skald-2, school/conjuration, subschool/healing]
+    action-type: standard
 ---
 
 # Path of Glory

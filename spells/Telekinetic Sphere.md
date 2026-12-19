@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Telekinetic Sphere"
     tags: [spell-level/psychic-7, spell-level/sorcerer-wizard-8, school/evocation, force]
+    action-type: standard
 ---
 
 # Telekinetic Sphere

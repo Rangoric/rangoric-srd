@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Volcanic Storm"
     tags: [spell-level/bloodrager-4, spell-level/druid-4, spell-level/hunter-4, spell-level/sorcerer-wizard-4, spell-level/witch-4, school/evocation, fire]
+    action-type: standard
 ---
 
 # Volcanic Storm

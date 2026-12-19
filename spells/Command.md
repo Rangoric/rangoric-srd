@@ -31,6 +31,7 @@ cards:
     base: spell
     name: "Command"
     tags: [spell-level/antipaladin-1, spell-level/cleric-1, spell-level/inquisitor-1, spell-level/medium-1, spell-level/mesmerist-1, spell-level/occultist-1, spell-level/psychic-1, spell-level/witch-1, school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
+    action-type: standard
 ---
 
 # Command

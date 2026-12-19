@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Resist Starvation"
     tags: [spell-level/antipaladin-1, spell-level/cleric-1, school/transmutation]
+    action-type: standard
 ---
 
 # Resist Starvation

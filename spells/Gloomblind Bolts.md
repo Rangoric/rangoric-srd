@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Gloomblind Bolts"
     tags: [spell-level/bloodrager-3, spell-level/magus-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/conjuration, subschool/creation, shadow]
+    action-type: standard
 ---
 
 # Gloomblind Bolts

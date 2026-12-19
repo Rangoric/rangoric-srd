@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Transfer Regeneration"
     tags: [spell-level/cleric-3, spell-level/druid-3, spell-level/hunter-3, spell-level/psychic-3, spell-level/witch-3, school/transmutation]
+    action-type: standard
 ---
 
 # Transfer Regeneration

@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Telekinetic Storm"
     tags: [spell-level/psychic-9, school/evocation, force]
+    action-type: standard
 ---
 
 # Telekinetic Storm

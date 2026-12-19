@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Song of Discord"
     tags: [spell-level/bard-5, spell-level/psychic-5, spell-level/skald-5, school/enchantment, subschool/compulsion, mind-affecting, sonic]
+    action-type: standard
 ---
 
 # Song of Discord

@@ -30,6 +30,7 @@ cards:
     base: spell
     name: "Fire Shield"
     tags: [spell-level/alchemist-4, spell-level/bloodrager-4, spell-level/magus-4, spell-level/occultist-4, spell-level/sorcerer-wizard-4, spell-level/summoner-4, school/evocation, fire, cold]
+    action-type: standard
 ---
 
 # Fire Shield

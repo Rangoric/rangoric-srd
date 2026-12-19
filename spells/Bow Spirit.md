@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Bow Spirit"
     tags: [spell-level/hunter-4, spell-level/ranger-4, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Bow Spirit

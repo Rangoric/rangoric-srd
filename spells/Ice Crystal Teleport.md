@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Ice Crystal Teleport"
     tags: [spell-level/sorcerer-wizard-6, spell-level/summoner-6, spell-level/witch-6, school/conjuration, subschool/teleportation, cold]
+    action-type: standard
 ---
 
 # Ice Crystal Teleport

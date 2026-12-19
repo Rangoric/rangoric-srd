@@ -33,6 +33,7 @@ cards:
     base: spell
     name: "Wall of Stone"
     tags: [spell-level/cleric-5, spell-level/druid-6, spell-level/hunter-6, spell-level/magus-5, spell-level/occultist-5, spell-level/shaman-6, spell-level/sorcerer-wizard-5, spell-level/summoner-5, school/conjuration, subschool/creation, earth]
+    action-type: standard
 ---
 
 # Wall of Stone

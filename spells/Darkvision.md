@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Darkvision"
     tags: [spell-level/alchemist-2, spell-level/antipaladin-2, spell-level/hunter-3, spell-level/medium-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/ranger-3, spell-level/sorcerer-wizard-2, school/transmutation]
+    action-type: standard
 ---
 
 # Darkvision

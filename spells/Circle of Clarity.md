@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Circle of Clarity"
     tags: [spell-level/cleric-7, spell-level/psychic-7, spell-level/shaman-8, spell-level/sorcerer-wizard-7, school/abjuration]
+    action-type: standard
 ---
 
 # Circle of Clarity

@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Creeping Doom"
     tags: [spell-level/druid-7, spell-level/shaman-7, spell-level/summoner-6, school/conjuration, subschool/summoning]
+    action-type: standard
 ---
 
 # Creeping Doom

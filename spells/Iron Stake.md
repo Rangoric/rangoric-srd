@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Iron Stake"
     tags: [spell-level/cleric-3, spell-level/druid-3, spell-level/hunter-2, spell-level/inquisitor-2, spell-level/ranger-2, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Iron Stake

@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Dousing Rain"
     tags: [spell-level/bard-2, spell-level/druid-2, spell-level/hunter-2, spell-level/skald-2, spell-level/witch-2, school/evocation, water]
+    action-type: standard
 ---
 
 # Dousing Rain

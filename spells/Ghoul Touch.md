@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Ghoul Touch"
     tags: [spell-level/bloodrager-2, spell-level/sorcerer-wizard-2, spell-level/spiritualist-2, school/necromancy]
+    action-type: standard
 ---
 
 # Ghoul Touch

@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Resurgent Transformation"
     tags: [spell-level/alchemist-5, school/conjuration, subschool/healing]
+    action-type: standard
 ---
 
 # Resurgent Transformation

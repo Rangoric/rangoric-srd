@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Languid Bomb Admixture"
     tags: [spell-level/alchemist-5, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Languid Bomb Admixture

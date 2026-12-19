@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Font of Spirit Magic"
     tags: [spell-level/shaman-3, school/conjuration]
+    action-type: standard
 ---
 
 # Font of Spirit Magic

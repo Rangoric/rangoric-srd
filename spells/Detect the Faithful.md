@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Detect the Faithful"
     tags: [spell-level/antipaladin-1, spell-level/cleric-1, spell-level/druid-1, spell-level/hunter-1, spell-level/inquisitor-1, spell-level/paladin-1, spell-level/ranger-1, school/divination]
+    action-type: standard
 ---
 
 # Detect the Faithful

@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Wall of Thorns"
     tags: [spell-level/druid-5, spell-level/hunter-5, spell-level/shaman-5, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Wall of Thorns

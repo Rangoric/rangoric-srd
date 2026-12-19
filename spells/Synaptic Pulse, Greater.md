@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Synaptic Pulse, Greater"
     tags: [spell-level/mesmerist-4, spell-level/psychic-5, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Synaptic Pulse, Greater

@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Eldritch Fever"
     tags: [spell-level/inquisitor-3, spell-level/psychic-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, evil, school/necromancy, curse, disease]
+    action-type: standard
 ---
 
 # Eldritch Fever

@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Shadow Walk"
     tags: [spell-level/alchemist-6, spell-level/bard-5, spell-level/mesmerist-5, spell-level/skald-5, spell-level/sorcerer-wizard-6, spell-level/spiritualist-6, school/illusion, subschool/shadow]
+    action-type: standard
 ---
 
 # Shadow Walk
