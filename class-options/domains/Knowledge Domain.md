@@ -40,6 +40,8 @@ _A [[rangoric-srd/classes/Cleric#^cleric-domains|cleric domain]]._
 
 You are a scholar and a sage of legends. In addition, you treat all [[rangoric-srd/skills/Knowledge|Knowledge skills]] as class skills.
 
+With either version of the granted powers, you cast divination spells at +1 caster level.
+
 **Lore Keeper (Sp)**: You can touch a creature to learn about its abilities and weaknesses. With a successful touch attack, you gain information as if you made the appropriate Knowledge skill check with a result equal to 15 + your cleric level + your Wisdom modifier.
 
 **Remote Viewing (Sp)**: Starting at 6th level, you can use _[[rangoric-srd/spells/Clairaudience-Clairvoyance|clairvoyance/clairaudience]]_ at will as a spell-like ability using your cleric level as the caster level. You can use this ability for a number of rounds per day equal to your cleric level. These rounds do not need to be consecutive.
@@ -47,8 +49,6 @@ You are a scholar and a sage of legends. In addition, you treat all [[rangoric-s
 In place of the powers above, you can [[rangoric-srd/class-options/domains/Domains#^domains-choose-powers|choose]] this one when you take the domain.
 
 **Granted Power**: Add all [[rangoric-srd/skills/Knowledge|Knowledge]] skills to your list of cleric class skills.
-
-You cast divination spells at +1 caster level.
 
 ## Domain Spells
 
