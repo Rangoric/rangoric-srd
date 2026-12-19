@@ -22,6 +22,10 @@ cards:
   - id: artifice-domain-granted-power
     name: "Artifice Domain (Granted Power)"
     tags: [option-type/domain, cleric-domain, domain/artifice, unique]
+    on: Caster Level
+    type: untyped
+    magnitude: 1
+    for-tags: subschool/creation
   - id: artifice-domain-artificers-touch
     name: "Artificer's Touch"
     tags: [domain-power]

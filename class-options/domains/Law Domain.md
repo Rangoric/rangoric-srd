@@ -22,6 +22,10 @@ cards:
   - id: law-domain-granted-power
     name: "Law Domain (Granted Power)"
     tags: [option-type/domain, cleric-domain, domain/law, unique]
+    on: Caster Level
+    type: untyped
+    magnitude: 1
+    for-tags: lawful
   - id: law-domain-touch-of-law
     name: "Touch of Law"
     tags: [domain-power]

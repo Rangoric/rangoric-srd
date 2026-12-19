@@ -37,7 +37,7 @@ cards:
     tags: [query]
     overrides: query-caster-level
     steps:
-      - add-value: Adept Caster Level
+      - add-value: [Adept Caster Level, Caster Level]
         sum-of: [levels, untyped]
       - add-query: query-negative-level-penalty
       - at-least: 0

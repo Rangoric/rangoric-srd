@@ -84,7 +84,7 @@ cards:
     tags: [query]
     overrides: query-caster-level
     steps:
-      - add-value: Oracle Caster Level
+      - add-value: [Oracle Caster Level, Caster Level]
         sum-of: [levels, untyped]
       - add-query: query-negative-level-penalty
       - at-least: 0

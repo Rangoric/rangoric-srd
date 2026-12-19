@@ -11,6 +11,15 @@ cards:
   - id: changeling-object-of-desire
     name: "Object of Desire"
     tags: [ancestry-choice/changeling-hag]
+    effects:
+      - on: Caster Level
+        type: untyped
+        magnitude: 1
+        for: spell-charm-person
+      - on: Caster Level
+        type: untyped
+        magnitude: 1
+        for: spell-charm-monster
 ---
 
 # Object of Desire

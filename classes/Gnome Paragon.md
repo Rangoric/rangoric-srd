@@ -90,6 +90,21 @@ cards:
       - gnome-paragon-spellcasting-level
   - id: gnome-paragon-illusion-aptitude
     name: "Illusion Aptitude"
+    effects:
+      - on: Caster Level
+        type: untyped
+        magnitude: 1
+        for-tags: school/illusion
+      - on: Caster Level
+        type: untyped
+        magnitude: 1
+        for-tags: school/illusion
+        conditional-when-card: gnome-paragon-level-2
+      - on: Caster Level
+        type: untyped
+        magnitude: 1
+        for-tags: school/illusion
+        conditional-when-card: gnome-paragon-level-3
   - id: gnome-paragon-keen-senses # +2 on the Perception bonus he has: the gnome's Keen Senses, or the svirfneblin's Skilled (Perception only)
     name: "Keen Senses"
     effects:
