@@ -187,6 +187,12 @@ cards:
   - id: staggered # a single move or standard action a round; query-is-staggered (combat/Injury and Death) reads it
     name: "Staggered"
     tags: [penalty, staggered]
+  - id: stable # no longer dying, still unconscious; a game adds it when a dying character becomes stable
+    name: "Stable"
+    tags: [penalty, stable, unique]
+  - id: stable-conscious # stable, and conscious again: disabled at negative hit points; a game puts it in Stable's place
+    name: "Stable and Conscious"
+    tags: [penalty, stable, conscious, unique]
   - id: query-shaken # 1 while the character is shaken, however many cards say so
     name: "Shaken"
     tags: [query]
