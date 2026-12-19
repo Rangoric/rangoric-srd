@@ -20,12 +20,11 @@ cards:
         name: "Bonus Feat"
         granted: true
         cards: [diehard]
-    effects:
-      - on: Standard Action Without Damage # at 6th level, no point of damage for a standard action while disabled (query-standard-action-damage)
-        type: base
-        magnitude: 1
-        conditional-when-query: query-vigilante-level
-        conditional-minimum: 6
+    on: Standard Action Without Damage # at 6th level, no point of damage for a standard action while disabled (query-standard-action-damage)
+    type: base
+    magnitude: 1
+    conditional-when-query: query-vigilante-level
+    conditional-minimum: 6
 ---
 
 # Unkillable
