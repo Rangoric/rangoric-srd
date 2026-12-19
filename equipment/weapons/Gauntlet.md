@@ -16,7 +16,7 @@ tags: [item, weapon-group/close]
 cards:
   - id: gauntlet
     name: "Gauntlet"
-    tags: [item, weapon, held, simple, light-weapon, melee, weapon-group/close]
+    tags: [item, weapon, held, simple, light-weapon, melee, unarmed, weapon-group/close]
     settable-values: [size, uses]
     weight: 10
     cost: 200

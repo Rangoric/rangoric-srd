@@ -16,7 +16,7 @@ tags: [item, eastern, weapon-group/close]
 cards:
   - id: push-knife
     name: "Push Knife"
-    tags: [item, weapon, held, simple, light-weapon, melee, weapon-group/close]
+    tags: [item, weapon, held, simple, light-weapon, melee, unarmed, weapon-group/close]
     settable-values: [size, uses]
     weight: 5
     cost: 100

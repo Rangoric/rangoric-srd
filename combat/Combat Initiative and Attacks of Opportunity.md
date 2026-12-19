@@ -24,6 +24,30 @@ cards:
       - add-value: Initiative Natural 20
         best-of: [base]
       - at-most: 1
+  - id: action-attack-of-opportunity # made by the game once it has decided one is provoked; never offered on a turn
+    base: action-attack-steps
+    name: "Attack of Opportunity"
+    tags: [attack-of-opportunity]
+    on: Attack Barred # a single melee attack, with a weapon that threatens
+    type: base
+    magnitude: 1
+    for: self
+    for-query: query-weapon-no-attack-of-opportunity
+  - id: query-weapon-no-attack-of-opportunity # 1 for an attack that can't be an attack of opportunity
+    name: "No Attack of Opportunity"
+    tags: [query]
+    steps:
+      - count-subject-tags: unarmed # unarmed, and not considered armed: no threat
+      - subtract-query: query-weapon-considered-armed
+      - at-least: 0
+      - count-subject-tags: ranged # a single melee attack
+      - count-subject-tags: no-attacks-of-opportunity # the whip, the pike
+      - at-most: 1
+  - id: query-attacks-of-opportunity # how many attacks of opportunity a character makes in a round; the game counts them
+    name: "Attacks of Opportunity"
+    tags: [query]
+    steps:
+      - add: 1 # Combat Reflexes adds its Dexterity modifier here (#1296)
 ---
 
 ## Combat

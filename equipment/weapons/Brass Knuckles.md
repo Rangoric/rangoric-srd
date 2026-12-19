@@ -17,7 +17,7 @@ tags: [item, weapon-group/close, weapon-group/monk]
 cards:
   - id: brass-knuckles
     name: "Brass Knuckles"
-    tags: [item, weapon, held, simple, light-weapon, melee, finesse, monk, weapon-group/close, weapon-group/monk]
+    tags: [item, weapon, held, simple, light-weapon, melee, finesse, monk, unarmed, weapon-group/close, weapon-group/monk]
     settable-values: [size, uses]
     weight: 10
     cost: 100

@@ -16,7 +16,7 @@ tags: [item, weapon-group/spears]
 cards:
   - id: pike
     name: "Pike"
-    tags: [item, weapon, held, martial, two-handed, melee, reach, weapon-group/spears]
+    tags: [item, weapon, held, martial, two-handed, melee, reach, no-attacks-of-opportunity, weapon-group/spears]
     uses: 2
     settable-values: [size, uses]
     weight: 130

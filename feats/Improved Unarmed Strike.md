@@ -8,10 +8,15 @@ cards:
   - id: improved-unarmed-strike
     name: "Improved Unarmed Strike"
     tags: [bloodrager-bonus/aberrant, feat, fighter-bonus, magus-bonus, sorcerer-bonus/aberrant, unique]
-    on: Lethal Without Penalty # unarmed strikes deal lethal or nonlethal damage at no penalty
-    type: base
-    magnitude: 1
-    for: unarmed-strike
+    effects:
+      - on: Lethal Without Penalty # unarmed strikes deal lethal or nonlethal damage at no penalty
+        type: base
+        magnitude: 1
+        for: unarmed-strike
+      - on: Considered Armed # "You are considered to be armed even when unarmed"
+        type: base
+        magnitude: 1
+        for-tags: unarmed
 ---
 
 # Improved Unarmed Strike
