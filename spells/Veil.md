@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Veil"
     tags: [spell-level/bard-6, spell-level/mesmerist-6, spell-level/psychic-6, spell-level/skald-6, spell-level/sorcerer-wizard-6, school/illusion, subschool/glamer]
+    action-type: standard
 ---
 
 # Veil

@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Magic Jar"
     tags: [spell-level/alchemist-5, spell-level/sorcerer-wizard-5, spell-level/summoner-5, spell-level/witch-5, school/necromancy]
+    action-type: standard
 ---
 
 # Magic Jar

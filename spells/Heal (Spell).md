@@ -32,6 +32,7 @@ cards:
     base: spell
     name: "Heal"
     tags: [spell-level/alchemist-6, spell-level/cleric-6, spell-level/druid-7, spell-level/inquisitor-6, spell-level/occultist-6, spell-level/shaman-7, spell-level/spiritualist-6, spell-level/witch-7, school/conjuration, subschool/healing]
+    action-type: standard
 ---
 
 # Heal

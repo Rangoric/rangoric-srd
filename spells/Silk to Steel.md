@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Silk to Steel"
     tags: [spell-level/bard-2, spell-level/occultist-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/transmutation]
+    action-type: standard
 ---
 
 # Silk to Steel

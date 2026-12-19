@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Giant Vermin"
     tags: [spell-level/cleric-4, spell-level/druid-4, spell-level/hunter-4, spell-level/shaman-4, spell-level/totem-mage-4, school/transmutation]
+    action-type: standard
 ---
 
 # Giant Vermin

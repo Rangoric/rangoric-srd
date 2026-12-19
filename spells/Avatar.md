@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Avatar"
     tags: [spell-level/cleric-9, school/evocation]
+    action-type: standard
 ---
 
 # Avatar

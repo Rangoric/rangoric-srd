@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Blinding Gaze"
     tags: [spell-level/sorcerer-wizard-2, school/enchantment, fire]
+    action-type: standard
 ---
 
 # Blinding Gaze

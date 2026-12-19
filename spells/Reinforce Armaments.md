@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Reinforce Armaments"
     tags: [spell-level/cleric-1, spell-level/magus-1, spell-level/occultist-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/transmutation]
+    action-type: standard
 ---
 
 # Reinforce Armaments

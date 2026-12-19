@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Malfunction"
     tags: [spell-level/occultist-4, spell-level/sorcerer-wizard-4, school/transmutation]
+    action-type: standard
 ---
 
 # Malfunction

@@ -30,6 +30,7 @@ cards:
     base: spell
     name: "Recharge Innate Magic"
     tags: [spell-level/alchemist-1, spell-level/bard-1, spell-level/cleric-1, spell-level/druid-1, spell-level/hunter-1, spell-level/inquisitor-1, spell-level/magus-1, spell-level/mesmerist-1, spell-level/psychic-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/transmutation]
+    action-type: standard
 ---
 
 # Recharge Innate Magic

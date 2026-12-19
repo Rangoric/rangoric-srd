@@ -1352,6 +1352,7 @@ cards:
   - id: bard-lore-master-take-20
     name: "Lore Master: Take 20"
     tags: [action]
+    action-type: standard
     recoil:
       - spend: uses-spent
         of: bard-lore-master

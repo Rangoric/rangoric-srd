@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Lunar Veil"
     tags: [spell-level/cleric-7, spell-level/psychic-7, spell-level/sorcerer-wizard-7, spell-level/witch-7, school/illusion, subschool/shadow, darkness, shadow]
+    action-type: standard
 ---
 
 # Lunar Veil

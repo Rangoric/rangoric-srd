@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Disrobe"
     tags: [spell-level/bard-2, spell-level/fey-prankster-2, spell-level/hunter-2, spell-level/ranger-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, school/abjuration]
+    action-type: standard
 ---
 
 # Disrobe

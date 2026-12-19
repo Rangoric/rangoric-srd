@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Meteor Swarm"
     tags: [spell-level/sorcerer-wizard-9, school/evocation, fire]
+    action-type: standard
 ---
 
 # Meteor Swarm

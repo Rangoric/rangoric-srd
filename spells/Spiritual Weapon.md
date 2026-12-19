@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Spiritual Weapon"
     tags: [spell-level/cleric-2, spell-level/inquisitor-2, spell-level/medium-2, spell-level/shaman-2, spell-level/spiritualist-2, school/evocation, force]
+    action-type: standard
 ---
 
 # Spiritual Weapon

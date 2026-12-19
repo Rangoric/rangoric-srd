@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Invocation of Fire"
     tags: [spell-level/sorcerer-wizard-8, school/evocation, fire]
+    action-type: standard
 ---
 
 # Invocation of Fire

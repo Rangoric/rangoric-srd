@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Aura Sight"
     tags: [spell-level/alchemist-3, spell-level/cleric-3, spell-level/inquisitor-4, spell-level/mesmerist-3, spell-level/psychic-3, spell-level/shaman-3, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, spell-level/witch-3, school/divination]
+    action-type: standard
 ---
 
 # Aura Sight

@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Disrupting Weapon"
     tags: [spell-level/cleric-5, spell-level/inquisitor-5, spell-level/spiritualist-5, school/transmutation]
+    action-type: standard
 ---
 
 # Disrupting Weapon

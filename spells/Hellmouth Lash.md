@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Hellmouth Lash"
     tags: [spell-level/bloodrager-4, spell-level/sorcerer-wizard-4, spell-level/witch-4, school/transmutation, acid, electricity, fire]
+    action-type: standard
 ---
 
 # Hellmouth Lash

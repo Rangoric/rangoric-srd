@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Wall of Ice"
     tags: [spell-level/bloodrager-4, spell-level/magus-4, spell-level/occultist-4, spell-level/sorcerer-wizard-4, spell-level/summoner-4, school/evocation, cold]
+    action-type: standard
 ---
 
 # Wall of Ice

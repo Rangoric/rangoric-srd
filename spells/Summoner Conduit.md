@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Summoner Conduit"
     tags: [spell-level/cleric-4, spell-level/occultist-4, spell-level/psychic-5, spell-level/sorcerer-wizard-5, spell-level/summoner-4, spell-level/witch-5, school/necromancy]
+    action-type: standard
 ---
 
 # Summoner Conduit

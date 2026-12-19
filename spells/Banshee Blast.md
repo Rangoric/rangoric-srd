@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Banshee Blast"
     tags: [spell-level/sorcerer-wizard-6, spell-level/spiritualist-6, spell-level/witch-6, school/necromancy, death, fear, mind-affecting, sonic]
+    action-type: standard
 ---
 
 # Banshee Blast

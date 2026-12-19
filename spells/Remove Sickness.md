@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Remove Sickness"
     tags: [spell-level/cleric-1, spell-level/druid-1, spell-level/hunter-1, spell-level/mesmerist-1, spell-level/spiritualist-1, spell-level/witch-1, school/conjuration, subschool/healing]
+    action-type: standard
 ---
 
 # Remove Sickness

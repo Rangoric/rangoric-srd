@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Blood Transcription"
     tags: [spell-level/alchemist-2, spell-level/magus-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, evil, school/divination]
+    action-type: standard
 ---
 
 # Blood Transcription

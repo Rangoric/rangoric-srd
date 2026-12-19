@@ -31,6 +31,7 @@ cards:
     base: spell
     name: "Control Summoned Creature"
     tags: [spell-level/bard-3, spell-level/cleric-4, spell-level/mesmerist-3, spell-level/occultist-3, spell-level/psychic-4, spell-level/skald-3, spell-level/sorcerer-wizard-4, spell-level/summoner-3, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Control Summoned Creature

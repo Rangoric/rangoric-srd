@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Object Possession, Lesser"
     tags: [spell-level/medium-2, spell-level/mesmerist-3, spell-level/occultist-2, spell-level/psychic-3, spell-level/sorcerer-wizard-4, spell-level/spiritualist-3, spell-level/witch-4, school/necromancy]
+    action-type: standard
 ---
 
 # Object Possession, Lesser

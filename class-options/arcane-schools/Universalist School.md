@@ -23,6 +23,7 @@ cards:
   - id: universalist-hand-of-the-apprentice
     name: "Hand of the Apprentice"
     tags: [arcane-school-power, action]
+    action-type: standard
     scalars:
       - id: uses-spent
         max: query-arcane-school-power-uses

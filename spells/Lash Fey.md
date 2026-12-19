@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Lash Fey"
     tags: [spell-level/sorcerer-wizard-1, school/necromancy]
+    action-type: standard
 ---
 
 # Lash Fey

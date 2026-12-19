@@ -32,6 +32,7 @@ cards:
     base: spell
     name: "Curse of Disgust"
     tags: [spell-level/bard-3, spell-level/mesmerist-3, spell-level/occultist-4, spell-level/psychic-6, spell-level/skald-3, spell-level/sorcerer-wizard-5, spell-level/witch-5, school/enchantment, subschool/compulsion, curse, emotion, mind-affecting]
+    action-type: standard
 ---
 
 # Curse of Disgust

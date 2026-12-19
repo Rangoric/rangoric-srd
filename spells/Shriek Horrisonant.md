@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Shriek Horrisonant"
     tags: [spell-level/cleric-6, school/necromancy, sonic]
+    action-type: standard
 ---
 
 # Shriek Horrisonant

@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Malediction"
     tags: [spell-level/sorcerer-wizard-3, spell-level/witch-3, evil, school/necromancy, death]
+    action-type: standard
 ---
 
 # Malediction

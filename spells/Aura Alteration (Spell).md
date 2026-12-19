@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Aura Alteration"
     tags: [spell-level/medium-3, spell-level/mesmerist-3, spell-level/occultist-3, spell-level/psychic-4, spell-level/spiritualist-4, school/illusion]
+    action-type: standard
 ---
 
 # Aura Alteration

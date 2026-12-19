@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Familiar’s Call"
     tags: [spell-level/sorcerer-wizard-5, school/transmutation]
+    action-type: standard
 ---
 
 # Familiar’s Call

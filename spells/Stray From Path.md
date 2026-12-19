@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Stray From Path"
     tags: [spell-level/sorcerer-wizard-7, school/transmutation]
+    action-type: standard
 ---
 
 # Stray From Path

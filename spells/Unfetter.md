@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Unfetter"
     tags: [spell-level/summoner-1, school/transmutation]
+    action-type: standard
 ---
 
 # Unfetter

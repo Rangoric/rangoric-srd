@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Ooze Form I"
     tags: [spell-level/alchemist-5, spell-level/magus-5, spell-level/sorcerer-wizard-5, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Ooze Form I

@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "True Strike"
     tags: [spell-level/alchemist-1, spell-level/bloodrager-1, spell-level/inquisitor-1, spell-level/magus-1, spell-level/medium-1, spell-level/psychic-1, spell-level/sorcerer-wizard-1, school/divination]
+    action-type: standard
 ---
 
 # True Strike

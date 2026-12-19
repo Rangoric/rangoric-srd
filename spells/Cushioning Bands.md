@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Cushioning Bands"
     tags: [spell-level/psychic-2, spell-level/sorcerer-wizard-2, spell-level/summoner-2, school/conjuration, subschool/creation, force]
+    action-type: standard
 ---
 
 # Cushioning Bands

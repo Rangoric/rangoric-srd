@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Mage’s Magnificent Mansion"
     tags: [spell-level/psychic-7, spell-level/sorcerer-wizard-7, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Mage’s Magnificent Mansion

@@ -33,6 +33,7 @@ cards:
     base: spell
     name: "Red Hand of the Killer"
     tags: [spell-level/bard-4, spell-level/cleric-4, spell-level/inquisitor-4, spell-level/medium-3, spell-level/occultist-4, spell-level/paladin-4, spell-level/psychic-5, spell-level/skald-4, spell-level/sorcerer-wizard-5, spell-level/spiritualist-4, spell-level/witch-5, school/necromancy]
+    action-type: standard
 ---
 
 # Red Hand of the Killer

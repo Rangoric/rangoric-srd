@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Controlled Fireball"
     tags: [spell-level/bloodrager-4, spell-level/magus-4, spell-level/occultist-4, spell-level/sorcerer-wizard-4, school/evocation, fire, ruse]
+    action-type: standard
 ---
 
 # Controlled Fireball

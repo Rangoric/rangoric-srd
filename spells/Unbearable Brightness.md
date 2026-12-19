@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Unbearable Brightness"
     tags: [spell-level/alchemist-4, spell-level/occultist-4, spell-level/psychic-4, spell-level/sorcerer-wizard-4, spell-level/witch-4, school/evocation, light]
+    action-type: standard
 ---
 
 # Unbearable Brightness

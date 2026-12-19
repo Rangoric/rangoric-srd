@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Weaken Powder"
     tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/transmutation]
+    action-type: standard
 ---
 
 # Weaken Powder

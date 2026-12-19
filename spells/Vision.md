@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Vision"
     tags: [spell-level/psychic-7, spell-level/shaman-7, spell-level/sorcerer-wizard-7, spell-level/witch-7, school/divination]
+    action-type: standard
 ---
 
 # Vision

@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Fire Trail"
     tags: [spell-level/alchemist-3, spell-level/bloodrager-3, spell-level/magus-3, spell-level/sorcerer-wizard-3, school/transmutation, fire]
+    action-type: standard
 ---
 
 # Fire Trail

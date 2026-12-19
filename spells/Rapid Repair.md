@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Rapid Repair"
     tags: [spell-level/cleric-5, spell-level/occultist-4, spell-level/sorcerer-wizard-5, school/transmutation]
+    action-type: standard
 ---
 
 # Rapid Repair

@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Challenge Evil"
     tags: [spell-level/paladin-1, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Challenge Evil

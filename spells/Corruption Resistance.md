@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Corruption Resistance"
     tags: [spell-level/antipaladin-2, spell-level/inquisitor-2, spell-level/paladin-2, chaotic, evil, good, lawful, school/abjuration]
+    action-type: standard
 ---
 
 # Corruption Resistance

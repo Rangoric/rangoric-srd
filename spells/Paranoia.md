@@ -30,6 +30,7 @@ cards:
     base: spell
     name: "Paranoia"
     tags: [spell-level/bard-2, spell-level/medium-1, spell-level/mesmerist-1, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/illusion, subschool/phantasm, mind-affecting]
+    action-type: standard
 ---
 
 # Paranoia

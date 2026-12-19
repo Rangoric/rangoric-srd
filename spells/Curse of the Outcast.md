@@ -32,6 +32,7 @@ cards:
     base: spell
     name: "Curse of the Outcast"
     tags: [spell-level/bard-4, spell-level/cleric-6, spell-level/inquisitor-4, spell-level/mesmerist-4, spell-level/skald-4, spell-level/witch-6, school/enchantment, subschool/compulsion, curse, emotion, mind-affecting]
+    action-type: standard
 ---
 
 # Curse of the Outcast

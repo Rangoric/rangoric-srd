@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Named Bullet, Greater"
     tags: [spell-level/hunter-4, spell-level/inquisitor-6, spell-level/psychic-6, spell-level/ranger-4, spell-level/sorcerer-wizard-6, spell-level/witch-6, school/divination]
+    action-type: standard
 ---
 
 # Named Bullet, Greater

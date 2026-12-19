@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Vomit Swarm"
     tags: [spell-level/alchemist-2, spell-level/witch-2, school/conjuration, subschool/summoning]
+    action-type: standard
 ---
 
 # Vomit Swarm

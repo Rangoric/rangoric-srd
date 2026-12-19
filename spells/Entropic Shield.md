@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Entropic Shield"
     tags: [spell-level/cleric-1, spell-level/psychic-1, school/abjuration]
+    action-type: standard
 ---
 
 # Entropic Shield

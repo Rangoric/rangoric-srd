@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Hide from Undead"
     tags: [spell-level/cleric-1, spell-level/inquisitor-1, school/abjuration]
+    action-type: standard
 ---
 
 # Hide from Undead

@@ -31,6 +31,7 @@ cards:
     base: spell
     name: "Mind Fog"
     tags: [spell-level/bard-5, spell-level/mesmerist-5, spell-level/occultist-5, spell-level/psychic-5, spell-level/skald-5, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, spell-level/witch-5, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Mind Fog

@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Repulsion"
     tags: [spell-level/cleric-7, spell-level/inquisitor-6, spell-level/occultist-6, spell-level/psychic-7, spell-level/sorcerer-wizard-6, spell-level/spiritualist-6, spell-level/summoner-6, school/abjuration]
+    action-type: standard
 ---
 
 # Repulsion

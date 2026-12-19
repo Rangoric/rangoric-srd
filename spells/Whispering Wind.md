@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Whispering Wind"
     tags: [spell-level/bard-2, spell-level/inquisitor-2, spell-level/medium-2, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, school/transmutation, air]
+    action-type: standard
 ---
 
 # Whispering Wind

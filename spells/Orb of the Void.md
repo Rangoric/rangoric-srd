@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Orb of the Void"
     tags: [spell-level/cleric-8, spell-level/psychic-8, spell-level/sorcerer-wizard-8, school/necromancy]
+    action-type: standard
 ---
 
 # Orb of the Void

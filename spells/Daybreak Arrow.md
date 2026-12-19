@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Daybreak Arrow"
     tags: [spell-level/cleric-3, spell-level/inquisitor-3, spell-level/occultist-3, spell-level/paladin-3, school/evocation, light]
+    action-type: standard
 ---
 
 # Daybreak Arrow

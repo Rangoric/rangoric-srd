@@ -30,6 +30,7 @@ cards:
     base: spell
     name: "Aura of the Unremarkable"
     tags: [spell-level/bard-3, spell-level/medium-2, spell-level/mesmerist-3, spell-level/psychic-3, spell-level/skald-3, spell-level/sorcerer-wizard-4, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Aura of the Unremarkable

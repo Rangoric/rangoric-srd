@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Miserable Pity"
     tags: [spell-level/bard-2, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/abjuration, emotion, mind-affecting]
+    action-type: standard
 ---
 
 # Miserable Pity

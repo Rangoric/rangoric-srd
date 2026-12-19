@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Dreamspeak"
     tags: [spell-level/faerie-hunter-2, spell-level/sorcerer-wizard-2, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Dreamspeak

@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Strong Jaw"
     tags: [spell-level/druid-4, spell-level/hunter-3, spell-level/ranger-3, school/transmutation]
+    action-type: standard
 ---
 
 # Strong Jaw

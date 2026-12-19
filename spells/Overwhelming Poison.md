@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Overwhelming Poison"
     tags: [spell-level/antipaladin-4, spell-level/cleric-6, spell-level/druid-6, spell-level/hunter-4, spell-level/ranger-4, spell-level/witch-6, school/necromancy, poison]
+    action-type: standard
 ---
 
 # Overwhelming Poison

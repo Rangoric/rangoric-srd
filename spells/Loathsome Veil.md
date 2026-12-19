@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Loathsome Veil"
     tags: [spell-level/mesmerist-3, spell-level/psychic-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/illusion, subschool/pattern, mind-affecting]
+    action-type: standard
 ---
 
 # Loathsome Veil

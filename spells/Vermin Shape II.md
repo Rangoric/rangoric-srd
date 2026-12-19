@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Vermin Shape II"
     tags: [spell-level/alchemist-5, spell-level/bloodrager-4, spell-level/druid-4, spell-level/hunter-4, spell-level/magus-5, spell-level/sorcerer-wizard-5, spell-level/witch-4, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Vermin Shape II

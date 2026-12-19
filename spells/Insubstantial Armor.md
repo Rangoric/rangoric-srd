@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Insubstantial Armor"
     tags: [spell-level/sorcerer-wizard-2, school/transmutation]
+    action-type: standard
 ---
 
 # Insubstantial Armor

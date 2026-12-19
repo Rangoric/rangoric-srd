@@ -19,6 +19,7 @@ cards:
     base: spell
     name: "Cleanse"
     tags: [spell-level/cleric-5, spell-level/inquisitor-6, school/evocation]
+    action-type: standard
 ---
 
 # Cleanse

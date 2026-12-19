@@ -31,6 +31,7 @@ cards:
     base: spell
     name: "Delay Poison, Communal"
     tags: [spell-level/alchemist-3, spell-level/bard-3, spell-level/cleric-3, spell-level/druid-3, spell-level/hunter-3, spell-level/inquisitor-3, spell-level/paladin-3, spell-level/ranger-3, spell-level/skald-3, spell-level/witch-3, school/conjuration, subschool/healing]
+    action-type: standard
 ---
 
 # Delay Poison, Communal

@@ -515,6 +515,7 @@ cards:
   - id: ninja-hidden-master-invisibility
     name: "Hidden Master Invisibility"
     tags: [action]
+    action-type: standard
     recoil:
       - spend: ki-spent
         of-tags: ki-pool

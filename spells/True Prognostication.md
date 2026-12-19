@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "True Prognostication"
     tags: [spell-level/cleric-8, spell-level/psychic-8, spell-level/witch-8, school/divination]
+    action-type: standard
 ---
 
 # True Prognostication

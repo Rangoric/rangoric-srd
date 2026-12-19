@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Sunbeam"
     tags: [spell-level/druid-7, spell-level/shaman-7, school/evocation, light]
+    action-type: standard
 ---
 
 # Sunbeam

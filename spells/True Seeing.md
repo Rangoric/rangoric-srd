@@ -36,6 +36,7 @@ cards:
     base: spell
     name: "True Seeing"
     tags: [spell-level/alchemist-6, spell-level/cleric-5, spell-level/druid-7, spell-level/inquisitor-5, spell-level/magus-6, spell-level/medium-4, spell-level/mesmerist-6, spell-level/occultist-5, spell-level/psychic-5, spell-level/shaman-5, spell-level/sorcerer-wizard-6, spell-level/spiritualist-6, spell-level/summoner-6, spell-level/witch-6, school/divination]
+    action-type: standard
 ---
 
 # True Seeing

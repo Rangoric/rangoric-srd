@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Chord of Shards"
     tags: [spell-level/bard-1, spell-level/skald-1, school/evocation]
+    action-type: standard
 ---
 
 # Chord of Shards

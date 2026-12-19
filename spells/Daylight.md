@@ -33,6 +33,7 @@ cards:
     base: spell
     name: "Daylight"
     tags: [spell-level/bard-3, spell-level/cleric-3, spell-level/druid-3, spell-level/hunter-3, spell-level/inquisitor-3, spell-level/magus-3, spell-level/occultist-3, spell-level/paladin-3, spell-level/shaman-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, school/evocation, light]
+    action-type: standard
 ---
 
 # Daylight

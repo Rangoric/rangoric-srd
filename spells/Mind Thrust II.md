@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Mind Thrust II"
     tags: [spell-level/psychic-2, school/divination]
+    action-type: standard
 ---
 
 # Mind Thrust II

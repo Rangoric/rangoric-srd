@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Shock Shield"
     tags: [spell-level/alchemist-1, spell-level/bloodrager-1, spell-level/magus-1, spell-level/occultist-1, spell-level/sorcerer-wizard-1, school/abjuration, electricity, force]
+    action-type: standard
 ---
 
 # Shock Shield

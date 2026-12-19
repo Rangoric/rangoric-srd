@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Icicle Dagger"
     tags: [spell-level/bloodrager-1, spell-level/occultist-1, spell-level/sorcerer-wizard-1, spell-level/summoner-1, spell-level/witch-1, school/conjuration, subschool/creation, cold]
+    action-type: standard
 ---
 
 # Icicle Dagger

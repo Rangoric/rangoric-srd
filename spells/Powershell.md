@@ -18,6 +18,7 @@ cards:
     base: spell
     name: "Powershell"
     tags: [spell-level/sorcerer-wizard-2, school/abjuration]
+    action-type: standard
 ---
 
 # Powershell

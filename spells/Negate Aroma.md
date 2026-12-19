@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Negate Aroma"
     tags: [spell-level/alchemist-1, spell-level/druid-1, spell-level/hunter-1, spell-level/occultist-1, spell-level/ranger-1, school/transmutation]
+    action-type: standard
 ---
 
 # Negate Aroma

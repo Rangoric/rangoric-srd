@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Ray of Enfeeblement"
     tags: [spell-level/bloodrager-1, spell-level/magus-1, spell-level/mesmerist-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/necromancy]
+    action-type: standard
 ---
 
 # Ray of Enfeeblement

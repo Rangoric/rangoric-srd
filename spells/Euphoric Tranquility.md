@@ -32,6 +32,7 @@ cards:
     base: spell
     name: "Euphoric Tranquility"
     tags: [spell-level/bard-6, spell-level/cleric-8, spell-level/druid-8, spell-level/mesmerist-6, spell-level/psychic-8, spell-level/skald-6, spell-level/sorcerer-wizard-8, school/enchantment, subschool/compulsion, emotion, mind-affecting]
+    action-type: standard
 ---
 
 # Euphoric Tranquility

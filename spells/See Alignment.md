@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "See Alignment"
     tags: [spell-level/alchemist-1, spell-level/bard-1, spell-level/psychic-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, school/divination]
+    action-type: standard
 ---
 
 # See Alignment

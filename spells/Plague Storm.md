@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Plague Storm"
     tags: [spell-level/cleric-6, spell-level/druid-6, spell-level/hunter-6, spell-level/sorcerer-wizard-7, spell-level/witch-6, evil, school/necromancy, disease]
+    action-type: standard
 ---
 
 # Plague Storm

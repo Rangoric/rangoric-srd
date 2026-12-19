@@ -715,6 +715,7 @@ cards:
   - id: antipaladin-touch-of-corruption-heal
     name: "Touch of Corruption: Heal Undead"
     tags: [action]
+    action-type: standard
     target-prerequisites:
       - query: query-channel-undead
         minimum: 1
@@ -759,6 +760,7 @@ cards:
   - id: antipaladin-channel-negative-energy-harm
     name: "Channel Negative Energy: Harm the Living"
     tags: [action]
+    action-type: standard
     target: area
     actor-may-be-target: true
     target-prerequisites:
@@ -781,6 +783,7 @@ cards:
   - id: antipaladin-channel-negative-energy-heal
     name: "Channel Negative Energy: Heal Undead"
     tags: [action]
+    action-type: standard
     target: area
     actor-may-be-target: true
     target-prerequisites:
@@ -798,6 +801,7 @@ cards:
   - id: antipaladin-channel-negative-energy-harm-touch-of-corruption
     name: "Channel Negative Energy: Harm the Living (Touch of Corruption)"
     tags: [action]
+    action-type: standard
     target: area
     actor-may-be-target: true
     target-prerequisites:
@@ -821,6 +825,7 @@ cards:
   - id: antipaladin-channel-negative-energy-heal-touch-of-corruption
     name: "Channel Negative Energy: Heal Undead (Touch of Corruption)"
     tags: [action]
+    action-type: standard
     target: area
     actor-may-be-target: true
     target-prerequisites:

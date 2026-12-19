@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Positive Pulse"
     tags: [spell-level/cleric-1, spell-level/inquisitor-1, spell-level/paladin-1, spell-level/sorcerer-wizard-1, spell-level/spiritualist-1, spell-level/summoner-1, spell-level/witch-1, school/necromancy]
+    action-type: standard
 ---
 
 # Positive Pulse

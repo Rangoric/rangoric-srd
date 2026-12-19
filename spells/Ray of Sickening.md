@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Ray of Sickening"
     tags: [spell-level/bloodrager-1, spell-level/cleric-1, spell-level/druid-1, spell-level/hunter-1, spell-level/mesmerist-1, spell-level/sorcerer-wizard-1, spell-level/summoner-1, spell-level/witch-1, school/necromancy]
+    action-type: standard
 ---
 
 # Ray of Sickening

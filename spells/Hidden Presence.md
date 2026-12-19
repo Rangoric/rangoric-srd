@@ -30,6 +30,7 @@ cards:
     base: spell
     name: "Hidden Presence"
     tags: [spell-level/bard-2, spell-level/inquisitor-2, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Hidden Presence

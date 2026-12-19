@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Vampiric Shadow Shield"
     tags: [spell-level/magus-5, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, school/necromancy]
+    action-type: standard
 ---
 
 # Vampiric Shadow Shield

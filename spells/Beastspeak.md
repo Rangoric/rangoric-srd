@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Beastspeak"
     tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/shaman-2, spell-level/witch-2, school/divination]
+    action-type: standard
 ---
 
 # Beastspeak

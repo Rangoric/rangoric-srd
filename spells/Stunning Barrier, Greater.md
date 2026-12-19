@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Stunning Barrier, Greater"
     tags: [spell-level/cleric-3, spell-level/inquisitor-3, spell-level/paladin-3, spell-level/psychic-3, spell-level/sorcerer-wizard-3, school/abjuration]
+    action-type: standard
 ---
 
 # Stunning Barrier, Greater

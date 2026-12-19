@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Cloak of Shade"
     tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/ranger-1, school/abjuration]
+    action-type: standard
 ---
 
 # Cloak of Shade

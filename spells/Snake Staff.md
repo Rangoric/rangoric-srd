@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Snake Staff"
     tags: [spell-level/cleric-5, spell-level/druid-5, spell-level/hunter-5, spell-level/shaman-6, school/transmutation]
+    action-type: standard
 ---
 
 # Snake Staff

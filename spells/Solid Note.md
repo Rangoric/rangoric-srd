@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Solid Note"
     tags: [spell-level/bard-1, spell-level/skald-1, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Solid Note

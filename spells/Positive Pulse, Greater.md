@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Positive Pulse, Greater"
     tags: [spell-level/cleric-4, spell-level/inquisitor-4, spell-level/paladin-3, spell-level/sorcerer-wizard-4, spell-level/spiritualist-4, spell-level/summoner-3, spell-level/witch-4, school/necromancy]
+    action-type: standard
 ---
 
 # Positive Pulse, Greater

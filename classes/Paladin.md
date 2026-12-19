@@ -723,6 +723,7 @@ cards:
   - id: paladin-lay-on-hands-heal
     name: "Lay on Hands: Heal"
     tags: [action]
+    action-type: standard
     target-prerequisites:
       - query: query-channel-living
         minimum: 1
@@ -767,6 +768,7 @@ cards:
   - id: paladin-channel-positive-energy-heal
     name: "Channel Positive Energy: Heal the Living"
     tags: [action]
+    action-type: standard
     target: area
     actor-may-be-target: true
     target-prerequisites:
@@ -784,6 +786,7 @@ cards:
   - id: paladin-channel-positive-energy-harm
     name: "Channel Positive Energy: Harm Undead"
     tags: [action]
+    action-type: standard
     target: area
     actor-may-be-target: true
     target-prerequisites:
@@ -806,6 +809,7 @@ cards:
   - id: paladin-channel-positive-energy-heal-lay-on-hands
     name: "Channel Positive Energy: Heal the Living (Lay on Hands)"
     tags: [action]
+    action-type: standard
     target: area
     actor-may-be-target: true
     target-prerequisites:
@@ -824,6 +828,7 @@ cards:
   - id: paladin-channel-positive-energy-harm-lay-on-hands
     name: "Channel Positive Energy: Harm Undead (Lay on Hands)"
     tags: [action]
+    action-type: standard
     target: area
     actor-may-be-target: true
     target-prerequisites:

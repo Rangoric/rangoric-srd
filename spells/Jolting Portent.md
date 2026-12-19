@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Jolting Portent"
     tags: [spell-level/cleric-7, school/evocation, electricity]
+    action-type: standard
 ---
 
 # Jolting Portent

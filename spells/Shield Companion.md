@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Shield Companion"
     tags: [spell-level/hunter-2, spell-level/paladin-2, spell-level/ranger-2, spell-level/shaman-2, spell-level/sorcerer-wizard-3, spell-level/summoner-3, school/abjuration]
+    action-type: standard
 ---
 
 # Shield Companion

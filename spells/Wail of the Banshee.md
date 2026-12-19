@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Wail of the Banshee"
     tags: [spell-level/psychic-9, spell-level/shaman-9, spell-level/sorcerer-wizard-9, spell-level/witch-9, school/necromancy, death, sonic]
+    action-type: standard
 ---
 
 # Wail of the Banshee

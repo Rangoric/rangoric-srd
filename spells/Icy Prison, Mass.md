@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Icy Prison, Mass"
     tags: [spell-level/sorcerer-wizard-9, school/evocation, cold]
+    action-type: standard
 ---
 
 # Icy Prison, Mass

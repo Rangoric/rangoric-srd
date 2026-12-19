@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Detect Mindscape"
     tags: [spell-level/medium-2, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/sorcerer-wizard-3, school/divination]
+    action-type: standard
 ---
 
 # Detect Mindscape

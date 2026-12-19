@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Phantasmal Revenge"
     tags: [spell-level/mesmerist-6, spell-level/psychic-7, spell-level/sorcerer-wizard-7, school/illusion, subschool/phantasm, emotion, fear, mind-affecting]
+    action-type: standard
 ---
 
 # Phantasmal Revenge

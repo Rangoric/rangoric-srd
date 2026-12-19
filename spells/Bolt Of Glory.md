@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Bolt Of Glory"
     tags: [good, school/evocation]
+    action-type: standard
 ---
 
 # Bolt Of Glory

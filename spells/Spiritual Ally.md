@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Spiritual Ally"
     tags: [spell-level/cleric-4, spell-level/medium-4, spell-level/spiritualist-4, school/evocation, force]
+    action-type: standard
 ---
 
 # Spiritual Ally

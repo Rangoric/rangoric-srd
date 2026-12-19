@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Aura of Cannibalism"
     tags: [spell-level/cleric-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, evil, school/necromancy]
+    action-type: standard
 ---
 
 # Aura of Cannibalism

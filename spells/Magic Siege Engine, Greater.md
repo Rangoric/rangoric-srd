@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Magic Siege Engine, Greater"
     tags: [spell-level/antipaladin-4, spell-level/cleric-5, spell-level/inquisitor-4, spell-level/occultist-4, spell-level/paladin-4, spell-level/sorcerer-wizard-4, school/transmutation]
+    action-type: standard
 ---
 
 # Magic Siege Engine, Greater

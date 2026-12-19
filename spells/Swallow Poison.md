@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Swallow Poison"
     tags: [spell-level/alchemist-5, spell-level/druid-5, spell-level/hunter-5, spell-level/witch-5, school/transmutation]
+    action-type: standard
 ---
 
 # Swallow Poison

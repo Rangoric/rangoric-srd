@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Winter Grasp"
     tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/witch-2, school/conjuration, subschool/creation, cold, water]
+    action-type: standard
 ---
 
 # Winter Grasp

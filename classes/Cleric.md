@@ -858,6 +858,7 @@ cards:
   - id: cleric-channel-positive-energy-heal
     name: "Channel Positive Energy: Heal the Living"
     tags: [action]
+    action-type: standard
     target: area
     actor-may-be-target: true
     target-prerequisites:
@@ -875,6 +876,7 @@ cards:
   - id: cleric-channel-positive-energy-harm
     name: "Channel Positive Energy: Harm Undead"
     tags: [action]
+    action-type: standard
     target: area
     actor-may-be-target: true
     target-prerequisites:
@@ -897,6 +899,7 @@ cards:
   - id: cleric-channel-negative-energy-harm
     name: "Channel Negative Energy: Harm the Living"
     tags: [action]
+    action-type: standard
     target: area
     actor-may-be-target: true
     target-prerequisites:
@@ -919,6 +922,7 @@ cards:
   - id: cleric-channel-negative-energy-heal
     name: "Channel Negative Energy: Heal Undead"
     tags: [action]
+    action-type: standard
     target: area
     actor-may-be-target: true
     target-prerequisites:

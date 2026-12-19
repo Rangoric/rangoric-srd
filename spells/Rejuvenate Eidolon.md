@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Rejuvenate Eidolon"
     tags: [spell-level/summoner-3, school/conjuration, subschool/healing]
+    action-type: standard
 ---
 
 # Rejuvenate Eidolon

@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Envious Urge"
     tags: [spell-level/bard-4, spell-level/mesmerist-4, spell-level/psychic-6, spell-level/skald-4, spell-level/sorcerer-wizard-6, school/enchantment, subschool/compulsion, emotion, mind-affecting]
+    action-type: standard
 ---
 
 # Envious Urge

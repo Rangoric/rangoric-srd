@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Armor Of Darkness"
     tags: [school/abjuration, darkness]
+    action-type: standard
 ---
 
 # Armor Of Darkness

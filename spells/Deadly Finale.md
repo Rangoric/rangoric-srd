@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Deadly Finale"
     tags: [spell-level/bard-6, spell-level/skald-6, school/evocation, sonic]
+    action-type: standard
 ---
 
 # Deadly Finale

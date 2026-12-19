@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Teleport Trace"
     tags: [spell-level/bard-4, spell-level/cleric-5, spell-level/druid-5, spell-level/hunter-5, spell-level/skald-4, spell-level/sorcerer-wizard-5, school/divination]
+    action-type: standard
 ---
 
 # Teleport Trace

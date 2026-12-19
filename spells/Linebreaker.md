@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Linebreaker"
     tags: [spell-level/alchemist-1, spell-level/antipaladin-1, spell-level/hunter-1, spell-level/inquisitor-1, spell-level/magus-1, spell-level/paladin-1, spell-level/ranger-1, school/transmutation]
+    action-type: standard
 ---
 
 # Linebreaker

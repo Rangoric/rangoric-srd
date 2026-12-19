@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Web"
     tags: [spell-level/magus-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Web

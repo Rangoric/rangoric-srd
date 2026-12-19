@@ -45,6 +45,7 @@ cards:
   - id: evocation-force-missile
     name: "Force Missile"
     tags: [arcane-school-power, action]
+    action-type: standard
     scalars:
       - id: uses-spent
         max: query-arcane-school-power-uses

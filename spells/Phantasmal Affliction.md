@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Phantasmal Affliction"
     tags: [spell-level/mesmerist-2, spell-level/psychic-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/illusion, subschool/phantasm, mind-affecting]
+    action-type: standard
 ---
 
 # Phantasmal Affliction

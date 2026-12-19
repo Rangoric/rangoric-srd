@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Expeditious Excavation"
     tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/sorcerer-wizard-1, school/transmutation, earth]
+    action-type: standard
 ---
 
 # Expeditious Excavation

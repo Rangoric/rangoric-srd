@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Bard’s Escape"
     tags: [spell-level/bard-5, spell-level/skald-5, school/conjuration, subschool/teleportation]
+    action-type: standard
 ---
 
 # Bard’s Escape

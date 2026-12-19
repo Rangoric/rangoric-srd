@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Hostile Juxtaposition"
     tags: [spell-level/mesmerist-4, spell-level/psychic-5, spell-level/sorcerer-wizard-5, spell-level/summoner-5, spell-level/witch-5, school/conjuration, subschool/teleportation]
+    action-type: standard
 ---
 
 # Hostile Juxtaposition

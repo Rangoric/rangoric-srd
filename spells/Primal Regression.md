@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Primal Regression"
     tags: [spell-level/druid-6, spell-level/hunter-6, spell-level/mesmerist-5, spell-level/psychic-6, spell-level/witch-7, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Primal Regression

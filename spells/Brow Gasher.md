@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Brow Gasher"
     tags: [spell-level/bloodrager-2, spell-level/hunter-2, spell-level/inquisitor-2, spell-level/magus-2, spell-level/occultist-2, spell-level/ranger-2, spell-level/sorcerer-wizard-2, school/necromancy]
+    action-type: standard
 ---
 
 # Brow Gasher

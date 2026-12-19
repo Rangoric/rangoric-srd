@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Shadowy Haven"
     tags: [spell-level/psychic-4, spell-level/sorcerer-wizard-4, school/transmutation]
+    action-type: standard
 ---
 
 # Shadowy Haven

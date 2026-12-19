@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Fabricate Disguise"
     tags: [spell-level/alchemist-1, spell-level/antipaladin-1, spell-level/bard-1, spell-level/inquisitor-1, spell-level/psychic-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/transmutation]
+    action-type: standard
 ---
 
 # Fabricate Disguise

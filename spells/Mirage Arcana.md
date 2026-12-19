@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Mirage Arcana"
     tags: [spell-level/bard-5, spell-level/mesmerist-5, spell-level/psychic-5, spell-level/skald-5, spell-level/sorcerer-wizard-5, school/illusion, subschool/glamer]
+    action-type: standard
 ---
 
 # Mirage Arcana

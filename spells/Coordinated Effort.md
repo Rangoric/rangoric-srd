@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Coordinated Effort"
     tags: [spell-level/bard-3, spell-level/inquisitor-3, spell-level/psychic-4, spell-level/skald-3, school/divination]
+    action-type: standard
 ---
 
 # Coordinated Effort

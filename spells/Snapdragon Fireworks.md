@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Snapdragon Fireworks"
     tags: [spell-level/bard-2, spell-level/skald-2, spell-level/sorcerer-wizard-1, school/transmutation, fire, light]
+    action-type: standard
 ---
 
 # Snapdragon Fireworks

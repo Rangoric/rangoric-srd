@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Line in the Sand"
     tags: [spell-level/bloodrager-1, spell-level/magus-1, spell-level/sorcerer-wizard-1, school/abjuration]
+    action-type: standard
 ---
 
 # Line in the Sand

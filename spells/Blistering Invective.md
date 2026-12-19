@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Blistering Invective"
     tags: [spell-level/alchemist-2, spell-level/bard-2, spell-level/inquisitor-2, spell-level/mesmerist-2, spell-level/skald-2, school/evocation, fire, language-dependent]
+    action-type: standard
 ---
 
 # Blistering Invective

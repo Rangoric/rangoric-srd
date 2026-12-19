@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Spellcrash, Lesser"
     tags: [spell-level/cleric-4, spell-level/psychic-4, spell-level/sorcerer-wizard-4, spell-level/witch-4, school/abjuration]
+    action-type: standard
 ---
 
 # Spellcrash, Lesser

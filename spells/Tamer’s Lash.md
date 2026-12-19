@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Tamer’s Lash"
     tags: [spell-level/bard-1, spell-level/bloodrager-1, spell-level/hunter-1, spell-level/magus-1, spell-level/ranger-1, spell-level/skald-1, school/evocation, sonic]
+    action-type: standard
 ---
 
 # Tamer’s Lash

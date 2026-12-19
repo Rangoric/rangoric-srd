@@ -30,6 +30,7 @@ cards:
     base: spell
     name: "Reinvigorating Wind"
     tags: [spell-level/bard-2, spell-level/druid-3, spell-level/hunter-3, spell-level/skald-2, spell-level/witch-3, school/enchantment, subschool/compulsion, air, mind-affecting]
+    action-type: standard
 ---
 
 # Reinvigorating Wind

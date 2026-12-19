@@ -31,6 +31,7 @@ cards:
     base: spell
     name: "Compassionate Ally"
     tags: [spell-level/bard-2, spell-level/cleric-2, spell-level/medium-2, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, school/enchantment, subschool/compulsion, emotion, mind-affecting]
+    action-type: standard
 ---
 
 # Compassionate Ally

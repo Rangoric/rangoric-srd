@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Lesser Ring Dance"
     tags: [spell-level/bard-4, spell-level/cleric-4, spell-level/druid-4, spell-level/hunter-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, school/evocation]
+    action-type: standard
 ---
 
 # Lesser Ring Dance

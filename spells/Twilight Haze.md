@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Twilight Haze"
     tags: [spell-level/mesmerist-2, spell-level/psychic-2, spell-level/sorcerer-wizard-2, spell-level/spiritualist-2, spell-level/witch-2, school/illusion, subschool/shadow, darkness]
+    action-type: standard
 ---
 
 # Twilight Haze

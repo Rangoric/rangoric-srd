@@ -35,6 +35,7 @@ cards:
     base: spell
     name: "Detect Poison"
     tags: [spell-level/antipaladin-1, spell-level/apothecary-0, spell-level/cleric-0, spell-level/druid-0, spell-level/hunter-0, spell-level/inquisitor-0, spell-level/mesmerist-0, spell-level/occultist-0, spell-level/paladin-1, spell-level/psychic-0, spell-level/ranger-1, spell-level/shaman-0, spell-level/sorcerer-wizard-0, spell-level/totem-mage-0, spell-level/witch-0, school/divination]
+    action-type: standard
 ---
 
 # Detect Poison

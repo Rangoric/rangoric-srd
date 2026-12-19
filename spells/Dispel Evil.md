@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Dispel Evil"
     tags: [spell-level/cleric-5, spell-level/inquisitor-5, spell-level/paladin-4, spell-level/shaman-5, good, school/abjuration]
+    action-type: standard
 ---
 
 # Dispel Evil

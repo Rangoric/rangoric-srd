@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Castigate, Mass"
     tags: [spell-level/inquisitor-5, spell-level/mesmerist-5, school/enchantment, subschool/compulsion, emotion, fear, language-dependent, mind-affecting]
+    action-type: standard
 ---
 
 # Castigate, Mass

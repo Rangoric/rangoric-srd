@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Tidal Surge"
     tags: [spell-level/druid-5, spell-level/hunter-5, school/conjuration, subschool/creation, water]
+    action-type: standard
 ---
 
 # Tidal Surge

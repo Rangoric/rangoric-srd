@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Rusting Grasp"
     tags: [spell-level/druid-4, spell-level/hunter-4, spell-level/occultist-4, school/transmutation]
+    action-type: standard
 ---
 
 # Rusting Grasp

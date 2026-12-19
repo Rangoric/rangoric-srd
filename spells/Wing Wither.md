@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Wing Wither"
     tags: [spell-level/bard-3, spell-level/faerie-hunter-3, spell-level/mortal-slayer-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, school/transmutation]
+    action-type: standard
 ---
 
 # Wing Wither

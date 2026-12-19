@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Greater Ring Dance"
     tags: [spell-level/cleric-7, spell-level/druid-7, spell-level/sorcerer-wizard-7, school/evocation]
+    action-type: standard
 ---
 
 # Greater Ring Dance

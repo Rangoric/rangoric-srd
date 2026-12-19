@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Unholy Aura"
     tags: [spell-level/cleric-8, evil, school/abjuration]
+    action-type: standard
 ---
 
 # Unholy Aura

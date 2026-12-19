@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Polymorph Any Object"
     tags: [spell-level/sorcerer-wizard-8, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Polymorph Any Object

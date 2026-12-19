@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Wing Thorns"
     tags: [spell-level/alchemist-3, spell-level/antipaladin-3, spell-level/bloodrager-3, spell-level/druid-3, spell-level/hunter-3, spell-level/magus-4, spell-level/witch-3, school/transmutation, poison]
+    action-type: standard
 ---
 
 # Wing Thorns

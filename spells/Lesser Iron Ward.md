@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Lesser Iron Ward"
     tags: [spell-level/sorcerer-wizard-5, school/abjuration]
+    action-type: standard
 ---
 
 # Lesser Iron Ward

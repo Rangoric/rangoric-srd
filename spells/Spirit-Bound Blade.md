@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Spirit-Bound Blade"
     tags: [spell-level/medium-4, spell-level/occultist-4, spell-level/shaman-4, spell-level/spiritualist-3, school/evocation]
+    action-type: standard
 ---
 
 # Spirit-Bound Blade

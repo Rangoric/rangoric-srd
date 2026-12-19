@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Unbreakable Construct"
     tags: [spell-level/occultist-4, spell-level/sorcerer-wizard-5, school/abjuration]
+    action-type: standard
 ---
 
 # Unbreakable Construct

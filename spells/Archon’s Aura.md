@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Archon’s Aura"
     tags: [spell-level/cleric-3, spell-level/paladin-3, good, lawful, school/evocation]
+    action-type: standard
 ---
 
 # Archon’s Aura

@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Sealed Life, Greater"
     tags: [spell-level/spiritualist-6, school/abjuration]
+    action-type: standard
 ---
 
 # Sealed Life, Greater

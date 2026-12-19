@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Shadow Step"
     tags: [spell-level/bard-4, spell-level/psychic-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, spell-level/spiritualist-4, spell-level/witch-4, school/illusion, subschool/shadow, shadow]
+    action-type: standard
 ---
 
 # Shadow Step

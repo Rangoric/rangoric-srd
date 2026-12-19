@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Holy Shield"
     tags: [spell-level/paladin-2, school/abjuration]
+    action-type: standard
 ---
 
 # Holy Shield

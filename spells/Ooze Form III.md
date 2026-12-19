@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Ooze Form III"
     tags: [spell-level/sorcerer-wizard-7, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Ooze Form III

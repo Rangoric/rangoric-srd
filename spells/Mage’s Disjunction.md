@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Mage’s Disjunction"
     tags: [spell-level/psychic-9, spell-level/sorcerer-wizard-9, school/abjuration]
+    action-type: standard
 ---
 
 # Mage’s Disjunction

@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Caustic Eruption"
     tags: [spell-level/sorcerer-wizard-7, school/conjuration, subschool/creation, acid]
+    action-type: standard
 ---
 
 # Caustic Eruption

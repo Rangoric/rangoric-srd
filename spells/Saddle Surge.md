@@ -19,6 +19,7 @@ cards:
     base: spell
     name: "Saddle Surge"
     tags: [spell-level/paladin-2, school/transmutation]
+    action-type: standard
 ---
 
 # Saddle Surge

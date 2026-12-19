@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Alchemical Tinkering"
     tags: [spell-level/cleric-2, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/transmutation]
+    action-type: standard
 ---
 
 # Alchemical Tinkering

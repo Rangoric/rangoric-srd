@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Command Plants"
     tags: [spell-level/druid-4, spell-level/hunter-3, spell-level/ranger-3, spell-level/shaman-4, school/transmutation]
+    action-type: standard
 ---
 
 # Command Plants

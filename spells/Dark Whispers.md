@@ -31,6 +31,7 @@ cards:
     base: spell
     name: "Dark Whispers"
     tags: [spell-level/antipaladin-1, spell-level/bard-2, spell-level/cleric-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/summoner-2, spell-level/witch-2, school/illusion, subschool/shadow, language-dependent, shadow]
+    action-type: standard
 ---
 
 # Dark Whispers

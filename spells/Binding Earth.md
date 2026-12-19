@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Binding Earth"
     tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/witch-2, school/transmutation, earth]
+    action-type: standard
 ---
 
 # Binding Earth

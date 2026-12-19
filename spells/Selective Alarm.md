@@ -30,6 +30,7 @@ cards:
     base: spell
     name: "Selective Alarm"
     tags: [spell-level/bard-3, spell-level/hunter-2, spell-level/inquisitor-3, spell-level/occultist-3, spell-level/psychic-3, spell-level/ranger-2, spell-level/skald-3, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, spell-level/summoner-3, school/abjuration]
+    action-type: standard
 ---
 
 # Selective Alarm

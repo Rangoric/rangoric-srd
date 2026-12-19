@@ -37,6 +37,7 @@ cards:
     base: spell
     name: "Fear"
     tags: [spell-level/antipaladin-4, spell-level/bard-3, spell-level/bloodrager-4, spell-level/inquisitor-4, spell-level/medium-4, spell-level/mesmerist-3, spell-level/occultist-4, spell-level/psychic-4, spell-level/shaman-4, spell-level/skald-3, spell-level/sorcerer-wizard-4, spell-level/spiritualist-4, spell-level/witch-4, school/necromancy, fear, mind-affecting]
+    action-type: standard
 ---
 
 # Fear

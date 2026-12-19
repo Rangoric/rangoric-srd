@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Ward of the Season"
     tags: [spell-level/cleric-4, spell-level/druid-3, spell-level/hunter-3, spell-level/ranger-3, spell-level/shaman-3, spell-level/witch-3, school/abjuration]
+    action-type: standard
 ---
 
 # Ward of the Season

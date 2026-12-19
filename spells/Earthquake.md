@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Earthquake"
     tags: [spell-level/cleric-8, spell-level/druid-8, spell-level/psychic-8, spell-level/shaman-8, school/evocation, earth]
+    action-type: standard
 ---
 
 # Earthquake

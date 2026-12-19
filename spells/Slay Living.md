@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Slay Living"
     tags: [spell-level/antipaladin-4, spell-level/cleric-5, spell-level/shaman-6, spell-level/spiritualist-5, spell-level/witch-6, school/necromancy, death]
+    action-type: standard
 ---
 
 # Slay Living

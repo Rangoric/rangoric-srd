@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Seeming"
     tags: [spell-level/bard-5, spell-level/medium-4, spell-level/mesmerist-5, spell-level/occultist-5, spell-level/psychic-5, spell-level/skald-5, spell-level/sorcerer-wizard-5, school/illusion, subschool/glamer]
+    action-type: standard
 ---
 
 # Seeming

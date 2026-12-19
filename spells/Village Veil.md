@@ -30,6 +30,7 @@ cards:
     base: spell
     name: "Village Veil"
     tags: [spell-level/bard-5, spell-level/cleric-5, spell-level/mesmerist-5, spell-level/psychic-5, spell-level/skald-5, spell-level/sorcerer-wizard-5, spell-level/witch-5, school/illusion, subschool/figment, mind-affecting]
+    action-type: standard
 ---
 
 # Village Veil

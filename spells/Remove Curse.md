@@ -32,6 +32,7 @@ cards:
     base: spell
     name: "Remove Curse"
     tags: [spell-level/alchemist-3, spell-level/bard-3, spell-level/cleric-3, spell-level/inquisitor-3, spell-level/medium-3, spell-level/mesmerist-3, spell-level/paladin-3, spell-level/shaman-3, spell-level/skald-3, spell-level/sorcerer-wizard-4, spell-level/spiritualist-3, spell-level/witch-3, school/abjuration]
+    action-type: standard
 ---
 
 # Remove Curse

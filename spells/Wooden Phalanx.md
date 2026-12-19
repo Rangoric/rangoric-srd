@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Wooden Phalanx"
     tags: [spell-level/cleric-9, spell-level/sorcerer-wizard-9, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Wooden Phalanx

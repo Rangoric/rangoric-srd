@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Horn of Pursuit"
     tags: [spell-level/bard-1, spell-level/hunter-1, spell-level/inquisitor-1, spell-level/paladin-1, spell-level/ranger-1, spell-level/skald-1, school/evocation, sonic]
+    action-type: standard
 ---
 
 # Horn of Pursuit

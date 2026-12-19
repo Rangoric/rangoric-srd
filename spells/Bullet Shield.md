@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Bullet Shield"
     tags: [spell-level/alchemist-2, spell-level/bloodrager-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/sorcerer-wizard-2, school/abjuration]
+    action-type: standard
 ---
 
 # Bullet Shield

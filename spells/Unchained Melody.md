@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Unchained Melody"
     tags: [spell-level/bard-1, spell-level/skald-1, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Unchained Melody

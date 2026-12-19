@@ -11,6 +11,7 @@ cards:
   - id: ki-power-ki-mount
     name: "Ki Mount"
     tags: [option-type/ki-power, ki-power-level/6, unique, action]
+    action-type: standard
     recoil:
       - spend: ki-spent
         of-tags: ki-pool

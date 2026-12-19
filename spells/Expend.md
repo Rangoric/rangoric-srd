@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Expend"
     tags: [spell-level/sorcerer-wizard-7, school/abjuration]
+    action-type: standard
 ---
 
 # Expend

@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Mind Blank, Communal"
     tags: [spell-level/psychic-8, spell-level/sorcerer-wizard-9, spell-level/witch-9, school/abjuration]
+    action-type: standard
 ---
 
 # Mind Blank, Communal

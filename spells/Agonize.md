@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Agonize"
     tags: [spell-level/cleric-3, spell-level/occultist-3, spell-level/psychic-4, spell-level/sorcerer-wizard-4, spell-level/summoner-4, evil, school/evocation, pain]
+    action-type: standard
 ---
 
 # Agonize

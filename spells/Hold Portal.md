@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Hold Portal"
     tags: [spell-level/occultist-1, spell-level/psychic-1, spell-level/sorcerer-wizard-1, school/abjuration]
+    action-type: standard
 ---
 
 # Hold Portal

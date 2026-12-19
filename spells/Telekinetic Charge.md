@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Telekinetic Charge"
     tags: [spell-level/bloodrager-4, spell-level/psychic-4, spell-level/sorcerer-wizard-4, spell-level/spiritualist-4, school/evocation, force]
+    action-type: standard
 ---
 
 # Telekinetic Charge

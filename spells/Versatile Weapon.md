@@ -30,6 +30,7 @@ cards:
     base: spell
     name: "Versatile Weapon"
     tags: [spell-level/bard-2, spell-level/bloodrager-3, spell-level/hunter-2, spell-level/magus-3, spell-level/occultist-2, spell-level/psychic-3, spell-level/ranger-2, spell-level/skald-2, spell-level/sorcerer-wizard-3, school/transmutation]
+    action-type: standard
 ---
 
 # Versatile Weapon

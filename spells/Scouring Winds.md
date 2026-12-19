@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Scouring Winds"
     tags: [spell-level/druid-7, spell-level/sorcerer-wizard-7, spell-level/witch-7, school/evocation, air, earth]
+    action-type: standard
 ---
 
 # Scouring Winds

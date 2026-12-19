@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Cognitive Block"
     tags: [spell-level/medium-2, spell-level/mesmerist-2, spell-level/psychic-3, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Cognitive Block

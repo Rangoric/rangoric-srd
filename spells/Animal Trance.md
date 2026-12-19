@@ -31,6 +31,7 @@ cards:
     base: spell
     name: "Animal Trance"
     tags: [spell-level/bard-2, spell-level/druid-2, spell-level/hunter-2, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/skald-2, spell-level/totem-mage-2, school/enchantment, subschool/compulsion, mind-affecting, sonic]
+    action-type: standard
 ---
 
 # Animal Trance

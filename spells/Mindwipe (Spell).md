@@ -30,6 +30,7 @@ cards:
     base: spell
     name: "Mindwipe"
     tags: [spell-level/medium-4, spell-level/mesmerist-4, spell-level/occultist-4, spell-level/psychic-4, spell-level/sorcerer-wizard-4, spell-level/spiritualist-4, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Mindwipe

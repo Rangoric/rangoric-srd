@@ -15,7 +15,7 @@ Miniatures are on the 30mm scale—a miniature figure of a six-foot-tall human i
 
 ###### How Far Can Your Character Move?
 
-Your speed is determined by your ancestry and your armor (see Table: Tactical Speed). Your speed while unarmored is your base land speed.
+Your speed is determined by your ancestry and your armor (see Table: Tactical Speed). Your speed while unarmored is your base land speed. A character with no ancestry has a base land speed of 30 feet; an ancestry's speed replaces it.
 
 **Encumbrance**: A character encumbered by carrying a large amount of gear, treasure, or fallen comrades may move slower than normal.
 

@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Hairbelly Rhyme"
     tags: [spell-level/bard-3, spell-level/skald-3, school/transmutation]
+    action-type: standard
 ---
 
 # Hairbelly Rhyme

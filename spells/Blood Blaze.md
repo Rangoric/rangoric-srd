@@ -30,6 +30,7 @@ cards:
     base: spell
     name: "Blood Blaze"
     tags: [spell-level/alchemist-2, spell-level/antipaladin-1, spell-level/bloodrager-2, spell-level/cleric-2, spell-level/magus-2, spell-level/psychic-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/transmutation, fire]
+    action-type: standard
 ---
 
 # Blood Blaze

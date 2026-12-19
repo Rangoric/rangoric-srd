@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Aspect of the Bear"
     tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/ranger-2, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Aspect of the Bear

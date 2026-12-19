@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Bouncy Body"
     tags: [spell-level/alchemist-1, spell-level/bloodrager-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/transmutation]
+    action-type: standard
 ---
 
 # Bouncy Body

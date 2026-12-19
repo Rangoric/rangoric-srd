@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Walk the Plank"
     tags: [spell-level/sorcerer-wizard-5, spell-level/summoner-5, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Walk the Plank

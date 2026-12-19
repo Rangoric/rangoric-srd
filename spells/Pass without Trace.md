@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Pass without Trace"
     tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/occultist-1, spell-level/ranger-1, spell-level/shaman-1, spell-level/totem-mage-1, school/transmutation]
+    action-type: standard
 ---
 
 # Pass without Trace

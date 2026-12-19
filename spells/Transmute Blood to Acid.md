@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Transmute Blood to Acid"
     tags: [spell-level/psychic-9, spell-level/sorcerer-wizard-9, school/transmutation, acid, pain]
+    action-type: standard
 ---
 
 # Transmute Blood to Acid

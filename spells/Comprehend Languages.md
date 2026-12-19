@@ -33,6 +33,7 @@ cards:
     base: spell
     name: "Comprehend Languages"
     tags: [spell-level/alchemist-1, spell-level/bard-1, spell-level/cleric-1, spell-level/fey-prankster-1, spell-level/inquisitor-1, spell-level/medium-1, spell-level/mesmerist-1, spell-level/occultist-1, spell-level/psychic-1, spell-level/shaman-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, spell-level/spiritualist-1, spell-level/witch-1, school/divination]
+    action-type: standard
 ---
 
 # Comprehend Languages

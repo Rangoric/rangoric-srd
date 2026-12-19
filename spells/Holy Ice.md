@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Holy Ice"
     tags: [spell-level/cleric-5, good, school/transmutation, cold, water]
+    action-type: standard
 ---
 
 # Holy Ice

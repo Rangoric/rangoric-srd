@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Badger’s Ferocity"
     tags: [spell-level/cleric-3, spell-level/druid-3, spell-level/hunter-2, spell-level/occultist-2, spell-level/ranger-2, spell-level/sorcerer-wizard-2, school/transmutation]
+    action-type: standard
 ---
 
 # Badger’s Ferocity

@@ -19,6 +19,7 @@ cards:
     base: spell
     name: "Dance of a Hundred Cuts"
     tags: [spell-level/bard-4, spell-level/skald-4, school/transmutation]
+    action-type: standard
 ---
 
 # Dance of a Hundred Cuts

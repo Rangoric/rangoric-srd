@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Spectral Hand"
     tags: [spell-level/medium-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/sorcerer-wizard-2, spell-level/spiritualist-2, spell-level/witch-2, school/necromancy]
+    action-type: standard
 ---
 
 # Spectral Hand

@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Flames of the Faithful"
     tags: [spell-level/inquisitor-2, school/transmutation, fire]
+    action-type: standard
 ---
 
 # Flames of the Faithful

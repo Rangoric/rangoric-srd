@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Touch Injection"
     tags: [spell-level/alchemist-2, spell-level/psychic-3, spell-level/sorcerer-wizard-3, school/transmutation]
+    action-type: standard
 ---
 
 # Touch Injection

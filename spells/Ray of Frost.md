@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Ray of Frost"
     tags: [spell-level/magus-0, spell-level/sorcerer-wizard-0, school/evocation, cold]
+    action-type: standard
 ---
 
 # Ray of Frost

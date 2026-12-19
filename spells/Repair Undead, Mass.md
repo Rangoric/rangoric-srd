@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Repair Undead, Mass"
     tags: [spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, school/necromancy]
+    action-type: standard
 ---
 
 # Repair Undead, Mass

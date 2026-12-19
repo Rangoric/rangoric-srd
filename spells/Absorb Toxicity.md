@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Absorb Toxicity"
     tags: [spell-level/alchemist-3, spell-level/druid-4, spell-level/hunter-4, spell-level/psychic-5, spell-level/sorcerer-wizard-5, spell-level/witch-4, school/necromancy]
+    action-type: standard
 ---
 
 # Absorb Toxicity

@@ -30,6 +30,7 @@ cards:
     base: spell
     name: "Malicious Spite"
     tags: [spell-level/bard-3, spell-level/mesmerist-3, spell-level/psychic-4, spell-level/skald-3, spell-level/sorcerer-wizard-4, school/enchantment, subschool/compulsion, emotion, mind-affecting]
+    action-type: standard
 ---
 
 # Malicious Spite

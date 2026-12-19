@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Cape of Wasps"
     tags: [spell-level/druid-4, spell-level/hunter-4, spell-level/witch-4, school/conjuration, subschool/summoning]
+    action-type: standard
 ---
 
 # Cape of Wasps

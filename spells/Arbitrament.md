@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Arbitrament"
     tags: [spell-level/cleric-7, spell-level/inquisitor-6, school/evocation, sonic]
+    action-type: standard
 ---
 
 # Arbitrament

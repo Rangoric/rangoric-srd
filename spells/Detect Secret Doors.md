@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Detect Secret Doors"
     tags: [spell-level/alchemist-1, spell-level/bard-1, spell-level/mesmerist-1, spell-level/occultist-1, spell-level/psychic-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/divination]
+    action-type: standard
 ---
 
 # Detect Secret Doors

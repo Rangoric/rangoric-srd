@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "False Life, Greater"
     tags: [spell-level/alchemist-4, spell-level/bloodrager-4, spell-level/medium-3, spell-level/mesmerist-3, spell-level/occultist-4, spell-level/psychic-4, spell-level/shaman-4, spell-level/sorcerer-wizard-4, spell-level/spiritualist-4, spell-level/witch-4, school/necromancy]
+    action-type: standard
 ---
 
 # False Life, Greater

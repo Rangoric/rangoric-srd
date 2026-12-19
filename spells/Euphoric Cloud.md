@@ -31,6 +31,7 @@ cards:
     base: spell
     name: "Euphoric Cloud"
     tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/magus-2, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/conjuration, subschool/creation, poison]
+    action-type: standard
 ---
 
 # Euphoric Cloud

@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Glimmer Warning"
     tags: [spell-level/bard-1, spell-level/cleric-1, spell-level/druid-1, spell-level/hunter-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, school/evocation, light]
+    action-type: standard
 ---
 
 # Glimmer Warning

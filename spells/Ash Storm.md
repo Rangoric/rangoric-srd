@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Ash Storm"
     tags: [spell-level/druid-3, spell-level/hunter-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/conjuration, subschool/creation, fire]
+    action-type: standard
 ---
 
 # Ash Storm

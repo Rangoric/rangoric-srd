@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Scale Spikes"
     tags: [spell-level/alchemist-2, spell-level/bloodrager-2, spell-level/druid-2, spell-level/hunter-2, spell-level/ranger-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/transmutation]
+    action-type: standard
 ---
 
 # Scale Spikes

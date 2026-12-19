@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Sacrificial Oath"
     tags: [spell-level/paladin-4, school/abjuration]
+    action-type: standard
 ---
 
 # Sacrificial Oath

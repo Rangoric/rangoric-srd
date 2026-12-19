@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Feast of Ashes"
     tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/witch-2, school/transmutation, curse]
+    action-type: standard
 ---
 
 # Feast of Ashes

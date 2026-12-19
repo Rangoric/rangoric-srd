@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Giant Form II"
     tags: [spell-level/sorcerer-wizard-8, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Giant Form II

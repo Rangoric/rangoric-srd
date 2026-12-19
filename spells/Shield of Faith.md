@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Shield of Faith"
     tags: [spell-level/cleric-1, spell-level/inquisitor-1, school/abjuration]
+    action-type: standard
 ---
 
 # Shield of Faith

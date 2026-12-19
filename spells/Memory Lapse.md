@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Memory Lapse"
     tags: [spell-level/bard-1, spell-level/mesmerist-1, spell-level/occultist-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, school/enchantment, mind-affecting]
+    action-type: standard
 ---
 
 # Memory Lapse

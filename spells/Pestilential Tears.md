@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Pestilential Tears"
     tags: [spell-level/cleric-7, evil, school/necromancy]
+    action-type: standard
 ---
 
 # Pestilential Tears

@@ -31,6 +31,7 @@ cards:
     base: spell
     name: "Quieting Weapons"
     tags: [spell-level/bard-4, spell-level/cleric-4, spell-level/hunter-3, spell-level/inquisitor-4, spell-level/magus-4, spell-level/occultist-4, spell-level/psychic-4, spell-level/ranger-3, spell-level/skald-4, spell-level/sorcerer-wizard-4, spell-level/spiritualist-4, school/illusion, subschool/glamer]
+    action-type: standard
 ---
 
 # Quieting Weapons

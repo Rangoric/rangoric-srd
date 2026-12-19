@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Play Instrument"
     tags: [spell-level/bard-1, spell-level/skald-1, school/divination]
+    action-type: standard
 ---
 
 # Play Instrument

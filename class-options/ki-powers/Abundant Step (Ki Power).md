@@ -11,6 +11,7 @@ cards:
   - id: ki-power-abundant-step
     name: "Abundant Step"
     tags: [option-type/ki-power, ki-power-level/8, unique, action]
+    action-type: move
     recoil:
       - spend: ki-spent
         of-tags: ki-pool

@@ -31,6 +31,7 @@ cards:
     base: spell
     name: "Disguise Self"
     tags: [spell-level/alchemist-1, spell-level/antipaladin-1, spell-level/bard-1, spell-level/fey-prankster-1, spell-level/inquisitor-1, spell-level/medium-1, spell-level/mesmerist-1, spell-level/occultist-1, spell-level/psychic-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, school/illusion, subschool/glamer]
+    action-type: standard
 ---
 
 # Disguise Self

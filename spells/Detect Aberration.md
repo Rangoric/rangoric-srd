@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Detect Aberration"
     tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/psychic-1, spell-level/ranger-1, school/divination]
+    action-type: standard
 ---
 
 # Detect Aberration

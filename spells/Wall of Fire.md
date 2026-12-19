@@ -32,6 +32,7 @@ cards:
     base: spell
     name: "Wall of Fire"
     tags: [spell-level/bloodrager-4, spell-level/druid-5, spell-level/hunter-5, spell-level/magus-4, spell-level/occultist-4, spell-level/shaman-5, spell-level/sorcerer-wizard-4, spell-level/summoner-4, school/evocation, fire]
+    action-type: standard
 ---
 
 # Wall of Fire

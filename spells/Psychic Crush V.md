@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Psychic Crush V"
     tags: [spell-level/psychic-9, school/necromancy, mind-affecting]
+    action-type: standard
 ---
 
 # Psychic Crush V

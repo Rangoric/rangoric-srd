@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Energy Bubbles"
     tags: [spell-level/bard-5, spell-level/cleric-6, spell-level/skald-5, spell-level/sorcerer-wizard-5, school/evocation]
+    action-type: standard
 ---
 
 # Energy Bubbles

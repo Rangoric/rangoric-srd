@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Chain of Perdition"
     tags: [spell-level/bloodrager-3, spell-level/cleric-3, spell-level/psychic-3, spell-level/sorcerer-wizard-3, school/evocation, force]
+    action-type: standard
 ---
 
 # Chain of Perdition

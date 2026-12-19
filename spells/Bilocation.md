@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Bilocation"
     tags: [spell-level/psychic-8, spell-level/sorcerer-wizard-9, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Bilocation

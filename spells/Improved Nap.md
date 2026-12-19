@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Improved Nap"
     tags: [spell-level/sorcerer-wizard-6, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Improved Nap

@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Echolocation"
     tags: [spell-level/alchemist-4, spell-level/bard-4, spell-level/druid-4, spell-level/hunter-4, spell-level/occultist-4, spell-level/psychic-5, spell-level/skald-4, spell-level/sorcerer-wizard-5, school/transmutation, sonic]
+    action-type: standard
 ---
 
 # Echolocation

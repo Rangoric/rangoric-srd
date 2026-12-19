@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Shillelagh"
     tags: [spell-level/druid-1, spell-level/hunter-1, school/transmutation]
+    action-type: standard
 ---
 
 # Shillelagh

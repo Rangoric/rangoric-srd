@@ -11,6 +11,7 @@ cards:
   - id: ki-power-diamond-body
     name: "Diamond Body"
     tags: [option-type/ki-power, ki-power-level/8, unique, action]
+    action-type: standard
     recoil:
       - spend: ki-spent
         of-tags: ki-pool

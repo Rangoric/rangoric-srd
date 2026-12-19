@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Greensight"
     tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/ranger-2, spell-level/sorcerer-wizard-2, school/transmutation]
+    action-type: standard
 ---
 
 # Greensight

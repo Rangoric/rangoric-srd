@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Blood Mist"
     tags: [spell-level/druid-8, spell-level/shaman-8, school/conjuration, subschool/creation, poison]
+    action-type: standard
 ---
 
 # Blood Mist

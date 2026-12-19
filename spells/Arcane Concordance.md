@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Arcane Concordance"
     tags: [spell-level/bard-3, spell-level/skald-3, school/evocation]
+    action-type: standard
 ---
 
 # Arcane Concordance

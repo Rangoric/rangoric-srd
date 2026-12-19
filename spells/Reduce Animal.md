@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Reduce Animal"
     tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/ranger-3, school/transmutation]
+    action-type: standard
 ---
 
 # Reduce Animal

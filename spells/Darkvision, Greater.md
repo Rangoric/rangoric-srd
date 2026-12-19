@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Darkvision, Greater"
     tags: [spell-level/alchemist-4, spell-level/antipaladin-4, spell-level/hunter-4, spell-level/medium-4, spell-level/occultist-4, spell-level/psychic-4, spell-level/ranger-4, spell-level/sorcerer-wizard-4, school/transmutation]
+    action-type: standard
 ---
 
 # Darkvision, Greater

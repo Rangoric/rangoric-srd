@@ -128,6 +128,7 @@ cards:
   - id: wood-splintered-spear
     name: "Splintered Spear"
     tags: [arcane-school-power, action]
+    action-type: standard
     scalars:
       - id: uses-spent
         max: query-arcane-school-power-uses

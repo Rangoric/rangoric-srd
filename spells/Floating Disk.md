@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Floating Disk"
     tags: [spell-level/magus-1, spell-level/occultist-1, spell-level/psychic-1, spell-level/sorcerer-wizard-1, school/evocation, force]
+    action-type: standard
 ---
 
 # Floating Disk

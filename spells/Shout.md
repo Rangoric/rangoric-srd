@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Shout"
     tags: [spell-level/bard-4, spell-level/bloodrager-4, spell-level/magus-4, spell-level/mortal-slayer-4, spell-level/occultist-4, spell-level/psychic-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, school/evocation, sonic]
+    action-type: standard
 ---
 
 # Shout

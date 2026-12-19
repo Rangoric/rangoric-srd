@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Forbid Action"
     tags: [spell-level/cleric-1, spell-level/inquisitor-1, spell-level/mesmerist-1, spell-level/occultist-1, spell-level/psychic-1, school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
+    action-type: standard
 ---
 
 # Forbid Action

@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Invigorate"
     tags: [spell-level/bard-1, spell-level/medium-1, spell-level/mesmerist-1, spell-level/psychic-1, spell-level/skald-1, school/illusion, subschool/figment]
+    action-type: standard
 ---
 
 # Invigorate

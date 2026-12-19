@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Dictum"
     tags: [spell-level/cleric-7, spell-level/inquisitor-6, lawful, school/evocation, sonic]
+    action-type: standard
 ---
 
 # Dictum

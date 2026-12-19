@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Ghostbane Dirge"
     tags: [spell-level/bard-2, spell-level/cleric-2, spell-level/inquisitor-2, spell-level/occultist-2, spell-level/paladin-1, spell-level/shaman-2, spell-level/skald-2, school/transmutation]
+    action-type: standard
 ---
 
 # Ghostbane Dirge

@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Blade of Dark Triumph"
     tags: [spell-level/antipaladin-3, evil, school/transmutation]
+    action-type: standard
 ---
 
 # Blade of Dark Triumph

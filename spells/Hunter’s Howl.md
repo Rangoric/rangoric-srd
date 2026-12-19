@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Hunter’s Howl"
     tags: [spell-level/hunter-1, spell-level/ranger-1, school/necromancy, emotion, fear, mind-affecting]
+    action-type: standard
 ---
 
 # Hunter’s Howl

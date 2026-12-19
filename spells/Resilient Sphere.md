@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Resilient Sphere"
     tags: [spell-level/occultist-4, spell-level/psychic-4, spell-level/sorcerer-wizard-4, school/evocation, force]
+    action-type: standard
 ---
 
 # Resilient Sphere

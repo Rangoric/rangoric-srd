@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Sizzling Spark"
     tags: [spell-level/sorcerer-wizard-2, school/evocation, electricity, fire]
+    action-type: standard
 ---
 
 # Sizzling Spark

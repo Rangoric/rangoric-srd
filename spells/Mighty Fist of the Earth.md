@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Mighty Fist of the Earth"
     tags: [spell-level/cleric-1, spell-level/druid-1, spell-level/hunter-1, school/conjuration, subschool/creation, earth]
+    action-type: standard
 ---
 
 # Mighty Fist of the Earth

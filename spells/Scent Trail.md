@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Scent Trail"
     tags: [spell-level/druid-2, spell-level/hunter-2, school/transmutation]
+    action-type: standard
 ---
 
 # Scent Trail

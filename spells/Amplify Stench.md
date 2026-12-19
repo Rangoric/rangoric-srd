@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Amplify Stench"
     tags: [spell-level/cleric-2, spell-level/druid-2, spell-level/hunter-2, spell-level/psychic-2, spell-level/sorcerer-wizard-2, school/transmutation]
+    action-type: standard
 ---
 
 # Amplify Stench

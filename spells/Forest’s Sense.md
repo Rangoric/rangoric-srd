@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Forest’s Sense"
     tags: [spell-level/druid-4, spell-level/hunter-3, spell-level/ranger-3, school/divination, subschool/scrying]
+    action-type: standard
 ---
 
 # Forest’s Sense

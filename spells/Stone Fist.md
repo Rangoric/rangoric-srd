@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Stone Fist"
     tags: [spell-level/alchemist-1, spell-level/bloodrager-1, spell-level/druid-1, spell-level/hunter-1, spell-level/magus-1, spell-level/sorcerer-wizard-1, school/transmutation, earth]
+    action-type: standard
 ---
 
 # Stone Fist

@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Fool’s Gold"
     tags: [spell-level/bard-1, spell-level/medium-1, spell-level/psychic-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, school/illusion]
+    action-type: standard
 ---
 
 # Fool’s Gold

@@ -13,6 +13,7 @@ cards:
   - id: ninja-trick-deep-cover
     name: "Deep Cover"
     tags: [option-type/ninja-trick, master-ninja-trick, unique, action]
+    action-type: move
     recoil:
       - spend: ki-spent
         of-tags: ki-pool

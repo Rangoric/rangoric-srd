@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Freezing Sphere"
     tags: [spell-level/magus-6, spell-level/occultist-6, spell-level/sorcerer-wizard-6, school/evocation, cold]
+    action-type: standard
 ---
 
 # Freezing Sphere

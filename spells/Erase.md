@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Erase"
     tags: [spell-level/bard-1, spell-level/occultist-1, spell-level/psychic-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, school/transmutation]
+    action-type: standard
 ---
 
 # Erase

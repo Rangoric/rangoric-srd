@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Isolate"
     tags: [spell-level/antipaladin-3, spell-level/bard-3, spell-level/inquisitor-3, spell-level/mesmerist-3, spell-level/psychic-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/illusion, subschool/glamer]
+    action-type: standard
 ---
 
 # Isolate

@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Chain Lightning"
     tags: [spell-level/magus-6, spell-level/occultist-6, spell-level/sorcerer-wizard-6, spell-level/witch-7, school/evocation, electricity]
+    action-type: standard
 ---
 
 # Chain Lightning

@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Wind Blades"
     tags: [spell-level/druid-5, spell-level/hunter-5, spell-level/magus-5, spell-level/sorcerer-wizard-5, spell-level/witch-5, school/transmutation, air]
+    action-type: standard
 ---
 
 # Wind Blades

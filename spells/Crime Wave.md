@@ -30,6 +30,7 @@ cards:
     base: spell
     name: "Crime Wave"
     tags: [spell-level/antipaladin-4, spell-level/bard-5, spell-level/mesmerist-5, spell-level/psychic-7, spell-level/skald-5, spell-level/sorcerer-wizard-7, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Crime Wave

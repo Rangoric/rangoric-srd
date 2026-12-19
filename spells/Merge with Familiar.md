@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Merge with Familiar"
     tags: [spell-level/sorcerer-wizard-2, spell-level/witch-2, school/transmutation]
+    action-type: standard
 ---
 
 # Merge with Familiar

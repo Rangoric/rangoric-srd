@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Tree Stride"
     tags: [spell-level/druid-5, spell-level/hunter-4, spell-level/ranger-4, school/conjuration, subschool/teleportation]
+    action-type: standard
 ---
 
 # Tree Stride

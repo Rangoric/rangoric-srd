@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Illusion of Calm"
     tags: [spell-level/alchemist-1, spell-level/magus-1, spell-level/mesmerist-1, spell-level/occultist-1, spell-level/psychic-1, spell-level/sorcerer-wizard-1, school/illusion, subschool/figment]
+    action-type: standard
 ---
 
 # Illusion of Calm

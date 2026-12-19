@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Accelerate Poison"
     tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/occultist-2, spell-level/ranger-2, spell-level/sorcerer-wizard-2, school/transmutation, poison]
+    action-type: standard
 ---
 
 # Accelerate Poison

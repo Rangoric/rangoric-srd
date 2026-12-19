@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Hostile Juxtaposition, Greater"
     tags: [spell-level/mesmerist-6, spell-level/psychic-7, spell-level/sorcerer-wizard-7, spell-level/summoner-6, spell-level/witch-7, school/conjuration, subschool/teleportation]
+    action-type: standard
 ---
 
 # Hostile Juxtaposition, Greater

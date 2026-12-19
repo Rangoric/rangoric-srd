@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Faerie Dance"
     tags: [spell-level/sorcerer-wizard-2, school/enchantment, subschool/compulsion]
+    action-type: standard
 ---
 
 # Faerie Dance

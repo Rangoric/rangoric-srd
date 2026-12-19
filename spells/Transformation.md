@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Transformation"
     tags: [spell-level/alchemist-6, spell-level/magus-6, spell-level/occultist-6, spell-level/psychic-6, spell-level/sorcerer-wizard-6, spell-level/spiritualist-6, spell-level/witch-6, school/transmutation]
+    action-type: standard
 ---
 
 # Transformation

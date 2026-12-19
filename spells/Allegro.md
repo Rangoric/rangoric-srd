@@ -19,6 +19,7 @@ cards:
     base: spell
     name: "Allegro"
     tags: [spell-level/bard-2, spell-level/skald-2, school/transmutation]
+    action-type: standard
 ---
 
 # Allegro

@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Death from Below"
     tags: [spell-level/bard-3, spell-level/bloodrager-2, spell-level/skald-3, spell-level/sorcerer-wizard-2, school/abjuration]
+    action-type: standard
 ---
 
 # Death from Below
