@@ -64,7 +64,7 @@ cards:
       - at-most: 1
   - id: exhausted
     name: "Exhausted"
-    tags: [penalty, exhausted]
+    tags: [penalty, exhausted, cannot-run, half-speed] # moves at half speed, can't run or charge
     effects:
       - on: Strength
         type: penalty
@@ -79,7 +79,7 @@ cards:
       - count-cards-by-tags: exhausted
   - id: fatigued
     name: "Fatigued"
-    tags: [penalty, fatigued]
+    tags: [penalty, fatigued, cannot-run] # can neither run nor charge
     effects:
       - on: Strength
         type: penalty
@@ -206,9 +206,9 @@ cards:
       - add-query: query-shaken
       - add-query: query-sickened
       - multiply: -2
-  - id: blinded # -2 AC (and CMD), -4 on Investigation, half speed; its own type, so two count once (the lost Dexterity bonus, the other skills and the miss chance aren't read yet)
+  - id: blinded # can't run or charge; -2 AC (and CMD), -4 on Investigation, half speed; its own type, so two count once (the lost Dexterity bonus, the other skills and the miss chance aren't read yet)
     name: "Blinded"
-    tags: [penalty, blinded, half-speed]
+    tags: [penalty, blinded, half-speed, cannot-run]
     effects:
       - on: AC
         type: blinded
@@ -219,6 +219,9 @@ cards:
   - id: dazed # can take no actions: query-dazed reads it (what a character may do isn't read yet)
     name: "Dazed"
     tags: [penalty, dazed]
+  - id: nauseated # the only action is a single move action a turn (query-nauseated reads it; the game keeps the budget)
+    name: "Nauseated"
+    tags: [penalty, nauseated]
   - id: dazzled # -1 on attack rolls, Investigation and Perception; its own type, so two count once
     name: "Dazzled"
     tags: [penalty, dazzled]
@@ -253,6 +256,12 @@ cards:
     tags: [query]
     steps:
       - count-cards-by-tags: dazed
+      - at-most: 1
+  - id: query-nauseated # 1 while the character is nauseated, however many cards say so
+    name: "Nauseated"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: nauseated
       - at-most: 1
   - id: query-frightened # 1 while the character is frightened, however many cards say so
     name: "Frightened"

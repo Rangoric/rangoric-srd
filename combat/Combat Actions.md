@@ -119,12 +119,66 @@ cards:
     name: "Move"
     tags: [action]
     action-type: move
-    # How far a move action goes is `query-speed`'s answer, in feet; the game moves the actor itself.
+    # How far a move action goes is `query-speed`'s answer, in feet; the game moves the actor itself. An overloaded
+    # character moves 5 feet as a full action instead (Move 5 Feet below).
+    actor-prerequisites:
+      - query: query-overloaded
+        maximum: 0
   - id: action-five-foot-step
     name: "Take 5-Foot Step"
     tags: [action]
     action-type: five-foot-step
     # When it can be taken (a round with no other movement, never at 5 feet of speed or less) and how far are the game's.
+  - id: action-run
+    name: "Run"
+    tags: [action]
+    action-type: full
+    # How far is the game's, from query-running-speed, in a straight line (query-run-direction-changes: Fleet of
+    # Foot's one turn), never across difficult terrain; no 5-foot step that round. Rounds in a row and the check to go
+    # on: query-constitution and query-run-constitution-check, counted and rolled by the game (Card Frontmatter).
+    actor-prerequisites:
+      - query: query-can-run
+        minimum: 1
+    recoil:
+      - add-card: running
+        deck: penalties
+  - id: running # until the runner's next round; losing the Dexterity bonus to AC (unless the Run feat) is #2129
+    name: "Running"
+    tags: [penalty]
+    scalars:
+      - id: duration-remaining
+        start: 1
+    each-round:
+      - count-down: duration-remaining
+  - id: query-run-constitution-check # the Constitution check to keep running after Constitution rounds: DC 10, +1 for each check already made
+    name: "Run Constitution Check"
+    tags: [query]
+    steps:
+      - add-query: query-constitution-check
+      - add-value: Constitution Check To Continue Running
+        sum-of: [untyped]
+  - id: resting-after-running # run to his limit: no running for 1 minute (10 rounds); added by the game
+    name: "Resting after Running"
+    tags: [penalty, cannot-run]
+    scalars:
+      - id: duration-remaining
+        start: 10
+    each-round:
+      - count-down: duration-remaining
+  - id: query-run-direction-changes # 1 while a run may turn once (Fleet of Foot) in light or no armor and a light load, else 0
+    name: "Run Direction Changes"
+    tags: [query]
+    steps:
+      - add-value: Run Direction Changes
+        sum-of: [untyped]
+      - at-most: 1
+      - multiply-query: query-light-or-no-armor
+  - id: action-move-5-feet
+    name: "Move 5 Feet"
+    tags: [action]
+    action-type: full
+    # Taken when movement is too hampered for 5 feet (on the game's map), or when overloaded, and it moves 5 feet in
+    # any direction. It provokes as moving does (attacks of opportunity are the game's to call); it isn't Take 5-Foot Step.
   - id: action-stand-up
     name: "Stand Up"
     tags: [action]
