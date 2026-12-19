@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Litany of Warding"
     tags: [spell-level/antipaladin-2, spell-level/inquisitor-3, spell-level/paladin-2, school/transmutation]
+    action-type: swift
 ---
 
 # Litany of Warding

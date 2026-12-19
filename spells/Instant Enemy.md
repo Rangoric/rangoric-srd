@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Instant Enemy"
     tags: [spell-level/hunter-3, spell-level/ranger-3, school/enchantment]
+    action-type: swift
 ---
 
 # Instant Enemy

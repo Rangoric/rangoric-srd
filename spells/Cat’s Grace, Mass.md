@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Cat’s Grace, Mass"
     tags: [spell-level/bard-6, spell-level/druid-6, spell-level/hunter-6, spell-level/magus-6, spell-level/psychic-6, spell-level/skald-6, spell-level/sorcerer-wizard-6, spell-level/summoner-6, school/transmutation]
+    action-type: standard
 ---
 
 # Cat’s Grace, Mass

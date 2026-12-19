@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Fire of Vengeance"
     tags: [spell-level/paladin-4, school/evocation, fire]
+    action-type: swift
 ---
 
 # Fire of Vengeance

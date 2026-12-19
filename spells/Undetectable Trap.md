@@ -25,6 +25,8 @@ cards:
     base: spell
     name: "Undetectable Trap"
     tags: [spell-level/antipaladin-2, spell-level/hunter-2, spell-level/occultist-3, spell-level/ranger-2, school/illusion, subschool/glamer]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Undetectable Trap

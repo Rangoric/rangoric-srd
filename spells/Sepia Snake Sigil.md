@@ -29,6 +29,8 @@ cards:
     base: spell
     name: "Sepia Snake Sigil"
     tags: [spell-level/bard-3, spell-level/occultist-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/conjuration, subschool/creation, force]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Sepia Snake Sigil

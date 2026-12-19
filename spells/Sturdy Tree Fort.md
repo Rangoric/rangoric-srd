@@ -23,6 +23,8 @@ cards:
     base: spell
     name: "Sturdy Tree Fort"
     tags: [spell-level/druid-5, spell-level/hunter-4, spell-level/ranger-4, school/transmutation]
+    action-type: full
+    action-rounds: 10
 ---
 
 # Sturdy Tree Fort

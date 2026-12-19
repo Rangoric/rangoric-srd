@@ -20,6 +20,8 @@ cards:
     base: spell
     name: "Harvest Magic Sand"
     tags: [spell-level/sorcerer-wizard-1, school/transmutation]
+    action-type: full
+    action-rounds: varies
 ---
 
 # Harvest Magic Sand

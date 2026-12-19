@@ -27,6 +27,8 @@ cards:
     base: spell
     name: "Summon Fey VIII"
     tags: [spell-level/cleric-8, spell-level/druid-8, spell-level/sorcerer-wizard-8, school/conjuration, subschool/summoning]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Summon Fey VIII

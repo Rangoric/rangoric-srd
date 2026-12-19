@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Burst of Insight"
     tags: [spell-level/medium-1, spell-level/mesmerist-1, spell-level/psychic-1, spell-level/spiritualist-1, school/transmutation]
+    action-type: immediate
 ---
 
 # Burst of Insight

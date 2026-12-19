@@ -30,6 +30,8 @@ cards:
     base: spell
     name: "Dominate Animal"
     tags: [spell-level/druid-3, spell-level/hunter-3, spell-level/mesmerist-3, spell-level/psychic-4, spell-level/shaman-3, spell-level/totem-mage-3, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Dominate Animal

@@ -27,6 +27,8 @@ cards:
     base: spell
     name: "Conjure Black Pudding"
     tags: [spell-level/psychic-6, spell-level/sorcerer-wizard-6, spell-level/summoner-5, school/conjuration, subschool/summoning, acid]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Conjure Black Pudding

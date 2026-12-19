@@ -22,6 +22,8 @@ cards:
     base: spell
     name: "Signs of the Land"
     tags: [spell-level/druid-3, spell-level/hunter-3, spell-level/ranger-3, school/divination]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Signs of the Land

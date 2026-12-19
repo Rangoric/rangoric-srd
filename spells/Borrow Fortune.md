@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Borrow Fortune"
     tags: [spell-level/medium-3, spell-level/oracle-3, spell-level/psychic-3, school/evocation]
+    action-type: immediate
 ---
 
 # Borrow Fortune

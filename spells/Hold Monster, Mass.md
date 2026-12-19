@@ -18,6 +18,7 @@ cards:
     base: spell
     name: "Hold Monster, Mass"
     tags: [spell-level/psychic-9, spell-level/sorcerer-wizard-9, spell-level/witch-9, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Hold Monster, Mass

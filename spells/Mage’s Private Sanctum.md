@@ -26,6 +26,8 @@ cards:
     base: spell
     name: "Mage’s Private Sanctum"
     tags: [spell-level/medium-4, spell-level/mesmerist-5, spell-level/psychic-5, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, school/abjuration]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Mage’s Private Sanctum

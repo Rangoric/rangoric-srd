@@ -25,6 +25,8 @@ cards:
     base: spell
     name: "Magnifying Chime"
     tags: [spell-level/bard-6, spell-level/skald-6, school/transmutation, sonic]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Magnifying Chime

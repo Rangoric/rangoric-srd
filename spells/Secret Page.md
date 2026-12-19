@@ -26,6 +26,8 @@ cards:
     base: spell
     name: "Secret Page"
     tags: [spell-level/bard-3, spell-level/mesmerist-3, spell-level/occultist-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, school/transmutation]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Secret Page

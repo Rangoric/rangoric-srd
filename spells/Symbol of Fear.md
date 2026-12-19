@@ -19,6 +19,8 @@ cards:
     base: spell
     name: "Symbol of Fear"
     tags: [spell-level/cleric-6, spell-level/occultist-4, spell-level/sorcerer-wizard-6, spell-level/witch-6, school/necromancy, fear, mind-affecting]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Symbol of Fear

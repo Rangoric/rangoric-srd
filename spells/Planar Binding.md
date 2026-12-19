@@ -22,6 +22,8 @@ cards:
     base: spell
     name: "Planar Binding"
     tags: [spell-level/occultist-6, spell-level/psychic-6, spell-level/sorcerer-wizard-6, spell-level/summoner-6, school/conjuration, subschool/calling]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Planar Binding

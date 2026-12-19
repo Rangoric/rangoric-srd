@@ -27,6 +27,8 @@ cards:
     base: spell
     name: "Symbol of Death"
     tags: [spell-level/cleric-8, spell-level/occultist-6, spell-level/sorcerer-wizard-8, spell-level/witch-8, school/necromancy, death]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Symbol of Death

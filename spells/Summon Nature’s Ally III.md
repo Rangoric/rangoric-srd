@@ -19,6 +19,8 @@ cards:
     base: spell
     name: "Summon Nature’s Ally III"
     tags: [spell-level/druid-3, spell-level/hunter-3, spell-level/ranger-3, spell-level/totem-mage-3, school/conjuration, subschool/summoning]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Summon Nature’s Ally III

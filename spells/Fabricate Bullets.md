@@ -22,6 +22,8 @@ cards:
     base: spell
     name: "Fabricate Bullets"
     tags: [spell-level/sorcerer-wizard-1, school/transmutation]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Fabricate Bullets

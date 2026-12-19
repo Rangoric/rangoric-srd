@@ -24,6 +24,8 @@ cards:
     base: spell
     name: "Psychic Surgery"
     tags: [spell-level/mesmerist-5, spell-level/psychic-6, school/enchantment, mind-affecting]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Psychic Surgery

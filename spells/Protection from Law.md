@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Protection from Law"
     tags: [spell-level/antipaladin-1, spell-level/bloodrager-1, spell-level/cleric-1, spell-level/inquisitor-1, spell-level/medium-1, spell-level/shaman-1, spell-level/sorcerer-wizard-1, spell-level/spiritualist-1, spell-level/summoner-1, chaotic, school/abjuration]
+    action-type: standard
 ---
 
 # Protection from Law

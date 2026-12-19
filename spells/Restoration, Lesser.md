@@ -32,6 +32,8 @@ cards:
     base: spell
     name: "Restoration, Lesser"
     tags: [spell-level/alchemist-2, spell-level/apothecary-2, spell-level/cleric-2, spell-level/druid-2, spell-level/hunter-2, spell-level/inquisitor-2, spell-level/mesmerist-2, spell-level/paladin-1, spell-level/shaman-2, spell-level/spiritualist-2, spell-level/totem-mage-2, school/conjuration, subschool/healing]
+    action-type: full
+    action-rounds: 3
 ---
 
 # Restoration, Lesser

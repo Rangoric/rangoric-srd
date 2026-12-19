@@ -26,6 +26,8 @@ cards:
     base: spell
     name: "Heroic Invocation"
     tags: [spell-level/psychic-9, spell-level/sorcerer-wizard-9, spell-level/witch-9, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Heroic Invocation

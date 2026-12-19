@@ -25,6 +25,8 @@ cards:
     base: spell
     name: "Hide Campsite"
     tags: [spell-level/druid-3, spell-level/hunter-2, spell-level/ranger-2, school/illusion, subschool/glamer]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Hide Campsite

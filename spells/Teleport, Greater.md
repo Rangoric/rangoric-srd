@@ -17,6 +17,7 @@ cards:
     base: spell
     name: "Teleport, Greater"
     tags: [spell-level/psychic-7, spell-level/sorcerer-wizard-7, spell-level/summoner-6, spell-level/witch-7, school/conjuration, subschool/teleportation]
+    action-type: standard
 ---
 
 # Teleport, Greater

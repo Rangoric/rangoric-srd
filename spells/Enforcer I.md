@@ -17,6 +17,7 @@ cards:
     base: spell
     name: "Enforcer I"
     tags: [spell-level/sorcerer-wizard-4, school/transmutation]
+    action-type: swift
 ---
 
 # Enforcer I

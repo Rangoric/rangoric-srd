@@ -35,6 +35,8 @@ cards:
     base: spell
     name: "Animal Purpose Training"
     tags: [spell-level/antipaladin-1, spell-level/bard-2, spell-level/druid-2, spell-level/hunter-1, spell-level/inquisitor-1, spell-level/paladin-1, spell-level/psychic-1, spell-level/ranger-1, spell-level/shaman-2, spell-level/skald-2, spell-level/witch-1, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: full
+    action-rounds: 10
 ---
 
 # Animal Purpose Training

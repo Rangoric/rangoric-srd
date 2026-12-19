@@ -23,6 +23,8 @@ cards:
     base: spell
     name: "Enlightenment"
     tags: [spell-level/sorcerer-wizard-8, school/transmutation]
+    action-type: full
+    action-rounds: 600
 ---
 
 # Enlightenment

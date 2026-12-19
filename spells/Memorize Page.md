@@ -30,6 +30,8 @@ cards:
     base: spell
     name: "Memorize Page"
     tags: [spell-level/bard-1, spell-level/mesmerist-1, spell-level/occultist-1, spell-level/psychic-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/enchantment, mind-affecting]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Memorize Page

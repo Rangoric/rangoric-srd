@@ -20,6 +20,8 @@ cards:
     base: spell
     name: "Symbol of Persuasion"
     tags: [spell-level/cleric-6, spell-level/mesmerist-6, spell-level/occultist-4, spell-level/sorcerer-wizard-6, spell-level/witch-6, school/enchantment, subschool/charm, mind-affecting]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Symbol of Persuasion

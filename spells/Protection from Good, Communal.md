@@ -19,6 +19,7 @@ cards:
     base: spell
     name: "Protection from Good, Communal"
     tags: [spell-level/antipaladin-2, spell-level/cleric-2, spell-level/inquisitor-2, spell-level/sorcerer-wizard-2, spell-level/summoner-2, evil, school/abjuration]
+    action-type: standard
 ---
 
 # Protection from Good, Communal

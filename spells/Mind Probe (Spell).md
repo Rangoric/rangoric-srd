@@ -29,6 +29,8 @@ cards:
     base: spell
     name: "Mind Probe"
     tags: [spell-level/medium-3, spell-level/mesmerist-4, spell-level/occultist-4, spell-level/psychic-4, spell-level/sorcerer-wizard-5, school/divination, mind-affecting]
+    action-type: full
+    action-rounds: 10
 ---
 
 # Mind Probe

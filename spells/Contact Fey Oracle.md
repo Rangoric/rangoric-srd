@@ -22,6 +22,8 @@ cards:
     base: spell
     name: "Contact Fey Oracle"
     tags: [spell-level/bard-5, spell-level/skald-5, spell-level/sorcerer-wizard-5, school/divination]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Contact Fey Oracle

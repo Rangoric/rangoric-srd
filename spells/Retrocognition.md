@@ -23,6 +23,8 @@ cards:
     base: spell
     name: "Retrocognition"
     tags: [spell-level/medium-3, spell-level/occultist-3, spell-level/psychic-5, spell-level/sorcerer-wizard-7, school/divination]
+    action-type: full
+    action-rounds: 10
 ---
 
 # Retrocognition

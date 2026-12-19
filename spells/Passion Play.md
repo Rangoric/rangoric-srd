@@ -24,6 +24,8 @@ cards:
     base: spell
     name: "Passion Play"
     tags: [spell-level/bard-4, spell-level/skald-4, school/divination]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Passion Play

@@ -26,6 +26,8 @@ cards:
     base: spell
     name: "Ghost Wolf"
     tags: [spell-level/bloodrager-4, spell-level/psychic-4, spell-level/sorcerer-wizard-4, spell-level/summoner-2, school/conjuration, subschool/creation]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Ghost Wolf

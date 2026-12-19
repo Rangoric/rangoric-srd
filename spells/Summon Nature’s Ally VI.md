@@ -17,6 +17,8 @@ cards:
     base: spell
     name: "Summon Nature’s Ally VI"
     tags: [spell-level/druid-6, spell-level/hunter-6, school/conjuration, subschool/summoning]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Summon Nature’s Ally VI

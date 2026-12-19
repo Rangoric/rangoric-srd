@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Thought Shield V"
     tags: [spell-level/psychic-6, school/abjuration]
+    action-type: immediate
 ---
 
 # Thought Shield V

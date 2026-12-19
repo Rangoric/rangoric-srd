@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Litany of Madness"
     tags: [spell-level/antipaladin-4, spell-level/inquisitor-6, school/enchantment, subschool/charm, language-dependent, mind-affecting]
+    action-type: swift
 ---
 
 # Litany of Madness

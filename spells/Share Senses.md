@@ -26,6 +26,8 @@ cards:
     base: spell
     name: "Share Senses"
     tags: [spell-level/medium-3, spell-level/psychic-3, spell-level/sorcerer-wizard-4, spell-level/witch-3, school/divination, subschool/scrying]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Share Senses

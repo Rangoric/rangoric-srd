@@ -29,6 +29,8 @@ cards:
     base: spell
     name: "Animal Ambassador"
     tags: [spell-level/bard-4, spell-level/druid-4, spell-level/hunter-3, spell-level/ranger-3, spell-level/skald-4, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Animal Ambassador

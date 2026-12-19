@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Cloud Shape"
     tags: [spell-level/druid-4, spell-level/hunter-4, spell-level/ranger-4, spell-level/sorcerer-wizard-4, school/transmutation, air]
+    action-type: standard
 ---
 
 # Cloud Shape

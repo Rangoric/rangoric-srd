@@ -31,6 +31,8 @@ cards:
     base: spell
     name: "Summon Fey III"
     tags: [spell-level/bard-3, spell-level/cleric-3, spell-level/druid-3, spell-level/hunter-3, spell-level/ranger-4, spell-level/skald-3, spell-level/sorcerer-wizard-3, school/conjuration, subschool/summoning]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Summon Fey III

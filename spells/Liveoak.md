@@ -23,6 +23,8 @@ cards:
     base: spell
     name: "Liveoak"
     tags: [spell-level/druid-6, spell-level/hunter-6, spell-level/shaman-7, school/transmutation]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Liveoak

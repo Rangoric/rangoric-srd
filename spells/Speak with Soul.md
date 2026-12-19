@@ -26,6 +26,8 @@ cards:
     base: spell
     name: "Speak with Soul"
     tags: [spell-level/antipaladin-4, spell-level/cleric-6, spell-level/medium-4, spell-level/paladin-4, spell-level/spiritualist-6, school/necromancy]
+    action-type: full
+    action-rounds: 10
 ---
 
 # Speak with Soul

@@ -25,6 +25,8 @@ cards:
     base: spell
     name: "Storm of Vengeance"
     tags: [spell-level/cleric-9, spell-level/druid-9, spell-level/shaman-9, spell-level/witch-9, school/conjuration, subschool/summoning]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Storm of Vengeance

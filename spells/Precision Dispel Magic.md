@@ -13,6 +13,7 @@ cards:
     base: spell
     name: "Precision Dispel Magic"
     tags: [spell-level/sorcerer-wizard-4, school/abjuration]
+    action-type: standard
 ---
 
 # Precision Dispel Magic

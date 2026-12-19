@@ -20,6 +20,8 @@ cards:
     base: spell
     name: "Summon Nature’s Ally IV"
     tags: [spell-level/druid-4, spell-level/hunter-4, spell-level/ranger-4, spell-level/totem-mage-4, school/conjuration, subschool/summoning]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Summon Nature’s Ally IV

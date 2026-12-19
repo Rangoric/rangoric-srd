@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Word of Resolve"
     tags: [spell-level/paladin-1, school/abjuration]
+    action-type: immediate
 ---
 
 # Word of Resolve

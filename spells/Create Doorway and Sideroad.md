@@ -26,6 +26,8 @@ cards:
     base: spell
     name: "Create Doorway and Sideroad"
     tags: [spell-level/druid-8, spell-level/sorcerer-wizard-9, school/conjuration, subschool/creation]
+    action-type: full
+    action-rounds: 14400
 ---
 
 # Create Doorway and Sideroad

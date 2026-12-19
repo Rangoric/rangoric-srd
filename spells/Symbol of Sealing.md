@@ -27,6 +27,8 @@ cards:
     base: spell
     name: "Symbol of Sealing"
     tags: [spell-level/cleric-6, spell-level/occultist-4, spell-level/sorcerer-wizard-6, spell-level/witch-6, school/abjuration, force]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Symbol of Sealing

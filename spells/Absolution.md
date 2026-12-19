@@ -22,6 +22,8 @@ cards:
     base: spell
     name: "Absolution"
     tags: [spell-level/cleric-4, spell-level/paladin-4, school/abjuration]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Absolution

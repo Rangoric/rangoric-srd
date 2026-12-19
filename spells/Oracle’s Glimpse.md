@@ -20,6 +20,8 @@ cards:
     base: spell
     name: "Oracle’s Glimpse"
     tags: [spell-level/sorcerer-wizard-9, school/divination]
+    action-type: full
+    action-rounds: 600
 ---
 
 # Oracle’s Glimpse

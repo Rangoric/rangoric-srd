@@ -31,6 +31,8 @@ cards:
     base: spell
     name: "Minor Dream"
     tags: [spell-level/alchemist-2, spell-level/bard-3, spell-level/medium-2, spell-level/mesmerist-3, spell-level/psychic-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, spell-level/witch-2, school/illusion, subschool/figment, mind-affecting]
+    action-type: full
+    action-rounds: 10
 ---
 
 # Minor Dream

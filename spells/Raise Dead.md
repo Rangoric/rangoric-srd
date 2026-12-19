@@ -26,6 +26,8 @@ cards:
     base: spell
     name: "Raise Dead"
     tags: [spell-level/cleric-5, spell-level/shaman-6, spell-level/spiritualist-5, spell-level/witch-6, school/conjuration, subschool/healing]
+    action-type: full
+    action-rounds: 10
 ---
 
 # Raise Dead

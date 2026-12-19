@@ -20,6 +20,8 @@ cards:
     base: spell
     name: "Major Creation"
     tags: [spell-level/occultist-4, spell-level/psychic-5, spell-level/sorcerer-wizard-5, spell-level/summoner-4, spell-level/witch-5, school/conjuration, subschool/creation]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Major Creation

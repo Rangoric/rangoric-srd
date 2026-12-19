@@ -24,6 +24,8 @@ cards:
     base: spell
     name: "Astral Projection, Lesser"
     tags: [spell-level/cleric-5, spell-level/psychic-5, spell-level/sorcerer-wizard-5, school/necromancy]
+    action-type: full
+    action-rounds: 300
 ---
 
 # Astral Projection, Lesser

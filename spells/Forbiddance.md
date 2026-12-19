@@ -24,6 +24,8 @@ cards:
     base: spell
     name: "Forbiddance"
     tags: [spell-level/cleric-6, spell-level/inquisitor-6, spell-level/occultist-6, school/abjuration]
+    action-type: full
+    action-rounds: 6
 ---
 
 # Forbiddance

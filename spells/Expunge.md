@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Expunge"
     tags: [spell-level/cleric-4, spell-level/paladin-2, good, evil, school/evocation]
+    action-type: swift
 ---
 
 # Expunge

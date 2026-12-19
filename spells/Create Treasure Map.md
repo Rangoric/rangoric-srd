@@ -30,6 +30,8 @@ cards:
     base: spell
     name: "Create Treasure Map"
     tags: [spell-level/bard-2, spell-level/druid-3, spell-level/hunter-2, spell-level/medium-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/ranger-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, school/divination]
+    action-type: full
+    action-rounds: 600
 ---
 
 # Create Treasure Map

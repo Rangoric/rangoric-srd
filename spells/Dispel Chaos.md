@@ -18,6 +18,7 @@ cards:
     base: spell
     name: "Dispel Chaos"
     tags: [spell-level/cleric-5, spell-level/inquisitor-5, spell-level/paladin-4, spell-level/shaman-5, lawful, school/abjuration]
+    action-type: standard
 ---
 
 # Dispel Chaos

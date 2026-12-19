@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Litany of Righteousness"
     tags: [spell-level/inquisitor-3, spell-level/paladin-2, good, school/evocation, language-dependent]
+    action-type: swift
 ---
 
 # Litany of Righteousness

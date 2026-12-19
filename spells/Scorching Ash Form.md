@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Scorching Ash Form"
     tags: [spell-level/alchemist-4, spell-level/sorcerer-wizard-4, school/transmutation, fire]
+    action-type: standard
 ---
 
 # Scorching Ash Form

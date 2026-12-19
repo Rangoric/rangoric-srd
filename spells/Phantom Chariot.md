@@ -25,6 +25,8 @@ cards:
     base: spell
     name: "Phantom Chariot"
     tags: [spell-level/occultist-4, spell-level/sorcerer-wizard-4, spell-level/spiritualist-4, spell-level/summoner-3, school/conjuration, subschool/creation]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Phantom Chariot

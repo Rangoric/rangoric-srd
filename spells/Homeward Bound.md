@@ -22,6 +22,8 @@ cards:
     base: spell
     name: "Homeward Bound"
     tags: [spell-level/cleric-3, spell-level/sorcerer-wizard-4, school/abjuration]
+    action-type: full
+    action-rounds: 10
 ---
 
 # Homeward Bound

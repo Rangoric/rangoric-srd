@@ -18,6 +18,7 @@ cards:
     base: spell
     name: "Inflict Critical Wounds"
     tags: [spell-level/cleric-4, spell-level/inquisitor-4, spell-level/occultist-4, spell-level/shaman-4, spell-level/spiritualist-4, spell-level/witch-5, school/necromancy]
+    action-type: standard
 ---
 
 # Inflict Critical Wounds

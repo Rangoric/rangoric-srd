@@ -17,6 +17,8 @@ cards:
     base: spell
     name: "Summon Nature’s Ally VIII"
     tags: [spell-level/druid-8, school/conjuration, subschool/summoning]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Summon Nature’s Ally VIII

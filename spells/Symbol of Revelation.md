@@ -27,6 +27,8 @@ cards:
     base: spell
     name: "Symbol of Revelation"
     tags: [spell-level/cleric-4, spell-level/occultist-3, spell-level/sorcerer-wizard-4, spell-level/witch-4, school/divination, death]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Symbol of Revelation

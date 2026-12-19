@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Litany of Defense"
     tags: [spell-level/antipaladin-2, spell-level/inquisitor-2, spell-level/paladin-2, school/transmutation]
+    action-type: swift
 ---
 
 # Litany of Defense

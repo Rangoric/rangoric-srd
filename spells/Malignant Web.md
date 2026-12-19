@@ -12,6 +12,7 @@ cards:
     base: spell
     name: "Malignant Web"
     tags: [spell-level/sorcerer-wizard-7, school/conjuration]
+    action-type: standard
 ---
 
 # Malignant Web

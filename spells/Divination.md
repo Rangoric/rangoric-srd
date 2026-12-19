@@ -27,6 +27,8 @@ cards:
     base: spell
     name: "Divination"
     tags: [spell-level/cleric-4, spell-level/inquisitor-4, spell-level/medium-3, spell-level/psychic-4, spell-level/shaman-4, spell-level/spiritualist-4, spell-level/witch-4, school/divination]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Divination

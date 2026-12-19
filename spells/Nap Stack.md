@@ -22,6 +22,8 @@ cards:
     base: spell
     name: "Nap Stack"
     tags: [spell-level/cleric-3, school/necromancy]
+    action-type: full
+    action-rounds: 10
 ---
 
 # Nap Stack

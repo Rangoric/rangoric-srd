@@ -13,6 +13,7 @@ cards:
     base: spell
     name: "Shadow Evocation, Greater"
     tags: [spell-level/sorcerer-wizard-8, school/illusion, subschool/shadow]
+    action-type: standard
 ---
 
 # Shadow Evocation, Greater

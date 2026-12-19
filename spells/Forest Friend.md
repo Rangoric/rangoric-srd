@@ -24,6 +24,8 @@ cards:
     base: spell
     name: "Forest Friend"
     tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/ranger-2, school/abjuration]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Forest Friend

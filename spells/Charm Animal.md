@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Charm Animal"
     tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/psychic-1, spell-level/ranger-1, spell-level/shaman-1, spell-level/totem-mage-1, school/enchantment, subschool/charm, mind-affecting]
+    action-type: standard
 ---
 
 # Charm Animal

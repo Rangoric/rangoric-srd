@@ -25,6 +25,8 @@ cards:
     base: spell
     name: "Know the Enemy"
     tags: [spell-level/cleric-1, spell-level/hunter-1, spell-level/inquisitor-1, spell-level/paladin-1, spell-level/ranger-1, school/divination]
+    action-type: full
+    action-rounds: 10
 ---
 
 # Know the Enemy

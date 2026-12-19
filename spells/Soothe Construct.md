@@ -23,6 +23,8 @@ cards:
     base: spell
     name: "Soothe Construct"
     tags: [spell-level/cleric-4, spell-level/occultist-4, spell-level/sorcerer-wizard-5, school/abjuration]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Soothe Construct

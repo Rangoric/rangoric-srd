@@ -17,6 +17,7 @@ cards:
     base: spell
     name: "Repulsion by Fire"
     tags: [spell-level/sorcerer-wizard-3, school/evocation, fire]
+    action-type: standard
 ---
 
 # Repulsion by Fire

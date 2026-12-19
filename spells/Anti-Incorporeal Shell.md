@@ -25,6 +25,8 @@ cards:
     base: spell
     name: "Anti-Incorporeal Shell"
     tags: [spell-level/cleric-4, spell-level/psychic-4, spell-level/shaman-4, spell-level/spiritualist-4, spell-level/witch-4, school/abjuration]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Anti-Incorporeal Shell

@@ -28,6 +28,8 @@ cards:
     base: spell
     name: "Symbol of Strife"
     tags: [spell-level/cleric-9, spell-level/occultist-6, spell-level/sorcerer-wizard-9, spell-level/witch-9, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Symbol of Strife

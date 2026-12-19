@@ -22,6 +22,8 @@ cards:
     base: spell
     name: "Changestaff"
     tags: [spell-level/druid-7, school/transmutation]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Changestaff

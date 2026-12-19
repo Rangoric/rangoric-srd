@@ -11,6 +11,7 @@ cards:
   - id: ki-power-ki-volley
     name: "Ki Volley"
     tags: [option-type/ki-power, ki-power-level/16, unique, action]
+    action-type: immediate
     prerequisites:
       - query: query-card-by-id
         query-params:

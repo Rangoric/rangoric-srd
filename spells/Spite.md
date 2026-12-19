@@ -21,6 +21,8 @@ cards:
     base: spell
     name: "Spite"
     tags: [spell-level/mesmerist-3, spell-level/witch-4, school/abjuration]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Spite

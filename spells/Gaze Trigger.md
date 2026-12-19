@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Gaze Trigger"
     tags: [spell-level/bard-5, spell-level/cleric-5, spell-level/druid-5, spell-level/hunter-5, spell-level/skald-5, spell-level/sorcerer-wizard-5, school/divination]
+    action-type: move
 ---
 
 # Gaze Trigger

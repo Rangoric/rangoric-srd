@@ -25,6 +25,8 @@ cards:
     base: spell
     name: "Deadeye’s Lore"
     tags: [spell-level/bard-1, spell-level/cleric-1, spell-level/druid-1, spell-level/hunter-1, spell-level/inquisitor-1, spell-level/ranger-1, spell-level/skald-1, school/divination]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Deadeye’s Lore

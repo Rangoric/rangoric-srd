@@ -22,6 +22,8 @@ cards:
     base: spell
     name: "Zone of Silence"
     tags: [spell-level/bard-4, spell-level/mesmerist-4, spell-level/skald-4, school/illusion, subschool/glamer]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Zone of Silence

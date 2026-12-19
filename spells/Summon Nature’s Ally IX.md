@@ -16,6 +16,8 @@ cards:
     base: spell
     name: "Summon Nature’s Ally IX"
     tags: [spell-level/druid-9, school/conjuration, subschool/summoning]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Summon Nature’s Ally IX

@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Grasping Hand"
     tags: [spell-level/psychic-7, spell-level/sorcerer-wizard-7, school/evocation, force]
+    action-type: standard
 ---
 
 # Grasping Hand

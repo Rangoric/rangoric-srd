@@ -13,6 +13,8 @@ cards:
     base: spell
     name: "Glyph of Warding, Greater"
     tags: [spell-level/cleric-6, spell-level/inquisitor-6, school/abjuration]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Glyph of Warding, Greater

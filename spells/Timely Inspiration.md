@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Timely Inspiration"
     tags: [spell-level/bard-1, spell-level/skald-1, school/divination]
+    action-type: immediate
 ---
 
 # Timely Inspiration

@@ -26,6 +26,8 @@ cards:
     base: spell
     name: "False Resurrection, Greater"
     tags: [spell-level/cleric-9, evil, lawful, school/conjuration, subschool/calling, ruse]
+    action-type: full
+    action-rounds: 10
 ---
 
 # False Resurrection, Greater

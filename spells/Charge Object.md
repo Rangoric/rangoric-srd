@@ -25,6 +25,8 @@ cards:
     base: spell
     name: "Charge Object"
     tags: [spell-level/medium-1, spell-level/mesmerist-1, spell-level/occultist-1, spell-level/psychic-1, spell-level/spiritualist-1, school/transmutation]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Charge Object

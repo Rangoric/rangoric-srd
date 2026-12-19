@@ -26,6 +26,8 @@ cards:
     base: spell
     name: "Move Earth"
     tags: [spell-level/druid-6, spell-level/hunter-6, spell-level/sorcerer-wizard-6, school/transmutation, earth]
+    action-type: full
+    action-rounds: varies
 ---
 
 # Move Earth

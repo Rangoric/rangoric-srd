@@ -33,6 +33,8 @@ cards:
     base: spell
     name: "Clairaudience-Clairvoyance"
     tags: [spell-level/bard-3, spell-level/medium-2, spell-level/mesmerist-3, spell-level/occultist-3, spell-level/psychic-3, spell-level/shaman-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, spell-level/witch-3, school/divination, subschool/scrying]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Clairaudience/Clairvoyance

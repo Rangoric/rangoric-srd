@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Bull’s Strength, Mass"
     tags: [spell-level/cleric-6, spell-level/druid-6, spell-level/hunter-6, spell-level/magus-6, spell-level/psychic-6, spell-level/shaman-6, spell-level/sorcerer-wizard-6, spell-level/summoner-6, school/transmutation]
+    action-type: standard
 ---
 
 # Bull’s Strength, Mass

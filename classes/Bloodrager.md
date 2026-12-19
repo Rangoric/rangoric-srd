@@ -750,6 +750,7 @@ cards:
   - id: bloodrager-bloodrage
     name: "Bloodrage"
     tags: [action, rage]
+    action-type: free
     scalars:
       - id: rounds-spent
         max: query-bloodrage-rounds
@@ -782,6 +783,7 @@ cards:
   - id: bloodrager-end-bloodrage
     name: "End Bloodrage"
     tags: [action]
+    action-type: free
     recoil:
       - add-card: barbarian-rage-fatigue
         deck: penalties

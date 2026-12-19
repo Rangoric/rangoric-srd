@@ -26,6 +26,8 @@ cards:
     base: spell
     name: "Regenerate"
     tags: [spell-level/cleric-7, spell-level/druid-9, spell-level/shaman-7, spell-level/witch-7, school/conjuration, subschool/healing]
+    action-type: full
+    action-rounds: 3
 ---
 
 # Regenerate

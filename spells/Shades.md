@@ -13,6 +13,7 @@ cards:
     base: spell
     name: "Shades"
     tags: [spell-level/sorcerer-wizard-9, school/illusion, subschool/shadow]
+    action-type: standard
 ---
 
 # Shades

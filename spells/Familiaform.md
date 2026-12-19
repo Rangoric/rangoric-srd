@@ -24,6 +24,8 @@ cards:
     base: spell
     name: "Familiaform"
     tags: [spell-level/druid-4, spell-level/hunter-4, spell-level/sorcerer-wizard-5, school/transmutation]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Familiaform

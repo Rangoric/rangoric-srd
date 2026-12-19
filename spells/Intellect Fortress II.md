@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Intellect Fortress II"
     tags: [spell-level/psychic-5, school/abjuration]
+    action-type: immediate
 ---
 
 # Intellect Fortress II

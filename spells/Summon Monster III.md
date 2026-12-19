@@ -23,6 +23,8 @@ cards:
     base: spell
     name: "Summon Monster III"
     tags: [spell-level/antipaladin-3, spell-level/bard-3, spell-level/cleric-3, spell-level/psychic-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, spell-level/witch-3, school/conjuration, subschool/summoning]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Summon Monster III

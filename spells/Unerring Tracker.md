@@ -24,6 +24,8 @@ cards:
     base: spell
     name: "Unerring Tracker"
     tags: [spell-level/alchemist-5, spell-level/druid-6, spell-level/hunter-4, spell-level/occultist-4, spell-level/ranger-4, school/divination]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Unerring Tracker

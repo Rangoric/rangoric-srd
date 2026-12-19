@@ -17,6 +17,7 @@ cards:
     base: spell
     name: "Cure Minor Wounds"
     tags: [spell-level/apothecary-0, spell-level/cleric-0, spell-level/druid-0, spell-level/hunter-0, spell-level/totem-mage-0, school/conjuration, subschool/healing]
+    action-type: standard
 ---
 
 # Cure Minor Wounds

@@ -12,6 +12,7 @@ cards:
     base: spell
     name: "Changeform"
     tags: [spell-level/sorcerer-wizard-7, school/transmutation]
+    action-type: standard
 ---
 
 # Changeform

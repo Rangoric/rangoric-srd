@@ -27,6 +27,8 @@ cards:
     base: spell
     name: "Reincarnate"
     tags: [spell-level/druid-4, spell-level/hunter-4, spell-level/medium-4, spell-level/shaman-4, spell-level/totem-mage-4, spell-level/witch-5, school/transmutation]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Reincarnate

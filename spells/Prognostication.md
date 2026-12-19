@@ -26,6 +26,8 @@ cards:
     base: spell
     name: "Prognostication"
     tags: [spell-level/cleric-6, spell-level/inquisitor-6, spell-level/medium-4, spell-level/psychic-6, spell-level/spiritualist-6, spell-level/witch-6, school/divination]
+    action-type: full
+    action-rounds: 4800
 ---
 
 # Prognostication

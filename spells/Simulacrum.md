@@ -27,6 +27,8 @@ cards:
     base: spell
     name: "Simulacrum"
     tags: [spell-level/psychic-7, spell-level/sorcerer-wizard-7, spell-level/summoner-5, school/illusion, subschool/shadow]
+    action-type: full
+    action-rounds: 7200
 ---
 
 # Simulacrum

@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Litany of Thunder"
     tags: [spell-level/antipaladin-4, spell-level/inquisitor-5, spell-level/paladin-4, school/evocation, language-dependent, sonic]
+    action-type: swift
 ---
 
 # Litany of Thunder

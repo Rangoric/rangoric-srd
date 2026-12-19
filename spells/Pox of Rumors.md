@@ -33,6 +33,8 @@ cards:
     base: spell
     name: "Pox of Rumors"
     tags: [spell-level/bard-5, spell-level/cleric-7, spell-level/mesmerist-5, spell-level/psychic-7, spell-level/skald-5, spell-level/sorcerer-wizard-7, spell-level/spiritualist-5, spell-level/witch-7, school/enchantment, subschool/compulsion, curse, mind-affecting]
+    action-type: full
+    action-rounds: 4800
 ---
 
 # Pox of Rumors

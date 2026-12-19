@@ -22,6 +22,8 @@ cards:
     base: spell
     name: "Restore Eidolon, Lesser"
     tags: [spell-level/summoner-2, school/conjuration, subschool/healing]
+    action-type: full
+    action-rounds: 3
 ---
 
 # Restore Eidolon, Lesser

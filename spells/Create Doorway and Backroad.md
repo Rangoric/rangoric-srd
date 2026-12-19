@@ -26,6 +26,8 @@ cards:
     base: spell
     name: "Create Doorway and Backroad"
     tags: [spell-level/druid-7, spell-level/sorcerer-wizard-8, school/conjuration, subschool/creation]
+    action-type: full
+    action-rounds: varies
 ---
 
 # Create Doorway and Backroad

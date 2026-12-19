@@ -28,6 +28,8 @@ cards:
     base: spell
     name: "Speak with Haunt"
     tags: [spell-level/cleric-4, spell-level/medium-2, spell-level/psychic-4, spell-level/shaman-3, spell-level/spiritualist-4, spell-level/witch-4, school/necromancy, language-dependent]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Speak with Haunt

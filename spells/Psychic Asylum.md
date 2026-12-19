@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Psychic Asylum"
     tags: [spell-level/mesmerist-5, spell-level/psychic-5, spell-level/sorcerer-wizard-6, school/illusion, subschool/phantasm, mind-affecting]
+    action-type: swift
 ---
 
 # Psychic Asylum

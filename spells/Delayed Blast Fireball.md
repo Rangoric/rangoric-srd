@@ -15,6 +15,7 @@ cards:
     base: spell
     name: "Delayed Blast Fireball"
     tags: [spell-level/sorcerer-wizard-7, school/evocation, fire]
+    action-type: standard
 ---
 
 # Delayed Blast Fireball

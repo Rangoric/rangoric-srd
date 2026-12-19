@@ -28,6 +28,8 @@ cards:
     base: spell
     name: "Create Demiplane"
     tags: [spell-level/cleric-8, spell-level/occultist-6, spell-level/psychic-8, spell-level/sorcerer-wizard-8, spell-level/summoner-6, spell-level/witch-8, school/conjuration, subschool/creation]
+    action-type: full
+    action-rounds: 2400
 ---
 
 # Create Demiplane

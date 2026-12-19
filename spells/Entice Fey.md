@@ -24,6 +24,8 @@ cards:
     base: spell
     name: "Entice Fey"
     tags: [spell-level/bard-6, spell-level/druid-7, spell-level/skald-6, school/conjuration, subschool/calling]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Entice Fey

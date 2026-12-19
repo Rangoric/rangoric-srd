@@ -22,6 +22,8 @@ cards:
     base: spell
     name: "Imbue with Elemental Might"
     tags: [spell-level/bloodrager-2, spell-level/cleric-2, spell-level/magus-2, spell-level/shaman-2, spell-level/sorcerer-wizard-2, school/evocation]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Imbue with Elemental Might

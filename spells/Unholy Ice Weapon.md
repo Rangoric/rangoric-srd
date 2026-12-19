@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Unholy Ice Weapon"
     tags: [spell-level/cleric-2, spell-level/inquisitor-2, evil, school/transmutation, cold, water]
+    action-type: standard
 ---
 
 # Unholy Ice Weapon

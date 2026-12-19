@@ -25,6 +25,8 @@ cards:
     base: spell
     name: "Commune with Plane"
     tags: [spell-level/cleric-5, spell-level/hunter-4, spell-level/psychic-5, spell-level/ranger-4, spell-level/summoner-5, spell-level/witch-5, school/divination]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Commune with Plane

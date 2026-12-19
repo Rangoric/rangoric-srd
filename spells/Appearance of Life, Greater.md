@@ -29,6 +29,8 @@ cards:
     base: spell
     name: "Appearance of Life, Greater"
     tags: [spell-level/cleric-5, spell-level/medium-4, spell-level/mesmerist-5, spell-level/psychic-5, spell-level/sorcerer-wizard-5, spell-level/spiritualist-4, spell-level/witch-5, school/illusion, subschool/glamer]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Appearance of Life, Greater

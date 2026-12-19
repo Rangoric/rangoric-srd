@@ -21,6 +21,8 @@ cards:
     base: spell
     name: "Active Antidivination"
     tags: [spell-level/sorcerer-wizard-6, school/abjuration]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Active Antidivination

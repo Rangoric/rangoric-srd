@@ -30,6 +30,8 @@ cards:
     base: spell
     name: "Raging Rubble"
     tags: [spell-level/bard-3, spell-level/bloodrager-3, spell-level/cleric-3, spell-level/druid-3, spell-level/hunter-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/transmutation, earth]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Raging Rubble

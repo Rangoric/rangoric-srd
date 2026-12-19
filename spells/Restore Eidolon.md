@@ -23,6 +23,8 @@ cards:
     base: spell
     name: "Restore Eidolon"
     tags: [spell-level/summoner-3, school/conjuration, subschool/healing]
+    action-type: full
+    action-rounds: 10
 ---
 
 # Restore Eidolon

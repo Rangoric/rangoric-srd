@@ -26,6 +26,8 @@ cards:
     base: spell
     name: "Energy Siege Shot, Greater"
     tags: [spell-level/occultist-6, spell-level/sorcerer-wizard-6, spell-level/summoner-6, school/transmutation]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Energy Siege Shot, Greater

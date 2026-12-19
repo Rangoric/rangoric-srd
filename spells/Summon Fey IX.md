@@ -27,6 +27,8 @@ cards:
     base: spell
     name: "Summon Fey IX"
     tags: [spell-level/cleric-9, spell-level/druid-9, spell-level/sorcerer-wizard-9, school/conjuration, subschool/summoning]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Summon Fey IX

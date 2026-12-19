@@ -26,6 +26,8 @@ cards:
     base: spell
     name: "Aquatic Cavalry"
     tags: [spell-level/antipaladin-2, spell-level/druid-2, spell-level/hunter-2, spell-level/paladin-2, spell-level/ranger-2, spell-level/summoner-2, school/conjuration, subschool/summoning]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Aquatic Cavalry

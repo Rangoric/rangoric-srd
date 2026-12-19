@@ -14,6 +14,7 @@ cards:
     base: spell
     name: "Infinite Step"
     tags: [spell-level/sorcerer-wizard-7, school/transmutation, teleportation]
+    action-type: standard
 ---
 
 # Infinite Step

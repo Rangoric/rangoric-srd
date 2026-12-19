@@ -32,6 +32,7 @@ cards:
     base: spell
     name: "Invisibility, Greater"
     tags: [spell-level/alchemist-4, spell-level/antipaladin-4, spell-level/bard-4, spell-level/inquisitor-4, spell-level/magus-4, spell-level/medium-3, spell-level/mesmerist-4, spell-level/occultist-4, spell-level/psychic-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, spell-level/spiritualist-4, spell-level/summoner-4, school/illusion, subschool/glamer]
+    action-type: standard
 ---
 
 # Invisibility, Greater

@@ -14,6 +14,7 @@ cards:
     base: spell
     name: "Sinister Web"
     tags: [spell-level/sorcerer-wizard-4, school/conjuration]
+    action-type: standard
 ---
 
 # Sinister Web

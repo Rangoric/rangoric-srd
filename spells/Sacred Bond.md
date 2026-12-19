@@ -25,6 +25,8 @@ cards:
     base: spell
     name: "Sacred Bond"
     tags: [spell-level/cleric-3, spell-level/inquisitor-2, spell-level/paladin-2, school/conjuration, subschool/healing]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Sacred Bond

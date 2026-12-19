@@ -24,6 +24,8 @@ cards:
     base: spell
     name: "Simulacrum, Lesser"
     tags: [spell-level/psychic-4, spell-level/sorcerer-wizard-4, school/illusion, subschool/shadow]
+    action-type: full
+    action-rounds: 600
 ---
 
 # Simulacrum, Lesser

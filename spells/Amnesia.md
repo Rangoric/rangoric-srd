@@ -28,6 +28,8 @@ cards:
     base: spell
     name: "Amnesia"
     tags: [spell-level/bard-4, spell-level/medium-3, spell-level/psychic-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Amnesia

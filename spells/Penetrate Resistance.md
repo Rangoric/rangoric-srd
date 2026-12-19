@@ -17,6 +17,7 @@ cards:
     base: spell
     name: "Penetrate Resistance"
     tags: [spell-level/sorcerer-wizard-5, school/abjuration]
+    action-type: swift
 ---
 
 # Penetrate Resistance

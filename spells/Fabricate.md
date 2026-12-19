@@ -24,6 +24,8 @@ cards:
     base: spell
     name: "Fabricate"
     tags: [spell-level/occultist-5, spell-level/psychic-5, spell-level/sorcerer-wizard-5, school/transmutation]
+    action-type: full
+    action-rounds: varies
 ---
 
 # Fabricate

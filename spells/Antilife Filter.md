@@ -26,6 +26,8 @@ cards:
     base: spell
     name: "Antilife Filter"
     tags: [spell-level/cleric-4, spell-level/druid-4, spell-level/faerie-hunter-4, spell-level/hunter-4, spell-level/sorcerer-wizard-4, school/abjuration]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Antilife Filter

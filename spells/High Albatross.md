@@ -21,6 +21,8 @@ cards:
     base: spell
     name: "High Albatross"
     tags: [spell-level/druid-3, spell-level/hunter-3, spell-level/sorcerer-wizard-4, school/divination]
+    action-type: full
+    action-rounds: 10
 ---
 
 # High Albatross

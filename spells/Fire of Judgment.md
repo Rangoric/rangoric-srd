@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Fire of Judgment"
     tags: [spell-level/paladin-3, school/evocation]
+    action-type: swift
 ---
 
 # Fire of Judgment

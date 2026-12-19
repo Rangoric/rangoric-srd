@@ -32,6 +32,8 @@ cards:
     base: spell
     name: "Invoke Deity"
     tags: [spell-level/antipaladin-4, spell-level/cleric-6, spell-level/hunter-4, spell-level/inquisitor-6, spell-level/medium-4, spell-level/occultist-6, spell-level/paladin-4, spell-level/ranger-4, spell-level/witch-6, school/transmutation]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Invoke Deity

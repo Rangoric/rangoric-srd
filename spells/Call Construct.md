@@ -26,6 +26,8 @@ cards:
     base: spell
     name: "Call Construct"
     tags: [spell-level/cleric-8, spell-level/occultist-6, spell-level/psychic-8, spell-level/sorcerer-wizard-8, school/conjuration, subschool/teleportation]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Call Construct

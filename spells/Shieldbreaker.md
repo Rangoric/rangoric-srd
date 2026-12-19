@@ -15,6 +15,7 @@ cards:
     base: spell
     name: "Shieldbreaker"
     tags: [spell-level/sorcerer-wizard-5, school/evocation, force]
+    action-type: standard
 ---
 
 # Shieldbreaker

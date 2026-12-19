@@ -15,6 +15,7 @@ cards:
     base: spell
     name: "Detect Chaos"
     tags: [spell-level/cleric-1, spell-level/inquisitor-1, spell-level/shaman-1, spell-level/spiritualist-1, school/divination]
+    action-type: standard
 ---
 
 # Detect Chaos

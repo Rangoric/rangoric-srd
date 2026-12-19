@@ -11,6 +11,7 @@ cards:
   - id: ki-power-insightful-wisdom
     name: "Insightful Wisdom"
     tags: [option-type/ki-power, ki-power-level/8, unique, action]
+    action-type: immediate
     recoil:
       - spend: ki-spent
         of-tags: ki-pool

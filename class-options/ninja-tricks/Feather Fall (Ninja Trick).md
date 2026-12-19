@@ -13,6 +13,7 @@ cards:
   - id: ninja-trick-feather-fall
     name: "Feather Fall"
     tags: [option-type/ninja-trick, unique, action]
+    action-type: immediate
     recoil:
       - spend: ki-spent
         of-tags: ki-pool

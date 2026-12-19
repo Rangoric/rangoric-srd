@@ -17,6 +17,8 @@ cards:
     base: spell
     name: "Summon Nature’s Ally II"
     tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/ranger-2, spell-level/totem-mage-2, school/conjuration, subschool/summoning]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Summon Nature’s Ally II

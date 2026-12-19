@@ -24,6 +24,8 @@ cards:
     base: spell
     name: "Drinking Song"
     tags: [spell-level/bard-4, spell-level/skald-4, school/enchantment, mind-affecting]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Drinking Song

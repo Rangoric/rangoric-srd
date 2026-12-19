@@ -22,6 +22,8 @@ cards:
     base: spell
     name: "Harvest Breath of Life"
     tags: [spell-level/sorcerer-wizard-3, school/transmutation]
+    action-type: full
+    action-rounds: varies
 ---
 
 # Harvest Breath of Life

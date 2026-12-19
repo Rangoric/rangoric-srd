@@ -22,6 +22,8 @@ cards:
     base: spell
     name: "Arcane Cannon"
     tags: [spell-level/sorcerer-wizard-7, school/transmutation]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Arcane Cannon

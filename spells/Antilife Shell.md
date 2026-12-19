@@ -26,6 +26,8 @@ cards:
     base: spell
     name: "Antilife Shell"
     tags: [spell-level/cleric-6, spell-level/druid-6, spell-level/hunter-6, spell-level/psychic-6, spell-level/shaman-6, school/abjuration]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Antilife Shell

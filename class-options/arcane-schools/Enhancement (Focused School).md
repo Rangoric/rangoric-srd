@@ -55,6 +55,7 @@ cards:
   - id: enhancement-perfection-of-self-strength
     name: "Perfection of Self: Strength"
     tags: [action]
+    action-type: swift
     recoil:
       - spend: uses-spent
         of: enhancement-perfection-of-self
@@ -122,6 +123,7 @@ cards:
   - id: enhancement-perfection-of-self-dexterity
     name: "Perfection of Self: Dexterity"
     tags: [action]
+    action-type: swift
     recoil:
       - spend: uses-spent
         of: enhancement-perfection-of-self
@@ -189,6 +191,7 @@ cards:
   - id: enhancement-perfection-of-self-constitution
     name: "Perfection of Self: Constitution"
     tags: [action]
+    action-type: swift
     recoil:
       - spend: uses-spent
         of: enhancement-perfection-of-self
@@ -256,6 +259,7 @@ cards:
   - id: enhancement-perfection-of-self-intelligence
     name: "Perfection of Self: Intelligence"
     tags: [action]
+    action-type: swift
     recoil:
       - spend: uses-spent
         of: enhancement-perfection-of-self
@@ -323,6 +327,7 @@ cards:
   - id: enhancement-perfection-of-self-wisdom
     name: "Perfection of Self: Wisdom"
     tags: [action]
+    action-type: swift
     recoil:
       - spend: uses-spent
         of: enhancement-perfection-of-self
@@ -390,6 +395,7 @@ cards:
   - id: enhancement-perfection-of-self-charisma
     name: "Perfection of Self: Charisma"
     tags: [action]
+    action-type: swift
     recoil:
       - spend: uses-spent
         of: enhancement-perfection-of-self

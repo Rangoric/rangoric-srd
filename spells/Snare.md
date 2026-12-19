@@ -23,6 +23,8 @@ cards:
     base: spell
     name: "Snare"
     tags: [spell-level/druid-3, spell-level/hunter-2, spell-level/ranger-2, school/transmutation]
+    action-type: full
+    action-rounds: 3
 ---
 
 # Snare

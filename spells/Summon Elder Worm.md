@@ -22,6 +22,8 @@ cards:
     base: spell
     name: "Summon Elder Worm"
     tags: [spell-level/druid-9, school/conjuration, subschool/summoning]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Summon Elder Worm

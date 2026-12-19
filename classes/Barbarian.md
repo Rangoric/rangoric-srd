@@ -473,6 +473,7 @@ cards:
   - id: barbarian-rage # one card however many features give it (Half-Orc Paragon, Rage Subdomain, Divine Anger: each a conditional-grant), so one pool of rounds
     name: "Rage"
     tags: [action, rage, unique]
+    action-type: free
     scalars:
       - id: rounds-spent
         max: query-rage-rounds
@@ -571,6 +572,7 @@ cards:
   - id: barbarian-end-rage
     name: "End Rage"
     tags: [action]
+    action-type: free
     recoil:
       - add-card: barbarian-rage-fatigue
         deck: penalties

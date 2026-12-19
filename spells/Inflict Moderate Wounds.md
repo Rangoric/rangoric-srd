@@ -19,6 +19,7 @@ cards:
     base: spell
     name: "Inflict Moderate Wounds"
     tags: [spell-level/antipaladin-3, spell-level/cleric-2, spell-level/faerie-hunter-3, spell-level/inquisitor-2, spell-level/occultist-2, spell-level/shaman-2, spell-level/spiritualist-2, spell-level/witch-2, school/necromancy]
+    action-type: standard
 ---
 
 # Inflict Moderate Wounds

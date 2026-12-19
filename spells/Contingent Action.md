@@ -24,6 +24,8 @@ cards:
     base: spell
     name: "Contingent Action"
     tags: [spell-level/bard-2, spell-level/psychic-3, spell-level/skald-2, spell-level/sorcerer-wizard-2, school/evocation]
+    action-type: full
+    action-rounds: 10
 ---
 
 # Contingent Action

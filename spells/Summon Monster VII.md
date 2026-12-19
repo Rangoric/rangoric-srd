@@ -19,6 +19,8 @@ cards:
     base: spell
     name: "Summon Monster VII"
     tags: [spell-level/cleric-7, spell-level/psychic-7, spell-level/sorcerer-wizard-7, spell-level/summoner-6, spell-level/witch-7, school/conjuration, subschool/summoning]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Summon Monster VII

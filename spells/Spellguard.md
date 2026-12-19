@@ -17,6 +17,7 @@ cards:
     base: spell
     name: "Spellguard"
     tags: [spell-level/sorcerer-wizard-3, school/abjuration]
+    action-type: swift
 ---
 
 # Spellguard

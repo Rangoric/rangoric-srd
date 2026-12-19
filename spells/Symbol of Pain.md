@@ -19,6 +19,8 @@ cards:
     base: spell
     name: "Symbol of Pain"
     tags: [spell-level/cleric-5, spell-level/mesmerist-5, spell-level/occultist-4, spell-level/sorcerer-wizard-5, spell-level/witch-5, evil, pain, school/necromancy]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Symbol of Pain

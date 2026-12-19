@@ -20,6 +20,8 @@ cards:
     base: spell
     name: "Surelife"
     tags: [school/abjuration]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Surelife

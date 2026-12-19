@@ -19,6 +19,7 @@ cards:
     base: spell
     name: "Hero’s Defiance"
     tags: [spell-level/paladin-1, school/conjuration, subschool/healing]
+    action-type: immediate
 ---
 
 # Hero’s Defiance

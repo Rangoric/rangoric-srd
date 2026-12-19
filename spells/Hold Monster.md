@@ -30,6 +30,7 @@ cards:
     base: spell
     name: "Hold Monster"
     tags: [spell-level/bard-4, spell-level/inquisitor-4, spell-level/medium-4, spell-level/mesmerist-4, spell-level/occultist-4, spell-level/psychic-5, spell-level/skald-4, spell-level/sorcerer-wizard-5, spell-level/summoner-5, spell-level/witch-5, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Hold Monster

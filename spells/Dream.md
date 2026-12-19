@@ -31,6 +31,8 @@ cards:
     base: spell
     name: "Dream"
     tags: [spell-level/alchemist-5, spell-level/bard-5, spell-level/medium-3, spell-level/mesmerist-4, spell-level/psychic-4, spell-level/skald-5, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, school/illusion, subschool/phantasm, mind-affecting]
+    action-type: full
+    action-rounds: 10
 ---
 
 # Dream

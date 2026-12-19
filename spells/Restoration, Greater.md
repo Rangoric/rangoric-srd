@@ -19,6 +19,8 @@ cards:
     base: spell
     name: "Restoration, Greater"
     tags: [spell-level/cleric-7, spell-level/shaman-7, school/conjuration, subschool/healing]
+    action-type: full
+    action-rounds: 3
 ---
 
 # Restoration, Greater

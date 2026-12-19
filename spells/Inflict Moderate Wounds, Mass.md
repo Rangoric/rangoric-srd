@@ -16,6 +16,7 @@ cards:
     base: spell
     name: "Inflict Moderate Wounds, Mass"
     tags: [spell-level/cleric-6, spell-level/inquisitor-6, spell-level/occultist-6, spell-level/shaman-6, spell-level/witch-7, school/necromancy]
+    action-type: standard
 ---
 
 # Inflict Moderate Wounds, Mass

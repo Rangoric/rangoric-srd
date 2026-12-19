@@ -23,6 +23,8 @@ cards:
     base: spell
     name: "Marching Chant"
     tags: [spell-level/bard-2, spell-level/cleric-2, spell-level/skald-2, school/transmutation]
+    action-type: full
+    action-rounds: 10
 ---
 
 # Marching Chant

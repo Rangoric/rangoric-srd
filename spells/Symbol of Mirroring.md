@@ -28,6 +28,8 @@ cards:
     base: spell
     name: "Symbol of Mirroring"
     tags: [spell-level/mesmerist-2, spell-level/occultist-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/illusion, subschool/figment, death]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Symbol of Mirroring

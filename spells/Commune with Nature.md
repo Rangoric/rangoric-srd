@@ -25,6 +25,8 @@ cards:
     base: spell
     name: "Commune with Nature"
     tags: [spell-level/druid-5, spell-level/hunter-4, spell-level/psychic-5, spell-level/ranger-4, spell-level/shaman-5, spell-level/totem-mage-5, school/divination]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Commune with Nature

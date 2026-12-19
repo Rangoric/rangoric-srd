@@ -27,6 +27,8 @@ cards:
     base: spell
     name: "Conjure Carriage"
     tags: [spell-level/bard-3, spell-level/magus-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, spell-level/summoner-3, spell-level/witch-3, school/conjuration, subschool/creation]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Conjure Carriage

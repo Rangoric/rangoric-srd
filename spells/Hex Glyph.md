@@ -15,6 +15,8 @@ cards:
     base: spell
     name: "Hex Glyph"
     tags: [spell-level/shaman-3, spell-level/witch-3, school/abjuration]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Hex Glyph

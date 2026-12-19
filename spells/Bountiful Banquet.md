@@ -26,6 +26,8 @@ cards:
     base: spell
     name: "Bountiful Banquet"
     tags: [spell-level/bard-4, spell-level/cleric-4, spell-level/druid-4, spell-level/hunter-4, spell-level/skald-4, school/conjuration, subschool/creation]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Bountiful Banquet

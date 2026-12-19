@@ -23,6 +23,8 @@ cards:
     base: spell
     name: "Temporary Resurrection"
     tags: [spell-level/occultist-6, spell-level/psychic-7, spell-level/sorcerer-wizard-7, spell-level/witch-7, school/necromancy]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Temporary Resurrection

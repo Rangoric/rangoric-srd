@@ -21,6 +21,8 @@ cards:
     base: spell
     name: "Siege of Trees, Greater"
     tags: [spell-level/druid-9, school/transmutation]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Siege of Trees, Greater

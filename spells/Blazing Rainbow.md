@@ -25,6 +25,8 @@ cards:
     base: spell
     name: "Blazing Rainbow"
     tags: [spell-level/druid-6, spell-level/hunter-6, school/evocation, light]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Blazing Rainbow

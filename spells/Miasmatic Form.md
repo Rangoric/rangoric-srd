@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Miasmatic Form"
     tags: [spell-level/alchemist-4, spell-level/sorcerer-wizard-4, school/transmutation, air, poison]
+    action-type: standard
 ---
 
 # Miasmatic Form

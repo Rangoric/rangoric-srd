@@ -120,6 +120,11 @@ cards:
     tags: [action]
     action-type: move
     # How far a move action goes is `query-speed`'s answer, in feet; the game moves the actor itself.
+  - id: action-five-foot-step
+    name: "Take 5-Foot Step"
+    tags: [action]
+    action-type: five-foot-step
+    # When it can be taken (a round with no other movement, never at 5 feet of speed or less) and how far are the game's.
   - id: action-stand-up
     name: "Stand Up"
     tags: [action]
@@ -129,6 +134,7 @@ cards:
   - id: action-drop-prone
     name: "Drop Prone"
     tags: [action]
+    action-type: free
     recoil:
       - add-card: prone
         deck: penalties

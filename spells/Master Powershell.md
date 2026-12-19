@@ -13,6 +13,7 @@ cards:
     base: spell
     name: "Master Powershell"
     tags: [spell-level/sorcerer-wizard-7, school/abjuration]
+    action-type: standard
 ---
 
 # Master Powershell

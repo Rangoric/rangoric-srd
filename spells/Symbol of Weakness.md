@@ -15,6 +15,8 @@ cards:
     base: spell
     name: "Symbol of Weakness"
     tags: [spell-level/cleric-7, spell-level/occultist-5, spell-level/sorcerer-wizard-7, spell-level/witch-7, school/necromancy]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Symbol of Weakness

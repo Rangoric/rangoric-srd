@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Invisibility Sphere"
     tags: [spell-level/bard-3, spell-level/mesmerist-3, spell-level/occultist-3, spell-level/psychic-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, spell-level/summoner-3, school/illusion, subschool/glamer]
+    action-type: standard
 ---
 
 # Invisibility Sphere

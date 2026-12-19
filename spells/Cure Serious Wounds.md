@@ -30,6 +30,7 @@ cards:
     base: spell
     name: "Cure Serious Wounds"
     tags: [spell-level/alchemist-3, spell-level/bard-3, spell-level/cleric-3, spell-level/druid-4, spell-level/faerie-hunter-4, spell-level/fey-prankster-4, spell-level/hunter-4, spell-level/inquisitor-3, spell-level/mortal-slayer-4, spell-level/occultist-3, spell-level/paladin-4, spell-level/ranger-4, spell-level/shaman-3, spell-level/skald-3, spell-level/spiritualist-3, spell-level/totem-mage-4, spell-level/witch-4, school/conjuration, subschool/healing]
+    action-type: standard
 ---
 
 # Cure Serious Wounds

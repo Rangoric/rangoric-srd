@@ -27,6 +27,8 @@ cards:
     base: spell
     name: "Entice Fey, Lesser"
     tags: [spell-level/bard-4, spell-level/druid-5, spell-level/hunter-4, spell-level/medium-3, spell-level/ranger-4, spell-level/skald-4, school/conjuration, subschool/calling]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Entice Fey, Lesser

@@ -11,6 +11,7 @@ cards:
   - id: ki-power-furious-defense
     name: "Furious Defense"
     tags: [option-type/ki-power, ki-power-level/7, unique, action]
+    action-type: immediate
     recoil:
       - spend: ki-spent
         of-tags: ki-pool

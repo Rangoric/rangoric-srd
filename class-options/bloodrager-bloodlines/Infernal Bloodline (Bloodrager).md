@@ -22,6 +22,7 @@ cards:
   - id: bloodrager-infernal-bloodline-hellfire-strike
     name: "Hellfire Strike"
     tags: [bloodrager-bloodline-power/1, action]
+    action-type: swift
     actor-prerequisites:
       - query: query-bloodrager-bloodraging-level
         minimum: 1

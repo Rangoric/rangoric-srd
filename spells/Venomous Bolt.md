@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Venomous Bolt"
     tags: [spell-level/hunter-3, spell-level/ranger-3, school/necromancy, poison]
+    action-type: swift
 ---
 
 # Venomous Bolt

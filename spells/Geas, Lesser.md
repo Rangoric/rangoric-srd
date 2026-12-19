@@ -31,6 +31,8 @@ cards:
     base: spell
     name: "Geas, Lesser"
     tags: [spell-level/bard-3, spell-level/inquisitor-4, spell-level/mesmerist-3, spell-level/psychic-4, spell-level/skald-3, spell-level/sorcerer-wizard-4, spell-level/witch-4, school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Geas, Lesser

@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Ride the Lightning"
     tags: [spell-level/sorcerer-wizard-9, school/evocation, electricity]
+    action-type: swift
 ---
 
 # Ride the Lightning

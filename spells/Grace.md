@@ -19,6 +19,7 @@ cards:
     base: spell
     name: "Grace"
     tags: [spell-level/cleric-2, spell-level/paladin-1, school/abjuration]
+    action-type: swift
 ---
 
 # Grace

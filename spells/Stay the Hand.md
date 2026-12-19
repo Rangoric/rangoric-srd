@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Stay the Hand"
     tags: [spell-level/paladin-4, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: immediate
 ---
 
 # Stay the Hand

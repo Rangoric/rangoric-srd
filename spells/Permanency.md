@@ -23,6 +23,8 @@ cards:
     base: spell
     name: "Permanency"
     tags: [spell-level/psychic-5, spell-level/sorcerer-wizard-5, school/universal]
+    action-type: full
+    action-rounds: 2
 ---
 
 # Permanency

@@ -30,6 +30,8 @@ cards:
     base: spell
     name: "Alpha Instinct"
     tags: [spell-level/bard-3, spell-level/druid-2, spell-level/hunter-2, spell-level/medium-2, spell-level/mesmerist-3, spell-level/ranger-2, spell-level/skald-3, school/enchantment, subschool/charm, mind-affecting]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Alpha Instinct

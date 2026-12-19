@@ -25,6 +25,8 @@ cards:
     base: spell
     name: "Mind Swap, Major"
     tags: [spell-level/psychic-9, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: full
+    action-rounds: 10
 ---
 
 # Mind Swap, Major

@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Shout, Greater"
     tags: [spell-level/bard-6, spell-level/psychic-8, spell-level/skald-6, spell-level/sorcerer-wizard-8, school/evocation, sonic]
+    action-type: standard
 ---
 
 # Shout, Greater

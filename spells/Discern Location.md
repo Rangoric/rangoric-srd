@@ -27,6 +27,8 @@ cards:
     base: spell
     name: "Discern Location"
     tags: [spell-level/cleric-8, spell-level/psychic-8, spell-level/shaman-8, spell-level/sorcerer-wizard-8, spell-level/summoner-6, spell-level/witch-8, school/divination]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Discern Location

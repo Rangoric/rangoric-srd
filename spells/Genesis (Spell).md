@@ -26,6 +26,8 @@ cards:
     base: spell
     name: "Genesis"
     tags: [school/conjuration, subschool/creation]
+    action-type: full
+    action-rounds: varies
 ---
 
 # Genesis

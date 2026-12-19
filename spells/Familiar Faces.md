@@ -20,6 +20,8 @@ cards:
     base: spell
     name: "Familiar Faces"
     tags: [spell-level/sorcerer-wizard-7, school/transmutation]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Familiar Faces

@@ -25,6 +25,8 @@ cards:
     base: spell
     name: "Erase Impressions"
     tags: [spell-level/medium-3, spell-level/mesmerist-4, spell-level/occultist-3, spell-level/psychic-5, spell-level/spiritualist-4, school/abjuration]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Erase Impressions

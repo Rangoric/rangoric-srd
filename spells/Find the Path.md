@@ -35,6 +35,8 @@ cards:
     base: spell
     name: "Find the Path"
     tags: [spell-level/bard-6, spell-level/cleric-6, spell-level/druid-6, spell-level/hunter-6, spell-level/inquisitor-6, spell-level/occultist-6, spell-level/psychic-6, spell-level/shaman-6, spell-level/skald-6, spell-level/spiritualist-6, spell-level/witch-6, school/divination]
+    action-type: full
+    action-rounds: 3
 ---
 
 # Find the Path

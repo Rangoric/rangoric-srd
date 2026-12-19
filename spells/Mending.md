@@ -32,6 +32,8 @@ cards:
     base: spell
     name: "Mending"
     tags: [spell-level/bard-0, spell-level/cleric-0, spell-level/druid-0, spell-level/hunter-0, spell-level/occultist-0, spell-level/psychic-0, spell-level/shaman-0, spell-level/skald-0, spell-level/sorcerer-wizard-0, spell-level/spiritualist-0, spell-level/summoner-0, spell-level/witch-0, school/transmutation]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Mending

@@ -24,6 +24,8 @@ cards:
     base: spell
     name: "Summon Monster V"
     tags: [spell-level/bard-5, spell-level/cleric-5, spell-level/medium-4, spell-level/psychic-5, spell-level/skald-5, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, spell-level/summoner-4, spell-level/witch-5, school/conjuration, subschool/summoning]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Summon Monster V

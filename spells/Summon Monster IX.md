@@ -22,6 +22,8 @@ cards:
     base: spell
     name: "Summon Monster IX"
     tags: [spell-level/cleric-9, spell-level/psychic-9, spell-level/sorcerer-wizard-9, spell-level/witch-9, school/conjuration, subschool/summoning]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Summon Monster IX

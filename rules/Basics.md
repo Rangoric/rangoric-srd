@@ -52,7 +52,7 @@ cards:
         capacity:
           - tag: action
             value: unlimited
-        cards: [action-attack, action-attack-nonlethal, action-attack-lethal, action-drop-prone, action-move, action-attack-of-opportunity]
+        cards: [action-attack, action-attack-nonlethal, action-attack-lethal, action-drop-prone, action-move, action-five-foot-step, action-attack-of-opportunity]
       - id: languages
         name: "Languages"
         capacity:

@@ -31,6 +31,8 @@ cards:
     base: spell
     name: "Rain of Frogs"
     tags: [spell-level/bard-3, spell-level/druid-3, spell-level/hunter-3, spell-level/psychic-3, spell-level/shaman-4, spell-level/skald-3, spell-level/sorcerer-wizard-3, spell-level/summoner-3, spell-level/witch-3, school/conjuration, subschool/summoning]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Rain of Frogs

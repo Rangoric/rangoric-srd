@@ -18,6 +18,7 @@ cards:
     base: spell
     name: "Dispel Good"
     tags: [spell-level/antipaladin-4, spell-level/cleric-5, spell-level/inquisitor-5, spell-level/shaman-5, evil, school/abjuration]
+    action-type: standard
 ---
 
 # Dispel Good

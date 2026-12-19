@@ -29,6 +29,8 @@ cards:
     base: spell
     name: "Masterwork Transformation"
     tags: [spell-level/bard-2, spell-level/cleric-2, spell-level/druid-2, spell-level/hunter-2, spell-level/occultist-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/transmutation]
+    action-type: full
+    action-rounds: 600
 ---
 
 # Masterwork Transformation

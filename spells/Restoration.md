@@ -23,6 +23,8 @@ cards:
     base: spell
     name: "Restoration"
     tags: [spell-level/alchemist-4, spell-level/cleric-4, spell-level/inquisitor-4, spell-level/mesmerist-4, spell-level/paladin-4, spell-level/shaman-4, spell-level/spiritualist-4, school/conjuration, subschool/healing]
+    action-type: full
+    action-rounds: 3
 ---
 
 # Restoration

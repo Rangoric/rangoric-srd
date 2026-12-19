@@ -29,6 +29,8 @@ cards:
     base: spell
     name: "Web Shelter"
     tags: [spell-level/cleric-2, spell-level/druid-2, spell-level/hunter-2, spell-level/ranger-2, spell-level/shaman-2, spell-level/sorcerer-wizard-2, spell-level/summoner-2, spell-level/witch-2, school/conjuration, subschool/creation]
+    action-type: full
+    action-rounds: 10
 ---
 
 # Web Shelter

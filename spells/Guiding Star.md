@@ -25,6 +25,8 @@ cards:
     base: spell
     name: "Guiding Star"
     tags: [spell-level/cleric-3, spell-level/hunter-2, spell-level/psychic-3, spell-level/ranger-2, spell-level/shaman-2, spell-level/witch-3, school/divination]
+    action-type: full
+    action-rounds: 10
 ---
 
 # Guiding Star

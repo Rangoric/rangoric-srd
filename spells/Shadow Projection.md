@@ -20,6 +20,8 @@ cards:
     base: spell
     name: "Shadow Projection"
     tags: [spell-level/sorcerer-wizard-4, evil, school/necromancy]
+    action-type: full
+    action-rounds: 10
 ---
 
 # Shadow Projection

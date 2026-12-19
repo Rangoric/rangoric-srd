@@ -13,6 +13,7 @@ cards:
     base: spell
     name: "Familiar Double"
     tags: [spell-level/witch-7, school/illusion, subschool/shadow]
+    action-type: standard
 ---
 
 # Familiar Double

@@ -17,6 +17,7 @@ cards:
     base: spell
     name: "Mystic Regulator"
     tags: [spell-level/sorcerer-wizard-3, school/transmutation]
+    action-type: swift
 ---
 
 # Mystic Regulator

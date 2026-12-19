@@ -27,6 +27,8 @@ cards:
     base: spell
     name: "Cursed Earth"
     tags: [spell-level/cleric-9, spell-level/sorcerer-wizard-9, spell-level/witch-9, evil, school/necromancy, curse]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Cursed Earth

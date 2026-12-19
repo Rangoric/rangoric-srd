@@ -16,6 +16,7 @@ cards:
     base: spell
     name: "Brilliant Spray"
     tags: [spell-level/sorcerer-wizard-2, school/evocation, electricity]
+    action-type: standard
 ---
 
 # Brilliant Spray

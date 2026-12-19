@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Scamper"
     tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/ranger-2, school/transmutation]
+    action-type: swift
 ---
 
 # Scamper

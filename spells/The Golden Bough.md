@@ -23,6 +23,8 @@ cards:
     base: spell
     name: "The Golden Bough"
     tags: [spell-level/cleric-5, school/necromancy]
+    action-type: full
+    action-rounds: 300
 ---
 
 # The Golden Bough

@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Litany of Sloth"
     tags: [spell-level/antipaladin-1, spell-level/inquisitor-1, spell-level/paladin-1, school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
+    action-type: swift
 ---
 
 # Litany of Sloth

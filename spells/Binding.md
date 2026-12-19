@@ -27,6 +27,8 @@ cards:
     base: spell
     name: "Binding"
     tags: [spell-level/psychic-8, spell-level/sorcerer-wizard-8, spell-level/summoner-6, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: full
+    action-rounds: 10
 ---
 
 # Binding

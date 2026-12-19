@@ -78,9 +78,10 @@ cards:
         prerequisites:
           - query: query-hands-full-for-loading # the pistol in one hand, nothing that fills the other
             maximum: 1
-  - id: action-load-early-two-handed-firearm # a full action for each barrel, and it provokes (neither is carded yet: a full action has no type yet)
+  - id: action-load-early-two-handed-firearm # a full action for each barrel, and it provokes (provoking isn't carded yet)
     name: "Load One Barrel"
     tags: [action]
+    action-type: full
     recoil:
       - load-rounds: 1
         round-card: nonproficient-load

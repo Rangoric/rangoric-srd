@@ -13,6 +13,7 @@ cards:
   - id: ninja-trick-see-the-unseen
     name: "See the Unseen"
     tags: [option-type/ninja-trick, master-ninja-trick, unique, action]
+    action-type: swift
     recoil:
       - spend: ki-spent
         of-tags: ki-pool

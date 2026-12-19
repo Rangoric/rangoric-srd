@@ -30,6 +30,8 @@ cards:
     base: spell
     name: "Curse of Magic Negation"
     tags: [spell-level/cleric-5, spell-level/inquisitor-4, spell-level/mesmerist-3, spell-level/occultist-4, spell-level/psychic-4, spell-level/sorcerer-wizard-4, spell-level/witch-4, school/abjuration, curse]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Curse of Magic Negation

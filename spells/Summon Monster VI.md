@@ -23,6 +23,8 @@ cards:
     base: spell
     name: "Summon Monster VI"
     tags: [spell-level/bard-6, spell-level/cleric-6, spell-level/psychic-6, spell-level/skald-6, spell-level/sorcerer-wizard-6, spell-level/spiritualist-6, spell-level/summoner-5, spell-level/witch-6, school/conjuration, subschool/summoning]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Summon Monster VI
