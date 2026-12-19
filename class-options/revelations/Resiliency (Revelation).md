@@ -16,6 +16,12 @@ cards:
         query-params:
           id: battle-mystery
         count: 1
+    effects:
+      - on: Standard Action Without Damage # at 11th level, no point of damage for a standard action while disabled (query-standard-action-damage)
+        type: base
+        magnitude: 1
+        conditional-when-query: query-oracle-level
+        conditional-minimum: 11
 ---
 
 # Resiliency

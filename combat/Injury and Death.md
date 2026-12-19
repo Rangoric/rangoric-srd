@@ -62,6 +62,9 @@ cards:
     tags: [query]
     steps:
       - add-query: query-is-disabled
+      - subtract-value: Standard Action Without Damage # Unkillable (Vigilante Talent) 6th, Resiliency (Revelation) 11th
+        best-of: [base]
+      - at-least: 0
   - id: query-nonlethal-damage
     name: "Nonlethal Damage"
     tags: [query]
