@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Wreath of Blades"
     tags: [spell-level/bloodrager-4, spell-level/magus-4, spell-level/occultist-4, spell-level/psychic-5, spell-level/sorcerer-wizard-5, spell-level/summoner-5, spell-level/witch-5, school/abjuration]
+    action-type: standard
 ---
 
 # Wreath of Blades

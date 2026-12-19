@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Healing Thief"
     tags: [spell-level/mesmerist-1, spell-level/occultist-3, spell-level/psychic-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/necromancy]
+    action-type: standard
 ---
 
 # Healing Thief

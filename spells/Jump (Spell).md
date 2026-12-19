@@ -32,6 +32,7 @@ cards:
     base: spell
     name: "Jump"
     tags: [spell-level/alchemist-1, spell-level/bloodrager-1, spell-level/druid-1, spell-level/hunter-1, spell-level/magus-1, spell-level/psychic-1, spell-level/ranger-1, spell-level/sorcerer-wizard-1, spell-level/summoner-1, school/transmutation]
+    action-type: standard
 ---
 
 # Jump

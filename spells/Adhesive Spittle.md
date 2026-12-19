@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Adhesive Spittle"
     tags: [spell-level/alchemist-1, spell-level/psychic-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Adhesive Spittle

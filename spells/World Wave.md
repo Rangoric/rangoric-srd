@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "World Wave"
     tags: [spell-level/druid-9, spell-level/sorcerer-wizard-9, school/transmutation, earth, water]
+    action-type: standard
 ---
 
 # World Wave

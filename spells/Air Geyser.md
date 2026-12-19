@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Air Geyser"
     tags: [spell-level/bloodrager-3, spell-level/druid-3, spell-level/hunter-3, spell-level/magus-3, spell-level/shaman-4, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/evocation, air]
+    action-type: standard
 ---
 
 # Air Geyser

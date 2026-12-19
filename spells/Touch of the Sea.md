@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Touch of the Sea"
     tags: [spell-level/alchemist-1, spell-level/bloodrager-1, spell-level/druid-1, spell-level/hunter-1, spell-level/sorcerer-wizard-1, school/transmutation]
+    action-type: standard
 ---
 
 # Touch of the Sea

@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Spell Immunity, Greater Communal"
     tags: [spell-level/cleric-9, spell-level/psychic-9, school/abjuration]
+    action-type: standard
 ---
 
 # Spell Immunity, Greater Communal

@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Intractable Grip"
     tags: [spell-level/sorcerer-wizard-3, school/enchantment]
+    action-type: standard
 ---
 
 # Intractable Grip

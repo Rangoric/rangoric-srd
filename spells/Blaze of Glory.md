@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Blaze of Glory"
     tags: [spell-level/paladin-4, good, school/conjuration, subschool/healing, mind-affecting]
+    action-type: standard
 ---
 
 # Blaze of Glory

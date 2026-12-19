@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Flexible Fury"
     tags: [spell-level/bard-3, spell-level/skald-3, school/transmutation]
+    action-type: standard
 ---
 
 # Flexible Fury

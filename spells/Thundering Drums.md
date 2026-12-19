@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Thundering Drums"
     tags: [spell-level/bard-3, spell-level/skald-3, school/evocation, sonic]
+    action-type: standard
 ---
 
 # Thundering Drums

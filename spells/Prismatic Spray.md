@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Prismatic Spray"
     tags: [spell-level/sorcerer-wizard-7, school/evocation]
+    action-type: standard
 ---
 
 # Prismatic Spray

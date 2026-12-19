@@ -31,6 +31,7 @@ cards:
     base: spell
     name: "Contagious Zeal"
     tags: [spell-level/bard-2, spell-level/cleric-3, spell-level/inquisitor-3, spell-level/psychic-3, spell-level/skald-2, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, school/enchantment, subschool/compulsion, emotion, mind-affecting]
+    action-type: standard
 ---
 
 # Contagious Zeal

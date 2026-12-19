@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Innocence"
     tags: [spell-level/bard-1, spell-level/mesmerist-1, spell-level/skald-1, school/transmutation]
+    action-type: standard
 ---
 
 # Innocence

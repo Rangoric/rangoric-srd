@@ -30,6 +30,7 @@ cards:
     base: spell
     name: "Aqueous Orb"
     tags: [spell-level/bloodrager-3, spell-level/druid-3, spell-level/hunter-3, spell-level/magus-3, spell-level/sorcerer-wizard-3, spell-level/summoner-3, school/conjuration, subschool/creation, water]
+    action-type: standard
 ---
 
 # Aqueous Orb

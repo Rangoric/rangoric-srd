@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Fluid Form"
     tags: [spell-level/alchemist-4, spell-level/psychic-6, spell-level/sorcerer-wizard-6, school/transmutation, water]
+    action-type: standard
 ---
 
 # Fluid Form

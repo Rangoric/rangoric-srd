@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Forest Invisibility"
     tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/ranger-2, school/illusion, subschool/glamer]
+    action-type: standard
 ---
 
 # Forest Invisibility

@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Heal Mount"
     tags: [spell-level/paladin-3, school/conjuration, subschool/healing]
+    action-type: standard
 ---
 
 # Heal Mount

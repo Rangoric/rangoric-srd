@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Abundant Ammunition"
     tags: [spell-level/bard-1, spell-level/cleric-1, spell-level/hunter-1, spell-level/psychic-1, spell-level/ranger-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, school/conjuration, subschool/summoning]
+    action-type: standard
 ---
 
 # Abundant Ammunition

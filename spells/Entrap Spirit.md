@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Entrap Spirit"
     tags: [spell-level/medium-4, spell-level/occultist-5, spell-level/psychic-5, spell-level/spiritualist-4, school/necromancy]
+    action-type: standard
 ---
 
 # Entrap Spirit

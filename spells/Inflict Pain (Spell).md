@@ -34,6 +34,7 @@ cards:
     base: spell
     name: "Inflict Pain"
     tags: [spell-level/antipaladin-2, spell-level/inquisitor-2, spell-level/medium-2, spell-level/mesmerist-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/sorcerer-wizard-3, spell-level/spiritualist-2, spell-level/witch-3, school/enchantment, mind-affecting, pain]
+    action-type: standard
 ---
 
 # Inflict Pain

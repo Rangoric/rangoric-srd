@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Remove Blindness-Deafness"
     tags: [spell-level/alchemist-3, spell-level/cleric-3, spell-level/mesmerist-3, spell-level/paladin-3, spell-level/shaman-3, spell-level/spiritualist-3, spell-level/witch-3, school/conjuration, subschool/healing]
+    action-type: standard
 ---
 
 # Remove Blindness/Deafness

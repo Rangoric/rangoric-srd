@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Bless"
     tags: [spell-level/cleric-1, spell-level/inquisitor-1, spell-level/paladin-1, spell-level/shaman-1, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Bless

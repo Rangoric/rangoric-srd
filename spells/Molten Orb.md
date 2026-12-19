@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Molten Orb"
     tags: [spell-level/bloodrager-2, spell-level/magus-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/transmutation]
+    action-type: standard
 ---
 
 # Molten Orb

@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Cackling Skull"
     tags: [spell-level/witch-3, school/illusion, subschool/glamer]
+    action-type: standard
 ---
 
 # Cackling Skull

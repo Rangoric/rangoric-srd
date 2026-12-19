@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Glob of Sap"
     tags: [spell-level/fey-prankster-2, spell-level/sorcerer-wizard-2, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Glob of Sap

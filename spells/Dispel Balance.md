@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Dispel Balance"
     tags: [spell-level/cleric-5, spell-level/inquisitor-5, school/abjuration]
+    action-type: standard
 ---
 
 # Dispel Balance

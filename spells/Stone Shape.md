@@ -30,6 +30,7 @@ cards:
     base: spell
     name: "Stone Shape"
     tags: [spell-level/cleric-3, spell-level/druid-3, spell-level/hunter-3, spell-level/occultist-3, spell-level/shaman-3, spell-level/sorcerer-wizard-4, school/transmutation, earth]
+    action-type: standard
 ---
 
 # Stone Shape

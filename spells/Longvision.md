@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Longvision"
     tags: [spell-level/faerie-hunter-2, spell-level/hunter-1, spell-level/mortal-slayer-2, spell-level/ranger-1, spell-level/sorcerer-wizard-2, school/transmutation]
+    action-type: standard
 ---
 
 # Longvision

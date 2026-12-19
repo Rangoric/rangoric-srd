@@ -36,6 +36,7 @@ cards:
     base: spell
     name: "Detect Thoughts"
     tags: [spell-level/alchemist-2, spell-level/bard-2, spell-level/fey-prankster-2, spell-level/inquisitor-2, spell-level/medium-2, spell-level/mesmerist-2, spell-level/psychic-1, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/spiritualist-2, spell-level/summoner-2, spell-level/witch-2, school/divination, mind-affecting]
+    action-type: standard
 ---
 
 # Detect Thoughts

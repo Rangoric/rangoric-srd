@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Blade Lash"
     tags: [spell-level/bloodrager-1, spell-level/magus-1, school/transmutation]
+    action-type: standard
 ---
 
 # Blade Lash

@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Control Undead"
     tags: [spell-level/sorcerer-wizard-7, school/necromancy]
+    action-type: standard
 ---
 
 # Control Undead

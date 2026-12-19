@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Mirror Strike"
     tags: [spell-level/bloodrager-1, spell-level/magus-1, spell-level/psychic-1, spell-level/sorcerer-wizard-1, school/transmutation]
+    action-type: standard
 ---
 
 # Mirror Strike

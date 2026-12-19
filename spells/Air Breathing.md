@@ -30,6 +30,7 @@ cards:
     base: spell
     name: "Air Breathing"
     tags: [spell-level/alchemist-3, spell-level/bloodrager-3, spell-level/cleric-3, spell-level/druid-3, spell-level/hunter-3, spell-level/magus-3, spell-level/psychic-3, spell-level/sorcerer-wizard-3, spell-level/summoner-3, school/transmutation]
+    action-type: standard
 ---
 
 # Air Breathing

@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "True Form"
     tags: [spell-level/druid-4, spell-level/hunter-4, spell-level/occultist-4, spell-level/psychic-4, spell-level/sorcerer-wizard-4, school/abjuration]
+    action-type: standard
 ---
 
 # True Form

@@ -241,6 +241,7 @@ cards:
   - id: bloodrager-draconic-bloodline-breath-weapon-acid
     name: "Breath Weapon (Acid)"
     tags: [action]
+    action-type: standard
     target: area
     actor-prerequisites:
       - query: query-bloodrager-breath-weapon-level
@@ -262,6 +263,7 @@ cards:
   - id: bloodrager-draconic-bloodline-breath-weapon-cold
     name: "Breath Weapon (Cold)"
     tags: [action]
+    action-type: standard
     target: area
     actor-prerequisites:
       - query: query-bloodrager-breath-weapon-level
@@ -283,6 +285,7 @@ cards:
   - id: bloodrager-draconic-bloodline-breath-weapon-electricity
     name: "Breath Weapon (Electricity)"
     tags: [action]
+    action-type: standard
     target: area
     actor-prerequisites:
       - query: query-bloodrager-breath-weapon-level
@@ -304,6 +307,7 @@ cards:
   - id: bloodrager-draconic-bloodline-breath-weapon-fire
     name: "Breath Weapon (Fire)"
     tags: [action]
+    action-type: standard
     target: area
     actor-prerequisites:
       - query: query-bloodrager-breath-weapon-level

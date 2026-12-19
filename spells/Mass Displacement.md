@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Mass Displacement"
     tags: [spell-level/sorcerer-wizard-8, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Mass Displacement

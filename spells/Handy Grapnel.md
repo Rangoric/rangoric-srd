@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Handy Grapnel"
     tags: [spell-level/hunter-1, spell-level/inquisitor-1, spell-level/ranger-1, spell-level/sorcerer-wizard-1, school/transmutation]
+    action-type: standard
 ---
 
 # Handy Grapnel

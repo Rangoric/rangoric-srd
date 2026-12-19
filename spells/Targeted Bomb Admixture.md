@@ -19,6 +19,7 @@ cards:
     base: spell
     name: "Targeted Bomb Admixture"
     tags: [spell-level/alchemist-1, school/transmutation]
+    action-type: standard
 ---
 
 # Targeted Bomb Admixture

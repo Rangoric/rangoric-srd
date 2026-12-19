@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Object Possession, Greater"
     tags: [spell-level/occultist-5, spell-level/psychic-6, spell-level/sorcerer-wizard-7, spell-level/spiritualist-6, spell-level/witch-7, school/necromancy]
+    action-type: standard
 ---
 
 # Object Possession, Greater

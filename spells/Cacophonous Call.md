@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Cacophonous Call"
     tags: [spell-level/bard-2, spell-level/skald-2, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Cacophonous Call

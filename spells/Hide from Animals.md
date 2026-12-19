@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Hide from Animals"
     tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/ranger-1, spell-level/shaman-1, spell-level/totem-mage-1, school/abjuration]
+    action-type: standard
 ---
 
 # Hide from Animals

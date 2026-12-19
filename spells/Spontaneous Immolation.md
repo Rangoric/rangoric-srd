@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Spontaneous Immolation"
     tags: [spell-level/psychic-2, spell-level/sorcerer-wizard-2, school/evocation, fire]
+    action-type: standard
 ---
 
 # Spontaneous Immolation

@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Acid Fog"
     tags: [spell-level/magus-6, spell-level/sorcerer-wizard-6, spell-level/summoner-6, school/conjuration, subschool/creation, acid]
+    action-type: standard
 ---
 
 # Acid Fog

@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Earth Glide"
     tags: [spell-level/alchemist-4, spell-level/bloodrager-4, spell-level/druid-4, spell-level/hunter-4, spell-level/shaman-4, spell-level/sorcerer-wizard-4, school/transmutation, earth]
+    action-type: standard
 ---
 
 # Earth Glide

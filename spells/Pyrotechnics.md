@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Pyrotechnics"
     tags: [spell-level/bard-2, spell-level/bloodrager-2, spell-level/magus-2, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, school/transmutation]
+    action-type: standard
 ---
 
 # Pyrotechnics

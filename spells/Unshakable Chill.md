@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Unshakable Chill"
     tags: [spell-level/bloodrager-2, spell-level/druid-2, spell-level/hunter-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/necromancy, cold]
+    action-type: standard
 ---
 
 # Unshakable Chill

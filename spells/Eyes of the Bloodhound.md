@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Eyes of the Bloodhound"
     tags: [spell-level/druid-4, spell-level/hunter-3, spell-level/ranger-3, school/transmutation]
+    action-type: standard
 ---
 
 # Eyes of the Bloodhound

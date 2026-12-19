@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Cast Out"
     tags: [spell-level/inquisitor-3, spell-level/medium-2, spell-level/psychic-4, school/abjuration]
+    action-type: standard
 ---
 
 # Cast Out

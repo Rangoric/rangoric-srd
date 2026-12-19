@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Climbing Beanstalk"
     tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/witch-2, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Climbing Beanstalk

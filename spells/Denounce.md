@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Denounce"
     tags: [spell-level/bard-4, spell-level/inquisitor-4, spell-level/mesmerist-4, spell-level/psychic-5, spell-level/skald-4, school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
+    action-type: standard
 ---
 
 # Denounce

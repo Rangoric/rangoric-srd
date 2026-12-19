@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Polypurpose Panacea"
     tags: [spell-level/alchemist-1, spell-level/mesmerist-1, spell-level/psychic-1, spell-level/sorcerer-wizard-1, school/transmutation]
+    action-type: standard
 ---
 
 # Polypurpose Panacea

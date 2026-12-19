@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Maze"
     tags: [spell-level/psychic-8, spell-level/sorcerer-wizard-8, spell-level/summoner-6, spell-level/witch-8, school/conjuration, subschool/teleportation]
+    action-type: standard
 ---
 
 # Maze

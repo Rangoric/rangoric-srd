@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Time Stop"
     tags: [spell-level/psychic-9, spell-level/sorcerer-wizard-9, school/transmutation]
+    action-type: standard
 ---
 
 # Time Stop

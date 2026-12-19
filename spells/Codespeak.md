@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Codespeak"
     tags: [spell-level/bard-2, spell-level/medium-2, spell-level/mesmerist-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, school/transmutation]
+    action-type: standard
 ---
 
 # Codespeak

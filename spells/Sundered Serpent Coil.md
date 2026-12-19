@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Sundered Serpent Coil"
     tags: [spell-level/magus-3, spell-level/sorcerer-wizard-3, spell-level/summoner-3, spell-level/witch-3, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Sundered Serpent Coil

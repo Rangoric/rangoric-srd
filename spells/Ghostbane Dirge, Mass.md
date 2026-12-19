@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Ghostbane Dirge, Mass"
     tags: [spell-level/bard-4, spell-level/cleric-5, spell-level/inquisitor-5, spell-level/occultist-5, spell-level/paladin-3, spell-level/shaman-5, spell-level/skald-4, school/transmutation]
+    action-type: standard
 ---
 
 # Ghostbane Dirge, Mass

@@ -31,6 +31,7 @@ cards:
     base: spell
     name: "Covetous Urge"
     tags: [spell-level/bard-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/summoner-2, spell-level/witch-2, school/enchantment, subschool/compulsion, curse, language-dependent, mind-affecting]
+    action-type: standard
 ---
 
 # Covetous Urge

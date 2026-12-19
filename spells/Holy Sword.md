@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Holy Sword"
     tags: [spell-level/paladin-4, good, school/evocation]
+    action-type: standard
 ---
 
 # Holy Sword

@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Threefold Aspect"
     tags: [spell-level/druid-5, spell-level/hunter-5, spell-level/witch-4, school/transmutation]
+    action-type: standard
 ---
 
 # Threefold Aspect

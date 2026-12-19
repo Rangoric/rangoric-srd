@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Brand"
     tags: [spell-level/inquisitor-0, school/transmutation, curse]
+    action-type: standard
 ---
 
 # Brand

@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Elemental Weapon"
     tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/sorcerer-wizard-1, school/transmutation]
+    action-type: standard
 ---
 
 # Elemental Weapon

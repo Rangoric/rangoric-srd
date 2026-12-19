@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Ectoplasmic Snare"
     tags: [spell-level/magus-3, spell-level/psychic-3, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, school/evocation]
+    action-type: standard
 ---
 
 # Ectoplasmic Snare

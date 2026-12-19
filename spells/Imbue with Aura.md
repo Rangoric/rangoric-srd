@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Imbue with Aura"
     tags: [spell-level/cleric-2, school/transmutation]
+    action-type: standard
 ---
 
 # Imbue with Aura

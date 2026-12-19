@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Life Bubble"
     tags: [spell-level/cleric-5, spell-level/druid-4, spell-level/hunter-3, spell-level/occultist-4, spell-level/psychic-5, spell-level/ranger-3, spell-level/sorcerer-wizard-5, school/abjuration]
+    action-type: standard
 ---
 
 # Life Bubble

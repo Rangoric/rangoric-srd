@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "River Whip"
     tags: [spell-level/magus-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/conjuration, subschool/creation, water]
+    action-type: standard
 ---
 
 # River Whip

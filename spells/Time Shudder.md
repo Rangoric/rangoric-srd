@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Time Shudder"
     tags: [spell-level/magus-2, spell-level/psychic-2, spell-level/sorcerer-wizard-2, spell-level/summoner-2, school/transmutation]
+    action-type: standard
 ---
 
 # Time Shudder

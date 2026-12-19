@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Rumormonger"
     tags: [spell-level/bard-2, spell-level/inquisitor-2, spell-level/medium-1, spell-level/psychic-3, spell-level/skald-2, school/divination]
+    action-type: standard
 ---
 
 # Rumormonger

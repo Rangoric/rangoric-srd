@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Nature’s Exile"
     tags: [spell-level/druid-3, spell-level/hunter-3, spell-level/witch-3, school/transmutation, curse]
+    action-type: standard
 ---
 
 # Nature’s Exile

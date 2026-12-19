@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Monstrous Physique IV"
     tags: [spell-level/alchemist-6, spell-level/magus-6, spell-level/sorcerer-wizard-6, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Monstrous Physique IV

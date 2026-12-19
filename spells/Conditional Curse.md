@@ -32,6 +32,7 @@ cards:
     base: spell
     name: "Conditional Curse"
     tags: [spell-level/antipaladin-4, spell-level/cleric-4, spell-level/inquisitor-4, spell-level/medium-3, spell-level/mesmerist-3, spell-level/occultist-4, spell-level/psychic-5, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, spell-level/witch-4, school/necromancy, curse]
+    action-type: standard
 ---
 
 # Conditional Curse

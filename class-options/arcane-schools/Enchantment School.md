@@ -112,6 +112,7 @@ cards:
   - id: enchantment-dazing-touch
     name: "Dazing Touch"
     tags: [arcane-school-power, action]
+    action-type: standard
     scalars:
       - id: uses-spent
         max: query-arcane-school-power-uses

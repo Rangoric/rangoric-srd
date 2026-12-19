@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Nauseating Trail"
     tags: [spell-level/alchemist-3, spell-level/magus-3, spell-level/shaman-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/conjuration, subschool/creation, poison]
+    action-type: standard
 ---
 
 # Nauseating Trail

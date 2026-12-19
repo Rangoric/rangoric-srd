@@ -35,6 +35,7 @@ cards:
     base: spell
     name: "Cat’s Grace"
     tags: [spell-level/alchemist-2, spell-level/bard-2, spell-level/bloodrager-2, spell-level/druid-2, spell-level/hunter-2, spell-level/magus-2, spell-level/medium-2, spell-level/mesmerist-2, spell-level/mortal-slayer-2, spell-level/psychic-2, spell-level/ranger-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/summoner-2, school/transmutation]
+    action-type: standard
 ---
 
 # Cat’s Grace

@@ -30,6 +30,7 @@ cards:
     base: spell
     name: "Magic Mouth"
     tags: [spell-level/bard-1, spell-level/medium-2, spell-level/mesmerist-1, spell-level/occultist-2, spell-level/psychic-2, spell-level/skald-1, spell-level/sorcerer-wizard-2, spell-level/summoner-1, school/illusion, subschool/glamer]
+    action-type: standard
 ---
 
 # Magic Mouth

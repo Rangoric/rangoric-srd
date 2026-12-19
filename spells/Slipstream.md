@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Slipstream"
     tags: [spell-level/bloodrager-2, spell-level/druid-2, spell-level/hunter-2, spell-level/ranger-2, spell-level/sorcerer-wizard-2, school/conjuration, subschool/creation, water]
+    action-type: standard
 ---
 
 # Slipstream

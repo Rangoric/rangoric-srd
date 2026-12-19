@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Ironblight"
     tags: [spell-level/cleric-5, spell-level/druid-5, spell-level/hunter-5, spell-level/sorcerer-wizard-5, school/transmutation]
+    action-type: standard
 ---
 
 # Ironblight

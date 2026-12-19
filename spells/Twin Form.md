@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Twin Form"
     tags: [spell-level/alchemist-6, school/transmutation]
+    action-type: standard
 ---
 
 # Twin Form

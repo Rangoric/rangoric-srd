@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Mask Dweomer, Communal"
     tags: [spell-level/occultist-2, spell-level/psychic-2, spell-level/witch-2, school/illusion, subschool/glamer]
+    action-type: standard
 ---
 
 # Mask Dweomer, Communal

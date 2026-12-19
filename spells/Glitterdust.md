@@ -31,6 +31,7 @@ cards:
     base: spell
     name: "Glitterdust"
     tags: [spell-level/bard-2, spell-level/bloodrager-2, spell-level/magus-2, spell-level/mesmerist-2, spell-level/occultist-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/summoner-2, spell-level/witch-2, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Glitterdust

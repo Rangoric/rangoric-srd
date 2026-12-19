@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Maddening Scream"
     tags: [spell-level/sorcerer-wizard-8, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Maddening Scream

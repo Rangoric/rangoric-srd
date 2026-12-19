@@ -33,6 +33,7 @@ cards:
     base: spell
     name: "Nixie’s Lure"
     tags: [spell-level/bard-4, spell-level/druid-3, spell-level/hunter-3, spell-level/mesmerist-3, spell-level/psychic-3, spell-level/skald-4, spell-level/sorcerer-wizard-3, spell-level/summoner-4, spell-level/witch-3, school/enchantment, subschool/charm, mind-affecting, sonic]
+    action-type: standard
 ---
 
 # Nixie’s Lure

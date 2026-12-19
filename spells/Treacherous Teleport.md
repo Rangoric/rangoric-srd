@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Treacherous Teleport"
     tags: [spell-level/magus-6, spell-level/occultist-6, spell-level/psychic-6, spell-level/sorcerer-wizard-6, spell-level/spiritualist-6, spell-level/summoner-6, spell-level/witch-6, school/conjuration, subschool/teleportation, ruse]
+    action-type: standard
 ---
 
 # Treacherous Teleport

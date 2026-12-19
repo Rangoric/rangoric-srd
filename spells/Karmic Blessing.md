@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Karmic Blessing"
     tags: [spell-level/cleric-1, spell-level/witch-1, good, school/divination]
+    action-type: standard
 ---
 
 # Karmic Blessing

@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Prismatic Helix"
     tags: [spell-level/sorcerer-wizard-9, school/evocation]
+    action-type: standard
 ---
 
 # Prismatic Helix

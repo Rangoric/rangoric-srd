@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Node of Blasting"
     tags: [spell-level/medium-3, spell-level/mesmerist-3, spell-level/occultist-2, spell-level/psychic-3, school/abjuration, mind-affecting]
+    action-type: standard
 ---
 
 # Node of Blasting

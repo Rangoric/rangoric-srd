@@ -31,6 +31,7 @@ cards:
     base: spell
     name: "Instant Fake"
     tags: [spell-level/bard-3, spell-level/hunter-3, spell-level/inquisitor-3, spell-level/magus-4, spell-level/mesmerist-3, spell-level/occultist-3, spell-level/ranger-3, spell-level/skald-3, spell-level/sorcerer-wizard-4, school/illusion, subschool/figment]
+    action-type: standard
 ---
 
 # Instant Fake

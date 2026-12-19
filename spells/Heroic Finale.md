@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Heroic Finale"
     tags: [spell-level/bard-4, spell-level/skald-4, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Heroic Finale

@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Vomit Twin"
     tags: [spell-level/alchemist-3, spell-level/magus-3, spell-level/psychic-4, spell-level/sorcerer-wizard-4, spell-level/summoner-3, school/conjuration, subschool/creation, subschool/teleportation]
+    action-type: standard
 ---
 
 # Vomit Twin

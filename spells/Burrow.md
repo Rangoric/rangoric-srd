@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Burrow"
     tags: [spell-level/alchemist-3, spell-level/bloodrager-3, spell-level/druid-3, spell-level/hunter-3, spell-level/ranger-3, spell-level/sorcerer-wizard-3, school/transmutation]
+    action-type: standard
 ---
 
 # Burrow

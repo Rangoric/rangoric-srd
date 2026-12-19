@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Unfurl the Mortal Coil"
     tags: [spell-level/cleric-7, spell-level/druid-7, spell-level/sorcerer-wizard-7, school/transmutation]
+    action-type: standard
 ---
 
 # Unfurl the Mortal Coil

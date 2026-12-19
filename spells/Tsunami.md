@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Tsunami"
     tags: [spell-level/druid-9, spell-level/shaman-9, spell-level/sorcerer-wizard-9, school/conjuration, subschool/creation, water]
+    action-type: standard
 ---
 
 # Tsunami

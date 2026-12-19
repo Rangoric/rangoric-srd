@@ -30,6 +30,7 @@ cards:
     base: spell
     name: "Touch of Combustion"
     tags: [spell-level/bloodrager-1, spell-level/druid-1, spell-level/hunter-1, spell-level/inquisitor-1, spell-level/magus-1, spell-level/psychic-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/evocation, fire]
+    action-type: standard
 ---
 
 # Touch of Combustion

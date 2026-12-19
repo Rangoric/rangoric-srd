@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Iron Shard"
     tags: [spell-level/bard-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, school/conjuration, subschool/creation, cold-iron]
+    action-type: standard
 ---
 
 # Iron Shard

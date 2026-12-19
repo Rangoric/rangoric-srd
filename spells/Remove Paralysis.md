@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Remove Paralysis"
     tags: [spell-level/cleric-2, spell-level/inquisitor-2, spell-level/paladin-2, spell-level/shaman-2, spell-level/spiritualist-2, school/conjuration, subschool/healing]
+    action-type: standard
 ---
 
 # Remove Paralysis

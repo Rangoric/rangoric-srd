@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "True Sharing"
     tags: [spell-level/sorcerer-wizard-2, school/evocation]
+    action-type: standard
 ---
 
 # True Sharing

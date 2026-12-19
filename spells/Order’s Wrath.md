@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Order’s Wrath"
     tags: [spell-level/inquisitor-4, lawful, school/evocation]
+    action-type: standard
 ---
 
 # Order’s Wrath

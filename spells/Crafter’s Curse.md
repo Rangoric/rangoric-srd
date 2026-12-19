@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Crafter’s Curse"
     tags: [spell-level/occultist-1, spell-level/sorcerer-wizard-1, school/transmutation, curse]
+    action-type: standard
 ---
 
 # Crafter’s Curse

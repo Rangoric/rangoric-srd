@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Possession, Greater"
     tags: [spell-level/occultist-6, spell-level/psychic-8, spell-level/sorcerer-wizard-8, spell-level/witch-8, school/necromancy]
+    action-type: standard
 ---
 
 # Possession, Greater

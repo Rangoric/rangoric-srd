@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Companion Mind Link"
     tags: [spell-level/druid-3, spell-level/hunter-3, spell-level/ranger-3, school/enchantment, subschool/charm, mind-affecting]
+    action-type: standard
 ---
 
 # Companion Mind Link

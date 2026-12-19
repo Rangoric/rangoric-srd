@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Form of the Dragon I"
     tags: [spell-level/alchemist-6, spell-level/magus-6, spell-level/sorcerer-wizard-6, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Form of the Dragon I

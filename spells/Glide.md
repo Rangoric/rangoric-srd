@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Glide"
     tags: [spell-level/druid-2, spell-level/hunter-1, spell-level/occultist-2, spell-level/psychic-2, spell-level/ranger-1, spell-level/shaman-2, spell-level/sorcerer-wizard-2, spell-level/summoner-2, spell-level/witch-2, school/transmutation]
+    action-type: standard
 ---
 
 # Glide

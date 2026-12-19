@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Leashed Shackles"
     tags: [spell-level/inquisitor-4, spell-level/psychic-6, spell-level/sorcerer-wizard-6, spell-level/spiritualist-6, school/evocation, force]
+    action-type: standard
 ---
 
 # Leashed Shackles

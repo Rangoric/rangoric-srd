@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Adjuring Step"
     tags: [spell-level/alchemist-1, spell-level/bard-1, spell-level/magus-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, school/abjuration, force]
+    action-type: standard
 ---
 
 # Adjuring Step

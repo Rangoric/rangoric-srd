@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Deflection"
     tags: [spell-level/psychic-7, spell-level/sorcerer-wizard-7, school/abjuration, force]
+    action-type: standard
 ---
 
 # Deflection

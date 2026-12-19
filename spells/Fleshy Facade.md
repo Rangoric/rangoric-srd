@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Fleshy Facade"
     tags: [spell-level/alchemist-2, spell-level/bard-2, spell-level/inquisitor-2, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Fleshy Facade

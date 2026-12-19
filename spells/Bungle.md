@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Bungle"
     tags: [spell-level/mesmerist-1, spell-level/psychic-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/enchantment, subschool/compulsion]
+    action-type: standard
 ---
 
 # Bungle

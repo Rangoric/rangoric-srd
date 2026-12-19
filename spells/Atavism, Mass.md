@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Atavism, Mass"
     tags: [spell-level/druid-8, school/transmutation]
+    action-type: standard
 ---
 
 # Atavism, Mass

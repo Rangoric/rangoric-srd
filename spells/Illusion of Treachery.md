@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Illusion of Treachery"
     tags: [spell-level/antipaladin-3, spell-level/magus-4, spell-level/mesmerist-3, spell-level/occultist-4, spell-level/psychic-4, spell-level/sorcerer-wizard-4, school/illusion, subschool/figment]
+    action-type: standard
 ---
 
 # Illusion of Treachery

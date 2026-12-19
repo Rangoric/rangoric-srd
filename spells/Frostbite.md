@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Frostbite"
     tags: [spell-level/bloodrager-1, spell-level/druid-1, spell-level/hunter-1, spell-level/magus-1, spell-level/shaman-1, spell-level/witch-1, school/transmutation, cold]
+    action-type: standard
 ---
 
 # Frostbite

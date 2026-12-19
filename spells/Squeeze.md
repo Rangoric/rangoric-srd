@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Squeeze"
     tags: [spell-level/alchemist-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Squeeze

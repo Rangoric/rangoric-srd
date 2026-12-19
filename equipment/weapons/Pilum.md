@@ -52,6 +52,7 @@ cards:
   - id: action-pry-pilum # a standard action (action types aren't carded yet)
     name: "Pry Pilum from Shield"
     tags: [action]
+    action-type: standard
     recoil:
       - remove-card: pilum-in-shield
 ---

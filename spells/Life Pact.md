@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Life Pact"
     tags: [spell-level/cleric-2, spell-level/psychic-2, spell-level/shaman-2, spell-level/sorcerer-wizard-2, spell-level/spiritualist-2, spell-level/witch-2, school/necromancy]
+    action-type: standard
 ---
 
 # Life Pact

@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Remove Fear"
     tags: [spell-level/bard-1, spell-level/cleric-1, spell-level/inquisitor-1, spell-level/medium-1, spell-level/mesmerist-1, spell-level/psychic-1, spell-level/shaman-1, spell-level/skald-1, spell-level/spiritualist-1, school/abjuration]
+    action-type: standard
 ---
 
 # Remove Fear

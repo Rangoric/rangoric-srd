@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Icy Prison"
     tags: [spell-level/sorcerer-wizard-5, school/evocation, cold]
+    action-type: standard
 ---
 
 # Icy Prison

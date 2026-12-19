@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Continual Flame"
     tags: [spell-level/cleric-3, spell-level/inquisitor-3, spell-level/occultist-2, spell-level/psychic-3, spell-level/sorcerer-wizard-2, school/evocation, light]
+    action-type: standard
 ---
 
 # Continual Flame

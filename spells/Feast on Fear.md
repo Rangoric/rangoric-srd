@@ -32,6 +32,7 @@ cards:
     base: spell
     name: "Feast on Fear"
     tags: [spell-level/bard-4, spell-level/mesmerist-4, spell-level/psychic-5, spell-level/shaman-5, spell-level/skald-4, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, spell-level/witch-5, school/necromancy, emotion, fear, mind-affecting]
+    action-type: standard
 ---
 
 # Feast on Fear

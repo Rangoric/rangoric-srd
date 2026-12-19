@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Bestow Planar Infusion I"
     tags: [spell-level/cleric-1, spell-level/inquisitor-1, spell-level/magus-1, spell-level/medium-1, spell-level/occultist-1, spell-level/psychic-1, spell-level/sorcerer-wizard-1, spell-level/summoner-1, spell-level/witch-1, school/evocation]
+    action-type: standard
 ---
 
 # Bestow Planar Infusion I

@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Treasure Stitching"
     tags: [spell-level/bard-4, spell-level/cleric-5, spell-level/occultist-4, spell-level/skald-4, spell-level/sorcerer-wizard-5, school/transmutation]
+    action-type: standard
 ---
 
 # Treasure Stitching

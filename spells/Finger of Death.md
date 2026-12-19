@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Finger of Death"
     tags: [spell-level/druid-8, spell-level/psychic-7, spell-level/sorcerer-wizard-7, school/necromancy, death]
+    action-type: standard
 ---
 
 # Finger of Death

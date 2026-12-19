@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Toxic Gift"
     tags: [spell-level/antipaladin-2, spell-level/occultist-3, spell-level/sorcerer-wizard-3, school/necromancy, poison]
+    action-type: standard
 ---
 
 # Toxic Gift

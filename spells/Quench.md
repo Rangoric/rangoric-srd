@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Quench"
     tags: [spell-level/druid-3, spell-level/hunter-3, school/transmutation]
+    action-type: standard
 ---
 
 # Quench

@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Oracle’s Burden"
     tags: [spell-level/oracle-2, school/necromancy, curse]
+    action-type: standard
 ---
 
 # Oracle’s Burden

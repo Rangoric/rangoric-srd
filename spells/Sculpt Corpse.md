@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Sculpt Corpse"
     tags: [spell-level/occultist-1, spell-level/sorcerer-wizard-1, school/necromancy]
+    action-type: standard
 ---
 
 # Sculpt Corpse

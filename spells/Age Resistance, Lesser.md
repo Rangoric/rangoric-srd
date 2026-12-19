@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Age Resistance, Lesser"
     tags: [spell-level/alchemist-3, spell-level/druid-4, spell-level/hunter-4, spell-level/occultist-3, spell-level/psychic-4, spell-level/sorcerer-wizard-4, spell-level/witch-4, school/transmutation]
+    action-type: standard
 ---
 
 # Age Resistance, Lesser

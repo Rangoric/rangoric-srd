@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Aspect of the Stag"
     tags: [spell-level/druid-4, spell-level/hunter-3, spell-level/ranger-3, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Aspect of the Stag

@@ -19,6 +19,7 @@ cards:
     base: spell
     name: "Widen Auras"
     tags: [spell-level/antipaladin-2, spell-level/paladin-2, school/transmutation]
+    action-type: standard
 ---
 
 # Widen Auras

@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Trial of Fire and Acid"
     tags: [spell-level/bloodrager-3, spell-level/cleric-3, spell-level/magus-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/evocation, acid, fire]
+    action-type: standard
 ---
 
 # Trial of Fire and Acid

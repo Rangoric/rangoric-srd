@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Veil of Heaven"
     tags: [spell-level/paladin-1, good, school/abjuration]
+    action-type: standard
 ---
 
 # Veil of Heaven

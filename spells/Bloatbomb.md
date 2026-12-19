@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Bloatbomb"
     tags: [spell-level/antipaladin-4, spell-level/cleric-4, spell-level/sorcerer-wizard-4, school/necromancy, acid, death]
+    action-type: standard
 ---
 
 # Bloatbomb

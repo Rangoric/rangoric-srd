@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Poisonous Balm"
     tags: [spell-level/cleric-4, spell-level/druid-5, spell-level/hunter-5, spell-level/occultist-4, spell-level/witch-5, school/conjuration, subschool/healing, poison, ruse]
+    action-type: standard
 ---
 
 # Poisonous Balm

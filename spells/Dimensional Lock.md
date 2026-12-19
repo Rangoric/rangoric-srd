@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Dimensional Lock"
     tags: [spell-level/cleric-8, spell-level/psychic-8, spell-level/sorcerer-wizard-8, spell-level/summoner-6, school/abjuration]
+    action-type: standard
 ---
 
 # Dimensional Lock

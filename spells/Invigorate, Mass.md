@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Invigorate, Mass"
     tags: [spell-level/bard-3, spell-level/mesmerist-3, spell-level/psychic-4, spell-level/skald-3, school/illusion, subschool/figment]
+    action-type: standard
 ---
 
 # Invigorate, Mass

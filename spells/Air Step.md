@@ -31,6 +31,7 @@ cards:
     base: spell
     name: "Air Step"
     tags: [spell-level/alchemist-2, spell-level/bard-2, spell-level/cleric-2, spell-level/druid-2, spell-level/hunter-2, spell-level/occultist-2, spell-level/ranger-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/transmutation, air]
+    action-type: standard
 ---
 
 # Air Step

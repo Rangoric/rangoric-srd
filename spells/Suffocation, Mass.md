@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Suffocation, Mass"
     tags: [spell-level/psychic-9, spell-level/sorcerer-wizard-9, spell-level/witch-9, school/necromancy]
+    action-type: standard
 ---
 
 # Suffocation, Mass

@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Waves of Fatigue"
     tags: [spell-level/mesmerist-5, spell-level/psychic-5, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, spell-level/witch-5, school/necromancy]
+    action-type: standard
 ---
 
 # Waves of Fatigue

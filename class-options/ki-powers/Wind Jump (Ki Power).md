@@ -11,6 +11,7 @@ cards:
   - id: ki-power-wind-jump
     name: "Wind Jump"
     tags: [option-type/ki-power, ki-power-level/8, unique, action]
+    action-type: move
     prerequisites:
       - query: query-card-by-id
         query-params:

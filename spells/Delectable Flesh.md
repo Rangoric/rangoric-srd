@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Delectable Flesh"
     tags: [spell-level/druid-7, spell-level/sorcerer-wizard-6, spell-level/witch-6, school/transmutation, subschool/polymorph, mind-affecting]
+    action-type: standard
 ---
 
 # Delectable Flesh

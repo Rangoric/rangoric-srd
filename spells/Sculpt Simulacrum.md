@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Sculpt Simulacrum"
     tags: [spell-level/psychic-2, spell-level/sorcerer-wizard-2, school/transmutation]
+    action-type: standard
 ---
 
 # Sculpt Simulacrum

@@ -30,6 +30,7 @@ cards:
     base: spell
     name: "Charm Person, Mass"
     tags: [spell-level/bard-4, spell-level/mesmerist-4, spell-level/occultist-4, spell-level/psychic-5, spell-level/skald-4, spell-level/sorcerer-wizard-5, spell-level/witch-5, school/enchantment, subschool/charm, mind-affecting]
+    action-type: standard
 ---
 
 # Charm Person, Mass

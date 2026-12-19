@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Passwall"
     tags: [spell-level/mesmerist-5, spell-level/psychic-5, spell-level/sorcerer-wizard-5, school/transmutation]
+    action-type: standard
 ---
 
 # Passwall

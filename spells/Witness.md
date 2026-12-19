@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Witness"
     tags: [spell-level/bard-3, spell-level/inquisitor-3, spell-level/medium-3, spell-level/mesmerist-3, spell-level/occultist-3, spell-level/psychic-3, spell-level/skald-3, spell-level/witch-3, school/divination, subschool/scrying]
+    action-type: standard
 ---
 
 # Witness

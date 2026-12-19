@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Ice Slick"
     tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/magus-2, spell-level/ranger-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/evocation, cold]
+    action-type: standard
 ---
 
 # Ice Slick

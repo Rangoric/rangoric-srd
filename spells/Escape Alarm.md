@@ -30,6 +30,7 @@ cards:
     base: spell
     name: "Escape Alarm"
     tags: [spell-level/bard-2, spell-level/hunter-2, spell-level/inquisitor-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/ranger-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/spiritualist-2, spell-level/summoner-2, school/abjuration]
+    action-type: standard
 ---
 
 # Escape Alarm

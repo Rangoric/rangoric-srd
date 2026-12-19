@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Bullet Ward"
     tags: [spell-level/antipaladin-2, spell-level/bard-2, spell-level/hunter-2, spell-level/inquisitor-2, spell-level/paladin-2, spell-level/psychic-2, spell-level/ranger-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/abjuration]
+    action-type: standard
 ---
 
 # Bullet Ward

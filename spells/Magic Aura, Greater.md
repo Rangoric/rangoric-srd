@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Magic Aura, Greater"
     tags: [spell-level/bard-3, spell-level/mesmerist-3, spell-level/occultist-3, spell-level/psychic-4, spell-level/skald-3, spell-level/sorcerer-wizard-4, school/illusion, subschool/glamer]
+    action-type: standard
 ---
 
 # Magic Aura, Greater

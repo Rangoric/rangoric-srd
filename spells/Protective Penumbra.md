@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Protective Penumbra"
     tags: [spell-level/cleric-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/sorcerer-wizard-2, spell-level/spiritualist-2, spell-level/witch-2, school/evocation, darkness]
+    action-type: standard
 ---
 
 # Protective Penumbra

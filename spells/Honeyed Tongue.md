@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Honeyed Tongue"
     tags: [spell-level/bard-2, spell-level/inquisitor-2, spell-level/mesmerist-2, spell-level/paladin-1, spell-level/skald-2, school/transmutation]
+    action-type: standard
 ---
 
 # Honeyed Tongue

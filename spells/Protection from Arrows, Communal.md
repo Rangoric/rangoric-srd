@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Protection from Arrows, Communal"
     tags: [spell-level/alchemist-3, spell-level/psychic-3, spell-level/sorcerer-wizard-3, spell-level/summoner-3, school/abjuration]
+    action-type: standard
 ---
 
 # Protection from Arrows, Communal

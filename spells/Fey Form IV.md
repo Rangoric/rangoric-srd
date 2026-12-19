@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Fey Form IV"
     tags: [spell-level/druid-8, spell-level/sorcerer-wizard-9, spell-level/witch-9, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Fey Form IV

@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Arcane Sight"
     tags: [spell-level/alchemist-3, spell-level/inquisitor-3, spell-level/magus-3, spell-level/occultist-3, spell-level/psychic-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/divination]
+    action-type: standard
 ---
 
 # Arcane Sight

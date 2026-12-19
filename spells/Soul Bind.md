@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Soul Bind"
     tags: [spell-level/cleric-9, spell-level/psychic-9, spell-level/shaman-9, spell-level/sorcerer-wizard-9, spell-level/witch-9, school/necromancy]
+    action-type: standard
 ---
 
 # Soul Bind

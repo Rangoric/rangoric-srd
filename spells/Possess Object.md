@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Possess Object"
     tags: [spell-level/sorcerer-wizard-5, spell-level/witch-5, school/necromancy]
+    action-type: standard
 ---
 
 # Possess Object

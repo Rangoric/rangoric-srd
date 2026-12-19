@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Gentle Repose"
     tags: [spell-level/cleric-2, spell-level/medium-2, spell-level/occultist-3, spell-level/shaman-2, spell-level/sorcerer-wizard-3, spell-level/spiritualist-2, spell-level/witch-2, school/necromancy]
+    action-type: standard
 ---
 
 # Gentle Repose

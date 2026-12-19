@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Shapechanger’s Gift, Greater"
     tags: [spell-level/sorcerer-wizard-7, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Shapechanger’s Gift, Greater

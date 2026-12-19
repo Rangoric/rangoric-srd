@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Mask Dweomer"
     tags: [spell-level/occultist-1, spell-level/psychic-1, spell-level/witch-1, school/illusion, subschool/glamer]
+    action-type: standard
 ---
 
 # Mask Dweomer

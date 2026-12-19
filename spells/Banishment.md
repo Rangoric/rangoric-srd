@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Banishment"
     tags: [spell-level/cleric-6, spell-level/inquisitor-5, spell-level/psychic-7, spell-level/shaman-6, spell-level/sorcerer-wizard-7, spell-level/spiritualist-6, spell-level/summoner-6, school/abjuration]
+    action-type: standard
 ---
 
 # Banishment

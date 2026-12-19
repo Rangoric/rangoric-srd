@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Trap the Soul"
     tags: [spell-level/psychic-8, spell-level/sorcerer-wizard-8, spell-level/witch-8, school/conjuration, subschool/summoning]
+    action-type: standard
 ---
 
 # Trap the Soul

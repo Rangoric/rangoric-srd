@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Blessing of Luck and Resolve"
     tags: [spell-level/cleric-2, spell-level/inquisitor-2, spell-level/paladin-2, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Blessing of Luck and Resolve

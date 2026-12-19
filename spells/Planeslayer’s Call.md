@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Planeslayer’s Call"
     tags: [spell-level/cleric-5, spell-level/inquisitor-4, spell-level/occultist-4, spell-level/paladin-4, school/enchantment, subschool/compulsion]
+    action-type: standard
 ---
 
 # Planeslayer’s Call

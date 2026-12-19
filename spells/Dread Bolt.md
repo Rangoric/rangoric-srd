@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Dread Bolt"
     tags: [spell-level/cleric-2, evil, school/evocation]
+    action-type: standard
 ---
 
 # Dread Bolt

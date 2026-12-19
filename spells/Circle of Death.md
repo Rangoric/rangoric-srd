@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Circle of Death"
     tags: [spell-level/inquisitor-6, spell-level/sorcerer-wizard-6, spell-level/spiritualist-6, school/necromancy, death]
+    action-type: standard
 ---
 
 # Circle of Death

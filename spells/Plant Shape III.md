@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Plant Shape III"
     tags: [spell-level/sorcerer-wizard-7, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Plant Shape III

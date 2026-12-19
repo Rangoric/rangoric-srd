@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Fire Seeds"
     tags: [spell-level/druid-6, spell-level/hunter-6, spell-level/shaman-6, school/conjuration, subschool/creation, fire]
+    action-type: standard
 ---
 
 # Fire Seeds

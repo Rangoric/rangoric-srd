@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Cave Fangs"
     tags: [spell-level/druid-5, spell-level/hunter-5, spell-level/witch-5, school/conjuration, subschool/creation, earth]
+    action-type: standard
 ---
 
 # Cave Fangs

@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Elude Time"
     tags: [spell-level/alchemist-5, spell-level/psychic-7, school/transmutation]
+    action-type: standard
 ---
 
 # Elude Time

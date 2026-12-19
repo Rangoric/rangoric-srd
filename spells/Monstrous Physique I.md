@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Monstrous Physique I"
     tags: [spell-level/alchemist-3, spell-level/bloodrager-3, spell-level/magus-3, spell-level/sorcerer-wizard-3, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Monstrous Physique I

@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Vortex"
     tags: [spell-level/druid-7, spell-level/shaman-7, spell-level/sorcerer-wizard-7, school/evocation, water]
+    action-type: standard
 ---
 
 # Vortex

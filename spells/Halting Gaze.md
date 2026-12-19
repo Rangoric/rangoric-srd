@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Halting Gaze"
     tags: [spell-level/sorcerer-wizard-3, school/enchantment]
+    action-type: standard
 ---
 
 # Halting Gaze

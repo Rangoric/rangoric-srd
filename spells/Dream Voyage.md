@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Dream Voyage"
     tags: [spell-level/psychic-9, school/conjuration, subschool/teleportation, mind-affecting]
+    action-type: standard
 ---
 
 # Dream Voyage

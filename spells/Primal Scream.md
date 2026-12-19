@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Primal Scream"
     tags: [spell-level/bard-4, spell-level/mesmerist-4, spell-level/skald-4, school/abjuration, mind-affecting, sonic]
+    action-type: standard
 ---
 
 # Primal Scream

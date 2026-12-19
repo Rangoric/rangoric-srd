@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Judgment Light"
     tags: [spell-level/inquisitor-4, school/evocation, light]
+    action-type: standard
 ---
 
 # Judgment Light

@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Speak with Plants"
     tags: [spell-level/bard-4, spell-level/druid-3, spell-level/hunter-2, spell-level/ranger-2, spell-level/skald-4, school/divination]
+    action-type: standard
 ---
 
 # Speak with Plants

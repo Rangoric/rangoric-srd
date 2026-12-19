@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Permanent Hallucination"
     tags: [spell-level/psychic-7, spell-level/sorcerer-wizard-7, school/illusion, subschool/phantasm, mind-affecting]
+    action-type: standard
 ---
 
 # Permanent Hallucination

@@ -31,6 +31,7 @@ cards:
     base: spell
     name: "Death Ward"
     tags: [spell-level/alchemist-4, spell-level/cleric-4, spell-level/druid-5, spell-level/hunter-5, spell-level/inquisitor-4, spell-level/medium-4, spell-level/occultist-4, spell-level/paladin-4, spell-level/spiritualist-4, spell-level/witch-4, school/necromancy]
+    action-type: standard
 ---
 
 # Death Ward

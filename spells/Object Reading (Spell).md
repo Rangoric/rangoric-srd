@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Object Reading"
     tags: [spell-level/medium-1, spell-level/mesmerist-2, spell-level/occultist-1, spell-level/psychic-2, spell-level/spiritualist-2, school/divination]
+    action-type: standard
 ---
 
 # Object Reading

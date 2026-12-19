@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Unholy Blight"
     tags: [spell-level/inquisitor-4, evil, school/evocation]
+    action-type: standard
 ---
 
 # Unholy Blight

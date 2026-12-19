@@ -19,6 +19,7 @@ cards:
     base: spell
     name: "Fast Elemental"
     tags: [spell-level/druid-7, spell-level/sorcerer-wizard-7, school/conjuration, subschool/summoning]
+    action-type: standard
 ---
 
 # Fast Elemental

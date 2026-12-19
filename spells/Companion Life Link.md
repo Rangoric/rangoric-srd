@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Companion Life Link"
     tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/ranger-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/necromancy]
+    action-type: standard
 ---
 
 # Companion Life Link

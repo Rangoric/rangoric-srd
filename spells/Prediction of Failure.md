@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Prediction of Failure"
     tags: [spell-level/occultist-6, spell-level/psychic-8, spell-level/sorcerer-wizard-8, spell-level/witch-8, school/divination, curse, fear, mind-affecting]
+    action-type: standard
 ---
 
 # Prediction of Failure

@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Evolution Surge, Greater"
     tags: [spell-level/summoner-4, school/transmutation]
+    action-type: standard
 ---
 
 # Evolution Surge, Greater

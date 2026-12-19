@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Barrow Haze"
     tags: [spell-level/sorcerer-wizard-3, spell-level/witch-3, school/necromancy]
+    action-type: standard
 ---
 
 # Barrow Haze

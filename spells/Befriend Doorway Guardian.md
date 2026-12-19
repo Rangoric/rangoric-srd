@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Befriend Doorway Guardian"
     tags: [spell-level/sorcerer-wizard-4, school/enchantment, subschool/charm, mind-affecting]
+    action-type: standard
 ---
 
 # Befriend Doorway Guardian

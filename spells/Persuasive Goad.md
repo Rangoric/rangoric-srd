@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Persuasive Goad"
     tags: [spell-level/inquisitor-1, school/necromancy, pain]
+    action-type: standard
 ---
 
 # Persuasive Goad

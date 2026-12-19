@@ -176,6 +176,7 @@ cards:
   - id: half-dragon-breath-weapon-acid-line
     name: "Breath Weapon (60-foot line of acid)"
     tags: [action]
+    action-type: standard
     target: area
     do:
       - id: dice
@@ -194,6 +195,7 @@ cards:
   - id: half-dragon-breath-weapon-electricity-line
     name: "Breath Weapon (60-foot line of lightning)"
     tags: [action]
+    action-type: standard
     target: area
     do:
       - id: dice
@@ -212,6 +214,7 @@ cards:
   - id: half-dragon-breath-weapon-acid-cone
     name: "Breath Weapon (30-foot cone of corrosive gas)"
     tags: [action]
+    action-type: standard
     target: area
     do:
       - id: dice
@@ -230,6 +233,7 @@ cards:
   - id: half-dragon-breath-weapon-fire-cone
     name: "Breath Weapon (30-foot cone of fire)"
     tags: [action]
+    action-type: standard
     target: area
     do:
       - id: dice
@@ -248,6 +252,7 @@ cards:
   - id: half-dragon-breath-weapon-cold-cone
     name: "Breath Weapon (30-foot cone of cold)"
     tags: [action]
+    action-type: standard
     target: area
     do:
       - id: dice
@@ -266,6 +271,7 @@ cards:
   - id: half-dragon-breath-weapon-fire-line
     name: "Breath Weapon (60-foot line of fire)"
     tags: [action]
+    action-type: standard
     target: area
     do:
       - id: dice

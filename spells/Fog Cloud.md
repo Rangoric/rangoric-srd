@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Fog Cloud"
     tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/magus-2, spell-level/shaman-2, spell-level/sorcerer-wizard-2, spell-level/summoner-2, spell-level/witch-2, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Fog Cloud

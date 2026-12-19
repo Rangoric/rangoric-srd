@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Dust of Twilight"
     tags: [spell-level/bard-2, spell-level/bloodrager-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, school/conjuration, darkness]
+    action-type: standard
 ---
 
 # Dust of Twilight

@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Sickening Strikes"
     tags: [spell-level/alchemist-2, spell-level/antipaladin-2, spell-level/druid-2, spell-level/hunter-2, spell-level/magus-3, spell-level/ranger-4, spell-level/witch-2, school/transmutation, disease]
+    action-type: standard
 ---
 
 # Sickening Strikes

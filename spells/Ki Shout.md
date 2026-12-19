@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Ki Shout"
     tags: [spell-level/bard-5, spell-level/psychic-7, spell-level/skald-5, spell-level/sorcerer-wizard-7, school/evocation, sonic]
+    action-type: standard
 ---
 
 # Ki Shout

@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Prehensile Pilfer"
     tags: [spell-level/alchemist-3, spell-level/bard-3, spell-level/magus-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, school/transmutation]
+    action-type: standard
 ---
 
 # Prehensile Pilfer

@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Razor Wings"
     tags: [spell-level/sorcerer-wizard-4, school/transmutation]
+    action-type: standard
 ---
 
 # Razor Wings

@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Discordant Blast"
     tags: [spell-level/bard-4, spell-level/skald-4, school/evocation, sonic]
+    action-type: standard
 ---
 
 # Discordant Blast

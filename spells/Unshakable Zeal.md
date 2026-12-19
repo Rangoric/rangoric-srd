@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Unshakable Zeal"
     tags: [spell-level/bard-5, spell-level/inquisitor-6, spell-level/psychic-7, spell-level/skald-5, spell-level/spiritualist-6, school/enchantment, subschool/compulsion, emotion, mind-affecting]
+    action-type: standard
 ---
 
 # Unshakable Zeal

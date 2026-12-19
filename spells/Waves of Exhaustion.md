@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Waves of Exhaustion"
     tags: [spell-level/mesmerist-6, spell-level/psychic-7, spell-level/sorcerer-wizard-7, spell-level/witch-7, school/necromancy]
+    action-type: standard
 ---
 
 # Waves of Exhaustion

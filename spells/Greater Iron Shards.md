@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Greater Iron Shards"
     tags: [spell-level/bard-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, school/conjuration, subschool/creation, cold-iron]
+    action-type: standard
 ---
 
 # Greater Iron Shards

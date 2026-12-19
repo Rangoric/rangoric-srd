@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Ego Whip III"
     tags: [spell-level/psychic-5, school/enchantment, subschool/compulsion, emotion, mind-affecting]
+    action-type: standard
 ---
 
 # Ego Whip III

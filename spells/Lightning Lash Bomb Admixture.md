@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Lightning Lash Bomb Admixture"
     tags: [spell-level/alchemist-3, school/evocation, electricity]
+    action-type: standard
 ---
 
 # Lightning Lash Bomb Admixture

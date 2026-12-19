@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Vine Strike"
     tags: [spell-level/alchemist-2, spell-level/antipaladin-2, spell-level/bloodrager-2, spell-level/druid-2, spell-level/hunter-2, spell-level/ranger-2, spell-level/sorcerer-wizard-2, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Vine Strike

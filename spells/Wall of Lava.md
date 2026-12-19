@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Wall of Lava"
     tags: [spell-level/druid-8, spell-level/sorcerer-wizard-8, school/conjuration, subschool/creation, earth, fire]
+    action-type: standard
 ---
 
 # Wall of Lava

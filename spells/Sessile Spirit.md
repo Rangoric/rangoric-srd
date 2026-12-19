@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Sessile Spirit"
     tags: [spell-level/cleric-5, spell-level/inquisitor-4, spell-level/medium-2, spell-level/occultist-3, spell-level/spiritualist-3, spell-level/witch-5, school/necromancy]
+    action-type: standard
 ---
 
 # Sessile Spirit

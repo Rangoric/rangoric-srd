@@ -31,6 +31,7 @@ cards:
     base: spell
     name: "Open Book"
     tags: [spell-level/antipaladin-2, spell-level/bard-2, spell-level/inquisitor-2, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/divination, curse]
+    action-type: standard
 ---
 
 # Open Book

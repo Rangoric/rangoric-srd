@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Fool’s Gold (Alternate)"
     tags: [spell-level/bard-2, spell-level/fey-prankster-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, school/illusion, subschool/glamer]
+    action-type: standard
 ---
 
 # Fool’s Gold

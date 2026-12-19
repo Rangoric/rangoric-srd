@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Nap"
     tags: [spell-level/hunter-3, spell-level/ranger-3, spell-level/sorcerer-wizard-4, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Nap

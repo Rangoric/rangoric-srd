@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Animate Objects"
     tags: [spell-level/bard-6, spell-level/cleric-6, spell-level/occultist-6, spell-level/psychic-6, spell-level/skald-6, spell-level/witch-6, school/transmutation]
+    action-type: standard
 ---
 
 # Animate Objects

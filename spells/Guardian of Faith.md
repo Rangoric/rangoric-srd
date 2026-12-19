@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Guardian of Faith"
     tags: [spell-level/cleric-4, spell-level/paladin-4, school/abjuration]
+    action-type: standard
 ---
 
 # Guardian of Faith

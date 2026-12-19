@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Fey Curtain"
     tags: [spell-level/cleric-8, spell-level/druid-8, spell-level/sorcerer-wizard-8, school/illusion, subschool/glamer]
+    action-type: standard
 ---
 
 # Fey Curtain

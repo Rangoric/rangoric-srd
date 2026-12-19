@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Good Hope"
     tags: [spell-level/bard-3, spell-level/skald-3, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Good Hope

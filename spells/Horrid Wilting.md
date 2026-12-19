@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Horrid Wilting"
     tags: [spell-level/shaman-8, spell-level/sorcerer-wizard-8, spell-level/witch-8, school/necromancy]
+    action-type: standard
 ---
 
 # Horrid Wilting

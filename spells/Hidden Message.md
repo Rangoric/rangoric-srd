@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Hidden Message"
     tags: [spell-level/sorcerer-wizard-3, school/transmutation]
+    action-type: standard
 ---
 
 # Hidden Message

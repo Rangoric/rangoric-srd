@@ -40,6 +40,7 @@ cards:
   - id: metal-iron-skin
     name: "Iron Skin"
     tags: [arcane-school-power, action]
+    action-type: standard
     scalars:
       - id: uses-spent
         max: query-metal-iron-skin-uses

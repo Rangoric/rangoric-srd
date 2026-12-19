@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Detect Animals or Plants"
     tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/psychic-1, spell-level/ranger-1, spell-level/shaman-1, school/divination]
+    action-type: standard
 ---
 
 # Detect Animals or Plants

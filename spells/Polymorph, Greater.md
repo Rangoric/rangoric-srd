@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Polymorph, Greater"
     tags: [spell-level/sorcerer-wizard-7, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Polymorph, Greater

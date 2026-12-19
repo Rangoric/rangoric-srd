@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Hollow Heroism, Greater"
     tags: [spell-level/bard-6, spell-level/psychic-7, spell-level/skald-6, spell-level/sorcerer-wizard-7, spell-level/witch-7, school/enchantment, subschool/compulsion, mind-affecting, ruse]
+    action-type: standard
 ---
 
 # Hollow Heroism, Greater

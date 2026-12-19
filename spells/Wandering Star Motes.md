@@ -32,6 +32,7 @@ cards:
     base: spell
     name: "Wandering Star Motes"
     tags: [spell-level/bard-4, spell-level/occultist-4, spell-level/psychic-4, spell-level/shaman-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, spell-level/witch-4, school/illusion, subschool/pattern, light, mind-affecting]
+    action-type: standard
 ---
 
 # Wandering Star Motes

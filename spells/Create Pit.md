@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Create Pit"
     tags: [spell-level/sorcerer-wizard-2, spell-level/summoner-2, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Create Pit

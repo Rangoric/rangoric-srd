@@ -66,9 +66,10 @@ cards:
       - id: actions
         name: "Actions"
         cards: [action-load-advanced-two-handed-firearm]
-  - id: action-load-early-one-handed-firearm # a standard action for each barrel, and it provokes (neither is carded yet)
+  - id: action-load-early-one-handed-firearm # a standard action for each barrel, and it provokes (the type is carded; provoking is not yet)
     name: "Load One Barrel"
     tags: [action]
+    action-type: standard
     recoil:
       - load-rounds: 1 # one round of the picked ammunition, from its stack into this firearm's loaded deck
         round-card: nonproficient-load # inside each round loaded, when the loader isn't proficient with this firearm
@@ -77,7 +78,7 @@ cards:
         prerequisites:
           - query: query-hands-full-for-loading # the pistol in one hand, nothing that fills the other
             maximum: 1
-  - id: action-load-early-two-handed-firearm # a full action for each barrel, and it provokes (neither is carded yet)
+  - id: action-load-early-two-handed-firearm # a full action for each barrel, and it provokes (neither is carded yet: a full action has no type yet)
     name: "Load One Barrel"
     tags: [action]
     recoil:
@@ -88,9 +89,10 @@ cards:
         prerequisites:
           - query: query-hands-full-for-loading # held in one hand, loaded with the other: the gun's two hands and nothing else
             maximum: 2
-  - id: action-load-advanced-one-handed-firearm # a move action to load it to its full capacity, and it provokes (neither is carded yet)
+  - id: action-load-advanced-one-handed-firearm # a move action to load it to its full capacity, and it provokes (the type is carded; provoking is not yet)
     name: "Load"
     tags: [action]
+    action-type: move
     recoil:
       - load-rounds: full # as many rounds of the picked ammunition as the gun has room for
         round-card: nonproficient-load
@@ -99,9 +101,10 @@ cards:
         prerequisites:
           - query: query-hands-full-for-loading
             maximum: 1
-  - id: action-load-advanced-two-handed-firearm # a move action to load it to its full capacity, and it provokes (neither is carded yet)
+  - id: action-load-advanced-two-handed-firearm # a move action to load it to its full capacity, and it provokes (the type is carded; provoking is not yet)
     name: "Load"
     tags: [action]
+    action-type: move
     recoil:
       - load-rounds: full
         round-card: nonproficient-load

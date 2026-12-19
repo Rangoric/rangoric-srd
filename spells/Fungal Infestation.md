@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Fungal Infestation"
     tags: [spell-level/druid-3, spell-level/hunter-3, school/necromancy, disease]
+    action-type: standard
 ---
 
 # Fungal Infestation

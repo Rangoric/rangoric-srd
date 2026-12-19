@@ -30,6 +30,7 @@ cards:
     base: spell
     name: "Mage Hand"
     tags: [spell-level/bard-0, spell-level/magus-0, spell-level/medium-0, spell-level/mesmerist-0, spell-level/occultist-0, spell-level/psychic-0, spell-level/skald-0, spell-level/sorcerer-wizard-0, spell-level/spiritualist-0, spell-level/summoner-0, school/transmutation]
+    action-type: standard
 ---
 
 # Mage Hand

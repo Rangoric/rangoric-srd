@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Holy Smite"
     tags: [spell-level/inquisitor-4, good, school/evocation]
+    action-type: standard
 ---
 
 # Holy Smite

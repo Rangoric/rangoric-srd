@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Oracle’s Vessel"
     tags: [spell-level/oracle-4, school/transmutation]
+    action-type: standard
 ---
 
 # Oracle’s Vessel

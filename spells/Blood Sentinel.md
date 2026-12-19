@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Blood Sentinel"
     tags: [spell-level/alchemist-3, spell-level/sorcerer-wizard-3, school/transmutation]
+    action-type: standard
 ---
 
 # Blood Sentinel

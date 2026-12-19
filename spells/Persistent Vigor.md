@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Persistent Vigor"
     tags: [spell-level/alchemist-4, spell-level/cleric-4, spell-level/inquisitor-4, spell-level/psychic-4, spell-level/shaman-4, spell-level/witch-4, school/transmutation]
+    action-type: standard
 ---
 
 # Persistent Vigor

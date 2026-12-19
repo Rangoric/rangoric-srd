@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Polymorph Familiar"
     tags: [spell-level/shaman-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Polymorph Familiar

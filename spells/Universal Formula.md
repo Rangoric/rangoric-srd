@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Universal Formula"
     tags: [spell-level/alchemist-4, school/transmutation]
+    action-type: standard
 ---
 
 # Universal Formula

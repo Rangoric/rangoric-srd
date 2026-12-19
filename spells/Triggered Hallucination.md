@@ -31,6 +31,7 @@ cards:
     base: spell
     name: "Triggered Hallucination"
     tags: [spell-level/bard-6, spell-level/magus-6, spell-level/mesmerist-6, spell-level/occultist-6, spell-level/psychic-6, spell-level/skald-6, spell-level/sorcerer-wizard-6, school/illusion, subschool/phantasm, mind-affecting]
+    action-type: standard
 ---
 
 # Triggered Hallucination

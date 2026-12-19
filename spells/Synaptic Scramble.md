@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Synaptic Scramble"
     tags: [spell-level/mesmerist-3, spell-level/psychic-4, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Synaptic Scramble

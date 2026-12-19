@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Dust Form"
     tags: [spell-level/alchemist-5, spell-level/cleric-6, spell-level/druid-6, spell-level/hunter-6, spell-level/psychic-6, spell-level/witch-6, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Dust Form

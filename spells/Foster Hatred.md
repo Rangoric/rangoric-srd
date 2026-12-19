@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Foster Hatred"
     tags: [spell-level/antipaladin-4, spell-level/inquisitor-5, spell-level/mesmerist-5, spell-level/psychic-6, spell-level/spiritualist-5, school/enchantment, subschool/compulsion, emotion]
+    action-type: standard
 ---
 
 # Foster Hatred

@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Haunted Fey Aspect"
     tags: [spell-level/bard-0, spell-level/medium-0, spell-level/mesmerist-0, spell-level/psychic-0, spell-level/skald-0, spell-level/sorcerer-wizard-0, school/illusion, subschool/glamer]
+    action-type: standard
 ---
 
 # Haunted Fey Aspect

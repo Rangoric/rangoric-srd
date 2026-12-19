@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Holy Ice Weapon"
     tags: [spell-level/cleric-2, spell-level/inquisitor-2, good, school/transmutation, cold, water]
+    action-type: standard
 ---
 
 # Holy Ice Weapon

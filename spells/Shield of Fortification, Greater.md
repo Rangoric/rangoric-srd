@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Shield of Fortification, Greater"
     tags: [spell-level/cleric-4, spell-level/inquisitor-3, spell-level/paladin-3, spell-level/psychic-4, school/abjuration]
+    action-type: standard
 ---
 
 # Shield of Fortification, Greater

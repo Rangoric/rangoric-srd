@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Step Sideways"
     tags: [spell-level/hunter-4, spell-level/ranger-4, spell-level/sorcerer-wizard-3, school/transmutation]
+    action-type: standard
 ---
 
 # Step Sideways

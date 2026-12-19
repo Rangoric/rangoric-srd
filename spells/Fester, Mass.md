@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Fester, Mass"
     tags: [spell-level/inquisitor-6, spell-level/witch-6, school/necromancy]
+    action-type: standard
 ---
 
 # Fester, Mass

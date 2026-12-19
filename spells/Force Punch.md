@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Force Punch"
     tags: [spell-level/bloodrager-3, spell-level/magus-3, spell-level/psychic-3, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, school/evocation, force]
+    action-type: standard
 ---
 
 # Force Punch

@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Warding Weapon"
     tags: [spell-level/bloodrager-1, spell-level/magus-1, spell-level/occultist-1, spell-level/psychic-2, spell-level/sorcerer-wizard-2, spell-level/summoner-2, school/abjuration]
+    action-type: standard
 ---
 
 # Warding Weapon

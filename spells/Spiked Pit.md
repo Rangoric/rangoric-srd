@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Spiked Pit"
     tags: [spell-level/sorcerer-wizard-3, spell-level/summoner-3, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Spiked Pit

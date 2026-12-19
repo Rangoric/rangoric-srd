@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Matchless Power"
     tags: [spell-level/sorcerer-wizard-6, school/transmutation]
+    action-type: standard
 ---
 
 # Matchless Power

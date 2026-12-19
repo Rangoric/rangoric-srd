@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Blink"
     tags: [spell-level/bard-3, spell-level/fey-prankster-3, spell-level/magus-3, spell-level/mortal-slayer-3, spell-level/psychic-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, school/transmutation]
+    action-type: standard
 ---
 
 # Blink

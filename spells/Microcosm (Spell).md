@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Microcosm"
     tags: [spell-level/psychic-9, school/illusion, subschool/phantasm, mind-affecting]
+    action-type: standard
 ---
 
 # Microcosm

@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Forest Aria"
     tags: [spell-level/bard-3, spell-level/skald-3, school/transmutation]
+    action-type: standard
 ---
 
 # Forest Aria

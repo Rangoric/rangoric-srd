@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Dream Council"
     tags: [spell-level/bard-6, spell-level/medium-4, spell-level/mesmerist-5, spell-level/psychic-6, spell-level/skald-6, spell-level/sorcerer-wizard-7, school/illusion, subschool/phantasm, mind-affecting]
+    action-type: standard
 ---
 
 # Dream Council

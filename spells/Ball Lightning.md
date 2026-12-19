@@ -31,6 +31,7 @@ cards:
     base: spell
     name: "Ball Lightning"
     tags: [spell-level/bloodrager-4, spell-level/druid-4, spell-level/hunter-4, spell-level/magus-4, spell-level/occultist-4, spell-level/shaman-4, spell-level/sorcerer-wizard-4, school/evocation, air, electricity]
+    action-type: standard
 ---
 
 # Ball Lightning

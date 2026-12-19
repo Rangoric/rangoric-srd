@@ -33,6 +33,7 @@ cards:
     base: spell
     name: "Glimpse of Truth"
     tags: [spell-level/alchemist-5, spell-level/cleric-4, spell-level/druid-5, spell-level/hunter-5, spell-level/inquisitor-4, spell-level/magus-5, spell-level/medium-3, spell-level/occultist-4, spell-level/psychic-4, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, spell-level/witch-5, school/divination]
+    action-type: standard
 ---
 
 # Glimpse of Truth

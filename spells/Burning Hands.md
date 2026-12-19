@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Burning Hands"
     tags: [spell-level/bloodrager-1, spell-level/magus-1, spell-level/occultist-1, spell-level/shaman-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/evocation, fire]
+    action-type: standard
     target: area
     do:
       - id: burn

@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Life Channel"
     tags: [spell-level/cleric-2, school/transmutation]
+    action-type: standard
 ---
 
 # Life Channel

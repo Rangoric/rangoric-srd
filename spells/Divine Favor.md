@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Divine Favor"
     tags: [spell-level/cleric-1, spell-level/inquisitor-1, spell-level/paladin-1, school/evocation]
+    action-type: standard
 ---
 
 # Divine Favor

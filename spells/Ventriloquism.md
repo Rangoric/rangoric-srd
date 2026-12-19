@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Ventriloquism"
     tags: [spell-level/bard-1, spell-level/medium-1, spell-level/mesmerist-1, spell-level/psychic-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, spell-level/spiritualist-1, spell-level/summoner-1, school/illusion, subschool/figment]
+    action-type: standard
 ---
 
 # Ventriloquism

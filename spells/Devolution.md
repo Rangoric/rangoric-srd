@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Devolution"
     tags: [spell-level/psychic-3, spell-level/sorcerer-wizard-3, spell-level/summoner-3, school/transmutation]
+    action-type: standard
 ---
 
 # Devolution

@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Distracting Cacophony"
     tags: [spell-level/bard-2, spell-level/psychic-3, spell-level/skald-2, spell-level/sorcerer-wizard-3, school/evocation, sonic]
+    action-type: standard
 ---
 
 # Distracting Cacophony

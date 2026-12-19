@@ -33,6 +33,7 @@ cards:
     base: spell
     name: "Demanding Message"
     tags: [spell-level/bard-3, spell-level/medium-3, spell-level/mesmerist-3, spell-level/occultist-4, spell-level/psychic-3, spell-level/skald-3, spell-level/sorcerer-wizard-4, spell-level/witch-4, school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
+    action-type: standard
 ---
 
 # Demanding Message

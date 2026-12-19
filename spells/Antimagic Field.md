@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Antimagic Field"
     tags: [spell-level/cleric-8, spell-level/occultist-6, spell-level/psychic-7, spell-level/sorcerer-wizard-6, school/abjuration]
+    action-type: standard
 ---
 
 # Antimagic Field

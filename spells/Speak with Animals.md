@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Speak with Animals"
     tags: [spell-level/bard-3, spell-level/druid-1, spell-level/hunter-1, spell-level/psychic-2, spell-level/ranger-1, spell-level/skald-3, spell-level/totem-mage-2, school/divination]
+    action-type: standard
 ---
 
 # Speak with Animals

@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Path of the Winds"
     tags: [spell-level/druid-6, spell-level/hunter-6, spell-level/sorcerer-wizard-6, school/evocation, air]
+    action-type: standard
 ---
 
 # Path of the Winds

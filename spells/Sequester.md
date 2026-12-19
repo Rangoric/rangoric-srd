@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Sequester"
     tags: [spell-level/psychic-7, spell-level/sorcerer-wizard-7, spell-level/summoner-6, school/abjuration]
+    action-type: standard
 ---
 
 # Sequester

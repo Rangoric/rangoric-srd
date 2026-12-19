@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Mind Thrust VI"
     tags: [spell-level/psychic-6, school/divination]
+    action-type: standard
 ---
 
 # Mind Thrust VI

@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Aboleth’s Lung"
     tags: [spell-level/cleric-2, spell-level/druid-2, spell-level/hunter-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/transmutation]
+    action-type: standard
 ---
 
 # Aboleth’s Lung

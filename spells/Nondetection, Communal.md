@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Nondetection, Communal"
     tags: [spell-level/antipaladin-4, spell-level/mesmerist-4, spell-level/occultist-4, spell-level/psychic-4, spell-level/sorcerer-wizard-4, school/abjuration]
+    action-type: standard
 ---
 
 # Nondetection, Communal

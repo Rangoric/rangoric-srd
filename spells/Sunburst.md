@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Sunburst"
     tags: [spell-level/druid-8, spell-level/shaman-8, spell-level/sorcerer-wizard-8, school/evocation, light]
+    action-type: standard
 ---
 
 # Sunburst

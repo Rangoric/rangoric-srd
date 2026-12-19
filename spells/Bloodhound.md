@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Bloodhound"
     tags: [spell-level/alchemist-3, spell-level/hunter-2, spell-level/inquisitor-2, spell-level/occultist-3, spell-level/ranger-2, school/transmutation]
+    action-type: standard
 ---
 
 # Bloodhound

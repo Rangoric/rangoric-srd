@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Condensed Ether"
     tags: [spell-level/psychic-4, spell-level/sorcerer-wizard-5, spell-level/spiritualist-3, school/transmutation]
+    action-type: standard
 ---
 
 # Condensed Ether

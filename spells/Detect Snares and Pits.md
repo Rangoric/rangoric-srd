@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Detect Snares and Pits"
     tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/occultist-1, spell-level/ranger-1, school/divination]
+    action-type: standard
 ---
 
 # Detect Snares and Pits

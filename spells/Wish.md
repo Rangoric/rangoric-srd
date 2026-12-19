@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Wish"
     tags: [spell-level/psychic-9, spell-level/sorcerer-wizard-9, school/universal]
+    action-type: standard
 ---
 
 # Wish

@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Placebo Effect"
     tags: [spell-level/medium-2, spell-level/mesmerist-2, spell-level/psychic-2, school/illusion, subschool/phantasm, mind-affecting]
+    action-type: standard
 ---
 
 # Placebo Effect

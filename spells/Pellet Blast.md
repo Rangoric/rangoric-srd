@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Pellet Blast"
     tags: [spell-level/bloodrager-4, spell-level/magus-4, spell-level/psychic-3, spell-level/sorcerer-wizard-3, spell-level/summoner-3, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Pellet Blast

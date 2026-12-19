@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Laughing Gas"
     tags: [spell-level/fey-prankster-4, spell-level/sorcerer-wizard-4, school/enchantment, subschool/compulsion]
+    action-type: standard
 ---
 
 # Laughing Gas

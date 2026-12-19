@@ -11,6 +11,7 @@ cards:
   - id: ki-power-empty-body
     name: "Empty Body"
     tags: [option-type/ki-power, unique, action]
+    action-type: move
     recoil:
       - spend: ki-spent
         of-tags: ki-pool

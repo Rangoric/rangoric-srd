@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Vampiric Ally"
     tags: [spell-level/sorcerer-wizard-3, school/necromancy]
+    action-type: standard
 ---
 
 # Vampiric Ally

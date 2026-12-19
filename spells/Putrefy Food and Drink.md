@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Putrefy Food and Drink"
     tags: [spell-level/witch-0, school/transmutation, poison]
+    action-type: standard
 ---
 
 # Putrefy Food and Drink

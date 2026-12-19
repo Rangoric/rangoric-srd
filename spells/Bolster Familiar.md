@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Bolster Familiar"
     tags: [spell-level/sorcerer-wizard-4, school/necromancy]
+    action-type: standard
 ---
 
 # Bolster Familiar

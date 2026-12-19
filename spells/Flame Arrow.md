@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Flame Arrow"
     tags: [spell-level/bloodrager-3, spell-level/magus-3, spell-level/occultist-3, spell-level/sorcerer-wizard-3, school/transmutation, fire]
+    action-type: standard
 ---
 
 # Flame Arrow

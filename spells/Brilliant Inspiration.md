@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Brilliant Inspiration"
     tags: [spell-level/bard-6, spell-level/psychic-8, spell-level/skald-6, school/evocation, language-dependent]
+    action-type: standard
 ---
 
 # Brilliant Inspiration

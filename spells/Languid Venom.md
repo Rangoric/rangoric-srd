@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Languid Venom"
     tags: [spell-level/alchemist-2, spell-level/shaman-2, spell-level/sorcerer-wizard-2, school/necromancy, poison]
+    action-type: standard
 ---
 
 # Languid Venom

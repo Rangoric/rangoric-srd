@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Monstrous Physique II"
     tags: [spell-level/alchemist-4, spell-level/bloodrager-4, spell-level/magus-4, spell-level/sorcerer-wizard-4, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Monstrous Physique II

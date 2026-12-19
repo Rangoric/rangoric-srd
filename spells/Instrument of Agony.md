@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Instrument of Agony"
     tags: [spell-level/cleric-2, spell-level/inquisitor-2, school/transmutation]
+    action-type: standard
 ---
 
 # Instrument of Agony

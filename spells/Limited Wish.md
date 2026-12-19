@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Limited Wish"
     tags: [spell-level/psychic-7, spell-level/sorcerer-wizard-7, school/universal]
+    action-type: standard
 ---
 
 # Limited Wish

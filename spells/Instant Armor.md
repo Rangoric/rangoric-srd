@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Instant Armor"
     tags: [spell-level/cleric-2, spell-level/paladin-2, spell-level/psychic-2, school/conjuration, subschool/creation, force]
+    action-type: standard
 ---
 
 # Instant Armor

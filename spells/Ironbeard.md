@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Ironbeard"
     tags: [spell-level/antipaladin-1, spell-level/cleric-1, spell-level/hunter-1, spell-level/magus-1, spell-level/paladin-1, spell-level/ranger-1, school/transmutation]
+    action-type: standard
 ---
 
 # Ironbeard

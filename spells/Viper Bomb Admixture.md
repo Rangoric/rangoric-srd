@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Viper Bomb Admixture"
     tags: [spell-level/alchemist-4, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Viper Bomb Admixture

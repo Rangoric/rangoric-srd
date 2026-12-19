@@ -34,6 +34,7 @@ cards:
     base: spell
     name: "Hollow Heroism"
     tags: [spell-level/bard-3, spell-level/bloodrager-4, spell-level/inquisitor-4, spell-level/medium-3, spell-level/psychic-4, spell-level/skald-3, spell-level/sorcerer-wizard-4, spell-level/spiritualist-4, spell-level/summoner-4, spell-level/witch-4, school/enchantment, subschool/compulsion, mind-affecting, ruse]
+    action-type: standard
 ---
 
 # Hollow Heroism

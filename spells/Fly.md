@@ -33,6 +33,7 @@ cards:
     base: spell
     name: "Fly"
     tags: [spell-level/alchemist-3, spell-level/bloodrager-3, spell-level/magus-3, spell-level/medium-3, spell-level/occultist-3, spell-level/psychic-3, spell-level/shaman-3, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, spell-level/summoner-3, spell-level/witch-3, school/transmutation]
+    action-type: standard
 ---
 
 # Fly

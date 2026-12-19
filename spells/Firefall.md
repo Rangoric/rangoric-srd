@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Firefall"
     tags: [spell-level/bloodrager-4, spell-level/magus-4, spell-level/sorcerer-wizard-4, school/transmutation, fire]
+    action-type: standard
 ---
 
 # Firefall

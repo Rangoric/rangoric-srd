@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Vermin Shape I"
     tags: [spell-level/alchemist-4, spell-level/bloodrager-4, spell-level/druid-3, spell-level/hunter-3, spell-level/magus-4, spell-level/sorcerer-wizard-4, spell-level/witch-3, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Vermin Shape I

@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Bestow Auras"
     tags: [spell-level/antipaladin-3, spell-level/paladin-3, school/abjuration]
+    action-type: standard
 ---
 
 # Bestow Auras

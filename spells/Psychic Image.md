@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Psychic Image"
     tags: [spell-level/psychic-9, school/illusion, subschool/shadow]
+    action-type: standard
 ---
 
 # Psychic Image

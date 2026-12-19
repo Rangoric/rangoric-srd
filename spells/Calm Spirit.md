@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Calm Spirit"
     tags: [spell-level/cleric-2, spell-level/medium-1, spell-level/spiritualist-2, school/necromancy]
+    action-type: standard
 ---
 
 # Calm Spirit

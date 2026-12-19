@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Sealed Life"
     tags: [spell-level/medium-2, spell-level/spiritualist-3, school/abjuration]
+    action-type: standard
 ---
 
 # Sealed Life

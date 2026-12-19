@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Oneiric Horror"
     tags: [spell-level/bard-2, spell-level/medium-1, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-3, school/illusion, subschool/phantasm, mind-affecting]
+    action-type: standard
 ---
 
 # Oneiric Horror

@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Shield Other"
     tags: [spell-level/cleric-2, spell-level/inquisitor-2, spell-level/paladin-2, spell-level/psychic-2, school/abjuration]
+    action-type: standard
 ---
 
 # Shield Other

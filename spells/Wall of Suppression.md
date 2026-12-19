@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Wall of Suppression"
     tags: [spell-level/psychic-9, spell-level/sorcerer-wizard-9, school/abjuration]
+    action-type: standard
 ---
 
 # Wall of Suppression

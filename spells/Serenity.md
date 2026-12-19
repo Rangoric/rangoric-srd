@@ -30,6 +30,7 @@ cards:
     base: spell
     name: "Serenity"
     tags: [spell-level/bard-4, spell-level/cleric-5, spell-level/mesmerist-4, spell-level/psychic-5, spell-level/skald-4, spell-level/sorcerer-wizard-6, school/enchantment, subschool/compulsion, emotion, mind-affecting]
+    action-type: standard
 ---
 
 # Serenity

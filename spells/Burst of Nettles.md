@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Burst of Nettles"
     tags: [spell-level/druid-3, spell-level/hunter-3, school/conjuration, acid]
+    action-type: standard
 ---
 
 # Burst of Nettles

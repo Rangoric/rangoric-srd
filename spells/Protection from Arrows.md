@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Protection from Arrows"
     tags: [spell-level/alchemist-2, spell-level/bloodrager-2, spell-level/psychic-2, spell-level/sorcerer-wizard-2, spell-level/spiritualist-2, spell-level/summoner-2, school/abjuration]
+    action-type: standard
 ---
 
 # Protection from Arrows

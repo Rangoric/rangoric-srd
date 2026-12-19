@@ -32,6 +32,7 @@ cards:
     base: spell
     name: "Returning Weapon, Communal"
     tags: [spell-level/bard-3, spell-level/cleric-3, spell-level/hunter-2, spell-level/inquisitor-2, spell-level/magus-2, spell-level/occultist-2, spell-level/psychic-3, spell-level/ranger-2, spell-level/skald-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/conjuration, subschool/teleportation]
+    action-type: standard
 ---
 
 # Returning Weapon, Communal

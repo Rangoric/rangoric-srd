@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Sonic Form"
     tags: [spell-level/alchemist-6, spell-level/bard-6, spell-level/psychic-6, spell-level/skald-6, spell-level/sorcerer-wizard-6, school/transmutation, subschool/polymorph, sonic]
+    action-type: standard
 ---
 
 # Sonic Form

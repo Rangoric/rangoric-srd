@@ -137,6 +137,7 @@ cards:
   - id: abjuration-protective-ward
     name: "Protective Ward"
     tags: [arcane-school-power, action]
+    action-type: standard
     scalars:
       - id: uses-spent
         max: query-arcane-school-power-uses

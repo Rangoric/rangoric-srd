@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Doom"
     tags: [spell-level/antipaladin-1, spell-level/cleric-1, spell-level/inquisitor-1, spell-level/mesmerist-1, spell-level/shaman-1, spell-level/spiritualist-1, school/necromancy, fear, mind-affecting]
+    action-type: standard
 ---
 
 # Doom

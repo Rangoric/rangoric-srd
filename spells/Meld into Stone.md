@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Meld into Stone"
     tags: [spell-level/cleric-3, spell-level/druid-3, spell-level/hunter-3, spell-level/psychic-3, school/transmutation, earth]
+    action-type: standard
 ---
 
 # Meld into Stone

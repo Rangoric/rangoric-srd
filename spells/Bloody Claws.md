@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Bloody Claws"
     tags: [spell-level/druid-4, spell-level/hunter-3, spell-level/ranger-3, school/necromancy]
+    action-type: standard
 ---
 
 # Bloody Claws

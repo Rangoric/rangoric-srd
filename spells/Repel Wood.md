@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Repel Wood"
     tags: [spell-level/druid-6, spell-level/hunter-6, school/transmutation]
+    action-type: standard
 ---
 
 # Repel Wood

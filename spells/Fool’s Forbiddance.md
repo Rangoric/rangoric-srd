@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Fool’s Forbiddance"
     tags: [spell-level/bard-6, spell-level/psychic-8, spell-level/skald-6, school/abjuration, mind-affecting]
+    action-type: standard
 ---
 
 # Fool’s Forbiddance

@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Call Animal"
     tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/mesmerist-1, spell-level/ranger-1, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Call Animal

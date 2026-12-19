@@ -31,6 +31,7 @@ cards:
     base: spell
     name: "Smug Narcissism"
     tags: [spell-level/bard-3, spell-level/mesmerist-3, spell-level/psychic-5, spell-level/skald-3, spell-level/sorcerer-wizard-5, spell-level/witch-5, school/enchantment, subschool/compulsion, emotion, mind-affecting]
+    action-type: standard
 ---
 
 # Smug Narcissism

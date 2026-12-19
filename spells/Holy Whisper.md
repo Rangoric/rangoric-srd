@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Holy Whisper"
     tags: [spell-level/paladin-3, good, school/evocation]
+    action-type: standard
 ---
 
 # Holy Whisper

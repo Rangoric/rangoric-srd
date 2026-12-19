@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Telekinetic Maneuver"
     tags: [spell-level/magus-4, spell-level/psychic-3, spell-level/sorcerer-wizard-4, spell-level/spiritualist-4, school/transmutation]
+    action-type: standard
 ---
 
 # Telekinetic Maneuver

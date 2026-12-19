@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Control Vermin"
     tags: [spell-level/cleric-3, spell-level/druid-2, spell-level/hunter-2, spell-level/ranger-4, spell-level/sorcerer-wizard-3, spell-level/witch-2, school/transmutation]
+    action-type: standard
 ---
 
 # Control Vermin
