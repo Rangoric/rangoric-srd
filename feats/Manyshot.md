@@ -30,8 +30,9 @@ cards:
       - id: actions
         name: "Actions"
         cards: [manyshot-two-arrows, manyshot-three-arrows, manyshot-four-arrows]
-  - id: manyshot-two-arrows # one attack roll at -4; a hit deals its damage once per arrow, a critical only the first
-    base: action-attack
+  - id: manyshot-two-arrows # one attack roll at -4; a hit deals its damage once per arrow, a critical only the first; a standard action of its own, never a full attack's first
+    base: action-attack-steps
+    action-type: standard
     name: "Manyshot: 2 Arrows"
     effects:
       - on: Attack
