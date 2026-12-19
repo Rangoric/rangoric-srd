@@ -70,6 +70,7 @@ cards:
     name: "Load One Barrel"
     tags: [action]
     action-type: standard
+    quicker-query: query-load-quicker # a move action with a paper cartridge or Rapid Reload, a free action with both
     recoil:
       - load-rounds: 1 # one round of the picked ammunition, from its stack into this firearm's loaded deck
         round-card: nonproficient-load # inside each round loaded, when the loader isn't proficient with this firearm
@@ -82,6 +83,7 @@ cards:
     name: "Load One Barrel"
     tags: [action]
     action-type: full
+    quicker-query: query-load-quicker # a standard action with a paper cartridge or Rapid Reload, a move action with both
     recoil:
       - load-rounds: 1
         round-card: nonproficient-load
@@ -90,7 +92,7 @@ cards:
         prerequisites:
           - query: query-hands-full-for-loading # held in one hand, loaded with the other: the gun's two hands and nothing else
             maximum: 2
-  - id: action-load-advanced-one-handed-firearm # a move action to load it to its full capacity, and it provokes (the type is carded; provoking is not yet)
+  - id: action-load-advanced-one-handed-firearm # a move action to load it to its full capacity, and it provokes (the type is carded; provoking is not yet); no `quicker-query`: Rapid Reload gives a one-handed firearm no more than this move action, and alchemical cartridges are early-firearm rounds
     name: "Load"
     tags: [action]
     action-type: move
@@ -102,7 +104,7 @@ cards:
         prerequisites:
           - query: query-hands-full-for-loading
             maximum: 1
-  - id: action-load-advanced-two-handed-firearm # a move action to load it to its full capacity, and it provokes (the type is carded; provoking is not yet)
+  - id: action-load-advanced-two-handed-firearm # a move action to load it to its full capacity, and it provokes (the type is carded; provoking is not yet); no `quicker-query`: Rapid Reload's standard action for a two-handed firearm is slower than this move action, and alchemical cartridges are early-firearm rounds
     name: "Load"
     tags: [action]
     action-type: move
@@ -132,6 +134,12 @@ cards:
         sum-of: [untyped]
       - multiply-query: query-weapon-can-misfire # nothing is added to an attack with no misfire value
       - at-least: 0
+  - id: query-load-quicker # how many steps quicker a Load is: Rapid Reload's step for the firearm picked and an alchemical cartridge's step, each counted once, so the two add
+    name: "Load Quicker"
+    tags: [query]
+    steps:
+      - add-value: Load Quicker
+        best-of: [rapid-reload, alchemical-cartridge]
   - id: query-shield-hand-holds-firearm # 1 while a buckler or contoured shield is on the arm: its hand can hold the gun to load
     name: "Shield Hand Holds a Firearm"
     tags: [query]
