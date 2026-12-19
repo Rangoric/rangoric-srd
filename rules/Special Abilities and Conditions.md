@@ -187,6 +187,12 @@ cards:
   - id: staggered # a single move or standard action a round; query-is-staggered (combat/Injury and Death) reads it
     name: "Staggered"
     tags: [penalty, staggered]
+  - id: stable # no longer dying, still unconscious; a game adds it when a dying character becomes stable
+    name: "Stable"
+    tags: [penalty, stable, unique]
+  - id: stable-conscious # stable, and conscious again: disabled at negative hit points; a game puts it in Stable's place
+    name: "Stable and Conscious"
+    tags: [penalty, stable, conscious, unique]
   - id: query-shaken # 1 while the character is shaken, however many cards say so
     name: "Shaken"
     tags: [query]
@@ -206,7 +212,7 @@ cards:
       - add-query: query-shaken
       - add-query: query-sickened
       - multiply: -2
-  - id: blinded # can't run or charge; -2 AC (and CMD), -4 on Investigation, half speed; its own type, so two count once (the lost Dexterity bonus, the other skills and the miss chance aren't read yet)
+  - id: blinded # can't run, withdraw or charge; -2 AC (and CMD), -4 on Investigation, half speed; its own type, so two count once (the lost Dexterity bonus, the other skills and the miss chance aren't read yet)
     name: "Blinded"
     tags: [penalty, blinded, half-speed, cannot-run]
     effects:
@@ -256,6 +262,12 @@ cards:
     tags: [query]
     steps:
       - count-cards-by-tags: dazed
+      - at-most: 1
+  - id: query-blinded # 1 while the character is blinded, however many cards say so
+    name: "Blinded"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: blinded
       - at-most: 1
   - id: query-nauseated # 1 while the character is nauseated, however many cards say so
     name: "Nauseated"
