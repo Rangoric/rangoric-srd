@@ -39,14 +39,45 @@ cards:
       - at-most: 1
       - subtract-query: query-is-dead
       - at-least: 0
-  - id: query-is-dying
-    name: "Dying"
+  - id: query-below-zero # 1 at negative hit points short of death: dying, stable, or stable and conscious
+    name: "Below 0 Hit Points"
     tags: [query]
     steps:
       - subtract-query: query-current-hit-points
       - at-least: 0
       - at-most: 1
       - subtract-query: query-is-dead
+      - at-least: 0
+  - id: query-holds-stable # 1 while a Stable or Stable and Conscious card is held (rules/Special Abilities and Conditions)
+    name: "Holds Stable"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: stable
+      - at-most: 1
+  - id: query-is-stable-conscious # 1 below 0 hit points, stable and conscious again: disabled
+    name: "Stable and Conscious"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: [stable, conscious]
+      - at-most: 1
+      - add-query: query-below-zero
+      - add: -1
+      - at-least: 0
+  - id: query-is-stable # 1 below 0 hit points, stable and still unconscious: no longer dying
+    name: "Stable"
+    tags: [query]
+    steps:
+      - add-query: query-below-zero
+      - add-query: query-holds-stable
+      - add: -1
+      - at-least: 0
+      - subtract-query: query-is-stable-conscious
+  - id: query-is-dying
+    name: "Dying"
+    tags: [query]
+    steps:
+      - add-query: query-below-zero
+      - subtract-query: query-holds-stable
       - at-least: 0
   - id: query-is-disabled
     name: "Disabled"
@@ -56,6 +87,7 @@ cards:
       - subtract-query: query-is-healthy
       - subtract-query: query-is-dying
       - subtract-query: query-is-dead
+      - subtract-query: query-is-stable
       - at-least: 0
   - id: query-standard-action-damage # damage a standard action, or a swift or immediate cast, deals the character taking it, after the act: 1 while disabled
     name: "Standard Action Damage"
@@ -65,6 +97,11 @@ cards:
       - subtract-value: Standard Action Without Damage # Unkillable (Vigilante Talent) 6th, Resiliency (Revelation) 11th
         best-of: [base]
       - at-least: 0
+  - id: query-standard-action-damage-ends # the cards the point ends: a stable character who takes it is dying again (Disabled)
+    name: "Ended by Standard Action Damage"
+    tags: [query]
+    find:
+      - cards-by-tags: stable
   - id: query-nonlethal-damage
     name: "Nonlethal Damage"
     tags: [query]
@@ -195,7 +232,7 @@ cards:
       - subtract-query: query-nonlethal-damage
       - at-least: 0
       - at-most: 1
-  - id: query-is-unconscious # nonlethal damage past current hit points; negative hit points too (dying)
+  - id: query-is-unconscious # nonlethal damage past current hit points; negative hit points too (dying or stable), unless stable and conscious
     name: "Unconscious"
     tags: [query]
     steps:
@@ -204,6 +241,8 @@ cards:
       - at-least: 0
       - at-most: 1
       - subtract-query: query-is-dead
+      - at-least: 0
+      - subtract-query: query-is-stable-conscious
       - at-least: 0
   - id: query-is-staggered # nonlethal damage equal to current hit points (0 and 0 is disabled, also staggered), or a staggered card
     name: "Staggered"
@@ -273,7 +312,7 @@ When your character’s current hit points drop to a negative amount equal to hi
 
 A creature with no Constitution score, such as a [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|construct]] or an [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|undead]] creature, doesn’t go through dying: its type says when it’s destroyed.
 
-The Dead At, Dead, Dying, Disabled and Healthy queries follow these rules from current hit points and Constitution. A rule that changes when a creature dies changes Dead At or No Constitution Left, never the four states, so exactly one of them always holds. They don't yet cover stable characters, who read as dying, or creatures with no Constitution score, who read as dead.
+The Dead At, Dead, Dying, Stable, Disabled and Healthy queries follow these rules from current hit points, Constitution and the Stable cards a game adds (Special Abilities and Conditions). A rule that changes when a creature dies changes Dead At or No Constitution Left, never the five states, so exactly one of them always holds. They don't yet cover creatures with no Constitution score, who read as dead.
 
 ##### Stable Characters and Recovery
 
