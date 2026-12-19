@@ -11,6 +11,10 @@ cards:
   - id: svirfneblin-stoneseer
     name: "Stoneseer"
     tags: [ancestry-slot/svirfneblin-svirfneblin-magic]
+    on: Caster Level
+    type: untyped
+    magnitude: 1
+    for-tags: earth
 ---
 
 # Stoneseer

@@ -16,6 +16,10 @@ cards:
       - on: Society
         type: trait
         magnitude: 1
+      - on: Caster Level
+        type: untyped
+        magnitude: 1
+        for-tags: subschool/teleportation
 ---
 
 # Eldritch Delver

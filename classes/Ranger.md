@@ -58,7 +58,7 @@ cards:
     tags: [query]
     overrides: query-caster-level
     steps:
-      - add-value: Ranger Caster Level
+      - add-value: [Ranger Caster Level, Caster Level]
         sum-of: [levels, untyped]
       - add-query: query-negative-level-penalty
       - at-least: 0

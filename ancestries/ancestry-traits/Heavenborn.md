@@ -11,9 +11,21 @@ cards:
   - id: aasimar-heavenborn
     name: "Heavenborn"
     tags: [ancestry-slot/aasimar-skilled, ancestry-slot/aasimar-spell-like-ability]
-    on: Theology
-    type: untyped
-    magnitude: 2
+    effects:
+      - on: Theology
+        type: untyped
+        magnitude: 2
+      - on: Caster Level
+        type: untyped
+        magnitude: 1
+        for-query: query-spell-good-or-light
+  - id: query-spell-good-or-light # 1 for a spell with the good or light descriptor, 0 otherwise (Heavenborn: +1 once, not once for each)
+    name: "Good or Light Spell"
+    tags: [query]
+    steps:
+      - count-subject-tags: good
+      - count-subject-tags: light
+      - at-most: 1
 ---
 
 # Heavenborn
