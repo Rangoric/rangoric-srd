@@ -23,6 +23,18 @@ cards:
       - add: 2
       - at-least: 0
       - at-most: 1
+  - id: query-space # one side of a character's space in whole feet (Table: Creature Size and Scale); 0 for a Tiny or smaller one, under one square
+    name: "Space"
+    tags: [query]
+    steps:
+      - add-query: query-size-steps-larger # 1 for a Colossal character, whose space is 10 feet past a Gargantuan one's
+        query-params:
+          past: 3
+      - add-query: query-size-steps
+      - add: 1
+      - multiply: 5 # Large 10, Huge 15, Gargantuan 20, Colossal 30
+      - at-least: 5 # a Small or Medium character
+      - multiply-query: query-reach-by-size # Tiny or smaller: under one square
 ---
 
 ## Combat
