@@ -336,7 +336,7 @@ All of the following are class features of the human paragon.
 
 If a character had more than one spellcasting class before he became a human paragon, he must decide to which class he adds each level of human paragon. If a human paragon has no levels in a spellcasting class, this class feature has no effect.
 
-**Adaptive Learning (Ex):** At 1st level, a human paragon can designate any one of his human paragon class skills as an adaptive skill. This skill is treated as a class skill in all respects for all classes that character has levels in, both current and future. For example, if a human paragon chooses [[rangoric-srd/skills/Perception|Perception]] as an adaptive skill, he treats Perception as a class skill for all future class levels he gains, even if it is not normally a class skill for the class in question. ^human-paragon-adaptive-learning
+**Adaptive Learning (Ex):** At 1st level, a human paragon can designate any one skill as an adaptive skill. This skill is treated as a human paragon class skill in all respects. For example, if a human paragon chooses [[rangoric-srd/skills/Perception|Perception]] as an adaptive skill, Perception is a human paragon class skill for him. ^human-paragon-adaptive-learning
 
 **Bonus Feat (Ex):** At 2nd level, a human paragon gains a bonus feat. Due to the varied talents and adaptable nature of humans, this feat can be any feat for which the human paragon is qualified (he is not restricted to a special list of bonus feats). The character must meet the prerequisites for the bonus feat normally.
 
