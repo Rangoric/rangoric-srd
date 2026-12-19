@@ -22,6 +22,11 @@ cards:
   - id: good-domain-granted-power
     name: "Good Domain (Granted Power)"
     tags: [option-type/domain, cleric-domain, domain/good, unique]
+    effects:
+      - on: Caster Level
+        type: untyped
+        magnitude: 1
+        for-tags: good
   - id: good-domain-touch-of-good
     name: "Touch of Good"
     tags: [domain-power]

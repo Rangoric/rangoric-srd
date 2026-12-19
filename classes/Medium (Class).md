@@ -60,7 +60,7 @@ cards:
     tags: [query]
     overrides: query-caster-level
     steps:
-      - add-value: Medium Caster Level
+      - add-value: [Medium Caster Level, Caster Level]
         sum-of: [levels, untyped]
       - add-query: query-negative-level-penalty
       - at-least: 0

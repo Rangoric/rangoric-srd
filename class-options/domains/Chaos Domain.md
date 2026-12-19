@@ -22,6 +22,11 @@ cards:
   - id: chaos-domain-granted-power
     name: "Chaos Domain (Granted Power)"
     tags: [option-type/domain, cleric-domain, domain/chaos, unique]
+    effects:
+      - on: Caster Level
+        type: untyped
+        magnitude: 1
+        for-tags: chaotic
   - id: chaos-domain-touch-of-chaos
     name: "Touch of Chaos"
     tags: [domain-power]

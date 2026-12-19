@@ -55,7 +55,7 @@ cards:
     tags: [query]
     overrides: query-caster-level
     steps:
-      - add-value: Mesmerist Caster Level
+      - add-value: [Mesmerist Caster Level, Caster Level]
         sum-of: [levels, untyped]
       - add-query: query-negative-level-penalty
       - at-least: 0
