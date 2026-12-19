@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Blinding Ray"
     tags: [spell-level/cleric-2, spell-level/inquisitor-3, spell-level/paladin-2, good, school/evocation, light]
+    action-type: standard
 ---
 
 # Blinding Ray

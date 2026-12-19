@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Wall of Ectoplasm"
     tags: [spell-level/cleric-5, spell-level/psychic-5, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, school/evocation]
+    action-type: standard
 ---
 
 # Wall of Ectoplasm

@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Flame Blade"
     tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/shaman-2, school/evocation, fire]
+    action-type: standard
 ---
 
 # Flame Blade

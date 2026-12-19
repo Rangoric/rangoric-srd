@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Flaming Sphere"
     tags: [spell-level/bloodrager-2, spell-level/druid-2, spell-level/hunter-2, spell-level/magus-2, spell-level/occultist-2, spell-level/sorcerer-wizard-2, school/evocation, fire]
+    action-type: standard
 ---
 
 # Flaming Sphere

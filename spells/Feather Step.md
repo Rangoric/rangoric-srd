@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Feather Step"
     tags: [spell-level/bard-1, spell-level/druid-1, spell-level/hunter-1, spell-level/psychic-1, spell-level/ranger-1, spell-level/skald-1, school/transmutation]
+    action-type: standard
 ---
 
 # Feather Step

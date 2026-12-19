@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Nereid’s Grace"
     tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/witch-1, school/enchantment, subschool/charm, mind-affecting]
+    action-type: standard
 ---
 
 # Nereid’s Grace

@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Kinetic Reverberation"
     tags: [spell-level/alchemist-2, spell-level/psychic-2, spell-level/sorcerer-wizard-2, school/transmutation]
+    action-type: standard
 ---
 
 # Kinetic Reverberation

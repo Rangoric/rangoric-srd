@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Natural Rhythm"
     tags: [spell-level/druid-2, spell-level/hunter-2, school/transmutation]
+    action-type: standard
 ---
 
 # Natural Rhythm

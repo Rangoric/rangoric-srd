@@ -35,6 +35,7 @@ cards:
     base: spell
     name: "Detect Desires"
     tags: [spell-level/antipaladin-2, spell-level/bard-2, spell-level/cleric-3, spell-level/inquisitor-3, spell-level/medium-2, spell-level/mesmerist-3, spell-level/paladin-3, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, spell-level/witch-3, school/divination, mind-affecting]
+    action-type: standard
 ---
 
 # Detect Desires

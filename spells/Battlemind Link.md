@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Battlemind Link"
     tags: [spell-level/inquisitor-4, spell-level/medium-4, spell-level/mesmerist-4, spell-level/occultist-5, spell-level/psychic-6, spell-level/sorcerer-wizard-6, school/divination, mind-affecting]
+    action-type: standard
 ---
 
 # Battlemind Link

@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Shadow Conjuration"
     tags: [spell-level/bard-4, spell-level/mesmerist-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, spell-level/spiritualist-4, school/illusion, subschool/shadow]
+    action-type: standard
 ---
 
 # Shadow Conjuration

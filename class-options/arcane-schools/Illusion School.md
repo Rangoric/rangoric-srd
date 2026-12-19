@@ -36,6 +36,7 @@ cards:
   - id: illusion-blinding-ray
     name: "Blinding Ray"
     tags: [arcane-school-power, action]
+    action-type: standard
     scalars:
       - id: uses-spent
         max: query-arcane-school-power-uses

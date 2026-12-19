@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Magic Siege Engine"
     tags: [spell-level/antipaladin-2, spell-level/cleric-2, spell-level/inquisitor-2, spell-level/occultist-2, spell-level/paladin-2, spell-level/sorcerer-wizard-2, school/transmutation]
+    action-type: standard
 ---
 
 # Magic Siege Engine

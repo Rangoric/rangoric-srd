@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Spike Growth"
     tags: [spell-level/druid-3, spell-level/hunter-2, spell-level/ranger-2, school/transmutation]
+    action-type: standard
 ---
 
 # Spike Growth

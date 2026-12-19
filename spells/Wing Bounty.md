@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Wing Bounty"
     tags: [spell-level/druid-2, spell-level/hunter-2, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Wing Bounty

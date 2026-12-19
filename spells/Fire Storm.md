@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Fire Storm"
     tags: [spell-level/cleric-8, spell-level/druid-7, spell-level/shaman-8, school/evocation, fire]
+    action-type: standard
 ---
 
 # Fire Storm

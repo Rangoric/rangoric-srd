@@ -19,6 +19,7 @@ cards:
     base: spell
     name: "Oath of Peace"
     tags: [spell-level/paladin-4, school/abjuration]
+    action-type: standard
 ---
 
 # Oath of Peace

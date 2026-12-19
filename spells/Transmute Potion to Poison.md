@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Transmute Potion to Poison"
     tags: [spell-level/alchemist-2, school/transmutation, poison]
+    action-type: standard
 ---
 
 # Transmute Potion to Poison

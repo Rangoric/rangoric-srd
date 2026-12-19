@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Divine Vessel"
     tags: [spell-level/oracle-8, chaotic, evil, good, lawful, school/transmutation]
+    action-type: standard
 ---
 
 # Divine Vessel

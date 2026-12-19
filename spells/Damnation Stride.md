@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Damnation Stride"
     tags: [spell-level/sorcerer-wizard-5, spell-level/summoner-4, spell-level/witch-5, school/conjuration, subschool/teleportation, fire]
+    action-type: standard
 ---
 
 # Damnation Stride

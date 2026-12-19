@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Callback"
     tags: [spell-level/sorcerer-wizard-2, spell-level/witch-2, school/conjuration, subschool/teleportation]
+    action-type: standard
 ---
 
 # Callback

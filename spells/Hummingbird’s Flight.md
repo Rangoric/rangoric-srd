@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Hummingbird’s Flight"
     tags: [spell-level/sorcerer-wizard-3, school/transmutation]
+    action-type: standard
 ---
 
 # Hummingbird’s Flight

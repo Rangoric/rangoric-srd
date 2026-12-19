@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Frigid Touch"
     tags: [spell-level/bloodrager-2, spell-level/druid-2, spell-level/hunter-2, spell-level/magus-2, spell-level/sorcerer-wizard-2, school/evocation, cold]
+    action-type: standard
 ---
 
 # Frigid Touch

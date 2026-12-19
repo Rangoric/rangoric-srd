@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Shamefully Overdressed"
     tags: [spell-level/bard-2, spell-level/inquisitor-2, spell-level/mesmerist-2, spell-level/psychic-3, spell-level/skald-2, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Shamefully Overdressed

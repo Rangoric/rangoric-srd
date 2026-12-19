@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Synapse Overload"
     tags: [spell-level/mesmerist-4, spell-level/psychic-5, school/divination, mind-affecting]
+    action-type: standard
 ---
 
 # Synapse Overload

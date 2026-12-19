@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Possession"
     tags: [spell-level/medium-3, spell-level/mesmerist-5, spell-level/occultist-4, spell-level/psychic-5, spell-level/sorcerer-wizard-5, spell-level/spiritualist-4, spell-level/summoner-5, spell-level/witch-5, school/necromancy]
+    action-type: standard
 ---
 
 # Possession

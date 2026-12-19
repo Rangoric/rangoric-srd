@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Cacophony"
     tags: [spell-level/bard-3, spell-level/cleric-3, spell-level/skald-3, chaotic, school/transmutation, sonic]
+    action-type: standard
 ---
 
 # Cacophony

@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Phantom Blood"
     tags: [spell-level/alchemist-1, spell-level/bloodrager-1, spell-level/magus-1, spell-level/sorcerer-wizard-1, spell-level/spiritualist-1, school/necromancy]
+    action-type: standard
 ---
 
 # Phantom Blood

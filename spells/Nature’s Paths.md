@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Nature’s Paths"
     tags: [spell-level/bard-1, spell-level/druid-1, spell-level/hunter-1, spell-level/inquisitor-1, spell-level/ranger-1, spell-level/skald-1, spell-level/witch-1, school/divination]
+    action-type: standard
 ---
 
 # Nature’s Paths

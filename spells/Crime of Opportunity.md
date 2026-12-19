@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Crime of Opportunity"
     tags: [spell-level/antipaladin-1, spell-level/mesmerist-1, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Crime of Opportunity

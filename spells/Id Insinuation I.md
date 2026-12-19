@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Id Insinuation I"
     tags: [spell-level/psychic-2, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Id Insinuation I

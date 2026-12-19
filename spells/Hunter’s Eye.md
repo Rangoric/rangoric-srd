@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Hunter’s Eye"
     tags: [spell-level/hunter-2, spell-level/inquisitor-3, spell-level/ranger-2, school/divination]
+    action-type: standard
 ---
 
 # Hunter’s Eye

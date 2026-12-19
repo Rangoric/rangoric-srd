@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Ricochet Shot"
     tags: [spell-level/hunter-2, spell-level/ranger-2, spell-level/sorcerer-wizard-2, school/evocation]
+    action-type: standard
 ---
 
 # Ricochet Shot

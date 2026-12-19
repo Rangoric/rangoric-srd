@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Foresight"
     tags: [spell-level/druid-9, spell-level/psychic-9, spell-level/shaman-9, spell-level/sorcerer-wizard-9, spell-level/witch-9, school/divination]
+    action-type: standard
 ---
 
 # Foresight

@@ -31,6 +31,7 @@ cards:
     base: spell
     name: "Hideous Laughter"
     tags: [spell-level/bard-1, spell-level/medium-2, spell-level/mesmerist-1, spell-level/psychic-2, spell-level/skald-1, spell-level/sorcerer-wizard-2, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Hideous Laughter

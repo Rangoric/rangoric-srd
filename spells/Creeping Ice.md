@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Creeping Ice"
     tags: [spell-level/druid-4, spell-level/hunter-4, spell-level/sorcerer-wizard-4, spell-level/summoner-4, school/evocation, cold]
+    action-type: standard
 ---
 
 # Creeping Ice

@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Ring of Repulsion"
     tags: [spell-level/sorcerer-wizard-5, school/evocation, force]
+    action-type: standard
 ---
 
 # Ring of Repulsion

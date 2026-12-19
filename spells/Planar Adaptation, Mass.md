@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Planar Adaptation, Mass"
     tags: [spell-level/cleric-6, spell-level/occultist-6, spell-level/psychic-6, spell-level/sorcerer-wizard-7, spell-level/summoner-6, school/transmutation]
+    action-type: standard
 ---
 
 # Planar Adaptation, Mass

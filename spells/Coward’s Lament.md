@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Coward’s Lament"
     tags: [spell-level/inquisitor-4, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Coward’s Lament

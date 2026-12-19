@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Phantom Trap"
     tags: [spell-level/mesmerist-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/sorcerer-wizard-2, spell-level/spiritualist-2, school/illusion, subschool/glamer]
+    action-type: standard
 ---
 
 # Phantom Trap

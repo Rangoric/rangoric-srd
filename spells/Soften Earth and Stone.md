@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Soften Earth and Stone"
     tags: [spell-level/druid-2, spell-level/hunter-2, school/transmutation, earth]
+    action-type: standard
 ---
 
 # Soften Earth and Stone

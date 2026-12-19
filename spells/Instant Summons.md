@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Instant Summons"
     tags: [spell-level/psychic-7, spell-level/sorcerer-wizard-7, spell-level/witch-7, school/conjuration, subschool/summoning]
+    action-type: standard
 ---
 
 # Instant Summons

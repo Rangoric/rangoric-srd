@@ -32,6 +32,7 @@ cards:
     base: spell
     name: "Inflict Pain, Mass"
     tags: [spell-level/antipaladin-4, spell-level/inquisitor-5, spell-level/medium-4, spell-level/mesmerist-5, spell-level/occultist-5, spell-level/psychic-6, spell-level/sorcerer-wizard-7, spell-level/spiritualist-5, spell-level/witch-7, school/enchantment, mind-affecting, pain]
+    action-type: standard
 ---
 
 # Inflict Pain, Mass

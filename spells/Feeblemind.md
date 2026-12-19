@@ -30,6 +30,7 @@ cards:
     base: spell
     name: "Feeblemind"
     tags: [spell-level/medium-4, spell-level/mesmerist-5, spell-level/psychic-5, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, spell-level/witch-5, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Feeblemind

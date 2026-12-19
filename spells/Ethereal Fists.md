@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Ethereal Fists"
     tags: [spell-level/magus-4, spell-level/spiritualist-3, school/transmutation]
+    action-type: standard
 ---
 
 # Ethereal Fists

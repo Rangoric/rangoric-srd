@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Bane"
     tags: [spell-level/antipaladin-1, spell-level/cleric-1, spell-level/inquisitor-1, spell-level/mesmerist-1, spell-level/shaman-1, school/enchantment, subschool/compulsion, fear, mind-affecting]
+    action-type: standard
 ---
 
 # Bane

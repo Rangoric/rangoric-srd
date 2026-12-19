@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Enter Image"
     tags: [spell-level/bard-2, spell-level/cleric-3, spell-level/medium-3, spell-level/mesmerist-2, spell-level/occultist-2, spell-level/psychic-3, spell-level/skald-2, spell-level/sorcerer-wizard-3, school/transmutation]
+    action-type: standard
 ---
 
 # Enter Image

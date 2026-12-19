@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Vitriolic Mist"
     tags: [spell-level/alchemist-4, spell-level/bloodrager-4, spell-level/sorcerer-wizard-4, spell-level/summoner-4, school/evocation, acid]
+    action-type: standard
 ---
 
 # Vitriolic Mist

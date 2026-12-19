@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Bestow Grace of the Champion"
     tags: [spell-level/cleric-7, spell-level/paladin-4, good, lawful, school/transmutation]
+    action-type: standard
 ---
 
 # Bestow Grace of the Champion

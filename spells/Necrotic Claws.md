@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Necrotic Claws"
     tags: [spell-level/cleric-3, spell-level/sorcerer-wizard-2, school/necromancy]
+    action-type: standard
 ---
 
 # Necrotic Claws

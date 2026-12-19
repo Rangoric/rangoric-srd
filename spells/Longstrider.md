@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Longstrider"
     tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/ranger-1, school/transmutation]
+    action-type: standard
 ---
 
 # Longstrider

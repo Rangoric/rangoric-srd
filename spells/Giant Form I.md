@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Giant Form I"
     tags: [spell-level/alchemist-6, spell-level/sorcerer-wizard-7, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Giant Form I

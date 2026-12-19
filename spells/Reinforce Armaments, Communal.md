@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Reinforce Armaments, Communal"
     tags: [spell-level/cleric-2, spell-level/magus-2, spell-level/occultist-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/transmutation]
+    action-type: standard
 ---
 
 # Reinforce Armaments, Communal

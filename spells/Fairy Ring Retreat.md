@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Fairy Ring Retreat"
     tags: [spell-level/druid-7, spell-level/shaman-7, spell-level/witch-7, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Fairy Ring Retreat

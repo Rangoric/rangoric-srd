@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Rampart"
     tags: [spell-level/druid-7, spell-level/sorcerer-wizard-7, school/conjuration, subschool/creation, earth]
+    action-type: standard
 ---
 
 # Rampart

@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Trove Sacrifice"
     tags: [spell-level/cleric-3, spell-level/sorcerer-wizard-3, school/abjuration]
+    action-type: standard
 ---
 
 # Trove Sacrifice

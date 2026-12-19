@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Undine’s Curse"
     tags: [spell-level/sorcerer-wizard-1, spell-level/witch-1, evil, school/necromancy]
+    action-type: standard
 ---
 
 # Undine’s Curse

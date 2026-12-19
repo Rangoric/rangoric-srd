@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Alter Musical Instrument"
     tags: [spell-level/bard-1, spell-level/occultist-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/illusion, subschool/figment]
+    action-type: standard
 ---
 
 # Alter Musical Instrument

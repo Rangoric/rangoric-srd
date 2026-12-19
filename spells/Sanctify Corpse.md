@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Sanctify Corpse"
     tags: [spell-level/cleric-1, spell-level/inquisitor-1, spell-level/paladin-1, spell-level/spiritualist-1, spell-level/witch-1, good, school/evocation]
+    action-type: standard
 ---
 
 # Sanctify Corpse

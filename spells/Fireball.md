@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Fireball"
     tags: [spell-level/bloodrager-3, spell-level/magus-3, spell-level/occultist-3, spell-level/sorcerer-wizard-3, school/evocation, fire]
+    action-type: standard
 ---
 
 # Fireball

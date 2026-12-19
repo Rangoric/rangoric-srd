@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Animal Growth"
     tags: [spell-level/druid-5, spell-level/hunter-4, spell-level/ranger-4, spell-level/shaman-5, spell-level/sorcerer-wizard-5, spell-level/totem-mage-5, school/transmutation]
+    action-type: standard
 ---
 
 # Animal Growth

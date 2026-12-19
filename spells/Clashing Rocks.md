@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Clashing Rocks"
     tags: [spell-level/druid-9, spell-level/sorcerer-wizard-9, school/conjuration, subschool/creation, earth]
+    action-type: standard
 ---
 
 # Clashing Rocks

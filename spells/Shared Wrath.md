@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Shared Wrath"
     tags: [spell-level/inquisitor-4, school/enchantment, subschool/compulsion, emotion, mind-affecting]
+    action-type: standard
 ---
 
 # Shared Wrath

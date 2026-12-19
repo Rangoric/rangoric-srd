@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Earth Tremor"
     tags: [spell-level/bloodrager-3, spell-level/druid-3, spell-level/hunter-3, spell-level/magus-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/transmutation, earth]
+    action-type: standard
 ---
 
 # Earth Tremor

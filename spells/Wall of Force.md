@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Wall of Force"
     tags: [spell-level/magus-5, spell-level/occultist-5, spell-level/psychic-5, spell-level/sorcerer-wizard-5, school/evocation, force]
+    action-type: standard
 ---
 
 # Wall of Force

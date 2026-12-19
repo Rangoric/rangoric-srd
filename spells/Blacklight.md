@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Blacklight"
     tags: [spell-level/sorcerer-wizard-3, school/evocation, darkness]
+    action-type: standard
 ---
 
 # Blacklight

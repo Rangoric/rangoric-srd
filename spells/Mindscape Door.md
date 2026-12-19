@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Mindscape Door"
     tags: [spell-level/medium-3, spell-level/mesmerist-3, spell-level/psychic-3, spell-level/sorcerer-wizard-4, school/illusion, subschool/phantasm, mind-affecting]
+    action-type: standard
 ---
 
 # Mindscape Door

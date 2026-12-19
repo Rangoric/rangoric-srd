@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Goodberry"
     tags: [spell-level/apothecary-1, spell-level/druid-1, spell-level/hunter-1, spell-level/shaman-1, school/transmutation]
+    action-type: standard
 ---
 
 # Goodberry

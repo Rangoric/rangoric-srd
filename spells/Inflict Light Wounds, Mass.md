@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Inflict Light Wounds, Mass"
     tags: [spell-level/cleric-5, spell-level/inquisitor-5, spell-level/occultist-5, spell-level/shaman-5, spell-level/witch-6, school/necromancy]
+    action-type: standard
 ---
 
 # Inflict Light Wounds, Mass

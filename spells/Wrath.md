@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Wrath"
     tags: [spell-level/inquisitor-1, school/enchantment, subschool/compulsion, emotion, mind-affecting]
+    action-type: standard
 ---
 
 # Wrath

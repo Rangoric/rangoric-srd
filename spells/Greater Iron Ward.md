@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Greater Iron Ward"
     tags: [spell-level/sorcerer-wizard-7, school/abjuration]
+    action-type: standard
 ---
 
 # Greater Iron Ward

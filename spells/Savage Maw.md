@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Savage Maw"
     tags: [spell-level/antipaladin-1, spell-level/cleric-2, spell-level/druid-2, spell-level/hunter-1, spell-level/inquisitor-2, spell-level/magus-2, spell-level/psychic-2, spell-level/ranger-1, school/transmutation]
+    action-type: standard
 ---
 
 # Savage Maw

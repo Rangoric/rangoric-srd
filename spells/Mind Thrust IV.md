@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Mind Thrust IV"
     tags: [spell-level/psychic-4, school/divination]
+    action-type: standard
 ---
 
 # Mind Thrust IV

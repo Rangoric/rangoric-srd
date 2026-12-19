@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Righteous Might"
     tags: [spell-level/cleric-5, spell-level/inquisitor-5, school/transmutation]
+    action-type: standard
 ---
 
 # Righteous Might

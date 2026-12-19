@@ -32,6 +32,7 @@ cards:
     base: spell
     name: "Mage Armor"
     tags: [spell-level/bloodrager-1, spell-level/mortal-slayer-1, spell-level/occultist-1, spell-level/psychic-1, spell-level/sorcerer-wizard-1, spell-level/spiritualist-1, spell-level/summoner-1, spell-level/witch-1, school/conjuration, subschool/creation, force]
+    action-type: standard
 ---
 
 # Mage Armor

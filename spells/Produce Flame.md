@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Produce Flame"
     tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/shaman-1, school/evocation, fire]
+    action-type: standard
 ---
 
 # Produce Flame

@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Blurred Movement"
     tags: [spell-level/alchemist-1, spell-level/bard-1, spell-level/bloodrager-1, spell-level/magus-1, spell-level/mesmerist-1, spell-level/occultist-1, spell-level/psychic-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, spell-level/summoner-1, school/illusion, subschool/glamer]
+    action-type: standard
 ---
 
 # Blurred Movement

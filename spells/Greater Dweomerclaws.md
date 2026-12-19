@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Greater Dweomerclaws"
     tags: [spell-level/sorcerer-wizard-5, school/evocation]
+    action-type: standard
 ---
 
 # Greater Dweomerclaws

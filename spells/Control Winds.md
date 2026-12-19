@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Control Winds"
     tags: [spell-level/druid-5, spell-level/hunter-5, spell-level/occultist-5, spell-level/shaman-5, school/transmutation, air]
+    action-type: standard
 ---
 
 # Control Winds

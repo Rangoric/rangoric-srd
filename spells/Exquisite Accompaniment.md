@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Exquisite Accompaniment"
     tags: [spell-level/bard-3, spell-level/skald-3, school/illusion, subschool/shadow, shadow]
+    action-type: standard
 ---
 
 # Exquisite Accompaniment

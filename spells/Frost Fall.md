@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Frost Fall"
     tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/occultist-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/evocation, cold]
+    action-type: standard
 ---
 
 # Frost Fall

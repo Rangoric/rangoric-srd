@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Wrathful Mantle"
     tags: [spell-level/cleric-3, spell-level/paladin-3, school/evocation, force, light]
+    action-type: standard
 ---
 
 # Wrathful Mantle

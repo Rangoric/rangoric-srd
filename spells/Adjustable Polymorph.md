@@ -30,6 +30,7 @@ cards:
     base: spell
     name: "Adjustable Polymorph"
     tags: [spell-level/alchemist-4, spell-level/bard-4, spell-level/magus-4, spell-level/medium-4, spell-level/psychic-4, spell-level/shaman-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, spell-level/summoner-4, spell-level/witch-4, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Adjustable Polymorph

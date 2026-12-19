@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Second Shield"
     tags: [spell-level/sorcerer-wizard-1, school/abjuration]
+    action-type: standard
 ---
 
 # Second Shield

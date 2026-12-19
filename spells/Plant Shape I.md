@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Plant Shape I"
     tags: [spell-level/alchemist-5, spell-level/sorcerer-wizard-5, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Plant Shape I

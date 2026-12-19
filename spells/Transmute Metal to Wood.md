@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Transmute Metal to Wood"
     tags: [spell-level/druid-7, school/transmutation]
+    action-type: standard
 ---
 
 # Transmute Metal to Wood

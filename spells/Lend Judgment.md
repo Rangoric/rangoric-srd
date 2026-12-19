@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Lend Judgment"
     tags: [spell-level/inquisitor-1, school/divination]
+    action-type: standard
 ---
 
 # Lend Judgment

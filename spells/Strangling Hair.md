@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Strangling Hair"
     tags: [spell-level/psychic-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/transmutation]
+    action-type: standard
 ---
 
 # Strangling Hair

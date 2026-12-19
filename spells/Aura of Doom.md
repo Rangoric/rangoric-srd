@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Aura of Doom"
     tags: [spell-level/cleric-4, spell-level/psychic-4, spell-level/spiritualist-4, school/necromancy, emotion, fear, mind-affecting]
+    action-type: standard
 ---
 
 # Aura of Doom

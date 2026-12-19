@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Rebuke"
     tags: [spell-level/inquisitor-4, school/evocation, sonic]
+    action-type: standard
 ---
 
 # Rebuke

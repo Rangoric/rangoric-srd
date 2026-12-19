@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Fiery Shuriken"
     tags: [spell-level/sorcerer-wizard-2, school/conjuration, subschool/creation, fire]
+    action-type: standard
 ---
 
 # Fiery Shuriken

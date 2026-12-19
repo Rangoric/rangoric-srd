@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Chill Metal"
     tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/occultist-2, spell-level/psychic-2, school/transmutation, cold]
+    action-type: standard
 ---
 
 # Chill Metal

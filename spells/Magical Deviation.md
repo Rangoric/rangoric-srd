@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Magical Deviation"
     tags: [spell-level/sorcerer-wizard-7, school/abjuration]
+    action-type: standard
 ---
 
 # Magical Deviation

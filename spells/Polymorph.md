@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Polymorph"
     tags: [spell-level/alchemist-5, spell-level/sorcerer-wizard-5, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Polymorph

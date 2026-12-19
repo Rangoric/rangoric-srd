@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Terrain Bond"
     tags: [spell-level/hunter-4, spell-level/ranger-4, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Terrain Bond

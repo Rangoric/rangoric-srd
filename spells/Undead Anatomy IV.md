@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Undead Anatomy IV"
     tags: [spell-level/sorcerer-wizard-8, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Undead Anatomy IV

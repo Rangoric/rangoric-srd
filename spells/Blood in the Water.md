@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Blood in the Water"
     tags: [spell-level/cleric-2, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/sorcerer-wizard-2, school/necromancy, emotion]
+    action-type: standard
 ---
 
 # Blood in the Water

@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Sea Stallion"
     tags: [spell-level/druid-4, spell-level/hunter-4, spell-level/paladin-4, spell-level/ranger-4, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Sea Stallion

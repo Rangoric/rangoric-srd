@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Countless Eyes"
     tags: [spell-level/alchemist-3, spell-level/bloodrager-3, spell-level/inquisitor-3, spell-level/occultist-3, spell-level/psychic-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/transmutation]
+    action-type: standard
 ---
 
 # Countless Eyes

@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Twilight Knife"
     tags: [spell-level/bloodrager-3, spell-level/occultist-3, spell-level/psychic-3, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, spell-level/witch-3, school/evocation, force]
+    action-type: standard
 ---
 
 # Twilight Knife

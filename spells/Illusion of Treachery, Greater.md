@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Illusion of Treachery, Greater"
     tags: [spell-level/antipaladin-4, spell-level/magus-6, spell-level/mesmerist-4, spell-level/occultist-5, spell-level/psychic-5, spell-level/sorcerer-wizard-6, school/illusion, subschool/figment]
+    action-type: standard
 ---
 
 # Illusion of Treachery, Greater

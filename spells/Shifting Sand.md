@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Shifting Sand"
     tags: [spell-level/druid-3, spell-level/hunter-3, spell-level/sorcerer-wizard-3, school/transmutation, earth]
+    action-type: standard
 ---
 
 # Shifting Sand

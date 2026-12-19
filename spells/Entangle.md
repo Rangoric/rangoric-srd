@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Entangle"
     tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/ranger-1, spell-level/shaman-1, school/transmutation]
+    action-type: standard
 ---
 
 # Entangle

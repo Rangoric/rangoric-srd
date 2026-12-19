@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Bloodfire"
     tags: [spell-level/sorcerer-wizard-5, school/evocation, fire]
+    action-type: standard
 ---
 
 # Bloodfire

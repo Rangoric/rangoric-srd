@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Enervation"
     tags: [spell-level/bloodrager-4, spell-level/mesmerist-4, spell-level/sorcerer-wizard-4, spell-level/spiritualist-4, spell-level/witch-4, school/necromancy]
+    action-type: standard
 ---
 
 # Enervation

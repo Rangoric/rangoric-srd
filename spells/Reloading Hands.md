@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Reloading Hands"
     tags: [spell-level/hunter-2, spell-level/magus-2, spell-level/ranger-2, spell-level/sorcerer-wizard-2, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Reloading Hands

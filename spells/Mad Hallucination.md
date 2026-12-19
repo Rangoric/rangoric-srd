@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Mad Hallucination"
     tags: [spell-level/bard-2, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/illusion, subschool/phantasm]
+    action-type: standard
 ---
 
 # Mad Hallucination

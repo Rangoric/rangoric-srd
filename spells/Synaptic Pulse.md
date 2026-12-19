@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Synaptic Pulse"
     tags: [spell-level/mesmerist-3, spell-level/psychic-3, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Synaptic Pulse

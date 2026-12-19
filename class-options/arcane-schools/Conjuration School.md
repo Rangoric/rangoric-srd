@@ -36,6 +36,7 @@ cards:
   - id: conjuration-acid-dart
     name: "Acid Dart"
     tags: [arcane-school-power, action]
+    action-type: standard
     scalars:
       - id: uses-spent
         max: query-arcane-school-power-uses

@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Banish Seeming"
     tags: [spell-level/inquisitor-3, spell-level/psychic-5, spell-level/witch-5, school/abjuration]
+    action-type: standard
 ---
 
 # Banish Seeming

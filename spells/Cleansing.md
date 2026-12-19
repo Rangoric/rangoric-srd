@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Cleansing"
     tags: [spell-level/cleric-9, good, school/evocation]
+    action-type: standard
 ---
 
 # Cleansing

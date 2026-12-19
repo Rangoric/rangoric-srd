@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Form of the Dragon II"
     tags: [spell-level/sorcerer-wizard-7, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Form of the Dragon II

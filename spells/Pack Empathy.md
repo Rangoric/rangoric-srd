@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Pack Empathy"
     tags: [spell-level/bloodrager-3, spell-level/druid-3, spell-level/hunter-2, spell-level/inquisitor-3, spell-level/medium-2, spell-level/ranger-2, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, spell-level/summoner-3, spell-level/witch-3, school/divination]
+    action-type: standard
 ---
 
 # Pack Empathy

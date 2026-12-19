@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Holy Aura"
     tags: [spell-level/cleric-8, good, school/abjuration]
+    action-type: standard
 ---
 
 # Holy Aura

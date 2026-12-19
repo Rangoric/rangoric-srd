@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Bolts Of Bedevilment"
     tags: [school/enchantment, mind-affecting]
+    action-type: standard
 ---
 
 # Bolts Of Bedevilment

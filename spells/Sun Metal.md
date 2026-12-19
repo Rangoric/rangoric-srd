@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Sun Metal"
     tags: [spell-level/cleric-1, spell-level/hunter-1, spell-level/paladin-1, spell-level/ranger-1, school/transmutation, fire]
+    action-type: standard
 ---
 
 # Sun Metal

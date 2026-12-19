@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Disable Construct"
     tags: [spell-level/alchemist-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/transmutation]
+    action-type: standard
 ---
 
 # Disable Construct

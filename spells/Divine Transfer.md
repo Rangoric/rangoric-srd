@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Divine Transfer"
     tags: [spell-level/paladin-3, school/necromancy]
+    action-type: standard
 ---
 
 # Divine Transfer

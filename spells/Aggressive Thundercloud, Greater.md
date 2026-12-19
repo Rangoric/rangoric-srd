@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Aggressive Thundercloud, Greater"
     tags: [spell-level/druid-4, spell-level/hunter-4, spell-level/magus-4, spell-level/sorcerer-wizard-4, spell-level/witch-4, school/evocation, electricity, sonic]
+    action-type: standard
 ---
 
 # Aggressive Thundercloud, Greater

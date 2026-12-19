@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Planar Adaptation"
     tags: [spell-level/alchemist-5, spell-level/cleric-4, spell-level/medium-4, spell-level/occultist-4, spell-level/psychic-4, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, spell-level/summoner-5, school/transmutation]
+    action-type: standard
 ---
 
 # Planar Adaptation

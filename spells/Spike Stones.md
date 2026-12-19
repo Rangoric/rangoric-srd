@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Spike Stones"
     tags: [spell-level/druid-4, spell-level/hunter-4, spell-level/shaman-4, school/transmutation, earth]
+    action-type: standard
 ---
 
 # Spike Stones

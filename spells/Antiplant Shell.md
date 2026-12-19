@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Antiplant Shell"
     tags: [spell-level/druid-4, spell-level/hunter-4, school/abjuration]
+    action-type: standard
 ---
 
 # Antiplant Shell

@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Contingent Venom"
     tags: [spell-level/sorcerer-wizard-4, school/necromancy, poison]
+    action-type: standard
 ---
 
 # Contingent Venom

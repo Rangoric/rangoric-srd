@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Whirlwind"
     tags: [spell-level/druid-8, spell-level/shaman-8, school/evocation, air]
+    action-type: standard
 ---
 
 # Whirlwind

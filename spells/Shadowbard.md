@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Shadowbard"
     tags: [spell-level/bard-5, spell-level/skald-5, school/illusion, subschool/shadow, shadow]
+    action-type: standard
 ---
 
 # Shadowbard

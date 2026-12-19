@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Cloudkill"
     tags: [spell-level/magus-5, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, spell-level/summoner-5, spell-level/witch-5, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Cloudkill

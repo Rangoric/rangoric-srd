@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Gate"
     tags: [spell-level/cleric-9, spell-level/psychic-9, spell-level/sorcerer-wizard-9, school/conjuration, subschool/creation, subschool/calling]
+    action-type: standard
 ---
 
 # Gate

@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Lead Blades"
     tags: [spell-level/hunter-1, spell-level/occultist-1, spell-level/ranger-1, school/transmutation]
+    action-type: standard
 ---
 
 # Lead Blades

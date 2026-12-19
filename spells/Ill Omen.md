@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Ill Omen"
     tags: [spell-level/medium-1, spell-level/mesmerist-1, spell-level/psychic-1, spell-level/witch-1, school/enchantment, subschool/compulsion, curse, mind-affecting]
+    action-type: standard
 ---
 
 # Ill Omen

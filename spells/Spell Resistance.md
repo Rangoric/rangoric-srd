@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Spell Resistance"
     tags: [spell-level/alchemist-5, spell-level/cleric-5, spell-level/inquisitor-5, spell-level/occultist-5, spell-level/psychic-5, spell-level/spiritualist-5, school/abjuration]
+    action-type: standard
 ---
 
 # Spell Resistance

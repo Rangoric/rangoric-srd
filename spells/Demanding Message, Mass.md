@@ -32,6 +32,7 @@ cards:
     base: spell
     name: "Demanding Message, Mass"
     tags: [spell-level/bard-6, spell-level/mesmerist-6, spell-level/occultist-6, spell-level/psychic-6, spell-level/skald-6, spell-level/sorcerer-wizard-7, spell-level/witch-7, school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
+    action-type: standard
 ---
 
 # Demanding Message, Mass

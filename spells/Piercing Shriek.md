@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Piercing Shriek"
     tags: [spell-level/bard-2, spell-level/psychic-2, spell-level/skald-2, school/evocation, pain, sonic]
+    action-type: standard
 ---
 
 # Piercing Shriek

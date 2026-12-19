@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Force Hook Charge"
     tags: [spell-level/bloodrager-3, spell-level/magus-3, spell-level/psychic-4, school/evocation, force]
+    action-type: standard
 ---
 
 # Force Hook Charge

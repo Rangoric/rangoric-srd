@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Body Capacitance"
     tags: [spell-level/alchemist-1, spell-level/sorcerer-wizard-1, school/transmutation, electricity]
+    action-type: standard
 ---
 
 # Body Capacitance

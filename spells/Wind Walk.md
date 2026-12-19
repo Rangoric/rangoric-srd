@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Wind Walk"
     tags: [spell-level/alchemist-6, spell-level/cleric-6, spell-level/druid-7, spell-level/shaman-7, school/transmutation, air]
+    action-type: standard
 ---
 
 # Wind Walk

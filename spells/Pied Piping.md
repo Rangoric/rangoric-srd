@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Pied Piping"
     tags: [spell-level/bard-6, spell-level/skald-6, school/enchantment, subschool/compulsion, mind-affecting, sonic]
+    action-type: standard
 ---
 
 # Pied Piping

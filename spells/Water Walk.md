@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Water Walk"
     tags: [spell-level/cleric-3, spell-level/hunter-3, spell-level/medium-2, spell-level/psychic-3, spell-level/ranger-3, spell-level/shaman-3, spell-level/witch-3, school/transmutation, water]
+    action-type: standard
 ---
 
 # Water Walk

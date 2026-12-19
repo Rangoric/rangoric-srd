@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Jester’s Jaunt"
     tags: [spell-level/bard-3, spell-level/mesmerist-3, spell-level/skald-3, school/conjuration, subschool/teleportation]
+    action-type: standard
 ---
 
 # Jester’s Jaunt

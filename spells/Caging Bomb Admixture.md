@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Caging Bomb Admixture"
     tags: [spell-level/alchemist-6, school/evocation, force]
+    action-type: standard
 ---
 
 # Caging Bomb Admixture

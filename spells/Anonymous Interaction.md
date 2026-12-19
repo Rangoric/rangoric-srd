@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Anonymous Interaction"
     tags: [spell-level/bard-2, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/skald-2, spell-level/witch-2, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Anonymous Interaction

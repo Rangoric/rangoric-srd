@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Darkvision, Communal"
     tags: [spell-level/alchemist-3, spell-level/antipaladin-3, spell-level/hunter-4, spell-level/occultist-3, spell-level/psychic-3, spell-level/ranger-4, spell-level/sorcerer-wizard-3, school/transmutation]
+    action-type: standard
 ---
 
 # Darkvision, Communal

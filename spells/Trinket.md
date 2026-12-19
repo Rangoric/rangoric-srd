@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Trinket"
     tags: [spell-level/bard-1, spell-level/fey-prankster-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, school/illusion, subschool/glamer]
+    action-type: standard
 ---
 
 # Trinket

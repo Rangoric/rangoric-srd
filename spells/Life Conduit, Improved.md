@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Life Conduit, Improved"
     tags: [spell-level/summoner-3, school/conjuration, subschool/healing]
+    action-type: standard
 ---
 
 # Life Conduit, Improved

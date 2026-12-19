@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Recoil Fire"
     tags: [spell-level/sorcerer-wizard-2, spell-level/witch-2, school/transmutation]
+    action-type: standard
 ---
 
 # Recoil Fire

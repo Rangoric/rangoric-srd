@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Psychic Crush II"
     tags: [spell-level/psychic-6, school/necromancy, mind-affecting]
+    action-type: standard
 ---
 
 # Psychic Crush II

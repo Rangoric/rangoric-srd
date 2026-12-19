@@ -31,6 +31,7 @@ cards:
     base: spell
     name: "Resist Energy, Communal"
     tags: [spell-level/alchemist-3, spell-level/cleric-3, spell-level/druid-3, spell-level/hunter-3, spell-level/inquisitor-3, spell-level/occultist-3, spell-level/paladin-3, spell-level/psychic-3, spell-level/ranger-3, spell-level/sorcerer-wizard-3, spell-level/summoner-3, school/abjuration]
+    action-type: standard
 ---
 
 # Resist Energy, Communal

@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Polar Ray"
     tags: [spell-level/sorcerer-wizard-8, school/evocation, cold]
+    action-type: standard
 ---
 
 # Polar Ray

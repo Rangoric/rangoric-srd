@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Bestow Planar Infusion III"
     tags: [spell-level/cleric-7, spell-level/psychic-7, spell-level/sorcerer-wizard-7, spell-level/witch-7, school/evocation]
+    action-type: standard
 ---
 
 # Bestow Planar Infusion III

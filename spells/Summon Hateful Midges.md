@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Summon Hateful Midges"
     tags: [spell-level/sorcerer-wizard-3, school/conjuration, subschool/summoning]
+    action-type: standard
 ---
 
 # Summon Hateful Midges

@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Dream Scan"
     tags: [spell-level/bard-6, spell-level/medium-4, spell-level/mesmerist-5, spell-level/psychic-5, spell-level/skald-6, spell-level/sorcerer-wizard-6, school/divination, mind-affecting]
+    action-type: standard
 ---
 
 # Dream Scan

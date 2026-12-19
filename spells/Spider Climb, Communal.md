@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Spider Climb, Communal"
     tags: [spell-level/alchemist-3, spell-level/druid-3, spell-level/hunter-3, spell-level/occultist-3, spell-level/psychic-3, spell-level/sorcerer-wizard-3, spell-level/summoner-3, school/transmutation]
+    action-type: standard
 ---
 
 # Spider Climb, Communal

@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Analyze Dweomer"
     tags: [spell-level/alchemist-6, spell-level/bard-6, spell-level/occultist-6, spell-level/psychic-6, spell-level/skald-6, spell-level/sorcerer-wizard-6, spell-level/spiritualist-6, spell-level/witch-6, school/divination]
+    action-type: standard
 ---
 
 # Analyze Dweomer

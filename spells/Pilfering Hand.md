@@ -31,6 +31,7 @@ cards:
     base: spell
     name: "Pilfering Hand"
     tags: [spell-level/bard-2, spell-level/cleric-2, spell-level/magus-2, spell-level/medium-2, spell-level/mesmerist-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/spiritualist-2, school/evocation, force]
+    action-type: standard
 ---
 
 # Pilfering Hand

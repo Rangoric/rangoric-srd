@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Spear of Purity"
     tags: [spell-level/cleric-2, good, school/evocation]
+    action-type: standard
 ---
 
 # Spear of Purity

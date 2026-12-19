@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Escaping Ward"
     tags: [spell-level/bard-2, spell-level/hunter-2, spell-level/inquisitor-2, spell-level/magus-2, spell-level/ranger-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, school/abjuration]
+    action-type: standard
 ---
 
 # Escaping Ward

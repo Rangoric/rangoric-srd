@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Corrosive Touch"
     tags: [spell-level/bloodrager-1, spell-level/magus-1, spell-level/sorcerer-wizard-1, spell-level/summoner-1, school/conjuration, subschool/creation, acid]
+    action-type: standard
 ---
 
 # Corrosive Touch

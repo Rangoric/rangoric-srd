@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Veil of Frost"
     tags: [spell-level/sorcerer-wizard-1, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Veil of Frost

@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Wall of Nausea"
     tags: [spell-level/bard-3, spell-level/psychic-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, school/illusion, subschool/pattern, mind-affecting]
+    action-type: standard
 ---
 
 # Wall of Nausea

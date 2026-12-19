@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Temporal Stasis"
     tags: [spell-level/psychic-8, spell-level/sorcerer-wizard-8, school/transmutation]
+    action-type: standard
 ---
 
 # Temporal Stasis

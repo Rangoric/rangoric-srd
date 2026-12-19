@@ -19,6 +19,7 @@ cards:
     base: spell
     name: "Virtuoso Performance"
     tags: [spell-level/bard-4, spell-level/skald-4, school/transmutation]
+    action-type: standard
 ---
 
 # Virtuoso Performance

@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Fey Gate"
     tags: [spell-level/bard-6, spell-level/cleric-8, spell-level/druid-8, spell-level/skald-6, spell-level/sorcerer-wizard-8, spell-level/summoner-6, spell-level/witch-8, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Fey Gate

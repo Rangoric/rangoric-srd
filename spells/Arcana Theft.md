@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Arcana Theft"
     tags: [spell-level/magus-4, spell-level/psychic-5, school/abjuration]
+    action-type: standard
 ---
 
 # Arcana Theft

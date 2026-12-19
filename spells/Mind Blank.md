@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Mind Blank"
     tags: [spell-level/psychic-7, spell-level/sorcerer-wizard-8, spell-level/witch-8, school/abjuration]
+    action-type: standard
 ---
 
 # Mind Blank

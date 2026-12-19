@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Animate Plants"
     tags: [spell-level/druid-7, spell-level/shaman-7, school/transmutation]
+    action-type: standard
 ---
 
 # Animate Plants

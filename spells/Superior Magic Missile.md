@@ -17,6 +17,7 @@ cards:
     base: spell
     name: "Superior Magic Missile"
     tags: [spell-level/sorcerer-wizard-6, school/evocation, force]
+    action-type: standard
 ---
 
 # Superior Magic Missile

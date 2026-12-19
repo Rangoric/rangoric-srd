@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Veil of Positive Energy"
     tags: [spell-level/paladin-1, good, school/abjuration]
+    action-type: standard
 ---
 
 # Veil of Positive Energy

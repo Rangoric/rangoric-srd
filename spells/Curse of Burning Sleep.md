@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Curse of Burning Sleep"
     tags: [spell-level/psychic-4, spell-level/shaman-4, spell-level/sorcerer-wizard-4, spell-level/witch-4, school/transmutation, curse, fire]
+    action-type: standard
 ---
 
 # Curse of Burning Sleep

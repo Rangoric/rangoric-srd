@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Command Undead"
     tags: [spell-level/sorcerer-wizard-2, school/necromancy]
+    action-type: standard
 ---
 
 # Command Undead

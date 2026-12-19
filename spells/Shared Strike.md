@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Shared Strike"
     tags: [spell-level/sorcerer-wizard-1, school/transmutation]
+    action-type: standard
 ---
 
 # Shared Strike

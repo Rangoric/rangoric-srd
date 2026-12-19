@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Familiar Melding"
     tags: [spell-level/shaman-4, spell-level/sorcerer-wizard-4, spell-level/witch-4, school/necromancy]
+    action-type: standard
 ---
 
 # Familiar Melding

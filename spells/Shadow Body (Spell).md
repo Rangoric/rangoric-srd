@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Shadow Body"
     tags: [spell-level/sorcerer-wizard-7, spell-level/spiritualist-5, spell-level/witch-7, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Shadow Body

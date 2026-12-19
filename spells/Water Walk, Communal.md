@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Water Walk, Communal"
     tags: [spell-level/cleric-4, spell-level/hunter-4, spell-level/psychic-4, spell-level/ranger-4, school/transmutation, water]
+    action-type: standard
 ---
 
 # Water Walk, Communal

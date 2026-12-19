@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Spawn Ward"
     tags: [spell-level/cleric-5, spell-level/inquisitor-5, school/necromancy]
+    action-type: standard
 ---
 
 # Spawn Ward

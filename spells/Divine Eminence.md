@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Divine Eminence"
     tags: [spell-level/cleric-4, school/transmutation]
+    action-type: standard
 ---
 
 # Divine Eminence

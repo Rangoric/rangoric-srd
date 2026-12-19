@@ -18,6 +18,7 @@ cards:
     base: spell
     name: "Alchemical Allocation"
     tags: [spell-level/alchemist-2, school/transmutation]
+    action-type: standard
 ---
 
 # Alchemical Allocation

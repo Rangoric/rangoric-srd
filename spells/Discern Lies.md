@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Discern Lies"
     tags: [spell-level/alchemist-4, spell-level/cleric-4, spell-level/inquisitor-4, spell-level/medium-3, spell-level/paladin-3, spell-level/psychic-4, spell-level/witch-4, school/divination]
+    action-type: standard
 ---
 
 # Discern Lies

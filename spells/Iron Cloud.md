@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Iron Cloud"
     tags: [spell-level/sorcerer-wizard-5, school/conjuration, subschool/creation, cold-iron]
+    action-type: standard
 ---
 
 # Iron Cloud

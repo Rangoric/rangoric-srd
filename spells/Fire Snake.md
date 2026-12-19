@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Fire Snake"
     tags: [spell-level/druid-5, spell-level/hunter-5, spell-level/magus-5, spell-level/occultist-5, spell-level/sorcerer-wizard-5, school/evocation, fire]
+    action-type: standard
 ---
 
 # Fire Snake

@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Counterbalancing Aura"
     tags: [spell-level/cleric-8, school/abjuration]
+    action-type: standard
 ---
 
 # Counterbalancing Aura

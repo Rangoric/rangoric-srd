@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Fey Decree"
     tags: [spell-level/cleric-7, spell-level/druid-7, spell-level/sorcerer-wizard-8, school/evocation, sonic]
+    action-type: standard
 ---
 
 # Fey Decree

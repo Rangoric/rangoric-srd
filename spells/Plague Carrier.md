@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Plague Carrier"
     tags: [spell-level/cleric-4, spell-level/druid-4, spell-level/hunter-4, spell-level/sorcerer-wizard-5, spell-level/witch-5, evil, school/necromancy, disease]
+    action-type: standard
 ---
 
 # Plague Carrier

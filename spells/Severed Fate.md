@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Severed Fate"
     tags: [spell-level/cleric-3, spell-level/witch-2, school/enchantment]
+    action-type: standard
 ---
 
 # Severed Fate

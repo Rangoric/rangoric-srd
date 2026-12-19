@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Aggressive Thundercloud"
     tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/magus-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/evocation, electricity]
+    action-type: standard
 ---
 
 # Aggressive Thundercloud

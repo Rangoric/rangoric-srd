@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Shadow Claws"
     tags: [spell-level/antipaladin-1, spell-level/bard-2, spell-level/bloodrager-2, spell-level/magus-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/spiritualist-2, school/illusion, subschool/shadow, shadow]
+    action-type: standard
 ---
 
 # Shadow Claws

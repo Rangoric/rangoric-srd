@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Mirror Polish"
     tags: [spell-level/occultist-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/transmutation]
+    action-type: standard
 ---
 
 # Mirror Polish

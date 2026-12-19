@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Aspect of the Wolf"
     tags: [spell-level/druid-5, spell-level/hunter-4, spell-level/ranger-4, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Aspect of the Wolf

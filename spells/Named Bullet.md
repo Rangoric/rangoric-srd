@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Named Bullet"
     tags: [spell-level/hunter-3, spell-level/inquisitor-4, spell-level/psychic-4, spell-level/ranger-3, spell-level/sorcerer-wizard-4, spell-level/witch-4, school/divination]
+    action-type: standard
 ---
 
 # Named Bullet

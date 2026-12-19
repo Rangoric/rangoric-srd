@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Fly, Mass"
     tags: [spell-level/psychic-7, spell-level/sorcerer-wizard-7, school/transmutation]
+    action-type: standard
 ---
 
 # Fly, Mass

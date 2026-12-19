@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Dweomerclaws"
     tags: [spell-level/sorcerer-wizard-3, school/evocation]
+    action-type: standard
 ---
 
 # Dweomerclaws

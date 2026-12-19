@@ -11,6 +11,7 @@ cards:
   - id: ki-power-elemental-burst
     name: "Elemental Burst"
     tags: [option-type/ki-power, ki-power-level/18, unique, action]
+    action-type: standard
     prerequisites:
       - query: query-card-by-id
         query-params:

@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Rally Point"
     tags: [spell-level/paladin-1, good, school/enchantment, subschool/compulsion, emotion, mind-affecting]
+    action-type: standard
 ---
 
 # Rally Point

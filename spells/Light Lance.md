@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Light Lance"
     tags: [spell-level/paladin-2, good, school/evocation, light]
+    action-type: standard
 ---
 
 # Light Lance

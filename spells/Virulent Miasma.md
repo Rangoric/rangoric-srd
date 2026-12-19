@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Virulent Miasma"
     tags: [spell-level/antipaladin-2, spell-level/bloodrager-3, spell-level/druid-3, spell-level/hunter-3, spell-level/sorcerer-wizard-3, school/necromancy]
+    action-type: standard
 ---
 
 # Virulent Miasma

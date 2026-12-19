@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Spell Immunity, Communal"
     tags: [spell-level/cleric-5, spell-level/inquisitor-5, spell-level/occultist-5, spell-level/psychic-5, school/abjuration]
+    action-type: standard
 ---
 
 # Spell Immunity, Communal

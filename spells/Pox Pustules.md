@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Pox Pustules"
     tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/witch-2, school/necromancy, disease]
+    action-type: standard
 ---
 
 # Pox Pustules

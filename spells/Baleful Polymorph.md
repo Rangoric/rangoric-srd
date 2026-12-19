@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Baleful Polymorph"
     tags: [spell-level/druid-5, spell-level/hunter-5, spell-level/magus-5, spell-level/shaman-5, spell-level/sorcerer-wizard-5, spell-level/summoner-4, spell-level/witch-5, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Baleful Polymorph

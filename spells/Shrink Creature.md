@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Shrink Creature"
     tags: [spell-level/sorcerer-wizard-3, school/transmutation]
+    action-type: standard
 ---
 
 # Shrink Creature

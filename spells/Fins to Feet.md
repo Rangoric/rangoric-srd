@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Fins to Feet"
     tags: [spell-level/druid-3, spell-level/hunter-3, spell-level/shaman-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/transmutation, subschool/polymorph]
+    action-type: standard
 ---
 
 # Fins to Feet

@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Catatonia"
     tags: [spell-level/alchemist-2, spell-level/bard-2, spell-level/cleric-3, spell-level/medium-2, spell-level/mesmerist-2, spell-level/psychic-3, spell-level/skald-2, spell-level/sorcerer-wizard-3, spell-level/spiritualist-2, spell-level/witch-3, school/necromancy]
+    action-type: standard
 ---
 
 # Catatonia

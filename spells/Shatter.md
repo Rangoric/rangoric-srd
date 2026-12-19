@@ -33,6 +33,7 @@ cards:
     base: spell
     name: "Shatter"
     tags: [spell-level/bard-2, spell-level/bloodrager-2, spell-level/cleric-2, spell-level/magus-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, school/evocation, sonic]
+    action-type: standard
 ---
 
 # Shatter

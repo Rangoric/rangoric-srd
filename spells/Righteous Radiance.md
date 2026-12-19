@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Righteous Radiance"
     tags: [spell-level/cleric-2, spell-level/paladin-2, school/evocation]
+    action-type: standard
 ---
 
 # Righteous Radiance

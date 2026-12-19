@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Flaming Sphere, Greater"
     tags: [spell-level/bloodrager-4, spell-level/druid-4, spell-level/hunter-4, spell-level/magus-4, spell-level/occultist-4, spell-level/sorcerer-wizard-4, school/evocation, fire]
+    action-type: standard
 ---
 
 # Flaming Sphere, Greater

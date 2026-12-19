@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Haunting Choir"
     tags: [spell-level/bard-3, spell-level/mesmerist-3, spell-level/skald-3, school/necromancy, mind-affecting, pain]
+    action-type: standard
 ---
 
 # Haunting Choir

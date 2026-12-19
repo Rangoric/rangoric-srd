@@ -129,6 +129,7 @@ cards:
   - id: transmutation-telekinetic-fist
     name: "Telekinetic Fist"
     tags: [arcane-school-power, action]
+    action-type: standard
     scalars:
       - id: uses-spent
         max: query-arcane-school-power-uses

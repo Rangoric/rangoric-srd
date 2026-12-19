@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Flashfire"
     tags: [spell-level/druid-3, spell-level/hunter-3, school/evocation, fire]
+    action-type: standard
 ---
 
 # Flashfire

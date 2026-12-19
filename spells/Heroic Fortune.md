@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Heroic Fortune"
     tags: [spell-level/alchemist-2, spell-level/bard-2, spell-level/cleric-2, spell-level/paladin-3, spell-level/skald-2, school/evocation]
+    action-type: standard
 ---
 
 # Heroic Fortune

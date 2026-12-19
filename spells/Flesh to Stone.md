@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Flesh to Stone"
     tags: [spell-level/magus-6, spell-level/shaman-6, spell-level/sorcerer-wizard-6, spell-level/witch-6, school/transmutation]
+    action-type: standard
 ---
 
 # Flesh to Stone

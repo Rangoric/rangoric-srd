@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Endure Elements, Communal"
     tags: [spell-level/alchemist-3, spell-level/cleric-2, spell-level/druid-2, spell-level/hunter-2, spell-level/paladin-2, spell-level/psychic-2, spell-level/ranger-2, spell-level/sorcerer-wizard-2, school/abjuration]
+    action-type: standard
 ---
 
 # Endure Elements, Communal

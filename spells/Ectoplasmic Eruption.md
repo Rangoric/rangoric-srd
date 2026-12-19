@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Ectoplasmic Eruption"
     tags: [spell-level/psychic-7, spell-level/spiritualist-6, school/evocation]
+    action-type: standard
 ---
 
 # Ectoplasmic Eruption

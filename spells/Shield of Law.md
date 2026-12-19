@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Shield of Law"
     tags: [spell-level/cleric-8, lawful, school/abjuration]
+    action-type: standard
 ---
 
 # Shield of Law

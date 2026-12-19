@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Magic Missile"
     tags: [spell-level/bloodrager-1, spell-level/magus-1, spell-level/psychic-1, spell-level/sorcerer-wizard-1, school/evocation, force]
+    action-type: standard
 ---
 
 # Magic Missile

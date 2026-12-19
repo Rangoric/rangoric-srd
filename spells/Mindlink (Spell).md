@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Mindlink"
     tags: [spell-level/medium-1, spell-level/mesmerist-1, spell-level/occultist-1, spell-level/psychic-1, spell-level/sorcerer-wizard-1, spell-level/spiritualist-1, school/divination, mind-affecting]
+    action-type: standard
 ---
 
 # Mindlink

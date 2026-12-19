@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Faerie Fire"
     tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/mesmerist-1, school/evocation, light]
+    action-type: standard
 ---
 
 # Faerie Fire

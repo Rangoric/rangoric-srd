@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Nauseating Dart"
     tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/witch-1, school/conjuration, subschool/creation, poison]
+    action-type: standard
 ---
 
 # Nauseating Dart

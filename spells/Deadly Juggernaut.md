@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Deadly Juggernaut"
     tags: [spell-level/antipaladin-3, spell-level/cleric-3, spell-level/inquisitor-3, spell-level/paladin-3, school/necromancy, death]
+    action-type: standard
 ---
 
 # Deadly Juggernaut

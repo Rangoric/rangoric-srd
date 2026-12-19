@@ -30,6 +30,7 @@ cards:
     base: spell
     name: "Ant Haul, Communal"
     tags: [spell-level/alchemist-2, spell-level/cleric-2, spell-level/druid-2, spell-level/hunter-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/ranger-2, spell-level/sorcerer-wizard-2, spell-level/summoner-2, school/transmutation]
+    action-type: standard
 ---
 
 # Ant Haul, Communal

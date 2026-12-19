@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Cone of Cold"
     tags: [spell-level/magus-5, spell-level/occultist-5, spell-level/shaman-6, spell-level/sorcerer-wizard-5, spell-level/witch-6, school/evocation, cold]
+    action-type: standard
 ---
 
 # Cone of Cold

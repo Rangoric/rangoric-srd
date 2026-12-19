@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Divide Mind"
     tags: [spell-level/psychic-9, school/enchantment, mind-affecting]
+    action-type: standard
 ---
 
 # Divide Mind

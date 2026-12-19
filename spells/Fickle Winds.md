@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Fickle Winds"
     tags: [spell-level/cleric-5, spell-level/druid-5, spell-level/hunter-3, spell-level/ranger-3, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, school/transmutation, air]
+    action-type: standard
 ---
 
 # Fickle Winds

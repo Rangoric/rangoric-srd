@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Old Salt’s Curse"
     tags: [spell-level/druid-5, spell-level/hunter-5, spell-level/mesmerist-4, spell-level/witch-5, school/necromancy, curse]
+    action-type: standard
 ---
 
 # Old Salt’s Curse

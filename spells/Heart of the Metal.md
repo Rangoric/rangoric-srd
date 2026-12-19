@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Heart of the Metal"
     tags: [spell-level/magus-3, spell-level/occultist-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/transmutation, earth]
+    action-type: standard
 ---
 
 # Heart of the Metal

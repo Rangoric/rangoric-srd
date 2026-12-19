@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Stinking Cloud"
     tags: [spell-level/bloodrager-3, spell-level/magus-3, spell-level/shaman-3, spell-level/sorcerer-wizard-3, spell-level/summoner-3, spell-level/witch-3, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Stinking Cloud

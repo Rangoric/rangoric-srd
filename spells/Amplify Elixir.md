@@ -18,6 +18,7 @@ cards:
     base: spell
     name: "Amplify Elixir"
     tags: [spell-level/alchemist-3, school/transmutation]
+    action-type: standard
 ---
 
 # Amplify Elixir

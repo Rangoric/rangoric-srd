@@ -30,6 +30,7 @@ cards:
     base: spell
     name: "Delay Disease"
     tags: [spell-level/alchemist-2, spell-level/cleric-2, spell-level/druid-2, spell-level/hunter-2, spell-level/inquisitor-2, spell-level/mesmerist-2, spell-level/paladin-2, spell-level/ranger-2, spell-level/witch-1, school/conjuration, subschool/healing]
+    action-type: standard
 ---
 
 # Delay Disease

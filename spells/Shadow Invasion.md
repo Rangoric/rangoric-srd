@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Shadow Invasion"
     tags: [spell-level/magus-4, spell-level/sorcerer-wizard-4, spell-level/summoner-4, school/conjuration, subschool/summoning]
+    action-type: standard
 ---
 
 # Shadow Invasion

@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Protective Spirit"
     tags: [spell-level/hunter-2, spell-level/ranger-2, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Protective Spirit

@@ -30,6 +30,7 @@ cards:
     base: spell
     name: "Dragon’s Breath"
     tags: [spell-level/alchemist-4, spell-level/bloodrager-4, spell-level/magus-4, spell-level/sorcerer-wizard-4, school/evocation, acid, cold, electricity, fire]
+    action-type: standard
 ---
 
 # Dragon’s Breath

@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Feyform"
     tags: [spell-level/sorcerer-wizard-7, school/transmutation]
+    action-type: standard
 ---
 
 # Feyform

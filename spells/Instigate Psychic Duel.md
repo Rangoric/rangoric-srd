@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Instigate Psychic Duel"
     tags: [spell-level/medium-2, spell-level/mesmerist-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/spiritualist-2, school/illusion, subschool/phantasm, mind-affecting]
+    action-type: standard
 ---
 
 # Instigate Psychic Duel

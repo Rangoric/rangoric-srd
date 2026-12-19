@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Wall of Antimagic"
     tags: [spell-level/sorcerer-wizard-8, school/abjuration]
+    action-type: standard
 ---
 
 # Wall of Antimagic

@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Acid Pit"
     tags: [spell-level/sorcerer-wizard-4, spell-level/summoner-4, school/conjuration, subschool/creation, acid]
+    action-type: standard
 ---
 
 # Acid Pit

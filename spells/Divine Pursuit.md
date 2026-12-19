@@ -19,6 +19,7 @@ cards:
     base: spell
     name: "Divine Pursuit"
     tags: [spell-level/inquisitor-5, school/transmutation]
+    action-type: standard
 ---
 
 # Divine Pursuit

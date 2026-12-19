@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Moment of Prescience"
     tags: [spell-level/psychic-8, spell-level/sorcerer-wizard-8, spell-level/witch-8, school/divination]
+    action-type: standard
 ---
 
 # Moment of Prescience

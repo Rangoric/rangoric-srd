@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Imprisonment"
     tags: [spell-level/psychic-9, spell-level/sorcerer-wizard-9, school/abjuration]
+    action-type: standard
 ---
 
 # Imprisonment

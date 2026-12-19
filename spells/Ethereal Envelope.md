@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Ethereal Envelope"
     tags: [spell-level/psychic-5, spell-level/spiritualist-4, school/conjuration, subschool/teleportation]
+    action-type: standard
 ---
 
 # Ethereal Envelope

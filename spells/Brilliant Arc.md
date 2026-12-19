@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Brilliant Arc"
     tags: [spell-level/sorcerer-wizard-1, school/evocation, electricity]
+    action-type: standard
 ---
 
 # Brilliant Arc

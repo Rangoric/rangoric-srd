@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Arrow of Law"
     tags: [spell-level/cleric-2, spell-level/paladin-2, lawful, school/evocation]
+    action-type: standard
 ---
 
 # Arrow of Law

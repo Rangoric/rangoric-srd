@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Blessing of Courage and Life"
     tags: [spell-level/cleric-2, spell-level/paladin-2, school/conjuration, subschool/healing, emotion]
+    action-type: standard
 ---
 
 # Blessing of Courage and Life

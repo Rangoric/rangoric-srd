@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Mutagenic Touch"
     tags: [spell-level/alchemist-4, school/transmutation]
+    action-type: standard
 ---
 
 # Mutagenic Touch

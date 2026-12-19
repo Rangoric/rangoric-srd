@@ -19,6 +19,7 @@ cards:
     base: spell
     name: "Mage’s Lucubration"
     tags: [spell-level/sorcerer-wizard-6, school/transmutation]
+    action-type: standard
 ---
 
 # Mage’s Lucubration

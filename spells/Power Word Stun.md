@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Power Word Stun"
     tags: [spell-level/psychic-8, spell-level/sorcerer-wizard-8, spell-level/witch-8, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Power Word Stun

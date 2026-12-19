@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Miracle"
     tags: [spell-level/cleric-9, school/evocation]
+    action-type: standard
 ---
 
 # Miracle

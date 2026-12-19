@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Anticipate Thoughts"
     tags: [spell-level/bard-2, spell-level/inquisitor-2, spell-level/magus-2, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/divination, mind-affecting]
+    action-type: standard
 ---
 
 # Anticipate Thoughts

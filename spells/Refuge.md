@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Refuge"
     tags: [spell-level/cleric-7, spell-level/psychic-8, spell-level/sorcerer-wizard-9, spell-level/witch-9, school/conjuration, subschool/teleportation]
+    action-type: standard
 ---
 
 # Refuge

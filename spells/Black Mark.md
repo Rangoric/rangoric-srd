@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Black Mark"
     tags: [spell-level/druid-7, spell-level/witch-7, school/necromancy, curse, fear]
+    action-type: standard
 ---
 
 # Black Mark

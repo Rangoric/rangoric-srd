@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Blessing of Fervor"
     tags: [spell-level/cleric-4, school/transmutation]
+    action-type: standard
 ---
 
 # Blessing of Fervor

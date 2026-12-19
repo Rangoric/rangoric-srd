@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Borrow Skill"
     tags: [spell-level/bard-1, spell-level/medium-1, spell-level/psychic-1, spell-level/skald-1, school/transmutation]
+    action-type: standard
 ---
 
 # Borrow Skill

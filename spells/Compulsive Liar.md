@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Compulsive Liar"
     tags: [spell-level/bard-1, spell-level/mesmerist-1, spell-level/psychic-2, spell-level/skald-1, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Compulsive Liar

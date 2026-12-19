@@ -13,6 +13,7 @@ cards:
   - id: ninja-trick-shadow-split
     name: "Shadow Split"
     tags: [option-type/ninja-trick, master-ninja-trick, unique, action]
+    action-type: standard
     recoil:
       - spend: ki-spent
         of-tags: ki-pool

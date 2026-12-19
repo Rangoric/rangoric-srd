@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Dress Corpse"
     tags: [spell-level/cleric-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/necromancy]
+    action-type: standard
 ---
 
 # Dress Corpse

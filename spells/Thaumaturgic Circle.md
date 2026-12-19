@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Thaumaturgic Circle"
     tags: [spell-level/cleric-4, spell-level/inquisitor-4, spell-level/medium-3, spell-level/occultist-3, spell-level/sorcerer-wizard-4, spell-level/summoner-4, school/abjuration]
+    action-type: standard
 ---
 
 # Thaumaturgic Circle

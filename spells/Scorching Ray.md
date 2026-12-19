@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Scorching Ray"
     tags: [spell-level/bloodrager-2, spell-level/magus-2, spell-level/sorcerer-wizard-2, school/evocation, fire]
+    action-type: standard
 ---
 
 # Scorching Ray

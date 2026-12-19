@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Air Walk"
     tags: [spell-level/alchemist-4, spell-level/cleric-4, spell-level/druid-4, spell-level/hunter-4, spell-level/occultist-4, school/transmutation, air]
+    action-type: standard
 ---
 
 # Air Walk

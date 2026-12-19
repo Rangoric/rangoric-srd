@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Retribution"
     tags: [spell-level/inquisitor-3, evil, school/necromancy, pain]
+    action-type: standard
 ---
 
 # Retribution

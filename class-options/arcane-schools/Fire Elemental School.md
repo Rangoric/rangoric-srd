@@ -48,6 +48,7 @@ cards:
   - id: fire-fire-jet
     name: "Fire Jet"
     tags: [arcane-school-power, action]
+    action-type: standard
     target: area
     scalars:
       - id: uses-spent

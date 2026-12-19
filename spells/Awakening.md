@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Awakening"
     tags: [spell-level/cleric-1, spell-level/druid-2, spell-level/hunter-2, spell-level/sorcerer-wizard-2, school/enchantment]
+    action-type: standard
 ---
 
 # Awakening

@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Stumble Gap"
     tags: [spell-level/sorcerer-wizard-1, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Stumble Gap

@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Repair Undead"
     tags: [spell-level/sorcerer-wizard-1, school/necromancy]
+    action-type: standard
 ---
 
 # Repair Undead

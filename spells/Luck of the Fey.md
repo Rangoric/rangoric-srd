@@ -33,6 +33,7 @@ cards:
     base: spell
     name: "Luck of the Fey"
     tags: [spell-level/bard-3, spell-level/cleric-3, spell-level/druid-3, spell-level/fey-prankster-3, spell-level/hunter-3, spell-level/mortal-slayer-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Luck of the Fey

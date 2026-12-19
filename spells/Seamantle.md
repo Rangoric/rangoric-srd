@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Seamantle"
     tags: [spell-level/druid-8, spell-level/sorcerer-wizard-8, school/conjuration, subschool/creation, water]
+    action-type: standard
 ---
 
 # Seamantle

@@ -12,6 +12,7 @@ cards:
   - id: action-attack
     name: "Attack"
     tags: [action]
+    action-type: standard
     do:
       - id: hit
         attack: equipped
@@ -112,9 +113,15 @@ cards:
             query-params:
               id: shield-hand-used
             maximum: 0
+  - id: action-move
+    name: "Move"
+    tags: [action]
+    action-type: move
+    # How far a move action goes is `query-speed`'s answer, in feet; the game moves the actor itself.
   - id: action-stand-up
     name: "Stand Up"
     tags: [action]
+    action-type: move
     recoil:
       - remove-card: prone
   - id: action-drop-prone

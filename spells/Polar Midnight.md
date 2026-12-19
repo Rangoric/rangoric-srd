@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Polar Midnight"
     tags: [spell-level/cleric-9, spell-level/druid-9, spell-level/shaman-9, spell-level/witch-9, school/transmutation, cold, darkness]
+    action-type: standard
 ---
 
 # Polar Midnight

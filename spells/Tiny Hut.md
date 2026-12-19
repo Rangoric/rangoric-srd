@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Tiny Hut"
     tags: [spell-level/bard-3, spell-level/occultist-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, school/evocation, force]
+    action-type: standard
 ---
 
 # Tiny Hut

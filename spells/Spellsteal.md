@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Spellsteal"
     tags: [spell-level/cleric-5, spell-level/psychic-5, spell-level/sorcerer-wizard-5, spell-level/witch-5, school/abjuration]
+    action-type: standard
 ---
 
 # Spellsteal

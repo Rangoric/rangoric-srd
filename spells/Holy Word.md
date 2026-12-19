@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Holy Word"
     tags: [spell-level/cleric-7, spell-level/inquisitor-6, good, school/evocation, sonic]
+    action-type: standard
 ---
 
 # Holy Word

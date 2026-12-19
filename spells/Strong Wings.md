@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Strong Wings"
     tags: [spell-level/bloodrager-1, spell-level/druid-1, spell-level/hunter-1, spell-level/ranger-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/transmutation]
+    action-type: standard
 ---
 
 # Strong Wings

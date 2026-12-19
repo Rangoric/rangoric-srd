@@ -31,6 +31,7 @@ cards:
     base: spell
     name: "Sleepwalking"
     tags: [spell-level/bard-4, spell-level/cleric-4, spell-level/druid-4, spell-level/hunter-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, school/enchantment, subschool/compulsion, mind-affecting, language-dependent]
+    action-type: standard
 ---
 
 # Sleepwalking

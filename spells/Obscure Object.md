@@ -30,6 +30,7 @@ cards:
     base: spell
     name: "Obscure Object"
     tags: [spell-level/bard-1, spell-level/cleric-3, spell-level/inquisitor-3, spell-level/mesmerist-1, spell-level/occultist-2, spell-level/psychic-2, spell-level/skald-1, spell-level/sorcerer-wizard-2, spell-level/spiritualist-3, school/abjuration]
+    action-type: standard
 ---
 
 # Obscure Object

@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Good Luck"
     tags: [spell-level/bard-1, spell-level/fey-prankster-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, school/enchantment, subschool/compulsion]
+    action-type: standard
 ---
 
 # Good Luck

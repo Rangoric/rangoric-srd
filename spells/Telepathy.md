@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Telepathy"
     tags: [spell-level/medium-4, spell-level/mesmerist-4, spell-level/psychic-5, spell-level/sorcerer-wizard-6, spell-level/spiritualist-6, school/divination, mind-affecting]
+    action-type: standard
 ---
 
 # Telepathy

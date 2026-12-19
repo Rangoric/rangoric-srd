@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Fiery Body"
     tags: [spell-level/sorcerer-wizard-9, school/transmutation, fire]
+    action-type: standard
 ---
 
 # Fiery Body

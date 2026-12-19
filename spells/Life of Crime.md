@@ -31,6 +31,7 @@ cards:
     base: spell
     name: "Life of Crime"
     tags: [spell-level/antipaladin-4, spell-level/bard-6, spell-level/mesmerist-6, spell-level/psychic-8, spell-level/skald-6, spell-level/sorcerer-wizard-8, school/enchantment, subschool/compulsion, curse, mind-affecting]
+    action-type: standard
 ---
 
 # Life of Crime

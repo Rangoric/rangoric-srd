@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Arrow Eruption"
     tags: [spell-level/hunter-2, spell-level/ranger-2, spell-level/sorcerer-wizard-2, school/conjuration, subschool/creation]
+    action-type: standard
 ---
 
 # Arrow Eruption
