@@ -3,6 +3,23 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: fleet-of-foot
+    name: "Fleet of Foot"
+    tags: [feat, unique]
+    prerequisites:
+      - query: query-dexterity
+        minimum: 15
+        as-of: levels
+      - query: query-card-by-id
+        query-params:
+          id: run
+        count: 1
+        as-of: levels
+    effects:
+      - on: Run Direction Changes
+        type: untyped
+        magnitude: 1
 ---
 
 # Fleet of Foot

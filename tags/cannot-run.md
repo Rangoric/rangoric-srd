@@ -10,4 +10,4 @@ home: ["[[rangoric-srd/rules/Carrying, Movement, and Exploration|Carrying, Movem
 
 # cannot-run
 
-A card that keeps the character from running, such as [[rangoric-srd/rules/Special Abilities and Conditions#^entangled|Entangled]]. `query-can-run` reads it, so the character's run multiplier, and its running speed, is 0.
+A card that keeps the character from running, such as [[rangoric-srd/rules/Special Abilities and Conditions#^entangled|Entangled]], Fatigued, Exhausted, Blinded and Resting after Running ([[rangoric-srd/combat/Combat Actions|Combat Actions]]). `query-can-run` reads it, so the character's run multiplier, and its running speed, is 0.
