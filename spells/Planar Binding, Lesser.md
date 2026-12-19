@@ -28,6 +28,8 @@ cards:
     base: spell
     name: "Planar Binding, Lesser"
     tags: [spell-level/medium-4, spell-level/occultist-5, spell-level/psychic-5, spell-level/sorcerer-wizard-5, spell-level/summoner-5, school/conjuration, subschool/calling]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Planar Binding, Lesser

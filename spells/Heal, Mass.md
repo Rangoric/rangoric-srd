@@ -17,6 +17,7 @@ cards:
     base: spell
     name: "Heal, Mass"
     tags: [spell-level/cleric-9, spell-level/shaman-9, school/conjuration, subschool/healing]
+    action-type: standard
 ---
 
 # Heal, Mass

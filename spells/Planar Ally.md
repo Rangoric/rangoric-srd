@@ -18,6 +18,8 @@ cards:
     base: spell
     name: "Planar Ally"
     tags: [spell-level/cleric-6, spell-level/psychic-6, spell-level/shaman-6, school/conjuration, subschool/calling]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Planar Ally

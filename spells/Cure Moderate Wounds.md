@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Cure Moderate Wounds"
     tags: [spell-level/alchemist-2, spell-level/bard-2, spell-level/cleric-2, spell-level/druid-3, spell-level/faerie-hunter-3, spell-level/hunter-3, spell-level/inquisitor-2, spell-level/mortal-slayer-2, spell-level/occultist-2, spell-level/paladin-3, spell-level/ranger-3, spell-level/shaman-2, spell-level/skald-2, spell-level/spiritualist-2, spell-level/totem-mage-3, spell-level/witch-2, school/conjuration, subschool/healing]
+    action-type: standard
 ---
 
 # Cure Moderate Wounds

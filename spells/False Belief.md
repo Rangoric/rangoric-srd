@@ -27,6 +27,8 @@ cards:
     base: spell
     name: "False Belief"
     tags: [spell-level/bard-2, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/skald-2, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: full
+    action-rounds: 100
 ---
 
 # False Belief

@@ -17,6 +17,7 @@ cards:
     base: spell
     name: "Wizard’s Light"
     tags: [spell-level/bard-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, school/divination]
+    action-type: standard
 ---
 
 # Wizard’s Light

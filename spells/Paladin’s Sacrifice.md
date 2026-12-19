@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Paladin’s Sacrifice"
     tags: [spell-level/paladin-2, school/abjuration]
+    action-type: immediate
 ---
 
 # Paladin’s Sacrifice

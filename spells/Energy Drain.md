@@ -15,6 +15,7 @@ cards:
     base: spell
     name: "Energy Drain"
     tags: [spell-level/cleric-9, spell-level/shaman-9, spell-level/sorcerer-wizard-9, school/necromancy]
+    action-type: standard
 ---
 
 # Energy Drain

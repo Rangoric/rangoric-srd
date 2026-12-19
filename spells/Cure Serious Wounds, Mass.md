@@ -16,6 +16,7 @@ cards:
     base: spell
     name: "Cure Serious Wounds, Mass"
     tags: [spell-level/cleric-7, spell-level/druid-8, spell-level/shaman-7, spell-level/witch-8, school/conjuration, subschool/healing]
+    action-type: standard
 ---
 
 # Cure Serious Wounds, Mass

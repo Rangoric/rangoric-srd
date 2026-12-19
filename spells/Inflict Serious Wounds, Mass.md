@@ -14,6 +14,7 @@ cards:
     base: spell
     name: "Inflict Serious Wounds, Mass"
     tags: [spell-level/cleric-7, spell-level/shaman-7, spell-level/witch-8, school/necromancy]
+    action-type: standard
 ---
 
 # Inflict Serious Wounds, Mass

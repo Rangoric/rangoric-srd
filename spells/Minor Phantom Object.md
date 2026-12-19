@@ -26,6 +26,8 @@ cards:
     base: spell
     name: "Minor Phantom Object"
     tags: [spell-level/mesmerist-4, spell-level/psychic-4, spell-level/sorcerer-wizard-4, school/illusion, subschool/figment, mind-affecting]
+    action-type: full
+    action-rounds: 10
 ---
 
 # Minor Phantom Object

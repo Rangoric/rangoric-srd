@@ -28,6 +28,8 @@ cards:
     base: spell
     name: "Remote Viewing"
     tags: [spell-level/medium-4, spell-level/occultist-5, spell-level/psychic-5, spell-level/spiritualist-5, school/divination, subschool/scrying]
+    action-type: full
+    action-rounds: 600
 ---
 
 # Remote Viewing

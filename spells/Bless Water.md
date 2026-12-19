@@ -26,6 +26,8 @@ cards:
     base: spell
     name: "Bless Water"
     tags: [spell-level/cleric-1, spell-level/inquisitor-1, spell-level/paladin-1, good, school/transmutation]
+    action-type: full
+    action-rounds: 10
 ---
 
 # Bless Water

@@ -25,6 +25,8 @@ cards:
     base: spell
     name: "Campfire Lullaby"
     tags: [spell-level/bard-5, spell-level/skald-5, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Campfire Lullaby

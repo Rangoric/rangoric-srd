@@ -17,6 +17,7 @@ cards:
     base: spell
     name: "Magic Boulder"
     tags: [spell-level/cleric-2, spell-level/druid-2, spell-level/hunter-2, school/transmutation, earth]
+    action-type: standard
 ---
 
 # Magic Boulder

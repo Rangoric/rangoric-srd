@@ -23,6 +23,8 @@ cards:
     base: spell
     name: "Crown Of Glory"
     tags: [school/evocation]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Crown Of Glory

@@ -19,6 +19,7 @@ cards:
     base: spell
     name: "Etherealness"
     tags: [spell-level/cleric-9, spell-level/psychic-8, spell-level/shaman-9, spell-level/sorcerer-wizard-9, school/transmutation]
+    action-type: standard
 ---
 
 # Etherealness

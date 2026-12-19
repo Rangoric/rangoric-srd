@@ -25,6 +25,8 @@ cards:
     base: spell
     name: "Summon Monster IV"
     tags: [spell-level/antipaladin-4, spell-level/bard-4, spell-level/cleric-4, spell-level/medium-3, spell-level/psychic-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, spell-level/spiritualist-4, spell-level/summoner-3, spell-level/witch-4, school/conjuration, subschool/summoning]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Summon Monster IV

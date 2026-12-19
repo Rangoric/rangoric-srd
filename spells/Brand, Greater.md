@@ -23,6 +23,8 @@ cards:
     base: spell
     name: "Brand, Greater"
     tags: [spell-level/inquisitor-4, school/transmutation, curse]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Brand, Greater

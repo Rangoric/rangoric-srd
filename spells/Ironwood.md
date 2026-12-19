@@ -24,6 +24,8 @@ cards:
     base: spell
     name: "Ironwood"
     tags: [spell-level/druid-6, spell-level/hunter-6, spell-level/occultist-6, school/transmutation]
+    action-type: full
+    action-rounds: varies
 ---
 
 # Ironwood

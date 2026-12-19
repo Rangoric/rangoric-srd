@@ -17,6 +17,8 @@ cards:
     base: spell
     name: "Create Greater Undead"
     tags: [spell-level/cleric-8, spell-level/shaman-8, spell-level/sorcerer-wizard-8, evil, school/necromancy]
+    action-type: full
+    action-rounds: 600
 ---
 
 # Create Greater Undead

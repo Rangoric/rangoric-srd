@@ -13,6 +13,7 @@ cards:
   - id: ninja-trick-ventriloquism
     name: "Ventriloquism"
     tags: [option-type/ninja-trick, unique, action]
+    action-type: swift
     recoil:
       - spend: ki-spent
         of-tags: ki-pool

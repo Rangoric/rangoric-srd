@@ -24,6 +24,8 @@ cards:
     base: spell
     name: "Imbue with Spell Ability"
     tags: [spell-level/cleric-4, spell-level/shaman-4, spell-level/spiritualist-4, school/evocation]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Imbue with Spell Ability

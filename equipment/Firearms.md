@@ -81,6 +81,7 @@ cards:
   - id: action-load-early-two-handed-firearm # a full action for each barrel, and it provokes (neither is carded yet: a full action has no type yet)
     name: "Load One Barrel"
     tags: [action]
+    action-type: full
     recoil:
       - load-rounds: 1
         round-card: nonproficient-load

@@ -24,6 +24,8 @@ cards:
     base: spell
     name: "Clone"
     tags: [spell-level/sorcerer-wizard-8, spell-level/witch-8, school/necromancy]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Clone

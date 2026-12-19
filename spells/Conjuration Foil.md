@@ -29,6 +29,7 @@ cards:
     base: spell
     name: "Conjuration Foil"
     tags: [spell-level/bard-4, spell-level/magus-3, spell-level/medium-4, spell-level/occultist-4, spell-level/psychic-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, spell-level/spiritualist-4, spell-level/summoner-3, spell-level/witch-4, school/abjuration]
+    action-type: immediate
 ---
 
 # Conjuration Foil

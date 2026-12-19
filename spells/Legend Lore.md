@@ -30,6 +30,8 @@ cards:
     base: spell
     name: "Legend Lore"
     tags: [spell-level/bard-4, spell-level/inquisitor-6, spell-level/medium-4, spell-level/occultist-6, spell-level/psychic-6, spell-level/skald-4, spell-level/sorcerer-wizard-6, spell-level/spiritualist-6, spell-level/witch-6, school/divination]
+    action-type: full
+    action-rounds: varies
 ---
 
 # Legend Lore

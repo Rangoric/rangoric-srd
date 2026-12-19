@@ -19,6 +19,8 @@ cards:
     base: spell
     name: "Summon Monster VIII"
     tags: [spell-level/cleric-8, spell-level/psychic-8, spell-level/sorcerer-wizard-8, spell-level/summoner-6, spell-level/witch-8, school/conjuration, subschool/summoning]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Summon Monster VIII

@@ -17,6 +17,8 @@ cards:
     base: spell
     name: "Enlarge Person, Mass"
     tags: [spell-level/bloodrager-4, spell-level/magus-4, spell-level/psychic-4, spell-level/sorcerer-wizard-4, spell-level/summoner-4, school/transmutation]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Enlarge Person, Mass

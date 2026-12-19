@@ -22,6 +22,8 @@ cards:
     base: spell
     name: "Summon Froghemoth"
     tags: [spell-level/druid-9, school/conjuration, subschool/summoning]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Summon Froghemoth

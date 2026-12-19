@@ -28,6 +28,8 @@ cards:
     base: spell
     name: "Symbol of Healing"
     tags: [spell-level/cleric-3, spell-level/occultist-3, spell-level/paladin-4, spell-level/witch-4, school/conjuration, subschool/healing, death]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Symbol of Healing

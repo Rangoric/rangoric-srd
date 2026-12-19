@@ -27,6 +27,8 @@ cards:
     base: spell
     name: "Augury"
     tags: [spell-level/cleric-2, spell-level/medium-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/shaman-2, spell-level/spiritualist-2, spell-level/witch-2, school/divination]
+    action-type: full
+    action-rounds: 10
 ---
 
 # Augury

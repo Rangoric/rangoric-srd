@@ -13,6 +13,7 @@ cards:
   - id: ninja-trick-acrobatic-master
     name: "Acrobatic Master"
     tags: [option-type/ninja-trick, unique, action]
+    action-type: swift
     recoil:
       - spend: ki-spent
         of-tags: ki-pool

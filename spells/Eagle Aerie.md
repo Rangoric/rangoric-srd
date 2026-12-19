@@ -26,6 +26,8 @@ cards:
     base: spell
     name: "Eagle Aerie"
     tags: [spell-level/druid-6, spell-level/hunter-6, spell-level/summoner-6, good, school/conjuration, subschool/summoning]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Eagle Aerie

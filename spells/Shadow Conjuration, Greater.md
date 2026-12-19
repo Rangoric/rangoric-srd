@@ -13,6 +13,7 @@ cards:
     base: spell
     name: "Shadow Conjuration, Greater"
     tags: [spell-level/sorcerer-wizard-7, school/illusion, subschool/shadow]
+    action-type: standard
 ---
 
 # Shadow Conjuration, Greater

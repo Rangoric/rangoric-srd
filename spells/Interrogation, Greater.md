@@ -25,6 +25,8 @@ cards:
     base: spell
     name: "Interrogation, Greater"
     tags: [spell-level/inquisitor-4, spell-level/psychic-4, evil, school/necromancy, pain]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Interrogation, Greater

@@ -13,6 +13,7 @@ cards:
     base: spell
     name: "Antimagic Fog"
     tags: [spell-level/sorcerer-wizard-7, school/abjuration]
+    action-type: standard
 ---
 
 # Antimagic Fog

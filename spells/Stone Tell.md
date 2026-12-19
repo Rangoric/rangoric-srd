@@ -22,6 +22,8 @@ cards:
     base: spell
     name: "Stone Tell"
     tags: [spell-level/druid-6, spell-level/hunter-6, spell-level/psychic-6, spell-level/shaman-7, school/divination]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Stone Tell

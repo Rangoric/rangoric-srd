@@ -16,6 +16,8 @@ cards:
     base: spell
     name: "Resurrection"
     tags: [spell-level/cleric-7, spell-level/shaman-8, spell-level/witch-8, school/conjuration, subschool/healing]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Resurrection

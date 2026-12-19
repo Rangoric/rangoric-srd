@@ -16,6 +16,7 @@ cards:
     base: spell
     name: "Dimensional Manipulation"
     tags: [spell-level/sorcerer-wizard-3, school/transmutation, teleportation]
+    action-type: standard
 ---
 
 # Dimensional Manipulation

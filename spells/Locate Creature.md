@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Locate Creature"
     tags: [spell-level/bard-4, spell-level/faerie-hunter-4, spell-level/medium-3, spell-level/mesmerist-4, spell-level/mortal-slayer-4, spell-level/occultist-4, spell-level/psychic-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, spell-level/spiritualist-4, spell-level/summoner-4, spell-level/witch-4, school/divination]
+    action-type: standard
 ---
 
 # Locate Creature

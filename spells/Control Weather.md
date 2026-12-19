@@ -26,6 +26,8 @@ cards:
     base: spell
     name: "Control Weather"
     tags: [spell-level/cleric-7, spell-level/druid-7, spell-level/shaman-7, spell-level/sorcerer-wizard-7, spell-level/witch-7, school/transmutation]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Control Weather

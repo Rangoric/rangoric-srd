@@ -22,6 +22,8 @@ cards:
     base: spell
     name: "Soul Dagger"
     tags: [spell-level/sorcerer-wizard-9, school/necromancy]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Soul Dagger

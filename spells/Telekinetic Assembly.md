@@ -25,6 +25,8 @@ cards:
     base: spell
     name: "Telekinetic Assembly"
     tags: [spell-level/magus-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/sorcerer-wizard-2, school/transmutation]
+    action-type: full
+    action-rounds: 10
 ---
 
 # Telekinetic Assembly

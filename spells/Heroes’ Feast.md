@@ -25,6 +25,8 @@ cards:
     base: spell
     name: "Heroes’ Feast"
     tags: [spell-level/bard-6, spell-level/cleric-6, spell-level/inquisitor-6, spell-level/skald-6, school/conjuration, subschool/creation]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Heroes’ Feast

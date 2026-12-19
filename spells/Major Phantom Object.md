@@ -23,6 +23,8 @@ cards:
     base: spell
     name: "Major Phantom Object"
     tags: [spell-level/mesmerist-5, spell-level/psychic-5, spell-level/sorcerer-wizard-5, school/illusion, subschool/figment, mind-affecting]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Major Phantom Object

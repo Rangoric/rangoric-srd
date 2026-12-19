@@ -27,6 +27,8 @@ cards:
     base: spell
     name: "Create Mindscape"
     tags: [spell-level/medium-4, spell-level/mesmerist-4, spell-level/psychic-4, spell-level/sorcerer-wizard-5, school/illusion, subschool/phantasm, mind-affecting]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Create Mindscape

@@ -23,6 +23,8 @@ cards:
     base: spell
     name: "Contingency"
     tags: [spell-level/occultist-6, spell-level/psychic-6, spell-level/sorcerer-wizard-6, school/evocation]
+    action-type: full
+    action-rounds: varies
 ---
 
 # Contingency

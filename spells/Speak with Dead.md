@@ -29,6 +29,8 @@ cards:
     base: spell
     name: "Speak with Dead"
     tags: [spell-level/cleric-3, spell-level/inquisitor-3, spell-level/medium-2, spell-level/psychic-3, spell-level/shaman-3, spell-level/spiritualist-3, spell-level/witch-3, school/necromancy, language-dependent]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Speak with Dead

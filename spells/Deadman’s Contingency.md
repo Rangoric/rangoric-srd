@@ -27,6 +27,8 @@ cards:
     base: spell
     name: "Deadman’s Contingency"
     tags: [spell-level/bard-4, spell-level/cleric-4, spell-level/psychic-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, spell-level/witch-4, school/evocation]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Deadman’s Contingency

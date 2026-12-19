@@ -29,6 +29,8 @@ cards:
     base: spell
     name: "Phantom Steed"
     tags: [spell-level/bard-3, spell-level/bloodrager-3, spell-level/magus-3, spell-level/occultist-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, spell-level/spiritualist-2, spell-level/summoner-2, school/conjuration, subschool/creation]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Phantom Steed

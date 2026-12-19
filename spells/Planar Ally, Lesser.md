@@ -28,6 +28,8 @@ cards:
     base: spell
     name: "Planar Ally, Lesser"
     tags: [spell-level/cleric-4, spell-level/medium-3, spell-level/psychic-4, spell-level/shaman-4, school/conjuration, subschool/calling]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Planar Ally, Lesser

@@ -25,6 +25,8 @@ cards:
     base: spell
     name: "Summon Monster II"
     tags: [spell-level/antipaladin-2, spell-level/bard-2, spell-level/cleric-2, spell-level/medium-2, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/spiritualist-2, spell-level/summoner-2, spell-level/witch-2, school/conjuration, subschool/summoning]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Summon Monster II

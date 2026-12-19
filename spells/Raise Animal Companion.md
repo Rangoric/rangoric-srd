@@ -26,6 +26,8 @@ cards:
     base: spell
     name: "Raise Animal Companion"
     tags: [spell-level/druid-5, spell-level/hunter-4, spell-level/paladin-4, spell-level/ranger-4, school/conjuration, subschool/healing]
+    action-type: full
+    action-rounds: 10
 ---
 
 # Raise Animal Companion

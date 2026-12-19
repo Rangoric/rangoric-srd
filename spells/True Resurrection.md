@@ -14,6 +14,8 @@ cards:
     base: spell
     name: "True Resurrection"
     tags: [spell-level/cleric-9, school/conjuration, subschool/healing]
+    action-type: full
+    action-rounds: 100
 ---
 
 # True Resurrection

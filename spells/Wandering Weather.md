@@ -23,6 +23,8 @@ cards:
     base: spell
     name: "Wandering Weather"
     tags: [spell-level/cleric-8, spell-level/druid-8, spell-level/sorcerer-wizard-8, spell-level/witch-8, school/transmutation]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Wandering Weather

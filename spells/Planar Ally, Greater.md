@@ -18,6 +18,8 @@ cards:
     base: spell
     name: "Planar Ally, Greater"
     tags: [spell-level/cleric-8, spell-level/psychic-8, spell-level/shaman-8, school/conjuration, subschool/calling]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Planar Ally, Greater

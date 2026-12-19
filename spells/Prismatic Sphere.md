@@ -18,6 +18,7 @@ cards:
     base: spell
     name: "Prismatic Sphere"
     tags: [spell-level/sorcerer-wizard-9, school/abjuration]
+    action-type: standard
 ---
 
 # Prismatic Sphere

@@ -23,6 +23,8 @@ cards:
     base: spell
     name: "Summon Instrument"
     tags: [spell-level/bard-0, spell-level/skald-0, school/conjuration, subschool/summoning]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Summon Instrument

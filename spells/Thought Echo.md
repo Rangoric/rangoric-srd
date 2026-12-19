@@ -22,6 +22,8 @@ cards:
     base: spell
     name: "Thought Echo"
     tags: [spell-level/mesmerist-1, spell-level/psychic-1, school/illusion, subschool/glamer]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Thought Echo

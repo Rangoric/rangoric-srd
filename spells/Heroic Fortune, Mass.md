@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Heroic Fortune, Mass"
     tags: [spell-level/bard-4, spell-level/cleric-5, spell-level/skald-4, school/evocation]
+    action-type: standard
 ---
 
 # Heroic Fortune, Mass

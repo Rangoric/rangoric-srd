@@ -25,6 +25,8 @@ cards:
     base: spell
     name: "Eagle Eye"
     tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/psychic-2, spell-level/ranger-2, spell-level/shaman-2, school/divination]
+    action-type: full
+    action-rounds: 10
 ---
 
 # Eagle Eye

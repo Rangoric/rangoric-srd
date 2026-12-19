@@ -19,6 +19,8 @@ cards:
     base: spell
     name: "Symbol of Stunning"
     tags: [spell-level/cleric-7, spell-level/occultist-5, spell-level/sorcerer-wizard-7, spell-level/witch-7, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Symbol of Stunning

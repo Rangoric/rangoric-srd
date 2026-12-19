@@ -19,6 +19,7 @@ cards:
     base: spell
     name: "Everlasting Wizard’s Light"
     tags: [spell-level/sorcerer-wizard-3, school/divination]
+    action-type: standard
 ---
 
 # Everlasting Wizard’s Light

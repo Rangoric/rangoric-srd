@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Undeath to Death"
     tags: [spell-level/cleric-6, spell-level/inquisitor-6, spell-level/sorcerer-wizard-6, spell-level/spiritualist-6, school/necromancy]
+    action-type: standard
 ---
 
 # Undeath to Death

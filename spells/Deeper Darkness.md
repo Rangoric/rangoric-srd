@@ -19,6 +19,7 @@ cards:
     base: spell
     name: "Deeper Darkness"
     tags: [spell-level/antipaladin-3, spell-level/cleric-3, spell-level/inquisitor-3, spell-level/occultist-3, spell-level/shaman-3, school/evocation, darkness]
+    action-type: standard
 ---
 
 # Deeper Darkness

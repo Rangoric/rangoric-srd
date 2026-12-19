@@ -25,6 +25,8 @@ cards:
     base: spell
     name: "Summon Nature’s Ally I"
     tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/ranger-1, spell-level/totem-mage-1, school/conjuration, subschool/summoning]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Summon Nature’s Ally I

@@ -17,6 +17,7 @@ cards:
     base: spell
     name: "Cure Critical Wounds, Mass"
     tags: [spell-level/cleric-8, spell-level/druid-9, spell-level/shaman-8, spell-level/witch-9, school/conjuration, subschool/healing]
+    action-type: standard
 ---
 
 # Cure Critical Wounds, Mass

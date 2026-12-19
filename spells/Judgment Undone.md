@@ -23,6 +23,8 @@ cards:
     base: spell
     name: "Judgment Undone"
     tags: [spell-level/cleric-9, spell-level/psychic-9, school/necromancy]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Judgment Undone

@@ -27,6 +27,8 @@ cards:
     base: spell
     name: "Prying Eyes"
     tags: [spell-level/mesmerist-5, spell-level/occultist-5, spell-level/psychic-5, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, spell-level/witch-5, school/divination]
+    action-type: full
+    action-rounds: 10
 ---
 
 # Prying Eyes

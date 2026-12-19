@@ -26,6 +26,8 @@ cards:
     base: spell
     name: "Seed Spies"
     tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/occultist-2, spell-level/ranger-2, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/divination]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Seed Spies

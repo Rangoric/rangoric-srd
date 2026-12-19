@@ -27,6 +27,8 @@ cards:
     base: spell
     name: "Replay Tracks"
     tags: [spell-level/druid-5, spell-level/hunter-2, spell-level/inquisitor-4, spell-level/medium-3, spell-level/occultist-3, spell-level/psychic-5, spell-level/ranger-2, school/divination]
+    action-type: full
+    action-rounds: 3
 ---
 
 # Replay Tracks

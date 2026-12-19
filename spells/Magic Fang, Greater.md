@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Magic Fang, Greater"
     tags: [spell-level/druid-3, spell-level/hunter-3, spell-level/ranger-3, spell-level/spiritualist-3, spell-level/summoner-3, spell-level/totem-mage-3, school/transmutation]
+    action-type: standard
 ---
 
 # Magic Fang, Greater

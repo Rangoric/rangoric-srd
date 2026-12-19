@@ -23,6 +23,8 @@ cards:
     base: spell
     name: "Resplendent Mansion"
     tags: [spell-level/psychic-9, spell-level/sorcerer-wizard-9, school/conjuration, subschool/creation]
+    action-type: full
+    action-rounds: 10
 ---
 
 # Resplendent Mansion

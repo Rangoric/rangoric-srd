@@ -25,6 +25,8 @@ cards:
     base: spell
     name: "Blessing of the Mole"
     tags: [spell-level/cleric-3, spell-level/hunter-3, spell-level/inquisitor-3, spell-level/paladin-3, spell-level/ranger-3, school/transmutation]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Blessing of the Mole

@@ -23,6 +23,8 @@ cards:
     base: spell
     name: "Crimson Confession"
     tags: [spell-level/occultist-2, spell-level/psychic-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/abjuration]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Crimson Confession

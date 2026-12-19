@@ -20,6 +20,8 @@ cards:
     base: spell
     name: "Talismanic Implement"
     tags: [spell-level/occultist-3, school/evocation]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Talismanic Implement

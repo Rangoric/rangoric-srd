@@ -26,6 +26,8 @@ cards:
     base: spell
     name: "Insect Plague"
     tags: [spell-level/cleric-5, spell-level/druid-5, spell-level/hunter-5, spell-level/shaman-5, spell-level/summoner-5, school/conjuration, subschool/summoning]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Insect Plague

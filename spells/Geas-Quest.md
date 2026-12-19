@@ -27,6 +27,8 @@ cards:
     base: spell
     name: "Geas-Quest"
     tags: [spell-level/bard-6, spell-level/cleric-6, spell-level/inquisitor-5, spell-level/mesmerist-6, spell-level/psychic-6, spell-level/skald-6, spell-level/sorcerer-wizard-6, spell-level/witch-6, school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Geas/Quest

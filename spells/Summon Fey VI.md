@@ -30,6 +30,8 @@ cards:
     base: spell
     name: "Summon Fey VI"
     tags: [spell-level/bard-6, spell-level/cleric-6, spell-level/druid-6, spell-level/hunter-6, spell-level/skald-6, spell-level/sorcerer-wizard-6, school/conjuration, subschool/summoning]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Summon Fey VI

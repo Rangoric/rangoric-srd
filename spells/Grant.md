@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Grant"
     tags: [spell-level/cleric-5, spell-level/druid-5, spell-level/hunter-5, spell-level/sorcerer-wizard-4, school/transmutation]
+    action-type: swift
 ---
 
 # Grant

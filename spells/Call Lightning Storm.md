@@ -18,6 +18,8 @@ cards:
     base: spell
     name: "Call Lightning Storm"
     tags: [spell-level/druid-5, spell-level/hunter-5, spell-level/occultist-5, spell-level/shaman-5, school/evocation, electricity]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Call Lightning Storm

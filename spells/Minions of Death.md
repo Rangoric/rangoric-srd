@@ -18,6 +18,7 @@ cards:
     base: spell
     name: "Minions of Death"
     tags: [spell-level/sorcerer-wizard-8, school/necromancy]
+    action-type: standard
 ---
 
 # Minions of Death

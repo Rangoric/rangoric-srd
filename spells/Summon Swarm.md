@@ -30,6 +30,8 @@ cards:
     base: spell
     name: "Summon Swarm"
     tags: [spell-level/bard-2, spell-level/druid-2, spell-level/hunter-2, spell-level/shaman-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/summoner-2, spell-level/witch-2, school/conjuration, subschool/summoning]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Summon Swarm

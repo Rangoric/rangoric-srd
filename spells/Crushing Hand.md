@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Crushing Hand"
     tags: [spell-level/psychic-9, spell-level/sorcerer-wizard-9, school/evocation, force]
+    action-type: standard
 ---
 
 # Crushing Hand

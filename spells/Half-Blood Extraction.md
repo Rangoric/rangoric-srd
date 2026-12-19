@@ -29,6 +29,8 @@ cards:
     base: spell
     name: "Half-Blood Extraction"
     tags: [spell-level/alchemist-5, spell-level/cleric-5, spell-level/druid-5, spell-level/hunter-5, spell-level/psychic-5, spell-level/sorcerer-wizard-5, spell-level/witch-5, school/transmutation, subschool/polymorph]
+    action-type: full
+    action-rounds: 600
 ---
 
 # Half-Blood Extraction

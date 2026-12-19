@@ -27,6 +27,8 @@ cards:
     base: spell
     name: "Improve Trap"
     tags: [spell-level/antipaladin-2, spell-level/druid-3, spell-level/hunter-2, spell-level/inquisitor-3, spell-level/ranger-2, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/transmutation]
+    action-type: full
+    action-rounds: 10
 ---
 
 # Improve Trap

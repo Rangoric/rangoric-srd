@@ -25,6 +25,8 @@ cards:
     base: spell
     name: "Screen"
     tags: [spell-level/psychic-8, spell-level/sorcerer-wizard-8, school/illusion, subschool/glamer]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Screen

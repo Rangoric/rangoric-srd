@@ -29,6 +29,8 @@ cards:
     base: spell
     name: "Mirage"
     tags: [spell-level/bard-3, spell-level/druid-3, spell-level/hunter-3, spell-level/occultist-3, spell-level/psychic-3, spell-level/ranger-3, spell-level/skald-3, school/illusion, subschool/figment]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Mirage

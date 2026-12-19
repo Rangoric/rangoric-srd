@@ -23,6 +23,8 @@ cards:
     base: spell
     name: "Deep Slumber"
     tags: [spell-level/bard-3, spell-level/mesmerist-3, spell-level/occultist-3, spell-level/psychic-3, spell-level/shaman-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Deep Slumber

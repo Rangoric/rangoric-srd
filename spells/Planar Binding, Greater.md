@@ -21,6 +21,8 @@ cards:
     base: spell
     name: "Planar Binding, Greater"
     tags: [spell-level/psychic-8, spell-level/sorcerer-wizard-8, spell-level/summoner-6, school/conjuration, subschool/calling]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Planar Binding, Greater

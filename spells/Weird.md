@@ -18,6 +18,7 @@ cards:
     base: spell
     name: "Weird"
     tags: [spell-level/psychic-9, spell-level/sorcerer-wizard-9, school/illusion, subschool/phantasm, fear, mind-affecting]
+    action-type: standard
 ---
 
 # Weird

@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Foe to Friend"
     tags: [spell-level/bard-5, spell-level/mesmerist-5, spell-level/psychic-7, spell-level/skald-5, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: immediate
 ---
 
 # Foe to Friend

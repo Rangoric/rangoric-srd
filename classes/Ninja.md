@@ -411,6 +411,7 @@ cards:
   - id: ninja-ki-speed
     name: "Ki Speed"
     tags: [action]
+    action-type: swift
     recoil:
       - spend: ki-spent
         of-tags: ki-pool
@@ -430,6 +431,7 @@ cards:
   - id: ninja-ki-stealth
     name: "Ki Stealth"
     tags: [action]
+    action-type: swift
     recoil:
       - spend: ki-spent
         of-tags: ki-pool

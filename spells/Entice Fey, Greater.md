@@ -22,6 +22,8 @@ cards:
     base: spell
     name: "Entice Fey, Greater"
     tags: [spell-level/druid-9, school/conjuration, subschool/calling]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Entice Fey, Greater

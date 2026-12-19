@@ -13,6 +13,7 @@ cards:
     base: spell
     name: "Armor of Faith"
     tags: [spell-level/cleric-6, spell-level/paladin-4, school/abjuration]
+    action-type: standard
 ---
 
 # Armor of Faith

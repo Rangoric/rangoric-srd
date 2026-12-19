@@ -24,6 +24,8 @@ cards:
     base: spell
     name: "Implant False Reading"
     tags: [spell-level/mesmerist-2, spell-level/occultist-2, spell-level/psychic-2, school/illusion, subschool/glamer]
+    action-type: full
+    action-rounds: 10
 ---
 
 # Implant False Reading

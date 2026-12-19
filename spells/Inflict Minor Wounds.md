@@ -13,6 +13,7 @@ cards:
     base: spell
     name: "Inflict Minor Wounds"
     tags: [spell-level/cleric-0, school/necromancy]
+    action-type: standard
 ---
 
 # Inflict Minor Wounds

@@ -26,6 +26,8 @@ cards:
     base: spell
     name: "Grove of Respite"
     tags: [spell-level/druid-4, spell-level/hunter-4, spell-level/ranger-4, spell-level/shaman-5, school/conjuration, subschool/creation]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Grove of Respite

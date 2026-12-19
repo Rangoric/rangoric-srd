@@ -12,6 +12,7 @@ cards:
     base: spell
     name: "Flight of the Wind"
     tags: [spell-level/sorcerer-wizard-5, school/transmutation]
+    action-type: standard
 ---
 
 # Flight of the Wind

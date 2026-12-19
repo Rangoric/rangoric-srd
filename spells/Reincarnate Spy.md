@@ -25,6 +25,8 @@ cards:
     base: spell
     name: "Reincarnate Spy"
     tags: [spell-level/druid-6, spell-level/hunter-6, spell-level/witch-7, school/conjuration, subschool/healing]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Reincarnate Spy

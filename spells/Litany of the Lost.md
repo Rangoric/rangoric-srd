@@ -26,6 +26,8 @@ cards:
     base: spell
     name: "Litany of the Lost"
     tags: [spell-level/bard-5, spell-level/skald-5, school/enchantment, subschool/compulsion, mind-affecting, language-dependent]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Litany of the Lost

@@ -19,6 +19,7 @@ cards:
     base: spell
     name: "Blessing of Luck and Resolve, Mass"
     tags: [spell-level/cleric-6, spell-level/inquisitor-6, spell-level/paladin-4, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Blessing of Luck and Resolve, Mass

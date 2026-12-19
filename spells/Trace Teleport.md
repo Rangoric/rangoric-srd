@@ -22,6 +22,8 @@ cards:
     base: spell
     name: "Trace Teleport"
     tags: [spell-level/psychic-4, spell-level/sorcerer-wizard-5, school/divination]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Trace Teleport

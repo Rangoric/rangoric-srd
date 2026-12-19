@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Major Image"
     tags: [spell-level/bard-3, spell-level/magus-3, spell-level/medium-3, spell-level/mesmerist-3, spell-level/occultist-3, spell-level/psychic-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, school/illusion, subschool/figment]
+    action-type: standard
 ---
 
 # Major Image

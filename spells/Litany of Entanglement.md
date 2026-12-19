@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Litany of Entanglement"
     tags: [spell-level/antipaladin-2, spell-level/inquisitor-3, spell-level/paladin-2, school/conjuration, subschool/calling, language-dependent]
+    action-type: swift
 ---
 
 # Litany of Entanglement

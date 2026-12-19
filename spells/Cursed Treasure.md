@@ -29,6 +29,8 @@ cards:
     base: spell
     name: "Cursed Treasure"
     tags: [spell-level/antipaladin-3, spell-level/bloodrager-4, spell-level/cleric-3, spell-level/sorcerer-wizard-4, spell-level/spiritualist-3, spell-level/witch-3, school/necromancy, curse]
+    action-type: full
+    action-rounds: 10
 ---
 
 # Cursed Treasure

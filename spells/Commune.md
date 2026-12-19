@@ -24,6 +24,8 @@ cards:
     base: spell
     name: "Commune"
     tags: [spell-level/cleric-5, spell-level/inquisitor-5, spell-level/occultist-5, spell-level/shaman-5, school/divination]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Commune

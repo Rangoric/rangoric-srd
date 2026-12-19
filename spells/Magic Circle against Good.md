@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Magic Circle against Good"
     tags: [spell-level/antipaladin-3, spell-level/cleric-3, spell-level/inquisitor-3, spell-level/medium-3, spell-level/occultist-3, spell-level/shaman-3, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, spell-level/summoner-3, evil, school/abjuration]
+    action-type: standard
 ---
 
 # Magic Circle against Good

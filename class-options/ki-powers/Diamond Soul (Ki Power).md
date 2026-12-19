@@ -11,6 +11,7 @@ cards:
   - id: ki-power-diamond-soul
     name: "Diamond Soul"
     tags: [option-type/ki-power, ki-power-level/12, unique, action]
+    action-type: swift
     recoil:
       - spend: ki-spent
         of-tags: ki-pool

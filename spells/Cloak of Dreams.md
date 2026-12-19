@@ -32,6 +32,8 @@ cards:
     base: spell
     name: "Cloak of Dreams"
     tags: [spell-level/bard-5, spell-level/mesmerist-5, spell-level/occultist-6, spell-level/psychic-6, spell-level/shaman-7, spell-level/skald-5, spell-level/sorcerer-wizard-6, spell-level/witch-6, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Cloak of Dreams

@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Suggestion, Mass"
     tags: [spell-level/bard-5, spell-level/mesmerist-5, spell-level/occultist-5, spell-level/psychic-5, spell-level/skald-5, spell-level/sorcerer-wizard-6, spell-level/witch-6, school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
+    action-type: standard
 ---
 
 # Suggestion, Mass

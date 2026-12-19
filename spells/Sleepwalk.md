@@ -28,6 +28,8 @@ cards:
     base: spell
     name: "Sleepwalk"
     tags: [spell-level/inquisitor-4, spell-level/mesmerist-4, spell-level/psychic-4, spell-level/witch-4, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Sleepwalk

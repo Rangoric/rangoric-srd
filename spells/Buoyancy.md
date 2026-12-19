@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Buoyancy"
     tags: [spell-level/bard-2, spell-level/psychic-2, spell-level/shaman-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/transmutation]
+    action-type: immediate
 ---
 
 # Buoyancy

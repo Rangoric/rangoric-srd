@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Intellect Fortress III"
     tags: [spell-level/psychic-6, school/abjuration]
+    action-type: immediate
 ---
 
 # Intellect Fortress III

@@ -26,6 +26,8 @@ cards:
     base: spell
     name: "Create Mindscape, Greater"
     tags: [spell-level/mesmerist-6, spell-level/psychic-6, spell-level/sorcerer-wizard-7, school/illusion, subschool/phantasm, mind-affecting]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Create Mindscape, Greater

@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Litany of Escape"
     tags: [spell-level/antipaladin-3, spell-level/inquisitor-4, spell-level/paladin-3, school/conjuration, subschool/teleportation, language-dependent]
+    action-type: swift
 ---
 
 # Litany of Escape

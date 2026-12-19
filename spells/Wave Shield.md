@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Wave Shield"
     tags: [spell-level/bloodrager-1, spell-level/druid-1, spell-level/hunter-1, spell-level/magus-1, spell-level/shaman-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/abjuration, water]
+    action-type: immediate
 ---
 
 # Wave Shield

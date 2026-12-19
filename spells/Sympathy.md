@@ -30,6 +30,8 @@ cards:
     base: spell
     name: "Sympathy"
     tags: [spell-level/druid-9, spell-level/occultist-6, spell-level/psychic-8, spell-level/sorcerer-wizard-8, spell-level/summoner-6, spell-level/witch-8, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: full
+    action-rounds: 600
 ---
 
 # Sympathy

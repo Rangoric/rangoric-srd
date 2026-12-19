@@ -26,6 +26,8 @@ cards:
     base: spell
     name: "Curse Water"
     tags: [spell-level/antipaladin-1, spell-level/cleric-1, spell-level/inquisitor-1, evil, school/necromancy]
+    action-type: full
+    action-rounds: 10
 ---
 
 # Curse Water

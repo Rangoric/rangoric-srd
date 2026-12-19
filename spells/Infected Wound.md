@@ -12,6 +12,7 @@ cards:
     base: spell
     name: "Infected Wound"
     tags: [spell-level/cleric-5, school/necromancy]
+    action-type: standard
 ---
 
 # Infected Wound

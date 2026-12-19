@@ -27,6 +27,8 @@ cards:
     base: spell
     name: "Hidden Spring"
     tags: [spell-level/cleric-1, spell-level/druid-1, spell-level/hunter-1, spell-level/ranger-1, spell-level/witch-1, school/transmutation, water]
+    action-type: full
+    action-rounds: 600
 ---
 
 # Hidden Spring

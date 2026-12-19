@@ -24,6 +24,8 @@ cards:
     base: spell
     name: "Residual Tracking"
     tags: [spell-level/hunter-1, spell-level/occultist-2, spell-level/ranger-1, school/divination]
+    action-type: full
+    action-rounds: 10
 ---
 
 # Residual Tracking

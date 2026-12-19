@@ -31,6 +31,8 @@ cards:
     base: spell
     name: "Summon Fey II"
     tags: [spell-level/bard-2, spell-level/cleric-2, spell-level/druid-2, spell-level/hunter-2, spell-level/ranger-3, spell-level/skald-2, spell-level/sorcerer-wizard-2, school/conjuration, subschool/summoning]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Summon Fey II

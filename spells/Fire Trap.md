@@ -27,6 +27,8 @@ cards:
     base: spell
     name: "Fire Trap"
     tags: [spell-level/druid-2, spell-level/hunter-2, spell-level/occultist-4, spell-level/sorcerer-wizard-4, school/abjuration, fire]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Fire Trap

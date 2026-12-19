@@ -24,6 +24,8 @@ cards:
     base: spell
     name: "Wicker Horse"
     tags: [spell-level/occultist-2, spell-level/summoner-2, spell-level/witch-2, school/conjuration, subschool/creation]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Wicker Horse

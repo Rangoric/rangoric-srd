@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Chains of Fire"
     tags: [spell-level/magus-6, spell-level/sorcerer-wizard-6, school/evocation, fire]
+    action-type: standard
 ---
 
 # Chains of Fire

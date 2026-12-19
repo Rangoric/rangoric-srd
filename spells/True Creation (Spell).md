@@ -26,6 +26,8 @@ cards:
     base: spell
     name: "True Creation"
     tags: [school/conjuration, subschool/creation]
+    action-type: full
+    action-rounds: 100
 ---
 
 # True Creation

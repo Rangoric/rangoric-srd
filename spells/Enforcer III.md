@@ -12,6 +12,7 @@ cards:
     base: spell
     name: "Enforcer III"
     tags: [spell-level/sorcerer-wizard-8, school/transmutation]
+    action-type: swift
 ---
 
 # Enforcer III

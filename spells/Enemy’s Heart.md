@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Enemy’s Heart"
     tags: [spell-level/adept-2, spell-level/antipaladin-2, spell-level/cleric-2, spell-level/witch-2, evil, school/necromancy, death]
+    action-type: full
 ---
 
 # Enemy’s Heart

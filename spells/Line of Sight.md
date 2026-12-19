@@ -18,6 +18,7 @@ cards:
     base: spell
     name: "Line of Sight"
     tags: [spell-level/sorcerer-wizard-8, school/transmutation]
+    action-type: swift
 ---
 
 # Line of Sight

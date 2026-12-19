@@ -27,6 +27,8 @@ cards:
     base: spell
     name: "Contingent Scroll"
     tags: [spell-level/bard-4, spell-level/occultist-4, spell-level/psychic-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, school/evocation]
+    action-type: full
+    action-rounds: 600
 ---
 
 # Contingent Scroll

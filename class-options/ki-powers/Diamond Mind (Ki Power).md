@@ -11,6 +11,7 @@ cards:
   - id: ki-power-diamond-mind
     name: "Diamond Mind"
     tags: [option-type/ki-power, ki-power-level/6, unique, action]
+    action-type: swift
     recoil:
       - spend: ki-spent
         of-tags: ki-pool

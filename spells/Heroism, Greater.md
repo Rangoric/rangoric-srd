@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Heroism, Greater"
     tags: [spell-level/bard-5, spell-level/psychic-6, spell-level/skald-5, spell-level/sorcerer-wizard-6, spell-level/spiritualist-6, spell-level/summoner-6, spell-level/witch-6, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: standard
 ---
 
 # Heroism, Greater

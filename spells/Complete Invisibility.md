@@ -14,6 +14,7 @@ cards:
     base: spell
     name: "Complete Invisibility"
     tags: [spell-level/sorcerer-wizard-7, school/illusion, subschool/glamer]
+    action-type: standard
 ---
 
 # Complete Invisibility

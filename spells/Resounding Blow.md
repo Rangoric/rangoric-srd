@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Resounding Blow"
     tags: [spell-level/antipaladin-4, spell-level/inquisitor-5, spell-level/paladin-4, school/evocation, sonic]
+    action-type: swift
 ---
 
 # Resounding Blow

@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Tower of Iron Will V"
     tags: [spell-level/psychic-9, school/abjuration]
+    action-type: immediate
 ---
 
 # Tower of Iron Will V

@@ -28,6 +28,7 @@ cards:
     base: spell
     name: "Bleed for Your Master"
     tags: [spell-level/antipaladin-2, spell-level/druid-3, spell-level/hunter-3, spell-level/ranger-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: immediate
 ---
 
 # Bleed for Your Master

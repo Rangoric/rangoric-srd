@@ -30,6 +30,8 @@ cards:
     base: spell
     name: "Illusory Script"
     tags: [spell-level/bard-3, spell-level/mesmerist-3, spell-level/occultist-3, spell-level/psychic-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, school/illusion, subschool/phantasm, mind-affecting]
+    action-type: full
+    action-rounds: varies
 ---
 
 # Illusory Script

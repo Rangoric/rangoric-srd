@@ -26,6 +26,8 @@ cards:
     base: spell
     name: "Death Candle"
     tags: [spell-level/antipaladin-1, spell-level/cleric-2, spell-level/inquisitor-2, spell-level/witch-2, evil, school/necromancy, death, fire]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Death Candle

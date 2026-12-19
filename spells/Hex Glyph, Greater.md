@@ -19,6 +19,8 @@ cards:
     base: spell
     name: "Hex Glyph, Greater"
     tags: [spell-level/shaman-5, spell-level/witch-5, school/abjuration]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Hex Glyph, Greater

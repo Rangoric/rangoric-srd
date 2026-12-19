@@ -13,6 +13,7 @@ cards:
     base: spell
     name: "Spell Immunity, Greater"
     tags: [spell-level/cleric-8, spell-level/psychic-8, school/abjuration]
+    action-type: standard
 ---
 
 # Spell Immunity, Greater

@@ -18,6 +18,8 @@ cards:
     base: spell
     name: "Summon Nature’s Ally V"
     tags: [spell-level/druid-5, spell-level/hunter-5, spell-level/totem-mage-5, school/conjuration, subschool/summoning]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Summon Nature’s Ally V

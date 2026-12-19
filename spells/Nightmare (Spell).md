@@ -34,6 +34,8 @@ cards:
     base: spell
     name: "Nightmare"
     tags: [spell-level/alchemist-5, spell-level/bard-5, spell-level/medium-4, spell-level/mesmerist-5, spell-level/psychic-5, spell-level/skald-5, spell-level/sorcerer-wizard-5, spell-level/spiritualist-5, evil, school/illusion, subschool/phantasm, mind-affecting]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Nightmare

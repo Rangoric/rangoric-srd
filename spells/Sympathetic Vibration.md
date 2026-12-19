@@ -25,6 +25,8 @@ cards:
     base: spell
     name: "Sympathetic Vibration"
     tags: [spell-level/bard-6, spell-level/skald-6, school/evocation, sonic]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Sympathetic Vibration

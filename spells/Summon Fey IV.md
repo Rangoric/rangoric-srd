@@ -30,6 +30,8 @@ cards:
     base: spell
     name: "Summon Fey IV"
     tags: [spell-level/bard-4, spell-level/cleric-4, spell-level/druid-4, spell-level/hunter-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, school/conjuration, subschool/summoning]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Summon Fey IV

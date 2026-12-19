@@ -27,6 +27,8 @@ cards:
     base: spell
     name: "Ghost Brand"
     tags: [spell-level/bard-4, spell-level/occultist-3, spell-level/skald-4, spell-level/spiritualist-4, spell-level/witch-4, school/transmutation, shadow]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Ghost Brand

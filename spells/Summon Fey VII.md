@@ -27,6 +27,8 @@ cards:
     base: spell
     name: "Summon Fey VII"
     tags: [spell-level/cleric-7, spell-level/druid-7, spell-level/sorcerer-wizard-7, school/conjuration, subschool/summoning]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Summon Fey VII

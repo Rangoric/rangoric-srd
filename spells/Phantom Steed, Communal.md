@@ -27,6 +27,8 @@ cards:
     base: spell
     name: "Phantom Steed, Communal"
     tags: [spell-level/bard-4, spell-level/occultist-4, spell-level/skald-4, spell-level/sorcerer-wizard-4, spell-level/spiritualist-4, spell-level/summoner-3, school/conjuration, subschool/creation]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Phantom Steed, Communal

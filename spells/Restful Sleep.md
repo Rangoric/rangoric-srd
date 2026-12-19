@@ -23,6 +23,8 @@ cards:
     base: spell
     name: "Restful Sleep"
     tags: [spell-level/bard-1, spell-level/skald-1, school/necromancy]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Restful Sleep

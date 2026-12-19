@@ -13,6 +13,8 @@ cards:
     base: spell
     name: "Forceful Antidivination"
     tags: [spell-level/sorcerer-wizard-8, school/abjuration]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Forceful Antidivination

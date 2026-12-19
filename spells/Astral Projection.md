@@ -26,6 +26,8 @@ cards:
     base: spell
     name: "Astral Projection"
     tags: [spell-level/cleric-9, spell-level/psychic-9, spell-level/sorcerer-wizard-9, spell-level/witch-9, school/necromancy]
+    action-type: full
+    action-rounds: 300
 ---
 
 # Astral Projection

@@ -17,6 +17,7 @@ cards:
     base: spell
     name: "Spellbore"
     tags: [spell-level/sorcerer-wizard-8, school/abjuration]
+    action-type: swift
 ---
 
 # Spellbore

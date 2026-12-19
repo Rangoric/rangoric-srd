@@ -24,6 +24,8 @@ cards:
     base: spell
     name: "Create Food and Water"
     tags: [spell-level/cleric-3, spell-level/occultist-3, spell-level/shaman-3, school/conjuration, subschool/creation]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Create Food and Water

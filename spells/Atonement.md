@@ -27,6 +27,8 @@ cards:
     base: spell
     name: "Atonement"
     tags: [spell-level/cleric-5, spell-level/druid-5, spell-level/hunter-5, spell-level/inquisitor-5, school/abjuration]
+    action-type: full
+    action-rounds: 600
 ---
 
 # Atonement

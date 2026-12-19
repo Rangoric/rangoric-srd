@@ -24,6 +24,8 @@ cards:
     base: spell
     name: "Break, Greater"
     tags: [spell-level/bloodrager-4, spell-level/occultist-6, spell-level/psychic-6, spell-level/sorcerer-wizard-6, school/transmutation]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Break, Greater

@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Dispel Magic, Greater"
     tags: [spell-level/bard-5, spell-level/cleric-6, spell-level/druid-6, spell-level/hunter-6, spell-level/inquisitor-6, spell-level/magus-6, spell-level/occultist-5, spell-level/psychic-6, spell-level/shaman-6, spell-level/skald-5, spell-level/sorcerer-wizard-6, spell-level/spiritualist-6, spell-level/summoner-5, spell-level/witch-6, school/abjuration]
+    action-type: standard
 ---
 
 # Dispel Magic, Greater

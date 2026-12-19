@@ -22,6 +22,8 @@ cards:
     base: spell
     name: "Transmogrify"
     tags: [spell-level/summoner-4, school/transmutation]
+    action-type: full
+    action-rounds: 600
 ---
 
 # Transmogrify

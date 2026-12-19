@@ -24,6 +24,8 @@ cards:
     base: spell
     name: "Corresponding Resonance"
     tags: [spell-level/bard-6, spell-level/skald-6, school/transmutation, teleportation]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Corresponding Resonance

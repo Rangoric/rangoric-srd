@@ -19,6 +19,7 @@ cards:
     base: spell
     name: "Whip of Centipedes"
     tags: [spell-level/bard-5, spell-level/druid-5, spell-level/hunter-5, spell-level/skald-5, spell-level/sorcerer-wizard-5, spell-level/summoner-5, spell-level/witch-5, school/conjuration, subschool/summoning]
+    action-type: standard
 ---
 
 # Whip of Centipedes

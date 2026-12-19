@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Thought Shield III"
     tags: [spell-level/psychic-4, school/abjuration]
+    action-type: immediate
 ---
 
 # Thought Shield III

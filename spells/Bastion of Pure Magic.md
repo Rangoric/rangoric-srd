@@ -21,6 +21,8 @@ cards:
     base: spell
     name: "Bastion of Pure Magic"
     tags: [spell-level/sorcerer-wizard-8, school/abjuration]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Bastion of Pure Magic

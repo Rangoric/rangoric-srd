@@ -24,6 +24,8 @@ cards:
     base: spell
     name: "Guards and Wards"
     tags: [spell-level/sorcerer-wizard-6, spell-level/witch-6, school/abjuration]
+    action-type: full
+    action-rounds: 300
 ---
 
 # Guards and Wards

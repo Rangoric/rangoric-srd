@@ -19,6 +19,7 @@ cards:
     base: spell
     name: "Destination Dispel Magic"
     tags: [spell-level/sorcerer-wizard-4, school/abjuration, teleportation]
+    action-type: swift
 ---
 
 # Destination Dispel Magic

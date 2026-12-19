@@ -25,6 +25,8 @@ cards:
     base: spell
     name: "Distressing Tone"
     tags: [spell-level/bard-2, spell-level/inquisitor-2, spell-level/skald-2, school/evocation, sonic]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Distressing Tone

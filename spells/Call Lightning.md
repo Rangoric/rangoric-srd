@@ -26,6 +26,8 @@ cards:
     base: spell
     name: "Call Lightning"
     tags: [spell-level/druid-3, spell-level/hunter-3, spell-level/occultist-3, spell-level/shaman-3, school/evocation, electricity]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Call Lightning

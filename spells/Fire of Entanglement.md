@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Fire of Entanglement"
     tags: [spell-level/paladin-2, school/evocation]
+    action-type: swift
 ---
 
 # Fire of Entanglement

@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Invisibility, Mass"
     tags: [spell-level/mesmerist-6, spell-level/psychic-7, spell-level/sorcerer-wizard-7, spell-level/summoner-6, school/illusion, subschool/glamer]
+    action-type: standard
 ---
 
 # Invisibility, Mass

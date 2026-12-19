@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Reviving Finale"
     tags: [spell-level/bard-3, spell-level/skald-3, school/conjuration, subschool/healing]
+    action-type: swift
 ---
 
 # Reviving Finale

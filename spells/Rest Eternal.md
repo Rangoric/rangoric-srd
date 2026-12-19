@@ -28,6 +28,8 @@ cards:
     base: spell
     name: "Rest Eternal"
     tags: [spell-level/cleric-4, spell-level/druid-5, spell-level/hunter-5, spell-level/shaman-5, spell-level/witch-5, school/necromancy, curse]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Rest Eternal

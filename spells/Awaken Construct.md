@@ -25,6 +25,8 @@ cards:
     base: spell
     name: "Awaken Construct"
     tags: [spell-level/cleric-7, spell-level/occultist-5, spell-level/psychic-6, spell-level/sorcerer-wizard-7, school/transmutation]
+    action-type: full
+    action-rounds: 14400
 ---
 
 # Awaken Construct

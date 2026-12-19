@@ -23,6 +23,7 @@ cards:
     base: spell
     name: "Litany of Sight"
     tags: [spell-level/antipaladin-3, spell-level/inquisitor-4, spell-level/paladin-3, school/divination]
+    action-type: swift
 ---
 
 # Litany of Sight

@@ -14,6 +14,7 @@ cards:
     base: spell
     name: "Spellcrash, Greater"
     tags: [spell-level/cleric-8, spell-level/sorcerer-wizard-8, spell-level/witch-8, school/abjuration]
+    action-type: standard
 ---
 
 # Spellcrash, Greater

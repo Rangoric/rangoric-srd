@@ -21,6 +21,8 @@ cards:
     base: spell
     name: "Demand"
     tags: [spell-level/mesmerist-6, spell-level/psychic-8, spell-level/sorcerer-wizard-8, spell-level/witch-8, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Demand

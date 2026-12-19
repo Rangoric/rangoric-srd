@@ -22,6 +22,7 @@ cards:
     base: spell
     name: "Underbrush Decoy"
     tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/ranger-1, school/transmutation]
+    action-type: swift
 ---
 
 # Underbrush Decoy

@@ -24,6 +24,8 @@ cards:
     base: spell
     name: "Dust Ward"
     tags: [spell-level/cleric-6, spell-level/sorcerer-wizard-6, spell-level/witch-6, school/abjuration]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Dust Ward

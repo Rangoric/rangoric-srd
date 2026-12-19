@@ -13,6 +13,7 @@ cards:
     base: spell
     name: "Greater Powershell"
     tags: [spell-level/sorcerer-wizard-5, school/abjuration]
+    action-type: standard
 ---
 
 # Greater Powershell

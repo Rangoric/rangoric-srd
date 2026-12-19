@@ -24,6 +24,8 @@ cards:
     base: spell
     name: "Call Spirit"
     tags: [spell-level/cleric-5, spell-level/medium-3, spell-level/spiritualist-5, school/conjuration, subschool/calling]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Call Spirit

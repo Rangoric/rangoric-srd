@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Litany of Weakness"
     tags: [spell-level/antipaladin-1, spell-level/inquisitor-1, school/necromancy, language-dependent]
+    action-type: swift
 ---
 
 # Litany of Weakness

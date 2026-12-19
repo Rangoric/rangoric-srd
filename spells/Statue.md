@@ -24,6 +24,8 @@ cards:
     base: spell
     name: "Statue"
     tags: [spell-level/alchemist-6, spell-level/occultist-6, spell-level/sorcerer-wizard-7, school/transmutation]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Statue

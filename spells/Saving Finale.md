@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Saving Finale"
     tags: [spell-level/bard-1, spell-level/skald-1, school/evocation, mind-affecting]
+    action-type: immediate
 ---
 
 # Saving Finale

@@ -24,6 +24,7 @@ cards:
     base: spell
     name: "Bowstaff"
     tags: [spell-level/hunter-1, spell-level/inquisitor-1, spell-level/occultist-2, spell-level/paladin-1, spell-level/ranger-1, school/transmutation]
+    action-type: swift
 ---
 
 # Bowstaff

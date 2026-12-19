@@ -22,6 +22,8 @@ cards:
     base: spell
     name: "Sea of Dust"
     tags: [spell-level/druid-9, school/transmutation, water]
+    action-type: full
+    action-rounds: 600
 ---
 
 # Sea of Dust

@@ -25,6 +25,8 @@ cards:
     base: spell
     name: "Grave Words"
     tags: [spell-level/medium-0, spell-level/occultist-0, spell-level/psychic-0, spell-level/spiritualist-0, school/necromancy, language-dependent]
+    action-type: full
+    action-rounds: 10
 ---
 
 # Grave Words

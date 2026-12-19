@@ -26,6 +26,8 @@ cards:
     base: spell
     name: "Create Demiplane, Greater"
     tags: [spell-level/cleric-9, spell-level/psychic-9, spell-level/sorcerer-wizard-9, spell-level/witch-9, school/conjuration, subschool/creation]
+    action-type: full
+    action-rounds: 3600
 ---
 
 # Create Demiplane, Greater

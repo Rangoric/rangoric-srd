@@ -27,6 +27,7 @@ cards:
     base: spell
     name: "Litany of Eloquence"
     tags: [spell-level/antipaladin-2, spell-level/inquisitor-3, spell-level/paladin-2, school/enchantment, subschool/charm, language-dependent, mind-affecting]
+    action-type: swift
 ---
 
 # Litany of Eloquence

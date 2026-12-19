@@ -27,6 +27,8 @@ cards:
     base: spell
     name: "Alter Winds"
     tags: [spell-level/druid-1, spell-level/hunter-1, spell-level/occultist-1, spell-level/sorcerer-wizard-1, spell-level/spiritualist-1, school/transmutation, air]
+    action-type: full
+    action-rounds: 10
 ---
 
 # Alter Winds

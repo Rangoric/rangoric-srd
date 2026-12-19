@@ -24,6 +24,8 @@ cards:
     base: spell
     name: "Glyph of Warding"
     tags: [spell-level/cleric-3, spell-level/inquisitor-3, spell-level/witch-3, school/abjuration]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Glyph of Warding

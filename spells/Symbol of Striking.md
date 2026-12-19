@@ -23,6 +23,8 @@ cards:
     base: spell
     name: "Symbol of Striking"
     tags: [spell-level/cleric-5, spell-level/magus-5, spell-level/occultist-4, spell-level/sorcerer-wizard-5, spell-level/witch-5, school/illusion, subschool/shadow]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Symbol of Striking

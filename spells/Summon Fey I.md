@@ -31,6 +31,8 @@ cards:
     base: spell
     name: "Summon Fey I"
     tags: [spell-level/bard-1, spell-level/cleric-1, spell-level/druid-1, spell-level/hunter-1, spell-level/ranger-2, spell-level/skald-1, spell-level/sorcerer-wizard-1, school/conjuration, subschool/summoning]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Summon Fey I

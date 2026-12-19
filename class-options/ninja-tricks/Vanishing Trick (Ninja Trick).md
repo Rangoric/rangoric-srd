@@ -13,6 +13,7 @@ cards:
   - id: ninja-trick-vanishing-trick
     name: "Vanishing Trick"
     tags: [option-type/ninja-trick, unique, action]
+    action-type: swift
     recoil:
       - spend: ki-spent
         of-tags: ki-pool

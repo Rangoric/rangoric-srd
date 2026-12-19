@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Litany of Vengeance"
     tags: [spell-level/antipaladin-4, spell-level/inquisitor-5, spell-level/paladin-4, school/transmutation, language-dependent]
+    action-type: swift
 ---
 
 # Litany of Vengeance

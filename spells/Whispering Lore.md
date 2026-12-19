@@ -26,6 +26,7 @@ cards:
     base: spell
     name: "Whispering Lore"
     tags: [spell-level/cleric-2, spell-level/druid-1, spell-level/hunter-1, spell-level/medium-1, spell-level/psychic-1, spell-level/ranger-1, spell-level/witch-1, school/divination]
+    action-type: full
 ---
 
 # Whispering Lore

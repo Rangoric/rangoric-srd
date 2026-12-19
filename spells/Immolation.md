@@ -13,6 +13,7 @@ cards:
     base: spell
     name: "Immolation"
     tags: [spell-level/sorcerer-wizard-6, school/transmutation]
+    action-type: standard
 ---
 
 # Immolation

@@ -27,6 +27,7 @@ cards:
   - id: bloodrager-elemental-bloodline-elemental-strikes
     name: "Elemental Strikes"
     tags: [bloodrager-bloodline-power/1, action]
+    action-type: swift
     actor-prerequisites:
       - query: query-bloodrager-bloodraging-level
         minimum: 1

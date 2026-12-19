@@ -21,6 +21,7 @@ cards:
     base: spell
     name: "Gallant Inspiration"
     tags: [spell-level/bard-2, spell-level/skald-2, school/divination]
+    action-type: immediate
 ---
 
 # Gallant Inspiration

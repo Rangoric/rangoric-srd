@@ -12,6 +12,7 @@ cards:
     base: spell
     name: "Bestow"
     tags: [spell-level/sorcerer-wizard-6, school/transmutation]
+    action-type: swift
 ---
 
 # Bestow

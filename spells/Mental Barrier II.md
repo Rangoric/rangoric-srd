@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Mental Barrier II"
     tags: [spell-level/psychic-3, school/abjuration]
+    action-type: immediate
 ---
 
 # Mental Barrier II

@@ -23,6 +23,8 @@ cards:
     base: spell
     name: "Blood Crow Strike"
     tags: [spell-level/cleric-4, school/evocation, fire]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Blood Crow Strike

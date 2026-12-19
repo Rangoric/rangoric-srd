@@ -31,6 +31,8 @@ cards:
     base: spell
     name: "Enlarge Person"
     tags: [spell-level/alchemist-1, spell-level/bloodrager-1, spell-level/magus-1, spell-level/medium-1, spell-level/occultist-1, spell-level/psychic-1, spell-level/sorcerer-wizard-1, spell-level/summoner-1, spell-level/witch-1, school/transmutation]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Enlarge Person

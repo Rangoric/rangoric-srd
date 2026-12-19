@@ -27,6 +27,8 @@ cards:
     base: spell
     name: "Reprobation"
     tags: [spell-level/cleric-5, spell-level/druid-5, spell-level/hunter-5, spell-level/inquisitor-4, spell-level/paladin-4, school/transmutation, curse]
+    action-type: full
+    action-rounds: 10
 ---
 
 # Reprobation

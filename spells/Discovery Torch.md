@@ -26,6 +26,8 @@ cards:
     base: spell
     name: "Discovery Torch"
     tags: [spell-level/bard-2, spell-level/cleric-3, spell-level/inquisitor-2, spell-level/skald-2, school/evocation, light]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Discovery Torch

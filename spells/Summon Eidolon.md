@@ -23,6 +23,8 @@ cards:
     base: spell
     name: "Summon Eidolon"
     tags: [spell-level/summoner-2, school/conjuration, subschool/summoning]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Summon Eidolon

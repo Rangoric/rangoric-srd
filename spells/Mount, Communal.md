@@ -27,6 +27,8 @@ cards:
     base: spell
     name: "Mount, Communal"
     tags: [spell-level/magus-2, spell-level/occultist-2, spell-level/sorcerer-wizard-2, spell-level/summoner-2, spell-level/witch-2, school/conjuration, subschool/summoning]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Mount, Communal

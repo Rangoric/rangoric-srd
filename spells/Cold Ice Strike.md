@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Cold Ice Strike"
     tags: [spell-level/cleric-6, spell-level/occultist-6, spell-level/sorcerer-wizard-6, school/evocation, cold]
+    action-type: swift
 ---
 
 # Cold Ice Strike

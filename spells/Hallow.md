@@ -28,6 +28,8 @@ cards:
     base: spell
     name: "Hallow"
     tags: [spell-level/cleric-5, spell-level/druid-5, spell-level/hunter-5, spell-level/inquisitor-5, spell-level/totem-mage-5, good, school/evocation]
+    action-type: full
+    action-rounds: 14400
 ---
 
 # Hallow

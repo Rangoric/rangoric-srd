@@ -14,6 +14,7 @@ cards:
     base: spell
     name: "Magic Missile Spray"
     tags: [spell-level/sorcerer-wizard-4, school/evocation, force]
+    action-type: standard
 ---
 
 # Magic Missile Spray

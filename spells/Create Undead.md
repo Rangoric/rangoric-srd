@@ -29,6 +29,8 @@ cards:
     base: spell
     name: "Create Undead"
     tags: [spell-level/cleric-6, spell-level/shaman-6, spell-level/sorcerer-wizard-6, spell-level/spiritualist-6, evil, school/necromancy]
+    action-type: full
+    action-rounds: 600
 ---
 
 # Create Undead

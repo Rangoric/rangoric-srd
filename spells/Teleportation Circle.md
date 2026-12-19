@@ -25,6 +25,8 @@ cards:
     base: spell
     name: "Teleportation Circle"
     tags: [spell-level/psychic-9, spell-level/sorcerer-wizard-9, spell-level/summoner-6, spell-level/witch-9, school/conjuration, subschool/teleportation]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Teleportation Circle

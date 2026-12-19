@@ -31,6 +31,8 @@ cards:
     base: spell
     name: "Mind Swap"
     tags: [spell-level/medium-3, spell-level/mesmerist-5, spell-level/occultist-4, spell-level/psychic-5, spell-level/sorcerer-wizard-6, spell-level/spiritualist-4, spell-level/summoner-5, spell-level/witch-6, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Mind Swap

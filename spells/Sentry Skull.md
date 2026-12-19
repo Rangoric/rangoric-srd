@@ -27,6 +27,8 @@ cards:
     base: spell
     name: "Sentry Skull"
     tags: [spell-level/antipaladin-1, spell-level/cleric-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, evil, school/necromancy]
+    action-type: full
+    action-rounds: 600
 ---
 
 # Sentry Skull

@@ -25,6 +25,7 @@ cards:
     base: spell
     name: "Cure Critical Wounds"
     tags: [spell-level/alchemist-4, spell-level/bard-4, spell-level/cleric-4, spell-level/druid-5, spell-level/hunter-5, spell-level/inquisitor-4, spell-level/occultist-4, spell-level/shaman-4, spell-level/skald-4, spell-level/spiritualist-4, spell-level/totem-mage-5, spell-level/witch-5, school/conjuration, subschool/healing]
+    action-type: standard
 ---
 
 # Cure Critical Wounds

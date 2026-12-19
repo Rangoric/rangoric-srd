@@ -21,6 +21,8 @@ cards:
     base: spell
     name: "Akashic Form"
     tags: [spell-level/psychic-9, school/necromancy]
+    action-type: full
+    action-rounds: 600
 ---
 
 # Akashic Form

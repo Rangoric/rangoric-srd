@@ -25,6 +25,8 @@ cards:
     base: spell
     name: "Insect Spies, Greater"
     tags: [spell-level/druid-6, spell-level/hunter-6, spell-level/sorcerer-wizard-7, spell-level/summoner-6, spell-level/witch-7, school/divination]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Insect Spies, Greater

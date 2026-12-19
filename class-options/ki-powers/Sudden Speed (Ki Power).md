@@ -11,6 +11,7 @@ cards:
   - id: ki-power-sudden-speed
     name: "Sudden Speed"
     tags: [option-type/ki-power, unique, action]
+    action-type: swift
     recoil:
       - spend: ki-spent
         of-tags: ki-pool

@@ -23,6 +23,8 @@ cards:
     base: spell
     name: "Spellstaff"
     tags: [spell-level/druid-6, spell-level/hunter-6, school/transmutation]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Spellstaff

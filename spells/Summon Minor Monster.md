@@ -31,6 +31,8 @@ cards:
     base: spell
     name: "Summon Minor Monster"
     tags: [spell-level/antipaladin-1, spell-level/bard-1, spell-level/cleric-1, spell-level/medium-1, spell-level/psychic-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, spell-level/summoner-1, spell-level/witch-1, school/conjuration, subschool/summoning]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Summon Minor Monster

@@ -19,6 +19,8 @@ cards:
     base: spell
     name: "Dominate Monster"
     tags: [spell-level/psychic-9, spell-level/sorcerer-wizard-9, spell-level/summoner-6, spell-level/witch-9, school/enchantment, subschool/compulsion, mind-affecting]
+    action-type: full
+    action-rounds: 1
 ---
 
 # Dominate Monster

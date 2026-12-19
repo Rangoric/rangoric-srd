@@ -11,6 +11,7 @@ cards:
   - id: ki-power-slow-fall
     name: "Slow Fall"
     tags: [option-type/ki-power, unique, action]
+    action-type: immediate
     recoil:
       - spend: ki-spent
         of-tags: ki-pool

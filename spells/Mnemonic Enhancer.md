@@ -21,6 +21,8 @@ cards:
     base: spell
     name: "Mnemonic Enhancer"
     tags: [spell-level/sorcerer-wizard-4, school/transmutation]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Mnemonic Enhancer

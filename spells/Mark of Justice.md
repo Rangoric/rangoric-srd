@@ -24,6 +24,8 @@ cards:
     base: spell
     name: "Mark of Justice"
     tags: [spell-level/cleric-5, spell-level/inquisitor-5, spell-level/paladin-4, spell-level/witch-5, school/necromancy]
+    action-type: full
+    action-rounds: 100
 ---
 
 # Mark of Justice

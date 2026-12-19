@@ -20,6 +20,7 @@ cards:
     base: spell
     name: "Mental Barrier IV"
     tags: [spell-level/psychic-5, school/abjuration]
+    action-type: immediate
 ---
 
 # Mental Barrier IV
