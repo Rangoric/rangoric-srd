@@ -49,7 +49,7 @@ cards:
       - id: actions
         name: "Actions"
         cards: [action-pry-pilum]
-  - id: action-pry-pilum # a standard action (action types aren't carded yet)
+  - id: action-pry-pilum # a standard action
     name: "Pry Pilum from Shield"
     tags: [action]
     action-type: standard
