@@ -232,6 +232,35 @@ cards:
     tags: [action]
     action-type: five-foot-step
     # When it can be taken (a round with no other movement, never at 5 feet of speed or less) and how far are the game's.
+  - id: action-withdraw
+    name: "Withdraw"
+    tags: [action, withdraw]
+    action-type: full
+    # Up to query-withdraw-speed (double speed; 5 feet while overloaded): the square it starts in isn't threatened by a
+    # foe he can see, every later square is as normal; no 5-foot step that round, and only by a form of movement he has
+    # a speed for. Sight, the path and the 5-foot step are the game's (Card Frontmatter, Actions).
+    actor-prerequisites:
+      - query: query-blinded # "you can't withdraw from combat if you're blinded"
+        maximum: 0
+  - id: action-restricted-withdraw
+    base: action-withdraw
+    name: "Withdraw (Restricted)"
+    action-type: standard
+    # For a turn limited to a single action (staggered, disabled, a surprise round), the game's to know: up to the
+    # character's speed (query-speed), never beside a normal turn's standard action.
+  - id: query-withdraw-multiplier # 2, or 1 while overloaded: 5 feet a round is all he moves
+    name: "Withdraw Multiplier"
+    tags: [query]
+    steps:
+      - add: 2
+      - multiply-query: query-not-overloaded
+      - add-query: query-overloaded
+  - id: query-withdraw-speed
+    name: "Withdraw Speed"
+    tags: [query]
+    steps:
+      - add-query: query-speed
+      - multiply-query: query-withdraw-multiplier
   - id: action-run
     name: "Run"
     tags: [action]
