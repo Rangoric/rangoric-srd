@@ -16,10 +16,9 @@ cards:
           id: run
         count: 1
         as-of: levels
-    effects:
-      - on: Run Direction Changes
-        type: untyped
-        magnitude: 1
+    on: Run Direction Changes
+    type: untyped
+    magnitude: 1
 ---
 
 # Fleet of Foot
