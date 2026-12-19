@@ -17,7 +17,7 @@ tags: [item, eastern, weapon-group/double, weapon-group/flails]
 cards:
   - id: mother-and-son-hammer
     name: "Mother and Son Hammer"
-    tags: [item, weapon, held, exotic, two-handed, melee, reach, double, trip, disarm, weapon-group/double, weapon-group/flails]
+    tags: [item, weapon, held, exotic, two-handed, melee, reach, reach-adjacent, double, trip, disarm, weapon-group/double, weapon-group/flails]
     uses: 2
     settable-values: [size, uses]
     weight: 70

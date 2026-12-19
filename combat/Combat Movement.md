@@ -3,6 +3,26 @@ srd-type: "overview"
 section: "Combat"
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: query-reach # natural reach in feet (Big and Little Creatures in Combat; PC Ancestries, Large Characters)
+    name: "Reach"
+    tags: [query]
+    steps:
+      - add-value: Reach
+        best-of: [base] # an ancestry's longer reach (the Ogre's 10)
+      - at-least: 5 # a Small, Medium or Large character
+      - multiply-query: query-reach-by-size # Tiny or smaller: no natural reach
+      - add-value: Reach
+        sum-of: [untyped] # a feature that lengthens it (Abnormal Reach)
+      - at-least: 0
+  - id: query-reach-by-size # 1, or 0 for a Tiny or smaller character
+    name: "Has Natural Reach"
+    tags: [query]
+    steps:
+      - add-query: query-size-steps
+      - add: 2
+      - at-least: 0
+      - at-most: 1
 ---
 
 ## Combat

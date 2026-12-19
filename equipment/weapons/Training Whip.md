@@ -19,7 +19,7 @@ tags: [item, weapon-group/flails]
 cards:
   - id: training-whip
     name: "Training Whip"
-    tags: [item, weapon, held, exotic, one-handed, melee, disarm, nonlethal, reach, trip, weapon-group/flails]
+    tags: [item, weapon, held, exotic, one-handed, melee, disarm, nonlethal, reach, reach-adjacent, trip, weapon-group/flails]
     settable-values: [size, uses]
     weight: 20
     cost: 500

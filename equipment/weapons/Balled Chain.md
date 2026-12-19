@@ -17,7 +17,7 @@ tags: [item, weapon-group/double, weapon-group/flails]
 cards:
   - id: balled-chain
     name: "Balled Chain"
-    tags: [item, weapon, held, exotic, two-handed, melee, finesse, double, trip, disarm, weapon-group/double, weapon-group/flails]
+    tags: [item, weapon, held, exotic, two-handed, melee, finesse, reach, reach-adjacent, double, trip, disarm, weapon-group/double, weapon-group/flails]
     uses: 2
     settable-values: [size, uses]
     weight: 180
@@ -31,6 +31,7 @@ cards:
             die-count: 1
             die-sides: 8
             damage-types: [bludgeoning, piercing]
+            reach: 10
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-strength-damage
           - id: balled-chain-second-end
@@ -38,6 +39,7 @@ cards:
             die-count: 1
             die-sides: 8
             damage-types: [bludgeoning, piercing]
+            reach: 10
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-balled-chain

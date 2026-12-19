@@ -18,7 +18,7 @@ tags: [item, eastern, weapon-group/flails, weapon-group/thrown]
 cards:
   - id: flying-weight
     name: "Flying Weight"
-    tags: [item, weapon, held, exotic, two-handed, finesse, reach, trip, disarm, weapon-group/flails, weapon-group/thrown]
+    tags: [item, weapon, held, exotic, two-handed, finesse, reach, reach-adjacent, trip, disarm, weapon-group/flails, weapon-group/thrown]
     uses: 2
     settable-values: [size, uses]
     weight: 15
