@@ -30,6 +30,11 @@ cards:
         query-params:
           id: bloodrager-aberrant-bloodline
         count: 1
+    effects:
+      - on: Reach
+        type: untyped
+        magnitude: 5
+        conditional-when-card: bloodrager-bloodraging
   - id: bloodrager-aberrant-bloodline-aberrant-fortitude
     name: "Aberrant Fortitude"
     tags: [bloodrager-bloodline-power/8]
