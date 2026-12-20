@@ -10,4 +10,4 @@ home: ["[[rangoric-srd/combat/Combat Actions|Combat Actions]]"]
 
 # full-attack
 
-A later attack of a full attack, made only after a first one: the Second, Third and Fourth Attack, Rapid Shot's extra attack. A turn never offers one; the game asks for them once a full attack has begun.
+A later attack of a full attack: the Second, Third and Fourth Attack, Rapid Shot's extra attack, the off-hand attacks and the Attack itself, which can follow an off-hand first attack. A turn offers one only when it is also tagged `starts-full-attack` (the Attack and Off-Hand Attack); the game asks for the others once a full attack has begun.

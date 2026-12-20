@@ -52,7 +52,9 @@ cards:
         capacity:
           - tag: action
             value: unlimited
-        cards: [action-attack, action-attack-nonlethal, action-attack-lethal, action-drop-prone, action-move, action-five-foot-step, action-run, action-move-5-feet, action-withdraw, action-restricted-withdraw, action-attack-of-opportunity, action-full-attack-second, action-full-attack-third, action-full-attack-fourth, action-attack-fighting-defensively]
+          - tag: attack-form
+            value: unlimited
+        cards: [action-attack, attack-form-nonlethal, attack-form-lethal, action-drop-prone, action-move, action-five-foot-step, action-run, action-move-5-feet, action-withdraw, action-restricted-withdraw, action-attack-of-opportunity, action-full-attack-second, action-full-attack-third, action-full-attack-fourth, attack-form-fight-defensively, attack-form-two-weapon, attack-form-light-off-hand, attack-form-double-as-one, action-off-hand-attack]
       - id: languages
         name: "Languages"
         capacity:

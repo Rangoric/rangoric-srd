@@ -5,6 +5,23 @@ prerequisites: "Dex 15."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+cards:
+  - id: two-weapon-fighting
+    name: "Two-Weapon Fighting"
+    tags: [combat-style/thrown-weapon, combat-style/two-weapon, combat-style/weapon-and-shield, feat, fighter-bonus, magus-bonus, unique]
+    prerequisites:
+      - query: query-dexterity
+        minimum: 15
+        as-of: levels
+    effects:
+      - on: Attack # the primary hand's penalty lessens by 2 (Table: Two-Weapon Fighting Penalties)
+        type: untyped
+        magnitude: 2
+        for-query: query-weapon-two-weapon-primary
+      - on: Attack # the off hand's by 6
+        type: untyped
+        magnitude: 6
+        for-query: query-weapon-off-hand
 ---
 
 # Two-Weapon Fighting

@@ -21,26 +21,26 @@ cards:
     decks:
       - id: actions
         name: "Actions"
-        cards: [rapid-shot-first-attack, rapid-shot-extra-attack]
-  - id: rapid-shot-first-attack # an attack made rapid shooting: the full action, any weapon, -2 on every attack of the round
-    base: action-attack
-    name: "Full Attack: Rapid Shot"
+        cards: [rapid-shot-form, rapid-shot-extra-attack]
+  - id: rapid-shot-form # an attack made rapid shooting: the full action, any weapon, -2 on every attack of the round
+    name: "Use Rapid Shot"
+    tags: [attack-form]
     action-type: full
+    action-tags: starts-full-attack
     effects:
       - on: Attack
         type: penalty
         magnitude: -2
-        for: self
-      - on: Rapid Shot # the attack leaves Rapid Shot (active) (the Attack's Recoil)
-        type: base
-        magnitude: 1
         for: self
     actor-prerequisites:
       - query: query-card-by-id
         query-params:
           id: rapid-shot-active
         maximum: 0
-  - id: rapid-shot-extra-attack # the one extra attack with a ranged weapon, at the highest base attack bonus; listed only after Full Attack: Rapid Shot
+    recoil:
+      - add-card: rapid-shot-active # its state: every later attack of the round takes the -2
+        deck: buffs
+  - id: rapid-shot-extra-attack # the one extra attack with a ranged weapon, at the highest base attack bonus; listed only after Use Rapid Shot
     base: action-attack-steps
     name: "Rapid Shot: Extra Attack"
     tags: [full-attack]
@@ -68,13 +68,6 @@ cards:
         start: 1
     each-round:
       - count-down: duration-remaining
-  - id: query-weapon-rapid-shot # 1 for an attack made through Full Attack: Rapid Shot
-    name: "Rapid Shot"
-    tags: [query]
-    steps:
-      - add-value: Rapid Shot
-        best-of: [base]
-      - at-most: 1
   - id: query-weapon-not-ranged # 0 for a ranged attack, 1 for anything else
     name: "Not Ranged"
     tags: [query]

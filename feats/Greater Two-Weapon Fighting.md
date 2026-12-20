@@ -5,6 +5,39 @@ prerequisites: "Dex 19, Improved Two-Weapon Fighting, Two-Weapon Fighting, base 
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+cards:
+  - id: greater-two-weapon-fighting
+    name: "Greater Two-Weapon Fighting"
+    tags: [combat-style-level/two-weapon-10, combat-style/two-weapon, feat, fighter-bonus, magus-bonus, unique]
+    prerequisites:
+      - query: query-dexterity
+        minimum: 19
+        as-of: levels
+      - query: query-card-by-id
+        query-params:
+          id: improved-two-weapon-fighting
+        count: 1
+        as-of: levels
+      - query: query-card-by-id
+        query-params:
+          id: two-weapon-fighting
+        count: 1
+        as-of: levels
+      - query: query-base-attack-bonus
+        minimum: 11
+        as-of: levels
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [greater-two-weapon-fighting-attack]
+  - id: greater-two-weapon-fighting-attack # the third attack with the off-hand weapon, ten lower than the first
+    base: action-off-hand-attack-steps
+    name: "Two-Weapon Fighting: Third Off-Hand Attack"
+    effects:
+      - on: Attack
+        type: penalty
+        magnitude: -10
+        for: self
 ---
 
 # Greater Two-Weapon Fighting

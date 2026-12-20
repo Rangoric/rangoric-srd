@@ -19,7 +19,7 @@ tags: [item, weapon-group/monk, weapon-group/thrown, eastern]
 cards:
   - id: shuriken
     name: "Shuriken"
-    tags: [item, weapon, held, exotic, ranged, thrown, destroyed-when-thrown, monk, weapon-group/monk, weapon-group/thrown] # treated as ammunition after the throw: used up, hit or miss
+    tags: [item, weapon, held, exotic, ranged, thrown, destroyed-when-thrown, monk, weapon-group/monk, weapon-group/thrown, two-weapon-light] # treated as ammunition after the throw: used up, hit or miss
     settable-values: [size]
     weight: 5
     weight-per: 5 # a stack: the weight is for 5

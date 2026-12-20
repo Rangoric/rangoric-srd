@@ -10,4 +10,4 @@ home: ["[[rangoric-srd/combat/Combat Actions|Combat Actions]]"]
 
 # starts-full-attack
 
-An action whose attack can be a full attack's first: the Attack and its forms, Attack: Fighting Defensively and Full Attack: Rapid Shot. Manyshot, a standard action of its own, is not one.
+An action whose attack can be a full attack's first: the Attack and Two-Weapon Fighting: Off-Hand Attack, either of which may also come later in a full attack. Manyshot, a standard action of its own, is not one. An attack form with `action-tags: starts-full-attack` goes only with such an action.

@@ -239,11 +239,29 @@ cards:
     tags: [query]
     steps:
       - add-query: query-strength-modifier
+      - subtract-query: query-weapon-off-hand-strength # an off-hand attack adds only half of it (Off-Hand Weapon)
       - add-query: query-weapon-two-handed-strength
       - add-value: Damage
         best-of: [enhancement, weapon-specialization, greater-weapon-specialization, sickened]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
+  - id: query-weapon-off-hand-half-strength # 1 for an off-hand attack that adds half its Strength bonus, 0 with Double Slice (all of it) or for any other attack
+    name: "Off-Hand Adds Half Strength"
+    tags: [query]
+    steps:
+      - add-query: query-weapon-off-hand
+      - subtract-value: Off-Hand Full Strength # Double Slice
+        best-of: [base]
+      - at-least: 0
+  - id: query-weapon-off-hand-strength # the half of the Strength bonus an off-hand attack leaves out, rounded up, so that the half it adds is rounded down (a query read by another gives its total rounded down); a penalty stays whole
+    name: "Off-Hand Strength Not Added"
+    tags: [query]
+    steps:
+      - add-query: query-strength-modifier
+      - at-least: 0
+      - add: 1
+      - divide: 2
+      - multiply-query: query-weapon-off-hand-half-strength
   - id: query-weapon-dexterity-damage
     name: "Damage (Dexterity)"
     tags: [query]
@@ -275,6 +293,8 @@ cards:
       - at-least: 0
       - at-most: 1
       - multiply-query: query-weapon-effort-shifts # 0 for a weapon with no effort tag, and for a firearm
+      - subtract-query: query-weapon-two-weapon-double # in a two-weapon round neither end of a double weapon is (Combat Special Attacks)
+      - at-least: 0
       - count-subject-tags: melee # with the two steps after it: and a melee attack
       - subtract: 1
       - at-least: 0
