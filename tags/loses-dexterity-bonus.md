@@ -10,4 +10,4 @@ home: ["[[rangoric-srd/combat/Combat#Armor Class|Combat]]"]
 
 # loses-dexterity-bonus
 
-A card that makes the character lose his Dexterity bonus to AC and every dodge bonus, such as [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|Blinded]], Stunned and Cowering. `query-loses-dexterity-bonus` reads it, with the sources something can keep it against (running without the Run feat, overloaded).
+A card that makes the character lose his Dexterity bonus to AC and every dodge bonus, such as [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|Blinded]], Stunned and Cowering. `query-loses-dexterity-bonus` reads it, with the sources that aren't cards or that something can keep it against (running without the Run feat, overloaded).
