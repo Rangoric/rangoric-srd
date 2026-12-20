@@ -46,7 +46,7 @@ cards:
     tags: [query]
     steps:
       - add-value: Acrobatics
-        best-of: [competence, insight, skill-focus, trait]
+        best-of: [competence, insight, skill-focus, trait, blinded]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-dexterity-modifier
       - add-query: query-skill-acrobatics-class-bonus
@@ -60,7 +60,7 @@ cards:
     tags: [query]
     steps:
       - add-value: [Acrobatics, Acrobatics to balance]
-        best-of: [competence, enhancement, insight, skill-focus, trait]
+        best-of: [competence, enhancement, insight, skill-focus, trait, blinded]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-dexterity-modifier
       - add-query: query-skill-acrobatics-class-bonus
@@ -74,7 +74,7 @@ cards:
     tags: [query]
     steps:
       - add-value: [Acrobatics, Acrobatics to fly]
-        best-of: [competence, enhancement, insight, skill-focus, trait]
+        best-of: [competence, enhancement, insight, skill-focus, trait, blinded]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-dexterity-modifier
       - add-query: query-skill-acrobatics-class-bonus

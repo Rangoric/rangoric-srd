@@ -51,7 +51,7 @@ cards:
       - add-query: query-armor
       - add-query: query-shield
       - add-value: AC
-        best-of: [base, natural-armor, deflection, insight, luck, morale, profane, sacred, stumbling-bash, blinded]
+        best-of: [base, natural-armor, deflection, insight, luck, morale, profane, sacred, stumbling-bash, blinded, stunned, cowering]
         sum-of: [circumstance, dodge, untyped, penalty]
       - add-query: query-dexterity-modifier
       - add-query: query-size-modifier
@@ -59,12 +59,13 @@ cards:
       - add-query: query-monk-ac-bonus
       - add-query: query-defensive-instinct
       - add-query: query-defensive-instinct-nonmetal-ac
+      - subtract-query: query-ac-lost-dexterity-and-dodge
   - id: query-ac-touch
     name: "Touch AC"
     tags: [query]
     steps:
       - add-value: AC
-        best-of: [base, deflection, insight, luck, morale, profane, sacred, stumbling-bash, blinded]
+        best-of: [base, deflection, insight, luck, morale, profane, sacred, stumbling-bash, blinded, stunned, cowering]
         sum-of: [circumstance, dodge, untyped, penalty]
       - add-query: query-dexterity-modifier
       - add-query: query-size-modifier
@@ -72,6 +73,7 @@ cards:
       - add-query: query-monk-ac-bonus
       - add-query: query-defensive-instinct
       - add-query: query-defensive-instinct-nonmetal-ac
+      - subtract-query: query-ac-lost-dexterity-and-dodge
   - id: query-ac-flat-footed
     name: "Flat-footed AC"
     tags: [query]
@@ -79,13 +81,31 @@ cards:
       - add-query: query-armor
       - add-query: query-shield
       - add-value: AC
-        best-of: [base, natural-armor, deflection, insight, luck, morale, profane, sacred, stumbling-bash, blinded]
+        best-of: [base, natural-armor, deflection, insight, luck, morale, profane, sacred, stumbling-bash, blinded, stunned, cowering]
         sum-of: [circumstance, untyped, penalty]
       - add-query: query-dexterity-penalty
       - add-query: query-size-modifier
       - add-query: query-monk-ac-bonus
       - add-query: query-defensive-instinct
       - add-query: query-defensive-instinct-nonmetal-ac
+  - id: query-loses-dexterity-bonus # 1 while the character can't use his Dexterity bonus to AC: a loses-dexterity-bonus card, overloaded, or running without Run
+    name: "Loses Dexterity Bonus"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: loses-dexterity-bonus
+      - add-query: query-overloaded
+      - add-query: query-running-loses-dexterity-bonus
+      - at-most: 1
+  - id: query-ac-lost-dexterity-and-dodge # what losing the Dexterity bonus takes off AC: the bonus as AC's caps leave it, and every dodge bonus
+    name: "Lost Dexterity Bonus and Dodge"
+    tags: [query]
+    steps:
+      - add-value: AC
+        sum-of: [dodge]
+      - add-query: query-dexterity-modifier
+      - subtract-query: query-dexterity-penalty
+      - add-query: query-dodge-in-light-or-no-armor
+      - multiply-query: query-loses-dexterity-bonus
   - id: query-dodge-in-light-or-no-armor
     name: "Dodge in Light or No Armor"
     tags: [query]

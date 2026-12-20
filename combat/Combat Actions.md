@@ -252,7 +252,7 @@ cards:
     recoil:
       - add-card: running
         deck: penalties
-  - id: running # until the runner's next round; losing the Dexterity bonus to AC (unless the Run feat) is #2129
+  - id: running # until the runner's next round; takes the Dexterity bonus to AC unless the Run feat (query-running-loses-dexterity-bonus)
     name: "Running"
     tags: [penalty]
     scalars:
@@ -260,6 +260,16 @@ cards:
         start: 1
     each-round:
       - count-down: duration-remaining
+  - id: query-running-loses-dexterity-bonus # 1 while running without the Run feat
+    name: "Running Loses Dexterity Bonus"
+    tags: [query]
+    steps:
+      - count-cards-by-template: running
+      - at-most: 1
+      - subtract-query: query-card-by-id
+        query-params:
+          id: run
+      - at-least: 0
   - id: query-run-constitution-check # the Constitution check to keep running after Constitution rounds: DC 10, +1 for each check already made
     name: "Run Constitution Check"
     tags: [query]

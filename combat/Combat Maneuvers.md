@@ -43,8 +43,23 @@ cards:
     tags: [query]
     steps:
       - add-value: [CMD, AC]
-        best-of: [deflection, insight, luck, morale, profane, sacred, stumbling-bash, blinded]
+        best-of: [deflection, insight, luck, morale, profane, sacred, stumbling-bash, blinded, stunned, cowering]
         sum-of: [circumstance, dodge, penalty]
+  - id: query-cmd-dodge # the dodge bonuses CMD adds, its own and AC's
+    name: "CMD Dodge Bonuses"
+    tags: [query]
+    steps:
+      - add-value: [CMD, AC]
+        sum-of: [dodge]
+  - id: query-cmd-lost-dexterity-and-dodge # what losing the Dexterity bonus takes off CMD: the whole bonus (CMD's is never capped) and every dodge bonus
+    name: "Lost Dexterity Bonus and Dodge (CMD)"
+    tags: [query]
+    steps:
+      - add-query: query-dexterity-modifier
+      - subtract-query: query-dexterity-penalty
+      - add-query: query-cmd-dodge
+      - add-query: query-dodge-in-light-or-no-armor
+      - multiply-query: query-loses-dexterity-bonus
   - id: query-cmd
     name: "CMD"
     tags: [query]
@@ -60,6 +75,7 @@ cards:
       - add-query: query-dodge-in-light-or-no-armor
       - add-query: query-monk-ac-bonus
       - add-query: query-defensive-instinct
+      - subtract-query: query-cmd-lost-dexterity-and-dodge
       - add-query: query-negative-level-penalty
 ---
 
