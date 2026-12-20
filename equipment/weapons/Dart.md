@@ -17,7 +17,7 @@ tags: [item, weapon-group/thrown]
 cards:
   - id: dart
     name: "Dart"
-    tags: [item, weapon, held, simple, ranged, thrown, weapon-group/thrown]
+    tags: [item, weapon, held, simple, ranged, thrown, weapon-group/thrown, two-weapon-light]
     settable-values: [size]
     weight: 5
     cost: 50

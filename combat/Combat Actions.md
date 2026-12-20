@@ -9,6 +9,11 @@ cards:
     tags: [query]
     find:
       - cards-by-tags: action
+  - id: query-attack-forms # the choices a character can make with an attack (Card Frontmatter, Attack forms)
+    name: "Attack Forms"
+    tags: [query]
+    find:
+      - cards-by-tags: attack-form
   - id: action-attack-steps # what an attack action does, shared by the Attack and the Attack of Opportunity (a card on the Attack would inherit its action type)
     name: "Attack"
     tags: [action, abstract]
@@ -112,29 +117,9 @@ cards:
             query-params:
               id: shield-hand-used
             maximum: 0
-      - add-card: fighting-defensively # an attack made fighting defensively leaves its state for the round: the later attacks of a full attack and any attack of opportunity take it too
-        deck: buffs
-        prerequisites:
-          - query: query-weapon-fighting-defensively
-            about: hit
-            minimum: 1
-          - query: query-card-by-id
-            query-params:
-              id: fighting-defensively
-            maximum: 0
-      - add-card: rapid-shot-active # an attack made through Full Attack: Rapid Shot leaves its state for the round (feats/Rapid Shot)
-        deck: buffs
-        prerequisites:
-          - query: query-weapon-rapid-shot
-            about: hit
-            minimum: 1
-          - query: query-card-by-id
-            query-params:
-              id: rapid-shot-active
-            maximum: 0
   - id: action-attack
     base: action-attack-steps
-    tags: [starts-full-attack] # its attack can be a full attack's first
+    tags: [starts-full-attack, full-attack, iterative-attack] # its attack can be a full attack's first, or the full-bonus attack after an off-hand first (the game offers each card once)
     action-type: standard
   - id: action-full-attack-second # a later attack of a full attack, from base attack bonus +6, five lower than the one before
     base: action-attack-steps
@@ -175,23 +160,23 @@ cards:
     actor-prerequisites:
       - query: query-base-attack-bonus
         minimum: 16
-  - id: action-attack-fighting-defensively # an attack made fighting defensively, as a standard action or as a full attack's first
-    base: action-attack
-    name: "Attack: Fighting Defensively"
+  - id: attack-form-fight-defensively # a choice made with the Attack, as a standard action or as a full attack's first: -4 on all attacks for +2 dodge to AC until the next turn
+    name: "Fight Defensively"
+    tags: [attack-form]
+    action-tags: starts-full-attack
     effects:
       - on: Attack
         type: penalty
         magnitude: -4
-        for: self
-      - on: Fighting Defensively # the attack leaves Fighting Defensively (the Attack's Recoil)
-        type: base
-        magnitude: 1
         for: self
     actor-prerequisites:
       - query: query-card-by-id
         query-params:
           id: fighting-defensively
         maximum: 0
+    recoil:
+      - add-card: fighting-defensively # its state: the later attacks of a full attack and any attack of opportunity take it too
+        deck: buffs
   - id: fighting-defensively # until the start of the character's next turn: -4 on all attacks, +2 dodge to AC (+3 with 2 Acrobatics ranks)
     name: "Fighting Defensively"
     tags: [buff, unique]
@@ -211,13 +196,6 @@ cards:
         start: 1
     each-round:
       - count-down: duration-remaining
-  - id: query-weapon-fighting-defensively # 1 for an attack made through Attack: Fighting Defensively
-    name: "Fighting Defensively"
-    tags: [query]
-    steps:
-      - add-value: Fighting Defensively
-        best-of: [base]
-      - at-most: 1
   - id: action-move
     name: "Move"
     tags: [action]
@@ -232,6 +210,35 @@ cards:
     tags: [action]
     action-type: five-foot-step
     # When it can be taken (a round with no other movement, never at 5 feet of speed or less) and how far are the game's.
+  - id: action-withdraw
+    name: "Withdraw"
+    tags: [action, withdraw]
+    action-type: full
+    # Up to query-withdraw-speed (double speed; 5 feet while overloaded): the square it starts in isn't threatened by a
+    # foe he can see, every later square is as normal; no 5-foot step that round, and only by a form of movement he has
+    # a speed for. Sight, the path and the 5-foot step are the game's (Card Frontmatter, Actions).
+    actor-prerequisites:
+      - query: query-blinded # "you can't withdraw from combat if you're blinded"
+        maximum: 0
+  - id: action-restricted-withdraw
+    base: action-withdraw
+    name: "Withdraw (Restricted)"
+    action-type: standard
+    # For a turn limited to a single action (staggered, disabled, a surprise round), the game's to know: up to the
+    # character's speed (query-speed), never beside a normal turn's standard action.
+  - id: query-withdraw-multiplier # 2, or 1 while overloaded: 5 feet a round is all he moves
+    name: "Withdraw Multiplier"
+    tags: [query]
+    steps:
+      - add: 2
+      - multiply-query: query-not-overloaded
+      - add-query: query-overloaded
+  - id: query-withdraw-speed
+    name: "Withdraw Speed"
+    tags: [query]
+    steps:
+      - add-query: query-speed
+      - multiply-query: query-withdraw-multiplier
   - id: action-run
     name: "Run"
     tags: [action]

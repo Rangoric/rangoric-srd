@@ -120,10 +120,10 @@ cards:
     tags: [query]
     steps:
       - add-query: query-weapon-nonlethal-natively
-      - add-value: Nonlethal By Choice # Attack: Nonlethal Damage
+      - add-value: Nonlethal By Choice # Deal Nonlethal Damage
         best-of: [base]
       - at-most: 1
-      - subtract-value: Lethal By Choice # Attack: Lethal Damage
+      - subtract-value: Lethal By Choice # Deal Lethal Damage
         best-of: [base]
       - at-least: 0
   - id: query-weapon-nonlethal-allowed # 1 for an attack that can be used to deal nonlethal damage by choice
@@ -136,18 +136,18 @@ cards:
       - at-most: 1
       - subtract-query: query-weapon-nonlethal-natively
       - at-least: 0
-  - id: query-weapon-hands-nonlethal-by-choice # the hands an attack takes under Attack: Nonlethal Damage; 0 lists it nowhere
-    name: "Hands to Wield, Nonlethal by Choice"
+  - id: query-weapon-nonlethal-not-allowed # 1 for an attack that can't be used to deal nonlethal damage by choice (a bow): Deal Nonlethal Damage bars it
+    name: "Can't Deal Nonlethal Damage by Choice"
     tags: [query]
     steps:
-      - add-query: query-weapon-hands
-      - multiply-query: query-weapon-nonlethal-allowed
-  - id: query-weapon-hands-lethal-by-choice # the hands an attack takes under Attack: Lethal Damage; 0 lists it nowhere
-    name: "Hands to Wield, Lethal by Choice"
+      - add: 1
+      - subtract-query: query-weapon-nonlethal-allowed
+  - id: query-weapon-not-nonlethal-natively # 1 for an attack whose weapon deals lethal damage only: Deal Lethal Damage bars the rest
+    name: "Weapon Deals Lethal Damage Only"
     tags: [query]
     steps:
-      - add-query: query-weapon-hands
-      - multiply-query: query-weapon-nonlethal-natively
+      - add: 1
+      - subtract-query: query-weapon-nonlethal-natively
   - id: query-weapon-nonlethal-choice-penalized # 0 while something lifts the -4 (Flat of the Blade, slave catcher)
     name: "Nonlethal by Choice Penalized"
     tags: [query]
@@ -166,9 +166,9 @@ cards:
       - at-most: 1
       - multiply: -1
       - add: 1
-  - id: action-attack-nonlethal # a melee weapon that deals lethal damage, used to deal nonlethal damage at -4
-    base: action-attack
-    name: "Attack: Nonlethal Damage"
+  - id: attack-form-nonlethal # a melee weapon that deals lethal damage, used to deal nonlethal damage at -4
+    name: "Deal Nonlethal Damage"
+    tags: [attack-form]
     effects:
       - on: Nonlethal By Choice # the attack deals nonlethal damage (query-weapon-nonlethal)
         type: base
@@ -179,18 +179,14 @@ cards:
         magnitude: -4
         for: self
         for-query: query-weapon-nonlethal-choice-penalized
-    do:
-      - id: hit
-        attack: equipped
-        threat-query: query-weapon-threat
-        multiplier-query: query-weapon-multiplier
-        confirm-query: query-weapon-automatic-confirmation
-        hands-query: query-weapon-hands-nonlethal-by-choice
-        nonlethal-query: query-weapon-nonlethal
-        misfire-query: query-weapon-misfire
-  - id: action-attack-lethal # a weapon that deals nonlethal damage, used to deal lethal damage at -4
-    base: action-attack
-    name: "Attack: Lethal Damage"
+      - on: Attack Barred # an attack that can't deal nonlethal damage by choice
+        type: base
+        magnitude: 1
+        for: self
+        for-query: query-weapon-nonlethal-not-allowed
+  - id: attack-form-lethal # a weapon that deals nonlethal damage, used to deal lethal damage at -4
+    name: "Deal Lethal Damage"
+    tags: [attack-form]
     effects:
       - on: Lethal By Choice # the attack deals lethal damage (query-weapon-nonlethal answers 0)
         type: base
@@ -201,14 +197,11 @@ cards:
         magnitude: -4
         for: self
         for-query: query-weapon-lethal-choice-penalized
-    do:
-      - id: hit
-        attack: equipped
-        threat-query: query-weapon-threat
-        multiplier-query: query-weapon-multiplier
-        confirm-query: query-weapon-automatic-confirmation
-        hands-query: query-weapon-hands-lethal-by-choice
-        misfire-query: query-weapon-misfire
+      - on: Attack Barred # a weapon that doesn't deal nonlethal damage
+        type: base
+        magnitude: 1
+        for: self
+        for-query: query-weapon-not-nonlethal-natively
   - id: query-nonlethal-immune # constructs and undead are not subject to nonlethal damage
     name: "Immune to Nonlethal Damage"
     tags: [query]

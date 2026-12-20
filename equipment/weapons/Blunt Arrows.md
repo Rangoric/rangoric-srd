@@ -25,7 +25,7 @@ cards:
       - id: quantity
         start: 20
     effects:
-      - on: Nonlethal Choice Allowed # a bow's attack made with these can deal nonlethal damage by choice (Attack: Nonlethal Damage)
+      - on: Nonlethal Choice Allowed # a bow's attack made with these can deal nonlethal damage by choice (Deal Nonlethal Damage)
         type: base
         magnitude: 1
         for: self
