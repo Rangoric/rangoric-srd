@@ -305,7 +305,7 @@ When your character’s current hit points drop to a negative amount equal to hi
 
 A creature with no Constitution score, such as a [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|construct]] or an [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|undead]] creature, doesn’t go through dying: its type says when it’s destroyed.
 
-The Dead At, Dead, Dying, Stable, Disabled and Healthy queries follow these rules from current hit points, Constitution and the Stable cards a game adds (Special Abilities and Conditions). A rule that changes when a creature dies changes Dead At or No Constitution Left, never the five states, so exactly one of them always holds. They don't yet cover creatures with no Constitution score, who read as dead.
+The Dead At, Dead, Dying, Stable, Disabled and Healthy queries follow these rules from current hit points, Constitution and the Stable cards (Special Abilities and Conditions), which the Stabilize action and spell add and a game adds otherwise. A rule that changes when a creature dies changes Dead At or No Constitution Left, never the five states, so exactly one of them always holds. They don't yet cover creatures with no Constitution score, who read as dead.
 
 ##### Stable Characters and Recovery
 
