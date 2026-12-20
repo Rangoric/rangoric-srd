@@ -212,9 +212,9 @@ cards:
       - add-query: query-shaken
       - add-query: query-sickened
       - multiply: -2
-  - id: blinded # can't run, withdraw or charge; -2 AC (and CMD), -4 on Investigation, half speed; its own type, so two count once (the lost Dexterity bonus, the other skills and the miss chance aren't read yet)
+  - id: blinded # can't run, withdraw or charge; -2 AC (and CMD), loses the Dexterity bonus to AC, -4 on Investigation, every Strength- and Dexterity-based skill and opposed Perception, half speed; its own type, so two count once. Sight-based checks fail: the game reads query-blinded (the miss chance isn't read yet)
     name: "Blinded"
-    tags: [penalty, blinded, half-speed, cannot-run]
+    tags: [penalty, blinded, half-speed, cannot-run, loses-dexterity-bonus]
     effects:
       - on: AC
         type: blinded
@@ -222,6 +222,39 @@ cards:
       - on: Investigation
         type: blinded
         magnitude: -4
+      - on: Acrobatics
+        type: blinded
+        magnitude: -4
+      - on: Athletics
+        type: blinded
+        magnitude: -4
+      - on: Escape Artist
+        type: blinded
+        magnitude: -4
+      - on: Piloting
+        type: blinded
+        magnitude: -4
+      - on: Sleight of Hand
+        type: blinded
+        magnitude: -4
+      - on: Stealth
+        type: blinded
+        magnitude: -4
+      - on: Opposed Perception
+        type: blinded
+        magnitude: -4
+  - id: stunned # drops everything held and can't take actions (not read yet); -2 AC (and CMD), loses the Dexterity bonus to AC; its own type, so two count once
+    name: "Stunned"
+    tags: [penalty, stunned, loses-dexterity-bonus]
+    on: AC
+    type: stunned
+    magnitude: -2
+  - id: cowering # can take no actions (not read yet); -2 AC (and CMD), loses the Dexterity bonus to AC; its own type, so two count once
+    name: "Cowering"
+    tags: [penalty, cowering, loses-dexterity-bonus]
+    on: AC
+    type: cowering
+    magnitude: -2
   - id: dazed # can take no actions: query-dazed reads it (what a character may do isn't read yet)
     name: "Dazed"
     tags: [penalty, dazed]

@@ -415,7 +415,7 @@ cards:
       - add-query: query-medium-or-heavy-load
       - add-query: query-heavy-load
       - add-query: query-overloaded
-  - id: carrying-load # a medium load caps Dexterity to AC at +3, a heavy one at +1, an overloaded one at 0 (the lowest cap wins)
+  - id: carrying-load # a medium load caps Dexterity to AC at +3, a heavy one at +1 (overloaded loses the bonus instead: query-loses-dexterity-bonus)
     name: "Carrying Load"
     effects:
       - on: AC
@@ -428,11 +428,6 @@ cards:
         to: 1
         conditional-when-query: query-load
         conditional-minimum: 2
-      - on: AC
-        limit: query-dexterity-modifier
-        to: 0
-        conditional-when-query: query-load
-        conditional-minimum: 3
   - id: query-load-check-penalty # 0, -3, -6 (an overloaded load stays -6)
     name: "Load Check Penalty"
     tags: [query]

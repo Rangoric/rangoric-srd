@@ -44,7 +44,7 @@ cards:
     tags: [query]
     steps:
       - add-value: Stealth
-        best-of: [competence, insight, skill-focus, trait]
+        best-of: [competence, insight, skill-focus, trait, blinded]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-dexterity-modifier
       - add-query: query-skill-stealth-class-bonus
@@ -59,7 +59,7 @@ cards:
     tags: [query]
     steps:
       - add-value: [Stealth, Stealth to move silently]
-        best-of: [competence, insight, skill-focus, trait]
+        best-of: [competence, insight, skill-focus, trait, blinded]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-dexterity-modifier
       - add-query: query-skill-stealth-class-bonus

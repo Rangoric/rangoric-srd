@@ -65,6 +65,39 @@ cards:
       - add-query: query-skill-perception-class-bonus
       - add-query: query-negative-level-penalty
       - add-query: query-condition-penalty
+  - id: query-skill-perception-opposed
+    name: "Opposed Perception"
+    tags: [query]
+    steps:
+      - add-value: [Perception, Opposed Perception]
+        best-of: [competence, insight, skill-focus, trait, dazzled, blinded]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-wisdom-modifier
+      - add-query: query-skill-perception-class-bonus
+      - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
+  - id: query-skill-perception-see-opposed
+    name: "Opposed Perception to see"
+    tags: [query]
+    steps:
+      - add-value: [Perception, Perception to see, Opposed Perception]
+        best-of: [competence, insight, skill-focus, trait, dazzled, blinded]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-wisdom-modifier
+      - add-query: query-skill-perception-class-bonus
+      - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
+  - id: query-skill-perception-hear-opposed
+    name: "Opposed Perception to hear"
+    tags: [query]
+    steps:
+      - add-value: [Perception, Perception to hear, Opposed Perception]
+        best-of: [competence, insight, skill-focus, trait, dazzled, blinded]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-wisdom-modifier
+      - add-query: query-skill-perception-class-bonus
+      - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: class-skill-perception
     name: "Class Skill: Perception"
     tags: [class-skill]

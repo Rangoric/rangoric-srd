@@ -38,7 +38,7 @@ cards:
     tags: [query]
     steps:
       - add-value: Athletics
-        best-of: [competence, insight, skill-focus, trait]
+        best-of: [competence, insight, skill-focus, trait, blinded]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-strength-modifier
       - add-query: query-skill-athletics-class-bonus
@@ -51,7 +51,7 @@ cards:
     tags: [query]
     steps:
       - add-value: [Athletics, Athletics to climb]
-        best-of: [competence, enhancement, insight, skill-focus, trait]
+        best-of: [competence, enhancement, insight, skill-focus, trait, blinded]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-strength-modifier
       - add-query: query-skill-athletics-class-bonus
@@ -63,7 +63,7 @@ cards:
     tags: [query]
     steps:
       - add-value: [Athletics, Athletics to jump]
-        best-of: [competence, enhancement, insight, skill-focus, trait]
+        best-of: [competence, enhancement, insight, skill-focus, trait, blinded]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-strength-modifier
       - add-query: query-skill-athletics-class-bonus
@@ -76,7 +76,7 @@ cards:
     tags: [query]
     steps:
       - add-value: [Athletics, Athletics to jump, Athletics to jump after a running start]
-        best-of: [competence, enhancement, insight, skill-focus, trait]
+        best-of: [competence, enhancement, insight, skill-focus, trait, blinded]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-strength-modifier
       - add-query: query-skill-athletics-class-bonus
@@ -89,7 +89,7 @@ cards:
     tags: [query]
     steps:
       - add-value: [Athletics, Athletics to swim]
-        best-of: [competence, enhancement, insight, skill-focus, trait]
+        best-of: [competence, enhancement, insight, skill-focus, trait, blinded]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
       - add-query: query-strength-modifier
       - add-query: query-skill-athletics-class-bonus
