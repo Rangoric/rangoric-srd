@@ -1155,7 +1155,7 @@ In many cases, some characters or monsters might be able to see, while others ar
 
 —A blinded creature loses its Dexterity adjustment to AC and takes a –2 penalty to AC.
 
-—A blinded creature takes a –4 penalty on [[rangoric-srd/skills/Investigation|Investigation]] checks and most Strength- and Dexterity-based skill checks, including any with an armor check penalty. A creature blinded by darkness automatically fails any skill check relying on vision.
+—A blinded creature takes a –4 penalty on [[rangoric-srd/skills/Investigation|Investigation]] checks and all Strength- and Dexterity-based skill checks, including any with an armor check penalty. A creature blinded by darkness automatically fails any skill check relying on vision.
 
 —Creatures blinded by darkness cannot use gaze attacks and are immune to gaze attacks.
 
