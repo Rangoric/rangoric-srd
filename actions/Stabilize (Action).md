@@ -9,6 +9,22 @@ provokes: true
 status: draft
 pi-review: 2026-10-31
 tags: [first-aid]
+cards:
+  - id: action-stabilize # a First Aid check against DC 15: a dying target becomes stable
+    name: "Stabilize"
+    tags: [action]
+    action-type: standard
+    target-prerequisites:
+      - query: query-is-dying
+        minimum: 1
+    do:
+      - id: first-aid
+        check: query-first-aid
+        dc: 15
+    apply:
+      - add-card: stable
+        deck: penalties
+        on-success: first-aid
 ---
 
 # Stabilize

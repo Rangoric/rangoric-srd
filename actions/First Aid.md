@@ -3,6 +3,15 @@ srd-type: "overview"
 section: "Actions"
 status: draft
 pi-review: 2026-10-31
+cards:
+  - id: query-first-aid # a First Aid check's bonus: the better of Fieldcraft and Medicine, as either can make it
+    name: "First Aid"
+    tags: [query]
+    steps:
+      - add-query: query-skill-medicine
+      - subtract-query: query-skill-fieldcraft
+      - at-least: 0
+      - add-query: query-skill-fieldcraft
 ---
 
 # First Aid
