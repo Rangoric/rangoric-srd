@@ -101,7 +101,7 @@ Assume a character owns at least one outfit of normal clothes. Pick any one of t
 
 The most common coin is the gold piece (gp). A gold piece is worth 10 silver pieces. Each silver piece is worth 10 copper pieces (cp). In addition to copper, silver, and gold coins, there are also platinum pieces (pp), which are each worth 10 gp.
 
-The standard coin weighs about a third of an ounce (fifty to the pound).
+Coins weigh nothing: a character's money doesn't count toward the weight they carry.
 
 **Table: Coins**
 
