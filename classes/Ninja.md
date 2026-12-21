@@ -504,6 +504,9 @@ cards:
         magnitude: 6
   - id: ninja-uncanny-dodge
     name: "Uncanny Dodge"
+    on: Uncanny Dodge
+    type: base
+    magnitude: 1
   - id: ninja-light-steps
     name: "Light Steps"
   - id: ninja-improved-uncanny-dodge

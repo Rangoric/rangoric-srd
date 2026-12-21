@@ -24,6 +24,16 @@ cards:
       - add-value: Initiative Natural 20
         best-of: [base]
       - at-most: 1
+  - id: query-flat-footed-no-attacks-of-opportunity # 1 while flat-footed without Combat Reflexes: no attacks of opportunity
+    name: "Flat-Footed: No Attacks of Opportunity"
+    tags: [query]
+    steps:
+      - add-value: Attacks Of Opportunity While Flat-Footed
+        best-of: [base]
+      - at-most: 1
+      - multiply: -1
+      - add-query: query-flat-footed
+      - at-least: 0
   - id: action-attack-of-opportunity # made by the game once it has decided one is provoked; never offered on a turn
     base: action-attack-steps
     name: "Attack of Opportunity"
@@ -33,6 +43,9 @@ cards:
     magnitude: 1
     for: self
     for-query: query-weapon-no-attack-of-opportunity
+    actor-prerequisites:
+      - query: query-flat-footed-no-attacks-of-opportunity
+        maximum: 0
   - id: query-weapon-no-attack-of-opportunity # 1 for an attack that can't be an attack of opportunity
     name: "No Attack of Opportunity"
     tags: [query]

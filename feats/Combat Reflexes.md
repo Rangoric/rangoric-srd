@@ -8,6 +8,9 @@ cards:
   - id: combat-reflexes
     name: "Combat Reflexes"
     tags: [bloodrager-bonus/aberrant, bloodrager-bonus/arcane, bloodrager-bonus/fey, bloodrager-bonus/infernal, feat, fighter-bonus, magus-bonus, monk-bonus, sorcerer-bonus/serpentine, unique]
+    on: Attacks Of Opportunity While Flat-Footed
+    type: base
+    magnitude: 1
 ---
 
 # Combat Reflexes

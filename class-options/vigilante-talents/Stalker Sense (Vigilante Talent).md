@@ -15,6 +15,12 @@ cards:
         query-params:
           id: vigilante-stalker
         count: 1
+    effects:
+      - on: Uncanny Dodge
+        type: base
+        magnitude: 1
+        conditional-when-query: query-vigilante-level
+        conditional-minimum: 6
 ---
 
 # Stalker Sense

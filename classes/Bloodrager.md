@@ -802,6 +802,9 @@ cards:
     magnitude: 10
   - id: bloodrager-uncanny-dodge
     name: "Uncanny Dodge"
+    on: Uncanny Dodge
+    type: base
+    magnitude: 1
   - id: bloodrager-improved-uncanny-dodge
     name: "Improved Uncanny Dodge"
   - id: bloodrager-blood-sanctuary
