@@ -43,8 +43,6 @@ cards:
   - id: copper-pieces
     name: "Copper Pieces"
     tags: [item, coin]
-    weight: 10
-    weight-per: 50
     coin-value: 1
     scalars:
       - id: quantity
@@ -52,8 +50,6 @@ cards:
   - id: silver-pieces
     name: "Silver Pieces"
     tags: [item, coin]
-    weight: 10
-    weight-per: 50
     coin-value: 10
     scalars:
       - id: quantity
@@ -61,8 +57,6 @@ cards:
   - id: gold-pieces
     name: "Gold Pieces"
     tags: [item, coin]
-    weight: 10
-    weight-per: 50
     coin-value: 100
     scalars:
       - id: quantity
@@ -70,8 +64,6 @@ cards:
   - id: platinum-pieces
     name: "Platinum Pieces"
     tags: [item, coin]
-    weight: 10
-    weight-per: 50
     coin-value: 1000
     scalars:
       - id: quantity
@@ -101,7 +93,7 @@ Assume a character owns at least one outfit of normal clothes. Pick any one of t
 
 The most common coin is the gold piece (gp). A gold piece is worth 10 silver pieces. Each silver piece is worth 10 copper pieces (cp). In addition to copper, silver, and gold coins, there are also platinum pieces (pp), which are each worth 10 gp.
 
-The standard coin weighs about a third of an ounce (fifty to the pound).
+Coins weigh nothing: they don't count toward the weight a character carries.
 
 **Table: Coins**
 
