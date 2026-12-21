@@ -53,6 +53,9 @@ cards:
       - id: carried
         name: "Carried"
         cards: [row-carried]
+      - id: money
+        name: "Money"
+        cards: [row-money]
       - id: languages
         name: "Languages"
         cards: [row-languages]
@@ -281,6 +284,10 @@ cards:
     name: "Carried"
     row: deck
     deck: carried
+  - id: row-money
+    name: "Money (copper pieces)"
+    row: value
+    query: query-money
   - id: row-languages
     name: "Languages"
     row: deck
