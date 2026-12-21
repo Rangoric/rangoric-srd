@@ -43,8 +43,6 @@ cards:
   - id: copper-pieces
     name: "Copper Pieces"
     tags: [item, coin]
-    weight: 10
-    weight-per: 50
     coin-value: 1
     scalars:
       - id: quantity
@@ -52,8 +50,6 @@ cards:
   - id: silver-pieces
     name: "Silver Pieces"
     tags: [item, coin]
-    weight: 10
-    weight-per: 50
     coin-value: 10
     scalars:
       - id: quantity
@@ -61,8 +57,6 @@ cards:
   - id: gold-pieces
     name: "Gold Pieces"
     tags: [item, coin]
-    weight: 10
-    weight-per: 50
     coin-value: 100
     scalars:
       - id: quantity
@@ -70,8 +64,6 @@ cards:
   - id: platinum-pieces
     name: "Platinum Pieces"
     tags: [item, coin]
-    weight: 10
-    weight-per: 50
     coin-value: 1000
     scalars:
       - id: quantity
