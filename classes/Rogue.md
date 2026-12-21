@@ -547,6 +547,9 @@ cards:
     name: "Debilitating Injury"
   - id: rogue-uncanny-dodge
     name: "Uncanny Dodge"
+    on: Uncanny Dodge
+    type: base
+    magnitude: 1
   - id: rogue-improved-uncanny-dodge
     name: "Improved Uncanny Dodge"
   - id: rogue-edge-1

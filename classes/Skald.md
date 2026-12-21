@@ -1375,6 +1375,9 @@ cards:
     name: "Well-Versed"
   - id: skald-uncanny-dodge
     name: "Uncanny Dodge"
+    on: Uncanny Dodge
+    type: base
+    magnitude: 1
   - id: skald-improved-uncanny-dodge
     name: "Improved Uncanny Dodge"
   - id: skald-damage-reduction-1

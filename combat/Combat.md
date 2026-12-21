@@ -88,11 +88,12 @@ cards:
       - add-query: query-monk-ac-bonus
       - add-query: query-defensive-instinct
       - add-query: query-defensive-instinct-nonmetal-ac
-  - id: query-loses-dexterity-bonus # 1 while the character can't use his Dexterity bonus to AC: a loses-dexterity-bonus card, overloaded, or running without Run
+  - id: query-loses-dexterity-bonus # 1 while the character can't use his Dexterity bonus to AC: a loses-dexterity-bonus card, flat-footed without uncanny dodge, overloaded, or running without Run
     name: "Loses Dexterity Bonus"
     tags: [query]
     steps:
       - count-cards-by-tags: loses-dexterity-bonus
+      - add-query: query-flat-footed-loses-dexterity-bonus
       - add-query: query-overloaded
       - add-query: query-running-loses-dexterity-bonus
       - at-most: 1

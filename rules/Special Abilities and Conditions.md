@@ -255,6 +255,35 @@ cards:
     on: AC
     type: cowering
     magnitude: -2
+  - id: flat-footed # not yet acted in this battle: loses the Dexterity bonus to AC unless uncanny dodge (query-flat-footed-loses-dexterity-bonus), and no attacks of opportunity unless Combat Reflexes; added by the game at the start of a battle, ended by the start of the holder's first turn
+    name: "Flat-Footed"
+    tags: [penalty, flat-footed]
+    scalars:
+      - id: duration-remaining
+        start: 1
+    each-round:
+      - count-down: duration-remaining
+  - id: query-flat-footed # 1 while the character is flat-footed, however many cards say so
+    name: "Flat-Footed"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: flat-footed
+      - at-most: 1
+  - id: query-uncanny-dodge # 1 while the character has uncanny dodge (from any class)
+    name: "Uncanny Dodge"
+    tags: [query]
+    steps:
+      - add-value: Uncanny Dodge
+        best-of: [base]
+      - at-least: 0
+      - at-most: 1
+  - id: query-flat-footed-loses-dexterity-bonus # 1 while flat-footed without uncanny dodge
+    name: "Flat-Footed Loses Dexterity Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-flat-footed
+      - subtract-query: query-uncanny-dodge
+      - at-least: 0
   - id: dazed # can take no actions: query-dazed reads it (what a character may do isn't read yet)
     name: "Dazed"
     tags: [penalty, dazed]

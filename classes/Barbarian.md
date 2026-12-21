@@ -605,6 +605,9 @@ cards:
       - multiply: 2
   - id: barbarian-uncanny-dodge
     name: "Uncanny Dodge"
+    on: Uncanny Dodge
+    type: base
+    magnitude: 1
   - id: barbarian-improved-uncanny-dodge
     name: "Improved Uncanny Dodge"
   - id: barbarian-damage-reduction-1
