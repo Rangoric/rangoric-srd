@@ -26,6 +26,7 @@ cards:
     scalars:
       - id: duration-remaining
         start: 1
+    ends-at: turn-end # until the end of his next turn (workshop #2194)
     each-round:
       - count-down: duration-remaining
 ---

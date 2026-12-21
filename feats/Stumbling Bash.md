@@ -33,6 +33,7 @@ cards:
     scalars:
       - id: rounds
         start: 1
+    ends-at: turn-end # one round of the basher's, held at 0 through its next turn and removed at that turn's end (workshop #2194)
     each-round:
       - count-down: rounds
 ---
