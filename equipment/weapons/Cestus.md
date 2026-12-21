@@ -21,6 +21,11 @@ cards:
     settable-values: [size, uses]
     weight: 10
     cost: 500
+    effects:
+      - on: Considered Armed # "While wearing a cestus, you are considered armed"
+        type: base
+        magnitude: 1
+        for-tags: unarmed
     decks:
       - id: attacks
         name: "Attacks"
