@@ -18,6 +18,7 @@ cards:
     name: "Tekko-Kagi"
     tags: [item, shield, arms, buckler, weapon, weapon-group/close, material/metal]
     settable-values: [size]
+    cost: 200 # 2 gp
     decks:
       - id: attacks
         name: "Attacks"

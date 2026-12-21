@@ -3,6 +3,12 @@ srd-type: "rule"
 section: "Rules"
 status: draft
 pi-review: 2026-12-04
+cards:
+  - id: query-starting-money
+    name: "Starting Money"
+    tags: [query]
+    steps:
+      - add: 20000 # 200 gp (Step 5), in copper pieces like every cost
 ---
 
 # Making a Character

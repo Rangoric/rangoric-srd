@@ -21,6 +21,7 @@ cards:
     settable-values: [size]
     takes-ammunition: ammunition-kind/sling-bullets
     weight: 0
+    cost: 0
     die-count: 1
     die-sides: 4
     range: 50

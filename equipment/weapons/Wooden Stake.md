@@ -19,6 +19,7 @@ cards:
     tags: [item, weapon, held, simple, light-weapon, weapon-group/close, weapon-group/thrown]
     settable-values: [size, uses]
     weight: 10
+    cost: 0
     decks:
       - id: attacks
         name: "Attacks"
