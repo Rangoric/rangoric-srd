@@ -200,8 +200,9 @@ cards:
     name: "Move"
     tags: [action]
     action-type: move
-    # How far a move action goes is `query-speed`'s answer, in feet; the game moves the actor itself. An overloaded
-    # character moves 5 feet as a full action instead (Move 5 Feet below).
+    moves: query-speed
+    # Up to `query-speed` feet (`moves`); the path is the game's. An overloaded character moves 5 feet as a full action
+    # instead (Move 5 Feet below).
     actor-prerequisites:
       - query: query-overloaded
         maximum: 0
@@ -209,11 +210,13 @@ cards:
     name: "Take 5-Foot Step"
     tags: [action]
     action-type: five-foot-step
-    # When it can be taken (a round with no other movement, never at 5 feet of speed or less) and how far are the game's.
+    moves: 5
+    # When it can be taken (a round with no other movement, never at 5 feet of speed or less) is the game's.
   - id: action-withdraw
     name: "Withdraw"
     tags: [action, withdraw]
     action-type: full
+    moves: query-withdraw-speed
     # Up to query-withdraw-speed (double speed; 5 feet while overloaded): the square it starts in isn't threatened by a
     # foe he can see, every later square is as normal; no 5-foot step that round, and only by a form of movement he has
     # a speed for. Sight, the path and the 5-foot step are the game's (Card Frontmatter, Actions).
@@ -224,6 +227,7 @@ cards:
     base: action-withdraw
     name: "Withdraw (Restricted)"
     action-type: standard
+    moves: query-speed
     # For a turn limited to a single action (staggered, disabled, a surprise round), the game's to know: up to the
     # character's speed (query-speed), never beside a normal turn's standard action.
   - id: query-withdraw-multiplier # 2, or 1 while overloaded: 5 feet a round is all he moves
@@ -243,7 +247,8 @@ cards:
     name: "Run"
     tags: [action]
     action-type: full
-    # How far is the game's, from query-running-speed, in a straight line (query-run-direction-changes: Fleet of
+    moves: query-running-speed
+    # In a straight line (query-run-direction-changes: Fleet of
     # Foot's one turn), never across difficult terrain; no 5-foot step that round. Rounds in a row and the check to go
     # on: query-constitution and query-run-constitution-check, counted and rolled by the game (Card Frontmatter).
     actor-prerequisites:
@@ -297,6 +302,7 @@ cards:
     name: "Move 5 Feet"
     tags: [action]
     action-type: full
+    moves: 5
     # Taken when movement is too hampered for 5 feet (on the game's map), or when overloaded, and it moves 5 feet in
     # any direction. It provokes as moving does (attacks of opportunity are the game's to call); it isn't Take 5-Foot Step.
   - id: action-stand-up
