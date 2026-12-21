@@ -38,7 +38,8 @@ cards:
     magnitude: 10
     scalars:
       - id: duration-remaining
-        start: 1
+        start: 0 # until the end of her turn: 0 with `ends-at: turn-end` (workshop #2194)
+    ends-at: turn-end
     each-round:
       - count-down: duration-remaining
   - id: query-ki-ability-rogue-talent
