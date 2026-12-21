@@ -307,7 +307,7 @@ cards:
     # any direction. It provokes as moving does (attacks of opportunity are the game's to call); it isn't Take 5-Foot Step.
   - id: action-stand-up
     name: "Stand Up"
-    tags: [action]
+    tags: [action, provokes] # "requires a move action and provokes attacks of opportunity"
     action-type: move
     recoil:
       - remove-card: prone
@@ -328,13 +328,25 @@ cards:
         capacity:
           - tag: item
             value: unlimited
-  - id: query-weapon-considered-armed # 1 for an attack whose wielder is considered armed (Improved Unarmed Strike); asked about an attack
+  - id: query-weapon-considered-armed # 1 for an attack whose wielder is considered armed (Improved Unarmed Strike, a worn cestus); asked about an attack
     name: "Considered Armed"
     tags: [query]
     steps:
       - add-value: Considered Armed
         best-of: [base]
       - at-most: 1
+  - id: query-weapon-provokes # 1 for an attack that provokes from everyone who threatens its attacker: a ranged one, thrown ones and a supernatural or spell-like ability's included (Table: Actions in Combat; Ranged Touch Spells in Combat); asked about an attack
+    name: "Provokes"
+    tags: [query]
+    steps:
+      - count-subject-tags: ranged
+  - id: query-weapon-provokes-target # 1 for an unarmed attack whose attacker isn't considered armed: it provokes from its target alone, when she is armed (Unarmed Attacks); asked about an attack
+    name: "Provokes from Target"
+    tags: [query]
+    steps:
+      - count-subject-tags: unarmed
+      - subtract-query: query-weapon-considered-armed
+      - at-least: 0
 ---
 
 ## Combat

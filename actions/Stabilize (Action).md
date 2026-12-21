@@ -12,7 +12,7 @@ tags: [first-aid]
 cards:
   - id: action-stabilize # a First Aid check against DC 15: a dying target becomes stable
     name: "Stabilize"
-    tags: [action]
+    tags: [action, provokes]
     action-type: standard
     target-prerequisites:
       - query: query-is-dying

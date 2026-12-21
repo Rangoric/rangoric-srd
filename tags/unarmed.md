@@ -10,4 +10,4 @@ home: ["[[rangoric-srd/equipment/Equipment Weapons#Weapon Categories|Equipment W
 
 # unarmed
 
-An attack that leaves its wielder unarmed, carried by every weapon of the unarmed category (the unarmed strike, gauntlet, push knife, fixed razor, brass knuckles and ladies' chain). An unarmed attacker threatens no one and makes no attacks of opportunity unless considered armed (Improved Unarmed Strike). Not `counts-as: unarmed-strike`: effects `for: unarmed-strike` do not reach the others.
+An attack that leaves its wielder unarmed, carried by every weapon of the unarmed category (the unarmed strike, gauntlet, push knife, fixed razor, brass knuckles and ladies' chain). An unarmed attacker threatens no one and makes no attacks of opportunity unless considered armed (Improved Unarmed Strike, a worn cestus). An unarmed attack its wielder isn't considered armed for provokes an attack of opportunity from its target alone (`query-weapon-provokes-target`). Not `counts-as: unarmed-strike`: effects `for: unarmed-strike` do not reach the others.

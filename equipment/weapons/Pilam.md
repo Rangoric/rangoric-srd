@@ -66,9 +66,9 @@ cards:
       - id: actions
         name: "Actions"
         cards: [action-extract-pilam]
-  - id: action-extract-pilam # a Strength check (DC 15); provokes, but attacks of opportunity and action types aren't carded yet
+  - id: action-extract-pilam # a Strength check (DC 15); provokes an attack of opportunity (action types aren't carded yet)
     name: "Extract Pilam from Shield"
-    tags: [action]
+    tags: [action, provokes]
     do:
       - id: strength
         check: query-strength-check

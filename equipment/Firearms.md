@@ -66,9 +66,9 @@ cards:
       - id: actions
         name: "Actions"
         cards: [action-load-advanced-two-handed-firearm]
-  - id: action-load-early-one-handed-firearm # a standard action for each barrel, and it provokes (the type is carded; provoking is not yet)
+  - id: action-load-early-one-handed-firearm # a standard action for each barrel, and it provokes
     name: "Load One Barrel"
-    tags: [action]
+    tags: [action, provokes]
     action-type: standard
     quicker-query: query-load-quicker # a move action with a paper cartridge or Rapid Reload, a free action with both
     recoil:
@@ -79,9 +79,9 @@ cards:
         prerequisites:
           - query: query-hands-full-for-loading # the pistol in one hand, nothing that fills the other
             maximum: 1
-  - id: action-load-early-two-handed-firearm # a full action for each barrel, and it provokes (provoking isn't carded yet)
+  - id: action-load-early-two-handed-firearm # a full action for each barrel, and it provokes
     name: "Load One Barrel"
-    tags: [action]
+    tags: [action, provokes]
     action-type: full
     quicker-query: query-load-quicker # a standard action with a paper cartridge or Rapid Reload, a move action with both
     recoil:
@@ -92,9 +92,9 @@ cards:
         prerequisites:
           - query: query-hands-full-for-loading # held in one hand, loaded with the other: the gun's two hands and nothing else
             maximum: 2
-  - id: action-load-advanced-one-handed-firearm # a move action to load it to its full capacity, and it provokes (the type is carded; provoking is not yet); no `quicker-query`: Rapid Reload gives a one-handed firearm no more than this move action, and alchemical cartridges are early-firearm rounds
+  - id: action-load-advanced-one-handed-firearm # a move action to load it to its full capacity, and it provokes; no `quicker-query`: Rapid Reload gives a one-handed firearm no more than this move action, and alchemical cartridges are early-firearm rounds
     name: "Load"
-    tags: [action]
+    tags: [action, provokes]
     action-type: move
     recoil:
       - load-rounds: full # as many rounds of the picked ammunition as the gun has room for
@@ -104,9 +104,9 @@ cards:
         prerequisites:
           - query: query-hands-full-for-loading
             maximum: 1
-  - id: action-load-advanced-two-handed-firearm # a move action to load it to its full capacity, and it provokes (the type is carded; provoking is not yet); no `quicker-query`: Rapid Reload's standard action for a two-handed firearm is slower than this move action, and alchemical cartridges are early-firearm rounds
+  - id: action-load-advanced-two-handed-firearm # a move action to load it to its full capacity, and it provokes; no `quicker-query`: Rapid Reload's standard action for a two-handed firearm is slower than this move action, and alchemical cartridges are early-firearm rounds
     name: "Load"
-    tags: [action]
+    tags: [action, provokes]
     action-type: move
     recoil:
       - load-rounds: full
