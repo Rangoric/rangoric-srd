@@ -10,4 +10,4 @@ home: ["[[rangoric-srd/rules/Special Abilities and Conditions#^flat-footed|Speci
 
 # flat-footed
 
-A card that makes the character flat-footed: [[rangoric-srd/rules/Special Abilities and Conditions#^flat-footed|Flat-Footed]] and the cards built on it. The character loses the Dexterity bonus to AC unless he has uncanny dodge, and makes no attacks of opportunity unless he has Combat Reflexes.
+[[rangoric-srd/rules/Special Abilities and Conditions#^flat-footed|Flat-Footed]], and any other card that makes the character flat-footed. The character loses the Dexterity bonus to AC unless he has uncanny dodge, and makes no attacks of opportunity unless he has Combat Reflexes.
