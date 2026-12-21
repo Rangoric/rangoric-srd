@@ -248,9 +248,9 @@ cards:
     tags: [action]
     action-type: full
     moves: query-running-speed
-    # In a straight line (query-run-direction-changes: Fleet of
-    # Foot's one turn), never across difficult terrain; no 5-foot step that round. Rounds in a row and the check to go
-    # on: query-constitution and query-run-constitution-check, counted and rolled by the game (Card Frontmatter).
+    # In a straight line (query-run-direction-changes: Fleet of Foot's one turn), never across difficult terrain; no
+    # 5-foot step that round. Rounds in a row and the check to go on: query-constitution and
+    # query-run-constitution-check, counted and rolled by the game (Card Frontmatter).
     actor-prerequisites:
       - query: query-can-run
         minimum: 1
