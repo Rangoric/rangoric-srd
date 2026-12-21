@@ -20,6 +20,7 @@ cards:
     uses: 2
     settable-values: [size, uses]
     weight: 40
+    cost: 0
     decks:
       - id: attacks
         name: "Attacks"

@@ -19,6 +19,7 @@ cards:
     tags: [item, weapon, held, simple, one-handed, weapon-group/hammers, weapon-group/thrown]
     settable-values: [size, uses]
     weight: 30
+    cost: 0
     decks:
       - id: attacks
         name: "Attacks"

@@ -21,6 +21,7 @@ cards:
     tags: [item, weapon, held, martial, ranged, thrown, performance-weapon, weapon-group/spears, weapon-group/thrown]
     settable-values: [size]
     weight: 10
+    cost: 0
     die-count: 1
     die-sides: 6
     range: 50
