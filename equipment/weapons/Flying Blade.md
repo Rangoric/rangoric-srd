@@ -45,3 +45,5 @@ _Exotic two-handed melee weapon (performance, reach)._ Cost 40 gp; Dmg 1d10 (S),
 A flying blade is a large, crescent-shaped blade anchored to a 10-foot chain. You fight with a flying blade by spinning it about your head or by snapping it toward an opponent. The flying blade is a clumsy weapon and receives a –2 penalty on attack rolls, but when you make attacks of opportunity provoked by movement, you receive a +2 bonus on attack rolls instead of the penalty.
 
 A flying blade has reach. You can strike opponents 10 feet away with it, but you can’t use it against an adjacent foe. A flying blade is a [[rangoric-srd/equipment/Performance (Quality)|performance weapon]].
+
+This weapon uses the two-handed metal-hafted row of [[rangoric-srd/rules/Carrying, Movement, and Exploration#Breaking Items|Breaking Items]].

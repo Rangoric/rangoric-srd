@@ -43,3 +43,5 @@ _Exotic light melee weapon (monk, performance)._ Cost 9 gp; Dmg 1d4 (S), 1d6 (M)
 Knuckle axes, usually used in pairs, resemble axe blades mounted on brass knuckles. You may hold, but not wield, a weapon or other object in a hand wearing a knuckle axe. Unlike when wearing brass knuckles, you cannot use a hand wearing a knuckle axe for spellcasting.
 
 A knuckle axe is a special [[rangoric-srd/classes/Monk|monk]] weapon and a [[rangoric-srd/equipment/Performance (Quality)|performance weapon]].
+
+This weapon uses the light metal-hafted row of [[rangoric-srd/rules/Carrying, Movement, and Exploration#Breaking Items|Breaking Items]].

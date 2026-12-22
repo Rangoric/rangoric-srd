@@ -97,3 +97,5 @@ _Exotic two-handed melee weapon (disarm, grapple, monk, reach)._ Cost 6 gp; Dmg 
 This weapon consists of a foot-long double-edged blade, with another smaller, curved hook-blade sticking out the side like a rooster's spur. The blade is strung to a large iron hoop with 10-foot length of rope. The blade can be used as an off-hand melee weapon or thrown like a dagger, while the rope and circlet can be whipped around and swung at opponents as a bludgeoning reach weapon.
 
 A kyoketsu shoge is a [[rangoric-srd/equipment/Equipment Weapons#^weapon-disarm|disarm]] weapon. A kyoketsu shoge has the [[rangoric-srd/equipment/Equipment Weapons#^weapon-grapple|grapple]] feature. A kyoketsu shoge has reach. You can strike opponents 10 feet away with it, but you can’t use it against an adjacent foe. A kyoketsu shoge is a special [[rangoric-srd/classes/Monk|monk]] weapon.
+
+This weapon counts as made of rope for [[rangoric-srd/rules/Carrying, Movement, and Exploration#Breaking Items|Breaking Items]].

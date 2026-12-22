@@ -38,3 +38,5 @@ cards:
 _Simple unarmed attack._ Cost 5 gp; Dmg 1d2 (S), 1d3 (M); Critical x2; Weight 1/4 lb.; Type Bludgeoning. ^stats
 
 An understated version of the metal gauntlet, this weapon allows unarmed attacks to deal normal damage, rather than the normal nonlethal damage. A fashion statement for the safety-conscious lady, ladies’ chains have three rows of stylish silver chains covering the back of the hand, linked by a bracelet at the wrist and a silver ring on the forefinger. The chains, deceptively styled for looks, are set with clusters of sharp metal barbs on the outside. While ill suited for hand-holding, this popular ladies’ weapon is perfect for discouraging the unwelcome advances of any unsavory suitor.
+
+This weapon uses the light metal-hafted row of [[rangoric-srd/rules/Carrying, Movement, and Exploration#Breaking Items|Breaking Items]].

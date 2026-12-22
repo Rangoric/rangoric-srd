@@ -60,3 +60,5 @@ _Exotic one-handed melee weapon._ Cost 12 gp; Dmg 1d8 (S), 1d10 (M); Critical 19
 This 4-foot-long version of the [[rangoric-srd/equipment/weapons/Terbutje|terbutje]] is too large to use in one hand without special training; thus it is an exotic weapon. A character can use a great terbutje two-handed as a martial weapon.
 
 A great terbutje is [[rangoric-srd/equipment/Fragile (Quality)|fragile]].
+
+This weapon uses the one-handed hafted row of [[rangoric-srd/rules/Carrying, Movement, and Exploration#Breaking Items|Breaking Items]].

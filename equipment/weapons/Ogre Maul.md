@@ -59,3 +59,5 @@ _Martial two-handed melee weapon._ Cost 70 gp; Dmg 1d10 (S), 2d8 (M); Critical 1
 A standard ogre maul is a Large exotic weapon, used for devastating double-handed attacks by Large-sized barbaric creatures of all types. Part hammer and part pickaxe, these weapons are massive clubs of raw iron, 7 ft. of crudely fashioned black metal topped with a blunt and pointed doublesided head.
 
 Any creature of medium-size or smaller struck by a critical hit from an ogre maul is thrown backwards in addition to taking the critical damage. Critically hit creatures are flung backwards 10 ft., suffering an extra 1d10 hit points of damage in addition to any critical damage suffered. Creatures flung backwards must roll a Reflex (DC 12) or fall prone. Creatures of medium-size whose Strength score is less than 20 cannot use this weapon, small-sized creatures cannot use this weapon regardless of Strength.
+
+This weapon uses the two-handed metal-hafted row of [[rangoric-srd/rules/Carrying, Movement, and Exploration#Breaking Items|Breaking Items]].

@@ -60,3 +60,5 @@ _Exotic two-handed melee weapon (reach, double, trip, disarm)._ Cost 7 gp; Dmg 1
 (_Zi Mu Chui_): The mother and son hammer resembles the meteor hammer, but is much larger and heavier, each striking head being the size of a small melon, and the cord being replaced with a chain. This is a reach weapon, and can be used to strike opponents up to 10 feet away. Unlike other reach weapons, it can be used against adjacent foes. The wielder can also make disarm and trip attacks, and if tripped during a trip attempt, can drop the hammer to avoid being tripped. The mother and son hammer grants its wielder a +1 bonus to all trip and disarm attacks.
 
 A mother and son hammer is a double weapon. One can fight with it as if fighting with two weapons, incurring all of the normal attack penalties associated with fighting with two weapons (although the off-hand weapon is considered light). Unlike the meteor hammer and flying weight, the Weapon Finesse feat may not be used with the mother and son hammer.
+
+This weapon uses the two-handed metal-hafted row of [[rangoric-srd/rules/Carrying, Movement, and Exploration#Breaking Items|Breaking Items]].
