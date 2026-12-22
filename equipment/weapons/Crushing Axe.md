@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/axes, weapon-group/double, weapon-group/hammers]
 cards:
   - id: crushing-axe
+    base: breaks-as-two-handed-hafted
     name: "Crushing Axe"
     tags: [item, weapon, held, exotic, two-handed, melee, double, weapon-group/axes, weapon-group/double, weapon-group/hammers]
     uses: 2

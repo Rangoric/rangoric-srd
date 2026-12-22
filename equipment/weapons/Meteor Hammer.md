@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/double, weapon-group/flails]
 cards:
   - id: meteor-hammer
+    base: breaks-as-rope-weapon
     name: "Meteor Hammer"
     tags: [item, weapon, held, exotic, two-handed, melee, finesse, double, reach, trip, weapon-group/double, weapon-group/flails]
     uses: 2

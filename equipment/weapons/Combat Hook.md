@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/close]
 cards:
   - id: combat-hook
+    base: breaks-as-one-handed-hafted
     name: "Combat Hook"
     tags: [item, weapon, held, exotic, one-handed, melee, trip, weapon-group/close]
     settable-values: [size, uses]

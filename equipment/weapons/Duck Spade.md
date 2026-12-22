@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/light-blades]
 cards:
   - id: duck-spade
+    base: breaks-as-light-blade
     name: "Duck Spade"
     tags: [item, weapon, held, martial, light-weapon, melee, weapon-group/light-blades]
     settable-values: [size, uses]

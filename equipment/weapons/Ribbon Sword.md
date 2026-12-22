@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/heavy-blades]
 cards:
   - id: ribbon-sword
+    base: breaks-as-two-handed-blade
     name: "Ribbon Sword"
     tags: [item, weapon, held, exotic, two-handed, melee, trip, disarm, weapon-group/heavy-blades]
     uses: 2

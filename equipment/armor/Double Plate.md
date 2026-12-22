@@ -18,9 +18,11 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: double-plate
+    base: breaks-as-metal-armor
     name: "Double Plate"
     tags: [item, armor, heavy-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 60
     decks:
       - id: attacks
         name: "Attacks"

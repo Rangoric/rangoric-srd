@@ -15,6 +15,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/light-blades]
 cards:
   - id: kukri
+    base: breaks-as-light-blade
     name: "Kukri"
     tags: [item, weapon, held, martial, light-weapon, melee, weapon-group/light-blades]
     settable-values: [size, uses]

@@ -18,6 +18,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/double, weapon-group/flails, weapon-group/monk, eastern]
 cards:
   - id: double-chained-kama
+    base: breaks-as-two-handed-hafted
     name: "Double-Chained Kama"
     tags: [item, weapon, held, exotic, two-handed, melee, double, monk, reach, trip, disarm, weapon-group/double, weapon-group/flails, weapon-group/monk]
     uses: 2

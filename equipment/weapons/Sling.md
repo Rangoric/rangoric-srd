@@ -16,6 +16,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/thrown]
 cards:
   - id: sling
+    base: breaks-as-leather-weapon
     name: "Sling"
     tags: [item, weapon, held, simple, ranged, projectile, weapon-group/thrown]
     settable-values: [size]

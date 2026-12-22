@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/spears, weapon-group/thrown]
 cards:
   - id: gae-bolga
+    base: breaks-as-two-handed-hafted
     name: "Gae Bolga"
     tags: [item, weapon, held, martial, two-handed, weapon-group/spears, weapon-group/thrown]
     uses: 2

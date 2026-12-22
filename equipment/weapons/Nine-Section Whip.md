@@ -16,6 +16,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/flails, weapon-group/monk, eastern]
 cards:
   - id: nine-section-whip
+    base: breaks-as-one-handed-metal-hafted
     name: "Nine-Section Whip"
     tags: [item, weapon, held, exotic, melee, blocking, distracting, monk, trip, weapon-group/flails, weapon-group/monk]
     settable-values: [size, uses]

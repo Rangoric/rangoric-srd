@@ -14,6 +14,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/close]
 cards:
   - id: wire-garrote
+    base: breaks-as-light-metal-hafted
     name: "Wire Garrote"
     tags: [item, weapon, held, simple, light-weapon, melee, weapon-group/close]
     settable-values: [size, uses]

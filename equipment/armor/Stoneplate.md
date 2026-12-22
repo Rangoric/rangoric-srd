@@ -16,9 +16,11 @@ pi-review: 2026-11-22
 tags: [item]
 cards:
   - id: stoneplate
+    base: breaks-as-stone-armor
     name: "Stoneplate"
     tags: [item, armor, heavy-armor]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 45
     decks:
       - id: attacks
         name: "Attacks"

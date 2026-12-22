@@ -16,6 +16,7 @@ pi-review: 2026-11-21
 tags: [item, weapon-group/flails]
 cards:
   - id: scorpion-whip
+    base: breaks-as-leather-weapon
     name: "Scorpion Whip"
     tags: [item, weapon, held, exotic, light-weapon, melee, performance-weapon, weapon-group/flails]
     settable-values: [size, uses]

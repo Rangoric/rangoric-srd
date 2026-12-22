@@ -17,6 +17,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/crossbows]
 cards:
   - id: double-crossbow
+    base: breaks-as-projectile-weapon
     name: "Double Crossbow"
     tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/crossbows]
     uses: 2

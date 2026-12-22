@@ -16,6 +16,7 @@ pi-review: 2026-11-21
 tags: [item, weapon-group/axes]
 cards:
   - id: hooked-axe-gladiator
+    base: breaks-as-one-handed-hafted
     name: "Hooked Axe (Gladiator)"
     tags: [item, weapon, held, one-handed, melee, performance-weapon, weapon-group/axes]
     settable-values: [size, uses]

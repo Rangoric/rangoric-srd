@@ -18,9 +18,11 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: holy-vestments
+    base: breaks-as-cloth-armor
     name: "Holy Vestments"
     tags: [item, armor, light-armor]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 5
     decks:
       - id: attacks
         name: "Attacks"

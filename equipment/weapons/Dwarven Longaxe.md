@@ -18,6 +18,7 @@ pi-review: 2026-11-22
 tags: [item, weapon-group/axes]
 cards:
   - id: dwarven-longaxe
+    base: breaks-as-two-handed-hafted
     name: "Dwarven Longaxe"
     tags: [item, weapon, held, exotic, two-handed, melee, reach, weapon-familiarity/dwarven, weapon-group/axes]
     uses: 2

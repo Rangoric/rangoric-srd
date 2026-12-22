@@ -13,6 +13,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/thrown, eastern]
 cards:
   - id: poisoned-sand-tube
+    base: breaks-as-projectile-weapon
     name: "Poisoned Sand Tube"
     tags: [item, weapon, held, martial, weapon-group/thrown]
     settable-values: [size]

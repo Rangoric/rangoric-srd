@@ -18,9 +18,11 @@ pi-review: 2026-11-22
 tags: [item]
 cards:
   - id: lamellar-stone
+    base: breaks-as-stone-armor
     name: "Lamellar, Stone"
     tags: [item, armor, heavy-armor]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 40
     decks:
       - id: attacks
         name: "Attacks"

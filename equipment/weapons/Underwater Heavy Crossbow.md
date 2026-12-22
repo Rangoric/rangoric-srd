@@ -16,6 +16,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/crossbows]
 cards:
   - id: underwater-heavy-crossbow
+    base: breaks-as-projectile-weapon
     name: "Underwater Heavy Crossbow"
     tags: [item, weapon, held, simple, ranged, projectile, weapon-group/crossbows]
     uses: 2

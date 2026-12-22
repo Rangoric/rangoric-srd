@@ -13,6 +13,7 @@ pi-review: 2026-11-22
 tags: [item]
 cards:
   - id: light-steel-quickdraw-shield
+    base: breaks-as-light-steel-shield
     name: "Light Steel Quickdraw Shield"
     tags: [item, shield, held, material/metal]
     settable-values: [size, spiked, cost, weight]

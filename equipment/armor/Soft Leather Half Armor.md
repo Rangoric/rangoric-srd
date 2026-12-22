@@ -18,9 +18,11 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: soft-leather-half-armor
+    base: breaks-as-leather-armor
     name: "Soft Leather Half Armor"
     tags: [item, armor, light-armor]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 5
     decks:
       - id: attacks
         name: "Attacks"

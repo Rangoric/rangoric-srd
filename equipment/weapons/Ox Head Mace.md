@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/hammers]
 cards:
   - id: ox-head-mace
+    base: breaks-as-one-handed-hafted
     name: "Ox Head Mace"
     tags: [item, weapon, held, exotic, one-handed, melee, weapon-group/hammers]
     settable-values: [size, uses]

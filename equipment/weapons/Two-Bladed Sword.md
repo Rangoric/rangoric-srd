@@ -16,6 +16,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/heavy-blades, weapon-group/double]
 cards:
   - id: two-bladed-sword
+    base: breaks-as-two-handed-blade
     name: "Two-Bladed Sword"
     tags: [item, weapon, held, exotic, two-handed, melee, double, weapon-group/heavy-blades, weapon-group/double]
     uses: 2

@@ -12,9 +12,11 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/thrown]
 cards:
   - id: net
+    base: breaks-as-rope-weapon
     name: "Net"
     tags: [item, weapon, held, exotic, ranged, thrown, entangles, weapon-group/thrown] # a hit entangles the target
     settable-values: [size]
+    hit-points: 5
     weight: 60
     cost: 2000
     range: 10
@@ -22,17 +24,13 @@ cards:
     attack-query: query-weapon-ranged-attack
     defense: query-ac-touch
     effects:
-      - on: Entangle Escape DC # Escape Artist DC 20, Strength DC 25 to burst it, 5 hit points
+      - on: Entangle Escape DC # Escape Artist DC 20, Strength DC 25 to burst it
         type: base
         magnitude: 20
         for: self
       - on: Entangle Burst DC
         type: base
         magnitude: 25
-        for: self
-      - on: Entangle Hit Points
-        type: base
-        magnitude: 5
         for: self
   - id: weapon-proficiency-net
     name: "Weapon Proficiency (Net)"
@@ -62,8 +60,7 @@ cards:
     name: "Entangle Hit Points"
     tags: [query]
     steps:
-      - add-value: Entangle Hit Points
-        best-of: [base]
+      - add-query: query-item-hit-points
 ---
 
 # Net

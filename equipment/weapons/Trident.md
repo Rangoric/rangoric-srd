@@ -17,6 +17,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/spears, weapon-group/thrown]
 cards:
   - id: trident
+    base: breaks-as-one-handed-hafted
     name: "Trident"
     tags: [item, weapon, held, martial, one-handed, brace, weapon-group/spears, weapon-group/thrown]
     settable-values: [size, uses]

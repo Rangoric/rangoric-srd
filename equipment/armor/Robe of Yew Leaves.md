@@ -18,9 +18,11 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: robe-of-yew-leaves
+    base: breaks-as-leather-armor
     name: "Robe of Yew Leaves"
     tags: [item, armor, light-armor]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 10
     decks:
       - id: attacks
         name: "Attacks"

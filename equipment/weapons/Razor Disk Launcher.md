@@ -17,6 +17,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/thrown]
 cards:
   - id: razor-disk-launcher
+    base: breaks-as-projectile-weapon
     name: "Razor Disk Launcher"
     tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/thrown]
     settable-values: [size]

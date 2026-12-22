@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades, weapon-group/close]
 cards:
   - id: bracerblade
+    base: breaks-as-one-handed-blade
     name: "Bracerblade"
     tags: [item, weapon, held, exotic, one-handed, melee, weapon-group/light-blades, weapon-group/close]
     settable-values: [size, uses]

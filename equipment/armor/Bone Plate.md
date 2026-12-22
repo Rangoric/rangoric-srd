@@ -18,9 +18,11 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: bone-plate
+    base: breaks-as-bone-armor
     name: "Bone Plate"
     tags: [item, armor, medium-armor]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 15
     decks:
       - id: attacks
         name: "Attacks"

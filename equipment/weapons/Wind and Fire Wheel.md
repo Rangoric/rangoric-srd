@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/light-blades]
 cards:
   - id: wind-and-fire-wheel
+    base: breaks-as-one-handed-blade
     name: "Wind and Fire Wheel"
     tags: [item, weapon, held, exotic, one-handed, melee, weapon-group/light-blades]
     settable-values: [size, uses]

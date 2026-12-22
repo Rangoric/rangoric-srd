@@ -17,6 +17,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/spears, weapon-group/thrown]
 cards:
   - id: spear
+    base: breaks-as-two-handed-hafted
     name: "Spear"
     tags: [item, weapon, held, simple, two-handed, brace, weapon-group/spears, weapon-group/thrown]
     uses: 2

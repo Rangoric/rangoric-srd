@@ -13,6 +13,7 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: crossbow-shield
+    base: breaks-as-light-wooden-shield
     name: "Crossbow Shield"
     tags: [item, shield, held, material/wood]
     settable-values: [size, spiked, cost, weight]

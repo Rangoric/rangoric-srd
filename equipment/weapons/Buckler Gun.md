@@ -24,6 +24,7 @@ cards:
     base: firearm
     tags: [item, shield, arms, buckler, weapon, weapon-group/firearms, material/metal]
     settable-values: [size]
+    hardness: 10
     misfire: 1
     takes-ammunition: ammunition-kind/early-firearm
     weight: 60

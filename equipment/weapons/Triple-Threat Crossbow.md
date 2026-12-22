@@ -17,6 +17,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/crossbows]
 cards:
   - id: triple-threat-crossbow
+    base: breaks-as-projectile-weapon
     name: "Triple-Threat Crossbow"
     tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/crossbows]
     uses: 2

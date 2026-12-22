@@ -15,6 +15,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/close, weapon-group/thrown, eastern]
 cards:
   - id: iron-brush
+    base: breaks-as-light-metal-hafted
     name: "Iron Brush"
     tags: [item, weapon, held, martial, light-weapon, weapon-group/close, weapon-group/thrown]
     settable-values: [size, uses]

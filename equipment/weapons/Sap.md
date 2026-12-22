@@ -16,6 +16,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/close]
 cards:
   - id: sap
+    base: breaks-as-light-metal-hafted
     name: "Sap"
     tags: [item, weapon, held, martial, light-weapon, melee, nonlethal, weapon-group/close]
     settable-values: [size, uses]

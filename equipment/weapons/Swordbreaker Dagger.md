@@ -16,6 +16,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/light-blades]
 cards:
   - id: swordbreaker-dagger
+    base: breaks-as-light-blade
     name: "Swordbreaker Dagger"
     tags: [item, weapon, held, exotic, light-weapon, melee, disarm, weapon-group/light-blades]
     settable-values: [size, uses]

@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/pole-arms]
 cards:
   - id: zhua-claw
+    base: breaks-as-two-handed-hafted
     name: "Zhua Claw"
     tags: [item, weapon, held, martial, two-handed, melee, weapon-group/pole-arms]
     uses: 2

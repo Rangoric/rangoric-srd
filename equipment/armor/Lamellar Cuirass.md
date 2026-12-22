@@ -16,9 +16,11 @@ pi-review: 2026-11-23
 tags: [item]
 cards:
   - id: lamellar-cuirass
+    base: breaks-as-leather-armor
     name: "Lamellar Cuirass"
     tags: [item, armor, light-armor]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 10
     decks:
       - id: attacks
         name: "Attacks"

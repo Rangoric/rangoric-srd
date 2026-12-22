@@ -16,6 +16,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/close, weapon-group/monk]
 cards:
   - id: cestus
+    base: breaks-as-leather-weapon
     name: "Cestus"
     tags: [item, weapon, held, simple, light-weapon, melee, monk, weapon-group/close, weapon-group/monk]
     settable-values: [size, uses]

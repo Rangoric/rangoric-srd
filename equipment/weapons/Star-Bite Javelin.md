@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/spears]
 cards:
   - id: star-bite-javelin
+    base: breaks-as-one-handed-hafted
     name: "Star-Bite Javelin"
     tags: [item, weapon, held, simple, ranged, thrown, weapon-group/spears]
     settable-values: [size]

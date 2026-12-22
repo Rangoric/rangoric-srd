@@ -18,9 +18,11 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: shock-shell
+    base: breaks-as-bone-armor
     name: "Shock Shell"
     tags: [item, armor, medium-armor]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 25
     decks:
       - id: attacks
         name: "Attacks"

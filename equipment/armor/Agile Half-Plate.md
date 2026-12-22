@@ -17,9 +17,11 @@ pi-review: 2026-11-22
 tags: [item]
 cards:
   - id: agile-half-plate
+    base: breaks-as-metal-armor
     name: "Agile Half-Plate"
     tags: [item, armor, heavy-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 40
     decks:
       - id: attacks
         name: "Attacks"

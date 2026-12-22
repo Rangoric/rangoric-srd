@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/close]
 cards:
   - id: gaff
+    base: breaks-as-light-hafted
     name: "Gaff"
     tags: [item, weapon, held, simple, light-weapon, melee, weapon-group/close]
     settable-values: [size, uses]

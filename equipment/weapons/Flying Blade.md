@@ -16,6 +16,7 @@ pi-review: 2026-11-21
 tags: [item, weapon-group/flails]
 cards:
   - id: flying-blade
+    base: breaks-as-two-handed-metal-hafted
     name: "Flying Blade"
     tags: [item, weapon, held, exotic, two-handed, melee, performance-weapon, reach, weapon-group/flails]
     uses: 2

@@ -18,9 +18,11 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: scaled-brigandine
+    base: breaks-as-bone-armor
     name: "Scaled Brigandine"
     tags: [item, armor, medium-armor]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 20
     decks:
       - id: attacks
         name: "Attacks"

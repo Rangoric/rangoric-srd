@@ -16,6 +16,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/spears]
 cards:
   - id: boar-spear
+    base: breaks-as-two-handed-hafted
     name: "Boar Spear"
     tags: [item, weapon, held, simple, two-handed, melee, brace, weapon-group/spears]
     uses: 2

@@ -17,6 +17,7 @@ pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/monk, weapon-group/pole-arms, weapon-group/spears, weapon-group/thrown]
 cards:
   - id: tiger-fork
+    base: breaks-as-two-handed-hafted
     name: "Tiger Fork"
     tags: [item, weapon, held, martial, two-handed, brace, monk, weapon-group/monk, weapon-group/pole-arms, weapon-group/spears, weapon-group/thrown]
     uses: 2

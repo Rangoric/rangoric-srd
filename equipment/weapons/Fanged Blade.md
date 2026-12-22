@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/heavy-blades]
 cards:
   - id: fanged-blade
+    base: breaks-as-one-handed-hafted
     name: "Fanged Blade"
     tags: [item, weapon, held, martial, one-handed, melee, weapon-group/heavy-blades]
     settable-values: [size, uses]

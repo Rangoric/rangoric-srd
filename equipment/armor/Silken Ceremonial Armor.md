@@ -17,9 +17,11 @@ pi-review: 2026-11-22
 tags: [item]
 cards:
   - id: silken-ceremonial-armor
+    base: breaks-as-cloth-armor
     name: "Silken Ceremonial Armor"
     tags: [item, armor, light-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 5
     decks:
       - id: attacks
         name: "Attacks"

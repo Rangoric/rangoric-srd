@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/hammers, weapon-group/monk]
 cards:
   - id: monks-cudgel
+    base: breaks-as-two-handed-hafted
     name: "Monk's Cudgel"
     tags: [item, weapon, held, martial, two-handed, melee, weapon-group/hammers, weapon-group/monk]
     uses: 2

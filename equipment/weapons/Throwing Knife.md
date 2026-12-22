@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades]
 cards:
   - id: throwing-knife
+    base: breaks-as-light-blade
     name: "Throwing Knife"
     tags: [item, weapon, held, simple, ranged, thrown, weapon-group/light-blades]
     settable-values: [size]

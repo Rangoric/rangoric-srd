@@ -16,6 +16,7 @@ pi-review: 2026-11-10
 tags: [item, weapon-group/pole-arms]
 cards:
   - id: ranseur
+    base: breaks-as-two-handed-hafted
     name: "Ranseur"
     tags: [item, weapon, held, martial, two-handed, melee, reach, disarm, weapon-group/pole-arms]
     uses: 2

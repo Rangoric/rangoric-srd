@@ -16,6 +16,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/double, weapon-group/flails, weapon-group/spears]
 cards:
   - id: chain-spear
+    base: breaks-as-two-handed-hafted
     name: "Chain Spear"
     tags: [item, weapon, held, exotic, two-handed, melee, double, trip, weapon-group/double, weapon-group/flails, weapon-group/spears]
     uses: 2

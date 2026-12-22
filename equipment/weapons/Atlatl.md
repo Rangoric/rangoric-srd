@@ -17,6 +17,7 @@ pi-review: 2026-11-21
 tags: [item, weapon-group/thrown]
 cards:
   - id: atlatl
+    base: breaks-as-projectile-weapon
     name: "Atlatl"
     tags: [item, weapon, held, martial, ranged, projectile, weapon-group/thrown]
     settable-values: [size]

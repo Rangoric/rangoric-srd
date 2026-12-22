@@ -16,9 +16,11 @@ pi-review: 2026-11-22
 tags: [item]
 cards:
   - id: armored-coat
+    base: breaks-as-leather-armor
     name: "Armored Coat"
     tags: [item, armor, medium-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 20
     decks:
       - id: attacks
         name: "Attacks"

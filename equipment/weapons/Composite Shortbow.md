@@ -17,6 +17,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/bows]
 cards:
   - id: composite-shortbow
+    base: breaks-as-projectile-weapon
     name: "Composite Shortbow"
     tags: [item, weapon, held, martial, ranged, projectile, elf-paragon-focus-weapon, weapon-group/bows]
     uses: 2

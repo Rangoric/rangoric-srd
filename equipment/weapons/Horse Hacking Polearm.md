@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/double, weapon-group/pole-arms]
 cards:
   - id: horse-hacking-polearm
+    base: breaks-as-two-handed-hafted
     name: "Horse Hacking Polearm"
     tags: [item, weapon, held, exotic, two-handed, melee, double, weapon-group/double, weapon-group/pole-arms]
     uses: 2

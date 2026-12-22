@@ -17,6 +17,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/heavy-blades, weapon-group/pole-arms]
 cards:
   - id: pole-sword
+    base: breaks-as-two-handed-hafted
     name: "Pole Sword"
     tags: [item, weapon, held, exotic, two-handed, melee, trip, weapon-group/heavy-blades, weapon-group/pole-arms]
     uses: 2

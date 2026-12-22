@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/hammers]
 cards:
   - id: dwarven-battlehammer
+    base: breaks-as-two-handed-hafted
     name: "Dwarven Battlehammer"
     tags: [item, weapon, held, exotic, two-handed, melee, weapon-familiarity/dwarven, weapon-group/hammers]
     uses: 2

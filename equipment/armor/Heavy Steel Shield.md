@@ -13,6 +13,7 @@ pi-review: scanned 2026-10-15
 tags: [item]
 cards:
   - id: heavy-steel-shield
+    base: breaks-as-heavy-steel-shield
     name: "Heavy Steel Shield"
     tags: [item, shield, held, material/metal]
     settable-values: [size, spiked, cost, weight]

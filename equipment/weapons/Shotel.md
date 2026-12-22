@@ -16,6 +16,7 @@ pi-review: 2026-11-21
 tags: [item, weapon-group/heavy-blades]
 cards:
   - id: shotel
+    base: breaks-as-one-handed-blade
     name: "Shotel"
     tags: [item, weapon, held, exotic, one-handed, melee, performance-weapon, weapon-group/heavy-blades]
     settable-values: [size, uses]

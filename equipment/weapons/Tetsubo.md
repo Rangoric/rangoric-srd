@@ -15,6 +15,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/hammers, eastern]
 cards:
   - id: tetsubo
+    base: breaks-as-two-handed-hafted
     name: "Tetsubo"
     tags: [item, weapon, held, exotic, two-handed, melee, weapon-group/hammers]
     uses: 2

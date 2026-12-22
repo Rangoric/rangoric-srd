@@ -16,6 +16,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/light-blades, weapon-group/thrown]
 cards:
   - id: hunga-munga
+    base: breaks-as-light-blade
     name: "Hunga Munga"
     tags: [item, weapon, held, martial, ranged, thrown, weapon-group/light-blades, weapon-group/thrown]
     settable-values: [size]

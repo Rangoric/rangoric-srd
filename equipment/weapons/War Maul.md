@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/hammers]
 cards:
   - id: war-maul
+    base: breaks-as-two-handed-hafted
     name: "War Maul"
     tags: [item, weapon, held, exotic, two-handed, melee, weapon-group/hammers]
     uses: 2

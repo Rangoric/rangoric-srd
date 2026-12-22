@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/pole-arms]
 cards:
   - id: pen-polearm
+    base: breaks-as-two-handed-hafted
     name: "Pen Polearm"
     tags: [item, weapon, held, exotic, two-handed, melee, finesse, reach, weapon-group/pole-arms]
     uses: 2

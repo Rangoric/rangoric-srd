@@ -15,10 +15,13 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/pole-arms]
 cards:
   - id: mancatcher
+    base: breaks-as-two-handed-hafted
     name: "Mancatcher"
     tags: [item, weapon, held, exotic, two-handed, melee, reach, weapon-group/pole-arms]
     uses: 2
     settable-values: [size, uses]
+    hardness: 10
+    hit-points: 5
     weight: 100
     cost: 1500
     die-count: 1

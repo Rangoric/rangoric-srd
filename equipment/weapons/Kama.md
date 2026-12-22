@@ -16,6 +16,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/light-blades, weapon-group/monk, eastern]
 cards:
   - id: kama
+    base: breaks-as-light-blade
     name: "Kama"
     tags: [item, weapon, held, exotic, light-weapon, melee, trip, monk, weapon-group/light-blades, weapon-group/monk]
     settable-values: [size, uses]

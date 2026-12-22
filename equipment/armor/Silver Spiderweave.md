@@ -18,9 +18,11 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: silver-spiderweave
+    base: breaks-as-metal-armor
     name: "Silver Spiderweave"
     tags: [item, armor, light-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 20
     decks:
       - id: attacks
         name: "Attacks"

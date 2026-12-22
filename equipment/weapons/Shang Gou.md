@@ -16,6 +16,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/monk, eastern]
 cards:
   - id: shang-gou
+    base: breaks-as-light-blade
     name: "Shang Gou"
     tags: [item, weapon, held, martial, light-weapon, melee, disarm, trip, monk, weapon-group/monk]
     settable-values: [size, uses]

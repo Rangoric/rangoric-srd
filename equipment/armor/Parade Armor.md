@@ -18,9 +18,11 @@ pi-review: 2026-11-22
 tags: [item]
 cards:
   - id: parade-armor
+    base: breaks-as-leather-armor
     name: "Parade Armor (Leather)"
     tags: [item, armor, light-armor]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 15
     decks:
       - id: attacks
         name: "Attacks"
@@ -42,6 +44,7 @@ cards:
     base: parade-armor
     name: "Parade Armor (Metal)"
     tags: [material/metal]
+    hardness: 10
     counts-as: parade-armor
 ---
 

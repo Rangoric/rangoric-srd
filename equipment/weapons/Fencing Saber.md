@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades]
 cards:
   - id: fencing-saber
+    base: breaks-as-light-blade
     name: "Fencing Saber"
     tags: [item, weapon, held, martial, light-weapon, melee, finesse, weapon-group/light-blades]
     settable-values: [size, uses]

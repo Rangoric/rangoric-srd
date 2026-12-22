@@ -16,6 +16,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/double]
 cards:
   - id: gnome-hooked-hammer
+    base: breaks-as-two-handed-hafted
     name: "Gnome Hooked Hammer"
     tags: [item, weapon, held, exotic, two-handed, melee, double, trip, weapon-familiarity/gnome, weapon-group/double]
     uses: 2

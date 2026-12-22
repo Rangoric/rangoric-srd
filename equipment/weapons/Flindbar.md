@@ -16,6 +16,7 @@ pi-review: 2026-11-16
 tags: [item, weapon-group/flails]
 cards:
   - id: flindbar
+    base: breaks-as-one-handed-metal-hafted
     name: "Flindbar"
     tags: [item, weapon, held, exotic, one-handed, melee, trip, disarm, weapon-group/flails]
     settable-values: [size, uses]

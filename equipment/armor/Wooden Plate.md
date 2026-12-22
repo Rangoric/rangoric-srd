@@ -18,9 +18,11 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: wooden-plate
+    base: breaks-as-wooden-armor
     name: "Wooden Plate"
     tags: [item, armor, medium-armor, material/wood]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 20
     decks:
       - id: attacks
         name: "Attacks"

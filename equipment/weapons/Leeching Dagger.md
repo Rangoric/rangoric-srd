@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades]
 cards:
   - id: leeching-dagger
+    base: breaks-as-light-blade
     name: "Leeching Dagger"
     tags: [item, weapon, held, simple, light-weapon, melee, weapon-group/light-blades]
     settable-values: [size, uses]

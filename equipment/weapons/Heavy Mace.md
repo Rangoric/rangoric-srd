@@ -15,6 +15,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/hammers]
 cards:
   - id: heavy-mace
+    base: breaks-as-one-handed-hafted
     name: "Heavy Mace"
     tags: [item, weapon, held, simple, one-handed, melee, weapon-group/hammers]
     settable-values: [size, uses]

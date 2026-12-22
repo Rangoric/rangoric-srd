@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/axes]
 cards:
   - id: elephant-axe
+    base: breaks-as-two-handed-hafted
     name: "Elephant Axe"
     tags: [item, weapon, held, exotic, two-handed, melee, reach, weapon-group/axes]
     uses: 2

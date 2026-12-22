@@ -16,6 +16,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/monk, weapon-group/thrown, eastern]
 cards:
   - id: rope-dart
+    base: breaks-as-rope-weapon
     name: "Rope Dart"
     tags: [item, weapon, held, exotic, ranged, thrown, returns-to-hand, blocking, distracting, monk, weapon-group/monk, weapon-group/thrown] # the wielder retrieves it with a tug of the rope
     settable-values: [size]

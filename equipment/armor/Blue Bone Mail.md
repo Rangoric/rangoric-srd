@@ -18,9 +18,11 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: blue-bone-mail
+    base: breaks-as-bone-armor
     name: "Blue Bone Mail"
     tags: [item, armor, heavy-armor]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 35
     decks:
       - id: attacks
         name: "Attacks"

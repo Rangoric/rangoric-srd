@@ -16,9 +16,11 @@ pi-review: scanned 2026-10-15
 tags: [item]
 cards:
   - id: padded-armor
+    base: breaks-as-cloth-armor
     name: "Padded Armor"
     tags: [item, armor, light-armor]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 5
     decks:
       - id: attacks
         name: "Attacks"

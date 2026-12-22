@@ -15,6 +15,7 @@ pi-review: 2026-11-21
 tags: [item, weapon-group/heavy-blades]
 cards:
   - id: terbutje
+    base: breaks-as-one-handed-hafted
     name: "Terbutje"
     tags: [item, weapon, held, martial, one-handed, melee, weapon-group/heavy-blades]
     settable-values: [size, uses]

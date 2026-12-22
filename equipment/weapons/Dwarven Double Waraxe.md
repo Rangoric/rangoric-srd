@@ -17,6 +17,7 @@ pi-review: 2026-11-22
 tags: [item, weapon-group/axes]
 cards:
   - id: dwarven-double-waraxe
+    base: breaks-as-one-handed-hafted
     name: "Dwarven Double Waraxe"
     tags: [item, weapon, held, exotic, one-handed, melee, weapon-familiarity/dwarven, weapon-group/axes]
     settable-values: [size, uses]

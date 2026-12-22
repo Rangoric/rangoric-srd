@@ -18,9 +18,11 @@ pi-review: 2026-11-22
 tags: [item]
 cards:
   - id: lamellar-steel
+    base: breaks-as-metal-armor
     name: "Lamellar, Steel"
     tags: [item, armor, medium-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 30
     decks:
       - id: attacks
         name: "Attacks"

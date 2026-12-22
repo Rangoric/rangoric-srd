@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/pole-arms]
 cards:
   - id: horse-halberd
+    base: breaks-as-one-handed-hafted
     name: "Horse Halberd"
     tags: [item, weapon, held, exotic, one-handed, melee, weapon-group/pole-arms]
     settable-values: [size, uses]

@@ -13,6 +13,7 @@ pi-review: scanned 2026-10-15
 tags: [item]
 cards:
   - id: buckler
+    base: breaks-as-buckler
     name: "Buckler"
     tags: [item, shield, arms, buckler, material/metal]
     settable-values: [size]

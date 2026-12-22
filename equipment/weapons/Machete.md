@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades, weapon-group/thrown]
 cards:
   - id: machete
+    base: breaks-as-one-handed-blade
     name: "Machete"
     tags: [item, weapon, held, simple, one-handed, weapon-group/light-blades, weapon-group/thrown]
     settable-values: [size, uses]

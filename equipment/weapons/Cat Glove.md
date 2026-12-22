@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/close]
 cards:
   - id: cat-glove
+    base: breaks-as-leather-weapon
     name: "Cat Glove"
     tags: [item, weapon, held, exotic, light-weapon, melee, finesse, weapon-group/close]
     settable-values: [size, uses]

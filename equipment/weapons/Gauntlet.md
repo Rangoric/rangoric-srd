@@ -15,6 +15,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/close]
 cards:
   - id: gauntlet
+    base: breaks-as-light-metal-hafted
     name: "Gauntlet"
     tags: [item, weapon, held, simple, light-weapon, melee, unarmed, weapon-group/close]
     settable-values: [size, uses]

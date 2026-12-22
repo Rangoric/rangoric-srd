@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades]
 cards:
   - id: fixed-razor
+    base: breaks-as-light-blade
     name: "Fixed Razor"
     tags: [item, weapon, held, simple, light-weapon, melee, unarmed, weapon-group/light-blades]
     settable-values: [size, uses]

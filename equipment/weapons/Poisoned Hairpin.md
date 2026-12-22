@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades]
 cards:
   - id: poisoned-hairpin
+    base: breaks-as-light-blade
     name: "Poisoned Hairpin"
     tags: [item, weapon, held, exotic, light-weapon, melee, weapon-group/light-blades]
     settable-values: [size, uses]

@@ -4,6 +4,179 @@ section: "Rules"
 status: draft
 pi-review: scanned 2026-10-15
 cards:
+  - id: breakable-item # an item with hardness and hit points: the damage it has taken, and the conditions it has
+    name: "Breakable Item"
+    tags: [abstract]
+    scalars:
+      - id: item-damage
+        max: query-item-hit-points
+    decks:
+      - item-conditions
+  - id: breaks-as-light-blade
+    base: breakable-item
+    name: "Light Blade"
+    tags: [abstract]
+    hardness: 10
+    hit-points: 2
+  - id: breaks-as-one-handed-blade
+    base: breakable-item
+    name: "One-Handed Blade"
+    tags: [abstract]
+    hardness: 10
+    hit-points: 5
+  - id: breaks-as-two-handed-blade
+    base: breakable-item
+    name: "Two-Handed Blade"
+    tags: [abstract]
+    hardness: 10
+    hit-points: 10
+  - id: breaks-as-light-metal-hafted
+    base: breakable-item
+    name: "Light Metal-Hafted Weapon"
+    tags: [abstract]
+    hardness: 10
+    hit-points: 10
+  - id: breaks-as-one-handed-metal-hafted
+    base: breakable-item
+    name: "One-Handed Metal-Hafted Weapon"
+    tags: [abstract]
+    hardness: 10
+    hit-points: 20
+  - id: breaks-as-two-handed-metal-hafted
+    base: breakable-item
+    name: "Two-Handed Metal-Hafted Weapon"
+    tags: [abstract]
+    hardness: 10
+    hit-points: 40
+  - id: breaks-as-light-hafted
+    base: breakable-item
+    name: "Light Hafted Weapon"
+    tags: [abstract]
+    hardness: 5
+    hit-points: 2
+  - id: breaks-as-one-handed-hafted
+    base: breakable-item
+    name: "One-Handed Hafted Weapon"
+    tags: [abstract]
+    hardness: 5
+    hit-points: 5
+  - id: breaks-as-two-handed-hafted
+    base: breakable-item
+    name: "Two-Handed Hafted Weapon"
+    tags: [abstract]
+    hardness: 5
+    hit-points: 10
+  - id: breaks-as-projectile-weapon
+    base: breakable-item
+    name: "Projectile Weapon"
+    tags: [abstract]
+    hardness: 5
+    hit-points: 5
+  - id: breaks-as-rope-weapon
+    base: breakable-item
+    name: "Rope Weapon"
+    tags: [abstract]
+    hardness: 0
+    hit-points: 2
+  - id: breaks-as-cloth-weapon
+    base: breakable-item
+    name: "Cloth Weapon"
+    tags: [abstract]
+    hardness: 0
+    hit-points: 2
+  - id: breaks-as-leather-weapon
+    base: breakable-item
+    name: "Leather Weapon"
+    tags: [abstract]
+    hardness: 2
+    hit-points: 2
+  - id: breaks-as-buckler
+    base: breakable-item
+    name: "Buckler (Breaking Items Row)"
+    tags: [abstract]
+    hardness: 10
+    hit-points: 5
+  - id: breaks-as-light-wooden-shield
+    base: breakable-item
+    name: "Light Wooden Shield (Breaking Items Row)"
+    tags: [abstract]
+    hardness: 5
+    hit-points: 7
+  - id: breaks-as-heavy-wooden-shield
+    base: breakable-item
+    name: "Heavy Wooden Shield (Breaking Items Row)"
+    tags: [abstract]
+    hardness: 5
+    hit-points: 15
+  - id: breaks-as-light-steel-shield
+    base: breakable-item
+    name: "Light Steel Shield (Breaking Items Row)"
+    tags: [abstract]
+    hardness: 10
+    hit-points: 10
+  - id: breaks-as-heavy-steel-shield
+    base: breakable-item
+    name: "Heavy Steel Shield (Breaking Items Row)"
+    tags: [abstract]
+    hardness: 10
+    hit-points: 20
+  - id: breaks-as-tower-shield
+    base: breakable-item
+    name: "Tower Shield (Breaking Items Row)"
+    tags: [abstract]
+    hardness: 5
+    hit-points: 20
+  - id: breaks-as-metal-armor
+    base: breakable-item
+    name: "Metal Armor"
+    tags: [abstract]
+    hardness: 10
+  - id: breaks-as-stone-armor
+    base: breakable-item
+    name: "Stone Armor"
+    tags: [abstract]
+    hardness: 8
+  - id: breaks-as-wooden-armor
+    base: breakable-item
+    name: "Wooden Armor (Breaking Items Row)"
+    tags: [abstract]
+    hardness: 5
+  - id: breaks-as-bone-armor
+    base: breakable-item
+    name: "Bone Armor"
+    tags: [abstract]
+    hardness: 5
+  - id: breaks-as-leather-armor
+    base: breakable-item
+    name: "Leather or Hide Armor"
+    tags: [abstract]
+    hardness: 2
+  - id: breaks-as-cloth-armor
+    base: breakable-item
+    name: "Cloth Armor"
+    tags: [abstract]
+    hardness: 0
+  - id: query-item-hardness
+    name: "Item Hardness"
+    tags: [query]
+    steps:
+      - add-subject: hardness
+  - id: query-item-hit-points # full hit points: halved for each size below Medium, doubled for each above, and at least 1
+    name: "Item Hit Points"
+    tags: [query]
+    steps:
+      - add-subject: hit-points
+      - multiply-subject: size
+        size-weights: [1, 2, 4, 8, 16, 32, 64, 128, 256]
+      - divide: 16
+      - at-least: 1
+      - multiply-query: query-item-has-hit-points
+  - id: query-item-has-hit-points # 1 for a card that writes hit points, else 0
+    name: "Item Has Hit Points"
+    tags: [query]
+    steps:
+      - add-subject: hit-points
+      - at-most: 1
   - id: query-speed
     name: "Speed"
     tags: [query]

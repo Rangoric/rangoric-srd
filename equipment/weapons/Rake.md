@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/monk, weapon-group/pole-arms]
 cards:
   - id: rake
+    base: breaks-as-two-handed-hafted
     name: "Rake"
     tags: [item, weapon, held, simple, two-handed, melee, weapon-group/monk, weapon-group/pole-arms]
     uses: 2

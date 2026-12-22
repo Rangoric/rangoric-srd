@@ -18,6 +18,7 @@ pi-review: 2026-11-24
 tags: [item, weapon-group/kobold-tail-attachments]
 cards:
   - id: kobold-tail-attachment-sweeper
+    base: breaks-as-light-metal-hafted
     name: "Kobold Tail Attachment, Sweeper"
     tags: [item, weapon, held, exotic, light-weapon, melee, trip, weapon-group/kobold-tail-attachments]
     settable-values: [size, uses]

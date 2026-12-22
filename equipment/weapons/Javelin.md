@@ -16,6 +16,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/spears, weapon-group/thrown]
 cards:
   - id: javelin
+    base: breaks-as-one-handed-hafted
     name: "Javelin"
     tags: [item, weapon, held, simple, ranged, thrown, weapon-group/spears, weapon-group/thrown]
     settable-values: [size]

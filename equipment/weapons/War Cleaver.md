@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/heavy-blades]
 cards:
   - id: war-cleaver
+    base: breaks-as-two-handed-blade
     name: "War Cleaver"
     tags: [item, weapon, held, melee, weapon-group/heavy-blades]
     uses: 2

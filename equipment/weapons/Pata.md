@@ -16,6 +16,7 @@ pi-review: 2026-11-21
 tags: [item, weapon-group/axes, weapon-group/light-blades]
 cards:
   - id: pata
+    base: breaks-as-light-blade
     name: "Pata"
     tags: [item, weapon, held, exotic, light-weapon, melee, performance-weapon, weapon-group/axes, weapon-group/light-blades]
     settable-values: [size, uses]

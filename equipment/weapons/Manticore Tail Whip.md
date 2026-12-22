@@ -17,6 +17,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/flails]
 cards:
   - id: manticore-tail-whip
+    base: breaks-as-leather-weapon
     name: "Manticore Tail Whip"
     tags: [item, weapon, held, exotic, one-handed, melee, reach, disarm, trip, weapon-group/flails]
     settable-values: [size, uses]

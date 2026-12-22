@@ -16,9 +16,11 @@ pi-review: 2026-11-23
 tags: [item]
 cards:
   - id: tatami-do
+    base: breaks-as-metal-armor
     name: "Tatami-Do"
     tags: [item, armor, heavy-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 35
     decks:
       - id: attacks
         name: "Attacks"

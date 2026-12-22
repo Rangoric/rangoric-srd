@@ -16,6 +16,7 @@ pi-review: 2026-11-10
 tags: [item, weapon-group/flails]
 cards:
   - id: spiked-chain
+    base: breaks-as-two-handed-metal-hafted
     name: "Spiked Chain"
     tags: [item, weapon, held, exotic, two-handed, melee, finesse, reach, reach-adjacent, disarm, trip, weapon-group/flails]
     uses: 2

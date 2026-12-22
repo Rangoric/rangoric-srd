@@ -16,6 +16,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/double, weapon-group/monk, eastern]
 cards:
   - id: bo-staff
+    base: breaks-as-two-handed-hafted
     name: "Bo Staff"
     tags: [item, weapon, held, exotic, two-handed, melee, blocking, double, monk, weapon-group/double, weapon-group/monk]
     uses: 2

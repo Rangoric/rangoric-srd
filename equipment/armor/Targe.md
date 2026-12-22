@@ -13,6 +13,7 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: targe
+    base: breaks-as-light-wooden-shield
     name: "Targe"
     tags: [item, shield, arms, material/wood]
     settable-values: [size]

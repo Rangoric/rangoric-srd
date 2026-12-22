@@ -17,6 +17,7 @@ pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/pole-arms, weapon-group/spears, weapon-group/thrown]
 cards:
   - id: dragon-whisker-fork
+    base: breaks-as-two-handed-hafted
     name: "Dragon Whisker Fork"
     tags: [item, weapon, held, martial, two-handed, trip, weapon-group/pole-arms, weapon-group/spears, weapon-group/thrown]
     uses: 2

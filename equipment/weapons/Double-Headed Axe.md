@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/axes]
 cards:
   - id: double-headed-axe
+    base: breaks-as-two-handed-hafted
     name: "Double-Headed Axe"
     tags: [item, weapon, held, melee, weapon-group/axes]
     uses: 2

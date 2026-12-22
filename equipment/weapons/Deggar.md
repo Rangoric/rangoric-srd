@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades]
 cards:
   - id: deggar
+    base: breaks-as-light-blade
     name: "Deggar"
     tags: [item, weapon, held, exotic, light-weapon, melee, disarm, weapon-group/light-blades]
     settable-values: [size, uses]

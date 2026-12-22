@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades, weapon-group/close]
 cards:
   - id: sword-gauntlet
+    base: breaks-as-one-handed-blade
     name: "Sword Gauntlet"
     tags: [item, weapon, held, exotic, one-handed, melee, weapon-group/light-blades, weapon-group/close]
     settable-values: [size, uses]

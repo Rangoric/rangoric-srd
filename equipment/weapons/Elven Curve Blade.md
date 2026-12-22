@@ -15,6 +15,7 @@ pi-review: 2026-11-10
 tags: [item, weapon-group/heavy-blades]
 cards:
   - id: elven-curve-blade
+    base: breaks-as-two-handed-blade
     name: "Elven Curve Blade"
     tags: [item, weapon, held, exotic, two-handed, melee, finesse, elf-paragon-focus-weapon, weapon-familiarity/elven, weapon-group/heavy-blades]
     uses: 2

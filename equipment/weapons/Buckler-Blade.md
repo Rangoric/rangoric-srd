@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/close]
 cards:
   - id: buckler-blade # a buckler with a punching dagger its hand attacks with
+    base: breaks-as-buckler
     name: "Buckler-Blade"
     tags: [item, shield, arms, buckler, weapon, weapon-group/close, material/metal]
     settable-values: [size]

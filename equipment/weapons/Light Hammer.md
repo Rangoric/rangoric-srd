@@ -16,6 +16,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/hammers, weapon-group/thrown]
 cards:
   - id: light-hammer
+    base: breaks-as-light-hafted
     name: "Light Hammer"
     tags: [item, weapon, held, martial, light-weapon, weapon-group/hammers, weapon-group/thrown]
     settable-values: [size, uses]

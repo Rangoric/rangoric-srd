@@ -13,6 +13,7 @@ pi-review: 2026-11-22
 tags: [item]
 cards:
   - id: light-wooden-quickdraw-shield
+    base: breaks-as-light-wooden-shield
     name: "Light Wooden Quickdraw Shield"
     tags: [item, shield, held, material/wood]
     settable-values: [size, spiked, cost, weight]

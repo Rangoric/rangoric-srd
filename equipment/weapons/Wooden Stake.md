@@ -15,6 +15,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/close, weapon-group/thrown]
 cards:
   - id: wooden-stake
+    base: breaks-as-light-hafted
     name: "Wooden Stake"
     tags: [item, weapon, held, simple, light-weapon, weapon-group/close, weapon-group/thrown]
     settable-values: [size, uses]

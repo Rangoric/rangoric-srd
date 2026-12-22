@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/heavy-blades]
 cards:
   - id: angels-blade
+    base: breaks-as-two-handed-blade
     name: "Angel's Blade"
     tags: [item, weapon, held, martial, two-handed, melee, weapon-group/heavy-blades]
     uses: 2

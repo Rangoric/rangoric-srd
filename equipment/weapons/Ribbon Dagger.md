@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades, weapon-group/thrown]
 cards:
   - id: ribbon-dagger
+    base: breaks-as-light-blade
     name: "Ribbon Dagger"
     tags: [item, weapon, held, exotic, light-weapon, weapon-group/light-blades, weapon-group/thrown]
     settable-values: [size, uses]

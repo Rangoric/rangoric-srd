@@ -15,6 +15,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/close, weapon-group/light-blades]
 cards:
   - id: bayonet
+    base: breaks-as-two-handed-blade
     name: "Bayonet"
     tags: [item, weapon, held, simple, two-handed, melee, weapon-group/close, weapon-group/light-blades]
     uses: 2

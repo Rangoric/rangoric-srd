@@ -17,6 +17,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/bows]
 cards:
   - id: light-war-bow
+    base: breaks-as-projectile-weapon
     name: "Light War Bow"
     tags: [item, weapon, held, martial, ranged, projectile, weapon-group/bows]
     uses: 2

@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/heavy-blades]
 cards:
   - id: ring-blade
+    base: breaks-as-one-handed-blade
     name: "Ring Blade"
     tags: [item, weapon, held, exotic, one-handed, melee, weapon-group/heavy-blades]
     settable-values: [size, uses]

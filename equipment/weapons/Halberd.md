@@ -16,6 +16,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/pole-arms]
 cards:
   - id: halberd
+    base: breaks-as-two-handed-hafted
     name: "Halberd"
     tags: [item, weapon, held, martial, two-handed, melee, trip, brace, weapon-group/pole-arms]
     uses: 2

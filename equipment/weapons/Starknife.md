@@ -16,6 +16,7 @@ pi-review: 2026-11-10
 tags: [item, weapon-group/light-blades, weapon-group/thrown]
 cards:
   - id: starknife
+    base: breaks-as-light-blade
     name: "Starknife"
     tags: [item, weapon, held, martial, light-weapon, weapon-group/light-blades, weapon-group/thrown]
     settable-values: [size, uses]

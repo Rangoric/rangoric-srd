@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/hammers]
 cards:
   - id: ogre-maul
+    base: breaks-as-two-handed-metal-hafted
     name: "Ogre Maul"
     tags: [item, weapon, held, martial, two-handed, melee, weapon-group/hammers]
     uses: 2

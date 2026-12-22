@@ -16,6 +16,7 @@ pi-review: 2026-11-21
 tags: [item, weapon-group/pole-arms]
 cards:
   - id: tepoztopilli
+    base: breaks-as-two-handed-hafted
     name: "Tepoztopilli"
     tags: [item, weapon, held, martial, two-handed, melee, reach, weapon-group/pole-arms]
     uses: 2

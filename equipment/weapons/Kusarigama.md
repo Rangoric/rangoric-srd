@@ -16,6 +16,7 @@ pi-review: 2026-11-10
 tags: [item, weapon-group/flails, weapon-group/monk, eastern]
 cards:
   - id: kusarigama
+    base: breaks-as-two-handed-metal-hafted
     name: "Kusarigama"
     tags: [item, weapon, held, exotic, two-handed, melee, reach, double, trip, monk, grapple, weapon-group/flails, weapon-group/monk]
     uses: 2

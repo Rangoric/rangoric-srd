@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/spears, weapon-group/thrown]
 cards:
   - id: elven-light-spear
+    base: breaks-as-one-handed-hafted
     name: "Elven Light Spear"
     tags: [item, weapon, held, exotic, one-handed, finesse, elf-paragon-focus-weapon, weapon-familiarity/elven, weapon-group/spears, weapon-group/thrown]
     settable-values: [size, uses]
