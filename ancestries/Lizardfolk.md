@@ -80,6 +80,15 @@ cards:
   - id: lizardfolk-natural-weapons
     name: "Natural Weapons"
     tags: [ancestry-slot/lizardfolk-natural-weapons]
+    decks:
+      - id: natural-weapons
+        name: "Natural Weapons"
+        cards: [lizardfolk-bite, claw, claw-second]
+  - id: lizardfolk-bite
+    base: bite
+    name: "Bite"
+    counts-as: bite
+    die-sides: 3
   - id: lizardfolk-swim-speed
     name: "Swim Speed"
     tags: [ancestry-slot/lizardfolk-swim-speed]

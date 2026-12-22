@@ -9,6 +9,26 @@ cards:
   - id: tiefling-maw-or-claw
     name: "Maw or Claw"
     tags: [ancestry-slot/tiefling-spell-like-ability]
+    decks:
+      - id: tiefling-maw-or-claw-choice
+        name: "Maw or Claw"
+        capacity:
+          - tag: ancestry-choice/tiefling-maw-or-claw
+            value: 1
+  - id: tiefling-maw
+    name: "Maw"
+    tags: [ancestry-choice/tiefling-maw-or-claw]
+    decks:
+      - id: natural-weapons
+        name: "Natural Weapons"
+        cards: [bite]
+  - id: tiefling-claws
+    name: "Claws"
+    tags: [ancestry-choice/tiefling-maw-or-claw]
+    decks:
+      - id: natural-weapons
+        name: "Natural Weapons"
+        cards: [claw, claw-second]
 ---
 
 # Maw or Claw

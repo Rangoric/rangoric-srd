@@ -226,6 +226,7 @@ cards:
     steps:
       - add-query: query-weapon-two-weapon-round
       - subtract-query: query-weapon-off-hand
+      - multiply-query: query-weapon-not-natural
       - at-least: 0
   - id: query-weapon-off-hand-light # 1 for an off-hand attack with a light weapon: light for its wielder (an unarmed strike always is), a double weapon's other end, a dart or shuriken
     name: "Off-Hand Weapon Is Light"

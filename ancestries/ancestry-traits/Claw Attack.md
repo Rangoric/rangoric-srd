@@ -9,6 +9,19 @@ cards:
   - id: tengu-claw-attack
     name: "Claw Attack"
     tags: [ancestry-slot/tengu-swordtrained]
+    decks:
+      - id: natural-weapons
+        name: "Natural Weapons"
+        cards: [tengu-claw, tengu-claw-second]
+  - id: tengu-claw
+    base: claw
+    name: "Claw"
+    counts-as: claw
+    die-sides: 3
+  - id: tengu-claw-second
+    base: claw-second
+    name: "Claw (second)"
+    die-sides: 3
 ---
 
 # Claw Attack
