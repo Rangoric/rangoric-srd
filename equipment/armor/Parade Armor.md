@@ -42,6 +42,7 @@ cards:
     base: parade-armor
     name: "Parade Armor (Metal)"
     tags: [material/metal]
+    counts-as: parade-armor
 ---
 
 # Parade Armor

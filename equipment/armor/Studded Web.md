@@ -42,6 +42,7 @@ cards:
     base: studded-web
     name: "Studded Web (Metal)"
     tags: [material/metal]
+    counts-as: studded-web
 ---
 
 # Studded Web
