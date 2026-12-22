@@ -42,3 +42,5 @@ _Martial one-handed melee weapon._ Cost 5 gp; Dmg 1d6 (S), 1d8 (M); Critical 19â
 This length of tempered wood, also called a macuahuitl, has bits of shark teeth, obsidian, glass, or similar materials studded all along its length.
 
 A terbutje is [[rangoric-srd/equipment/Fragile (Quality)|fragile]].
+
+This weapon uses the one-handed hafted row of [[rangoric-srd/rules/Carrying, Movement, and Exploration#Breaking Items|Breaking Items]].

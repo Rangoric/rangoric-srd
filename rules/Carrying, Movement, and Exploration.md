@@ -833,6 +833,7 @@ A crowbar or portable ram improves a character’s chance of breaking open a doo
 | Two-handed blade               | 10          | 10              |
 | Light metal-hafted weapon      | 10          | 10              |
 | One-handed metal-hafted weapon | 10          | 20              |
+| Two-handed metal-hafted weapon | 10          | 40              |
 | Light hafted weapon            | 5           | 2               |
 | One-handed hafted weapon       | 5           | 5               |
 | Two-handed hafted weapon       | 5           | 10              |
@@ -848,6 +849,19 @@ A crowbar or portable ram improves a character’s chance of breaking open a doo
 1 _The hp value given is for Medium armor, weapons, and shields. Divide by 2 for each size category of the item smaller than Medium, or multiply it by 2 for each size category larger than Medium._
 
 2 _Varies by material; see Table: Substance Hardness and Hit Points._
+
+**Which row an item uses**: A weapon’s groups, and whether it is light, one-handed or two-handed, choose its row, unless its note names another.
+
+- Heavy and light blades use the blade rows, even when they are in another group too.
+- Axes, flails, hammers, pole arms and spears use the hafted rows.
+- Bows, crossbows, firearms and anything else that launches ammunition use the projectile row.
+- A shield used as a weapon uses its shield row.
+- Any other weapon uses the metal-hafted row if it is mostly metal, or the hafted row if it isn’t.
+- A thrown weapon that isn’t light, one-handed or two-handed counts as light, except a javelin of any kind, which counts as one-handed.
+- Ammunition has no row.
+- A weapon made mostly of rope, cloth or leather has that substance’s hardness and 2 hit points, whatever its group and even if it launches ammunition, unless its note says otherwise.
+
+Armor has the hardness of its main material: metal 10, stone 8, wood or bone 5, leather or hide 2, cloth 0. Armor whose material has a hardness of its own, in the table below or in [[rangoric-srd/equipment/Special Materials|Special Materials]], uses that instead. Armor made of anything else has the hardness of the closest of the materials named here.
 
 **Table: SUBSTANCE HARDNESS AND HIT POINTS**
 

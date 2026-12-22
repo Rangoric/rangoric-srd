@@ -18,7 +18,7 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: studded-web
-    name: "Studded Web"
+    name: "Studded Web (Chitin or Bone)"
     tags: [item, armor, light-armor]
     settable-values: [size, spiked, cost, weight]
     decks:
@@ -38,10 +38,15 @@ cards:
       - on: Armor Check Penalty
         type: armor
         magnitude: -1
+  - id: studded-web-metal
+    base: studded-web
+    name: "Studded Web (Metal)"
+    tags: [material/metal]
+    counts-as: studded-web
 ---
 
 # Studded Web
 
 _Light armor._ Cost 200 gp; Armor Bonus +3; Maximum Dex Bonus +7; Armor Check Penalty –1; Arcane Spell Failure 10%; Speed 30 ft. (30 ft.), 20 ft. (20 ft.); Weight 10 lb. ^stats
 
-Studded web armor is simply web armor that has been reinforced with studs, chitin or bone. Somewhat more restrictive than web armor, it offers superior protection.
+Studded web armor is simply web armor that has been reinforced with studs of metal, chitin or bone, chosen when it is made or bought. It counts as metal armor only with metal studs. Somewhat more restrictive than web armor, it offers superior protection.

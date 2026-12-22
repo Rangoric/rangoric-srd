@@ -13,8 +13,17 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: lastthrow-shield
+    base: lastthrow-shield-base
+    name: "Lastthrow Shield (Steel)"
+    tags: [material/metal]
+  - id: lastthrow-shield-wooden
+    base: lastthrow-shield-base
+    name: "Lastthrow Shield (Wooden)"
+    tags: [material/wood]
+    counts-as: lastthrow-shield
+  - id: lastthrow-shield-base # what both versions share
     name: "Lastthrow Shield"
-    tags: [item, shield, held]
+    tags: [item, shield, held, abstract]
     settable-values: [size, spiked, cost, weight]
     decks:
       - id: attacks
@@ -70,3 +79,5 @@ cards:
 _Shield._ Cost 95 gp; Shield Bonus +1; Armor Check Penalty –1; Arcane Spell Failure 15%; Weight 4 lb. ^stats
 
 In addition to benefiting from its protection, if you are proficient with a lastthrow shield you can throw it as a ranged weapon, provided you can wield Medium-sized martial weapons in one hand. The thrown shield has a range increment of 10 feet and deals 1d6 points of slashing damage with its sharpened rims. Without the velocity imparted by a throw, it deals little damage and is therefore unsuited for use as a melee weapon. (You can still make a shield bash attack, but this does not deal the additional slashing damage.) Magic lastthrow shields are handled much as armor spikes—an enhancement to the shield’s armor bonus does not affect its attack or damage rolls, nor the shield’s defensive qualities.
+
+It is made of wood or steel, chosen when it is made or bought, but its sharpened rim is always metal. With a wooden body it still counts as a wooden shield.

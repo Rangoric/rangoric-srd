@@ -42,3 +42,5 @@ _Martial one-handed melee weapon (performance)._ Cost 20 gp; Dmg 1d8 (S), 1d10 (
 The scizore is a hardened tube that fits your forearm, ending in a semicircular blade used for devastating bladed punch attacks. The scizore grants a +1 shield bonus to AC, but if you attack with the blade, you lose the AC bonus that round and take a –1 penalty on attack rolls with the scizore. While wearing a scizore, you cannot use that hand for anything else. A scizore provides a +10 bonus to your CMD against being [[rangoric-srd/combat/Combat Maneuvers#Disarm|disarmed]] of your scizore. Donning a scizore is a full action.
 
 A scizore is a [[rangoric-srd/equipment/Performance (Quality)|performance weapon]].
+
+This weapon uses the one-handed blade row of [[rangoric-srd/rules/Carrying, Movement, and Exploration#Breaking Items|Breaking Items]].

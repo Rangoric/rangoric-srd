@@ -39,3 +39,5 @@ cards:
 _Simple one-handed melee weapon._ Cost 5 gp; Dmg 1d3 (S), 1d4 (M); Critical x2; Weight 1 lb.; Type Bludgeoning. ^stats
 
 (_Tie Di_): Nothing more than a flute made entirely of iron, the iron flute is not an obvious weapon, but can be used as a light baton in combat.
+
+This weapon uses the one-handed metal-hafted row of [[rangoric-srd/rules/Carrying, Movement, and Exploration#Breaking Items|Breaking Items]].

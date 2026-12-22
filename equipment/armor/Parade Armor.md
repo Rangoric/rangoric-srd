@@ -18,7 +18,7 @@ pi-review: 2026-11-22
 tags: [item]
 cards:
   - id: parade-armor
-    name: "Parade Armor"
+    name: "Parade Armor (Leather)"
     tags: [item, armor, light-armor]
     settable-values: [size, spiked, cost, weight]
     decks:
@@ -38,10 +38,15 @@ cards:
       - on: Armor Check Penalty
         type: armor
         magnitude: -1
+  - id: parade-armor-metal
+    base: parade-armor
+    name: "Parade Armor (Metal)"
+    tags: [material/metal]
+    counts-as: parade-armor
 ---
 
 # Parade Armor
 
 _Light armor._ Cost 25 gp; Armor Bonus +3; Maximum Dex Bonus +5; Armor Check Penalty –1; Arcane Spell Failure 15%; Speed 30 ft. (30 ft.), 20 ft. (20 ft.); Weight 20 lb. ^stats
 
-Most wealthy countries with standing armies have a different uniform for use in showy noncombat situations such as parades, coronation ceremonies, and so on. The appearance of this armor varies by the country of origin and the branch of the military, but still provides some protection in case the soldier needs to fight while in parade dress. For example, one country's parade armor may be a chain shirt, tabard, leather greaves, and a winged helm. If you're wearing a country's parade armor, you gain a +2 circumstance bonus on [[rangoric-srd/skills/Persuasion|Persuasion]] and [[rangoric-srd/skills/Intimidation|Intimidation]] checks to influence a person from that country. Depending on the country, parade armor may be crafted from leather, metal, or a mixture of both.
+Most wealthy countries with standing armies have a different uniform for use in showy noncombat situations such as parades, coronation ceremonies, and so on. The appearance of this armor varies by the country of origin and the branch of the military, but still provides some protection in case the soldier needs to fight while in parade dress. For example, one country's parade armor may be a chain shirt, tabard, leather greaves, and a winged helm. If you're wearing a country's parade armor, you gain a +2 circumstance bonus on [[rangoric-srd/skills/Persuasion|Persuasion]] and [[rangoric-srd/skills/Intimidation|Intimidation]] checks to influence a person from that country. Depending on the country, parade armor is crafted from leather, metal, or a mixture of both. Whether it counts as metal armor is chosen when it is made or bought; its statistics are the same either way.

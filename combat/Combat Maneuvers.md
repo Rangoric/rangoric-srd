@@ -219,6 +219,7 @@ If your attack is successful, you deal damage to the item normally. Damage that 
 | Two-handed blade               | 10          | 10              |
 | Light metal-hafted weapon      | 10          | 10              |
 | One-handed metal-hafted weapon | 10          | 20              |
+| Two-handed metal-hafted weapon | 10          | 40              |
 | Light hafted weapon            | 5           | 2               |
 | One-handed hafted weapon       | 5           | 5               |
 | Two-handed hafted weapon       | 5           | 10              |
@@ -234,6 +235,8 @@ If your attack is successful, you deal damage to the item normally. Damage that 
 1 _The hp value given is for Medium armor, weapons, and shields. Divide by 2 for each size category of the item smaller than Medium, or multiply it by 2 for each size category larger than Medium._
 
 2 _Varies by material._
+
+Which row an item uses, and the hardness of armor, are in [[rangoric-srd/rules/Carrying, Movement, and Exploration#Breaking Items|Breaking Items]].
 
 ## Trip
 

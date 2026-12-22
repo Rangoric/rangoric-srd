@@ -76,3 +76,5 @@ _Martial light melee weapon (monk)._ Cost 5 gp; Dmg 1d3 (S), 1d4 (M); Critical x
 What appears to be an ordinary baton sheaths a pair of matching slender-bladed daggers, perfectly balanced throwing blades.
 
 A lungchuan tamo is a special [[rangoric-srd/classes/Monk|monk]] weapon.
+
+This weapon uses the light blade row of [[rangoric-srd/rules/Carrying, Movement, and Exploration#Breaking Items|Breaking Items]].

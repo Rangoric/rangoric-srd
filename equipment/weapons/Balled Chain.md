@@ -64,3 +64,5 @@ Because the chain can wrap around an enemy’s leg or other limb, it can make tr
 The balled chain provides a +2 bonus on [[rangoric-srd/combat/Combat Maneuvers#Disarm|combat maneuver checks]] made to disarm an opponent.
 
 The Weapon Finesse feat may be used to apply Dexterity modifiers instead of Strength modifiers to attack rolls with a balled chain.
+
+This weapon uses the two-handed metal-hafted row of [[rangoric-srd/rules/Carrying, Movement, and Exploration#Breaking Items|Breaking Items]].
