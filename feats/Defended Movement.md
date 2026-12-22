@@ -19,6 +19,11 @@ cards:
           fighter: 4
         minimum: 1
         as-of: levels
+    on: AC
+    type: untyped
+    magnitude: 2
+    for-tags: attack-of-opportunity
+    conditional-when-query: query-shield-mastery-shield
 ---
 
 # Defended Movement

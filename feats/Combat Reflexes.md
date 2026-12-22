@@ -11,6 +11,15 @@ cards:
     on: Attacks Of Opportunity While Flat-Footed
     type: base
     magnitude: 1
+  - id: query-combat-reflexes-attacks-of-opportunity # the Dexterity bonus, with Combat Reflexes: never below 0
+    name: "Combat Reflexes (Attacks of Opportunity)"
+    tags: [query]
+    steps:
+      - add-query: query-dexterity-modifier
+      - at-least: 0
+      - multiply-query: query-card-by-id
+        query-params:
+          id: combat-reflexes
 ---
 
 # Combat Reflexes
