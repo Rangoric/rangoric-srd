@@ -155,6 +155,7 @@ cards:
       - add-value: Melee
         best-of: [enhancement, luck, morale, entangled, dazzled]
         sum-of: [untyped, penalty]
+      - subtract-query: query-power-attack-number # feats/Power Attack
       - add-query: query-nonproficiency-penalty
       - add-query: query-negative-level-penalty
       - add-query: query-condition-penalty
@@ -199,6 +200,13 @@ cards:
         best-of: [enhancement, luck, morale, weapon-focus, greater-weapon-focus]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
+  - id: query-weapon-not-melee # 1 for an attack that isn't a melee attack: a bow, a thrown dagger
+    name: "Not Melee"
+    tags: [query]
+    steps:
+      - count-subject-tags: melee
+      - multiply: -1
+      - add: 1
   - id: query-weapon-ranged-attack
     name: "Ranged Attack"
     tags: [query]
@@ -266,6 +274,7 @@ cards:
         best-of: [enhancement, weapon-specialization, greater-weapon-specialization, sickened]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
+      - add-query: query-power-attack-damage # feats/Power Attack
   - id: query-weapon-off-hand-half-strength # 1 for an off-hand attack that adds half its Strength bonus, 0 with Double Slice (all of it) or for any other attack
     name: "Off-Hand Adds Half Strength"
     tags: [query]
@@ -294,6 +303,7 @@ cards:
         best-of: [enhancement, weapon-specialization, greater-weapon-specialization, sickened]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
+      - add-query: query-power-attack-damage # feats/Power Attack
   - id: query-weapon-dexterity-damage-hand-free
     name: "Damage (Dexterity, other hand free)"
     tags: [query]

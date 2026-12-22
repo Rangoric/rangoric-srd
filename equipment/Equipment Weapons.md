@@ -171,6 +171,15 @@ cards:
       - at-most: 1
       - multiply-query: query-weapon-not-too-light
       - multiply-query: query-weapon-effort-shifts
+  - id: query-weapon-light # 1 for a weapon light for its wielder; 0 for one with no effort tag
+    name: "Light for the Wielder"
+    tags: [query]
+    steps:
+      - add: 1
+      - subtract-query: query-weapon-effort
+      - at-least: 0
+      - at-most: 1
+      - multiply-query: query-weapon-effort-shifts
   - id: query-weapon-larger-two-handed
     name: "Larger Wielder, Two Hands"
     tags: [query]

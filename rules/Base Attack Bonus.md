@@ -11,6 +11,13 @@ cards:
       - add-value: Base Attack
         sum-of: [quarters]
       - divide: 4
+  - id: query-base-attack-bonus-steps # 1, plus 1 for every 4 points of base attack bonus: the most Power Attack can trade, and Intense Blows' bonus
+    name: "Base Attack Bonus Steps"
+    tags: [query]
+    steps:
+      - add-query: query-base-attack-bonus
+      - divide: 4
+      - add: 1
   - id: bab-full
     name: "Base Attack (full)"
     on: Base Attack
