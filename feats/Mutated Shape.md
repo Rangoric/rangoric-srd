@@ -18,7 +18,7 @@ Your wild shape form gains an additional appendage you can use to attack your fo
 | Attack | Fine | Diminutive | Tiny | Small | Medium | Large | Huge | Gargantuan | Colossal | Damage Type | Attack Type |
 | ------ | ---- | ---------- | ---- | ----- | ------ | ----- | ---- | ---------- | -------- | ----------- | ----------- |
 | Bite   | 1    | 1d2        | 1d3  | 1d4   | 1d6    | 1d8   | 2d6  | 2d8        | 4d6      | B/P/S       | Primary     |
-| Claw   | —    | 1          | 1d2  | 1d3   | 1d4    | 1d6   | 1d8  | 2d6        | 2d8      | B/S         | Primary     |
+| Claw   | —    | 1          | 1d2  | 1d3   | 1d4    | 1d6   | 1d8  | 2d6        | 2d8      | S/P         | Primary     |
 | Gore   | 1    | 1d2        | 1d3  | 1d4   | 1d6    | 1d8   | 2d6  | 2d8        | 4d6      | P           | Primary     |
 | Slam   | —    | 1          | 1d2  | 1d3   | 1d4    | 1d6   | 1d8  | 2d6        | 2d8      | B           | Primary     |
 | Sting  | —    | 1          | 1d2  | 1d3   | 1d4    | 1d6   | 1d8  | 2d6        | 2d8      | P           | Primary     |

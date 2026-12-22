@@ -10,4 +10,4 @@ home: ["[[rangoric-srd/classes/Skald#^skald-rage-powers|Rage Powers]]"]
 
 # skald-rage-power
 
-A rage power a skald can take: the 125 whose note names the skald with the barbarian. The skald's Rage Power slots take cards with this tag; each card keeps its rage power note.
+A rage power a skald can take: the 122 whose note names the skald with the barbarian. The skald's Rage Power slots take cards with this tag; each card keeps its rage power note.

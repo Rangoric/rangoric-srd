@@ -133,7 +133,7 @@ Generations ago, a demon spread its filth into the essence of your bloodline. Wh
 
 The power of the Abyss courses through your veins, causing horrific transformations during your bloodrage.
 
-**Claws (Su)**: At 1st level, you grow claws while bloodraging. These claws are treated as natural weapons, allowing you to make two claw attacks as a full attack, using your full base attack bonus. These attacks deal 1d6 points of damage each (1d4 if you are Small) plus your Strength modifier. At 4th level, these claws are considered magic weapons for the purpose of overcoming damage resistance. At 8th level, the damage increases to 1d8 points (1d6 if you are Small). At 12th level, these claws become _[[rangoric-srd/magic-items/weapon-abilities/Flaming|flaming]]_ weapons, which deal an additional 1d6 points of fire damage on a hit.
+**Claws (Su)**: At 1st level, you grow claws while bloodraging. These claws are treated as natural weapons, allowing you to make two claw attacks as a full attack, using your full base attack bonus. These attacks deal 1d6 points of damage each (1d4 if you are Small) plus your Strength modifier. At 4th level, these claws are considered magic weapons for the purpose of overcoming damage reduction. At 8th level, the damage increases to 1d8 points (1d6 if you are Small). At 12th level, these claws become _[[rangoric-srd/magic-items/weapon-abilities/Flaming|flaming]]_ weapons, which deal an additional 1d6 points of fire damage on a hit.
 
 **Demonic Bulk (Su)**: At 4th level, when entering a bloodrage, you can choose to grow one size category larger than your base size (as _[[rangoric-srd/spells/Enlarge Person|enlarge person]]_) even if you aren’t humanoid.
 

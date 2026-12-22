@@ -753,7 +753,7 @@ Some fey, humanoids, monstrous humanoids, and outsiders have no natural attacks.
 | Natural Attack       | Fine | Dim. | Tiny | Small | Medium | Large | Huge | Garg. | Col. | Damage Type | Attack Type |
 | -------------------- | ---- | ---- | ---- | ----- | ------ | ----- | ---- | ----- | ---- | ----------- | ----------- |
 | Bite                 | 1    | 1d2  | 1d3  | 1d4   | 1d6    | 1d8   | 2d6  | 2d8   | 4d6  | B/S/P       | Primary     |
-| Claw                 | —    | 1    | 1d2  | 1d3   | 1d4    | 1d6   | 1d8  | 2d6   | 2d8  | B/S         | Primary     |
+| Claw                 | —    | 1    | 1d2  | 1d3   | 1d4    | 1d6   | 1d8  | 2d6   | 2d8  | S/P         | Primary     |
 | Gore                 | 1    | 1d2  | 1d3  | 1d4   | 1d6    | 1d8   | 2d6  | 2d8   | 4d6  | P           | Primary     |
 | Hoof, tentacle, wing | —    | 1    | 1d2  | 1d3   | 1d4    | 1d6   | 1d8  | 2d6   | 2d8  | B           | Secondary   |
 | Pincers, tail slap   | 1    | 1d2  | 1d3  | 1d4   | 1d6    | 1d8   | 2d6  | 2d8   | 4d6  | B           | Secondary   |
@@ -768,7 +768,9 @@ Natural weapons have types just as other weapons do. The most common are summari
 
 _Bite_: The creature attacks with its mouth, dealing piercing, slashing, and bludgeoning damage.
 
-_Claw or Talon_: The creature rips with a sharp appendage, dealing piercing and slashing damage.
+_Claw_: The creature rips with a sharp appendage, dealing piercing and slashing damage.
+
+_Talon_: The creature rips with a sharp talon, dealing slashing damage.
 
 _Gore_: The creature spears the opponent with an antler, horn, or similar appendage, dealing piercing damage.
 

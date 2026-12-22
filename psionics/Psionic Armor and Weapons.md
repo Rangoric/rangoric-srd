@@ -1,7 +1,7 @@
 ---
 srd-type: "overview"
 section: "Psionics"
-status: base
+status: draft
 pi-review: scanned 2026-10-15
 ---
 
@@ -95,7 +95,7 @@ Most psionic armor and shields have only enhancement bonuses. Such items can als
 
 Although they generally follow the rules for magic weapons, psionic weapons differ from mundane and magic weapons in their design. Most possess some crystal components, and some are composed entirely of crystal. Many also sport intricate traceries along the blade or haft, which flicker now and then as if channeling flows of psychic energy.
 
-Psionic weapons have enhancement bonuses ranging from +1 to +5. They apply these bonuses on both attack and damage rolls when used in combat. This enhancement bonus is effective for the purpose of overcoming creatures with damage resistance that is penetrated by magic. All psionic weapons are also masterwork weapons, but their masterwork bonus on attack rolls does not stack with their enhancement bonus on attack rolls.
+Psionic weapons have enhancement bonuses ranging from +1 to +5. They apply these bonuses on both attack and damage rolls when used in combat. This enhancement bonus is effective for the purpose of overcoming creatures with damage reduction that is penetrated by magic. All psionic weapons are also masterwork weapons, but their masterwork bonus on attack rolls does not stack with their enhancement bonus on attack rolls.
 
 Weapons come in two basic categories: melee and ranged. Some of the weapons listed as melee weapons can also be used as ranged weapons. In this case, their enhancement bonus applies to either type of attack.
 
