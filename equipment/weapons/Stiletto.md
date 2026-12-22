@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades]
 cards:
   - id: stiletto
+    base: breaks-as-light-blade
     name: "Stiletto"
     tags: [item, weapon, held, simple, light-weapon, melee, weapon-group/light-blades]
     settable-values: [size, uses]

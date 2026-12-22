@@ -16,6 +16,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/spears]
 cards:
   - id: longspear
+    base: breaks-as-two-handed-hafted
     name: "Longspear"
     tags: [item, weapon, held, simple, two-handed, melee, reach, brace, weapon-group/spears]
     uses: 2

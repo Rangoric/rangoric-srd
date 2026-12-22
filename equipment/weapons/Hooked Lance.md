@@ -16,6 +16,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/pole-arms, eastern]
 cards:
   - id: hooked-lance
+    base: breaks-as-two-handed-hafted
     name: "Hooked Lance"
     tags: [item, weapon, held, martial, two-handed, melee, reach, trip, weapon-group/pole-arms]
     uses: 2

@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/axes, weapon-group/pole-arms]
 cards:
   - id: extended-rafters-pick
+    base: breaks-as-two-handed-hafted
     name: "Extended Rafter's Pick"
     tags: [item, weapon, held, martial, two-handed, melee, reach, weapon-group/axes, weapon-group/pole-arms]
     uses: 2

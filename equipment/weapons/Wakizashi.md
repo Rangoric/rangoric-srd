@@ -16,6 +16,7 @@ pi-review: 2026-11-10
 tags: [item, weapon-group/light-blades, eastern]
 cards:
   - id: wakizashi
+    base: breaks-as-light-blade
     name: "Wakizashi"
     tags: [item, weapon, held, exotic, light-weapon, melee, deadly, weapon-group/light-blades]
     settable-values: [size, uses]

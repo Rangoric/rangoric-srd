@@ -17,6 +17,7 @@ pi-review: 2026-11-10
 tags: [item, weapon-group/thrown]
 cards:
   - id: blowgun
+    base: breaks-as-projectile-weapon
     name: "Blowgun"
     tags: [item, weapon, held, simple, ranged, projectile, weapon-group/thrown]
     settable-values: [size]

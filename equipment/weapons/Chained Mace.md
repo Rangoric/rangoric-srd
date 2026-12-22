@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/flails]
 cards:
   - id: chained-mace
+    base: breaks-as-one-handed-hafted
     name: "Chained Mace"
     tags: [item, weapon, held, simple, one-handed, melee, trip, disarm, weapon-group/flails]
     settable-values: [size, uses]

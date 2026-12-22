@@ -16,6 +16,7 @@ pi-review: 2026-11-10
 tags: [item, weapon-group/flails, weapon-group/monk, eastern]
 cards:
   - id: nunchaku
+    base: breaks-as-light-hafted
     name: "Nunchaku"
     tags: [item, weapon, held, exotic, light-weapon, melee, disarm, monk, weapon-group/flails, weapon-group/monk]
     settable-values: [size, uses]

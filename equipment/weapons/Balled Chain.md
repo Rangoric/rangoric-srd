@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/double, weapon-group/flails]
 cards:
   - id: balled-chain
+    base: breaks-as-two-handed-metal-hafted
     name: "Balled Chain"
     tags: [item, weapon, held, exotic, two-handed, melee, finesse, reach, reach-adjacent, double, trip, disarm, weapon-group/double, weapon-group/flails]
     uses: 2

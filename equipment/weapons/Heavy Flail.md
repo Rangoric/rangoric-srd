@@ -16,6 +16,7 @@ pi-review: 2026-11-10
 tags: [item, weapon-group/flails]
 cards:
   - id: heavy-flail
+    base: breaks-as-two-handed-hafted
     name: "Heavy Flail"
     tags: [item, weapon, held, martial, two-handed, melee, disarm, trip, weapon-group/flails]
     uses: 2

@@ -15,6 +15,7 @@ pi-review: 2026-11-21
 tags: [item, weapon-group/axes]
 cards:
   - id: mattock
+    base: breaks-as-two-handed-hafted
     name: "Mattock"
     tags: [item, weapon, held, martial, two-handed, melee, weapon-group/axes]
     uses: 2

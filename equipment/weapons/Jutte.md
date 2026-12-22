@@ -16,6 +16,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/monk, eastern]
 cards:
   - id: jutte
+    base: breaks-as-light-hafted
     name: "Jutte"
     tags: [item, weapon, held, martial, light-weapon, melee, disarm, monk, weapon-group/monk]
     settable-values: [size, uses]

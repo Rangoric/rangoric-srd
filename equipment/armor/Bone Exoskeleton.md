@@ -18,9 +18,11 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: bone-exoskeleton
+    base: breaks-as-bone-armor
     name: "Bone Exoskeleton"
     tags: [item, armor, light-armor]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 15
     decks:
       - id: attacks
         name: "Attacks"

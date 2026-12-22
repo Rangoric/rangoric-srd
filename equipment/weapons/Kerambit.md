@@ -14,6 +14,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/light-blades, eastern]
 cards:
   - id: kerambit
+    base: breaks-as-light-blade
     name: "Kerambit"
     tags: [item, weapon, held, martial, light-weapon, melee, weapon-group/light-blades]
     settable-values: [size, uses]

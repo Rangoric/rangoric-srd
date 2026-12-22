@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/axes, weapon-group/pole-arms]
 cards:
   - id: great-poleaxe
+    base: breaks-as-two-handed-hafted
     name: "Great Poleaxe"
     tags: [item, weapon, held, martial, two-handed, melee, reach, double, weapon-group/axes, weapon-group/pole-arms]
     uses: 2

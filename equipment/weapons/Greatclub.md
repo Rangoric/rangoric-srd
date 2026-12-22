@@ -15,6 +15,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/hammers]
 cards:
   - id: greatclub
+    base: breaks-as-two-handed-hafted
     name: "Greatclub"
     tags: [item, weapon, held, martial, two-handed, melee, weapon-group/hammers]
     uses: 2

@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/close, weapon-group/monk]
 cards:
   - id: brass-knuckles
+    base: breaks-as-light-metal-hafted
     name: "Brass Knuckles"
     tags: [item, weapon, held, simple, light-weapon, melee, finesse, monk, unarmed, weapon-group/close, weapon-group/monk]
     settable-values: [size, uses]

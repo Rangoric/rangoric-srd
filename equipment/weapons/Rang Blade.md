@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/heavy-blades, weapon-group/thrown]
 cards:
   - id: rang-blade
+    base: breaks-as-one-handed-blade
     name: "Rang Blade"
     tags: [item, weapon, held, exotic, one-handed, weapon-group/heavy-blades, weapon-group/thrown]
     settable-values: [size, uses]

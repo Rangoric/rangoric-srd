@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/axes]
 cards:
   - id: hooked-axe
+    base: breaks-as-two-handed-hafted
     name: "Hooked Axe"
     tags: [item, weapon, held, exotic, two-handed, melee, trip, weapon-group/axes]
     uses: 2

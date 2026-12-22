@@ -16,6 +16,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/monk, eastern]
 cards:
   - id: siangham
+    base: breaks-as-light-hafted
     name: "Siangham"
     tags: [item, weapon, held, exotic, light-weapon, melee, monk, weapon-group/monk]
     settable-values: [size, uses]

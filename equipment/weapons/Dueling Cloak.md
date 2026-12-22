@@ -12,9 +12,11 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/thrown]
 cards:
   - id: dueling-cloak # a buckler wound round the arm, thrown off it like a net
+    base: breaks-as-cloth-weapon
     name: "Dueling Cloak"
     tags: [item, shield, arms, buckler, weapon, weapon-group/thrown]
     settable-values: [size]
+    hit-points: 3
     weight: 30
     cost: 1500
     decks:
@@ -29,17 +31,13 @@ cards:
             attack-query: query-weapon-ranged-attack
             defense: query-ac-touch
             effects:
-              - on: Entangle Escape DC # Escape Artist DC 10, Strength DC 20, 3 hit points
+              - on: Entangle Escape DC # Escape Artist DC 10, Strength DC 20
                 type: base
                 magnitude: 10
                 for: self
               - on: Entangle Burst DC
                 type: base
                 magnitude: 20
-                for: self
-              - on: Entangle Hit Points
-                type: base
-                magnitude: 3
                 for: self
               - on: Attack # the throw is made with the buckler arm (equipment/armor/Buckler); this note waives no -1
                 type: penalty

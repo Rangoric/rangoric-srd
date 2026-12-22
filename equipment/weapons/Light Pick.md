@@ -15,6 +15,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/axes]
 cards:
   - id: light-pick
+    base: breaks-as-light-hafted
     name: "Light Pick"
     tags: [item, weapon, held, martial, light-weapon, melee, weapon-group/axes]
     settable-values: [size, uses]

@@ -17,6 +17,7 @@ pi-review: 2026-11-21
 tags: [item, weapon-group/hammers, weapon-group/thrown]
 cards:
   - id: aklys
+    base: breaks-as-light-hafted
     name: "Aklys"
     tags: [item, weapon, held, exotic, light-weapon, performance-weapon, trip, weapon-group/hammers, weapon-group/thrown]
     settable-values: [size, uses]

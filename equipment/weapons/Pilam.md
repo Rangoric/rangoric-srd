@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/spears, weapon-group/thrown]
 cards:
   - id: pilam
+    base: breaks-as-one-handed-hafted
     name: "Pilam"
     tags: [item, weapon, held, simple, one-handed, lodges-in-shield-on-critical, weapon-group/spears, weapon-group/thrown] # a critical, melee or thrown, imbeds it in a shield-using foe's shield
     settable-values: [size, uses]

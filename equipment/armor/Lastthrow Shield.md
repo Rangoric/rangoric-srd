@@ -20,8 +20,11 @@ cards:
     base: lastthrow-shield-base
     name: "Lastthrow Shield (Wooden)"
     tags: [material/wood]
+    hardness: 5
+    hit-points: 7
     counts-as: lastthrow-shield
   - id: lastthrow-shield-base # what both versions share
+    base: breaks-as-light-steel-shield
     name: "Lastthrow Shield"
     tags: [item, shield, held, abstract]
     settable-values: [size, spiked, cost, weight]

@@ -17,6 +17,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/crossbows]
 cards:
   - id: heavy-repeating-crossbow
+    base: breaks-as-projectile-weapon
     name: "Heavy Repeating Crossbow"
     tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/crossbows]
     uses: 2

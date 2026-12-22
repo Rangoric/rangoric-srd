@@ -15,6 +15,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/heavy-blades]
 cards:
   - id: sawtooth-sabre
+    base: breaks-as-one-handed-blade
     name: "Sawtooth Sabre"
     tags: [item, weapon, held, one-handed, melee, weapon-group/heavy-blades]
     settable-values: [size, uses]

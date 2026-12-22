@@ -18,6 +18,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/monk, weapon-group/thrown, eastern]
 cards:
   - id: shuriken
+    base: breaks-as-light-metal-hafted
     name: "Shuriken"
     tags: [item, weapon, held, exotic, ranged, thrown, destroyed-when-thrown, monk, weapon-group/monk, weapon-group/thrown, two-weapon-light] # treated as ammunition after the throw: used up, hit or miss
     settable-values: [size]

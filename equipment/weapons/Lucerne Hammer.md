@@ -16,6 +16,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/pole-arms]
 cards:
   - id: lucerne-hammer
+    base: breaks-as-two-handed-hafted
     name: "Lucerne Hammer"
     tags: [item, weapon, held, martial, two-handed, melee, brace, reach, weapon-group/pole-arms]
     uses: 2

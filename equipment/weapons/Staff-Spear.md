@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/double, weapon-group/spears]
 cards:
   - id: staff-spear
+    base: breaks-as-two-handed-hafted
     name: "Staff-Spear"
     tags: [item, weapon, held, simple, two-handed, melee, double, weapon-group/double, weapon-group/spears]
     uses: 2

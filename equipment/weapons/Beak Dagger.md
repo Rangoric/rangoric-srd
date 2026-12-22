@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades, weapon-group/thrown]
 cards:
   - id: beak-dagger
+    base: breaks-as-light-blade
     name: "Beak Dagger"
     tags: [item, weapon, held, simple, light-weapon, weapon-group/light-blades, weapon-group/thrown]
     settable-values: [size, uses]

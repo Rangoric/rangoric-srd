@@ -15,6 +15,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/axes]
 cards:
   - id: battleaxe
+    base: breaks-as-one-handed-hafted
     name: "Battleaxe"
     tags: [item, weapon, held, martial, one-handed, melee, weapon-group/axes]
     settable-values: [size, uses]

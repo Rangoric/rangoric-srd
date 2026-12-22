@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/axes]
 cards:
   - id: widowmaker-axe
+    base: breaks-as-two-handed-hafted
     name: "Widowmaker Axe"
     tags: [item, weapon, held, martial, two-handed, melee, weapon-group/axes]
     uses: 2

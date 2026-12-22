@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/heavy-blades]
 cards:
   - id: claymore
+    base: breaks-as-two-handed-blade
     name: "Claymore"
     tags: [item, weapon, held, martial, two-handed, melee, weapon-group/heavy-blades]
     uses: 2

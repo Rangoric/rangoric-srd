@@ -18,9 +18,11 @@ pi-review: 2026-11-22
 tags: [item]
 cards:
   - id: wooden-armor
+    base: breaks-as-leather-armor
     name: "Wooden Armor"
     tags: [item, armor, light-armor, material/wood]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 15
     decks:
       - id: attacks
         name: "Attacks"

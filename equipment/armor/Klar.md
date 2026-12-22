@@ -13,6 +13,7 @@ pi-review: 2026-11-22
 tags: [item]
 cards:
   - id: klar
+    base: breaks-as-light-wooden-shield
     name: "Klar"
     tags: [item, shield, held, material/wood]
     settable-values: [size]

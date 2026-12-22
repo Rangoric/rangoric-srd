@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/spears]
 cards:
   - id: angon
+    base: breaks-as-one-handed-hafted
     name: "Angon"
     tags: [item, weapon, held, simple, ranged, thrown, weapon-group/spears]
     settable-values: [size]

@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/close]
 cards:
   - id: push-knife
+    base: breaks-as-light-blade
     name: "Push Knife"
     tags: [item, weapon, held, simple, light-weapon, melee, unarmed, weapon-group/close]
     settable-values: [size, uses]

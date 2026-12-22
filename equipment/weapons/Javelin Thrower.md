@@ -11,6 +11,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/thrown]
 cards:
   - id: javelin-thrower
+    base: breaks-as-projectile-weapon
     name: "Javelin Thrower"
     tags: [item, weapon, held, simple, weapon-group/thrown]
     settable-values: [size]

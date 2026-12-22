@@ -15,6 +15,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/hammers]
 cards:
   - id: earth-breaker
+    base: breaks-as-two-handed-hafted
     name: "Earth Breaker"
     tags: [item, weapon, held, martial, two-handed, melee, weapon-group/hammers]
     uses: 2

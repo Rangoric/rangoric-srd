@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/axes, weapon-group/hammers]
 cards:
   - id: axe-hammer
+    base: breaks-as-two-handed-hafted
     name: "Axe-Hammer"
     tags: [item, weapon, held, exotic, two-handed, melee, weapon-group/axes, weapon-group/hammers]
     uses: 2

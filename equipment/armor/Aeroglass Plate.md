@@ -18,9 +18,12 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: aeroglass-plate
+    base: breaks-as-metal-armor
     name: "Aeroglass Plate"
     tags: [item, armor, medium-armor]
     settable-values: [size, spiked, cost, weight]
+    hardness: 7
+    hit-points: 20
     decks:
       - id: attacks
         name: "Attacks"

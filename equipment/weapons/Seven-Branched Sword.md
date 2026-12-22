@@ -18,6 +18,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/heavy-blades, weapon-group/monk, eastern]
 cards:
   - id: seven-branched-sword
+    base: breaks-as-two-handed-blade
     name: "Seven-Branched Sword"
     tags: [item, weapon, held, exotic, two-handed, melee, disarm, monk, weapon-group/heavy-blades, weapon-group/monk]
     uses: 2

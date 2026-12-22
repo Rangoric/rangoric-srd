@@ -18,9 +18,11 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: fine-leather
+    base: breaks-as-leather-armor
     name: "Fine Leather"
     tags: [item, armor, light-armor]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 10
     decks:
       - id: attacks
         name: "Attacks"

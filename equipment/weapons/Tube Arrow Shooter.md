@@ -17,6 +17,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/crossbows, eastern]
 cards:
   - id: tube-arrow-shooter
+    base: breaks-as-projectile-weapon
     name: "Tube Arrow Shooter"
     tags: [item, weapon, held, martial, ranged, projectile, weapon-group/crossbows]
     settable-values: [size]

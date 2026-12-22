@@ -17,6 +17,7 @@ pi-review: 2026-11-21
 tags: [item, weapon-group/spears, weapon-group/thrown]
 cards:
   - id: amentum
+    base: breaks-as-leather-weapon
     name: "Amentum"
     tags: [item, weapon, held, martial, ranged, thrown, performance-weapon, weapon-group/spears, weapon-group/thrown]
     settable-values: [size]

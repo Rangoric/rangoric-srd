@@ -16,6 +16,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/thrown]
 cards:
   - id: chakram
+    base: breaks-as-light-metal-hafted
     name: "Chakram"
     tags: [item, weapon, held, martial, ranged, thrown, weapon-group/thrown]
     settable-values: [size]

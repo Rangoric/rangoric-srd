@@ -15,6 +15,7 @@ pi-review: 2026-11-24
 tags: [item, weapon-group/light-blades]
 cards:
   - id: tailblade
+    base: breaks-as-light-blade
     name: "Tailblade"
     tags: [item, weapon, held, martial, light-weapon, melee, weapon-group/light-blades]
     settable-values: [size, uses]

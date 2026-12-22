@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/heavy-blades]
 cards:
   - id: straightsword
+    base: breaks-as-one-handed-blade
     name: "Straightsword"
     tags: [item, weapon, held, martial, one-handed, melee, finesse, weapon-group/heavy-blades]
     settable-values: [size, uses]

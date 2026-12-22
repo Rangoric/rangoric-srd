@@ -16,9 +16,11 @@ pi-review: scanned 2026-10-15
 tags: [item]
 cards:
   - id: splint-mail
+    base: breaks-as-metal-armor
     name: "Splint Mail"
     tags: [item, armor, heavy-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 30
     decks:
       - id: attacks
         name: "Attacks"

@@ -17,6 +17,7 @@ pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/flails, weapon-group/thrown]
 cards:
   - id: flying-weight
+    base: breaks-as-rope-weapon
     name: "Flying Weight"
     tags: [item, weapon, held, exotic, two-handed, finesse, reach, reach-adjacent, trip, disarm, weapon-group/flails, weapon-group/thrown]
     uses: 2

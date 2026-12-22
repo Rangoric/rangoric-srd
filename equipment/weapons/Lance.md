@@ -16,6 +16,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/spears]
 cards:
   - id: lance
+    base: breaks-as-two-handed-hafted
     name: "Lance"
     tags: [item, weapon, held, martial, two-handed, melee, reach, weapon-group/spears]
     uses: 2

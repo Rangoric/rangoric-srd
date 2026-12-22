@@ -16,9 +16,11 @@ pi-review: scanned 2026-10-15
 tags: [item]
 cards:
   - id: half-plate
+    base: breaks-as-metal-armor
     name: "Half-Plate"
     tags: [item, armor, heavy-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 35
     decks:
       - id: attacks
         name: "Attacks"

@@ -18,9 +18,11 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: taskmaster-armor
+    base: breaks-as-metal-armor
     name: "Taskmaster Armor"
     tags: [item, armor, heavy-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 30
     decks:
       - id: attacks
         name: "Attacks"

@@ -18,9 +18,11 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: reinforced-clerics-robe
+    base: breaks-as-leather-armor
     name: "Reinforced Cleric's Robe"
     tags: [item, armor, light-armor]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 10
     decks:
       - id: attacks
         name: "Attacks"

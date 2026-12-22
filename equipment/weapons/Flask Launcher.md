@@ -14,6 +14,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/crossbows]
 cards:
   - id: flask-launcher
+    base: breaks-as-projectile-weapon
     name: "Flask Launcher"
     tags: [item, weapon, held, martial, weapon-group/crossbows]
     uses: 2

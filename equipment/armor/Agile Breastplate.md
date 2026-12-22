@@ -16,9 +16,11 @@ pi-review: 2026-11-22
 tags: [item]
 cards:
   - id: agile-breastplate
+    base: breaks-as-metal-armor
     name: "Agile Breastplate"
     tags: [item, armor, medium-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 30
     decks:
       - id: attacks
         name: "Attacks"

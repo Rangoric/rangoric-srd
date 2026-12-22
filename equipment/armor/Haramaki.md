@@ -15,9 +15,11 @@ pi-review: 2026-11-23
 tags: [item]
 cards:
   - id: haramaki
+    base: breaks-as-metal-armor
     name: "Haramaki"
     tags: [item, armor, light-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 5
     decks:
       - id: attacks
         name: "Attacks"

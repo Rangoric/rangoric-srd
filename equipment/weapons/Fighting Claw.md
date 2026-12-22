@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/close]
 cards:
   - id: fighting-claw
+    base: breaks-as-one-handed-hafted
     name: "Fighting Claw"
     tags: [item, weapon, held, simple, one-handed, melee, weapon-group/close]
     settable-values: [size, uses]

@@ -17,6 +17,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/flails, weapon-group/monk, eastern]
 cards:
   - id: kyoketsu-shoge
+    base: breaks-as-rope-weapon
     name: "Kyoketsu Shoge"
     tags: [item, weapon, held, exotic, two-handed, disarm, grapple, monk, reach, weapon-group/flails, weapon-group/monk]
     uses: 2

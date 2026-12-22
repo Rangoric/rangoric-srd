@@ -18,9 +18,11 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: sap-hide
+    base: breaks-as-leather-armor
     name: "Sap Hide"
     tags: [item, armor, light-armor]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 20
     decks:
       - id: attacks
         name: "Attacks"

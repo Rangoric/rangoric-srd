@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/spears]
 cards:
   - id: pike
+    base: breaks-as-two-handed-hafted
     name: "Pike"
     tags: [item, weapon, held, martial, two-handed, melee, reach, no-attacks-of-opportunity, weapon-group/spears]
     uses: 2

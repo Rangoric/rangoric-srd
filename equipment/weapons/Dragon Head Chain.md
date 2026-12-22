@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/flails]
 cards:
   - id: dragon-head-chain
+    base: breaks-as-two-handed-metal-hafted
     name: "Dragon Head Chain"
     tags: [item, weapon, held, exotic, two-handed, melee, finesse, trip, disarm, double, weapon-group/flails]
     uses: 2

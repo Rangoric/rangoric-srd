@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/double, weapon-group/monk, weapon-group/pole-arms]
 cards:
   - id: monks-spade
+    base: breaks-as-two-handed-hafted
     name: "Monk's Spade"
     tags: [item, weapon, held, exotic, two-handed, melee, double, monk, trip, disarm, weapon-group/double, weapon-group/monk, weapon-group/pole-arms]
     uses: 2

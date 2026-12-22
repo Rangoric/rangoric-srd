@@ -18,6 +18,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/heavy-blades, weapon-group/monk, eastern]
 cards:
   - id: nine-ring-broadsword
+    base: breaks-as-one-handed-blade
     name: "Nine-Ring Broadsword"
     tags: [item, weapon, held, martial, one-handed, melee, monk, weapon-group/heavy-blades, weapon-group/monk]
     settable-values: [size, uses]

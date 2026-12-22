@@ -16,6 +16,7 @@ pi-review: 2026-11-21
 tags: [item, weapon-group/close]
 cards:
   - id: scizore
+    base: breaks-as-one-handed-blade
     name: "Scizore"
     tags: [item, weapon, held, martial, one-handed, melee, performance-weapon, weapon-group/close]
     settable-values: [size, uses]

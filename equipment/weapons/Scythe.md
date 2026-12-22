@@ -16,6 +16,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/heavy-blades]
 cards:
   - id: scythe
+    base: breaks-as-two-handed-hafted
     name: "Scythe"
     tags: [item, weapon, held, martial, two-handed, melee, trip, weapon-group/heavy-blades]
     uses: 2

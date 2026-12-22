@@ -16,6 +16,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/heavy-blades]
 cards:
   - id: khopesh
+    base: breaks-as-one-handed-blade
     name: "Khopesh"
     tags: [item, weapon, held, exotic, one-handed, melee, trip, weapon-group/heavy-blades]
     settable-values: [size, uses]

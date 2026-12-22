@@ -15,6 +15,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/hammers]
 cards:
   - id: light-mace
+    base: breaks-as-light-hafted
     name: "Light Mace"
     tags: [item, weapon, held, simple, light-weapon, melee, weapon-group/hammers]
     settable-values: [size, uses]

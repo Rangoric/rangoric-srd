@@ -17,6 +17,7 @@ pi-review: 2026-11-16
 tags: [item, weapon-group/crossbows]
 cards:
   - id: heavy-slavers-crossbow
+    base: breaks-as-projectile-weapon
     name: "Heavy Slaver's Crossbow"
     tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/crossbows]
     uses: 2

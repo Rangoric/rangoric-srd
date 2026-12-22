@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/spears, weapon-group/thrown]
 cards:
   - id: double-headed-spear
+    base: breaks-as-two-handed-hafted
     name: "Double-Headed Spear"
     tags: [item, weapon, held, exotic, two-handed, double, weapon-group/spears, weapon-group/thrown]
     uses: 2

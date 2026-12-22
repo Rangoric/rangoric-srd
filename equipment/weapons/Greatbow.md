@@ -17,6 +17,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/bows]
 cards:
   - id: greatbow
+    base: breaks-as-projectile-weapon
     name: "Greatbow"
     tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/bows]
     uses: 2

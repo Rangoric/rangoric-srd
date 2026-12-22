@@ -15,6 +15,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/close]
 cards:
   - id: punching-dagger
+    base: breaks-as-light-blade
     name: "Punching Dagger"
     tags: [item, weapon, held, simple, light-weapon, melee, weapon-group/close]
     settable-values: [size, uses]

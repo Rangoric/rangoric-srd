@@ -17,6 +17,7 @@ pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/double, weapon-group/pole-arms, weapon-group/thrown]
 cards:
   - id: heaven-lotus-phoenix-tail-polearm
+    base: breaks-as-two-handed-hafted
     name: "Heaven Lotus Phoenix Tail Polearm"
     tags: [item, weapon, held, exotic, two-handed, reach, double, weapon-group/double, weapon-group/pole-arms, weapon-group/thrown]
     uses: 2

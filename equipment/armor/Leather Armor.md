@@ -16,9 +16,11 @@ pi-review: scanned 2026-10-15
 tags: [item]
 cards:
   - id: leather-armor
+    base: breaks-as-leather-armor
     name: "Leather Armor"
     tags: [item, armor, light-armor]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 10
     decks:
       - id: attacks
         name: "Attacks"

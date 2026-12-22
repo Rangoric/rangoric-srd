@@ -16,6 +16,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/spears, weapon-group/thrown]
 cards:
   - id: shortspear
+    base: breaks-as-one-handed-hafted
     name: "Shortspear"
     tags: [item, weapon, held, simple, one-handed, weapon-group/spears, weapon-group/thrown]
     settable-values: [size, uses]

@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/heavy-blades]
 cards:
   - id: duck-blade
+    base: breaks-as-one-handed-blade
     name: "Duck Blade"
     tags: [item, weapon, held, exotic, one-handed, melee, weapon-group/heavy-blades]
     settable-values: [size, uses]

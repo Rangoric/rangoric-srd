@@ -16,6 +16,7 @@ pi-review: 2026-11-21
 tags: [item, weapon-group/light-blades]
 cards:
   - id: sica
+    base: breaks-as-light-blade
     name: "Sica"
     tags: [item, weapon, held, exotic, light-weapon, melee, performance-weapon, weapon-group/light-blades]
     settable-values: [size, uses]

@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/flails]
 cards:
   - id: hook-flail
+    base: breaks-as-two-handed-hafted
     name: "Hook Flail"
     tags: [item, weapon, held, exotic, two-handed, melee, trip, disarm, weapon-group/flails]
     uses: 2

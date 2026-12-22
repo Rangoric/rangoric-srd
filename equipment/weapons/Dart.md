@@ -16,6 +16,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/thrown]
 cards:
   - id: dart
+    base: breaks-as-light-hafted
     name: "Dart"
     tags: [item, weapon, held, simple, ranged, thrown, weapon-group/thrown, two-weapon-light]
     settable-values: [size]

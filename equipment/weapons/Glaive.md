@@ -16,6 +16,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/pole-arms]
 cards:
   - id: glaive
+    base: breaks-as-two-handed-hafted
     name: "Glaive"
     tags: [item, weapon, held, martial, two-handed, melee, reach, weapon-group/pole-arms]
     uses: 2

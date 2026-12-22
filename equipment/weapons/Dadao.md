@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/heavy-blades]
 cards:
   - id: dadao
+    base: breaks-as-one-handed-blade
     name: "Dadao"
     tags: [item, weapon, held, martial, one-handed, melee, weapon-group/heavy-blades]
     settable-values: [size, uses]

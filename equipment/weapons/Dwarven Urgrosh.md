@@ -16,6 +16,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/double]
 cards:
   - id: dwarven-urgrosh
+    base: breaks-as-two-handed-hafted
     name: "Dwarven Urgrosh"
     tags: [item, weapon, held, exotic, two-handed, melee, double, brace, weapon-familiarity/dwarven, weapon-group/double]
     uses: 2

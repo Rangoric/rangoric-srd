@@ -17,6 +17,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/spears, weapon-group/thrown, eastern]
 cards:
   - id: sibat
+    base: breaks-as-one-handed-hafted
     name: "Sibat"
     tags: [item, weapon, held, martial, one-handed, grapple, weapon-group/spears, weapon-group/thrown]
     settable-values: [size, uses]

@@ -17,6 +17,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/close, weapon-group/monk, weapon-group/thrown, eastern]
 cards:
   - id: wushu-dart
+    base: breaks-as-light-hafted
     name: "Wushu Dart"
     tags: [item, weapon, held, martial, light-weapon, monk, weapon-group/close, weapon-group/monk, weapon-group/thrown]
     settable-values: [size, uses]

@@ -16,6 +16,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/pole-arms]
 cards:
   - id: bill
+    base: breaks-as-two-handed-hafted
     name: "Bill"
     tags: [item, weapon, held, martial, two-handed, melee, blocking, brace, disarm, reach, weapon-group/pole-arms]
     uses: 2

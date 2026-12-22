@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/flails]
 cards:
   - id: four-section-sickle
+    base: breaks-as-two-handed-hafted
     name: "Four-Section Sickle"
     tags: [item, weapon, held, exotic, two-handed, melee, disarm, trip, double, weapon-group/flails]
     uses: 2

@@ -18,9 +18,11 @@ pi-review: 2026-12-01
 tags: [item]
 cards:
   - id: elven-chain
+    base: breaks-as-metal-armor
     name: "Elven Chain"
     tags: [item, armor, light-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 15
     decks:
       - id: attacks
         name: "Attacks"

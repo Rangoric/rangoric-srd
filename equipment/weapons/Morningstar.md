@@ -15,6 +15,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/flails]
 cards:
   - id: morningstar
+    base: breaks-as-one-handed-hafted
     name: "Morningstar"
     tags: [item, weapon, held, simple, one-handed, melee, weapon-group/flails]
     settable-values: [size, uses]

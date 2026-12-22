@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/spears]
 cards:
   - id: jump-spear
+    base: breaks-as-two-handed-hafted
     name: "Jump Spear"
     tags: [item, weapon, held, melee, weapon-group/spears]
     uses: 2

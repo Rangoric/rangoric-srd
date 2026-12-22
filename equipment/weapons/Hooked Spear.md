@@ -17,6 +17,7 @@ pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/spears, weapon-group/thrown]
 cards:
   - id: hooked-spear
+    base: breaks-as-two-handed-hafted
     name: "Hooked Spear"
     tags: [item, weapon, held, martial, two-handed, trip, weapon-group/spears, weapon-group/thrown]
     uses: 2

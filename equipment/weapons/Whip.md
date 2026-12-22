@@ -16,6 +16,7 @@ pi-review: 2026-11-10
 tags: [item, weapon-group/flails]
 cards:
   - id: whip
+    base: breaks-as-leather-weapon
     name: "Whip"
     tags: [item, weapon, held, exotic, one-handed, melee, finesse, reach, reach-adjacent, nonlethal, disarm, trip, no-attacks-of-opportunity, weapon-group/flails]
     settable-values: [size, uses]

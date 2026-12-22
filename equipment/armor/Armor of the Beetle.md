@@ -18,9 +18,11 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: armor-of-the-beetle
+    base: breaks-as-metal-armor
     name: "Armor of the Beetle"
     tags: [item, armor, heavy-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 45
     decks:
       - id: attacks
         name: "Attacks"

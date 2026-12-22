@@ -15,6 +15,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/light-blades]
 cards:
   - id: sword-cane
+    base: breaks-as-one-handed-blade
     name: "Sword Cane"
     tags: [item, weapon, held, martial, one-handed, melee, weapon-group/light-blades]
     settable-values: [size, uses]

@@ -17,6 +17,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/bows]
 cards:
   - id: horse-archers-longbow
+    base: breaks-as-projectile-weapon
     name: "Horse Archer's Longbow"
     tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/bows]
     uses: 2

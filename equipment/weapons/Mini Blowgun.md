@@ -14,6 +14,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/thrown]
 cards:
   - id: mini-blowgun
+    base: breaks-as-projectile-weapon
     name: "Mini Blowgun"
     tags: [item, weapon, held, exotic, weapon-group/thrown]
     settable-values: [size]

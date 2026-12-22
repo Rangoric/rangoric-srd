@@ -15,6 +15,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/heavy-blades]
 cards:
   - id: greatsword
+    base: breaks-as-two-handed-blade
     name: "Greatsword"
     tags: [item, weapon, held, martial, two-handed, melee, weapon-group/heavy-blades]
     uses: 2

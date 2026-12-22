@@ -17,6 +17,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/monk, weapon-group/thrown, eastern]
 cards:
   - id: lungchuan-tamo
+    base: breaks-as-light-blade
     name: "Lungchuan Tamo"
     tags: [item, weapon, held, martial, light-weapon, monk, weapon-group/monk, weapon-group/thrown]
     settable-values: [size, uses]

@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/heavy-blades, weapon-group/double]
 cards:
   - id: double-short-sword
+    base: breaks-as-two-handed-blade
     name: "Double Short Sword"
     tags: [item, weapon, held, exotic, two-handed, melee, finesse, double, weapon-group/heavy-blades, weapon-group/double]
     uses: 2

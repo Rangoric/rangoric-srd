@@ -18,6 +18,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/thrown]
 cards:
   - id: halfling-sling-staff
+    base: breaks-as-projectile-weapon
     name: "Halfling Sling Staff"
     tags: [item, weapon, held, weapon-familiarity/halfling, weapon-group/thrown]
     uses: 2

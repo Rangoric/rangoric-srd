@@ -16,9 +16,11 @@ pi-review: 2026-11-23
 tags: [item]
 cards:
   - id: do-maru
+    base: breaks-as-metal-armor
     name: "Do-Maru"
     tags: [item, armor, medium-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 25
     decks:
       - id: attacks
         name: "Attacks"
