@@ -10,6 +10,10 @@ cards:
     scalars:
       - id: item-damage
         max: query-item-hit-points
+        hardness-query: query-item-hardness # comes off damage first
+        half-card: broken # added at half its hit points or fewer left
+        half-deck: item-conditions
+        full-deck: destroyed # where an item at 0 hit points goes (combat/Combat Actions, Dropped Items)
     decks:
       - item-conditions
   - id: breaks-as-light-blade

@@ -83,6 +83,18 @@ cards:
       - add-value: Falling Halvings
         sum-of: [untyped]
       - at-least: 0
+  - id: query-falling-halvings-with-one-item # the half an item takes, and the half it leaves the faller
+    name: "Falling Halvings with One Item"
+    tags: [query]
+    steps:
+      - add-query: query-falling-halvings
+      - add: 1
+  - id: query-falling-halvings-with-two-items # the second item halves what the first left
+    name: "Falling Halvings with Two Items"
+    tags: [query]
+    steps:
+      - add-query: query-falling-halvings
+      - add: 2
   - id: query-lands-on-feet # 1 while something lands the faller on its feet
     name: "Lands on Its Feet"
     tags: [query]

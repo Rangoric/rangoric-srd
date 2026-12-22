@@ -345,6 +345,11 @@ cards:
         capacity:
           - tag: item
             value: unlimited
+      - id: destroyed # items at 0 hit points: only the pieces are left, to be mended or left behind
+        name: "Destroyed"
+        capacity:
+          - tag: item
+            value: unlimited
   - id: query-weapon-considered-armed # 1 for an attack whose wielder is considered armed (Improved Unarmed Strike, a worn cestus); asked about an attack
     name: "Considered Armed"
     tags: [query]
