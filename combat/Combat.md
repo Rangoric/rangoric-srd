@@ -274,6 +274,7 @@ cards:
       - subtract-value: Off-Hand Full Strength # Double Slice
         best-of: [base]
       - at-least: 0
+      - add-query: query-weapon-natural-secondary
   - id: query-weapon-off-hand-strength # the half of the Strength bonus an off-hand attack leaves out, rounded up, so that the half it adds is rounded down (a query read by another gives its total rounded down); a penalty stays whole
     name: "Off-Hand Strength Not Added"
     tags: [query]
@@ -326,7 +327,14 @@ cards:
       - add-query: query-strength-modifier
       - at-least: 0
       - divide: 2
-      - multiply-query: query-weapon-wielded-two-handed
+      - multiply-query: query-weapon-strength-and-a-half
+  - id: query-weapon-strength-and-a-half
+    name: "Strength and a Half"
+    tags: [query]
+    steps:
+      - add-query: query-weapon-wielded-two-handed
+      - add-query: query-weapon-natural-sole
+      - at-most: 1
   - id: query-weapon-composite-damage
     name: "Composite Bow Damage"
     tags: [query]

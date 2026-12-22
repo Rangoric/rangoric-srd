@@ -86,6 +86,40 @@ cards:
   - id: knuk-natural-weapons
     name: "Natural Weapons"
     tags: [ancestry-slot/knuk-natural-weapons]
+    decks:
+      - id: natural-weapons
+        name: "Natural Weapons"
+        cards: [bite, claw, claw-second, knuk-claw-third, knuk-claw-fourth]
+  - id: knuk-claw-third
+    base: natural-weapon
+    name: "Claw (third)"
+    tags: [natural-weapon/claw]
+    counts-as: claw
+    die-count: 1
+    die-sides: 4
+    damage-types: [slashing, piercing]
+    effects:
+      - on: Attack Barred # 3 hands are full
+        type: base
+        magnitude: 1
+        for: self
+        conditional-when-query: query-hands-full
+        conditional-minimum: 3
+  - id: knuk-claw-fourth
+    base: natural-weapon
+    name: "Claw (fourth)"
+    tags: [natural-weapon/claw]
+    counts-as: claw
+    die-count: 1
+    die-sides: 4
+    damage-types: [slashing, piercing]
+    effects:
+      - on: Attack Barred # 4 hands are full
+        type: base
+        magnitude: 1
+        for: self
+        conditional-when-query: query-hands-full
+        conditional-minimum: 4
   - id: knuk-multiweapon-fighting
     name: "Multiweapon Fighting"
     tags: [ancestry-slot/knuk-multiweapon-fighting]

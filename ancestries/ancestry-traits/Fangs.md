@@ -9,6 +9,44 @@ cards:
   - id: dhampir-fangs
     name: "Fangs"
     tags: [ancestry-slot/dhampir-spell-like-ability]
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [dhampir-fangs-bite]
+  - id: dhampir-fangs-bite
+    base: action-attack-steps
+    name: "Fangs: Bite"
+    action-type: standard
+    decks:
+      - id: dhampir-fangs-attack
+        name: "Fangs"
+        cards: [dhampir-fangs-weapon]
+    do:
+      - id: hit
+        attack: dhampir-fangs-attack
+        threat-query: query-weapon-threat
+        multiplier-query: query-weapon-multiplier
+        confirm-query: query-weapon-automatic-confirmation
+        hands-query: query-weapon-hands
+        nonlethal-query: query-weapon-nonlethal
+    target-prerequisites:
+      - query: query-is-unconscious
+        minimum: 1
+  - id: dhampir-fangs-weapon
+    name: "Fangs"
+    counts-as: bite
+    tags: [weapon, melee, light-weapon, natural-weapon, weapon-group/natural]
+    size-query: query-size-steps
+    die-count: 1
+    die-sides: 3
+    damage-types: [bludgeoning, piercing, slashing]
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
+    effects:
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for-tags: natural-weapon
 ---
 
 # Fangs

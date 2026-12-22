@@ -104,6 +104,10 @@ cards:
   - id: changeling-claws
     name: "Claws"
     tags: [ancestry-slot/changeling-claws]
+    decks:
+      - id: natural-weapons
+        name: "Natural Weapons"
+        cards: [claw, claw-second]
   - id: changeling-hag-ancestry-trait
     name: "Hag Ancestry Trait"
     tags: [ancestry-slot/changeling-hag-ancestry-trait]

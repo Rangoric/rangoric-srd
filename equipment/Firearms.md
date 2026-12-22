@@ -77,7 +77,7 @@ cards:
         round-deck: round-loading
         round-query: query-weapon-not-proficient
         prerequisites:
-          - query: query-hands-full-for-loading # the pistol in one hand, nothing that fills the other
+          - query: query-hands-full # the pistol in one hand, nothing that fills the other
             maximum: 1
   - id: action-load-early-two-handed-firearm # a full action for each barrel, and it provokes
     name: "Load One Barrel"
@@ -90,7 +90,7 @@ cards:
         round-deck: round-loading
         round-query: query-weapon-not-proficient
         prerequisites:
-          - query: query-hands-full-for-loading # held in one hand, loaded with the other: the gun's two hands and nothing else
+          - query: query-hands-full # held in one hand, loaded with the other: the gun's two hands and nothing else
             maximum: 2
   - id: action-load-advanced-one-handed-firearm # a move action to load it to its full capacity, and it provokes; no `quicker-query`: Rapid Reload gives a one-handed firearm no more than this move action, and alchemical cartridges are early-firearm rounds
     name: "Load"
@@ -102,7 +102,7 @@ cards:
         round-deck: round-loading
         round-query: query-weapon-not-proficient
         prerequisites:
-          - query: query-hands-full-for-loading
+          - query: query-hands-full
             maximum: 1
   - id: action-load-advanced-two-handed-firearm # a move action to load it to its full capacity, and it provokes; no `quicker-query`: Rapid Reload's standard action for a two-handed firearm is slower than this move action, and alchemical cartridges are early-firearm rounds
     name: "Load"
@@ -114,7 +114,7 @@ cards:
         round-deck: round-loading
         round-query: query-weapon-not-proficient
         prerequisites:
-          - query: query-hands-full-for-loading
+          - query: query-hands-full
             maximum: 2
   - id: broken-misfire # what a misfire gives the firearm: the broken condition, a card Quick Clear and Field Repair can tell from the damage that breaks an item
     name: "Broken (Misfire)"
@@ -148,8 +148,8 @@ cards:
       - at-most: 1
       - count-cards-by-template: contoured-shield
       - at-most: 1
-  - id: query-hands-full-for-loading # hands that can't load: held items, plus a shield on the arm whose hand can't hold the gun
-    name: "Hands Full for Loading"
+  - id: query-hands-full # hands that can neither load a gun nor claw: held items, plus a shield on the arm whose hand can't be used
+    name: "Hands Full"
     tags: [query]
     steps:
       - count-uses-by-tags: held

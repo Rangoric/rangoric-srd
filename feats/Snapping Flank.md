@@ -8,12 +8,15 @@ tags: [fighter-bonus, teamwork]
 cards:
   - id: snapping-flank
     name: "Snapping Flank"
-    # The note also asks for a bite attack: no natural attack is a card yet (workshop #1147),
-    # so the card asks base attack bonus +9 only.
     tags: [feat, fighter-bonus, magus-bonus, teamwork, unique]
     prerequisites:
       - query: query-base-attack-bonus
         minimum: 9
+        as-of: levels
+      - query: query-natural-weapons-of-kind
+        query-params:
+          kind: natural-weapon/bite
+        minimum: 1
         as-of: levels
 ---
 

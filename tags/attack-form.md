@@ -10,4 +10,4 @@ home: ["[[Card Frontmatter]]", "[[rangoric-srd/combat/Combat Actions|Combat Acti
 
 # attack-form
 
-A choice made with an attack, not an action of its own: Fight Defensively, Deal Nonlethal Damage, Deal Lethal Damage, Use Rapid Shot, Fight with Two Weapons. Whoever takes an attack action names any number of them with it, and they all apply to that one attack ([[Card Frontmatter#Actions]], Attack forms).
+A choice made with an attack, not an action of its own: Fight Defensively, Deal Nonlethal Damage, Deal Lethal Damage, Use Rapid Shot, Fight with Two Weapons, Attack with Weapons Too. Whoever takes an attack action names any number of them with it, and they all apply to that one attack ([[Card Frontmatter#Actions]], Attack forms).

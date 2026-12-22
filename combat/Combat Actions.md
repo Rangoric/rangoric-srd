@@ -117,6 +117,23 @@ cards:
             query-params:
               id: shield-hand-used
             maximum: 0
+      - add-card: weapon-attack-made # natural attacks later this turn are secondary
+        deck: buffs
+        prerequisites:
+          - query: query-weapon-natural
+            about: hit
+            maximum: 0
+          - query: query-weapon-has-tag # an attack of opportunity isn't part of the full attack
+            query-params:
+              tag: attack-of-opportunity
+            about: hit
+            maximum: 0
+          - query: query-natural-attacks
+            minimum: 1
+          - query: query-card-by-id
+            query-params:
+              id: weapon-attack-made
+            maximum: 0
   - id: action-attack
     base: action-attack-steps
     tags: [starts-full-attack, full-attack, iterative-attack] # its attack can be a full attack's first, or the full-bonus attack after an off-hand first (the game offers each card once)

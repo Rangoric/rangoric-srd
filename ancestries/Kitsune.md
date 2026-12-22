@@ -83,6 +83,15 @@ cards:
   - id: kitsune-natural-weapon
     name: "Natural Weapon"
     tags: [ancestry-slot/kitsune-natural-weapon]
+    decks:
+      - id: natural-weapons
+        name: "Natural Weapons"
+        cards: [kitsune-bite]
+  - id: kitsune-bite
+    base: bite
+    name: "Bite"
+    counts-as: bite
+    die-sides: 4
   - id: kitsune-agile
     name: "Agile"
     tags: [ancestry-slot/kitsune-agile]

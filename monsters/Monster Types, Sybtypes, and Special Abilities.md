@@ -13,6 +13,255 @@ cards:
       - multiply: -1
       - add: 1
       - at-least: 0
+  - id: natural-weapon # what every natural weapon shares (^natural-weapons): made for its wielder, always light, always proficient
+    name: "Natural Weapon"
+    tags: [abstract, weapon, melee, light-weapon, natural-weapon, weapon-group/natural]
+    size-query: query-size-steps
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
+    effects:
+      - on: Proficient # not `for: self`: a feat's pick of a natural weapon (Weapon Focus) must be proficient too
+        type: base
+        magnitude: 1
+        for-tags: natural-weapon
+      - on: Attack # a secondary attack
+        type: penalty
+        magnitude: -5
+        for: self
+        for-query: query-weapon-natural-secondary
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [action-natural-attack, action-natural-attack-of-opportunity]
+  - id: bite
+    base: natural-weapon
+    name: "Bite"
+    tags: [natural-weapon/bite]
+    die-count: 1
+    die-sides: 6
+    damage-types: [bludgeoning, piercing, slashing]
+  - id: gore
+    base: natural-weapon
+    name: "Gore"
+    tags: [natural-weapon/gore]
+    die-count: 1
+    die-sides: 6
+    damage-types: [piercing]
+  - id: claw
+    base: natural-weapon
+    name: "Claw"
+    tags: [natural-weapon/claw]
+    die-count: 1
+    die-sides: 4
+    damage-types: [slashing, piercing]
+    effects:
+      - on: Attack Barred # both hands are full
+        type: base
+        magnitude: 1
+        for: self
+        conditional-when-query: query-hands-full
+        conditional-minimum: 2
+  - id: claw-second
+    base: claw
+    name: "Claw (second)"
+    counts-as: claw
+    effects:
+      - on: Attack Barred # a hand is full
+        type: base
+        magnitude: 1
+        for: self
+        conditional-when-query: query-hands-full
+        conditional-minimum: 1
+  - id: action-natural-attack
+    base: action-attack-steps
+    name: "Natural Attack"
+    tags: [starts-full-attack, full-attack, natural-attack]
+    action-type: standard
+    on: Natural Attack On Turn
+    type: base
+    magnitude: 1
+    for: self
+    do:
+      - id: hit
+        attack: holder
+        threat-query: query-weapon-threat
+        multiplier-query: query-weapon-multiplier
+        confirm-query: query-weapon-automatic-confirmation
+        hands-query: query-weapon-hands
+        nonlethal-query: query-weapon-nonlethal
+    recoil:
+      - add-card: natural-attacks-only
+        deck: buffs
+        prerequisites:
+          - query: query-weapon-natural-beside-weapons
+            about: hit
+            maximum: 0
+          - query: query-card-by-id
+            query-params:
+              id: natural-attacks-only
+            maximum: 0
+  - id: action-natural-attack-of-opportunity
+    base: action-attack-of-opportunity
+    name: "Attack of Opportunity (Natural Attack)"
+    do:
+      - id: hit
+        attack: holder
+        threat-query: query-weapon-threat
+        multiplier-query: query-weapon-multiplier
+        confirm-query: query-weapon-automatic-confirmation
+        hands-query: query-weapon-hands
+        nonlethal-query: query-weapon-nonlethal
+  - id: attack-form-weapons-and-natural
+    name: "Attack with Weapons Too"
+    tags: [attack-form]
+    action-type: full
+    action-tags: [starts-full-attack, natural-attack]
+    on: Beside Weapons
+    type: base
+    magnitude: 1
+    for: self
+    actor-prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: weapon-attack-made
+        maximum: 0
+    recoil:
+      - add-card: weapon-attack-made
+        deck: buffs
+  - id: weapon-attack-made
+    name: "Attacking with Weapons"
+    tags: [buff, unique]
+    scalars:
+      - id: duration-remaining
+        start: 1
+    each-round:
+      - count-down: duration-remaining
+  - id: natural-attacks-only
+    name: "Attacking with Natural Weapons"
+    tags: [buff, unique]
+    on: Attack Barred
+    type: base
+    magnitude: 1
+    for-query: query-weapon-barred-by-natural-attacks
+    scalars:
+      - id: duration-remaining
+    each-round:
+      - count-down: duration-remaining
+    ends-at: turn-end
+  - id: query-natural-attacks
+    name: "Natural Attacks"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: natural-attack
+  - id: query-natural-weapons-of-kind
+    name: "Natural Weapons of a Kind"
+    tags: [query]
+    params: [kind]
+    steps:
+      - count-cards-by-tags: $kind
+  - id: query-weapon-natural
+    name: "Natural Weapon"
+    tags: [query]
+    steps:
+      - count-subject-tags: natural-weapon
+  - id: query-weapon-not-natural
+    name: "Not a Natural Weapon"
+    tags: [query]
+    steps:
+      - add: 1
+      - subtract-query: query-weapon-natural
+  - id: query-weapon-barred-by-natural-attacks # an attack of opportunity isn't part of the full attack
+    name: "Barred by Natural Attacks"
+    tags: [query]
+    steps:
+      - add-query: query-weapon-not-natural
+      - subtract-query: query-weapon-has-tag
+        query-params:
+          tag: attack-of-opportunity
+      - at-least: 0
+  - id: query-weapon-natural-beside-weapons
+    name: "Natural Attack beside Weapons"
+    tags: [query]
+    steps:
+      - add-value: Beside Weapons
+        best-of: [base]
+      - add-query: query-card-by-id
+        query-params:
+          id: weapon-attack-made
+      - add-query: query-weapon-two-weapon-round
+      - at-most: 1
+      - multiply-query: query-weapon-natural-attack-on-turn
+  - id: query-weapon-natural-attack-on-turn
+    name: "Natural Attack on a Turn"
+    tags: [query]
+    steps:
+      - add-value: Natural Attack On Turn
+        best-of: [base]
+      - at-most: 1
+  - id: query-weapon-natural-kind-count
+    name: "Natural Attacks of This Kind"
+    tags: [query]
+    params: [kind]
+    steps:
+      - count-cards-by-tags: $kind
+      - multiply-query: query-weapon-has-tag
+        query-params:
+          tag: $kind
+  - id: query-weapon-has-tag
+    name: "Has the Tag"
+    tags: [query]
+    params: [tag]
+    steps:
+      - count-subject-tags: $tag
+  - id: query-weapon-natural-other-kinds
+    name: "Other Kinds of Natural Attack"
+    tags: [query]
+    steps:
+      - add-query: query-natural-attacks
+      - subtract-query: query-weapon-natural-kind-count
+        query-params:
+          kind: natural-weapon/hoof
+      - subtract-query: query-weapon-natural-kind-count
+        query-params:
+          kind: natural-weapon/tentacle
+      - subtract-query: query-weapon-natural-kind-count
+        query-params:
+          kind: natural-weapon/wing
+      - subtract-query: query-weapon-natural-kind-count
+        query-params:
+          kind: natural-weapon/pincers
+      - subtract-query: query-weapon-natural-kind-count
+        query-params:
+          kind: natural-weapon/tail-slap
+      - subtract-query: query-weapon-natural-kind-count
+        query-params:
+          kind: natural-weapon/other
+      - at-least: 0
+      - at-most: 1
+  - id: query-weapon-natural-secondary-kind
+    name: "Secondary Kind"
+    tags: [query]
+    steps:
+      - count-subject-tags: secondary-attack
+      - multiply-query: query-weapon-natural-other-kinds
+  - id: query-weapon-natural-secondary
+    name: "Secondary Natural Attack"
+    tags: [query]
+    steps:
+      - add-query: query-weapon-natural-beside-weapons
+      - add-query: query-weapon-natural-secondary-kind
+      - at-most: 1
+  - id: query-weapon-natural-sole
+    name: "Only Natural Attack"
+    tags: [query]
+    steps:
+      - add: 2
+      - subtract-query: query-natural-attacks
+      - at-least: 0
+      - at-most: 1
+      - multiply-query: query-weapon-natural
+      - subtract-query: query-weapon-natural-secondary
+      - at-least: 0
 ---
 
 ## Monsters

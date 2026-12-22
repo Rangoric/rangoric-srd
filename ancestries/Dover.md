@@ -94,6 +94,10 @@ cards:
   - id: dover-natural-weapon
     name: "Natural Weapon"
     tags: [ancestry-slot/dover-natural-weapon]
+    decks:
+      - id: natural-weapons
+        name: "Natural Weapons"
+        cards: [bite]
   - id: dover-two-weapon-fighting
     name: "Two-Weapon Fighting"
     tags: [ancestry-slot/dover-two-weapon-fighting]

@@ -9,6 +9,10 @@ cards:
   - id: goblin-hard-head-big-teeth
     name: "Hard Head, Big Teeth"
     tags: [ancestry-slot/goblin-skilled]
+    decks:
+      - id: natural-weapons
+        name: "Natural Weapons"
+        cards: [bite]
 ---
 
 # Hard Head, Big Teeth

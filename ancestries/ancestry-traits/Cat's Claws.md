@@ -9,6 +9,10 @@ cards:
   - id: catfolk-cats-claws
     name: "Cat's Claws"
     tags: [ancestry-slot/catfolk-natural-hunter]
+    decks:
+      - id: natural-weapons
+        name: "Natural Weapons"
+        cards: [claw, claw-second]
 ---
 
 # Cat's Claws

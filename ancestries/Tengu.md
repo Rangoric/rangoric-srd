@@ -69,6 +69,15 @@ cards:
   - id: tengu-natural-weapon
     name: "Natural Weapon"
     tags: [ancestry-slot/tengu-natural-weapon]
+    decks:
+      - id: natural-weapons
+        name: "Natural Weapons"
+        cards: [tengu-bite]
+  - id: tengu-bite
+    base: bite
+    name: "Bite"
+    counts-as: bite
+    die-sides: 3
   - id: tengu-sneaky
     name: "Sneaky"
     tags: [ancestry-slot/tengu-sneaky]

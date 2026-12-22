@@ -157,6 +157,20 @@ cards:
         query-params:
           part: faerie-part/claws
         maximum: 0
+    decks:
+      - id: natural-weapons
+        name: "Natural Weapons"
+        cards: [faerie-claw, faerie-claw-second]
+  - id: faerie-claw
+    base: claw
+    name: "Claw"
+    counts-as: claw
+    die-sides: 6
+  - id: faerie-claw-second
+    base: claw-second
+    name: "Claw (second)"
+    die-sides: 6
+    applies-when-query: query-multiattack
   - id: faerie-claws-retractable
     name: "Claws, Retractable"
     tags: [faerie-trait, faerie-part/claws, unique]
@@ -166,6 +180,14 @@ cards:
         query-params:
           part: faerie-part/claws
         maximum: 0
+    decks:
+      - id: natural-weapons
+        name: "Natural Weapons"
+        cards: [claw, faerie-claw-retractable-second]
+  - id: faerie-claw-retractable-second
+    base: claw-second
+    name: "Claw (second)"
+    applies-when-query: query-multiattack
   - id: faerie-ears-long
     name: "Ears, Long"
     tags: [faerie-trait, unique]
@@ -216,6 +238,15 @@ cards:
         query-params:
           part: faerie-part/fangs
         maximum: 0
+    decks:
+      - id: natural-weapons
+        name: "Natural Weapons"
+        cards: [faerie-bite]
+  - id: faerie-bite
+    base: bite
+    name: "Bite"
+    counts-as: bite
+    die-sides: 4
   - id: faerie-fangs-drugged
     name: "Fangs, Drugged"
     tags: [faerie-trait, faerie-part/fangs, unique]
@@ -225,6 +256,10 @@ cards:
         query-params:
           part: faerie-part/fangs
         maximum: 0
+    decks:
+      - id: natural-weapons
+        name: "Natural Weapons"
+        cards: [faerie-bite]
   - id: faerie-fangs-poisoned
     name: "Fangs, Poisoned"
     tags: [faerie-trait, faerie-part/fangs, unique]
@@ -234,6 +269,10 @@ cards:
         query-params:
           part: faerie-part/fangs
         maximum: 0
+    decks:
+      - id: natural-weapons
+        name: "Natural Weapons"
+        cards: [faerie-bite]
   - id: faerie-horns-blunt
     name: "Horns, Blunt"
     tags: [faerie-trait, faerie-part/horns, unique]
@@ -243,6 +282,15 @@ cards:
         query-params:
           part: faerie-part/horns
         maximum: 0
+    decks:
+      - id: natural-weapons
+        name: "Natural Weapons"
+        cards: [faerie-gore-blunt]
+  - id: faerie-gore-blunt
+    base: gore
+    name: "Gore"
+    counts-as: gore
+    damage-types: [bludgeoning]
   - id: faerie-horns-sharp
     name: "Horns, Sharp"
     tags: [faerie-trait, faerie-part/horns, unique]
@@ -252,6 +300,10 @@ cards:
         query-params:
           part: faerie-part/horns
         maximum: 0
+    decks:
+      - id: natural-weapons
+        name: "Natural Weapons"
+        cards: [gore]
   - id: faerie-legs-goat
     name: "Legs, Goat"
     tags: [faerie-trait, faerie-part/legs, unique]
