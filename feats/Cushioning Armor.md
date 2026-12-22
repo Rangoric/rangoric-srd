@@ -19,10 +19,10 @@ cards:
           second: armor-proficiency-heavy
         minimum: 1
         as-of: levels
-    on: Falling Halvings # half the damage directed to the armor
-    type: untyped
-    magnitude: 1
-    conditional-when-query: query-cushioning-armor
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [falling-land-on-armor]
   - id: query-cushioning-armor # armor mastery's suit, and only medium or heavy
     name: "Cushioning Armor"
     tags: [query]
@@ -31,6 +31,22 @@ cards:
       - multiply: -1
       - add: 1
       - multiply-query: query-armor-mastery-armor
+  - id: falling-land-on-armor # beside the plain Land: "you can direct half of the damage to your armor"
+    base: falling-land
+    name: "Land: Half to Armor"
+    actor-prerequisites:
+      - query: query-falling-dice # a fall that deals damage
+        minimum: 1
+      - query: query-cushioning-armor
+        minimum: 1
+    apply:
+      - damage: dice
+        halve-query: query-falling-halvings-with-one-item
+      - damage-item: dice
+        item-query: query-armor-worn-cards
+        halve-query: query-falling-halvings-with-one-item
+        takes-rest: true # the half the faller doesn't take, odd point and all
+        ignores-hardness: true
 ---
 
 # Cushioning Armor
