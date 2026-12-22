@@ -47,3 +47,5 @@ Upon making and maintaining a successful grapple attack with a scarf chain, foll
 A scarf chain can also be used to make trip and disarm attacks, giving its wielder a +1 bonus on those [[rangoric-srd/combat/Combat Maneuvers|combat maneuver checks]].
 
 The [[rangoric-srd/equipment/gear/Reinforced Scarf|reinforced scarf]] is a different item: a scarf reinforced with chain links that can be used like a length of chain.
+
+This weapon uses the one-handed metal-hafted row of [[rangoric-srd/rules/Carrying, Movement, and Exploration#Breaking Items|Breaking Items]].

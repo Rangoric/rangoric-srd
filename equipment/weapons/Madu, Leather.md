@@ -44,3 +44,5 @@ The madu is a round, light shield with two animal horns—usually from an antelo
 This is the leather madu, which weighs 5 lb.; the [[rangoric-srd/equipment/weapons/Madu, Steel|steel madu]] costs 50 gp and weighs 6 lb.
 
 A madu is a [[rangoric-srd/equipment/Performance (Quality)|performance weapon]].
+
+This weapon counts as made of leather for [[rangoric-srd/rules/Carrying, Movement, and Exploration#Breaking Items|Breaking Items]].

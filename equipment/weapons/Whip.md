@@ -49,3 +49,5 @@ You can make trip attacks with a whip. If you are tripped during your own trip a
 When using a whip, you get a +2 bonus on [[rangoric-srd/combat/Combat Maneuvers#Disarm|combat maneuver checks]] made to disarm an opponent.
 
 You can use the Weapon Finesse feat to apply your Dexterity modifier instead of your Strength modifier to attack rolls with a whip sized for you, even though it isn’t a light weapon for you.
+
+A whip is made of leather.

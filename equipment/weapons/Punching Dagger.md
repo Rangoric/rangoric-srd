@@ -40,3 +40,5 @@ cards:
 _Simple light melee weapon._ Cost 2 gp; Dmg 1d3 (S), 1d4 (M); Critical x3; Weight 1 lb.; Type Piercing. ^stats
 
 A punching dagger’s blade is attached to a horizontal handle that projects out from the fist when held.
+
+This weapon uses the light blade row of [[rangoric-srd/rules/Carrying, Movement, and Exploration#Breaking Items|Breaking Items]].

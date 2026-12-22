@@ -42,3 +42,5 @@ _Exotic one-handed melee weapon (trip, disarm)._ Cost 9 gp; Dmg 1d6 (S), 1d8 (M)
 This one-handed weapon is similar to a [[rangoric-srd/equipment/weapons/Nunchaku|nunchaku]] in that it consists of a pair of bars linked with heavy chain. However, a flindbar's bars are made of iron and are capped with a ring of spikes or studs. Since it's much heavier than a nunchaku, it is not a light weapon.
 
 When using a flindbar, you get a +2 bonus on [[rangoric-srd/combat/Combat Maneuvers#Disarm|combat maneuver checks]] made to disarm an opponent. You can make [[rangoric-srd/combat/Combat Maneuvers#Trip|trip attacks]] with a flindbar. If you are tripped during your own trip attempt, you can drop the flindbar to avoid being tripped.
+
+This weapon uses the one-handed metal-hafted row of [[rangoric-srd/rules/Carrying, Movement, and Exploration#Breaking Items|Breaking Items]].

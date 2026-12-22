@@ -43,3 +43,5 @@ _Exotic one-handed melee weapon (distracting, monk)._ Cost 30 gp; Dmg 1d6 (S), 1
 Commonly known as a whip sword, this deadly weapon is fashioned from one to four 5-foot-long, razor-sharp blades of flexible steel. The weapon is wielded by whipping the blades at one's opponent. The coiled blade is fine and flexible enough to be worn as a belt.
 
 An urumi is a [[rangoric-srd/equipment/Equipment Weapons#^weapon-distracting|distracting]] weapon. An urumi is a special [[rangoric-srd/classes/Monk|monk]] weapon.
+
+This weapon uses the one-handed blade row of [[rangoric-srd/rules/Carrying, Movement, and Exploration#Breaking Items|Breaking Items]].

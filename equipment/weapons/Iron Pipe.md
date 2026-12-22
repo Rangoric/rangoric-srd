@@ -39,3 +39,5 @@ cards:
 _Simple one-handed melee weapon._ Cost 5 gp; Dmg 1d4 (S), 1d6 (M); Critical x2; Weight 2 lb.; Type Bludgeoning. ^stats
 
 (_Tie Yan Dao_): Another seemingly innocuous weapon, the iron pipe is a long, slender smoking pipe constructed entirely of iron. The bowl is heavy enough to strike clubbing blows. All monks are automatically proficient in the use of this weapon.
+
+This weapon uses the one-handed metal-hafted row of [[rangoric-srd/rules/Carrying, Movement, and Exploration#Breaking Items|Breaking Items]].
