@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/thrown]
 cards:
   - id: halfling-slingstick
+    base: breaks-as-projectile-weapon
     name: "Halfling Slingstick"
     tags: [item, weapon, held, exotic, ranged, projectile, weapon-familiarity/halfling, weapon-group/thrown]
     settable-values: [size]

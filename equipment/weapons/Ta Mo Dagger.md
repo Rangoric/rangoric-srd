@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/light-blades, weapon-group/thrown]
 cards:
   - id: ta-mo-dagger
+    base: breaks-as-light-blade
     name: "Ta Mo Dagger"
     tags: [item, weapon, held, simple, light-weapon, finesse, weapon-group/light-blades, weapon-group/thrown]
     settable-values: [size, uses]

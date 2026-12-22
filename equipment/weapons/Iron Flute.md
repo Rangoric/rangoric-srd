@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/hammers]
 cards:
   - id: iron-flute
+    base: breaks-as-one-handed-metal-hafted
     name: "Iron Flute"
     tags: [item, weapon, held, simple, one-handed, melee, weapon-group/hammers]
     settable-values: [size, uses]

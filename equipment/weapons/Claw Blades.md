@@ -15,6 +15,7 @@ pi-review: 2026-11-24
 tags: [item, weapon-group/light-blades]
 cards:
   - id: claw-blades
+    base: breaks-as-light-blade
     name: "Claw Blades"
     tags: [item, weapon, held, exotic, light-weapon, melee, weapon-group/light-blades]
     settable-values: [size, uses]

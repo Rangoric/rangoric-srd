@@ -13,6 +13,7 @@ pi-review: scanned 2026-10-15
 tags: [item]
 cards:
   - id: light-wooden-shield
+    base: breaks-as-light-wooden-shield
     name: "Light Wooden Shield"
     tags: [item, shield, held, material/wood]
     settable-values: [size, spiked, cost, weight]

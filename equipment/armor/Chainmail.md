@@ -16,9 +16,11 @@ pi-review: scanned 2026-10-15
 tags: [item]
 cards:
   - id: chainmail
+    base: breaks-as-metal-armor
     name: "Chainmail"
     tags: [item, armor, medium-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 25
     decks:
       - id: attacks
         name: "Attacks"

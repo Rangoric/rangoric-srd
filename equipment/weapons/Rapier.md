@@ -15,6 +15,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/light-blades]
 cards:
   - id: rapier
+    base: breaks-as-one-handed-blade
     name: "Rapier"
     tags: [item, weapon, held, martial, one-handed, melee, finesse, elf-paragon-focus-weapon, weapon-group/light-blades]
     settable-values: [size, uses]

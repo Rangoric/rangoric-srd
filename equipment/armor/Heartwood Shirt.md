@@ -18,9 +18,12 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: heartwood-shirt
+    base: breaks-as-wooden-armor
     name: "Heartwood Shirt"
     tags: [item, armor, light-armor, material/wood]
     settable-values: [size, spiked, cost, weight]
+    hardness: 10
+    hit-points: 20
     decks:
       - id: attacks
         name: "Attacks"

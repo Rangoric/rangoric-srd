@@ -17,6 +17,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/crossbows]
 cards:
   - id: light-crossbow
+    base: breaks-as-projectile-weapon
     name: "Light Crossbow"
     tags: [item, weapon, held, simple, ranged, projectile, weapon-group/crossbows]
     uses: 2

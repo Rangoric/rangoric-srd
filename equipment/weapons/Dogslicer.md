@@ -16,6 +16,7 @@ pi-review: 2026-11-10
 tags: [item, weapon-group/light-blades]
 cards:
   - id: dogslicer
+    base: breaks-as-light-blade
     name: "Dogslicer"
     tags: [item, weapon, held, martial, light-weapon, melee, fragile, weapon-group/light-blades]
     settable-values: [size, uses]

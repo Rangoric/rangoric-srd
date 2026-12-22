@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/pole-arms]
 cards:
   - id: nine-teeth-hook
+    base: breaks-as-two-handed-metal-hafted
     name: "Nine Teeth Hook"
     tags: [item, weapon, held, exotic, two-handed, melee, trip, disarm, weapon-group/pole-arms]
     uses: 2

@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/pole-arms]
 cards:
   - id: poleaxe
+    base: breaks-as-two-handed-hafted
     name: "Poleaxe"
     tags: [item, weapon, held, martial, two-handed, melee, weapon-group/pole-arms]
     uses: 2

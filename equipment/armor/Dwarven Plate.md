@@ -18,9 +18,11 @@ pi-review: 2026-12-01
 tags: [item]
 cards:
   - id: dwarven-plate
+    base: breaks-as-metal-armor
     name: "Dwarven Plate"
     tags: [item, armor, heavy-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 50
     decks:
       - id: attacks
         name: "Attacks"

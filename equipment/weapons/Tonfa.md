@@ -16,6 +16,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/close, weapon-group/monk, eastern]
 cards:
   - id: tonfa
+    base: breaks-as-light-hafted
     name: "Tonfa"
     tags: [item, weapon, held, martial, light-weapon, melee, blocking, monk, weapon-group/close, weapon-group/monk]
     settable-values: [size, uses]

@@ -16,6 +16,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/axes, weapon-group/thrown]
 cards:
   - id: throwing-axe
+    base: breaks-as-light-hafted
     name: "Throwing Axe"
     tags: [item, weapon, held, martial, light-weapon, weapon-group/axes, weapon-group/thrown]
     settable-values: [size, uses]

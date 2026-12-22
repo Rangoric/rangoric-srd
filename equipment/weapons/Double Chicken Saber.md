@@ -16,6 +16,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/heavy-blades, weapon-group/monk, eastern]
 cards:
   - id: double-chicken-saber
+    base: breaks-as-one-handed-blade
     name: "Double Chicken Saber"
     tags: [item, weapon, held, martial, one-handed, melee, disarm, monk, weapon-group/heavy-blades, weapon-group/monk]
     settable-values: [size, uses]

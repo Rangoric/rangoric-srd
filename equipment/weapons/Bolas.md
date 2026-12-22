@@ -17,6 +17,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/thrown]
 cards:
   - id: bolas
+    base: breaks-as-rope-weapon
     name: "Bolas"
     tags: [item, weapon, held, exotic, ranged, thrown, nonlethal, trip, weapon-group/thrown]
     settable-values: [size]

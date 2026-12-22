@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/natural]
 cards:
   - id: serrated-horncaps
+    base: breaks-as-light-metal-hafted
     name: "Serrated Horncaps"
     tags: [item, weapon, held, exotic, light-weapon, melee, weapon-group/natural]
     settable-values: [size, uses]

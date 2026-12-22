@@ -18,9 +18,11 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: sculpted-scale-mail
+    base: breaks-as-metal-armor
     name: "Sculpted Scale Mail"
     tags: [item, armor, medium-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 20
     decks:
       - id: attacks
         name: "Attacks"

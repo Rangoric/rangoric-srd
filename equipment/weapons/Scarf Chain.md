@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/flails]
 cards:
   - id: scarf-chain
+    base: breaks-as-one-handed-metal-hafted
     name: "Scarf Chain"
     tags: [item, weapon, held, exotic, one-handed, melee, trip, disarm, weapon-group/flails]
     settable-values: [size, uses]

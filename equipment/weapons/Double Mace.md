@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/double, weapon-group/hammers]
 cards:
   - id: double-mace
+    base: breaks-as-two-handed-hafted
     name: "Double Mace"
     tags: [item, weapon, held, exotic, two-handed, melee, double, weapon-group/double, weapon-group/hammers]
     uses: 2

@@ -17,6 +17,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/double, weapon-group/spears, weapon-group/thrown]
 cards:
   - id: bane-spear
+    base: breaks-as-two-handed-hafted
     name: "Bane Spear"
     tags: [item, weapon, held, exotic, two-handed, double, weapon-group/double, weapon-group/spears, weapon-group/thrown]
     uses: 2

@@ -17,6 +17,7 @@ pi-review: 2026-11-10
 tags: [item, weapon-group/monk, eastern]
 cards:
   - id: sai
+    base: breaks-as-light-metal-hafted
     name: "Sai"
     tags: [item, weapon, held, exotic, light-weapon, disarm, monk, weapon-group/monk]
     settable-values: [size, uses]

@@ -16,6 +16,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/flails, weapon-group/monk, eastern]
 cards:
   - id: sansetsukon
+    base: breaks-as-two-handed-hafted
     name: "Sansetsukon"
     tags: [item, weapon, held, martial, two-handed, melee, blocking, disarm, monk, weapon-group/flails, weapon-group/monk]
     uses: 2

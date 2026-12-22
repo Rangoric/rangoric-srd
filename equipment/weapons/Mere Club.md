@@ -15,6 +15,7 @@ pi-review: 2026-11-21
 tags: [item, weapon-group/close, weapon-group/hammers]
 cards:
   - id: mere-club
+    base: breaks-as-one-handed-hafted
     name: "Mere Club"
     tags: [item, weapon, held, simple, one-handed, melee, weapon-group/close, weapon-group/hammers]
     settable-values: [size, uses]

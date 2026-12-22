@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/hammers]
 cards:
   - id: battle-staff
+    base: breaks-as-two-handed-hafted
     name: "Battle Staff"
     tags: [item, weapon, held, martial, two-handed, melee, weapon-group/hammers]
     uses: 2

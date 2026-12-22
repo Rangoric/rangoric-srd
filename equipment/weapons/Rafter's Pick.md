@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/axes]
 cards:
   - id: rafters-pick
+    base: breaks-as-one-handed-hafted
     name: "Rafter's Pick"
     tags: [item, weapon, held, martial, one-handed, melee, weapon-group/axes]
     settable-values: [size, uses]

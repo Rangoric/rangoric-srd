@@ -16,6 +16,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/light-blades]
 cards:
   - id: sickle
+    base: breaks-as-light-blade
     name: "Sickle"
     tags: [item, weapon, held, simple, light-weapon, melee, trip, weapon-group/light-blades]
     settable-values: [size, uses]

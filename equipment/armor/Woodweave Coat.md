@@ -18,9 +18,12 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: woodweave-coat
+    base: breaks-as-wooden-armor
     name: "Woodweave Coat"
     tags: [item, armor, medium-armor, material/wood]
     settable-values: [size, spiked, cost, weight]
+    hardness: 10
+    hit-points: 20
     decks:
       - id: attacks
         name: "Attacks"

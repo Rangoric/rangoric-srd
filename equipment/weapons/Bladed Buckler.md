@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/close]
 cards:
   - id: bladed-buckler # a buckler a proficient wielder bashes with
+    base: breaks-as-buckler
     name: "Bladed Buckler"
     tags: [item, shield, arms, buckler, weapon, weapon-group/close, material/metal]
     settable-values: [size]

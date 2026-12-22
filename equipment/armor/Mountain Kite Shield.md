@@ -13,6 +13,7 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: mountain-kite-shield
+    base: breaks-as-heavy-steel-shield
     name: "Mountain Kite Shield"
     tags: [item, shield, held, material/metal]
     settable-values: [size, spiked, cost, weight]

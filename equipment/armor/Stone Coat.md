@@ -16,9 +16,11 @@ pi-review: 2026-11-23
 tags: [item]
 cards:
   - id: stone-coat
+    base: breaks-as-stone-armor
     name: "Stone Coat"
     tags: [item, armor, heavy-armor]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 40
     decks:
       - id: attacks
         name: "Attacks"

@@ -18,9 +18,11 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: barkskin-armor
+    base: breaks-as-wooden-armor
     name: "Barkskin Armor"
     tags: [item, armor, light-armor, material/wood]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 10
     decks:
       - id: attacks
         name: "Attacks"

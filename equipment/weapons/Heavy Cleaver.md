@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/axes]
 cards:
   - id: heavy-cleaver
+    base: breaks-as-two-handed-hafted
     name: "Heavy Cleaver"
     tags: [item, weapon, held, martial, two-handed, melee, weapon-group/axes]
     uses: 2

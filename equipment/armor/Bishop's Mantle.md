@@ -18,9 +18,11 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: bishops-mantle
+    base: breaks-as-metal-armor
     name: "Bishop's Mantle"
     tags: [item, armor, light-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 5
     decks:
       - id: attacks
         name: "Attacks"

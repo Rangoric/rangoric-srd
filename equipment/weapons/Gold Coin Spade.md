@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/pole-arms]
 cards:
   - id: gold-coin-spade
+    base: breaks-as-two-handed-hafted
     name: "Gold Coin Spade"
     tags: [item, weapon, held, martial, two-handed, melee, weapon-group/pole-arms]
     uses: 2

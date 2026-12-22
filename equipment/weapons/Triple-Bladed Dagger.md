@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades]
 cards:
   - id: triple-bladed-dagger
+    base: breaks-as-light-blade
     name: "Triple-Bladed Dagger"
     tags: [item, weapon, held, exotic, light-weapon, melee, disarm, weapon-group/light-blades]
     settable-values: [size, uses]

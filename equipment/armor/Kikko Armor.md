@@ -18,9 +18,11 @@ pi-review: 2026-11-22
 tags: [item]
 cards:
   - id: kikko-armor
+    base: breaks-as-metal-armor
     name: "Kikko Armor"
     tags: [item, armor, medium-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 25
     decks:
       - id: attacks
         name: "Attacks"

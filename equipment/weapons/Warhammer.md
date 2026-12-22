@@ -15,6 +15,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/hammers]
 cards:
   - id: warhammer
+    base: breaks-as-one-handed-hafted
     name: "Warhammer"
     tags: [item, weapon, held, martial, one-handed, melee, weapon-group/hammers]
     settable-values: [size, uses]

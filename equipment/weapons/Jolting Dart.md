@@ -16,6 +16,7 @@ pi-review: 2026-11-21
 tags: [item, weapon-group/thrown]
 cards:
   - id: jolting-dart
+    base: breaks-as-light-hafted
     name: "Jolting Dart"
     tags: [item, weapon, held, martial, ranged, thrown, destroyed-when-thrown, weapon-group/thrown] # once thrown, the dart is destroyed
     settable-values: [size]

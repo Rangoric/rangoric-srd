@@ -16,6 +16,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/spears, weapon-group/thrown]
 cards:
   - id: pilum
+    base: breaks-as-one-handed-hafted
     name: "Pilum"
     tags: [item, weapon, held, martial, ranged, thrown, destroyed-on-hit, lodges-in-shield, weapon-group/spears, weapon-group/thrown] # a thrown pilum that hits its target is destroyed, its remnants in a shield
     settable-values: [size]

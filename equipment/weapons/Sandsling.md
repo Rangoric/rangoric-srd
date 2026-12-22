@@ -12,6 +12,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/thrown]
 cards:
   - id: sandsling
+    base: breaks-as-projectile-weapon
     name: "Sandsling"
     tags: [item, weapon, held, simple, weapon-group/thrown]
     settable-values: [size]

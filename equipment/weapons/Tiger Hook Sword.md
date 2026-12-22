@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/heavy-blades]
 cards:
   - id: tiger-hook-sword
+    base: breaks-as-one-handed-blade
     name: "Tiger Hook Sword"
     tags: [item, weapon, held, exotic, one-handed, melee, trip, disarm, weapon-group/heavy-blades]
     settable-values: [size, uses]

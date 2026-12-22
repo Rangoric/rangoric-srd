@@ -18,9 +18,11 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: oaken-tree-bark-armor
+    base: breaks-as-wooden-armor
     name: "Oaken Tree Bark Armor"
     tags: [item, armor, medium-armor, material/wood]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 20
     decks:
       - id: attacks
         name: "Attacks"

@@ -18,9 +18,11 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: shalik-plate
+    base: breaks-as-metal-armor
     name: "Shalik Plate"
     tags: [item, armor, medium-armor]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 35
     decks:
       - id: attacks
         name: "Attacks"

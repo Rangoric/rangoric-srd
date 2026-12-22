@@ -18,9 +18,11 @@ pi-review: 2026-11-22
 tags: [item]
 cards:
   - id: lamellar-horn
+    base: breaks-as-bone-armor
     name: "Lamellar, Horn"
     tags: [item, armor, medium-armor]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 25
     decks:
       - id: attacks
         name: "Attacks"

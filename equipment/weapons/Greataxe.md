@@ -15,6 +15,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/axes]
 cards:
   - id: greataxe
+    base: breaks-as-two-handed-hafted
     name: "Greataxe"
     tags: [item, weapon, held, martial, two-handed, melee, weapon-group/axes]
     uses: 2

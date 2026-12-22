@@ -17,9 +17,11 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: fetish-armor
+    base: breaks-as-leather-armor
     name: "Fetish Armor"
     tags: [item, armor, light-armor]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 1
     decks:
       - id: attacks
         name: "Attacks"

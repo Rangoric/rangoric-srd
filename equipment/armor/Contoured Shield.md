@@ -20,8 +20,11 @@ cards:
     base: contoured-shield-base
     name: "Contoured Shield (Wooden)"
     tags: [material/wood]
+    hardness: 5
+    hit-points: 15
     counts-as: contoured-shield
   - id: contoured-shield-base # what both versions share
+    base: breaks-as-heavy-steel-shield
     name: "Contoured Shield"
     tags: [item, shield, arms, abstract]
     settable-values: [size, spiked, cost, weight]

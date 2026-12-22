@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/hammers]
 cards:
   - id: golden-melon-hammer
+    base: breaks-as-two-handed-hafted
     name: "Golden Melon Hammer"
     tags: [item, weapon, held, simple, two-handed, melee, weapon-group/hammers]
     uses: 2

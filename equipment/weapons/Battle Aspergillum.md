@@ -15,6 +15,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/hammers]
 cards:
   - id: battle-aspergillum
+    base: breaks-as-light-hafted
     name: "Battle Aspergillum"
     tags: [item, weapon, held, simple, light-weapon, melee, weapon-group/hammers]
     settable-values: [size, uses]

@@ -16,6 +16,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/heavy-blades, weapon-group/monk]
 cards:
   - id: temple-sword
+    base: breaks-as-one-handed-blade
     name: "Temple Sword"
     tags: [item, weapon, held, exotic, one-handed, melee, monk, trip, weapon-group/heavy-blades, weapon-group/monk]
     settable-values: [size, uses]

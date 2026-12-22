@@ -16,6 +16,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/pole-arms]
 cards:
   - id: bec-de-corbin
+    base: breaks-as-two-handed-hafted
     name: "Bec de Corbin"
     tags: [item, weapon, held, martial, two-handed, melee, brace, reach, weapon-group/pole-arms]
     uses: 2

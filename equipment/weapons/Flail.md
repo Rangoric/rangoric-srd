@@ -16,6 +16,7 @@ pi-review: 2026-11-10
 tags: [item, weapon-group/flails]
 cards:
   - id: flail
+    base: breaks-as-one-handed-hafted
     name: "Flail"
     tags: [item, weapon, held, martial, one-handed, melee, disarm, trip, weapon-group/flails]
     settable-values: [size, uses]

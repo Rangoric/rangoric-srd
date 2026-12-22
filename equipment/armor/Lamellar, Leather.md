@@ -18,9 +18,11 @@ pi-review: 2026-11-22
 tags: [item]
 cards:
   - id: lamellar-leather
+    base: breaks-as-leather-armor
     name: "Lamellar, Leather"
     tags: [item, armor, light-armor]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 20
     decks:
       - id: attacks
         name: "Attacks"

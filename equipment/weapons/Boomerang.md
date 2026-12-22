@@ -16,6 +16,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/thrown]
 cards:
   - id: boomerang
+    base: breaks-as-light-hafted
     name: "Boomerang"
     tags: [item, weapon, held, exotic, ranged, thrown, weapon-group/thrown]
     settable-values: [size]

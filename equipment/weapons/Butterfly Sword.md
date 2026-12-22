@@ -16,6 +16,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/light-blades, weapon-group/monk, eastern]
 cards:
   - id: butterfly-sword
+    base: breaks-as-light-blade
     name: "Butterfly Sword"
     tags: [item, weapon, held, martial, light-weapon, melee, monk, weapon-group/light-blades, weapon-group/monk]
     settable-values: [size, uses]

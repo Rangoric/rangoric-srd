@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/double, weapon-group/flails]
 cards:
   - id: mother-and-son-hammer
+    base: breaks-as-two-handed-metal-hafted
     name: "Mother and Son Hammer"
     tags: [item, weapon, held, exotic, two-handed, melee, reach, reach-adjacent, double, trip, disarm, weapon-group/double, weapon-group/flails]
     uses: 2

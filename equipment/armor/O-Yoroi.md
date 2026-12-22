@@ -16,9 +16,11 @@ pi-review: 2026-11-23
 tags: [item]
 cards:
   - id: o-yoroi
+    base: breaks-as-metal-armor
     name: "O-Yoroi"
     tags: [item, armor, heavy-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 40
     decks:
       - id: attacks
         name: "Attacks"

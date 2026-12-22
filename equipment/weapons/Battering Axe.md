@@ -14,6 +14,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/axes]
 cards:
   - id: battering-axe
+    base: breaks-as-two-handed-hafted
     name: "Battering Axe"
     tags: [item, weapon, held, exotic, two-handed, melee, weapon-group/axes]
     uses: 2

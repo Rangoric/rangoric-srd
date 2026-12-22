@@ -15,6 +15,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/light-blades]
 cards:
   - id: short-sword
+    base: breaks-as-light-blade
     name: "Short Sword"
     tags: [item, weapon, held, martial, light-weapon, melee, elf-paragon-focus-weapon, weapon-group/light-blades]
     settable-values: [size, uses]

@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/heavy-blades]
 cards:
   - id: ghost-head-sword
+    base: breaks-as-two-handed-blade
     name: "Ghost Head Sword"
     tags: [item, weapon, held, martial, two-handed, melee, weapon-group/heavy-blades]
     uses: 2

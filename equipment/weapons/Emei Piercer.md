@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/light-blades, weapon-group/monk]
 cards:
   - id: emei-piercer
+    base: breaks-as-light-blade
     name: "Emei Piercer"
     tags: [item, weapon, held, exotic, light-weapon, melee, finesse, monk, weapon-group/light-blades, weapon-group/monk]
     settable-values: [size, uses]

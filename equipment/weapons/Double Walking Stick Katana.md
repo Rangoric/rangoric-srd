@@ -18,6 +18,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/heavy-blades, weapon-group/double, eastern]
 cards:
   - id: double-walking-stick-katana
+    base: breaks-as-two-handed-blade
     name: "Double Walking Stick Katana"
     tags: [item, weapon, held, exotic, two-handed, melee, double, weapon-group/heavy-blades, weapon-group/double]
     uses: 2

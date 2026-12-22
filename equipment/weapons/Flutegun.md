@@ -13,6 +13,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/thrown]
 cards:
   - id: flutegun
+    base: breaks-as-projectile-weapon
     name: "Flutegun"
     tags: [item, weapon, held, exotic, weapon-group/thrown]
     settable-values: [size]

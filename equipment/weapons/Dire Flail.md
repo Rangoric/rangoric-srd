@@ -16,6 +16,7 @@ pi-review: 2026-11-10
 tags: [item, weapon-group/double, weapon-group/flails]
 cards:
   - id: dire-flail
+    base: breaks-as-two-handed-hafted
     name: "Dire Flail"
     tags: [item, weapon, held, exotic, two-handed, melee, double, disarm, trip, weapon-group/double, weapon-group/flails]
     uses: 2

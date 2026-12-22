@@ -18,9 +18,11 @@ pi-review: 2026-11-11
 tags: [item]
 cards:
   - id: iron-mantle
+    base: breaks-as-metal-armor
     name: "Iron Mantle"
     tags: [item, armor, medium-armor, material/metal]
     settable-values: [size, spiked, cost, weight]
+    hit-points: 25
     decks:
       - id: attacks
         name: "Attacks"

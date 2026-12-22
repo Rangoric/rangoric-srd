@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/axes, weapon-group/flails]
 cards:
   - id: double-chained-axe
+    base: breaks-as-two-handed-hafted
     name: "Double-Chained Axe"
     tags: [item, weapon, held, exotic, two-handed, melee, trip, disarm, double, weapon-group/axes, weapon-group/flails]
     uses: 2

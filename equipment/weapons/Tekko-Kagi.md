@@ -15,6 +15,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/close, eastern]
 cards:
   - id: tekko-kagi # a buckler on the forearm whose blades strike with its hand
+    base: breaks-as-light-blade
     name: "Tekko-Kagi"
     tags: [item, shield, arms, buckler, weapon, weapon-group/close, material/metal]
     settable-values: [size]

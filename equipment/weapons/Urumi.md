@@ -16,6 +16,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/flails, weapon-group/monk, eastern]
 cards:
   - id: urumi
+    base: breaks-as-one-handed-blade
     name: "Urumi"
     tags: [item, weapon, held, exotic, one-handed, melee, distracting, monk, weapon-group/flails, weapon-group/monk]
     settable-values: [size, uses]

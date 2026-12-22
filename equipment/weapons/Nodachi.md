@@ -16,6 +16,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/heavy-blades, weapon-group/pole-arms, eastern]
 cards:
   - id: nodachi
+    base: breaks-as-two-handed-blade
     name: "Nodachi"
     tags: [item, weapon, held, martial, two-handed, melee, brace, weapon-group/heavy-blades, weapon-group/pole-arms]
     uses: 2

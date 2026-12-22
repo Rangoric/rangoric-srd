@@ -16,6 +16,7 @@ pi-review: 2026-11-24
 tags: [item, weapon-group/kobold-tail-attachments]
 cards:
   - id: kobold-tail-attachment-long-lash
+    base: breaks-as-rope-weapon
     name: "Kobold Tail Attachment, Long Lash"
     tags: [item, weapon, held, exotic, light-weapon, melee, reach, weapon-group/kobold-tail-attachments]
     settable-values: [size, uses]

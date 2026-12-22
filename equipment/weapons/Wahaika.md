@@ -17,6 +17,7 @@ pi-review: 2026-11-21
 tags: [item, weapon-group/hammers, weapon-group/thrown]
 cards:
   - id: wahaika
+    base: breaks-as-one-handed-hafted
     name: "Wahaika"
     tags: [item, weapon, held, exotic, one-handed, disarm, weapon-group/hammers, weapon-group/thrown]
     settable-values: [size, uses]

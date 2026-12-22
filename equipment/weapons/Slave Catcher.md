@@ -17,6 +17,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/double, weapon-group/flails, weapon-group/thrown]
 cards:
   - id: slave-catcher
+    base: breaks-as-two-handed-hafted
     name: "Slave Catcher"
     tags: [item, weapon, held, exotic, two-handed, double, trip, disarm, weapon-group/double, weapon-group/flails, weapon-group/thrown]
     uses: 2

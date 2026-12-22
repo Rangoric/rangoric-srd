@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/axes]
 cards:
   - id: hokk
+    base: breaks-as-one-handed-hafted
     name: "Hokk"
     tags: [item, weapon, held, exotic, one-handed, melee, trip, disarm, weapon-group/axes]
     settable-values: [size, uses]

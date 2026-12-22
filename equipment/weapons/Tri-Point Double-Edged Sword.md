@@ -16,6 +16,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/monk, eastern]
 cards:
   - id: tri-point-double-edged-sword
+    base: breaks-as-two-handed-hafted
     name: "Tri-Point Double-Edged Sword"
     tags: [item, weapon, held, martial, two-handed, melee, monk, reach, weapon-group/monk]
     uses: 2

@@ -16,6 +16,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/pole-arms]
 cards:
   - id: ogre-hook
+    base: breaks-as-two-handed-hafted
     name: "Ogre Hook"
     tags: [item, weapon, held, martial, two-handed, melee, trip, weapon-group/pole-arms]
     uses: 2

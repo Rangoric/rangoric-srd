@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/spears]
 cards:
   - id: sky-lance
+    base: breaks-as-two-handed-hafted
     name: "Sky Lance"
     tags: [item, weapon, held, exotic, two-handed, melee, weapon-group/spears]
     uses: 2

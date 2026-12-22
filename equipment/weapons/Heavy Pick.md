@@ -15,6 +15,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/axes]
 cards:
   - id: heavy-pick
+    base: breaks-as-one-handed-hafted
     name: "Heavy Pick"
     tags: [item, weapon, held, martial, melee, weapon-group/axes]
     settable-values: [size, uses]

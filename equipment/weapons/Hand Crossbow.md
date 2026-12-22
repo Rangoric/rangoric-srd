@@ -17,6 +17,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/crossbows]
 cards:
   - id: hand-crossbow
+    base: breaks-as-projectile-weapon
     name: "Hand Crossbow"
     tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/crossbows]
     settable-values: [size]

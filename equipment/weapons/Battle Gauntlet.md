@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/close]
 cards:
   - id: battle-gauntlet # a buckler worn on the hand, which strikes with it
+    base: breaks-as-buckler
     name: "Battle Gauntlet"
     tags: [item, shield, arms, buckler, weapon, weapon-group/close, material/metal]
     settable-values: [size]

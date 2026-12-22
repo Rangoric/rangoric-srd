@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/heavy-blades, weapon-group/double]
 cards:
   - id: heaven-and-earth-sun-and-moon-sword
+    base: breaks-as-two-handed-blade
     name: "Heaven and Earth, Sun and Moon Sword"
     tags: [item, weapon, held, exotic, two-handed, melee, double, weapon-group/heavy-blades, weapon-group/double]
     uses: 2

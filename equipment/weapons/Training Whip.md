@@ -18,6 +18,7 @@ pi-review: 2026-11-22
 tags: [item, weapon-group/flails]
 cards:
   - id: training-whip
+    base: breaks-as-leather-weapon
     name: "Training Whip"
     tags: [item, weapon, held, exotic, one-handed, melee, disarm, nonlethal, reach, reach-adjacent, trip, no-attacks-of-opportunity, weapon-group/flails]
     settable-values: [size, uses]

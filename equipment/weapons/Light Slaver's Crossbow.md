@@ -17,6 +17,7 @@ pi-review: 2026-11-16
 tags: [item, weapon-group/crossbows]
 cards:
   - id: light-slavers-crossbow
+    base: breaks-as-projectile-weapon
     name: "Light Slaver's Crossbow"
     tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/crossbows]
     uses: 2

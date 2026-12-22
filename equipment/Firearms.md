@@ -19,6 +19,7 @@ cards:
     magnitude: 4
     for: self
   - id: firearm # what every firearm shares: a deck of the rounds loaded in it, up to its capacity (each card writes its own), a Conditions deck, and a broken firearm's higher misfire value
+    base: breaks-as-projectile-weapon
     name: "Firearm"
     tags: [abstract]
     decks:
@@ -27,7 +28,6 @@ cards:
         capacity:
           - tag: ammunition
             value: 1
-      - item-conditions # where its Broken (Misfire) card goes (rules/conditions/Broken)
     effects:
       - on: Misfire # +4 while the firearm is broken; Gun Training takes 2 off it for the type it picked (classes/Gunslinger)
         type: untyped

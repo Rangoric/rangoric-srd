@@ -16,6 +16,7 @@ pi-review: 2026-11-21
 tags: [item, weapon-group/light-blades]
 cards:
   - id: gladius
+    base: breaks-as-light-blade
     name: "Gladius"
     tags: [item, weapon, held, martial, light-weapon, melee, performance-weapon, weapon-group/light-blades]
     settable-values: [size, uses]

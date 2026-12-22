@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/close]
 cards:
   - id: claws-of-the-weasel
+    base: breaks-as-light-metal-hafted
     name: "Claws of the Weasel"
     tags: [item, weapon, held, simple, light-weapon, melee, weapon-group/close]
     settable-values: [size, uses]

@@ -16,6 +16,7 @@ pi-review: 2026-11-21
 tags: [item, weapon-group/double, weapon-group/hammers]
 cards:
   - id: taiaha
+    base: breaks-as-one-handed-hafted
     name: "Taiaha"
     tags: [item, weapon, held, one-handed, melee, weapon-group/double, weapon-group/hammers]
     settable-values: [size, uses]

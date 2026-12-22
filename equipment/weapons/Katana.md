@@ -16,6 +16,7 @@ pi-review: 2026-11-10
 tags: [item, weapon-group/heavy-blades, eastern]
 cards:
   - id: katana
+    base: breaks-as-one-handed-blade
     name: "Katana"
     tags: [item, weapon, held, melee, deadly, weapon-group/heavy-blades]
     settable-values: [size, uses]

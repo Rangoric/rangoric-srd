@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/heavy-blades]
 cards:
   - id: executioners-sword
+    base: breaks-as-two-handed-blade
     name: "Executioner's Sword"
     tags: [item, weapon, held, exotic, two-handed, melee, weapon-group/heavy-blades]
     uses: 2

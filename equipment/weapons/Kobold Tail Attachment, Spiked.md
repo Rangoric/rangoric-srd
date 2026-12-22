@@ -15,6 +15,7 @@ pi-review: 2026-11-24
 tags: [item, weapon-group/kobold-tail-attachments]
 cards:
   - id: kobold-tail-attachment-spiked
+    base: breaks-as-light-metal-hafted
     name: "Kobold Tail Attachment, Spiked"
     tags: [item, weapon, held, exotic, light-weapon, melee, weapon-group/kobold-tail-attachments]
     settable-values: [size, uses]

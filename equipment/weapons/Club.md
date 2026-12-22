@@ -15,6 +15,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/hammers, weapon-group/thrown]
 cards:
   - id: club
+    base: breaks-as-one-handed-hafted
     name: "Club"
     tags: [item, weapon, held, simple, one-handed, weapon-group/hammers, weapon-group/thrown]
     settable-values: [size, uses]

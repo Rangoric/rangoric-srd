@@ -15,6 +15,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/heavy-blades]
 cards:
   - id: scimitar
+    base: breaks-as-one-handed-blade
     name: "Scimitar"
     tags: [item, weapon, held, martial, one-handed, melee, weapon-group/heavy-blades]
     settable-values: [size, uses]

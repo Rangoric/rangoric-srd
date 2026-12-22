@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/hammers, weapon-group/monk]
 cards:
   - id: iron-pipe
+    base: breaks-as-one-handed-metal-hafted
     name: "Iron Pipe"
     tags: [item, weapon, held, simple, one-handed, melee, weapon-group/hammers, weapon-group/monk]
     settable-values: [size, uses]

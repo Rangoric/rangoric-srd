@@ -16,6 +16,7 @@ pi-review: 2026-11-21
 tags: [item, weapon-group/axes]
 cards:
   - id: knuckle-axe
+    base: breaks-as-light-metal-hafted
     name: "Knuckle Axe"
     tags: [item, weapon, held, exotic, light-weapon, melee, monk, performance-weapon, weapon-group/axes]
     settable-values: [size, uses]

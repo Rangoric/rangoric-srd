@@ -15,6 +15,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/double, weapon-group/monk]
 cards:
   - id: quarterstaff
+    base: breaks-as-two-handed-hafted
     name: "Quarterstaff"
     tags: [item, weapon, held, simple, two-handed, melee, double, monk, weapon-group/double, weapon-group/monk]
     uses: 2

@@ -16,6 +16,7 @@ pi-review: 2026-11-21
 tags: [item, weapon-group/close]
 cards:
   - id: madu-steel
+    base: breaks-as-light-steel-shield
     name: "Madu, Steel"
     tags: [item, weapon, held, exotic, light-weapon, melee, performance-weapon, weapon-group/close]
     settable-values: [size, uses]

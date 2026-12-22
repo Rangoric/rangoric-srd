@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/double, weapon-group/hammers]
 cards:
   - id: spike-staff
+    base: breaks-as-two-handed-hafted
     name: "Spike Staff"
     tags: [item, weapon, held, simple, two-handed, melee, double, weapon-group/double, weapon-group/hammers]
     uses: 2

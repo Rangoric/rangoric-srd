@@ -15,6 +15,7 @@ pi-review: scanned 2026-10-15
 tags: [item, weapon-group/heavy-blades]
 cards:
   - id: bastard-sword
+    base: breaks-as-one-handed-blade
     name: "Bastard Sword"
     tags: [item, weapon, held, melee, exotic-strength-13, weapon-group/heavy-blades]
     settable-values: [size, uses]

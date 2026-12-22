@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/spears]
 cards:
   - id: dwarven-charge-breaker-pike
+    base: breaks-as-two-handed-hafted
     name: "Dwarven Charge Breaker Pike"
     tags: [item, weapon, held, exotic, two-handed, melee, reach, weapon-familiarity/dwarven, weapon-group/spears]
     uses: 2

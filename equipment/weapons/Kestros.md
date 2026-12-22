@@ -17,6 +17,7 @@ pi-review: 2026-11-21
 tags: [item, weapon-group/thrown]
 cards:
   - id: kestros
+    base: breaks-as-projectile-weapon
     name: "Kestros"
     tags: [item, weapon, held, exotic, ranged, projectile, weapon-familiarity/halfling, weapon-group/thrown]
     settable-values: [size]

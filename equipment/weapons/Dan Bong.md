@@ -16,6 +16,7 @@ pi-review: 2026-11-23
 tags: [item, weapon-group/close, weapon-group/monk, weapon-group/thrown, eastern]
 cards:
   - id: dan-bong
+    base: breaks-as-light-hafted
     name: "Dan Bong"
     tags: [item, weapon, held, exotic, light-weapon, blocking, monk, weapon-group/close, weapon-group/monk, weapon-group/thrown]
     settable-values: [size, uses]

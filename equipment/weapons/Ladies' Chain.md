@@ -15,6 +15,7 @@ pi-review: 2026-11-11
 tags: [item, weapon-group/flails]
 cards:
   - id: ladies-chain
+    base: breaks-as-light-metal-hafted
     name: "Ladies' Chain"
     tags: [item, weapon, held, simple, light-weapon, melee, unarmed, weapon-group/flails]
     settable-values: [size, uses]

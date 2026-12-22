@@ -16,6 +16,7 @@ pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/flails]
 cards:
   - id: double-flying-claw
+    base: breaks-as-rope-weapon
     name: "Double Flying Claw"
     tags: [item, weapon, held, exotic, one-handed, melee, disarm, trip, double, weapon-group/flails]
     settable-values: [size, uses]
