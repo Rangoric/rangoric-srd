@@ -34,6 +34,7 @@ cards:
         minimum: 1
   - id: dhampir-fangs-weapon
     name: "Fangs"
+    counts-as: bite
     tags: [weapon, melee, light-weapon, natural-weapon, weapon-group/natural]
     size-query: query-size-steps
     die-count: 1
@@ -45,7 +46,7 @@ cards:
       - on: Proficient
         type: base
         magnitude: 1
-        for: self
+        for-tags: natural-weapon
 ---
 
 # Fangs

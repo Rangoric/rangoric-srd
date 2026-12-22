@@ -116,11 +116,10 @@ cards:
     tags: [attack-form]
     action-type: full
     action-tags: [starts-full-attack, natural-attack]
-    effects:
-      - on: Beside Weapons
-        type: base
-        magnitude: 1
-        for: self
+    on: Beside Weapons
+    type: base
+    magnitude: 1
+    for: self
     actor-prerequisites:
       - query: query-card-by-id
         query-params:
@@ -140,11 +139,10 @@ cards:
   - id: natural-attacks-only
     name: "Attacking with Natural Weapons"
     tags: [buff, unique]
-    effects:
-      - on: Attack Barred
-        type: base
-        magnitude: 1
-        for-query: query-weapon-barred-by-natural-attacks
+    on: Attack Barred
+    type: base
+    magnitude: 1
+    for-query: query-weapon-barred-by-natural-attacks
     scalars:
       - id: duration-remaining
     each-round:

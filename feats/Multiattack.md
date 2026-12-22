@@ -12,11 +12,10 @@ cards:
       - query: query-natural-attacks
         minimum: 3
         as-of: levels
-    effects:
-      - on: Attack
-        type: untyped
-        magnitude: 3
-        for-query: query-weapon-natural-secondary
+    on: Attack
+    type: untyped
+    magnitude: 3
+    for-query: query-weapon-natural-secondary
   - id: query-multiattack
     name: "Has Multiattack"
     tags: [query]
