@@ -303,6 +303,11 @@ Slots are tags, not decks: a deck's `capacity` may be a list of rows, each a `ta
       capacity:
         - tag: item
           value: unlimited
+    - id: destroyed # an item at 0 hit points goes here
+      name: "Destroyed"
+      capacity:
+        - tag: item
+          value: unlimited
 - id: greatsword
   tags: [item, weapon, held]
   uses: 2
