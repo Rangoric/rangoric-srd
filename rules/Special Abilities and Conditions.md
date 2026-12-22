@@ -785,6 +785,8 @@ A creature with resistance to energy has the ability (usually extraordinary) to 
 
 Each resistance ability is defined by what energy type it resists and how many points of damage are resisted. It doesn’t matter whether the damage has a mundane or magical source.
 
+The energy types are acid, cold, electricity, fire and sonic. A feature can also name positive or negative energy, and resistance to it works the same way. A feature that lets you choose an energy type offers only the five, unless it says otherwise.
+
 When resistance completely negates the damage from an energy attack, the attack does not disrupt a spell. This resistance does not stack with the resistance that a spell might provide.
 
 #### Scent

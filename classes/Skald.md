@@ -1852,7 +1852,7 @@ When starting an inspired rage, the skald chooses which rage powers (if any) to 
 
 If a rage power requires another rage power (such as [[rangoric-srd/class-options/rage-powers/Disruptive (Rage Power)|disruptive]], which requires [[rangoric-srd/class-options/rage-powers/Superstition (Rage Power)|superstition]]), the skald cannot grant that rage power to allies unless he can also grant that power's prerequisite. He may add multiple rage powers to an inspired rage at the same time using this ability (such as granting superstition and disruptive simultaneously).
 
-If a rage power can only be used a certain number of times per day or per rage (such as [[rangoric-srd/class-options/rage-powers/Renewed Vigor (Rage Power)|renewed vigor]]), each ally affected by the inspired rage song is subject to that limit (with once per rage abilities limited to once per inspired rage).
+If a rage power can only be used a certain number of times per day or per rage (such as [[rangoric-srd/class-options/rage-powers/Strength Surge (Rage Power)|strength surge]]), each ally affected by the inspired rage song is subject to that limit (with once per rage abilities limited to once per inspired rage).
 
 If the skald has rage powers from another source, he (but not his allies) can use those rage powers during an inspired rage. He cannot select a duplicate rage power, unless that rage power can be taken multiple times.
 
