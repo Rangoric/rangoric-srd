@@ -86,6 +86,16 @@ cards:
         best-of: [base]
       - at-least: 0
       - at-most: 1
+  - id: query-armor-worn-cards # the suit worn, for what lands on it
+    name: "Armor Worn"
+    tags: [query]
+    find:
+      - cards-by-tags: armor
+  - id: query-shields-wielded-cards # each shield wielded, for what lands on one
+    name: "Shields Wielded"
+    tags: [query]
+    find:
+      - cards-by-tags: shield
   - id: query-armor-nonproficient
     name: "Nonproficient with Armor"
     tags: [query]
