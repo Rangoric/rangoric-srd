@@ -10,4 +10,4 @@ home: ["[[rangoric-srd/combat/Combat Initiative and Attacks of Opportunity|Comba
 
 # attack-of-opportunity
 
-An action the game makes once it has decided an attack of opportunity is provoked, never one a character takes on a turn (the Attack of Opportunity).
+An action the game makes once it has decided an attack of opportunity is provoked, never one a character takes on a turn (the Attack of Opportunity). The attacks it makes carry the word too, so an effect's `for-tags` may name it (Defended Movement).

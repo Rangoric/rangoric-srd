@@ -60,7 +60,8 @@ cards:
     name: "Attacks of Opportunity"
     tags: [query]
     steps:
-      - add: 1 # Combat Reflexes adds its Dexterity modifier here (#1296)
+      - add: 1
+      - add-query: query-combat-reflexes-attacks-of-opportunity
 ---
 
 ## Combat
