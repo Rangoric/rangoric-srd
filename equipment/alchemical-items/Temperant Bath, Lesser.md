@@ -45,7 +45,7 @@ The temperant bath takes its time in altering the composition and strength of an
 
 _Temperant Bath, Pliant_: These baths increase the tensile and material strength of the item without sacrificing its flexibility or extremely light weight. These baths can only be set to temper wood/plant matter, leather/animal matter, or metals. Bone or stone items have little or no flexibility and thus this type of bath is never made for them. Ultimately, this allows the creation of steel-strength wooden bows, leather armor as hard as steel, etc.
 
-_Temperant Bath, Resistant_: These baths—which can be made for any of the five types—add damage resistance to the materials. Any and all items subjected to this lesser bath can ignore the first 4 points of damage each round inflicted by acids, cold, electricity, and fire. These benefits extend to the wearer if armor or clothing is what’s being tempered.
+_Temperant Bath, Resistant_: These baths—which can be made for any of the five types—add energy resistance to the materials. Any and all items subjected to this lesser bath can ignore the first 4 points of damage each round inflicted by acids, cold, electricity, and fire. These benefits extend to the wearer if armor or clothing is what’s being tempered.
 
 **Table: Temperant Baths**
 

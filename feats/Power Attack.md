@@ -1,7 +1,7 @@
 ---
 srd-type: "feat"
 section: "Feats"
-prerequisites: "Str 13."
+prerequisites: "Str 13, base attack bonus +1."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
@@ -20,8 +20,8 @@ cards:
 
 # Power Attack
 
-**Prerequisite**: Str 13.
+**Prerequisites**: Str 13, base attack bonus +1.
 
-**Benefit**: On your action, before making attack rolls for a round, you may choose to subtract a number from all melee attack rolls and add the same number to all melee damage rolls. This number may not exceed your base attack bonus. The penalty on attacks and bonus on damage apply until your next turn.
+**Benefit**: When you make an attack or a full attack with a melee weapon, you can take a penalty on melee attack rolls and combat maneuver checks and gain twice that number as a bonus on melee damage rolls. The most you can choose is 1, plus 1 more for every 4 points of base attack bonus (2 at +4, 3 at +8, and so on). You choose the number when you declare the attack, and the effects last until your next turn.
 
-**Special**: If you attack with a two-handed weapon, or with a one-handed weapon wielded in two hands, instead add twice the number subtracted from your attack rolls. You can’t add the bonus from Power Attack to the damage dealt with a light weapon (except with unarmed strikes or natural weapon attacks), even though the penalty on attack rolls still applies. (Normally, you treat a double weapon as a one-handed weapon and a light weapon. If you choose to use a double weapon like a two-handed weapon, attacking with only one end of it in a round, you treat it as a two-handed weapon.)
+**Special**: With a two-handed weapon, or a one-handed weapon wielded in two hands, the damage bonus is three times the number instead. You can’t add the bonus from Power Attack to the damage dealt with a light weapon (except with unarmed strikes or natural weapon attacks), even though the penalty on attack rolls still applies. (Normally, you treat a double weapon as a one-handed weapon and a light weapon. If you choose to use a double weapon like a two-handed weapon, attacking with only one end of it in a round, you treat it as a two-handed weapon.)
