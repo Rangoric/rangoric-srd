@@ -93,6 +93,7 @@ cards:
         hands-query: query-weapon-hands
         nonlethal-query: query-weapon-nonlethal
     recoil:
+      - remove-card: shifter-claws-extending # her first natural attack ends the time to turn a claw
       - add-card: natural-attacks-only
         deck: buffs
         prerequisites:

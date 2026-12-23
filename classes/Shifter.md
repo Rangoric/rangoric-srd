@@ -419,7 +419,7 @@ cards:
       - id: actions
         name: "Actions"
         cards: [shifter-retract-claws]
-  - id: shifter-claws-extending # this turn she extended them: the time to make one or two alternate natural attacks
+  - id: shifter-claws-extending # the time to make one or two alternate natural attacks: from extending her claws to her first natural attack, or her turn's end
     name: "Extending Claws"
     tags: [buff, unique]
     scalars:
