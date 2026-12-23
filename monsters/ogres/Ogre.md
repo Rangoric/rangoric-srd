@@ -40,6 +40,10 @@ cards:
         cards:
           - id: ogre-character-level-1
             base: character-level-1
+            name: "Character Level 1 (Ogre)"
+            prerequisites: # or a character with an ancestry could take this card and its Ogre 1
+              - query: query-ancestries
+                maximum: 0
             decks:
               - id: character-level-slot
                 cards: [ogre-level-1]
@@ -47,11 +51,13 @@ cards:
                 cards: [iron-will]
           - id: ogre-character-level-2
             base: character-level-2
+            name: "Character Level 2 (Ogre)"
             decks:
               - id: character-level-slot
                 cards: [ogre-level-2]
           - id: ogre-character-level-3
             base: character-level-3
+            name: "Character Level 3 (Ogre)"
             decks:
               - id: character-level-slot
                 cards: [ogre-level-3]
@@ -59,6 +65,7 @@ cards:
                 cards: [toughness]
           - id: ogre-character-level-4
             base: character-level-4
+            name: "Character Level 4 (Ogre)"
             decks:
               - id: character-level-slot
                 cards: [ogre-level-4]
@@ -66,21 +73,27 @@ cards:
         cards:
           - id: ogre-strength
             base: strength
+            name: "Strength (Ogre)"
             magnitude: 17
           - id: ogre-dexterity
             base: dexterity
+            name: "Dexterity (Ogre)"
             magnitude: 8
           - id: ogre-constitution
             base: constitution
+            name: "Constitution (Ogre)"
             magnitude: 13
           - id: ogre-intelligence
             base: intelligence
+            name: "Intelligence (Ogre)"
             magnitude: 8
           - id: ogre-wisdom
             base: wisdom
+            name: "Wisdom (Ogre)"
             magnitude: 10
           - id: ogre-charisma
             base: charisma
+            name: "Charisma (Ogre)"
             magnitude: 9
 ---
 

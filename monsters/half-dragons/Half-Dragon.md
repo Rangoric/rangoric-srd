@@ -110,7 +110,7 @@ cards:
       - add: 1
       - add-value: Half-Dragon Breath Weapon Uses
         sum-of: [untyped]
-  - id: query-half-dragon-breath-weapon-attack # 1/2 ancestry Hit Dice + Con modifier; no ancestry Hit Dice are carded yet, so a PC ancestry's 0
+  - id: query-half-dragon-breath-weapon-attack # 1/2 ancestry Hit Dice + Con modifier; only Constitution is added yet: a PC ancestry has 0 Hit Dice, and the ogre's (monster-level) aren't counted
     name: "Breath Weapon Attack"
     tags: [query]
     steps:
