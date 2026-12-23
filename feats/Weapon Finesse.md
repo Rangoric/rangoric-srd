@@ -50,6 +50,13 @@ cards:
       - count-subject-tags: light-weapon
       - count-subject-tags: finesse
       - at-most: 1
+  - id: query-weapon-finesse-gain # what Weapon Finesse adds to an attack over Strength: below 0, she attacks with Strength
+    name: "Gain from Weapon Finesse"
+    tags: [query]
+    steps:
+      - add-query: query-dexterity-modifier
+      - subtract-query: query-strength-modifier
+      - add-query: query-weapon-finesse-shield-penalty
 ---
 
 # Weapon Finesse

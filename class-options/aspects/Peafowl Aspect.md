@@ -10,6 +10,10 @@ cards:
   - id: peafowl-aspect
     name: "Peafowl Aspect"
     tags: [option-type/aspect, unique]
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [shifter-alternate-bite, shifter-alternate-tail-slap]
 ---
 
 # Peafowl Aspect

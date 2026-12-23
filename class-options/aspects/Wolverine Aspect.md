@@ -10,6 +10,10 @@ cards:
   - id: wolverine-aspect
     name: "Wolverine Aspect"
     tags: [option-type/aspect, unique]
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [shifter-alternate-bite]
 ---
 
 # Wolverine Aspect

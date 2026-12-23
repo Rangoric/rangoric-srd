@@ -10,6 +10,10 @@ cards:
   - id: monkey-aspect
     name: "Monkey Aspect"
     tags: [option-type/aspect, unique]
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [shifter-alternate-bite]
 ---
 
 # Monkey Aspect

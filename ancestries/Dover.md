@@ -94,6 +94,11 @@ cards:
   - id: dover-natural-weapon
     name: "Natural Weapon"
     tags: [ancestry-slot/dover-natural-weapon]
+    effects:
+      - on: Base Damage # an aspect's bite in this one's place keeps these dice when they are better
+        die-count: 1
+        die-sides: 6
+        for-tags: [shifter-alternate, natural-weapon/bite]
     decks:
       - id: natural-weapons
         name: "Natural Weapons"

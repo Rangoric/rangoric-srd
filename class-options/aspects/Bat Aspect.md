@@ -10,6 +10,10 @@ cards:
   - id: bat-aspect
     name: "Bat Aspect"
     tags: [option-type/aspect, unique]
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [shifter-alternate-bite, shifter-alternate-wing]
 ---
 
 # Bat Aspect

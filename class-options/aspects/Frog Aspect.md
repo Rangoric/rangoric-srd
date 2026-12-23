@@ -10,6 +10,10 @@ cards:
   - id: frog-aspect
     name: "Frog Aspect"
     tags: [option-type/aspect, unique]
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [shifter-alternate-bite]
 ---
 
 # Frog Aspect

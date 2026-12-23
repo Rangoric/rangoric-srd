@@ -27,6 +27,17 @@ cards:
   - id: bloodrager-draconic-bloodline-claws
     name: "Claws"
     tags: [bloodrager-bloodline-power/1]
+    decks:
+      - id: natural-weapons
+        name: "Natural Weapons"
+        cards: [bloodrager-claw, bloodrager-claw-second]
+    effects:
+      - on: Base Damage
+        die-count: 1
+        die-sides: 8
+        for-tags: bloodrager-claw
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 8
   - id: bloodrager-draconic-bloodline-draconic-resistance
     name: "Draconic Resistance"
     tags: [bloodrager-bloodline-power/4]
@@ -154,6 +165,14 @@ cards:
     name: "Energy Type (Acid)"
     tags: [abstract]
     effects:
+      - on: Damage # the claws
+        type: untyped
+        die-count: 1
+        die-sides: 6
+        damage-types: acid
+        for-tags: bloodrager-claw
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 12
       - on: acid
         type: resistance
         magnitude: 5
@@ -176,6 +195,14 @@ cards:
     name: "Energy Type (Cold)"
     tags: [abstract]
     effects:
+      - on: Damage # the claws
+        type: untyped
+        die-count: 1
+        die-sides: 6
+        damage-types: cold
+        for-tags: bloodrager-claw
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 12
       - on: cold
         type: resistance
         magnitude: 5
@@ -198,6 +225,14 @@ cards:
     name: "Energy Type (Electricity)"
     tags: [abstract]
     effects:
+      - on: Damage # the claws
+        type: untyped
+        die-count: 1
+        die-sides: 6
+        damage-types: electricity
+        for-tags: bloodrager-claw
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 12
       - on: electricity
         type: resistance
         magnitude: 5
@@ -220,6 +255,14 @@ cards:
     name: "Energy Type (Fire)"
     tags: [abstract]
     effects:
+      - on: Damage # the claws
+        type: untyped
+        die-count: 1
+        die-sides: 6
+        damage-types: fire
+        for-tags: bloodrager-claw
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 12
       - on: fire
         type: resistance
         magnitude: 5

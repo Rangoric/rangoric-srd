@@ -20,4 +20,7 @@ A natural weapon, such as a claw or bite ([[rangoric-srd/monsters/Monster Types,
 - `natural-weapon/wing`
 - `natural-weapon/pincers`
 - `natural-weapon/tail-slap`
+- `natural-weapon/slam`
+- `natural-weapon/talon`
+- `natural-weapon/sting`
 - `natural-weapon/other`

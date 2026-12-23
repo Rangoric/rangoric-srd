@@ -10,6 +10,10 @@ cards:
   - id: bull-aspect
     name: "Bull Aspect"
     tags: [option-type/aspect, unique]
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [shifter-alternate-gore, shifter-alternate-hoof, shifter-alternate-slam]
 ---
 
 # Bull Aspect

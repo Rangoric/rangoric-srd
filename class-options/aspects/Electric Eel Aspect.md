@@ -10,6 +10,10 @@ cards:
   - id: electric-eel-aspect
     name: "Electric Eel Aspect"
     tags: [option-type/aspect, unique]
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [shifter-alternate-bite, shifter-alternate-tail-slap]
 ---
 
 # Electric Eel Aspect

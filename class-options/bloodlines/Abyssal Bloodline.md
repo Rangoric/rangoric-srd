@@ -26,7 +26,47 @@ cards:
     name: "Abyssal Bloodline Arcana"
   - id: abyssal-bloodline-claws
     name: "Claws"
-    tags: [sorcerer-bloodline-power/1]
+    tags: [sorcerer-bloodline-power/1, action]
+    action-type: free
+    actor-prerequisites:
+      - query: query-claws-chosen
+        maximum: 0
+    scalars:
+      - id: rounds-spent
+        max: query-bloodline-claw-rounds
+    recoil:
+      - add-card: abyssal-bloodline-claws-grown
+        deck: buffs
+      - spend: rounds-spent
+  - id: abyssal-bloodline-claws-grown
+    base: bloodline-claws-grown
+    name: "Claws (grown)"
+    effects:
+      - on: Base Damage
+        die-count: 1
+        die-sides: 6
+        for-tags: bloodline-claw
+        conditional-when-query: query-sorcerer-level
+        conditional-minimum: 7
+      - on: Damage # flaming
+        type: untyped
+        die-count: 1
+        die-sides: 6
+        damage-types: fire
+        for-tags: bloodline-claw
+        conditional-when-query: query-sorcerer-level
+        conditional-minimum: 11
+    each-round:
+      - spend: rounds-spent
+        of: abyssal-bloodline-claws
+    decks:
+      - id: actions
+        cards: [abyssal-bloodline-claws-end]
+  - id: abyssal-bloodline-claws-end
+    name: "Retract Claws"
+    tags: [action]
+    recoil:
+      - remove-card: abyssal-bloodline-claws-grown
   - id: abyssal-bloodline-demon-resistances
     name: "Demon Resistances"
     tags: [sorcerer-bloodline-power/3]

@@ -10,6 +10,10 @@ cards:
   - id: owl-aspect
     name: "Owl Aspect"
     tags: [option-type/aspect, unique]
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [shifter-alternate-bite, shifter-alternate-talon]
 ---
 
 # Owl Aspect

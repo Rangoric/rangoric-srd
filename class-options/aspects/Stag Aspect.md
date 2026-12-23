@@ -10,6 +10,10 @@ cards:
   - id: stag-aspect
     name: "Stag Aspect"
     tags: [option-type/aspect, unique]
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [shifter-alternate-gore, shifter-alternate-hoof]
 ---
 
 # Stag Aspect

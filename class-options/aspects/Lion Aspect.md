@@ -10,6 +10,10 @@ cards:
   - id: lion-aspect
     name: "Lion Aspect"
     tags: [option-type/aspect, unique]
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [shifter-alternate-bite]
 ---
 
 # Lion Aspect

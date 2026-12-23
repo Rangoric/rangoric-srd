@@ -10,6 +10,10 @@ cards:
   - id: lizard-aspect
     name: "Lizard Aspect"
     tags: [option-type/aspect, unique]
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [shifter-alternate-bite, shifter-alternate-tail-slap]
 ---
 
 # Lizard Aspect

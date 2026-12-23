@@ -86,6 +86,11 @@ cards:
   - id: knuk-natural-weapons
     name: "Natural Weapons"
     tags: [ancestry-slot/knuk-natural-weapons]
+    effects:
+      - on: Base Damage # an aspect's bite in this one's place keeps these dice when they are better
+        die-count: 1
+        die-sides: 6
+        for-tags: [shifter-alternate, natural-weapon/bite]
     decks:
       - id: natural-weapons
         name: "Natural Weapons"

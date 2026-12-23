@@ -10,6 +10,10 @@ cards:
   - id: snake-aspect
     name: "Snake Aspect"
     tags: [option-type/aspect, unique]
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [shifter-alternate-bite, shifter-alternate-tail-slap]
 ---
 
 # Snake Aspect

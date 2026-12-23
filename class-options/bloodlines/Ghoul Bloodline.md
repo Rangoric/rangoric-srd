@@ -26,7 +26,32 @@ cards:
     name: "Ghoul Bloodline Arcana"
   - id: ghoul-bloodline-ghoulish-claws
     name: "Ghoulish Claws"
-    tags: [sorcerer-bloodline-power/1]
+    tags: [sorcerer-bloodline-power/1, action]
+    action-type: free
+    actor-prerequisites:
+      - query: query-claws-chosen
+        maximum: 0
+    scalars:
+      - id: rounds-spent
+        max: query-bloodline-claw-rounds
+    recoil:
+      - add-card: ghoul-bloodline-ghoulish-claws-grown
+        deck: buffs
+      - spend: rounds-spent
+  - id: ghoul-bloodline-ghoulish-claws-grown
+    base: bloodline-claws-grown
+    name: "Ghoulish Claws (grown)"
+    each-round:
+      - spend: rounds-spent
+        of: ghoul-bloodline-ghoulish-claws
+    decks:
+      - id: actions
+        cards: [ghoul-bloodline-ghoulish-claws-end]
+  - id: ghoul-bloodline-ghoulish-claws-end
+    name: "Retract Ghoulish Claws"
+    tags: [action]
+    recoil:
+      - remove-card: ghoul-bloodline-ghoulish-claws-grown
   - id: ghoul-bloodline-leathery-skin
     name: "Leathery Skin"
     tags: [sorcerer-bloodline-power/3]

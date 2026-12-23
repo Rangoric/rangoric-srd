@@ -40,6 +40,7 @@ cards:
     die-count: 1
     die-sides: 6
     damage-types: [bludgeoning, piercing, slashing]
+    applies-when-query: query-own-bite-kept # one mouth: an aspect's bite takes this one's place
   - id: gore
     base: natural-weapon
     name: "Gore"
@@ -47,6 +48,7 @@ cards:
     die-count: 1
     die-sides: 6
     damage-types: [piercing]
+    applies-when-query: query-own-gore-kept # one set of horns: an aspect's gore takes this one's place
   - id: claw
     base: natural-weapon
     name: "Claw"
@@ -61,6 +63,7 @@ cards:
         for: self
         conditional-when-query: query-hands-full
         conditional-minimum: 2
+    applies-when-query: query-claws-not-grown # claws a feature grows on the hands take these ones' place
   - id: claw-second
     base: claw
     name: "Claw (second)"
@@ -90,6 +93,7 @@ cards:
         hands-query: query-weapon-hands
         nonlethal-query: query-weapon-nonlethal
     recoil:
+      - remove-card: shifter-claws-extending # her first natural attack ends the time to turn a claw
       - add-card: natural-attacks-only
         deck: buffs
         prerequisites:
@@ -261,6 +265,40 @@ cards:
       - at-most: 1
       - multiply-query: query-weapon-natural
       - subtract-query: query-weapon-natural-secondary
+      - at-least: 0
+  - id: query-own-bite-kept
+    name: "Own Bite Kept"
+    tags: [query]
+    steps:
+      - add: 1
+      - subtract-query: query-shifter-alternate-out
+        query-params:
+          id: shifter-bite
+      - at-least: 0
+  - id: query-own-gore-kept
+    name: "Own Gore Kept"
+    tags: [query]
+    steps:
+      - add: 1
+      - subtract-query: query-shifter-alternate-out
+        query-params:
+          id: shifter-gore
+      - at-least: 0
+  - id: query-claws-chosen # 1 while a claw state she turned on is on: shifter claws, a sorcerer bloodline's
+    name: "Claws Grown by Choice"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: grown-claws
+      - subtract-query: query-shifter-claws-switched-off
+      - at-least: 0
+      - at-most: 1
+  - id: query-claws-not-grown
+    name: "No Grown Claws"
+    tags: [query]
+    steps:
+      - add: 1
+      - subtract-query: query-claws-chosen
+      - subtract-query: query-bloodrager-claws-out
       - at-least: 0
 ---
 
