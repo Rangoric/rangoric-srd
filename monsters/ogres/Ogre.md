@@ -125,7 +125,7 @@ Their inherent bent toward chaos combines with their size and strength to make o
 
 Marginally more intelligent than his brutish fellows, an ogre barbarian is slightly more likely to enter a fair fight, but in general prefers the brutish tactics common to all its kind.
 
-Rage (Ex): Twice per day, an ogre barbarian can enter a state of fierce rage that last for 9 rounds. The following changes are in effect as long as he rages: AC 17 (touch 8, flat-footed 17); hp 95; Atk +18/+13 melee (2d6+16, +1 greatclub); SV Fort +14, Will +4; Str 30, Con 22; Athletics +15, Athletics +16. At the end of his rage, the ogre barbarian is fatigued for the duration of the encounter.
+Rage (Ex): Twice per day, an ogre barbarian can enter a state of fierce rage that lasts for 9 rounds. The following changes are in effect as long as he rages: AC 17 (touch 8, flat-footed 17); hp 95; Atk +18/+13 melee (2d6+16, +1 greatclub); SV Fort +14, Will +4; Str 30, Con 22; Athletics +15, Athletics +16. At the end of his rage, the ogre barbarian is fatigued for the duration of the encounter.
 
 Trap Sense (Ex): An ogre barbarian has a +1 bonus on Reflex Defense made to avoid traps. He also has a +1 bonus to his AC against attacks by traps.
 
@@ -147,4 +147,4 @@ Ogres sometimes interbreed with other giants; the result is a [[rangoric-srd/mon
 
 ### Ogres as Characters
 
-Ogre characters use the [[rangoric-srd/ancestries/Ogre|ogre]] ancestry, which has their ancestry traits and level adjustment.
+Ogre characters take the [[rangoric-srd/ancestries/Ogre|Ogre]] class levels, which give their Hit Dice, traits and level adjustment.
