@@ -9,6 +9,12 @@ weight: "1 lb."
 status: draft
 pi-review: 2026-11-22
 tags: [item]
+cards:
+  - id: compact-spellbook
+    base: spellbook
+    name: "Compact Spellbook"
+    weight: 10
+    cost: 5000
 ---
 
 # Compact Spellbook

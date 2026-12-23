@@ -7,6 +7,21 @@ weight: "3 lb."
 status: draft
 pi-review: 2026-11-23
 tags: [item]
+cards:
+  - id: spellbook # what every spellbook shares
+    name: "Spellbook"
+    tags: [item, gear, abstract]
+    decks:
+      - id: recorded-spells
+        name: "Recorded Spells"
+        capacity:
+          - tag: spell
+            value: unlimited
+  - id: spellbook-wizards
+    base: spellbook
+    name: "Spellbook, Wizard's"
+    weight: 30
+    cost: 1500
 ---
 
 # Spellbook, Wizard's

@@ -7,6 +7,12 @@ weight: "1 lb."
 status: draft
 pi-review: 2026-11-23
 tags: [item]
+cards:
+  - id: traveling-spellbook
+    base: spellbook
+    name: "Traveling Spellbook"
+    weight: 10
+    cost: 1000
 ---
 
 # Traveling Spellbook

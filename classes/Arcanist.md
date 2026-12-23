@@ -816,6 +816,10 @@ cards:
     name: "Consume Spells"
   - id: arcanist-spellbooks
     name: "Spellbooks"
+    decks:
+      - id: recorded-spells # prepared from memory, with no spellbook at hand
+        name: "From Memory"
+        cards: [spell-read-magic]
   - id: arcanist-magical-supremacy
     name: "Magical Supremacy"
   - id: arcanist-spells-0
@@ -826,6 +830,8 @@ cards:
         name: "Prepared (0)"
         capacity:
           - tag: spell-level/sorcerer-wizard-0
+            from-query: query-spellbooks-at-hand
+            from-deck: recorded-spells
             value: query-spells-known
             query-params:
               spells-known: Arcanist Spells Prepared (0)
@@ -850,6 +856,8 @@ cards:
         name: "Prepared (1st)"
         capacity:
           - tag: spell-level/sorcerer-wizard-1
+            from-query: query-spellbooks-at-hand
+            from-deck: recorded-spells
             value: query-spells-known
             query-params:
               spells-known: Arcanist Spells Prepared (1st)
@@ -887,6 +895,8 @@ cards:
         name: "Prepared (2nd)"
         capacity:
           - tag: spell-level/sorcerer-wizard-2
+            from-query: query-spellbooks-at-hand
+            from-deck: recorded-spells
             value: query-spells-known
             query-params:
               spells-known: Arcanist Spells Prepared (2nd)
@@ -926,6 +936,8 @@ cards:
         name: "Prepared (3rd)"
         capacity:
           - tag: spell-level/sorcerer-wizard-3
+            from-query: query-spellbooks-at-hand
+            from-deck: recorded-spells
             value: query-spells-known
             query-params:
               spells-known: Arcanist Spells Prepared (3rd)
@@ -967,6 +979,8 @@ cards:
         name: "Prepared (4th)"
         capacity:
           - tag: spell-level/sorcerer-wizard-4
+            from-query: query-spellbooks-at-hand
+            from-deck: recorded-spells
             value: query-spells-known
             query-params:
               spells-known: Arcanist Spells Prepared (4th)
@@ -1010,6 +1024,8 @@ cards:
         name: "Prepared (5th)"
         capacity:
           - tag: spell-level/sorcerer-wizard-5
+            from-query: query-spellbooks-at-hand
+            from-deck: recorded-spells
             value: query-spells-known
             query-params:
               spells-known: Arcanist Spells Prepared (5th)
@@ -1055,6 +1071,8 @@ cards:
         name: "Prepared (6th)"
         capacity:
           - tag: spell-level/sorcerer-wizard-6
+            from-query: query-spellbooks-at-hand
+            from-deck: recorded-spells
             value: query-spells-known
             query-params:
               spells-known: Arcanist Spells Prepared (6th)
@@ -1102,6 +1120,8 @@ cards:
         name: "Prepared (7th)"
         capacity:
           - tag: spell-level/sorcerer-wizard-7
+            from-query: query-spellbooks-at-hand
+            from-deck: recorded-spells
             value: query-spells-known
             query-params:
               spells-known: Arcanist Spells Prepared (7th)
@@ -1151,6 +1171,8 @@ cards:
         name: "Prepared (8th)"
         capacity:
           - tag: spell-level/sorcerer-wizard-8
+            from-query: query-spellbooks-at-hand
+            from-deck: recorded-spells
             value: query-spells-known
             query-params:
               spells-known: Arcanist Spells Prepared (8th)
@@ -1202,6 +1224,8 @@ cards:
         name: "Prepared (9th)"
         capacity:
           - tag: spell-level/sorcerer-wizard-9
+            from-query: query-spellbooks-at-hand
+            from-deck: recorded-spells
             value: query-spells-known
             query-params:
               spells-known: Arcanist Spells Prepared (9th)

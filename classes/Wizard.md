@@ -729,6 +729,10 @@ cards:
     name: "Cantrips"
   - id: wizard-spellbooks
     name: "Spellbooks"
+    decks:
+      - id: recorded-spells # prepared from memory, with no spellbook at hand
+        name: "From Memory"
+        cards: [spell-read-magic]
   - id: arcane-bond-familiar
     name: "Arcane Bond (Familiar)"
     tags: [arcane-bond, familiar]
@@ -969,6 +973,8 @@ cards:
         name: "Prepared (0)"
         capacity:
           - tag: spell-level/sorcerer-wizard-0
+            from-query: query-spellbooks-at-hand
+            from-deck: recorded-spells
             value: query-spells-per-day
             query-params:
               class: spellcasting/wizard
@@ -997,6 +1003,8 @@ cards:
         name: "Prepared (1st)"
         capacity:
           - tag: [spell-level/sorcerer-wizard-0, spell-level/sorcerer-wizard-1]
+            from-query: query-spellbooks-at-hand
+            from-deck: recorded-spells
             value: query-spells-per-day
             query-params:
               class: spellcasting/wizard
@@ -1030,6 +1038,8 @@ cards:
         name: "Prepared (2nd)"
         capacity:
           - tag: [spell-level/sorcerer-wizard-0, spell-level/sorcerer-wizard-1, spell-level/sorcerer-wizard-2]
+            from-query: query-spellbooks-at-hand
+            from-deck: recorded-spells
             value: query-spells-per-day
             query-params:
               class: spellcasting/wizard
@@ -1065,6 +1075,8 @@ cards:
         name: "Prepared (3rd)"
         capacity:
           - tag: [spell-level/sorcerer-wizard-0, spell-level/sorcerer-wizard-1, spell-level/sorcerer-wizard-2, spell-level/sorcerer-wizard-3]
+            from-query: query-spellbooks-at-hand
+            from-deck: recorded-spells
             value: query-spells-per-day
             query-params:
               class: spellcasting/wizard
@@ -1102,6 +1114,8 @@ cards:
         name: "Prepared (4th)"
         capacity:
           - tag: [spell-level/sorcerer-wizard-0, spell-level/sorcerer-wizard-1, spell-level/sorcerer-wizard-2, spell-level/sorcerer-wizard-3, spell-level/sorcerer-wizard-4]
+            from-query: query-spellbooks-at-hand
+            from-deck: recorded-spells
             value: query-spells-per-day
             query-params:
               class: spellcasting/wizard
@@ -1141,6 +1155,8 @@ cards:
         name: "Prepared (5th)"
         capacity:
           - tag: [spell-level/sorcerer-wizard-0, spell-level/sorcerer-wizard-1, spell-level/sorcerer-wizard-2, spell-level/sorcerer-wizard-3, spell-level/sorcerer-wizard-4, spell-level/sorcerer-wizard-5]
+            from-query: query-spellbooks-at-hand
+            from-deck: recorded-spells
             value: query-spells-per-day
             query-params:
               class: spellcasting/wizard
@@ -1182,6 +1198,8 @@ cards:
         name: "Prepared (6th)"
         capacity:
           - tag: [spell-level/sorcerer-wizard-0, spell-level/sorcerer-wizard-1, spell-level/sorcerer-wizard-2, spell-level/sorcerer-wizard-3, spell-level/sorcerer-wizard-4, spell-level/sorcerer-wizard-5, spell-level/sorcerer-wizard-6]
+            from-query: query-spellbooks-at-hand
+            from-deck: recorded-spells
             value: query-spells-per-day
             query-params:
               class: spellcasting/wizard
@@ -1225,6 +1243,8 @@ cards:
         name: "Prepared (7th)"
         capacity:
           - tag: [spell-level/sorcerer-wizard-0, spell-level/sorcerer-wizard-1, spell-level/sorcerer-wizard-2, spell-level/sorcerer-wizard-3, spell-level/sorcerer-wizard-4, spell-level/sorcerer-wizard-5, spell-level/sorcerer-wizard-6, spell-level/sorcerer-wizard-7]
+            from-query: query-spellbooks-at-hand
+            from-deck: recorded-spells
             value: query-spells-per-day
             query-params:
               class: spellcasting/wizard
@@ -1270,6 +1290,8 @@ cards:
         name: "Prepared (8th)"
         capacity:
           - tag: [spell-level/sorcerer-wizard-0, spell-level/sorcerer-wizard-1, spell-level/sorcerer-wizard-2, spell-level/sorcerer-wizard-3, spell-level/sorcerer-wizard-4, spell-level/sorcerer-wizard-5, spell-level/sorcerer-wizard-6, spell-level/sorcerer-wizard-7, spell-level/sorcerer-wizard-8]
+            from-query: query-spellbooks-at-hand
+            from-deck: recorded-spells
             value: query-spells-per-day
             query-params:
               class: spellcasting/wizard
@@ -1317,6 +1339,8 @@ cards:
         name: "Prepared (9th)"
         capacity:
           - tag: [spell-level/sorcerer-wizard-0, spell-level/sorcerer-wizard-1, spell-level/sorcerer-wizard-2, spell-level/sorcerer-wizard-3, spell-level/sorcerer-wizard-4, spell-level/sorcerer-wizard-5, spell-level/sorcerer-wizard-6, spell-level/sorcerer-wizard-7, spell-level/sorcerer-wizard-8, spell-level/sorcerer-wizard-9]
+            from-query: query-spellbooks-at-hand
+            from-deck: recorded-spells
             value: query-spells-per-day
             query-params:
               class: spellcasting/wizard
