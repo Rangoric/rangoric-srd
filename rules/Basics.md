@@ -22,7 +22,7 @@ cards:
         name: "Ancestry"
         capacity:
           - tag: ancestry
-            value: 1
+            value: query-ancestry-room # none beside monster levels
       - id: templates # inherited and acquired templates on the base creature (monsters/Improving Monsters, Templates)
         name: "Templates"
         capacity:

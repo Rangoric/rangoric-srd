@@ -3,14 +3,45 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+decks:
+  - id: ogre-features
+    name: "Ogre Features"
+    cards: [hit-die-d8, bab-medium, fortitude-good, reflex-poor, will-poor, skill-points-2]
 cards:
-  - id: ogre
+  - id: ogre-level-0 # the ogre's Hit Dice as class levels (monsters/Monsters as Ancestries); they take the place of an ancestry
     name: "Ogre"
-    tags: [ancestry]
-    size: large
+    tags: [class-level, class-level/ogre, level-slot, monster-level, abstract, unique]
+    decks: [ogre-features]
+  - id: ogre-level-1
+    base: ogre-level-0
+    name: "Ogre 1"
+    tags: [creature-type/humanoid]
     creature-type: humanoid
     creature-subtype: giant
+    prerequisites:
+      - query: query-ancestries # only a character with no ancestry
+        maximum: 0
+      - query: query-class-levels
+        query-params:
+          class: class-level/ogre
+        maximum: 0
+        as-of: levels
     effects:
+      - on: Strength
+        type: ancestry
+        magnitude: 2
+      - on: Constitution
+        type: ancestry
+        magnitude: 2
+      - on: Intelligence
+        type: ancestry
+        magnitude: -2
+      - on: Charisma
+        type: ancestry
+        magnitude: -2
+      - on: AC # natural armor is written as the total at each level: only the best counts
+        type: natural-armor
+        magnitude: 2
       - on: Bonus Language Option
         type: base
         magnitude: 1
@@ -32,75 +63,85 @@ cards:
         magnitude: 1
         for: language-terran
     decks:
-      - id: ancestry-traits
-        name: "Ancestry Traits"
-        capacity:
-          - tag: ancestry-slot/ogre-base-speed
-            value: 1
-          - tag: ancestry-slot/ogre-strength
-            value: 1
-          - tag: ancestry-slot/ogre-constitution
-            value: 1
-          - tag: ancestry-slot/ogre-intelligence
-            value: 1
-          - tag: ancestry-slot/ogre-charisma
-            value: 1
-          - tag: ancestry-slot/darkvision
-            value: 1
-          - tag: ancestry-slot/low-light-vision
-            value: 1
-          - tag: ancestry-slot/ogre-natural-armor
-            value: 1
-          - tag: ancestry-slot/ogre-reach
-            value: 1
-          - tag: ancestry-slot/ogre-languages
-            value: 1
-        cards: [ogre-base-speed, ogre-strength, ogre-constitution, ogre-intelligence, ogre-charisma, darkvision, low-light-vision, ogre-natural-armor, ogre-reach, ogre-languages]
+      - id: ogre-features
+        cards: [fortitude-good-bonus, ogre-base-speed, darkvision, low-light-vision, ogre-languages]
+      - id: ogre-class-skills
+        name: "Class Skills"
+        cards: [class-skill-athletics, class-skill-fieldcraft, class-skill-intimidation, class-skill-medicine, class-skill-perception]
+      - id: proficiencies
+        name: "Proficiencies"
+        cards: [simple-weapon-proficiency, martial-weapon-proficiency, armor-proficiency-light, armor-proficiency-medium, shield-proficiency]
+  - id: ogre-level-2
+    base: ogre-level-0
+    name: "Ogre 2"
+    size: large
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ogre
+        minimum: 1
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/ogre
+        maximum: 1
+        as-of: levels
+    effects:
+      - on: AC
+        type: natural-armor
+        magnitude: 3
+      - on: Reach
+        type: base
+        magnitude: 10
+  - id: ogre-level-3
+    base: ogre-level-0
+    name: "Ogre 3"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ogre
+        minimum: 2
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/ogre
+        maximum: 2
+        as-of: levels
+    effects:
+      - on: Strength
+        type: ancestry
+        magnitude: 2
+      - on: AC
+        type: natural-armor
+        magnitude: 4
+  - id: ogre-level-4
+    base: ogre-level-0
+    name: "Ogre 4"
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ogre
+        minimum: 3
+        as-of: levels
+      - query: query-class-levels
+        query-params:
+          class: class-level/ogre
+        maximum: 3
+        as-of: levels
+    effects:
+      - on: AC
+        type: natural-armor
+        magnitude: 5
+      - on: Level Adjustment # 4 Hit Dice against CR 3 (monsters/Monsters as Ancestries)
+        type: untyped
+        magnitude: -1
   - id: ogre-base-speed
-    name: "Base Speed 30 ft."
-    tags: [ancestry-slot/ogre-base-speed]
+    name: "Base Speed 40 ft."
     on: Speed
     type: base
-    magnitude: 30
-  - id: ogre-strength
-    name: "Ogre Strength +4"
-    tags: [ancestry-slot/ogre-strength]
-    on: Strength
-    type: ancestry
-    magnitude: 4
-  - id: ogre-constitution
-    name: "Ogre Constitution +2"
-    tags: [ancestry-slot/ogre-constitution]
-    on: Constitution
-    type: ancestry
-    magnitude: 2
-  - id: ogre-intelligence
-    name: "Ogre Intelligence -2"
-    tags: [ancestry-slot/ogre-intelligence]
-    on: Intelligence
-    type: ancestry
-    magnitude: -2
-  - id: ogre-charisma
-    name: "Ogre Charisma -2"
-    tags: [ancestry-slot/ogre-charisma]
-    on: Charisma
-    type: ancestry
-    magnitude: -2
-  - id: ogre-natural-armor
-    name: "Natural Armor"
-    tags: [ancestry-slot/ogre-natural-armor]
-    on: AC
-    type: natural-armor
-    magnitude: 3
-  - id: ogre-reach
-    name: "Reach"
-    tags: [ancestry-slot/ogre-reach]
-    on: Reach
-    type: base
-    magnitude: 10
+    magnitude: 40
   - id: ogre-languages
     name: "Languages"
-    tags: [ancestry-slot/ogre-languages]
     decks:
       - id: languages
         name: "Languages"
