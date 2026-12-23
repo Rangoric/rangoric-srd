@@ -799,6 +799,10 @@ cards:
     name: "Spell Combat"
   - id: magus-spellbooks
     name: "Spellbooks"
+    decks:
+      - id: recorded-spells # prepared from memory, with no spellbook at hand
+        name: "From Memory"
+        cards: [spell-read-magic]
   - id: magus-spellstrike
     name: "Spellstrike"
   - id: magus-spell-recall
@@ -879,6 +883,8 @@ cards:
         name: "Prepared (0)"
         capacity:
           - tag: spell-level/magus-0
+            from-query: query-spellbooks-at-hand
+            from-deck: recorded-spells
             value: query-spells-per-day
             query-params:
               class: spellcasting/magus
@@ -907,6 +913,8 @@ cards:
         name: "Prepared (1st)"
         capacity:
           - tag: [spell-level/magus-0, spell-level/magus-1]
+            from-query: query-spellbooks-at-hand
+            from-deck: recorded-spells
             value: query-spells-per-day
             query-params:
               class: spellcasting/magus
@@ -940,6 +948,8 @@ cards:
         name: "Prepared (2nd)"
         capacity:
           - tag: [spell-level/magus-0, spell-level/magus-1, spell-level/magus-2]
+            from-query: query-spellbooks-at-hand
+            from-deck: recorded-spells
             value: query-spells-per-day
             query-params:
               class: spellcasting/magus
@@ -975,6 +985,8 @@ cards:
         name: "Prepared (3rd)"
         capacity:
           - tag: [spell-level/magus-0, spell-level/magus-1, spell-level/magus-2, spell-level/magus-3]
+            from-query: query-spellbooks-at-hand
+            from-deck: recorded-spells
             value: query-spells-per-day
             query-params:
               class: spellcasting/magus
@@ -1012,6 +1024,8 @@ cards:
         name: "Prepared (4th)"
         capacity:
           - tag: [spell-level/magus-0, spell-level/magus-1, spell-level/magus-2, spell-level/magus-3, spell-level/magus-4]
+            from-query: query-spellbooks-at-hand
+            from-deck: recorded-spells
             value: query-spells-per-day
             query-params:
               class: spellcasting/magus
@@ -1051,6 +1065,8 @@ cards:
         name: "Prepared (5th)"
         capacity:
           - tag: [spell-level/magus-0, spell-level/magus-1, spell-level/magus-2, spell-level/magus-3, spell-level/magus-4, spell-level/magus-5]
+            from-query: query-spellbooks-at-hand
+            from-deck: recorded-spells
             value: query-spells-per-day
             query-params:
               class: spellcasting/magus
@@ -1092,6 +1108,8 @@ cards:
         name: "Prepared (6th)"
         capacity:
           - tag: [spell-level/magus-0, spell-level/magus-1, spell-level/magus-2, spell-level/magus-3, spell-level/magus-4, spell-level/magus-5, spell-level/magus-6]
+            from-query: query-spellbooks-at-hand
+            from-deck: recorded-spells
             value: query-spells-per-day
             query-params:
               class: spellcasting/magus

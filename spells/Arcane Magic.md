@@ -3,6 +3,17 @@ srd-type: "overview"
 section: "Spells"
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: query-spellbooks-at-hand # what a wizard, arcanist or magus prepares from: the spellbooks she wears or carries, never Dropped Items, and what each class prepares from memory
+    name: "Spellbooks at Hand"
+    tags: [query]
+    include-carried: true
+    find:
+      - cards-by-template: basic-equipment
+      - cards-by-template: inventory
+      - cards-by-template: wizard-spellbooks
+      - cards-by-template: arcanist-spellbooks
+      - cards-by-template: magus-spellbooks
 ---
 
 ## Magic Overview

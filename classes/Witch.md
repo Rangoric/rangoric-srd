@@ -743,6 +743,34 @@ cards:
   - id: witch-familiar
     name: "Witch's Familiar"
     tags: [familiar]
+    decks:
+      - id: witch-familiar-store # a new familiar: take the old card out and put a new one in
+        name: "Familiar"
+        cards: [witch-familiar-spells]
+  - id: witch-familiar-spells # what the familiar stores; switched off while the familiar is lost
+    name: "Stored Spells"
+    applies-when-query: query-witch-familiar-present
+    decks:
+      - id: stored-spells
+        name: "Stored Spells"
+        capacity:
+          - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2, spell-level/witch-3, spell-level/witch-4, spell-level/witch-5, spell-level/witch-6, spell-level/witch-7, spell-level/witch-8, spell-level/witch-9]
+            value: unlimited
+  - id: witch-familiar-lost # the host puts it on a witch whose familiar is dead, lost or dismissed, and takes it off when the familiar is raised or replaced
+    name: "Familiar Lost"
+    tags: [penalty, unique]
+  - id: query-witch-familiar-present # 0 while the familiar is lost
+    name: "Witch's Familiar Present"
+    tags: [query]
+    steps:
+      - count-cards-by-template: witch-familiar-lost
+      - multiply: -1
+      - add: 1
+  - id: query-witch-stored-spells # what a witch prepares from
+    name: "Witch's Stored Spells"
+    tags: [query]
+    find:
+      - cards-by-template: witch-familiar-spells
   - id: witch-spells-0
     name: "Witch Spells (0)"
     tags: [action]
@@ -751,6 +779,8 @@ cards:
         name: "Prepared (0)"
         capacity:
           - tag: spell-level/witch-0
+            from-query: query-witch-stored-spells
+            from-deck: stored-spells
             value: query-spells-per-day
             query-params:
               class: spellcasting/witch
@@ -779,6 +809,8 @@ cards:
         name: "Prepared (1st)"
         capacity:
           - tag: [spell-level/witch-0, spell-level/witch-1]
+            from-query: query-witch-stored-spells
+            from-deck: stored-spells
             value: query-spells-per-day
             query-params:
               class: spellcasting/witch
@@ -812,6 +844,8 @@ cards:
         name: "Prepared (2nd)"
         capacity:
           - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2]
+            from-query: query-witch-stored-spells
+            from-deck: stored-spells
             value: query-spells-per-day
             query-params:
               class: spellcasting/witch
@@ -847,6 +881,8 @@ cards:
         name: "Prepared (3rd)"
         capacity:
           - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2, spell-level/witch-3]
+            from-query: query-witch-stored-spells
+            from-deck: stored-spells
             value: query-spells-per-day
             query-params:
               class: spellcasting/witch
@@ -884,6 +920,8 @@ cards:
         name: "Prepared (4th)"
         capacity:
           - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2, spell-level/witch-3, spell-level/witch-4]
+            from-query: query-witch-stored-spells
+            from-deck: stored-spells
             value: query-spells-per-day
             query-params:
               class: spellcasting/witch
@@ -923,6 +961,8 @@ cards:
         name: "Prepared (5th)"
         capacity:
           - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2, spell-level/witch-3, spell-level/witch-4, spell-level/witch-5]
+            from-query: query-witch-stored-spells
+            from-deck: stored-spells
             value: query-spells-per-day
             query-params:
               class: spellcasting/witch
@@ -964,6 +1004,8 @@ cards:
         name: "Prepared (6th)"
         capacity:
           - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2, spell-level/witch-3, spell-level/witch-4, spell-level/witch-5, spell-level/witch-6]
+            from-query: query-witch-stored-spells
+            from-deck: stored-spells
             value: query-spells-per-day
             query-params:
               class: spellcasting/witch
@@ -1007,6 +1049,8 @@ cards:
         name: "Prepared (7th)"
         capacity:
           - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2, spell-level/witch-3, spell-level/witch-4, spell-level/witch-5, spell-level/witch-6, spell-level/witch-7]
+            from-query: query-witch-stored-spells
+            from-deck: stored-spells
             value: query-spells-per-day
             query-params:
               class: spellcasting/witch
@@ -1052,6 +1096,8 @@ cards:
         name: "Prepared (8th)"
         capacity:
           - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2, spell-level/witch-3, spell-level/witch-4, spell-level/witch-5, spell-level/witch-6, spell-level/witch-7, spell-level/witch-8]
+            from-query: query-witch-stored-spells
+            from-deck: stored-spells
             value: query-spells-per-day
             query-params:
               class: spellcasting/witch
@@ -1099,6 +1145,8 @@ cards:
         name: "Prepared (9th)"
         capacity:
           - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2, spell-level/witch-3, spell-level/witch-4, spell-level/witch-5, spell-level/witch-6, spell-level/witch-7, spell-level/witch-8, spell-level/witch-9]
+            from-query: query-witch-stored-spells
+            from-deck: stored-spells
             value: query-spells-per-day
             query-params:
               class: spellcasting/witch
