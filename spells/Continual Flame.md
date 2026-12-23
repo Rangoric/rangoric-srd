@@ -5,6 +5,7 @@ school: "Evocation"
 descriptor:
   - "Light"
 level:
+  - "Adept 3"
   - "Clr 3"
   - "Inq 3"
   - "Occ 2"
@@ -28,7 +29,7 @@ cards:
   - id: spell-continual-flame
     base: spell
     name: "Continual Flame"
-    tags: [spell-level/cleric-3, spell-level/inquisitor-3, spell-level/occultist-2, spell-level/psychic-3, spell-level/sorcerer-wizard-2, school/evocation, light]
+    tags: [spell-level/adept-3, spell-level/cleric-3, spell-level/inquisitor-3, spell-level/occultist-2, spell-level/psychic-3, spell-level/sorcerer-wizard-2, school/evocation, light]
     action-type: standard
 ---
 
@@ -36,7 +37,7 @@ cards:
 
 _Evocation \[Light\]_
 
-- **Level**: Clr 3, Inq 3, Occ 2, Psy 3, Sor/Wiz 2
+- **Level**: Adept 3, Clr 3, Inq 3, Occ 2, Psy 3, Sor/Wiz 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Touch

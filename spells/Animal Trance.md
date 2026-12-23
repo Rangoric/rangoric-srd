@@ -7,6 +7,7 @@ descriptor:
   - "Mind-Affecting"
   - "Sonic"
 level:
+  - "Adept 2"
   - "Brd 2"
   - "Drd 2"
   - "Hun 2"
@@ -30,7 +31,7 @@ cards:
   - id: spell-animal-trance
     base: spell
     name: "Animal Trance"
-    tags: [spell-level/bard-2, spell-level/druid-2, spell-level/hunter-2, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/skald-2, spell-level/totem-mage-2, school/enchantment, subschool/compulsion, mind-affecting, sonic]
+    tags: [spell-level/adept-2, spell-level/bard-2, spell-level/druid-2, spell-level/hunter-2, spell-level/mesmerist-2, spell-level/psychic-2, spell-level/skald-2, spell-level/totem-mage-2, school/enchantment, subschool/compulsion, mind-affecting, sonic]
     action-type: standard
 ---
 
@@ -38,7 +39,7 @@ cards:
 
 _Enchantment (Compulsion) \[Mind-Affecting, Sonic\]_
 
-- **Level**: Brd 2, Drd 2, Hun 2, Mes 2, Psy 2, Skd 2, Tot 2
+- **Level**: Adept 2, Brd 2, Drd 2, Hun 2, Mes 2, Psy 2, Skd 2, Tot 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)

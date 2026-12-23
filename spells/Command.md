@@ -7,6 +7,7 @@ descriptor:
   - "Language-Dependent"
   - "Mind-Affecting"
 level:
+  - "Adept 1"
   - "Apl 1"
   - "Clr 1"
   - "Inq 1"
@@ -30,7 +31,7 @@ cards:
   - id: spell-command
     base: spell
     name: "Command"
-    tags: [spell-level/antipaladin-1, spell-level/cleric-1, spell-level/inquisitor-1, spell-level/medium-1, spell-level/mesmerist-1, spell-level/occultist-1, spell-level/psychic-1, spell-level/witch-1, school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
+    tags: [spell-level/adept-1, spell-level/antipaladin-1, spell-level/cleric-1, spell-level/inquisitor-1, spell-level/medium-1, spell-level/mesmerist-1, spell-level/occultist-1, spell-level/psychic-1, spell-level/witch-1, school/enchantment, subschool/compulsion, language-dependent, mind-affecting]
     action-type: standard
 ---
 
@@ -38,7 +39,7 @@ cards:
 
 _Enchantment (Compulsion) \[Language-Dependent, Mind-Affecting\]_
 
-- **Level**: Apl 1, Clr 1, Inq 1, Med 1, Mes 1, Occ 1, Psy 1, Wit 1
+- **Level**: Adept 1, Apl 1, Clr 1, Inq 1, Med 1, Mes 1, Occ 1, Psy 1, Wit 1
 - **Components**: V
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)

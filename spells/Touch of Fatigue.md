@@ -3,6 +3,7 @@ srd-type: "spell"
 section: "Spells"
 school: "Necromancy"
 level:
+  - "Adept 0"
   - "Mes 0"
   - "Occ 0"
   - "Sha 0"
@@ -25,7 +26,7 @@ cards:
   - id: spell-touch-of-fatigue
     base: spell
     name: "Touch of Fatigue"
-    tags: [spell-level/mesmerist-0, spell-level/occultist-0, spell-level/shaman-0, spell-level/sorcerer-wizard-0, spell-level/witch-0, school/necromancy]
+    tags: [spell-level/adept-0, spell-level/mesmerist-0, spell-level/occultist-0, spell-level/shaman-0, spell-level/sorcerer-wizard-0, spell-level/witch-0, school/necromancy]
     action-type: standard
 ---
 
@@ -33,7 +34,7 @@ cards:
 
 _Necromancy_
 
-- **Level**: Mes 0, Occ 0, Sha 0, Sor/Wiz 0, Wit 0
+- **Level**: Adept 0, Mes 0, Occ 0, Sha 0, Sor/Wiz 0, Wit 0
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Touch

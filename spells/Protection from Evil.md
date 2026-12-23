@@ -5,6 +5,7 @@ school: "Abjuration"
 descriptor:
   - "Good"
 level:
+  - "Adept 1"
   - "Blr 1"
   - "Clr 1"
   - "Good 1"
@@ -33,7 +34,7 @@ cards:
   - id: spell-protection-from-evil
     base: spell
     name: "Protection from Evil"
-    tags: [spell-level/bloodrager-1, spell-level/cleric-1, spell-level/inquisitor-1, spell-level/medium-1, spell-level/mortal-slayer-1, spell-level/paladin-1, spell-level/shaman-1, spell-level/sorcerer-wizard-1, spell-level/spiritualist-1, spell-level/summoner-1, good, school/abjuration]
+    tags: [spell-level/adept-1, spell-level/bloodrager-1, spell-level/cleric-1, spell-level/inquisitor-1, spell-level/medium-1, spell-level/mortal-slayer-1, spell-level/paladin-1, spell-level/shaman-1, spell-level/sorcerer-wizard-1, spell-level/spiritualist-1, spell-level/summoner-1, good, school/abjuration]
     action-type: standard
 ---
 
@@ -41,7 +42,7 @@ cards:
 
 _Abjuration \[Good\]_
 
-- **Level**: Blr 1, Clr 1, Good 1, Inq 1, Med 1, Msl 1, Pal 1, Sha 1, Sor/Wiz 1, Spi 1, Sum 1
+- **Level**: Adept 1, Blr 1, Clr 1, Good 1, Inq 1, Med 1, Msl 1, Pal 1, Sha 1, Sor/Wiz 1, Spi 1, Sum 1
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Touch

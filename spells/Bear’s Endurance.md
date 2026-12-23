@@ -3,6 +3,7 @@ srd-type: "spell"
 section: "Spells"
 school: "Transmutation"
 level:
+  - "Adept 2"
   - "Alc 2"
   - "Blr 2"
   - "Clr 2"
@@ -33,7 +34,7 @@ cards:
   - id: spell-bears-endurance
     base: spell
     name: "Bear’s Endurance"
-    tags: [spell-level/alchemist-2, spell-level/bloodrager-2, spell-level/cleric-2, spell-level/druid-2, spell-level/faerie-hunter-2, spell-level/hunter-2, spell-level/magus-2, spell-level/medium-2, spell-level/mortal-slayer-2, spell-level/psychic-2, spell-level/ranger-2, spell-level/shaman-2, spell-level/sorcerer-wizard-2, spell-level/summoner-2, school/transmutation]
+    tags: [spell-level/adept-2, spell-level/alchemist-2, spell-level/bloodrager-2, spell-level/cleric-2, spell-level/druid-2, spell-level/faerie-hunter-2, spell-level/hunter-2, spell-level/magus-2, spell-level/medium-2, spell-level/mortal-slayer-2, spell-level/psychic-2, spell-level/ranger-2, spell-level/shaman-2, spell-level/sorcerer-wizard-2, spell-level/summoner-2, school/transmutation]
     action-type: standard
 ---
 
@@ -41,7 +42,7 @@ cards:
 
 _Transmutation_
 
-- **Level**: Alc 2, Blr 2, Clr 2, Drd 2, Fhn 2, Hun 2, Mag 2, Med 2, Msl 2, Psy 2, Rgr 2, Sha 2, Sor/Wiz 2, Sum 2
+- **Level**: Adept 2, Alc 2, Blr 2, Clr 2, Drd 2, Fhn 2, Hun 2, Mag 2, Med 2, Msl 2, Psy 2, Rgr 2, Sha 2, Sor/Wiz 2, Sum 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch

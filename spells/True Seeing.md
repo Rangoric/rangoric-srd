@@ -3,6 +3,7 @@ srd-type: "spell"
 section: "Spells"
 school: "Divination"
 level:
+  - "Adept 5"
   - "Alc 6"
   - "Clr 5"
   - "Drd 7"
@@ -35,7 +36,7 @@ cards:
   - id: spell-true-seeing
     base: spell
     name: "True Seeing"
-    tags: [spell-level/alchemist-6, spell-level/cleric-5, spell-level/druid-7, spell-level/inquisitor-5, spell-level/magus-6, spell-level/medium-4, spell-level/mesmerist-6, spell-level/occultist-5, spell-level/psychic-5, spell-level/shaman-5, spell-level/sorcerer-wizard-6, spell-level/spiritualist-6, spell-level/summoner-6, spell-level/witch-6, school/divination]
+    tags: [spell-level/adept-5, spell-level/alchemist-6, spell-level/cleric-5, spell-level/druid-7, spell-level/inquisitor-5, spell-level/magus-6, spell-level/medium-4, spell-level/mesmerist-6, spell-level/occultist-5, spell-level/psychic-5, spell-level/shaman-5, spell-level/sorcerer-wizard-6, spell-level/spiritualist-6, spell-level/summoner-6, spell-level/witch-6, school/divination]
     action-type: standard
 ---
 
@@ -43,7 +44,7 @@ cards:
 
 _Divination_
 
-- **Level**: Alc 6, Clr 5, Drd 7, Inq 5, Knowledge 5, Mag 6, Med 4, Mes 6, Occ 5, Psy 5, Sha 5, Sor/Wiz 6, Spi 6, Sum 6, Wit 6
+- **Level**: Adept 5, Alc 6, Clr 5, Drd 7, Inq 5, Knowledge 5, Mag 6, Med 4, Mes 6, Occ 5, Psy 5, Sha 5, Sor/Wiz 6, Spi 6, Sum 6, Wit 6
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Touch

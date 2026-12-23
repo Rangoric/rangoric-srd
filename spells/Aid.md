@@ -6,6 +6,7 @@ subschool: "Compulsion"
 descriptor:
   - "Mind-Affecting"
 level:
+  - "Adept 2"
   - "Alc 2"
   - "Clr 2"
   - "Good 2"
@@ -30,7 +31,7 @@ cards:
   - id: spell-aid
     base: spell
     name: "Aid"
-    tags: [spell-level/alchemist-2, spell-level/cleric-2, spell-level/inquisitor-2, spell-level/medium-2, spell-level/shaman-2, spell-level/spiritualist-2, school/enchantment, subschool/compulsion, mind-affecting]
+    tags: [spell-level/adept-2, spell-level/alchemist-2, spell-level/cleric-2, spell-level/inquisitor-2, spell-level/medium-2, spell-level/shaman-2, spell-level/spiritualist-2, school/enchantment, subschool/compulsion, mind-affecting]
     action-type: standard
 ---
 
@@ -38,7 +39,7 @@ cards:
 
 _Enchantment (Compulsion) \[Mind-Affecting\]_
 
-- **Level**: Alc 2, Clr 2, Good 2, Inq 2, Luck 2, Med 2, Sha 2, Spi 2
+- **Level**: Adept 2, Alc 2, Clr 2, Good 2, Inq 2, Luck 2, Med 2, Sha 2, Spi 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch

@@ -5,6 +5,7 @@ school: "Evocation"
 descriptor:
   - "Darkness"
 level:
+  - "Adept 2"
   - "Apl 2"
   - "Brd 2"
   - "Clr 2"
@@ -30,7 +31,7 @@ cards:
   - id: spell-darkness
     base: spell
     name: "Darkness"
-    tags: [spell-level/antipaladin-2, spell-level/bard-2, spell-level/cleric-2, spell-level/inquisitor-2, spell-level/magus-2, spell-level/occultist-2, spell-level/shaman-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, school/evocation, darkness]
+    tags: [spell-level/adept-2, spell-level/antipaladin-2, spell-level/bard-2, spell-level/cleric-2, spell-level/inquisitor-2, spell-level/magus-2, spell-level/occultist-2, spell-level/shaman-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, school/evocation, darkness]
     action-type: standard
 ---
 
@@ -38,7 +39,7 @@ cards:
 
 _Evocation \[Darkness\]_
 
-- **Level**: Apl 2, Brd 2, Clr 2, Inq 2, Mag 2, Occ 2, Sha 2, Skd 2, Sor/Wiz 2
+- **Level**: Adept 2, Apl 2, Brd 2, Clr 2, Inq 2, Mag 2, Occ 2, Sha 2, Skd 2, Sor/Wiz 2
 - **Components**: V, M
 - **Casting Time**: 1 standard action
 - **Range**: Touch

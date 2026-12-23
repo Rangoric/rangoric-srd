@@ -3,6 +3,7 @@ srd-type: "spell"
 section: "Spells"
 school: "Divination"
 level:
+  - "Adept 1"
   - "Alc 1"
   - "Brd 1"
   - "Clr 1"
@@ -32,7 +33,7 @@ cards:
   - id: spell-comprehend-languages
     base: spell
     name: "Comprehend Languages"
-    tags: [spell-level/alchemist-1, spell-level/bard-1, spell-level/cleric-1, spell-level/fey-prankster-1, spell-level/inquisitor-1, spell-level/medium-1, spell-level/mesmerist-1, spell-level/occultist-1, spell-level/psychic-1, spell-level/shaman-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, spell-level/spiritualist-1, spell-level/witch-1, school/divination]
+    tags: [spell-level/adept-1, spell-level/alchemist-1, spell-level/bard-1, spell-level/cleric-1, spell-level/fey-prankster-1, spell-level/inquisitor-1, spell-level/medium-1, spell-level/mesmerist-1, spell-level/occultist-1, spell-level/psychic-1, spell-level/shaman-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, spell-level/spiritualist-1, spell-level/witch-1, school/divination]
     action-type: standard
 ---
 
@@ -40,7 +41,7 @@ cards:
 
 _Divination_
 
-- **Level**: Alc 1, Brd 1, Clr 1, Fpk 1, Inq 1, Med 1, Mes 1, Occ 1, Psy 1, Sha 1, Skd 1, Sor/Wiz 1, Spi 1, Wit 1
+- **Level**: Adept 1, Alc 1, Brd 1, Clr 1, Fpk 1, Inq 1, Med 1, Mes 1, Occ 1, Psy 1, Sha 1, Skd 1, Sor/Wiz 1, Spi 1, Wit 1
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Personal
