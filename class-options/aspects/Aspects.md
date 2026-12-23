@@ -24,9 +24,18 @@ cards:
     tags: [natural-weapon/bite]
     counts-as: bite
     damage-types: [bludgeoning, piercing, slashing]
+    effects:
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for-tags: natural-weapon/bite
   - id: shifter-alternate-bite
     base: shifter-alternate-action
     name: "Alternate Natural Attack: Bite"
+    on: Proficient # always, not only while it is out
+    type: base
+    magnitude: 1
+    for-tags: natural-weapon/bite
     recoil:
       - add-card: shifter-bite
         deck: natural-weapons
@@ -36,9 +45,18 @@ cards:
     name: "Shifter Wing"
     tags: [natural-weapon/wing]
     damage-types: [bludgeoning]
+    effects:
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for-tags: natural-weapon/wing
   - id: shifter-alternate-wing
     base: shifter-alternate-action
     name: "Alternate Natural Attack: Wing"
+    on: Proficient
+    type: base
+    magnitude: 1
+    for-tags: natural-weapon/wing
     recoil:
       - add-card: shifter-wing
         deck: natural-weapons
@@ -49,9 +67,18 @@ cards:
     tags: [natural-weapon/gore]
     counts-as: gore
     damage-types: [piercing]
+    effects:
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for-tags: natural-weapon/gore
   - id: shifter-alternate-gore
     base: shifter-alternate-action
     name: "Alternate Natural Attack: Gore"
+    on: Proficient
+    type: base
+    magnitude: 1
+    for-tags: natural-weapon/gore
     recoil:
       - add-card: shifter-gore
         deck: natural-weapons
@@ -61,9 +88,18 @@ cards:
     name: "Shifter Hoof"
     tags: [natural-weapon/hoof]
     damage-types: [bludgeoning]
+    effects:
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for-tags: natural-weapon/hoof
   - id: shifter-alternate-hoof
     base: shifter-alternate-action
     name: "Alternate Natural Attack: Hoof"
+    on: Proficient
+    type: base
+    magnitude: 1
+    for-tags: natural-weapon/hoof
     recoil:
       - add-card: shifter-hoof
         deck: natural-weapons
@@ -73,9 +109,18 @@ cards:
     name: "Shifter Slam"
     tags: [natural-weapon/slam]
     damage-types: [bludgeoning]
+    effects:
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for-tags: natural-weapon/slam
   - id: shifter-alternate-slam
     base: shifter-alternate-action
     name: "Alternate Natural Attack: Slam"
+    on: Proficient
+    type: base
+    magnitude: 1
+    for-tags: natural-weapon/slam
     recoil:
       - add-card: shifter-slam
         deck: natural-weapons
@@ -85,9 +130,18 @@ cards:
     name: "Shifter Tail Slap"
     tags: [natural-weapon/tail-slap]
     damage-types: [bludgeoning]
+    effects:
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for-tags: natural-weapon/tail-slap
   - id: shifter-alternate-tail-slap
     base: shifter-alternate-action
     name: "Alternate Natural Attack: Tail Slap"
+    on: Proficient
+    type: base
+    magnitude: 1
+    for-tags: natural-weapon/tail-slap
     recoil:
       - add-card: shifter-tail-slap
         deck: natural-weapons
@@ -97,9 +151,18 @@ cards:
     name: "Shifter Talon"
     tags: [natural-weapon/talon]
     damage-types: [slashing]
+    effects:
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for-tags: natural-weapon/talon
   - id: shifter-alternate-talon
     base: shifter-alternate-action
     name: "Alternate Natural Attack: Talon"
+    on: Proficient
+    type: base
+    magnitude: 1
+    for-tags: natural-weapon/talon
     recoil:
       - add-card: shifter-talon
         deck: natural-weapons
@@ -109,9 +172,18 @@ cards:
     name: "Shifter Sting"
     tags: [natural-weapon/sting]
     damage-types: [piercing]
+    effects:
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for-tags: natural-weapon/sting
   - id: shifter-alternate-sting
     base: shifter-alternate-action
     name: "Alternate Natural Attack: Sting"
+    on: Proficient
+    type: base
+    magnitude: 1
+    for-tags: natural-weapon/sting
     recoil:
       - add-card: shifter-sting
         deck: natural-weapons
@@ -121,9 +193,18 @@ cards:
     name: "Shifter Tentacle"
     tags: [natural-weapon/tentacle]
     damage-types: [bludgeoning]
+    effects:
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for-tags: natural-weapon/tentacle
   - id: shifter-alternate-tentacle
     base: shifter-alternate-action
     name: "Alternate Natural Attack: Tentacle"
+    on: Proficient
+    type: base
+    magnitude: 1
+    for-tags: natural-weapon/tentacle
     recoil:
       - add-card: shifter-tentacle
         deck: natural-weapons
@@ -133,6 +214,10 @@ cards:
     name: "Shifter Pincers"
     tags: [natural-weapon/pincers]
     effects:
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for-tags: natural-weapon/pincers
       - on: Attack Barred # made with a hand, and both are full
         type: base
         magnitude: 1
@@ -143,6 +228,10 @@ cards:
   - id: shifter-alternate-pincers
     base: shifter-alternate-action
     name: "Alternate Natural Attack: Pincers"
+    on: Proficient
+    type: base
+    magnitude: 1
+    for-tags: natural-weapon/pincers
     recoil:
       - add-card: shifter-pincers
         deck: natural-weapons

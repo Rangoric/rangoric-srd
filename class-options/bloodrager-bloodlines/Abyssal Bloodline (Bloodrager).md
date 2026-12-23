@@ -27,6 +27,10 @@ cards:
         name: "Natural Weapons"
         cards: [bloodrager-claw, bloodrager-claw-second]
     effects:
+      - on: Proficient # always, not only in a bloodrage
+        type: base
+        magnitude: 1
+        for-tags: natural-weapon/claw
       - on: Base Damage
         die-count: 1
         die-sides: 8
