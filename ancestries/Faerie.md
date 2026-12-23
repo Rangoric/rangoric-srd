@@ -157,6 +157,11 @@ cards:
         query-params:
           part: faerie-part/claws
         maximum: 0
+    effects:
+      - on: Base Damage # claws a feature grows on these hands keep these dice when they are better
+        die-count: 1
+        die-sides: 6
+        for-tags: grown-claw-attack
     decks:
       - id: natural-weapons
         name: "Natural Weapons"
@@ -170,7 +175,7 @@ cards:
     base: claw-second
     name: "Claw (second)"
     die-sides: 6
-    applies-when-query: query-multiattack
+    applies-when-query: query-faerie-second-claw
   - id: faerie-claws-retractable
     name: "Claws, Retractable"
     tags: [faerie-trait, faerie-part/claws, unique]
@@ -187,7 +192,13 @@ cards:
   - id: faerie-claw-retractable-second
     base: claw-second
     name: "Claw (second)"
-    applies-when-query: query-multiattack
+    applies-when-query: query-faerie-second-claw
+  - id: query-faerie-second-claw
+    name: "Second Faerie Claw"
+    tags: [query]
+    steps:
+      - add-query: query-multiattack
+      - multiply-query: query-claws-not-grown
   - id: faerie-ears-long
     name: "Ears, Long"
     tags: [faerie-trait, unique]
@@ -282,6 +293,11 @@ cards:
         query-params:
           part: faerie-part/horns
         maximum: 0
+    effects:
+      - on: Base Damage # an aspect's gore in this one's place keeps these dice when they are better
+        die-count: 1
+        die-sides: 6
+        for-tags: [shifter-alternate, natural-weapon/gore]
     decks:
       - id: natural-weapons
         name: "Natural Weapons"
@@ -300,6 +316,11 @@ cards:
         query-params:
           part: faerie-part/horns
         maximum: 0
+    effects:
+      - on: Base Damage # an aspect's gore in this one's place keeps these dice when they are better
+        die-count: 1
+        die-sides: 6
+        for-tags: [shifter-alternate, natural-weapon/gore]
     decks:
       - id: natural-weapons
         name: "Natural Weapons"

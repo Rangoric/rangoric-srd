@@ -10,6 +10,10 @@ cards:
   - id: spider-aspect
     name: "Spider Aspect"
     tags: [option-type/aspect, unique]
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [shifter-alternate-bite]
 ---
 
 # Spider Aspect

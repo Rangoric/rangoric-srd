@@ -387,6 +387,131 @@ cards:
   - id: shifter-claws
     name: "Shifter Claws"
     applies-when-query: query-no-forbidden-armor
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [shifter-extend-claws]
+  - id: shifter-extend-claws
+    name: "Extend Claws"
+    tags: [action]
+    action-type: swift
+    actor-prerequisites:
+      - query: query-claws-chosen
+        maximum: 0
+    recoil:
+      - add-card: shifter-claws-extended
+        deck: buffs
+      - add-card: shifter-claws-extending
+        deck: buffs
+  - id: shifter-claws-extended
+    name: "Shifter Claws (extended)"
+    tags: [buff, grown-claws, unique]
+    applies-when-query: query-no-forbidden-armor
+    decks:
+      - id: natural-weapons
+        name: "Natural Weapons"
+        capacity:
+          - tag: natural-weapon/claw
+            value: 2
+          - tag: shifter-alternate
+            value: 2
+        cards: [shifter-claw, shifter-claw-second]
+      - id: actions
+        name: "Actions"
+        cards: [shifter-retract-claws]
+  - id: shifter-claws-extending # this turn she extended them: the time to make one or two alternate natural attacks
+    name: "Extending Claws"
+    tags: [buff, unique]
+    scalars:
+      - id: duration-remaining
+    each-round:
+      - count-down: duration-remaining
+    ends-at: turn-end
+  - id: shifter-retract-claws
+    name: "Retract Claws"
+    tags: [action]
+    recoil:
+      - remove-card: shifter-claws-extending
+      - remove-card: shifter-claws-extended
+  - id: shifter-claw
+    base: claw
+    name: "Shifter Claw"
+    tags: [shifter-claw, grown-claw-attack]
+    counts-as: claw
+    effects:
+      - on: Attack Barred # her pincers have the one empty hand
+        type: base
+        magnitude: 1
+        for: self
+        conditional-when-query: query-shifter-hands-full-or-pincers
+        conditional-minimum: 2
+    applies-when-query: query-shifter-claw-kept
+  - id: shifter-claw-second
+    base: claw-second
+    name: "Shifter Claw (second)"
+    tags: [shifter-claw, grown-claw-attack]
+    applies-when-query: query-shifter-claw-second-kept
+  - id: query-shifter-claw-kept # 0 once both claws are alternate natural attacks
+    name: "Shifter Claw Kept"
+    tags: [query]
+    steps:
+      - add: 2
+      - subtract-query: query-shifter-alternates
+      - at-least: 0
+      - at-most: 1
+  - id: query-shifter-claw-second-kept # 0 once one claw is an alternate natural attack
+    name: "Second Shifter Claw Kept"
+    tags: [query]
+    steps:
+      - add: 1
+      - subtract-query: query-shifter-alternates
+      - at-least: 0
+  - id: query-shifter-hands-full-or-pincers # pincers are made with a hand, so they and the claw she keeps each need an empty one
+    name: "Hands Full or Pincers"
+    tags: [query]
+    steps:
+      - add-query: query-hands-full
+      - count-cards-by-template: shifter-pincers
+  - id: query-shifter-alternates
+    name: "Alternate Natural Attacks"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: shifter-alternate
+  - id: query-shifter-alternate-out # 1 while she has that alternate and her claws aren't switched off
+    name: "Alternate Natural Attack Out"
+    tags: [query]
+    params: [id]
+    steps:
+      - add: 1
+      - subtract-query: query-shifter-claws-switched-off
+      - multiply-query: query-card-by-id
+        query-params:
+          id: $id
+  - id: query-shifter-claws-switched-off
+    name: "Shifter Claws in Forbidden Armor"
+    tags: [query]
+    steps:
+      - add: 1
+      - subtract-query: query-no-forbidden-armor
+      - multiply-query: query-card-by-id
+        query-params:
+          id: shifter-claws-extended
+      - at-least: 0
+  - id: query-weapon-shifter-claw # 1 for an attack with the shifter claws' benefits: not a natural attack beside shifter's fury
+    name: "Benefits from Shifter Claws"
+    tags: [query]
+    steps:
+      - count-subject-tags: shifter-claw
+      - subtract-query: query-weapon-beside-shifters-fury
+      - at-least: 0
+  - id: query-weapon-beside-shifters-fury
+    name: "Natural Attack beside Shifter's Fury"
+    tags: [query]
+    steps:
+      - add-query: query-card-by-id
+        query-params:
+          id: shifters-fury-active
+      - multiply-query: query-weapon-natural-attack-on-turn
   - id: shifter-claw-damage-1d4
     name: "Claw Damage 1d4"
     applies-when-query: query-no-forbidden-armor
@@ -560,9 +685,74 @@ cards:
     name: "Trackless Step"
   - id: shifter-fury-2
     name: "Shifter's Fury (2 Attacks)"
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [attack-form-shifters-fury, action-shifters-fury-second]
+  - id: attack-form-shifters-fury
+    name: "Shifter's Fury"
+    tags: [attack-form]
+    action-type: full
+    action-tags: [starts-full-attack, natural-attack]
+    effects:
+      - on: Attack Barred # not beside weapons
+        type: base
+        magnitude: 1
+        for: self
+        for-query: query-weapon-natural-beside-weapons
+    actor-prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: shifters-fury-active
+        maximum: 0
+    recoil:
+      - add-card: shifters-fury-active
+        deck: buffs
+  - id: shifters-fury-active # her other natural attacks this round are secondary
+    name: "Shifter's Fury (active)"
+    tags: [buff, unique]
+    effects:
+      - on: Beside Weapons
+        type: base
+        magnitude: 1
+    scalars:
+      - id: duration-remaining
+        start: 1
+    each-round:
+      - count-down: duration-remaining
+  - id: action-shifters-fury-steps
+    base: action-attack-steps
+    tags: [abstract, full-attack, iterative-attack, same-weapon-attack]
+    action-type: full
+    actor-prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: shifters-fury-active
+        minimum: 1
+    do:
+      - id: hit
+        attack: natural-weapons
+        threat-query: query-weapon-threat
+        multiplier-query: query-weapon-multiplier
+        confirm-query: query-weapon-automatic-confirmation
+        hands-query: query-weapon-hands
+        nonlethal-query: query-weapon-nonlethal
+  - id: action-shifters-fury-second
+    base: action-shifters-fury-steps
+    name: "Shifter's Fury: Second Attack"
+    effects:
+      - on: Attack
+        type: penalty
+        magnitude: -5
+        for: self
   - id: shifter-claw-damage-1d6
     name: "Claw Damage 1d6"
     applies-when-query: query-no-forbidden-armor
+    effects:
+      - on: Base Damage
+        die-count: 1
+        die-sides: 6
+        for-query: query-weapon-shifter-claw
   - id: shifter-defensive-instinct-2
     name: "Defensive Instinct +2"
     on: Defensive Instinct Bonus
@@ -574,8 +764,25 @@ cards:
   - id: shifter-claw-damage-1d8
     name: "Claw Damage 1d8"
     applies-when-query: query-no-forbidden-armor
+    effects:
+      - on: Base Damage
+        die-count: 1
+        die-sides: 8
+        for-query: query-weapon-shifter-claw
   - id: shifter-fury-3
     name: "Shifter's Fury (3 Attacks)"
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [action-shifters-fury-third]
+  - id: action-shifters-fury-third
+    base: action-shifters-fury-steps
+    name: "Shifter's Fury: Third Attack"
+    effects:
+      - on: Attack
+        type: penalty
+        magnitude: -10
+        for: self
   - id: shifter-defensive-instinct-3
     name: "Defensive Instinct +3"
     on: Defensive Instinct Bonus
@@ -584,6 +791,11 @@ cards:
   - id: shifter-claw-damage-1d10
     name: "Claw Damage 1d10"
     applies-when-query: query-no-forbidden-armor
+    effects:
+      - on: Base Damage
+        die-count: 1
+        die-sides: 10
+        for-query: query-weapon-shifter-claw
   - id: shifter-greater-chimeric-aspect
     name: "Greater Chimeric Aspect"
     applies-when-query: query-no-forbidden-armor
@@ -594,9 +806,26 @@ cards:
     magnitude: 1
   - id: shifter-fury-4
     name: "Shifter's Fury (4 Attacks)"
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [action-shifters-fury-fourth]
+  - id: action-shifters-fury-fourth
+    base: action-shifters-fury-steps
+    name: "Shifter's Fury: Fourth Attack"
+    effects:
+      - on: Attack
+        type: penalty
+        magnitude: -15
+        for: self
   - id: shifter-claws-critical-x3
     name: "Shifter Claws (x3 Critical)"
     applies-when-query: query-no-forbidden-armor
+    effects:
+      - on: Multiplier
+        type: untyped
+        magnitude: 1
+        for-query: query-weapon-shifter-claw
   - id: shifter-a-thousand-faces
     name: "A Thousand Faces"
     applies-when-query: query-no-forbidden-armor

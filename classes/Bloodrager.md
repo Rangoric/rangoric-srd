@@ -882,6 +882,29 @@ cards:
       - add-query: query-bloodrager-bloodline-level
       - divide: 2
       - add-query: query-constitution-modifier
+  - id: bloodrager-claw # the claws of the abyssal and draconic bloodlines, out only while he bloodrages
+    base: claw
+    name: "Claw"
+    tags: [bloodrager-claw, grown-claw-attack]
+    counts-as: claw
+    die-sides: 6
+    applies-when-query: query-bloodrager-claws-out
+  - id: bloodrager-claw-second
+    base: claw-second
+    name: "Claw (second)"
+    tags: [bloodrager-claw, grown-claw-attack]
+    die-sides: 6
+    applies-when-query: query-bloodrager-claws-out
+  - id: query-bloodrager-claws-out
+    name: "Bloodrager Claws Out"
+    tags: [query]
+    steps:
+      - count-cards-by-template: bloodrager-abyssal-bloodline-claws
+      - count-cards-by-template: bloodrager-draconic-bloodline-claws
+      - multiply-query: query-bloodrager-bloodraging-level
+      - at-most: 1
+      - subtract-query: query-claws-chosen
+      - at-least: 0
   - id: bloodrager-spells-1
     name: "Bloodrager Spells (1st)"
     tags: [action]

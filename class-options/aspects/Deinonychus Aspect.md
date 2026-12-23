@@ -10,6 +10,10 @@ cards:
   - id: deinonychus-aspect
     name: "Deinonychus Aspect"
     tags: [option-type/aspect, unique]
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [shifter-alternate-bite, shifter-alternate-talon]
 ---
 
 # Deinonychus Aspect

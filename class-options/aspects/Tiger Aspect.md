@@ -10,6 +10,10 @@ cards:
   - id: tiger-aspect
     name: "Tiger Aspect"
     tags: [option-type/aspect, unique]
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [shifter-alternate-bite]
 ---
 
 # Tiger Aspect

@@ -10,6 +10,10 @@ cards:
   - id: dragonfly-aspect
     name: "Dragonfly Aspect"
     tags: [option-type/aspect, unique]
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [shifter-alternate-bite, shifter-alternate-wing]
 ---
 
 # Dragonfly Aspect

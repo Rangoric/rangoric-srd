@@ -22,6 +22,25 @@ cards:
   - id: bloodrager-abyssal-bloodline-claws
     name: "Claws"
     tags: [bloodrager-bloodline-power/1]
+    decks:
+      - id: natural-weapons
+        name: "Natural Weapons"
+        cards: [bloodrager-claw, bloodrager-claw-second]
+    effects:
+      - on: Base Damage
+        die-count: 1
+        die-sides: 8
+        for-tags: bloodrager-claw
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 8
+      - on: Damage # flaming
+        type: untyped
+        die-count: 1
+        die-sides: 6
+        damage-types: fire
+        for-tags: bloodrager-claw
+        conditional-when-query: query-bloodrager-bloodraging-level
+        conditional-minimum: 12
   - id: bloodrager-abyssal-bloodline-demonic-bulk
     name: "Demonic Bulk"
     tags: [bloodrager-bloodline-power/4]

@@ -10,6 +10,10 @@ cards:
   - id: snapping-turtle-aspect
     name: "Snapping Turtle Aspect"
     tags: [option-type/aspect, unique]
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [shifter-alternate-bite]
 ---
 
 # Snapping Turtle Aspect

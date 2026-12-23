@@ -845,6 +845,34 @@ cards:
       - divide: 6
       - at-least: 0
       - at-most: 3
+  - id: bloodline-claws-grown # what the claws a sorcerer bloodline grows share; each writes the power whose rounds it spends
+    name: "Claws (grown)"
+    tags: [abstract, buff, grown-claws, unique]
+    decks:
+      - id: natural-weapons
+        name: "Natural Weapons"
+        cards: [bloodline-claw, bloodline-claw-second]
+      - id: actions
+        name: "Actions"
+        cards: []
+  - id: bloodline-claw
+    base: claw
+    name: "Claw"
+    tags: [bloodline-claw, grown-claw-attack]
+    counts-as: claw
+    applies-when-query: query-claws-chosen
+  - id: bloodline-claw-second
+    base: claw-second
+    name: "Claw (second)"
+    tags: [bloodline-claw, grown-claw-attack]
+    applies-when-query: query-claws-chosen
+  - id: query-bloodline-claw-rounds
+    name: "Bloodline Claw Rounds per Day"
+    tags: [query]
+    steps:
+      - add: 3
+      - add-query: query-charisma-modifier
+      - at-least: 0
   - id: sorcerer-cantrips
     name: "Cantrips"
   - id: sorcerer-spells-0

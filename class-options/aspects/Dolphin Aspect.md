@@ -10,6 +10,10 @@ cards:
   - id: dolphin-aspect
     name: "Dolphin Aspect"
     tags: [option-type/aspect, unique]
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [shifter-alternate-bite, shifter-alternate-slam]
 ---
 
 # Dolphin Aspect

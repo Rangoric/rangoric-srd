@@ -10,6 +10,10 @@ cards:
   - id: mouse-aspect
     name: "Mouse Aspect"
     tags: [option-type/aspect, unique]
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [shifter-alternate-bite]
 ---
 
 # Mouse Aspect

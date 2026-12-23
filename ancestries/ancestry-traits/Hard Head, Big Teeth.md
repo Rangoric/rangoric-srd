@@ -9,6 +9,11 @@ cards:
   - id: goblin-hard-head-big-teeth
     name: "Hard Head, Big Teeth"
     tags: [ancestry-slot/goblin-skilled]
+    effects:
+      - on: Base Damage # an aspect's bite in this one's place keeps these dice when they are better
+        die-count: 1
+        die-sides: 6
+        for-tags: [shifter-alternate, natural-weapon/bite]
     decks:
       - id: natural-weapons
         name: "Natural Weapons"

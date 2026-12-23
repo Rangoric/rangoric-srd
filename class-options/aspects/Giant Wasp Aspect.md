@@ -10,6 +10,10 @@ cards:
   - id: giant-wasp-aspect
     name: "Giant Wasp Aspect"
     tags: [option-type/aspect, unique]
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [shifter-alternate-sting]
 ---
 
 # Giant Wasp Aspect

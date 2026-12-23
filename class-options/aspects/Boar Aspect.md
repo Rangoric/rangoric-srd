@@ -10,6 +10,10 @@ cards:
   - id: boar-aspect
     name: "Boar Aspect"
     tags: [option-type/aspect, unique]
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [shifter-alternate-gore, shifter-alternate-hoof]
 ---
 
 # Boar Aspect

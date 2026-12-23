@@ -10,6 +10,10 @@ cards:
   - id: scorpion-aspect
     name: "Scorpion Aspect"
     tags: [option-type/aspect, unique]
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [shifter-alternate-pincers, shifter-alternate-sting]
 ---
 
 # Scorpion Aspect

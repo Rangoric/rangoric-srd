@@ -3,6 +3,150 @@ srd-type: "overview"
 section: "Class Options"
 status: draft
 pi-review: 2026-11-10
+cards:
+  - id: shifter-alternate # one claw made another natural attack (^aspects-alternate-natural-attacks): its kind and damage types change, the rest is her claw's
+    base: natural-weapon
+    name: "Alternate Natural Attack"
+    tags: [abstract, shifter-claw, grown-claw-attack, shifter-alternate, unique]
+    die-count: 1
+    die-sides: 4
+  - id: shifter-alternate-action
+    name: "Alternate Natural Attack"
+    tags: [abstract, action]
+    actor-prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: shifter-claws-extending
+        minimum: 1
+  - id: shifter-bite
+    base: shifter-alternate
+    name: "Shifter Bite"
+    tags: [natural-weapon/bite]
+    counts-as: bite
+    damage-types: [bludgeoning, piercing, slashing]
+  - id: shifter-alternate-bite
+    base: shifter-alternate-action
+    name: "Alternate Natural Attack: Bite"
+    recoil:
+      - add-card: shifter-bite
+        deck: natural-weapons
+        of: shifter-claws-extended
+  - id: shifter-wing
+    base: shifter-alternate
+    name: "Shifter Wing"
+    tags: [natural-weapon/wing]
+    damage-types: [bludgeoning]
+  - id: shifter-alternate-wing
+    base: shifter-alternate-action
+    name: "Alternate Natural Attack: Wing"
+    recoil:
+      - add-card: shifter-wing
+        deck: natural-weapons
+        of: shifter-claws-extended
+  - id: shifter-gore
+    base: shifter-alternate
+    name: "Shifter Gore"
+    tags: [natural-weapon/gore]
+    counts-as: gore
+    damage-types: [piercing]
+  - id: shifter-alternate-gore
+    base: shifter-alternate-action
+    name: "Alternate Natural Attack: Gore"
+    recoil:
+      - add-card: shifter-gore
+        deck: natural-weapons
+        of: shifter-claws-extended
+  - id: shifter-hoof
+    base: shifter-alternate
+    name: "Shifter Hoof"
+    tags: [natural-weapon/hoof]
+    damage-types: [bludgeoning]
+  - id: shifter-alternate-hoof
+    base: shifter-alternate-action
+    name: "Alternate Natural Attack: Hoof"
+    recoil:
+      - add-card: shifter-hoof
+        deck: natural-weapons
+        of: shifter-claws-extended
+  - id: shifter-slam
+    base: shifter-alternate
+    name: "Shifter Slam"
+    tags: [natural-weapon/slam]
+    damage-types: [bludgeoning]
+  - id: shifter-alternate-slam
+    base: shifter-alternate-action
+    name: "Alternate Natural Attack: Slam"
+    recoil:
+      - add-card: shifter-slam
+        deck: natural-weapons
+        of: shifter-claws-extended
+  - id: shifter-tail-slap
+    base: shifter-alternate
+    name: "Shifter Tail Slap"
+    tags: [natural-weapon/tail-slap]
+    damage-types: [bludgeoning]
+  - id: shifter-alternate-tail-slap
+    base: shifter-alternate-action
+    name: "Alternate Natural Attack: Tail Slap"
+    recoil:
+      - add-card: shifter-tail-slap
+        deck: natural-weapons
+        of: shifter-claws-extended
+  - id: shifter-talon
+    base: shifter-alternate
+    name: "Shifter Talon"
+    tags: [natural-weapon/talon]
+    damage-types: [slashing]
+  - id: shifter-alternate-talon
+    base: shifter-alternate-action
+    name: "Alternate Natural Attack: Talon"
+    recoil:
+      - add-card: shifter-talon
+        deck: natural-weapons
+        of: shifter-claws-extended
+  - id: shifter-sting
+    base: shifter-alternate
+    name: "Shifter Sting"
+    tags: [natural-weapon/sting]
+    damage-types: [piercing]
+  - id: shifter-alternate-sting
+    base: shifter-alternate-action
+    name: "Alternate Natural Attack: Sting"
+    recoil:
+      - add-card: shifter-sting
+        deck: natural-weapons
+        of: shifter-claws-extended
+  - id: shifter-tentacle
+    base: shifter-alternate
+    name: "Shifter Tentacle"
+    tags: [natural-weapon/tentacle]
+    damage-types: [bludgeoning]
+  - id: shifter-alternate-tentacle
+    base: shifter-alternate-action
+    name: "Alternate Natural Attack: Tentacle"
+    recoil:
+      - add-card: shifter-tentacle
+        deck: natural-weapons
+        of: shifter-claws-extended
+  - id: shifter-pincers
+    base: shifter-alternate
+    name: "Shifter Pincers"
+    tags: [natural-weapon/pincers]
+    effects:
+      - on: Attack Barred # made with a hand, and both are full
+        type: base
+        magnitude: 1
+        for: self
+        conditional-when-query: query-hands-full
+        conditional-minimum: 2
+    damage-types: [bludgeoning]
+  - id: shifter-alternate-pincers
+    base: shifter-alternate-action
+    name: "Alternate Natural Attack: Pincers"
+    recoil:
+      - add-card: shifter-pincers
+        deck: natural-weapons
+        of: shifter-claws-extended
 ---
 
 # Aspects

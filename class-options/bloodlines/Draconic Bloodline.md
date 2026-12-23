@@ -31,7 +31,39 @@ cards:
     name: "Draconic Bloodline Arcana"
   - id: draconic-bloodline-claws
     name: "Claws"
-    tags: [sorcerer-bloodline-power/1]
+    tags: [sorcerer-bloodline-power/1, action]
+    action-type: free
+    actor-prerequisites:
+      - query: query-claws-chosen
+        maximum: 0
+    scalars:
+      - id: rounds-spent
+        max: query-bloodline-claw-rounds
+    recoil:
+      - add-card: draconic-bloodline-claws-grown
+        deck: buffs
+      - spend: rounds-spent
+  - id: draconic-bloodline-claws-grown
+    base: bloodline-claws-grown
+    name: "Claws (grown)"
+    effects:
+      - on: Base Damage
+        die-count: 1
+        die-sides: 6
+        for-tags: bloodline-claw
+        conditional-when-query: query-sorcerer-level
+        conditional-minimum: 7
+    each-round:
+      - spend: rounds-spent
+        of: draconic-bloodline-claws
+    decks:
+      - id: actions
+        cards: [draconic-bloodline-claws-end]
+  - id: draconic-bloodline-claws-end
+    name: "Retract Claws"
+    tags: [action]
+    recoil:
+      - remove-card: draconic-bloodline-claws-grown
   - id: draconic-bloodline-dragon-resistances
     name: "Dragon Resistances"
     tags: [sorcerer-bloodline-power/3]
@@ -65,35 +97,100 @@ cards:
           id: draconic-bloodline
         count: 1
   - id: draconic-bloodline-black
+    base: draconic-bloodline-energy-acid
     name: "Dragon Type (Black)"
     tags: [sorcerer-bloodline-choice/dragon-type]
   - id: draconic-bloodline-blue
+    base: draconic-bloodline-energy-electricity
     name: "Dragon Type (Blue)"
     tags: [sorcerer-bloodline-choice/dragon-type]
   - id: draconic-bloodline-green
+    base: draconic-bloodline-energy-acid
     name: "Dragon Type (Green)"
     tags: [sorcerer-bloodline-choice/dragon-type]
   - id: draconic-bloodline-red
+    base: draconic-bloodline-energy-fire
     name: "Dragon Type (Red)"
     tags: [sorcerer-bloodline-choice/dragon-type]
   - id: draconic-bloodline-white
+    base: draconic-bloodline-energy-cold
     name: "Dragon Type (White)"
     tags: [sorcerer-bloodline-choice/dragon-type]
   - id: draconic-bloodline-brass
+    base: draconic-bloodline-energy-fire
     name: "Dragon Type (Brass)"
     tags: [sorcerer-bloodline-choice/dragon-type]
   - id: draconic-bloodline-bronze
+    base: draconic-bloodline-energy-electricity
     name: "Dragon Type (Bronze)"
     tags: [sorcerer-bloodline-choice/dragon-type]
   - id: draconic-bloodline-copper
+    base: draconic-bloodline-energy-acid
     name: "Dragon Type (Copper)"
     tags: [sorcerer-bloodline-choice/dragon-type]
   - id: draconic-bloodline-gold
+    base: draconic-bloodline-energy-fire
     name: "Dragon Type (Gold)"
     tags: [sorcerer-bloodline-choice/dragon-type]
   - id: draconic-bloodline-silver
+    base: draconic-bloodline-energy-cold
     name: "Dragon Type (Silver)"
     tags: [sorcerer-bloodline-choice/dragon-type]
+  - id: draconic-bloodline-energy-acid
+    name: "Energy Type (Acid)"
+    tags: [abstract]
+    effects:
+      - on: Damage
+        type: untyped
+        die-count: 1
+        die-sides: 6
+        damage-types: acid
+        for-tags: bloodline-claw
+        conditional-when-query: query-draconic-bloodline-claws-level
+        conditional-minimum: 11
+  - id: draconic-bloodline-energy-cold
+    name: "Energy Type (Cold)"
+    tags: [abstract]
+    effects:
+      - on: Damage
+        type: untyped
+        die-count: 1
+        die-sides: 6
+        damage-types: cold
+        for-tags: bloodline-claw
+        conditional-when-query: query-draconic-bloodline-claws-level
+        conditional-minimum: 11
+  - id: draconic-bloodline-energy-electricity
+    name: "Energy Type (Electricity)"
+    tags: [abstract]
+    effects:
+      - on: Damage
+        type: untyped
+        die-count: 1
+        die-sides: 6
+        damage-types: electricity
+        for-tags: bloodline-claw
+        conditional-when-query: query-draconic-bloodline-claws-level
+        conditional-minimum: 11
+  - id: draconic-bloodline-energy-fire
+    name: "Energy Type (Fire)"
+    tags: [abstract]
+    effects:
+      - on: Damage
+        type: untyped
+        die-count: 1
+        die-sides: 6
+        damage-types: fire
+        for-tags: bloodline-claw
+        conditional-when-query: query-draconic-bloodline-claws-level
+        conditional-minimum: 11
+  - id: query-draconic-bloodline-claws-level # sorcerer level while the draconic claws are out, else 0
+    name: "Sorcerer Level with Draconic Claws"
+    tags: [query]
+    steps:
+      - count-cards-by-template: draconic-bloodline-claws-grown
+      - at-most: 1
+      - multiply-query: query-sorcerer-level
 ---
 
 # Draconic Bloodline
