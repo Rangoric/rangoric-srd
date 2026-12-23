@@ -232,11 +232,7 @@ cards:
     name: "Off-Hand Weapon Is Light"
     tags: [query]
     steps:
-      - add: 1
-      - subtract-query: query-weapon-effort
-      - at-least: 0
-      - at-most: 1
-      - multiply-query: query-weapon-effort-shifts # a weapon with no effort tag isn't light by it
+      - add-query: query-weapon-light
       - count-subject-tags: double
       - count-subject-tags: two-weapon-light
       - at-most: 1

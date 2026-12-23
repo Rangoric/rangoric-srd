@@ -35,6 +35,7 @@ cards:
       - add-value: CMB
         best-of: [enhancement, luck, morale]
         sum-of: [untyped, penalty]
+      - subtract-query: query-power-attack-number # feats/Power Attack
       - add-query: query-nonproficiency-penalty
       - add-query: query-negative-level-penalty
       - add-query: query-condition-penalty

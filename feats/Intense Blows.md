@@ -32,6 +32,47 @@ cards:
           id: armor-proficiency-heavy
         count: 1
         as-of: levels
+    effects:
+      - on: CMD
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-intense-blows
+      - on: CMD
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-intense-blows
+        conditional-minimum: 2
+      - on: CMD
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-intense-blows
+        conditional-minimum: 3
+      - on: CMD
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-intense-blows
+        conditional-minimum: 4
+      - on: CMD
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-intense-blows
+        conditional-minimum: 5
+      - on: CMD
+        type: untyped
+        magnitude: 1
+        conditional-when-query: query-intense-blows
+        conditional-minimum: 6
+  - id: query-intense-blows # the bonus to CMD while using Power Attack in heavy armor that armor mastery can use, else 0
+    name: "Intense Blows"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: heavy-armor # worn: a heavy load doesn't count, the feat asks for a suit
+      - at-most: 1
+      - multiply-query: query-armor-mastery-armor
+      - multiply-query: query-card-by-id
+        query-params:
+          id: power-attack-active
+      - multiply-query: query-base-attack-bonus-steps
 ---
 
 # Intense Blows
