@@ -34,6 +34,57 @@ decks:
   - id: arcanist-spell-levels
     name: "Spell Levels"
     cards: [arcanist-spells-0, arcanist-spells-1, arcanist-spells-2, arcanist-spells-3, arcanist-spells-4, arcanist-spells-5, arcanist-spells-6, arcanist-spells-7, arcanist-spells-8, arcanist-spells-9]
+  - id: arcanist-starting-spells
+    name: "Starting Spells"
+    capacity:
+      - tag: spell-level/sorcerer-wizard-1
+        value: query-starting-spells
+        as-of: levels
+  - id: arcanist-spells-gained-1
+    name: "Spells Gained (to 1st)"
+    capacity:
+      - tag: [spell-level/sorcerer-wizard-0, spell-level/sorcerer-wizard-1]
+        value: 2
+  - id: arcanist-spells-gained-2
+    name: "Spells Gained (to 2nd)"
+    capacity:
+      - tag: [spell-level/sorcerer-wizard-0, spell-level/sorcerer-wizard-1, spell-level/sorcerer-wizard-2]
+        value: 2
+  - id: arcanist-spells-gained-3
+    name: "Spells Gained (to 3rd)"
+    capacity:
+      - tag: [spell-level/sorcerer-wizard-0, spell-level/sorcerer-wizard-1, spell-level/sorcerer-wizard-2, spell-level/sorcerer-wizard-3]
+        value: 2
+  - id: arcanist-spells-gained-4
+    name: "Spells Gained (to 4th)"
+    capacity:
+      - tag: [spell-level/sorcerer-wizard-0, spell-level/sorcerer-wizard-1, spell-level/sorcerer-wizard-2, spell-level/sorcerer-wizard-3, spell-level/sorcerer-wizard-4]
+        value: 2
+  - id: arcanist-spells-gained-5
+    name: "Spells Gained (to 5th)"
+    capacity:
+      - tag: [spell-level/sorcerer-wizard-0, spell-level/sorcerer-wizard-1, spell-level/sorcerer-wizard-2, spell-level/sorcerer-wizard-3, spell-level/sorcerer-wizard-4, spell-level/sorcerer-wizard-5]
+        value: 2
+  - id: arcanist-spells-gained-6
+    name: "Spells Gained (to 6th)"
+    capacity:
+      - tag: [spell-level/sorcerer-wizard-0, spell-level/sorcerer-wizard-1, spell-level/sorcerer-wizard-2, spell-level/sorcerer-wizard-3, spell-level/sorcerer-wizard-4, spell-level/sorcerer-wizard-5, spell-level/sorcerer-wizard-6]
+        value: 2
+  - id: arcanist-spells-gained-7
+    name: "Spells Gained (to 7th)"
+    capacity:
+      - tag: [spell-level/sorcerer-wizard-0, spell-level/sorcerer-wizard-1, spell-level/sorcerer-wizard-2, spell-level/sorcerer-wizard-3, spell-level/sorcerer-wizard-4, spell-level/sorcerer-wizard-5, spell-level/sorcerer-wizard-6, spell-level/sorcerer-wizard-7]
+        value: 2
+  - id: arcanist-spells-gained-8
+    name: "Spells Gained (to 8th)"
+    capacity:
+      - tag: [spell-level/sorcerer-wizard-0, spell-level/sorcerer-wizard-1, spell-level/sorcerer-wizard-2, spell-level/sorcerer-wizard-3, spell-level/sorcerer-wizard-4, spell-level/sorcerer-wizard-5, spell-level/sorcerer-wizard-6, spell-level/sorcerer-wizard-7, spell-level/sorcerer-wizard-8]
+        value: 2
+  - id: arcanist-spells-gained-9
+    name: "Spells Gained (to 9th)"
+    capacity:
+      - tag: [spell-level/sorcerer-wizard-0, spell-level/sorcerer-wizard-1, spell-level/sorcerer-wizard-2, spell-level/sorcerer-wizard-3, spell-level/sorcerer-wizard-4, spell-level/sorcerer-wizard-5, spell-level/sorcerer-wizard-6, spell-level/sorcerer-wizard-7, spell-level/sorcerer-wizard-8, spell-level/sorcerer-wizard-9]
+        value: 2
 cards:
   - id: arcanist-spellcasting
     name: "Arcanist Spellcasting"
@@ -510,6 +561,7 @@ cards:
         name: "Proficiencies"
         cards: [simple-weapon-proficiency]
       - arcanist-exploit-slot
+      - arcanist-starting-spells
   - id: arcanist-level-2
     base: arcanist-level-0
     name: "Arcanist 2"
@@ -524,6 +576,8 @@ cards:
           class: class-level/arcanist
         maximum: 1
         as-of: levels
+    decks:
+      - arcanist-spells-gained-1
   - id: arcanist-level-3
     base: arcanist-level-0
     name: "Arcanist 3"
@@ -540,6 +594,7 @@ cards:
         as-of: levels
     decks:
       - arcanist-exploit-slot
+      - arcanist-spells-gained-1
   - id: arcanist-level-4
     base: arcanist-level-0
     name: "Arcanist 4"
@@ -554,6 +609,8 @@ cards:
           class: class-level/arcanist
         maximum: 3
         as-of: levels
+    decks:
+      - arcanist-spells-gained-2
   - id: arcanist-level-5
     base: arcanist-level-0
     name: "Arcanist 5"
@@ -570,6 +627,7 @@ cards:
         as-of: levels
     decks:
       - arcanist-exploit-slot
+      - arcanist-spells-gained-2
   - id: arcanist-level-6
     base: arcanist-level-0
     name: "Arcanist 6"
@@ -584,6 +642,8 @@ cards:
           class: class-level/arcanist
         maximum: 5
         as-of: levels
+    decks:
+      - arcanist-spells-gained-3
   - id: arcanist-level-7
     base: arcanist-level-0
     name: "Arcanist 7"
@@ -600,6 +660,7 @@ cards:
         as-of: levels
     decks:
       - arcanist-exploit-slot
+      - arcanist-spells-gained-3
   - id: arcanist-level-8
     base: arcanist-level-0
     name: "Arcanist 8"
@@ -614,6 +675,8 @@ cards:
           class: class-level/arcanist
         maximum: 7
         as-of: levels
+    decks:
+      - arcanist-spells-gained-4
   - id: arcanist-level-9
     base: arcanist-level-0
     name: "Arcanist 9"
@@ -630,6 +693,7 @@ cards:
         as-of: levels
     decks:
       - arcanist-exploit-slot
+      - arcanist-spells-gained-4
   - id: arcanist-level-10
     base: arcanist-level-0
     name: "Arcanist 10"
@@ -644,6 +708,8 @@ cards:
           class: class-level/arcanist
         maximum: 9
         as-of: levels
+    decks:
+      - arcanist-spells-gained-5
   - id: arcanist-level-11
     base: arcanist-level-0
     name: "Arcanist 11"
@@ -660,6 +726,7 @@ cards:
         as-of: levels
     decks:
       - arcanist-greater-exploit-slot
+      - arcanist-spells-gained-5
   - id: arcanist-level-12
     base: arcanist-level-0
     name: "Arcanist 12"
@@ -674,6 +741,8 @@ cards:
           class: class-level/arcanist
         maximum: 11
         as-of: levels
+    decks:
+      - arcanist-spells-gained-6
   - id: arcanist-level-13
     base: arcanist-level-0
     name: "Arcanist 13"
@@ -690,6 +759,7 @@ cards:
         as-of: levels
     decks:
       - arcanist-greater-exploit-slot
+      - arcanist-spells-gained-6
   - id: arcanist-level-14
     base: arcanist-level-0
     name: "Arcanist 14"
@@ -704,6 +774,8 @@ cards:
           class: class-level/arcanist
         maximum: 13
         as-of: levels
+    decks:
+      - arcanist-spells-gained-7
   - id: arcanist-level-15
     base: arcanist-level-0
     name: "Arcanist 15"
@@ -720,6 +792,7 @@ cards:
         as-of: levels
     decks:
       - arcanist-greater-exploit-slot
+      - arcanist-spells-gained-7
   - id: arcanist-level-16
     base: arcanist-level-0
     name: "Arcanist 16"
@@ -734,6 +807,8 @@ cards:
           class: class-level/arcanist
         maximum: 15
         as-of: levels
+    decks:
+      - arcanist-spells-gained-8
   - id: arcanist-level-17
     base: arcanist-level-0
     name: "Arcanist 17"
@@ -750,6 +825,7 @@ cards:
         as-of: levels
     decks:
       - arcanist-greater-exploit-slot
+      - arcanist-spells-gained-8
   - id: arcanist-level-18
     base: arcanist-level-0
     name: "Arcanist 18"
@@ -764,6 +840,8 @@ cards:
           class: class-level/arcanist
         maximum: 17
         as-of: levels
+    decks:
+      - arcanist-spells-gained-9
   - id: arcanist-level-19
     base: arcanist-level-0
     name: "Arcanist 19"
@@ -780,6 +858,7 @@ cards:
         as-of: levels
     decks:
       - arcanist-greater-exploit-slot
+      - arcanist-spells-gained-9
   - id: arcanist-level-20
     base: arcanist-level-0
     name: "Arcanist 20"
@@ -797,6 +876,7 @@ cards:
     decks:
       - id: arcanist-features
         cards: [arcanist-magical-supremacy]
+      - arcanist-spells-gained-9
   - id: arcanist-level-point
     name: "Arcanist Level +1"
     on: Arcanist Level

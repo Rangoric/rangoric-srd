@@ -37,6 +37,57 @@ decks:
   - id: wizard-spell-levels
     name: "Spell Levels"
     cards: [wizard-spells-0, wizard-spells-1, wizard-spells-2, wizard-spells-3, wizard-spells-4, wizard-spells-5, wizard-spells-6, wizard-spells-7, wizard-spells-8, wizard-spells-9]
+  - id: wizard-starting-spells
+    name: "Starting Spells"
+    capacity:
+      - tag: spell-level/sorcerer-wizard-1
+        value: query-starting-spells
+        as-of: levels
+  - id: wizard-spells-gained-1
+    name: "Spells Gained (to 1st)"
+    capacity:
+      - tag: [spell-level/sorcerer-wizard-0, spell-level/sorcerer-wizard-1]
+        value: 2
+  - id: wizard-spells-gained-2
+    name: "Spells Gained (to 2nd)"
+    capacity:
+      - tag: [spell-level/sorcerer-wizard-0, spell-level/sorcerer-wizard-1, spell-level/sorcerer-wizard-2]
+        value: 2
+  - id: wizard-spells-gained-3
+    name: "Spells Gained (to 3rd)"
+    capacity:
+      - tag: [spell-level/sorcerer-wizard-0, spell-level/sorcerer-wizard-1, spell-level/sorcerer-wizard-2, spell-level/sorcerer-wizard-3]
+        value: 2
+  - id: wizard-spells-gained-4
+    name: "Spells Gained (to 4th)"
+    capacity:
+      - tag: [spell-level/sorcerer-wizard-0, spell-level/sorcerer-wizard-1, spell-level/sorcerer-wizard-2, spell-level/sorcerer-wizard-3, spell-level/sorcerer-wizard-4]
+        value: 2
+  - id: wizard-spells-gained-5
+    name: "Spells Gained (to 5th)"
+    capacity:
+      - tag: [spell-level/sorcerer-wizard-0, spell-level/sorcerer-wizard-1, spell-level/sorcerer-wizard-2, spell-level/sorcerer-wizard-3, spell-level/sorcerer-wizard-4, spell-level/sorcerer-wizard-5]
+        value: 2
+  - id: wizard-spells-gained-6
+    name: "Spells Gained (to 6th)"
+    capacity:
+      - tag: [spell-level/sorcerer-wizard-0, spell-level/sorcerer-wizard-1, spell-level/sorcerer-wizard-2, spell-level/sorcerer-wizard-3, spell-level/sorcerer-wizard-4, spell-level/sorcerer-wizard-5, spell-level/sorcerer-wizard-6]
+        value: 2
+  - id: wizard-spells-gained-7
+    name: "Spells Gained (to 7th)"
+    capacity:
+      - tag: [spell-level/sorcerer-wizard-0, spell-level/sorcerer-wizard-1, spell-level/sorcerer-wizard-2, spell-level/sorcerer-wizard-3, spell-level/sorcerer-wizard-4, spell-level/sorcerer-wizard-5, spell-level/sorcerer-wizard-6, spell-level/sorcerer-wizard-7]
+        value: 2
+  - id: wizard-spells-gained-8
+    name: "Spells Gained (to 8th)"
+    capacity:
+      - tag: [spell-level/sorcerer-wizard-0, spell-level/sorcerer-wizard-1, spell-level/sorcerer-wizard-2, spell-level/sorcerer-wizard-3, spell-level/sorcerer-wizard-4, spell-level/sorcerer-wizard-5, spell-level/sorcerer-wizard-6, spell-level/sorcerer-wizard-7, spell-level/sorcerer-wizard-8]
+        value: 2
+  - id: wizard-spells-gained-9
+    name: "Spells Gained (to 9th)"
+    capacity:
+      - tag: [spell-level/sorcerer-wizard-0, spell-level/sorcerer-wizard-1, spell-level/sorcerer-wizard-2, spell-level/sorcerer-wizard-3, spell-level/sorcerer-wizard-4, spell-level/sorcerer-wizard-5, spell-level/sorcerer-wizard-6, spell-level/sorcerer-wizard-7, spell-level/sorcerer-wizard-8, spell-level/sorcerer-wizard-9]
+        value: 2
 cards:
   - id: wizard-bonus-languages
     name: "Bonus Languages"
@@ -440,6 +491,7 @@ cards:
         cards: [weapon-proficiency-club, weapon-proficiency-dagger, weapon-proficiency-heavy-crossbow, weapon-proficiency-light-crossbow, weapon-proficiency-quarterstaff]
       - arcane-bond
       - wizard-arcane-school
+      - wizard-starting-spells
   - id: wizard-level-2
     base: wizard-level-0
     name: "Wizard 2"
@@ -454,6 +506,8 @@ cards:
           class: class-level/wizard
         maximum: 1
         as-of: levels
+    decks:
+      - wizard-spells-gained-1
   - id: wizard-level-3
     base: wizard-level-0
     name: "Wizard 3"
@@ -468,6 +522,8 @@ cards:
           class: class-level/wizard
         maximum: 2
         as-of: levels
+    decks:
+      - wizard-spells-gained-2
   - id: wizard-level-4
     base: wizard-level-0
     name: "Wizard 4"
@@ -482,6 +538,8 @@ cards:
           class: class-level/wizard
         maximum: 3
         as-of: levels
+    decks:
+      - wizard-spells-gained-2
   - id: wizard-level-5
     base: wizard-level-0
     name: "Wizard 5"
@@ -498,6 +556,7 @@ cards:
         as-of: levels
     decks:
       - wizard-bonus-feat
+      - wizard-spells-gained-3
   - id: wizard-level-6
     base: wizard-level-0
     name: "Wizard 6"
@@ -512,6 +571,8 @@ cards:
           class: class-level/wizard
         maximum: 5
         as-of: levels
+    decks:
+      - wizard-spells-gained-3
   - id: wizard-level-7
     base: wizard-level-0
     name: "Wizard 7"
@@ -526,6 +587,8 @@ cards:
           class: class-level/wizard
         maximum: 6
         as-of: levels
+    decks:
+      - wizard-spells-gained-4
   - id: wizard-level-8
     base: wizard-level-0
     name: "Wizard 8"
@@ -540,6 +603,8 @@ cards:
           class: class-level/wizard
         maximum: 7
         as-of: levels
+    decks:
+      - wizard-spells-gained-4
   - id: wizard-level-9
     base: wizard-level-0
     name: "Wizard 9"
@@ -554,6 +619,8 @@ cards:
           class: class-level/wizard
         maximum: 8
         as-of: levels
+    decks:
+      - wizard-spells-gained-5
   - id: wizard-level-10
     base: wizard-level-0
     name: "Wizard 10"
@@ -570,6 +637,7 @@ cards:
         as-of: levels
     decks:
       - wizard-bonus-feat
+      - wizard-spells-gained-5
   - id: wizard-level-11
     base: wizard-level-0
     name: "Wizard 11"
@@ -584,6 +652,8 @@ cards:
           class: class-level/wizard
         maximum: 10
         as-of: levels
+    decks:
+      - wizard-spells-gained-6
   - id: wizard-level-12
     base: wizard-level-0
     name: "Wizard 12"
@@ -598,6 +668,8 @@ cards:
           class: class-level/wizard
         maximum: 11
         as-of: levels
+    decks:
+      - wizard-spells-gained-6
   - id: wizard-level-13
     base: wizard-level-0
     name: "Wizard 13"
@@ -612,6 +684,8 @@ cards:
           class: class-level/wizard
         maximum: 12
         as-of: levels
+    decks:
+      - wizard-spells-gained-7
   - id: wizard-level-14
     base: wizard-level-0
     name: "Wizard 14"
@@ -626,6 +700,8 @@ cards:
           class: class-level/wizard
         maximum: 13
         as-of: levels
+    decks:
+      - wizard-spells-gained-7
   - id: wizard-level-15
     base: wizard-level-0
     name: "Wizard 15"
@@ -642,6 +718,7 @@ cards:
         as-of: levels
     decks:
       - wizard-bonus-feat
+      - wizard-spells-gained-8
   - id: wizard-level-16
     base: wizard-level-0
     name: "Wizard 16"
@@ -656,6 +733,8 @@ cards:
           class: class-level/wizard
         maximum: 15
         as-of: levels
+    decks:
+      - wizard-spells-gained-8
   - id: wizard-level-17
     base: wizard-level-0
     name: "Wizard 17"
@@ -670,6 +749,8 @@ cards:
           class: class-level/wizard
         maximum: 16
         as-of: levels
+    decks:
+      - wizard-spells-gained-9
   - id: wizard-level-18
     base: wizard-level-0
     name: "Wizard 18"
@@ -684,6 +765,8 @@ cards:
           class: class-level/wizard
         maximum: 17
         as-of: levels
+    decks:
+      - wizard-spells-gained-9
   - id: wizard-level-19
     base: wizard-level-0
     name: "Wizard 19"
@@ -698,6 +781,8 @@ cards:
           class: class-level/wizard
         maximum: 18
         as-of: levels
+    decks:
+      - wizard-spells-gained-9
   - id: wizard-level-20
     base: wizard-level-0
     name: "Wizard 20"
@@ -714,6 +799,7 @@ cards:
         as-of: levels
     decks:
       - wizard-bonus-feat
+      - wizard-spells-gained-9
   - id: wizard-level-point
     name: "Wizard Level +1"
     on: Wizard Level

@@ -77,6 +77,42 @@ decks:
   - id: magus-spell-levels
     name: "Spell Levels"
     cards: [magus-spells-0, magus-spells-1, magus-spells-2, magus-spells-3, magus-spells-4, magus-spells-5, magus-spells-6]
+  - id: magus-starting-spells
+    name: "Starting Spells"
+    capacity:
+      - tag: spell-level/magus-1
+        value: query-starting-spells
+        as-of: levels
+  - id: magus-spells-gained-1
+    name: "Spells Gained (to 1st)"
+    capacity:
+      - tag: [spell-level/magus-0, spell-level/magus-1]
+        value: 2
+  - id: magus-spells-gained-2
+    name: "Spells Gained (to 2nd)"
+    capacity:
+      - tag: [spell-level/magus-0, spell-level/magus-1, spell-level/magus-2]
+        value: 2
+  - id: magus-spells-gained-3
+    name: "Spells Gained (to 3rd)"
+    capacity:
+      - tag: [spell-level/magus-0, spell-level/magus-1, spell-level/magus-2, spell-level/magus-3]
+        value: 2
+  - id: magus-spells-gained-4
+    name: "Spells Gained (to 4th)"
+    capacity:
+      - tag: [spell-level/magus-0, spell-level/magus-1, spell-level/magus-2, spell-level/magus-3, spell-level/magus-4]
+        value: 2
+  - id: magus-spells-gained-5
+    name: "Spells Gained (to 5th)"
+    capacity:
+      - tag: [spell-level/magus-0, spell-level/magus-1, spell-level/magus-2, spell-level/magus-3, spell-level/magus-4, spell-level/magus-5]
+        value: 2
+  - id: magus-spells-gained-6
+    name: "Spells Gained (to 6th)"
+    capacity:
+      - tag: [spell-level/magus-0, spell-level/magus-1, spell-level/magus-2, spell-level/magus-3, spell-level/magus-4, spell-level/magus-5, spell-level/magus-6]
+        value: 2
 cards:
   - id: magus-spellcasting
     name: "Magus Spellcasting"
@@ -444,6 +480,7 @@ cards:
       - id: proficiencies
         name: "Proficiencies"
         cards: [simple-weapon-proficiency, martial-weapon-proficiency, armor-proficiency-light]
+      - magus-starting-spells
   - id: magus-level-2
     base: magus-level-0
     name: "Magus 2"
@@ -461,6 +498,7 @@ cards:
     decks:
       - id: magus-features
         cards: [magus-spellstrike]
+      - magus-spells-gained-1
   - id: magus-level-3
     base: magus-level-0
     name: "Magus 3"
@@ -477,6 +515,7 @@ cards:
         as-of: levels
     decks:
       - magus-arcana-3
+      - magus-spells-gained-1
   - id: magus-level-4
     base: magus-level-0
     name: "Magus 4"
@@ -494,6 +533,7 @@ cards:
     decks:
       - id: magus-features
         cards: [magus-spell-recall]
+      - magus-spells-gained-2
   - id: magus-level-5
     base: magus-level-0
     name: "Magus 5"
@@ -510,6 +550,7 @@ cards:
         as-of: levels
     decks:
       - magus-bonus-feat
+      - magus-spells-gained-2
   - id: magus-level-6
     base: magus-level-0
     name: "Magus 6"
@@ -526,6 +567,7 @@ cards:
         as-of: levels
     decks:
       - magus-arcana-6
+      - magus-spells-gained-2
   - id: magus-level-7
     base: magus-level-0
     name: "Magus 7"
@@ -543,6 +585,7 @@ cards:
     decks:
       - id: magus-features
         cards: [magus-knowledge-pool, magus-medium-armor]
+      - magus-spells-gained-3
   - id: magus-level-8
     base: magus-level-0
     name: "Magus 8"
@@ -560,6 +603,7 @@ cards:
     decks:
       - id: magus-features
         cards: [magus-improved-spell-combat]
+      - magus-spells-gained-3
   - id: magus-level-9
     base: magus-level-0
     name: "Magus 9"
@@ -576,6 +620,7 @@ cards:
         as-of: levels
     decks:
       - magus-arcana-9
+      - magus-spells-gained-3
   - id: magus-level-10
     base: magus-level-0
     name: "Magus 10"
@@ -593,6 +638,7 @@ cards:
     decks:
       - id: magus-features
         cards: [magus-fighter-training]
+      - magus-spells-gained-4
   - id: magus-level-11
     base: magus-level-0
     name: "Magus 11"
@@ -611,6 +657,7 @@ cards:
       - magus-bonus-feat
       - id: magus-features
         cards: [magus-improved-spell-recall]
+      - magus-spells-gained-4
   - id: magus-level-12
     base: magus-level-0
     name: "Magus 12"
@@ -627,6 +674,7 @@ cards:
         as-of: levels
     decks:
       - magus-arcana-12
+      - magus-spells-gained-4
   - id: magus-level-13
     base: magus-level-0
     name: "Magus 13"
@@ -644,6 +692,7 @@ cards:
     decks:
       - id: magus-features
         cards: [magus-heavy-armor]
+      - magus-spells-gained-5
   - id: magus-level-14
     base: magus-level-0
     name: "Magus 14"
@@ -661,6 +710,7 @@ cards:
     decks:
       - id: magus-features
         cards: [magus-greater-spell-combat]
+      - magus-spells-gained-5
   - id: magus-level-15
     base: magus-level-0
     name: "Magus 15"
@@ -677,6 +727,7 @@ cards:
         as-of: levels
     decks:
       - magus-arcana-15
+      - magus-spells-gained-5
   - id: magus-level-16
     base: magus-level-0
     name: "Magus 16"
@@ -694,6 +745,7 @@ cards:
     decks:
       - id: magus-features
         cards: [magus-counterstrike]
+      - magus-spells-gained-6
   - id: magus-level-17
     base: magus-level-0
     name: "Magus 17"
@@ -710,6 +762,7 @@ cards:
         as-of: levels
     decks:
       - magus-bonus-feat
+      - magus-spells-gained-6
   - id: magus-level-18
     base: magus-level-0
     name: "Magus 18"
@@ -726,6 +779,7 @@ cards:
         as-of: levels
     decks:
       - magus-arcana-18
+      - magus-spells-gained-6
   - id: magus-level-19
     base: magus-level-0
     name: "Magus 19"
@@ -743,6 +797,7 @@ cards:
     decks:
       - id: magus-features
         cards: [magus-greater-spell-access]
+      - magus-spells-gained-6
   - id: magus-level-20
     base: magus-level-0
     name: "Magus 20"
@@ -760,6 +815,7 @@ cards:
     decks:
       - id: magus-features
         cards: [magus-true-magus]
+      - magus-spells-gained-6
   - id: magus-level-point
     name: "Magus Level +1"
     on: Magus Level

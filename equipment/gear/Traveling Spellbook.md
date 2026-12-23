@@ -13,6 +13,11 @@ cards:
     name: "Traveling Spellbook"
     weight: 10
     cost: 1000
+    decks:
+      - id: recorded-spells
+        capacity:
+          - tag: spell
+            value: 50
 ---
 
 # Traveling Spellbook

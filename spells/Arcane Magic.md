@@ -14,6 +14,13 @@ cards:
       - cards-by-template: wizard-spellbooks
       - cards-by-template: arcanist-spellbooks
       - cards-by-template: magus-spellbooks
+  - id: query-starting-spells # the 1st-level spells a wizard, arcanist, magus or witch picks at her first level: three and one more for each point of Intelligence bonus
+    name: "Starting Spells"
+    tags: [query]
+    steps:
+      - add-query: query-skill-point-intelligence-modifier
+      - at-least: 0
+      - add: 3
 ---
 
 ## Magic Overview
