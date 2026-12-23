@@ -68,7 +68,7 @@ Each ancestry has its own note:
 - [[rangoric-srd/ancestries/Lizardfolk|Lizardfolk]]
 - [[rangoric-srd/ancestries/Merfolk|Merfolk]]
 - [[rangoric-srd/ancestries/Nymph|Nymph]]
-- [[rangoric-srd/ancestries/Ogre|Ogre]]
+- [[rangoric-srd/ancestries/Ogre|Ogre]] (class levels that take the place of an ancestry)
 - [[rangoric-srd/ancestries/Orc|Orc]]
 - [[rangoric-srd/ancestries/Oread|Oread]]
 - [[rangoric-srd/ancestries/Picker|Picker]]
@@ -146,6 +146,6 @@ A Small character must use smaller weapons than a Medium character.
 
 A Large character gets a −1 size penalty to Armor Class, a −1 size penalty on attack rolls, a +1 bonus on combat maneuver checks and to CMD (the [[rangoric-srd/combat/Combat Maneuvers#^special-size-modifier|special size modifier]]), and a −4 size penalty on [[rangoric-srd/skills/Stealth|Stealth]] checks. A Large character’s carrying capacity is twice that of a Medium character (see [[rangoric-srd/rules/Carrying, Movement, and Exploration#Carrying Capacity|carrying capacity]]).
 
-A Large character takes up a space 10 feet by 10 feet and has a reach of 5 feet, unless its ancestry gives it a longer reach (see [[rangoric-srd/combat/Combat Movement#Big and Little Creatures in Combat|big and little creatures in combat]]).
+A Large character takes up a space 10 feet by 10 feet and has a reach of 5 feet, unless its ancestry or class levels give it a longer reach (see [[rangoric-srd/combat/Combat Movement#Big and Little Creatures in Combat|big and little creatures in combat]]).
 
 A Large character must use larger weapons than a Medium character (see weapon size in [[rangoric-srd/equipment/Equipment Weapons#Weapon Categories|Equipment Weapons]]).

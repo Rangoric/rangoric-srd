@@ -787,9 +787,9 @@ _Traits_: A fey possesses the following traits (unless otherwise noted in a crea
 
 **Gaze (Su)**: See [[rangoric-srd/monsters/abilities/Gaze|gaze]]. ^gaze
 
-**Giant Subtype**: A giant is a [[#^humanoid|humanoid]] creature of great strength, usually of at least Large size (see [[#^retyped|retyped creatures]]). Humanoids of giant blood played as an ancestry, such as [[rangoric-srd/ancestries/Ogre|ogres]], have it too. A giant has the following traits, besides those of a humanoid. ^giant
+**Giant Subtype**: A giant is a [[#^humanoid|humanoid]] creature of great strength, usually of at least Large size (see [[#^retyped|retyped creatures]]). Humanoids of giant blood played as characters, such as [[rangoric-srd/ancestries/Ogre|ogres]], have it too. A giant has the following traits, besides those of a humanoid. ^giant
 
-- Giants have ancestry Hit Dice and never trade them for class levels as some humanoids do.
+- Giants have ancestry Hit Dice, which for some are written out as [[rangoric-srd/monsters/Monsters as Ancestries#^monster-class-levels|class levels of their own]], and never trade them for other class levels as some humanoids do.
 
 - Low-light vision.
 
