@@ -10,6 +10,114 @@ cards:
   - id: animals-patron
     name: "Animals Patron"
     tags: [option-type/patron]
+  - id: animals-patron-spell-1
+    base: witch-patron-spell
+    name: "Animals Patron Spell (1st)"
+    tags: [witch-patron-spell/1]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: animals-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-charm-animal]
+  - id: animals-patron-spell-2
+    base: witch-patron-spell
+    name: "Animals Patron Spell (2nd)"
+    tags: [witch-patron-spell/2]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: animals-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-speak-with-animals]
+  - id: animals-patron-spell-3
+    base: witch-patron-spell
+    name: "Animals Patron Spell (3rd)"
+    tags: [witch-patron-spell/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: animals-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-dominate-animal]
+  - id: animals-patron-spell-4
+    base: witch-patron-spell
+    name: "Animals Patron Spell (4th)"
+    tags: [witch-patron-spell/4]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: animals-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-summon-natures-ally-iv]
+  - id: animals-patron-spell-5
+    base: witch-patron-spell
+    name: "Animals Patron Spell (5th)"
+    tags: [witch-patron-spell/5]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: animals-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-animal-growth]
+  - id: animals-patron-spell-6
+    base: witch-patron-spell
+    name: "Animals Patron Spell (6th)"
+    tags: [witch-patron-spell/6]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: animals-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-antilife-shell]
+  - id: animals-patron-spell-7
+    base: witch-patron-spell
+    name: "Animals Patron Spell (7th)"
+    tags: [witch-patron-spell/7]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: animals-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-beast-shape-iv]
+  - id: animals-patron-spell-8
+    base: witch-patron-spell
+    name: "Animals Patron Spell (8th)"
+    tags: [witch-patron-spell/8]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: animals-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-animal-shapes]
+  - id: animals-patron-spell-9
+    base: witch-patron-spell
+    name: "Animals Patron Spell (9th)"
+    tags: [witch-patron-spell/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: animals-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-summon-natures-ally-ix]
 ---
 
 # Animals Patron

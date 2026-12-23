@@ -10,6 +10,114 @@ cards:
   - id: portents-patron
     name: "Portents Patron"
     tags: [option-type/patron]
+  - id: portents-patron-spell-1
+    base: witch-patron-spell
+    name: "Portents Patron Spell (1st)"
+    tags: [witch-patron-spell/1]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: portents-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-ill-omen]
+  - id: portents-patron-spell-2
+    base: witch-patron-spell
+    name: "Portents Patron Spell (2nd)"
+    tags: [witch-patron-spell/2]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: portents-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-locate-object]
+  - id: portents-patron-spell-3
+    base: witch-patron-spell
+    name: "Portents Patron Spell (3rd)"
+    tags: [witch-patron-spell/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: portents-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-blood-biography]
+  - id: portents-patron-spell-4
+    base: witch-patron-spell
+    name: "Portents Patron Spell (4th)"
+    tags: [witch-patron-spell/4]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: portents-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-divination]
+  - id: portents-patron-spell-5
+    base: witch-patron-spell
+    name: "Portents Patron Spell (5th)"
+    tags: [witch-patron-spell/5]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: portents-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-contact-other-plane]
+  - id: portents-patron-spell-6
+    base: witch-patron-spell
+    name: "Portents Patron Spell (6th)"
+    tags: [witch-patron-spell/6]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: portents-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-legend-lore]
+  - id: portents-patron-spell-7
+    base: witch-patron-spell
+    name: "Portents Patron Spell (7th)"
+    tags: [witch-patron-spell/7]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: portents-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-vision]
+  - id: portents-patron-spell-8
+    base: witch-patron-spell
+    name: "Portents Patron Spell (8th)"
+    tags: [witch-patron-spell/8]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: portents-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-moment-of-prescience]
+  - id: portents-patron-spell-9
+    base: witch-patron-spell
+    name: "Portents Patron Spell (9th)"
+    tags: [witch-patron-spell/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: portents-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-foresight]
 ---
 
 # Portents Patron

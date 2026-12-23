@@ -10,6 +10,114 @@ cards:
   - id: strength-patron
     name: "Strength Patron"
     tags: [option-type/patron]
+  - id: strength-patron-spell-1
+    base: witch-patron-spell
+    name: "Strength Patron Spell (1st)"
+    tags: [witch-patron-spell/1]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: strength-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-divine-favor]
+  - id: strength-patron-spell-2
+    base: witch-patron-spell
+    name: "Strength Patron Spell (2nd)"
+    tags: [witch-patron-spell/2]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: strength-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-bulls-strength]
+  - id: strength-patron-spell-3
+    base: witch-patron-spell
+    name: "Strength Patron Spell (3rd)"
+    tags: [witch-patron-spell/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: strength-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-magic-weapon-greater]
+  - id: strength-patron-spell-4
+    base: witch-patron-spell
+    name: "Strength Patron Spell (4th)"
+    tags: [witch-patron-spell/4]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: strength-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-divine-power]
+  - id: strength-patron-spell-5
+    base: witch-patron-spell
+    name: "Strength Patron Spell (5th)"
+    tags: [witch-patron-spell/5]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: strength-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-righteous-might]
+  - id: strength-patron-spell-6
+    base: witch-patron-spell
+    name: "Strength Patron Spell (6th)"
+    tags: [witch-patron-spell/6]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: strength-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-bulls-strength-mass]
+  - id: strength-patron-spell-7
+    base: witch-patron-spell
+    name: "Strength Patron Spell (7th)"
+    tags: [witch-patron-spell/7]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: strength-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-giant-form-i]
+  - id: strength-patron-spell-8
+    base: witch-patron-spell
+    name: "Strength Patron Spell (8th)"
+    tags: [witch-patron-spell/8]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: strength-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-giant-form-ii]
+  - id: strength-patron-spell-9
+    base: witch-patron-spell
+    name: "Strength Patron Spell (9th)"
+    tags: [witch-patron-spell/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: strength-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-shapechange]
 ---
 
 # Strength Patron

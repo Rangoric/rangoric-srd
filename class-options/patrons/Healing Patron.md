@@ -10,6 +10,114 @@ cards:
   - id: healing-patron
     name: "Healing Patron"
     tags: [option-type/patron]
+  - id: healing-patron-spell-1
+    base: witch-patron-spell
+    name: "Healing Patron Spell (1st)"
+    tags: [witch-patron-spell/1]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: healing-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-remove-fear]
+  - id: healing-patron-spell-2
+    base: witch-patron-spell
+    name: "Healing Patron Spell (2nd)"
+    tags: [witch-patron-spell/2]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: healing-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-restoration-lesser]
+  - id: healing-patron-spell-3
+    base: witch-patron-spell
+    name: "Healing Patron Spell (3rd)"
+    tags: [witch-patron-spell/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: healing-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-remove-disease]
+  - id: healing-patron-spell-4
+    base: witch-patron-spell
+    name: "Healing Patron Spell (4th)"
+    tags: [witch-patron-spell/4]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: healing-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-restoration]
+  - id: healing-patron-spell-5
+    base: witch-patron-spell
+    name: "Healing Patron Spell (5th)"
+    tags: [witch-patron-spell/5]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: healing-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-cleanse]
+  - id: healing-patron-spell-6
+    base: witch-patron-spell
+    name: "Healing Patron Spell (6th)"
+    tags: [witch-patron-spell/6]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: healing-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-pillar-of-life]
+  - id: healing-patron-spell-7
+    base: witch-patron-spell
+    name: "Healing Patron Spell (7th)"
+    tags: [witch-patron-spell/7]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: healing-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-restoration-greater]
+  - id: healing-patron-spell-8
+    base: witch-patron-spell
+    name: "Healing Patron Spell (8th)"
+    tags: [witch-patron-spell/8]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: healing-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-cure-critical-wounds-mass]
+  - id: healing-patron-spell-9
+    base: witch-patron-spell
+    name: "Healing Patron Spell (9th)"
+    tags: [witch-patron-spell/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: healing-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-true-resurrection]
 ---
 
 # Healing Patron

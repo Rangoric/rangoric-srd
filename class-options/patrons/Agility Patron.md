@@ -10,6 +10,114 @@ cards:
   - id: agility-patron
     name: "Agility Patron"
     tags: [option-type/patron]
+  - id: agility-patron-spell-1
+    base: witch-patron-spell
+    name: "Agility Patron Spell (1st)"
+    tags: [witch-patron-spell/1]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: agility-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-jump]
+  - id: agility-patron-spell-2
+    base: witch-patron-spell
+    name: "Agility Patron Spell (2nd)"
+    tags: [witch-patron-spell/2]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: agility-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-cats-grace]
+  - id: agility-patron-spell-3
+    base: witch-patron-spell
+    name: "Agility Patron Spell (3rd)"
+    tags: [witch-patron-spell/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: agility-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-haste]
+  - id: agility-patron-spell-4
+    base: witch-patron-spell
+    name: "Agility Patron Spell (4th)"
+    tags: [witch-patron-spell/4]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: agility-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-freedom-of-movement]
+  - id: agility-patron-spell-5
+    base: witch-patron-spell
+    name: "Agility Patron Spell (5th)"
+    tags: [witch-patron-spell/5]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: agility-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-polymorph]
+  - id: agility-patron-spell-6
+    base: witch-patron-spell
+    name: "Agility Patron Spell (6th)"
+    tags: [witch-patron-spell/6]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: agility-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-cats-grace-mass]
+  - id: agility-patron-spell-7
+    base: witch-patron-spell
+    name: "Agility Patron Spell (7th)"
+    tags: [witch-patron-spell/7]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: agility-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-ethereal-jaunt]
+  - id: agility-patron-spell-8
+    base: witch-patron-spell
+    name: "Agility Patron Spell (8th)"
+    tags: [witch-patron-spell/8]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: agility-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-animal-shapes]
+  - id: agility-patron-spell-9
+    base: witch-patron-spell
+    name: "Agility Patron Spell (9th)"
+    tags: [witch-patron-spell/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: agility-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-shapechange]
 ---
 
 # Agility Patron

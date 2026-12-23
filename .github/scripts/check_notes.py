@@ -125,6 +125,10 @@
   "_A [[...Rage Powers|rage power]] (Ex) of the [[...Barbarian#^barbarian-rage-powers|barbarian]]._", with its
   (Ex), (Su) or none, and " and the [[...Skald#^skald-rage-powers|skald]]" when `class` includes Skald
   (RAGE_POWER_LINE). Fails anywhere.
+- Patron spells: a `option-type/patron` note's table (witch level, linked spell note) and its cards say the same nine
+  spells: a row at each even level from 2nd to 18th, and for the row at level 2n one card tagged
+  `witch-patron-spell/<n>`, whose one deck holds the linked note's one card built on `spell` (PATRON_ROW). Fails
+  anywhere.
 - Tag names: every name a note uses has its note in tags/ (Tags Rework, TG 6, 2026-12-04; Tag Register): its
   `srd-type`, each of its `tags`, and in its `cards` and top-level `decks` every `tags`, capacity `tag`,
   `for-tags`, `pick-tags`, `count-cards-by-tags`, `count-subject-tags` and `takes-ammunition` value (TAG_KEYS), except a `$param`. A nested name is one its family's note
@@ -1198,6 +1202,27 @@ def spell_list(rel, body):
     return out
 
 
+PATRON_ROW = re.compile(r'^\| *(\d+)(?:st|nd|rd|th) *\| *\[\[rangoric-srd/([^\]|\\]+)', re.M)
+
+
+def patron_spells(data, body):
+    """A patron's table and the cards that hold its spells differ."""
+    if 'option-type/patron' not in (data.get('tags') or []):
+        return []
+    rows = [(int(level), note) for level, note in PATRON_ROW.findall(body)]
+    if [level for level, _ in rows] != list(range(2, 19, 2)):
+        return [f'patron table: rows at witch levels {[level for level, _ in rows]}, not 2 to 18 by twos']
+    cards, out = data.get('cards') or [], []
+    for level, note in rows:
+        tag = f'witch-patron-spell/{level // 2}'
+        fm = split(read(f'{note}.md'))[0] if f'{note}.md' in files else None
+        want = [c['id'] for c in (yaml.safe_load(fm or '') or {}).get('cards') or [] if c.get('base') == 'spell']
+        have = [[x for d in c.get('decks') or [] for x in d.get('cards') or []] for c in cards if tag in (c.get('tags') or [])]
+        if len(want) != 1 or have != [want]:
+            out.append(f'patron table: level {level} links {note} (spell cards {want}), its {tag} cards hold {have}')
+    return out
+
+
 def rule_problems(rel, data, body):
     """The note's problems against the written rules, in the checker's words (also its sweep-issues lines)."""
     if exempt(rel):
@@ -1224,6 +1249,7 @@ def rule_problems(rel, data, body):
     out += old_race_id(data)
     out += rage_power_line(data, body)
     out += option_type_kebab(data)
+    out += patron_spells(data, body)
     if 'all' in README_RULES:
         apply_table(README_RULES['all']['keys'], data, out)
     if 'all' in folder:

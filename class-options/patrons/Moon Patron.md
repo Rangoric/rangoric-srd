@@ -10,6 +10,114 @@ cards:
   - id: moon-patron
     name: "Moon Patron"
     tags: [option-type/patron]
+  - id: moon-patron-spell-1
+    base: witch-patron-spell
+    name: "Moon Patron Spell (1st)"
+    tags: [witch-patron-spell/1]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: moon-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-darkness]
+  - id: moon-patron-spell-2
+    base: witch-patron-spell
+    name: "Moon Patron Spell (2nd)"
+    tags: [witch-patron-spell/2]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: moon-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-darkvision]
+  - id: moon-patron-spell-3
+    base: witch-patron-spell
+    name: "Moon Patron Spell (3rd)"
+    tags: [witch-patron-spell/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: moon-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-owls-wisdom]
+  - id: moon-patron-spell-4
+    base: witch-patron-spell
+    name: "Moon Patron Spell (4th)"
+    tags: [witch-patron-spell/4]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: moon-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-moonstruck]
+  - id: moon-patron-spell-5
+    base: witch-patron-spell
+    name: "Moon Patron Spell (5th)"
+    tags: [witch-patron-spell/5]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: moon-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-aspect-of-the-wolf]
+  - id: moon-patron-spell-6
+    base: witch-patron-spell
+    name: "Moon Patron Spell (6th)"
+    tags: [witch-patron-spell/6]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: moon-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-control-water]
+  - id: moon-patron-spell-7
+    base: witch-patron-spell
+    name: "Moon Patron Spell (7th)"
+    tags: [witch-patron-spell/7]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: moon-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-lunar-veil]
+  - id: moon-patron-spell-8
+    base: witch-patron-spell
+    name: "Moon Patron Spell (8th)"
+    tags: [witch-patron-spell/8]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: moon-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-horrid-wilting]
+  - id: moon-patron-spell-9
+    base: witch-patron-spell
+    name: "Moon Patron Spell (9th)"
+    tags: [witch-patron-spell/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: moon-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-meteor-swarm]
 ---
 
 # Moon Patron

@@ -10,6 +10,114 @@ cards:
   - id: deception-patron
     name: "Deception Patron"
     tags: [option-type/patron]
+  - id: deception-patron-spell-1
+    base: witch-patron-spell
+    name: "Deception Patron Spell (1st)"
+    tags: [witch-patron-spell/1]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: deception-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-ventriloquism]
+  - id: deception-patron-spell-2
+    base: witch-patron-spell
+    name: "Deception Patron Spell (2nd)"
+    tags: [witch-patron-spell/2]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: deception-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-invisibility]
+  - id: deception-patron-spell-3
+    base: witch-patron-spell
+    name: "Deception Patron Spell (3rd)"
+    tags: [witch-patron-spell/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: deception-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-blink]
+  - id: deception-patron-spell-4
+    base: witch-patron-spell
+    name: "Deception Patron Spell (4th)"
+    tags: [witch-patron-spell/4]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: deception-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-confusion]
+  - id: deception-patron-spell-5
+    base: witch-patron-spell
+    name: "Deception Patron Spell (5th)"
+    tags: [witch-patron-spell/5]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: deception-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-passwall]
+  - id: deception-patron-spell-6
+    base: witch-patron-spell
+    name: "Deception Patron Spell (6th)"
+    tags: [witch-patron-spell/6]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: deception-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-programmed-image]
+  - id: deception-patron-spell-7
+    base: witch-patron-spell
+    name: "Deception Patron Spell (7th)"
+    tags: [witch-patron-spell/7]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: deception-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-invisibility-mass]
+  - id: deception-patron-spell-8
+    base: witch-patron-spell
+    name: "Deception Patron Spell (8th)"
+    tags: [witch-patron-spell/8]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: deception-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-scintillating-pattern]
+  - id: deception-patron-spell-9
+    base: witch-patron-spell
+    name: "Deception Patron Spell (9th)"
+    tags: [witch-patron-spell/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: deception-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-time-stop]
 ---
 
 # Deception Patron
