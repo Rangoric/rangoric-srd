@@ -1217,7 +1217,7 @@ def patron_spells(data, body):
         tag = f'witch-patron-spell/{level // 2}'
         fm = split(read(f'{note}.md'))[0] if f'{note}.md' in files else None
         want = [c['id'] for c in (yaml.safe_load(fm or '') or {}).get('cards') or [] if c.get('base') == 'spell']
-        have = [[x for d in c.get('decks') or [] for x in d.get('cards') or []] for c in cards if tag in (c.get('tags') or [])]
+        have = [[x for d in c.get('decks') or [] if isinstance(d, dict) for x in d.get('cards') or []] for c in cards if tag in (c.get('tags') or [])]
         if len(want) != 1 or have != [want]:
             out.append(f'patron table: level {level} links {note} (spell cards {want}), its {tag} cards hold {have}')
     return out
