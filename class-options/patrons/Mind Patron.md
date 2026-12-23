@@ -10,6 +10,114 @@ cards:
   - id: mind-patron
     name: "Mind Patron"
     tags: [option-type/patron]
+  - id: mind-patron-spell-1
+    base: witch-patron-spell
+    name: "Mind Patron Spell (1st)"
+    tags: [witch-patron-spell/1]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: mind-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-mindlink]
+  - id: mind-patron-spell-2
+    base: witch-patron-spell
+    name: "Mind Patron Spell (2nd)"
+    tags: [witch-patron-spell/2]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: mind-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-mental-block]
+  - id: mind-patron-spell-3
+    base: witch-patron-spell
+    name: "Mind Patron Spell (3rd)"
+    tags: [witch-patron-spell/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: mind-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-mindscape-door]
+  - id: mind-patron-spell-4
+    base: witch-patron-spell
+    name: "Mind Patron Spell (4th)"
+    tags: [witch-patron-spell/4]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: mind-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-create-mindscape]
+  - id: mind-patron-spell-5
+    base: witch-patron-spell
+    name: "Mind Patron Spell (5th)"
+    tags: [witch-patron-spell/5]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: mind-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-psychic-asylum]
+  - id: mind-patron-spell-6
+    base: witch-patron-spell
+    name: "Mind Patron Spell (6th)"
+    tags: [witch-patron-spell/6]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: mind-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-create-mindscape-greater]
+  - id: mind-patron-spell-7
+    base: witch-patron-spell
+    name: "Mind Patron Spell (7th)"
+    tags: [witch-patron-spell/7]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: mind-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-psychic-surgery]
+  - id: mind-patron-spell-8
+    base: witch-patron-spell
+    name: "Mind Patron Spell (8th)"
+    tags: [witch-patron-spell/8]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: mind-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-moment-of-prescience]
+  - id: mind-patron-spell-9
+    base: witch-patron-spell
+    name: "Mind Patron Spell (9th)"
+    tags: [witch-patron-spell/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: mind-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-microcosm]
 ---
 
 # Mind Patron

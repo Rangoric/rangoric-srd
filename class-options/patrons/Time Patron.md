@@ -10,6 +10,114 @@ cards:
   - id: time-patron
     name: "Time Patron"
     tags: [option-type/patron]
+  - id: time-patron-spell-1
+    base: witch-patron-spell
+    name: "Time Patron Spell (1st)"
+    tags: [witch-patron-spell/1]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: time-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-ventriloquism]
+  - id: time-patron-spell-2
+    base: witch-patron-spell
+    name: "Time Patron Spell (2nd)"
+    tags: [witch-patron-spell/2]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: time-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-silence]
+  - id: time-patron-spell-3
+    base: witch-patron-spell
+    name: "Time Patron Spell (3rd)"
+    tags: [witch-patron-spell/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: time-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-haste]
+  - id: time-patron-spell-4
+    base: witch-patron-spell
+    name: "Time Patron Spell (4th)"
+    tags: [witch-patron-spell/4]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: time-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-threefold-aspect]
+  - id: time-patron-spell-5
+    base: witch-patron-spell
+    name: "Time Patron Spell (5th)"
+    tags: [witch-patron-spell/5]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: time-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-teleport]
+  - id: time-patron-spell-6
+    base: witch-patron-spell
+    name: "Time Patron Spell (6th)"
+    tags: [witch-patron-spell/6]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: time-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-disintegrate]
+  - id: time-patron-spell-7
+    base: witch-patron-spell
+    name: "Time Patron Spell (7th)"
+    tags: [witch-patron-spell/7]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: time-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-expend]
+  - id: time-patron-spell-8
+    base: witch-patron-spell
+    name: "Time Patron Spell (8th)"
+    tags: [witch-patron-spell/8]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: time-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-temporal-stasis]
+  - id: time-patron-spell-9
+    base: witch-patron-spell
+    name: "Time Patron Spell (9th)"
+    tags: [witch-patron-spell/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: time-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-time-stop]
 ---
 
 # Time Patron

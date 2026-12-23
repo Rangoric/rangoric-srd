@@ -10,6 +10,114 @@ cards:
   - id: death-patron
     name: "Death Patron"
     tags: [option-type/patron]
+  - id: death-patron-spell-1
+    base: witch-patron-spell
+    name: "Death Patron Spell (1st)"
+    tags: [witch-patron-spell/1]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: death-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-deathwatch]
+  - id: death-patron-spell-2
+    base: witch-patron-spell
+    name: "Death Patron Spell (2nd)"
+    tags: [witch-patron-spell/2]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: death-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-blessing-of-courage-and-life]
+  - id: death-patron-spell-3
+    base: witch-patron-spell
+    name: "Death Patron Spell (3rd)"
+    tags: [witch-patron-spell/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: death-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-speak-with-dead]
+  - id: death-patron-spell-4
+    base: witch-patron-spell
+    name: "Death Patron Spell (4th)"
+    tags: [witch-patron-spell/4]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: death-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-rest-eternal]
+  - id: death-patron-spell-5
+    base: witch-patron-spell
+    name: "Death Patron Spell (5th)"
+    tags: [witch-patron-spell/5]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: death-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-suffocation]
+  - id: death-patron-spell-6
+    base: witch-patron-spell
+    name: "Death Patron Spell (6th)"
+    tags: [witch-patron-spell/6]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: death-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-circle-of-death]
+  - id: death-patron-spell-7
+    base: witch-patron-spell
+    name: "Death Patron Spell (7th)"
+    tags: [witch-patron-spell/7]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: death-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-finger-of-death]
+  - id: death-patron-spell-8
+    base: witch-patron-spell
+    name: "Death Patron Spell (8th)"
+    tags: [witch-patron-spell/8]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: death-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-symbol-of-death]
+  - id: death-patron-spell-9
+    base: witch-patron-spell
+    name: "Death Patron Spell (9th)"
+    tags: [witch-patron-spell/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: death-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-power-word-kill]
 ---
 
 # Death Patron

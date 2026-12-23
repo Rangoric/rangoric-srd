@@ -24,6 +24,51 @@ decks:
     capacity:
       - tag: option-type/patron
         value: 1
+  - id: witch-patron-spell-1
+    name: "Patron Spell (1st)"
+    capacity:
+      - tag: witch-patron-spell/1
+        value: 1
+  - id: witch-patron-spell-2
+    name: "Patron Spell (2nd)"
+    capacity:
+      - tag: witch-patron-spell/2
+        value: 1
+  - id: witch-patron-spell-3
+    name: "Patron Spell (3rd)"
+    capacity:
+      - tag: witch-patron-spell/3
+        value: 1
+  - id: witch-patron-spell-4
+    name: "Patron Spell (4th)"
+    capacity:
+      - tag: witch-patron-spell/4
+        value: 1
+  - id: witch-patron-spell-5
+    name: "Patron Spell (5th)"
+    capacity:
+      - tag: witch-patron-spell/5
+        value: 1
+  - id: witch-patron-spell-6
+    name: "Patron Spell (6th)"
+    capacity:
+      - tag: witch-patron-spell/6
+        value: 1
+  - id: witch-patron-spell-7
+    name: "Patron Spell (7th)"
+    capacity:
+      - tag: witch-patron-spell/7
+        value: 1
+  - id: witch-patron-spell-8
+    name: "Patron Spell (8th)"
+    capacity:
+      - tag: witch-patron-spell/8
+        value: 1
+  - id: witch-patron-spell-9
+    name: "Patron Spell (9th)"
+    capacity:
+      - tag: witch-patron-spell/9
+        value: 1
   - id: witch-hex-slot
     name: "Hex"
     capacity:
@@ -508,6 +553,7 @@ cards:
         maximum: 1
         as-of: levels
     decks:
+      - witch-patron-spell-1
       - witch-hex-slot
       - witch-spells-gained-1
   - id: witch-level-3
@@ -541,6 +587,7 @@ cards:
         maximum: 3
         as-of: levels
     decks:
+      - witch-patron-spell-2
       - witch-hex-slot
       - witch-spells-gained-2
   - id: witch-level-5
@@ -574,6 +621,7 @@ cards:
         maximum: 5
         as-of: levels
     decks:
+      - witch-patron-spell-3
       - witch-hex-slot
       - witch-spells-gained-3
   - id: witch-level-7
@@ -607,6 +655,7 @@ cards:
         maximum: 7
         as-of: levels
     decks:
+      - witch-patron-spell-4
       - witch-hex-slot
       - witch-spells-gained-4
   - id: witch-level-9
@@ -640,6 +689,7 @@ cards:
         maximum: 9
         as-of: levels
     decks:
+      - witch-patron-spell-5
       - witch-major-hex-slot
       - witch-spells-gained-5
   - id: witch-level-11
@@ -673,6 +723,7 @@ cards:
         maximum: 11
         as-of: levels
     decks:
+      - witch-patron-spell-6
       - witch-major-hex-slot
       - witch-spells-gained-6
   - id: witch-level-13
@@ -706,6 +757,7 @@ cards:
         maximum: 13
         as-of: levels
     decks:
+      - witch-patron-spell-7
       - witch-major-hex-slot
       - witch-spells-gained-7
   - id: witch-level-15
@@ -739,6 +791,7 @@ cards:
         maximum: 15
         as-of: levels
     decks:
+      - witch-patron-spell-8
       - witch-major-hex-slot
       - witch-spells-gained-8
   - id: witch-level-17
@@ -772,6 +825,7 @@ cards:
         maximum: 17
         as-of: levels
     decks:
+      - witch-patron-spell-9
       - witch-grand-hex-slot
       - witch-spells-gained-9
   - id: witch-level-19
@@ -851,6 +905,14 @@ cards:
     tags: [query]
     find:
       - cards-by-template: witch-familiar-spells
+      - cards-by-tags: witch-patron-spell
+  - id: witch-patron-spell # what every patron spell card shares; a new familiar still has them, a lost one's can't be prepared
+    name: "Patron Spell"
+    tags: [witch-patron-spell, abstract]
+    applies-when-query: query-witch-familiar-present
+    decks:
+      - id: stored-spells
+        name: "Stored Spells"
   - id: witch-spells-0
     name: "Witch Spells (0)"
     tags: [action]
@@ -888,9 +950,10 @@ cards:
       - id: witch-prepared-1
         name: "Prepared (1st)"
         capacity:
-          - tag: [spell-level/witch-0, spell-level/witch-1]
+          - tag: [spell-level/witch-0, spell-level/witch-1, witch-patron-spell/1]
             from-query: query-witch-stored-spells
             from-deck: stored-spells
+            tagged-by: witch-patron-spell
             value: query-spells-per-day
             query-params:
               class: spellcasting/witch
@@ -905,7 +968,7 @@ cards:
           - level: 0
             tag: spell-level/witch-0
           - level: 1
-            tag: spell-level/witch-1
+            tag: [spell-level/witch-1, witch-patron-spell/1]
         caster-level: query-witch-caster-level
         query-params:
           class: spellcasting/witch
@@ -923,9 +986,10 @@ cards:
       - id: witch-prepared-2
         name: "Prepared (2nd)"
         capacity:
-          - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2]
+          - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2, witch-patron-spell/1, witch-patron-spell/2]
             from-query: query-witch-stored-spells
             from-deck: stored-spells
+            tagged-by: witch-patron-spell
             value: query-spells-per-day
             query-params:
               class: spellcasting/witch
@@ -940,9 +1004,9 @@ cards:
           - level: 0
             tag: spell-level/witch-0
           - level: 1
-            tag: spell-level/witch-1
+            tag: [spell-level/witch-1, witch-patron-spell/1]
           - level: 2
-            tag: spell-level/witch-2
+            tag: [spell-level/witch-2, witch-patron-spell/2]
         caster-level: query-witch-caster-level
         query-params:
           class: spellcasting/witch
@@ -960,9 +1024,10 @@ cards:
       - id: witch-prepared-3
         name: "Prepared (3rd)"
         capacity:
-          - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2, spell-level/witch-3]
+          - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2, spell-level/witch-3, witch-patron-spell/1, witch-patron-spell/2, witch-patron-spell/3]
             from-query: query-witch-stored-spells
             from-deck: stored-spells
+            tagged-by: witch-patron-spell
             value: query-spells-per-day
             query-params:
               class: spellcasting/witch
@@ -977,11 +1042,11 @@ cards:
           - level: 0
             tag: spell-level/witch-0
           - level: 1
-            tag: spell-level/witch-1
+            tag: [spell-level/witch-1, witch-patron-spell/1]
           - level: 2
-            tag: spell-level/witch-2
+            tag: [spell-level/witch-2, witch-patron-spell/2]
           - level: 3
-            tag: spell-level/witch-3
+            tag: [spell-level/witch-3, witch-patron-spell/3]
         caster-level: query-witch-caster-level
         query-params:
           class: spellcasting/witch
@@ -999,9 +1064,10 @@ cards:
       - id: witch-prepared-4
         name: "Prepared (4th)"
         capacity:
-          - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2, spell-level/witch-3, spell-level/witch-4]
+          - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2, spell-level/witch-3, spell-level/witch-4, witch-patron-spell/1, witch-patron-spell/2, witch-patron-spell/3, witch-patron-spell/4]
             from-query: query-witch-stored-spells
             from-deck: stored-spells
+            tagged-by: witch-patron-spell
             value: query-spells-per-day
             query-params:
               class: spellcasting/witch
@@ -1016,13 +1082,13 @@ cards:
           - level: 0
             tag: spell-level/witch-0
           - level: 1
-            tag: spell-level/witch-1
+            tag: [spell-level/witch-1, witch-patron-spell/1]
           - level: 2
-            tag: spell-level/witch-2
+            tag: [spell-level/witch-2, witch-patron-spell/2]
           - level: 3
-            tag: spell-level/witch-3
+            tag: [spell-level/witch-3, witch-patron-spell/3]
           - level: 4
-            tag: spell-level/witch-4
+            tag: [spell-level/witch-4, witch-patron-spell/4]
         caster-level: query-witch-caster-level
         query-params:
           class: spellcasting/witch
@@ -1040,9 +1106,10 @@ cards:
       - id: witch-prepared-5
         name: "Prepared (5th)"
         capacity:
-          - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2, spell-level/witch-3, spell-level/witch-4, spell-level/witch-5]
+          - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2, spell-level/witch-3, spell-level/witch-4, spell-level/witch-5, witch-patron-spell/1, witch-patron-spell/2, witch-patron-spell/3, witch-patron-spell/4, witch-patron-spell/5]
             from-query: query-witch-stored-spells
             from-deck: stored-spells
+            tagged-by: witch-patron-spell
             value: query-spells-per-day
             query-params:
               class: spellcasting/witch
@@ -1057,15 +1124,15 @@ cards:
           - level: 0
             tag: spell-level/witch-0
           - level: 1
-            tag: spell-level/witch-1
+            tag: [spell-level/witch-1, witch-patron-spell/1]
           - level: 2
-            tag: spell-level/witch-2
+            tag: [spell-level/witch-2, witch-patron-spell/2]
           - level: 3
-            tag: spell-level/witch-3
+            tag: [spell-level/witch-3, witch-patron-spell/3]
           - level: 4
-            tag: spell-level/witch-4
+            tag: [spell-level/witch-4, witch-patron-spell/4]
           - level: 5
-            tag: spell-level/witch-5
+            tag: [spell-level/witch-5, witch-patron-spell/5]
         caster-level: query-witch-caster-level
         query-params:
           class: spellcasting/witch
@@ -1083,9 +1150,10 @@ cards:
       - id: witch-prepared-6
         name: "Prepared (6th)"
         capacity:
-          - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2, spell-level/witch-3, spell-level/witch-4, spell-level/witch-5, spell-level/witch-6]
+          - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2, spell-level/witch-3, spell-level/witch-4, spell-level/witch-5, spell-level/witch-6, witch-patron-spell/1, witch-patron-spell/2, witch-patron-spell/3, witch-patron-spell/4, witch-patron-spell/5, witch-patron-spell/6]
             from-query: query-witch-stored-spells
             from-deck: stored-spells
+            tagged-by: witch-patron-spell
             value: query-spells-per-day
             query-params:
               class: spellcasting/witch
@@ -1100,17 +1168,17 @@ cards:
           - level: 0
             tag: spell-level/witch-0
           - level: 1
-            tag: spell-level/witch-1
+            tag: [spell-level/witch-1, witch-patron-spell/1]
           - level: 2
-            tag: spell-level/witch-2
+            tag: [spell-level/witch-2, witch-patron-spell/2]
           - level: 3
-            tag: spell-level/witch-3
+            tag: [spell-level/witch-3, witch-patron-spell/3]
           - level: 4
-            tag: spell-level/witch-4
+            tag: [spell-level/witch-4, witch-patron-spell/4]
           - level: 5
-            tag: spell-level/witch-5
+            tag: [spell-level/witch-5, witch-patron-spell/5]
           - level: 6
-            tag: spell-level/witch-6
+            tag: [spell-level/witch-6, witch-patron-spell/6]
         caster-level: query-witch-caster-level
         query-params:
           class: spellcasting/witch
@@ -1128,9 +1196,10 @@ cards:
       - id: witch-prepared-7
         name: "Prepared (7th)"
         capacity:
-          - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2, spell-level/witch-3, spell-level/witch-4, spell-level/witch-5, spell-level/witch-6, spell-level/witch-7]
+          - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2, spell-level/witch-3, spell-level/witch-4, spell-level/witch-5, spell-level/witch-6, spell-level/witch-7, witch-patron-spell/1, witch-patron-spell/2, witch-patron-spell/3, witch-patron-spell/4, witch-patron-spell/5, witch-patron-spell/6, witch-patron-spell/7]
             from-query: query-witch-stored-spells
             from-deck: stored-spells
+            tagged-by: witch-patron-spell
             value: query-spells-per-day
             query-params:
               class: spellcasting/witch
@@ -1145,19 +1214,19 @@ cards:
           - level: 0
             tag: spell-level/witch-0
           - level: 1
-            tag: spell-level/witch-1
+            tag: [spell-level/witch-1, witch-patron-spell/1]
           - level: 2
-            tag: spell-level/witch-2
+            tag: [spell-level/witch-2, witch-patron-spell/2]
           - level: 3
-            tag: spell-level/witch-3
+            tag: [spell-level/witch-3, witch-patron-spell/3]
           - level: 4
-            tag: spell-level/witch-4
+            tag: [spell-level/witch-4, witch-patron-spell/4]
           - level: 5
-            tag: spell-level/witch-5
+            tag: [spell-level/witch-5, witch-patron-spell/5]
           - level: 6
-            tag: spell-level/witch-6
+            tag: [spell-level/witch-6, witch-patron-spell/6]
           - level: 7
-            tag: spell-level/witch-7
+            tag: [spell-level/witch-7, witch-patron-spell/7]
         caster-level: query-witch-caster-level
         query-params:
           class: spellcasting/witch
@@ -1175,9 +1244,10 @@ cards:
       - id: witch-prepared-8
         name: "Prepared (8th)"
         capacity:
-          - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2, spell-level/witch-3, spell-level/witch-4, spell-level/witch-5, spell-level/witch-6, spell-level/witch-7, spell-level/witch-8]
+          - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2, spell-level/witch-3, spell-level/witch-4, spell-level/witch-5, spell-level/witch-6, spell-level/witch-7, spell-level/witch-8, witch-patron-spell/1, witch-patron-spell/2, witch-patron-spell/3, witch-patron-spell/4, witch-patron-spell/5, witch-patron-spell/6, witch-patron-spell/7, witch-patron-spell/8]
             from-query: query-witch-stored-spells
             from-deck: stored-spells
+            tagged-by: witch-patron-spell
             value: query-spells-per-day
             query-params:
               class: spellcasting/witch
@@ -1192,21 +1262,21 @@ cards:
           - level: 0
             tag: spell-level/witch-0
           - level: 1
-            tag: spell-level/witch-1
+            tag: [spell-level/witch-1, witch-patron-spell/1]
           - level: 2
-            tag: spell-level/witch-2
+            tag: [spell-level/witch-2, witch-patron-spell/2]
           - level: 3
-            tag: spell-level/witch-3
+            tag: [spell-level/witch-3, witch-patron-spell/3]
           - level: 4
-            tag: spell-level/witch-4
+            tag: [spell-level/witch-4, witch-patron-spell/4]
           - level: 5
-            tag: spell-level/witch-5
+            tag: [spell-level/witch-5, witch-patron-spell/5]
           - level: 6
-            tag: spell-level/witch-6
+            tag: [spell-level/witch-6, witch-patron-spell/6]
           - level: 7
-            tag: spell-level/witch-7
+            tag: [spell-level/witch-7, witch-patron-spell/7]
           - level: 8
-            tag: spell-level/witch-8
+            tag: [spell-level/witch-8, witch-patron-spell/8]
         caster-level: query-witch-caster-level
         query-params:
           class: spellcasting/witch
@@ -1224,9 +1294,10 @@ cards:
       - id: witch-prepared-9
         name: "Prepared (9th)"
         capacity:
-          - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2, spell-level/witch-3, spell-level/witch-4, spell-level/witch-5, spell-level/witch-6, spell-level/witch-7, spell-level/witch-8, spell-level/witch-9]
+          - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2, spell-level/witch-3, spell-level/witch-4, spell-level/witch-5, spell-level/witch-6, spell-level/witch-7, spell-level/witch-8, spell-level/witch-9, witch-patron-spell/1, witch-patron-spell/2, witch-patron-spell/3, witch-patron-spell/4, witch-patron-spell/5, witch-patron-spell/6, witch-patron-spell/7, witch-patron-spell/8, witch-patron-spell/9]
             from-query: query-witch-stored-spells
             from-deck: stored-spells
+            tagged-by: witch-patron-spell
             value: query-spells-per-day
             query-params:
               class: spellcasting/witch
@@ -1241,23 +1312,23 @@ cards:
           - level: 0
             tag: spell-level/witch-0
           - level: 1
-            tag: spell-level/witch-1
+            tag: [spell-level/witch-1, witch-patron-spell/1]
           - level: 2
-            tag: spell-level/witch-2
+            tag: [spell-level/witch-2, witch-patron-spell/2]
           - level: 3
-            tag: spell-level/witch-3
+            tag: [spell-level/witch-3, witch-patron-spell/3]
           - level: 4
-            tag: spell-level/witch-4
+            tag: [spell-level/witch-4, witch-patron-spell/4]
           - level: 5
-            tag: spell-level/witch-5
+            tag: [spell-level/witch-5, witch-patron-spell/5]
           - level: 6
-            tag: spell-level/witch-6
+            tag: [spell-level/witch-6, witch-patron-spell/6]
           - level: 7
-            tag: spell-level/witch-7
+            tag: [spell-level/witch-7, witch-patron-spell/7]
           - level: 8
-            tag: spell-level/witch-8
+            tag: [spell-level/witch-8, witch-patron-spell/8]
           - level: 9
-            tag: spell-level/witch-9
+            tag: [spell-level/witch-9, witch-patron-spell/9]
         caster-level: query-witch-caster-level
         query-params:
           class: spellcasting/witch

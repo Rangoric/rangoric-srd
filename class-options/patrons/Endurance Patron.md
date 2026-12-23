@@ -10,6 +10,114 @@ cards:
   - id: endurance-patron
     name: "Endurance Patron"
     tags: [option-type/patron]
+  - id: endurance-patron-spell-1
+    base: witch-patron-spell
+    name: "Endurance Patron Spell (1st)"
+    tags: [witch-patron-spell/1]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: endurance-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-endure-elements]
+  - id: endurance-patron-spell-2
+    base: witch-patron-spell
+    name: "Endurance Patron Spell (2nd)"
+    tags: [witch-patron-spell/2]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: endurance-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-bears-endurance]
+  - id: endurance-patron-spell-3
+    base: witch-patron-spell
+    name: "Endurance Patron Spell (3rd)"
+    tags: [witch-patron-spell/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: endurance-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-protection-from-energy]
+  - id: endurance-patron-spell-4
+    base: witch-patron-spell
+    name: "Endurance Patron Spell (4th)"
+    tags: [witch-patron-spell/4]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: endurance-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-spell-immunity]
+  - id: endurance-patron-spell-5
+    base: witch-patron-spell
+    name: "Endurance Patron Spell (5th)"
+    tags: [witch-patron-spell/5]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: endurance-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-spell-resistance]
+  - id: endurance-patron-spell-6
+    base: witch-patron-spell
+    name: "Endurance Patron Spell (6th)"
+    tags: [witch-patron-spell/6]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: endurance-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-bears-endurance-mass]
+  - id: endurance-patron-spell-7
+    base: witch-patron-spell
+    name: "Endurance Patron Spell (7th)"
+    tags: [witch-patron-spell/7]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: endurance-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-restoration-greater]
+  - id: endurance-patron-spell-8
+    base: witch-patron-spell
+    name: "Endurance Patron Spell (8th)"
+    tags: [witch-patron-spell/8]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: endurance-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-iron-body]
+  - id: endurance-patron-spell-9
+    base: witch-patron-spell
+    name: "Endurance Patron Spell (9th)"
+    tags: [witch-patron-spell/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: endurance-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-miracle]
 ---
 
 # Endurance Patron

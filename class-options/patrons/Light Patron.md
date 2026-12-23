@@ -10,6 +10,114 @@ cards:
   - id: light-patron
     name: "Light Patron"
     tags: [option-type/patron]
+  - id: light-patron-spell-1
+    base: witch-patron-spell
+    name: "Light Patron Spell (1st)"
+    tags: [witch-patron-spell/1]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: light-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-dancing-lantern]
+  - id: light-patron-spell-2
+    base: witch-patron-spell
+    name: "Light Patron Spell (2nd)"
+    tags: [witch-patron-spell/2]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: light-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-continual-flame]
+  - id: light-patron-spell-3
+    base: witch-patron-spell
+    name: "Light Patron Spell (3rd)"
+    tags: [witch-patron-spell/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: light-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-daylight]
+  - id: light-patron-spell-4
+    base: witch-patron-spell
+    name: "Light Patron Spell (4th)"
+    tags: [witch-patron-spell/4]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: light-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-rainbow-pattern]
+  - id: light-patron-spell-5
+    base: witch-patron-spell
+    name: "Light Patron Spell (5th)"
+    tags: [witch-patron-spell/5]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: light-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-fire-snake]
+  - id: light-patron-spell-6
+    base: witch-patron-spell
+    name: "Light Patron Spell (6th)"
+    tags: [witch-patron-spell/6]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: light-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-sirocco]
+  - id: light-patron-spell-7
+    base: witch-patron-spell
+    name: "Light Patron Spell (7th)"
+    tags: [witch-patron-spell/7]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: light-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-sunbeam]
+  - id: light-patron-spell-8
+    base: witch-patron-spell
+    name: "Light Patron Spell (8th)"
+    tags: [witch-patron-spell/8]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: light-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-sunburst]
+  - id: light-patron-spell-9
+    base: witch-patron-spell
+    name: "Light Patron Spell (9th)"
+    tags: [witch-patron-spell/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: light-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-fiery-body]
 ---
 
 # Light Patron

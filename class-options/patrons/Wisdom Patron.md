@@ -10,6 +10,114 @@ cards:
   - id: wisdom-patron
     name: "Wisdom Patron"
     tags: [option-type/patron]
+  - id: wisdom-patron-spell-1
+    base: witch-patron-spell
+    name: "Wisdom Patron Spell (1st)"
+    tags: [witch-patron-spell/1]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: wisdom-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-shield-of-faith]
+  - id: wisdom-patron-spell-2
+    base: witch-patron-spell
+    name: "Wisdom Patron Spell (2nd)"
+    tags: [witch-patron-spell/2]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: wisdom-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-owls-wisdom]
+  - id: wisdom-patron-spell-3
+    base: witch-patron-spell
+    name: "Wisdom Patron Spell (3rd)"
+    tags: [witch-patron-spell/3]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: wisdom-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-magic-vestment]
+  - id: wisdom-patron-spell-4
+    base: witch-patron-spell
+    name: "Wisdom Patron Spell (4th)"
+    tags: [witch-patron-spell/4]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: wisdom-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-globe-of-invulnerability-lesser]
+  - id: wisdom-patron-spell-5
+    base: witch-patron-spell
+    name: "Wisdom Patron Spell (5th)"
+    tags: [witch-patron-spell/5]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: wisdom-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-dream]
+  - id: wisdom-patron-spell-6
+    base: witch-patron-spell
+    name: "Wisdom Patron Spell (6th)"
+    tags: [witch-patron-spell/6]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: wisdom-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-globe-of-invulnerability]
+  - id: wisdom-patron-spell-7
+    base: witch-patron-spell
+    name: "Wisdom Patron Spell (7th)"
+    tags: [witch-patron-spell/7]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: wisdom-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-spell-turning]
+  - id: wisdom-patron-spell-8
+    base: witch-patron-spell
+    name: "Wisdom Patron Spell (8th)"
+    tags: [witch-patron-spell/8]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: wisdom-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-protection-from-spells]
+  - id: wisdom-patron-spell-9
+    base: witch-patron-spell
+    name: "Wisdom Patron Spell (9th)"
+    tags: [witch-patron-spell/9]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: wisdom-patron
+        count: 1
+    decks:
+      - id: stored-spells
+        cards: [spell-mages-disjunction]
 ---
 
 # Wisdom Patron
