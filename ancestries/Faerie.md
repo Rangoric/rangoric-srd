@@ -127,6 +127,9 @@ cards:
     name: "Antennae"
     tags: [faerie-trait, unique]
     uses: 1 # ECL +0.25
+    on: Perception to notice a corporeal creature
+    type: ancestry
+    magnitude: 4
   - id: faerie-body-snake-like
     name: "Body, Snake-Like"
     tags: [faerie-trait, faerie-part/legs, unique]
@@ -359,10 +362,20 @@ cards:
         query-params:
           part: faerie-part/legs
         maximum: 0
+    effects:
+      - on: Always Running Start
+        type: base
+        magnitude: 1
+      - on: Initiative
+        type: ancestry
+        magnitude: 1
   - id: faerie-nose-long
     name: "Nose, Long"
     tags: [faerie-trait, unique]
     uses: 1 # ECL +0.25
+    on: Perception to smell
+    type: ancestry
+    magnitude: 4
   - id: faerie-size-large
     name: "Size, Large"
     tags: [faerie-trait, faerie-size, unique]
@@ -659,7 +672,7 @@ A faerie is built from the physical characteristics and spell-like abilities bel
 
 | Trait               | Game Effect                                                                                                                                                               | ECL Modifier    |
 | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------- |
-| Antennae            | +4 [[rangoric-srd/skills/Perception\|Perception]] (sight; senses vibrations, bonus versus all but incorporeal)                                                            | +0.25           |
+| Antennae            | +4 [[rangoric-srd/skills/Perception\|Perception]] to notice any creature that isn’t incorporeal, even one you can’t see (senses vibrations)                               | +0.25           |
 | Body, snake-like    | Move 30 ft., natural armor +3                                                                                                                                             | +0.75           |
 | Body, Unusual       | Catch-all category for exotic body types (cupid, Peaseblossom, plant-like, etc)                                                                                           | +0.25 to +1\*\* |
 | Claws               | Claw 1d6 (critical 20, x2) (the [[rangoric-srd/feats/Multiattack\|Multiattack]] feat is still required for multiple attacks)                                              | +0.5            |
@@ -674,8 +687,8 @@ A faerie is built from the physical characteristics and spell-like abilities bel
 | Horns, blunt        | Gore 1d6 (bludgeoning) (critical 20, x2)                                                                                                                                  | +0.5            |
 | Horns, sharp        | Gore 1d6 (critical 20, x2)                                                                                                                                                | +0.5            |
 | Legs, goat          | Speed 40 ft., +4 [[rangoric-srd/skills/Stealth\|Stealth]] (moving silently), [[rangoric-srd/feats/Run\|Run]], [[rangoric-srd/feats/Dodge\|Dodge]] (size Small and bigger) | +0.75           |
-| Legs, grasshopper   | [[rangoric-srd/skills/Athletics\|Athletics]] (jumping), +1 reaction checks (size Tiny and smaller)                                                                        | +0.25           |
-| Nose, long          | +4 [[rangoric-srd/skills/Perception\|Perception]] (smell)                                                                                                                 | +0.25           |
+| Legs, grasshopper   | Always counts as having a running start when jumping ([[rangoric-srd/skills/Athletics\|Athletics]]), +1 on initiative checks (size Tiny and smaller)                      | +0.25           |
+| Nose, long          | +4 [[rangoric-srd/skills/Perception\|Perception]] to notice a creature or thing by its smell                                                                              | +0.25           |
 | Size, Large         | -1 AC, -1 attack, +1 Str, +1 Con, -1 Dex                                                                                                                                  | +0.5            |
 | Size, Small         | +1 AC, +1 attack, +2 Dex, -2 Str                                                                                                                                          | +0.25           |
 | Size, Tiny          | +2 AC, +2 attack, +4 Dex, -4 Str                                                                                                                                          | +0.75           |
@@ -744,7 +757,7 @@ Common fey such as dryads or satyrs in the mortal world breed true, retaining th
 
 **Religion:** Like the feeorin, faeries do not have a specific religion other than that of Nature. They revere and care for all of Mother Nature’s works, wonders, and creatures. Adventuring faeries sometimes worship a nature divinity or a benevolent power associated with one of the more chaotic facets of faeries (i.e. trickery, luck, beasts, etc.). However, any dedication to a single philosophy is frequently given up in favor of another interest or momentary passion (a pretty waterfall, rumors of a 20 pound diamond, etc.).
 
-**Language:** Faeries speak their native tongue of Fae and its parent language Sylvan fluently. Faeries find all ancestries they encounter interesting and worthy of conversation. As a result, they have taken it upon themselves to learn the universal languages of those creatures they might meet— Common for the mortal ancestries, Aquan for the water creatures, the Auran language of airborne creatures, and the coarse and raspy Terran to speak with creatures of the earth.
+**Language:** Faeries speak their native tongue of Fae and its parent language Sylvan fluently. Faeries find all ancestries they encounter interesting and worthy of conversation. As a result, they have taken it upon themselves to learn the universal languages of those creatures they might meet—Common for the mortal ancestries, Aquan for the water creatures, the Auran language of airborne creatures, and the coarse and raspy Terran to speak with creatures of the earth.
 
 **Names:** Being more emotional than feeorin, faerie names change often depending on the mood of the faerie, the place they are in, or the people with whom they find themselves. Their names are just as numerous and varied as the faerie form, and tend to change as often as the focus of their limited attention. Some people even believe that faeries can’t remember their names for more than a few days, and instead find another one more attractive to them. Favorite names are usually taken from the things around them that the faeries find pleasing at the moment. Whatever the reason, the names that stay with faeries are usually ones given and used by their daily companions.
 
