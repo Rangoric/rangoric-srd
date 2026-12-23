@@ -353,7 +353,7 @@ A row's `value` may name a query card instead of a number, so the room grows wit
             tag: spell-level/sorcerer-wizard-2
   ```
 
-  A `takes` that isn't a list of maps with exactly `uses` and `tag`, a tag in two entries (or twice in one), and `takes` on a deck that, built on its base, has no rows, are `bad_capacity`.
+  A `takes` that isn't a list of maps with exactly `uses` and `tag`, a tag in two entries (or twice in one), and `takes` on a deck that, built on its base, has no rows, are `bad_capacity`. So is a `takes` written on a card itself, which skips the card: a card's own is set only by an Add or a Change.
 
 ### Weapons
 
