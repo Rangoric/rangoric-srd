@@ -46,6 +46,7 @@ cards:
   - id: spell
     name: "Spell"
     tags: [spell, abstract]
+    settable-values: takes # the pages it was written on, in a spellbook
     scalars:
       - id: prepared # 1 while a prepared copy is uncast; a cast that expends it spends it
         start: 1

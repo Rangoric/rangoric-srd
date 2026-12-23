@@ -15,6 +15,11 @@ cards:
     name: "Compact Spellbook"
     weight: 10
     cost: 5000
+    decks:
+      - id: recorded-spells
+        capacity:
+          - tag: spell
+            value: 70
 ---
 
 # Compact Spellbook

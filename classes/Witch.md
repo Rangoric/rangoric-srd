@@ -48,6 +48,57 @@ decks:
   - id: witch-spell-levels
     name: "Spell Levels"
     cards: [witch-spells-0, witch-spells-1, witch-spells-2, witch-spells-3, witch-spells-4, witch-spells-5, witch-spells-6, witch-spells-7, witch-spells-8, witch-spells-9]
+  - id: witch-starting-spells
+    name: "Starting Spells"
+    capacity:
+      - tag: spell-level/witch-1
+        value: query-starting-spells
+        as-of: levels
+  - id: witch-spells-gained-1
+    name: "Spells Gained (to 1st)"
+    capacity:
+      - tag: [spell-level/witch-0, spell-level/witch-1]
+        value: 2
+  - id: witch-spells-gained-2
+    name: "Spells Gained (to 2nd)"
+    capacity:
+      - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2]
+        value: 2
+  - id: witch-spells-gained-3
+    name: "Spells Gained (to 3rd)"
+    capacity:
+      - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2, spell-level/witch-3]
+        value: 2
+  - id: witch-spells-gained-4
+    name: "Spells Gained (to 4th)"
+    capacity:
+      - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2, spell-level/witch-3, spell-level/witch-4]
+        value: 2
+  - id: witch-spells-gained-5
+    name: "Spells Gained (to 5th)"
+    capacity:
+      - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2, spell-level/witch-3, spell-level/witch-4, spell-level/witch-5]
+        value: 2
+  - id: witch-spells-gained-6
+    name: "Spells Gained (to 6th)"
+    capacity:
+      - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2, spell-level/witch-3, spell-level/witch-4, spell-level/witch-5, spell-level/witch-6]
+        value: 2
+  - id: witch-spells-gained-7
+    name: "Spells Gained (to 7th)"
+    capacity:
+      - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2, spell-level/witch-3, spell-level/witch-4, spell-level/witch-5, spell-level/witch-6, spell-level/witch-7]
+        value: 2
+  - id: witch-spells-gained-8
+    name: "Spells Gained (to 8th)"
+    capacity:
+      - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2, spell-level/witch-3, spell-level/witch-4, spell-level/witch-5, spell-level/witch-6, spell-level/witch-7, spell-level/witch-8]
+        value: 2
+  - id: witch-spells-gained-9
+    name: "Spells Gained (to 9th)"
+    capacity:
+      - tag: [spell-level/witch-0, spell-level/witch-1, spell-level/witch-2, spell-level/witch-3, spell-level/witch-4, spell-level/witch-5, spell-level/witch-6, spell-level/witch-7, spell-level/witch-8, spell-level/witch-9]
+        value: 2
 cards:
   - id: witch-spellcasting
     name: "Witch Spellcasting"
@@ -441,6 +492,7 @@ cards:
         cards: [simple-weapon-proficiency]
       - witch-patron
       - witch-hex-slot
+      - witch-starting-spells
   - id: witch-level-2
     base: witch-level-0
     name: "Witch 2"
@@ -457,6 +509,7 @@ cards:
         as-of: levels
     decks:
       - witch-hex-slot
+      - witch-spells-gained-1
   - id: witch-level-3
     base: witch-level-0
     name: "Witch 3"
@@ -471,6 +524,8 @@ cards:
           class: class-level/witch
         maximum: 2
         as-of: levels
+    decks:
+      - witch-spells-gained-2
   - id: witch-level-4
     base: witch-level-0
     name: "Witch 4"
@@ -487,6 +542,7 @@ cards:
         as-of: levels
     decks:
       - witch-hex-slot
+      - witch-spells-gained-2
   - id: witch-level-5
     base: witch-level-0
     name: "Witch 5"
@@ -501,6 +557,8 @@ cards:
           class: class-level/witch
         maximum: 4
         as-of: levels
+    decks:
+      - witch-spells-gained-3
   - id: witch-level-6
     base: witch-level-0
     name: "Witch 6"
@@ -517,6 +575,7 @@ cards:
         as-of: levels
     decks:
       - witch-hex-slot
+      - witch-spells-gained-3
   - id: witch-level-7
     base: witch-level-0
     name: "Witch 7"
@@ -531,6 +590,8 @@ cards:
           class: class-level/witch
         maximum: 6
         as-of: levels
+    decks:
+      - witch-spells-gained-4
   - id: witch-level-8
     base: witch-level-0
     name: "Witch 8"
@@ -547,6 +608,7 @@ cards:
         as-of: levels
     decks:
       - witch-hex-slot
+      - witch-spells-gained-4
   - id: witch-level-9
     base: witch-level-0
     name: "Witch 9"
@@ -561,6 +623,8 @@ cards:
           class: class-level/witch
         maximum: 8
         as-of: levels
+    decks:
+      - witch-spells-gained-5
   - id: witch-level-10
     base: witch-level-0
     name: "Witch 10"
@@ -577,6 +641,7 @@ cards:
         as-of: levels
     decks:
       - witch-major-hex-slot
+      - witch-spells-gained-5
   - id: witch-level-11
     base: witch-level-0
     name: "Witch 11"
@@ -591,6 +656,8 @@ cards:
           class: class-level/witch
         maximum: 10
         as-of: levels
+    decks:
+      - witch-spells-gained-6
   - id: witch-level-12
     base: witch-level-0
     name: "Witch 12"
@@ -607,6 +674,7 @@ cards:
         as-of: levels
     decks:
       - witch-major-hex-slot
+      - witch-spells-gained-6
   - id: witch-level-13
     base: witch-level-0
     name: "Witch 13"
@@ -621,6 +689,8 @@ cards:
           class: class-level/witch
         maximum: 12
         as-of: levels
+    decks:
+      - witch-spells-gained-7
   - id: witch-level-14
     base: witch-level-0
     name: "Witch 14"
@@ -637,6 +707,7 @@ cards:
         as-of: levels
     decks:
       - witch-major-hex-slot
+      - witch-spells-gained-7
   - id: witch-level-15
     base: witch-level-0
     name: "Witch 15"
@@ -651,6 +722,8 @@ cards:
           class: class-level/witch
         maximum: 14
         as-of: levels
+    decks:
+      - witch-spells-gained-8
   - id: witch-level-16
     base: witch-level-0
     name: "Witch 16"
@@ -667,6 +740,7 @@ cards:
         as-of: levels
     decks:
       - witch-major-hex-slot
+      - witch-spells-gained-8
   - id: witch-level-17
     base: witch-level-0
     name: "Witch 17"
@@ -681,6 +755,8 @@ cards:
           class: class-level/witch
         maximum: 16
         as-of: levels
+    decks:
+      - witch-spells-gained-9
   - id: witch-level-18
     base: witch-level-0
     name: "Witch 18"
@@ -697,6 +773,7 @@ cards:
         as-of: levels
     decks:
       - witch-grand-hex-slot
+      - witch-spells-gained-9
   - id: witch-level-19
     base: witch-level-0
     name: "Witch 19"
@@ -711,6 +788,8 @@ cards:
           class: class-level/witch
         maximum: 18
         as-of: levels
+    decks:
+      - witch-spells-gained-9
   - id: witch-level-20
     base: witch-level-0
     name: "Witch 20"
@@ -727,6 +806,7 @@ cards:
         as-of: levels
     decks:
       - witch-grand-hex-slot
+      - witch-spells-gained-9
   - id: witch-level-point
     name: "Witch Level +1"
     on: Witch Level
