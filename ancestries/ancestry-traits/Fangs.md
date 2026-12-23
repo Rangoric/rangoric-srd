@@ -43,10 +43,10 @@ cards:
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
     effects:
-      - on: Proficient
+      - on: Proficient # these fangs count as a bite; they carry no kind tag, so they are no natural attack of their own
         type: base
         magnitude: 1
-        for-tags: natural-weapon
+        for: bite
 ---
 
 # Fangs

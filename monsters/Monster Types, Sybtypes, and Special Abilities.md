@@ -13,17 +13,13 @@ cards:
       - multiply: -1
       - add: 1
       - at-least: 0
-  - id: natural-weapon # what every natural weapon shares (^natural-weapons): made for its wielder, always light, always proficient
+  - id: natural-weapon # what every natural weapon shares (^natural-weapons): made for its wielder, always light; each kind writes its own `Proficient`
     name: "Natural Weapon"
     tags: [abstract, weapon, melee, light-weapon, natural-weapon, weapon-group/natural]
     size-query: query-size-steps
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
     effects:
-      - on: Proficient # not `for: self`: a feat's pick of a natural weapon (Weapon Focus) must be proficient too
-        type: base
-        magnitude: 1
-        for-tags: natural-weapon
       - on: Attack # a secondary attack
         type: penalty
         magnitude: -5
@@ -40,6 +36,11 @@ cards:
     die-count: 1
     die-sides: 6
     damage-types: [bludgeoning, piercing, slashing]
+    effects:
+      - on: Proficient # by its kind, not `for: self`: a feat's pick (Weapon Focus) must be proficient too
+        type: base
+        magnitude: 1
+        for-tags: natural-weapon/bite
     applies-when-query: query-own-bite-kept # one mouth: an aspect's bite takes this one's place
   - id: gore
     base: natural-weapon
@@ -48,6 +49,11 @@ cards:
     die-count: 1
     die-sides: 6
     damage-types: [piercing]
+    effects:
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for-tags: natural-weapon/gore
     applies-when-query: query-own-gore-kept # one set of horns: an aspect's gore takes this one's place
   - id: claw
     base: natural-weapon
@@ -57,6 +63,10 @@ cards:
     die-sides: 4
     damage-types: [slashing, piercing]
     effects:
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for-tags: natural-weapon/claw
       - on: Attack Barred # both hands are full
         type: base
         magnitude: 1
@@ -75,6 +85,13 @@ cards:
         for: self
         conditional-when-query: query-hands-full
         conditional-minimum: 1
+  - id: weapon-proficiency-claw # for a class whose claws come and go (the shifter's)
+    name: "Weapon Proficiency (Claw)"
+    tags: [proficiency]
+    on: Proficient
+    type: base
+    magnitude: 1
+    for-tags: natural-weapon/claw
   - id: action-natural-attack
     base: action-attack-steps
     name: "Natural Attack"

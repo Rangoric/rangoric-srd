@@ -104,6 +104,10 @@ cards:
     die-sides: 4
     damage-types: [slashing, piercing]
     effects:
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for-tags: natural-weapon/claw
       - on: Attack Barred # 3 hands are full
         type: base
         magnitude: 1
@@ -119,6 +123,10 @@ cards:
     die-sides: 4
     damage-types: [slashing, piercing]
     effects:
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for-tags: natural-weapon/claw
       - on: Attack Barred # 4 hands are full
         type: base
         magnitude: 1

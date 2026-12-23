@@ -33,6 +33,10 @@ cards:
     name: "Claws"
     tags: [sorcerer-bloodline-power/1, action]
     action-type: free
+    on: Proficient # always, not only while they are grown
+    type: base
+    magnitude: 1
+    for-tags: natural-weapon/claw
     actor-prerequisites:
       - query: query-claws-chosen
         maximum: 0

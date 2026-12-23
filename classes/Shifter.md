@@ -41,7 +41,7 @@ cards:
         cards: [class-skill-acrobatics, class-skill-athletics, class-skill-fieldcraft, class-skill-investigation, class-skill-nature, class-skill-perception, class-skill-stealth]
       - id: proficiencies
         name: "Proficiencies"
-        cards: [weapon-proficiency-club, weapon-proficiency-dagger, weapon-proficiency-dart, weapon-proficiency-quarterstaff, weapon-proficiency-scimitar, weapon-proficiency-scythe, weapon-proficiency-sickle, weapon-proficiency-shortspear, weapon-proficiency-sling, weapon-proficiency-spear, armor-proficiency-light, armor-proficiency-medium, shield-proficiency]
+        cards: [weapon-proficiency-club, weapon-proficiency-dagger, weapon-proficiency-dart, weapon-proficiency-quarterstaff, weapon-proficiency-scimitar, weapon-proficiency-scythe, weapon-proficiency-sickle, weapon-proficiency-shortspear, weapon-proficiency-sling, weapon-proficiency-spear, weapon-proficiency-claw, armor-proficiency-light, armor-proficiency-medium, shield-proficiency]
       - shifter-aspects
   - id: shifter-level-2
     base: shifter-level-0
