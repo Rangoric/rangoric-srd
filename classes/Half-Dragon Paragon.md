@@ -203,8 +203,20 @@ cards:
         conditional-when-card: half-dragon-natural-armor
       - on: AC
         type: natural-armor
-        magnitude: 8 # Ogre: +3
-        conditional-when-card: ogre-natural-armor
+        magnitude: 7 # Ogre 1: +2
+        conditional-when-card: ogre-level-1
+      - on: AC
+        type: natural-armor
+        magnitude: 8 # Ogre 2: +3
+        conditional-when-card: ogre-level-2
+      - on: AC
+        type: natural-armor
+        magnitude: 9 # Ogre 3: +4
+        conditional-when-card: ogre-level-3
+      - on: AC
+        type: natural-armor
+        magnitude: 10 # Ogre 4: +5
+        conditional-when-card: ogre-level-4
       - on: AC
         type: natural-armor
         magnitude: 6 # Lizardfolk: +1

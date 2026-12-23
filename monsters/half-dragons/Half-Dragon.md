@@ -24,8 +24,20 @@ cards:
         magnitude: 4
       - on: AC
         type: natural-armor
-        magnitude: 7 # Ogre: +3
-        conditional-when-card: ogre-natural-armor
+        magnitude: 6 # Ogre 1: +2
+        conditional-when-card: ogre-level-1
+      - on: AC
+        type: natural-armor
+        magnitude: 7 # Ogre 2: +3
+        conditional-when-card: ogre-level-2
+      - on: AC
+        type: natural-armor
+        magnitude: 8 # Ogre 3: +4
+        conditional-when-card: ogre-level-3
+      - on: AC
+        type: natural-armor
+        magnitude: 9 # Ogre 4: +5
+        conditional-when-card: ogre-level-4
       - on: AC
         type: natural-armor
         magnitude: 5 # Lizardfolk: +1
@@ -98,7 +110,7 @@ cards:
       - add: 1
       - add-value: Half-Dragon Breath Weapon Uses
         sum-of: [untyped]
-  - id: query-half-dragon-breath-weapon-attack # 1/2 ancestry Hit Dice + Con modifier; no ancestry Hit Dice are carded yet, so a PC ancestry's 0
+  - id: query-half-dragon-breath-weapon-attack # 1/2 ancestry Hit Dice + Con modifier; only Constitution is added yet: a PC ancestry has 0 Hit Dice, and the ogre's (monster-level) aren't counted
     name: "Breath Weapon Attack"
     tags: [query]
     steps:

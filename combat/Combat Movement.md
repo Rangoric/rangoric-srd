@@ -9,7 +9,7 @@ cards:
     tags: [query]
     steps:
       - add-value: Reach
-        best-of: [base] # an ancestry's longer reach (the Ogre's 10)
+        best-of: [base] # a longer reach (Ogre 2's 10)
       - at-least: 5 # a Small, Medium or Large character
       - multiply-query: query-reach-by-size # Tiny or smaller: no natural reach
       - add-value: Reach
