@@ -7,12 +7,26 @@ cards:
   - id: defensive-training
     name: "Defensive Training"
     tags: [ancestry-slot/defensive-training]
+  - id: query-ancestries # how many ancestries the character has
+    name: "Ancestries"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: ancestry
+  - id: query-ancestry-room # 1, or 0 for a character whose monster levels take the place of an ancestry (ancestries/Ogre)
+    name: "Ancestry Room"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: monster-level
+      - at-most: 1
+      - multiply: -1
+      - add: 1
   - id: query-size-steps
     name: "Size (steps from Medium)"
     tags: [query]
     steps:
       - count-size-by-tags: ancestry
       - count-size-by-tags: faerie-size # a faerie's size trait, from its Medium
+      - count-size-by-tags: monster-level # a monster level that changes its size (Ogre 2's Large), from Medium
   - id: query-size-steps-larger
     name: "Size Steps Larger"
     tags: [query]
