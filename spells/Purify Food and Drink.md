@@ -3,6 +3,7 @@ srd-type: "spell"
 section: "Spells"
 school: "Transmutation"
 level:
+  - "Adept 0"
   - "Apo 0"
   - "Clr 0"
   - "Drd 0"
@@ -26,7 +27,7 @@ cards:
   - id: spell-purify-food-and-drink
     base: spell
     name: "Purify Food and Drink"
-    tags: [spell-level/apothecary-0, spell-level/cleric-0, spell-level/druid-0, spell-level/hunter-0, spell-level/occultist-0, spell-level/shaman-0, spell-level/totem-mage-0, school/transmutation]
+    tags: [spell-level/adept-0, spell-level/apothecary-0, spell-level/cleric-0, spell-level/druid-0, spell-level/hunter-0, spell-level/occultist-0, spell-level/shaman-0, spell-level/totem-mage-0, school/transmutation]
     action-type: standard
 ---
 
@@ -34,7 +35,7 @@ cards:
 
 _Transmutation_
 
-- **Level**: Apo 0, Clr 0, Drd 0, Hun 0, Occ 0, Sha 0, Tot 0
+- **Level**: Adept 0, Apo 0, Clr 0, Drd 0, Hun 0, Occ 0, Sha 0, Tot 0
 - **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: 10 ft.

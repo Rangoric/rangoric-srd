@@ -3,6 +3,7 @@ srd-type: "spell"
 section: "Spells"
 school: "Divination"
 level:
+  - "Adept 5"
   - "Clr 5"
   - "Inq 5"
   - "Occ 5"
@@ -23,7 +24,7 @@ cards:
   - id: spell-commune
     base: spell
     name: "Commune"
-    tags: [spell-level/cleric-5, spell-level/inquisitor-5, spell-level/occultist-5, spell-level/shaman-5, school/divination]
+    tags: [spell-level/adept-5, spell-level/cleric-5, spell-level/inquisitor-5, spell-level/occultist-5, spell-level/shaman-5, school/divination]
     action-type: full
     action-rounds: 100
 ---
@@ -32,7 +33,7 @@ cards:
 
 _Divination_
 
-- **Level**: Clr 5, Inq 5, Occ 5, Sha 5
+- **Level**: Adept 5, Clr 5, Inq 5, Occ 5, Sha 5
 - **Components**: V, S, M, XP
 - **Casting Time**: 10 minutes
 - **Range**: Personal

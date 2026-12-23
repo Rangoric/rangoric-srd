@@ -3,6 +3,7 @@ srd-type: "spell"
 section: "Spells"
 school: "Abjuration"
 level:
+  - "Adept 3"
   - "Alc 3"
   - "Brd 3"
   - "Clr 3"
@@ -31,7 +32,7 @@ cards:
   - id: spell-remove-curse
     base: spell
     name: "Remove Curse"
-    tags: [spell-level/alchemist-3, spell-level/bard-3, spell-level/cleric-3, spell-level/inquisitor-3, spell-level/medium-3, spell-level/mesmerist-3, spell-level/paladin-3, spell-level/shaman-3, spell-level/skald-3, spell-level/sorcerer-wizard-4, spell-level/spiritualist-3, spell-level/witch-3, school/abjuration]
+    tags: [spell-level/adept-3, spell-level/alchemist-3, spell-level/bard-3, spell-level/cleric-3, spell-level/inquisitor-3, spell-level/medium-3, spell-level/mesmerist-3, spell-level/paladin-3, spell-level/shaman-3, spell-level/skald-3, spell-level/sorcerer-wizard-4, spell-level/spiritualist-3, spell-level/witch-3, school/abjuration]
     action-type: standard
 ---
 
@@ -39,7 +40,7 @@ cards:
 
 _Abjuration_
 
-- **Level**: Alc 3, Brd 3, Clr 3, Inq 3, Med 3, Mes 3, Pal 3, Sha 3, Skd 3, Sor/Wiz 4, Spi 3, Wit 3
+- **Level**: Adept 3, Alc 3, Brd 3, Clr 3, Inq 3, Med 3, Mes 3, Pal 3, Sha 3, Skd 3, Sor/Wiz 4, Spi 3, Wit 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch

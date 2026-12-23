@@ -3,6 +3,7 @@ srd-type: "spell"
 section: "Spells"
 school: "Divination"
 level:
+  - "Adept 2"
   - "Alc 2"
   - "Blr 2"
   - "Brd 3"
@@ -33,7 +34,7 @@ cards:
   - id: spell-see-invisibility
     base: spell
     name: "See Invisibility"
-    tags: [spell-level/alchemist-2, spell-level/bard-3, spell-level/bloodrager-2, spell-level/faerie-hunter-2, spell-level/fey-prankster-2, spell-level/inquisitor-2, spell-level/mesmerist-3, spell-level/mortal-slayer-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/skald-3, spell-level/sorcerer-wizard-2, spell-level/spiritualist-2, spell-level/summoner-2, spell-level/witch-2, school/divination]
+    tags: [spell-level/adept-2, spell-level/alchemist-2, spell-level/bard-3, spell-level/bloodrager-2, spell-level/faerie-hunter-2, spell-level/fey-prankster-2, spell-level/inquisitor-2, spell-level/mesmerist-3, spell-level/mortal-slayer-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/skald-3, spell-level/sorcerer-wizard-2, spell-level/spiritualist-2, spell-level/summoner-2, spell-level/witch-2, school/divination]
     action-type: standard
 ---
 
@@ -41,7 +42,7 @@ cards:
 
 _Divination_
 
-- **Level**: Alc 2, Blr 2, Brd 3, Fhn 2, Fpk 2, Inq 2, Mes 3, Msl 2, Occ 2, Psy 2, Skd 3, Sor/Wiz 2, Spi 2, Sum 2, Wit 2
+- **Level**: Adept 2, Alc 2, Blr 2, Brd 3, Fhn 2, Fpk 2, Inq 2, Mes 3, Msl 2, Occ 2, Psy 2, Skd 3, Sor/Wiz 2, Spi 2, Sum 2, Wit 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Personal

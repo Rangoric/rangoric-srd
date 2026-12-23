@@ -4,6 +4,7 @@ section: "Spells"
 school: "Transmutation"
 subschool: "Polymorph"
 level:
+  - "Adept 4"
   - "Alc 5"
   - "Sor/Wiz 5"
 components:
@@ -23,7 +24,7 @@ cards:
   - id: spell-polymorph
     base: spell
     name: "Polymorph"
-    tags: [spell-level/alchemist-5, spell-level/sorcerer-wizard-5, school/transmutation, subschool/polymorph]
+    tags: [spell-level/adept-4, spell-level/alchemist-5, spell-level/sorcerer-wizard-5, school/transmutation, subschool/polymorph]
     action-type: standard
 ---
 
@@ -31,7 +32,7 @@ cards:
 
 _Transmutation (Polymorph)_
 
-- **Level**: Alc 5, Sor/Wiz 5
+- **Level**: Adept 4, Alc 5, Sor/Wiz 5
 - **Components**: V, S, M (a piece of the creature whose form you choose)
 - **Casting Time**: 1 standard action
 - **Range**: Touch

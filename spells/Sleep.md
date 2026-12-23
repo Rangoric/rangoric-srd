@@ -6,6 +6,7 @@ subschool: "Compulsion"
 descriptor:
   - "Mind-Affecting"
 level:
+  - "Adept 1"
   - "Brd 1"
   - "Dream 1"
   - "Mes 1"
@@ -32,7 +33,7 @@ cards:
   - id: spell-sleep
     base: spell
     name: "Sleep"
-    tags: [spell-level/bard-1, spell-level/mesmerist-1, spell-level/occultist-1, spell-level/psychic-1, spell-level/shaman-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/enchantment, subschool/compulsion, mind-affecting]
+    tags: [spell-level/adept-1, spell-level/bard-1, spell-level/mesmerist-1, spell-level/occultist-1, spell-level/psychic-1, spell-level/shaman-1, spell-level/skald-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/enchantment, subschool/compulsion, mind-affecting]
     action-type: full
     action-rounds: 1
 ---
@@ -41,7 +42,7 @@ cards:
 
 _Enchantment (Compulsion) \[Mind-Affecting\]_
 
-- **Level**: Brd 1, Dream 1, Mes 1, Occ 1, Psy 1, Sha 1, Skd 1, Sor/Wiz 1, Wit 1
+- **Level**: Adept 1, Brd 1, Dream 1, Mes 1, Occ 1, Psy 1, Sha 1, Skd 1, Sor/Wiz 1, Wit 1
 - **Components**: V, S, M
 - **Casting Time**: 1 round
 - **Range**: Medium (100 ft. + 10 ft./level)

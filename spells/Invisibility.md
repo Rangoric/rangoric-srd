@@ -4,6 +4,7 @@ section: "Spells"
 school: "Illusion"
 subschool: "Glamer"
 level:
+  - "Adept 2"
   - "Alc 2"
   - "Apl 2"
   - "Brd 2"
@@ -36,7 +37,7 @@ cards:
   - id: spell-invisibility
     base: spell
     name: "Invisibility"
-    tags: [spell-level/alchemist-2, spell-level/antipaladin-2, spell-level/bard-2, spell-level/fey-prankster-2, spell-level/inquisitor-2, spell-level/magus-2, spell-level/medium-2, spell-level/mesmerist-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/spiritualist-2, spell-level/summoner-2, school/illusion, subschool/glamer]
+    tags: [spell-level/adept-2, spell-level/alchemist-2, spell-level/antipaladin-2, spell-level/bard-2, spell-level/fey-prankster-2, spell-level/inquisitor-2, spell-level/magus-2, spell-level/medium-2, spell-level/mesmerist-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, spell-level/spiritualist-2, spell-level/summoner-2, school/illusion, subschool/glamer]
     action-type: standard
 ---
 
@@ -44,7 +45,7 @@ cards:
 
 _Illusion (Glamer)_
 
-- **Level**: Alc 2, Apl 2, Brd 2, Fpk 2, Inq 2, Mag 2, Med 2, Mes 2, Occ 2, Psy 2, Skd 2, Sor/Wiz 2, Spi 2, Sum 2, Trickery 2
+- **Level**: Adept 2, Alc 2, Apl 2, Brd 2, Fpk 2, Inq 2, Mag 2, Med 2, Mes 2, Occ 2, Psy 2, Skd 2, Sor/Wiz 2, Spi 2, Sum 2, Trickery 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Personal or touch

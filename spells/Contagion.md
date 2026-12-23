@@ -6,6 +6,7 @@ descriptor:
   - "Disease"
   - "Evil"
 level:
+  - "Adept 3"
   - "Apl 3"
   - "Blr 4"
   - "Clr 3"
@@ -29,7 +30,7 @@ cards:
   - id: spell-contagion
     base: spell
     name: "Contagion"
-    tags: [spell-level/antipaladin-3, spell-level/bloodrager-4, spell-level/cleric-3, spell-level/druid-3, spell-level/hunter-3, spell-level/sorcerer-wizard-4, evil, school/necromancy, disease]
+    tags: [spell-level/adept-3, spell-level/antipaladin-3, spell-level/bloodrager-4, spell-level/cleric-3, spell-level/druid-3, spell-level/hunter-3, spell-level/sorcerer-wizard-4, evil, school/necromancy, disease]
     action-type: standard
 ---
 
@@ -37,7 +38,7 @@ cards:
 
 _Necromancy \[Disease, Evil\]_
 
-- **Level**: Apl 3, Blr 4, Clr 3, Destruction 3, Drd 3, Hun 3, Sor/Wiz 4
+- **Level**: Adept 3, Apl 3, Blr 4, Clr 3, Destruction 3, Drd 3, Hun 3, Sor/Wiz 4
 - **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch

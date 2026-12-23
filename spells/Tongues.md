@@ -3,6 +3,7 @@ srd-type: "spell"
 section: "Spells"
 school: "Divination"
 level:
+  - "Adept 3"
   - "Alc 3"
   - "Brd 2"
   - "Clr 4"
@@ -32,7 +33,7 @@ cards:
   - id: spell-tongues
     base: spell
     name: "Tongues"
-    tags: [spell-level/alchemist-3, spell-level/bard-2, spell-level/cleric-4, spell-level/inquisitor-2, spell-level/medium-2, spell-level/mesmerist-2, spell-level/psychic-3, spell-level/shaman-4, spell-level/skald-2, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, spell-level/summoner-3, spell-level/witch-3, school/divination]
+    tags: [spell-level/adept-3, spell-level/alchemist-3, spell-level/bard-2, spell-level/cleric-4, spell-level/inquisitor-2, spell-level/medium-2, spell-level/mesmerist-2, spell-level/psychic-3, spell-level/shaman-4, spell-level/skald-2, spell-level/sorcerer-wizard-3, spell-level/spiritualist-3, spell-level/summoner-3, spell-level/witch-3, school/divination]
     action-type: standard
 ---
 
@@ -40,7 +41,7 @@ cards:
 
 _Divination_
 
-- **Level**: Alc 3, Brd 2, Clr 4, Inq 2, Med 2, Mes 2, Psy 3, Sha 4, Skd 2, Sor/Wiz 3, Spi 3, Sum 3, Wit 3
+- **Level**: Adept 3, Alc 3, Brd 2, Clr 4, Inq 2, Med 2, Mes 2, Psy 3, Sha 4, Skd 2, Sor/Wiz 3, Spi 3, Sum 3, Wit 3
 - **Components**: V, M
 - **Casting Time**: 1 standard action
 - **Range**: Touch

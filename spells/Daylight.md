@@ -5,6 +5,7 @@ school: "Evocation"
 descriptor:
   - "Light"
 level:
+  - "Adept 3"
   - "Brd 3"
   - "Clr 3"
   - "Drd 3"
@@ -32,7 +33,7 @@ cards:
   - id: spell-daylight
     base: spell
     name: "Daylight"
-    tags: [spell-level/bard-3, spell-level/cleric-3, spell-level/druid-3, spell-level/hunter-3, spell-level/inquisitor-3, spell-level/magus-3, spell-level/occultist-3, spell-level/paladin-3, spell-level/shaman-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, school/evocation, light]
+    tags: [spell-level/adept-3, spell-level/bard-3, spell-level/cleric-3, spell-level/druid-3, spell-level/hunter-3, spell-level/inquisitor-3, spell-level/magus-3, spell-level/occultist-3, spell-level/paladin-3, spell-level/shaman-3, spell-level/skald-3, spell-level/sorcerer-wizard-3, school/evocation, light]
     action-type: standard
 ---
 
@@ -40,7 +41,7 @@ cards:
 
 _Evocation \[Light\]_
 
-- **Level**: Brd 3, Clr 3, Drd 3, Hun 3, Inq 3, Mag 3, Occ 3, Pal 3, Sha 3, Skd 3, Sor/Wiz 3
+- **Level**: Adept 3, Brd 3, Clr 3, Drd 3, Hun 3, Inq 3, Mag 3, Occ 3, Pal 3, Sha 3, Skd 3, Sor/Wiz 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch

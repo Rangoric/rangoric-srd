@@ -4,6 +4,7 @@ section: "Spells"
 school: "Conjuration"
 subschool: "Creation"
 level:
+  - "Adept 4"
   - "Occ 3"
   - "Psy 4"
   - "Sor/Wiz 4"
@@ -27,7 +28,7 @@ cards:
   - id: spell-minor-creation
     base: spell
     name: "Minor Creation"
-    tags: [spell-level/occultist-3, spell-level/psychic-4, spell-level/sorcerer-wizard-4, spell-level/spiritualist-3, spell-level/summoner-3, spell-level/witch-4, school/conjuration, subschool/creation]
+    tags: [spell-level/adept-4, spell-level/occultist-3, spell-level/psychic-4, spell-level/sorcerer-wizard-4, spell-level/spiritualist-3, spell-level/summoner-3, spell-level/witch-4, school/conjuration, subschool/creation]
     action-type: full
     action-rounds: 10
 ---
@@ -36,7 +37,7 @@ cards:
 
 _Conjuration (Creation)_
 
-- **Level**: Occ 3, Psy 4, Sor/Wiz 4, Spi 3, Sum 3, Wit 4
+- **Level**: Adept 4, Occ 3, Psy 4, Sor/Wiz 4, Spi 3, Sum 3, Wit 4
 - **Components**: V, S, M
 - **Casting Time**: 1 minute
 - **Range**: 0 ft.

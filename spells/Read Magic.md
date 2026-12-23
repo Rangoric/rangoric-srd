@@ -3,6 +3,7 @@ srd-type: "spell"
 section: "Spells"
 school: "Divination"
 level:
+  - "Adept 0"
   - "Apl 1"
   - "Brd 0"
   - "Clr 0"
@@ -38,7 +39,7 @@ cards:
   - id: spell-read-magic
     base: spell
     name: "Read Magic"
-    tags: [spell-level/antipaladin-1, spell-level/bard-0, spell-level/cleric-0, spell-level/druid-0, spell-level/hunter-0, spell-level/inquisitor-0, spell-level/magus-0, spell-level/medium-0, spell-level/mesmerist-0, spell-level/mortal-slayer-1, spell-level/occultist-0, spell-level/paladin-1, spell-level/psychic-0, spell-level/ranger-1, spell-level/shaman-0, spell-level/skald-0, spell-level/sorcerer-wizard-0, spell-level/spiritualist-0, spell-level/summoner-0, spell-level/witch-0, school/divination]
+    tags: [spell-level/adept-0, spell-level/antipaladin-1, spell-level/bard-0, spell-level/cleric-0, spell-level/druid-0, spell-level/hunter-0, spell-level/inquisitor-0, spell-level/magus-0, spell-level/medium-0, spell-level/mesmerist-0, spell-level/mortal-slayer-1, spell-level/occultist-0, spell-level/paladin-1, spell-level/psychic-0, spell-level/ranger-1, spell-level/shaman-0, spell-level/skald-0, spell-level/sorcerer-wizard-0, spell-level/spiritualist-0, spell-level/summoner-0, spell-level/witch-0, school/divination]
     action-type: standard
 ---
 
@@ -46,7 +47,7 @@ cards:
 
 _Divination_
 
-- **Level**: Apl 1, Brd 0, Clr 0, Drd 0, Hun 0, Inq 0, Mag 0, Med 0, Mes 0, Msl 1, Occ 0, Pal 1, Psy 0, Rgr 1, Sha 0, Skd 0, Sor/Wiz 0, Spi 0, Sum 0, Wit 0
+- **Level**: Adept 0, Apl 1, Brd 0, Clr 0, Drd 0, Hun 0, Inq 0, Mag 0, Med 0, Mes 0, Msl 1, Occ 0, Pal 1, Psy 0, Rgr 1, Sha 0, Skd 0, Sor/Wiz 0, Spi 0, Sum 0, Wit 0
 - **Components**: V, S, F
 - **Casting Time**: 1 standard action
 - **Range**: Personal

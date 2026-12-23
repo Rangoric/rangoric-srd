@@ -5,6 +5,7 @@ school: "Evocation"
 descriptor:
   - "Fire"
 level:
+  - "Adept 4"
   - "Blr 4"
   - "Drd 5"
   - "Fire 4"
@@ -31,7 +32,7 @@ cards:
   - id: spell-wall-of-fire
     base: spell
     name: "Wall of Fire"
-    tags: [spell-level/bloodrager-4, spell-level/druid-5, spell-level/hunter-5, spell-level/magus-4, spell-level/occultist-4, spell-level/shaman-5, spell-level/sorcerer-wizard-4, spell-level/summoner-4, school/evocation, fire]
+    tags: [spell-level/adept-4, spell-level/bloodrager-4, spell-level/druid-5, spell-level/hunter-5, spell-level/magus-4, spell-level/occultist-4, spell-level/shaman-5, spell-level/sorcerer-wizard-4, spell-level/summoner-4, school/evocation, fire]
     action-type: standard
 ---
 
@@ -39,7 +40,7 @@ cards:
 
 _Evocation \[Fire\]_
 
-- **Level**: Blr 4, Drd 5, Fire 4, Hun 5, Mag 4, Occ 4, Sha 5, Sor/Wiz 4, Sum 4
+- **Level**: Adept 4, Blr 4, Drd 5, Fire 4, Hun 5, Mag 4, Occ 4, Sha 5, Sor/Wiz 4, Sum 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Medium (100 ft. + 10 ft./level)

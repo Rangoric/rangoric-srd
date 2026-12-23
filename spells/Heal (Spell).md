@@ -6,6 +6,7 @@ aliases:
 school: "Conjuration"
 subschool: "Healing"
 level:
+  - "Adept 5"
   - "Alc 6"
   - "Clr 6"
   - "Drd 7"
@@ -31,7 +32,7 @@ cards:
   - id: spell-heal
     base: spell
     name: "Heal"
-    tags: [spell-level/alchemist-6, spell-level/cleric-6, spell-level/druid-7, spell-level/inquisitor-6, spell-level/occultist-6, spell-level/shaman-7, spell-level/spiritualist-6, spell-level/witch-7, school/conjuration, subschool/healing]
+    tags: [spell-level/adept-5, spell-level/alchemist-6, spell-level/cleric-6, spell-level/druid-7, spell-level/inquisitor-6, spell-level/occultist-6, spell-level/shaman-7, spell-level/spiritualist-6, spell-level/witch-7, school/conjuration, subschool/healing]
     action-type: standard
 ---
 
@@ -39,7 +40,7 @@ cards:
 
 _Conjuration (Healing)_
 
-- **Level**: Alc 6, Clr 6, Drd 7, Healing 6, Inq 6, Occ 6, Sha 7, Spi 6, Wit 7
+- **Level**: Adept 5, Alc 6, Clr 6, Drd 7, Healing 6, Inq 6, Occ 6, Sha 7, Spi 6, Wit 7
 - **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch

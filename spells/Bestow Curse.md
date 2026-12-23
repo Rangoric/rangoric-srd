@@ -5,6 +5,7 @@ school: "Necromancy"
 descriptor:
   - "Curse"
 level:
+  - "Adept 3"
   - "Apl 3"
   - "Blr 4"
   - "Clr 3"
@@ -33,7 +34,7 @@ cards:
   - id: spell-bestow-curse
     base: spell
     name: "Bestow Curse"
-    tags: [spell-level/antipaladin-3, spell-level/bloodrager-4, spell-level/cleric-3, spell-level/fey-prankster-3, spell-level/medium-2, spell-level/mesmerist-3, spell-level/mortal-slayer-3, spell-level/occultist-3, spell-level/shaman-3, spell-level/sorcerer-wizard-4, spell-level/spiritualist-3, spell-level/witch-3, school/necromancy, curse]
+    tags: [spell-level/adept-3, spell-level/antipaladin-3, spell-level/bloodrager-4, spell-level/cleric-3, spell-level/fey-prankster-3, spell-level/medium-2, spell-level/mesmerist-3, spell-level/mortal-slayer-3, spell-level/occultist-3, spell-level/shaman-3, spell-level/sorcerer-wizard-4, spell-level/spiritualist-3, spell-level/witch-3, school/necromancy, curse]
     action-type: standard
 ---
 
@@ -41,7 +42,7 @@ cards:
 
 _Necromancy \[Curse\]_
 
-- **Level**: Apl 3, Blr 4, Clr 3, Fpk 3, Med 2, Mes 3, Msl 3, Occ 3, Sha 3, Sor/Wiz 4, Spi 3, Wit 3
+- **Level**: Adept 3, Apl 3, Blr 4, Clr 3, Fpk 3, Med 2, Mes 3, Msl 3, Occ 3, Sha 3, Sor/Wiz 4, Spi 3, Wit 3
 - **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Touch
