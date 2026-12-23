@@ -120,14 +120,14 @@ cards:
     on: Proficient
     type: base
     magnitude: 1
-    for: composite-shortbow
+    for: shortbow # the composite shortbow counts as one, and the shortbow is what a feat picks
   - id: feeorin-weapon-familiarity-composite-longbow
     name: "Weapon Familiarity: Composite Longbow"
     tags: [ancestry-choice/feeorin-bow]
     on: Proficient
     type: base
     magnitude: 1
-    for: composite-longbow
+    for: longbow # the composite longbow counts as one, and the longbow is what a feat picks
   - id: feeorin-weapon-familiarity
     name: "Weapon Familiarity"
     tags: [ancestry-slot/feeorin-weapon-familiarity]
