@@ -50,6 +50,7 @@ Written `class-level/<value>` for the class, on that class's level 0, so every l
 - `class-level/ninja`
 - `class-level/nymph`
 - `class-level/occultist`
+- `class-level/ogre`
 - `class-level/orc-paragon`
 - `class-level/oracle`
 - `class-level/paladin`
