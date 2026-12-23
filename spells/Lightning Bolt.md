@@ -5,6 +5,7 @@ school: "Evocation"
 descriptor:
   - "Electricity"
 level:
+  - "Adept 3"
   - "Blr 3"
   - "Mag 3"
   - "Occ 3"
@@ -27,7 +28,7 @@ cards:
   - id: spell-lightning-bolt
     base: spell
     name: "Lightning Bolt"
-    tags: [spell-level/bloodrager-3, spell-level/magus-3, spell-level/occultist-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/evocation, electricity]
+    tags: [spell-level/adept-3, spell-level/bloodrager-3, spell-level/magus-3, spell-level/occultist-3, spell-level/sorcerer-wizard-3, spell-level/witch-3, school/evocation, electricity]
     action-type: standard
 ---
 
@@ -35,7 +36,7 @@ cards:
 
 _Evocation \[Electricity\]_
 
-- **Level**: Blr 3, Mag 3, Occ 3, Sor/Wiz 3, Wit 3
+- **Level**: Adept 3, Blr 3, Mag 3, Occ 3, Sor/Wiz 3, Wit 3
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: 120 ft.

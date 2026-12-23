@@ -4,6 +4,7 @@ section: "Spells"
 school: "Illusion"
 subschool: "Figment"
 level:
+  - "Adept 2"
   - "Blr 2"
   - "Brd 2"
   - "Mag 2"
@@ -27,7 +28,7 @@ cards:
   - id: spell-mirror-image
     base: spell
     name: "Mirror Image"
-    tags: [spell-level/bard-2, spell-level/bloodrager-2, spell-level/magus-2, spell-level/medium-2, spell-level/mesmerist-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, school/illusion, subschool/figment]
+    tags: [spell-level/adept-2, spell-level/bard-2, spell-level/bloodrager-2, spell-level/magus-2, spell-level/medium-2, spell-level/mesmerist-2, spell-level/occultist-2, spell-level/psychic-2, spell-level/skald-2, spell-level/sorcerer-wizard-2, school/illusion, subschool/figment]
     action-type: standard
 ---
 
@@ -35,7 +36,7 @@ cards:
 
 _Illusion (Figment)_
 
-- **Level**: Blr 2, Brd 2, Mag 2, Med 2, Mes 2, Occ 2, Psy 2, Skd 2, Sor/Wiz 2
+- **Level**: Adept 2, Blr 2, Brd 2, Mag 2, Med 2, Mes 2, Occ 2, Psy 2, Skd 2, Sor/Wiz 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Personal

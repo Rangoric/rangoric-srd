@@ -3,6 +3,7 @@ srd-type: "spell"
 section: "Spells"
 school: "Abjuration"
 level:
+  - "Adept 4"
   - "Alc 4"
   - "Blr 4"
   - "Drd 5"
@@ -33,7 +34,7 @@ cards:
   - id: spell-stoneskin
     base: spell
     name: "Stoneskin"
-    tags: [spell-level/alchemist-4, spell-level/bloodrager-4, spell-level/druid-5, spell-level/hunter-5, spell-level/inquisitor-4, spell-level/magus-4, spell-level/occultist-4, spell-level/psychic-4, spell-level/shaman-5, spell-level/sorcerer-wizard-4, spell-level/summoner-4, school/abjuration]
+    tags: [spell-level/adept-4, spell-level/alchemist-4, spell-level/bloodrager-4, spell-level/druid-5, spell-level/hunter-5, spell-level/inquisitor-4, spell-level/magus-4, spell-level/occultist-4, spell-level/psychic-4, spell-level/shaman-5, spell-level/sorcerer-wizard-4, spell-level/summoner-4, school/abjuration]
     action-type: standard
 ---
 
@@ -41,7 +42,7 @@ cards:
 
 _Abjuration_
 
-- **Level**: Alc 4, Blr 4, Drd 5, Earth 6, Hun 5, Inq 4, Mag 4, Occ 4, Psy 4, Sha 5, Sor/Wiz 4, Strength 6, Sum 4
+- **Level**: Adept 4, Alc 4, Blr 4, Drd 5, Earth 6, Hun 5, Inq 4, Mag 4, Occ 4, Psy 4, Sha 5, Sor/Wiz 4, Strength 6, Sum 4
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Touch

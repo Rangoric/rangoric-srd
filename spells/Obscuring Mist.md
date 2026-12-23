@@ -4,6 +4,7 @@ section: "Spells"
 school: "Conjuration"
 subschool: "Creation"
 level:
+  - "Adept 1"
   - "Air 1"
   - "Clr 1"
   - "Drd 1"
@@ -32,7 +33,7 @@ cards:
   - id: spell-obscuring-mist
     base: spell
     name: "Obscuring Mist"
-    tags: [spell-level/cleric-1, spell-level/druid-1, spell-level/hunter-1, spell-level/magus-1, spell-level/mesmerist-1, spell-level/shaman-1, spell-level/sorcerer-wizard-1, spell-level/spiritualist-1, spell-level/summoner-1, spell-level/witch-1, school/conjuration, subschool/creation]
+    tags: [spell-level/adept-1, spell-level/cleric-1, spell-level/druid-1, spell-level/hunter-1, spell-level/magus-1, spell-level/mesmerist-1, spell-level/shaman-1, spell-level/sorcerer-wizard-1, spell-level/spiritualist-1, spell-level/summoner-1, spell-level/witch-1, school/conjuration, subschool/creation]
     action-type: standard
 ---
 
@@ -40,7 +41,7 @@ cards:
 
 _Conjuration (Creation)_
 
-- **Level**: Air 1, Clr 1, Drd 1, Hun 1, Mag 1, Mes 1, Sha 1, Sor/Wiz 1, Spi 1, Sum 1, Water 1, Wit 1
+- **Level**: Adept 1, Air 1, Clr 1, Drd 1, Hun 1, Mag 1, Mes 1, Sha 1, Sor/Wiz 1, Spi 1, Sum 1, Water 1, Wit 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: 20 ft.

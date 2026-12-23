@@ -6,6 +6,7 @@ subschool: "Compulsion"
 descriptor:
   - "Mind-Affecting"
 level:
+  - "Adept 1"
   - "Clr 1"
   - "Inq 1"
   - "Pal 1"
@@ -26,7 +27,7 @@ cards:
   - id: spell-bless
     base: spell
     name: "Bless"
-    tags: [spell-level/cleric-1, spell-level/inquisitor-1, spell-level/paladin-1, spell-level/shaman-1, school/enchantment, subschool/compulsion, mind-affecting]
+    tags: [spell-level/adept-1, spell-level/cleric-1, spell-level/inquisitor-1, spell-level/paladin-1, spell-level/shaman-1, school/enchantment, subschool/compulsion, mind-affecting]
     action-type: standard
 ---
 
@@ -34,7 +35,7 @@ cards:
 
 _Enchantment (Compulsion) \[Mind-Affecting\]_
 
-- **Level**: Clr 1, Inq 1, Pal 1, Sha 1
+- **Level**: Adept 1, Clr 1, Inq 1, Pal 1, Sha 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: 50 ft.

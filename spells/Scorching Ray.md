@@ -5,6 +5,7 @@ school: "Evocation"
 descriptor:
   - "Fire"
 level:
+  - "Adept 2"
   - "Blr 2"
   - "Mag 2"
   - "Sor/Wiz 2"
@@ -24,7 +25,7 @@ cards:
   - id: spell-scorching-ray
     base: spell
     name: "Scorching Ray"
-    tags: [spell-level/bloodrager-2, spell-level/magus-2, spell-level/sorcerer-wizard-2, school/evocation, fire]
+    tags: [spell-level/adept-2, spell-level/bloodrager-2, spell-level/magus-2, spell-level/sorcerer-wizard-2, school/evocation, fire]
     action-type: standard
 ---
 
@@ -32,7 +33,7 @@ cards:
 
 _Evocation \[Fire\]_
 
-- **Level**: Blr 2, Mag 2, Sor/Wiz 2
+- **Level**: Adept 2, Blr 2, Mag 2, Sor/Wiz 2
 - **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)

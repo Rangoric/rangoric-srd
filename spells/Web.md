@@ -4,6 +4,7 @@ section: "Spells"
 school: "Conjuration"
 subschool: "Creation"
 level:
+  - "Adept 2"
   - "Mag 2"
   - "Sor/Wiz 2"
   - "Wit 2"
@@ -24,7 +25,7 @@ cards:
   - id: spell-web
     base: spell
     name: "Web"
-    tags: [spell-level/magus-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/conjuration, subschool/creation]
+    tags: [spell-level/adept-2, spell-level/magus-2, spell-level/sorcerer-wizard-2, spell-level/witch-2, school/conjuration, subschool/creation]
     action-type: standard
 ---
 
@@ -32,7 +33,7 @@ cards:
 
 _Conjuration (Creation)_
 
-- **Level**: Mag 2, Sor/Wiz 2, Wit 2
+- **Level**: Adept 2, Mag 2, Sor/Wiz 2, Wit 2
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Medium (100 ft. + 10 ft./level)

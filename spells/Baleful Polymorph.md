@@ -4,6 +4,7 @@ section: "Spells"
 school: "Transmutation"
 subschool: "Polymorph"
 level:
+  - "Adept 5"
   - "Drd 5"
   - "Hun 5"
   - "Mag 5"
@@ -27,7 +28,7 @@ cards:
   - id: spell-baleful-polymorph
     base: spell
     name: "Baleful Polymorph"
-    tags: [spell-level/druid-5, spell-level/hunter-5, spell-level/magus-5, spell-level/shaman-5, spell-level/sorcerer-wizard-5, spell-level/summoner-4, spell-level/witch-5, school/transmutation, subschool/polymorph]
+    tags: [spell-level/adept-5, spell-level/druid-5, spell-level/hunter-5, spell-level/magus-5, spell-level/shaman-5, spell-level/sorcerer-wizard-5, spell-level/summoner-4, spell-level/witch-5, school/transmutation, subschool/polymorph]
     action-type: standard
 ---
 
@@ -35,7 +36,7 @@ cards:
 
 _Transmutation (Polymorph)_
 
-- **Level**: Drd 5, Hun 5, Mag 5, Sha 5, Sor/Wiz 5, Sum 4, Wit 5
+- **Level**: Adept 5, Drd 5, Hun 5, Mag 5, Sha 5, Sor/Wiz 5, Sum 4, Wit 5
 - **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)

@@ -5,6 +5,7 @@ school: "Evocation"
 descriptor:
   - "Fire"
 level:
+  - "Adept 1"
   - "Blr 1"
   - "Fire 1"
   - "Mag 1"
@@ -28,7 +29,7 @@ cards:
   - id: spell-burning-hands
     base: spell
     name: "Burning Hands"
-    tags: [spell-level/bloodrager-1, spell-level/magus-1, spell-level/occultist-1, spell-level/shaman-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/evocation, fire]
+    tags: [spell-level/adept-1, spell-level/bloodrager-1, spell-level/magus-1, spell-level/occultist-1, spell-level/shaman-1, spell-level/sorcerer-wizard-1, spell-level/witch-1, school/evocation, fire]
     action-type: standard
     target: area
     do:
@@ -55,7 +56,7 @@ cards:
 
 _Evocation \[Fire\]_
 
-- **Level**: Blr 1, Fire 1, Mag 1, Occ 1, Sha 1, Sor/Wiz 1, Wit 1
+- **Level**: Adept 1, Blr 1, Fire 1, Mag 1, Occ 1, Sha 1, Sor/Wiz 1, Wit 1
 - **Components**: V, S
 - **Casting Time**: 1 standard action
 - **Range**: 15 ft.

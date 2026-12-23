@@ -5,6 +5,7 @@ school: "Necromancy"
 descriptor:
   - "Evil"
 level:
+  - "Adept 3"
   - "Apl 3"
   - "Clr 3"
   - "Death 3"
@@ -29,7 +30,7 @@ cards:
   - id: spell-animate-dead
     base: spell
     name: "Animate Dead"
-    tags: [spell-level/antipaladin-3, spell-level/cleric-3, spell-level/occultist-3, spell-level/shaman-3, spell-level/sorcerer-wizard-4, spell-level/spiritualist-3, evil, school/necromancy]
+    tags: [spell-level/adept-3, spell-level/antipaladin-3, spell-level/cleric-3, spell-level/occultist-3, spell-level/shaman-3, spell-level/sorcerer-wizard-4, spell-level/spiritualist-3, evil, school/necromancy]
     action-type: standard
 ---
 
@@ -37,7 +38,7 @@ cards:
 
 _Necromancy \[Evil\]_
 
-- **Level**: Apl 3, Clr 3, Death 3, Occ 3, Sha 3, Sor/Wiz 4, Spi 3
+- **Level**: Adept 3, Apl 3, Clr 3, Death 3, Occ 3, Sha 3, Sor/Wiz 4, Spi 3
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Touch

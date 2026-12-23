@@ -4,6 +4,7 @@ section: "Spells"
 school: "Illusion"
 subschool: "Figment"
 level:
+  - "Adept 0"
   - "Brd 0"
   - "Mag 0"
   - "Med 0"
@@ -29,7 +30,7 @@ cards:
   - id: spell-ghost-sound
     base: spell
     name: "Ghost Sound"
-    tags: [spell-level/bard-0, spell-level/magus-0, spell-level/medium-0, spell-level/mesmerist-0, spell-level/occultist-0, spell-level/psychic-0, spell-level/skald-0, spell-level/sorcerer-wizard-0, school/illusion, subschool/figment]
+    tags: [spell-level/adept-0, spell-level/bard-0, spell-level/magus-0, spell-level/medium-0, spell-level/mesmerist-0, spell-level/occultist-0, spell-level/psychic-0, spell-level/skald-0, spell-level/sorcerer-wizard-0, school/illusion, subschool/figment]
     action-type: standard
 ---
 
@@ -37,7 +38,7 @@ cards:
 
 _Illusion (Figment)_
 
-- **Level**: Brd 0, Mag 0, Med 0, Mes 0, Occ 0, Psy 0, Skd 0, Sor/Wiz 0
+- **Level**: Adept 0, Brd 0, Mag 0, Med 0, Mes 0, Occ 0, Psy 0, Skd 0, Sor/Wiz 0
 - **Components**: V, S, M
 - **Casting Time**: 1 standard action
 - **Range**: Close (25 ft. + 5 ft./2 levels)

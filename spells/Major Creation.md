@@ -4,6 +4,7 @@ section: "Spells"
 school: "Conjuration"
 subschool: "Creation"
 level:
+  - "Adept 5"
   - "Occ 4"
   - "Psy 5"
   - "Sor/Wiz 5"
@@ -19,7 +20,7 @@ cards:
   - id: spell-major-creation
     base: spell
     name: "Major Creation"
-    tags: [spell-level/occultist-4, spell-level/psychic-5, spell-level/sorcerer-wizard-5, spell-level/summoner-4, spell-level/witch-5, school/conjuration, subschool/creation]
+    tags: [spell-level/adept-5, spell-level/occultist-4, spell-level/psychic-5, spell-level/sorcerer-wizard-5, spell-level/summoner-4, spell-level/witch-5, school/conjuration, subschool/creation]
     action-type: full
     action-rounds: 100
 ---
@@ -28,7 +29,7 @@ cards:
 
 _Conjuration (Creation)_
 
-- **Level**: Occ 4, Psy 5, Sor/Wiz 5, Sum 4, Wit 5
+- **Level**: Adept 5, Occ 4, Psy 5, Sor/Wiz 5, Sum 4, Wit 5
 - **Casting Time**: 10 minutes
 - **Range**: Close (25 ft. + 5 ft./2 levels)
 - **Duration**: See text
