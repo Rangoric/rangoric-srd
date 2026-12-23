@@ -65,6 +65,17 @@ cards:
       - add-query: query-skill-perception-class-bonus
       - add-query: query-negative-level-penalty
       - add-query: query-condition-penalty
+  - id: query-skill-perception-smell
+    name: "Perception to smell"
+    tags: [query]
+    steps:
+      - add-value: [Perception, Perception to smell]
+        best-of: [competence, insight, skill-focus, trait, dazzled]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-wisdom-modifier
+      - add-query: query-skill-perception-class-bonus
+      - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
   - id: query-skill-perception-opposed
     name: "Opposed Perception"
     tags: [query]
@@ -98,6 +109,12 @@ cards:
       - add-query: query-skill-perception-class-bonus
       - add-query: query-negative-level-penalty
       - add-query: query-condition-penalty
+  - id: query-skill-perception-corporeal-bonus # a bonus, not a check: a game adds it to whichever Perception check it asks for (seeing, hearing, smelling, opposed or not) when the creature isn't incorporeal
+    name: "Perception Bonus to Notice a Corporeal Creature"
+    tags: [query]
+    steps:
+      - add-value: Perception to notice a corporeal creature
+        sum-of: [ancestry, circumstance, untyped, penalty] # only types that add up: a best-of type here couldn't be weighed against the check's own
   - id: class-skill-perception
     name: "Class Skill: Perception"
     tags: [class-skill]
@@ -111,7 +128,7 @@ cards:
 
 # Perception
 
-Perception replaces Spot and Listen: it covers noticing things by sight and by hearing. Finding concealed or secret doors, traps and other small details is still [[rangoric-srd/skills/Investigation|Investigation]], though passive Perception can notice that an area holds a trap (see [[rangoric-srd/rules/Traps|Traps]]).
+Perception replaces Spot and Listen: it covers noticing things by sight, by hearing and by smell. Finding concealed or secret doors, traps and other small details is still [[rangoric-srd/skills/Investigation|Investigation]], though passive Perception can notice that an area holds a trap (see [[rangoric-srd/rules/Traps|Traps]]).
 
 **Check**: Perception is used primarily to notice characters or creatures who are trying not to be noticed. A creature trying not to be seen or heard makes a [[rangoric-srd/skills/Stealth|Stealth]] check opposed by your Perception; if you spend your action looking for it, you make the check instead, opposed by its Stealth. One Perception against one Stealth covers both. Sometimes a creature isn’t intentionally hiding but is still difficult to see or hear, so a successful Perception check is necessary to notice it.
 
@@ -138,7 +155,9 @@ _Hearing_: To hear a noise, your Perception check is made against a DC that refl
 
 In the case of people trying to be quiet, the DCs given on the table could be replaced by Stealth checks, in which case the indicated DC would be their average check result.
 
-_Modifiers_: These apply to every Perception check, by sight or by hearing, unless noted.
+_Smell_: You can notice a creature or thing by its smell if the smell is strong enough to reach you; the GM sets the DC. You learn that the smell is there, not where it comes from. A creature with the [[rangoric-srd/monsters/abilities/Scent|scent]] ability uses that ability instead.
+
+_Modifiers_: These apply to every Perception check, by sight, by hearing or by smell, unless noted.
 
 | Condition                        | Penalty |
 | -------------------------------- | ------- |
