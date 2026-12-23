@@ -109,30 +109,19 @@ cards:
 
 ## Ogres
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^giant|giant]])
-Size: [[rangoric-srd/ancestries/PC Ancestries#Large Characters|Large]]
-Base Speed: 30ft
-Ability Scores: +4 Strength, +2 Constitution, -2 Intelligence, -2 Charisma
-Ancestry Traits:
+Only a character with no ancestry can take Ogre 1. The Ogre levels take the place of an ancestry.
 
-- Senses: Ogres can see in the dark up to 60 feet (see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]]) and have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
-- Natural Armor: Ogres have a +3 natural armor bonus.
-- Reach: Ogres have a reach of 10 feet.
+[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^giant|giant]]). Base speed 40 ft. Medium until Ogre 2. Speaks [[rangoric-srd/languages/Giant|Giant]]. Bonus languages: [[rangoric-srd/languages/Common|Common]], [[rangoric-srd/languages/Dwarven|Dwarven]], [[rangoric-srd/languages/Goblin|Goblin]], [[rangoric-srd/languages/Orc|Orc]], [[rangoric-srd/languages/Terran|Terran]].
 
-Languages:
+Hit Die d8. Medium [[rangoric-srd/rules/Base Attack Bonus|base attack bonus]] (3/4). Good Fortitude, poor Reflex and Will. Skill points 2 + Int modifier. Class skills: [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Fieldcraft|Fieldcraft]], [[rangoric-srd/skills/Intimidation|Intimidation]], [[rangoric-srd/skills/Medicine|Medicine]], [[rangoric-srd/skills/Perception|Perception]]. Proficient with simple and martial weapons, light and medium armor, and shields.
 
-- [[rangoric-srd/languages/Giant|Giant]]
-
-Bonus Languages:
-
-- [[rangoric-srd/languages/Common|Common]]
-- [[rangoric-srd/languages/Dwarven|Dwarven]]
-- [[rangoric-srd/languages/Goblin|Goblin]]
-- [[rangoric-srd/languages/Orc|Orc]]
-- [[rangoric-srd/languages/Terran|Terran]]
-
-Level Adjustment: +2 (see [[rangoric-srd/monsters/Monsters as Ancestries#^level-adjustment|level adjustment]])
+| Level  | Gives                                                                                                                                                                                                             | Natural armor (total) |
+| ------ | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | --------------------- |
+| Ogre 1 | +2 Str, +2 Con, –2 Int, –2 Cha, [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision\|darkvision]] 60 ft., [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision\|low-light vision]] | +2                    |
+| Ogre 2 | [[rangoric-srd/ancestries/PC Ancestries#Large Characters\|Large]] size, reach 10 ft.                                                                                                                              | +3                    |
+| Ogre 3 | +2 Str                                                                                                                                                                                                            | +4                    |
+| Ogre 4 | [[rangoric-srd/monsters/Monsters as Ancestries#^monster-class-levels\|Level adjustment]] –1                                                                                                                       | +5                    |
 
 ### Description
 
-The ogre is built as an example ancestry and described no further; what ogres are like, and their size, is in the monster [[rangoric-srd/monsters/ogres/Ogre|Ogre]] entry.
+The ogre is described no further; what ogres are like, and their size, is in the monster [[rangoric-srd/monsters/ogres/Ogre|Ogre]] entry.
