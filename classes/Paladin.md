@@ -920,6 +920,8 @@ cards:
         prerequisites:
           - query: query-spell-level-castable
             minimum: 0
+          - query: query-caster-level-to-spare-every-3
+            minimum: 0
     recoil:
       - spend: prepared
         of-cast: cast
@@ -952,6 +954,8 @@ cards:
           ability-for: spellcasting-ability-for/paladin
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-3
             minimum: 0
     recoil:
       - spend: prepared
@@ -987,6 +991,8 @@ cards:
           ability-for: spellcasting-ability-for/paladin
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-3
             minimum: 0
     recoil:
       - spend: prepared
@@ -1024,6 +1030,8 @@ cards:
           ability-for: spellcasting-ability-for/paladin
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-3
             minimum: 0
     recoil:
       - spend: prepared

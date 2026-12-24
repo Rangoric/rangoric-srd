@@ -1467,6 +1467,8 @@ cards:
         prerequisites:
           - query: query-spell-level-castable
             minimum: 0
+          - query: query-caster-level-to-spare-every-3
+            minimum: 0
   - id: skald-spells-1
     name: "Skald Spells (1st)"
     tags: [action]
@@ -1501,6 +1503,8 @@ cards:
           ability-for: spellcasting-ability-for/skald
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-3
             minimum: 0
     recoil:
       - spend: spent
@@ -1540,6 +1544,8 @@ cards:
           ability-for: spellcasting-ability-for/skald
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-3
             minimum: 0
     recoil:
       - spend: spent
@@ -1581,6 +1587,8 @@ cards:
           ability-for: spellcasting-ability-for/skald
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-3
             minimum: 0
     recoil:
       - spend: spent
@@ -1624,6 +1632,8 @@ cards:
           ability-for: spellcasting-ability-for/skald
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-3
             minimum: 0
     recoil:
       - spend: spent
@@ -1669,6 +1679,8 @@ cards:
           ability-for: spellcasting-ability-for/skald
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-3
             minimum: 0
     recoil:
       - spend: spent
@@ -1716,6 +1728,8 @@ cards:
           ability-for: spellcasting-ability-for/skald
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-3
             minimum: 0
     recoil:
       - spend: spent

@@ -962,6 +962,8 @@ cards:
         prerequisites:
           - query: query-spell-level-castable
             minimum: 0
+          - query: query-caster-level-to-spare-every-2
+            minimum: 0
   - id: druid-spells-1
     name: "Druid Spells (1st)"
     tags: [action]
@@ -991,6 +993,8 @@ cards:
           ability-for: spellcasting-ability-for/druid
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2
             minimum: 0
     recoil:
       - spend: prepared
@@ -1026,6 +1030,8 @@ cards:
           ability-for: spellcasting-ability-for/druid
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2
             minimum: 0
     recoil:
       - spend: prepared
@@ -1063,6 +1069,8 @@ cards:
           ability-for: spellcasting-ability-for/druid
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2
             minimum: 0
     recoil:
       - spend: prepared
@@ -1102,6 +1110,8 @@ cards:
           ability-for: spellcasting-ability-for/druid
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2
             minimum: 0
     recoil:
       - spend: prepared
@@ -1143,6 +1153,8 @@ cards:
           ability-for: spellcasting-ability-for/druid
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2
             minimum: 0
     recoil:
       - spend: prepared
@@ -1186,6 +1198,8 @@ cards:
           ability-for: spellcasting-ability-for/druid
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2
             minimum: 0
     recoil:
       - spend: prepared
@@ -1231,6 +1245,8 @@ cards:
           ability-for: spellcasting-ability-for/druid
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2
             minimum: 0
     recoil:
       - spend: prepared
@@ -1278,6 +1294,8 @@ cards:
           ability-for: spellcasting-ability-for/druid
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2
             minimum: 0
     recoil:
       - spend: prepared
@@ -1327,6 +1345,8 @@ cards:
           ability-for: spellcasting-ability-for/druid
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2
             minimum: 0
     recoil:
       - spend: prepared

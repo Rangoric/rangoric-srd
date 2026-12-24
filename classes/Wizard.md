@@ -1082,6 +1082,8 @@ cards:
         prerequisites:
           - query: query-spell-level-castable
             minimum: 0
+          - query: query-caster-level-to-spare-every-2
+            minimum: 0
   - id: wizard-spells-1
     name: "Wizard Spells (1st)"
     tags: [action]
@@ -1113,6 +1115,8 @@ cards:
           ability-for: spellcasting-ability-for/wizard
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2
             minimum: 0
     recoil:
       - spend: prepared
@@ -1150,6 +1154,8 @@ cards:
           ability-for: spellcasting-ability-for/wizard
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2
             minimum: 0
     recoil:
       - spend: prepared
@@ -1189,6 +1195,8 @@ cards:
           ability-for: spellcasting-ability-for/wizard
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2
             minimum: 0
     recoil:
       - spend: prepared
@@ -1230,6 +1238,8 @@ cards:
           ability-for: spellcasting-ability-for/wizard
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2
             minimum: 0
     recoil:
       - spend: prepared
@@ -1273,6 +1283,8 @@ cards:
           ability-for: spellcasting-ability-for/wizard
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2
             minimum: 0
     recoil:
       - spend: prepared
@@ -1318,6 +1330,8 @@ cards:
           ability-for: spellcasting-ability-for/wizard
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2
             minimum: 0
     recoil:
       - spend: prepared
@@ -1365,6 +1379,8 @@ cards:
           ability-for: spellcasting-ability-for/wizard
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2
             minimum: 0
     recoil:
       - spend: prepared
@@ -1414,6 +1430,8 @@ cards:
           ability-for: spellcasting-ability-for/wizard
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2
             minimum: 0
     recoil:
       - spend: prepared
@@ -1465,6 +1483,8 @@ cards:
           ability-for: spellcasting-ability-for/wizard
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2
             minimum: 0
     recoil:
       - spend: prepared

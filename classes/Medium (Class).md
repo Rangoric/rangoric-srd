@@ -65,6 +65,16 @@ cards:
         sum-of: [levels, ancestry, circumstance, untyped, penalty]
       - add-query: query-negative-level-penalty
       - at-least: 0
+  - id: query-caster-level-to-spare-medium # the caster level a cast has, less the one whose row first lists the spell's level (knacks at 1, then 4, 7, 10 and 13); below 0 it is too low
+    name: "Caster Level to Spare (Medium)"
+    tags: [query]
+    params: [caster-level, spell-level]
+    steps:
+      - add: $spell-level
+      - multiply: 3
+      - add: 1
+      - multiply: -1
+      - add: $caster-level
   - id: query-medium-caster-level-for
     name: "Medium Caster Level For"
     tags: [query]
@@ -836,6 +846,8 @@ cards:
         prerequisites:
           - query: query-spell-level-castable
             minimum: 0
+          - query: query-caster-level-to-spare-medium
+            minimum: 0
   - id: medium-spells-1
     name: "Medium Spells (1st)"
     tags: [action]
@@ -870,6 +882,8 @@ cards:
           ability-for: spellcasting-ability-for/medium
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-medium
             minimum: 0
     recoil:
       - spend: spent
@@ -909,6 +923,8 @@ cards:
           ability-for: spellcasting-ability-for/medium
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-medium
             minimum: 0
     recoil:
       - spend: spent
@@ -950,6 +966,8 @@ cards:
           ability-for: spellcasting-ability-for/medium
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-medium
             minimum: 0
     recoil:
       - spend: spent
@@ -993,6 +1011,8 @@ cards:
           ability-for: spellcasting-ability-for/medium
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-medium
             minimum: 0
     recoil:
       - spend: spent

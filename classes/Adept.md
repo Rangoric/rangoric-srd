@@ -42,6 +42,17 @@ cards:
         sum-of: [levels, ancestry, circumstance, untyped, penalty]
       - add-query: query-negative-level-penalty
       - at-least: 0
+  - id: query-caster-level-to-spare-adept # the caster level a cast has, less the one whose row first lists the spell's level (1, 4, 8, 12 and 16); below 0 it is too low
+    name: "Caster Level to Spare (Adept)"
+    tags: [query]
+    params: [caster-level, spell-level]
+    steps:
+      - add: $spell-level
+      - multiply: 4
+      - subtract: 4
+      - at-least: 1
+      - multiply: -1
+      - add: $caster-level
   - id: query-adept-caster-level-for
     name: "Adept Caster Level For"
     tags: [query]
@@ -637,6 +648,8 @@ cards:
         prerequisites:
           - query: query-spell-level-castable
             minimum: 0
+          - query: query-caster-level-to-spare-adept
+            minimum: 0
   - id: adept-spells-1
     name: "Adept Spells (1st)"
     tags: [action]
@@ -666,6 +679,8 @@ cards:
           ability-for: spellcasting-ability-for/adept
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-adept
             minimum: 0
     recoil:
       - spend: prepared
@@ -701,6 +716,8 @@ cards:
           ability-for: spellcasting-ability-for/adept
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-adept
             minimum: 0
     recoil:
       - spend: prepared
@@ -738,6 +755,8 @@ cards:
           ability-for: spellcasting-ability-for/adept
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-adept
             minimum: 0
     recoil:
       - spend: prepared
@@ -777,6 +796,8 @@ cards:
           ability-for: spellcasting-ability-for/adept
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-adept
             minimum: 0
     recoil:
       - spend: prepared
@@ -818,6 +839,8 @@ cards:
           ability-for: spellcasting-ability-for/adept
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-adept
             minimum: 0
     recoil:
       - spend: prepared

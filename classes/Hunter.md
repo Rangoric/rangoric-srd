@@ -958,6 +958,8 @@ cards:
         prerequisites:
           - query: query-spell-level-castable
             minimum: 0
+          - query: query-caster-level-to-spare-every-3
+            minimum: 0
   - id: hunter-spells-1
     name: "Hunter Spells (1st)"
     tags: [action]
@@ -992,6 +994,8 @@ cards:
           ability-for: spellcasting-ability-for/hunter
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-3
             minimum: 0
     recoil:
       - spend: spent
@@ -1031,6 +1035,8 @@ cards:
           ability-for: spellcasting-ability-for/hunter
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-3
             minimum: 0
     recoil:
       - spend: spent
@@ -1072,6 +1078,8 @@ cards:
           ability-for: spellcasting-ability-for/hunter
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-3
             minimum: 0
     recoil:
       - spend: spent
@@ -1115,6 +1123,8 @@ cards:
           ability-for: spellcasting-ability-for/hunter
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-3
             minimum: 0
     recoil:
       - spend: spent
@@ -1160,6 +1170,8 @@ cards:
           ability-for: spellcasting-ability-for/hunter
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-3
             minimum: 0
     recoil:
       - spend: spent
@@ -1207,6 +1219,8 @@ cards:
           ability-for: spellcasting-ability-for/hunter
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-3
             minimum: 0
     recoil:
       - spend: spent

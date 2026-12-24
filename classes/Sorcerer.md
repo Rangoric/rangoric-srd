@@ -900,6 +900,8 @@ cards:
         prerequisites:
           - query: query-spell-level-castable
             minimum: 0
+          - query: query-caster-level-to-spare-every-2-from-4
+            minimum: 0
   - id: sorcerer-spells-1
     name: "Sorcerer Spells (1st)"
     tags: [action]
@@ -934,6 +936,8 @@ cards:
           ability-for: spellcasting-ability-for/sorcerer
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2-from-4
             minimum: 0
     recoil:
       - spend: spent
@@ -973,6 +977,8 @@ cards:
           ability-for: spellcasting-ability-for/sorcerer
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2-from-4
             minimum: 0
     recoil:
       - spend: spent
@@ -1014,6 +1020,8 @@ cards:
           ability-for: spellcasting-ability-for/sorcerer
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2-from-4
             minimum: 0
     recoil:
       - spend: spent
@@ -1057,6 +1065,8 @@ cards:
           ability-for: spellcasting-ability-for/sorcerer
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2-from-4
             minimum: 0
     recoil:
       - spend: spent
@@ -1102,6 +1112,8 @@ cards:
           ability-for: spellcasting-ability-for/sorcerer
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2-from-4
             minimum: 0
     recoil:
       - spend: spent
@@ -1149,6 +1161,8 @@ cards:
           ability-for: spellcasting-ability-for/sorcerer
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2-from-4
             minimum: 0
     recoil:
       - spend: spent
@@ -1198,6 +1212,8 @@ cards:
           ability-for: spellcasting-ability-for/sorcerer
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2-from-4
             minimum: 0
     recoil:
       - spend: spent
@@ -1249,6 +1265,8 @@ cards:
           ability-for: spellcasting-ability-for/sorcerer
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2-from-4
             minimum: 0
     recoil:
       - spend: spent
@@ -1302,6 +1320,8 @@ cards:
           ability-for: spellcasting-ability-for/sorcerer
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2-from-4
             minimum: 0
     recoil:
       - spend: spent
