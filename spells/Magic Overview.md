@@ -52,6 +52,43 @@ cards:
           casting: $casting
           spell-level: 1
       - at-most: 1
+  - id: query-caster-level-to-spare-every-2 # the caster level a cast has, less the one whose row first lists the spell's level; below 0 it is too low (Lowered Caster Level). A new spell level at 1, 3, 5 and every 2 levels
+    name: "Caster Level to Spare (Every 2 Levels)"
+    tags: [query]
+    params: [caster-level, spell-level]
+    steps:
+      - add: $spell-level
+      - multiply: 2
+      - subtract: 1
+      - at-least: 1
+      - multiply: -1
+      - add: $caster-level
+  - id: query-caster-level-to-spare-every-2-from-4 # the same for a new spell level at 1, 4, 6 and every 2 levels
+    name: "Caster Level to Spare (Every 2 Levels from 4th)"
+    tags: [query]
+    params: [caster-level, spell-level]
+    steps:
+      - add: $spell-level
+      - subtract: 1
+      - at-least: 0
+      - at-most: 1
+      - add: $spell-level
+      - add: $spell-level
+      - subtract: 1
+      - at-least: 1
+      - multiply: -1
+      - add: $caster-level
+  - id: query-caster-level-to-spare-every-3 # the same for a new spell level at 1, 4, 7 and every 3 levels, by caster level: a paladin's 1 is her 4th-level row
+    name: "Caster Level to Spare (Every 3 Levels)"
+    tags: [query]
+    params: [caster-level, spell-level]
+    steps:
+      - add: $spell-level
+      - multiply: 3
+      - subtract: 2
+      - at-least: 1
+      - multiply: -1
+      - add: $caster-level
   - id: query-spells-known
     name: "Spells Known"
     tags: [query]

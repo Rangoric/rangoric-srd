@@ -962,6 +962,8 @@ cards:
         prerequisites:
           - query: query-spell-level-castable
             minimum: 0
+          - query: query-caster-level-to-spare-every-3
+            minimum: 0
   - id: magus-spells-1
     name: "Magus Spells (1st)"
     tags: [action]
@@ -993,6 +995,8 @@ cards:
           ability-for: spellcasting-ability-for/magus
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-3
             minimum: 0
     recoil:
       - spend: prepared
@@ -1030,6 +1034,8 @@ cards:
           ability-for: spellcasting-ability-for/magus
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-3
             minimum: 0
     recoil:
       - spend: prepared
@@ -1069,6 +1075,8 @@ cards:
           ability-for: spellcasting-ability-for/magus
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-3
             minimum: 0
     recoil:
       - spend: prepared
@@ -1110,6 +1118,8 @@ cards:
           ability-for: spellcasting-ability-for/magus
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-3
             minimum: 0
     recoil:
       - spend: prepared
@@ -1153,6 +1163,8 @@ cards:
           ability-for: spellcasting-ability-for/magus
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-3
             minimum: 0
     recoil:
       - spend: prepared
@@ -1198,6 +1210,8 @@ cards:
           ability-for: spellcasting-ability-for/magus
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-3
             minimum: 0
     recoil:
       - spend: prepared

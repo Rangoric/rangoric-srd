@@ -1073,6 +1073,8 @@ cards:
         prerequisites:
           - query: query-spell-level-castable
             minimum: 0
+          - query: query-caster-level-to-spare-every-3
+            minimum: 0
   - id: inquisitor-spells-1
     name: "Inquisitor Spells (1st)"
     tags: [action]
@@ -1107,6 +1109,8 @@ cards:
           ability-for: spellcasting-ability-for/inquisitor
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-3
             minimum: 0
     recoil:
       - spend: spent
@@ -1146,6 +1150,8 @@ cards:
           ability-for: spellcasting-ability-for/inquisitor
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-3
             minimum: 0
     recoil:
       - spend: spent
@@ -1187,6 +1193,8 @@ cards:
           ability-for: spellcasting-ability-for/inquisitor
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-3
             minimum: 0
     recoil:
       - spend: spent
@@ -1230,6 +1238,8 @@ cards:
           ability-for: spellcasting-ability-for/inquisitor
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-3
             minimum: 0
     recoil:
       - spend: spent
@@ -1275,6 +1285,8 @@ cards:
           ability-for: spellcasting-ability-for/inquisitor
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-3
             minimum: 0
     recoil:
       - spend: spent
@@ -1322,6 +1334,8 @@ cards:
           ability-for: spellcasting-ability-for/inquisitor
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-3
             minimum: 0
     recoil:
       - spend: spent

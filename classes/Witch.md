@@ -944,6 +944,8 @@ cards:
         prerequisites:
           - query: query-spell-level-castable
             minimum: 0
+          - query: query-caster-level-to-spare-every-2
+            minimum: 0
   - id: witch-spells-1
     name: "Witch Spells (1st)"
     tags: [action]
@@ -976,6 +978,8 @@ cards:
           ability-for: spellcasting-ability-for/witch
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2
             minimum: 0
     recoil:
       - spend: prepared
@@ -1014,6 +1018,8 @@ cards:
           ability-for: spellcasting-ability-for/witch
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2
             minimum: 0
     recoil:
       - spend: prepared
@@ -1054,6 +1060,8 @@ cards:
           ability-for: spellcasting-ability-for/witch
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2
             minimum: 0
     recoil:
       - spend: prepared
@@ -1096,6 +1104,8 @@ cards:
           ability-for: spellcasting-ability-for/witch
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2
             minimum: 0
     recoil:
       - spend: prepared
@@ -1140,6 +1150,8 @@ cards:
           ability-for: spellcasting-ability-for/witch
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2
             minimum: 0
     recoil:
       - spend: prepared
@@ -1186,6 +1198,8 @@ cards:
           ability-for: spellcasting-ability-for/witch
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2
             minimum: 0
     recoil:
       - spend: prepared
@@ -1234,6 +1248,8 @@ cards:
           ability-for: spellcasting-ability-for/witch
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2
             minimum: 0
     recoil:
       - spend: prepared
@@ -1284,6 +1300,8 @@ cards:
           ability-for: spellcasting-ability-for/witch
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2
             minimum: 0
     recoil:
       - spend: prepared
@@ -1336,6 +1354,8 @@ cards:
           ability-for: spellcasting-ability-for/witch
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2
             minimum: 0
     recoil:
       - spend: prepared

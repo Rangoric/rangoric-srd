@@ -929,6 +929,8 @@ cards:
         prerequisites:
           - query: query-spell-level-castable
             minimum: 0
+          - query: query-caster-level-to-spare-every-2-from-4
+            minimum: 0
   - id: arcanist-spells-1
     name: "Arcanist Spells (1st)"
     tags: [action]
@@ -965,6 +967,8 @@ cards:
           ability-for: spellcasting-ability-for/arcanist
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2-from-4
             minimum: 0
     recoil:
       - spend: spent
@@ -1006,6 +1010,8 @@ cards:
           ability-for: spellcasting-ability-for/arcanist
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2-from-4
             minimum: 0
     recoil:
       - spend: spent
@@ -1049,6 +1055,8 @@ cards:
           ability-for: spellcasting-ability-for/arcanist
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2-from-4
             minimum: 0
     recoil:
       - spend: spent
@@ -1094,6 +1102,8 @@ cards:
           ability-for: spellcasting-ability-for/arcanist
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2-from-4
             minimum: 0
     recoil:
       - spend: spent
@@ -1141,6 +1151,8 @@ cards:
           ability-for: spellcasting-ability-for/arcanist
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2-from-4
             minimum: 0
     recoil:
       - spend: spent
@@ -1190,6 +1202,8 @@ cards:
           ability-for: spellcasting-ability-for/arcanist
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2-from-4
             minimum: 0
     recoil:
       - spend: spent
@@ -1241,6 +1255,8 @@ cards:
           ability-for: spellcasting-ability-for/arcanist
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2-from-4
             minimum: 0
     recoil:
       - spend: spent
@@ -1294,6 +1310,8 @@ cards:
           ability-for: spellcasting-ability-for/arcanist
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2-from-4
             minimum: 0
     recoil:
       - spend: spent
@@ -1349,6 +1367,8 @@ cards:
           ability-for: spellcasting-ability-for/arcanist
         prerequisites:
           - query: query-spell-level-castable
+            minimum: 0
+          - query: query-caster-level-to-spare-every-2-from-4
             minimum: 0
     recoil:
       - spend: spent
