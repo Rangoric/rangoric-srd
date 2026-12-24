@@ -132,7 +132,7 @@
 - Tag names: every name a note uses has its note in tags/ (Tags Rework, TG 6, 2026-12-04; Tag Register): its
   `srd-type`, each of its `tags`, and in its `cards` and top-level `decks` every `tags`, capacity `tag`,
   `for-tags`, `pick-tags`, `count-cards-by-tags`, `count-subject-tags` and `takes-ammunition` value (TAG_KEYS), except a `$param`. A nested name is one its family's note
-  lists as a value (`weapon-group`'s note lists `weapon-group/axes`). A `for-tags` or `count-subject-tags` word may
+  lists as a value (`weapon-group`'s note lists `weapon-group/axes`), or in a capacity `tag` the whole family (`weapon-group/*`). A `for-tags` or `count-subject-tags` word may
   instead be a damage type some card writes in `damage-types` (DAMAGE_TYPES): those match an attack's damage types
   (Card Frontmatter, Weapons). Fails anywhere.
 - Marks: a note marked `sweep: failing` lists its problems in `sweep-issues`; a listed problem is a warning, one
@@ -1321,6 +1321,8 @@ def tag_names(data):
             continue
         if k.split(' ')[-1] in SUBJECT_KEYS and x in DAMAGE_TYPES:  # a damage type, matched as a tag
             continue
+        if k.endswith(' tag') and x.endswith('/*') and any(v.startswith(x[:-1]) for v in FAMILY_VALUES):
+            continue  # a capacity row for every value of a family (`tag: spellcasting/*`; Card Frontmatter)
         if '/' in x and x not in FAMILY_VALUES:
             out.append(f"{k} {x} is not a value its family's note in tags/ lists (Tag Register)")
         elif '/' not in x and x not in TAG_NOTES:
