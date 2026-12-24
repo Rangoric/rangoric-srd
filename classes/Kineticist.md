@@ -606,7 +606,8 @@ cards:
     steps:
       - add-query: query-kineticist-level
       - add-value: Kineticist Caster Level
-        sum-of: [untyped]
+        best-of: [alchemical, competence, enhancement, inherent, insight, luck, morale, profane, sacred, trait]
+        sum-of: [ancestry, circumstance, untyped, penalty]
       - add-query: query-negative-level-penalty
       - at-least: 0
   - id: kineticist-burn
