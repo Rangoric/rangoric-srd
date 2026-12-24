@@ -4,6 +4,12 @@ section: "Spells"
 status: draft
 pi-review: 2026-11-23
 cards:
+  - id: query-spellcasting-level # the spellcasting level in one class, passed as its `spellcasting/<class>` tag: a character holds one row for each
+    name: "Spellcasting Level"
+    tags: [query]
+    params: [class]
+    steps:
+      - count-cards-by-tags: [$class]
   - id: query-caster-level
     name: "Caster Level"
     tags: [query]

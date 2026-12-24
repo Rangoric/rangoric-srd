@@ -193,7 +193,7 @@ cards:
     base: cleric-spellcasting
     name: "Cleric Spellcasting 2"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/cleric
         minimum: 1
@@ -208,7 +208,7 @@ cards:
     base: cleric-spellcasting
     name: "Cleric Spellcasting 3"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/cleric
         minimum: 2
@@ -223,7 +223,7 @@ cards:
     base: cleric-spellcasting
     name: "Cleric Spellcasting 4"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/cleric
         minimum: 3
@@ -241,7 +241,7 @@ cards:
     base: cleric-spellcasting
     name: "Cleric Spellcasting 5"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/cleric
         minimum: 4
@@ -256,7 +256,7 @@ cards:
     base: cleric-spellcasting
     name: "Cleric Spellcasting 6"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/cleric
         minimum: 5
@@ -271,7 +271,7 @@ cards:
     base: cleric-spellcasting
     name: "Cleric Spellcasting 7"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/cleric
         minimum: 6
@@ -292,7 +292,7 @@ cards:
     base: cleric-spellcasting
     name: "Cleric Spellcasting 8"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/cleric
         minimum: 7
@@ -307,7 +307,7 @@ cards:
     base: cleric-spellcasting
     name: "Cleric Spellcasting 9"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/cleric
         minimum: 8
@@ -325,7 +325,7 @@ cards:
     base: cleric-spellcasting
     name: "Cleric Spellcasting 10"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/cleric
         minimum: 9
@@ -340,7 +340,7 @@ cards:
     base: cleric-spellcasting
     name: "Cleric Spellcasting 11"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/cleric
         minimum: 10
@@ -361,7 +361,7 @@ cards:
     base: cleric-spellcasting
     name: "Cleric Spellcasting 12"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/cleric
         minimum: 11
@@ -376,7 +376,7 @@ cards:
     base: cleric-spellcasting
     name: "Cleric Spellcasting 13"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/cleric
         minimum: 12
@@ -397,7 +397,7 @@ cards:
     base: cleric-spellcasting
     name: "Cleric Spellcasting 14"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/cleric
         minimum: 13
@@ -412,7 +412,7 @@ cards:
     base: cleric-spellcasting
     name: "Cleric Spellcasting 15"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/cleric
         minimum: 14
@@ -433,7 +433,7 @@ cards:
     base: cleric-spellcasting
     name: "Cleric Spellcasting 16"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/cleric
         minimum: 15
@@ -448,7 +448,7 @@ cards:
     base: cleric-spellcasting
     name: "Cleric Spellcasting 17"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/cleric
         minimum: 16
@@ -469,7 +469,7 @@ cards:
     base: cleric-spellcasting
     name: "Cleric Spellcasting 18"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/cleric
         minimum: 17
@@ -484,7 +484,7 @@ cards:
     base: cleric-spellcasting
     name: "Cleric Spellcasting 19"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/cleric
         minimum: 18
@@ -502,7 +502,7 @@ cards:
     base: cleric-spellcasting
     name: "Cleric Spellcasting 20"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/cleric
         minimum: 19

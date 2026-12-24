@@ -109,7 +109,7 @@ cards:
     base: medium-spellcasting
     name: "Medium Spellcasting 2"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/medium
         minimum: 1
@@ -121,7 +121,7 @@ cards:
     base: medium-spellcasting
     name: "Medium Spellcasting 3"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/medium
         minimum: 2
@@ -133,7 +133,7 @@ cards:
     base: medium-spellcasting
     name: "Medium Spellcasting 4"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/medium
         minimum: 3
@@ -151,7 +151,7 @@ cards:
     base: medium-spellcasting
     name: "Medium Spellcasting 5"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/medium
         minimum: 4
@@ -166,7 +166,7 @@ cards:
     base: medium-spellcasting
     name: "Medium Spellcasting 6"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/medium
         minimum: 5
@@ -178,7 +178,7 @@ cards:
     base: medium-spellcasting
     name: "Medium Spellcasting 7"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/medium
         minimum: 6
@@ -199,7 +199,7 @@ cards:
     base: medium-spellcasting
     name: "Medium Spellcasting 8"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/medium
         minimum: 7
@@ -211,7 +211,7 @@ cards:
     base: medium-spellcasting
     name: "Medium Spellcasting 9"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/medium
         minimum: 8
@@ -229,7 +229,7 @@ cards:
     base: medium-spellcasting
     name: "Medium Spellcasting 10"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/medium
         minimum: 9
@@ -247,7 +247,7 @@ cards:
     base: medium-spellcasting
     name: "Medium Spellcasting 11"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/medium
         minimum: 10
@@ -259,7 +259,7 @@ cards:
     base: medium-spellcasting
     name: "Medium Spellcasting 12"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/medium
         minimum: 11
@@ -280,7 +280,7 @@ cards:
     base: medium-spellcasting
     name: "Medium Spellcasting 13"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/medium
         minimum: 12
@@ -301,7 +301,7 @@ cards:
     base: medium-spellcasting
     name: "Medium Spellcasting 14"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/medium
         minimum: 13
@@ -313,7 +313,7 @@ cards:
     base: medium-spellcasting
     name: "Medium Spellcasting 15"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/medium
         minimum: 14
@@ -334,7 +334,7 @@ cards:
     base: medium-spellcasting
     name: "Medium Spellcasting 16"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/medium
         minimum: 15
@@ -346,7 +346,7 @@ cards:
     base: medium-spellcasting
     name: "Medium Spellcasting 17"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/medium
         minimum: 16
@@ -358,7 +358,7 @@ cards:
     base: medium-spellcasting
     name: "Medium Spellcasting 18"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/medium
         minimum: 17
@@ -376,7 +376,7 @@ cards:
     base: medium-spellcasting
     name: "Medium Spellcasting 19"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/medium
         minimum: 18
@@ -388,7 +388,7 @@ cards:
     base: medium-spellcasting
     name: "Medium Spellcasting 20"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/medium
         minimum: 19

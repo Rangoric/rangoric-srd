@@ -92,7 +92,7 @@ cards:
     base: adept-spellcasting
     name: "Adept Spellcasting 2"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/adept
         minimum: 1
@@ -100,7 +100,7 @@ cards:
     base: adept-spellcasting
     name: "Adept Spellcasting 3"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/adept
         minimum: 2
@@ -112,7 +112,7 @@ cards:
     base: adept-spellcasting
     name: "Adept Spellcasting 4"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/adept
         minimum: 3
@@ -124,7 +124,7 @@ cards:
     base: adept-spellcasting
     name: "Adept Spellcasting 5"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/adept
         minimum: 4
@@ -136,7 +136,7 @@ cards:
     base: adept-spellcasting
     name: "Adept Spellcasting 6"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/adept
         minimum: 5
@@ -144,7 +144,7 @@ cards:
     base: adept-spellcasting
     name: "Adept Spellcasting 7"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/adept
         minimum: 6
@@ -159,7 +159,7 @@ cards:
     base: adept-spellcasting
     name: "Adept Spellcasting 8"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/adept
         minimum: 7
@@ -171,7 +171,7 @@ cards:
     base: adept-spellcasting
     name: "Adept Spellcasting 9"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/adept
         minimum: 8
@@ -183,7 +183,7 @@ cards:
     base: adept-spellcasting
     name: "Adept Spellcasting 10"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/adept
         minimum: 9
@@ -191,7 +191,7 @@ cards:
     base: adept-spellcasting
     name: "Adept Spellcasting 11"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/adept
         minimum: 10
@@ -206,7 +206,7 @@ cards:
     base: adept-spellcasting
     name: "Adept Spellcasting 12"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/adept
         minimum: 11
@@ -218,7 +218,7 @@ cards:
     base: adept-spellcasting
     name: "Adept Spellcasting 13"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/adept
         minimum: 12
@@ -230,7 +230,7 @@ cards:
     base: adept-spellcasting
     name: "Adept Spellcasting 14"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/adept
         minimum: 13
@@ -238,7 +238,7 @@ cards:
     base: adept-spellcasting
     name: "Adept Spellcasting 15"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/adept
         minimum: 14
@@ -253,7 +253,7 @@ cards:
     base: adept-spellcasting
     name: "Adept Spellcasting 16"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/adept
         minimum: 15
@@ -265,7 +265,7 @@ cards:
     base: adept-spellcasting
     name: "Adept Spellcasting 17"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/adept
         minimum: 16
@@ -277,7 +277,7 @@ cards:
     base: adept-spellcasting
     name: "Adept Spellcasting 18"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/adept
         minimum: 17
@@ -285,7 +285,7 @@ cards:
     base: adept-spellcasting
     name: "Adept Spellcasting 19"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/adept
         minimum: 18
@@ -300,7 +300,7 @@ cards:
     base: adept-spellcasting
     name: "Adept Spellcasting 20"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/adept
         minimum: 19

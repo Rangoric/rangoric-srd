@@ -103,7 +103,7 @@ cards:
     base: spiritualist-spellcasting
     name: "Spiritualist Spellcasting 2"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/spiritualist
         minimum: 1
@@ -121,7 +121,7 @@ cards:
     base: spiritualist-spellcasting
     name: "Spiritualist Spellcasting 3"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/spiritualist
         minimum: 2
@@ -139,7 +139,7 @@ cards:
     base: spiritualist-spellcasting
     name: "Spiritualist Spellcasting 4"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/spiritualist
         minimum: 3
@@ -157,7 +157,7 @@ cards:
     base: spiritualist-spellcasting
     name: "Spiritualist Spellcasting 5"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/spiritualist
         minimum: 4
@@ -175,7 +175,7 @@ cards:
     base: spiritualist-spellcasting
     name: "Spiritualist Spellcasting 6"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/spiritualist
         minimum: 5
@@ -190,7 +190,7 @@ cards:
     base: spiritualist-spellcasting
     name: "Spiritualist Spellcasting 7"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/spiritualist
         minimum: 6
@@ -211,7 +211,7 @@ cards:
     base: spiritualist-spellcasting
     name: "Spiritualist Spellcasting 8"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/spiritualist
         minimum: 7
@@ -229,7 +229,7 @@ cards:
     base: spiritualist-spellcasting
     name: "Spiritualist Spellcasting 9"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/spiritualist
         minimum: 8
@@ -247,7 +247,7 @@ cards:
     base: spiritualist-spellcasting
     name: "Spiritualist Spellcasting 10"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/spiritualist
         minimum: 9
@@ -268,7 +268,7 @@ cards:
     base: spiritualist-spellcasting
     name: "Spiritualist Spellcasting 11"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/spiritualist
         minimum: 10
@@ -289,7 +289,7 @@ cards:
     base: spiritualist-spellcasting
     name: "Spiritualist Spellcasting 12"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/spiritualist
         minimum: 11
@@ -307,7 +307,7 @@ cards:
     base: spiritualist-spellcasting
     name: "Spiritualist Spellcasting 13"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/spiritualist
         minimum: 12
@@ -328,7 +328,7 @@ cards:
     base: spiritualist-spellcasting
     name: "Spiritualist Spellcasting 14"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/spiritualist
         minimum: 13
@@ -349,7 +349,7 @@ cards:
     base: spiritualist-spellcasting
     name: "Spiritualist Spellcasting 15"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/spiritualist
         minimum: 14
@@ -367,7 +367,7 @@ cards:
     base: spiritualist-spellcasting
     name: "Spiritualist Spellcasting 16"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/spiritualist
         minimum: 15
@@ -388,7 +388,7 @@ cards:
     base: spiritualist-spellcasting
     name: "Spiritualist Spellcasting 17"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/spiritualist
         minimum: 16
@@ -409,7 +409,7 @@ cards:
     base: spiritualist-spellcasting
     name: "Spiritualist Spellcasting 18"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/spiritualist
         minimum: 17
@@ -427,7 +427,7 @@ cards:
     base: spiritualist-spellcasting
     name: "Spiritualist Spellcasting 19"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/spiritualist
         minimum: 18
@@ -445,7 +445,7 @@ cards:
     base: spiritualist-spellcasting
     name: "Spiritualist Spellcasting 20"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/spiritualist
         minimum: 19

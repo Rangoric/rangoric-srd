@@ -115,7 +115,7 @@ cards:
     base: psychic-spellcasting
     name: "Psychic Spellcasting 2"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/psychic
         minimum: 1
@@ -130,7 +130,7 @@ cards:
     base: psychic-spellcasting
     name: "Psychic Spellcasting 3"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/psychic
         minimum: 2
@@ -145,7 +145,7 @@ cards:
     base: psychic-spellcasting
     name: "Psychic Spellcasting 4"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/psychic
         minimum: 3
@@ -169,7 +169,7 @@ cards:
     base: psychic-spellcasting
     name: "Psychic Spellcasting 5"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/psychic
         minimum: 4
@@ -187,7 +187,7 @@ cards:
     base: psychic-spellcasting
     name: "Psychic Spellcasting 6"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/psychic
         minimum: 5
@@ -211,7 +211,7 @@ cards:
     base: psychic-spellcasting
     name: "Psychic Spellcasting 7"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/psychic
         minimum: 6
@@ -235,7 +235,7 @@ cards:
     base: psychic-spellcasting
     name: "Psychic Spellcasting 8"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/psychic
         minimum: 7
@@ -259,7 +259,7 @@ cards:
     base: psychic-spellcasting
     name: "Psychic Spellcasting 9"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/psychic
         minimum: 8
@@ -283,7 +283,7 @@ cards:
     base: psychic-spellcasting
     name: "Psychic Spellcasting 10"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/psychic
         minimum: 9
@@ -307,7 +307,7 @@ cards:
     base: psychic-spellcasting
     name: "Psychic Spellcasting 11"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/psychic
         minimum: 10
@@ -334,7 +334,7 @@ cards:
     base: psychic-spellcasting
     name: "Psychic Spellcasting 12"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/psychic
         minimum: 11
@@ -355,7 +355,7 @@ cards:
     base: psychic-spellcasting
     name: "Psychic Spellcasting 13"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/psychic
         minimum: 12
@@ -379,7 +379,7 @@ cards:
     base: psychic-spellcasting
     name: "Psychic Spellcasting 14"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/psychic
         minimum: 13
@@ -400,7 +400,7 @@ cards:
     base: psychic-spellcasting
     name: "Psychic Spellcasting 15"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/psychic
         minimum: 14
@@ -424,7 +424,7 @@ cards:
     base: psychic-spellcasting
     name: "Psychic Spellcasting 16"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/psychic
         minimum: 15
@@ -445,7 +445,7 @@ cards:
     base: psychic-spellcasting
     name: "Psychic Spellcasting 17"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/psychic
         minimum: 16
@@ -466,7 +466,7 @@ cards:
     base: psychic-spellcasting
     name: "Psychic Spellcasting 18"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/psychic
         minimum: 17
@@ -487,7 +487,7 @@ cards:
     base: psychic-spellcasting
     name: "Psychic Spellcasting 19"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/psychic
         minimum: 18
@@ -508,7 +508,7 @@ cards:
     base: psychic-spellcasting
     name: "Psychic Spellcasting 20"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/psychic
         minimum: 19

@@ -159,7 +159,7 @@ cards:
     base: arcanist-spellcasting
     name: "Arcanist Spellcasting 2"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/arcanist
         minimum: 1
@@ -174,7 +174,7 @@ cards:
     base: arcanist-spellcasting
     name: "Arcanist Spellcasting 3"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/arcanist
         minimum: 2
@@ -189,7 +189,7 @@ cards:
     base: arcanist-spellcasting
     name: "Arcanist Spellcasting 4"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/arcanist
         minimum: 3
@@ -210,7 +210,7 @@ cards:
     base: arcanist-spellcasting
     name: "Arcanist Spellcasting 5"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/arcanist
         minimum: 4
@@ -228,7 +228,7 @@ cards:
     base: arcanist-spellcasting
     name: "Arcanist Spellcasting 6"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/arcanist
         minimum: 5
@@ -252,7 +252,7 @@ cards:
     base: arcanist-spellcasting
     name: "Arcanist Spellcasting 7"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/arcanist
         minimum: 6
@@ -273,7 +273,7 @@ cards:
     base: arcanist-spellcasting
     name: "Arcanist Spellcasting 8"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/arcanist
         minimum: 7
@@ -297,7 +297,7 @@ cards:
     base: arcanist-spellcasting
     name: "Arcanist Spellcasting 9"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/arcanist
         minimum: 8
@@ -318,7 +318,7 @@ cards:
     base: arcanist-spellcasting
     name: "Arcanist Spellcasting 10"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/arcanist
         minimum: 9
@@ -342,7 +342,7 @@ cards:
     base: arcanist-spellcasting
     name: "Arcanist Spellcasting 11"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/arcanist
         minimum: 10
@@ -366,7 +366,7 @@ cards:
     base: arcanist-spellcasting
     name: "Arcanist Spellcasting 12"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/arcanist
         minimum: 11
@@ -387,7 +387,7 @@ cards:
     base: arcanist-spellcasting
     name: "Arcanist Spellcasting 13"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/arcanist
         minimum: 12
@@ -408,7 +408,7 @@ cards:
     base: arcanist-spellcasting
     name: "Arcanist Spellcasting 14"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/arcanist
         minimum: 13
@@ -429,7 +429,7 @@ cards:
     base: arcanist-spellcasting
     name: "Arcanist Spellcasting 15"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/arcanist
         minimum: 14
@@ -450,7 +450,7 @@ cards:
     base: arcanist-spellcasting
     name: "Arcanist Spellcasting 16"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/arcanist
         minimum: 15
@@ -471,7 +471,7 @@ cards:
     base: arcanist-spellcasting
     name: "Arcanist Spellcasting 17"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/arcanist
         minimum: 16
@@ -489,7 +489,7 @@ cards:
     base: arcanist-spellcasting
     name: "Arcanist Spellcasting 18"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/arcanist
         minimum: 17
@@ -510,7 +510,7 @@ cards:
     base: arcanist-spellcasting
     name: "Arcanist Spellcasting 19"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/arcanist
         minimum: 18
@@ -528,7 +528,7 @@ cards:
     base: arcanist-spellcasting
     name: "Arcanist Spellcasting 20"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/arcanist
         minimum: 19

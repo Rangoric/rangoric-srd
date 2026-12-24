@@ -215,7 +215,7 @@ cards:
     base: witch-spellcasting
     name: "Witch Spellcasting 2"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/witch
         minimum: 1
@@ -230,7 +230,7 @@ cards:
     base: witch-spellcasting
     name: "Witch Spellcasting 3"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/witch
         minimum: 2
@@ -245,7 +245,7 @@ cards:
     base: witch-spellcasting
     name: "Witch Spellcasting 4"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/witch
         minimum: 3
@@ -260,7 +260,7 @@ cards:
     base: witch-spellcasting
     name: "Witch Spellcasting 5"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/witch
         minimum: 4
@@ -275,7 +275,7 @@ cards:
     base: witch-spellcasting
     name: "Witch Spellcasting 6"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/witch
         minimum: 5
@@ -290,7 +290,7 @@ cards:
     base: witch-spellcasting
     name: "Witch Spellcasting 7"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/witch
         minimum: 6
@@ -308,7 +308,7 @@ cards:
     base: witch-spellcasting
     name: "Witch Spellcasting 8"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/witch
         minimum: 7
@@ -323,7 +323,7 @@ cards:
     base: witch-spellcasting
     name: "Witch Spellcasting 9"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/witch
         minimum: 8
@@ -341,7 +341,7 @@ cards:
     base: witch-spellcasting
     name: "Witch Spellcasting 10"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/witch
         minimum: 9
@@ -356,7 +356,7 @@ cards:
     base: witch-spellcasting
     name: "Witch Spellcasting 11"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/witch
         minimum: 10
@@ -374,7 +374,7 @@ cards:
     base: witch-spellcasting
     name: "Witch Spellcasting 12"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/witch
         minimum: 11
@@ -389,7 +389,7 @@ cards:
     base: witch-spellcasting
     name: "Witch Spellcasting 13"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/witch
         minimum: 12
@@ -407,7 +407,7 @@ cards:
     base: witch-spellcasting
     name: "Witch Spellcasting 14"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/witch
         minimum: 13
@@ -422,7 +422,7 @@ cards:
     base: witch-spellcasting
     name: "Witch Spellcasting 15"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/witch
         minimum: 14
@@ -440,7 +440,7 @@ cards:
     base: witch-spellcasting
     name: "Witch Spellcasting 16"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/witch
         minimum: 15
@@ -455,7 +455,7 @@ cards:
     base: witch-spellcasting
     name: "Witch Spellcasting 17"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/witch
         minimum: 16
@@ -473,7 +473,7 @@ cards:
     base: witch-spellcasting
     name: "Witch Spellcasting 18"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/witch
         minimum: 17
@@ -488,7 +488,7 @@ cards:
     base: witch-spellcasting
     name: "Witch Spellcasting 19"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/witch
         minimum: 18
@@ -503,7 +503,7 @@ cards:
     base: witch-spellcasting
     name: "Witch Spellcasting 20"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/witch
         minimum: 19

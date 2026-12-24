@@ -101,7 +101,7 @@ cards:
     base: hunter-spellcasting
     name: "Hunter Spellcasting 2"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/hunter
         minimum: 1
@@ -119,7 +119,7 @@ cards:
     base: hunter-spellcasting
     name: "Hunter Spellcasting 3"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/hunter
         minimum: 2
@@ -137,7 +137,7 @@ cards:
     base: hunter-spellcasting
     name: "Hunter Spellcasting 4"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/hunter
         minimum: 3
@@ -155,7 +155,7 @@ cards:
     base: hunter-spellcasting
     name: "Hunter Spellcasting 5"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/hunter
         minimum: 4
@@ -173,7 +173,7 @@ cards:
     base: hunter-spellcasting
     name: "Hunter Spellcasting 6"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/hunter
         minimum: 5
@@ -188,7 +188,7 @@ cards:
     base: hunter-spellcasting
     name: "Hunter Spellcasting 7"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/hunter
         minimum: 6
@@ -209,7 +209,7 @@ cards:
     base: hunter-spellcasting
     name: "Hunter Spellcasting 8"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/hunter
         minimum: 7
@@ -227,7 +227,7 @@ cards:
     base: hunter-spellcasting
     name: "Hunter Spellcasting 9"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/hunter
         minimum: 8
@@ -245,7 +245,7 @@ cards:
     base: hunter-spellcasting
     name: "Hunter Spellcasting 10"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/hunter
         minimum: 9
@@ -266,7 +266,7 @@ cards:
     base: hunter-spellcasting
     name: "Hunter Spellcasting 11"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/hunter
         minimum: 10
@@ -287,7 +287,7 @@ cards:
     base: hunter-spellcasting
     name: "Hunter Spellcasting 12"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/hunter
         minimum: 11
@@ -305,7 +305,7 @@ cards:
     base: hunter-spellcasting
     name: "Hunter Spellcasting 13"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/hunter
         minimum: 12
@@ -326,7 +326,7 @@ cards:
     base: hunter-spellcasting
     name: "Hunter Spellcasting 14"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/hunter
         minimum: 13
@@ -347,7 +347,7 @@ cards:
     base: hunter-spellcasting
     name: "Hunter Spellcasting 15"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/hunter
         minimum: 14
@@ -365,7 +365,7 @@ cards:
     base: hunter-spellcasting
     name: "Hunter Spellcasting 16"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/hunter
         minimum: 15
@@ -386,7 +386,7 @@ cards:
     base: hunter-spellcasting
     name: "Hunter Spellcasting 17"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/hunter
         minimum: 16
@@ -407,7 +407,7 @@ cards:
     base: hunter-spellcasting
     name: "Hunter Spellcasting 18"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/hunter
         minimum: 17
@@ -425,7 +425,7 @@ cards:
     base: hunter-spellcasting
     name: "Hunter Spellcasting 19"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/hunter
         minimum: 18
@@ -443,7 +443,7 @@ cards:
     base: hunter-spellcasting
     name: "Hunter Spellcasting 20"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/hunter
         minimum: 19

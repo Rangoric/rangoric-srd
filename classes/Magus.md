@@ -184,7 +184,7 @@ cards:
     base: magus-spellcasting
     name: "Magus Spellcasting 2"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/magus
         minimum: 1
@@ -199,7 +199,7 @@ cards:
     base: magus-spellcasting
     name: "Magus Spellcasting 3"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/magus
         minimum: 2
@@ -211,7 +211,7 @@ cards:
     base: magus-spellcasting
     name: "Magus Spellcasting 4"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/magus
         minimum: 3
@@ -226,7 +226,7 @@ cards:
     base: magus-spellcasting
     name: "Magus Spellcasting 5"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/magus
         minimum: 4
@@ -241,7 +241,7 @@ cards:
     base: magus-spellcasting
     name: "Magus Spellcasting 6"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/magus
         minimum: 5
@@ -256,7 +256,7 @@ cards:
     base: magus-spellcasting
     name: "Magus Spellcasting 7"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/magus
         minimum: 6
@@ -271,7 +271,7 @@ cards:
     base: magus-spellcasting
     name: "Magus Spellcasting 8"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/magus
         minimum: 7
@@ -286,7 +286,7 @@ cards:
     base: magus-spellcasting
     name: "Magus Spellcasting 9"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/magus
         minimum: 8
@@ -301,7 +301,7 @@ cards:
     base: magus-spellcasting
     name: "Magus Spellcasting 10"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/magus
         minimum: 9
@@ -316,7 +316,7 @@ cards:
     base: magus-spellcasting
     name: "Magus Spellcasting 11"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/magus
         minimum: 10
@@ -331,7 +331,7 @@ cards:
     base: magus-spellcasting
     name: "Magus Spellcasting 12"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/magus
         minimum: 11
@@ -346,7 +346,7 @@ cards:
     base: magus-spellcasting
     name: "Magus Spellcasting 13"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/magus
         minimum: 12
@@ -361,7 +361,7 @@ cards:
     base: magus-spellcasting
     name: "Magus Spellcasting 14"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/magus
         minimum: 13
@@ -376,7 +376,7 @@ cards:
     base: magus-spellcasting
     name: "Magus Spellcasting 15"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/magus
         minimum: 14
@@ -391,7 +391,7 @@ cards:
     base: magus-spellcasting
     name: "Magus Spellcasting 16"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/magus
         minimum: 15
@@ -406,7 +406,7 @@ cards:
     base: magus-spellcasting
     name: "Magus Spellcasting 17"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/magus
         minimum: 16
@@ -421,7 +421,7 @@ cards:
     base: magus-spellcasting
     name: "Magus Spellcasting 18"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/magus
         minimum: 17
@@ -436,7 +436,7 @@ cards:
     base: magus-spellcasting
     name: "Magus Spellcasting 19"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/magus
         minimum: 18
@@ -451,7 +451,7 @@ cards:
     base: magus-spellcasting
     name: "Magus Spellcasting 20"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/magus
         minimum: 19

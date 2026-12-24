@@ -102,42 +102,51 @@ cards:
           class: spellcasting/paladin
           ability-for: spellcasting-ability-for/paladin
           spell-level: $spell-level
-  - id: paladin-spellcasting-4 # 3 levels, not 4, counting paladin levels and the levels a paragon added to the paladin before it had a row (its placeholder): only a level that adds a level of an existing class holds it before Paladin 4, whose own Spellcasting deck is the first
+  - id: paladin-spellcasting-1 # rows 1 to 3 give no spells and no caster level, so they aren't built on the Spellcasting card
+    name: "Paladin Spellcasting 1"
+    tags: [spellcasting, spellcasting/paladin, unique]
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/paladin
+        minimum: 1
+  - id: paladin-spellcasting-2
+    name: "Paladin Spellcasting 2"
+    tags: [spellcasting, spellcasting/paladin, unique]
+    prerequisites:
+      - query: query-spellcasting-level
+        query-params:
+          class: spellcasting/paladin
+        minimum: 1
+  - id: paladin-spellcasting-3
+    name: "Paladin Spellcasting 3"
+    tags: [spellcasting, spellcasting/paladin, unique]
+    prerequisites:
+      - query: query-spellcasting-level
+        query-params:
+          class: spellcasting/paladin
+        minimum: 2
+  - id: paladin-spellcasting-4
     base: paladin-spellcasting
     name: "Paladin Spellcasting 4"
     decks: [paladin-spell-levels]
     prerequisites:
-      - query: query-paladin-spellcasting-levels
+      - query: query-spellcasting-level
+        query-params:
+          class: spellcasting/paladin
         minimum: 3
     effects:
       - on: Paladin Highest Spell Level
         type: base
         magnitude: 1
-  - id: paladin-spellcasting-placeholder # a level a paragon added to the paladin while it had too few levels for its first row: no spells and no caster level, sharing the row's room; swapped for a row once one fits
-    name: "Paladin Spellcasting (No Spells Yet)"
-    tags: [spellcasting]
-    prerequisites:
-      - query: query-class-levels # a class he had before adding the level
-        query-params:
-          class: class-level/paladin
-        minimum: 1
-        as-of: levels
-      - query: query-paladin-spellcasting-levels # only while the first row couldn't take its place
-        maximum: 2
-  - id: query-paladin-spellcasting-levels
-    name: "Paladin Levels for Spellcasting"
-    tags: [query]
-    steps:
-      - count-cards-by-tags: [class-level/paladin]
-      - count-cards-by-template: paladin-spellcasting-placeholder
   - id: paladin-spellcasting-5
     base: paladin-spellcasting
     name: "Paladin Spellcasting 5"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/paladin
-        minimum: 1
+        minimum: 4
     effects:
       - on: Paladin Spells per Day (1st)
         type: base
@@ -146,18 +155,18 @@ cards:
     base: paladin-spellcasting
     name: "Paladin Spellcasting 6"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/paladin
-        minimum: 2
+        minimum: 5
   - id: paladin-spellcasting-7
     base: paladin-spellcasting
     name: "Paladin Spellcasting 7"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/paladin
-        minimum: 3
+        minimum: 6
     effects:
       - on: Paladin Highest Spell Level
         type: base
@@ -166,10 +175,10 @@ cards:
     base: paladin-spellcasting
     name: "Paladin Spellcasting 8"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/paladin
-        minimum: 4
+        minimum: 7
     effects:
       - on: Paladin Spells per Day (2nd)
         type: base
@@ -178,10 +187,10 @@ cards:
     base: paladin-spellcasting
     name: "Paladin Spellcasting 9"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/paladin
-        minimum: 5
+        minimum: 8
     effects:
       - on: Paladin Spells per Day (1st)
         type: base
@@ -190,10 +199,10 @@ cards:
     base: paladin-spellcasting
     name: "Paladin Spellcasting 10"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/paladin
-        minimum: 6
+        minimum: 9
     effects:
       - on: Paladin Highest Spell Level
         type: base
@@ -202,10 +211,10 @@ cards:
     base: paladin-spellcasting
     name: "Paladin Spellcasting 11"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/paladin
-        minimum: 7
+        minimum: 10
     effects:
       - on: Paladin Spells per Day (3rd)
         type: base
@@ -214,10 +223,10 @@ cards:
     base: paladin-spellcasting
     name: "Paladin Spellcasting 12"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/paladin
-        minimum: 8
+        minimum: 11
     effects:
       - on: Paladin Spells per Day (2nd)
         type: base
@@ -226,10 +235,10 @@ cards:
     base: paladin-spellcasting
     name: "Paladin Spellcasting 13"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/paladin
-        minimum: 9
+        minimum: 12
     effects:
       - on: Paladin Highest Spell Level
         type: base
@@ -241,10 +250,10 @@ cards:
     base: paladin-spellcasting
     name: "Paladin Spellcasting 14"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/paladin
-        minimum: 10
+        minimum: 13
     effects:
       - on: Paladin Spells per Day (4th)
         type: base
@@ -253,10 +262,10 @@ cards:
     base: paladin-spellcasting
     name: "Paladin Spellcasting 15"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/paladin
-        minimum: 11
+        minimum: 14
     effects:
       - on: Paladin Spells per Day (3rd)
         type: base
@@ -265,10 +274,10 @@ cards:
     base: paladin-spellcasting
     name: "Paladin Spellcasting 16"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/paladin
-        minimum: 12
+        minimum: 15
     effects:
       - on: Paladin Spells per Day (2nd)
         type: base
@@ -277,10 +286,10 @@ cards:
     base: paladin-spellcasting
     name: "Paladin Spellcasting 17"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/paladin
-        minimum: 13
+        minimum: 16
     effects:
       - on: Paladin Spells per Day (1st)
         type: base
@@ -289,10 +298,10 @@ cards:
     base: paladin-spellcasting
     name: "Paladin Spellcasting 18"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/paladin
-        minimum: 14
+        minimum: 17
     effects:
       - on: Paladin Spells per Day (4th)
         type: base
@@ -301,10 +310,10 @@ cards:
     base: paladin-spellcasting
     name: "Paladin Spellcasting 19"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/paladin
-        minimum: 15
+        minimum: 18
     effects:
       - on: Paladin Spells per Day (3rd)
         type: base
@@ -313,10 +322,10 @@ cards:
     base: paladin-spellcasting
     name: "Paladin Spellcasting 20"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/paladin
-        minimum: 16
+        minimum: 19
     effects:
       - on: Paladin Spells per Day (2nd)
         type: base
@@ -327,7 +336,7 @@ cards:
   - id: paladin-level-0
     name: "Paladin"
     tags: [class-level, class-level/paladin, level-slot, abstract, unique]
-    decks: [paladin-features]
+    decks: [paladin-features, paladin-spellcasting-level]
   - id: paladin-level-1
     base: paladin-level-0
     name: "Paladin 1"
@@ -396,7 +405,6 @@ cards:
         maximum: 3
         as-of: levels
     decks:
-      - paladin-spellcasting-level
       - id: paladin-features
         cards: [paladin-channel-positive-energy]
   - id: paladin-level-5
@@ -414,7 +422,6 @@ cards:
         maximum: 4
         as-of: levels
     decks:
-      - paladin-spellcasting-level
       - id: paladin-features
         cards: [paladin-divine-bond]
   - id: paladin-level-6
@@ -432,7 +439,6 @@ cards:
         maximum: 5
         as-of: levels
     decks:
-      - paladin-spellcasting-level
       - paladin-mercy-6
   - id: paladin-level-7
     base: paladin-level-0
@@ -448,8 +454,6 @@ cards:
           class: class-level/paladin
         maximum: 6
         as-of: levels
-    decks:
-      - paladin-spellcasting-level
   - id: paladin-level-8
     base: paladin-level-0
     name: "Paladin 8"
@@ -465,7 +469,6 @@ cards:
         maximum: 7
         as-of: levels
     decks:
-      - paladin-spellcasting-level
       - id: paladin-features
         cards: [paladin-aura-of-resolve]
   - id: paladin-level-9
@@ -483,7 +486,6 @@ cards:
         maximum: 8
         as-of: levels
     decks:
-      - paladin-spellcasting-level
       - paladin-mercy-9
   - id: paladin-level-10
     base: paladin-level-0
@@ -499,8 +501,6 @@ cards:
           class: class-level/paladin
         maximum: 9
         as-of: levels
-    decks:
-      - paladin-spellcasting-level
   - id: paladin-level-11
     base: paladin-level-0
     name: "Paladin 11"
@@ -516,7 +516,6 @@ cards:
         maximum: 10
         as-of: levels
     decks:
-      - paladin-spellcasting-level
       - id: paladin-features
         cards: [paladin-aura-of-justice]
   - id: paladin-level-12
@@ -534,7 +533,6 @@ cards:
         maximum: 11
         as-of: levels
     decks:
-      - paladin-spellcasting-level
       - paladin-mercy
   - id: paladin-level-13
     base: paladin-level-0
@@ -550,8 +548,6 @@ cards:
           class: class-level/paladin
         maximum: 12
         as-of: levels
-    decks:
-      - paladin-spellcasting-level
   - id: paladin-level-14
     base: paladin-level-0
     name: "Paladin 14"
@@ -567,7 +563,6 @@ cards:
         maximum: 13
         as-of: levels
     decks:
-      - paladin-spellcasting-level
       - id: paladin-features
         cards: [paladin-aura-of-faith]
   - id: paladin-level-15
@@ -585,7 +580,6 @@ cards:
         maximum: 14
         as-of: levels
     decks:
-      - paladin-spellcasting-level
       - paladin-mercy
   - id: paladin-level-16
     base: paladin-level-0
@@ -601,8 +595,6 @@ cards:
           class: class-level/paladin
         maximum: 15
         as-of: levels
-    decks:
-      - paladin-spellcasting-level
   - id: paladin-level-17
     base: paladin-level-0
     name: "Paladin 17"
@@ -618,7 +610,6 @@ cards:
         maximum: 16
         as-of: levels
     decks:
-      - paladin-spellcasting-level
       - id: paladin-features
         cards: [paladin-aura-of-righteousness]
   - id: paladin-level-18
@@ -636,7 +627,6 @@ cards:
         maximum: 17
         as-of: levels
     decks:
-      - paladin-spellcasting-level
       - paladin-mercy
   - id: paladin-level-19
     base: paladin-level-0
@@ -652,8 +642,6 @@ cards:
           class: class-level/paladin
         maximum: 18
         as-of: levels
-    decks:
-      - paladin-spellcasting-level
   - id: paladin-level-20
     base: paladin-level-0
     name: "Paladin 20"
@@ -669,7 +657,6 @@ cards:
         maximum: 19
         as-of: levels
     decks:
-      - paladin-spellcasting-level
       - id: paladin-features
         cards: [paladin-holy-champion]
   - id: paladin-level-point
