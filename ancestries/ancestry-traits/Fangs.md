@@ -30,7 +30,7 @@ cards:
         hands-query: query-weapon-hands
         nonlethal-query: query-weapon-nonlethal
     target-prerequisites:
-      - query: query-is-unconscious
+      - query: query-is-helpless
         minimum: 1
   - id: dhampir-fangs-weapon
     name: "Fangs"

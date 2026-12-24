@@ -44,6 +44,30 @@ cards:
       - multiply: 5 # Large 10, Huge 15, Gargantuan 20, Colossal 30
       - at-least: 5 # a Small or Medium character
       - multiply-query: query-reach-by-size # Tiny or smaller: under one square
+  - id: query-space-open # 1 while anyone may move through this character's space and end there, whatever their sizes: helpless, or dead (Moving through a Square)
+    name: "Space Open to Others"
+    tags: [query]
+    steps:
+      - add-query: query-is-helpless
+      - add-query: query-is-dead
+      - at-most: 1
+  - id: query-passes-by-size # 1 when this character may move through the space of a creature of `size` steps from Medium: three or more sizes apart, or this one Tiny or smaller
+    name: "Passes by Size"
+    tags: [query]
+    params: [size]
+    steps:
+      - add-query: query-size-steps-apart
+        query-params:
+          size: $size
+      - subtract: 2
+      - at-least: 0
+      - add-query: query-size-tiny-or-smaller # into or through any occupied square
+      - at-most: 1
+  - id: query-ends-by-size # 1 when this character may end its movement in another creature's space: Tiny or smaller, by its size and never its space (a swarm), whatever the other's size
+    name: "Ends by Size"
+    tags: [query]
+    steps:
+      - add-query: query-size-tiny-or-smaller
 ---
 
 ## Combat
