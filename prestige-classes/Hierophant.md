@@ -85,7 +85,7 @@ _Metamagic Feat_: A hierophant can choose a metamagic feat in place of one of th
 
 _Power of Nature (Su)_: Available only to hierophants with druid levels, this ability allows a hierophant to temporarily transfer one or more of his druid Class Features to a willing creature. The transfer lasts anywhere from 24 hours to one week (chosen at the time of transfer), and while the transfer is in effect, the hierophant cannot use the transferred power. He can transfer any of his druid powers except spellcasting and the ability to have an animal companion.
 
-The druid’s wild shape ability can be partially or completely transferred. The hierophant chooses how many uses of wild shape per day to give to transfer and retains the rest of the uses for himself. If the hierophant can assume the form of Tiny or Huge animals, the recipient can as well.
+The druid’s wild shape ability can be partially or completely transferred. The hierophant chooses how many uses of wild shape per day to transfer and retains the rest of the uses for himself. If the hierophant can assume the form of Tiny or Huge animals, the recipient can as well.
 
 As with the imbue with spell ability spell, the hierophant remains responsible to his deity for any use to which the recipient puts the transferred abilities.
 
