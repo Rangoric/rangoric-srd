@@ -103,7 +103,7 @@ cards:
     tags: [ancestry-slot/low-light-vision]
   - id: prone
     name: "Prone"
-    tags: [penalty, unique]
+    tags: [penalty, unique, cannot-run] # moves only by crawling: Crawl and Crawl 5 Feet, below
     effects:
       - on: Melee # –4 on melee attack rolls
         type: penalty
@@ -123,7 +123,7 @@ cards:
     decks:
       - id: actions
         name: "Actions"
-        cards: [action-stand-up]
+        cards: [action-stand-up, action-crawl, action-crawl-5-feet]
   - id: query-weapon-barred-prone # 1 for a ranged attack a prone wielder can't make
     name: "Barred While Prone"
     tags: [query]

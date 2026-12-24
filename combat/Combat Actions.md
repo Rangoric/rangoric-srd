@@ -223,12 +223,30 @@ cards:
     actor-prerequisites:
       - query: query-overloaded
         maximum: 0
+      - query: query-card-by-id # prone, he moves only by crawling (Crawl)
+        query-params:
+          id: prone
+        maximum: 0
   - id: action-five-foot-step
     name: "Take 5-Foot Step"
     tags: [action]
     action-type: five-foot-step
     moves: 5
     # When it can be taken (a round with no other movement, never at 5 feet of speed or less) is the game's.
+    actor-prerequisites:
+      - query: query-prone-bars-five-foot-step # crawling has no speed to step with, but for Rogue Crawl
+        maximum: 0
+  - id: query-prone-bars-five-foot-step # 1 while prone, unless a card lets him take the step crawling (Rogue Crawl)
+    name: "Prone Bars 5-Foot Step"
+    tags: [query]
+    steps:
+      - add-value: Five-Foot Step While Prone
+        best-of: [base]
+      - multiply: -1
+      - add-query: query-card-by-id
+        query-params:
+          id: prone
+      - at-least: 0
   - id: action-withdraw
     name: "Withdraw"
     tags: [action, withdraw]
@@ -239,6 +257,10 @@ cards:
     # a speed for. Sight, the path and the 5-foot step are the game's (Card Frontmatter, Actions).
     actor-prerequisites:
       - query: query-blinded # "you can't withdraw from combat if you're blinded"
+        maximum: 0
+      - query: query-card-by-id # prone, he moves only by crawling (Crawl)
+        query-params:
+          id: prone
         maximum: 0
   - id: action-restricted-withdraw
     base: action-withdraw
@@ -340,6 +362,35 @@ cards:
     moves: 5
     # Taken when movement is too hampered for 5 feet (on the game's map), or when overloaded, and it moves 5 feet in
     # any direction. It provokes as moving does (attacks of opportunity are the game's to call); it isn't Take 5-Foot Step.
+    actor-prerequisites:
+      - query: query-card-by-id # prone, he moves only by crawling (Crawl 5 Feet)
+        query-params:
+          id: prone
+        maximum: 0
+  - id: action-crawl-5-feet # in Prone's Actions deck: a prone character's Move 5 Feet, and all an overloaded one can do
+    name: "Crawl 5 Feet"
+    tags: [action, provokes]
+    action-type: full
+    moves: 5
+  - id: action-crawl # in Prone's Actions deck
+    name: "Crawl"
+    tags: [action, provokes] # "from any attackers who threaten you at any point of your crawl": one opportunity each, shared with his other movement that round
+    action-type: move
+    moves: query-crawling-distance
+    # He stays prone. An overloaded character moves only as a full action (Crawl 5 Feet).
+    actor-prerequisites:
+      - query: query-overloaded
+        maximum: 0
+  - id: query-crawling-distance # 5 feet, or half speed with Rogue Crawl when that is more
+    name: "Crawling Distance"
+    tags: [query]
+    steps:
+      - add-value: Half Speed While Prone
+        best-of: [base]
+      - at-most: 1
+      - multiply-query: query-speed
+      - divide: 2
+      - at-least: 5
   - id: action-stand-up
     name: "Stand Up"
     tags: [action, provokes] # "requires a move action and provokes attacks of opportunity"
