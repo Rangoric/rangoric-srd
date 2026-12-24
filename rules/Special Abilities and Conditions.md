@@ -193,6 +193,18 @@ cards:
   - id: stable-conscious # stable, and conscious again: disabled at negative hit points; a game puts it in Stable's place
     name: "Stable and Conscious"
     tags: [penalty, stable, conscious, unique]
+  - id: paralyzed # helpless: query-is-helpless reads it. Being unable to move or act, and Strength and Dexterity 0, aren't read yet
+    name: "Paralyzed"
+    tags: [penalty, helpless]
+  - id: query-is-helpless # 1 while the character is helpless: unconscious (dying and stable too), or holding a helpless card (Paralyzed); a dead one isn't
+    name: "Helpless"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: helpless
+      - add-query: query-is-unconscious
+      - at-most: 1
+      - subtract-query: query-is-dead
+      - at-least: 0
   - id: query-shaken # 1 while the character is shaken, however many cards say so
     name: "Shaken"
     tags: [query]
