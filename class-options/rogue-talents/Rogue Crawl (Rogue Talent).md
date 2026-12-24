@@ -13,6 +13,13 @@ cards:
   - id: rogue-talent-rogue-crawl
     name: "Rogue Crawl"
     tags: [option-type/rogue-talent, slayer-rogue-talent, investigator-rogue-talent, unique]
+    effects:
+      - on: Half Speed While Prone # Crawl's distance (combat/Combat Actions)
+        type: base
+        magnitude: 1
+      - on: Five-Foot Step While Prone
+        type: base
+        magnitude: 1
 ---
 
 # Rogue Crawl
