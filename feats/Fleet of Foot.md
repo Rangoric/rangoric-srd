@@ -16,9 +16,13 @@ cards:
           id: run
         count: 1
         as-of: levels
-    on: Run Direction Changes
-    type: untyped
-    magnitude: 1
+    effects:
+      - on: Run Direction Changes
+        type: untyped
+        magnitude: 1
+      - on: Run Turn Degrees # "a single direction change of 90 degrees or less"
+        type: base
+        magnitude: 90
 ---
 
 # Fleet of Foot
