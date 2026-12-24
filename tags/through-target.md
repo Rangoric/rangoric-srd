@@ -10,4 +10,4 @@ home: ["[[rangoric-srd/combat/Combat Movement|Combat Movement]]"]
 
 # through-target
 
-An action that takes the character through its target's space when it succeeds ([[rangoric-srd/combat/Combat Maneuvers#Overrun|Overrun]]). The path, and where a failure stops him, are the game's.
+An action that takes the character through its target's space when it succeeds ([[rangoric-srd/combat/Combat Maneuvers#Overrun|Overrun]], [[rangoric-srd/skills/Acrobatics#Tumbling|tumbling through a foe's space]]). The path, and where a failure stops him, are the game's.
