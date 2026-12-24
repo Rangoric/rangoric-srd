@@ -1131,7 +1131,7 @@ Like other spellcasters, a paladin can cast only a certain number of spells of e
 
 A paladin prepares and casts spells the way a cleric does, though she cannot lose a prepared spell to spontaneously cast a cure spell in its place. A paladin may prepare and cast any spell on the paladin spell list, provided that she can cast spells of that level, but she must choose which spells to prepare during her daily meditation.
 
-Through 3rd level, a paladin has no caster level. At 4th level and higher, her caster level is equal to her paladin level – 3.
+While her paladin [[rangoric-srd/spells/Magic Overview#^spellcasting-level|spellcasting level]] is 3 or lower, a paladin has no caster level. At 4 or higher, her caster level is equal to her paladin spellcasting level – 3.
 
 **Divine Bond (Sp)**: Upon reaching 5th level, a paladin forms a divine bond with her god. This bond can take one of two forms. Once the form is chosen, it cannot be changed. ^paladin-divine-bond
 

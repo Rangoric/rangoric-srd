@@ -1119,7 +1119,7 @@ Like other spellcasters, an antipaladin can cast only a certain number of spells
 
 An antipaladin must spend 1 hour each day in quiet prayer and meditation to regain his daily allotment of spells. An antipaladin may prepare and cast any spell on the antipaladin spell list, provided that he can cast spells of that level, but he must choose which spells to prepare during his daily meditation.
 
-Through 3rd level, an antipaladin has no caster level. At 4th level and higher, his caster level is equal to his antipaladin level – 3.
+While his antipaladin [[rangoric-srd/spells/Magic Overview#^spellcasting-level|spellcasting level]] is 3 or lower, an antipaladin has no caster level. At 4 or higher, his caster level is equal to his antipaladin spellcasting level – 3.
 
 **Fiendish Boon (Sp)**: Upon reaching 5th level, an antipaladin receives a boon from his dark patrons. This boon can take one of two forms. Once the form is chosen, it cannot be changed. ^antipaladin-fiendish-boon
 
