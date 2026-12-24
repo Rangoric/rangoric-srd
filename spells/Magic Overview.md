@@ -92,13 +92,29 @@ To complete the action, you must then cast the correct spell. As a general rule,
 
 **Dispel Magic as a Counterspell**: You can use dispel magic to counterspell another spellcaster, and you don’t need to identify the spell he or she is casting. However, dispel magic doesn’t always work as a counterspell (see the spell description).
 
+##### Spellcasting Level
+
+Your spellcasting level in a class sets how many of its spells you can cast per day, how many you know (if the class limits that), and the highest level of spell you can cast: it is the level whose row you use on the class’s tables. It is equal to your class level in that class, plus one each time a level of another class gives you spells as if you had also gained a level in this one, as many prestige classes do. You have a spellcasting level even while its row gives no spells yet: a 3rd-level paladin’s is 3. A creature that casts spells as a 7th-level sorcerer has a sorcerer spellcasting level of 7, and any sorcerer levels it takes add to that. An alchemist’s or investigator’s extracts count as spells for this. A bonus or penalty to your caster level never changes it. ^spellcasting-level
+
 ##### Caster Level
 
-A spell’s power often depends on its caster level, which for most spellcasting characters is equal to your class level in the class you’re using to cast the spell.
+A spell’s power often depends on its caster level, which for most spellcasting characters is equal to your spellcasting level in the class you’re using to cast the spell. A class whose caster level is lower says so: a paladin’s is 3 lower than her spellcasting level, so a 4th-level paladin has a spellcasting level of 4 and a caster level of 1. ^caster-level
 
-You can cast a spell at a lower caster level than normal, but the caster level you choose must be high enough for you to cast the spell in question, and all level-dependent features must be based on the same caster level.
+Your caster level always includes every bonus and penalty that applies to it, temporary ones too, just as your Dexterity modifier always reflects your current Dexterity. One that applies only to certain spells counts only when you cast those spells.
+
+You can cast a spell at a lower caster level than normal, but the caster level you choose must be high enough for you to cast the spell in question (see Lowered Caster Level, below), and all level-dependent features must be based on the same caster level.
 
 In the event that a class feature, domain granted power, or other special ability provides an adjustment to your caster level, that adjustment applies not only to effects based on caster level (such as range, duration, and damage dealt) but also to your caster level check to overcome your target’s spell resistance and to the caster level used in dispel checks (both the dispel check and the DC of the check).
+
+**Lowered Caster Level**: If your caster level is lower than the one your class alone gives at your spellcasting level, whether from a penalty or by your own choice, you may be unable to cast your highest-level spells. Find the row of your class’s table where the class first gives your current caster level: the 3rd-level row for a wizard at caster level 3, or the 4th-level row for a paladin at caster level 1. You can cast a spell only if that row lists a number of spells per day for the spell’s level, even 0. So a 5th-level wizard at caster level 3 can cast 2nd-level spells but no 3rd-level spells, and a 7th-level paladin at caster level 1, instead of her usual 4, can cast 1st-level spells but no 2nd-level ones. ^lowered-caster-level
+
+If your class gives you 0-level spells, you can cast them at any caster level of 1 or higher. At caster level 0 or lower, you can’t cast any of the class’s spells, not even 0-level ones.
+
+When you check whether you can cast a spell, count a bonus that applies only to certain spells if you’re casting one of them. Don’t count a penalty that applies only to certain spells: it makes those spells weaker, but never stops you from casting them, and never lowers their caster level below 1st.
+
+You don’t lose any prepared spells or spell slots this way, and you can still use a higher-level slot for a lower-level spell: the wizard above can cast a 2nd-level spell from a 3rd-level slot. An alchemist’s or investigator’s extracts follow this rule too, when he drinks them rather than when he mixes them; an infused extract still works for anyone else who drinks it.
+
+A caster level higher than the one your class alone gives makes your spells stronger, but never gives you more spells or higher-level ones. It can still make up for a penalty: a 6th-level sorcerer with three [[rangoric-srd/classes/Half-Dragon Paragon#^half-dragon-paragon-sorcerous-blood|half-dragon paragon]] levels has a caster level of 9, and one negative level lowers it to 8. That is still higher than the 6 her sorcerer spellcasting level gives, so she can cast all her spells.
 
 ##### Spell Failure
 

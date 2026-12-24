@@ -1179,6 +1179,8 @@ Like other spellcasters, a bloodrager can cast only a certain number of spells o
 
 The bloodrager’s selection of spells is limited. At 4th level, a bloodrager knows two 1st-level spells of his choice. A bloodrager gains more spells as he increases in level, as indicated on [[rangoric-srd/classes/Bloodrager#^table-bloodrager-spells-known|Table: Bloodrager Spells Known]]. Unlike spells per day, the number of spells a bloodrager knows is not affected by his Charisma score, but it is affected by any bonus spells he gains from his [[rangoric-srd/classes/Bloodrager#^bloodrager-bloodline|bloodline]].
 
+While his bloodrager [[rangoric-srd/spells/Magic Overview#^spellcasting-level|spellcasting level]] is 3 or lower, a bloodrager has no caster level. At 4 or higher, his caster level is equal to his bloodrager spellcasting level – 3.
+
 **Improved Uncanny Dodge (Ex)**: At 5th level, a bloodrager can no longer be flanked. This defense denies [[rangoric-srd/classes/Rogue|rogues]] (or other classes with the [[rangoric-srd/classes/Rogue#^rogue-sneak-attack|sneak attack]] ability) the ability to sneak attack the bloodrager by flanking him, unless the attacker has at least four more rogue levels (or levels in the class granting sneak attack) than the target has bloodrager levels. ^bloodrager-improved-uncanny-dodge
 
 If a character already has uncanny dodge from another class, the levels from the classes that grant uncanny dodge stack when determining the minimum rogue level required to flank the character.

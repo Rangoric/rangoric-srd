@@ -1350,7 +1350,7 @@ Like other spellcasters, a ranger can cast only a certain number of spells of ea
 
 A ranger prepares and casts spells the way a cleric does, though he cannot lose a prepared spell to cast a cure spell in its place. A ranger may prepare and cast any spell on the ranger spell list, provided that he can cast spells of that level, but he must choose which spells to prepare during his daily meditation.
 
-Through 3rd level, a ranger has no caster level. At 4th level and higher, his caster level is equal to his ranger level – 3.
+While his ranger [[rangoric-srd/spells/Magic Overview#^spellcasting-level|spellcasting level]] is 3 or lower, a ranger has no caster level. At 4 or higher, his caster level is equal to his ranger spellcasting level – 3.
 
 **Woodland Stride (Ex)**: Starting at 7th level, a ranger may move through any sort of undergrowth (such as natural thorns, briars, overgrown areas, and similar terrain) at his normal speed and without taking damage or suffering any other impairment. However, thorns, briars, and overgrown areas that are enchanted or magically manipulated to impede motion still affect him. ^ranger-woodland-stride
 
