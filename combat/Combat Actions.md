@@ -262,12 +262,13 @@ cards:
       - multiply-query: query-withdraw-multiplier
   - id: action-run
     name: "Run"
-    tags: [action]
+    tags: [action, run]
     action-type: full
     moves: query-running-speed
-    # In a straight line (query-run-direction-changes: Fleet of Foot's one turn), never across difficult terrain; no
-    # 5-foot step that round. Rounds in a row and the check to go on: query-constitution and
-    # query-run-constitution-check, counted and rolled by the game (Card Frontmatter).
+    # In a straight line (query-run-direction-changes: Fleet of Foot's one turn, no wider than query-run-turn-degrees),
+    # never across difficult terrain; no 5-foot step that round. Rounds in a row and the check to go on:
+    # query-constitution, query-run-constitution-check and query-run-constitution-check-dc, counted and rolled by the
+    # game (Card Frontmatter).
     actor-prerequisites:
       - query: query-can-run
         minimum: 1
@@ -292,12 +293,21 @@ cards:
         query-params:
           id: run
       - at-least: 0
-  - id: query-run-constitution-check # the Constitution check to keep running after Constitution rounds: DC 10, +1 for each check already made
+  - id: query-run-constitution-check # the Constitution check to keep running after Constitution rounds, against query-run-constitution-check-dc
     name: "Run Constitution Check"
     tags: [query]
     steps:
       - add-query: query-constitution-check
       - add-value: Constitution Check To Continue Running
+        sum-of: [untyped]
+  - id: query-run-constitution-check-dc # "a DC 10 Constitution check", 1 more for each check already made in this run
+    name: "DC to Continue Running"
+    tags: [query]
+    params: [checks-made]
+    steps:
+      - add: 10
+      - add: $checks-made
+      - add-value: DC to Continue Running
         sum-of: [untyped]
   - id: resting-after-running # run to his limit: no running for 1 minute (10 rounds); added by the game
     name: "Resting after Running"
@@ -315,6 +325,14 @@ cards:
         sum-of: [untyped]
       - at-most: 1
       - multiply-query: query-light-or-no-armor
+  - id: query-run-turn-degrees # the widest turn a run may make: 90 while Fleet of Foot allows one, else 0 (a straight line)
+    name: "Run Turn Degrees"
+    tags: [query]
+    steps:
+      - add-query: query-run-direction-changes
+      - at-most: 1
+      - multiply-value: Run Turn Degrees
+        best-of: [base]
   - id: action-move-5-feet
     name: "Move 5 Feet"
     tags: [action]
