@@ -5,6 +5,38 @@ prerequisites: "Str 13, Power Attack, base attack bonus +1."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+cards:
+  - id: improved-overrun
+    name: "Improved Overrun"
+    tags: [feat, fighter-bonus, unique]
+    prerequisites:
+      - query: query-strength
+        minimum: 13
+        as-of: levels
+      - query: query-card-by-id
+        query-params:
+          id: power-attack
+        count: 1
+        as-of: levels
+      - query: query-base-attack-bonus
+        minimum: 1
+        as-of: levels
+    effects:
+      - on: CMB
+        type: untyped
+        magnitude: 2
+        for-tags: combat-maneuver/overrun
+      - on: CMD
+        type: untyped
+        magnitude: 2
+        for-tags: combat-maneuver/overrun
+      - on: Maneuver Without Provoking
+        type: base
+        magnitude: 1
+        for-tags: combat-maneuver/overrun
+      - on: Overrun Not Avoidable
+        type: base
+        magnitude: 1
 ---
 
 # Improved Overrun

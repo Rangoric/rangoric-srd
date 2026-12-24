@@ -143,7 +143,7 @@ cards:
       - id: burst-dc # the Strength DC to burst or break it (a full action)
       - id: hit-points # the item's hit points
     effects:
-      - on: Melee # -2 on all attack rolls (combat maneuver checks through #1298)
+      - on: Melee # -2 on all attack rolls (and melee combat maneuver checks: query-melee-maneuver)
         type: entangled
         magnitude: -2
       - on: Ranged
@@ -306,7 +306,7 @@ cards:
     name: "Dazzled"
     tags: [penalty, dazzled]
     effects:
-      - on: Melee # combat maneuver checks through #1298, as Entangled's
+      - on: Melee # melee combat maneuver checks too, as Entangled's
         type: dazzled
         magnitude: -1
       - on: Ranged
@@ -336,6 +336,12 @@ cards:
     tags: [query]
     steps:
       - count-cards-by-tags: dazed
+      - at-most: 1
+  - id: query-stunned # 1 while the character is stunned, however many cards say so
+    name: "Stunned"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: stunned
       - at-most: 1
   - id: query-blinded # 1 while the character is blinded, however many cards say so
     name: "Blinded"
