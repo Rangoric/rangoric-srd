@@ -64,7 +64,8 @@ cards:
     overrides: query-caster-level
     steps:
       - add-value: [Sorcerer Caster Level, Caster Level]
-        sum-of: [levels, untyped]
+        best-of: [alchemical, competence, enhancement, inherent, insight, luck, morale, profane, sacred, trait]
+        sum-of: [levels, ancestry, circumstance, untyped, penalty]
       - add-query: query-negative-level-penalty
       - at-least: 0
   - id: query-sorcerer-caster-level-for
