@@ -67,7 +67,7 @@ Haunts are presented in the following format.
 
 **Alignment and Area**: This line gives the haunt's alignment and the dimensions of the area it infuses (up to 5 feet per CR). If a haunt is persistent, this is noted here as well.
 
-**Caster Level**: This is the haunt's effective caster level for the purposes of dispelling any ongoing effects with _[[rangoric-srd/spells/Dispel Magic|dispel magic]]_, and for determining the results of spell effects it creates.
+**Caster Level**: This is the haunt's caster level for the purposes of dispelling any ongoing effects with _[[rangoric-srd/spells/Dispel Magic|dispel magic]]_, and for determining the results of spell effects it creates.
 
 **Notice**: This indicates the skill check (usually [[rangoric-srd/skills/Perception|Perception]]) and DC required to notice the haunt in the surprise round before it manifests. The sensory input for what a successful check notices—such as a faint ghostly wailing, a smell of burning flesh, or fresh blood oozing from the walls—is listed in parentheses after the DC.
 

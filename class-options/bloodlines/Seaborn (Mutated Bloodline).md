@@ -17,7 +17,7 @@ Your powers rise like the tides.
 
 **Associated Bloodline**: [[rangoric-srd/class-options/bloodlines/Aquatic Bloodline|Aquatic]].
 
-**Bloodline Arcana**: When you are in a body of water large enough to float in, your effective caster level is increased by 1.
+**Bloodline Arcana**: When you are in a body of water large enough to float in, your caster level is increased by 1.
 
 **Bloodline Powers**: You prefer to attack with water rather than to leech it away.
 

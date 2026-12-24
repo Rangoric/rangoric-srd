@@ -1292,7 +1292,7 @@ _Traits_: A rakshasa has the following traits (unless otherwise noted in a creat
 
 - _Master of Deception (Ex)_: All rakshasas gain a +4 ancestry bonus on [[rangoric-srd/skills/Deception|Deception]] checks and a +8 ancestry bonus on [[rangoric-srd/skills/Imitation|Imitation]] checks.
 
-- _Spellcasting_: All but the least of rakshasas have some level of spellcasting ability, and can cast spells as [[rangoric-srd/classes/Sorcerer|sorcerers]]. The rakshasa’s effective caster level as a sorcerer depends on its type, but is generally equal to its CR – 3.
+- _Spellcasting_: All but the least of rakshasas have some level of spellcasting ability, and can cast spells as [[rangoric-srd/classes/Sorcerer|sorcerers]]. The rakshasa’s caster level as a sorcerer depends on its type, but is generally equal to its CR – 3.
 
 **Ratfolk Subtype**: A humanoid subtype for [[rangoric-srd/ancestries/Ratfolk|ratfolk]]. It has no rules of its own; rules that name it, such as an ancestry hatred, use it. ^ratfolk
 
@@ -1334,7 +1334,7 @@ _Extraordinary_: Extraordinary abilities are nonmagical, don’t become ineffect
 
 _Spell-Like_: See [[rangoric-srd/monsters/abilities/Spell-Like Abilities|spell-like abilities]].
 
-_Supernatural_: Supernatural abilities are magical and go away in an antimagic field but are not subject to spell resistance. Supernatural abilities cannot be dispelled. Using a supernatural ability is a standard action unless noted otherwise. Supernatural abilities may have a use limit or be usable at will, just like spell-like abilities. However, supernatural abilities do not provoke attacks of opportunity and never require Concentration checks. Unless otherwise noted, a supernatural ability has an effective caster level equal to the creature’s Hit Dice. The attack bonus (if any) of a supernatural ability is 1/2 the creature’s HD + the creature’s ability modifier (usually Charisma).
+_Supernatural_: Supernatural abilities are magical and go away in an antimagic field but are not subject to spell resistance. Supernatural abilities cannot be dispelled. Using a supernatural ability is a standard action unless noted otherwise. Supernatural abilities may have a use limit or be usable at will, just like spell-like abilities. However, supernatural abilities do not provoke attacks of opportunity and never require Concentration checks. Unless otherwise noted, a supernatural ability has a caster level equal to the creature’s Hit Dice. The attack bonus (if any) of a supernatural ability is 1/2 the creature’s HD + the creature’s ability modifier (usually Charisma).
 
 **Spell Immunity (Ex)**: See [[rangoric-srd/monsters/abilities/Spell Immunity|spell immunity]]. ^spell-immunity
 

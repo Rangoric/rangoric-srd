@@ -18,7 +18,7 @@ This magic instrument comes in four varieties. Each appears to be normal until s
 | d%     | Type of Horn | Barbarians Summoned | Prerequisite                                                 |
 | ------ | ------------ | ------------------- | ------------------------------------------------------------ |
 | 01–40  | Silver       | 2d4+2, 2nd level    | None                                                         |
-| 41–75  | Brass        | 2d4+1, 3rd level    | Spellcaster level 1st                                        |
+| 41–75  | Brass        | 2d4+1, 3rd level    | Caster level 1st                                             |
 | 76–90  | Bronze       | 2d4, 4th level      | Proficiency with all martial weapons or bardic music ability |
 | 91–100 | Iron         | 1d4+1, 5th level    | Proficiency with all martial weapons or bardic music ability |
 

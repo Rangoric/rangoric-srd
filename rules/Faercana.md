@@ -26,7 +26,7 @@ The malevolent Unseelie fey are barred from using _magic sand_ to help power the
 
 More potent than its counterpart, the Breath of Life can be captured with the _[[rangoric-srd/spells/Harvest Breath of Life|harvest breath of life]]_ spell.
 
-When a caster uses a Breath of Life, he gains an effective caster level for 1d4 rounds for each Breath used. Each use of Breath is considered a separate act and the bonuses do not stack, so a caster cannot use three Breaths to temporarily gain three levels. The Breath of Life also does not stack with other temporary bonuses to caster levels.
+When a caster uses a Breath of Life, he gains +1 caster level for 1d4 rounds for each Breath used. Each use of Breath is considered a separate act and the bonuses do not stack, so a caster cannot use three Breaths to temporarily gain three levels. The Breath of Life also does not stack with other temporary bonuses to caster levels.
 
 ### True Names
 

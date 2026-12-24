@@ -76,7 +76,7 @@ Extract Brains (Sp): Once every 1d4 rounds, as a full action, a brain collector 
 
 Dimensional Travel (Sp): A brain collector’s preferred method of locomotion is via [[rangoric-srd/spells/Dimension Door|dimension door]], which it can do as a quickened action, once per round. It can also use [[rangoric-srd/spells/Teleport, Greater|greater teleport]] or [[rangoric-srd/spells/Plane Shift|plane shift]] at will as a move-equivalent action.
 
-Spells (Sp): A fully grown brain collector can cast [[rangoric-srd/spells/Sorcerer and Wizards Spell List|arcane spells]] as a 13th-level [[rangoric-srd/classes/Sorcerer|sorcerer]] (one level of spell-casting ability per brain).
+Spells (Sp): A fully grown brain collector can cast [[rangoric-srd/spells/Sorcerer and Wizards Spell List|arcane spells]] as a 13th-level [[rangoric-srd/classes/Sorcerer|sorcerer]] (one spellcasting level per brain).
 
 Incorporeal: A neh-thalggu is not wholly in our reality but always remains partially extradimensional. Thus it can be harmed only by other incorporeal creatures, +1 or better weapons, magic, or psionics, taking only half damage from a corporeal source. It can pass through solid objects at will, and its own attacks pass through armor (except for its bite attack, which is treated as if a corporeal attack). It always moves silently unless it chooses otherwise.
 

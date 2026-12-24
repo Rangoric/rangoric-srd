@@ -76,7 +76,7 @@ The core of the jewel mage prestige class is a series of class techniques that a
 
 Both a masterwork alchemist’s lab and a well-stocked magical library are required for the use of these class techniques.
 
-The caster level for the jewels created by these techniques is not static; instead it is the same as the jewel creator’s current spellcaster level. The creator’s jewel mage levels stack with whatever spellcaster levels he had achieved before taking up the jewel mage prestige class. No one but the jewels’ creator can use them; to anyone else they are merely finely crafted gems with an odd glow about them.
+The caster level for the jewels created by these techniques is not static; instead it is the same as the jewel creator’s current caster level. The creator’s jewel mage levels stack with whatever spellcasting levels he had achieved before taking up the jewel mage prestige class. No one but the jewels’ creator can use them; to anyone else they are merely finely crafted gems with an odd glow about them.
 
 All jewels must be in physical contact with their creator to operate, and no more than two may be operational at one time, unless placed in a [[rangoric-srd/magic-items/wondrous-items/Jewelstaff|jewelstaff]] or similar item ([[rangoric-srd/rules/path-of-jewels/The Path of Jewels#Jeweled Items|jeweled items]]).
 

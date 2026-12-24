@@ -70,7 +70,7 @@ All of the following are class features of the holy vindicator prestige class.
 
 **Weapon and Armor Proficiency**: A vindicator is proficient with all simple and martial weapons and all armor and shields (except tower shields).
 
-**Spells per Day**: At the indicated levels, a vindicator gains new spells per day as if he had also gained a level in a divine spellcasting class he belonged to before adding the prestige class. He does not, however, gain other benefits of that class other than spells per day, spells known, and an increased effective level of spellcasting. If he had more than one divine spellcasting class before becoming a vindicator, he must decide to which class he adds the new level for the purpose of determining spells per day.
+**Spells per Day**: At the indicated levels, a vindicator gains new spells per day as if he had also gained a level in a divine spellcasting class he belonged to before adding the prestige class. He does not, however, gain other benefits of that class other than spells per day, spells known, and an increased spellcasting level. If he had more than one divine spellcasting class before becoming a vindicator, he must decide to which class he adds the new level for the purpose of determining spells per day.
 
 **Channel Energy (Su)**: The vindicator's class level stacks with levels in any other class that grants the [[rangoric-srd/combat/Combat Special Attacks#Channel Energy|channel energy]] ability.
 

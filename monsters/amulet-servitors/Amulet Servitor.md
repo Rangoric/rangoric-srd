@@ -11,7 +11,7 @@ Amulet servitors are constructs designed to be concealed when not in use, collap
 
 ## Construction
 
-All amulet servitors require a minimum spellcaster level and the Craft Wondrous Item and Craft Magic Arms and Armor feats. An amulet servitor is constructed in its deployed form. The maker must make a Background (blacksmithing) check (DC 25) and have sufficient resources to work adamantine and mithral. The adamantine and mithral must be alloyed together, requiring the smelter to make an [[rangoric-srd/skills/Alchemy|Alchemy]] check (DC 23). The enchanter can do these tasks himself or hire someone else to prepare the servitor.
+All amulet servitors require a minimum caster level and the Craft Wondrous Item and Craft Magic Arms and Armor feats. An amulet servitor is constructed in its deployed form. The maker must make a Background (blacksmithing) check (DC 25) and have sufficient resources to work adamantine and mithral. The adamantine and mithral must be alloyed together, requiring the smelter to make an [[rangoric-srd/skills/Alchemy|Alchemy]] check (DC 23). The enchanter can do these tasks himself or hire someone else to prepare the servitor.
 
 The hardest part of creating an amulet servitor is the magical ritual which enchants the frame and transforms it into an amulet for the first time. The ritual must be performed in a laboratory that has been specially prepared for the task (500 gp). The ritual takes 30 days to complete, and each day of the ritual requires at least eight hours of concentration. When not working on the ritual, the creator can take no other actions except eating, sleeping, or talking. If the creator misses a day or is disturbed, the ritual fails and must be begun again. Time spent prior to the interruption is lost, but XP are not.
 
@@ -25,9 +25,9 @@ A greater killer amulet servitor costs 100,000 gp to create. Twenty-thousand gp 
 
 ## Campaign Notes
 
-There are several ways to introduce amulet servitors to a campaign: as magical treasures for the party to find and use; as powerful devices used against the party by their enemies; or as a discovered recipe permitting the players to create their own portable servants. Each of these methods has it merits, but it is typically best to initially use the servitors against the party in combat. Intelligent foes equipped with these devices become significantly more dangerous, especially if the greater killer servitor is used. It should be the party’s reward upon finally defeating their enemy to take possession of his servitor, which can then be employed to great use in the party’s behalf.
+There are several ways to introduce amulet servitors to a campaign: as magical treasures for the party to find and use; as powerful devices used against the party by their enemies; or as a discovered recipe permitting the players to create their own portable servants. Each of these methods has its merits, but it is typically best to initially use the servitors against the party in combat. Intelligent foes equipped with these devices become significantly more dangerous, especially if the greater killer servitor is used. It should be the party’s reward upon finally defeating their enemy to take possession of his servitor, which can then be employed to great use in the party’s behalf.
 
-Once the party has become familiar with amulet servitors, they may develop an interest in creating their own. A significant degree of research should be undertaken in order to find the proper recipe. The PCs may have to find the spellcaster that created the original servitors and defeat him to gain the knowledge of the ritual. Of course, ancient, powerful, spellcasters often turn out to be liches.
+Once the party has become familiar with amulet servitors, they may develop an interest in creating their own. A significant degree of research should be undertaken in order to find the proper recipe. The PCs may have to find the spellcaster that created the original servitors and defeat him to gain the knowledge of the ritual. Of course, ancient, powerful spellcasters often turn out to be liches.
 
 ## Amulet Servitors
 

@@ -17,7 +17,7 @@ The power of undeath can derive from cold blood as well as hard bone.
 
 **Associated Bloodline**: [[rangoric-srd/class-options/bloodlines/Undead Bloodline|Undead]].
 
-**Bloodline Arcana**: Whenever you cast a spell of the necromancy school, your effective caster level is increased by 1.
+**Bloodline Arcana**: Whenever you cast a spell of the necromancy school, your caster level is increased by 1.
 
 **Bloodline Powers**: Your magic emulates that of the hungry dead.
 
