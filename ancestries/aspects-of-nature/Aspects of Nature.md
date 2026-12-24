@@ -84,9 +84,9 @@ The various facets that make up an Aspect of Nature have two distinct categories
 
 Permanent Effects are constantly in effect and can not be turned off without changing or removing the facet or Aspect.
 
-**Capable Spellcasting:** Spells of a particular school or descriptor are cast as if by a spellcaster of one level higher. This is offset by the _crude spellcasting_ effect on an opposing school(s) or descriptor(s).
+**Capable Spellcasting:** Spells of a particular school or descriptor are cast as if the caster level were one higher. This is offset by the _crude spellcasting_ effect on an opposing school(s) or descriptor(s).
 
-**Crude Spellcasting:** When spells of a certain school or descriptor are cast, they are cast as if by a spellcaster of one level lower. This is offset by the _capable spellcasting_ effect on an opposing school or descriptor.
+**Crude Spellcasting:** When spells of a certain school or descriptor are cast, they are cast as if the caster level were one lower. This is offset by the _capable spellcasting_ effect on an opposing school or descriptor.
 
 **Defenses:** A bonus to one defense offsets a penalty to another; these never incur more than a +1/-1 adjustment unless stacking with another facet.
 
@@ -106,4 +106,4 @@ Often described as the “calm before the storm,” these abilities allow charac
 
 **Effective/Ineffective Spells:** A spell cast by a character with this ability gains a bonus point of damage per die. A subsequent spell of equal spell level (or multiple lower level spells adding up to the same spell level) is cast ineffectively, doing one point of damage less per die.
 
-**Practiced/Amateur Spellcasting:** Practiced spells or spell types are so well known to the caster that he casts them as if he were one spellcasting level higher with respect to damage, ranges, etc. Conversely, his knowledge is lacking with an appropriate reverse spell type, which he casts as if he were one level lower in experience. This benefit cannot be gained if the caster avoids or never uses the amateur spells or spell types. The spell types are tied to the aspect taken: Aspect of the Fire (Ash), for example, is practiced at fire spells and amateur at cold spells. For other aspects, the GM and player choose them together.
+**Practiced/Amateur Spellcasting:** Practiced spells or spell types are so well known to the caster that he casts them as if his caster level were one higher with respect to damage, ranges, etc. Conversely, his knowledge is lacking with an appropriate reverse spell type, which he casts as if his caster level were one lower. This benefit cannot be gained if the caster avoids or never uses the amateur spells or spell types. The spell types are tied to the aspect taken: Aspect of the Fire (Ash), for example, is practiced at fire spells and amateur at cold spells. For other aspects, the GM and player choose them together.

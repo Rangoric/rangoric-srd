@@ -13,14 +13,14 @@ Characters with the [[rangoric-srd/feats/Improved Familiar|Improved Familiar]] f
 
 ### Inner Planar Familiars
 
-| Familiar                                                                      | Bonus                                                                                | Alignment    | Spellcaster Level |
-| ----------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ | ------------ | ----------------- |
-| [[rangoric-srd/monsters/inner-planar-creatures/Blue Spitter\|Blue Spitter]]   | Master gains +3 bonus on [[rangoric-srd/skills/Athletics\|Athletics]] checks to swim | Neutral      | 5th               |
-| [[rangoric-srd/monsters/inner-planar-creatures/Horddsa\|Horddsa]]             | Master gains +3 bonus on [[rangoric-srd/skills/Appraise\|Appraise]] checks           | Neutral      | 5th               |
-| [[rangoric-srd/monsters/inner-planar-creatures/Quinnilip\|Quinnilip]]         | None                                                                                 | Neutral Good | 7th               |
-| [[rangoric-srd/monsters/inner-planar-creatures/Rhazling\|Rhazling]]           | Master gains resistance to cold 3                                                    | Neutral      | 5th               |
-| [[rangoric-srd/monsters/inner-planar-creatures/Salt Basilisk\|Salt Basilisk]] | None                                                                                 | Neutral      | 7th               |
-| [[rangoric-srd/monsters/inner-planar-creatures/Storm Crows\|Storm Crow]]      | Master gains resistance to electricity 3                                             | Neutral      | 5th               |
+| Familiar                                                                      | Bonus                                                                                | Alignment    | Caster Level |
+| ----------------------------------------------------------------------------- | ------------------------------------------------------------------------------------ | ------------ | ------------ |
+| [[rangoric-srd/monsters/inner-planar-creatures/Blue Spitter\|Blue Spitter]]   | Master gains +3 bonus on [[rangoric-srd/skills/Athletics\|Athletics]] checks to swim | Neutral      | 5th          |
+| [[rangoric-srd/monsters/inner-planar-creatures/Horddsa\|Horddsa]]             | Master gains +3 bonus on [[rangoric-srd/skills/Appraise\|Appraise]] checks           | Neutral      | 5th          |
+| [[rangoric-srd/monsters/inner-planar-creatures/Quinnilip\|Quinnilip]]         | None                                                                                 | Neutral Good | 7th          |
+| [[rangoric-srd/monsters/inner-planar-creatures/Rhazling\|Rhazling]]           | Master gains resistance to cold 3                                                    | Neutral      | 5th          |
+| [[rangoric-srd/monsters/inner-planar-creatures/Salt Basilisk\|Salt Basilisk]] | None                                                                                 | Neutral      | 7th          |
+| [[rangoric-srd/monsters/inner-planar-creatures/Storm Crows\|Storm Crow]]      | Master gains resistance to electricity 3                                             | Neutral      | 5th          |
 
 ### Campaign
 

@@ -108,9 +108,9 @@ Calling a star or constellation works like casting a spell, unless its own note 
 
 The stars rise and set over the year. Each star is **ascendant** in one season, **descendant** in the opposite season, and **on the horizon** in the other two. Its note gives its aspect.
 
-- **Ascendant**: the caster's effective caster level is 1 higher when calling the star.
+- **Ascendant**: the caster level is 1 higher when calling the star.
 - **On the horizon**: no change.
-- **Descendant**: the caster's effective caster level is 1 lower when calling the star, to a minimum of 1st.
+- **Descendant**: the caster level is 1 lower when calling the star, to a minimum of 1st.
 
 Constellations are never ascendant or descendant: they call the same in every season. Star magi keep a calendar, and the GM tracks the season.
 
@@ -209,7 +209,7 @@ Star magic follows the usual rules for making magic items ([[rangoric-srd/magic-
 
 ### Lenses ^lenses
 
-A lens strengthens one star or constellation. Its holder's effective caster level is higher by the lens's bonus when calling that star or constellation, and only that one. A lens works only while held in the hand, a caster can have only one lens ready at a time, and readying one is a move action that doesn't provoke attacks of opportunity.
+A lens strengthens one star or constellation. Its holder's caster level is higher by the lens's bonus when calling that star or constellation, and only that one. A lens works only while held in the hand, a caster can have only one lens ready at a time, and readying one is a move action that doesn't provoke attacks of opportunity.
 
 **Making a lens**: It takes the [[rangoric-srd/feats/Secret Star of Reality|Secret Star of Reality]] feat, and the maker's caster level must be at least four times the lens's bonus (a 7th-level caster can make a +1 lens but not a +2). The maker chooses a star or constellation she can call. The base price is 250 gp × the star's or constellation's minimum call level × the bonus. Making it costs half the base price in gold and 1/25 of it in XP, and follows the [[rangoric-srd/rules/Crafting|Crafting]] rules.
 

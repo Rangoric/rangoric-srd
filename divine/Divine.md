@@ -104,7 +104,7 @@ Salient Divine Abilities: Every deity of rank 1 or higher has at least one addit
 
 Domain Powers: A deity of rank 1 or higher can use any domain power it can grant a number of times per day equal to its divine rank (if the power normally can be used more often than that, the deity gets the greater number of uses). If a domain power is based on a cleric’s level (or one-half a cleric’s level), a deity with no cleric levels has an effective cleric level equal to the deity’s divine rank (or one-half the deity’s divine rank) for this purpose.
 
-Spell-Like Abilities: A deity can use any domain spell it can grant as a spell-like ability at will. The deity’s effective caster level for such abilities is 10 + the deity’s divine rank. The attack bonus for such abilities is the spell level + the deity’s Charisma bonus (if any) + the deity’s divine rank.
+Spell-Like Abilities: A deity can use any domain spell it can grant as a spell-like ability at will. The deity’s caster level for such abilities is 10 + the deity’s divine rank. The attack bonus for such abilities is the spell level + the deity’s Charisma bonus (if any) + the deity’s divine rank.
 
 Immortality: All deities (even those of rank 0) are naturally immortal and cannot die from natural causes. Deities do not age, and they do not need to eat, sleep, or breathe. The only way for a deity to die is through special circumstances, usually by being slain in magical or physical combat. Deities of rank 1 or higher are not subject to death from massive damage.
 

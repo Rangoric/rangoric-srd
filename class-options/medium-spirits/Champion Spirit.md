@@ -68,7 +68,7 @@ _A legend of [[rangoric-srd/classes/Medium (Class)#^medium-spirit|spirits]] for 
 
 **Favored Locations**: Arenas, battlefields, places of violence, practice yards.
 
-**Influence Penalty**: You take a penalty equal to your spirit bonus on Intelligence checks and Intelligence-based skill checks, and to your caster level (to a minimum of caster level 0); as usual, a reduced caster level may render you unable to cast spells. You can’t benefit from effects that increase your caster level. ^champion-influence-penalty
+**Influence Penalty**: You take a penalty equal to your spirit bonus on Intelligence checks and Intelligence-based skill checks, and to your caster level (to a minimum of caster level 0); as usual, a [[rangoric-srd/spells/Magic Overview#^lowered-caster-level|reduced caster level]] may render you unable to cast spells. You can’t benefit from effects that increase your caster level. ^champion-influence-penalty
 
 **Taboos**: Choose one: you are superstitious about arcane spellcasting, so you must not be the willing target of arcane spells or abilities and you can’t lower your Will Defense against even harmless arcane spells and abilities; you may not make an attack with any weapon except a specific manufactured weapon (such as "my father’s +2 falchion") that you choose when you take the taboo, and you may not choose unarmed strike for this taboo; you must accept any challenge to prove your prowess in battle, including challenges to single combat—if you or an ally breaks the rules of the challenge, you break this taboo. ^champion-taboos
 

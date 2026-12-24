@@ -198,7 +198,7 @@ Suggested Portfolio Elements: Death, justice, vengeance, war.
 
 ##### Arcane Mastery
 
-Prerequisites: Spellcaster level 1st, Int 29, [[rangoric-srd/feats/Spell Mastery|Spell Mastery]].
+Prerequisites: Spellcasting level 1st, Int 29, [[rangoric-srd/feats/Spell Mastery|Spell Mastery]].
 
 Benefit: The deity can prepare any [[rangoric-srd/spells/Sorcerer and Wizards Spell List|wizard spell]] that it can cast without using a spellbook.
 
@@ -218,7 +218,7 @@ Suggested Portfolio Elements: Mercy, protection.
 
 ##### Automatic Metamagic
 
-Prerequisite: Spellcaster level 1st.
+Prerequisite: Spellcasting level 1st.
 
 Benefit: The deity chooses one [[rangoric-srd/feats/Feats Metamagic|metamagic feat]]. As a free action, the deity can apply the selected feat to the spells from any one spellcasting class the deity has or to its spell-like abilities. A spell altered by the use of this ability does not use up a higher-level slot.
 
@@ -618,7 +618,7 @@ Suggested Portfolio Elements: Magic.
 
 ##### Divine Spellcasting
 
-Prerequisites: Spellcaster level 20th.
+Prerequisites: Spellcasting level 20th.
 
 Benefit: The deity can cast spells whose effective level is above 9th. The number of spells per day the deity can cast of each spell level above 9th depends on the deity’s key ability score for spell-casting classes in which the deity has achieved 20th level, as shown on Table: Divine Spellcasting. The numbers on that table represent one spell per day at each spell level above 9th in which it receives bonus spells from its key ability score, plus bonus spells based on the key ability score. The deity can use these slots for spells prepared or cast with a metamagic feat, or for lower-level spells.  
 If the deity has achieved 20th level in a spellcasting class with fewer than nine levels of spells (such as bard, paladin, or ranger), the deity can also cast one spell per day of each level between the maximum normal spell level and 9th, plus appropriate bonus spells of each level based on the deity’s key ability score. These spells are not shown on the table.  

@@ -2,7 +2,7 @@
 srd-type: "magic-item"
 section: "Magic Items"
 caster-level: 3
-prerequisites: "Brew Potion, enthrall, spellcaster level 6th+"
+prerequisites: "Brew Potion, enthrall, caster level 6th+"
 price: "1,350 gp"
 status: draft
 pi-review: 2026-11-10
@@ -15,4 +15,4 @@ _A [[rangoric-srd/magic-items/potions/Strange Brew Potions|strange brew]]._
 
 This potion grants the imbiber the ability to sing a magically beguiling melody identical in effect to a harpy’s captivating song. The potion lasts for 3 hours. With each dose the potion attacks the imbiber’s Fortitude at +5. A hit results in a gradual but irreversible transformation into a depraved harpy over 1d6+3 days. The key ingredient of this buttery concoction is the yoke of an unfertilized harpy egg.
 
-CL 3rd; [[rangoric-srd/feats/Brew Potion|Brew Potion]], _[[rangoric-srd/spells/Enthrall|enthrall]]_, spellcaster level 6th+; Price 1,350 gp.
+CL 3rd; [[rangoric-srd/feats/Brew Potion|Brew Potion]], _[[rangoric-srd/spells/Enthrall|enthrall]]_, caster level 6th+; Price 1,350 gp.

@@ -17,7 +17,7 @@ Your magic is more focused on the power of air and rain than on lightning and th
 
 **Associated Bloodline**: [[rangoric-srd/class-options/bloodlines/Stormborn Bloodline|Stormborn]].
 
-**Bloodline Arcana**: Whenever outdoors during any form of precipitation, your effective caster level is increased by 2.
+**Bloodline Arcana**: Whenever outdoors during any form of precipitation, your caster level is increased by 2.
 
 **Bloodline Powers**: The greatest storms bring ruin through wind, not electricity.
 
