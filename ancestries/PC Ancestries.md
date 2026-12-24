@@ -43,6 +43,17 @@ cards:
       - subtract-query: query-size-steps
       - subtract: $past
       - at-least: 0
+  - id: query-size-steps-apart # size categories between this character and a creature of `size` steps from Medium, either way
+    name: "Size Steps Apart"
+    tags: [query]
+    params: [size]
+    steps:
+      - add-query: query-size-steps-larger # how much larger this character is, or 0
+        query-params:
+          past: $size
+      - multiply: 2
+      - subtract-query: query-size-steps # twice that, less the signed difference: the difference without its sign
+      - add: $size
 ---
 
 ## Ancestries
