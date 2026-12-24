@@ -565,7 +565,7 @@ Ammunition fired from a projectile weapon with an enhancement bonus of +1 or hig
 
 Whenever damage reduction completely negates the damage from an attack, it also negates most special effects that accompany the attack, such as injury type poison, a monk’s stunning, and injury type disease. Damage reduction does not negate touch attacks, energy damage dealt along with an attack, or energy drains. Nor does it affect poisons or diseases delivered by inhalation, ingestion, or contact.
 
-Attacks that deal no damage because of the target’’s damage reduction do not disrupt spells.
+Attacks that deal no damage because of the target’s damage reduction do not disrupt spells.
 
 Spells, spell-like abilities, and energy attacks (even nonmagical fire) ignore damage reduction.
 
@@ -701,7 +701,7 @@ Invisible creatures cannot use gaze attacks.
 
 Characters using darkvision in complete darkness are affected by a gaze attack normally.
 
-Unless specified otherwise, a creature with a gaze attack can control its gaze attack and “turn it off ” when so desired.
+Unless specified otherwise, a creature with a gaze attack can control its gaze attack and “turn it off” when so desired.
 
 #### Incorporeality
 
@@ -900,7 +900,7 @@ Also see [[#Ability Score Loss|Ability Score Loss]].
 
 **Checked**: Prevented from achieving forward motion by an applied force, such as wind. Checked creatures on the ground merely stop. Checked flying creatures move back a distance specified in the description of the effect. ^checked
 
-**Confused**: A confused character is mentally befuddled and cannot act normally. A confused character cannot tell the difference between ally and foe, treating all creatures as enemies. Allies wishing to cast a beneficial spell that requires a touch on a confused character must succeed on a melee touch attack. If a confused character is attacked, it attacks the creature that last attacked it until that creature is dead or out of sight. A confused character’s actions are determined by rolling d% at the beginning of his turn: 01–25, act normally; 26–50, do nothing but babble incoherently; 51–75, deal 1d8 points of damage + Str modifier to self with item in hand; 76–100, attack nearest creature (for this purpose, a familiar counts as part of the subject’s self ). A confused character who can’t carry out the indicated action does nothing but babble incoherently. Attackers are not at any special advantage when attacking a confused character. Any confused character who is attacked automatically attacks its attackers on its next turn, as long as it is still confused when its turn comes. A confused character does not make attacks of opportunity against any creature that it is not already devoted to attacking (either because of its most recent action or because it has just been attacked). ^confused
+**Confused**: A confused character is mentally befuddled and cannot act normally. A confused character cannot tell the difference between ally and foe, treating all creatures as enemies. Allies wishing to cast a beneficial spell that requires a touch on a confused character must succeed on a melee touch attack. If a confused character is attacked, it attacks the creature that last attacked it until that creature is dead or out of sight. A confused character’s actions are determined by rolling d% at the beginning of his turn: 01–25, act normally; 26–50, do nothing but babble incoherently; 51–75, deal 1d8 points of damage + Str modifier to self with item in hand; 76–100, attack nearest creature (for this purpose, a familiar counts as part of the subject’s self). A confused character who can’t carry out the indicated action does nothing but babble incoherently. Attackers are not at any special advantage when attacking a confused character. Any confused character who is attacked automatically attacks its attackers on its next turn, as long as it is still confused when its turn comes. A confused character does not make attacks of opportunity against any creature that it is not already devoted to attacking (either because of its most recent action or because it has just been attacked). ^confused
 
 **Cowering**: The character is frozen in fear and can take no actions. A cowering character takes a –2 penalty to Armor Class and loses her Dexterity bonus (if any). ^cowering
 
@@ -936,7 +936,7 @@ Frightened is like [[#^shaken|shaken]], except that the creature must flee if po
 
 **Grappled**: Held in a grapple; see [[rangoric-srd/rules/conditions/Grappled (Condition)|grappled]]. ^grappling
 
-**Helpless**: A helpless character is [[#^paralyzed|paralyzed]], held, bound, sleeping, [[#^unconscious|unconscious]], or otherwise completely at an opponent’s mercy. A helpless target is treated as having a Dexterity of 0 (–5 modifier). Melee attacks against a helpless target get a +4 bonus (equivalent to attacking a [[#^prone|prone]] target). Ranged attacks gets no special bonus against helpless targets. Rogues can sneak attack helpless targets. ^helpless
+**Helpless**: A helpless character is [[#^paralyzed|paralyzed]], held, bound, sleeping, [[#^unconscious|unconscious]], or otherwise completely at an opponent’s mercy. A helpless target is treated as having a Dexterity of 0 (–5 modifier). Melee attacks against a helpless target get a +4 bonus (equivalent to attacking a [[#^prone|prone]] target). Ranged attacks get no special bonus against helpless targets. Rogues can sneak attack helpless targets. ^helpless
 
 As a full action, an enemy can use a melee weapon to deliver a coup de grace to a helpless foe. An enemy can also use a bow or crossbow, provided he is adjacent to the target. The attacker automatically hits and scores a critical hit. (A rogue also gets her sneak attack damage bonus against a helpless foe when delivering a coup de grace.) If the defender survives, the coup de grace attacks his Fortitude with an attack bonus equal to the damage dealt, and on a hit, he dies.
 
@@ -957,13 +957,13 @@ Also see [[#Incorporeality|Incorporeality]].
 **Panicked**: A panicked creature must drop anything it holds and flee at top speed from the source of its fear, as well as any other dangers it encounters, along a random path. It can’t take any other actions. In addition, the creature takes a –2 penalty on all defenses, skill checks, and ability checks. If cornered, a panicked creature [[#^cowering|cowers]] and does not attack, typically using the total defense action in combat. A panicked creature can use special abilities, including spells, to flee; indeed, the creature must use such means if they are the only way to escape.  
 Panicked is a more extreme state of fear than [[#^shaken|shaken]] or [[#^frightened|frightened]]. ^panicked
 
-**Paralyzed**: A paralyzed character is frozen in place and unable to move or act. A paralyzed character has effective Dexterity and Strength scores of 0 and is [[#^helpless|helpless]], but can take purely mental actions. A winged creature flying in the air at the time that it becomes paralyzed cannot flap its wings and falls. A paralyzed swimmer can’t swim and may drown. An creature can move through a space occupied by a paralyzed creature ally or not. Each square occupied by a paralyzed creature, however, counts as 2 squares. ^paralyzed
+**Paralyzed**: A paralyzed character is frozen in place and unable to move or act. A paralyzed character has effective Dexterity and Strength scores of 0 and is [[#^helpless|helpless]], but can take purely mental actions. A winged creature flying in the air at the time that it becomes paralyzed cannot flap its wings and falls. A paralyzed swimmer can’t swim and may drown. A creature can move through a space occupied by a paralyzed creature ally or not. Each square occupied by a paralyzed creature, however, counts as 2 squares. ^paralyzed
 
 **Petrified**: A petrified character has been turned to stone and is considered [[#^unconscious|unconscious]]. If a petrified character cracks or breaks, but the broken pieces are joined with the body as he returns to flesh, he is unharmed. If the character’s petrified body is incomplete when it returns to flesh, the body is likewise incomplete and there is some amount of permanent hit point loss and/or debilitation. ^petrified
 
 **Pinned**: Held tightly in a grapple; see [[rangoric-srd/rules/conditions/Pinned (Condition)|pinned]]. ^pinned
 
-**Prone**: The character is on the ground. An attacker who is prone has a –4 penalty on melee attack rolls and cannot use a ranged weapon (except for a crossbow). A defender who is prone gains a +4 bonus to Armor Class against ranged attacks, but takes a –4 penalty to AC against melee attacks.  
+**Prone**: The character is on the ground. He can move only by [[rangoric-srd/combat/Combat Actions#^crawling|crawling]], so he can’t take a 5-foot step, charge, run, or withdraw. An attacker who is prone has a –4 penalty on melee attack rolls and cannot use a ranged weapon (except for a crossbow). A defender who is prone gains a +4 bonus to Armor Class against ranged attacks, but takes a –4 penalty to AC against melee attacks.  
 Standing up is a move-equivalent action that provokes an attack of opportunity. ^prone
 
 **Shaken**: A shaken character takes a –2 penalty on attack rolls, defenses, skill checks, and ability checks.  

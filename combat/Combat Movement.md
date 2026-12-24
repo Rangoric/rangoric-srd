@@ -70,9 +70,9 @@ Your speed is determined by your ancestry and your armor (see Table: Tactical Sp
 
 | Ancestry                       | No Armor or Light Armor | Medium or Heavy Armor |
 | ------------------------------ | ----------------------- | --------------------- |
-| Human, elf, half-elf, half-orc | 30 ft.(6 squares)       | 20 ft.(4 squares)     |
-| Dwarf                          | 20 ft.(4 squares)       | 20 ft.(4 squares)     |
-| Halfling, gnome                | 20 ft.(4 squares)       | 15 ft.(3 squares)     |
+| Human, elf, half-elf, half-orc | 30 ft. (6 squares)      | 20 ft. (4 squares)    |
+| Dwarf                          | 20 ft. (4 squares)      | 20 ft. (4 squares)    |
+| Halfling, gnome                | 20 ft. (4 squares)      | 15 ft. (3 squares)    |
 
 ###### Measuring Distance
 
@@ -86,19 +86,19 @@ You can’t move diagonally past a corner (even by taking a 5-foot step). You ca
 
 **Friend**: You can move through a square occupied by a friendly character, unless you are charging. When you move through a square occupied by a friendly character, that character doesn’t provide you with cover.
 
-**Opponent**: You can’t move through a square occupied by an opponent, unless the opponent is helpless. You can move through a square occupied by a helpless opponent without penalty. (Some creatures, particularly very large ones, may present an obstacle even when helpless. In such cases, each square you move through counts as 2 squares.)
+**Opponent**: You can’t move through a square occupied by an opponent, unless the opponent is helpless or dead. You can move through a square occupied by a helpless or dead opponent without penalty. (Some creatures, particularly very large ones, may present an obstacle even when helpless or dead. In such cases, each square you move through counts as 2 squares.)
 
-**Ending Your Movement**: You can’t end your movement in the same square as another creature unless it is helpless.
+**Ending Your Movement**: You can’t end your movement in the same square as another creature unless it is helpless or dead, or you are Tiny or smaller.
 
 **Overrun**: During your movement or as part of a charge, you can attempt to move through a square occupied by an opponent; see [[rangoric-srd/combat/Combat Maneuvers#Overrun|Overrun]].
 
-**Tumbling**: A character can attempt to tumble through a square occupied by an opponent with an [[rangoric-srd/skills/Acrobatics#Tumbling|Acrobatics]] check against the opponent’s [[rangoric-srd/combat/Combat Maneuvers#Combat Maneuver Defense|CMD]].
+**Tumbling**: A character can attempt to tumble through a square occupied by an opponent with an [[rangoric-srd/skills/Acrobatics#Tumbling|Acrobatics]] check against the opponent’s [[rangoric-srd/combat/Combat Maneuvers#Combat Maneuver Defense|CMD]] + 5.
 
 **Very Small Creature**: A Fine, Diminutive, or Tiny creature can move into or through an occupied square. The creature provokes attacks of opportunity when doing so.
 
-**Square Occupied by Creature Three Sizes Larger or Smaller**: Any creature can move through a square occupied by a creature three size categories larger than it is. Creatures moving through squares occupied by other creatures provoke attacks of opportunity from those creatures.
+**Square Occupied by Creature Three or More Sizes Larger or Smaller**: Any creature can move through a square occupied by a creature three or more size categories larger than it is. Creatures moving through squares occupied by other creatures provoke attacks of opportunity from those creatures.
 
-A big creature can move through a square occupied by a creature three size categories smaller than it is.
+A big creature can move through a square occupied by a creature three or more size categories smaller than it is.
 
 **Designated Exceptions**: Some creatures break the above rules. A creature that completely fills the squares it occupies cannot be moved past, even with the Acrobatics skill or similar special abilities.
 
