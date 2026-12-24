@@ -17,7 +17,7 @@ Your nature is to gather the darkness into yourself.
 
 **Associated Bloodline**: [[rangoric-srd/class-options/bloodlines/Shadow Bloodline|Shadow]].
 
-**Bloodline Arcana**: Whenever you cast a spell in an area of dim light or darkness, your effective caster level is increased by 1.
+**Bloodline Arcana**: Whenever you cast a spell in an area of dim light or darkness, your caster level is increased by 1.
 
 **Bloodline Powers**: Your shadow magic is more defensive than offensive.
 

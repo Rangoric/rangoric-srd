@@ -64,7 +64,7 @@ All of the following are class features of the master chymist prestige class.
 
 **Weapon and Armor Proficiency**: A master chymist gains no proficiency with any weapon or armor. ^master-chymist-proficiency
 
-**Extracts per Day**: At the indicated levels, a master chymist gains new extracts per day as if she had also gained a level in [[rangoric-srd/classes/Alchemist|alchemist]]. She does not, however, gain other benefits a character of that class would have gained, except for extracts per day and an increased effective caster level for extracts. ^master-chymist-extracts-per-day
+**Extracts per Day**: At the indicated levels, a master chymist gains new extracts per day as if she had also gained a level in [[rangoric-srd/classes/Alchemist|alchemist]]. She does not, however, gain other benefits a character of that class would have gained, except for extracts per day and an increased caster level for extracts. ^master-chymist-extracts-per-day
 
 **Bomb-Thrower (Ex)**: The destructive power of bombs appeals to the violent urges of a master chymist. Add the character’s alchemist and master chymist levels together to determine the damage done by her [[rangoric-srd/classes/Alchemist#^alchemist-bomb|bombs]]. ^master-chymist-bomb-thrower
 

@@ -72,7 +72,7 @@ Here are definitions of some terms used in this section.
 
 **Base Class**: One of the standard eleven classes.
 
-**Caster Level**: Generally equal to the number of class levels (see below) in a spellcasting class. Some prestige classes add caster levels to an existing class.
+**Caster Level**: See [[rangoric-srd/spells/Magic Overview#^caster-level|Caster Level]]. A prestige class that advances an existing spellcasting class adds to your [[rangoric-srd/spells/Magic Overview#^spellcasting-level|spellcasting level]] in it.
 
 **Character Level**: The total level of the character, which is the sum of all class levels held by that character.
 
