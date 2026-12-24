@@ -3,6 +3,17 @@ srd-type: "overview"
 section: "Spells"
 status: draft
 pi-review: 2026-11-23
+decks:
+  - id: added-spellcasting-level # on a level that adds one to the spellcasting level of a class the character had before it: one row, of any class the character had a level in as of this level
+    name: "Spellcasting"
+    capacity:
+      - tag: spellcasting
+        value: 1
+      - tag: spellcasting/*
+        value: query-class-levels
+        query-params:
+          class: class-level/*
+        as-of: levels
 cards:
   - id: query-spellcasting-level # the spellcasting level in one class, passed as its `spellcasting/<class>` tag: a character holds one row for each
     name: "Spellcasting Level"
