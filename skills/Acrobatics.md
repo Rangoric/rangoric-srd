@@ -160,13 +160,13 @@ but may otherwise act normally._
 
 _Being Attacked while Balancing_: You are considered [[rangoric-srd/rules/Special Abilities and Conditions#^flat-footed|flat-footed]] while balancing, since you can’t move to avoid a blow, and thus you lose your Dexterity bonus to AC (if any). If you have 2 or more ranks in Acrobatics, you aren’t considered flat-footed while balancing. If you take damage while balancing, you must make another Acrobatics check against the same DC to remain standing.
 
-_Accelerated Movement_: You can try to walk across a precarious surface more quickly than normal. If you accept a –5 penalty, you can move your full speed as a move action. (Moving twice your speed in a round requires two Acrobatics checks, one for each move action used.) You may also accept this penalty in order to [[rangoric-srd/combat/Combat Special Attacks#Charge|charge]] across a precarious surface; charging requires one Acrobatics check for each multiple of your speed (or fraction thereof ) that you charge.
+_Accelerated Movement_: You can try to walk across a precarious surface more quickly than normal. If you accept a –5 penalty, you can move your full speed as a move action. (Moving twice your speed in a round requires two Acrobatics checks, one for each move action used.) You may also accept this penalty in order to [[rangoric-srd/combat/Combat Special Attacks#Charge|charge]] across a precarious surface; charging requires one Acrobatics check for each multiple of your speed (or fraction thereof) that you charge.
 
 **Action**: None. An Acrobatics check doesn’t require an action; it is made as part of another action or as a reaction to a situation.
 
 ## Tumbling
 
-You can’t use Acrobatics to move past foes if your speed is reduced by carrying a [[rangoric-srd/rules/Carrying, Movement, and Exploration#Carrying Capacity|medium or heavy load]] or wearing [[rangoric-srd/equipment/Equipment Armor|medium or heavy armor]]. If an ability allows you to move at full speed under such conditions, you can use Acrobatics to move past foes.
+You can’t use Acrobatics to move past or through foes if your speed is reduced by carrying a [[rangoric-srd/rules/Carrying, Movement, and Exploration#Carrying Capacity|medium or heavy load]] or wearing [[rangoric-srd/equipment/Equipment Armor|medium or heavy armor]]. If an ability allows you to move at full speed under such conditions, you can use Acrobatics to move past or through foes.
 
 **Check**: You can land softly when you fall or tumble past opponents. You can also tumble to entertain an audience (as though using the Performance skill). The DCs for various tasks involving the Acrobatics skill are given on the table below.
 
@@ -212,7 +212,7 @@ The character can fall from great heights without taking damage, move greater di
 
 _Free Stand_: The character can stand up from prone as a free action (instead of as a move-equivalent action).
 
-_Athletics Vertical Surface_: The character can climb up to 20 feet (as part of normal move-ment) by jumping and bouncing off walls, trees, or similar vertical surfaces. The character must have at least two vertical surfaces to bounce off, and the two must be within 10 feet of each other.
+_Athletics Vertical Surface_: The character can climb up to 20 feet (as part of normal movement) by jumping and bouncing off walls, trees, or similar vertical surfaces. The character must have at least two vertical surfaces to bounce off, and the two must be within 10 feet of each other.
 
 _Ignore Falling Damage_: The character can fall from any height and take no damage.
 
