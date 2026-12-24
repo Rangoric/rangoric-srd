@@ -438,6 +438,7 @@ cards:
       - count-subject-tags: unarmed
       - subtract-query: query-weapon-considered-armed
       - at-least: 0
+      - add-query: query-maneuver-provokes # a combat maneuver (combat/Combat Maneuvers)
 ---
 
 ## Combat

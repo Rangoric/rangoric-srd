@@ -24,21 +24,60 @@ cards:
       - add-query: query-dexterity-modifier
       - subtract-query: query-strength-modifier
       - multiply-query: query-size-tiny-or-smaller
-  - id: query-cmb
-    name: "CMB"
+  - id: query-cmb-without-bonuses # everything in CMB but its typed bonuses and penalties, which CMB and a melee maneuver's check each add
+    name: "CMB without Bonuses"
     tags: [query]
     steps:
       - add-query: query-base-attack-bonus
       - add-query: query-strength-modifier
       - add-query: query-cmb-tiny-dexterity
       - add-query: query-special-size-modifier
-      - add-value: CMB
-        best-of: [enhancement, luck, morale]
-        sum-of: [untyped, penalty]
       - subtract-query: query-power-attack-number # feats/Power Attack
       - add-query: query-nonproficiency-penalty
       - add-query: query-negative-level-penalty
       - add-query: query-condition-penalty
+  - id: query-cmb
+    name: "CMB"
+    tags: [query]
+    steps:
+      - add-query: query-cmb-without-bonuses
+      - add-value: CMB
+        best-of: [enhancement, luck, morale]
+        sum-of: [untyped, penalty]
+  - id: query-melee-maneuver # a melee combat maneuver check made without a weapon: CMB, with what melee attack rolls (Melee) and all attack rolls (Attack) gain and lose
+    name: "Combat Maneuver Check (Melee)"
+    tags: [query]
+    steps:
+      - add-query: query-cmb-without-bonuses
+      - add-value: [CMB, Melee, Attack]
+        best-of: [enhancement, luck, morale, entangled, dazzled]
+        sum-of: [untyped, penalty]
+  - id: query-maneuver-without-weapon # 1 for a combat maneuver made without a weapon, whose attack is its own action card; asked about an attack. A query that answers 1 for an attack that isn't something (not a bow) takes it off, if a bonus on Attack, Melee or CMB names it in `for-query`
+    name: "Maneuver without a Weapon"
+    tags: [query]
+    steps:
+      - count-subject-tags: combat-maneuver
+  - id: query-maneuver-provokes # 1 for a combat maneuver that provokes from its target: every one, unless something lifts it for this one (Improved Overrun); asked about an attack
+    name: "Maneuver Provokes from Target"
+    tags: [query]
+    steps:
+      - count-subject-tags: combat-maneuver
+      - subtract-value: Maneuver Without Provoking
+        best-of: [base]
+      - at-least: 0
+  - id: query-maneuver-largest-size # the largest size a maneuver can be made against, in steps from Medium: one larger than the character
+    name: "Largest Maneuver Target"
+    tags: [query]
+    steps:
+      - add-query: query-size-steps
+      - add: 1
+  - id: query-maneuver-stunned # 4 for a maneuver made against a stunned character, its +4 taken off his CMD, else 0; asked about an attack
+    name: "Stunned against a Maneuver"
+    tags: [query]
+    steps:
+      - count-subject-tags: combat-maneuver
+      - multiply-query: query-stunned
+      - multiply: 4
   - id: query-cmd-bonuses # CMD's typed bonuses and penalties, with AC's that CMD adds: one "to AC and CMD" goes on AC only
     name: "CMD Bonuses"
     tags: [query]
@@ -78,6 +117,57 @@ cards:
       - add-query: query-defensive-instinct
       - subtract-query: query-cmd-lost-dexterity-and-dodge
       - add-query: query-negative-level-penalty
+      - subtract-query: query-maneuver-stunned
+  - id: action-combat-maneuver # what every combat maneuver made without a weapon does: its check against the target's CMD; each one adds its own tag, target and results
+    name: "Combat Maneuver"
+    tags: [action, abstract, combat-maneuver]
+    action-type: standard
+    target: other # an opponent, never himself
+    do:
+      - id: maneuver
+        attack-defense: query-cmd
+        attack-query: query-melee-maneuver
+        attack-roll: melee
+        natural-20-query: query-is-helpless # "your maneuver automatically succeeds (treat it as if you rolled a natural 20)"
+  - id: action-overrun
+    base: action-combat-maneuver
+    name: "Overrun"
+    tags: [combat-maneuver/overrun, through-target]
+    # Taken during a move, against a foe in its path: the move, the path, asking the foe whether it avoids him
+    # (query-overrun-avoidable) and where a failed overrun stops are the game's (Card Frontmatter, Actions).
+    actor-prerequisites:
+      - query: query-overrun-crawl-too-short # prone, he moves only by crawling
+        maximum: 0
+      - query: query-overloaded # moves only by a full action (Move 5 Feet)
+        maximum: 0
+    target-prerequisites:
+      - query: query-size-steps
+        maximum-query: query-maneuver-largest-size
+    apply:
+      - add-card: prone
+        deck: penalties
+        on-hit: maneuver
+        exceeds-by: 5
+  - id: query-overrun-crawl-too-short # 1 while prone, unless he crawls at least 10 feet as a move action (Rogue Crawl): into the foe's square and out the other side
+    name: "Crawl Too Short to Overrun"
+    tags: [query]
+    steps:
+      - add: 10
+      - subtract-query: query-crawling-distance
+      - at-least: 0
+      - at-most: 1
+      - multiply-query: query-card-by-id
+        query-params:
+          id: prone
+      - at-most: 1
+  - id: query-overrun-avoidable # 1 while the target of this character's overrun may choose to avoid him, 0 with Improved Overrun; the game asks it before the overrun
+    name: "Overrun Can Be Avoided"
+    tags: [query]
+    steps:
+      - add: 1
+      - subtract-value: Overrun Not Avoidable
+        best-of: [base]
+      - at-least: 0
 ---
 
 # Combat Maneuvers
