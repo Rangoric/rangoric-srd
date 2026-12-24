@@ -189,7 +189,7 @@ cards:
     base: alchemist-spellcasting
     name: "Alchemist Spellcasting 2"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/alchemist
         minimum: 1
@@ -201,7 +201,7 @@ cards:
     base: alchemist-spellcasting
     name: "Alchemist Spellcasting 3"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/alchemist
         minimum: 2
@@ -213,7 +213,7 @@ cards:
     base: alchemist-spellcasting
     name: "Alchemist Spellcasting 4"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/alchemist
         minimum: 3
@@ -228,7 +228,7 @@ cards:
     base: alchemist-spellcasting
     name: "Alchemist Spellcasting 5"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/alchemist
         minimum: 4
@@ -243,7 +243,7 @@ cards:
     base: alchemist-spellcasting
     name: "Alchemist Spellcasting 6"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/alchemist
         minimum: 5
@@ -255,7 +255,7 @@ cards:
     base: alchemist-spellcasting
     name: "Alchemist Spellcasting 7"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/alchemist
         minimum: 6
@@ -270,7 +270,7 @@ cards:
     base: alchemist-spellcasting
     name: "Alchemist Spellcasting 8"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/alchemist
         minimum: 7
@@ -285,7 +285,7 @@ cards:
     base: alchemist-spellcasting
     name: "Alchemist Spellcasting 9"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/alchemist
         minimum: 8
@@ -300,7 +300,7 @@ cards:
     base: alchemist-spellcasting
     name: "Alchemist Spellcasting 10"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/alchemist
         minimum: 9
@@ -315,7 +315,7 @@ cards:
     base: alchemist-spellcasting
     name: "Alchemist Spellcasting 11"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/alchemist
         minimum: 10
@@ -330,7 +330,7 @@ cards:
     base: alchemist-spellcasting
     name: "Alchemist Spellcasting 12"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/alchemist
         minimum: 11
@@ -345,7 +345,7 @@ cards:
     base: alchemist-spellcasting
     name: "Alchemist Spellcasting 13"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/alchemist
         minimum: 12
@@ -360,7 +360,7 @@ cards:
     base: alchemist-spellcasting
     name: "Alchemist Spellcasting 14"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/alchemist
         minimum: 13
@@ -375,7 +375,7 @@ cards:
     base: alchemist-spellcasting
     name: "Alchemist Spellcasting 15"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/alchemist
         minimum: 14
@@ -390,7 +390,7 @@ cards:
     base: alchemist-spellcasting
     name: "Alchemist Spellcasting 16"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/alchemist
         minimum: 15
@@ -405,7 +405,7 @@ cards:
     base: alchemist-spellcasting
     name: "Alchemist Spellcasting 17"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/alchemist
         minimum: 16
@@ -420,7 +420,7 @@ cards:
     base: alchemist-spellcasting
     name: "Alchemist Spellcasting 18"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/alchemist
         minimum: 17
@@ -435,7 +435,7 @@ cards:
     base: alchemist-spellcasting
     name: "Alchemist Spellcasting 19"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/alchemist
         minimum: 18
@@ -450,7 +450,7 @@ cards:
     base: alchemist-spellcasting
     name: "Alchemist Spellcasting 20"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/alchemist
         minimum: 19

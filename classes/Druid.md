@@ -50,12 +50,6 @@ cards:
       - add: 1
       - add-query: query-no-forbidden-armor
       - at-most: 1
-  - id: query-druid-casting-levels # druid levels, plus 1 for a nymph casting as a druid (classes/Nymph (Ancestry Class), from Nymph 2)
-    name: "Druid Levels or Casting as a Druid"
-    tags: [query]
-    steps:
-      - count-cards-by-tags: class-level/druid
-      - count-cards-by-template: nymph-level-2
   - id: druid-spellcasting
     name: "Druid Spellcasting"
     applies-when-query: query-druid-casting-armor
@@ -104,13 +98,10 @@ cards:
           class: spellcasting/druid
           ability-for: spellcasting-ability-for/druid
           spell-level: $spell-level
-  - id: druid-spellcasting-1
+  - id: druid-spellcasting-1 # asks for no druid level: a nymph casts as a druid without one (classes/Nymph (Ancestry Class)), and every deck that takes a druid row says whose it is
     base: druid-spellcasting
     name: "Druid Spellcasting 1"
     decks: [druid-spell-levels]
-    prerequisites:
-      - query: query-druid-casting-levels
-        minimum: 1
     effects:
       - on: Druid Highest Spell Level
         type: base
@@ -125,7 +116,7 @@ cards:
     base: druid-spellcasting
     name: "Druid Spellcasting 2"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/druid
         minimum: 1
@@ -140,7 +131,7 @@ cards:
     base: druid-spellcasting
     name: "Druid Spellcasting 3"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/druid
         minimum: 2
@@ -155,7 +146,7 @@ cards:
     base: druid-spellcasting
     name: "Druid Spellcasting 4"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/druid
         minimum: 3
@@ -173,7 +164,7 @@ cards:
     base: druid-spellcasting
     name: "Druid Spellcasting 5"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/druid
         minimum: 4
@@ -188,7 +179,7 @@ cards:
     base: druid-spellcasting
     name: "Druid Spellcasting 6"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/druid
         minimum: 5
@@ -203,7 +194,7 @@ cards:
     base: druid-spellcasting
     name: "Druid Spellcasting 7"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/druid
         minimum: 6
@@ -224,7 +215,7 @@ cards:
     base: druid-spellcasting
     name: "Druid Spellcasting 8"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/druid
         minimum: 7
@@ -239,7 +230,7 @@ cards:
     base: druid-spellcasting
     name: "Druid Spellcasting 9"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/druid
         minimum: 8
@@ -257,7 +248,7 @@ cards:
     base: druid-spellcasting
     name: "Druid Spellcasting 10"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/druid
         minimum: 9
@@ -272,7 +263,7 @@ cards:
     base: druid-spellcasting
     name: "Druid Spellcasting 11"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/druid
         minimum: 10
@@ -293,7 +284,7 @@ cards:
     base: druid-spellcasting
     name: "Druid Spellcasting 12"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/druid
         minimum: 11
@@ -308,7 +299,7 @@ cards:
     base: druid-spellcasting
     name: "Druid Spellcasting 13"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/druid
         minimum: 12
@@ -329,7 +320,7 @@ cards:
     base: druid-spellcasting
     name: "Druid Spellcasting 14"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/druid
         minimum: 13
@@ -344,7 +335,7 @@ cards:
     base: druid-spellcasting
     name: "Druid Spellcasting 15"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/druid
         minimum: 14
@@ -365,7 +356,7 @@ cards:
     base: druid-spellcasting
     name: "Druid Spellcasting 16"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/druid
         minimum: 15
@@ -380,7 +371,7 @@ cards:
     base: druid-spellcasting
     name: "Druid Spellcasting 17"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/druid
         minimum: 16
@@ -401,7 +392,7 @@ cards:
     base: druid-spellcasting
     name: "Druid Spellcasting 18"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/druid
         minimum: 17
@@ -416,7 +407,7 @@ cards:
     base: druid-spellcasting
     name: "Druid Spellcasting 19"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/druid
         minimum: 18
@@ -434,7 +425,7 @@ cards:
     base: druid-spellcasting
     name: "Druid Spellcasting 20"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/druid
         minimum: 19

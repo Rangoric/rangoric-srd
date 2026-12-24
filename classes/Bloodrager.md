@@ -100,12 +100,38 @@ cards:
           class: spellcasting/bloodrager
           ability-for: spellcasting-ability-for/bloodrager
           spell-level: $spell-level
-  - id: bloodrager-spellcasting-4 # 3 levels, not 4, counting bloodrager levels and the levels a paragon added to the bloodrager before it had a row (its placeholder): only a level that adds a level of an existing class holds it before Bloodrager 4, whose own Spellcasting deck is the first
+  - id: bloodrager-spellcasting-1 # rows 1 to 3 give no spells and no caster level, so they aren't built on the Spellcasting card
+    name: "Bloodrager Spellcasting 1"
+    tags: [spellcasting, spellcasting/bloodrager, unique]
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/bloodrager
+        minimum: 1
+  - id: bloodrager-spellcasting-2
+    name: "Bloodrager Spellcasting 2"
+    tags: [spellcasting, spellcasting/bloodrager, unique]
+    prerequisites:
+      - query: query-spellcasting-level
+        query-params:
+          class: spellcasting/bloodrager
+        minimum: 1
+  - id: bloodrager-spellcasting-3
+    name: "Bloodrager Spellcasting 3"
+    tags: [spellcasting, spellcasting/bloodrager, unique]
+    prerequisites:
+      - query: query-spellcasting-level
+        query-params:
+          class: spellcasting/bloodrager
+        minimum: 2
+  - id: bloodrager-spellcasting-4
     base: bloodrager-spellcasting
     name: "Bloodrager Spellcasting 4"
     decks: [bloodrager-spell-levels]
     prerequisites:
-      - query: query-bloodrager-spellcasting-levels
+      - query: query-spellcasting-level
+        query-params:
+          class: spellcasting/bloodrager
         minimum: 3
     effects:
       - on: Bloodrager Highest Spell Level
@@ -117,31 +143,14 @@ cards:
       - on: Bloodrager Spells Known (1st)
         type: base
         magnitude: 2
-  - id: bloodrager-spellcasting-placeholder # a level a paragon added to the bloodrager while it had too few levels for its first row: no spells and no caster level, sharing the row's room; swapped for a row once one fits
-    name: "Bloodrager Spellcasting (No Spells Yet)"
-    tags: [spellcasting]
-    prerequisites:
-      - query: query-class-levels # a class he had before adding the level
-        query-params:
-          class: class-level/bloodrager
-        minimum: 1
-        as-of: levels
-      - query: query-bloodrager-spellcasting-levels # only while the first row couldn't take its place
-        maximum: 2
-  - id: query-bloodrager-spellcasting-levels
-    name: "Bloodrager Levels for Spellcasting"
-    tags: [query]
-    steps:
-      - count-cards-by-tags: [class-level/bloodrager]
-      - count-cards-by-template: bloodrager-spellcasting-placeholder
   - id: bloodrager-spellcasting-5
     base: bloodrager-spellcasting
     name: "Bloodrager Spellcasting 5"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/bloodrager
-        minimum: 1
+        minimum: 4
     effects:
       - on: Bloodrager Spells Known (1st)
         type: base
@@ -150,10 +159,10 @@ cards:
     base: bloodrager-spellcasting
     name: "Bloodrager Spellcasting 6"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/bloodrager
-        minimum: 2
+        minimum: 5
     effects:
       - on: Bloodrager Spells Known (1st)
         type: base
@@ -162,10 +171,10 @@ cards:
     base: bloodrager-spellcasting
     name: "Bloodrager Spellcasting 7"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/bloodrager
-        minimum: 3
+        minimum: 6
     effects:
       - on: Bloodrager Highest Spell Level
         type: base
@@ -180,10 +189,10 @@ cards:
     base: bloodrager-spellcasting
     name: "Bloodrager Spellcasting 8"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/bloodrager
-        minimum: 4
+        minimum: 7
     effects:
       - on: Bloodrager Spells Known (2nd)
         type: base
@@ -192,10 +201,10 @@ cards:
     base: bloodrager-spellcasting
     name: "Bloodrager Spellcasting 9"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/bloodrager
-        minimum: 5
+        minimum: 8
     effects:
       - on: Bloodrager Spells per Day (1st)
         type: base
@@ -210,10 +219,10 @@ cards:
     base: bloodrager-spellcasting
     name: "Bloodrager Spellcasting 10"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/bloodrager
-        minimum: 6
+        minimum: 9
     effects:
       - on: Bloodrager Highest Spell Level
         type: base
@@ -228,10 +237,10 @@ cards:
     base: bloodrager-spellcasting
     name: "Bloodrager Spellcasting 11"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/bloodrager
-        minimum: 7
+        minimum: 10
     effects:
       - on: Bloodrager Spells Known (3rd)
         type: base
@@ -240,10 +249,10 @@ cards:
     base: bloodrager-spellcasting
     name: "Bloodrager Spellcasting 12"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/bloodrager
-        minimum: 8
+        minimum: 11
     effects:
       - on: Bloodrager Spells per Day (2nd)
         type: base
@@ -261,10 +270,10 @@ cards:
     base: bloodrager-spellcasting
     name: "Bloodrager Spellcasting 13"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/bloodrager
-        minimum: 9
+        minimum: 12
     effects:
       - on: Bloodrager Highest Spell Level
         type: base
@@ -282,10 +291,10 @@ cards:
     base: bloodrager-spellcasting
     name: "Bloodrager Spellcasting 14"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/bloodrager
-        minimum: 10
+        minimum: 13
     effects:
       - on: Bloodrager Spells Known (4th)
         type: base
@@ -294,10 +303,10 @@ cards:
     base: bloodrager-spellcasting
     name: "Bloodrager Spellcasting 15"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/bloodrager
-        minimum: 11
+        minimum: 14
     effects:
       - on: Bloodrager Spells per Day (3rd)
         type: base
@@ -315,10 +324,10 @@ cards:
     base: bloodrager-spellcasting
     name: "Bloodrager Spellcasting 16"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/bloodrager
-        minimum: 12
+        minimum: 15
     effects:
       - on: Bloodrager Spells per Day (2nd)
         type: base
@@ -327,10 +336,10 @@ cards:
     base: bloodrager-spellcasting
     name: "Bloodrager Spellcasting 17"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/bloodrager
-        minimum: 13
+        minimum: 16
     effects:
       - on: Bloodrager Spells per Day (1st)
         type: base
@@ -339,10 +348,10 @@ cards:
     base: bloodrager-spellcasting
     name: "Bloodrager Spellcasting 18"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/bloodrager
-        minimum: 14
+        minimum: 17
     effects:
       - on: Bloodrager Spells per Day (4th)
         type: base
@@ -357,10 +366,10 @@ cards:
     base: bloodrager-spellcasting
     name: "Bloodrager Spellcasting 19"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/bloodrager
-        minimum: 15
+        minimum: 18
     effects:
       - on: Bloodrager Spells per Day (3rd)
         type: base
@@ -369,10 +378,10 @@ cards:
     base: bloodrager-spellcasting
     name: "Bloodrager Spellcasting 20"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/bloodrager
-        minimum: 16
+        minimum: 19
     effects:
       - on: Bloodrager Spells per Day (2nd)
         type: base
@@ -380,7 +389,7 @@ cards:
   - id: bloodrager-level-0
     name: "Bloodrager"
     tags: [class-level, class-level/bloodrager, level-slot, abstract, unique]
-    decks: [bloodrager-features]
+    decks: [bloodrager-features, bloodrager-spellcasting-level]
   - id: bloodrager-level-1
     base: bloodrager-level-0
     name: "Bloodrager 1"
@@ -449,7 +458,6 @@ cards:
         maximum: 3
         as-of: levels
     decks:
-      - bloodrager-spellcasting-level
       - bloodrager-bloodline-power-4
       - id: bloodrager-features
         cards: [bloodrager-blood-casting]
@@ -472,7 +480,6 @@ cards:
         maximum: 4
         as-of: levels
     decks:
-      - bloodrager-spellcasting-level
       - id: bloodrager-features
         cards: [bloodrager-improved-uncanny-dodge]
   - id: bloodrager-level-6
@@ -489,8 +496,6 @@ cards:
           class: class-level/bloodrager
         maximum: 5
         as-of: levels
-    decks:
-      - bloodrager-spellcasting-level
   - id: bloodrager-level-7
     base: bloodrager-level-0
     name: "Bloodrager 7"
@@ -506,7 +511,6 @@ cards:
         maximum: 6
         as-of: levels
     decks:
-      - bloodrager-spellcasting-level
       - id: bloodrager-features
         cards: [bloodrager-damage-reduction-1]
   - id: bloodrager-level-8
@@ -524,7 +528,6 @@ cards:
         maximum: 7
         as-of: levels
     decks:
-      - bloodrager-spellcasting-level
       - bloodrager-bloodline-power-8
   - id: bloodrager-level-9
     base: bloodrager-level-0
@@ -540,8 +543,6 @@ cards:
           class: class-level/bloodrager
         maximum: 8
         as-of: levels
-    decks:
-      - bloodrager-spellcasting-level
   - id: bloodrager-level-10
     base: bloodrager-level-0
     name: "Bloodrager 10"
@@ -557,7 +558,6 @@ cards:
         maximum: 9
         as-of: levels
     decks:
-      - bloodrager-spellcasting-level
       - id: bloodrager-features
         cards: [bloodrager-damage-reduction-2]
   - id: bloodrager-level-11
@@ -575,7 +575,6 @@ cards:
         maximum: 10
         as-of: levels
     decks:
-      - bloodrager-spellcasting-level
       - id: bloodrager-features
         cards: [bloodrager-greater-bloodrage]
   - id: bloodrager-level-12
@@ -593,7 +592,6 @@ cards:
         maximum: 11
         as-of: levels
     decks:
-      - bloodrager-spellcasting-level
       - bloodrager-bloodline-power-12
   - id: bloodrager-level-13
     base: bloodrager-level-0
@@ -610,7 +608,6 @@ cards:
         maximum: 12
         as-of: levels
     decks:
-      - bloodrager-spellcasting-level
       - id: bloodrager-features
         cards: [bloodrager-damage-reduction-3]
   - id: bloodrager-level-14
@@ -628,7 +625,6 @@ cards:
         maximum: 13
         as-of: levels
     decks:
-      - bloodrager-spellcasting-level
       - id: bloodrager-features
         cards: [bloodrager-indomitable-will]
   - id: bloodrager-level-15
@@ -645,8 +641,6 @@ cards:
           class: class-level/bloodrager
         maximum: 14
         as-of: levels
-    decks:
-      - bloodrager-spellcasting-level
   - id: bloodrager-level-16
     base: bloodrager-level-0
     name: "Bloodrager 16"
@@ -662,7 +656,6 @@ cards:
         maximum: 15
         as-of: levels
     decks:
-      - bloodrager-spellcasting-level
       - bloodrager-bloodline-power-16
       - id: bloodrager-features
         cards: [bloodrager-damage-reduction-4]
@@ -681,7 +674,6 @@ cards:
         maximum: 16
         as-of: levels
     decks:
-      - bloodrager-spellcasting-level
       - id: bloodrager-features
         cards: [bloodrager-tireless-bloodrage]
   - id: bloodrager-level-18
@@ -698,8 +690,6 @@ cards:
           class: class-level/bloodrager
         maximum: 17
         as-of: levels
-    decks:
-      - bloodrager-spellcasting-level
   - id: bloodrager-level-19
     base: bloodrager-level-0
     name: "Bloodrager 19"
@@ -715,7 +705,6 @@ cards:
         maximum: 18
         as-of: levels
     decks:
-      - bloodrager-spellcasting-level
       - id: bloodrager-features
         cards: [bloodrager-damage-reduction-5]
   - id: bloodrager-level-20
@@ -733,7 +722,6 @@ cards:
         maximum: 19
         as-of: levels
     decks:
-      - bloodrager-spellcasting-level
       - bloodrager-bloodline-power-20
       - id: bloodrager-features
         cards: [bloodrager-mighty-bloodrage]

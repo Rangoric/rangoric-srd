@@ -113,7 +113,7 @@ cards:
     base: mesmerist-spellcasting
     name: "Mesmerist Spellcasting 2"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/mesmerist
         minimum: 1
@@ -131,7 +131,7 @@ cards:
     base: mesmerist-spellcasting
     name: "Mesmerist Spellcasting 3"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/mesmerist
         minimum: 2
@@ -149,7 +149,7 @@ cards:
     base: mesmerist-spellcasting
     name: "Mesmerist Spellcasting 4"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/mesmerist
         minimum: 3
@@ -167,7 +167,7 @@ cards:
     base: mesmerist-spellcasting
     name: "Mesmerist Spellcasting 5"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/mesmerist
         minimum: 4
@@ -185,7 +185,7 @@ cards:
     base: mesmerist-spellcasting
     name: "Mesmerist Spellcasting 6"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/mesmerist
         minimum: 5
@@ -200,7 +200,7 @@ cards:
     base: mesmerist-spellcasting
     name: "Mesmerist Spellcasting 7"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/mesmerist
         minimum: 6
@@ -221,7 +221,7 @@ cards:
     base: mesmerist-spellcasting
     name: "Mesmerist Spellcasting 8"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/mesmerist
         minimum: 7
@@ -239,7 +239,7 @@ cards:
     base: mesmerist-spellcasting
     name: "Mesmerist Spellcasting 9"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/mesmerist
         minimum: 8
@@ -257,7 +257,7 @@ cards:
     base: mesmerist-spellcasting
     name: "Mesmerist Spellcasting 10"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/mesmerist
         minimum: 9
@@ -278,7 +278,7 @@ cards:
     base: mesmerist-spellcasting
     name: "Mesmerist Spellcasting 11"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/mesmerist
         minimum: 10
@@ -299,7 +299,7 @@ cards:
     base: mesmerist-spellcasting
     name: "Mesmerist Spellcasting 12"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/mesmerist
         minimum: 11
@@ -317,7 +317,7 @@ cards:
     base: mesmerist-spellcasting
     name: "Mesmerist Spellcasting 13"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/mesmerist
         minimum: 12
@@ -338,7 +338,7 @@ cards:
     base: mesmerist-spellcasting
     name: "Mesmerist Spellcasting 14"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/mesmerist
         minimum: 13
@@ -359,7 +359,7 @@ cards:
     base: mesmerist-spellcasting
     name: "Mesmerist Spellcasting 15"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/mesmerist
         minimum: 14
@@ -377,7 +377,7 @@ cards:
     base: mesmerist-spellcasting
     name: "Mesmerist Spellcasting 16"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/mesmerist
         minimum: 15
@@ -398,7 +398,7 @@ cards:
     base: mesmerist-spellcasting
     name: "Mesmerist Spellcasting 17"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/mesmerist
         minimum: 16
@@ -419,7 +419,7 @@ cards:
     base: mesmerist-spellcasting
     name: "Mesmerist Spellcasting 18"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/mesmerist
         minimum: 17
@@ -437,7 +437,7 @@ cards:
     base: mesmerist-spellcasting
     name: "Mesmerist Spellcasting 19"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/mesmerist
         minimum: 18
@@ -455,7 +455,7 @@ cards:
     base: mesmerist-spellcasting
     name: "Mesmerist Spellcasting 20"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/mesmerist
         minimum: 19

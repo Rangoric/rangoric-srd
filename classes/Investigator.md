@@ -203,7 +203,7 @@ cards:
     base: investigator-spellcasting
     name: "Investigator Spellcasting 2"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/investigator
         minimum: 1
@@ -215,7 +215,7 @@ cards:
     base: investigator-spellcasting
     name: "Investigator Spellcasting 3"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/investigator
         minimum: 2
@@ -227,7 +227,7 @@ cards:
     base: investigator-spellcasting
     name: "Investigator Spellcasting 4"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/investigator
         minimum: 3
@@ -242,7 +242,7 @@ cards:
     base: investigator-spellcasting
     name: "Investigator Spellcasting 5"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/investigator
         minimum: 4
@@ -257,7 +257,7 @@ cards:
     base: investigator-spellcasting
     name: "Investigator Spellcasting 6"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/investigator
         minimum: 5
@@ -269,7 +269,7 @@ cards:
     base: investigator-spellcasting
     name: "Investigator Spellcasting 7"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/investigator
         minimum: 6
@@ -284,7 +284,7 @@ cards:
     base: investigator-spellcasting
     name: "Investigator Spellcasting 8"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/investigator
         minimum: 7
@@ -299,7 +299,7 @@ cards:
     base: investigator-spellcasting
     name: "Investigator Spellcasting 9"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/investigator
         minimum: 8
@@ -314,7 +314,7 @@ cards:
     base: investigator-spellcasting
     name: "Investigator Spellcasting 10"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/investigator
         minimum: 9
@@ -329,7 +329,7 @@ cards:
     base: investigator-spellcasting
     name: "Investigator Spellcasting 11"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/investigator
         minimum: 10
@@ -344,7 +344,7 @@ cards:
     base: investigator-spellcasting
     name: "Investigator Spellcasting 12"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/investigator
         minimum: 11
@@ -359,7 +359,7 @@ cards:
     base: investigator-spellcasting
     name: "Investigator Spellcasting 13"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/investigator
         minimum: 12
@@ -374,7 +374,7 @@ cards:
     base: investigator-spellcasting
     name: "Investigator Spellcasting 14"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/investigator
         minimum: 13
@@ -389,7 +389,7 @@ cards:
     base: investigator-spellcasting
     name: "Investigator Spellcasting 15"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/investigator
         minimum: 14
@@ -404,7 +404,7 @@ cards:
     base: investigator-spellcasting
     name: "Investigator Spellcasting 16"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/investigator
         minimum: 15
@@ -419,7 +419,7 @@ cards:
     base: investigator-spellcasting
     name: "Investigator Spellcasting 17"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/investigator
         minimum: 16
@@ -434,7 +434,7 @@ cards:
     base: investigator-spellcasting
     name: "Investigator Spellcasting 18"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/investigator
         minimum: 17
@@ -449,7 +449,7 @@ cards:
     base: investigator-spellcasting
     name: "Investigator Spellcasting 19"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/investigator
         minimum: 18
@@ -464,7 +464,7 @@ cards:
     base: investigator-spellcasting
     name: "Investigator Spellcasting 20"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/investigator
         minimum: 19

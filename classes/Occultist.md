@@ -156,7 +156,7 @@ cards:
     base: occultist-spellcasting
     name: "Occultist Spellcasting 2"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/occultist
         minimum: 1
@@ -168,7 +168,7 @@ cards:
     base: occultist-spellcasting
     name: "Occultist Spellcasting 3"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/occultist
         minimum: 2
@@ -180,7 +180,7 @@ cards:
     base: occultist-spellcasting
     name: "Occultist Spellcasting 4"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/occultist
         minimum: 3
@@ -195,7 +195,7 @@ cards:
     base: occultist-spellcasting
     name: "Occultist Spellcasting 5"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/occultist
         minimum: 4
@@ -210,7 +210,7 @@ cards:
     base: occultist-spellcasting
     name: "Occultist Spellcasting 6"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/occultist
         minimum: 5
@@ -222,7 +222,7 @@ cards:
     base: occultist-spellcasting
     name: "Occultist Spellcasting 7"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/occultist
         minimum: 6
@@ -237,7 +237,7 @@ cards:
     base: occultist-spellcasting
     name: "Occultist Spellcasting 8"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/occultist
         minimum: 7
@@ -252,7 +252,7 @@ cards:
     base: occultist-spellcasting
     name: "Occultist Spellcasting 9"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/occultist
         minimum: 8
@@ -267,7 +267,7 @@ cards:
     base: occultist-spellcasting
     name: "Occultist Spellcasting 10"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/occultist
         minimum: 9
@@ -282,7 +282,7 @@ cards:
     base: occultist-spellcasting
     name: "Occultist Spellcasting 11"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/occultist
         minimum: 10
@@ -297,7 +297,7 @@ cards:
     base: occultist-spellcasting
     name: "Occultist Spellcasting 12"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/occultist
         minimum: 11
@@ -312,7 +312,7 @@ cards:
     base: occultist-spellcasting
     name: "Occultist Spellcasting 13"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/occultist
         minimum: 12
@@ -327,7 +327,7 @@ cards:
     base: occultist-spellcasting
     name: "Occultist Spellcasting 14"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/occultist
         minimum: 13
@@ -342,7 +342,7 @@ cards:
     base: occultist-spellcasting
     name: "Occultist Spellcasting 15"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/occultist
         minimum: 14
@@ -357,7 +357,7 @@ cards:
     base: occultist-spellcasting
     name: "Occultist Spellcasting 16"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/occultist
         minimum: 15
@@ -372,7 +372,7 @@ cards:
     base: occultist-spellcasting
     name: "Occultist Spellcasting 17"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/occultist
         minimum: 16
@@ -387,7 +387,7 @@ cards:
     base: occultist-spellcasting
     name: "Occultist Spellcasting 18"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/occultist
         minimum: 17
@@ -402,7 +402,7 @@ cards:
     base: occultist-spellcasting
     name: "Occultist Spellcasting 19"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/occultist
         minimum: 18
@@ -417,7 +417,7 @@ cards:
     base: occultist-spellcasting
     name: "Occultist Spellcasting 20"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/occultist
         minimum: 19

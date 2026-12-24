@@ -133,7 +133,7 @@ cards:
     base: shaman-spellcasting
     name: "Shaman Spellcasting 2"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/shaman
         minimum: 1
@@ -148,7 +148,7 @@ cards:
     base: shaman-spellcasting
     name: "Shaman Spellcasting 3"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/shaman
         minimum: 2
@@ -163,7 +163,7 @@ cards:
     base: shaman-spellcasting
     name: "Shaman Spellcasting 4"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/shaman
         minimum: 3
@@ -178,7 +178,7 @@ cards:
     base: shaman-spellcasting
     name: "Shaman Spellcasting 5"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/shaman
         minimum: 4
@@ -193,7 +193,7 @@ cards:
     base: shaman-spellcasting
     name: "Shaman Spellcasting 6"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/shaman
         minimum: 5
@@ -208,7 +208,7 @@ cards:
     base: shaman-spellcasting
     name: "Shaman Spellcasting 7"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/shaman
         minimum: 6
@@ -226,7 +226,7 @@ cards:
     base: shaman-spellcasting
     name: "Shaman Spellcasting 8"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/shaman
         minimum: 7
@@ -241,7 +241,7 @@ cards:
     base: shaman-spellcasting
     name: "Shaman Spellcasting 9"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/shaman
         minimum: 8
@@ -259,7 +259,7 @@ cards:
     base: shaman-spellcasting
     name: "Shaman Spellcasting 10"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/shaman
         minimum: 9
@@ -274,7 +274,7 @@ cards:
     base: shaman-spellcasting
     name: "Shaman Spellcasting 11"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/shaman
         minimum: 10
@@ -292,7 +292,7 @@ cards:
     base: shaman-spellcasting
     name: "Shaman Spellcasting 12"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/shaman
         minimum: 11
@@ -307,7 +307,7 @@ cards:
     base: shaman-spellcasting
     name: "Shaman Spellcasting 13"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/shaman
         minimum: 12
@@ -325,7 +325,7 @@ cards:
     base: shaman-spellcasting
     name: "Shaman Spellcasting 14"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/shaman
         minimum: 13
@@ -340,7 +340,7 @@ cards:
     base: shaman-spellcasting
     name: "Shaman Spellcasting 15"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/shaman
         minimum: 14
@@ -358,7 +358,7 @@ cards:
     base: shaman-spellcasting
     name: "Shaman Spellcasting 16"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/shaman
         minimum: 15
@@ -373,7 +373,7 @@ cards:
     base: shaman-spellcasting
     name: "Shaman Spellcasting 17"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/shaman
         minimum: 16
@@ -391,7 +391,7 @@ cards:
     base: shaman-spellcasting
     name: "Shaman Spellcasting 18"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/shaman
         minimum: 17
@@ -406,7 +406,7 @@ cards:
     base: shaman-spellcasting
     name: "Shaman Spellcasting 19"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/shaman
         minimum: 18
@@ -421,7 +421,7 @@ cards:
     base: shaman-spellcasting
     name: "Shaman Spellcasting 20"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/shaman
         minimum: 19

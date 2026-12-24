@@ -176,7 +176,7 @@ cards:
     base: skald-spellcasting
     name: "Skald Spellcasting 2"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/skald
         minimum: 1
@@ -194,7 +194,7 @@ cards:
     base: skald-spellcasting
     name: "Skald Spellcasting 3"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/skald
         minimum: 2
@@ -212,7 +212,7 @@ cards:
     base: skald-spellcasting
     name: "Skald Spellcasting 4"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/skald
         minimum: 3
@@ -230,7 +230,7 @@ cards:
     base: skald-spellcasting
     name: "Skald Spellcasting 5"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/skald
         minimum: 4
@@ -248,7 +248,7 @@ cards:
     base: skald-spellcasting
     name: "Skald Spellcasting 6"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/skald
         minimum: 5
@@ -263,7 +263,7 @@ cards:
     base: skald-spellcasting
     name: "Skald Spellcasting 7"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/skald
         minimum: 6
@@ -284,7 +284,7 @@ cards:
     base: skald-spellcasting
     name: "Skald Spellcasting 8"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/skald
         minimum: 7
@@ -302,7 +302,7 @@ cards:
     base: skald-spellcasting
     name: "Skald Spellcasting 9"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/skald
         minimum: 8
@@ -320,7 +320,7 @@ cards:
     base: skald-spellcasting
     name: "Skald Spellcasting 10"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/skald
         minimum: 9
@@ -341,7 +341,7 @@ cards:
     base: skald-spellcasting
     name: "Skald Spellcasting 11"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/skald
         minimum: 10
@@ -362,7 +362,7 @@ cards:
     base: skald-spellcasting
     name: "Skald Spellcasting 12"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/skald
         minimum: 11
@@ -380,7 +380,7 @@ cards:
     base: skald-spellcasting
     name: "Skald Spellcasting 13"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/skald
         minimum: 12
@@ -401,7 +401,7 @@ cards:
     base: skald-spellcasting
     name: "Skald Spellcasting 14"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/skald
         minimum: 13
@@ -422,7 +422,7 @@ cards:
     base: skald-spellcasting
     name: "Skald Spellcasting 15"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/skald
         minimum: 14
@@ -440,7 +440,7 @@ cards:
     base: skald-spellcasting
     name: "Skald Spellcasting 16"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/skald
         minimum: 15
@@ -461,7 +461,7 @@ cards:
     base: skald-spellcasting
     name: "Skald Spellcasting 17"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/skald
         minimum: 16
@@ -482,7 +482,7 @@ cards:
     base: skald-spellcasting
     name: "Skald Spellcasting 18"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/skald
         minimum: 17
@@ -500,7 +500,7 @@ cards:
     base: skald-spellcasting
     name: "Skald Spellcasting 19"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/skald
         minimum: 18
@@ -518,7 +518,7 @@ cards:
     base: skald-spellcasting
     name: "Skald Spellcasting 20"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/skald
         minimum: 19

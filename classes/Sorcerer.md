@@ -121,7 +121,7 @@ cards:
     base: sorcerer-spellcasting
     name: "Sorcerer Spellcasting 2"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/sorcerer
         minimum: 1
@@ -136,7 +136,7 @@ cards:
     base: sorcerer-spellcasting
     name: "Sorcerer Spellcasting 3"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/sorcerer
         minimum: 2
@@ -151,7 +151,7 @@ cards:
     base: sorcerer-spellcasting
     name: "Sorcerer Spellcasting 4"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/sorcerer
         minimum: 3
@@ -175,7 +175,7 @@ cards:
     base: sorcerer-spellcasting
     name: "Sorcerer Spellcasting 5"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/sorcerer
         minimum: 4
@@ -193,7 +193,7 @@ cards:
     base: sorcerer-spellcasting
     name: "Sorcerer Spellcasting 6"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/sorcerer
         minimum: 5
@@ -217,7 +217,7 @@ cards:
     base: sorcerer-spellcasting
     name: "Sorcerer Spellcasting 7"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/sorcerer
         minimum: 6
@@ -241,7 +241,7 @@ cards:
     base: sorcerer-spellcasting
     name: "Sorcerer Spellcasting 8"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/sorcerer
         minimum: 7
@@ -265,7 +265,7 @@ cards:
     base: sorcerer-spellcasting
     name: "Sorcerer Spellcasting 9"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/sorcerer
         minimum: 8
@@ -289,7 +289,7 @@ cards:
     base: sorcerer-spellcasting
     name: "Sorcerer Spellcasting 10"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/sorcerer
         minimum: 9
@@ -313,7 +313,7 @@ cards:
     base: sorcerer-spellcasting
     name: "Sorcerer Spellcasting 11"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/sorcerer
         minimum: 10
@@ -340,7 +340,7 @@ cards:
     base: sorcerer-spellcasting
     name: "Sorcerer Spellcasting 12"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/sorcerer
         minimum: 11
@@ -361,7 +361,7 @@ cards:
     base: sorcerer-spellcasting
     name: "Sorcerer Spellcasting 13"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/sorcerer
         minimum: 12
@@ -385,7 +385,7 @@ cards:
     base: sorcerer-spellcasting
     name: "Sorcerer Spellcasting 14"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/sorcerer
         minimum: 13
@@ -406,7 +406,7 @@ cards:
     base: sorcerer-spellcasting
     name: "Sorcerer Spellcasting 15"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/sorcerer
         minimum: 14
@@ -430,7 +430,7 @@ cards:
     base: sorcerer-spellcasting
     name: "Sorcerer Spellcasting 16"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/sorcerer
         minimum: 15
@@ -451,7 +451,7 @@ cards:
     base: sorcerer-spellcasting
     name: "Sorcerer Spellcasting 17"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/sorcerer
         minimum: 16
@@ -472,7 +472,7 @@ cards:
     base: sorcerer-spellcasting
     name: "Sorcerer Spellcasting 18"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/sorcerer
         minimum: 17
@@ -493,7 +493,7 @@ cards:
     base: sorcerer-spellcasting
     name: "Sorcerer Spellcasting 19"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/sorcerer
         minimum: 18
@@ -514,7 +514,7 @@ cards:
     base: sorcerer-spellcasting
     name: "Sorcerer Spellcasting 20"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/sorcerer
         minimum: 19

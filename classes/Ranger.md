@@ -90,42 +90,51 @@ cards:
           class: spellcasting/ranger
           ability-for: spellcasting-ability-for/ranger
           spell-level: $spell-level
-  - id: ranger-spellcasting-4 # 3 levels, not 4, counting ranger levels and the levels a paragon added to the ranger before it had a row (its placeholder): only a level that adds a level of an existing class holds it before Ranger 4, whose own Spellcasting deck is the first
+  - id: ranger-spellcasting-1 # rows 1 to 3 give no spells and no caster level, so they aren't built on the Spellcasting card
+    name: "Ranger Spellcasting 1"
+    tags: [spellcasting, spellcasting/ranger, unique]
+    prerequisites:
+      - query: query-class-levels
+        query-params:
+          class: class-level/ranger
+        minimum: 1
+  - id: ranger-spellcasting-2
+    name: "Ranger Spellcasting 2"
+    tags: [spellcasting, spellcasting/ranger, unique]
+    prerequisites:
+      - query: query-spellcasting-level
+        query-params:
+          class: spellcasting/ranger
+        minimum: 1
+  - id: ranger-spellcasting-3
+    name: "Ranger Spellcasting 3"
+    tags: [spellcasting, spellcasting/ranger, unique]
+    prerequisites:
+      - query: query-spellcasting-level
+        query-params:
+          class: spellcasting/ranger
+        minimum: 2
+  - id: ranger-spellcasting-4
     base: ranger-spellcasting
     name: "Ranger Spellcasting 4"
     decks: [ranger-spell-levels]
     prerequisites:
-      - query: query-ranger-spellcasting-levels
+      - query: query-spellcasting-level
+        query-params:
+          class: spellcasting/ranger
         minimum: 3
     effects:
       - on: Ranger Highest Spell Level
         type: base
         magnitude: 1
-  - id: ranger-spellcasting-placeholder # a level a paragon added to the ranger while it had too few levels for its first row: no spells and no caster level, sharing the row's room; swapped for a row once one fits
-    name: "Ranger Spellcasting (No Spells Yet)"
-    tags: [spellcasting]
-    prerequisites:
-      - query: query-class-levels # a class he had before adding the level
-        query-params:
-          class: class-level/ranger
-        minimum: 1
-        as-of: levels
-      - query: query-ranger-spellcasting-levels # only while the first row couldn't take its place
-        maximum: 2
-  - id: query-ranger-spellcasting-levels
-    name: "Ranger Levels for Spellcasting"
-    tags: [query]
-    steps:
-      - count-cards-by-tags: [class-level/ranger]
-      - count-cards-by-template: ranger-spellcasting-placeholder
   - id: ranger-spellcasting-5
     base: ranger-spellcasting
     name: "Ranger Spellcasting 5"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/ranger
-        minimum: 1
+        minimum: 4
     effects:
       - on: Ranger Spells per Day (1st)
         type: base
@@ -134,18 +143,18 @@ cards:
     base: ranger-spellcasting
     name: "Ranger Spellcasting 6"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/ranger
-        minimum: 2
+        minimum: 5
   - id: ranger-spellcasting-7
     base: ranger-spellcasting
     name: "Ranger Spellcasting 7"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/ranger
-        minimum: 3
+        minimum: 6
     effects:
       - on: Ranger Highest Spell Level
         type: base
@@ -154,10 +163,10 @@ cards:
     base: ranger-spellcasting
     name: "Ranger Spellcasting 8"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/ranger
-        minimum: 4
+        minimum: 7
     effects:
       - on: Ranger Spells per Day (2nd)
         type: base
@@ -166,10 +175,10 @@ cards:
     base: ranger-spellcasting
     name: "Ranger Spellcasting 9"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/ranger
-        minimum: 5
+        minimum: 8
     effects:
       - on: Ranger Spells per Day (1st)
         type: base
@@ -178,10 +187,10 @@ cards:
     base: ranger-spellcasting
     name: "Ranger Spellcasting 10"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/ranger
-        minimum: 6
+        minimum: 9
     effects:
       - on: Ranger Highest Spell Level
         type: base
@@ -190,10 +199,10 @@ cards:
     base: ranger-spellcasting
     name: "Ranger Spellcasting 11"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/ranger
-        minimum: 7
+        minimum: 10
     effects:
       - on: Ranger Spells per Day (3rd)
         type: base
@@ -202,10 +211,10 @@ cards:
     base: ranger-spellcasting
     name: "Ranger Spellcasting 12"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/ranger
-        minimum: 8
+        minimum: 11
     effects:
       - on: Ranger Spells per Day (2nd)
         type: base
@@ -214,10 +223,10 @@ cards:
     base: ranger-spellcasting
     name: "Ranger Spellcasting 13"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/ranger
-        minimum: 9
+        minimum: 12
     effects:
       - on: Ranger Highest Spell Level
         type: base
@@ -229,10 +238,10 @@ cards:
     base: ranger-spellcasting
     name: "Ranger Spellcasting 14"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/ranger
-        minimum: 10
+        minimum: 13
     effects:
       - on: Ranger Spells per Day (4th)
         type: base
@@ -241,10 +250,10 @@ cards:
     base: ranger-spellcasting
     name: "Ranger Spellcasting 15"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/ranger
-        minimum: 11
+        minimum: 14
     effects:
       - on: Ranger Spells per Day (3rd)
         type: base
@@ -253,10 +262,10 @@ cards:
     base: ranger-spellcasting
     name: "Ranger Spellcasting 16"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/ranger
-        minimum: 12
+        minimum: 15
     effects:
       - on: Ranger Spells per Day (2nd)
         type: base
@@ -265,10 +274,10 @@ cards:
     base: ranger-spellcasting
     name: "Ranger Spellcasting 17"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/ranger
-        minimum: 13
+        minimum: 16
     effects:
       - on: Ranger Spells per Day (1st)
         type: base
@@ -277,10 +286,10 @@ cards:
     base: ranger-spellcasting
     name: "Ranger Spellcasting 18"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/ranger
-        minimum: 14
+        minimum: 17
     effects:
       - on: Ranger Spells per Day (4th)
         type: base
@@ -289,10 +298,10 @@ cards:
     base: ranger-spellcasting
     name: "Ranger Spellcasting 19"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/ranger
-        minimum: 15
+        minimum: 18
     effects:
       - on: Ranger Spells per Day (3rd)
         type: base
@@ -301,10 +310,10 @@ cards:
     base: ranger-spellcasting
     name: "Ranger Spellcasting 20"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/ranger
-        minimum: 16
+        minimum: 19
     effects:
       - on: Ranger Spells per Day (2nd)
         type: base
@@ -315,7 +324,7 @@ cards:
   - id: ranger-level-0
     name: "Ranger"
     tags: [class-level, class-level/ranger, level-slot, abstract, unique]
-    decks: [ranger-features]
+    decks: [ranger-features, ranger-spellcasting-level]
   - id: ranger-level-1
     base: ranger-level-0
     name: "Ranger 1"
@@ -391,7 +400,6 @@ cards:
         maximum: 3
         as-of: levels
     decks:
-      - ranger-spellcasting-level
       - id: ranger-features
         cards: [ranger-hunters-bond]
   - id: ranger-level-5
@@ -409,7 +417,6 @@ cards:
         maximum: 4
         as-of: levels
     decks:
-      - ranger-spellcasting-level
       - ranger-favored-enemy
       - ranger-favored-enemy-bonus
   - id: ranger-level-6
@@ -426,8 +433,6 @@ cards:
           class: class-level/ranger
         maximum: 5
         as-of: levels
-    decks:
-      - ranger-spellcasting-level
   - id: ranger-level-7
     base: ranger-level-0
     name: "Ranger 7"
@@ -443,7 +448,6 @@ cards:
         maximum: 6
         as-of: levels
     decks:
-      - ranger-spellcasting-level
       - id: ranger-features
         cards: [ranger-woodland-stride]
   - id: ranger-level-8
@@ -461,7 +465,6 @@ cards:
         maximum: 7
         as-of: levels
     decks:
-      - ranger-spellcasting-level
       - ranger-favored-terrain
       - ranger-favored-terrain-bonus
       - id: ranger-features
@@ -481,7 +484,6 @@ cards:
         maximum: 8
         as-of: levels
     decks:
-      - ranger-spellcasting-level
       - id: ranger-features
         cards: [ranger-evasion]
   - id: ranger-level-10
@@ -499,7 +501,6 @@ cards:
         maximum: 9
         as-of: levels
     decks:
-      - ranger-spellcasting-level
       - ranger-favored-enemy
       - ranger-favored-enemy-bonus
   - id: ranger-level-11
@@ -517,7 +518,6 @@ cards:
         maximum: 10
         as-of: levels
     decks:
-      - ranger-spellcasting-level
       - id: ranger-features
         cards: [ranger-quarry]
   - id: ranger-level-12
@@ -535,7 +535,6 @@ cards:
         maximum: 11
         as-of: levels
     decks:
-      - ranger-spellcasting-level
       - id: ranger-features
         cards: [ranger-camouflage]
   - id: ranger-level-13
@@ -553,7 +552,6 @@ cards:
         maximum: 12
         as-of: levels
     decks:
-      - ranger-spellcasting-level
       - ranger-favored-terrain
       - ranger-favored-terrain-bonus
   - id: ranger-level-14
@@ -570,8 +568,6 @@ cards:
           class: class-level/ranger
         maximum: 13
         as-of: levels
-    decks:
-      - ranger-spellcasting-level
   - id: ranger-level-15
     base: ranger-level-0
     name: "Ranger 15"
@@ -587,7 +583,6 @@ cards:
         maximum: 14
         as-of: levels
     decks:
-      - ranger-spellcasting-level
       - ranger-favored-enemy
       - ranger-favored-enemy-bonus
   - id: ranger-level-16
@@ -605,7 +600,6 @@ cards:
         maximum: 15
         as-of: levels
     decks:
-      - ranger-spellcasting-level
       - id: ranger-features
         cards: [ranger-improved-evasion]
   - id: ranger-level-17
@@ -623,7 +617,6 @@ cards:
         maximum: 16
         as-of: levels
     decks:
-      - ranger-spellcasting-level
       - id: ranger-features
         cards: [ranger-hide-in-plain-sight]
   - id: ranger-level-18
@@ -641,7 +634,6 @@ cards:
         maximum: 17
         as-of: levels
     decks:
-      - ranger-spellcasting-level
       - ranger-favored-terrain
       - ranger-favored-terrain-bonus
   - id: ranger-level-19
@@ -659,7 +651,6 @@ cards:
         maximum: 18
         as-of: levels
     decks:
-      - ranger-spellcasting-level
       - id: ranger-features
         cards: [ranger-improved-quarry]
   - id: ranger-level-20
@@ -677,7 +668,6 @@ cards:
         maximum: 19
         as-of: levels
     decks:
-      - ranger-spellcasting-level
       - ranger-favored-enemy
       - ranger-favored-enemy-bonus
       - id: ranger-features

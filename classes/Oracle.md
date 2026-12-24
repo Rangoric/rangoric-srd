@@ -142,7 +142,7 @@ cards:
     base: oracle-spellcasting
     name: "Oracle Spellcasting 2"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/oracle
         minimum: 1
@@ -157,7 +157,7 @@ cards:
     base: oracle-spellcasting
     name: "Oracle Spellcasting 3"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/oracle
         minimum: 2
@@ -172,7 +172,7 @@ cards:
     base: oracle-spellcasting
     name: "Oracle Spellcasting 4"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/oracle
         minimum: 3
@@ -196,7 +196,7 @@ cards:
     base: oracle-spellcasting
     name: "Oracle Spellcasting 5"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/oracle
         minimum: 4
@@ -214,7 +214,7 @@ cards:
     base: oracle-spellcasting
     name: "Oracle Spellcasting 6"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/oracle
         minimum: 5
@@ -238,7 +238,7 @@ cards:
     base: oracle-spellcasting
     name: "Oracle Spellcasting 7"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/oracle
         minimum: 6
@@ -262,7 +262,7 @@ cards:
     base: oracle-spellcasting
     name: "Oracle Spellcasting 8"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/oracle
         minimum: 7
@@ -286,7 +286,7 @@ cards:
     base: oracle-spellcasting
     name: "Oracle Spellcasting 9"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/oracle
         minimum: 8
@@ -310,7 +310,7 @@ cards:
     base: oracle-spellcasting
     name: "Oracle Spellcasting 10"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/oracle
         minimum: 9
@@ -334,7 +334,7 @@ cards:
     base: oracle-spellcasting
     name: "Oracle Spellcasting 11"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/oracle
         minimum: 10
@@ -361,7 +361,7 @@ cards:
     base: oracle-spellcasting
     name: "Oracle Spellcasting 12"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/oracle
         minimum: 11
@@ -382,7 +382,7 @@ cards:
     base: oracle-spellcasting
     name: "Oracle Spellcasting 13"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/oracle
         minimum: 12
@@ -406,7 +406,7 @@ cards:
     base: oracle-spellcasting
     name: "Oracle Spellcasting 14"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/oracle
         minimum: 13
@@ -427,7 +427,7 @@ cards:
     base: oracle-spellcasting
     name: "Oracle Spellcasting 15"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/oracle
         minimum: 14
@@ -451,7 +451,7 @@ cards:
     base: oracle-spellcasting
     name: "Oracle Spellcasting 16"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/oracle
         minimum: 15
@@ -472,7 +472,7 @@ cards:
     base: oracle-spellcasting
     name: "Oracle Spellcasting 17"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/oracle
         minimum: 16
@@ -493,7 +493,7 @@ cards:
     base: oracle-spellcasting
     name: "Oracle Spellcasting 18"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/oracle
         minimum: 17
@@ -514,7 +514,7 @@ cards:
     base: oracle-spellcasting
     name: "Oracle Spellcasting 19"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/oracle
         minimum: 18
@@ -535,7 +535,7 @@ cards:
     base: oracle-spellcasting
     name: "Oracle Spellcasting 20"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/oracle
         minimum: 19

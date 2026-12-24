@@ -60,7 +60,7 @@ cards:
     decks:
       - id: half-elf-paragon-features
         cards: [half-elf-paragon-persuasion]
-      - id: half-elf-paragon-spellcasting-level # one row of a class she cast in before this level: the first row any class, the others the classes she had a level in as of it; or a class's placeholder, for a level it has no row for yet
+      - id: half-elf-paragon-spellcasting-level # one row of a class she cast in before this level: the first row any class, the others the classes she had a level in as of it
         name: "Spellcasting"
         capacity:
           - tag: spellcasting

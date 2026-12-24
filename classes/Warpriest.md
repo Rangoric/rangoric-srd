@@ -113,7 +113,7 @@ cards:
     base: warpriest-spellcasting
     name: "Warpriest Spellcasting 2"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/warpriest
         minimum: 1
@@ -128,7 +128,7 @@ cards:
     base: warpriest-spellcasting
     name: "Warpriest Spellcasting 3"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/warpriest
         minimum: 2
@@ -140,7 +140,7 @@ cards:
     base: warpriest-spellcasting
     name: "Warpriest Spellcasting 4"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/warpriest
         minimum: 3
@@ -155,7 +155,7 @@ cards:
     base: warpriest-spellcasting
     name: "Warpriest Spellcasting 5"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/warpriest
         minimum: 4
@@ -170,7 +170,7 @@ cards:
     base: warpriest-spellcasting
     name: "Warpriest Spellcasting 6"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/warpriest
         minimum: 5
@@ -185,7 +185,7 @@ cards:
     base: warpriest-spellcasting
     name: "Warpriest Spellcasting 7"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/warpriest
         minimum: 6
@@ -200,7 +200,7 @@ cards:
     base: warpriest-spellcasting
     name: "Warpriest Spellcasting 8"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/warpriest
         minimum: 7
@@ -215,7 +215,7 @@ cards:
     base: warpriest-spellcasting
     name: "Warpriest Spellcasting 9"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/warpriest
         minimum: 8
@@ -230,7 +230,7 @@ cards:
     base: warpriest-spellcasting
     name: "Warpriest Spellcasting 10"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/warpriest
         minimum: 9
@@ -245,7 +245,7 @@ cards:
     base: warpriest-spellcasting
     name: "Warpriest Spellcasting 11"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/warpriest
         minimum: 10
@@ -260,7 +260,7 @@ cards:
     base: warpriest-spellcasting
     name: "Warpriest Spellcasting 12"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/warpriest
         minimum: 11
@@ -275,7 +275,7 @@ cards:
     base: warpriest-spellcasting
     name: "Warpriest Spellcasting 13"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/warpriest
         minimum: 12
@@ -290,7 +290,7 @@ cards:
     base: warpriest-spellcasting
     name: "Warpriest Spellcasting 14"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/warpriest
         minimum: 13
@@ -305,7 +305,7 @@ cards:
     base: warpriest-spellcasting
     name: "Warpriest Spellcasting 15"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/warpriest
         minimum: 14
@@ -320,7 +320,7 @@ cards:
     base: warpriest-spellcasting
     name: "Warpriest Spellcasting 16"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/warpriest
         minimum: 15
@@ -335,7 +335,7 @@ cards:
     base: warpriest-spellcasting
     name: "Warpriest Spellcasting 17"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/warpriest
         minimum: 16
@@ -350,7 +350,7 @@ cards:
     base: warpriest-spellcasting
     name: "Warpriest Spellcasting 18"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/warpriest
         minimum: 17
@@ -365,7 +365,7 @@ cards:
     base: warpriest-spellcasting
     name: "Warpriest Spellcasting 19"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/warpriest
         minimum: 18
@@ -380,7 +380,7 @@ cards:
     base: warpriest-spellcasting
     name: "Warpriest Spellcasting 20"
     prerequisites:
-      - query: query-class-levels
+      - query: query-spellcasting-level
         query-params:
           class: spellcasting/warpriest
         minimum: 19
