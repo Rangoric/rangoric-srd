@@ -69,6 +69,85 @@ cards:
           ignored: Acrobatics Armor Check Penalty Ignored
       - add-query: query-negative-level-penalty
       - add-query: query-condition-penalty
+  - id: query-skill-acrobatics-tumble # a check to tumble: Acrobatics, less 2 for each different foe already avoided this turn (Tumbled Past a Foe)
+    name: "Acrobatics to tumble"
+    tags: [query]
+    steps:
+      - add-value: [Acrobatics, Acrobatics to tumble]
+        best-of: [competence, enhancement, insight, skill-focus, trait, blinded]
+        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+      - add-query: query-dexterity-modifier
+      - add-query: query-skill-acrobatics-class-bonus
+      - add-query: query-skill-armor-check-penalty
+        query-params:
+          ignored: Acrobatics Armor Check Penalty Ignored
+      - add-query: query-negative-level-penalty
+      - add-query: query-condition-penalty
+  - id: query-tumble-through-dc # asked of the foe: "Opponent's CMD + 5", less 2 for a foe the tumbler has already avoided (Avoided by Tumbling), who isn't an additional opponent
+    name: "Tumble Through DC"
+    tags: [query]
+    steps:
+      - add-query: query-cmd
+      - add: 5
+      - add-value: Tumble DC
+        sum-of: [penalty]
+  - id: query-tumble-cost # feet of movement each foot through the foe's space takes with an action tagged tumble-cost: 2, "at one-half speed"; the rest of the move costs what it normally does
+    name: "Tumbling Cost"
+    tags: [query]
+    steps:
+      - add: 2
+  - id: action-tumble-through
+    name: "Tumble Through"
+    tags: [action, through-target, tumble-cost, provokes-on-miss]
+    # Part of a move, so it has no action type of its own: the game offers it when a move's path meets a foe, one check
+    # for each foe. A hit takes him through the foe's space, each foot there costing query-tumble-cost feet of the move
+    # (tumble-cost); a miss ends the move before that space, and the foe gets an attack of opportunity (provokes-on-miss).
+    target: other # a foe, never himself
+    actor-prerequisites:
+      - query: query-slowed # not while armor or a load slows him
+        maximum: 0
+      - query: query-overloaded
+        maximum: 0
+      - query: query-card-by-id # tumbling while prone is a full action of its own
+        query-params:
+          id: prone
+        maximum: 0
+    do:
+      - id: tumble
+        attack-defense: query-tumble-through-dc
+        attack-query: query-skill-acrobatics-tumble
+    apply:
+      - add-card: avoided-by-tumbling
+        deck: penalties
+        on-hit: tumble
+    recoil:
+      - add-card: tumbled-past
+        deck: penalties
+        on-added: avoided-by-tumbling # a foe who already holds one adds nothing: only "each additional opponent" counts
+  - id: tumbled-past # on the tumbler, one for each different foe avoided: "The DC increases by 2 for each additional opponent avoided in 1 round"
+    name: "Tumbled Past a Foe"
+    tags: [penalty]
+    on: Acrobatics to tumble # the DC's +2, taken off the check
+    type: penalty
+    magnitude: -2
+    scalars:
+      - id: duration-remaining
+        start: 0 # until the end of his turn
+    ends-at: turn-end
+    each-round:
+      - count-down: duration-remaining
+  - id: avoided-by-tumbling # on the foe avoided, until the end of the tumbler's turn: tumbling by it again adds nothing to the DC
+    name: "Avoided by Tumbling"
+    tags: [penalty, unique]
+    on: Tumble DC # gives back the 2 its own Tumbled Past a Foe takes off the check
+    type: penalty
+    magnitude: -2
+    scalars:
+      - id: duration-remaining
+        start: 0
+    ends-at: turn-end
+    each-round:
+      - count-down: duration-remaining
   - id: query-skill-acrobatics-fly
     name: "Acrobatics to fly"
     tags: [query]

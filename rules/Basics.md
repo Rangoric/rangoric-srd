@@ -54,7 +54,7 @@ cards:
             value: unlimited
           - tag: attack-form
             value: unlimited
-        cards: [action-attack, attack-form-nonlethal, attack-form-lethal, action-drop-prone, action-overrun, action-move, action-five-foot-step, action-run, action-move-5-feet, action-withdraw, action-restricted-withdraw, action-attack-of-opportunity, action-full-attack-second, action-full-attack-third, action-full-attack-fourth, attack-form-fight-defensively, action-stabilize, attack-form-two-weapon, attack-form-light-off-hand, attack-form-double-as-one, action-off-hand-attack, attack-form-weapons-and-natural]
+        cards: [action-attack, attack-form-nonlethal, attack-form-lethal, action-drop-prone, action-overrun, action-tumble-through, action-move, action-five-foot-step, action-run, action-move-5-feet, action-withdraw, action-restricted-withdraw, action-attack-of-opportunity, action-full-attack-second, action-full-attack-third, action-full-attack-fourth, attack-form-fight-defensively, action-stabilize, attack-form-two-weapon, attack-form-light-off-hand, attack-form-double-as-one, action-off-hand-attack, attack-form-weapons-and-natural]
       - id: natural-weapons
         name: "Natural Weapons"
         capacity:
