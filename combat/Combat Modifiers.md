@@ -3,6 +3,106 @@ srd-type: "overview"
 section: "Combat"
 status: draft
 pi-review: scanned 2026-10-15
+cards:
+  - id: action-coup-de-grace # a full-round action against a helpless foe: an automatic critical hit, then his Fortitude or his life
+    base: action-attack-steps
+    name: "Coup de Grace"
+    tags: [provokes]
+    action-type: full
+    target: other
+    target-prerequisites:
+      - query: query-open-to-coup-de-grace
+        minimum: 1
+    effects:
+      - on: Attack Barred # a thrown weapon, a firearm, a sling: only a melee weapon, a bow or a crossbow delivers one
+        type: base
+        magnitude: 1
+        for: self
+        for-query: query-weapon-no-coup-de-grace
+    do:
+      - id: hit
+        attack: equipped
+        automatic-critical: true # "you automatically hit and score a critical hit"
+        ranged-within: 5 # a bow or crossbow, "provided you are adjacent to the target"
+        threat-query: query-weapon-threat
+        multiplier-query: query-weapon-multiplier
+        hands-query: query-weapon-hands
+        nonlethal-query: query-weapon-nonlethal
+      - id: death # "if the defender survives the damage", at the damage dealt
+        attack-defense: query-fortitude
+        damage-of: hit
+        attack-query: query-coup-de-grace-bonus
+    apply: # what the Attack's hit does, then the death
+      - damage: hit
+      - add-card: pilum-in-shield # a pilum that hits a shield-using foe lodges in its shield: no shield AC until pried out
+        deck: penalties
+        on-hit: hit
+        prerequisites:
+          - query: query-weapon-lodges-in-shield
+            about: hit
+            minimum: 1
+          - query: query-shield # asked of the target: it has a shield bonus to lose
+            minimum: 1
+      - add-card: pilam-in-shield # a pilam's critical hit, melee or thrown, imbeds it in a shield-using foe's shield: no shield AC until pulled out
+        deck: penalties
+        on-hit: hit
+        when: critical
+        prerequisites:
+          - query: query-weapon-lodges-in-shield-on-critical
+            about: hit
+            minimum: 1
+          - query: query-shield # asked of the target: it has a shield bonus to lose
+            minimum: 1
+      - add-card: stumbling-bash-penalty # Stumbling Bash: a creature the shield bash hit takes -2 to AC for a round
+        deck: penalties
+        on-hit: hit
+        prerequisites:
+          - query: query-weapon-shield-bash
+            about: hit
+            minimum: 1
+          - query: query-card-by-id # asked about the attack, so of the basher, not the target
+            query-params:
+              id: stumbling-bash
+            about: hit
+            minimum: 1
+      - add-card: entangled # a net, lasso, snag net or dueling cloak that hits entangles its target, with its escape numbers
+        deck: penalties
+        on-hit: hit
+        scalars:
+          escape-dc: query-weapon-entangle-escape-dc
+          burst-dc: query-weapon-entangle-burst-dc
+          hit-points: query-weapon-entangle-hit-points
+        prerequisites:
+          - query: query-weapon-entangles
+            about: hit
+            minimum: 1
+      - kill: death
+  - id: query-open-to-coup-de-grace # 1 for a target a coup de grace can be delivered to: helpless, and not immune to critical hits
+    name: "Open to a Coup de Grace"
+    tags: [query]
+    steps:
+      - subtract-value: Critical Hit Immunity
+        best-of: [base]
+      - at-least: -1
+      - add-query: query-is-helpless
+      - at-least: 0
+  - id: query-weapon-no-coup-de-grace # 1 for an attack that can't deliver one: neither melee nor made with a bow or crossbow
+    name: "Can't Deliver a Coup de Grace"
+    tags: [query]
+    steps:
+      - count-subject-tags: melee
+      - count-subject-tags: weapon-group/bows
+      - count-subject-tags: weapon-group/crossbows
+      - at-most: 1
+      - multiply: -1
+      - add: 1
+  - id: query-coup-de-grace-bonus # added to the damage dealt for the Fortitude attack alone: 4 for a deadly weapon (equipment/Equipment Weapons)
+    name: "Coup de Grace Bonus"
+    tags: [query]
+    steps:
+      - count-subject-tags: deadly
+      - at-most: 1
+      - multiply: 4
 ---
 
 ## Combat
