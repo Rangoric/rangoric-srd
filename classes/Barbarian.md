@@ -515,6 +515,7 @@ cards:
         sum-of: [ancestry, untyped, penalty]
       - divide: 2
       - subtract: 5
+      - multiply-query: query-has-constitution # monsters/Monster Types, Sybtypes, and Special Abilities
   - id: rage-state-base
     name: "Raging"
     tags: [buff, rage-state, unique, abstract]

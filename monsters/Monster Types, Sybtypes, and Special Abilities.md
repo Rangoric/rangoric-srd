@@ -13,6 +13,15 @@ cards:
       - multiply: -1
       - add: 1
       - at-least: 0
+  - id: query-has-constitution # 0 for a creature with no Constitution score (^nonabilities): an undead or a construct, by its creature-type tag
+    name: "Has a Constitution Score"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: creature-type/undead
+      - count-cards-by-tags: creature-type/construct
+      - multiply: -1
+      - add: 1
+      - at-least: 0
   - id: natural-weapon # what every natural weapon shares (^natural-weapons): made for its wielder, always light; each kind writes its own `Proficient`
     name: "Natural Weapon"
     tags: [abstract, weapon, melee, light-weapon, natural-weapon, weapon-group/natural]
