@@ -393,7 +393,7 @@ cards:
       - at-least: 5
   - id: action-stand-up
     name: "Stand Up"
-    tags: [action, provokes] # "requires a move action and provokes attacks of opportunity"
+    tags: [action, provokes, stands-up] # "requires a move action and provokes attacks of opportunity"
     action-type: move
     recoil:
       - remove-card: prone

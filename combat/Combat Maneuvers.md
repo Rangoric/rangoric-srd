@@ -134,8 +134,9 @@ cards:
     base: action-combat-maneuver
     name: "Overrun"
     tags: [combat-maneuver/overrun, through-target]
-    # Taken during a move, against a foe in its path: the move, the path, asking the foe whether it avoids him
-    # (query-overrun-avoidable) and where a failed overrun stops are the game's (Card Frontmatter, Actions).
+    # Taken during a move, against a foe in its path: the move, the path, asking the foe whether it avoids him and
+    # where a failed overrun stops are the game's (Card Frontmatter, Actions).
+    avoidable-query: query-overrun-avoidable
     actor-prerequisites:
       - query: query-overrun-crawl-too-short # prone, he moves only by crawling
         maximum: 0
@@ -161,7 +162,7 @@ cards:
         query-params:
           id: prone
       - at-most: 1
-  - id: query-overrun-avoidable # 1 while the target of this character's overrun may choose to avoid him, 0 with Improved Overrun; the game asks it before the overrun
+  - id: query-overrun-avoidable # 1 while the target of this character's overrun may choose to avoid him, 0 with Improved Overrun; asked about the overrun, before it is taken
     name: "Overrun Can Be Avoided"
     tags: [query]
     steps:
