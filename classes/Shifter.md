@@ -547,11 +547,11 @@ cards:
       - at-most: 1
       - multiply: -1
       - add: 1
-  - id: query-defensive-instinct-conscious # 1 conscious and alive, else 0: every part's (immobilized, helpless: #916)
+  - id: query-defensive-instinct-conscious # 1 while alive and not helpless (paralyzed too, not only unconscious), else 0: every part's (immobilized: #916)
     name: "Defensive Instinct Conscious"
     tags: [query]
     steps:
-      - add-query: query-is-unconscious
+      - add-query: query-is-helpless
       - add-query: query-is-dead
       - at-most: 1
       - multiply: -1

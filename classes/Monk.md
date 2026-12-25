@@ -531,6 +531,7 @@ cards:
       - add-value: Monk AC Bonus
         sum-of: [untyped]
       - multiply-query: query-monk-unhindered
+      - multiply-query: query-not-helpless
   - id: query-monk-fast-movement # max(fast movement if unhindered, Speed's enhancement) − Speed's enhancement
     name: "Monk Fast Movement"
     tags: [query]
