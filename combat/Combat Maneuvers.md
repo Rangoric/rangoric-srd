@@ -118,6 +118,7 @@ cards:
       - subtract-query: query-cmd-lost-dexterity-and-dodge
       - add-query: query-negative-level-penalty
       - subtract-query: query-maneuver-stunned
+      - subtract-query: query-helpless-against-melee
   - id: action-combat-maneuver # what every combat maneuver made without a weapon does: its check against the target's CMD; each one adds its own tag, target and results
     name: "Combat Maneuver"
     tags: [action, abstract, combat-maneuver]

@@ -59,6 +59,7 @@ cards:
       - add-query: query-monk-ac-bonus
       - add-query: query-defensive-instinct
       - add-query: query-defensive-instinct-nonmetal-ac
+      - subtract-query: query-helpless-against-melee
       - subtract-query: query-ac-lost-dexterity-and-dodge
   - id: query-ac-touch
     name: "Touch AC"
@@ -73,6 +74,7 @@ cards:
       - add-query: query-monk-ac-bonus
       - add-query: query-defensive-instinct
       - add-query: query-defensive-instinct-nonmetal-ac
+      - subtract-query: query-helpless-against-melee
       - subtract-query: query-ac-lost-dexterity-and-dodge
   - id: query-ac-flat-footed
     name: "Flat-footed AC"
@@ -88,7 +90,8 @@ cards:
       - add-query: query-monk-ac-bonus
       - add-query: query-defensive-instinct
       - add-query: query-defensive-instinct-nonmetal-ac
-  - id: query-loses-dexterity-bonus # 1 while the character can't use his Dexterity bonus to AC: a loses-dexterity-bonus card, flat-footed without uncanny dodge, overloaded, or running without Run
+      - subtract-query: query-helpless-against-melee
+  - id: query-loses-dexterity-bonus # 1 while the character can't use his Dexterity bonus to AC: a loses-dexterity-bonus card, flat-footed without uncanny dodge, overloaded, running without Run, or helpless
     name: "Loses Dexterity Bonus"
     tags: [query]
     steps:
@@ -96,6 +99,7 @@ cards:
       - add-query: query-flat-footed-loses-dexterity-bonus
       - add-query: query-overloaded
       - add-query: query-running-loses-dexterity-bonus
+      - add-query: query-is-helpless
       - at-most: 1
   - id: query-ac-lost-dexterity-and-dodge # what losing the Dexterity bonus takes off AC: the bonus as AC's caps leave it, and every dodge bonus
     name: "Lost Dexterity Bonus and Dodge"
