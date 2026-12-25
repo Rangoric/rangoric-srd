@@ -24,6 +24,14 @@ cards:
             value: query-sorcerer-bloodline-feats
   - id: psychic-bloodline-arcana
     name: "Psychic Bloodline Arcana"
+    tags: [sorcerer-spell-type/gained, spell-type/psychic]
+    decks:
+      - id: psychic-bloodline-arcana-lost-type
+        name: "Instead Of"
+        cards: [psychic-bloodline-arcana-not-arcane]
+  - id: psychic-bloodline-arcana-not-arcane
+    name: "Not Arcane"
+    tags: [sorcerer-spell-type/lost, spell-type/arcane]
   - id: psychic-bloodline-psychic-strike
     name: "Psychic Strike"
     tags: [sorcerer-bloodline-power/1]
