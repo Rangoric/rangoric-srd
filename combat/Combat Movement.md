@@ -51,6 +51,12 @@ cards:
       - add-query: query-is-helpless
       - add-query: query-is-dead
       - at-most: 1
+  - id: query-space-cost # feet of movement each foot of a path inside this character's space takes: 2 while it is paralyzed and not dead, friend or foe and at any size, else 1 (Special Abilities and Conditions, Paralyzed); multiplies with other doublings (Double Movement Cost)
+    name: "Cost to Cross Space"
+    tags: [query]
+    steps:
+      - add-query: query-is-paralyzed
+      - add: 1
   - id: query-passes-by-size # 1 when this character may move through the space of a creature of `size` steps from Medium: three or more sizes apart, or this one Tiny or smaller
     name: "Passes by Size"
     tags: [query]
