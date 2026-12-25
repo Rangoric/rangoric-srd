@@ -98,10 +98,11 @@ cards:
       - add: 2
   - id: action-tumble-through
     name: "Tumble Through"
-    tags: [action, through-target, tumble-cost, provokes-on-miss]
+    tags: [action, through-target, tumble-cost, passes-without-provoking, provokes-on-miss]
     # Part of a move, so it has no action type of its own: the game offers it when a move's path meets a foe, one check
     # for each foe. A hit takes him through the foe's space, each foot there costing query-tumble-cost feet of the move
-    # (tumble-cost); a miss ends the move before that space, and the foe gets an attack of opportunity (provokes-on-miss).
+    # (tumble-cost), and stops that foe's attacks of opportunity on the way (passes-without-provoking); a miss ends the
+    # move before that space, and the foe gets an attack of opportunity (provokes-on-miss).
     target: other # a foe, never himself
     actor-prerequisites:
       - query: query-slowed # not while armor or a load slows him
