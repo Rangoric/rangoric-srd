@@ -13,9 +13,17 @@ cards:
     type: base
     magnitude: 1
     conditional-when-query: query-regeneration-works
-  - id: regeneration-stopped # it can die normally: a game keeps this in `penalties` while the creature's regeneration is stopped, and never takes it off a dead creature
+  - id: regeneration-stopped # it can die normally: damage of a type that stops its regeneration adds this to `penalties` for 1 round (query-damage-type-stops-regeneration)
     name: "Regeneration Stopped"
     tags: [penalty, regeneration-stopped]
+    scalars:
+      - id: duration-remaining # by the attacker's turn; a game that adds the card itself starts it at 2 (Card Frontmatter, States and rounds)
+        start: 1
+    each-round:
+      - count-down: duration-remaining
+        prerequisites: # never comes off a dead creature: its regeneration would work again
+          - query: query-is-dead
+            maximum: 0
   - id: query-regeneration-works # 1 while nothing the character holds stops regeneration; 0 for a creature with no Constitution score, which can't have it
     name: "Regeneration Works"
     tags: [query]
@@ -25,6 +33,15 @@ cards:
       - multiply: -1
       - add: 1
       - multiply-query: query-has-constitution # monsters/Monster Types, Sybtypes, and Special Abilities
+  - id: query-damage-type-stops-regeneration # 1 while damage of one type stops the character's regeneration: its card's effect on that type (`on: fire`, `type: stops-regeneration`)
+    name: "Damage Type Stops Regeneration"
+    tags: [query]
+    params: [damage-type]
+    steps:
+      - add-value: $damage-type
+        best-of: [stops-regeneration]
+      - at-least: 0
+      - at-most: 1
 ---
 
 # Regeneration
