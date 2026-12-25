@@ -58,6 +58,7 @@ cards:
       - override: query-sorcerer-caster-level
       - override: query-sorcerer-caster-level-for
       - override: query-sorcerer-casts-spell-level
+      - override: query-sorcerer-cast-is-purely-mental
   - id: query-sorcerer-caster-level
     name: "Sorcerer Caster Level"
     tags: [query]
@@ -74,8 +75,9 @@ cards:
     overrides: query-caster-level-for
     params: [casting]
     steps:
-      - count-cards-by-tags: [spellcasting/sorcerer, $casting]
-      - at-most: 1
+      - add-query: query-sorcerer-spells-count-as
+        query-params:
+          casting: $casting
       - multiply-query: query-sorcerer-caster-level
   - id: query-sorcerer-casts-spell-level
     name: "Sorcerer Casts Spell Level"
@@ -83,8 +85,9 @@ cards:
     overrides: query-casts-spell-level
     params: [casting, spell-level]
     steps:
-      - count-cards-by-tags: [spellcasting/sorcerer, $casting]
-      - at-most: 1
+      - add-query: query-sorcerer-spells-count-as
+        query-params:
+          casting: $casting
       - multiply-query: query-spell-level-reached
         query-params:
           highest-spell-level: Sorcerer Highest Spell Level
@@ -95,6 +98,39 @@ cards:
           class: spellcasting/sorcerer
           ability-for: spellcasting-ability-for/sorcerer
           spell-level: $spell-level
+  - id: query-sorcerer-spells-count-as # 1 when his sorcerer spells are among `casting`: what his rows say, with the type a bloodline arcana gives them and without the one it takes away; 0 with no row
+    name: "Sorcerer Spells Count As"
+    tags: [query]
+    params: [casting]
+    steps:
+      - count-cards-by-tags: [spellcasting/sorcerer, $casting]
+      - count-cards-by-tags: [sorcerer-spell-type/gained, $casting]
+      - multiply-query: query-spellcasting-level
+        query-params:
+          class: spellcasting/sorcerer
+      - at-most: 1
+      - subtract-query: query-sorcerer-spell-type-lost
+        query-params:
+          casting: $casting
+      - at-least: 0
+  - id: query-sorcerer-spell-type-lost # 1 when a card takes the type `casting` away from his sorcerer spells
+    name: "Sorcerer Spell Type Lost"
+    tags: [query]
+    params: [casting]
+    steps:
+      - count-cards-by-tags: [sorcerer-spell-type/lost, $casting]
+      - at-most: 1
+  - id: query-sorcerer-cast-is-purely-mental # a cast as a sorcerer, while his sorcerer spells count as psychic; any other class's cast has no card with both tags
+    name: "Sorcerer Cast Is Purely Mental"
+    tags: [query]
+    overrides: query-cast-is-purely-mental
+    params: [class]
+    steps:
+      - count-cards-by-tags: [$class, spellcasting/sorcerer]
+      - at-most: 1
+      - multiply-query: query-sorcerer-spells-count-as
+        query-params:
+          casting: spell-type/psychic
   - id: sorcerer-spellcasting-1
     base: sorcerer-spellcasting
     name: "Sorcerer Spellcasting 1"
