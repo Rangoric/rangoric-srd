@@ -128,7 +128,7 @@ cards:
         conditional-minimum: 20
   - id: transmutation-telekinetic-fist
     name: "Telekinetic Fist"
-    tags: [arcane-school-power, action]
+    tags: [arcane-school-power, action, purely-mental]
     action-type: standard
     scalars:
       - id: uses-spent
