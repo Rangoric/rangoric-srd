@@ -13,7 +13,7 @@ cards:
   - id: darkvision
     name: "Darkvision"
     tags: [ancestry-slot/darkvision]
-  - id: query-evasion # 1 while the character has evasion (Evasion and Improved Evasion)
+  - id: query-evasion # 1 while the character has evasion (Evasion and Improved Evasion); none while helpless
     name: "Evasion"
     tags: [query]
     steps:
@@ -21,7 +21,8 @@ cards:
         best-of: [base]
       - at-least: 0
       - at-most: 1
-  - id: query-improved-evasion # 1 while the character has improved evasion
+      - multiply-query: query-not-helpless
+  - id: query-improved-evasion # 1 while the character has improved evasion; none while helpless
     name: "Improved Evasion"
     tags: [query]
     steps:
@@ -29,7 +30,8 @@ cards:
         best-of: [base]
       - at-least: 0
       - at-most: 1
-  - id: query-fortitude-evasion # 1 while the character has evasion on Fortitude (stalwart)
+      - multiply-query: query-not-helpless
+  - id: query-fortitude-evasion # 1 while the character has evasion on Fortitude (stalwart); none while helpless
     name: "Evasion on Fortitude"
     tags: [query]
     steps:
@@ -37,7 +39,8 @@ cards:
         best-of: [base]
       - at-least: 0
       - at-most: 1
-  - id: query-will-evasion # 1 while the character has evasion on Will (stalwart)
+      - multiply-query: query-not-helpless
+  - id: query-will-evasion # 1 while the character has evasion on Will (stalwart); none while helpless
     name: "Evasion on Will"
     tags: [query]
     steps:
@@ -45,6 +48,7 @@ cards:
         best-of: [base]
       - at-least: 0
       - at-most: 1
+      - multiply-query: query-not-helpless
   - id: query-damage-type-resistance # how much damage of one type is ignored per attack (Resistance to Energy)
     name: "Damage Type Resistance"
     tags: [query]
@@ -193,9 +197,9 @@ cards:
   - id: stable-conscious # stable, and conscious again: disabled at negative hit points; a game puts it in Stable's place
     name: "Stable and Conscious"
     tags: [penalty, stable, conscious, unique]
-  - id: paralyzed # helpless: query-is-helpless reads it. Being unable to move or act, and Strength and Dexterity 0, aren't read yet
+  - id: paralyzed # helpless (query-is-helpless), with Strength and Dexterity 0 (query-is-paralyzed takes Strength). Being unable to move or act isn't read yet
     name: "Paralyzed"
-    tags: [penalty, helpless]
+    tags: [penalty, helpless, paralyzed]
   - id: query-is-helpless # 1 while the character is helpless: unconscious (dying and stable too), or holding a helpless card (Paralyzed); a dead one isn't
     name: "Helpless"
     tags: [query]
@@ -205,6 +209,33 @@ cards:
       - at-most: 1
       - subtract-query: query-is-dead
       - at-least: 0
+  - id: query-not-helpless # 1 less helpless: what a helpless character loses is multiplied by it
+    name: "Not Helpless"
+    tags: [query]
+    steps:
+      - add: 1
+      - subtract-query: query-is-helpless
+  - id: query-helpless-against-melee # 4 for a melee attack or maneuver made against a helpless character, its -4 to AC (and CMD), else 0; asked about an attack
+    name: "Helpless against Melee"
+    tags: [query]
+    steps:
+      - count-subject-tags: melee
+      - multiply-query: query-is-helpless
+      - multiply: 4
+  - id: query-is-paralyzed # 1 while the character is paralyzed, however many cards say so; a dead one isn't
+    name: "Paralyzed"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: paralyzed
+      - at-most: 1
+      - subtract-query: query-is-dead
+      - at-least: 0
+  - id: query-not-paralyzed # 1 less paralyzed
+    name: "Not Paralyzed"
+    tags: [query]
+    steps:
+      - add: 1
+      - subtract-query: query-is-paralyzed
   - id: query-shaken # 1 while the character is shaken, however many cards say so
     name: "Shaken"
     tags: [query]

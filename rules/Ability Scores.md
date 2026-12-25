@@ -53,11 +53,12 @@ cards:
       - add-value: Strength
         best-of: [base, enhancement, morale]
         sum-of: [ancestry, untyped, penalty]
-  - id: query-strength-modifier
+  - id: query-strength-modifier # -5 while paralyzed: the score counts as 0
     name: "Strength Modifier"
     tags: [query]
     steps:
       - add-query: query-strength
+      - multiply-query: query-not-paralyzed
       - divide: 2
       - subtract: 5
   - id: query-strength-penalty
@@ -73,11 +74,12 @@ cards:
       - add-value: Dexterity
         best-of: [base, enhancement, morale, entangled]
         sum-of: [ancestry, untyped, penalty]
-  - id: query-dexterity-modifier
+  - id: query-dexterity-modifier # -5 while helpless: the score counts as 0
     name: "Dexterity Modifier"
     tags: [query]
     steps:
       - add-query: query-dexterity
+      - multiply-query: query-not-helpless
       - divide: 2
       - subtract: 5
   - id: query-dexterity-penalty
