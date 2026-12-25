@@ -74,6 +74,20 @@ cards:
     within: query-gear-carried # the coins worn and carried, never those in Dropped Items
     steps:
       - count-coin-value-by-tags: coin # each coin's worth in copper pieces times how many
+  - id: query-item-sale-price # asked about an item worn or carried: what it sells for in copper pieces
+    name: "Item Sale Price"
+    tags: [query]
+    params: [price, quantity, price-per] # its cost, how many it holds, and how many that cost buys: 100, 13 and 20 for 13 arrows, 1 and 1 for an item that isn't a stack
+    within: query-gear-carried # an item in a pack is priced as a worn one is
+    steps:
+      - add: 100 # percent of its price that it is worth
+      - add-value: Item Value # a broken item's -25
+        sum-of: [penalty]
+      - at-least: 0
+      - multiply: $price
+      - multiply: $quantity
+      - divide: $price-per
+      - divide: 200 # the percent, and sold for half; divided last, so a price too big to work out never falls to 0
   - id: query-items-in-hands
     name: "Items in Hands"
     tags: [query]

@@ -20,6 +20,10 @@ cards:
         type: untyped
         magnitude: 1
         for: self
+      - on: Item Value # worth 75% of its normal value: read by query-item-sale-price
+        type: penalty
+        magnitude: -25
+        for: self
   - id: query-weapon-broken # 1 for an attack made with a broken weapon, else 0
     name: "Weapon Broken"
     tags: [query]
