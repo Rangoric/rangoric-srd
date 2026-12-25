@@ -191,7 +191,7 @@ cards:
   - id: staggered # a single move or standard action a round; query-is-staggered (combat/Injury and Death) reads it
     name: "Staggered"
     tags: [penalty, staggered]
-  - id: stable # no longer dying, still unconscious; the Stabilize action and spell add it to a dying target, and a game adds it when he becomes stable any other way
+  - id: stable # no longer dying, still unconscious; the Stabilize action and spell add it to a dying target, a heal adds it to one it leaves dying and ends it at 0 or more, and a game adds it when he becomes stable any other way
     name: "Stable"
     tags: [penalty, stable, unique]
   - id: stable-conscious # stable, and conscious again: disabled at negative hit points; a game puts it in Stable's place
