@@ -32,7 +32,7 @@ cards:
             value: query-wizard-school-power-8
   - id: shadow-binding-darkness
     name: "Binding Darkness"
-    tags: [arcane-school-power, action]
+    tags: [arcane-school-power, action, purely-mental]
     action-type: standard
     scalars:
       - id: uses-spent

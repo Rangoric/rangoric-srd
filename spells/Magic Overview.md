@@ -52,6 +52,13 @@ cards:
           casting: $casting
           spell-level: 1
       - at-most: 1
+  - id: query-cast-is-purely-mental # 1 when a cast of `class` is done in the mind alone: the class casts psychic spells (Psychic Components)
+    name: "Cast Is Purely Mental"
+    tags: [query]
+    params: [class]
+    steps:
+      - count-cards-by-tags: [$class, spell-type/psychic]
+      - at-most: 1
   - id: query-caster-level-to-spare-every-2 # the caster level a cast has, less the one whose row first lists the spell's level; below 0 it is too low (Lowered Caster Level). A new spell level at 1, 3, 5 and every 2 levels
     name: "Caster Level to Spare (Every 2 Levels)"
     tags: [query]

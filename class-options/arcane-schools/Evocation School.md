@@ -44,7 +44,7 @@ cards:
           id: evocation-intense-spells
   - id: evocation-force-missile
     name: "Force Missile"
-    tags: [arcane-school-power, action]
+    tags: [arcane-school-power, action, purely-mental]
     action-type: standard
     scalars:
       - id: uses-spent
