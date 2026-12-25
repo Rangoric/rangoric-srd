@@ -27,8 +27,18 @@ cards:
       - add: 1
       - at-least: 0
       - at-most: 1
+      - subtract-query: query-cannot-die-from-injury # stops only the hit point part: Constitution 0 and negative levels, next, still kill
+      - at-least: 0
       - add-query: query-constitution-gone
       - add-query: query-negative-levels-dead
+      - at-most: 1
+  - id: query-cannot-die-from-injury # 1 while neither hit points nor a `kill` step kills the character: working Regeneration
+    name: "Can't Die from Injury"
+    tags: [query]
+    steps:
+      - add-value: Cannot Die From Injury
+        best-of: [base]
+      - at-least: 0
       - at-most: 1
   - id: query-is-healthy
     name: "Healthy"
@@ -39,7 +49,7 @@ cards:
       - at-most: 1
       - subtract-query: query-is-dead
       - at-least: 0
-  - id: query-below-zero # 1 at negative hit points short of death: dying, stable, or stable and conscious
+  - id: query-below-zero # 1 at negative hit points while not dead: dying, stable, or stable and conscious
     name: "Below 0 Hit Points"
     tags: [query]
     steps:
@@ -310,7 +320,7 @@ When your character’s current hit points drop to a negative amount equal to hi
 
 A creature with no Constitution score, such as a [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^construct|construct]] or an [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|undead]] creature, doesn’t go through dying: its type says when it’s destroyed.
 
-The Dead At, Dead, Dying, Stable, Disabled and Healthy queries follow these rules from current hit points, Constitution and the Stable cards (Special Abilities and Conditions), which the Stabilize action and spell and a heal add and a game adds otherwise; a heal to 0 or more takes them away. A rule that changes when a creature dies changes Dead At or No Constitution Left, never the five states, so exactly one of them always holds. They don't yet cover creatures with no Constitution score, who read as dead.
+The Dead At, Dead, Dying, Stable, Disabled and Healthy queries follow these rules from current hit points, Constitution and the Stable cards (Special Abilities and Conditions), which the Stabilize action and spell and a heal add and a game adds otherwise; a heal to 0 or more takes them away. A rule that changes when a creature dies changes Dead At or No Constitution Left, and one that keeps injury from killing it gives Cannot Die From Injury, which stops only the hit point part of Dead; neither changes the five states themselves, so exactly one of them always holds. They don't yet cover creatures with no Constitution score, who read as dead.
 
 ##### Stable Characters and Recovery
 

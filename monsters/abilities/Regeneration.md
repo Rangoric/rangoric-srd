@@ -7,8 +7,23 @@ tags: [ability-kind/defense, ability-type/ex]
 status: draft
 pi-review: 2026-11-13
 cards:
-  - id: regeneration # nonlethal damage accrues past maximum hit points (query-nonlethal-uncapped)
+  - id: regeneration # can't die from injury while it works; nonlethal damage accrues past maximum hit points (query-nonlethal-uncapped)
     name: "Regeneration"
+    on: Cannot Die From Injury # read by query-cannot-die-from-injury (combat/Injury and Death)
+    type: base
+    magnitude: 1
+    conditional-when-query: query-regeneration-works
+  - id: regeneration-stopped # it can die normally: a game keeps this in `penalties` while the creature's regeneration is stopped, and never takes it off a dead creature
+    name: "Regeneration Stopped"
+    tags: [penalty, regeneration-stopped]
+  - id: query-regeneration-works # 1 while nothing the character holds stops regeneration
+    name: "Regeneration Works"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: regeneration-stopped
+      - at-most: 1
+      - multiply: -1
+      - add: 1
 ---
 
 # Regeneration
