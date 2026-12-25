@@ -3,6 +3,104 @@ srd-type: "rule"
 section: "Rules"
 status: draft
 pi-review: 2026-12-04
+cards:
+  # 0 is never a total to reach, so check for it before comparing the character's points with the answer.
+  # query-effective-character-level says which 0 it is: at 0 the character has no level yet (1st level takes no
+  # points); at 20 or more the table gives no next level.
+  - id: query-next-level-experience # Table: Experience: the total the character's next level takes, by ECL (monsters/Monsters as Ancestries)
+    name: "Next Level Experience"
+    tags: [query]
+    steps: # what each level takes, added up to the one the character is on
+      - add-query: query-next-level-experience-row # 2nd level at 1,000
+        query-params:
+          past: 0
+          adds: 1000
+      - add-query: query-next-level-experience-row # 3rd level at 3,500
+        query-params:
+          past: 1
+          adds: 2500
+      - add-query: query-next-level-experience-row # 4th level at 7,500
+        query-params:
+          past: 2
+          adds: 4000
+      - add-query: query-next-level-experience-row # 5th level at 13,000
+        query-params:
+          past: 3
+          adds: 5500
+      - add-query: query-next-level-experience-row # 6th level at 20,000
+        query-params:
+          past: 4
+          adds: 7000
+      - add-query: query-next-level-experience-row # 7th level at 28,000
+        query-params:
+          past: 5
+          adds: 8000
+      - add-query: query-next-level-experience-row # 8th level at 38,000
+        query-params:
+          past: 6
+          adds: 10000
+      - add-query: query-next-level-experience-row # 9th level at 49,000
+        query-params:
+          past: 7
+          adds: 11000
+      - add-query: query-next-level-experience-row # 10th level at 62,000
+        query-params:
+          past: 8
+          adds: 13000
+      - add-query: query-next-level-experience-row # 11th level at 76,000
+        query-params:
+          past: 9
+          adds: 14000
+      - add-query: query-next-level-experience-row # 12th level at 91,000
+        query-params:
+          past: 10
+          adds: 15000
+      - add-query: query-next-level-experience-row # 13th level at 108,000
+        query-params:
+          past: 11
+          adds: 17000
+      - add-query: query-next-level-experience-row # 14th level at 126,000
+        query-params:
+          past: 12
+          adds: 18000
+      - add-query: query-next-level-experience-row # 15th level at 146,000
+        query-params:
+          past: 13
+          adds: 20000
+      - add-query: query-next-level-experience-row # 16th level at 167,000
+        query-params:
+          past: 14
+          adds: 21000
+      - add-query: query-next-level-experience-row # 17th level at 189,000
+        query-params:
+          past: 15
+          adds: 22000
+      - add-query: query-next-level-experience-row # 18th level at 213,000
+        query-params:
+          past: 16
+          adds: 24000
+      - add-query: query-next-level-experience-row # 19th level at 238,000
+        query-params:
+          past: 17
+          adds: 25000
+      - add-query: query-next-level-experience-row # 20th level at 265,000
+        query-params:
+          past: 18
+          adds: 27000
+      - add-query: query-next-level-experience-row # past the table, from ECL 20: back to 0
+        query-params:
+          past: 19
+          adds: -265000
+  - id: query-next-level-experience-row # adds when the character's ECL is more than past, else 0
+    name: "Next Level Experience Row"
+    tags: [query]
+    params: [past, adds]
+    steps:
+      - add-query: query-effective-character-level
+      - subtract: $past
+      - at-least: 0
+      - at-most: 1
+      - multiply: $adds
 ---
 
 # Experience
