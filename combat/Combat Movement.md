@@ -110,7 +110,7 @@ You can’t move diagonally past a corner (even by taking a 5-foot step). You ca
 
 **Friend**: You can move through a square occupied by a friendly character, unless you are charging. When you move through a square occupied by a friendly character, that character doesn’t provide you with cover.
 
-**Opponent**: You can’t move through a square occupied by an opponent, unless the opponent is helpless or dead. You can move through a square occupied by a helpless or dead opponent without penalty. (Some creatures, particularly very large ones, may present an obstacle even when helpless or dead. In such cases, each square you move through counts as 2 squares.)
+**Opponent**: You can’t move through a square occupied by an opponent, unless the opponent is helpless or dead. You can move through a square occupied by a helpless or dead opponent without penalty, except that a [[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed|paralyzed]] creature that isn’t dead costs extra movement to move through. (The GM can rule that any other helpless or dead creature, particularly a very large one, presents an obstacle. In that case, each of its squares you move through counts as 2 squares.)
 
 **Ending Your Movement**: You can’t end your movement in the same square as another creature unless it is helpless or dead, or you are Tiny or smaller.
 
