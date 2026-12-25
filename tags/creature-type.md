@@ -10,7 +10,7 @@ home: ["[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^
 
 # creature-type
 
-The creature type a monster has; the tag always matches the note's `creature-type:`. A monster's card carries it too, as a card tag: channel energy reads `creature-type/undead` and `creature-type/construct` to know which creatures it heals or harms ([[rangoric-srd/combat/Combat Special Attacks#^channel-energy|Combat Special Attacks]]). Immunity to nonlethal damage reads them too: constructs and undead are not subject to it (`query-nonlethal-immune`, [[rangoric-srd/combat/Injury and Death#Nonlethal Damage|Injury and Death]]).
+The creature type a monster has; the tag always matches the note's `creature-type:`. A monster's card carries it too, as a card tag: channel energy reads `creature-type/undead` and `creature-type/construct` to know which creatures it heals or harms ([[rangoric-srd/combat/Combat Special Attacks#^channel-energy|Combat Special Attacks]]). Whether a creature has a Constitution score reads them too: constructs and undead have none (`query-has-constitution`, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^nonabilities|Monster Types, Subtypes, and Special Abilities]]), so they are destroyed at 0 hit points. Immunity to nonlethal damage reads them as well: constructs and undead are not subject to it (`query-nonlethal-immune`, [[rangoric-srd/combat/Injury and Death#Nonlethal Damage|Injury and Death]]).
 
 Written `creature-type/<value>`. The values:
 
