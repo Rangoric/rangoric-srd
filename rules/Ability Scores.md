@@ -88,13 +88,14 @@ cards:
     steps:
       - add-query: query-dexterity-modifier
       - at-most: 0
-  - id: query-constitution
+  - id: query-constitution # 0 for a creature with no Constitution score (query-has-constitution), whatever its cards give
     name: "Constitution"
     tags: [query]
     steps:
       - add-value: Constitution
         best-of: [base, enhancement, morale]
         sum-of: [ancestry, untyped, penalty]
+      - multiply-query: query-has-constitution # monsters/Monster Types, Sybtypes, and Special Abilities
   - id: query-constitution-modifier
     name: "Constitution Modifier"
     tags: [query]
@@ -102,6 +103,7 @@ cards:
       - add-query: query-constitution
       - divide: 2
       - subtract: 5
+      - multiply-query: query-has-constitution # the modifier for a score it lacks is +0
   - id: query-constitution-penalty
     name: "Constitution Penalty"
     tags: [query]

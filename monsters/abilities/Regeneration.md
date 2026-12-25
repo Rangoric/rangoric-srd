@@ -16,7 +16,7 @@ cards:
   - id: regeneration-stopped # it can die normally: a game keeps this in `penalties` while the creature's regeneration is stopped, and never takes it off a dead creature
     name: "Regeneration Stopped"
     tags: [penalty, regeneration-stopped]
-  - id: query-regeneration-works # 1 while nothing the character holds stops regeneration
+  - id: query-regeneration-works # 1 while nothing the character holds stops regeneration; 0 for a creature with no Constitution score, which can't have it
     name: "Regeneration Works"
     tags: [query]
     steps:
@@ -24,6 +24,7 @@ cards:
       - at-most: 1
       - multiply: -1
       - add: 1
+      - multiply-query: query-has-constitution # monsters/Monster Types, Sybtypes, and Special Abilities
 ---
 
 # Regeneration
