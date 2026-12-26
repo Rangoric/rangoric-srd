@@ -6,7 +6,7 @@ pi-review: 2026-12-14
 cards:
   - id: language-ignan
     name: "Ignan"
-    tags: [language]
+    tags: [language, trait-choice/unintentional-linguist]
     on: Known Language
     type: base
     magnitude: 1

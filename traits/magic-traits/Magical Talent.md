@@ -9,6 +9,7 @@ cards:
   - id: trait-magical-talent
     name: "Magical Talent"
     tags: [trait, trait-type/magic]
+    pick-tags: [spell, cantrip]
 ---
 
 # Magical Talent

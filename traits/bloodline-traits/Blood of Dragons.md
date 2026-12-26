@@ -9,6 +9,31 @@ cards:
   - id: trait-blood-of-dragons
     name: "Blood of Dragons"
     tags: [trait, trait-type/bloodline, trait-type/ancestral]
+    decks:
+      - id: trait-blood-of-dragons-choice
+        name: "Choice"
+        capacity:
+          - tag: trait-choice/blood-of-dragons
+            value: 1
+  - id: trait-blood-of-dragons-perception
+    name: "Blood of Dragons (Perception)"
+    short-name: "Perception"
+    tags: [trait-choice/blood-of-dragons]
+    on: Perception
+    type: trait
+    magnitude: 1
+  - id: trait-blood-of-dragons-low-light-vision
+    name: "Blood of Dragons (Low-Light Vision)"
+    short-name: "Low-Light Vision"
+    tags: [trait-choice/blood-of-dragons]
+    decks:
+      - id: trait-blood-of-dragons-senses
+        name: "Senses"
+        cards: [low-light-vision]
+  - id: trait-blood-of-dragons-sleep-and-paralysis
+    name: "Blood of Dragons (Sleep and Paralysis)"
+    short-name: "Sleep and Paralysis"
+    tags: [trait-choice/blood-of-dragons]
 ---
 
 # Blood of Dragons

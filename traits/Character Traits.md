@@ -20,7 +20,7 @@ decks:
       - tag: trait-type/campaign
         value: 1
       - tag: trait-type/ancestral
-        value: 1
+        value: query-ancestral-trait-room # Adopted gives one from this list
       - tag: trait-type/regional
         value: 1
       - tag: trait-type/religion
@@ -46,6 +46,18 @@ cards:
       - add-value: Traits
         sum-of: [untyped]
       - count-cards-by-tags: trait-type/drawback
+  - id: query-ancestral-traits
+    name: "Ancestral Traits"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: trait-type/ancestral
+  - id: query-ancestral-trait-room # 1, less the one Adopted gave
+    name: "Ancestral Trait Room"
+    tags: [query]
+    steps:
+      - add: 1
+      - subtract-query: query-adopted-ancestral-traits
+      - at-least: 0
   - id: patron-deity # one deity, named by the player: divine/Pantheons' or the campaign's own
     name: "Patron Deity"
     tags: [patron-deity]

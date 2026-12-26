@@ -9,6 +9,44 @@ cards:
   - id: trait-shrouded-casting
     name: "Shrouded Casting"
     tags: [trait, trait-type/magic]
+    decks:
+      - id: trait-shrouded-casting-choice
+        name: "Choice"
+        capacity:
+          - tag: trait-choice/shrouded-casting
+            value: 1
+  - id: trait-shrouded-casting-abjuration
+    name: "Shrouded Casting (Abjuration)"
+    short-name: "Abjuration"
+    tags: [trait-choice/shrouded-casting]
+  - id: trait-shrouded-casting-conjuration
+    name: "Shrouded Casting (Conjuration)"
+    short-name: "Conjuration"
+    tags: [trait-choice/shrouded-casting]
+  - id: trait-shrouded-casting-divination
+    name: "Shrouded Casting (Divination)"
+    short-name: "Divination"
+    tags: [trait-choice/shrouded-casting]
+  - id: trait-shrouded-casting-enchantment
+    name: "Shrouded Casting (Enchantment)"
+    short-name: "Enchantment"
+    tags: [trait-choice/shrouded-casting]
+  - id: trait-shrouded-casting-evocation
+    name: "Shrouded Casting (Evocation)"
+    short-name: "Evocation"
+    tags: [trait-choice/shrouded-casting]
+  - id: trait-shrouded-casting-illusion
+    name: "Shrouded Casting (Illusion)"
+    short-name: "Illusion"
+    tags: [trait-choice/shrouded-casting]
+  - id: trait-shrouded-casting-necromancy
+    name: "Shrouded Casting (Necromancy)"
+    short-name: "Necromancy"
+    tags: [trait-choice/shrouded-casting]
+  - id: trait-shrouded-casting-transmutation
+    name: "Shrouded Casting (Transmutation)"
+    short-name: "Transmutation"
+    tags: [trait-choice/shrouded-casting]
 ---
 
 # Shrouded Casting

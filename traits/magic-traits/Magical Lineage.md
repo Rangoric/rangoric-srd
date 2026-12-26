@@ -9,6 +9,7 @@ cards:
   - id: trait-magical-lineage
     name: "Magical Lineage"
     tags: [trait, trait-type/magic]
+    pick-tags: [spell]
 ---
 
 # Magical Lineage

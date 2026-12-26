@@ -6,7 +6,7 @@ pi-review: 2026-12-14
 cards:
   - id: language-abyssal
     name: "Abyssal"
-    tags: [language, ancestry-choice/tiefling-language]
+    tags: [language, ancestry-choice/tiefling-language, trait-choice/unintentional-linguist]
     on: Known Language
     type: base
     magnitude: 1
