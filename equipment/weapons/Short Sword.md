@@ -29,6 +29,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-short-sword
     name: "Weapon Proficiency (Short Sword)"
+    short-name: "Short Sword"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

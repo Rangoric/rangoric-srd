@@ -32,6 +32,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-glaive-guisarme
     name: "Weapon Proficiency (Glaive-Guisarme)"
+    short-name: "Glaive-Guisarme"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

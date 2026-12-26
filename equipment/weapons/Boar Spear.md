@@ -30,6 +30,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-boar-spear
     name: "Weapon Proficiency (Boar Spear)"
+    short-name: "Boar Spear"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

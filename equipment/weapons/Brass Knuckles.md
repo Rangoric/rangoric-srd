@@ -29,6 +29,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-brass-knuckles
     name: "Weapon Proficiency (Brass Knuckles)"
+    short-name: "Brass Knuckles"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

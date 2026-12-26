@@ -34,6 +34,7 @@ cards:
     damage-query: query-weapon-bow-damage
   - id: weapon-proficiency-shortbow
     name: "Weapon Proficiency (Shortbow)"
+    short-name: "Shortbow"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

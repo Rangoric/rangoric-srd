@@ -28,6 +28,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-morningstar
     name: "Weapon Proficiency (Morningstar)"
+    short-name: "Morningstar"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

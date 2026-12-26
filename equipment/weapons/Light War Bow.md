@@ -34,6 +34,7 @@ cards:
     damage-query: query-weapon-bow-damage
   - id: weapon-proficiency-light-war-bow
     name: "Weapon Proficiency (Light War Bow)"
+    short-name: "Light War Bow"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

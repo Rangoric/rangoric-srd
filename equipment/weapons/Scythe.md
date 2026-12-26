@@ -45,6 +45,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-scythe
     name: "Weapon Proficiency (Scythe)"
+    short-name: "Scythe"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

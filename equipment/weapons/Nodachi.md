@@ -45,6 +45,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-nodachi
     name: "Weapon Proficiency (Nodachi)"
+    short-name: "Nodachi"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

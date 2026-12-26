@@ -822,6 +822,7 @@ cards:
         cards: [spell-read-magic]
   - id: arcane-bond-familiar
     name: "Arcane Bond (Familiar)"
+    short-name: "Familiar"
     tags: [arcane-bond, familiar]
     prerequisites:
       - query: query-either-card-by-id
@@ -831,6 +832,7 @@ cards:
         maximum: 0
   - id: arcane-bond-object
     name: "Arcane Bond (Bonded Object)"
+    short-name: "Bonded Object"
     tags: [arcane-bond]
     prerequisites:
       - query: query-either-card-by-id

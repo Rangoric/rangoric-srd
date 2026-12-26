@@ -29,6 +29,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-chained-mace
     name: "Weapon Proficiency (Chained Mace)"
+    short-name: "Chained Mace"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

@@ -32,6 +32,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-atlatl
     name: "Weapon Proficiency (Atlatl)"
+    short-name: "Atlatl"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

@@ -32,6 +32,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-star-bite-javelin
     name: "Weapon Proficiency (Star-Bite Javelin)"
+    short-name: "Star-Bite Javelin"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

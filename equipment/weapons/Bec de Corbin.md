@@ -47,6 +47,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-bec-de-corbin
     name: "Weapon Proficiency (Bec de Corbin)"
+    short-name: "Bec de Corbin"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

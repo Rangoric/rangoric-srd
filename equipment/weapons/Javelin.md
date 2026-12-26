@@ -30,6 +30,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-javelin
     name: "Weapon Proficiency (Javelin)"
+    short-name: "Javelin"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

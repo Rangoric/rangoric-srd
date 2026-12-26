@@ -29,6 +29,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-jutte
     name: "Weapon Proficiency (Jutte)"
+    short-name: "Jutte"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

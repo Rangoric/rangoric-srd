@@ -45,6 +45,7 @@ cards:
       - add-query: query-condition-penalty
   - id: class-skill-sense-motive
     name: "Class Skill: Sense Motive"
+    short-name: "Sense Motive"
     tags: [class-skill]
     on: Sense Motive
     type: class-skill

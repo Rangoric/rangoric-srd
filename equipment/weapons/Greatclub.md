@@ -29,6 +29,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-greatclub
     name: "Weapon Proficiency (Greatclub)"
+    short-name: "Greatclub"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

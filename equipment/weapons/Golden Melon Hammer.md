@@ -30,6 +30,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-golden-melon-hammer
     name: "Weapon Proficiency (Golden Melon Hammer)"
+    short-name: "Golden Melon Hammer"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

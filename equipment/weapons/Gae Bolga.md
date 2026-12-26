@@ -48,6 +48,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-gae-bolga
     name: "Weapon Proficiency (Gae Bolga)"
+    short-name: "Gae Bolga"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

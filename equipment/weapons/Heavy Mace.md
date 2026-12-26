@@ -28,6 +28,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-heavy-mace
     name: "Weapon Proficiency (Heavy Mace)"
+    short-name: "Heavy Mace"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

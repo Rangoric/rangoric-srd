@@ -45,6 +45,7 @@ cards:
       - add-query: query-condition-penalty
   - id: class-skill-meditation
     name: "Class Skill: Meditation"
+    short-name: "Meditation"
     tags: [class-skill]
     on: Meditation
     type: class-skill

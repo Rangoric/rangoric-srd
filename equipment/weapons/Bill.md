@@ -32,6 +32,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-bill
     name: "Weapon Proficiency (Bill)"
+    short-name: "Bill"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

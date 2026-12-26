@@ -47,6 +47,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-tepoztopilli
     name: "Weapon Proficiency (Tepoztopilli)"
+    short-name: "Tepoztopilli"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

@@ -29,6 +29,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-sickle
     name: "Weapon Proficiency (Sickle)"
+    short-name: "Sickle"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

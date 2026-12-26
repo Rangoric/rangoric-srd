@@ -47,6 +47,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-rhomphaia
     name: "Weapon Proficiency (Rhomphaia)"
+    short-name: "Rhomphaia"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

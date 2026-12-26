@@ -27,6 +27,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-kerambit
     name: "Weapon Proficiency (Kerambit)"
+    short-name: "Kerambit"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

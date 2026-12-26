@@ -53,6 +53,7 @@ cards:
       - at-most: 1
   - id: class-skill-psionics
     name: "Class Skill: Psionics"
+    short-name: "Psionics"
     tags: [class-skill, class-skill/knowledge]
     on: Psionics
     type: class-skill

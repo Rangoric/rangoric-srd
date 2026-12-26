@@ -29,6 +29,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-rapier
     name: "Weapon Proficiency (Rapier)"
+    short-name: "Rapier"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

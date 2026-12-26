@@ -44,6 +44,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-gladius
     name: "Weapon Proficiency (Gladius)"
+    short-name: "Gladius"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

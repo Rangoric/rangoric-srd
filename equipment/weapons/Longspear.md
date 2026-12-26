@@ -32,6 +32,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-longspear
     name: "Weapon Proficiency (Longspear)"
+    short-name: "Longspear"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

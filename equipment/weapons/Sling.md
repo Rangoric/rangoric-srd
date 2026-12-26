@@ -31,6 +31,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-sling
     name: "Weapon Proficiency (Sling)"
+    short-name: "Sling"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

@@ -29,6 +29,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-push-knife
     name: "Weapon Proficiency (Push Knife)"
+    short-name: "Push Knife"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

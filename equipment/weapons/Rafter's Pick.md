@@ -29,6 +29,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-rafters-pick
     name: "Weapon Proficiency (Rafter's Pick)"
+    short-name: "Rafter's Pick"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

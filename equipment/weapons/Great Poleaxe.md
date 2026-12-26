@@ -47,6 +47,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-great-poleaxe
     name: "Weapon Proficiency (Great Poleaxe)"
+    short-name: "Great Poleaxe"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

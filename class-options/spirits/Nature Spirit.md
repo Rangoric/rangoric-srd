@@ -41,6 +41,7 @@ cards:
     magnitude: 1
   - id: nature-spirit-manifestation
     name: "Manifestation (Nature)"
+    short-name: "Nature"
     tags: [shaman-spirit-power/manifestation, unique]
     prerequisites:
       - query: query-card-by-id

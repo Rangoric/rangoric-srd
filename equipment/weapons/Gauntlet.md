@@ -28,6 +28,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-gauntlet
     name: "Weapon Proficiency (Gauntlet)"
+    short-name: "Gauntlet"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

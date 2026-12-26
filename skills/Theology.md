@@ -53,6 +53,7 @@ cards:
       - at-most: 1
   - id: class-skill-theology
     name: "Class Skill: Theology"
+    short-name: "Theology"
     tags: [class-skill, class-skill/knowledge]
     on: Theology
     type: class-skill

@@ -23,6 +23,7 @@ cards:
     cost: 5000
   - id: weapon-proficiency-flask-launcher
     name: "Weapon Proficiency (Flask Launcher)"
+    short-name: "Flask Launcher"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

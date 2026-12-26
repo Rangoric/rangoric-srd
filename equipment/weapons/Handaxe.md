@@ -29,6 +29,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-handaxe
     name: "Weapon Proficiency (Handaxe)"
+    short-name: "Handaxe"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

@@ -28,6 +28,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-light-mace
     name: "Weapon Proficiency (Light Mace)"
+    short-name: "Light Mace"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

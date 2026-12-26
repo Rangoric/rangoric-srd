@@ -43,6 +43,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-straightsword
     name: "Weapon Proficiency (Straightsword)"
+    short-name: "Straightsword"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

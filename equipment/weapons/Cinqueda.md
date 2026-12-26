@@ -29,6 +29,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-cinqueda
     name: "Weapon Proficiency (Cinqueda)"
+    short-name: "Cinqueda"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

@@ -28,6 +28,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-sword-cane
     name: "Weapon Proficiency (Sword Cane)"
+    short-name: "Sword Cane"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

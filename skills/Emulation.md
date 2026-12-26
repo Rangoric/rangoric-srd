@@ -45,6 +45,7 @@ cards:
       - add-query: query-condition-penalty
   - id: class-skill-emulation
     name: "Class Skill: Emulation"
+    short-name: "Emulation"
     tags: [class-skill]
     on: Emulation
     type: class-skill

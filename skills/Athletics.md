@@ -185,6 +185,7 @@ cards:
       - at-most: 1
   - id: class-skill-athletics
     name: "Class Skill: Athletics"
+    short-name: "Athletics"
     tags: [class-skill]
     on: Athletics
     type: class-skill

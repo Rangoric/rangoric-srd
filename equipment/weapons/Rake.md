@@ -44,6 +44,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-rake
     name: "Weapon Proficiency (Rake)"
+    short-name: "Rake"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

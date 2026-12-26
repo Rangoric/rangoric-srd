@@ -32,6 +32,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-wolf-spear
     name: "Weapon Proficiency (Wolf Spear)"
+    short-name: "Wolf Spear"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

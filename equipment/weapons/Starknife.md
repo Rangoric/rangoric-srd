@@ -47,6 +47,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-starknife
     name: "Weapon Proficiency (Starknife)"
+    short-name: "Starknife"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

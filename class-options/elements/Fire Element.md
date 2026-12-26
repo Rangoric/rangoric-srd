@@ -24,6 +24,7 @@ cards:
             value: 1
   - id: expanded-element-fire
     name: "Expanded Element (Fire)"
+    short-name: "Fire"
     tags: [expanded-element, kinetic-element/fire, unique]
     decks:
       - id: expanded-element-fire-features
@@ -41,6 +42,7 @@ cards:
             value: unlimited
   - id: expanded-element-fire-primary-utility-7
     name: "Expanded Element (Fire, Primary): Utility Wild Talent"
+    short-name: "Fire, Primary: Utility Wild Talent"
     tags: [expanded-element, expanded-element-primary, expanded-element-primary/7]
     prerequisites:
       - query: query-card-by-id
@@ -77,6 +79,7 @@ cards:
             value: unlimited
   - id: expanded-element-fire-primary-infusion-7
     name: "Expanded Element (Fire, Primary): Infusion"
+    short-name: "Fire, Primary: Infusion"
     tags: [expanded-element, expanded-element-primary, expanded-element-primary/7]
     prerequisites:
       - query: query-card-by-id
@@ -111,6 +114,7 @@ cards:
             value: unlimited
   - id: expanded-element-fire-primary-utility-15
     name: "Expanded Element (Fire, Primary): Utility Wild Talent"
+    short-name: "Fire, Primary: Utility Wild Talent"
     tags: [expanded-element, expanded-element-primary, expanded-element-primary/15]
     prerequisites:
       - query: query-card-by-id
@@ -139,6 +143,7 @@ cards:
             value: unlimited
   - id: expanded-element-fire-primary-infusion-15
     name: "Expanded Element (Fire, Primary): Infusion"
+    short-name: "Fire, Primary: Infusion"
     tags: [expanded-element, expanded-element-primary, expanded-element-primary/15]
     prerequisites:
       - query: query-card-by-id

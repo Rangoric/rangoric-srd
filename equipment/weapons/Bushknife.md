@@ -29,6 +29,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-bushknife
     name: "Weapon Proficiency (Bushknife)"
+    short-name: "Bushknife"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

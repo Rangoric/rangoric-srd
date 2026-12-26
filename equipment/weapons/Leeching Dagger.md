@@ -29,6 +29,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-leeching-dagger
     name: "Weapon Proficiency (Leeching Dagger)"
+    short-name: "Leeching Dagger"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

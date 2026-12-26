@@ -34,6 +34,7 @@ cards:
     damage-query: query-weapon-bow-damage
   - id: weapon-proficiency-longbow
     name: "Weapon Proficiency (Longbow)"
+    short-name: "Longbow"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

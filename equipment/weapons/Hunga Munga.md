@@ -30,6 +30,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-hunga-munga
     name: "Weapon Proficiency (Hunga Munga)"
+    short-name: "Hunga Munga"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

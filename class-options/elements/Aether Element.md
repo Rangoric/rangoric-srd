@@ -24,6 +24,7 @@ cards:
             value: 1
   - id: expanded-element-aether
     name: "Expanded Element (Aether)"
+    short-name: "Aether"
     tags: [expanded-element, kinetic-element/aether, unique]
     decks:
       - id: expanded-element-aether-features
@@ -41,6 +42,7 @@ cards:
             value: unlimited
   - id: expanded-element-aether-primary-utility-7
     name: "Expanded Element (Aether, Primary): Utility Wild Talent"
+    short-name: "Aether, Primary: Utility Wild Talent"
     tags: [expanded-element, expanded-element-primary, expanded-element-primary/7]
     prerequisites:
       - query: query-card-by-id
@@ -77,6 +79,7 @@ cards:
             value: unlimited
   - id: expanded-element-aether-primary-infusion-7
     name: "Expanded Element (Aether, Primary): Infusion"
+    short-name: "Aether, Primary: Infusion"
     tags: [expanded-element, expanded-element-primary, expanded-element-primary/7]
     prerequisites:
       - query: query-card-by-id
@@ -111,6 +114,7 @@ cards:
             value: unlimited
   - id: expanded-element-aether-primary-utility-15
     name: "Expanded Element (Aether, Primary): Utility Wild Talent"
+    short-name: "Aether, Primary: Utility Wild Talent"
     tags: [expanded-element, expanded-element-primary, expanded-element-primary/15]
     prerequisites:
       - query: query-card-by-id
@@ -139,6 +143,7 @@ cards:
             value: unlimited
   - id: expanded-element-aether-primary-infusion-15
     name: "Expanded Element (Aether, Primary): Infusion"
+    short-name: "Aether, Primary: Infusion"
     tags: [expanded-element, expanded-element-primary, expanded-element-primary/15]
     prerequisites:
       - query: query-card-by-id

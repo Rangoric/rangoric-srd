@@ -29,6 +29,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-scizore
     name: "Weapon Proficiency (Scizore)"
+    short-name: "Scizore"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

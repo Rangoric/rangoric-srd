@@ -53,6 +53,7 @@ cards:
       - at-most: 1
   - id: class-skill-dungeoneering
     name: "Class Skill: Dungeoneering"
+    short-name: "Dungeoneering"
     tags: [class-skill, class-skill/knowledge]
     on: Dungeoneering
     type: class-skill

@@ -29,6 +29,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-sap
     name: "Weapon Proficiency (Sap)"
+    short-name: "Sap"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

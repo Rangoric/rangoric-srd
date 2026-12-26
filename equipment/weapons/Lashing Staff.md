@@ -29,6 +29,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-lashing-staff
     name: "Weapon Proficiency (Lashing Staff)"
+    short-name: "Lashing Staff"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

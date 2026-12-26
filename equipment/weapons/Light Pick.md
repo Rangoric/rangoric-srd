@@ -29,6 +29,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-light-pick
     name: "Weapon Proficiency (Light Pick)"
+    short-name: "Light Pick"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

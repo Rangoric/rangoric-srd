@@ -53,6 +53,7 @@ cards:
       - at-most: 1
   - id: class-skill-nature
     name: "Class Skill: Nature"
+    short-name: "Nature"
     tags: [class-skill, class-skill/knowledge]
     on: Nature
     type: class-skill

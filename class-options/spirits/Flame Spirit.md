@@ -38,6 +38,7 @@ cards:
         minimum: 1
   - id: flame-spirit-manifestation
     name: "Manifestation (Flame)"
+    short-name: "Flame"
     tags: [shaman-spirit-power/manifestation, unique]
     prerequisites:
       - query: query-card-by-id

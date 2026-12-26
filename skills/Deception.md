@@ -45,6 +45,7 @@ cards:
       - add-query: query-condition-penalty
   - id: class-skill-deception
     name: "Class Skill: Deception"
+    short-name: "Deception"
     tags: [class-skill]
     on: Deception
     type: class-skill

@@ -29,6 +29,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-sea-knife
     name: "Weapon Proficiency (Sea-Knife)"
+    short-name: "Sea-Knife"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

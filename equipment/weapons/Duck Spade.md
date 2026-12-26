@@ -29,6 +29,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-duck-spade
     name: "Weapon Proficiency (Duck Spade)"
+    short-name: "Duck Spade"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

@@ -56,6 +56,7 @@ cards:
       - add-query: query-condition-penalty
   - id: class-skill-engineering
     name: "Class Skill: Engineering"
+    short-name: "Engineering"
     tags: [class-skill]
     on: Engineering
     type: class-skill

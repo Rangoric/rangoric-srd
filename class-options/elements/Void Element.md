@@ -24,6 +24,7 @@ cards:
             value: 1
   - id: expanded-element-void
     name: "Expanded Element (Void)"
+    short-name: "Void"
     tags: [expanded-element, kinetic-element/void, unique]
     decks:
       - id: expanded-element-void-features
@@ -41,6 +42,7 @@ cards:
             value: unlimited
   - id: expanded-element-void-primary-utility-7
     name: "Expanded Element (Void, Primary): Utility Wild Talent"
+    short-name: "Void, Primary: Utility Wild Talent"
     tags: [expanded-element, expanded-element-primary, expanded-element-primary/7]
     prerequisites:
       - query: query-card-by-id
@@ -77,6 +79,7 @@ cards:
             value: unlimited
   - id: expanded-element-void-primary-infusion-7
     name: "Expanded Element (Void, Primary): Infusion"
+    short-name: "Void, Primary: Infusion"
     tags: [expanded-element, expanded-element-primary, expanded-element-primary/7]
     prerequisites:
       - query: query-card-by-id
@@ -111,6 +114,7 @@ cards:
             value: unlimited
   - id: expanded-element-void-primary-utility-15
     name: "Expanded Element (Void, Primary): Utility Wild Talent"
+    short-name: "Void, Primary: Utility Wild Talent"
     tags: [expanded-element, expanded-element-primary, expanded-element-primary/15]
     prerequisites:
       - query: query-card-by-id
@@ -139,6 +143,7 @@ cards:
             value: unlimited
   - id: expanded-element-void-primary-infusion-15
     name: "Expanded Element (Void, Primary): Infusion"
+    short-name: "Void, Primary: Infusion"
     tags: [expanded-element, expanded-element-primary, expanded-element-primary/15]
     prerequisites:
       - query: query-card-by-id

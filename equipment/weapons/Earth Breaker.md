@@ -30,6 +30,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-earth-breaker
     name: "Weapon Proficiency (Earth Breaker)"
+    short-name: "Earth Breaker"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

@@ -47,6 +47,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-tiger-fork
     name: "Weapon Proficiency (Tiger Fork)"
+    short-name: "Tiger Fork"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

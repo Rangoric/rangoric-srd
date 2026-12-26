@@ -30,6 +30,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-dogslicer
     name: "Weapon Proficiency (Dogslicer)"
+    short-name: "Dogslicer"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

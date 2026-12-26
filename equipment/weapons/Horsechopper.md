@@ -47,6 +47,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-horsechopper
     name: "Weapon Proficiency (Horsechopper)"
+    short-name: "Horsechopper"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

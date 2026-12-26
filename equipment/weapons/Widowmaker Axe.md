@@ -31,6 +31,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-widowmaker-axe
     name: "Weapon Proficiency (Widowmaker Axe)"
+    short-name: "Widowmaker Axe"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

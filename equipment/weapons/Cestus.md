@@ -49,6 +49,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-cestus
     name: "Weapon Proficiency (Cestus)"
+    short-name: "Cestus"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

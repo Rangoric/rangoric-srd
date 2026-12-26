@@ -45,6 +45,7 @@ cards:
       - add-query: query-condition-penalty
   - id: class-skill-imitation
     name: "Class Skill: Imitation"
+    short-name: "Imitation"
     tags: [class-skill]
     on: Imitation
     type: class-skill

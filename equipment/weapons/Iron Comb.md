@@ -29,6 +29,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-iron-comb
     name: "Weapon Proficiency (Iron Comb)"
+    short-name: "Iron Comb"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

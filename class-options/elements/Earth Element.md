@@ -24,6 +24,7 @@ cards:
             value: 1
   - id: expanded-element-earth
     name: "Expanded Element (Earth)"
+    short-name: "Earth"
     tags: [expanded-element, kinetic-element/earth, unique]
     decks:
       - id: expanded-element-earth-features
@@ -41,6 +42,7 @@ cards:
             value: unlimited
   - id: expanded-element-earth-primary-utility-7
     name: "Expanded Element (Earth, Primary): Utility Wild Talent"
+    short-name: "Earth, Primary: Utility Wild Talent"
     tags: [expanded-element, expanded-element-primary, expanded-element-primary/7]
     prerequisites:
       - query: query-card-by-id
@@ -77,6 +79,7 @@ cards:
             value: unlimited
   - id: expanded-element-earth-primary-infusion-7
     name: "Expanded Element (Earth, Primary): Infusion"
+    short-name: "Earth, Primary: Infusion"
     tags: [expanded-element, expanded-element-primary, expanded-element-primary/7]
     prerequisites:
       - query: query-card-by-id
@@ -111,6 +114,7 @@ cards:
             value: unlimited
   - id: expanded-element-earth-primary-utility-15
     name: "Expanded Element (Earth, Primary): Utility Wild Talent"
+    short-name: "Earth, Primary: Utility Wild Talent"
     tags: [expanded-element, expanded-element-primary, expanded-element-primary/15]
     prerequisites:
       - query: query-card-by-id
@@ -139,6 +143,7 @@ cards:
             value: unlimited
   - id: expanded-element-earth-primary-infusion-15
     name: "Expanded Element (Earth, Primary): Infusion"
+    short-name: "Earth, Primary: Infusion"
     tags: [expanded-element, expanded-element-primary, expanded-element-primary/15]
     prerequisites:
       - query: query-card-by-id

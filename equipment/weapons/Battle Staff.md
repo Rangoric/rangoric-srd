@@ -42,6 +42,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-battle-staff
     name: "Weapon Proficiency (Battle Staff)"
+    short-name: "Battle Staff"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

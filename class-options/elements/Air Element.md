@@ -24,6 +24,7 @@ cards:
             value: 1
   - id: expanded-element-air
     name: "Expanded Element (Air)"
+    short-name: "Air"
     tags: [expanded-element, kinetic-element/air, unique]
     decks:
       - id: expanded-element-air-features
@@ -41,6 +42,7 @@ cards:
             value: unlimited
   - id: expanded-element-air-primary-utility-7
     name: "Expanded Element (Air, Primary): Utility Wild Talent"
+    short-name: "Air, Primary: Utility Wild Talent"
     tags: [expanded-element, expanded-element-primary, expanded-element-primary/7]
     prerequisites:
       - query: query-card-by-id
@@ -77,6 +79,7 @@ cards:
             value: unlimited
   - id: expanded-element-air-primary-infusion-7
     name: "Expanded Element (Air, Primary): Infusion"
+    short-name: "Air, Primary: Infusion"
     tags: [expanded-element, expanded-element-primary, expanded-element-primary/7]
     prerequisites:
       - query: query-card-by-id
@@ -111,6 +114,7 @@ cards:
             value: unlimited
   - id: expanded-element-air-primary-utility-15
     name: "Expanded Element (Air, Primary): Utility Wild Talent"
+    short-name: "Air, Primary: Utility Wild Talent"
     tags: [expanded-element, expanded-element-primary, expanded-element-primary/15]
     prerequisites:
       - query: query-card-by-id
@@ -139,6 +143,7 @@ cards:
             value: unlimited
   - id: expanded-element-air-primary-infusion-15
     name: "Expanded Element (Air, Primary): Infusion"
+    short-name: "Air, Primary: Infusion"
     tags: [expanded-element, expanded-element-primary, expanded-element-primary/15]
     prerequisites:
       - query: query-card-by-id

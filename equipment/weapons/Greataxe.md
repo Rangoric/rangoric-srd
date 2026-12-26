@@ -30,6 +30,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-greataxe
     name: "Weapon Proficiency (Greataxe)"
+    short-name: "Greataxe"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

@@ -48,6 +48,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-wushu-dart
     name: "Weapon Proficiency (Wushu Dart)"
+    short-name: "Wushu Dart"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

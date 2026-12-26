@@ -45,6 +45,7 @@ cards:
       - add-query: query-condition-penalty
   - id: class-skill-medicine
     name: "Class Skill: Medicine"
+    short-name: "Medicine"
     tags: [class-skill]
     on: Medicine
     type: class-skill

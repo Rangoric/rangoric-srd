@@ -53,6 +53,7 @@ cards:
       - at-most: 1
   - id: class-skill-tactics
     name: "Class Skill: Tactics"
+    short-name: "Tactics"
     tags: [class-skill, class-skill/knowledge]
     on: Tactics
     type: class-skill

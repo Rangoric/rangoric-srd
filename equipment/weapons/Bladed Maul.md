@@ -42,6 +42,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-bladed-maul
     name: "Weapon Proficiency (Bladed Maul)"
+    short-name: "Bladed Maul"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

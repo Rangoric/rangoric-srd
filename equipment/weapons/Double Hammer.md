@@ -45,6 +45,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-double-hammer
     name: "Weapon Proficiency (Double Hammer)"
+    short-name: "Double Hammer"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

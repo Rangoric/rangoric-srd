@@ -201,6 +201,7 @@ cards:
       - divide: 4
   - id: class-skill-acrobatics
     name: "Class Skill: Acrobatics"
+    short-name: "Acrobatics"
     tags: [class-skill]
     on: Acrobatics
     type: class-skill

@@ -38,6 +38,7 @@ cards:
         minimum: 1
   - id: battle-spirit-manifestation
     name: "Manifestation (Battle)"
+    short-name: "Battle"
     tags: [shaman-spirit-power/manifestation, unique]
     prerequisites:
       - query: query-card-by-id

@@ -32,6 +32,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-nine-ring-broadsword
     name: "Weapon Proficiency (Nine-Ring Broadsword)"
+    short-name: "Nine-Ring Broadsword"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

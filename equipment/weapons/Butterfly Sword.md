@@ -30,6 +30,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-butterfly-sword
     name: "Weapon Proficiency (Butterfly Sword)"
+    short-name: "Butterfly Sword"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

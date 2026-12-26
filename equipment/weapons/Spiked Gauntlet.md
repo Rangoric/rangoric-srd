@@ -28,6 +28,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-spiked-gauntlet
     name: "Weapon Proficiency (Spiked Gauntlet)"
+    short-name: "Spiked Gauntlet"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

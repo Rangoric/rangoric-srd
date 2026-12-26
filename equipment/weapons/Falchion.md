@@ -30,6 +30,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-falchion
     name: "Weapon Proficiency (Falchion)"
+    short-name: "Falchion"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

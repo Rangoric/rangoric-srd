@@ -29,6 +29,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-warhammer
     name: "Weapon Proficiency (Warhammer)"
+    short-name: "Warhammer"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

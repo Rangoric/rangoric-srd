@@ -32,6 +32,7 @@ cards:
     damage-query: query-weapon-no-strength-damage
   - id: weapon-proficiency-blowgun
     name: "Weapon Proficiency (Blowgun)"
+    short-name: "Blowgun"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

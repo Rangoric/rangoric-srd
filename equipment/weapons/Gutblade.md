@@ -29,6 +29,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-gutblade
     name: "Weapon Proficiency (Gutblade)"
+    short-name: "Gutblade"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

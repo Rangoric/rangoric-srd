@@ -47,6 +47,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-ta-mo-dagger
     name: "Weapon Proficiency (Ta Mo Dagger)"
+    short-name: "Ta Mo Dagger"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

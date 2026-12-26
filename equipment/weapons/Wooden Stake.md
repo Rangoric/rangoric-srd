@@ -44,6 +44,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-wooden-stake
     name: "Weapon Proficiency (Wooden Stake)"
+    short-name: "Wooden Stake"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

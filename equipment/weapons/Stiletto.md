@@ -29,6 +29,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-stiletto
     name: "Weapon Proficiency (Stiletto)"
+    short-name: "Stiletto"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base
