@@ -17,7 +17,7 @@ cards:
   - id: iron-tipped-distance-arrows
     name: "Iron-Tipped Distance Arrows"
     tags: [item, weapon, ammunition, ammunition-kind/arrows]
-    settable-values: [size]
+    settable-values: [size, material, alignment]
     weight: 40
     weight-per: 20
     cost: 100

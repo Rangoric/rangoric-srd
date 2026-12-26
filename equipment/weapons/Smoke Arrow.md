@@ -15,6 +15,7 @@ cards:
   - id: smoke-arrow
     name: "Smoke Arrow"
     tags: [item, weapon, ammunition, ammunition-kind/arrows]
+    settable-values: [material, alignment]
     cost: 1000
     scalars:
       - id: quantity

@@ -13,7 +13,7 @@ cards:
   - id: 3-bolt-clip
     name: "3-Bolt Clip"
     tags: [item, weapon, ammunition, ammunition-kind/bolt-clips]
-    settable-values: [size]
+    settable-values: [size, material, alignment]
     weight: 10
     weight-per: 3
     cost: 50

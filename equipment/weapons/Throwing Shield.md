@@ -18,7 +18,7 @@ cards:
   - id: throwing-shield
     name: "Throwing Shield"
     tags: [item, weapon, held, exotic, ranged, thrown, performance-weapon, trip]
-    settable-values: [size]
+    settable-values: [size, material, alignment]
     die-count: 1
     die-sides: 6
     range: 20

@@ -20,7 +20,7 @@ cards:
   - id: sonic-arrows
     name: "Sonic Arrows"
     tags: [item, weapon, ammunition, ammunition-kind/arrows]
-    settable-values: [size]
+    settable-values: [size, material, alignment]
     weight: 30
     weight-per: 5
     cost: 1000

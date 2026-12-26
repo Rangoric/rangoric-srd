@@ -17,7 +17,7 @@ cards:
   - id: sling-shuriken
     name: "Sling Shuriken"
     tags: [item, weapon, ammunition, ammunition-kind/sling-bullets]
-    settable-values: [size]
+    settable-values: [size, material, alignment]
     weight: 60
     weight-per: 20
     cost: 500

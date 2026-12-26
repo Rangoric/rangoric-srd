@@ -12,6 +12,7 @@ cards:
   - id: flare-cartridge
     name: "Flare Cartridge"
     tags: [item, weapon, ammunition, ammunition-kind/early-firearm]
+    settable-values: [material, alignment]
     cost: 1000
     scalars:
       - id: quantity

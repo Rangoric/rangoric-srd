@@ -12,6 +12,7 @@ cards:
   - id: metal-cartridge
     name: "Metal Cartridge"
     tags: [item, weapon, ammunition, ammunition-kind/advanced-firearm]
+    settable-values: [material, alignment]
     cost: 1500
     scalars:
       - id: quantity
