@@ -30,8 +30,8 @@ cards:
     tags: [query]
     steps:
       - add-query: query-skill-escape-artist-trained
-      - multiply-value: Escape Artist Class Skill
-        best-of: [base]
+      - multiply-value: Escape Artist
+        best-of: [class-skill]
       - multiply: 3
   - id: query-skill-escape-artist
     name: "Escape Artist"
@@ -50,8 +50,8 @@ cards:
   - id: class-skill-escape-artist
     name: "Class Skill: Escape Artist"
     tags: [class-skill]
-    on: Escape Artist Class Skill
-    type: base
+    on: Escape Artist
+    type: class-skill
     magnitude: 1
 ---
 

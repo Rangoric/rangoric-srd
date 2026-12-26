@@ -29,8 +29,8 @@ cards:
     tags: [query]
     steps:
       - add-query: query-skill-psychic-trained
-      - multiply-value: Psychic Class Skill
-        best-of: [base]
+      - multiply-value: Psychic
+        best-of: [class-skill]
       - multiply: 3
   - id: query-skill-psychic
     name: "Psychic"
@@ -54,8 +54,8 @@ cards:
   - id: class-skill-psychic
     name: "Class Skill: Psychic"
     tags: [class-skill, class-skill/knowledge]
-    on: Psychic Class Skill
-    type: base
+    on: Psychic
+    type: class-skill
     magnitude: 1
 ---
 

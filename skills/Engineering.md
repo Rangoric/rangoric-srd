@@ -29,8 +29,8 @@ cards:
     tags: [query]
     steps:
       - add-query: query-skill-engineering-trained
-      - multiply-value: Engineering Class Skill
-        best-of: [base]
+      - multiply-value: Engineering
+        best-of: [class-skill]
       - multiply: 3
   - id: query-skill-engineering
     name: "Engineering"
@@ -57,8 +57,8 @@ cards:
   - id: class-skill-engineering
     name: "Class Skill: Engineering"
     tags: [class-skill]
-    on: Engineering Class Skill
-    type: base
+    on: Engineering
+    type: class-skill
     magnitude: 1
 ---
 

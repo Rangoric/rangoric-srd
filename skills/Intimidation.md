@@ -29,8 +29,8 @@ cards:
     tags: [query]
     steps:
       - add-query: query-skill-intimidation-trained
-      - multiply-value: Intimidation Class Skill
-        best-of: [base]
+      - multiply-value: Intimidation
+        best-of: [class-skill]
       - multiply: 3
   - id: query-skill-intimidation
     name: "Intimidation"
@@ -47,8 +47,8 @@ cards:
   - id: class-skill-intimidation
     name: "Class Skill: Intimidation"
     tags: [class-skill]
-    on: Intimidation Class Skill
-    type: base
+    on: Intimidation
+    type: class-skill
     magnitude: 1
   - id: query-intimidate-dc
     name: "DC to Intimidate"

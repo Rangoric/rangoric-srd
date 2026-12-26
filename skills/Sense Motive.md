@@ -29,8 +29,8 @@ cards:
     tags: [query]
     steps:
       - add-query: query-skill-sense-motive-trained
-      - multiply-value: Sense Motive Class Skill
-        best-of: [base]
+      - multiply-value: Sense Motive
+        best-of: [class-skill]
       - multiply: 3
   - id: query-skill-sense-motive
     name: "Sense Motive"
@@ -46,8 +46,8 @@ cards:
   - id: class-skill-sense-motive
     name: "Class Skill: Sense Motive"
     tags: [class-skill]
-    on: Sense Motive Class Skill
-    type: base
+    on: Sense Motive
+    type: class-skill
     magnitude: 1
 ---
 

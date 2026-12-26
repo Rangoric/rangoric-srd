@@ -499,8 +499,8 @@ cards:
       - on: Fly Maneuverability # average
         type: base
         magnitude: 0
-      - on: Acrobatics Class Skill
-        type: base
+      - on: Acrobatics
+        type: class-skill
         magnitude: 1
   - id: faerie-wings-gossamer
     name: "Wings, Gossamer"
@@ -515,8 +515,8 @@ cards:
       - on: Fly Maneuverability # good
         type: base
         magnitude: 4
-      - on: Acrobatics Class Skill
-        type: base
+      - on: Acrobatics
+        type: class-skill
         magnitude: 1
   - id: faerie-wings-bat
     name: "Wings, Bat"
@@ -531,8 +531,8 @@ cards:
       - on: Fly Maneuverability # perfect
         type: base
         magnitude: 8
-      - on: Acrobatics Class Skill
-        type: base
+      - on: Acrobatics
+        type: class-skill
         magnitude: 1
       - on: Charisma
         type: ancestry
@@ -550,8 +550,8 @@ cards:
       - on: Fly Maneuverability # perfect
         type: base
         magnitude: 8
-      - on: Acrobatics Class Skill
-        type: base
+      - on: Acrobatics
+        type: class-skill
         magnitude: 1
   - id: faerie-wings-furred-flaps
     name: "Wings, Furred Flaps"

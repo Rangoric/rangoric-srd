@@ -29,8 +29,8 @@ cards:
     tags: [query]
     steps:
       - add-query: query-skill-nature-trained
-      - multiply-value: Nature Class Skill
-        best-of: [base]
+      - multiply-value: Nature
+        best-of: [class-skill]
       - multiply: 3
   - id: query-skill-nature
     name: "Nature"
@@ -54,8 +54,8 @@ cards:
   - id: class-skill-nature
     name: "Class Skill: Nature"
     tags: [class-skill, class-skill/knowledge]
-    on: Nature Class Skill
-    type: base
+    on: Nature
+    type: class-skill
     magnitude: 1
 ---
 

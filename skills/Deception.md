@@ -29,8 +29,8 @@ cards:
     tags: [query]
     steps:
       - add-query: query-skill-deception-trained
-      - multiply-value: Deception Class Skill
-        best-of: [base]
+      - multiply-value: Deception
+        best-of: [class-skill]
       - multiply: 3
   - id: query-skill-deception
     name: "Deception"
@@ -46,8 +46,8 @@ cards:
   - id: class-skill-deception
     name: "Class Skill: Deception"
     tags: [class-skill]
-    on: Deception Class Skill
-    type: base
+    on: Deception
+    type: class-skill
     magnitude: 1
 ---
 

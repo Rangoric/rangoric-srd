@@ -29,8 +29,8 @@ cards:
     tags: [query]
     steps:
       - add-query: query-skill-imitation-trained
-      - multiply-value: Imitation Class Skill
-        best-of: [base]
+      - multiply-value: Imitation
+        best-of: [class-skill]
       - multiply: 3
   - id: query-skill-imitation
     name: "Imitation"
@@ -46,8 +46,8 @@ cards:
   - id: class-skill-imitation
     name: "Class Skill: Imitation"
     tags: [class-skill]
-    on: Imitation Class Skill
-    type: base
+    on: Imitation
+    type: class-skill
     magnitude: 1
 ---
 

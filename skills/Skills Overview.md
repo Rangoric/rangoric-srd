@@ -54,6 +54,15 @@ cards:
           skill: $skill
       - divide: $ranks
       - at-most: 1
+  - id: query-class-skill # asked about a skill's rank card, with its `on` as `skill`: 1 for a class skill, ranks or not
+    name: "Class Skill"
+    tags: [query]
+    params: [skill]
+    steps:
+      - count-subject-tags: flavor # a Flavor skill is always a class skill
+      - add-value: $skill
+        best-of: [class-skill]
+      - at-most: 1
   - id: skill-points-4
     name: "Skill Points (4 + Int)"
     decks:
