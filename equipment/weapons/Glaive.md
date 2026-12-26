@@ -32,6 +32,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-glaive
     name: "Weapon Proficiency (Glaive)"
+    short-name: "Glaive"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

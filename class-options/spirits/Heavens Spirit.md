@@ -38,6 +38,7 @@ cards:
         minimum: 1
   - id: heavens-spirit-manifestation
     name: "Manifestation (Heavens)"
+    short-name: "Heavens"
     tags: [shaman-spirit-power/manifestation, unique]
     prerequisites:
       - query: query-card-by-id

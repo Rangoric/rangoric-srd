@@ -30,6 +30,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-weighted-greatsword
     name: "Weapon Proficiency (Weighted Greatsword)"
+    short-name: "Weighted Greatsword"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

@@ -31,6 +31,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-ogre-hook
     name: "Weapon Proficiency (Ogre Hook)"
+    short-name: "Ogre Hook"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

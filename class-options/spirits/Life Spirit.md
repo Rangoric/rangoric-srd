@@ -38,6 +38,7 @@ cards:
         minimum: 1
   - id: life-spirit-manifestation
     name: "Manifestation (Life)"
+    short-name: "Life"
     tags: [shaman-spirit-power/manifestation, unique]
     prerequisites:
       - query: query-card-by-id

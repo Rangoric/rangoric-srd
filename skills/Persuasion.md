@@ -45,6 +45,7 @@ cards:
       - add-query: query-condition-penalty
   - id: class-skill-persuasion
     name: "Class Skill: Persuasion"
+    short-name: "Persuasion"
     tags: [class-skill]
     on: Persuasion
     type: class-skill

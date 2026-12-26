@@ -34,6 +34,7 @@ cards:
         for: self
   - id: weapon-proficiency-fanged-blade
     name: "Weapon Proficiency (Fanged Blade)"
+    short-name: "Fanged Blade"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

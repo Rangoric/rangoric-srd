@@ -30,6 +30,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-two-handed-mace
     name: "Weapon Proficiency (Two-Handed Mace)"
+    short-name: "Two-Handed Mace"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

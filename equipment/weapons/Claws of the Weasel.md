@@ -29,6 +29,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-claws-of-the-weasel
     name: "Weapon Proficiency (Claws of the Weasel)"
+    short-name: "Claws of the Weasel"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

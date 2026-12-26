@@ -32,6 +32,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-hooked-lance
     name: "Weapon Proficiency (Hooked Lance)"
+    short-name: "Hooked Lance"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

@@ -53,6 +53,7 @@ cards:
       - at-most: 1
   - id: class-skill-society
     name: "Class Skill: Society"
+    short-name: "Society"
     tags: [class-skill, class-skill/knowledge]
     on: Society
     type: class-skill

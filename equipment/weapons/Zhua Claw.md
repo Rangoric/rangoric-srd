@@ -29,6 +29,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-zhua-claw
     name: "Weapon Proficiency (Zhua Claw)"
+    short-name: "Zhua Claw"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

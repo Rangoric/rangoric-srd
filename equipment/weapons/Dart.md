@@ -30,6 +30,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-dart
     name: "Weapon Proficiency (Dart)"
+    short-name: "Dart"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

@@ -34,6 +34,7 @@ cards:
     damage-query: query-weapon-no-strength-damage
   - id: weapon-proficiency-heavy-crossbow
     name: "Weapon Proficiency (Heavy Crossbow)"
+    short-name: "Heavy Crossbow"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

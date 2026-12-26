@@ -26,6 +26,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-wire-garrote
     name: "Weapon Proficiency (Wire Garrote)"
+    short-name: "Wire Garrote"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

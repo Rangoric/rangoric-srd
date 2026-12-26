@@ -117,6 +117,7 @@ cards:
         sum-of: [ancestry, circumstance, untyped, penalty] # only types that add up: a best-of type here couldn't be weighed against the check's own
   - id: class-skill-perception
     name: "Class Skill: Perception"
+    short-name: "Perception"
     tags: [class-skill]
     on: Perception
     type: class-skill

@@ -30,6 +30,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-war-fork
     name: "Weapon Proficiency (War Fork)"
+    short-name: "War Fork"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

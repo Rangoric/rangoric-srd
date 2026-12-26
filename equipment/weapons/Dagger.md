@@ -66,6 +66,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-dagger
     name: "Weapon Proficiency (Dagger)"
+    short-name: "Dagger"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

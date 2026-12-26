@@ -42,6 +42,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-quarterstaff
     name: "Weapon Proficiency (Quarterstaff)"
+    short-name: "Quarterstaff"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

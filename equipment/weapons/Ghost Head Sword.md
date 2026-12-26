@@ -30,6 +30,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-ghost-head-sword
     name: "Weapon Proficiency (Ghost Head Sword)"
+    short-name: "Ghost Head Sword"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

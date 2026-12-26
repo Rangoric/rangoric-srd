@@ -103,42 +103,52 @@ cards:
   - id: draconic-bloodline-black
     base: draconic-bloodline-energy-acid
     name: "Dragon Type (Black)"
+    short-name: "Black"
     tags: [sorcerer-bloodline-choice/dragon-type]
   - id: draconic-bloodline-blue
     base: draconic-bloodline-energy-electricity
     name: "Dragon Type (Blue)"
+    short-name: "Blue"
     tags: [sorcerer-bloodline-choice/dragon-type]
   - id: draconic-bloodline-green
     base: draconic-bloodline-energy-acid
     name: "Dragon Type (Green)"
+    short-name: "Green"
     tags: [sorcerer-bloodline-choice/dragon-type]
   - id: draconic-bloodline-red
     base: draconic-bloodline-energy-fire
     name: "Dragon Type (Red)"
+    short-name: "Red"
     tags: [sorcerer-bloodline-choice/dragon-type]
   - id: draconic-bloodline-white
     base: draconic-bloodline-energy-cold
     name: "Dragon Type (White)"
+    short-name: "White"
     tags: [sorcerer-bloodline-choice/dragon-type]
   - id: draconic-bloodline-brass
     base: draconic-bloodline-energy-fire
     name: "Dragon Type (Brass)"
+    short-name: "Brass"
     tags: [sorcerer-bloodline-choice/dragon-type]
   - id: draconic-bloodline-bronze
     base: draconic-bloodline-energy-electricity
     name: "Dragon Type (Bronze)"
+    short-name: "Bronze"
     tags: [sorcerer-bloodline-choice/dragon-type]
   - id: draconic-bloodline-copper
     base: draconic-bloodline-energy-acid
     name: "Dragon Type (Copper)"
+    short-name: "Copper"
     tags: [sorcerer-bloodline-choice/dragon-type]
   - id: draconic-bloodline-gold
     base: draconic-bloodline-energy-fire
     name: "Dragon Type (Gold)"
+    short-name: "Gold"
     tags: [sorcerer-bloodline-choice/dragon-type]
   - id: draconic-bloodline-silver
     base: draconic-bloodline-energy-cold
     name: "Dragon Type (Silver)"
+    short-name: "Silver"
     tags: [sorcerer-bloodline-choice/dragon-type]
   - id: draconic-bloodline-energy-acid
     name: "Energy Type (Acid)"

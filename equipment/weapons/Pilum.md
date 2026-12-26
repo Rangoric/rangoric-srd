@@ -30,6 +30,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-pilum
     name: "Weapon Proficiency (Pilum)"
+    short-name: "Pilum"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

@@ -28,6 +28,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-battle-aspergillum
     name: "Weapon Proficiency (Battle Aspergillum)"
+    short-name: "Battle Aspergillum"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

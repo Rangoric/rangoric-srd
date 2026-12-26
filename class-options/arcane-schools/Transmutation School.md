@@ -41,6 +41,7 @@ cards:
             value: query-arcane-school-ability-choices
   - id: transmutation-physical-enhancement-strength
     name: "Physical Enhancement (Strength)"
+    short-name: "Strength"
     tags: [arcane-school-choice/physical-enhancement, unique]
     effects:
       - on: Strength
@@ -70,6 +71,7 @@ cards:
         conditional-minimum: 20
   - id: transmutation-physical-enhancement-dexterity
     name: "Physical Enhancement (Dexterity)"
+    short-name: "Dexterity"
     tags: [arcane-school-choice/physical-enhancement, unique]
     effects:
       - on: Dexterity
@@ -99,6 +101,7 @@ cards:
         conditional-minimum: 20
   - id: transmutation-physical-enhancement-constitution
     name: "Physical Enhancement (Constitution)"
+    short-name: "Constitution"
     tags: [arcane-school-choice/physical-enhancement, unique]
     effects:
       - on: Constitution

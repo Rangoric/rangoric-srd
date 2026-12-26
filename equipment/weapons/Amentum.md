@@ -31,6 +31,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-amentum
     name: "Weapon Proficiency (Amentum)"
+    short-name: "Amentum"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

@@ -49,6 +49,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-hooked-spear
     name: "Weapon Proficiency (Hooked Spear)"
+    short-name: "Hooked Spear"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

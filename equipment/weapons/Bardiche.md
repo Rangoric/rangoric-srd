@@ -32,6 +32,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-bardiche
     name: "Weapon Proficiency (Bardiche)"
+    short-name: "Bardiche"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

@@ -43,6 +43,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-iron-brush
     name: "Weapon Proficiency (Iron Brush)"
+    short-name: "Iron Brush"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

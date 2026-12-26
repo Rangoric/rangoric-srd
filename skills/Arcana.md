@@ -53,6 +53,7 @@ cards:
       - at-most: 1
   - id: class-skill-arcana
     name: "Class Skill: Arcana"
+    short-name: "Arcana"
     tags: [class-skill, class-skill/knowledge]
     on: Arcana
     type: class-skill

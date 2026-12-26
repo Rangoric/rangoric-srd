@@ -52,6 +52,7 @@ cards:
         for: self
   - id: weapon-proficiency-beak-dagger
     name: "Weapon Proficiency (Beak Dagger)"
+    short-name: "Beak Dagger"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

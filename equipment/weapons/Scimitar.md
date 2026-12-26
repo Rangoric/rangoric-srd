@@ -29,6 +29,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-scimitar
     name: "Weapon Proficiency (Scimitar)"
+    short-name: "Scimitar"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

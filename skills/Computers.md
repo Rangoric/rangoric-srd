@@ -45,6 +45,7 @@ cards:
       - add-query: query-condition-penalty
   - id: class-skill-computers
     name: "Class Skill: Computers"
+    short-name: "Computers"
     tags: [class-skill]
     on: Computers
     type: class-skill

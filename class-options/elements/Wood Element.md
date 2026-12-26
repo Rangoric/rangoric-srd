@@ -24,6 +24,7 @@ cards:
             value: 1
   - id: expanded-element-wood
     name: "Expanded Element (Wood)"
+    short-name: "Wood"
     tags: [expanded-element, kinetic-element/wood, unique]
     decks:
       - id: expanded-element-wood-features
@@ -41,6 +42,7 @@ cards:
             value: unlimited
   - id: expanded-element-wood-primary-utility-7
     name: "Expanded Element (Wood, Primary): Utility Wild Talent"
+    short-name: "Wood, Primary: Utility Wild Talent"
     tags: [expanded-element, expanded-element-primary, expanded-element-primary/7]
     prerequisites:
       - query: query-card-by-id
@@ -77,6 +79,7 @@ cards:
             value: unlimited
   - id: expanded-element-wood-primary-infusion-7
     name: "Expanded Element (Wood, Primary): Infusion"
+    short-name: "Wood, Primary: Infusion"
     tags: [expanded-element, expanded-element-primary, expanded-element-primary/7]
     prerequisites:
       - query: query-card-by-id
@@ -111,6 +114,7 @@ cards:
             value: unlimited
   - id: expanded-element-wood-primary-utility-15
     name: "Expanded Element (Wood, Primary): Utility Wild Talent"
+    short-name: "Wood, Primary: Utility Wild Talent"
     tags: [expanded-element, expanded-element-primary, expanded-element-primary/15]
     prerequisites:
       - query: query-card-by-id
@@ -139,6 +143,7 @@ cards:
             value: unlimited
   - id: expanded-element-wood-primary-infusion-15
     name: "Expanded Element (Wood, Primary): Infusion"
+    short-name: "Wood, Primary: Infusion"
     tags: [expanded-element, expanded-element-primary, expanded-element-primary/15]
     prerequisites:
       - query: query-card-by-id

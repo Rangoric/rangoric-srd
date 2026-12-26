@@ -28,6 +28,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-iron-pipe
     name: "Weapon Proficiency (Iron Pipe)"
+    short-name: "Iron Pipe"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

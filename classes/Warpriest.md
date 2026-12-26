@@ -843,6 +843,7 @@ cards:
       - divide: 3
   - id: warpriest-fervor-positive
     name: "Fervor: Positive Energy"
+    short-name: "Positive Energy"
     tags: [warpriest-choice/fervor]
     prerequisites:
       - query: query-card-by-id
@@ -855,6 +856,7 @@ cards:
         cards: [warpriest-fervor-heal-living, warpriest-fervor-heal-living-self]
   - id: warpriest-fervor-negative
     name: "Fervor: Negative Energy"
+    short-name: "Negative Energy"
     tags: [warpriest-choice/fervor]
     prerequisites:
       - query: query-card-by-id

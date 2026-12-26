@@ -32,6 +32,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-extended-rafters-pick
     name: "Weapon Proficiency (Extended Rafter's Pick)"
+    short-name: "Extended Rafter's Pick"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

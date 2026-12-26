@@ -67,6 +67,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-sibat
     name: "Weapon Proficiency (Sibat)"
+    short-name: "Sibat"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

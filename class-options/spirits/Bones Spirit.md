@@ -38,6 +38,7 @@ cards:
         minimum: 1
   - id: bones-spirit-manifestation
     name: "Manifestation (Bones)"
+    short-name: "Bones"
     tags: [shaman-spirit-power/manifestation, unique]
     prerequisites:
       - query: query-card-by-id

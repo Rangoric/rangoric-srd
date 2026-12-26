@@ -59,6 +59,7 @@ cards:
       - add-query: query-condition-penalty
   - id: class-skill-sleight-of-hand
     name: "Class Skill: Sleight of Hand"
+    short-name: "Sleight of Hand"
     tags: [class-skill]
     on: Sleight of Hand
     type: class-skill

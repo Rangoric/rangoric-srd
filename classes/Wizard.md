@@ -822,6 +822,7 @@ cards:
         cards: [spell-read-magic]
   - id: arcane-bond-familiar
     name: "Arcane Bond (Familiar)"
+    short-name: "Familiar"
     tags: [arcane-bond, familiar]
     prerequisites:
       - query: query-either-card-by-id
@@ -831,6 +832,7 @@ cards:
         maximum: 0
   - id: arcane-bond-object
     name: "Arcane Bond (Bonded Object)"
+    short-name: "Bonded Object"
     tags: [arcane-bond]
     prerequisites:
       - query: query-either-card-by-id
@@ -840,6 +842,7 @@ cards:
         maximum: 0
   - id: opposition-school-abjuration
     name: "Opposition School (Abjuration)"
+    short-name: "Abjuration"
     tags: [opposition-school, unique]
     prerequisites:
       - query: query-card-by-id
@@ -856,6 +859,7 @@ cards:
         maximum: 0
   - id: opposition-school-conjuration
     name: "Opposition School (Conjuration)"
+    short-name: "Conjuration"
     tags: [opposition-school, unique]
     prerequisites:
       - query: query-card-by-id
@@ -872,6 +876,7 @@ cards:
         maximum: 0
   - id: opposition-school-divination
     name: "Opposition School (Divination)"
+    short-name: "Divination"
     tags: [opposition-school, unique]
     prerequisites:
       - query: query-card-by-id
@@ -888,6 +893,7 @@ cards:
         maximum: 0
   - id: opposition-school-enchantment
     name: "Opposition School (Enchantment)"
+    short-name: "Enchantment"
     tags: [opposition-school, unique]
     prerequisites:
       - query: query-card-by-id
@@ -904,6 +910,7 @@ cards:
         maximum: 0
   - id: opposition-school-evocation
     name: "Opposition School (Evocation)"
+    short-name: "Evocation"
     tags: [opposition-school, unique]
     prerequisites:
       - query: query-card-by-id
@@ -920,6 +927,7 @@ cards:
         maximum: 0
   - id: opposition-school-illusion
     name: "Opposition School (Illusion)"
+    short-name: "Illusion"
     tags: [opposition-school, unique]
     prerequisites:
       - query: query-card-by-id
@@ -936,6 +944,7 @@ cards:
         maximum: 0
   - id: opposition-school-necromancy
     name: "Opposition School (Necromancy)"
+    short-name: "Necromancy"
     tags: [opposition-school, unique]
     prerequisites:
       - query: query-card-by-id
@@ -952,6 +961,7 @@ cards:
         maximum: 0
   - id: opposition-school-transmutation
     name: "Opposition School (Transmutation)"
+    short-name: "Transmutation"
     tags: [opposition-school, unique]
     prerequisites:
       - query: query-card-by-id
@@ -968,18 +978,23 @@ cards:
         maximum: 0
   - id: opposition-school-air
     name: "Opposition School (Air)"
+    short-name: "Air"
     tags: [opposition-school, opposition-school/element, unique]
   - id: opposition-school-earth
     name: "Opposition School (Earth)"
+    short-name: "Earth"
     tags: [opposition-school, opposition-school/element, unique]
   - id: opposition-school-fire
     name: "Opposition School (Fire)"
+    short-name: "Fire"
     tags: [opposition-school, opposition-school/element, unique]
   - id: opposition-school-water
     name: "Opposition School (Water)"
+    short-name: "Water"
     tags: [opposition-school, opposition-school/element, unique]
   - id: opposition-school-metal
     name: "Opposition School (Metal)"
+    short-name: "Metal"
     tags: [opposition-school, opposition-school/element, unique]
   - id: query-wizard-school-slots
     name: "Wizard School Slots"

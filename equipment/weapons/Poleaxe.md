@@ -49,6 +49,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-poleaxe
     name: "Weapon Proficiency (Poleaxe)"
+    short-name: "Poleaxe"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

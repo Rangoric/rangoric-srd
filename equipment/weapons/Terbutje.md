@@ -29,6 +29,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-terbutje
     name: "Weapon Proficiency (Terbutje)"
+    short-name: "Terbutje"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

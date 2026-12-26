@@ -31,6 +31,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-angon
     name: "Weapon Proficiency (Angon)"
+    short-name: "Angon"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

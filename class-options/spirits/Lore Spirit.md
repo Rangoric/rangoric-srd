@@ -38,6 +38,7 @@ cards:
         minimum: 1
   - id: lore-spirit-manifestation
     name: "Manifestation (Lore)"
+    short-name: "Lore"
     tags: [shaman-spirit-power/manifestation, unique]
     prerequisites:
       - query: query-card-by-id

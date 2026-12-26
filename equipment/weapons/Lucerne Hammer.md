@@ -45,6 +45,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-lucerne-hammer
     name: "Weapon Proficiency (Lucerne Hammer)"
+    short-name: "Lucerne Hammer"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

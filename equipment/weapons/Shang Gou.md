@@ -29,6 +29,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-shang-gou
     name: "Weapon Proficiency (Shang Gou)"
+    short-name: "Shang Gou"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

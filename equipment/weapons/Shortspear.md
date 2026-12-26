@@ -45,6 +45,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-shortspear
     name: "Weapon Proficiency (Shortspear)"
+    short-name: "Shortspear"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

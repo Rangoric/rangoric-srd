@@ -31,6 +31,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-heavy-flail
     name: "Weapon Proficiency (Heavy Flail)"
+    short-name: "Heavy Flail"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

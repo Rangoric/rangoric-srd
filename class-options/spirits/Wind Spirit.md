@@ -38,6 +38,7 @@ cards:
         minimum: 1
   - id: wind-spirit-manifestation
     name: "Manifestation (Wind)"
+    short-name: "Wind"
     tags: [shaman-spirit-power/manifestation, unique]
     prerequisites:
       - query: query-card-by-id

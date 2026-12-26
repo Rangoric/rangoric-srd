@@ -31,6 +31,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-pike
     name: "Weapon Proficiency (Pike)"
+    short-name: "Pike"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

@@ -34,6 +34,7 @@ cards:
     damage-query: query-weapon-bow-damage
   - id: weapon-proficiency-double-recurve-bow
     name: "Weapon Proficiency (Double Recurve Bow)"
+    short-name: "Double Recurve Bow"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

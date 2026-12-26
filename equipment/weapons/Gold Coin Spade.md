@@ -42,6 +42,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-gold-coin-spade
     name: "Weapon Proficiency (Gold Coin Spade)"
+    short-name: "Gold Coin Spade"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

@@ -34,6 +34,7 @@ cards:
     damage-query: query-weapon-no-strength-damage
   - id: weapon-proficiency-light-crossbow
     name: "Weapon Proficiency (Light Crossbow)"
+    short-name: "Light Crossbow"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

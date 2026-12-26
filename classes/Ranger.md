@@ -824,252 +824,335 @@ cards:
     name: "Master Hunter"
   - id: ranger-favored-enemy-aberration
     name: "Favored Enemy: Aberration"
+    short-name: "Aberration"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-animal
     name: "Favored Enemy: Animal"
+    short-name: "Animal"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-construct
     name: "Favored Enemy: Construct"
+    short-name: "Construct"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-dragon
     name: "Favored Enemy: Dragon"
+    short-name: "Dragon"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-elemental
     name: "Favored Enemy: Elemental"
+    short-name: "Elemental"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-fey
     name: "Favored Enemy: Fey"
+    short-name: "Fey"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-giant
     name: "Favored Enemy: Giant"
+    short-name: "Giant"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-humanoid-aquatic
     name: "Favored Enemy: Humanoid (aquatic)"
+    short-name: "Humanoid (aquatic)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-humanoid-dwarf
     name: "Favored Enemy: Humanoid (dwarf)"
+    short-name: "Humanoid (dwarf)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-humanoid-elf
     name: "Favored Enemy: Humanoid (elf)"
+    short-name: "Humanoid (elf)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-humanoid-goblinoid
     name: "Favored Enemy: Humanoid (goblinoid)"
+    short-name: "Humanoid (goblinoid)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-humanoid-gnoll
     name: "Favored Enemy: Humanoid (gnoll)"
+    short-name: "Humanoid (gnoll)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-humanoid-gnome
     name: "Favored Enemy: Humanoid (gnome)"
+    short-name: "Humanoid (gnome)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-humanoid-halfling
     name: "Favored Enemy: Humanoid (halfling)"
+    short-name: "Humanoid (halfling)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-humanoid-human
     name: "Favored Enemy: Humanoid (human)"
+    short-name: "Humanoid (human)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-humanoid-orc
     name: "Favored Enemy: Humanoid (orc)"
+    short-name: "Humanoid (orc)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-humanoid-reptilian
     name: "Favored Enemy: Humanoid (reptilian)"
+    short-name: "Humanoid (reptilian)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-humanoid-adlet
     name: "Favored Enemy: Humanoid (adlet)"
+    short-name: "Humanoid (adlet)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-humanoid-avian
     name: "Favored Enemy: Humanoid (avian)"
+    short-name: "Humanoid (avian)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-humanoid-boggard
     name: "Favored Enemy: Humanoid (boggard)"
+    short-name: "Humanoid (boggard)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-humanoid-canine
     name: "Favored Enemy: Humanoid (canine)"
+    short-name: "Humanoid (canine)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-humanoid-caprine
     name: "Favored Enemy: Humanoid (caprine)"
+    short-name: "Humanoid (caprine)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-humanoid-catfolk
     name: "Favored Enemy: Humanoid (catfolk)"
+    short-name: "Humanoid (catfolk)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-humanoid-changeling
     name: "Favored Enemy: Humanoid (changeling)"
+    short-name: "Humanoid (changeling)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-humanoid-dark-folk
     name: "Favored Enemy: Humanoid (dark folk)"
+    short-name: "Humanoid (dark folk)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-humanoid-deep-one
     name: "Favored Enemy: Humanoid (deep one)"
+    short-name: "Humanoid (deep one)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-humanoid-derro
     name: "Favored Enemy: Humanoid (derro)"
+    short-name: "Humanoid (derro)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-humanoid-dhampir
     name: "Favored Enemy: Humanoid (dhampir)"
+    short-name: "Humanoid (dhampir)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-humanoid-feline
     name: "Favored Enemy: Humanoid (feline)"
+    short-name: "Humanoid (feline)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-humanoid-grippli
     name: "Favored Enemy: Humanoid (grippli)"
+    short-name: "Humanoid (grippli)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-humanoid-kasatha
     name: "Favored Enemy: Humanoid (kasatha)"
+    short-name: "Humanoid (kasatha)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-humanoid-kitsune
     name: "Favored Enemy: Humanoid (kitsune)"
+    short-name: "Humanoid (kitsune)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-humanoid-nightling
     name: "Favored Enemy: Humanoid (nightling)"
+    short-name: "Humanoid (nightling)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-humanoid-ratfolk
     name: "Favored Enemy: Humanoid (ratfolk)"
+    short-name: "Humanoid (ratfolk)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-humanoid-sasquatch
     name: "Favored Enemy: Humanoid (sasquatch)"
+    short-name: "Humanoid (sasquatch)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-humanoid-skulk
     name: "Favored Enemy: Humanoid (skulk)"
+    short-name: "Humanoid (skulk)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-humanoid-strix
     name: "Favored Enemy: Humanoid (strix)"
+    short-name: "Humanoid (strix)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-humanoid-tengu
     name: "Favored Enemy: Humanoid (tengu)"
+    short-name: "Humanoid (tengu)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-humanoid-vanara
     name: "Favored Enemy: Humanoid (vanara)"
+    short-name: "Humanoid (vanara)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-humanoid-vishkanya
     name: "Favored Enemy: Humanoid (vishkanya)"
+    short-name: "Humanoid (vishkanya)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-magical-beast
     name: "Favored Enemy: Magical beast"
+    short-name: "Magical beast"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-monstrous-humanoid
     name: "Favored Enemy: Monstrous humanoid"
+    short-name: "Monstrous humanoid"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-ooze
     name: "Favored Enemy: Ooze"
+    short-name: "Ooze"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-outsider-air
     name: "Favored Enemy: Outsider (air)"
+    short-name: "Outsider (air)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-outsider-chaotic
     name: "Favored Enemy: Outsider (chaotic)"
+    short-name: "Outsider (chaotic)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-outsider-earth
     name: "Favored Enemy: Outsider (earth)"
+    short-name: "Outsider (earth)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-outsider-evil
     name: "Favored Enemy: Outsider (evil)"
+    short-name: "Outsider (evil)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-outsider-fire
     name: "Favored Enemy: Outsider (fire)"
+    short-name: "Outsider (fire)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-outsider-good
     name: "Favored Enemy: Outsider (good)"
+    short-name: "Outsider (good)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-outsider-lawful
     name: "Favored Enemy: Outsider (lawful)"
+    short-name: "Outsider (lawful)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-outsider-native
     name: "Favored Enemy: Outsider (native)"
+    short-name: "Outsider (native)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-outsider-water
     name: "Favored Enemy: Outsider (water)"
+    short-name: "Outsider (water)"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-plant
     name: "Favored Enemy: Plant"
+    short-name: "Plant"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-undead
     name: "Favored Enemy: Undead"
+    short-name: "Undead"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-enemy-vermin
     name: "Favored Enemy: Vermin"
+    short-name: "Vermin"
     tags: [ranger-choice/favored-enemy, unique]
   - id: ranger-favored-terrain-cold
     name: "Favored Terrain: Cold"
+    short-name: "Cold"
     tags: [ranger-choice/favored-terrain, unique]
   - id: ranger-favored-terrain-desert
     name: "Favored Terrain: Desert"
+    short-name: "Desert"
     tags: [ranger-choice/favored-terrain, unique]
   - id: ranger-favored-terrain-forest
     name: "Favored Terrain: Forest"
+    short-name: "Forest"
     tags: [ranger-choice/favored-terrain, unique]
   - id: ranger-favored-terrain-jungle
     name: "Favored Terrain: Jungle"
+    short-name: "Jungle"
     tags: [ranger-choice/favored-terrain, unique]
   - id: ranger-favored-terrain-mountain
     name: "Favored Terrain: Mountain"
+    short-name: "Mountain"
     tags: [ranger-choice/favored-terrain, unique]
   - id: ranger-favored-terrain-plains
     name: "Favored Terrain: Plains"
+    short-name: "Plains"
     tags: [ranger-choice/favored-terrain, unique]
   - id: ranger-favored-terrain-plane-abaddon
     name: "Favored Terrain: Planes (Abaddon)"
+    short-name: "Planes (Abaddon)"
     tags: [ranger-choice/favored-terrain, unique]
   - id: ranger-favored-terrain-plane-astral-plane
     name: "Favored Terrain: Planes (Astral Plane)"
+    short-name: "Planes (Astral Plane)"
     tags: [ranger-choice/favored-terrain, unique]
   - id: ranger-favored-terrain-plane-elysium
     name: "Favored Terrain: Planes (Elysium)"
+    short-name: "Planes (Elysium)"
     tags: [ranger-choice/favored-terrain, unique]
   - id: ranger-favored-terrain-plane-ethereal-plane
     name: "Favored Terrain: Planes (Ethereal Plane)"
+    short-name: "Planes (Ethereal Plane)"
     tags: [ranger-choice/favored-terrain, unique]
   - id: ranger-favored-terrain-plane-heaven
     name: "Favored Terrain: Planes (Heaven)"
+    short-name: "Planes (Heaven)"
     tags: [ranger-choice/favored-terrain, unique]
   - id: ranger-favored-terrain-plane-hell
     name: "Favored Terrain: Planes (Hell)"
+    short-name: "Planes (Hell)"
     tags: [ranger-choice/favored-terrain, unique]
   - id: ranger-favored-terrain-plane-limbo
     name: "Favored Terrain: Planes (Limbo)"
+    short-name: "Planes (Limbo)"
     tags: [ranger-choice/favored-terrain, unique]
   - id: ranger-favored-terrain-plane-negative-energy-plane
     name: "Favored Terrain: Planes (Negative Energy Plane)"
+    short-name: "Planes (Negative Energy Plane)"
     tags: [ranger-choice/favored-terrain, unique]
   - id: ranger-favored-terrain-plane-nirvana
     name: "Favored Terrain: Planes (Nirvana)"
+    short-name: "Planes (Nirvana)"
     tags: [ranger-choice/favored-terrain, unique]
   - id: ranger-favored-terrain-plane-plane-of-air
     name: "Favored Terrain: Planes (Plane of Air)"
+    short-name: "Planes (Plane of Air)"
     tags: [ranger-choice/favored-terrain, unique]
   - id: ranger-favored-terrain-plane-plane-of-earth
     name: "Favored Terrain: Planes (Plane of Earth)"
+    short-name: "Planes (Plane of Earth)"
     tags: [ranger-choice/favored-terrain, unique]
   - id: ranger-favored-terrain-plane-plane-of-fire
     name: "Favored Terrain: Planes (Plane of Fire)"
+    short-name: "Planes (Plane of Fire)"
     tags: [ranger-choice/favored-terrain, unique]
   - id: ranger-favored-terrain-plane-plane-of-shadows
     name: "Favored Terrain: Planes (Plane of Shadows)"
+    short-name: "Planes (Plane of Shadows)"
     tags: [ranger-choice/favored-terrain, unique]
   - id: ranger-favored-terrain-plane-plane-of-water
     name: "Favored Terrain: Planes (Plane of Water)"
+    short-name: "Planes (Plane of Water)"
     tags: [ranger-choice/favored-terrain, unique]
   - id: ranger-favored-terrain-plane-positive-energy-plane
     name: "Favored Terrain: Planes (Positive Energy Plane)"
+    short-name: "Planes (Positive Energy Plane)"
     tags: [ranger-choice/favored-terrain, unique]
   - id: ranger-favored-terrain-plane-purgatory
     name: "Favored Terrain: Planes (Purgatory)"
+    short-name: "Planes (Purgatory)"
     tags: [ranger-choice/favored-terrain, unique]
   - id: ranger-favored-terrain-plane-the-abyss
     name: "Favored Terrain: Planes (The Abyss)"
+    short-name: "Planes (The Abyss)"
     tags: [ranger-choice/favored-terrain, unique]
   - id: ranger-favored-terrain-plane-utopia
     name: "Favored Terrain: Planes (Utopia)"
+    short-name: "Planes (Utopia)"
     tags: [ranger-choice/favored-terrain, unique]
   - id: ranger-favored-terrain-swamp
     name: "Favored Terrain: Swamp"
+    short-name: "Swamp"
     tags: [ranger-choice/favored-terrain, unique]
   - id: ranger-favored-terrain-underground
     name: "Favored Terrain: Underground"
+    short-name: "Underground"
     tags: [ranger-choice/favored-terrain, unique]
   - id: ranger-favored-terrain-urban
     name: "Favored Terrain: Urban"
+    short-name: "Urban"
     tags: [ranger-choice/favored-terrain, unique]
   - id: ranger-favored-terrain-water
     name: "Favored Terrain: Water"
+    short-name: "Water"
     tags: [ranger-choice/favored-terrain, unique]
   - id: query-favored-terrain # the favored terrains a ranger has chosen
     name: "Favored Terrain"

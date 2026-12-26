@@ -71,6 +71,7 @@ cards:
       - add-query: query-condition-penalty
   - id: class-skill-stealth
     name: "Class Skill: Stealth"
+    short-name: "Stealth"
     tags: [class-skill]
     on: Stealth
     type: class-skill

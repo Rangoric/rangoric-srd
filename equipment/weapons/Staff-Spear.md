@@ -43,6 +43,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-staff-spear
     name: "Weapon Proficiency (Staff-Spear)"
+    short-name: "Staff-Spear"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

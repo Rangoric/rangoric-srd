@@ -27,6 +27,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-ladies-chain
     name: "Weapon Proficiency (Ladies' Chain)"
+    short-name: "Ladies' Chain"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

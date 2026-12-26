@@ -32,6 +32,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-tri-point-double-edged-sword
     name: "Weapon Proficiency (Tri-Point Double-Edged Sword)"
+    short-name: "Tri-Point Double-Edged Sword"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

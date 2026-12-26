@@ -43,6 +43,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-basket-hilted-backsword
     name: "Weapon Proficiency (Basket-Hilted Backsword)"
+    short-name: "Basket-Hilted Backsword"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

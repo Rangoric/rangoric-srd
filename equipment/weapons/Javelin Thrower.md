@@ -19,6 +19,7 @@ cards:
     cost: 200
   - id: weapon-proficiency-javelin-thrower
     name: "Weapon Proficiency (Javelin Thrower)"
+    short-name: "Javelin Thrower"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

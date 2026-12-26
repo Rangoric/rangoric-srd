@@ -29,6 +29,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-tonfa
     name: "Weapon Proficiency (Tonfa)"
+    short-name: "Tonfa"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

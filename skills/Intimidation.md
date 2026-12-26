@@ -46,6 +46,7 @@ cards:
       - add-query: query-condition-penalty
   - id: class-skill-intimidation
     name: "Class Skill: Intimidation"
+    short-name: "Intimidation"
     tags: [class-skill]
     on: Intimidation
     type: class-skill

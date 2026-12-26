@@ -30,6 +30,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-wolf-teeth-club
     name: "Weapon Proficiency (Wolf Teeth Club)"
+    short-name: "Wolf Teeth Club"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

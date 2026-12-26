@@ -32,6 +32,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-lance
     name: "Weapon Proficiency (Lance)"
+    short-name: "Lance"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

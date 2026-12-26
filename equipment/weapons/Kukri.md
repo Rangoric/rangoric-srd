@@ -29,6 +29,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-kukri
     name: "Weapon Proficiency (Kukri)"
+    short-name: "Kukri"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

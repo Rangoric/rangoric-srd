@@ -29,6 +29,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-fighting-claw
     name: "Weapon Proficiency (Fighting Claw)"
+    short-name: "Fighting Claw"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

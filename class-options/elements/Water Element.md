@@ -24,6 +24,7 @@ cards:
             value: 1
   - id: expanded-element-water
     name: "Expanded Element (Water)"
+    short-name: "Water"
     tags: [expanded-element, kinetic-element/water, unique]
     decks:
       - id: expanded-element-water-features
@@ -41,6 +42,7 @@ cards:
             value: unlimited
   - id: expanded-element-water-primary-utility-7
     name: "Expanded Element (Water, Primary): Utility Wild Talent"
+    short-name: "Water, Primary: Utility Wild Talent"
     tags: [expanded-element, expanded-element-primary, expanded-element-primary/7]
     prerequisites:
       - query: query-card-by-id
@@ -77,6 +79,7 @@ cards:
             value: unlimited
   - id: expanded-element-water-primary-infusion-7
     name: "Expanded Element (Water, Primary): Infusion"
+    short-name: "Water, Primary: Infusion"
     tags: [expanded-element, expanded-element-primary, expanded-element-primary/7]
     prerequisites:
       - query: query-card-by-id
@@ -111,6 +114,7 @@ cards:
             value: unlimited
   - id: expanded-element-water-primary-utility-15
     name: "Expanded Element (Water, Primary): Utility Wild Talent"
+    short-name: "Water, Primary: Utility Wild Talent"
     tags: [expanded-element, expanded-element-primary, expanded-element-primary/15]
     prerequisites:
       - query: query-card-by-id
@@ -139,6 +143,7 @@ cards:
             value: unlimited
   - id: expanded-element-water-primary-infusion-15
     name: "Expanded Element (Water, Primary): Infusion"
+    short-name: "Water, Primary: Infusion"
     tags: [expanded-element, expanded-element-primary, expanded-element-primary/15]
     prerequisites:
       - query: query-card-by-id

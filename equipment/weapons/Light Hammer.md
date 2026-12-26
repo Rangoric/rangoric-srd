@@ -45,6 +45,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-light-hammer
     name: "Weapon Proficiency (Light Hammer)"
+    short-name: "Light Hammer"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

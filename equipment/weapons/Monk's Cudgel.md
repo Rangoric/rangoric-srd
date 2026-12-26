@@ -29,6 +29,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-monks-cudgel
     name: "Weapon Proficiency (Monk's Cudgel)"
+    short-name: "Monk's Cudgel"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

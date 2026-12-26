@@ -47,6 +47,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-heavy-pick
     name: "Weapon Proficiency (Heavy Pick)"
+    short-name: "Heavy Pick"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

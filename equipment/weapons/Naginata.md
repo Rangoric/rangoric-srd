@@ -32,6 +32,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-naginata
     name: "Weapon Proficiency (Naginata)"
+    short-name: "Naginata"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

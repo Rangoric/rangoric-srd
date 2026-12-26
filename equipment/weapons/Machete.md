@@ -45,6 +45,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-machete
     name: "Weapon Proficiency (Machete)"
+    short-name: "Machete"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

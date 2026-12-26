@@ -56,6 +56,7 @@ cards:
       - add-query: query-condition-penalty
   - id: class-skill-investigation
     name: "Class Skill: Investigation"
+    short-name: "Investigation"
     tags: [class-skill]
     on: Investigation
     type: class-skill

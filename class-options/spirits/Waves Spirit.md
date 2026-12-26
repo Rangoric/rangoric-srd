@@ -38,6 +38,7 @@ cards:
         minimum: 1
   - id: waves-spirit-manifestation
     name: "Manifestation (Waves)"
+    short-name: "Waves"
     tags: [shaman-spirit-power/manifestation, unique]
     prerequisites:
       - query: query-card-by-id

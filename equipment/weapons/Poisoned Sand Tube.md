@@ -21,6 +21,7 @@ cards:
     cost: 100
   - id: weapon-proficiency-poisoned-sand-tube
     name: "Weapon Proficiency (Poisoned Sand Tube)"
+    short-name: "Poisoned Sand Tube"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

@@ -29,6 +29,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-longsword
     name: "Weapon Proficiency (Longsword)"
+    short-name: "Longsword"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

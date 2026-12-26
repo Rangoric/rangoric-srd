@@ -29,6 +29,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-gaff
     name: "Weapon Proficiency (Gaff)"
+    short-name: "Gaff"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

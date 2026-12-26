@@ -30,6 +30,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-double-chicken-saber
     name: "Weapon Proficiency (Double Chicken Saber)"
+    short-name: "Double Chicken Saber"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

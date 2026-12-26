@@ -45,6 +45,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-throwing-axe
     name: "Weapon Proficiency (Throwing Axe)"
+    short-name: "Throwing Axe"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

@@ -47,6 +47,7 @@ cards:
         conditional-when-card: weapon-proficiency-dart
   - id: weapon-proficiency-jolting-dart
     name: "Weapon Proficiency (Jolting Dart)"
+    short-name: "Jolting Dart"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

@@ -46,6 +46,7 @@ cards:
       - add-query: query-condition-penalty
   - id: class-skill-piloting
     name: "Class Skill: Piloting"
+    short-name: "Piloting"
     tags: [class-skill]
     on: Piloting
     type: class-skill

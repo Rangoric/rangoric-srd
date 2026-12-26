@@ -29,6 +29,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-flail
     name: "Weapon Proficiency (Flail)"
+    short-name: "Flail"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

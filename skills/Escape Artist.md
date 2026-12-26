@@ -49,6 +49,7 @@ cards:
       - add-query: query-condition-penalty
   - id: class-skill-escape-artist
     name: "Class Skill: Escape Artist"
+    short-name: "Escape Artist"
     tags: [class-skill]
     on: Escape Artist
     type: class-skill

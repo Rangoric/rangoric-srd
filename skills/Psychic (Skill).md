@@ -53,6 +53,7 @@ cards:
       - at-most: 1
   - id: class-skill-psychic
     name: "Class Skill: Psychic"
+    short-name: "Psychic"
     tags: [class-skill, class-skill/knowledge]
     on: Psychic
     type: class-skill

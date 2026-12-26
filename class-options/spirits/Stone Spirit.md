@@ -38,6 +38,7 @@ cards:
         minimum: 1
   - id: stone-spirit-manifestation
     name: "Manifestation (Stone)"
+    short-name: "Stone"
     tags: [shaman-spirit-power/manifestation, unique]
     prerequisites:
       - query: query-card-by-id

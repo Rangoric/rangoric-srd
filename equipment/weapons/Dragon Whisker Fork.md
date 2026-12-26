@@ -47,6 +47,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-dragon-whisker-fork
     name: "Weapon Proficiency (Dragon Whisker Fork)"
+    short-name: "Dragon Whisker Fork"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

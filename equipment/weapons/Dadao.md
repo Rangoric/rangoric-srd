@@ -30,6 +30,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-dadao
     name: "Weapon Proficiency (Dadao)"
+    short-name: "Dadao"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

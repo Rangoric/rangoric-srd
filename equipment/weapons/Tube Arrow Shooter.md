@@ -32,6 +32,7 @@ cards:
     damage-query: query-weapon-no-strength-damage
   - id: weapon-proficiency-tube-arrow-shooter
     name: "Weapon Proficiency (Tube Arrow Shooter)"
+    short-name: "Tube Arrow Shooter"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

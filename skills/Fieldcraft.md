@@ -56,6 +56,7 @@ cards:
       - add-query: query-condition-penalty
   - id: class-skill-fieldcraft
     name: "Class Skill: Fieldcraft"
+    short-name: "Fieldcraft"
     tags: [class-skill]
     on: Fieldcraft
     type: class-skill

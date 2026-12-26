@@ -29,6 +29,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-battleaxe
     name: "Weapon Proficiency (Battleaxe)"
+    short-name: "Battleaxe"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

@@ -28,6 +28,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-tailblade
     name: "Weapon Proficiency (Tailblade)"
+    short-name: "Tailblade"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

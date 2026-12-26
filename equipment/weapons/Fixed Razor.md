@@ -28,6 +28,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-fixed-razor
     name: "Weapon Proficiency (Fixed Razor)"
+    short-name: "Fixed Razor"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

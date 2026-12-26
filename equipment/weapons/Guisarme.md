@@ -32,6 +32,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-guisarme
     name: "Weapon Proficiency (Guisarme)"
+    short-name: "Guisarme"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

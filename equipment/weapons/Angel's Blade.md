@@ -31,6 +31,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-angels-blade
     name: "Weapon Proficiency (Angel's Blade)"
+    short-name: "Angel's Blade"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

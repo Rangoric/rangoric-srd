@@ -56,6 +56,7 @@ cards:
       - add-query: query-condition-penalty
   - id: class-skill-alchemy
     name: "Class Skill: Alchemy"
+    short-name: "Alchemy"
     tags: [class-skill]
     on: Alchemy
     type: class-skill

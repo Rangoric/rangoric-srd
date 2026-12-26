@@ -51,12 +51,14 @@ cards:
         count: 1
   - id: order-of-the-tome-specialized-knowledge-arcana
     name: "Specialized Knowledge (Arcana)"
+    short-name: "Arcana"
     tags: [order-choice/tome-knowledge]
     on: Arcana Untrained Use
     type: base
     magnitude: 1
   - id: order-of-the-tome-specialized-knowledge-theology
     name: "Specialized Knowledge (Theology)"
+    short-name: "Theology"
     tags: [order-choice/tome-knowledge]
     on: Theology Untrained Use
     type: base

@@ -128,42 +128,52 @@ cards:
   - id: bloodrager-draconic-bloodline-black
     base: bloodrager-draconic-bloodline-energy-acid
     name: "Dragon Type (Black)"
+    short-name: "Black"
     tags: [bloodrager-choice/dragon-type]
   - id: bloodrager-draconic-bloodline-blue
     base: bloodrager-draconic-bloodline-energy-electricity
     name: "Dragon Type (Blue)"
+    short-name: "Blue"
     tags: [bloodrager-choice/dragon-type]
   - id: bloodrager-draconic-bloodline-green
     base: bloodrager-draconic-bloodline-energy-acid
     name: "Dragon Type (Green)"
+    short-name: "Green"
     tags: [bloodrager-choice/dragon-type]
   - id: bloodrager-draconic-bloodline-red
     base: bloodrager-draconic-bloodline-energy-fire
     name: "Dragon Type (Red)"
+    short-name: "Red"
     tags: [bloodrager-choice/dragon-type]
   - id: bloodrager-draconic-bloodline-white
     base: bloodrager-draconic-bloodline-energy-cold
     name: "Dragon Type (White)"
+    short-name: "White"
     tags: [bloodrager-choice/dragon-type]
   - id: bloodrager-draconic-bloodline-brass
     base: bloodrager-draconic-bloodline-energy-fire
     name: "Dragon Type (Brass)"
+    short-name: "Brass"
     tags: [bloodrager-choice/dragon-type]
   - id: bloodrager-draconic-bloodline-bronze
     base: bloodrager-draconic-bloodline-energy-electricity
     name: "Dragon Type (Bronze)"
+    short-name: "Bronze"
     tags: [bloodrager-choice/dragon-type]
   - id: bloodrager-draconic-bloodline-copper
     base: bloodrager-draconic-bloodline-energy-acid
     name: "Dragon Type (Copper)"
+    short-name: "Copper"
     tags: [bloodrager-choice/dragon-type]
   - id: bloodrager-draconic-bloodline-gold
     base: bloodrager-draconic-bloodline-energy-fire
     name: "Dragon Type (Gold)"
+    short-name: "Gold"
     tags: [bloodrager-choice/dragon-type]
   - id: bloodrager-draconic-bloodline-silver
     base: bloodrager-draconic-bloodline-energy-cold
     name: "Dragon Type (Silver)"
+    short-name: "Silver"
     tags: [bloodrager-choice/dragon-type]
   - id: bloodrager-draconic-bloodline-energy-acid
     name: "Energy Type (Acid)"

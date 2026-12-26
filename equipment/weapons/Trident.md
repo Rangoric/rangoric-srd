@@ -46,6 +46,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-trident
     name: "Weapon Proficiency (Trident)"
+    short-name: "Trident"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

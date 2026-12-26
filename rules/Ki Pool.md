@@ -101,6 +101,7 @@ cards:
       - at-most: 1
   - id: ki-ability-choice-wisdom
     name: "Ki Pool Ability: Wisdom"
+    short-name: "Wisdom"
     tags: [ki-ability-choice]
     prerequisites:
       - query: query-class-ki-pools
@@ -116,6 +117,7 @@ cards:
       - add-query: query-wisdom-modifier
   - id: ki-ability-choice-charisma
     name: "Ki Pool Ability: Charisma"
+    short-name: "Charisma"
     tags: [ki-ability-choice]
     prerequisites:
       - query: query-class-ki-pools

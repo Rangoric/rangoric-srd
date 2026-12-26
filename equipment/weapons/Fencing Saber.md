@@ -29,6 +29,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-fencing-saber
     name: "Weapon Proficiency (Fencing Saber)"
+    short-name: "Fencing Saber"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

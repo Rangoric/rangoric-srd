@@ -30,6 +30,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-chakram
     name: "Weapon Proficiency (Chakram)"
+    short-name: "Chakram"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

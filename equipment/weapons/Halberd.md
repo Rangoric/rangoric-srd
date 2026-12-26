@@ -45,6 +45,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-halberd
     name: "Weapon Proficiency (Halberd)"
+    short-name: "Halberd"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

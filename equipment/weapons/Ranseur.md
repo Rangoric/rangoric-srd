@@ -32,6 +32,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-ranseur
     name: "Weapon Proficiency (Ranseur)"
+    short-name: "Ranseur"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

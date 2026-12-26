@@ -20,6 +20,7 @@ cards:
     cost: 200
   - id: weapon-proficiency-sandsling
     name: "Weapon Proficiency (Sandsling)"
+    short-name: "Sandsling"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

@@ -30,6 +30,7 @@ cards:
     damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-heavy-cleaver
     name: "Weapon Proficiency (Heavy Cleaver)"
+    short-name: "Heavy Cleaver"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

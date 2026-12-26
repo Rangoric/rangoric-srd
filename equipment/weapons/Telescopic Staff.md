@@ -43,6 +43,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-telescopic-staff
     name: "Weapon Proficiency (Telescopic Staff)"
+    short-name: "Telescopic Staff"
     tags: [proficiency, weapon-proficiency/simple]
     on: Proficient
     type: base

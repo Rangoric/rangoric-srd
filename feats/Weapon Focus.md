@@ -10,6 +10,7 @@ cards:
     name: "Weapon Focus"
     tags: [bloodrager-bonus/celestial, bloodrager-bonus/destined, bloodrager-bonus/elemental, combat-style/natural-weapon, feat, fighter-bonus, magus-bonus, sorcerer-bonus/destined, unique]
     pick-tags: [weapon]
+    pick-also: [grapple]
     prerequisites:
       - query: query-weapon-proficient
         about: pick

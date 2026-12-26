@@ -46,6 +46,7 @@ cards:
             damage-query: query-weapon-strength-damage
   - id: weapon-proficiency-ogre-maul
     name: "Weapon Proficiency (Ogre Maul)"
+    short-name: "Ogre Maul"
     tags: [proficiency, weapon-proficiency/martial]
     on: Proficient
     type: base

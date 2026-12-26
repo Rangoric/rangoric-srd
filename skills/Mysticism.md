@@ -45,6 +45,7 @@ cards:
       - add-query: query-condition-penalty
   - id: class-skill-mysticism
     name: "Class Skill: Mysticism"
+    short-name: "Mysticism"
     tags: [class-skill]
     on: Mysticism
     type: class-skill
