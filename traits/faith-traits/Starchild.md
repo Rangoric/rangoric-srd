@@ -9,6 +9,9 @@ cards:
   - id: trait-starchild
     name: "Starchild"
     tags: [trait, trait-type/religion]
+    prerequisites:
+      - query: query-patron-deity
+        count: 1
 ---
 
 # Starchild

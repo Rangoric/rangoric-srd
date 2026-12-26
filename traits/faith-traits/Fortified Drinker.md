@@ -9,6 +9,9 @@ cards:
   - id: trait-fortified-drinker
     name: "Fortified Drinker"
     tags: [trait, trait-type/religion]
+    prerequisites:
+      - query: query-patron-deity
+        count: 1
 ---
 
 # Fortified Drinker

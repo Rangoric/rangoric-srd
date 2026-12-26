@@ -9,6 +9,11 @@ cards:
   - id: trait-river-rat
     name: "River Rat"
     tags: [trait, trait-type/regional]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: home-region-water
+        count: 1
     on: Athletics to swim
     type: trait
     magnitude: 1

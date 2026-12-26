@@ -9,6 +9,9 @@ cards:
   - id: trait-guardian-of-the-forge
     name: "Guardian of the Forge"
     tags: [trait, trait-type/religion]
+    prerequisites:
+      - query: query-patron-deity
+        count: 1
     effects:
       - on: Engineering
         type: trait

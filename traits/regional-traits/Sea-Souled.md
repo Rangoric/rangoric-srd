@@ -9,6 +9,11 @@ cards:
   - id: trait-sea-souled
     name: "Sea-Souled"
     tags: [trait, trait-type/regional]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: home-region-water
+        count: 1
     effects:
       - on: Athletics to swim
         type: trait

@@ -11,6 +11,9 @@ cards:
   - id: trait-asmodean-demon-hunter
     name: "Asmodean Demon Hunter"
     tags: [trait, trait-type/religion]
+    prerequisites:
+      - query: query-patron-deity
+        count: 1
 ---
 
 # Asmodean Demon Hunter

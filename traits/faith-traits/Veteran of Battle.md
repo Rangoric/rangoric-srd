@@ -9,6 +9,9 @@ cards:
   - id: trait-veteran-of-battle
     name: "Veteran of Battle"
     tags: [trait, trait-type/religion]
+    prerequisites:
+      - query: query-patron-deity
+        count: 1
     on: Initiative
     type: trait
     magnitude: 1

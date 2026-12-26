@@ -9,6 +9,11 @@ cards:
   - id: trait-highlander
     name: "Highlander"
     tags: [trait, trait-type/regional]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: home-region-mountain
+        count: 1
     on: Stealth
     type: trait
     magnitude: 1

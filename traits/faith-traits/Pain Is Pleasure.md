@@ -9,6 +9,9 @@ cards:
   - id: trait-pain-is-pleasure
     name: "Pain Is Pleasure"
     tags: [trait, trait-type/religion]
+    prerequisites:
+      - query: query-patron-deity
+        count: 1
 ---
 
 # Pain Is Pleasure

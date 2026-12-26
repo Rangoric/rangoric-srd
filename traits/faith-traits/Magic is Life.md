@@ -9,6 +9,9 @@ cards:
   - id: trait-magic-is-life
     name: "Magic is Life"
     tags: [trait, trait-type/religion]
+    prerequisites:
+      - query: query-patron-deity
+        count: 1
 ---
 
 # Magic is Life
