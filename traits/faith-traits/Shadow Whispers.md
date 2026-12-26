@@ -9,6 +9,9 @@ cards:
   - id: trait-shadow-whispers
     name: "Shadow Whispers"
     tags: [trait, trait-type/religion]
+    prerequisites:
+      - query: query-patron-deity
+        count: 1
     on: Society
     type: trait
     magnitude: 1

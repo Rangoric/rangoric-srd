@@ -9,6 +9,9 @@ cards:
   - id: trait-frontier-forged
     name: "Frontier-Forged"
     tags: [trait, trait-type/regional]
+    prerequisites:
+      - query: query-home-regions
+        count: 1
     on: Perception
     type: trait
     magnitude: 1

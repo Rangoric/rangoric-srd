@@ -9,6 +9,11 @@ cards:
   - id: trait-surface-stranger
     name: "Surface Stranger"
     tags: [trait, trait-type/regional]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: home-region-underground
+        count: 1
 ---
 
 # Surface Stranger

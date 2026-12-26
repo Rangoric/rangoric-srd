@@ -9,6 +9,9 @@ cards:
   - id: trait-divine-courtesan
     name: "Divine Courtesan"
     tags: [trait, trait-type/religion]
+    prerequisites:
+      - query: query-patron-deity
+        count: 1
     on: Sense Motive
     type: trait
     magnitude: 1

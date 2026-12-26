@@ -9,6 +9,9 @@ cards:
   - id: trait-voice-of-monsters
     name: "Voice of Monsters"
     tags: [trait, trait-type/religion]
+    prerequisites:
+      - query: query-patron-deity
+        count: 1
 ---
 
 # Voice of Monsters

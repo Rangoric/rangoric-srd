@@ -27,6 +27,16 @@ decks:
         value: 1
       - tag: trait-type/drawback
         value: 1
+  - id: patron-deity
+    name: "Patron Deity"
+    capacity:
+      - tag: patron-deity
+        value: 1
+  - id: home-regions # the lands a character has lived in for a year or more
+    name: "Home Regions"
+    capacity:
+      - tag: home-region
+        value: unlimited
 cards:
   - id: query-traits
     name: "Traits"
@@ -36,6 +46,57 @@ cards:
       - add-value: Traits
         sum-of: [untyped]
       - count-cards-by-tags: trait-type/drawback
+  - id: patron-deity # one deity, named by the player: divine/Pantheons' or the campaign's own
+    name: "Patron Deity"
+    tags: [patron-deity]
+    settable-values: [deity]
+  - id: query-patron-deity
+    name: "Patron Deity"
+    tags: [query]
+    find:
+      - cards-by-tags: patron-deity
+  - id: home-region # a land of the campaign's, by the terrain it is: the ranger's favored terrains (classes/Ranger)
+    name: "Home Region"
+    tags: [home-region, abstract]
+    settable-values: [region]
+  - id: home-region-cold
+    base: home-region
+    name: "Home Region: Cold"
+  - id: home-region-desert
+    base: home-region
+    name: "Home Region: Desert"
+  - id: home-region-forest
+    base: home-region
+    name: "Home Region: Forest"
+  - id: home-region-jungle
+    base: home-region
+    name: "Home Region: Jungle"
+  - id: home-region-mountain
+    base: home-region
+    name: "Home Region: Mountain"
+  - id: home-region-plains
+    base: home-region
+    name: "Home Region: Plains"
+  - id: home-region-plane
+    base: home-region
+    name: "Home Region: Another Plane"
+  - id: home-region-swamp
+    base: home-region
+    name: "Home Region: Swamp"
+  - id: home-region-underground
+    base: home-region
+    name: "Home Region: Underground"
+  - id: home-region-urban # a settlement of any size, a village as much as a city
+    base: home-region
+    name: "Home Region: Urban"
+  - id: home-region-water
+    base: home-region
+    name: "Home Region: Water"
+  - id: query-home-regions
+    name: "Home Regions"
+    tags: [query]
+    find:
+      - cards-by-tags: home-region
 ---
 
 # Character Traits

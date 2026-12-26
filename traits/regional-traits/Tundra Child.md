@@ -9,6 +9,11 @@ cards:
   - id: trait-tundra-child
     name: "Tundra Child"
     tags: [trait, trait-type/regional]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: home-region-cold
+        count: 1
 ---
 
 # Tundra Child

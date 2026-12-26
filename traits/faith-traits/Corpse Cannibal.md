@@ -9,6 +9,9 @@ cards:
   - id: trait-corpse-cannibal
     name: "Corpse Cannibal"
     tags: [trait, trait-type/religion]
+    prerequisites:
+      - query: query-patron-deity
+        count: 1
 ---
 
 # Corpse Cannibal

@@ -9,6 +9,11 @@ cards:
   - id: trait-savanna-child
     name: "Savanna Child"
     tags: [trait, trait-type/regional]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: home-region-plains
+        count: 1
 ---
 
 # Savanna Child
