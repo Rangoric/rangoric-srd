@@ -31,7 +31,7 @@ cards:
   - id: spell-stabilize
     base: spell
     name: "Stabilize"
-    tags: [spell-level/adept-0, spell-level/cleric-0, spell-level/druid-0, spell-level/hunter-0, spell-level/inquisitor-0, spell-level/medium-0, spell-level/occultist-0, spell-level/psychic-0, spell-level/shaman-0, spell-level/spiritualist-0, spell-level/witch-0, school/conjuration, subschool/healing]
+    tags: [spell-level/adept-0, spell-level/cleric-0, spell-level/druid-0, spell-level/hunter-0, spell-level/inquisitor-0, spell-level/medium-0, spell-level/occultist-0, spell-level/psychic-0, spell-level/shaman-0, spell-level/spiritualist-0, spell-level/witch-0, school/conjuration, subschool/healing, cantrip]
     action-type: standard
     target-prerequisites:
       - query: query-is-dying

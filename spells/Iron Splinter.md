@@ -23,7 +23,7 @@ cards:
   - id: spell-iron-splinter
     base: spell
     name: "Iron Splinter"
-    tags: [spell-level/sorcerer-wizard-0, school/conjuration, subschool/creation, cold-iron]
+    tags: [spell-level/sorcerer-wizard-0, school/conjuration, subschool/creation, cold-iron, cantrip]
     action-type: standard
 ---
 

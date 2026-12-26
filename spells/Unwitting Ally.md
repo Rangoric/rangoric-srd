@@ -26,7 +26,7 @@ cards:
   - id: spell-unwitting-ally
     base: spell
     name: "Unwitting Ally"
-    tags: [spell-level/bard-0, spell-level/mesmerist-0, spell-level/psychic-1, spell-level/skald-0, school/enchantment, subschool/charm, mind-affecting]
+    tags: [spell-level/bard-0, spell-level/mesmerist-0, spell-level/psychic-1, spell-level/skald-0, school/enchantment, subschool/charm, mind-affecting, cantrip]
     action-type: standard
 ---
 

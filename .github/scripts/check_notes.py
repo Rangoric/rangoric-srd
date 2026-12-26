@@ -75,6 +75,9 @@
   alignment ones are checked above), and none of those tags without its property. A word of power's `school:` is
   its whole school line ("conjuration (creation) [acid]") (Tags on Everything, 2026-12-05; Magic Overview's
   ^spell-tags; school_tags).
+- Cantrip tag: a card tagged `spell-level/<list>-0` for any list carries `cantrip`, and no other card does (Card
+  Frontmatter, a choice that isn't a skill; tags/cantrip). A pick list goes by whole tags, so this one says "0-level
+  on some list" (Magical Talent; cantrip_tags). Fails anywhere.
 - Monster tags: a monster note with `creature-type:` carries `creature-type/<type>` and the plain tag for each
   subtype, and no type or subtype tag without its value. "Dragon (Fire)" is the type and the Fire subtype; a type
   of Giant or Elemental is humanoid or outsider and that subtype; "Augmented X" is `augmented`; "Unknown" and "Any"
@@ -881,6 +884,22 @@ def school_tags(data):
 
 
 
+def cantrip_tags(data):
+    """Spell cards whose `cantrip` tag and 0-level `spell-level/<list>-0` tags disagree (tags/cantrip)."""
+    out = []
+    for card in data.get('cards') or []:
+        if not isinstance(card, dict):
+            continue
+        tags = card.get('tags') or []
+        tags = [str(t) for t in (tags if isinstance(tags, list) else [tags])]
+        zero = any(re.fullmatch(r'spell-level/.+-0', t) for t in tags)
+        if zero and 'cantrip' not in tags:
+            out.append(f"card {card.get('id')} is 0-level on a list and has no tag cantrip (tags/cantrip)")
+        elif 'cantrip' in tags and not zero:
+            out.append(f"card {card.get('id')} has the tag cantrip and is 0-level on no list (tags/cantrip)")
+    return out
+
+
 MONSTER_SUBTYPES = set(['adlet', 'aeon', 'agathion', 'air', 'angel', 'aquatic', 'archon', 'asura', 'augmented', 'avian', 'azata', 'behemoth', 'boggard', 'canine', 'caprine', 'catfolk', 'changeling', 'chaotic', 'clockwork', 'cold', 'daemon', 'dark-folk', 'deep-one', 'demodand', 'demon', 'derro', 'devil', 'dhampir', 'div', 'dwarf', 'earth', 'elemental', 'elf', 'evil', 'extraplanar', 'feline', 'fire', 'giant', 'gnoll', 'gnome', 'goblinoid', 'good', 'great-old-one', 'grippli', 'halfling', 'human', 'incorporeal', 'inevitable', 'kaiju', 'kami', 'kasatha', 'kitsune', 'kyton', 'lawful', 'leshy', 'maenad', 'native', 'nightling', 'nightshade', 'oni', 'orc', 'protean', 'psionic', 'psychopomp', 'qlippoth', 'rakshasa', 'ratfolk', 'reptilian', 'sasquatch', 'shapechanger', 'skulk', 'swarm', 'tengu', 'vanara', 'vishkanya', 'water', 'xeph'])
 
 
@@ -1240,6 +1259,7 @@ def rule_problems(rel, data, body):
     out += ki_pool(rel, body)
     out += alignment_tags(data)
     out += school_tags(data)
+    out += cantrip_tags(data)
     out += monster_tags(data)
     out += family_tags(data)
     out += spell_list(rel, body)

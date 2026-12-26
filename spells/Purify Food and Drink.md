@@ -27,7 +27,7 @@ cards:
   - id: spell-purify-food-and-drink
     base: spell
     name: "Purify Food and Drink"
-    tags: [spell-level/adept-0, spell-level/apothecary-0, spell-level/cleric-0, spell-level/druid-0, spell-level/hunter-0, spell-level/occultist-0, spell-level/shaman-0, spell-level/totem-mage-0, school/transmutation]
+    tags: [spell-level/adept-0, spell-level/apothecary-0, spell-level/cleric-0, spell-level/druid-0, spell-level/hunter-0, spell-level/occultist-0, spell-level/shaman-0, spell-level/totem-mage-0, school/transmutation, cantrip]
     action-type: standard
 ---
 

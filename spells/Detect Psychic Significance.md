@@ -24,7 +24,7 @@ cards:
   - id: spell-detect-psychic-significance
     base: spell
     name: "Detect Psychic Significance"
-    tags: [spell-level/medium-0, spell-level/mesmerist-0, spell-level/occultist-0, spell-level/psychic-0, spell-level/spiritualist-0, school/divination]
+    tags: [spell-level/medium-0, spell-level/mesmerist-0, spell-level/occultist-0, spell-level/psychic-0, spell-level/spiritualist-0, school/divination, cantrip]
     action-type: standard
 ---
 

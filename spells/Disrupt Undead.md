@@ -22,7 +22,7 @@ cards:
   - id: spell-disrupt-undead
     base: spell
     name: "Disrupt Undead"
-    tags: [spell-level/inquisitor-0, spell-level/magus-0, spell-level/sorcerer-wizard-0, school/necromancy]
+    tags: [spell-level/inquisitor-0, spell-level/magus-0, spell-level/sorcerer-wizard-0, school/necromancy, cantrip]
     action-type: standard
 ---
 

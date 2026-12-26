@@ -31,7 +31,7 @@ cards:
   - id: spell-create-water
     base: spell
     name: "Create Water"
-    tags: [spell-level/adept-0, spell-level/apothecary-0, spell-level/cleric-0, spell-level/druid-0, spell-level/hunter-0, spell-level/inquisitor-0, spell-level/occultist-0, spell-level/paladin-1, spell-level/shaman-0, school/conjuration, subschool/creation, water]
+    tags: [spell-level/adept-0, spell-level/apothecary-0, spell-level/cleric-0, spell-level/druid-0, spell-level/hunter-0, spell-level/inquisitor-0, spell-level/occultist-0, spell-level/paladin-1, spell-level/shaman-0, school/conjuration, subschool/creation, water, cantrip]
     action-type: standard
 ---
 

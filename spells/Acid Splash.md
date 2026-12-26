@@ -26,7 +26,7 @@ cards:
   - id: spell-acid-splash
     base: spell
     name: "Acid Splash"
-    tags: [spell-level/inquisitor-0, spell-level/magus-0, spell-level/sorcerer-wizard-0, spell-level/summoner-0, school/conjuration, subschool/creation, acid]
+    tags: [spell-level/inquisitor-0, spell-level/magus-0, spell-level/sorcerer-wizard-0, spell-level/summoner-0, school/conjuration, subschool/creation, acid, cantrip]
     action-type: standard
 ---
 

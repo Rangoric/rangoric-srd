@@ -25,7 +25,7 @@ cards:
   - id: spell-know-direction
     base: spell
     name: "Know Direction"
-    tags: [spell-level/bard-0, spell-level/druid-0, spell-level/hunter-0, spell-level/occultist-0, spell-level/psychic-0, spell-level/shaman-0, spell-level/skald-0, spell-level/totem-mage-0, school/divination]
+    tags: [spell-level/bard-0, spell-level/druid-0, spell-level/hunter-0, spell-level/occultist-0, spell-level/psychic-0, spell-level/shaman-0, spell-level/skald-0, spell-level/totem-mage-0, school/divination, cantrip]
     action-type: standard
 ---
 
