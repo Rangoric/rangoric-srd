@@ -74,7 +74,7 @@ cards:
     within: query-gear-carried # the coins worn and carried, never those in Dropped Items
     steps:
       - count-coin-value-by-tags: coin # each coin's worth in copper pieces times how many
-  - id: query-item-price # asked about an item: what it costs in copper pieces by the size it is made for (Armor for Unusual Creatures)
+  - id: query-item-price # asked about an item: what it costs in copper pieces by the size and body it is made for (Armor for Unusual Creatures)
     name: "Item Price"
     tags: [query]
     params: [cost] # its cost, the Small and Medium figure
@@ -82,7 +82,17 @@ cards:
       - add: $cost
       - multiply-subject: size
         size-weights: [1, 1, 1, 2, 2, 4, 8, 16, 32] # halves of the listed cost, fine to colossal
+      - multiply-query: query-item-body-multiplier
       - divide: 2
+      - add-subject: fixed-cost # its masterwork quality, the same at any size (magic-items/Magic Armor and Weapons)
+  - id: query-item-body-multiplier # 2 for armor or a shield made for a nonhumanoid body, else 1
+    name: "Item Body Price Multiplier"
+    tags: [query]
+    steps:
+      - add-subject: nonhumanoid
+      - at-least: 0
+      - at-most: 1
+      - add: 1
   - id: query-item-sale-price # asked about an item worn or carried: what it sells for in copper pieces
     name: "Item Sale Price"
     tags: [query]

@@ -19,7 +19,7 @@ cards:
     base: breaks-as-leather-weapon
     name: "Madu, Leather"
     tags: [item, weapon, held, exotic, light-weapon, melee, performance-weapon, weapon-group/close]
-    settable-values: [size, uses]
+    settable-values: [size, uses, nonhumanoid]
     weight: 50
     cost: 4000
     die-count: 1

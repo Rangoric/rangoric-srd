@@ -95,71 +95,83 @@ cards:
     tags: [abstract]
     hardness: 2
     hit-points: 2
-  - id: breaks-as-buckler
+  - id: breaks-as-buckler # shields and suits may also be made for a nonhumanoid body (equipment/Equipment General, Item Price)
     base: breakable-item
     name: "Buckler (Breaking Items Row)"
     tags: [abstract]
+    settable-values: [nonhumanoid]
     hardness: 10
     hit-points: 5
   - id: breaks-as-light-wooden-shield
     base: breakable-item
     name: "Light Wooden Shield (Breaking Items Row)"
     tags: [abstract]
+    settable-values: [nonhumanoid]
     hardness: 5
     hit-points: 7
   - id: breaks-as-heavy-wooden-shield
     base: breakable-item
     name: "Heavy Wooden Shield (Breaking Items Row)"
     tags: [abstract]
+    settable-values: [nonhumanoid]
     hardness: 5
     hit-points: 15
   - id: breaks-as-light-steel-shield
     base: breakable-item
     name: "Light Steel Shield (Breaking Items Row)"
     tags: [abstract]
+    settable-values: [nonhumanoid]
     hardness: 10
     hit-points: 10
   - id: breaks-as-heavy-steel-shield
     base: breakable-item
     name: "Heavy Steel Shield (Breaking Items Row)"
     tags: [abstract]
+    settable-values: [nonhumanoid]
     hardness: 10
     hit-points: 20
   - id: breaks-as-tower-shield
     base: breakable-item
     name: "Tower Shield (Breaking Items Row)"
     tags: [abstract]
+    settable-values: [nonhumanoid]
     hardness: 5
     hit-points: 20
   - id: breaks-as-metal-armor
     base: breakable-item
     name: "Metal Armor"
     tags: [abstract]
+    settable-values: [nonhumanoid]
     hardness: 10
   - id: breaks-as-stone-armor
     base: breakable-item
     name: "Stone Armor"
     tags: [abstract]
+    settable-values: [nonhumanoid]
     hardness: 8
   - id: breaks-as-wooden-armor
     base: breakable-item
     name: "Wooden Armor (Breaking Items Row)"
     tags: [abstract]
+    settable-values: [nonhumanoid]
     hardness: 5
   - id: breaks-as-bone-armor
     base: breakable-item
     name: "Bone Armor"
     tags: [abstract]
+    settable-values: [nonhumanoid]
     hardness: 5
   - id: breaks-as-leather-armor
     base: breakable-item
     name: "Leather or Hide Armor"
     tags: [abstract]
+    settable-values: [nonhumanoid]
     hardness: 2
   - id: breaks-as-cloth-armor
     base: breakable-item
     name: "Cloth Armor"
     tags: [abstract]
+    settable-values: [nonhumanoid]
     hardness: 0
   - id: query-item-hardness
     name: "Item Hardness"
