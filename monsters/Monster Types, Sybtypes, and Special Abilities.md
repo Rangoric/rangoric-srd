@@ -22,6 +22,14 @@ cards:
       - multiply: -1
       - add: 1
       - at-least: 0
+  - id: query-immune-to-fortitude-attacks # 1 for a creature with no Constitution score (^nonabilities): an attack-defense step against Fortitude does nothing to it, unless the step says ignores-immunity
+    name: "Immune to Attacks on Fortitude"
+    tags: [query]
+    steps:
+      - add-query: query-has-constitution
+      - multiply: -1
+      - add: 1
+      - at-least: 0
   - id: natural-weapon # what every natural weapon shares (^natural-weapons): made for its wielder, always light; each kind writes its own `Proficient`
     name: "Natural Weapon"
     tags: [abstract, weapon, melee, light-weapon, natural-weapon, weapon-group/natural]

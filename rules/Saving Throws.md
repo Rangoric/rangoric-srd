@@ -8,6 +8,7 @@ cards:
     name: "Fortitude Defense"
     tags: [query]
     evasion-query: query-fortitude-evasion # 1 or more: a half-on-miss attack that misses deals nothing
+    immune-query: query-immune-to-fortitude-attacks # 1 or more: not attacked at all; monsters/Monster Types, Sybtypes, and Special Abilities
     steps:
       - add-value: Fortitude Fraction
         sum-of: [sixths]
