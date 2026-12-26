@@ -37,7 +37,7 @@ cards:
     type: base
     magnitude: 1
     conditional-when-tags: buckler
-  - id: query-buckler-arm-attack # 1 for an attack its arm helps with, but not a bow or crossbow
+  - id: query-buckler-arm-attack # 1 for an attack its arm makes or helps with, but not with a bow or crossbow
     name: "Buckler Arm Attack"
     tags: [query]
     steps:
@@ -46,7 +46,7 @@ cards:
       - add-query: query-free-buckler-hand # Unhindering Shield: free for wielding weapons
       - at-most: 1
       - multiply: -1
-      - add-query: query-weapon-held-two-handed
+      - add-query: query-weapon-uses-off-hand
       - at-least: 0
   - id: query-buckler-hand-not-free # 1 while a buckler is on the arm and Unhindering Shield doesn't free its hand: a weapon its arm wields takes the -1
     name: "Buckler Hand Not Free"
@@ -79,12 +79,20 @@ cards:
       - multiply-query: query-weapon-shield-hand-wields
       - add-query: query-weapon-shield-bash-loses-ac # Improved Shield Bash keeps it
       - at-most: 1
-  - id: query-weapon-shield-hand-wields # 1 while the shield's hand wields the attack's weapon: helping hold it in two hands, or attacking with a weapon fitted to a buckler
+  - id: query-weapon-shield-hand-wields # 1 while the shield's hand wields the attack's weapon: holding it in the off hand, helping hold it in two hands, or attacking with a weapon fitted to a buckler
     name: "Shield Hand Wields"
     tags: [query]
     steps:
-      - add-query: query-weapon-held-two-handed
+      - add-query: query-weapon-uses-off-hand
       - add-query: query-weapon-shield-hand-weapon
+      - at-most: 1
+  - id: query-weapon-uses-off-hand # 1 for an off-hand attack with a held weapon, or any attack with one held in two hands; an unarmed strike, armor spikes or a shield's own weapon is held in no hand
+    name: "Uses the Off Hand"
+    tags: [query]
+    steps:
+      - count-subject-tags: held
+      - multiply-query: query-weapon-off-hand
+      - add-query: query-weapon-held-two-handed
       - at-most: 1
   - id: query-weapon-shield-hand-weapon # 1 for an attack the buckler's hand makes with a weapon (Buckler-Blade, Buckler Gun, Battle Gauntlet, Tekko-Kagi): its hand wields it, it is no bash
     name: "Shield Hand Weapon"
