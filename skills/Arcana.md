@@ -8,7 +8,7 @@ tags: [core, knowledge]
 cards:
   - id: arcana-rank
     name: "Arcana Rank"
-    tags: [skill-rank, knowledge]
+    tags: [skill-rank, knowledge, trait-skill/mathematical-prodigy]
     prerequisites:
       - query: query-skill-rank-room
         query-params:

@@ -8,7 +8,7 @@ tags: [flavor]
 cards:
   - id: animal-handling-rank
     name: "Animal Handling Rank"
-    tags: [skill-rank, flavor]
+    tags: [skill-rank, flavor, trait-skill/militia-veteran, trait-skill/savanna-child]
     prerequisites:
       - query: query-skill-rank-room
         query-params:

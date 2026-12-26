@@ -8,7 +8,7 @@ tags: [core]
 cards:
   - id: medicine-rank
     name: "Medicine Rank"
-    tags: [skill-rank]
+    tags: [skill-rank, trait-skill/caretaker]
     prerequisites:
       - query: query-skill-rank-room
         query-params:

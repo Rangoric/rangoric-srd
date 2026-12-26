@@ -8,7 +8,7 @@ tags: [core, knowledge]
 cards:
   - id: dungeoneering-rank
     name: "Dungeoneering Rank"
-    tags: [skill-rank, knowledge]
+    tags: [skill-rank, knowledge, trait-skill/scholar-of-ruins]
     prerequisites:
       - query: query-skill-rank-room
         query-params:

@@ -9,6 +9,10 @@ cards:
   - id: trait-simple-disciple
     name: "Simple Disciple"
     tags: [trait, trait-type/social]
+    pick-tags: [trait-skill/simple-disciple]
+    on: pick
+    type: trait
+    magnitude: 1
 ---
 
 # Simple Disciple

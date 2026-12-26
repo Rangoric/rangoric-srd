@@ -9,9 +9,14 @@ cards:
   - id: trait-talented
     name: "Talented"
     tags: [trait, trait-type/social]
-    on: Performance
-    type: untyped
-    magnitude: 2
+    pick-tags: [skill-subject/performance]
+    effects:
+      - on: Performance
+        type: untyped
+        magnitude: 2
+      - on: pick
+        type: trait
+        magnitude: 1
 ---
 
 # Talented

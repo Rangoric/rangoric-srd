@@ -8,7 +8,7 @@ tags: [core]
 cards:
   - id: piloting-rank
     name: "Piloting Rank"
-    tags: [skill-rank, no-skill-unlocks]
+    tags: [skill-rank, no-skill-unlocks, trait-skill/wisdom-in-the-flesh]
     prerequisites:
       - query: query-skill-rank-room
         query-params:

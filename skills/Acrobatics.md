@@ -9,7 +9,7 @@ tags: [core]
 cards:
   - id: acrobatics-rank
     name: "Acrobatics Rank"
-    tags: [skill-rank]
+    tags: [skill-rank, trait-skill/wisdom-in-the-flesh]
     prerequisites:
       - query: query-skill-rank-room
         query-params:

@@ -9,6 +9,14 @@ cards:
   - id: trait-influence
     name: "Influence"
     tags: [trait, trait-type/social]
+    pick-tags: [trait-skill/influence]
+    effects:
+      - on: pick
+        type: trait
+        magnitude: 1
+      - on: pick
+        type: class-skill
+        magnitude: 1
 ---
 
 # Influence

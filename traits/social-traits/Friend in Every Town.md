@@ -9,12 +9,16 @@ cards:
   - id: trait-friend-in-every-town
     name: "Friend in Every Town"
     tags: [trait, trait-type/social]
+    pick-tags: [trait-skill/friend-in-every-town]
     effects:
       - on: Society
         type: trait
         magnitude: 1
       - on: Persuasion
         type: trait
+        magnitude: 1
+      - on: pick
+        type: class-skill
         magnitude: 1
 ---
 

@@ -8,7 +8,7 @@ tags: [core]
 cards:
   - id: intimidation-rank
     name: "Intimidation Rank"
-    tags: [skill-rank]
+    tags: [skill-rank, trait-skill/criminal, trait-skill/fiend-blood, trait-skill/influence]
     prerequisites:
       - query: query-skill-rank-room
         query-params:

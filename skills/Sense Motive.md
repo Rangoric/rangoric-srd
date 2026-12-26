@@ -8,7 +8,7 @@ tags: [core]
 cards:
   - id: sense-motive-rank
     name: "Sense Motive Rank"
-    tags: [skill-rank]
+    tags: [skill-rank, trait-skill/divine-courtesan, trait-skill/influence, trait-skill/world-traveler]
     prerequisites:
       - query: query-skill-rank-room
         query-params:

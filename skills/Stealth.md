@@ -9,7 +9,7 @@ tags: [core]
 cards:
   - id: stealth-rank
     name: "Stealth Rank"
-    tags: [skill-rank]
+    tags: [skill-rank, trait-skill/wisdom-in-the-flesh]
     prerequisites:
       - query: query-skill-rank-room
         query-params:

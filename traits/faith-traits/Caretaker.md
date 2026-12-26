@@ -9,12 +9,16 @@ cards:
   - id: trait-caretaker
     name: "Caretaker"
     tags: [trait, trait-type/faith]
+    pick-tags: [trait-skill/caretaker]
     effects:
       - on: Fieldcraft
         type: trait
         magnitude: 1
       - on: Medicine
         type: trait
+        magnitude: 1
+      - on: pick
+        type: class-skill
         magnitude: 1
 ---
 

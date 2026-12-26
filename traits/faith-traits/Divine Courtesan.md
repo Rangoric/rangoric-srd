@@ -9,12 +9,17 @@ cards:
   - id: trait-divine-courtesan
     name: "Divine Courtesan"
     tags: [trait, trait-type/religion]
+    pick-tags: [trait-skill/divine-courtesan]
     prerequisites:
       - query: query-patron-deity
         count: 1
-    on: Sense Motive
-    type: trait
-    magnitude: 1
+    effects:
+      - on: Sense Motive
+        type: trait
+        magnitude: 1
+      - on: pick
+        type: class-skill
+        magnitude: 1
 ---
 
 # Divine Courtesan

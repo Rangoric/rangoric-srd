@@ -120,7 +120,7 @@ cards:
         magnitude: 2
   - id: performance-act-rank
     name: "Performance (act) Rank"
-    tags: [skill-rank, flavor, skill-subject/performance]
+    tags: [skill-rank, flavor, skill-subject/performance, trait-skill/mentored]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -131,7 +131,7 @@ cards:
     magnitude: 1
   - id: performance-comedy-rank
     name: "Performance (comedy) Rank"
-    tags: [skill-rank, flavor, skill-subject/performance]
+    tags: [skill-rank, flavor, skill-subject/performance, trait-skill/mentored]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -142,7 +142,7 @@ cards:
     magnitude: 1
   - id: performance-dance-rank
     name: "Performance (dance) Rank"
-    tags: [skill-rank, flavor, skill-subject/performance]
+    tags: [skill-rank, flavor, skill-subject/performance, trait-skill/mentored]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -153,7 +153,7 @@ cards:
     magnitude: 1
   - id: performance-keyboard-instruments-rank
     name: "Performance (keyboard instruments) Rank"
-    tags: [skill-rank, flavor, skill-subject/performance]
+    tags: [skill-rank, flavor, skill-subject/performance, trait-skill/mentored]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -164,7 +164,7 @@ cards:
     magnitude: 1
   - id: performance-oratory-rank
     name: "Performance (oratory) Rank"
-    tags: [skill-rank, flavor, skill-subject/performance]
+    tags: [skill-rank, flavor, skill-subject/performance, trait-skill/mentored]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -175,7 +175,7 @@ cards:
     magnitude: 1
   - id: performance-percussion-instruments-rank
     name: "Performance (percussion instruments) Rank"
-    tags: [skill-rank, flavor, skill-subject/performance]
+    tags: [skill-rank, flavor, skill-subject/performance, trait-skill/mentored]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -186,7 +186,7 @@ cards:
     magnitude: 1
   - id: performance-string-instruments-rank
     name: "Performance (string instruments) Rank"
-    tags: [skill-rank, flavor, skill-subject/performance]
+    tags: [skill-rank, flavor, skill-subject/performance, trait-skill/mentored]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -197,7 +197,7 @@ cards:
     magnitude: 1
   - id: performance-wind-instruments-rank
     name: "Performance (wind instruments) Rank"
-    tags: [skill-rank, flavor, skill-subject/performance]
+    tags: [skill-rank, flavor, skill-subject/performance, trait-skill/mentored]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -208,7 +208,7 @@ cards:
     magnitude: 1
   - id: performance-sing-rank
     name: "Performance (sing) Rank"
-    tags: [skill-rank, flavor, skill-subject/performance]
+    tags: [skill-rank, flavor, skill-subject/performance, trait-skill/mentored]
     prerequisites:
       - query: query-skill-rank-room
         query-params:

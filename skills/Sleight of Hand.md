@@ -9,7 +9,7 @@ tags: [core]
 cards:
   - id: sleight-of-hand-rank
     name: "Sleight of Hand Rank"
-    tags: [skill-rank]
+    tags: [skill-rank, trait-skill/criminal, trait-skill/vagabond-child, trait-skill/wisdom-in-the-flesh]
     prerequisites:
       - query: query-skill-rank-room
         query-params:

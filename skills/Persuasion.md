@@ -8,7 +8,7 @@ tags: [core]
 cards:
   - id: persuasion-rank
     name: "Persuasion Rank"
-    tags: [skill-rank]
+    tags: [skill-rank, trait-skill/divine-courtesan, trait-skill/friend-in-every-town, trait-skill/influence, trait-skill/well-informed, trait-skill/world-traveler]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
