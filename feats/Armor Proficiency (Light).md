@@ -14,6 +14,12 @@ cards:
   - id: armor-proficiency-light-feat
     name: "Armor Proficiency (Light)"
     tags: [feat, fighter-bonus, magus-bonus, sorcerer-bonus/rakshasa, unique]
+    prerequisites:
+      - query: query-card-for-good-by-id
+        query-params:
+          id: armor-proficiency-light
+        maximum: 0
+        as-of: levels
     decks:
       - id: proficiency
         cards: [armor-proficiency-light]

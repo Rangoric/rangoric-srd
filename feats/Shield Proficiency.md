@@ -18,6 +18,12 @@ cards:
   - id: shield-proficiency-feat
     name: "Shield Proficiency"
     tags: [feat, unique]
+    prerequisites:
+      - query: query-card-for-good-by-id
+        query-params:
+          id: shield-proficiency
+        maximum: 0
+        as-of: levels
     decks:
       - id: proficiency
         cards: [shield-proficiency]

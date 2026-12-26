@@ -96,6 +96,27 @@ cards:
     steps:
       - count-cards-by-template: $first
       - count-cards-by-template: $second
+  - id: query-lending-cards # each card that lends what it holds, for a set time or while something else lasts
+    name: "Lending Cards"
+    tags: [query]
+    find:
+      - cards-by-tags: lent
+  - id: query-lent-card-by-id
+    name: "Lent Cards by Id"
+    tags: [query]
+    params: [id]
+    within: query-lending-cards
+    steps:
+      - count-cards-by-template: $id
+  - id: query-card-for-good-by-id # the cards of an id the character has for good, the lent ones left out
+    name: "Cards Held for Good by Id"
+    tags: [query]
+    params: [id]
+    steps:
+      - count-cards-by-template: $id
+      - subtract-query: query-lent-card-by-id
+        query-params:
+          id: $id
 ---
 
 # Basics

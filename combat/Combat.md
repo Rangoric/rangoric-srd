@@ -261,6 +261,35 @@ cards:
       - add-value: Familiar
         best-of: [base]
       - multiply-query: query-has-martial-proficiency
+  - id: query-weapon-proficient-for-good # 1 for an attack the character is proficient with even without what is lent (a medium's spirit)
+    name: "Proficient for Good"
+    tags: [query]
+    steps:
+      - add-query: query-weapon-proficiency-sources
+      - subtract-query: query-weapon-lent-proficiency-sources
+      - add-query: query-weapon-familiar-for-good
+      - at-most: 1
+  - id: query-weapon-proficiency-sources # how many cards make the character proficient with the attack
+    name: "Proficiency Sources"
+    tags: [query]
+    steps:
+      - add-value: Proficient
+        sum-of: [base]
+  - id: query-weapon-lent-proficiency-sources
+    name: "Lent Proficiency Sources"
+    tags: [query]
+    within: query-lending-cards
+    steps:
+      - add-query: query-weapon-proficiency-sources
+  - id: query-weapon-familiar-for-good
+    name: "Familiar for Good"
+    tags: [query]
+    steps:
+      - add-value: Familiar
+        best-of: [base]
+      - multiply-query: query-card-for-good-by-id
+        query-params:
+          id: martial-weapon-proficiency
   - id: query-has-martial-proficiency
     name: "Has Martial Weapon Proficiency"
     tags: [query]

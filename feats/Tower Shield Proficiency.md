@@ -20,6 +20,11 @@ cards:
           id: shield-proficiency
         count: 1
         as-of: levels
+      - query: query-card-for-good-by-id
+        query-params:
+          id: tower-shield-proficiency
+        maximum: 0
+        as-of: levels
     decks:
       - id: proficiency
         cards: [tower-shield-proficiency]
