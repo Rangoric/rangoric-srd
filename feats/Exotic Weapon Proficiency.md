@@ -17,6 +17,10 @@ cards:
       - query: query-exotic-weapon-strength-short
         about: pick
         maximum: 0
+      - query: query-weapon-proficient-for-good # an attack it still adds, such as a bastard sword's one-handed one
+        about: pick
+        maximum: 0
+        as-of: levels
     on: Proficient
     type: base
     magnitude: 1
@@ -34,6 +38,11 @@ cards:
     prerequisites:
       - query: query-base-attack-bonus
         minimum: 1
+        as-of: levels
+      - query: query-card-for-good-by-id
+        query-params:
+          id: weapon-proficiency-firearms
+        maximum: 0
         as-of: levels
     decks:
       - id: proficiency

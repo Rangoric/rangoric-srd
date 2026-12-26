@@ -26,6 +26,11 @@ cards:
           id: armor-proficiency-medium
         count: 1
         as-of: levels
+      - query: query-card-for-good-by-id
+        query-params:
+          id: armor-proficiency-heavy
+        maximum: 0
+        as-of: levels
     decks:
       - id: proficiency
         cards: [armor-proficiency-heavy]

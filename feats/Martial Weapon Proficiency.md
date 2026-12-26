@@ -15,11 +15,28 @@ cards:
     name: "Martial Weapon Proficiency"
     tags: [feat, sorcerer-bonus/rakshasa, unique]
     pick-tags: [weapon, martial]
+    prerequisites:
+      - query: query-card-for-good-by-id
+        query-params:
+          id: martial-weapon-proficiency
+        maximum: 0
+        as-of: levels
+      - query: query-martial-weapon-not-proficient
+        about: pick
+        minimum: 1
+        as-of: levels
     on: Proficient
     type: base
     magnitude: 1
     for: pick
     for-tags: [martial]
+  - id: query-martial-weapon-not-proficient # 1 for a martial attack the character isn't proficient with for good (a bastard sword's two-handed one)
+    name: "Not Proficient with a Martial Weapon"
+    tags: [query]
+    steps:
+      - count-subject-tags: martial
+      - subtract-query: query-weapon-proficient-for-good
+      - at-least: 0
 ---
 
 # Martial Weapon Proficiency

@@ -14,6 +14,12 @@ cards:
   - id: simple-weapon-proficiency-feat
     name: "Simple Weapon Proficiency"
     tags: [feat, unique]
+    prerequisites:
+      - query: query-card-for-good-by-id
+        query-params:
+          id: simple-weapon-proficiency
+        maximum: 0
+        as-of: levels
     decks:
       - id: proficiency
         cards: [simple-weapon-proficiency]

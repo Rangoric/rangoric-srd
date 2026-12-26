@@ -21,6 +21,11 @@ cards:
           id: armor-proficiency-light
         count: 1
         as-of: levels
+      - query: query-card-for-good-by-id
+        query-params:
+          id: armor-proficiency-medium
+        maximum: 0
+        as-of: levels
     decks:
       - id: proficiency
         cards: [armor-proficiency-medium]
