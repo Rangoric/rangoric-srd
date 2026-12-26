@@ -357,7 +357,7 @@ cards:
         best-of: [base]
   - id: action-move-5-feet
     name: "Move 5 Feet"
-    tags: [action]
+    tags: [action, minimum-movement]
     action-type: full
     moves: 5
     # Taken when movement is too hampered for 5 feet (on the game's map), or when overloaded, and it moves 5 feet in
@@ -369,7 +369,7 @@ cards:
         maximum: 0
   - id: action-crawl-5-feet # in Prone's Actions deck: a prone character's Move 5 Feet, and all an overloaded one can do
     name: "Crawl 5 Feet"
-    tags: [action, provokes]
+    tags: [action, provokes, minimum-movement]
     action-type: full
     moves: 5
   - id: action-crawl # in Prone's Actions deck
