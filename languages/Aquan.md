@@ -6,7 +6,7 @@ pi-review: 2026-12-14
 cards:
   - id: language-aquan
     name: "Aquan"
-    tags: [language]
+    tags: [language, trait-choice/unintentional-linguist]
     on: Known Language
     type: base
     magnitude: 1

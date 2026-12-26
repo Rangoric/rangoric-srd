@@ -9,6 +9,11 @@ cards:
   - id: trait-gifted-adept
     name: "Gifted Adept"
     tags: [trait, trait-type/magic]
+    pick-tags: [spell]
+    on: Caster Level
+    type: untyped
+    magnitude: 1
+    for: pick
 ---
 
 # Gifted Adept

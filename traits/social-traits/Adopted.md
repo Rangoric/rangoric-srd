@@ -9,6 +9,34 @@ cards:
   - id: trait-adopted
     name: "Adopted"
     tags: [trait, trait-type/social]
+    decks:
+      - id: trait-adopted-trait
+        name: "Adoptive Parents' Trait"
+        granted: true # the ancestry is the parents', not the character's
+        capacity:
+          - tag: trait-type/ancestral
+            value: query-adopted-trait-room
+          - tag: trait-type/bloodline # belongs to no ancestry, so not to the parents' either
+            value: 0
+  - id: query-adopted-holders
+    name: "Adopted"
+    tags: [query]
+    find:
+      - cards-by-template: trait-adopted
+  - id: query-adopted-ancestral-traits # the ancestral trait Adopted gave
+    name: "Adopted's Ancestral Trait"
+    tags: [query]
+    within: query-adopted-holders
+    steps:
+      - count-cards-by-tags: trait-type/ancestral
+  - id: query-adopted-trait-room # 1, less an ancestral trait taken any other way: one trait from a list
+    name: "Adopted's Room"
+    tags: [query]
+    steps:
+      - add: 1
+      - add-query: query-adopted-ancestral-traits
+      - subtract-query: query-ancestral-traits
+      - at-least: 0
 ---
 
 # Adopted

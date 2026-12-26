@@ -22,7 +22,7 @@ cards:
   - id: spell-summon-instrument
     base: spell
     name: "Summon Instrument"
-    tags: [spell-level/bard-0, spell-level/skald-0, school/conjuration, subschool/summoning]
+    tags: [spell-level/bard-0, spell-level/skald-0, school/conjuration, subschool/summoning, cantrip]
     action-type: full
     action-rounds: 1
 ---

@@ -22,7 +22,7 @@ cards:
   - id: spell-putrefy-food-and-drink
     base: spell
     name: "Putrefy Food and Drink"
-    tags: [spell-level/witch-0, school/transmutation, poison]
+    tags: [spell-level/witch-0, school/transmutation, poison, cantrip]
     action-type: standard
 ---
 

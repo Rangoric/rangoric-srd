@@ -9,6 +9,36 @@ cards:
   - id: trait-deathtouched
     name: "Deathtouched"
     tags: [trait, trait-type/bloodline, trait-type/ancestral]
+    decks:
+      - id: trait-deathtouched-choice
+        name: "Choice"
+        capacity:
+          - tag: trait-choice/deathtouched
+            value: 1
+  - id: trait-deathtouched-fortitude
+    name: "Deathtouched (Fortitude)"
+    short-name: "Fortitude"
+    tags: [trait-choice/deathtouched]
+    on: Fortitude
+    type: trait
+    magnitude: 1
+  - id: trait-deathtouched-mind-affecting
+    name: "Deathtouched (Mind-Affecting)"
+    short-name: "Mind-Affecting"
+    tags: [trait-choice/deathtouched]
+    effects:
+      - on: Fortitude
+        type: trait
+        magnitude: 2
+        for-tags: mind-affecting
+      - on: Reflex
+        type: trait
+        magnitude: 2
+        for-tags: mind-affecting
+      - on: Will
+        type: trait
+        magnitude: 2
+        for-tags: mind-affecting
 ---
 
 # Deathtouched

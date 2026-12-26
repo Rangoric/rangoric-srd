@@ -16,6 +16,11 @@ cards:
       - id: trait-outlander-lore-seeker-class-skills
         name: "Class Skills"
         cards: [class-skill-arcana]
+      - id: trait-outlander-lore-seeker-spells
+        name: "Spells"
+        capacity:
+          - tag: trait-choice/outlander-spell
+            value: query-outlander-lore-seeker-spells
   - id: trait-outlander-exile
     name: "Outlander (Exile)"
     tags: [trait, trait-type/campaign]
@@ -32,6 +37,40 @@ cards:
       - id: trait-outlander-missionary-class-skills
         name: "Class Skills"
         cards: [class-skill-theology]
+      - id: trait-outlander-missionary-spells
+        name: "Spells"
+        capacity:
+          - tag: trait-choice/outlander-spell
+            value: query-outlander-missionary-spells
+  - id: trait-outlander-spell # one of the three, for either reason
+    name: "Outlander Spell"
+    tags: [trait-choice/outlander-spell, unique]
+    pick-tags: [spell]
+    effects:
+      - on: Caster Level
+        type: untyped
+        magnitude: 1
+        for: pick
+      - on: Spell Attack
+        type: untyped
+        magnitude: 1
+        for: pick
+  - id: query-outlander-lore-seeker-spells # three for a character who casts arcane spells
+    name: "Outlander Spells (Lore Seeker)"
+    tags: [query]
+    steps:
+      - add-query: query-casts-spells
+        query-params:
+          casting: spell-type/arcane
+      - multiply: 3
+  - id: query-outlander-missionary-spells # three for a character who casts divine spells
+    name: "Outlander Spells (Missionary)"
+    tags: [query]
+    steps:
+      - add-query: query-casts-spells
+        query-params:
+          casting: spell-type/divine
+      - multiply: 3
 ---
 
 # Outlander

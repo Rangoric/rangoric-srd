@@ -6,7 +6,7 @@ pi-review: 2026-11-30
 cards:
   - id: language-terran
     name: "Terran"
-    tags: [language]
+    tags: [language, trait-choice/unintentional-linguist]
     on: Known Language
     type: base
     magnitude: 1

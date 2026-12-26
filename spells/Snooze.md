@@ -26,7 +26,7 @@ cards:
   - id: spell-snooze
     base: spell
     name: "Snooze"
-    tags: [spell-level/bard-0, spell-level/hunter-1, spell-level/ranger-1, spell-level/skald-0, spell-level/sorcerer-wizard-0, school/enchantment, subschool/compulsion]
+    tags: [spell-level/bard-0, spell-level/hunter-1, spell-level/ranger-1, spell-level/skald-0, spell-level/sorcerer-wizard-0, school/enchantment, subschool/compulsion, cantrip]
     action-type: standard
 ---
 

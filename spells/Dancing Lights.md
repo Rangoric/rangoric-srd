@@ -31,7 +31,7 @@ cards:
   - id: spell-dancing-lights
     base: spell
     name: "Dancing Lights"
-    tags: [spell-level/bard-0, spell-level/magus-0, spell-level/medium-0, spell-level/mesmerist-0, spell-level/occultist-0, spell-level/psychic-0, spell-level/shaman-0, spell-level/skald-0, spell-level/sorcerer-wizard-0, spell-level/witch-0, school/evocation, light]
+    tags: [spell-level/bard-0, spell-level/magus-0, spell-level/medium-0, spell-level/mesmerist-0, spell-level/occultist-0, spell-level/psychic-0, spell-level/shaman-0, spell-level/skald-0, spell-level/sorcerer-wizard-0, spell-level/witch-0, school/evocation, light, cantrip]
     action-type: standard
 ---
 

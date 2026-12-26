@@ -25,7 +25,7 @@ cards:
   - id: spell-sift
     base: spell
     name: "Sift"
-    tags: [spell-level/bard-0, spell-level/inquisitor-0, spell-level/medium-0, spell-level/occultist-0, spell-level/psychic-0, spell-level/skald-0, school/divination]
+    tags: [spell-level/bard-0, spell-level/inquisitor-0, spell-level/medium-0, spell-level/occultist-0, spell-level/psychic-0, spell-level/skald-0, school/divination, cantrip]
     action-type: standard
 ---
 

@@ -12,7 +12,7 @@ cards:
   - id: spell-inflict-minor-wounds
     base: spell
     name: "Inflict Minor Wounds"
-    tags: [spell-level/cleric-0, school/necromancy]
+    tags: [spell-level/cleric-0, school/necromancy, cantrip]
     action-type: standard
 ---
 

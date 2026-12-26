@@ -22,7 +22,7 @@ cards:
   - id: spell-brand
     base: spell
     name: "Brand"
-    tags: [spell-level/inquisitor-0, school/transmutation, curse]
+    tags: [spell-level/inquisitor-0, school/transmutation, curse, cantrip]
     action-type: standard
 ---
 

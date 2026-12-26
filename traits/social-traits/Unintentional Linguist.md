@@ -9,9 +9,19 @@ cards:
   - id: trait-unintentional-linguist
     name: "Unintentional Linguist"
     tags: [trait, trait-type/social]
-    on: Linguistics
-    type: trait
-    magnitude: 1
+    pick-tags: [trait-choice/unintentional-linguist]
+    prerequisites:
+      - query: query-language-known
+        about: pick
+        maximum: 0
+    effects:
+      - on: Linguistics
+        type: trait
+        magnitude: 1
+      - on: Known Language
+        type: base
+        magnitude: 1
+        for: pick
 ---
 
 # Unintentional Linguist

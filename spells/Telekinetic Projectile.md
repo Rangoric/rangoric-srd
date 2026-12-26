@@ -21,7 +21,7 @@ cards:
   - id: spell-telekinetic-projectile
     base: spell
     name: "Telekinetic Projectile"
-    tags: [spell-level/occultist-0, spell-level/psychic-0, spell-level/spiritualist-0, school/evocation]
+    tags: [spell-level/occultist-0, spell-level/psychic-0, spell-level/spiritualist-0, school/evocation, cantrip]
     action-type: standard
 ---
 

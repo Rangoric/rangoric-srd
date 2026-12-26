@@ -23,7 +23,7 @@ cards:
   - id: spell-ray-of-frost
     base: spell
     name: "Ray of Frost"
-    tags: [spell-level/magus-0, spell-level/sorcerer-wizard-0, school/evocation, cold]
+    tags: [spell-level/magus-0, spell-level/sorcerer-wizard-0, school/evocation, cold, cantrip]
     action-type: standard
 ---
 
