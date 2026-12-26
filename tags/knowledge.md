@@ -12,4 +12,4 @@ home: ["[[rangoric-srd/skills/Knowledge|Knowledge]]"]
 
 A knowledge skill. Rules can say "any Knowledge skill" or "all Knowledge skills".
 
-As a card tag, it is on each Knowledge skill's rank card and on Background's lore subject rank cards, which count as Knowledge skills and use the Knowledge skills' unlocks. The Knowledge Unlocks card picks a rank card with this tag, and the Knowledge Skill query asks whether a picked card has it.
+As a card tag, it is on each Knowledge skill's rank card and on Background's lore subject rank cards, which count as Knowledge skills and use the Knowledge skills' unlocks.

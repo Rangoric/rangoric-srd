@@ -47,9 +47,6 @@ cards:
     on: Appraise
     type: flavor-class-skill
     magnitude: 2
-  - id: appraise-unlocks
-    name: "Appraise Unlocks"
-    tags: [skill-unlocks, unique]
 ---
 
 # Appraise

@@ -53,9 +53,6 @@ cards:
     on: Escape Artist Class Skill
     type: base
     magnitude: 1
-  - id: escape-artist-unlocks
-    name: "Escape Artist Unlocks"
-    tags: [skill-unlocks, unique]
 ---
 
 # Escape Artist

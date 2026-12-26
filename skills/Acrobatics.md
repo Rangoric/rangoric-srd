@@ -184,20 +184,27 @@ cards:
     steps:
       - add-query: query-size-steps
       - multiply: -2
+  - id: query-acrobatics-unlock-tier # 0 without Acrobatics's unlocks, else 1 to 4 for 5, 10, 15 and 20 ranks
+    name: "Acrobatics Unlock Tier"
+    tags: [query]
+    steps:
+      - add-query: query-skill-unlock-tier
+        query-params:
+          rank: acrobatics-rank
+      - multiply-value: Acrobatics
+        best-of: [skill-unlocks]
+  - id: query-acrobatics-unlock-lands-on-feet # 20 ranks: never prone at the end of a fall
+    name: "Acrobatics Unlock: Lands on Its Feet"
+    tags: [query]
+    steps:
+      - add-query: query-acrobatics-unlock-tier
+      - divide: 4
   - id: class-skill-acrobatics
     name: "Class Skill: Acrobatics"
     tags: [class-skill]
     on: Acrobatics Class Skill
     type: base
     magnitude: 1
-  - id: acrobatics-unlocks
-    name: "Acrobatics Unlocks"
-    tags: [skill-unlocks, unique]
-    on: Lands On Feet # 20 ranks: never prone at the end of a fall
-    type: base
-    magnitude: 1
-    conditional-when-card: acrobatics-rank
-    conditional-minimum: 20
 ---
 
 # Acrobatics

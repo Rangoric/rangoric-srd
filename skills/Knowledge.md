@@ -11,15 +11,6 @@ cards:
       - id: knowledge-class-skills
         name: "Knowledge Class Skills"
         cards: [class-skill-arcana, class-skill-dungeoneering, class-skill-nature, class-skill-psionics, class-skill-psychic, class-skill-society, class-skill-tactics, class-skill-theology]
-  - id: query-knowledge-skill
-    name: "Knowledge Skill"
-    tags: [query]
-    steps:
-      - count-subject-tags: knowledge
-  - id: knowledge-unlocks
-    name: "Knowledge Unlocks"
-    tags: [skill-unlocks, unique]
-    pick-tags: [skill-rank, knowledge]
 ---
 
 # Knowledge

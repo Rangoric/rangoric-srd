@@ -49,9 +49,6 @@ cards:
     on: Mysticism Class Skill
     type: base
     magnitude: 1
-  - id: mysticism-unlocks
-    name: "Mysticism Unlocks"
-    tags: [skill-unlocks, unique]
 ---
 
 # Mysticism

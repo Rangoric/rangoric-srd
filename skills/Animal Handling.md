@@ -59,9 +59,6 @@ cards:
     on: Animal Handling
     type: flavor-class-skill
     magnitude: 2
-  - id: animal-handling-unlocks
-    name: "Animal Handling Unlocks"
-    tags: [skill-unlocks, unique]
 ---
 
 # Animal Handling

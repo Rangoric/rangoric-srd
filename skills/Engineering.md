@@ -60,9 +60,6 @@ cards:
     on: Engineering Class Skill
     type: base
     magnitude: 1
-  - id: engineering-unlocks
-    name: "Engineering Unlocks"
-    tags: [skill-unlocks, unique]
 ---
 
 # Engineering
