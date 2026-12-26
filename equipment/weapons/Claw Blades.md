@@ -20,7 +20,8 @@ cards:
     tags: [item, weapon, held, exotic, light-weapon, melee, weapon-group/light-blades]
     settable-values: [size, uses]
     weight: 20
-    cost: 30500
+    cost: 500
+    fixed-cost: 30000 # masterwork, the same at any size
     die-count: 1
     die-sides: 4
     damage-types: [slashing]

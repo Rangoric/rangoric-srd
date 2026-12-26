@@ -18,7 +18,7 @@ cards:
     base: breaks-as-light-blade
     name: "Tekko-Kagi"
     tags: [item, shield, arms, buckler, weapon, weapon-group/close, material/metal]
-    settable-values: [size]
+    settable-values: [size, nonhumanoid]
     cost: 200 # 2 gp
     decks:
       - id: attacks

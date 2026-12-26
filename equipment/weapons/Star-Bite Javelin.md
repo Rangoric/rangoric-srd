@@ -21,7 +21,8 @@ cards:
     tags: [item, weapon, held, simple, ranged, thrown, weapon-group/spears]
     settable-values: [size]
     weight: 30
-    cost: 31000
+    cost: 1000
+    fixed-cost: 30000 # masterwork, the same at any size
     die-count: 2
     die-sides: 6
     threat: 2
