@@ -14,7 +14,7 @@ cards:
   - id: bolas-bolts
     name: "Bolas Bolts"
     tags: [item, weapon, ammunition, ammunition-kind/bolas-bolts]
-    settable-values: [size]
+    settable-values: [size, material, alignment]
     weight: 40
     weight-per: 1
     cost: 2000

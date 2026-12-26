@@ -12,6 +12,7 @@ cards:
   - id: blowgun-darts
     name: "Blowgun Darts"
     tags: [item, weapon, ammunition, ammunition-kind/blowgun-darts]
+    settable-values: [material, alignment]
     cost: 50
     scalars:
       - id: quantity

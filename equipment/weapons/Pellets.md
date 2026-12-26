@@ -15,7 +15,7 @@ cards:
   - id: pellets
     name: "Pellets"
     tags: [item, weapon, ammunition, ammunition-kind/pellets]
-    settable-values: [size]
+    settable-values: [size, material, alignment]
     weight: 5
     weight-per: 30
     cost: 100

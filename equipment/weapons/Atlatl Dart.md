@@ -12,7 +12,7 @@ cards:
   - id: atlatl-dart
     name: "Atlatl Dart"
     tags: [item, weapon, ammunition, ammunition-kind/atlatl-darts]
-    settable-values: [size]
+    settable-values: [size, material, alignment]
     weight: 20
     weight-per: 1
     cost: 100

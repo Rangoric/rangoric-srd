@@ -17,7 +17,7 @@ cards:
   - id: bamboo-shaft-arrows
     name: "Bamboo Shaft Arrows"
     tags: [item, weapon, ammunition, ammunition-kind/bamboo-shafts]
-    settable-values: [size]
+    settable-values: [size, material, alignment]
     weight: 5
     weight-per: 10
     cost: 100

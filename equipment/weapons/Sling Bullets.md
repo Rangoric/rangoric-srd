@@ -13,7 +13,7 @@ cards:
   - id: sling-bullets
     name: "Sling Bullets"
     tags: [item, weapon, ammunition, ammunition-kind/sling-bullets]
-    settable-values: [size]
+    settable-values: [size, material, alignment]
     weight: 50
     weight-per: 10
     cost: 10

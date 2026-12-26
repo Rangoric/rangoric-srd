@@ -12,6 +12,7 @@ cards:
   - id: salt-shot-cartridge
     name: "Salt Shot Cartridge"
     tags: [item, weapon, ammunition, ammunition-kind/scatter-cartridge]
+    settable-values: [material, alignment]
     cost: 1200
     scalars:
       - id: quantity
