@@ -9,9 +9,13 @@ cards:
   - id: trait-ear-for-music
     name: "Ear for Music"
     tags: [trait, trait-type/religion]
+    pick-tags: [skill-subject/performance]
     prerequisites:
       - query: query-patron-deity
         count: 1
+    on: pick
+    type: trait
+    magnitude: 1
 ---
 
 # Ear for Music

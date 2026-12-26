@@ -9,6 +9,13 @@ cards:
   - id: trait-harvester
     name: "Harvester"
     tags: [trait, trait-type/social]
+    effects:
+      - on: Background (leatherworking)
+        type: trait
+        magnitude: 1
+      - on: Background (trapper)
+        type: trait
+        magnitude: 1
 ---
 
 # Harvester

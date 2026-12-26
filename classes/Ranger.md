@@ -825,223 +825,223 @@ cards:
   - id: ranger-favored-enemy-aberration
     name: "Favored Enemy: Aberration"
     short-name: "Aberration"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/dungeoneering]
   - id: ranger-favored-enemy-animal
     name: "Favored Enemy: Animal"
     short-name: "Animal"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/nature]
   - id: ranger-favored-enemy-construct
     name: "Favored Enemy: Construct"
     short-name: "Construct"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/arcana]
   - id: ranger-favored-enemy-dragon
     name: "Favored Enemy: Dragon"
     short-name: "Dragon"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/arcana]
   - id: ranger-favored-enemy-elemental
     name: "Favored Enemy: Elemental"
     short-name: "Elemental"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/theology]
   - id: ranger-favored-enemy-fey
     name: "Favored Enemy: Fey"
     short-name: "Fey"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/nature]
   - id: ranger-favored-enemy-giant
     name: "Favored Enemy: Giant"
     short-name: "Giant"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/nature]
   - id: ranger-favored-enemy-humanoid-aquatic
     name: "Favored Enemy: Humanoid (aquatic)"
     short-name: "Humanoid (aquatic)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/society]
   - id: ranger-favored-enemy-humanoid-dwarf
     name: "Favored Enemy: Humanoid (dwarf)"
     short-name: "Humanoid (dwarf)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/society]
   - id: ranger-favored-enemy-humanoid-elf
     name: "Favored Enemy: Humanoid (elf)"
     short-name: "Humanoid (elf)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/society]
   - id: ranger-favored-enemy-humanoid-goblinoid
     name: "Favored Enemy: Humanoid (goblinoid)"
     short-name: "Humanoid (goblinoid)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/society]
   - id: ranger-favored-enemy-humanoid-gnoll
     name: "Favored Enemy: Humanoid (gnoll)"
     short-name: "Humanoid (gnoll)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/society]
   - id: ranger-favored-enemy-humanoid-gnome
     name: "Favored Enemy: Humanoid (gnome)"
     short-name: "Humanoid (gnome)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/society]
   - id: ranger-favored-enemy-humanoid-halfling
     name: "Favored Enemy: Humanoid (halfling)"
     short-name: "Humanoid (halfling)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/society]
   - id: ranger-favored-enemy-humanoid-human
     name: "Favored Enemy: Humanoid (human)"
     short-name: "Humanoid (human)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/society]
   - id: ranger-favored-enemy-humanoid-orc
     name: "Favored Enemy: Humanoid (orc)"
     short-name: "Humanoid (orc)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/society]
   - id: ranger-favored-enemy-humanoid-reptilian
     name: "Favored Enemy: Humanoid (reptilian)"
     short-name: "Humanoid (reptilian)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/society]
   - id: ranger-favored-enemy-humanoid-adlet
     name: "Favored Enemy: Humanoid (adlet)"
     short-name: "Humanoid (adlet)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/society]
   - id: ranger-favored-enemy-humanoid-avian
     name: "Favored Enemy: Humanoid (avian)"
     short-name: "Humanoid (avian)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/society]
   - id: ranger-favored-enemy-humanoid-boggard
     name: "Favored Enemy: Humanoid (boggard)"
     short-name: "Humanoid (boggard)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/society]
   - id: ranger-favored-enemy-humanoid-canine
     name: "Favored Enemy: Humanoid (canine)"
     short-name: "Humanoid (canine)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/society]
   - id: ranger-favored-enemy-humanoid-caprine
     name: "Favored Enemy: Humanoid (caprine)"
     short-name: "Humanoid (caprine)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/society]
   - id: ranger-favored-enemy-humanoid-catfolk
     name: "Favored Enemy: Humanoid (catfolk)"
     short-name: "Humanoid (catfolk)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/society]
   - id: ranger-favored-enemy-humanoid-changeling
     name: "Favored Enemy: Humanoid (changeling)"
     short-name: "Humanoid (changeling)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/society]
   - id: ranger-favored-enemy-humanoid-dark-folk
     name: "Favored Enemy: Humanoid (dark folk)"
     short-name: "Humanoid (dark folk)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/society]
   - id: ranger-favored-enemy-humanoid-deep-one
     name: "Favored Enemy: Humanoid (deep one)"
     short-name: "Humanoid (deep one)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/society]
   - id: ranger-favored-enemy-humanoid-derro
     name: "Favored Enemy: Humanoid (derro)"
     short-name: "Humanoid (derro)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/society]
   - id: ranger-favored-enemy-humanoid-dhampir
     name: "Favored Enemy: Humanoid (dhampir)"
     short-name: "Humanoid (dhampir)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/society]
   - id: ranger-favored-enemy-humanoid-feline
     name: "Favored Enemy: Humanoid (feline)"
     short-name: "Humanoid (feline)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/society]
   - id: ranger-favored-enemy-humanoid-grippli
     name: "Favored Enemy: Humanoid (grippli)"
     short-name: "Humanoid (grippli)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/society]
   - id: ranger-favored-enemy-humanoid-kasatha
     name: "Favored Enemy: Humanoid (kasatha)"
     short-name: "Humanoid (kasatha)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/society]
   - id: ranger-favored-enemy-humanoid-kitsune
     name: "Favored Enemy: Humanoid (kitsune)"
     short-name: "Humanoid (kitsune)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/society]
   - id: ranger-favored-enemy-humanoid-nightling
     name: "Favored Enemy: Humanoid (nightling)"
     short-name: "Humanoid (nightling)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/society]
   - id: ranger-favored-enemy-humanoid-ratfolk
     name: "Favored Enemy: Humanoid (ratfolk)"
     short-name: "Humanoid (ratfolk)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/society]
   - id: ranger-favored-enemy-humanoid-sasquatch
     name: "Favored Enemy: Humanoid (sasquatch)"
     short-name: "Humanoid (sasquatch)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/society]
   - id: ranger-favored-enemy-humanoid-skulk
     name: "Favored Enemy: Humanoid (skulk)"
     short-name: "Humanoid (skulk)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/society]
   - id: ranger-favored-enemy-humanoid-strix
     name: "Favored Enemy: Humanoid (strix)"
     short-name: "Humanoid (strix)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/society]
   - id: ranger-favored-enemy-humanoid-tengu
     name: "Favored Enemy: Humanoid (tengu)"
     short-name: "Humanoid (tengu)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/society]
   - id: ranger-favored-enemy-humanoid-vanara
     name: "Favored Enemy: Humanoid (vanara)"
     short-name: "Humanoid (vanara)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/society]
   - id: ranger-favored-enemy-humanoid-vishkanya
     name: "Favored Enemy: Humanoid (vishkanya)"
     short-name: "Humanoid (vishkanya)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/society]
   - id: ranger-favored-enemy-magical-beast
     name: "Favored Enemy: Magical beast"
     short-name: "Magical beast"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/arcana]
   - id: ranger-favored-enemy-monstrous-humanoid
     name: "Favored Enemy: Monstrous humanoid"
     short-name: "Monstrous humanoid"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/nature]
   - id: ranger-favored-enemy-ooze
     name: "Favored Enemy: Ooze"
     short-name: "Ooze"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/dungeoneering]
   - id: ranger-favored-enemy-outsider-air
     name: "Favored Enemy: Outsider (air)"
     short-name: "Outsider (air)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/theology]
   - id: ranger-favored-enemy-outsider-chaotic
     name: "Favored Enemy: Outsider (chaotic)"
     short-name: "Outsider (chaotic)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/theology]
   - id: ranger-favored-enemy-outsider-earth
     name: "Favored Enemy: Outsider (earth)"
     short-name: "Outsider (earth)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/theology]
   - id: ranger-favored-enemy-outsider-evil
     name: "Favored Enemy: Outsider (evil)"
     short-name: "Outsider (evil)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/theology]
   - id: ranger-favored-enemy-outsider-fire
     name: "Favored Enemy: Outsider (fire)"
     short-name: "Outsider (fire)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/theology]
   - id: ranger-favored-enemy-outsider-good
     name: "Favored Enemy: Outsider (good)"
     short-name: "Outsider (good)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/theology]
   - id: ranger-favored-enemy-outsider-lawful
     name: "Favored Enemy: Outsider (lawful)"
     short-name: "Outsider (lawful)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/theology]
   - id: ranger-favored-enemy-outsider-native
     name: "Favored Enemy: Outsider (native)"
     short-name: "Outsider (native)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/theology]
   - id: ranger-favored-enemy-outsider-water
     name: "Favored Enemy: Outsider (water)"
     short-name: "Outsider (water)"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/theology]
   - id: ranger-favored-enemy-plant
     name: "Favored Enemy: Plant"
     short-name: "Plant"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/nature]
   - id: ranger-favored-enemy-undead
     name: "Favored Enemy: Undead"
     short-name: "Undead"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/theology]
   - id: ranger-favored-enemy-vermin
     name: "Favored Enemy: Vermin"
     short-name: "Vermin"
-    tags: [ranger-choice/favored-enemy, unique]
+    tags: [ranger-choice/favored-enemy, unique, identified-by/nature]
   - id: ranger-favored-terrain-cold
     name: "Favored Terrain: Cold"
     short-name: "Cold"

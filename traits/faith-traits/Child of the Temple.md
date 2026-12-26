@@ -9,12 +9,16 @@ cards:
   - id: trait-child-of-the-temple
     name: "Child of the Temple"
     tags: [trait, trait-type/faith]
+    pick-tags: [trait-skill/child-of-the-temple]
     effects:
       - on: Society
         type: trait
         magnitude: 1
       - on: Theology
         type: trait
+        magnitude: 1
+      - on: pick
+        type: class-skill
         magnitude: 1
 ---
 

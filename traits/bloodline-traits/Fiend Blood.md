@@ -9,6 +9,14 @@ cards:
   - id: trait-fiend-blood
     name: "Fiend Blood"
     tags: [trait, trait-type/bloodline, trait-type/ancestral]
+    pick-tags: [trait-skill/fiend-blood]
+    effects:
+      - on: pick
+        type: trait
+        magnitude: 1
+      - on: pick
+        type: class-skill
+        magnitude: 1
 ---
 
 # Fiend Blood

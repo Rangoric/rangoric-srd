@@ -9,12 +9,17 @@ cards:
   - id: trait-child-of-nature
     name: "Child of Nature"
     tags: [trait, trait-type/religion]
+    pick-tags: [trait-skill/child-of-nature]
     prerequisites:
       - query: query-patron-deity
         count: 1
-    on: Nature
-    type: trait
-    magnitude: 1
+    effects:
+      - on: Nature
+        type: trait
+        magnitude: 1
+      - on: pick
+        type: class-skill
+        magnitude: 1
 ---
 
 # Child of Nature

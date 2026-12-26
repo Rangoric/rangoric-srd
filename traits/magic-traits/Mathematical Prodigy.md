@@ -9,12 +9,16 @@ cards:
   - id: trait-mathematical-prodigy
     name: "Mathematical Prodigy"
     tags: [trait, trait-type/magic]
+    pick-tags: [trait-skill/mathematical-prodigy]
     effects:
       - on: Arcana
         type: untyped
         magnitude: 1
       - on: Engineering
         type: untyped
+        magnitude: 1
+      - on: pick
+        type: class-skill
         magnitude: 1
 ---
 

@@ -8,7 +8,7 @@ tags: [core, knowledge]
 cards:
   - id: theology-rank
     name: "Theology Rank"
-    tags: [skill-rank, knowledge]
+    tags: [skill-rank, knowledge, trait-skill/child-of-the-temple, trait-skill/fiend-blood, trait-skill/scholar-of-the-planes]
     prerequisites:
       - query: query-skill-rank-room
         query-params:

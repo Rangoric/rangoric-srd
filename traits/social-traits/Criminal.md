@@ -9,6 +9,14 @@ cards:
   - id: trait-criminal
     name: "Criminal"
     tags: [trait, trait-type/social]
+    pick-tags: [trait-skill/criminal]
+    effects:
+      - on: pick
+        type: trait
+        magnitude: 1
+      - on: pick
+        type: class-skill
+        magnitude: 1
 ---
 
 # Criminal

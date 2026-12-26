@@ -8,7 +8,7 @@ tags: [core]
 cards:
   - id: deception-rank
     name: "Deception Rank"
-    tags: [skill-rank]
+    tags: [skill-rank, trait-skill/fiend-blood]
     prerequisites:
       - query: query-skill-rank-room
         query-params:

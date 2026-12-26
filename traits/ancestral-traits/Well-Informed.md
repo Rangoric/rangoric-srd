@@ -10,12 +10,17 @@ cards:
   - id: trait-well-informed
     name: "Well-Informed"
     tags: [trait, trait-type/ancestral]
+    pick-tags: [trait-skill/well-informed]
     prerequisites:
       - query: query-ancestry-halfling
         count: 1
-    on: Society
-    type: trait
-    magnitude: 1
+    effects:
+      - on: Society
+        type: trait
+        magnitude: 1
+      - on: pick
+        type: class-skill
+        magnitude: 1
 ---
 
 # Well-Informed

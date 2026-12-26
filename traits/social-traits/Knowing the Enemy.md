@@ -9,6 +9,82 @@ cards:
   - id: trait-knowing-the-enemy
     name: "Knowing the Enemy"
     tags: [trait, trait-type/social]
+    effects:
+      - on: Arcana
+        type: trait
+        magnitude: 1
+        conditional-when-query: query-first-favored-enemy-arcana
+      - on: Arcana
+        type: class-skill
+        magnitude: 1
+        conditional-when-query: query-first-favored-enemy-arcana
+      - on: Dungeoneering
+        type: trait
+        magnitude: 1
+        conditional-when-query: query-first-favored-enemy-dungeoneering
+      - on: Dungeoneering
+        type: class-skill
+        magnitude: 1
+        conditional-when-query: query-first-favored-enemy-dungeoneering
+      - on: Nature
+        type: trait
+        magnitude: 1
+        conditional-when-query: query-first-favored-enemy-nature
+      - on: Nature
+        type: class-skill
+        magnitude: 1
+        conditional-when-query: query-first-favored-enemy-nature
+      - on: Society
+        type: trait
+        magnitude: 1
+        conditional-when-query: query-first-favored-enemy-society
+      - on: Society
+        type: class-skill
+        magnitude: 1
+        conditional-when-query: query-first-favored-enemy-society
+      - on: Theology
+        type: trait
+        magnitude: 1
+        conditional-when-query: query-first-favored-enemy-theology
+      - on: Theology
+        type: class-skill
+        magnitude: 1
+        conditional-when-query: query-first-favored-enemy-theology
+  - id: query-first-favored-enemy-givers # the card whose favored enemy slot is a character's first: a ranger's 1st level
+    name: "First Favored Enemy Givers"
+    tags: [query]
+    find:
+      - cards-by-template: ranger-level-1
+  - id: query-first-favored-enemy-arcana # 1 while Arcana identifies the first favored enemy
+    name: "First Favored Enemy (Arcana)"
+    tags: [query]
+    within: query-first-favored-enemy-givers
+    steps:
+      - count-cards-by-tags: [ranger-choice/favored-enemy, identified-by/arcana]
+  - id: query-first-favored-enemy-dungeoneering # 1 while Dungeoneering identifies the first favored enemy
+    name: "First Favored Enemy (Dungeoneering)"
+    tags: [query]
+    within: query-first-favored-enemy-givers
+    steps:
+      - count-cards-by-tags: [ranger-choice/favored-enemy, identified-by/dungeoneering]
+  - id: query-first-favored-enemy-nature # 1 while Nature identifies the first favored enemy
+    name: "First Favored Enemy (Nature)"
+    tags: [query]
+    within: query-first-favored-enemy-givers
+    steps:
+      - count-cards-by-tags: [ranger-choice/favored-enemy, identified-by/nature]
+  - id: query-first-favored-enemy-society # 1 while Society identifies the first favored enemy
+    name: "First Favored Enemy (Society)"
+    tags: [query]
+    within: query-first-favored-enemy-givers
+    steps:
+      - count-cards-by-tags: [ranger-choice/favored-enemy, identified-by/society]
+  - id: query-first-favored-enemy-theology # 1 while Theology identifies the first favored enemy
+    name: "First Favored Enemy (Theology)"
+    tags: [query]
+    within: query-first-favored-enemy-givers
+    steps:
+      - count-cards-by-tags: [ranger-choice/favored-enemy, identified-by/theology]
 ---
 
 # Knowing the Enemy

@@ -10,9 +10,17 @@ cards:
   - id: trait-world-traveler
     name: "World Traveler"
     tags: [trait, trait-type/ancestral]
+    pick-tags: [trait-skill/world-traveler]
     prerequisites:
       - query: query-ancestry-human
         count: 1
+    effects:
+      - on: pick
+        type: trait
+        magnitude: 1
+      - on: pick
+        type: class-skill
+        magnitude: 1
 ---
 
 # World Traveler

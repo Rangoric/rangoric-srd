@@ -9,6 +9,10 @@ cards:
   - id: trait-mentored
     name: "Mentored"
     tags: [trait, trait-type/social]
+    pick-tags: [trait-skill/mentored]
+    on: pick
+    type: trait
+    magnitude: 1
 ---
 
 # Mentored

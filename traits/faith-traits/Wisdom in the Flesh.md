@@ -9,9 +9,13 @@ cards:
   - id: trait-wisdom-in-the-flesh
     name: "Wisdom in the Flesh"
     tags: [trait, trait-type/religion]
+    pick-tags: [trait-skill/wisdom-in-the-flesh]
     prerequisites:
       - query: query-patron-deity
         count: 1
+    on: pick
+    type: class-skill
+    magnitude: 1
 ---
 
 # Wisdom in the Flesh

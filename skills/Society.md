@@ -8,7 +8,7 @@ tags: [core, knowledge]
 cards:
   - id: society-rank
     name: "Society Rank"
-    tags: [skill-rank, knowledge]
+    tags: [skill-rank, knowledge, trait-skill/child-of-the-temple, trait-skill/friend-in-every-town, trait-skill/guardian-of-the-forge, trait-skill/scholar-of-ruins, trait-skill/scholar-of-the-planes, trait-skill/well-informed, trait-skill/world-traveler]
     prerequisites:
       - query: query-skill-rank-room
         query-params:

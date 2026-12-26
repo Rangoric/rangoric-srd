@@ -8,7 +8,7 @@ tags: [core]
 cards:
   - id: fieldcraft-rank
     name: "Fieldcraft Rank"
-    tags: [skill-rank]
+    tags: [skill-rank, trait-skill/caretaker, trait-skill/child-of-nature, trait-skill/militia-veteran]
     prerequisites:
       - query: query-skill-rank-room
         query-params:

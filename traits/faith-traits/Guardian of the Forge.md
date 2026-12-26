@@ -9,6 +9,7 @@ cards:
   - id: trait-guardian-of-the-forge
     name: "Guardian of the Forge"
     tags: [trait, trait-type/religion]
+    pick-tags: [trait-skill/guardian-of-the-forge]
     prerequisites:
       - query: query-patron-deity
         count: 1
@@ -18,6 +19,9 @@ cards:
         magnitude: 1
       - on: Society
         type: trait
+        magnitude: 1
+      - on: pick
+        type: class-skill
         magnitude: 1
 ---
 

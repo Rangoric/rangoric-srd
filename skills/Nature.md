@@ -8,7 +8,7 @@ tags: [core, knowledge]
 cards:
   - id: nature-rank
     name: "Nature Rank"
-    tags: [skill-rank, knowledge]
+    tags: [skill-rank, knowledge, trait-skill/child-of-nature, trait-skill/savanna-child]
     prerequisites:
       - query: query-skill-rank-room
         query-params:

@@ -9,7 +9,7 @@ tags: [core]
 cards:
   - id: escape-artist-rank
     name: "Escape Artist Rank"
-    tags: [skill-rank]
+    tags: [skill-rank, trait-skill/vagabond-child, trait-skill/wisdom-in-the-flesh]
     prerequisites:
       - query: query-skill-rank-room
         query-params:

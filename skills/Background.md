@@ -288,7 +288,7 @@ cards:
         magnitude: 2
   - id: background-armorsmithing-rank
     name: "Background (armorsmithing) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/artisan, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -299,7 +299,7 @@ cards:
     magnitude: 1
   - id: background-basketweaving-rank
     name: "Background (basketweaving) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/artisan, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -310,7 +310,7 @@ cards:
     magnitude: 1
   - id: background-blacksmithing-rank
     name: "Background (blacksmithing) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/artisan, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -321,7 +321,7 @@ cards:
     magnitude: 1
   - id: background-bookbinding-rank
     name: "Background (bookbinding) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/artisan, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -332,7 +332,7 @@ cards:
     magnitude: 1
   - id: background-bowmaking-rank
     name: "Background (bowmaking) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/artisan, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -343,7 +343,7 @@ cards:
     magnitude: 1
   - id: background-calligraphy-rank
     name: "Background (calligraphy) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/artisan, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -354,7 +354,7 @@ cards:
     magnitude: 1
   - id: background-candlemaking-rank
     name: "Background (candlemaking) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/artisan, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -365,7 +365,7 @@ cards:
     magnitude: 1
   - id: background-carpentry-rank
     name: "Background (carpentry) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/artisan, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -376,7 +376,7 @@ cards:
     magnitude: 1
   - id: background-clockmaking-rank
     name: "Background (clockmaking) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/artisan, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -387,7 +387,7 @@ cards:
     magnitude: 1
   - id: background-cobbling-rank
     name: "Background (cobbling) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/artisan, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -398,7 +398,7 @@ cards:
     magnitude: 1
   - id: background-cook-rank
     name: "Background (cook) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/artisan, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -409,7 +409,7 @@ cards:
     magnitude: 1
   - id: background-dreamweaving-rank
     name: "Background (dreamweaving) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/artisan, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -420,7 +420,7 @@ cards:
     magnitude: 1
   - id: background-gemcutting-rank
     name: "Background (gemcutting) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/artisan, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -431,7 +431,7 @@ cards:
     magnitude: 1
   - id: background-glassblowing-rank
     name: "Background (glassblowing) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/artisan, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -442,7 +442,7 @@ cards:
     magnitude: 1
   - id: background-gunsmithing-rank
     name: "Background (gunsmithing) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/artisan, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -453,7 +453,7 @@ cards:
     magnitude: 1
   - id: background-instrument-making-rank
     name: "Background (instrument making) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/artisan, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -464,7 +464,7 @@ cards:
     magnitude: 1
   - id: background-jewelcrafting-rank
     name: "Background (jewelcrafting) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/artisan, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -475,7 +475,7 @@ cards:
     magnitude: 1
   - id: background-leatherworking-rank
     name: "Background (leatherworking) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/artisan, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -486,7 +486,7 @@ cards:
     magnitude: 1
   - id: background-locksmithing-rank
     name: "Background (locksmithing) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/artisan, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -497,7 +497,7 @@ cards:
     magnitude: 1
   - id: background-mirrormaking-rank
     name: "Background (mirrormaking) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/artisan, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -508,7 +508,7 @@ cards:
     magnitude: 1
   - id: background-origami-rank
     name: "Background (origami) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/artisan, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -519,7 +519,7 @@ cards:
     magnitude: 1
   - id: background-painting-rank
     name: "Background (painting) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/artisan, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -530,7 +530,7 @@ cards:
     magnitude: 1
   - id: background-pottery-rank
     name: "Background (pottery) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/artisan, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -541,7 +541,7 @@ cards:
     magnitude: 1
   - id: background-puppetmaking-rank
     name: "Background (puppetmaking) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/artisan, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -552,7 +552,7 @@ cards:
     magnitude: 1
   - id: background-ropemaking-rank
     name: "Background (ropemaking) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/artisan, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -563,7 +563,7 @@ cards:
     magnitude: 1
   - id: background-sculpting-rank
     name: "Background (sculpting) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/artisan, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -574,7 +574,7 @@ cards:
     magnitude: 1
   - id: background-shipmaking-rank
     name: "Background (shipmaking) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/artisan, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -585,7 +585,7 @@ cards:
     magnitude: 1
   - id: background-siegecraft-rank
     name: "Background (siegecraft) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/artisan, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -596,7 +596,7 @@ cards:
     magnitude: 1
   - id: background-stonemasonry-rank
     name: "Background (stonemasonry) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/artisan, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -607,7 +607,7 @@ cards:
     magnitude: 1
   - id: background-tailoring-rank
     name: "Background (tailoring) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/artisan, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -618,7 +618,7 @@ cards:
     magnitude: 1
   - id: background-tattooing-rank
     name: "Background (tattooing) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/artisan, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -629,7 +629,7 @@ cards:
     magnitude: 1
   - id: background-trapmaking-rank
     name: "Background (trapmaking) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/artisan, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -640,7 +640,7 @@ cards:
     magnitude: 1
   - id: background-weaponsmithing-rank
     name: "Background (weaponsmithing) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/artisan, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -651,7 +651,7 @@ cards:
     magnitude: 1
   - id: background-weaving-rank
     name: "Background (weaving) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/artisan, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -662,7 +662,7 @@ cards:
     magnitude: 1
   - id: background-accountant-rank
     name: "Background (accountant) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -673,7 +673,7 @@ cards:
     magnitude: 1
   - id: background-apothecary-rank
     name: "Background (apothecary) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -684,7 +684,7 @@ cards:
     magnitude: 1
   - id: background-architect-rank
     name: "Background (architect) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -695,7 +695,7 @@ cards:
     magnitude: 1
   - id: background-barkeep-rank
     name: "Background (barkeep) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -706,7 +706,7 @@ cards:
     magnitude: 1
   - id: background-barrister-rank
     name: "Background (barrister) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -717,7 +717,7 @@ cards:
     magnitude: 1
   - id: background-beekeeper-rank
     name: "Background (beekeeper) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -728,7 +728,7 @@ cards:
     magnitude: 1
   - id: background-brewer-rank
     name: "Background (brewer) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -739,7 +739,7 @@ cards:
     magnitude: 1
   - id: background-courtesan-rank
     name: "Background (courtesan) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -750,7 +750,7 @@ cards:
     magnitude: 1
   - id: background-driver-rank
     name: "Background (driver) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -761,7 +761,7 @@ cards:
     magnitude: 1
   - id: background-drover-rank
     name: "Background (drover) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -772,7 +772,7 @@ cards:
     magnitude: 1
   - id: background-educator-rank
     name: "Background (educator) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -783,7 +783,7 @@ cards:
     magnitude: 1
   - id: background-falconer-rank
     name: "Background (falconer) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -794,7 +794,7 @@ cards:
     magnitude: 1
   - id: background-farmer-rank
     name: "Background (farmer) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -805,7 +805,7 @@ cards:
     magnitude: 1
   - id: background-fisherman-rank
     name: "Background (fisherman) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -816,7 +816,7 @@ cards:
     magnitude: 1
   - id: background-fortune-teller-rank
     name: "Background (fortune-teller) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -827,7 +827,7 @@ cards:
     magnitude: 1
   - id: background-gambler-rank
     name: "Background (gambler) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -838,7 +838,7 @@ cards:
     magnitude: 1
   - id: background-gardener-rank
     name: "Background (gardener) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -849,7 +849,7 @@ cards:
     magnitude: 1
   - id: background-herbalist-rank
     name: "Background (herbalist) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -860,7 +860,7 @@ cards:
     magnitude: 1
   - id: background-librarian-rank
     name: "Background (librarian) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -871,7 +871,7 @@ cards:
     magnitude: 1
   - id: background-medium-rank
     name: "Background (medium) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -882,7 +882,7 @@ cards:
     magnitude: 1
   - id: background-merchant-rank
     name: "Background (merchant) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -893,7 +893,7 @@ cards:
     magnitude: 1
   - id: background-midwife-rank
     name: "Background (midwife) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -904,7 +904,7 @@ cards:
     magnitude: 1
   - id: background-miner-rank
     name: "Background (miner) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -915,7 +915,7 @@ cards:
     magnitude: 1
   - id: background-sailor-rank
     name: "Background (sailor) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -926,7 +926,7 @@ cards:
     magnitude: 1
   - id: background-scribe-rank
     name: "Background (scribe) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -937,7 +937,7 @@ cards:
     magnitude: 1
   - id: background-showman-rank
     name: "Background (showman) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -948,7 +948,7 @@ cards:
     magnitude: 1
   - id: background-siege-engineer-rank
     name: "Background (siege engineer) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -959,7 +959,7 @@ cards:
     magnitude: 1
   - id: background-soldier-rank
     name: "Background (soldier) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/mentored, trait-skill/militia-veteran, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -970,7 +970,7 @@ cards:
     magnitude: 1
   - id: background-torturer-rank
     name: "Background (torturer) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
@@ -981,7 +981,7 @@ cards:
     magnitude: 1
   - id: background-trapper-rank
     name: "Background (trapper) Rank"
-    tags: [skill-rank, flavor, skill-subject/background]
+    tags: [skill-rank, flavor, skill-subject/background, trait-skill/mentored, trait-skill/simple-disciple]
     prerequisites:
       - query: query-skill-rank-room
         query-params:

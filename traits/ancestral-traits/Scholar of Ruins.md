@@ -10,6 +10,7 @@ cards:
   - id: trait-scholar-of-ruins
     name: "Scholar of Ruins"
     tags: [trait, trait-type/ancestral]
+    pick-tags: [trait-skill/scholar-of-ruins]
     prerequisites:
       - query: query-ancestry-human
         count: 1
@@ -19,6 +20,9 @@ cards:
         magnitude: 1
       - on: Dungeoneering
         type: trait
+        magnitude: 1
+      - on: pick
+        type: class-skill
         magnitude: 1
 ---
 

@@ -8,7 +8,7 @@ tags: [core]
 cards:
   - id: engineering-rank
     name: "Engineering Rank"
-    tags: [skill-rank]
+    tags: [skill-rank, trait-skill/criminal, trait-skill/guardian-of-the-forge, trait-skill/mathematical-prodigy, trait-skill/vagabond-child]
     prerequisites:
       - query: query-skill-rank-room
         query-params:

@@ -9,6 +9,10 @@ cards:
   - id: trait-artisan
     name: "Artisan"
     tags: [trait, trait-type/social]
+    pick-tags: [trait-skill/artisan]
+    on: pick
+    type: trait
+    magnitude: 2
 ---
 
 # Artisan
