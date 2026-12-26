@@ -9,6 +9,11 @@ cards:
   - id: trait-desert-child
     name: "Desert Child"
     tags: [trait, trait-type/regional]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: home-region-desert
+        count: 1
 ---
 
 # Desert Child

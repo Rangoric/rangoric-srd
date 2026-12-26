@@ -9,6 +9,9 @@ cards:
   - id: trait-patient-optimist
     name: "Patient Optimist"
     tags: [trait, trait-type/religion]
+    prerequisites:
+      - query: query-patron-deity
+        count: 1
 ---
 
 # Patient Optimist

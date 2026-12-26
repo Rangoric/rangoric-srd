@@ -9,6 +9,12 @@ cards:
   - id: trait-log-roller
     name: "Log Roller"
     tags: [trait, trait-type/regional]
+    prerequisites:
+      - query: query-either-card-by-id # logging country: the forest or the river
+        query-params:
+          first: home-region-forest
+          second: home-region-water
+        minimum: 1
     on: Acrobatics
     type: trait
     magnitude: 1

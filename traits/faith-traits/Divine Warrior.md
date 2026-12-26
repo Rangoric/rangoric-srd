@@ -9,6 +9,9 @@ cards:
   - id: trait-divine-warrior
     name: "Divine Warrior"
     tags: [trait, trait-type/religion]
+    prerequisites:
+      - query: query-patron-deity
+        count: 1
 ---
 
 # Divine Warrior

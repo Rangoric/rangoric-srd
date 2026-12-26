@@ -9,6 +9,9 @@ cards:
   - id: trait-undead-slayer
     name: "Undead Slayer"
     tags: [trait, trait-type/religion]
+    prerequisites:
+      - query: query-patron-deity
+        count: 1
 ---
 
 # Undead Slayer
