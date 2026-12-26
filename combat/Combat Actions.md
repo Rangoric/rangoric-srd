@@ -107,7 +107,7 @@ cards:
           - query: query-weapon-thrown-sticks-on-critical
             about: hit
             minimum: 1
-      - add-card: shield-hand-used # a buckler's or contoured shield's hand helped, or a shield bashed: its AC is gone for the round
+      - add-card: shield-hand-used # a buckler's or contoured shield's hand helped or held the off-hand weapon, or a shield bashed: its AC is gone for the round
         deck: penalties
         prerequisites:
           - query: query-weapon-shield-hand-loses-ac
