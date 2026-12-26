@@ -15,7 +15,7 @@ cards:
   - id: firearm-bullet
     name: "Firearm Bullet"
     tags: [item, weapon, ammunition, ammunition-kind/early-firearm]
-    settable-values: [size]
+    settable-values: [size, material, alignment]
     weight: 5
     weight-per: 30
     cost: 100

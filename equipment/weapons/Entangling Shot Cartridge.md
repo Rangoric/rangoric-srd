@@ -12,6 +12,7 @@ cards:
   - id: entangling-shot-cartridge
     name: "Entangling Shot Cartridge"
     tags: [item, weapon, ammunition, ammunition-kind/scatter-cartridge]
+    settable-values: [material, alignment]
     cost: 4000
     scalars:
       - id: quantity

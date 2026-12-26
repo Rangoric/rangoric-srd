@@ -12,6 +12,8 @@ cards:
   - id: silver-firearm-bullet
     name: "Silver Firearm Bullet"
     tags: [item, weapon, ammunition, ammunition-kind/early-firearm]
+    settable-values: [alignment]
+    material: silver
     cost: 2500
     scalars:
       - id: quantity

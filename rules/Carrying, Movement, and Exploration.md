@@ -7,6 +7,7 @@ cards:
   - id: breakable-item # an item with hardness and hit points: the damage it has taken, and the conditions it has
     name: "Breakable Item"
     tags: [abstract]
+    settable-values: [material, alignment] # what it is made of, and a weapon's alignments (equipment/Special Materials)
     scalars:
       - id: item-damage
         max: query-item-hit-points

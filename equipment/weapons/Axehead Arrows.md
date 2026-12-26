@@ -18,7 +18,7 @@ cards:
   - id: axehead-arrows
     name: "Axehead Arrows"
     tags: [item, weapon, ammunition, ammunition-kind/arrows]
-    settable-values: [size]
+    settable-values: [size, material, alignment]
     weight: 70
     weight-per: 20
     cost: 500

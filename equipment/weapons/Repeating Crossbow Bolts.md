@@ -13,7 +13,7 @@ cards:
   - id: repeating-crossbow-bolts
     name: "Repeating Crossbow Bolts"
     tags: [item, weapon, ammunition, ammunition-kind/crossbow-bolts]
-    settable-values: [size]
+    settable-values: [size, material, alignment]
     weight: 10
     weight-per: 5
     cost: 100
