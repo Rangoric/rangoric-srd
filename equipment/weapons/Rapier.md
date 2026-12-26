@@ -17,7 +17,7 @@ cards:
   - id: rapier
     base: breaks-as-one-handed-blade
     name: "Rapier"
-    tags: [item, weapon, held, martial, one-handed, melee, finesse, elf-paragon-focus-weapon, weapon-group/light-blades]
+    tags: [item, weapon, held, martial, one-handed, melee, finesse, no-two-handed-damage, elf-paragon-focus-weapon, weapon-group/light-blades]
     settable-values: [size, uses]
     weight: 20
     cost: 2000
