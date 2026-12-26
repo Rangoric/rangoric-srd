@@ -115,6 +115,7 @@ cards:
         count: 1
   - id: bloodrager-elemental-bloodline-air
     name: "Element (Air)"
+    short-name: "Air"
     tags: [bloodrager-choice/element]
     effects:
       - on: Damage
@@ -154,6 +155,7 @@ cards:
         conditional-when-query: query-bloodrager-bloodraging-level
   - id: bloodrager-elemental-bloodline-earth
     name: "Element (Earth)"
+    short-name: "Earth"
     tags: [bloodrager-choice/element]
     effects:
       - on: Damage
@@ -183,6 +185,7 @@ cards:
         conditional-when-card: bloodrager-elemental-bloodline-elemental-body
   - id: bloodrager-elemental-bloodline-fire
     name: "Element (Fire)"
+    short-name: "Fire"
     tags: [bloodrager-choice/element]
     effects:
       - on: Damage
@@ -217,6 +220,7 @@ cards:
         conditional-when-query: query-bloodrager-bloodraging-level
   - id: bloodrager-elemental-bloodline-water
     name: "Element (Water)"
+    short-name: "Water"
     tags: [bloodrager-choice/element]
     effects:
       - on: Damage

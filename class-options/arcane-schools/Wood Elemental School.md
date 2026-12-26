@@ -40,6 +40,7 @@ cards:
             value: query-arcane-school-ability-choices
   - id: wood-flexible-enhancement-dexterity
     name: "Flexible Enhancement (Dexterity)"
+    short-name: "Dexterity"
     tags: [arcane-school-choice/flexible-enhancement, unique]
     effects:
       - on: Dexterity
@@ -69,6 +70,7 @@ cards:
         conditional-minimum: 20
   - id: wood-flexible-enhancement-constitution
     name: "Flexible Enhancement (Constitution)"
+    short-name: "Constitution"
     tags: [arcane-school-choice/flexible-enhancement, unique]
     effects:
       - on: Constitution
@@ -98,6 +100,7 @@ cards:
         conditional-minimum: 20
   - id: wood-flexible-enhancement-wisdom
     name: "Flexible Enhancement (Wisdom)"
+    short-name: "Wisdom"
     tags: [arcane-school-choice/flexible-enhancement, unique]
     effects:
       - on: Wisdom

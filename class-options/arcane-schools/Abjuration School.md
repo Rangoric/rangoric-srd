@@ -41,6 +41,7 @@ cards:
             value: 1
   - id: abjuration-resistance-acid
     name: "Resistance (Acid)"
+    short-name: "Acid"
     tags: [arcane-school-choice/resistance]
     effects:
       - on: acid
@@ -60,6 +61,7 @@ cards:
         conditional-minimum: 20
   - id: abjuration-resistance-cold
     name: "Resistance (Cold)"
+    short-name: "Cold"
     tags: [arcane-school-choice/resistance]
     effects:
       - on: cold
@@ -79,6 +81,7 @@ cards:
         conditional-minimum: 20
   - id: abjuration-resistance-electricity
     name: "Resistance (Electricity)"
+    short-name: "Electricity"
     tags: [arcane-school-choice/resistance]
     effects:
       - on: electricity
@@ -98,6 +101,7 @@ cards:
         conditional-minimum: 20
   - id: abjuration-resistance-fire
     name: "Resistance (Fire)"
+    short-name: "Fire"
     tags: [arcane-school-choice/resistance]
     effects:
       - on: fire
@@ -117,6 +121,7 @@ cards:
         conditional-minimum: 20
   - id: abjuration-resistance-sonic
     name: "Resistance (Sonic)"
+    short-name: "Sonic"
     tags: [arcane-school-choice/resistance]
     effects:
       - on: sonic

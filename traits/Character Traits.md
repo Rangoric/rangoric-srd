@@ -62,36 +62,47 @@ cards:
   - id: home-region-cold
     base: home-region
     name: "Home Region: Cold"
+    short-name: "Cold"
   - id: home-region-desert
     base: home-region
     name: "Home Region: Desert"
+    short-name: "Desert"
   - id: home-region-forest
     base: home-region
     name: "Home Region: Forest"
+    short-name: "Forest"
   - id: home-region-jungle
     base: home-region
     name: "Home Region: Jungle"
+    short-name: "Jungle"
   - id: home-region-mountain
     base: home-region
     name: "Home Region: Mountain"
+    short-name: "Mountain"
   - id: home-region-plains
     base: home-region
     name: "Home Region: Plains"
+    short-name: "Plains"
   - id: home-region-plane
     base: home-region
     name: "Home Region: Another Plane"
+    short-name: "Another Plane"
   - id: home-region-swamp
     base: home-region
     name: "Home Region: Swamp"
+    short-name: "Swamp"
   - id: home-region-underground
     base: home-region
     name: "Home Region: Underground"
+    short-name: "Underground"
   - id: home-region-urban # a settlement of any size, a village as much as a city
     base: home-region
     name: "Home Region: Urban"
+    short-name: "Urban"
   - id: home-region-water
     base: home-region
     name: "Home Region: Water"
+    short-name: "Water"
   - id: query-home-regions
     name: "Home Regions"
     tags: [query]

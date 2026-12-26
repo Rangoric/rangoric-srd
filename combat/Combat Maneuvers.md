@@ -150,6 +150,9 @@ cards:
         deck: penalties
         on-hit: maneuver
         exceeds-by: 5
+  - id: grapple # what a feat that lets a character choose grapple as his weapon picks (`pick-also`); the maneuver itself isn't carded yet, and no one holds this card
+    name: "Grapple"
+    tags: [combat-maneuver, combat-maneuver/grapple]
   - id: query-overrun-crawl-too-short # 1 while prone, unless he crawls at least 10 feet as a move action (Rogue Crawl): into the foe's square and out the other side
     name: "Crawl Too Short to Overrun"
     tags: [query]

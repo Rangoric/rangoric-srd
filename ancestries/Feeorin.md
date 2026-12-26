@@ -88,6 +88,7 @@ cards:
     tags: [ancestry-slot/feeorin-fey-blood]
   - id: feeorin-weapon-familiarity-longsword
     name: "Weapon Familiarity: Longsword"
+    short-name: "Longsword"
     tags: [ancestry-choice/feeorin-blade]
     on: Proficient
     type: base
@@ -95,6 +96,7 @@ cards:
     for: longsword
   - id: feeorin-weapon-familiarity-rapier
     name: "Weapon Familiarity: Rapier"
+    short-name: "Rapier"
     tags: [ancestry-choice/feeorin-blade]
     on: Proficient
     type: base
@@ -102,6 +104,7 @@ cards:
     for: rapier
   - id: feeorin-weapon-familiarity-shortbow
     name: "Weapon Familiarity: Shortbow"
+    short-name: "Shortbow"
     tags: [ancestry-choice/feeorin-bow]
     on: Proficient
     type: base
@@ -109,6 +112,7 @@ cards:
     for: shortbow
   - id: feeorin-weapon-familiarity-longbow
     name: "Weapon Familiarity: Longbow"
+    short-name: "Longbow"
     tags: [ancestry-choice/feeorin-bow]
     on: Proficient
     type: base
@@ -116,6 +120,7 @@ cards:
     for: longbow
   - id: feeorin-weapon-familiarity-composite-shortbow
     name: "Weapon Familiarity: Composite Shortbow"
+    short-name: "Composite Shortbow"
     tags: [ancestry-choice/feeorin-bow]
     on: Proficient
     type: base
@@ -123,6 +128,7 @@ cards:
     for: shortbow # the composite shortbow counts as one, and the shortbow is what a feat picks
   - id: feeorin-weapon-familiarity-composite-longbow
     name: "Weapon Familiarity: Composite Longbow"
+    short-name: "Composite Longbow"
     tags: [ancestry-choice/feeorin-bow]
     on: Proficient
     type: base

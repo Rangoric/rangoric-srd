@@ -527,6 +527,7 @@ cards:
     for: pick
   - id: fighter-weapon-group-axes
     name: "Weapon Training: Axes"
+    short-name: "Axes"
     tags: [abstract, fighter-weapon-group/axes]
     prerequisites:
       - query: query-fighter-weapon-groups
@@ -539,6 +540,7 @@ cards:
     for-tags: weapon-group/axes
   - id: fighter-weapon-group-bows
     name: "Weapon Training: Bows"
+    short-name: "Bows"
     tags: [abstract, fighter-weapon-group/bows]
     prerequisites:
       - query: query-fighter-weapon-groups
@@ -551,6 +553,7 @@ cards:
     for-tags: weapon-group/bows
   - id: fighter-weapon-group-close
     name: "Weapon Training: Close"
+    short-name: "Close"
     tags: [abstract, fighter-weapon-group/close]
     prerequisites:
       - query: query-fighter-weapon-groups
@@ -563,6 +566,7 @@ cards:
     for-tags: weapon-group/close
   - id: fighter-weapon-group-crossbows
     name: "Weapon Training: Crossbows"
+    short-name: "Crossbows"
     tags: [abstract, fighter-weapon-group/crossbows]
     prerequisites:
       - query: query-fighter-weapon-groups
@@ -575,6 +579,7 @@ cards:
     for-tags: weapon-group/crossbows
   - id: fighter-weapon-group-double
     name: "Weapon Training: Double"
+    short-name: "Double"
     tags: [abstract, fighter-weapon-group/double]
     prerequisites:
       - query: query-fighter-weapon-groups
@@ -587,6 +592,7 @@ cards:
     for-tags: weapon-group/double
   - id: fighter-weapon-group-firearms
     name: "Weapon Training: Firearms"
+    short-name: "Firearms"
     tags: [abstract, fighter-weapon-group/firearms]
     prerequisites:
       - query: query-fighter-weapon-groups
@@ -599,6 +605,7 @@ cards:
     for-tags: weapon-group/firearms
   - id: fighter-weapon-group-flails
     name: "Weapon Training: Flails"
+    short-name: "Flails"
     tags: [abstract, fighter-weapon-group/flails]
     prerequisites:
       - query: query-fighter-weapon-groups
@@ -611,6 +618,7 @@ cards:
     for-tags: weapon-group/flails
   - id: fighter-weapon-group-hammers
     name: "Weapon Training: Hammers"
+    short-name: "Hammers"
     tags: [abstract, fighter-weapon-group/hammers]
     prerequisites:
       - query: query-fighter-weapon-groups
@@ -623,6 +631,7 @@ cards:
     for-tags: weapon-group/hammers
   - id: fighter-weapon-group-heavy-blades
     name: "Weapon Training: Blades, Heavy"
+    short-name: "Blades, Heavy"
     tags: [abstract, fighter-weapon-group/heavy-blades]
     prerequisites:
       - query: query-fighter-weapon-groups
@@ -635,6 +644,7 @@ cards:
     for-tags: weapon-group/heavy-blades
   - id: fighter-weapon-group-kobold-tail-attachments
     name: "Weapon Training: Kobold Tail Attachments"
+    short-name: "Kobold Tail Attachments"
     tags: [abstract, fighter-weapon-group/kobold-tail-attachments]
     prerequisites:
       - query: query-fighter-weapon-groups
@@ -647,6 +657,7 @@ cards:
     for-tags: weapon-group/kobold-tail-attachments
   - id: fighter-weapon-group-light-blades
     name: "Weapon Training: Blades, Light"
+    short-name: "Blades, Light"
     tags: [abstract, fighter-weapon-group/light-blades]
     prerequisites:
       - query: query-fighter-weapon-groups
@@ -659,6 +670,7 @@ cards:
     for-tags: weapon-group/light-blades
   - id: fighter-weapon-group-monk
     name: "Weapon Training: Monk"
+    short-name: "Monk"
     tags: [abstract, fighter-weapon-group/monk]
     prerequisites:
       - query: query-fighter-weapon-groups
@@ -671,6 +683,7 @@ cards:
     for-tags: weapon-group/monk
   - id: fighter-weapon-group-natural
     name: "Weapon Training: Natural"
+    short-name: "Natural"
     tags: [abstract, fighter-weapon-group/natural]
     prerequisites:
       - query: query-fighter-weapon-groups
@@ -683,6 +696,7 @@ cards:
     for-tags: weapon-group/natural
   - id: fighter-weapon-group-pole-arms
     name: "Weapon Training: Pole Arms"
+    short-name: "Pole Arms"
     tags: [abstract, fighter-weapon-group/pole-arms]
     prerequisites:
       - query: query-fighter-weapon-groups
@@ -695,6 +709,7 @@ cards:
     for-tags: weapon-group/pole-arms
   - id: fighter-weapon-group-siege-engines
     name: "Weapon Training: Siege Engines"
+    short-name: "Siege Engines"
     tags: [abstract, fighter-weapon-group/siege-engines]
     prerequisites:
       - query: query-fighter-weapon-groups
@@ -707,6 +722,7 @@ cards:
     for-tags: weapon-group/siege-engines
   - id: fighter-weapon-group-spears
     name: "Weapon Training: Spears"
+    short-name: "Spears"
     tags: [abstract, fighter-weapon-group/spears]
     prerequisites:
       - query: query-fighter-weapon-groups
@@ -719,6 +735,7 @@ cards:
     for-tags: weapon-group/spears
   - id: fighter-weapon-group-thrown
     name: "Weapon Training: Thrown"
+    short-name: "Thrown"
     tags: [abstract, fighter-weapon-group/thrown]
     prerequisites:
       - query: query-fighter-weapon-groups

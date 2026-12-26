@@ -253,6 +253,7 @@ cards:
       - add-value: Proficient
         best-of: [base]
       - add-query: query-weapon-familiar
+      - count-subject-tags: combat-maneuver/grapple # a grapple takes no proficiency
       - at-most: 1
   - id: query-weapon-familiar
     name: "Familiar"

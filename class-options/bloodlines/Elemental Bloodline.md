@@ -66,15 +66,19 @@ cards:
         count: 1
   - id: elemental-bloodline-air
     name: "Element (Air)"
+    short-name: "Air"
     tags: [sorcerer-bloodline-choice/element]
   - id: elemental-bloodline-earth
     name: "Element (Earth)"
+    short-name: "Earth"
     tags: [sorcerer-bloodline-choice/element]
   - id: elemental-bloodline-fire
     name: "Element (Fire)"
+    short-name: "Fire"
     tags: [sorcerer-bloodline-choice/element]
   - id: elemental-bloodline-water
     name: "Element (Water)"
+    short-name: "Water"
     tags: [sorcerer-bloodline-choice/element]
 ---
 

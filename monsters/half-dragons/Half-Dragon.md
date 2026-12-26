@@ -117,6 +117,7 @@ cards:
       - add-query: query-constitution-modifier
   - id: half-dragon-variety-black
     name: "Dragon Variety (Black)"
+    short-name: "Black"
     tags: [creature-template-choice/half-dragon-variety]
     decks:
       - id: actions
@@ -124,6 +125,7 @@ cards:
         cards: [half-dragon-breath-weapon-acid-line]
   - id: half-dragon-variety-blue
     name: "Dragon Variety (Blue)"
+    short-name: "Blue"
     tags: [creature-template-choice/half-dragon-variety]
     decks:
       - id: actions
@@ -131,6 +133,7 @@ cards:
         cards: [half-dragon-breath-weapon-electricity-line]
   - id: half-dragon-variety-green
     name: "Dragon Variety (Green)"
+    short-name: "Green"
     tags: [creature-template-choice/half-dragon-variety]
     decks:
       - id: actions
@@ -138,6 +141,7 @@ cards:
         cards: [half-dragon-breath-weapon-acid-cone]
   - id: half-dragon-variety-red
     name: "Dragon Variety (Red)"
+    short-name: "Red"
     tags: [creature-template-choice/half-dragon-variety]
     decks:
       - id: actions
@@ -145,6 +149,7 @@ cards:
         cards: [half-dragon-breath-weapon-fire-cone]
   - id: half-dragon-variety-white
     name: "Dragon Variety (White)"
+    short-name: "White"
     tags: [creature-template-choice/half-dragon-variety]
     decks:
       - id: actions
@@ -152,6 +157,7 @@ cards:
         cards: [half-dragon-breath-weapon-cold-cone]
   - id: half-dragon-variety-brass
     name: "Dragon Variety (Brass)"
+    short-name: "Brass"
     tags: [creature-template-choice/half-dragon-variety]
     decks:
       - id: actions
@@ -159,6 +165,7 @@ cards:
         cards: [half-dragon-breath-weapon-fire-line]
   - id: half-dragon-variety-bronze
     name: "Dragon Variety (Bronze)"
+    short-name: "Bronze"
     tags: [creature-template-choice/half-dragon-variety]
     decks:
       - id: actions
@@ -166,6 +173,7 @@ cards:
         cards: [half-dragon-breath-weapon-electricity-line]
   - id: half-dragon-variety-copper
     name: "Dragon Variety (Copper)"
+    short-name: "Copper"
     tags: [creature-template-choice/half-dragon-variety]
     decks:
       - id: actions
@@ -173,6 +181,7 @@ cards:
         cards: [half-dragon-breath-weapon-acid-line]
   - id: half-dragon-variety-gold
     name: "Dragon Variety (Gold)"
+    short-name: "Gold"
     tags: [creature-template-choice/half-dragon-variety]
     decks:
       - id: actions
@@ -180,6 +189,7 @@ cards:
         cards: [half-dragon-breath-weapon-fire-cone]
   - id: half-dragon-variety-silver
     name: "Dragon Variety (Silver)"
+    short-name: "Silver"
     tags: [creature-template-choice/half-dragon-variety]
     decks:
       - id: actions

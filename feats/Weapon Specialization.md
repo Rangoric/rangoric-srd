@@ -10,6 +10,7 @@ cards:
     name: "Weapon Specialization"
     tags: [feat, fighter-bonus, magus-bonus, unique]
     pick-tags: [weapon]
+    pick-also: [grapple]
     prerequisites:
       - query: query-weapon-proficient
         about: pick
