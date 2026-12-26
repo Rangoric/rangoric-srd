@@ -363,6 +363,14 @@ cards:
       - count-subject-tags: melee # with the two steps after it: and a melee attack
       - subtract: 1
       - at-least: 0
+      - multiply-query: query-weapon-gains-from-two-hands
+  - id: query-weapon-gains-from-two-hands # 0 for a weapon whose note says two hands add nothing to its damage (a rapier)
+    name: "Gains from Two Hands"
+    tags: [query]
+    steps:
+      - count-subject-tags: no-two-handed-damage
+      - multiply: -1
+      - add: 1
   - id: query-weapon-two-handed-strength
     name: "Two-Handed Strength"
     tags: [query]
