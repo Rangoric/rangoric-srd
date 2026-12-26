@@ -30,8 +30,8 @@ cards:
     tags: [query]
     steps:
       - add-query: query-skill-stealth-trained
-      - multiply-value: Stealth Class Skill
-        best-of: [base]
+      - multiply-value: Stealth
+        best-of: [class-skill]
       - multiply: 3
   - id: query-skill-stealth-size
     name: "Stealth Size Modifier"
@@ -72,8 +72,8 @@ cards:
   - id: class-skill-stealth
     name: "Class Skill: Stealth"
     tags: [class-skill]
-    on: Stealth Class Skill
-    type: base
+    on: Stealth
+    type: class-skill
     magnitude: 1
 ---
 

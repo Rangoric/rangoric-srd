@@ -30,8 +30,8 @@ cards:
     tags: [query]
     steps:
       - add-query: query-skill-athletics-trained
-      - multiply-value: Athletics Class Skill
-        best-of: [base]
+      - multiply-value: Athletics
+        best-of: [class-skill]
       - multiply: 3
   - id: query-skill-athletics
     name: "Athletics"
@@ -186,8 +186,8 @@ cards:
   - id: class-skill-athletics
     name: "Class Skill: Athletics"
     tags: [class-skill]
-    on: Athletics Class Skill
-    type: base
+    on: Athletics
+    type: class-skill
     magnitude: 1
 ---
 

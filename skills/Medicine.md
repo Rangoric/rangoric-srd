@@ -29,8 +29,8 @@ cards:
     tags: [query]
     steps:
       - add-query: query-skill-medicine-trained
-      - multiply-value: Medicine Class Skill
-        best-of: [base]
+      - multiply-value: Medicine
+        best-of: [class-skill]
       - multiply: 3
   - id: query-skill-medicine
     name: "Medicine"
@@ -46,8 +46,8 @@ cards:
   - id: class-skill-medicine
     name: "Class Skill: Medicine"
     tags: [class-skill]
-    on: Medicine Class Skill
-    type: base
+    on: Medicine
+    type: class-skill
     magnitude: 1
 ---
 

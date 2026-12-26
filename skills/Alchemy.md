@@ -29,8 +29,8 @@ cards:
     tags: [query]
     steps:
       - add-query: query-skill-alchemy-trained
-      - multiply-value: Alchemy Class Skill
-        best-of: [base]
+      - multiply-value: Alchemy
+        best-of: [class-skill]
       - multiply: 3
   - id: query-skill-alchemy
     name: "Alchemy"
@@ -57,8 +57,8 @@ cards:
   - id: class-skill-alchemy
     name: "Class Skill: Alchemy"
     tags: [class-skill]
-    on: Alchemy Class Skill
-    type: base
+    on: Alchemy
+    type: class-skill
     magnitude: 1
 ---
 

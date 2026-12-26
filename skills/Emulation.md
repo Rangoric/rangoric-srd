@@ -29,8 +29,8 @@ cards:
     tags: [query]
     steps:
       - add-query: query-skill-emulation-trained
-      - multiply-value: Emulation Class Skill
-        best-of: [base]
+      - multiply-value: Emulation
+        best-of: [class-skill]
       - multiply: 3
   - id: query-skill-emulation
     name: "Emulation"
@@ -46,8 +46,8 @@ cards:
   - id: class-skill-emulation
     name: "Class Skill: Emulation"
     tags: [class-skill]
-    on: Emulation Class Skill
-    type: base
+    on: Emulation
+    type: class-skill
     magnitude: 1
 ---
 

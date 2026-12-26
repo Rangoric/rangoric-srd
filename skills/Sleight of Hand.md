@@ -30,8 +30,8 @@ cards:
     tags: [query]
     steps:
       - add-query: query-skill-sleight-of-hand-trained
-      - multiply-value: Sleight of Hand Class Skill
-        best-of: [base]
+      - multiply-value: Sleight of Hand
+        best-of: [class-skill]
       - multiply: 3
   - id: query-skill-sleight-of-hand
     name: "Sleight of Hand"
@@ -60,8 +60,8 @@ cards:
   - id: class-skill-sleight-of-hand
     name: "Class Skill: Sleight of Hand"
     tags: [class-skill]
-    on: Sleight of Hand Class Skill
-    type: base
+    on: Sleight of Hand
+    type: class-skill
     magnitude: 1
 ---
 

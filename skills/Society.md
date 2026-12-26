@@ -29,8 +29,8 @@ cards:
     tags: [query]
     steps:
       - add-query: query-skill-society-trained
-      - multiply-value: Society Class Skill
-        best-of: [base]
+      - multiply-value: Society
+        best-of: [class-skill]
       - multiply: 3
   - id: query-skill-society
     name: "Society"
@@ -54,8 +54,8 @@ cards:
   - id: class-skill-society
     name: "Class Skill: Society"
     tags: [class-skill, class-skill/knowledge]
-    on: Society Class Skill
-    type: base
+    on: Society
+    type: class-skill
     magnitude: 1
 ---
 

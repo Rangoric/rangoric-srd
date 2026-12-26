@@ -38,8 +38,8 @@ cards:
     tags: [query]
     steps:
       - add-query: query-skill-acrobatics-trained
-      - multiply-value: Acrobatics Class Skill
-        best-of: [base]
+      - multiply-value: Acrobatics
+        best-of: [class-skill]
       - multiply: 3
   - id: query-skill-acrobatics
     name: "Acrobatics"
@@ -202,8 +202,8 @@ cards:
   - id: class-skill-acrobatics
     name: "Class Skill: Acrobatics"
     tags: [class-skill]
-    on: Acrobatics Class Skill
-    type: base
+    on: Acrobatics
+    type: class-skill
     magnitude: 1
 ---
 

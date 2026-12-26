@@ -29,8 +29,8 @@ cards:
     tags: [query]
     steps:
       - add-query: query-skill-psionics-trained
-      - multiply-value: Psionics Class Skill
-        best-of: [base]
+      - multiply-value: Psionics
+        best-of: [class-skill]
       - multiply: 3
   - id: query-skill-psionics
     name: "Psionics"
@@ -54,8 +54,8 @@ cards:
   - id: class-skill-psionics
     name: "Class Skill: Psionics"
     tags: [class-skill, class-skill/knowledge]
-    on: Psionics Class Skill
-    type: base
+    on: Psionics
+    type: class-skill
     magnitude: 1
 ---
 

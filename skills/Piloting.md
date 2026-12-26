@@ -29,8 +29,8 @@ cards:
     tags: [query]
     steps:
       - add-query: query-skill-piloting-trained
-      - multiply-value: Piloting Class Skill
-        best-of: [base]
+      - multiply-value: Piloting
+        best-of: [class-skill]
       - multiply: 3
   - id: query-skill-piloting
     name: "Piloting"
@@ -47,8 +47,8 @@ cards:
   - id: class-skill-piloting
     name: "Class Skill: Piloting"
     tags: [class-skill]
-    on: Piloting Class Skill
-    type: base
+    on: Piloting
+    type: class-skill
     magnitude: 1
 ---
 

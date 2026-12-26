@@ -29,8 +29,8 @@ cards:
     tags: [query]
     steps:
       - add-query: query-skill-meditation-trained
-      - multiply-value: Meditation Class Skill
-        best-of: [base]
+      - multiply-value: Meditation
+        best-of: [class-skill]
       - multiply: 3
   - id: query-skill-meditation
     name: "Meditation"
@@ -46,8 +46,8 @@ cards:
   - id: class-skill-meditation
     name: "Class Skill: Meditation"
     tags: [class-skill]
-    on: Meditation Class Skill
-    type: base
+    on: Meditation
+    type: class-skill
     magnitude: 1
 ---
 

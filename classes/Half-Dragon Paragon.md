@@ -77,104 +77,104 @@ cards:
   - id: half-dragon-paragon-variety-class-skills # the class skills of the half-dragon template's dragon variety
     name: "Class Skills by Dragon Variety"
     effects:
-      - on: Stealth Class Skill
-        type: base
+      - on: Stealth
+        type: class-skill
         magnitude: 1
         conditional-when-card: half-dragon-variety-black
-      - on: Athletics Class Skill
-        type: base
+      - on: Athletics
+        type: class-skill
         magnitude: 1
         conditional-when-card: half-dragon-variety-black
-      - on: Deception Class Skill
-        type: base
+      - on: Deception
+        type: class-skill
         magnitude: 1
         conditional-when-card: half-dragon-variety-blue
-      - on: Stealth Class Skill
-        type: base
+      - on: Stealth
+        type: class-skill
         magnitude: 1
         conditional-when-card: half-dragon-variety-blue
-      - on: Psionics Class Skill
-        type: base
+      - on: Psionics
+        type: class-skill
         magnitude: 1
         conditional-when-card: half-dragon-variety-blue
-      - on: Deception Class Skill
-        type: base
+      - on: Deception
+        type: class-skill
         magnitude: 1
         conditional-when-card: half-dragon-variety-brass
-      - on: Persuasion Class Skill
-        type: base
+      - on: Persuasion
+        type: class-skill
         magnitude: 1
         conditional-when-card: half-dragon-variety-brass
-      - on: Fieldcraft Class Skill
-        type: base
+      - on: Fieldcraft
+        type: class-skill
         magnitude: 1
         conditional-when-card: half-dragon-variety-brass
-      - on: Imitation Class Skill
-        type: base
+      - on: Imitation
+        type: class-skill
         magnitude: 1
         conditional-when-card: half-dragon-variety-bronze
-      - on: Fieldcraft Class Skill
-        type: base
+      - on: Fieldcraft
+        type: class-skill
         magnitude: 1
         conditional-when-card: half-dragon-variety-bronze
-      - on: Athletics Class Skill
-        type: base
+      - on: Athletics
+        type: class-skill
         magnitude: 1
         conditional-when-card: half-dragon-variety-bronze
-      - on: Deception Class Skill
-        type: base
+      - on: Deception
+        type: class-skill
         magnitude: 1
         conditional-when-card: half-dragon-variety-copper
-      - on: Stealth Class Skill
-        type: base
+      - on: Stealth
+        type: class-skill
         magnitude: 1
         conditional-when-card: half-dragon-variety-copper
-      - on: Athletics Class Skill
-        type: base
+      - on: Athletics
+        type: class-skill
         magnitude: 1
         conditional-when-card: half-dragon-variety-copper
-      - on: Imitation Class Skill
-        type: base
+      - on: Imitation
+        type: class-skill
         magnitude: 1
         conditional-when-card: half-dragon-variety-gold
-      - on: Fieldcraft Class Skill
-        type: base
+      - on: Fieldcraft
+        type: class-skill
         magnitude: 1
         conditional-when-card: half-dragon-variety-gold
-      - on: Athletics Class Skill
-        type: base
+      - on: Athletics
+        type: class-skill
         magnitude: 1
         conditional-when-card: half-dragon-variety-gold
-      - on: Deception Class Skill
-        type: base
+      - on: Deception
+        type: class-skill
         magnitude: 1
         conditional-when-card: half-dragon-variety-green
-      - on: Stealth Class Skill
-        type: base
+      - on: Stealth
+        type: class-skill
         magnitude: 1
         conditional-when-card: half-dragon-variety-green
-      - on: Deception Class Skill
-        type: base
+      - on: Deception
+        type: class-skill
         magnitude: 1
         conditional-when-card: half-dragon-variety-red
-      - on: Athletics Class Skill
-        type: base
+      - on: Athletics
+        type: class-skill
         magnitude: 1
         conditional-when-card: half-dragon-variety-red
-      - on: Deception Class Skill
-        type: base
+      - on: Deception
+        type: class-skill
         magnitude: 1
         conditional-when-card: half-dragon-variety-silver
-      - on: Athletics Class Skill
-        type: base
+      - on: Athletics
+        type: class-skill
         magnitude: 1
         conditional-when-card: half-dragon-variety-silver
-      - on: Stealth Class Skill
-        type: base
+      - on: Stealth
+        type: class-skill
         magnitude: 1
         conditional-when-card: half-dragon-variety-white
-      - on: Athletics Class Skill
-        type: base
+      - on: Athletics
+        type: class-skill
         magnitude: 1
         conditional-when-card: half-dragon-variety-white
   - id: half-dragon-paragon-sorcerous-blood # each half-dragon paragon level adds 1 to the sorcerer caster level, only while she casts as a sorcerer

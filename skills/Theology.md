@@ -29,8 +29,8 @@ cards:
     tags: [query]
     steps:
       - add-query: query-skill-theology-trained
-      - multiply-value: Theology Class Skill
-        best-of: [base]
+      - multiply-value: Theology
+        best-of: [class-skill]
       - multiply: 3
   - id: query-skill-theology
     name: "Theology"
@@ -54,8 +54,8 @@ cards:
   - id: class-skill-theology
     name: "Class Skill: Theology"
     tags: [class-skill, class-skill/knowledge]
-    on: Theology Class Skill
-    type: base
+    on: Theology
+    type: class-skill
     magnitude: 1
 ---
 

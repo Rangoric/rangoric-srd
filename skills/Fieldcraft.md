@@ -29,8 +29,8 @@ cards:
     tags: [query]
     steps:
       - add-query: query-skill-fieldcraft-trained
-      - multiply-value: Fieldcraft Class Skill
-        best-of: [base]
+      - multiply-value: Fieldcraft
+        best-of: [class-skill]
       - multiply: 3
   - id: query-skill-fieldcraft
     name: "Fieldcraft"
@@ -57,8 +57,8 @@ cards:
   - id: class-skill-fieldcraft
     name: "Class Skill: Fieldcraft"
     tags: [class-skill]
-    on: Fieldcraft Class Skill
-    type: base
+    on: Fieldcraft
+    type: class-skill
     magnitude: 1
 ---
 
