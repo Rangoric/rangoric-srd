@@ -13,7 +13,7 @@ cards:
     type: base
     magnitude: 1
     conditional-when-query: query-regeneration-works
-  - id: regeneration-stopped # it can die normally: damage of a type that stops its regeneration adds this to `penalties` for 1 round (query-damage-type-stops-regeneration)
+  - id: regeneration-stopped # it can die normally: damage that stops its regeneration adds this to `penalties` for 1 round (query-damage-type-stops-regeneration and the two after it)
     name: "Regeneration Stopped"
     tags: [penalty, regeneration-stopped]
     scalars:
@@ -40,6 +40,24 @@ cards:
     steps:
       - add-value: $damage-type
         best-of: [stops-regeneration]
+      - at-least: 0
+      - at-most: 1
+  - id: query-weapon-quality-stops-regeneration # 1 while a weapon of one material or alignment stops it (`on: good`, `type: weapon-stops-regeneration`)
+    name: "Weapon Quality Stops Regeneration"
+    tags: [query]
+    params: [quality]
+    steps:
+      - add-value: $quality
+        best-of: [weapon-stops-regeneration]
+      - at-least: 0
+      - at-most: 1
+  - id: query-spell-quality-stops-regeneration # the same for a spell with that descriptor (`type: spell-stops-regeneration`)
+    name: "Spell Quality Stops Regeneration"
+    tags: [query]
+    params: [quality]
+    steps:
+      - add-value: $quality
+        best-of: [spell-stops-regeneration]
       - at-least: 0
       - at-most: 1
 ---

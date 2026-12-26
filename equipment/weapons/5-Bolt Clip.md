@@ -13,7 +13,7 @@ cards:
   - id: 5-bolt-clip
     name: "5-Bolt Clip"
     tags: [item, weapon, ammunition, ammunition-kind/bolt-clips]
-    settable-values: [size]
+    settable-values: [size, material, alignment]
     weight: 10
     weight-per: 5
     cost: 100

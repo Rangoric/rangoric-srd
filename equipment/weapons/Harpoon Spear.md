@@ -12,7 +12,7 @@ cards:
   - id: harpoon-spear
     name: "Harpoon Spear"
     tags: [item, weapon, ammunition, ammunition-kind/harpoon-spears]
-    settable-values: [size]
+    settable-values: [size, material, alignment]
     weight: 50
     weight-per: 1
     cost: 500

@@ -18,7 +18,7 @@ cards:
   - id: penetrating-arrows
     name: "Penetrating Arrows"
     tags: [item, weapon, ammunition, ammunition-kind/arrows]
-    settable-values: [size]
+    settable-values: [size, material, alignment]
     weight: 90
     weight-per: 20
     cost: 300

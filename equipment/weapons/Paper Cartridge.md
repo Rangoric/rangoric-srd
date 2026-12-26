@@ -12,6 +12,7 @@ cards:
   - id: paper-cartridge
     name: "Paper Cartridge"
     tags: [item, weapon, ammunition, ammunition-kind/early-firearm]
+    settable-values: [material, alignment]
     cost: 1200
     scalars:
       - id: quantity

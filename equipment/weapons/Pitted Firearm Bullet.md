@@ -13,6 +13,7 @@ cards:
   - id: pitted-firearm-bullet
     name: "Pitted Firearm Bullet"
     tags: [item, weapon, ammunition, ammunition-kind/early-firearm]
+    settable-values: [material, alignment]
     cost: 500
     scalars:
       - id: quantity
