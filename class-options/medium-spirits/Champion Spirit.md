@@ -19,7 +19,7 @@ cards:
       - medium-spirit-power-supreme
   - id: champion-spirit-champions-prowess
     name: "Champion’s Prowess"
-    tags: [medium-spirit-power/lesser]
+    tags: [medium-spirit-power/lesser, lent]
     decks:
       - id: proficiency
         name: "Proficiencies"

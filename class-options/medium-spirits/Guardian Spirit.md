@@ -19,7 +19,7 @@ cards:
       - medium-spirit-power-supreme
   - id: guardian-spirit-guardians-shield
     name: "Guardian’s Shield"
-    tags: [medium-spirit-power/lesser]
+    tags: [medium-spirit-power/lesser, lent]
     decks:
       - id: proficiency
         name: "Proficiencies"
