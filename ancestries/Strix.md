@@ -95,8 +95,8 @@ cards:
       - on: Fly Maneuverability
         type: base
         magnitude: 0
-      - on: Acrobatics Class Skill
-        type: base
+      - on: Acrobatics
+        type: class-skill
         magnitude: 1
   - id: strix-nocturnal
     name: "Nocturnal"

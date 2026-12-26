@@ -29,8 +29,8 @@ cards:
     tags: [query]
     steps:
       - add-query: query-skill-computers-trained
-      - multiply-value: Computers Class Skill
-        best-of: [base]
+      - multiply-value: Computers
+        best-of: [class-skill]
       - multiply: 3
   - id: query-skill-computers
     name: "Computers"
@@ -46,8 +46,8 @@ cards:
   - id: class-skill-computers
     name: "Class Skill: Computers"
     tags: [class-skill]
-    on: Computers Class Skill
-    type: base
+    on: Computers
+    type: class-skill
     magnitude: 1
 ---
 

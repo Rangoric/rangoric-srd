@@ -147,8 +147,8 @@ cards:
         magnitude: 4
         conditional-when-card: bloodrager-elemental-bloodline-elemental-movement
         conditional-when-query: query-bloodrager-bloodraging-level
-      - on: Acrobatics Class Skill
-        type: base
+      - on: Acrobatics
+        type: class-skill
         magnitude: 1
         conditional-when-card: bloodrager-elemental-bloodline-elemental-movement
         conditional-when-query: query-bloodrager-bloodraging-level

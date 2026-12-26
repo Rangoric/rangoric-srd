@@ -29,8 +29,8 @@ cards:
     tags: [query]
     steps:
       - add-query: query-skill-dungeoneering-trained
-      - multiply-value: Dungeoneering Class Skill
-        best-of: [base]
+      - multiply-value: Dungeoneering
+        best-of: [class-skill]
       - multiply: 3
   - id: query-skill-dungeoneering
     name: "Dungeoneering"
@@ -54,8 +54,8 @@ cards:
   - id: class-skill-dungeoneering
     name: "Class Skill: Dungeoneering"
     tags: [class-skill, class-skill/knowledge]
-    on: Dungeoneering Class Skill
-    type: base
+    on: Dungeoneering
+    type: class-skill
     magnitude: 1
 ---
 

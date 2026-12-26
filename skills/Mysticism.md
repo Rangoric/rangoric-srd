@@ -29,8 +29,8 @@ cards:
     tags: [query]
     steps:
       - add-query: query-skill-mysticism-trained
-      - multiply-value: Mysticism Class Skill
-        best-of: [base]
+      - multiply-value: Mysticism
+        best-of: [class-skill]
       - multiply: 3
   - id: query-skill-mysticism
     name: "Mysticism"
@@ -46,8 +46,8 @@ cards:
   - id: class-skill-mysticism
     name: "Class Skill: Mysticism"
     tags: [class-skill]
-    on: Mysticism Class Skill
-    type: base
+    on: Mysticism
+    type: class-skill
     magnitude: 1
 ---
 

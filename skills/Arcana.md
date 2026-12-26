@@ -29,8 +29,8 @@ cards:
     tags: [query]
     steps:
       - add-query: query-skill-arcana-trained
-      - multiply-value: Arcana Class Skill
-        best-of: [base]
+      - multiply-value: Arcana
+        best-of: [class-skill]
       - multiply: 3
   - id: query-skill-arcana
     name: "Arcana"
@@ -54,8 +54,8 @@ cards:
   - id: class-skill-arcana
     name: "Class Skill: Arcana"
     tags: [class-skill, class-skill/knowledge]
-    on: Arcana Class Skill
-    type: base
+    on: Arcana
+    type: class-skill
     magnitude: 1
 ---
 

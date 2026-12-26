@@ -29,8 +29,8 @@ cards:
     tags: [query]
     steps:
       - add-query: query-skill-persuasion-trained
-      - multiply-value: Persuasion Class Skill
-        best-of: [base]
+      - multiply-value: Persuasion
+        best-of: [class-skill]
       - multiply: 3
   - id: query-skill-persuasion
     name: "Persuasion"
@@ -46,8 +46,8 @@ cards:
   - id: class-skill-persuasion
     name: "Class Skill: Persuasion"
     tags: [class-skill]
-    on: Persuasion Class Skill
-    type: base
+    on: Persuasion
+    type: class-skill
     magnitude: 1
 ---
 

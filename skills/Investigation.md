@@ -29,8 +29,8 @@ cards:
     tags: [query]
     steps:
       - add-query: query-skill-investigation-trained
-      - multiply-value: Investigation Class Skill
-        best-of: [base]
+      - multiply-value: Investigation
+        best-of: [class-skill]
       - multiply: 3
   - id: query-skill-investigation
     name: "Investigation"
@@ -57,8 +57,8 @@ cards:
   - id: class-skill-investigation
     name: "Class Skill: Investigation"
     tags: [class-skill]
-    on: Investigation Class Skill
-    type: base
+    on: Investigation
+    type: class-skill
     magnitude: 1
 ---
 

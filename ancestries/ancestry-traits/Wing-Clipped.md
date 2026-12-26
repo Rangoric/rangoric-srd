@@ -22,8 +22,8 @@ cards:
       - on: Fly Maneuverability
         type: base
         magnitude: -4
-      - on: Acrobatics Class Skill
-        type: base
+      - on: Acrobatics
+        type: class-skill
         magnitude: 1
 ---
 

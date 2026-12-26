@@ -93,8 +93,8 @@ cards:
       - on: Fly Maneuverability # good
         type: base
         magnitude: 4
-      - on: Acrobatics Class Skill
-        type: base
+      - on: Acrobatics
+        type: class-skill
         magnitude: 1
   - id: sprite-fey-blood
     name: "Fey Blood"

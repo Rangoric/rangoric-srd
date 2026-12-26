@@ -29,8 +29,8 @@ cards:
     tags: [query]
     steps:
       - add-query: query-skill-tactics-trained
-      - multiply-value: Tactics Class Skill
-        best-of: [base]
+      - multiply-value: Tactics
+        best-of: [class-skill]
       - multiply: 3
   - id: query-skill-tactics
     name: "Tactics"
@@ -54,8 +54,8 @@ cards:
   - id: class-skill-tactics
     name: "Class Skill: Tactics"
     tags: [class-skill, class-skill/knowledge]
-    on: Tactics Class Skill
-    type: base
+    on: Tactics
+    type: class-skill
     magnitude: 1
 ---
 

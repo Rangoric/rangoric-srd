@@ -29,8 +29,8 @@ cards:
     tags: [query]
     steps:
       - add-query: query-skill-perception-trained
-      - multiply-value: Perception Class Skill
-        best-of: [base]
+      - multiply-value: Perception
+        best-of: [class-skill]
       - multiply: 3
   - id: query-skill-perception
     name: "Perception"
@@ -118,8 +118,8 @@ cards:
   - id: class-skill-perception
     name: "Class Skill: Perception"
     tags: [class-skill]
-    on: Perception Class Skill
-    type: base
+    on: Perception
+    type: class-skill
     magnitude: 1
 ---
 
