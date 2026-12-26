@@ -9,6 +9,9 @@ cards:
   - id: trait-flame-of-the-dawn
     name: "Flame of the Dawn"
     tags: [trait, trait-type/religion]
+    prerequisites:
+      - query: query-patron-deity
+        count: 1
 ---
 
 # Flame of the Dawn

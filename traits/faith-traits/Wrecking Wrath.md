@@ -9,6 +9,9 @@ cards:
   - id: trait-wrecking-wrath
     name: "Wrecking Wrath"
     tags: [trait, trait-type/religion]
+    prerequisites:
+      - query: query-patron-deity
+        count: 1
 ---
 
 # Wrecking Wrath

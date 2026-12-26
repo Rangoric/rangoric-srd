@@ -9,6 +9,9 @@ cards:
   - id: trait-eyes-and-ears-of-the-city
     name: "Eyes and Ears of the City"
     tags: [trait, trait-type/religion]
+    prerequisites:
+      - query: query-patron-deity
+        count: 1
     on: Perception
     type: trait
     magnitude: 1

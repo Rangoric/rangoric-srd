@@ -67,6 +67,8 @@ cards:
             value: query-bonus-languages
           - tag: linguistics-language
             value: query-linguistics-languages
+      - patron-deity
+      - home-regions
       - character-traits
       - id: buffs
         name: "Buffs"

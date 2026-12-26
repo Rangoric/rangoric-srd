@@ -9,6 +9,11 @@ cards:
   - id: trait-militia-veteran
     name: "Militia Veteran"
     tags: [trait, trait-type/regional]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: home-region-urban
+        count: 1
 ---
 
 # Militia Veteran

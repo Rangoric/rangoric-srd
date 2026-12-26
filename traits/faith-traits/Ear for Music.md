@@ -9,6 +9,9 @@ cards:
   - id: trait-ear-for-music
     name: "Ear for Music"
     tags: [trait, trait-type/religion]
+    prerequisites:
+      - query: query-patron-deity
+        count: 1
 ---
 
 # Ear for Music
