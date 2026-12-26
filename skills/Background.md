@@ -1067,14 +1067,6 @@ cards:
     on: Background (runes)
     type: ranks
     magnitude: 1
-  - id: background-unlocks
-    name: "Background Unlocks"
-    tags: [skill-unlocks, unique]
-    pick-tags: [skill-subject/background]
-    prerequisites:
-      - query: query-knowledge-skill
-        about: pick
-        maximum: 0
 ---
 
 # Background

@@ -102,6 +102,38 @@ cards:
       - add: 8
       - add-query: query-skill-point-intelligence-modifier
       - at-least: 1
+  - id: skill-unlocks
+    name: "Skill Unlocks"
+    tags: [skill-unlocks, unique]
+    pick-tags: [skill-rank]
+    prerequisites:
+      - query: query-skill-without-unlocks
+        about: pick
+        maximum: 0
+      - query: query-skill-unlocks
+        about: pick
+        maximum: 0
+    effects:
+      - on: pick # read by the skill's own unlock queries
+        type: skill-unlocks
+        magnitude: 1
+      - on: Skill Unlocks
+        type: base
+        magnitude: 1
+        for: pick
+  - id: query-skill-without-unlocks
+    name: "Skill Without Unlocks"
+    tags: [query]
+    steps:
+      - count-subject-tags: no-skill-unlocks
+  - id: query-skill-unlocks # 1 when the character has the unlocks of the skill asked about, 0 for a skill with none
+    name: "Skill Unlocks"
+    tags: [query]
+    steps:
+      - add-value: Skill Unlocks
+        best-of: [base]
+      - subtract-query: query-skill-without-unlocks
+      - at-least: 0
   - id: query-skill-unlock-tier
     name: "Skill Unlock Tier"
     tags: [query]

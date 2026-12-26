@@ -75,9 +75,6 @@ cards:
     on: Stealth Class Skill
     type: base
     magnitude: 1
-  - id: stealth-unlocks
-    name: "Stealth Unlocks"
-    tags: [skill-unlocks, unique]
 ---
 
 # Stealth

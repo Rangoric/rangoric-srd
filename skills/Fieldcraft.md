@@ -60,9 +60,6 @@ cards:
     on: Fieldcraft Class Skill
     type: base
     magnitude: 1
-  - id: fieldcraft-unlocks
-    name: "Fieldcraft Unlocks"
-    tags: [skill-unlocks, unique]
 ---
 
 # Fieldcraft

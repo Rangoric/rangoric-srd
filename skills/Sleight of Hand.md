@@ -63,9 +63,6 @@ cards:
     on: Sleight of Hand Class Skill
     type: base
     magnitude: 1
-  - id: sleight-of-hand-unlocks
-    name: "Sleight of Hand Unlocks"
-    tags: [skill-unlocks, unique]
 ---
 
 # Sleight of Hand

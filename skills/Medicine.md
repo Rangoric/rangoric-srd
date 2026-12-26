@@ -49,9 +49,6 @@ cards:
     on: Medicine Class Skill
     type: base
     magnitude: 1
-  - id: medicine-unlocks
-    name: "Medicine Unlocks"
-    tags: [skill-unlocks, unique]
 ---
 
 # Medicine

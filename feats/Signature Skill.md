@@ -7,17 +7,35 @@ cards:
   - id: signature-skill
     name: "Signature Skill"
     tags: [feat, unique]
-    decks:
-      - id: signature-skill-unlocks
-        name: "Signature Skill"
-        capacity:
-          - tag: skill-unlocks
-            value: 1
-      - id: signature-skill-focus
-        name: "Skill Focus"
-        capacity:
-          - tag: skill-focus
-            value: 1
+    pick-tags: [skill-rank]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: signature-skill
+        maximum: 0
+      - query: query-skill-unlocks
+        about: pick
+        maximum: 0
+    effects:
+      - on: pick
+        type: skill-focus
+        magnitude: 3
+      - on: pick
+        type: skill-focus
+        magnitude: 6
+        conditional-when-card: pick
+        conditional-minimum: 10
+      - on: Skill Focus
+        type: base
+        magnitude: 1
+        for: pick
+      - on: pick
+        type: skill-unlocks
+        magnitude: 1
+      - on: Skill Unlocks
+        type: base
+        magnitude: 1
+        for: pick
 ---
 
 # Signature Skill

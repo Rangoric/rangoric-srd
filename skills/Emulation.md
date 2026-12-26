@@ -49,9 +49,6 @@ cards:
     on: Emulation Class Skill
     type: base
     magnitude: 1
-  - id: emulation-unlocks
-    name: "Emulation Unlocks"
-    tags: [skill-unlocks, unique]
 ---
 
 # Emulation
