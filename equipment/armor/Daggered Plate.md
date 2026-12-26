@@ -29,7 +29,8 @@ cards:
         cards:
           - spiked-armor-bash
     weight: 500
-    cost: 80000
+    cost: 65000
+    fixed-cost: 15000 # masterwork, the same at any size
     effects:
       - on: Armor
         type: base

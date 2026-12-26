@@ -15,7 +15,7 @@ cards:
     base: breaks-as-cloth-weapon
     name: "Dueling Cloak"
     tags: [item, shield, arms, buckler, weapon, weapon-group/thrown]
-    settable-values: [size]
+    settable-values: [size, nonhumanoid]
     hit-points: 3
     weight: 30
     cost: 1500
