@@ -217,10 +217,6 @@ cards:
     on: Performance (sing)
     type: ranks
     magnitude: 1
-  - id: performance-unlocks
-    name: "Performance Unlocks"
-    tags: [skill-unlocks, unique]
-    pick-tags: [skill-subject/performance]
 ---
 
 # Performance

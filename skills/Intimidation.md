@@ -67,9 +67,6 @@ cards:
       - multiply-value: Demoralize DC Adds Charisma
         best-of: [base]
       - add-query: query-intimidate-dc
-  - id: intimidation-unlocks
-    name: "Intimidation Unlocks"
-    tags: [skill-unlocks, unique]
 ---
 
 # Intimidation

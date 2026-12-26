@@ -101,6 +101,7 @@ cards:
     steps:
       - add-value: Lands On Feet
         best-of: [base]
+      - add-query: query-acrobatics-unlock-lands-on-feet
       - at-most: 1
   - id: query-fall-lands-prone # 1 when the fall deals lethal damage and nothing lands the faller on its feet
     name: "Fall Lands Prone"

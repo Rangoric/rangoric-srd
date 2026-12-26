@@ -8,7 +8,7 @@ tags: [core]
 cards:
   - id: computers-rank
     name: "Computers Rank"
-    tags: [skill-rank]
+    tags: [skill-rank, no-skill-unlocks]
     prerequisites:
       - query: query-skill-rank-room
         query-params:

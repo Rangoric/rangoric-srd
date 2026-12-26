@@ -8,7 +8,7 @@ tags: [core]
 cards:
   - id: meditation-rank
     name: "Meditation Rank"
-    tags: [skill-rank]
+    tags: [skill-rank, no-skill-unlocks]
     prerequisites:
       - query: query-skill-rank-room
         query-params:
