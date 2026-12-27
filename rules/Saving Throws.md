@@ -111,6 +111,7 @@ cards:
           class: $class
           ability-for: $ability-for
       - add-value: Spell Attack
+        best-of: [spell-focus, greater-spell-focus]
         sum-of: [untyped]
 ---
 
