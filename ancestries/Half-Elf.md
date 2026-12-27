@@ -52,6 +52,7 @@ cards:
   - id: half-elf-adaptability
     name: "Adaptability"
     tags: [ancestry-slot/half-elf-adaptability]
+    as-of-first: levels
     decks:
       - id: half-elf-adaptability-skill-focus
         name: "Skill Focus"
