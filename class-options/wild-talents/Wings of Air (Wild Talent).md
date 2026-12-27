@@ -19,6 +19,7 @@ cards:
         query-params:
           first: kinetic-element/air
         minimum: 1
+        as-of: levels
       - query: query-either-card-by-id
         query-params:
           first: wild-talent-air-cushion

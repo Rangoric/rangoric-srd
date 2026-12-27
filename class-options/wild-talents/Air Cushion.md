@@ -19,6 +19,7 @@ cards:
         query-params:
           first: kinetic-element/air
         minimum: 1
+        as-of: levels
     on: No Falling Damage # "constantly under the effects of feather fall"
     type: base
     magnitude: 1

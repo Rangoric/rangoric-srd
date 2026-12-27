@@ -22,6 +22,7 @@ cards:
           third: kinetic-element/void
           fourth: kinetic-element/water
         minimum: 1
+        as-of: levels
 ---
 
 # Suffocate

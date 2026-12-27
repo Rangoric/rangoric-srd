@@ -20,6 +20,7 @@ cards:
           first: kinetic-element/fire
           second: kinetic-element/wood
         minimum: 1
+        as-of: levels
       - query: query-either-card-by-id
         query-params:
           first: wild-talent-fire-blast

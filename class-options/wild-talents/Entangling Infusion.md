@@ -21,6 +21,7 @@ cards:
           second: kinetic-element/water
           third: kinetic-element/wood
         minimum: 1
+        as-of: levels
 ---
 
 # Entangling Infusion

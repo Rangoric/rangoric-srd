@@ -22,6 +22,7 @@ cards:
         as-of: levels
       - query: query-expanded-elements
         minimum: 1
+        as-of: levels
 ---
 
 # Aetheric Boost

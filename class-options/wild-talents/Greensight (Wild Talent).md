@@ -19,6 +19,7 @@ cards:
         query-params:
           first: kinetic-element/wood
         minimum: 1
+        as-of: levels
 ---
 
 # Greensight

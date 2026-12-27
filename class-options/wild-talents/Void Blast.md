@@ -22,6 +22,7 @@ cards:
         as-of: levels
       - query: query-expanded-element-primary
         minimum: 1
+        as-of: levels
 ---
 
 # Void Blast

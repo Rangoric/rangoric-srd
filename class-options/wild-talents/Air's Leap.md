@@ -19,6 +19,7 @@ cards:
         query-params:
           first: kinetic-element/air
         minimum: 1
+        as-of: levels
     effects:
       - on: Athletics to jump
         type: untyped

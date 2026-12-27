@@ -24,6 +24,7 @@ cards:
           fifth: kinetic-element/water
           sixth: kinetic-element/wood
         minimum: 1
+        as-of: levels
 ---
 
 # Pushing Infusion
