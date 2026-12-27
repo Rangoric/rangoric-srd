@@ -20,6 +20,7 @@ cards:
           id: armor-proficiency-light
         maximum: 0
         as-of: levels
+        choosing-only: true
     decks:
       - id: proficiency
         cards: [armor-proficiency-light]
