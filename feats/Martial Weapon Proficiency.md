@@ -21,10 +21,12 @@ cards:
           id: martial-weapon-proficiency
         maximum: 0
         as-of: levels
+        choosing-only: true
       - query: query-martial-weapon-not-proficient
         about: pick
         minimum: 1
         as-of: levels
+        choosing-only: true
     on: Proficient
     type: base
     magnitude: 1

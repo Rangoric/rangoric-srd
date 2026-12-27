@@ -21,6 +21,7 @@ cards:
         about: pick
         maximum: 0
         as-of: levels
+        choosing-only: true
     on: Proficient
     type: base
     magnitude: 1
@@ -44,6 +45,7 @@ cards:
           id: weapon-proficiency-firearms
         maximum: 0
         as-of: levels
+        choosing-only: true
     decks:
       - id: proficiency
         cards: [weapon-proficiency-firearms]

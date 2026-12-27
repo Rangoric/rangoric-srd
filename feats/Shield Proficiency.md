@@ -24,6 +24,7 @@ cards:
           id: shield-proficiency
         maximum: 0
         as-of: levels
+        choosing-only: true
     decks:
       - id: proficiency
         cards: [shield-proficiency]
