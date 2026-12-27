@@ -26,6 +26,7 @@ cards:
           id: armor-proficiency-medium
         maximum: 0
         as-of: levels
+        choosing-only: true
     decks:
       - id: proficiency
         cards: [armor-proficiency-medium]

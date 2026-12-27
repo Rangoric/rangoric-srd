@@ -31,6 +31,7 @@ cards:
           id: armor-proficiency-heavy
         maximum: 0
         as-of: levels
+        choosing-only: true
     decks:
       - id: proficiency
         cards: [armor-proficiency-heavy]
