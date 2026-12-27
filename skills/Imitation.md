@@ -32,6 +32,11 @@ cards:
       - multiply-value: Imitation
         best-of: [class-skill]
       - multiply: 3
+  - id: query-skill-imitation-ability
+    name: "Imitation Ability Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-intelligence-modifier
   - id: query-skill-imitation
     name: "Imitation"
     tags: [query]
@@ -39,7 +44,7 @@ cards:
       - add-value: Imitation
         best-of: [competence, insight, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-intelligence-modifier
+      - add-query: query-skill-imitation-ability
       - add-query: query-skill-imitation-class-bonus
       - add-query: query-negative-level-penalty
       - add-query: query-condition-penalty

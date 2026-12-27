@@ -33,6 +33,17 @@ cards:
       - multiply-value: Sleight of Hand
         best-of: [class-skill]
       - multiply: 3
+  - id: query-skill-sleight-of-hand-ability
+    name: "Sleight of Hand Ability Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-dexterity-modifier
+      - multiply-query: query-skill-own-ability
+        query-params:
+          skill: Sleight of Hand
+      - add-query: query-skill-wisdom-ability
+        query-params:
+          skill: Sleight of Hand
   - id: query-skill-sleight-of-hand
     name: "Sleight of Hand"
     tags: [query]
@@ -40,7 +51,7 @@ cards:
       - add-value: Sleight of Hand
         best-of: [competence, insight, skill-focus, trait, blinded]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-dexterity-modifier
+      - add-query: query-skill-sleight-of-hand-ability
       - add-query: query-skill-sleight-of-hand-class-bonus
       - add-query: query-armor-check-penalty
       - add-query: query-negative-level-penalty
@@ -52,7 +63,7 @@ cards:
       - add-value: [Sleight of Hand, Sleight of Hand to open locks]
         best-of: [competence, insight, skill-focus, trait, blinded]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-dexterity-modifier
+      - add-query: query-skill-sleight-of-hand-ability
       - add-query: query-skill-sleight-of-hand-class-bonus
       - add-query: query-armor-check-penalty
       - add-query: query-negative-level-penalty

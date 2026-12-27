@@ -9,6 +9,13 @@ cards:
   - id: trait-planar-savant
     name: "Planar Savant"
     tags: [trait, trait-type/faith]
+    override: query-skill-theology-ability-planar-savant
+  - id: query-skill-theology-ability-planar-savant
+    name: "Theology Ability Modifier (Charisma, Planar Savant)"
+    tags: [query]
+    overrides: query-skill-theology-ability
+    steps:
+      - add-query: query-charisma-modifier
 ---
 
 # Planar Savant

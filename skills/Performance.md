@@ -23,6 +23,11 @@ cards:
         query-params:
           skill: $skill
       - multiply: 3
+  - id: query-skill-performance-ability
+    name: "Performance Ability Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-charisma-modifier
   - id: query-skill-performance
     name: "Performance"
     tags: [query]
@@ -34,7 +39,7 @@ cards:
       - add-value: Performance
         best-of: [competence, insight, skill-focus, trait]
         sum-of: [ancestry, circumstance, untyped, penalty]
-      - add-query: query-charisma-modifier
+      - add-query: query-skill-performance-ability
       - add-query: query-skill-performance-class-bonus
         query-params:
           skill: $skill

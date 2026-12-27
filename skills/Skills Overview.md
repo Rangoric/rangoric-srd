@@ -63,6 +63,23 @@ cards:
       - add-value: $skill
         best-of: [class-skill]
       - at-most: 1
+  - id: query-skill-own-ability # 1 while a skill uses its own ability, 0 while a card puts another in its place
+    name: "Skill's Own Ability"
+    tags: [query]
+    params: [skill]
+    steps:
+      - add: 1
+      - subtract-value: $skill
+        best-of: [uses-wisdom]
+      - at-least: 0
+  - id: query-skill-wisdom-ability # the Wisdom modifier while a card puts Wisdom in place of the skill's own ability, else 0
+    name: "Wisdom in Place of the Skill's Ability"
+    tags: [query]
+    params: [skill]
+    steps:
+      - add-value: $skill
+        best-of: [uses-wisdom]
+      - multiply-query: query-wisdom-modifier
   - id: skill-points-4
     name: "Skill Points (4 + Int)"
     decks:

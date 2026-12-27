@@ -32,6 +32,11 @@ cards:
       - multiply-value: Theology
         best-of: [class-skill]
       - multiply: 3
+  - id: query-skill-theology-ability
+    name: "Theology Ability Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-intelligence-modifier
   - id: query-skill-theology
     name: "Theology"
     tags: [query]
@@ -39,7 +44,7 @@ cards:
       - add-value: [Theology, Knowledge]
         best-of: [competence, insight, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-intelligence-modifier
+      - add-query: query-skill-theology-ability
       - add-query: query-skill-theology-class-bonus
       - add-query: query-negative-level-penalty
       - add-query: query-condition-penalty
@@ -48,6 +53,13 @@ cards:
     tags: [query]
     steps:
       - add-query: query-skill-theology-trained
+      - add-value: [Theology Untrained Use, Knowledge Untrained Use]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-theology-usable-untrained # 1 when a feature lets the character use it untrained, ranks or not
+    name: "Theology Usable Untrained"
+    tags: [query]
+    steps:
       - add-value: Theology Untrained Use
         best-of: [base]
       - at-most: 1
