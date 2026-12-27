@@ -13,9 +13,13 @@ cards:
     prerequisites:
       - query: query-patron-deity
         count: 1
-    on: pick
-    type: class-skill
-    magnitude: 1
+    effects:
+      - on: pick
+        type: class-skill
+        magnitude: 1
+      - on: pick # Wisdom in place of the skill's own ability, higher or lower
+        type: uses-wisdom
+        magnitude: 1
 ---
 
 # Wisdom in the Flesh
