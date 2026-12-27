@@ -46,6 +46,7 @@ cards:
   - id: human-bonus-feat
     name: "Bonus Feat"
     tags: [ancestry-slot/human-bonus-feat]
+    as-of-first: levels
     decks:
       - id: bonus-feat
         name: "Bonus Feat"
