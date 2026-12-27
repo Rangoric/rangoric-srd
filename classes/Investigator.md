@@ -147,6 +147,7 @@ cards:
       - override: query-investigator-caster-level
       - override: query-investigator-caster-level-for
       - override: query-investigator-casts-spell-level
+      - override: query-investigator-on-spell-list
   - id: query-investigator-caster-level
     name: "Investigator Caster Level"
     tags: [query]
@@ -184,6 +185,23 @@ cards:
           class: spellcasting/investigator
           ability-for: spellcasting-ability-for/investigator
           spell-level: $spell-level
+  - id: query-investigator-on-spell-list
+    name: "Investigator On Spell List"
+    tags: [query]
+    overrides: query-on-spell-list
+    params: [casting]
+    steps:
+      - count-subject-tags: spell-level/alchemist-1
+      - count-subject-tags: spell-level/alchemist-2
+      - count-subject-tags: spell-level/alchemist-3
+      - count-subject-tags: spell-level/alchemist-4
+      - count-subject-tags: spell-level/alchemist-5
+      - count-subject-tags: spell-level/alchemist-6
+      - at-most: 1
+      - multiply-query: query-casts-as
+        query-params:
+          class: spellcasting/investigator
+          casting: $casting
   - id: investigator-spellcasting-1
     base: investigator-spellcasting
     name: "Investigator Spellcasting 1"

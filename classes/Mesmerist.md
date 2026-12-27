@@ -50,6 +50,7 @@ cards:
       - override: query-mesmerist-caster-level
       - override: query-mesmerist-caster-level-for
       - override: query-mesmerist-casts-spell-level
+      - override: query-mesmerist-on-spell-list
   - id: query-mesmerist-caster-level
     name: "Mesmerist Caster Level"
     tags: [query]
@@ -87,6 +88,24 @@ cards:
           class: spellcasting/mesmerist
           ability-for: spellcasting-ability-for/mesmerist
           spell-level: $spell-level
+  - id: query-mesmerist-on-spell-list
+    name: "Mesmerist On Spell List"
+    tags: [query]
+    overrides: query-on-spell-list
+    params: [casting]
+    steps:
+      - count-subject-tags: spell-level/mesmerist-0
+      - count-subject-tags: spell-level/mesmerist-1
+      - count-subject-tags: spell-level/mesmerist-2
+      - count-subject-tags: spell-level/mesmerist-3
+      - count-subject-tags: spell-level/mesmerist-4
+      - count-subject-tags: spell-level/mesmerist-5
+      - count-subject-tags: spell-level/mesmerist-6
+      - at-most: 1
+      - multiply-query: query-casts-as
+        query-params:
+          class: spellcasting/mesmerist
+          casting: $casting
   - id: mesmerist-spellcasting-1
     base: mesmerist-spellcasting
     name: "Mesmerist Spellcasting 1"

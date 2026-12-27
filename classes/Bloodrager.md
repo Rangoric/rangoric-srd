@@ -63,6 +63,7 @@ cards:
       - override: query-bloodrager-caster-level
       - override: query-bloodrager-caster-level-for
       - override: query-bloodrager-casts-spell-level
+      - override: query-bloodrager-on-spell-list
   - id: query-bloodrager-caster-level
     name: "Bloodrager Caster Level"
     tags: [query]
@@ -100,6 +101,21 @@ cards:
           class: spellcasting/bloodrager
           ability-for: spellcasting-ability-for/bloodrager
           spell-level: $spell-level
+  - id: query-bloodrager-on-spell-list
+    name: "Bloodrager On Spell List"
+    tags: [query]
+    overrides: query-on-spell-list
+    params: [casting]
+    steps:
+      - count-subject-tags: spell-level/bloodrager-1
+      - count-subject-tags: spell-level/bloodrager-2
+      - count-subject-tags: spell-level/bloodrager-3
+      - count-subject-tags: spell-level/bloodrager-4
+      - at-most: 1
+      - multiply-query: query-casts-as
+        query-params:
+          class: spellcasting/bloodrager
+          casting: $casting
   - id: bloodrager-spellcasting-1 # rows 1 to 3 give no spells and no caster level, so they aren't built on the Spellcasting card
     name: "Bloodrager Spellcasting 1"
     tags: [spellcasting, spellcasting/bloodrager, unique]

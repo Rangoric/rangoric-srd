@@ -65,6 +65,7 @@ cards:
       - override: query-antipaladin-caster-level
       - override: query-antipaladin-caster-level-for
       - override: query-antipaladin-casts-spell-level
+      - override: query-antipaladin-on-spell-list
   - id: query-antipaladin-caster-level
     name: "Antipaladin Caster Level"
     tags: [query]
@@ -102,6 +103,21 @@ cards:
           class: spellcasting/antipaladin
           ability-for: spellcasting-ability-for/antipaladin
           spell-level: $spell-level
+  - id: query-antipaladin-on-spell-list
+    name: "Antipaladin On Spell List"
+    tags: [query]
+    overrides: query-on-spell-list
+    params: [casting]
+    steps:
+      - count-subject-tags: spell-level/antipaladin-1
+      - count-subject-tags: spell-level/antipaladin-2
+      - count-subject-tags: spell-level/antipaladin-3
+      - count-subject-tags: spell-level/antipaladin-4
+      - at-most: 1
+      - multiply-query: query-casts-as
+        query-params:
+          class: spellcasting/antipaladin
+          casting: $casting
   - id: antipaladin-spellcasting-1 # rows 1 to 3 give no spells and no caster level, so they aren't built on the Spellcasting card
     name: "Antipaladin Spellcasting 1"
     tags: [spellcasting, spellcasting/antipaladin, unique]

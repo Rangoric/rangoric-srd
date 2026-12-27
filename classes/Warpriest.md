@@ -53,6 +53,7 @@ cards:
       - override: query-warpriest-caster-level
       - override: query-warpriest-caster-level-for
       - override: query-warpriest-casts-spell-level
+      - override: query-warpriest-on-spell-list
   - id: query-warpriest-caster-level
     name: "Warpriest Caster Level"
     tags: [query]
@@ -90,6 +91,24 @@ cards:
           class: spellcasting/warpriest
           ability-for: spellcasting-ability-for/warpriest
           spell-level: $spell-level
+  - id: query-warpriest-on-spell-list
+    name: "Warpriest On Spell List"
+    tags: [query]
+    overrides: query-on-spell-list
+    params: [casting]
+    steps:
+      - count-subject-tags: spell-level/cleric-0
+      - count-subject-tags: spell-level/cleric-1
+      - count-subject-tags: spell-level/cleric-2
+      - count-subject-tags: spell-level/cleric-3
+      - count-subject-tags: spell-level/cleric-4
+      - count-subject-tags: spell-level/cleric-5
+      - count-subject-tags: spell-level/cleric-6
+      - at-most: 1
+      - multiply-query: query-casts-as
+        query-params:
+          class: spellcasting/warpriest
+          casting: $casting
   - id: warpriest-spellcasting-1
     base: warpriest-spellcasting
     name: "Warpriest Spellcasting 1"

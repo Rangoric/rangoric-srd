@@ -61,6 +61,7 @@ cards:
       - override: query-druid-caster-level
       - override: query-druid-caster-level-for
       - override: query-druid-casts-spell-level
+      - override: query-druid-on-spell-list
   - id: query-druid-caster-level
     name: "Druid Caster Level"
     tags: [query]
@@ -98,6 +99,40 @@ cards:
           class: spellcasting/druid
           ability-for: spellcasting-ability-for/druid
           spell-level: $spell-level
+  - id: query-druid-on-spell-list
+    name: "Druid On Spell List"
+    tags: [query]
+    overrides: query-on-spell-list
+    params: [casting]
+    steps:
+      - count-subject-tags: spell-level/druid-0
+      - count-subject-tags: spell-level/druid-1
+      - count-subject-tags: spell-level/druid-2
+      - count-subject-tags: spell-level/druid-3
+      - count-subject-tags: spell-level/druid-4
+      - count-subject-tags: spell-level/druid-5
+      - count-subject-tags: spell-level/druid-6
+      - count-subject-tags: spell-level/druid-7
+      - count-subject-tags: spell-level/druid-8
+      - count-subject-tags: spell-level/druid-9
+      - at-most: 1
+      - multiply-query: query-druid-casts-as
+        query-params:
+          casting: $casting
+  - id: query-druid-rows # her druid spellcasting rows, also while armor switches them off: it stops her casting and takes nothing off her list
+    name: "Druid Spellcasting Rows"
+    tags: [query]
+    include-carried: true
+    find:
+      - cards-by-tags: spellcasting/druid
+  - id: query-druid-casts-as # 1 when those rows carry `casting`
+    name: "Druid Casts As"
+    tags: [query]
+    params: [casting]
+    within: query-druid-rows
+    steps:
+      - count-cards-by-tags: $casting
+      - at-most: 1
   - id: druid-spellcasting-1 # asks for no druid level: a nymph casts as a druid without one (classes/Nymph (Ancestry Class)), and every deck that takes a druid row says whose it is
     base: druid-spellcasting
     name: "Druid Spellcasting 1"
@@ -439,6 +474,8 @@ cards:
   - id: druid-level-0
     name: "Druid"
     tags: [class-level, class-level/druid, level-slot, abstract, unique]
+    effects:
+      - override: query-druid-on-spell-list # on her rows too, for a nymph with no druid level: armor switches the rows off only beside a druid level
     decks: [druid-features, druid-spellcasting-level]
   - id: druid-level-1
     base: druid-level-0

@@ -65,6 +65,7 @@ cards:
       - override: query-paladin-caster-level
       - override: query-paladin-caster-level-for
       - override: query-paladin-casts-spell-level
+      - override: query-paladin-on-spell-list
   - id: query-paladin-caster-level
     name: "Paladin Caster Level"
     tags: [query]
@@ -102,6 +103,21 @@ cards:
           class: spellcasting/paladin
           ability-for: spellcasting-ability-for/paladin
           spell-level: $spell-level
+  - id: query-paladin-on-spell-list
+    name: "Paladin On Spell List"
+    tags: [query]
+    overrides: query-on-spell-list
+    params: [casting]
+    steps:
+      - count-subject-tags: spell-level/paladin-1
+      - count-subject-tags: spell-level/paladin-2
+      - count-subject-tags: spell-level/paladin-3
+      - count-subject-tags: spell-level/paladin-4
+      - at-most: 1
+      - multiply-query: query-casts-as
+        query-params:
+          class: spellcasting/paladin
+          casting: $casting
   - id: paladin-spellcasting-1 # rows 1 to 3 give no spells and no caster level, so they aren't built on the Spellcasting card
     name: "Paladin Spellcasting 1"
     tags: [spellcasting, spellcasting/paladin, unique]

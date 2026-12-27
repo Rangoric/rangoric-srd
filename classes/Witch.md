@@ -155,6 +155,7 @@ cards:
       - override: query-witch-caster-level
       - override: query-witch-caster-level-for
       - override: query-witch-casts-spell-level
+      - override: query-witch-on-spell-list
   - id: query-witch-caster-level
     name: "Witch Caster Level"
     tags: [query]
@@ -192,6 +193,40 @@ cards:
           class: spellcasting/witch
           ability-for: spellcasting-ability-for/witch
           spell-level: $spell-level
+  - id: query-witch-on-spell-list
+    name: "Witch On Spell List"
+    tags: [query]
+    overrides: query-on-spell-list
+    params: [casting]
+    steps:
+      - count-subject-tags: spell-level/witch-0
+      - count-subject-tags: spell-level/witch-1
+      - count-subject-tags: spell-level/witch-2
+      - count-subject-tags: spell-level/witch-3
+      - count-subject-tags: spell-level/witch-4
+      - count-subject-tags: spell-level/witch-5
+      - count-subject-tags: spell-level/witch-6
+      - count-subject-tags: spell-level/witch-7
+      - count-subject-tags: spell-level/witch-8
+      - count-subject-tags: spell-level/witch-9
+      - add-query: query-witch-patron-spell-gained
+      - at-most: 1
+      - multiply-query: query-casts-as
+        query-params:
+          class: spellcasting/witch
+          casting: $casting
+  - id: query-witch-patron-spells # the patron spell cards she has gained, also while her familiar is lost
+    name: "Witch's Patron Spells"
+    tags: [query]
+    include-carried: true
+    find:
+      - cards-by-tags: witch-patron-spell
+  - id: query-witch-patron-spell-gained # 1 or more when one of them holds the spell it is asked about, which puts the spell on her list
+    name: "Witch Patron Spell Gained"
+    tags: [query]
+    within: query-witch-patron-spells
+    steps:
+      - count-cards-by-template: subject
   - id: witch-spellcasting-1
     base: witch-spellcasting
     name: "Witch Spellcasting 1"

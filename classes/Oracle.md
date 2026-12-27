@@ -79,6 +79,7 @@ cards:
       - override: query-oracle-caster-level
       - override: query-oracle-caster-level-for
       - override: query-oracle-casts-spell-level
+      - override: query-oracle-on-spell-list
   - id: query-oracle-caster-level
     name: "Oracle Caster Level"
     tags: [query]
@@ -116,6 +117,31 @@ cards:
           class: spellcasting/oracle
           ability-for: spellcasting-ability-for/oracle
           spell-level: $spell-level
+  - id: query-oracle-on-spell-list
+    name: "Oracle On Spell List"
+    tags: [query]
+    overrides: query-on-spell-list
+    params: [casting]
+    steps:
+      - count-subject-tags: spell-level/cleric-0
+      - count-subject-tags: spell-level/cleric-1
+      - count-subject-tags: spell-level/cleric-2
+      - count-subject-tags: spell-level/cleric-3
+      - count-subject-tags: spell-level/cleric-4
+      - count-subject-tags: spell-level/cleric-5
+      - count-subject-tags: spell-level/cleric-6
+      - count-subject-tags: spell-level/cleric-7
+      - count-subject-tags: spell-level/cleric-8
+      - count-subject-tags: spell-level/cleric-9
+      - count-subject-tags: spell-level/oracle-2
+      - count-subject-tags: spell-level/oracle-3
+      - count-subject-tags: spell-level/oracle-4
+      - count-subject-tags: spell-level/oracle-8
+      - at-most: 1
+      - multiply-query: query-casts-as
+        query-params:
+          class: spellcasting/oracle
+          casting: $casting
   - id: oracle-spellcasting-1
     base: oracle-spellcasting
     name: "Oracle Spellcasting 1"

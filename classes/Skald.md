@@ -113,6 +113,7 @@ cards:
       - override: query-skald-caster-level
       - override: query-skald-caster-level-for
       - override: query-skald-casts-spell-level
+      - override: query-skald-on-spell-list
   - id: query-skald-caster-level
     name: "Skald Caster Level"
     tags: [query]
@@ -150,6 +151,24 @@ cards:
           class: spellcasting/skald
           ability-for: spellcasting-ability-for/skald
           spell-level: $spell-level
+  - id: query-skald-on-spell-list
+    name: "Skald On Spell List"
+    tags: [query]
+    overrides: query-on-spell-list
+    params: [casting]
+    steps:
+      - count-subject-tags: spell-level/skald-0
+      - count-subject-tags: spell-level/skald-1
+      - count-subject-tags: spell-level/skald-2
+      - count-subject-tags: spell-level/skald-3
+      - count-subject-tags: spell-level/skald-4
+      - count-subject-tags: spell-level/skald-5
+      - count-subject-tags: spell-level/skald-6
+      - at-most: 1
+      - multiply-query: query-casts-as
+        query-params:
+          class: spellcasting/skald
+          casting: $casting
   - id: skald-spellcasting-1
     base: skald-spellcasting
     name: "Skald Spellcasting 1"

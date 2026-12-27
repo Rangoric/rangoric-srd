@@ -32,6 +32,7 @@ cards:
       - override: query-adept-caster-level
       - override: query-adept-caster-level-for
       - override: query-adept-casts-spell-level
+      - override: query-adept-on-spell-list
   - id: query-adept-caster-level
     name: "Adept Caster Level"
     tags: [query]
@@ -80,6 +81,23 @@ cards:
           class: spellcasting/adept
           ability-for: spellcasting-ability-for/adept
           spell-level: $spell-level
+  - id: query-adept-on-spell-list
+    name: "Adept On Spell List"
+    tags: [query]
+    overrides: query-on-spell-list
+    params: [casting]
+    steps:
+      - count-subject-tags: spell-level/adept-0
+      - count-subject-tags: spell-level/adept-1
+      - count-subject-tags: spell-level/adept-2
+      - count-subject-tags: spell-level/adept-3
+      - count-subject-tags: spell-level/adept-4
+      - count-subject-tags: spell-level/adept-5
+      - at-most: 1
+      - multiply-query: query-casts-as
+        query-params:
+          class: spellcasting/adept
+          casting: $casting
   - id: adept-spellcasting-1
     base: adept-spellcasting
     name: "Adept Spellcasting 1"

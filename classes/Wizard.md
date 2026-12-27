@@ -105,6 +105,7 @@ cards:
       - override: query-wizard-caster-level
       - override: query-wizard-caster-level-for
       - override: query-wizard-casts-spell-level
+      - override: query-wizard-on-spell-list
   - id: query-wizard-caster-level
     name: "Wizard Caster Level"
     tags: [query]
@@ -142,6 +143,27 @@ cards:
           class: spellcasting/wizard
           ability-for: spellcasting-ability-for/wizard
           spell-level: $spell-level
+  - id: query-wizard-on-spell-list
+    name: "Wizard On Spell List"
+    tags: [query]
+    overrides: query-on-spell-list
+    params: [casting]
+    steps:
+      - count-subject-tags: spell-level/sorcerer-wizard-0
+      - count-subject-tags: spell-level/sorcerer-wizard-1
+      - count-subject-tags: spell-level/sorcerer-wizard-2
+      - count-subject-tags: spell-level/sorcerer-wizard-3
+      - count-subject-tags: spell-level/sorcerer-wizard-4
+      - count-subject-tags: spell-level/sorcerer-wizard-5
+      - count-subject-tags: spell-level/sorcerer-wizard-6
+      - count-subject-tags: spell-level/sorcerer-wizard-7
+      - count-subject-tags: spell-level/sorcerer-wizard-8
+      - count-subject-tags: spell-level/sorcerer-wizard-9
+      - at-most: 1
+      - multiply-query: query-casts-as
+        query-params:
+          class: spellcasting/wizard
+          casting: $casting
   - id: wizard-spellcasting-1
     base: wizard-spellcasting
     name: "Wizard Spellcasting 1"

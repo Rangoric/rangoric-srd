@@ -96,6 +96,7 @@ cards:
       - override: query-arcanist-caster-level
       - override: query-arcanist-caster-level-for
       - override: query-arcanist-casts-spell-level
+      - override: query-arcanist-on-spell-list
   - id: query-arcanist-caster-level
     name: "Arcanist Caster Level"
     tags: [query]
@@ -133,6 +134,27 @@ cards:
           class: spellcasting/arcanist
           ability-for: spellcasting-ability-for/arcanist
           spell-level: $spell-level
+  - id: query-arcanist-on-spell-list
+    name: "Arcanist On Spell List"
+    tags: [query]
+    overrides: query-on-spell-list
+    params: [casting]
+    steps:
+      - count-subject-tags: spell-level/sorcerer-wizard-0
+      - count-subject-tags: spell-level/sorcerer-wizard-1
+      - count-subject-tags: spell-level/sorcerer-wizard-2
+      - count-subject-tags: spell-level/sorcerer-wizard-3
+      - count-subject-tags: spell-level/sorcerer-wizard-4
+      - count-subject-tags: spell-level/sorcerer-wizard-5
+      - count-subject-tags: spell-level/sorcerer-wizard-6
+      - count-subject-tags: spell-level/sorcerer-wizard-7
+      - count-subject-tags: spell-level/sorcerer-wizard-8
+      - count-subject-tags: spell-level/sorcerer-wizard-9
+      - at-most: 1
+      - multiply-query: query-casts-as
+        query-params:
+          class: spellcasting/arcanist
+          casting: $casting
   - id: arcanist-spellcasting-1
     base: arcanist-spellcasting
     name: "Arcanist Spellcasting 1"

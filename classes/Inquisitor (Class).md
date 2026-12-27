@@ -43,6 +43,7 @@ cards:
       - override: query-inquisitor-caster-level
       - override: query-inquisitor-caster-level-for
       - override: query-inquisitor-casts-spell-level
+      - override: query-inquisitor-on-spell-list
   - id: query-inquisitor-caster-level
     name: "Inquisitor Caster Level"
     tags: [query]
@@ -80,6 +81,24 @@ cards:
           class: spellcasting/inquisitor
           ability-for: spellcasting-ability-for/inquisitor
           spell-level: $spell-level
+  - id: query-inquisitor-on-spell-list
+    name: "Inquisitor On Spell List"
+    tags: [query]
+    overrides: query-on-spell-list
+    params: [casting]
+    steps:
+      - count-subject-tags: spell-level/inquisitor-0
+      - count-subject-tags: spell-level/inquisitor-1
+      - count-subject-tags: spell-level/inquisitor-2
+      - count-subject-tags: spell-level/inquisitor-3
+      - count-subject-tags: spell-level/inquisitor-4
+      - count-subject-tags: spell-level/inquisitor-5
+      - count-subject-tags: spell-level/inquisitor-6
+      - at-most: 1
+      - multiply-query: query-casts-as
+        query-params:
+          class: spellcasting/inquisitor
+          casting: $casting
   - id: inquisitor-spellcasting-1
     base: inquisitor-spellcasting
     name: "Inquisitor Spellcasting 1"

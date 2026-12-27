@@ -55,6 +55,7 @@ cards:
       - override: query-medium-caster-level
       - override: query-medium-caster-level-for
       - override: query-medium-casts-spell-level
+      - override: query-medium-on-spell-list
   - id: query-medium-caster-level
     name: "Medium Caster Level"
     tags: [query]
@@ -102,6 +103,22 @@ cards:
           class: spellcasting/medium
           ability-for: spellcasting-ability-for/medium
           spell-level: $spell-level
+  - id: query-medium-on-spell-list
+    name: "Medium On Spell List"
+    tags: [query]
+    overrides: query-on-spell-list
+    params: [casting]
+    steps:
+      - count-subject-tags: spell-level/medium-0
+      - count-subject-tags: spell-level/medium-1
+      - count-subject-tags: spell-level/medium-2
+      - count-subject-tags: spell-level/medium-3
+      - count-subject-tags: spell-level/medium-4
+      - at-most: 1
+      - multiply-query: query-casts-as
+        query-params:
+          class: spellcasting/medium
+          casting: $casting
   - id: medium-spellcasting-1
     base: medium-spellcasting
     name: "Medium Spellcasting 1"
