@@ -20,6 +20,7 @@ cards:
           first: kinetic-element/aether
           second: kinetic-element/water
         minimum: 1
+        as-of: levels
 ---
 
 # Kinetic Healer

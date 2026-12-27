@@ -19,6 +19,7 @@ cards:
         query-params:
           first: kinetic-element/water
         minimum: 1
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: wild-talent-shroud-of-water

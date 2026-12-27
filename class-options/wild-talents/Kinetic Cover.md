@@ -22,6 +22,7 @@ cards:
           third: kinetic-element/water
           fourth: kinetic-element/wood
         minimum: 1
+        as-of: levels
 ---
 
 # Kinetic Cover

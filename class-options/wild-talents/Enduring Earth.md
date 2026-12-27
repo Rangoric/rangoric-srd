@@ -19,6 +19,7 @@ cards:
         query-params:
           first: kinetic-element/earth
         minimum: 1
+        as-of: levels
 ---
 
 # Enduring Earth

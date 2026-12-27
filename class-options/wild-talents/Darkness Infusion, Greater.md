@@ -19,6 +19,7 @@ cards:
         query-params:
           first: kinetic-element/void
         minimum: 1
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: wild-talent-darkness-infusion

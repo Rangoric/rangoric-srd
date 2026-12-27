@@ -21,6 +21,7 @@ cards:
           second: kinetic-element/fire
           third: kinetic-element/water
         minimum: 1
+        as-of: levels
 ---
 
 # Torrent
