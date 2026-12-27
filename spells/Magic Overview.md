@@ -52,6 +52,19 @@ cards:
           casting: $casting
           spell-level: 1
       - at-most: 1
+  - id: query-on-spell-list # 1 when the spell it is asked about is on the spell list of one of those classes, at any level, else 0
+    name: "On Spell List"
+    tags: [query]
+    params: [casting]
+    steps:
+      - add: 0
+  - id: query-casts-as # 1 when the character's rows of `class` carry `casting`
+    name: "Casts As"
+    tags: [query]
+    params: [class, casting]
+    steps:
+      - count-cards-by-tags: [$class, $casting]
+      - at-most: 1
   - id: query-cast-is-purely-mental # 1 when a cast of `class` is done in the mind alone: the class casts psychic spells (Psychic Components)
     name: "Cast Is Purely Mental"
     tags: [query]

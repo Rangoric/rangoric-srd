@@ -38,6 +38,7 @@ cards:
       - override: query-summoner-caster-level
       - override: query-summoner-caster-level-for
       - override: query-summoner-casts-spell-level
+      - override: query-summoner-on-spell-list
   - id: query-summoner-caster-level
     name: "Summoner Caster Level"
     tags: [query]
@@ -75,6 +76,24 @@ cards:
           class: spellcasting/summoner
           ability-for: spellcasting-ability-for/summoner
           spell-level: $spell-level
+  - id: query-summoner-on-spell-list
+    name: "Summoner On Spell List"
+    tags: [query]
+    overrides: query-on-spell-list
+    params: [casting]
+    steps:
+      - count-subject-tags: spell-level/summoner-0
+      - count-subject-tags: spell-level/summoner-1
+      - count-subject-tags: spell-level/summoner-2
+      - count-subject-tags: spell-level/summoner-3
+      - count-subject-tags: spell-level/summoner-4
+      - count-subject-tags: spell-level/summoner-5
+      - count-subject-tags: spell-level/summoner-6
+      - at-most: 1
+      - multiply-query: query-casts-as
+        query-params:
+          class: spellcasting/summoner
+          casting: $casting
   - id: summoner-spellcasting-1
     base: summoner-spellcasting
     name: "Summoner Spellcasting 1"

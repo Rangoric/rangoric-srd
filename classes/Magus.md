@@ -124,6 +124,7 @@ cards:
       - override: query-magus-caster-level
       - override: query-magus-caster-level-for
       - override: query-magus-casts-spell-level
+      - override: query-magus-on-spell-list
   - id: query-magus-caster-level
     name: "Magus Caster Level"
     tags: [query]
@@ -161,6 +162,24 @@ cards:
           class: spellcasting/magus
           ability-for: spellcasting-ability-for/magus
           spell-level: $spell-level
+  - id: query-magus-on-spell-list
+    name: "Magus On Spell List"
+    tags: [query]
+    overrides: query-on-spell-list
+    params: [casting]
+    steps:
+      - count-subject-tags: spell-level/magus-0
+      - count-subject-tags: spell-level/magus-1
+      - count-subject-tags: spell-level/magus-2
+      - count-subject-tags: spell-level/magus-3
+      - count-subject-tags: spell-level/magus-4
+      - count-subject-tags: spell-level/magus-5
+      - count-subject-tags: spell-level/magus-6
+      - at-most: 1
+      - multiply-query: query-casts-as
+        query-params:
+          class: spellcasting/magus
+          casting: $casting
   - id: magus-spellcasting-1
     base: magus-spellcasting
     name: "Magus Spellcasting 1"

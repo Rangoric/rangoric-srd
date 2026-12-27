@@ -73,6 +73,7 @@ cards:
       - override: query-shaman-caster-level
       - override: query-shaman-caster-level-for
       - override: query-shaman-casts-spell-level
+      - override: query-shaman-on-spell-list
   - id: query-shaman-caster-level
     name: "Shaman Caster Level"
     tags: [query]
@@ -110,6 +111,27 @@ cards:
           class: spellcasting/shaman
           ability-for: spellcasting-ability-for/shaman
           spell-level: $spell-level
+  - id: query-shaman-on-spell-list
+    name: "Shaman On Spell List"
+    tags: [query]
+    overrides: query-on-spell-list
+    params: [casting]
+    steps:
+      - count-subject-tags: spell-level/shaman-0
+      - count-subject-tags: spell-level/shaman-1
+      - count-subject-tags: spell-level/shaman-2
+      - count-subject-tags: spell-level/shaman-3
+      - count-subject-tags: spell-level/shaman-4
+      - count-subject-tags: spell-level/shaman-5
+      - count-subject-tags: spell-level/shaman-6
+      - count-subject-tags: spell-level/shaman-7
+      - count-subject-tags: spell-level/shaman-8
+      - count-subject-tags: spell-level/shaman-9
+      - at-most: 1
+      - multiply-query: query-casts-as
+        query-params:
+          class: spellcasting/shaman
+          casting: $casting
   - id: shaman-spellcasting-1
     base: shaman-spellcasting
     name: "Shaman Spellcasting 1"

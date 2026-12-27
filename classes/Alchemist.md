@@ -133,6 +133,7 @@ cards:
       - override: query-alchemist-caster-level
       - override: query-alchemist-caster-level-for
       - override: query-alchemist-casts-spell-level
+      - override: query-alchemist-on-spell-list
   - id: query-alchemist-caster-level
     name: "Alchemist Caster Level"
     tags: [query]
@@ -170,6 +171,23 @@ cards:
           class: spellcasting/alchemist
           ability-for: spellcasting-ability-for/alchemist
           spell-level: $spell-level
+  - id: query-alchemist-on-spell-list
+    name: "Alchemist On Spell List"
+    tags: [query]
+    overrides: query-on-spell-list
+    params: [casting]
+    steps:
+      - count-subject-tags: spell-level/alchemist-1
+      - count-subject-tags: spell-level/alchemist-2
+      - count-subject-tags: spell-level/alchemist-3
+      - count-subject-tags: spell-level/alchemist-4
+      - count-subject-tags: spell-level/alchemist-5
+      - count-subject-tags: spell-level/alchemist-6
+      - at-most: 1
+      - multiply-query: query-casts-as
+        query-params:
+          class: spellcasting/alchemist
+          casting: $casting
   - id: alchemist-spellcasting-1
     base: alchemist-spellcasting
     name: "Alchemist Spellcasting 1"

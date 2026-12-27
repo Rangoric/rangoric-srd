@@ -53,6 +53,7 @@ cards:
       - override: query-ranger-caster-level
       - override: query-ranger-caster-level-for
       - override: query-ranger-casts-spell-level
+      - override: query-ranger-on-spell-list
   - id: query-ranger-caster-level
     name: "Ranger Caster Level"
     tags: [query]
@@ -90,6 +91,21 @@ cards:
           class: spellcasting/ranger
           ability-for: spellcasting-ability-for/ranger
           spell-level: $spell-level
+  - id: query-ranger-on-spell-list
+    name: "Ranger On Spell List"
+    tags: [query]
+    overrides: query-on-spell-list
+    params: [casting]
+    steps:
+      - count-subject-tags: spell-level/ranger-1
+      - count-subject-tags: spell-level/ranger-2
+      - count-subject-tags: spell-level/ranger-3
+      - count-subject-tags: spell-level/ranger-4
+      - at-most: 1
+      - multiply-query: query-casts-as
+        query-params:
+          class: spellcasting/ranger
+          casting: $casting
   - id: ranger-spellcasting-1 # rows 1 to 3 give no spells and no caster level, so they aren't built on the Spellcasting card
     name: "Ranger Spellcasting 1"
     tags: [spellcasting, spellcasting/ranger, unique]

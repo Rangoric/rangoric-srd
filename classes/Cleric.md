@@ -133,6 +133,7 @@ cards:
       - override: query-cleric-caster-level
       - override: query-cleric-caster-level-for
       - override: query-cleric-casts-spell-level
+      - override: query-cleric-on-spell-list
   - id: query-cleric-caster-level
     name: "Cleric Caster Level"
     tags: [query]
@@ -170,6 +171,27 @@ cards:
           class: spellcasting/cleric
           ability-for: spellcasting-ability-for/cleric
           spell-level: $spell-level
+  - id: query-cleric-on-spell-list
+    name: "Cleric On Spell List"
+    tags: [query]
+    overrides: query-on-spell-list
+    params: [casting]
+    steps:
+      - count-subject-tags: spell-level/cleric-0
+      - count-subject-tags: spell-level/cleric-1
+      - count-subject-tags: spell-level/cleric-2
+      - count-subject-tags: spell-level/cleric-3
+      - count-subject-tags: spell-level/cleric-4
+      - count-subject-tags: spell-level/cleric-5
+      - count-subject-tags: spell-level/cleric-6
+      - count-subject-tags: spell-level/cleric-7
+      - count-subject-tags: spell-level/cleric-8
+      - count-subject-tags: spell-level/cleric-9
+      - at-most: 1
+      - multiply-query: query-casts-as
+        query-params:
+          class: spellcasting/cleric
+          casting: $casting
   - id: cleric-spellcasting-1
     base: cleric-spellcasting
     name: "Cleric Spellcasting 1"

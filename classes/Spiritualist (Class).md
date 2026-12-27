@@ -40,6 +40,7 @@ cards:
       - override: query-spiritualist-caster-level
       - override: query-spiritualist-caster-level-for
       - override: query-spiritualist-casts-spell-level
+      - override: query-spiritualist-on-spell-list
   - id: query-spiritualist-caster-level
     name: "Spiritualist Caster Level"
     tags: [query]
@@ -77,6 +78,24 @@ cards:
           class: spellcasting/spiritualist
           ability-for: spellcasting-ability-for/spiritualist
           spell-level: $spell-level
+  - id: query-spiritualist-on-spell-list
+    name: "Spiritualist On Spell List"
+    tags: [query]
+    overrides: query-on-spell-list
+    params: [casting]
+    steps:
+      - count-subject-tags: spell-level/spiritualist-0
+      - count-subject-tags: spell-level/spiritualist-1
+      - count-subject-tags: spell-level/spiritualist-2
+      - count-subject-tags: spell-level/spiritualist-3
+      - count-subject-tags: spell-level/spiritualist-4
+      - count-subject-tags: spell-level/spiritualist-5
+      - count-subject-tags: spell-level/spiritualist-6
+      - at-most: 1
+      - multiply-query: query-casts-as
+        query-params:
+          class: spellcasting/spiritualist
+          casting: $casting
   - id: spiritualist-spellcasting-1
     base: spiritualist-spellcasting
     name: "Spiritualist Spellcasting 1"

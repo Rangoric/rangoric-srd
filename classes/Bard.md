@@ -38,6 +38,7 @@ cards:
       - override: query-bard-caster-level
       - override: query-bard-caster-level-for
       - override: query-bard-casts-spell-level
+      - override: query-bard-on-spell-list
   - id: query-bard-caster-level
     name: "Bard Caster Level"
     tags: [query]
@@ -75,6 +76,24 @@ cards:
           class: spellcasting/bard
           ability-for: spellcasting-ability-for/bard
           spell-level: $spell-level
+  - id: query-bard-on-spell-list
+    name: "Bard On Spell List"
+    tags: [query]
+    overrides: query-on-spell-list
+    params: [casting]
+    steps:
+      - count-subject-tags: spell-level/bard-0
+      - count-subject-tags: spell-level/bard-1
+      - count-subject-tags: spell-level/bard-2
+      - count-subject-tags: spell-level/bard-3
+      - count-subject-tags: spell-level/bard-4
+      - count-subject-tags: spell-level/bard-5
+      - count-subject-tags: spell-level/bard-6
+      - at-most: 1
+      - multiply-query: query-casts-as
+        query-params:
+          class: spellcasting/bard
+          casting: $casting
   - id: bard-spellcasting-1
     base: bard-spellcasting
     name: "Bard Spellcasting 1"

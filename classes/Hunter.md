@@ -38,6 +38,7 @@ cards:
       - override: query-hunter-caster-level
       - override: query-hunter-caster-level-for
       - override: query-hunter-casts-spell-level
+      - override: query-hunter-on-spell-list
   - id: query-hunter-caster-level
     name: "Hunter Caster Level"
     tags: [query]
@@ -75,6 +76,24 @@ cards:
           class: spellcasting/hunter
           ability-for: spellcasting-ability-for/hunter
           spell-level: $spell-level
+  - id: query-hunter-on-spell-list
+    name: "Hunter On Spell List"
+    tags: [query]
+    overrides: query-on-spell-list
+    params: [casting]
+    steps:
+      - count-subject-tags: spell-level/hunter-0
+      - count-subject-tags: spell-level/hunter-1
+      - count-subject-tags: spell-level/hunter-2
+      - count-subject-tags: spell-level/hunter-3
+      - count-subject-tags: spell-level/hunter-4
+      - count-subject-tags: spell-level/hunter-5
+      - count-subject-tags: spell-level/hunter-6
+      - at-most: 1
+      - multiply-query: query-casts-as
+        query-params:
+          class: spellcasting/hunter
+          casting: $casting
   - id: hunter-spellcasting-1
     base: hunter-spellcasting
     name: "Hunter Spellcasting 1"

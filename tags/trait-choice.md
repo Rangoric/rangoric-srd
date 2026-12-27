@@ -17,6 +17,7 @@ Written `trait-choice/<value>`, the trait. The values:
 - `trait-choice/blood-of-dragons`
 - `trait-choice/deathtouched`
 - `trait-choice/magical-knack`: the class, one card for each class with a caster level
-- `trait-choice/outlander-spell`: one spell of a Lore Seeker's or a Missionary's three
+- `trait-choice/outlander-lore-seeker`: one spell of a Lore Seeker's three
+- `trait-choice/outlander-missionary`: one spell of a Missionary's three
 - `trait-choice/shrouded-casting`: the school of magic
 - `trait-choice/unintentional-linguist`: the languages its note names

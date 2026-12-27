@@ -100,6 +100,7 @@ cards:
       - override: query-occultist-caster-level
       - override: query-occultist-caster-level-for
       - override: query-occultist-casts-spell-level
+      - override: query-occultist-on-spell-list
   - id: query-occultist-caster-level
     name: "Occultist Caster Level"
     tags: [query]
@@ -137,6 +138,24 @@ cards:
           class: spellcasting/occultist
           ability-for: spellcasting-ability-for/occultist
           spell-level: $spell-level
+  - id: query-occultist-on-spell-list
+    name: "Occultist On Spell List"
+    tags: [query]
+    overrides: query-on-spell-list
+    params: [casting]
+    steps:
+      - count-subject-tags: spell-level/occultist-0
+      - count-subject-tags: spell-level/occultist-1
+      - count-subject-tags: spell-level/occultist-2
+      - count-subject-tags: spell-level/occultist-3
+      - count-subject-tags: spell-level/occultist-4
+      - count-subject-tags: spell-level/occultist-5
+      - count-subject-tags: spell-level/occultist-6
+      - at-most: 1
+      - multiply-query: query-casts-as
+        query-params:
+          class: spellcasting/occultist
+          casting: $casting
   - id: occultist-spellcasting-1
     base: occultist-spellcasting
     name: "Occultist Spellcasting 1"

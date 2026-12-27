@@ -52,6 +52,7 @@ cards:
       - override: query-psychic-caster-level
       - override: query-psychic-caster-level-for
       - override: query-psychic-casts-spell-level
+      - override: query-psychic-on-spell-list
   - id: query-psychic-caster-level
     name: "Psychic Caster Level"
     tags: [query]
@@ -89,6 +90,27 @@ cards:
           class: spellcasting/psychic
           ability-for: spellcasting-ability-for/psychic
           spell-level: $spell-level
+  - id: query-psychic-on-spell-list
+    name: "Psychic On Spell List"
+    tags: [query]
+    overrides: query-on-spell-list
+    params: [casting]
+    steps:
+      - count-subject-tags: spell-level/psychic-0
+      - count-subject-tags: spell-level/psychic-1
+      - count-subject-tags: spell-level/psychic-2
+      - count-subject-tags: spell-level/psychic-3
+      - count-subject-tags: spell-level/psychic-4
+      - count-subject-tags: spell-level/psychic-5
+      - count-subject-tags: spell-level/psychic-6
+      - count-subject-tags: spell-level/psychic-7
+      - count-subject-tags: spell-level/psychic-8
+      - count-subject-tags: spell-level/psychic-9
+      - at-most: 1
+      - multiply-query: query-casts-as
+        query-params:
+          class: spellcasting/psychic
+          casting: $casting
   - id: psychic-spellcasting-1
     base: psychic-spellcasting
     name: "Psychic Spellcasting 1"

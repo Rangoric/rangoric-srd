@@ -58,6 +58,7 @@ cards:
       - override: query-sorcerer-caster-level
       - override: query-sorcerer-caster-level-for
       - override: query-sorcerer-casts-spell-level
+      - override: query-sorcerer-on-spell-list
       - override: query-sorcerer-cast-is-purely-mental
   - id: query-sorcerer-caster-level
     name: "Sorcerer Caster Level"
@@ -98,6 +99,26 @@ cards:
           class: spellcasting/sorcerer
           ability-for: spellcasting-ability-for/sorcerer
           spell-level: $spell-level
+  - id: query-sorcerer-on-spell-list
+    name: "Sorcerer On Spell List"
+    tags: [query]
+    overrides: query-on-spell-list
+    params: [casting]
+    steps:
+      - count-subject-tags: spell-level/sorcerer-wizard-0
+      - count-subject-tags: spell-level/sorcerer-wizard-1
+      - count-subject-tags: spell-level/sorcerer-wizard-2
+      - count-subject-tags: spell-level/sorcerer-wizard-3
+      - count-subject-tags: spell-level/sorcerer-wizard-4
+      - count-subject-tags: spell-level/sorcerer-wizard-5
+      - count-subject-tags: spell-level/sorcerer-wizard-6
+      - count-subject-tags: spell-level/sorcerer-wizard-7
+      - count-subject-tags: spell-level/sorcerer-wizard-8
+      - count-subject-tags: spell-level/sorcerer-wizard-9
+      - at-most: 1
+      - multiply-query: query-sorcerer-spells-count-as
+        query-params:
+          casting: $casting
   - id: query-sorcerer-spells-count-as # 1 when his sorcerer spells are among `casting`: what his rows say, with the type a bloodline arcana gives them and without the one it takes away; 0 with no row
     name: "Sorcerer Spells Count As"
     tags: [query]
