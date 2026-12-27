@@ -121,8 +121,23 @@ cards:
       - id: changeling-language
         name: "One Other Language"
         capacity:
-          - tag: language
+          - tag: ancestry-choice/changeling-language
             value: 1
+  - id: changeling-language
+    name: "Changeling Language"
+    tags: [ancestry-choice/changeling-language, unique]
+    pick-tags: [language]
+    prerequisites:
+      - query: query-language-known
+        about: pick
+        maximum: 0
+      - query: query-secret-language
+        about: pick
+        maximum: 0
+    on: Known Language
+    type: base
+    magnitude: 1
+    for: pick
 ---
 
 ## Changelings
