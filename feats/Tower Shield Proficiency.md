@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Shield Proficiency."
 status: draft
 pi-review: scanned 2026-10-15
+tags: [fighter-bonus]
 cards:
   - id: tower-shield-proficiency
     name: "Tower Shields"
@@ -13,7 +14,7 @@ cards:
     magnitude: 2
   - id: tower-shield-proficiency-feat
     name: "Tower Shield Proficiency"
-    tags: [feat, unique]
+    tags: [feat, fighter-bonus, magus-bonus, unique]
     prerequisites:
       - query: query-card-by-id
         query-params:
@@ -37,6 +38,6 @@ cards:
 
 **Benefit**: You can use a tower shield and suffer only the standard penalties.
 
-**Normal**: A character who is using a shield with which he or she is not proficient takes the shield’s armor check penalty on attack rolls and on all skill checks that involve moving, including riding checks.
+**Normal**: See _Nonproficient with Armor Worn_ in [[rangoric-srd/equipment/Equipment Armor#Armor Qualities|Equipment Armor]] for using a shield with which you are not proficient.
 
-**Special**: Fighters automatically have Tower Shield Proficiency as a bonus feat. They need not select it.
+**Special**: A class whose shield proficiencies include tower shields gives this feat as a bonus feat, so its characters need not select it; each class says which shields it is proficient with.

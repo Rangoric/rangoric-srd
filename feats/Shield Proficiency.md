@@ -3,6 +3,7 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+tags: [fighter-bonus]
 cards:
   - id: shield-proficiency
     name: "Shields"
@@ -17,7 +18,7 @@ cards:
         for: lastthrow-shield-throw
   - id: shield-proficiency-feat
     name: "Shield Proficiency"
-    tags: [feat, unique]
+    tags: [feat, fighter-bonus, magus-bonus, unique]
     prerequisites:
       - query: query-card-for-good-by-id
         query-params:
@@ -34,6 +35,6 @@ cards:
 
 **Benefit**: You can use a shield and take only the standard penalties.
 
-**Normal**: When you are using a shield with which you are not proficient, you take the shield’s armor check penalty on attack rolls and on all skill checks that involve moving, including riding checks.
+**Normal**: See _Nonproficient with Armor Worn_ in [[rangoric-srd/equipment/Equipment Armor#Armor Qualities|Equipment Armor]] for using a shield with which you are not proficient.
 
-**Special**: Barbarians, bards, clerics, druids, fighters, paladins, and rangers automatically have Shield Proficiency as a bonus feat. They need not select it.
+**Special**: A class whose proficiencies include shields, and not only bucklers or light shields, gives this feat as a bonus feat, so its characters need not select it; each class says which shields it is proficient with.
