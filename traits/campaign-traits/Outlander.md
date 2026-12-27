@@ -19,7 +19,7 @@ cards:
       - id: trait-outlander-lore-seeker-spells
         name: "Spells"
         capacity:
-          - tag: trait-choice/outlander-spell
+          - tag: trait-choice/outlander-lore-seeker
             value: query-outlander-lore-seeker-spells
   - id: trait-outlander-exile
     name: "Outlander (Exile)"
@@ -40,11 +40,11 @@ cards:
       - id: trait-outlander-missionary-spells
         name: "Spells"
         capacity:
-          - tag: trait-choice/outlander-spell
+          - tag: trait-choice/outlander-missionary
             value: query-outlander-missionary-spells
-  - id: trait-outlander-spell # one of the three, for either reason
+  - id: trait-outlander-spell # one of the three: each reason has its own, held to the list its reason names
     name: "Outlander Spell"
-    tags: [trait-choice/outlander-spell, unique]
+    tags: [unique, abstract]
     pick-tags: [spell]
     effects:
       - on: Caster Level
@@ -55,6 +55,26 @@ cards:
         type: untyped
         magnitude: 1
         for: pick
+  - id: trait-outlander-lore-seeker-spell
+    base: trait-outlander-spell
+    name: "Outlander Spell (Lore Seeker)"
+    tags: [trait-choice/outlander-lore-seeker]
+    prerequisites:
+      - query: query-on-spell-list
+        query-params:
+          casting: spell-type/arcane
+        about: pick
+        minimum: 1
+  - id: trait-outlander-missionary-spell
+    base: trait-outlander-spell
+    name: "Outlander Spell (Missionary)"
+    tags: [trait-choice/outlander-missionary]
+    prerequisites:
+      - query: query-on-spell-list
+        query-params:
+          casting: spell-type/divine
+        about: pick
+        minimum: 1
   - id: query-outlander-lore-seeker-spells # three for a character who casts arcane spells
     name: "Outlander Spells (Lore Seeker)"
     tags: [query]
