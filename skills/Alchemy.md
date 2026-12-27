@@ -32,6 +32,11 @@ cards:
       - multiply-value: Alchemy
         best-of: [class-skill]
       - multiply: 3
+  - id: query-skill-alchemy-ability
+    name: "Alchemy Ability Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-intelligence-modifier
   - id: query-skill-alchemy
     name: "Alchemy"
     tags: [query]
@@ -39,7 +44,7 @@ cards:
       - add-value: Alchemy
         best-of: [competence, insight, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-intelligence-modifier
+      - add-query: query-skill-alchemy-ability
       - add-query: query-skill-alchemy-class-bonus
       - add-query: query-negative-level-penalty
       - add-query: query-condition-penalty
@@ -50,7 +55,7 @@ cards:
       - add-value: [Alchemy, Alchemy to make alchemical items]
         best-of: [competence, insight, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-intelligence-modifier
+      - add-query: query-skill-alchemy-ability
       - add-query: query-skill-alchemy-class-bonus
       - add-query: query-negative-level-penalty
       - add-query: query-condition-penalty

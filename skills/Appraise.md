@@ -30,6 +30,11 @@ cards:
     steps:
       - add-query: query-skill-appraise-trained
       - multiply: 3
+  - id: query-skill-appraise-ability
+    name: "Appraise Ability Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-intelligence-modifier
   - id: query-skill-appraise
     name: "Appraise"
     tags: [query]
@@ -37,7 +42,7 @@ cards:
       - add-value: Appraise
         best-of: [competence, flavor-class-skill, insight, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-intelligence-modifier
+      - add-query: query-skill-appraise-ability
       - add-query: query-skill-appraise-class-bonus
       - add-query: query-negative-level-penalty
       - add-query: query-condition-penalty

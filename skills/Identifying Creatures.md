@@ -11,7 +11,7 @@ cards:
       - add-value: [Arcana, Knowledge, Identify Creatures]
         best-of: [competence, insight, sacred, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-intelligence-modifier
+      - add-query: query-skill-arcana-ability
       - add-query: query-skill-arcana-class-bonus
       - add-query: query-wisdom-to-identify-creatures
       - add-query: query-negative-level-penalty
@@ -23,7 +23,7 @@ cards:
       - add-value: [Computers, Identify Creatures]
         best-of: [competence, insight, sacred, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-intelligence-modifier
+      - add-query: query-skill-computers-ability
       - add-query: query-skill-computers-class-bonus
       - add-query: query-negative-level-penalty
       - add-query: query-condition-penalty
@@ -34,7 +34,7 @@ cards:
       - add-value: [Dungeoneering, Knowledge, Identify Creatures]
         best-of: [competence, insight, sacred, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-intelligence-modifier
+      - add-query: query-skill-dungeoneering-ability
       - add-query: query-skill-dungeoneering-class-bonus
       - add-query: query-wisdom-to-identify-creatures
       - add-query: query-negative-level-penalty
@@ -46,7 +46,7 @@ cards:
       - add-value: [Nature, Knowledge, Identify Creatures]
         best-of: [competence, insight, sacred, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-intelligence-modifier
+      - add-query: query-skill-nature-ability
       - add-query: query-skill-nature-class-bonus
       - add-query: query-wisdom-to-identify-creatures
       - add-query: query-negative-level-penalty
@@ -58,7 +58,7 @@ cards:
       - add-value: [Psionics, Knowledge, Identify Creatures]
         best-of: [competence, insight, sacred, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-intelligence-modifier
+      - add-query: query-skill-psionics-ability
       - add-query: query-skill-psionics-class-bonus
       - add-query: query-wisdom-to-identify-creatures
       - add-query: query-negative-level-penalty
@@ -70,7 +70,7 @@ cards:
       - add-value: [Society, Knowledge, Identify Creatures]
         best-of: [competence, insight, sacred, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-intelligence-modifier
+      - add-query: query-skill-society-ability
       - add-query: query-skill-society-class-bonus
       - add-query: query-wisdom-to-identify-creatures
       - add-query: query-negative-level-penalty
@@ -82,7 +82,7 @@ cards:
       - add-value: [Theology, Knowledge, Identify Creatures]
         best-of: [competence, insight, sacred, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-intelligence-modifier
+      - add-query: query-skill-theology-ability
       - add-query: query-skill-theology-class-bonus
       - add-query: query-wisdom-to-identify-creatures
       - add-query: query-negative-level-penalty
@@ -98,7 +98,7 @@ cards:
       - add-value: [Background, Identify Creatures]
         best-of: [competence, insight, sacred, skill-focus, trait]
         sum-of: [ancestry, circumstance, untyped, penalty]
-      - add-query: query-intelligence-modifier
+      - add-query: query-skill-background-ability
       - add-query: query-skill-background-class-bonus
         query-params:
           skill: $skill

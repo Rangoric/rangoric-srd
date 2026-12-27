@@ -16,6 +16,13 @@ cards:
       - on: Medicine
         type: trait
         magnitude: 1
+      - override: query-skill-fieldcraft-ability-precise-treatment
+  - id: query-skill-fieldcraft-ability-precise-treatment
+    name: "Fieldcraft Ability Modifier (Intelligence, Precise Treatment)"
+    tags: [query]
+    overrides: query-skill-fieldcraft-ability
+    steps:
+      - add-query: query-intelligence-modifier
 ---
 
 # Precise Treatment

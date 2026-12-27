@@ -39,6 +39,17 @@ cards:
     steps:
       - add-query: query-size-steps
       - multiply: -4
+  - id: query-skill-stealth-ability
+    name: "Stealth Ability Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-dexterity-modifier
+      - multiply-query: query-skill-own-ability
+        query-params:
+          skill: Stealth
+      - add-query: query-skill-wisdom-ability
+        query-params:
+          skill: Stealth
   - id: query-skill-stealth
     name: "Stealth"
     tags: [query]
@@ -46,7 +57,7 @@ cards:
       - add-value: Stealth
         best-of: [competence, insight, skill-focus, trait, blinded]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-dexterity-modifier
+      - add-query: query-skill-stealth-ability
       - add-query: query-skill-stealth-class-bonus
       - add-query: query-skill-stealth-size
       - add-query: query-skill-armor-check-penalty
@@ -61,7 +72,7 @@ cards:
       - add-value: [Stealth, Stealth to move silently]
         best-of: [competence, insight, skill-focus, trait, blinded]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-dexterity-modifier
+      - add-query: query-skill-stealth-ability
       - add-query: query-skill-stealth-class-bonus
       - add-query: query-skill-stealth-size
       - add-query: query-skill-armor-check-penalty

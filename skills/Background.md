@@ -23,6 +23,11 @@ cards:
         query-params:
           skill: $skill
       - multiply: 3
+  - id: query-skill-background-ability
+    name: "Background Ability Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-intelligence-modifier
   - id: query-skill-background
     name: "Background"
     tags: [query]
@@ -34,7 +39,7 @@ cards:
       - add-value: Background
         best-of: [competence, insight, skill-focus, trait]
         sum-of: [ancestry, circumstance, untyped, penalty]
-      - add-query: query-intelligence-modifier
+      - add-query: query-skill-background-ability
       - add-query: query-skill-background-class-bonus
         query-params:
           skill: $skill

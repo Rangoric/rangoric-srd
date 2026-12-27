@@ -32,6 +32,11 @@ cards:
       - multiply-value: Investigation
         best-of: [class-skill]
       - multiply: 3
+  - id: query-skill-investigation-ability
+    name: "Investigation Ability Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-intelligence-modifier
   - id: query-skill-investigation
     name: "Investigation"
     tags: [query]
@@ -39,7 +44,7 @@ cards:
       - add-value: Investigation
         best-of: [competence, insight, skill-focus, trait, dazzled, blinded]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-intelligence-modifier
+      - add-query: query-skill-investigation-ability
       - add-query: query-skill-investigation-class-bonus
       - add-query: query-negative-level-penalty
       - add-query: query-condition-penalty
@@ -50,7 +55,7 @@ cards:
       - add-value: [Investigation, Investigation to find traps]
         best-of: [competence, insight, skill-focus, trait, trapfinding, dazzled, blinded]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-intelligence-modifier
+      - add-query: query-skill-investigation-ability
       - add-query: query-skill-investigation-class-bonus
       - add-query: query-negative-level-penalty
       - add-query: query-condition-penalty

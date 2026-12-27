@@ -41,6 +41,17 @@ cards:
       - multiply-value: Acrobatics
         best-of: [class-skill]
       - multiply: 3
+  - id: query-skill-acrobatics-ability
+    name: "Acrobatics Ability Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-dexterity-modifier
+      - multiply-query: query-skill-own-ability
+        query-params:
+          skill: Acrobatics
+      - add-query: query-skill-wisdom-ability
+        query-params:
+          skill: Acrobatics
   - id: query-skill-acrobatics
     name: "Acrobatics"
     tags: [query]
@@ -48,7 +59,7 @@ cards:
       - add-value: Acrobatics
         best-of: [competence, insight, skill-focus, trait, blinded]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-dexterity-modifier
+      - add-query: query-skill-acrobatics-ability
       - add-query: query-skill-acrobatics-class-bonus
       - add-query: query-skill-armor-check-penalty
         query-params:
@@ -62,7 +73,7 @@ cards:
       - add-value: [Acrobatics, Acrobatics to balance]
         best-of: [competence, enhancement, insight, skill-focus, trait, blinded]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-dexterity-modifier
+      - add-query: query-skill-acrobatics-ability
       - add-query: query-skill-acrobatics-class-bonus
       - add-query: query-skill-armor-check-penalty
         query-params:
@@ -76,7 +87,7 @@ cards:
       - add-value: [Acrobatics, Acrobatics to tumble]
         best-of: [competence, enhancement, insight, skill-focus, trait, blinded]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-dexterity-modifier
+      - add-query: query-skill-acrobatics-ability
       - add-query: query-skill-acrobatics-class-bonus
       - add-query: query-skill-armor-check-penalty
         query-params:
@@ -156,7 +167,7 @@ cards:
       - add-value: [Acrobatics, Acrobatics to fly]
         best-of: [competence, enhancement, insight, skill-focus, trait, blinded]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-dexterity-modifier
+      - add-query: query-skill-acrobatics-ability
       - add-query: query-skill-acrobatics-class-bonus
       - add-query: query-skill-armor-check-penalty
         query-params:

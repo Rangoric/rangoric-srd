@@ -30,6 +30,11 @@ cards:
     steps:
       - add-query: query-skill-animal-handling-trained
       - multiply: 3
+  - id: query-skill-animal-handling-ability
+    name: "Animal Handling Ability Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-charisma-modifier
   - id: query-skill-animal-handling
     name: "Animal Handling"
     tags: [query]
@@ -37,7 +42,7 @@ cards:
       - add-value: Animal Handling
         best-of: [competence, flavor-class-skill, insight, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-charisma-modifier
+      - add-query: query-skill-animal-handling-ability
       - add-query: query-skill-animal-handling-class-bonus
       - add-query: query-negative-level-penalty
       - add-query: query-condition-penalty
@@ -48,7 +53,7 @@ cards:
       - add-value: [Animal Handling, Animal Handling with an animal companion]
         best-of: [competence, flavor-class-skill, insight, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-charisma-modifier
+      - add-query: query-skill-animal-handling-ability
       - add-query: query-skill-animal-handling-class-bonus
       - add-query: query-animal-companion-link-bonus
       - add-query: query-negative-level-penalty

@@ -13,6 +13,13 @@ cards:
       - id: trait-bruising-intellect-class-skills
         name: "Class Skills"
         cards: [class-skill-intimidation]
+    override: query-skill-intimidation-ability-bruising-intellect
+  - id: query-skill-intimidation-ability-bruising-intellect
+    name: "Intimidation Ability Modifier (Intelligence, Bruising Intellect)"
+    tags: [query]
+    overrides: query-skill-intimidation-ability
+    steps:
+      - add-query: query-intelligence-modifier
 ---
 
 # Bruising Intellect
