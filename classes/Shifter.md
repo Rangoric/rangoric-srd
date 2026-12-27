@@ -42,6 +42,9 @@ cards:
       - id: proficiencies
         name: "Proficiencies"
         cards: [weapon-proficiency-club, weapon-proficiency-dagger, weapon-proficiency-dart, weapon-proficiency-quarterstaff, weapon-proficiency-scimitar, weapon-proficiency-scythe, weapon-proficiency-sickle, weapon-proficiency-shortspear, weapon-proficiency-sling, weapon-proficiency-spear, weapon-proficiency-claw, armor-proficiency-light, armor-proficiency-medium, shield-proficiency]
+      - id: languages
+        name: "Languages"
+        cards: [language-druidic]
       - shifter-aspects
   - id: shifter-level-2
     base: shifter-level-0
@@ -979,7 +982,7 @@ While a shifter uses [[rangoric-srd/classes/Shifter#^shifter-wild-shape|wild sha
 
 **Bonus Languages**: A shifter’s bonus language options include Sylvan, the language of woodland creatures, and Aklo, the tongue spoken by certain sinister fey or otherworldly denizens of reaches of the wild rarely explored by humanity. These choices are in addition to the bonus languages available to the character because of her ancestry. ^shifter-bonus-languages
 
-A shifter speaks Druidic, a secret language known only to druids and shifters, which she learns upon becoming a 1st-level shifter. Druidic is a free language for a shifter; that is, she knows it in addition to her regular allotment of languages, and it doesn’t take up a language slot. Shifters are forbidden to teach this language to non-druids or non-shifters.
+A shifter speaks Druidic, a secret language known only to druids, shifters, and leshys, which she learns upon becoming a 1st-level shifter. Druidic is a free language for a shifter; that is, she knows it in addition to her regular allotment of languages, and it doesn’t take up a language slot. Shifters are forbidden to teach this language to non-druids or non-shifters.
 
 **Defensive Instinct (Ex)**: At 2nd level, when unarmored, not using a shield, unencumbered, and conscious, the shifter adds her Wisdom bonus (if any) to her AC and [[rangoric-srd/combat/Combat Maneuvers#Combat Maneuver Defense|CMD]]. If she is wearing nonmetal armor or using a nonmetal shield, she instead adds half her Wisdom bonus to her AC (minimum 0). In addition, the shifter gains a +1 bonus to her AC and CMD at 4th level. This bonus increases by 1 for every 4 shifter levels thereafter (up to a maximum of +5 at 20th level). ^shifter-defensive-instinct
 

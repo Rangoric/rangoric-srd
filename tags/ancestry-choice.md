@@ -18,6 +18,7 @@ Written `ancestry-choice/<choice>`. The values:
 - `ancestry-choice/feeorin-blade`: the feeorin's longsword or rapier
 - `ancestry-choice/feeorin-bow`: the feeorin's shortbow, longbow, composite shortbow or composite longbow
 - `ancestry-choice/changeling-hag`: the changeling's hag ancestry trait
+- `ancestry-choice/changeling-language`: the changeling's one other language
 - `ancestry-choice/tiefling-language`: the tiefling's Abyssal or Infernal
 - `ancestry-choice/tiefling-maw-or-claw`: the maw or the claws of the tiefling's [[rangoric-srd/ancestries/ancestry-traits/Maw or Claw|Maw or Claw]]
 - `ancestry-choice/human-heart`: the human's "Heart of the ..." ancestry trait, and Mixed Heritage's second one

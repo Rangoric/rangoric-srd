@@ -182,7 +182,7 @@ Languages work as follows.
 | Dover              | [[rangoric-srd/monsters/Dover\|Dover]]                                                                                                         | —             |
 | Draconic           | Kobolds, troglodytes, lizardfolk, dragons                                                                                                      | Draconic      |
 | Drow Sign Language | Drow                                                                                                                                           | None (signed) |
-| Druidic            | Druids (only)                                                                                                                                  | Druidic       |
+| Druidic            | Druids, shifters, [[rangoric-srd/monsters/leshys/Leshy\|leshys]] (only)                                                                        | Druidic       |
 | Dwarven            | Dwarves                                                                                                                                        | Dwarven       |
 | Elven              | Elves                                                                                                                                          | Elven         |
 | Fae                | Fey (their own dialect of Sylvan)                                                                                                              | Elven         |
