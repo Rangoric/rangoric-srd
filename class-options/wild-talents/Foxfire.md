@@ -25,6 +25,7 @@ cards:
           first: wild-talent-fire-blast
           second: wild-talent-positive-blast
         minimum: 1
+        as-of: levels
 ---
 
 # Foxfire

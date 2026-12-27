@@ -24,6 +24,7 @@ cards:
           first: wild-talent-air-cushion
           second: wild-talent-airs-leap
         minimum: 1
+        as-of: levels
 ---
 
 # Wings of Air

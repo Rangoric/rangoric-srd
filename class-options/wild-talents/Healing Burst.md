@@ -27,6 +27,7 @@ cards:
           first: wild-talent-kinetic-healer
           second: wild-talent-void-healer
         minimum: 1
+        as-of: levels
 ---
 
 # Healing Burst
