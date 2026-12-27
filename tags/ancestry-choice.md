@@ -4,7 +4,7 @@ section: "Tags"
 status: draft
 pi-review: 2026-12-13
 used-as: [card tag]
-goes-on: [ancestry choice cards]
+goes-on: [ancestry choice cards, feat cards]
 home: ["[[rangoric-srd/ancestries/PC Ancestries|PC Ancestries]]"]
 ---
 
@@ -23,5 +23,6 @@ Written `ancestry-choice/<choice>`. The values:
 - `ancestry-choice/tiefling-maw-or-claw`: the maw or the claws of the tiefling's [[rangoric-srd/ancestries/ancestry-traits/Maw or Claw|Maw or Claw]]
 - `ancestry-choice/human-heart`: the human's "Heart of the ..." ancestry trait, and Mixed Heritage's second one
 - `ancestry-choice/ancestral-heritage`: the ancestry Ancestral Heritage chooses
+- `ancestry-choice/ancestral-arms`: the feat the half-elf's [[rangoric-srd/ancestries/ancestry-traits/Ancestral Arms|Ancestral Arms]] gives, Exotic Weapon Proficiency (its Firearms card too) or Martial Weapon Proficiency
 - `ancestry-choice/halfling-polyglot-language`: the one other language of the halfling's Polyglot
 - `ancestry-choice/kobold-scale-color`: the kobold's scale color under [[rangoric-srd/ancestries/ancestry-traits/Dragon-Scaled|Dragon-Scaled]], one card for each of black, blue, green, red and white, each with its color's resistance 5
