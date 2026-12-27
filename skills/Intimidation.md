@@ -32,6 +32,11 @@ cards:
       - multiply-value: Intimidation
         best-of: [class-skill]
       - multiply: 3
+  - id: query-skill-intimidation-ability
+    name: "Intimidation Ability Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-charisma-modifier
   - id: query-skill-intimidation
     name: "Intimidation"
     tags: [query]
@@ -39,7 +44,7 @@ cards:
       - add-value: Intimidation
         best-of: [competence, enhancement, insight, morale, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-charisma-modifier
+      - add-query: query-skill-intimidation-ability
       - add-query: query-intimidating-prowess-strength
       - add-query: query-skill-intimidation-class-bonus
       - add-query: query-negative-level-penalty

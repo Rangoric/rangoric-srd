@@ -30,6 +30,11 @@ cards:
     steps:
       - add-query: query-skill-linguistics-trained
       - multiply: 3
+  - id: query-skill-linguistics-ability
+    name: "Linguistics Ability Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-intelligence-modifier
   - id: query-skill-linguistics
     name: "Linguistics"
     tags: [query]
@@ -37,7 +42,7 @@ cards:
       - add-value: Linguistics
         best-of: [competence, flavor-class-skill, insight, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-intelligence-modifier
+      - add-query: query-skill-linguistics-ability
       - add-query: query-skill-linguistics-class-bonus
       - add-query: query-negative-level-penalty
       - add-query: query-condition-penalty

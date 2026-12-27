@@ -148,7 +148,7 @@ cards:
       - add-value: [Investigation, Investigation to notice unusual stonework]
         best-of: [competence, insight, skill-focus, trait, dazzled, blinded]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-intelligence-modifier
+      - add-query: query-skill-investigation-ability
       - add-query: query-skill-investigation-class-bonus
       - add-query: query-negative-level-penalty
       - add-query: query-condition-penalty
@@ -163,7 +163,7 @@ cards:
       - add-value: [Background, Background to make things of stone or metal]
         best-of: [competence, insight, skill-focus, trait]
         sum-of: [ancestry, circumstance, untyped, penalty]
-      - add-query: query-intelligence-modifier
+      - add-query: query-skill-background-ability
       - add-query: query-skill-background-class-bonus
         query-params:
           skill: $skill

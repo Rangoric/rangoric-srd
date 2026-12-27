@@ -32,6 +32,11 @@ cards:
       - multiply-value: Psychic
         best-of: [class-skill]
       - multiply: 3
+  - id: query-skill-psychic-ability
+    name: "Psychic Ability Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-intelligence-modifier
   - id: query-skill-psychic
     name: "Psychic"
     tags: [query]
@@ -39,7 +44,7 @@ cards:
       - add-value: [Psychic, Knowledge]
         best-of: [competence, insight, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-intelligence-modifier
+      - add-query: query-skill-psychic-ability
       - add-query: query-skill-psychic-class-bonus
       - add-query: query-negative-level-penalty
       - add-query: query-condition-penalty
@@ -48,6 +53,13 @@ cards:
     tags: [query]
     steps:
       - add-query: query-skill-psychic-trained
+      - add-value: [Psychic Untrained Use, Knowledge Untrained Use]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-psychic-usable-untrained # 1 when a feature lets the character use it untrained, ranks or not
+    name: "Psychic Usable Untrained"
+    tags: [query]
+    steps:
       - add-value: Psychic Untrained Use
         best-of: [base]
       - at-most: 1

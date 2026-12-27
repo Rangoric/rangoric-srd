@@ -32,6 +32,11 @@ cards:
       - multiply-value: Fieldcraft
         best-of: [class-skill]
       - multiply: 3
+  - id: query-skill-fieldcraft-ability
+    name: "Fieldcraft Ability Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-wisdom-modifier
   - id: query-skill-fieldcraft
     name: "Fieldcraft"
     tags: [query]
@@ -39,7 +44,7 @@ cards:
       - add-value: Fieldcraft
         best-of: [competence, insight, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-wisdom-modifier
+      - add-query: query-skill-fieldcraft-ability
       - add-query: query-skill-fieldcraft-class-bonus
       - add-query: query-negative-level-penalty
       - add-query: query-condition-penalty
@@ -50,7 +55,7 @@ cards:
       - add-value: [Fieldcraft, Fieldcraft to follow tracks]
         best-of: [competence, insight, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-wisdom-modifier
+      - add-query: query-skill-fieldcraft-ability
       - add-query: query-skill-fieldcraft-class-bonus
       - add-query: query-negative-level-penalty
       - add-query: query-condition-penalty

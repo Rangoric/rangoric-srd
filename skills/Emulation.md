@@ -32,6 +32,11 @@ cards:
       - multiply-value: Emulation
         best-of: [class-skill]
       - multiply: 3
+  - id: query-skill-emulation-ability
+    name: "Emulation Ability Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-charisma-modifier
   - id: query-skill-emulation
     name: "Emulation"
     tags: [query]
@@ -39,7 +44,7 @@ cards:
       - add-value: Emulation
         best-of: [competence, insight, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-charisma-modifier
+      - add-query: query-skill-emulation-ability
       - add-query: query-skill-emulation-class-bonus
       - add-query: query-negative-level-penalty
       - add-query: query-condition-penalty

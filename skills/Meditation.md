@@ -32,6 +32,11 @@ cards:
       - multiply-value: Meditation
         best-of: [class-skill]
       - multiply: 3
+  - id: query-skill-meditation-ability
+    name: "Meditation Ability Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-wisdom-modifier
   - id: query-skill-meditation
     name: "Meditation"
     tags: [query]
@@ -39,7 +44,7 @@ cards:
       - add-value: Meditation
         best-of: [competence, insight, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-wisdom-modifier
+      - add-query: query-skill-meditation-ability
       - add-query: query-skill-meditation-class-bonus
       - add-query: query-negative-level-penalty
       - add-query: query-condition-penalty
