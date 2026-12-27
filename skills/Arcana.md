@@ -32,6 +32,11 @@ cards:
       - multiply-value: Arcana
         best-of: [class-skill]
       - multiply: 3
+  - id: query-skill-arcana-ability
+    name: "Arcana Ability Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-intelligence-modifier
   - id: query-skill-arcana
     name: "Arcana"
     tags: [query]
@@ -39,7 +44,7 @@ cards:
       - add-value: [Arcana, Knowledge]
         best-of: [competence, insight, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-intelligence-modifier
+      - add-query: query-skill-arcana-ability
       - add-query: query-skill-arcana-class-bonus
       - add-query: query-negative-level-penalty
       - add-query: query-condition-penalty
@@ -48,6 +53,13 @@ cards:
     tags: [query]
     steps:
       - add-query: query-skill-arcana-trained
+      - add-value: [Arcana Untrained Use, Knowledge Untrained Use]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-arcana-usable-untrained # 1 when a feature lets the character use it untrained, ranks or not
+    name: "Arcana Usable Untrained"
+    tags: [query]
+    steps:
       - add-value: Arcana Untrained Use
         best-of: [base]
       - at-most: 1

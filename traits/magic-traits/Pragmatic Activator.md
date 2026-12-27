@@ -9,6 +9,13 @@ cards:
   - id: trait-pragmatic-activator
     name: "Pragmatic Activator"
     tags: [trait, trait-type/magic]
+    override: query-skill-emulation-ability-pragmatic-activator
+  - id: query-skill-emulation-ability-pragmatic-activator
+    name: "Emulation Ability Modifier (Intelligence, Pragmatic Activator)"
+    tags: [query]
+    overrides: query-skill-emulation-ability
+    steps:
+      - add-query: query-intelligence-modifier
 ---
 
 # Pragmatic Activator

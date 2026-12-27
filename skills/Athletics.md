@@ -33,6 +33,17 @@ cards:
       - multiply-value: Athletics
         best-of: [class-skill]
       - multiply: 3
+  - id: query-skill-athletics-ability
+    name: "Athletics Ability Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-strength-modifier
+      - multiply-query: query-skill-own-ability
+        query-params:
+          skill: Athletics
+      - add-query: query-skill-wisdom-ability
+        query-params:
+          skill: Athletics
   - id: query-skill-athletics
     name: "Athletics"
     tags: [query]
@@ -40,7 +51,7 @@ cards:
       - add-value: Athletics
         best-of: [competence, insight, skill-focus, trait, blinded]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-strength-modifier
+      - add-query: query-skill-athletics-ability
       - add-query: query-skill-athletics-class-bonus
       - add-query: query-armor-check-penalty
       - add-query: query-armor-check-penalty
@@ -53,7 +64,7 @@ cards:
       - add-value: [Athletics, Athletics to climb]
         best-of: [competence, enhancement, insight, skill-focus, trait, blinded]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-strength-modifier
+      - add-query: query-skill-athletics-ability
       - add-query: query-skill-athletics-class-bonus
       - add-query: query-athletics-climb-jump-armor-check-penalty
       - add-query: query-negative-level-penalty
@@ -65,7 +76,7 @@ cards:
       - add-value: [Athletics, Athletics to jump]
         best-of: [competence, enhancement, insight, skill-focus, trait, blinded]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-strength-modifier
+      - add-query: query-skill-athletics-ability
       - add-query: query-skill-athletics-class-bonus
       - add-query: query-athletics-climb-jump-armor-check-penalty
       - add-query: query-athletics-jump-speed-modifier
@@ -78,7 +89,7 @@ cards:
       - add-value: [Athletics, Athletics to jump, Athletics to jump after a running start]
         best-of: [competence, enhancement, insight, skill-focus, trait, blinded]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-strength-modifier
+      - add-query: query-skill-athletics-ability
       - add-query: query-skill-athletics-class-bonus
       - add-query: query-athletics-climb-jump-armor-check-penalty
       - add-query: query-athletics-jump-speed-modifier
@@ -91,7 +102,7 @@ cards:
       - add-value: [Athletics, Athletics to swim]
         best-of: [competence, enhancement, insight, skill-focus, trait, blinded]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-strength-modifier
+      - add-query: query-skill-athletics-ability
       - add-query: query-skill-athletics-class-bonus
       - add-query: query-athletics-swim-armor-check-penalty
       - add-query: query-negative-level-penalty

@@ -32,6 +32,11 @@ cards:
       - multiply-value: Engineering
         best-of: [class-skill]
       - multiply: 3
+  - id: query-skill-engineering-ability
+    name: "Engineering Ability Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-intelligence-modifier
   - id: query-skill-engineering
     name: "Engineering"
     tags: [query]
@@ -39,7 +44,7 @@ cards:
       - add-value: Engineering
         best-of: [competence, insight, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-intelligence-modifier
+      - add-query: query-skill-engineering-ability
       - add-query: query-skill-engineering-class-bonus
       - add-query: query-negative-level-penalty
       - add-query: query-condition-penalty
@@ -50,7 +55,7 @@ cards:
       - add-value: [Engineering, Engineering to disarm traps]
         best-of: [competence, insight, skill-focus, trait, trapfinding]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-intelligence-modifier
+      - add-query: query-skill-engineering-ability
       - add-query: query-skill-engineering-class-bonus
       - add-query: query-negative-level-penalty
       - add-query: query-condition-penalty

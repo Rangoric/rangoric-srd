@@ -32,6 +32,11 @@ cards:
       - multiply-value: Mysticism
         best-of: [class-skill]
       - multiply: 3
+  - id: query-skill-mysticism-ability
+    name: "Mysticism Ability Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-intelligence-modifier
   - id: query-skill-mysticism
     name: "Mysticism"
     tags: [query]
@@ -39,7 +44,7 @@ cards:
       - add-value: Mysticism
         best-of: [competence, insight, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-intelligence-modifier
+      - add-query: query-skill-mysticism-ability
       - add-query: query-skill-mysticism-class-bonus
       - add-query: query-negative-level-penalty
       - add-query: query-condition-penalty

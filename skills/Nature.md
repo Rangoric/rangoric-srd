@@ -32,6 +32,11 @@ cards:
       - multiply-value: Nature
         best-of: [class-skill]
       - multiply: 3
+  - id: query-skill-nature-ability
+    name: "Nature Ability Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-intelligence-modifier
   - id: query-skill-nature
     name: "Nature"
     tags: [query]
@@ -39,7 +44,7 @@ cards:
       - add-value: [Nature, Knowledge]
         best-of: [competence, insight, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-intelligence-modifier
+      - add-query: query-skill-nature-ability
       - add-query: query-skill-nature-class-bonus
       - add-query: query-negative-level-penalty
       - add-query: query-condition-penalty
@@ -48,6 +53,13 @@ cards:
     tags: [query]
     steps:
       - add-query: query-skill-nature-trained
+      - add-value: [Nature Untrained Use, Knowledge Untrained Use]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-nature-usable-untrained # 1 when a feature lets the character use it untrained, ranks or not
+    name: "Nature Usable Untrained"
+    tags: [query]
+    steps:
       - add-value: Nature Untrained Use
         best-of: [base]
       - at-most: 1

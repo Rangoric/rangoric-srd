@@ -32,6 +32,11 @@ cards:
       - multiply-value: Sense Motive
         best-of: [class-skill]
       - multiply: 3
+  - id: query-skill-sense-motive-ability
+    name: "Sense Motive Ability Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-wisdom-modifier
   - id: query-skill-sense-motive
     name: "Sense Motive"
     tags: [query]
@@ -39,7 +44,7 @@ cards:
       - add-value: Sense Motive
         best-of: [competence, insight, morale, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-wisdom-modifier
+      - add-query: query-skill-sense-motive-ability
       - add-query: query-skill-sense-motive-class-bonus
       - add-query: query-negative-level-penalty
       - add-query: query-condition-penalty

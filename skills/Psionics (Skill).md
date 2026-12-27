@@ -32,6 +32,11 @@ cards:
       - multiply-value: Psionics
         best-of: [class-skill]
       - multiply: 3
+  - id: query-skill-psionics-ability
+    name: "Psionics Ability Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-intelligence-modifier
   - id: query-skill-psionics
     name: "Psionics"
     tags: [query]
@@ -39,7 +44,7 @@ cards:
       - add-value: [Psionics, Knowledge]
         best-of: [competence, insight, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-intelligence-modifier
+      - add-query: query-skill-psionics-ability
       - add-query: query-skill-psionics-class-bonus
       - add-query: query-negative-level-penalty
       - add-query: query-condition-penalty
@@ -48,6 +53,13 @@ cards:
     tags: [query]
     steps:
       - add-query: query-skill-psionics-trained
+      - add-value: [Psionics Untrained Use, Knowledge Untrained Use]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-psionics-usable-untrained # 1 when a feature lets the character use it untrained, ranks or not
+    name: "Psionics Usable Untrained"
+    tags: [query]
+    steps:
       - add-value: Psionics Untrained Use
         best-of: [base]
       - at-most: 1

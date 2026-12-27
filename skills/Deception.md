@@ -32,6 +32,11 @@ cards:
       - multiply-value: Deception
         best-of: [class-skill]
       - multiply: 3
+  - id: query-skill-deception-ability
+    name: "Deception Ability Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-charisma-modifier
   - id: query-skill-deception
     name: "Deception"
     tags: [query]
@@ -39,7 +44,7 @@ cards:
       - add-value: Deception
         best-of: [competence, enhancement, insight, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-charisma-modifier
+      - add-query: query-skill-deception-ability
       - add-query: query-skill-deception-class-bonus
       - add-query: query-negative-level-penalty
       - add-query: query-condition-penalty

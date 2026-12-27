@@ -32,6 +32,11 @@ cards:
       - multiply-value: Medicine
         best-of: [class-skill]
       - multiply: 3
+  - id: query-skill-medicine-ability
+    name: "Medicine Ability Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-intelligence-modifier
   - id: query-skill-medicine
     name: "Medicine"
     tags: [query]
@@ -39,7 +44,7 @@ cards:
       - add-value: Medicine
         best-of: [competence, insight, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-intelligence-modifier
+      - add-query: query-skill-medicine-ability
       - add-query: query-skill-medicine-class-bonus
       - add-query: query-negative-level-penalty
       - add-query: query-condition-penalty

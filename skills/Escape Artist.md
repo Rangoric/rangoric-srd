@@ -33,6 +33,17 @@ cards:
       - multiply-value: Escape Artist
         best-of: [class-skill]
       - multiply: 3
+  - id: query-skill-escape-artist-ability
+    name: "Escape Artist Ability Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-dexterity-modifier
+      - multiply-query: query-skill-own-ability
+        query-params:
+          skill: Escape Artist
+      - add-query: query-skill-wisdom-ability
+        query-params:
+          skill: Escape Artist
   - id: query-skill-escape-artist
     name: "Escape Artist"
     tags: [query]
@@ -40,7 +51,7 @@ cards:
       - add-value: Escape Artist
         best-of: [competence, insight, skill-focus, trait, blinded]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-dexterity-modifier
+      - add-query: query-skill-escape-artist-ability
       - add-query: query-skill-escape-artist-class-bonus
       - add-query: query-skill-armor-check-penalty
         query-params:

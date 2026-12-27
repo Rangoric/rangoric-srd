@@ -32,6 +32,17 @@ cards:
       - multiply-value: Piloting
         best-of: [class-skill]
       - multiply: 3
+  - id: query-skill-piloting-ability
+    name: "Piloting Ability Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-dexterity-modifier
+      - multiply-query: query-skill-own-ability
+        query-params:
+          skill: Piloting
+      - add-query: query-skill-wisdom-ability
+        query-params:
+          skill: Piloting
   - id: query-skill-piloting
     name: "Piloting"
     tags: [query]
@@ -39,7 +50,7 @@ cards:
       - add-value: Piloting
         best-of: [competence, insight, skill-focus, trait, blinded]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-dexterity-modifier
+      - add-query: query-skill-piloting-ability
       - add-query: query-skill-piloting-class-bonus
       - add-query: query-nonproficiency-penalty
       - add-query: query-negative-level-penalty

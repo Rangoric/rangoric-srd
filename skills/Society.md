@@ -32,6 +32,11 @@ cards:
       - multiply-value: Society
         best-of: [class-skill]
       - multiply: 3
+  - id: query-skill-society-ability
+    name: "Society Ability Modifier"
+    tags: [query]
+    steps:
+      - add-query: query-intelligence-modifier
   - id: query-skill-society
     name: "Society"
     tags: [query]
@@ -39,7 +44,7 @@ cards:
       - add-value: [Society, Knowledge]
         best-of: [competence, insight, skill-focus, trait]
         sum-of: [ranks, ancestry, circumstance, untyped, penalty]
-      - add-query: query-intelligence-modifier
+      - add-query: query-skill-society-ability
       - add-query: query-skill-society-class-bonus
       - add-query: query-negative-level-penalty
       - add-query: query-condition-penalty
@@ -48,6 +53,13 @@ cards:
     tags: [query]
     steps:
       - add-query: query-skill-society-trained
+      - add-value: [Society Untrained Use, Knowledge Untrained Use]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-society-usable-untrained # 1 when a feature lets the character use it untrained, ranks or not
+    name: "Society Usable Untrained"
+    tags: [query]
+    steps:
       - add-value: Society Untrained Use
         best-of: [base]
       - at-most: 1
