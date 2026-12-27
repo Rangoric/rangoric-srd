@@ -14,7 +14,7 @@ cards:
     for-tags: [martial]
   - id: martial-weapon-proficiency-feat
     name: "Martial Weapon Proficiency"
-    tags: [feat, fighter-bonus, magus-bonus, sorcerer-bonus/rakshasa, unique]
+    tags: [feat, fighter-bonus, magus-bonus, sorcerer-bonus/rakshasa, ancestry-choice/ancestral-arms, unique]
     pick-tags: [weapon, martial]
     prerequisites:
       - query: query-card-for-good-by-id

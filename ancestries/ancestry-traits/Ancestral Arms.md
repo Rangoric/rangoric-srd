@@ -9,6 +9,14 @@ cards:
   - id: half-elf-ancestral-arms
     name: "Ancestral Arms"
     tags: [ancestry-slot/half-elf-adaptability]
+    as-of-first: levels
+    decks:
+      - id: half-elf-ancestral-arms-feat
+        name: "Bonus Feat"
+        granted: true # its prerequisites aren't asked; that it gives something still is
+        capacity:
+          - tag: ancestry-choice/ancestral-arms
+            value: 1
 ---
 
 # Ancestral Arms
