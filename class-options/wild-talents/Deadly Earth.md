@@ -20,6 +20,7 @@ cards:
           first: kinetic-element/earth
           second: kinetic-element/wood
         minimum: 1
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: wild-talent-extended-range

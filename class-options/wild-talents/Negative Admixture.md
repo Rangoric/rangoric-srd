@@ -22,6 +22,7 @@ cards:
         as-of: levels
       - query: query-energy-simple-blasts
         minimum: 2
+        as-of: levels
 ---
 
 # Negative Admixture

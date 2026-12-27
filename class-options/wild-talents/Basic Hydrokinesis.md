@@ -19,6 +19,7 @@ cards:
         query-params:
           first: kinetic-element/water
         minimum: 1
+        as-of: levels
 ---
 
 # Basic Hydrokinesis

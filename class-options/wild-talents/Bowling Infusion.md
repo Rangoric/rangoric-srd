@@ -20,6 +20,7 @@ cards:
           first: kinetic-element/aether
           second: kinetic-element/earth
         minimum: 1
+        as-of: levels
 ---
 
 # Bowling Infusion

@@ -19,6 +19,7 @@ cards:
         query-params:
           first: kinetic-element/aether
         minimum: 1
+        as-of: levels
 ---
 
 # Self Telekinesis

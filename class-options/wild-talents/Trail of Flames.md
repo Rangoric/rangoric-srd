@@ -19,6 +19,7 @@ cards:
         query-params:
           first: kinetic-element/fire
         minimum: 1
+        as-of: levels
 ---
 
 # Trail of Flames

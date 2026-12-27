@@ -20,6 +20,7 @@ cards:
           first: kinetic-element/air
           second: kinetic-element/earth
         minimum: 1
+        as-of: levels
 ---
 
 # Magnetic Infusion

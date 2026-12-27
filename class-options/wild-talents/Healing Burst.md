@@ -22,6 +22,7 @@ cards:
           third: kinetic-element/water
           fourth: kinetic-element/wood
         minimum: 1
+        as-of: levels
       - query: query-either-card-by-id
         query-params:
           first: wild-talent-kinetic-healer
