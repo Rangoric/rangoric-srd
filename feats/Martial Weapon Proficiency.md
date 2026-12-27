@@ -3,6 +3,7 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+tags: [fighter-bonus]
 cards:
   - id: martial-weapon-proficiency
     name: "All Martial Weapons"
@@ -13,7 +14,7 @@ cards:
     for-tags: [martial]
   - id: martial-weapon-proficiency-feat
     name: "Martial Weapon Proficiency"
-    tags: [feat, sorcerer-bonus/rakshasa, unique]
+    tags: [feat, fighter-bonus, magus-bonus, sorcerer-bonus/rakshasa, unique]
     pick-tags: [weapon, martial]
     prerequisites:
       - query: query-card-for-good-by-id
@@ -49,7 +50,7 @@ Choose a type of martial weapon. You understand how to use that type of martial 
 
 **Normal**: When using a weapon with which you are not proficient, you take a –4 penalty on attack rolls.
 
-**Special**: Barbarians, fighters, paladins, and rangers are proficient with all martial weapons. They need not select this feat.
+**Special**: Characters of some classes are automatically proficient with all martial weapons, so they need not select this feat; each class says which weapons it is proficient with.
 
 You can gain Martial Weapon Proficiency multiple times. Each time you take the feat, it applies to a new type of weapon.
 

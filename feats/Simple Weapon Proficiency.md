@@ -3,6 +3,7 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+tags: [fighter-bonus]
 cards:
   - id: simple-weapon-proficiency
     name: "All Simple Weapons"
@@ -13,7 +14,7 @@ cards:
     for-tags: [simple]
   - id: simple-weapon-proficiency-feat
     name: "Simple Weapon Proficiency"
-    tags: [feat, unique]
+    tags: [feat, fighter-bonus, magus-bonus, unique]
     prerequisites:
       - query: query-card-for-good-by-id
         query-params:

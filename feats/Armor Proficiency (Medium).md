@@ -38,6 +38,6 @@ cards:
 
 **Benefit**: See [[rangoric-srd/feats/Armor Proficiency (Light)|Armor Proficiency (light)]].
 
-**Normal**: See [[rangoric-srd/feats/Armor Proficiency (Light)|Armor Proficiency (light)]].
+**Normal**: See _Nonproficient with Armor Worn_ in [[rangoric-srd/equipment/Equipment Armor#Armor Qualities|Equipment Armor]] for wearing armor with which you are not proficient.
 
 **Special**: A class whose armor proficiencies include medium armor gives this feat as a bonus feat, so its characters need not select it; each class says which armor it is proficient with.
