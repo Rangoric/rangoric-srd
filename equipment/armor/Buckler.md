@@ -79,20 +79,28 @@ cards:
       - multiply-query: query-weapon-shield-hand-wields
       - add-query: query-weapon-shield-bash-loses-ac # Improved Shield Bash keeps it
       - at-most: 1
-  - id: query-weapon-shield-hand-wields # 1 while the shield's hand wields the attack's weapon: holding it in the off hand, helping hold it in two hands, or attacking with a weapon fitted to a buckler
+  - id: query-weapon-shield-hand-wields # 1 while the shield's hand wields the attack's weapon: holding it, helping hold it in two hands, or attacking with a weapon fitted to a buckler
     name: "Shield Hand Wields"
     tags: [query]
     steps:
       - add-query: query-weapon-uses-off-hand
       - add-query: query-weapon-shield-hand-weapon
       - at-most: 1
-  - id: query-weapon-uses-off-hand # 1 for an off-hand attack with a held weapon, or any attack with one held in two hands; an unarmed strike, armor spikes or a shield's own weapon is held in no hand
+  - id: query-weapon-uses-off-hand # 1 for any attack with a held weapon that is in the shield's hand or held in two hands; an unarmed strike, armor spikes or a shield's own weapon is held in no hand
     name: "Uses the Off Hand"
     tags: [query]
     steps:
       - count-subject-tags: held
-      - multiply-query: query-weapon-off-hand
+      - multiply-query: query-weapon-in-shield-hand
       - add-query: query-weapon-held-two-handed
+      - at-most: 1
+  - id: query-weapon-in-shield-hand # 1 for an attack with a weapon that says it is in the shield's hand (in-shield-hand: 1), and for every off-hand attack
+    name: "In the Shield's Hand"
+    tags: [query]
+    steps:
+      - add-subject: in-shield-hand
+      - at-least: 0
+      - add-query: query-weapon-off-hand
       - at-most: 1
   - id: query-weapon-shield-hand-weapon # 1 for an attack the buckler's hand makes with a weapon (Buckler-Blade, Buckler Gun, Battle Gauntlet, Tekko-Kagi): its hand wields it, it is no bash
     name: "Shield Hand Weapon"
