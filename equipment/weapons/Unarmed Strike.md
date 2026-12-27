@@ -22,6 +22,11 @@ cards:
     damage-types: [bludgeoning]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+    effects:
+      - on: Proficient # everyone, whatever their class; not `for: self`: a feat's pick (Weapon Focus) must be proficient too
+        type: base
+        magnitude: 1
+        for: unarmed-strike
 ---
 
 # Unarmed Strike
