@@ -1249,6 +1249,9 @@ cards:
       - on: Theology Untrained Use
         type: base
         magnitude: 1
+      - on: Background Lore Untrained Use
+        type: base
+        magnitude: 1
   - id: query-bardic-knowledge-check
     name: "Bardic Knowledge Check"
     tags: [query]
@@ -1409,6 +1412,9 @@ cards:
         type: base
         magnitude: 1
       - on: Theology Untrained Use
+        type: base
+        magnitude: 1
+      - on: Background Lore Untrained Use
         type: base
         magnitude: 1
   - id: bard-jack-of-all-trades-class-skills

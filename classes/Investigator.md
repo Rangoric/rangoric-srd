@@ -1156,6 +1156,9 @@ cards:
       - on: Theology Untrained Use
         type: base
         magnitude: 1
+      - on: Background Lore Untrained Use
+        type: base
+        magnitude: 1
   - id: investigator-trap-sense-point
     name: "Trap Sense +1"
     on: Trap Sense
