@@ -14,6 +14,24 @@ cards:
       - add-value: $skill
         sum-of: [ranks]
       - at-most: 1
+  - id: query-skill-background-lore-untrained-use # asked with a lore subject only (its rank card is tagged knowledge): 0 holds the check to common knowledge
+    name: "Background Lore Untrained Use"
+    tags: [query]
+    params: [skill]
+    steps:
+      - add-query: query-skill-background-trained
+        query-params:
+          skill: $skill
+      - add-value: [Background Lore Untrained Use, Knowledge Untrained Use]
+        best-of: [base]
+      - at-most: 1
+  - id: query-skill-background-lore-usable-untrained # 1 when a feature lets the character use lore subjects untrained, ranks or not
+    name: "Background Lore Usable Untrained"
+    tags: [query]
+    steps:
+      - add-value: Background Lore Untrained Use
+        best-of: [base]
+      - at-most: 1
   - id: query-skill-background-class-bonus
     name: "Background Class Skill Bonus"
     tags: [query]

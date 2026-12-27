@@ -13,6 +13,34 @@ cards:
   - id: rogue-talent-esoteric-scholar
     name: "Esoteric Scholar"
     tags: [option-type/rogue-talent, unique]
+    effects:
+      - on: Arcana Untrained Use
+        type: base
+        magnitude: 1
+      - on: Dungeoneering Untrained Use
+        type: base
+        magnitude: 1
+      - on: Nature Untrained Use
+        type: base
+        magnitude: 1
+      - on: Psionics Untrained Use
+        type: base
+        magnitude: 1
+      - on: Psychic Untrained Use
+        type: base
+        magnitude: 1
+      - on: Society Untrained Use
+        type: base
+        magnitude: 1
+      - on: Tactics Untrained Use
+        type: base
+        magnitude: 1
+      - on: Theology Untrained Use
+        type: base
+        magnitude: 1
+      - on: Background Lore Untrained Use
+        type: base
+        magnitude: 1
 ---
 
 # Esoteric Scholar

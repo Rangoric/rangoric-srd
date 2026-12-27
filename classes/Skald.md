@@ -1331,6 +1331,9 @@ cards:
       - on: Theology Untrained Use
         type: base
         magnitude: 1
+      - on: Background Lore Untrained Use
+        type: base
+        magnitude: 1
   - id: skald-raging-song
     name: "Raging Song"
     tags: [bardic-performance]
