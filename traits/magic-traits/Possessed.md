@@ -86,6 +86,34 @@ cards:
         type: trait
         magnitude: 2
         conditional-when-query: query-skill-theology-usable-untrained
+      - on: Background (astrology)
+        type: trait
+        magnitude: 2
+        conditional-when-query: query-skill-background-lore-usable-untrained
+      - on: Background (dragons)
+        type: trait
+        magnitude: 2
+        conditional-when-query: query-skill-background-lore-usable-untrained
+      - on: Background (fey)
+        type: trait
+        magnitude: 2
+        conditional-when-query: query-skill-background-lore-usable-untrained
+      - on: Background (folk tales)
+        type: trait
+        magnitude: 2
+        conditional-when-query: query-skill-background-lore-usable-untrained
+      - on: Background (heraldry)
+        type: trait
+        magnitude: 2
+        conditional-when-query: query-skill-background-lore-usable-untrained
+      - on: Background (poisons)
+        type: trait
+        magnitude: 2
+        conditional-when-query: query-skill-background-lore-usable-untrained
+      - on: Background (runes)
+        type: trait
+        magnitude: 2
+        conditional-when-query: query-skill-background-lore-usable-untrained
   - id: possessed-knowledge-done # taken as soon as the check is made
     name: "Possessed: Check Made"
     tags: [action, purely-mental]
