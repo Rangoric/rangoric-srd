@@ -11,6 +11,20 @@ cards:
   - id: human-focused-study
     name: "Focused Study"
     tags: [ancestry-slot/human-bonus-feat]
+    decks:
+      - id: human-focused-study-skill-focus
+        name: "Skill Focus"
+        capacity:
+          - tag: skill-focus
+            value: query-focused-study-feats
+  - id: query-focused-study-feats # 1, then 2 at 8th character level and 3 at 16th
+    name: "Focused Study Feats"
+    tags: [query]
+    steps:
+      - add-query: query-character-level
+      - divide: 8
+      - at-most: 2
+      - add: 1
 ---
 
 # Focused Study
