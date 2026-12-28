@@ -17,5 +17,6 @@ Written `weapon-familiarity/<value>`. The values:
 - `weapon-familiarity/dwarven`: dwarves
 - `weapon-familiarity/elven`: elves
 - `weapon-familiarity/gnome`: gnomes and svirfneblin
+- `weapon-familiarity/goblin`: goblins with the alternate trait [[rangoric-srd/ancestries/ancestry-traits/Weapon Familiarity (Goblin Trait)|Weapon Familiarity]] (no weapon has "goblin" in its name yet)
 - `weapon-familiarity/halfling`: halflings (the kestros too, as its note says)
 - `weapon-familiarity/orc`: half-orcs and orcs
