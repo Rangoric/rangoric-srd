@@ -9,7 +9,7 @@ pi-review: 2026-11-24
 cards:
   - id: trait-rapscallion
     name: "Rapscallion"
-    tags: [trait, trait-type/ancestral]
+    tags: [trait, trait-type/ancestral, trait-ancestry/gnome]
     prerequisites:
       - query: query-ancestry-gnome
         count: 1

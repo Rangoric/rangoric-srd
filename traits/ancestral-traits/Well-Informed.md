@@ -9,7 +9,7 @@ pi-review: 2026-11-24
 cards:
   - id: trait-well-informed
     name: "Well-Informed"
-    tags: [trait, trait-type/ancestral]
+    tags: [trait, trait-type/ancestral, trait-ancestry/halfling]
     pick-tags: [trait-skill/well-informed]
     prerequisites:
       - query: query-ancestry-halfling

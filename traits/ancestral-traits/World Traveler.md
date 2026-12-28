@@ -9,7 +9,7 @@ pi-review: 2026-11-24
 cards:
   - id: trait-world-traveler
     name: "World Traveler"
-    tags: [trait, trait-type/ancestral]
+    tags: [trait, trait-type/ancestral, trait-ancestry/human]
     pick-tags: [trait-skill/world-traveler]
     prerequisites:
       - query: query-ancestry-human

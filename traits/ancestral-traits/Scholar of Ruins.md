@@ -9,7 +9,7 @@ pi-review: 2026-11-24
 cards:
   - id: trait-scholar-of-ruins
     name: "Scholar of Ruins"
-    tags: [trait, trait-type/ancestral]
+    tags: [trait, trait-type/ancestral, trait-ancestry/human]
     pick-tags: [trait-skill/scholar-of-ruins]
     prerequisites:
       - query: query-ancestry-human

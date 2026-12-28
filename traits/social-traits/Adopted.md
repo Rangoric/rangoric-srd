@@ -18,6 +18,34 @@ cards:
             value: query-adopted-trait-room
           - tag: trait-type/bloodline # belongs to no ancestry, so not to the parents' either
             value: 0
+          - tag: trait-ancestry/dwarf # none of the ancestry the character is
+            value: query-adopted-ancestry-room
+            query-params:
+              id: dwarf
+          - tag: trait-ancestry/elf
+            value: query-adopted-ancestry-room
+            query-params:
+              id: elf
+          - tag: trait-ancestry/gnome
+            value: query-adopted-ancestry-room
+            query-params:
+              id: gnome
+          - tag: trait-ancestry/half-elf
+            value: query-adopted-ancestry-room
+            query-params:
+              id: half-elf
+          - tag: trait-ancestry/half-orc
+            value: query-adopted-ancestry-room
+            query-params:
+              id: half-orc
+          - tag: trait-ancestry/halfling
+            value: query-adopted-ancestry-room
+            query-params:
+              id: halfling
+          - tag: trait-ancestry/human
+            value: query-adopted-ancestry-room
+            query-params:
+              id: human
   - id: query-adopted-holders
     name: "Adopted"
     tags: [query]
@@ -37,6 +65,15 @@ cards:
       - add-query: query-adopted-ancestral-traits
       - subtract-query: query-ancestral-traits
       - at-least: 0
+  - id: query-adopted-ancestry-room # 0 for the ancestry the character is, 1 for any other, one she only counts as included
+    name: "Adopted's Room for an Ancestry"
+    tags: [query]
+    params: [id]
+    steps:
+      - count-cards-by-template: $id
+      - at-most: 1
+      - multiply: -1
+      - add: 1
 ---
 
 # Adopted

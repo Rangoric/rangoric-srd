@@ -9,7 +9,7 @@ pi-review: 2026-11-24
 cards:
   - id: trait-freedom-fighter
     name: "Freedom Fighter"
-    tags: [trait, trait-type/ancestral]
+    tags: [trait, trait-type/ancestral, trait-ancestry/halfling]
     prerequisites:
       - query: query-ancestry-halfling
         count: 1
