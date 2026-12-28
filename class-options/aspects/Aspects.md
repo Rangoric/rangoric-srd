@@ -129,6 +129,7 @@ cards:
     base: shifter-alternate
     name: "Shifter Tail Slap"
     tags: [natural-weapon/tail-slap]
+    counts-as: tail-slap
     damage-types: [bludgeoning]
     effects:
       - on: Proficient
