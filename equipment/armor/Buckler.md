@@ -118,7 +118,7 @@ cards:
       - add-subject: in-shield-hand
       - at-least: 0
       - at-most: 1
-  - id: query-weapon-beside-off-hand-weapon # 1 for a primary attack on the turn of a two-weapon round while another held weapon is there to be the off-hand one, or was
+  - id: query-weapon-beside-off-hand-weapon # 1 for a primary attack on the turn of a two-weapon round while another held weapon is there to be the off-hand one, or was; 0 when the off-hand attack is one no hand makes (Off-Hand Kick or Armor Spikes, combat/Combat Special Attacks)
     name: "Beside an Off-Hand Weapon"
     tags: [query]
     steps:
@@ -133,8 +133,45 @@ cards:
       - subtract-query: query-weapon-has-tag # an attack of opportunity isn't part of the turn
         query-params:
           tag: attack-of-opportunity
+      - subtract-query: query-weapon-no-hand-round
       - at-least: 0
-  - id: shield-hand-traded # until the fighter's next round: the weapon that says it is in the shield's hand made a primary attack, so the other one is in that hand
+  - id: query-weapon-trades-shield-hand # 1 for an attack that shows the weapon that doesn't say so is in the shield's hand this round: a primary one with the weapon that says it is, beside the off-hand one, or an off-hand one with a held weapon that doesn't
+    name: "Trades the Shield's Hand"
+    tags: [query]
+    steps:
+      - count-subject-tags: held
+      - multiply-query: query-weapon-off-hand
+      - subtract-query: query-weapon-held-two-handed # a double weapon's other end: both hands hold it
+      - subtract-query: query-weapon-says-shield-hand
+      - at-least: 0
+      - add-query: query-weapon-says-beside-off-hand
+      - at-most: 1
+  - id: query-weapon-says-beside-off-hand # 1 for a primary attack beside the off-hand weapon with one that says it is in the shield's hand
+    name: "Says the Shield's Hand Beside an Off-Hand Weapon"
+    tags: [query]
+    steps:
+      - add-query: query-weapon-beside-off-hand-weapon
+      - multiply-query: query-weapon-says-shield-hand
+  - id: query-weapon-in-each-hand-beside-shield # 1 for a character with a weapon in each hand, one of them the hand of a buckler or contoured shield that charges for it; a weapon in two hands beside a glove is not that
+    name: "A Weapon in Each Hand Beside a Shield"
+    tags: [query]
+    steps: # twice the weapons less the hands they take: 2 for one in each hand
+      - count-uses-by-tags: [weapon, held]
+      - multiply: -1
+      - count-cards-by-tags: [weapon, held]
+      - count-cards-by-tags: [weapon, held]
+      - subtract: 1
+      - at-least: 0
+      - at-most: 1
+      - multiply-query: query-shield-hand-charges
+  - id: query-shield-hand-charges # 1 while a contoured shield is on the arm, or a buckler whose hand Unhindering Shield doesn't free
+    name: "Shield Hand Charges"
+    tags: [query]
+    steps:
+      - count-cards-by-template: contoured-shield
+      - add-query: query-buckler-hand-not-free
+      - at-most: 1
+  - id: shield-hand-traded # until the fighter's next round: the weapon that says it is in the shield's hand made a primary attack, or one that doesn't say so the off-hand attack, so the other one is in that hand
     name: "Shield's Hand Traded"
     tags: [buff, unique]
     scalars:

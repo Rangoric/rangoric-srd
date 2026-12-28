@@ -123,6 +123,28 @@ cards:
     recoil:
       - add-card: double-as-one-active
         deck: buffs
+  - id: attack-form-no-hand-off-hand # beside Fight with Two Weapons, with a weapon in each hand and a buckler or contoured shield on: the off-hand attack will be one no hand makes, so the weapon in the shield's hand keeps paying for the shield (equipment/armor/Buckler)
+    name: "Off-Hand Kick or Armor Spikes"
+    tags: [attack-form]
+    action-tags: starts-full-attack
+    effects:
+      - on: No-Hand Off Hand
+        type: base
+        magnitude: 1
+        for: self
+      - on: Attack Barred # alone, it bars every attack: it is an addition to Fight with Two Weapons
+        type: base
+        magnitude: 1
+        for: self
+        for-query: query-weapon-not-two-weapon-round
+      - on: Attack Barred # an off-hand first attack must then be one no hand makes
+        type: base
+        magnitude: 1
+        for: self
+        for-query: query-weapon-off-hand-uses-hand
+    actor-prerequisites:
+      - query: query-weapon-in-each-hand-beside-shield # nobody else has anything to say
+        minimum: 1
   - id: two-weapon-fighting-active # until the fighter's next round: -6 on every attack but the off hand's, which takes -10, 2 less for a light off-hand weapon
     name: "Two-Weapon Fighting (active)"
     tags: [buff, unique]
@@ -169,6 +191,32 @@ cards:
         type: base
         magnitude: 1
         for-query: query-weapon-off-hand-double
+    scalars:
+      - id: duration-remaining
+        start: 1
+    each-round:
+      - count-down: duration-remaining
+  - id: no-hand-off-hand-active # until the fighter's next round: every off-hand attack is one no hand makes; left by the round's first attack (combat/Combat Actions), which named it or was one
+    name: "Off-Hand Kick or Armor Spikes (active)"
+    tags: [buff, unique]
+    effects:
+      - on: Attack Barred
+        type: base
+        magnitude: 1
+        for-query: query-weapon-off-hand-uses-hand
+    scalars:
+      - id: duration-remaining
+        start: 1
+    each-round:
+      - count-down: duration-remaining
+  - id: held-off-hand-active # until the fighter's next round: the off-hand weapon is the other one held, so no kick or armor spikes; left by a first attack that named nothing (combat/Combat Actions)
+    name: "Off-Hand Weapon in Hand (active)"
+    tags: [buff, unique]
+    effects:
+      - on: Attack Barred
+        type: base
+        magnitude: 1
+        for-query: query-weapon-off-hand-no-hand
     scalars:
       - id: duration-remaining
         start: 1
@@ -269,6 +317,52 @@ cards:
     steps:
       - count-subject-tags: double
       - multiply-query: query-weapon-off-hand
+  - id: query-weapon-off-hand-no-hand # 1 for an off-hand attack no hand makes: an unarmed strike or armor spikes, not a held weapon, a shield bash or a weapon fitted to a shield
+    name: "Off-Hand Attack with No Hand"
+    tags: [query]
+    steps:
+      - count-subject-tags: held
+      - count-subject-tags: shield
+      - at-most: 1
+      - multiply: -1
+      - add-query: query-weapon-off-hand
+      - at-least: 0
+  - id: query-weapon-off-hand-uses-hand # 1 for any other off-hand attack
+    name: "Off-Hand Attack with a Hand"
+    tags: [query]
+    steps:
+      - add-query: query-weapon-off-hand
+      - subtract-query: query-weapon-off-hand-no-hand
+  - id: query-weapon-no-hand-round # 1 for an attack made with Off-Hand Kick or Armor Spikes: its own, or while its state is on
+    name: "No-Hand Off Hand"
+    tags: [query]
+    steps:
+      - add-value: No-Hand Off Hand
+        best-of: [base]
+      - add-query: query-card-by-id
+        query-params:
+          id: no-hand-off-hand-active
+      - at-most: 1
+  - id: query-weapon-opens-no-hand-round # 1 for the first attack of a two-weapon round that names Off-Hand Kick or Armor Spikes, or is one
+    name: "Opens a No-Hand Round"
+    tags: [query]
+    steps:
+      - add-value: Fighting With Two Weapons
+        best-of: [base]
+      - multiply-query: query-weapon-off-hand-no-hand
+      - multiply-query: query-weapon-in-each-hand-beside-shield
+      - add-value: No-Hand Off Hand
+        best-of: [base]
+      - at-most: 1
+  - id: query-weapon-opens-held-round # 1 for the first attack of a two-weapon round with a weapon in each hand beside a buckler or contoured shield, when it says nothing of a kick or armor spikes
+    name: "Opens a Round with an Off-Hand Weapon in Hand"
+    tags: [query]
+    steps:
+      - add-value: Fighting With Two Weapons
+        best-of: [base]
+      - multiply-query: query-weapon-in-each-hand-beside-shield
+      - subtract-query: query-weapon-opens-no-hand-round
+      - at-least: 0
   - id: query-weapon-two-weapon-double # 1 for a double weapon in a two-weapon round that isn't one weapon: neither end is wielded two-handed
     name: "Double Weapon as Two"
     tags: [query]
