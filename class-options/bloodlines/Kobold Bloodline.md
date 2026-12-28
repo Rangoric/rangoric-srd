@@ -11,6 +11,10 @@ cards:
   - id: kobold-bloodline
     name: "Kobold Bloodline"
     tags: [option-type/bloodline]
+    prerequisites:
+      - query: query-ancestry-kobold
+        count: 1
+        as-of: levels
     decks:
       - id: kobold-bloodline-class-skills
         name: "Class Skills"

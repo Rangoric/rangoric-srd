@@ -14,7 +14,8 @@ cards:
     tags: [option-type/discovery, unique]
     prerequisites:
       - query: query-ancestry-drow
-        minimum: 1
+        count: 1
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: discovery-void-bomb

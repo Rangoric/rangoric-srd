@@ -14,6 +14,10 @@ cards:
   - id: rogue-talent-disarming-luck
     name: "Disarming Luck"
     tags: [option-type/rogue-talent, unique]
+    prerequisites:
+      - query: query-ancestry-catfolk
+        count: 1
+        as-of: levels
 ---
 
 # Disarming Luck

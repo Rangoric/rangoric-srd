@@ -14,7 +14,8 @@ cards:
     tags: [option-type/discovery, discovery-level/6, unique]
     prerequisites:
       - query: query-ancestry-drow
-        minimum: 1
+        count: 1
+        as-of: levels
 ---
 
 # Void Bomb

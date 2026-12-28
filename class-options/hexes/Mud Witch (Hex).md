@@ -13,6 +13,9 @@ cards:
     name: "Mud Witch (Hex)"
     tags: [option-type/hex, witch-hex, unique]
     prerequisites:
+      - query: query-ancestry-goblin
+        count: 1
+        as-of: levels
       - query: query-card-by-id
         query-params:
           id: swamp-hag-hex

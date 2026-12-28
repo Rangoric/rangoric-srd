@@ -11,6 +11,10 @@ cards:
   - id: imperious-bloodline
     name: "Imperious Bloodline"
     tags: [option-type/bloodline]
+    prerequisites:
+      - query: query-ancestry-human
+        count: 1
+        as-of: levels
     decks:
       - id: imperious-bloodline-features
         name: "Bloodline Features"

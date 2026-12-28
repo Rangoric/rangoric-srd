@@ -14,6 +14,15 @@ cards:
   - id: rogue-talent-vicious-claws
     name: "Vicious Claws"
     tags: [option-type/rogue-talent, unique]
+    prerequisites:
+      - query: query-ancestry-catfolk
+        count: 1
+        as-of: levels
+      - query: query-card-by-id
+        query-params:
+          id: catfolk-cats-claws
+        count: 1
+        as-of: levels
 ---
 
 # Vicious Claws

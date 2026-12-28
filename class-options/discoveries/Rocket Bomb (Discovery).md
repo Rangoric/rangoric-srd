@@ -15,7 +15,8 @@ cards:
     tags: [option-type/discovery, discovery-level/6, unique]
     prerequisites:
       - query: query-ancestry-goblin
-        minimum: 1
+        count: 1
+        as-of: levels
 ---
 
 # Rocket Bomb
