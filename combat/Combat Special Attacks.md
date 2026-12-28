@@ -322,6 +322,7 @@ cards:
     tags: [query]
     steps:
       - count-subject-tags: held
+      - count-subject-tags: worn-on-claws
       - count-subject-tags: shield
       - at-most: 1
       - multiply: -1

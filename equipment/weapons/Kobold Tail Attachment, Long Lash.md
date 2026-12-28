@@ -18,20 +18,27 @@ cards:
   - id: kobold-tail-attachment-long-lash
     base: breaks-as-rope-weapon
     name: "Kobold Tail Attachment, Long Lash"
-    tags: [item, weapon, held, exotic, light-weapon, melee, reach, weapon-group/kobold-tail-attachments]
+    tags: [item, weapon, tail, exotic, light-weapon, melee, reach, weapon-group/kobold-tail-attachments]
     prerequisites: # to put on: anyone can carry it
       - query: query-kobold-tail-terror
         minimum: 1
     applies-when-query: query-kobold-tail-terror # worn, it does nothing once she no longer meets them
-    settable-values: [size, uses]
+    settable-values: [size]
     weight: 10
     cost: 1500
-    die-count: 1
-    die-sides: 6
-    reach: 10
-    damage-types: [slashing]
-    attack-query: query-weapon-melee-attack
-    damage-query: query-weapon-strength-damage
+    decks:
+      - id: attacks
+        name: "Attacks"
+        cards:
+          - id: kobold-tail-attachment-long-lash-slap
+            base: attachment-tail-slap # monsters/Monster Types, Sybtypes, and Special Abilities
+            die-count: 1
+            die-sides: 6
+            reach: 10
+            damage-types: [slashing]
+      - id: actions
+        name: "Actions"
+        cards: [action-natural-attack, action-natural-attack-of-opportunity]
   - id: weapon-proficiency-kobold-tail-attachment-long-lash
     name: "Weapon Proficiency (Kobold Tail Attachment, Long Lash)"
     tags: [proficiency, weapon-proficiency/exotic]

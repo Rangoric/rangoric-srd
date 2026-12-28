@@ -24,7 +24,7 @@ cards:
         as-of: levels
     effects:
       - override: query-weapon-shifters-edge-damage
-        for-tags: [shifter-claw]
+        for-query: query-weapon-of-shifter-claws
   - id: query-weapon-shifters-edge-damage # Strength to damage, plus half her shifter level, on an attack Weapon Finesse makes
     name: "Damage (Shifter's Edge)"
     tags: [query]

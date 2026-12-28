@@ -20,19 +20,26 @@ cards:
   - id: kobold-tail-attachment-sweeper
     base: breaks-as-light-metal-hafted
     name: "Kobold Tail Attachment, Sweeper"
-    tags: [item, weapon, held, exotic, light-weapon, melee, trip, weapon-group/kobold-tail-attachments]
+    tags: [item, weapon, tail, exotic, light-weapon, melee, trip, weapon-group/kobold-tail-attachments]
     prerequisites: # to put on: anyone can carry it
       - query: query-kobold-tail-terror
         minimum: 1
     applies-when-query: query-kobold-tail-terror # worn, it does nothing once she no longer meets them
-    settable-values: [size, uses]
+    settable-values: [size]
     weight: 30
     cost: 700
-    die-count: 1
-    die-sides: 6
-    damage-types: [bludgeoning]
-    attack-query: query-weapon-melee-attack
-    damage-query: query-weapon-strength-damage
+    decks:
+      - id: attacks
+        name: "Attacks"
+        cards:
+          - id: kobold-tail-attachment-sweeper-slap
+            base: attachment-tail-slap # monsters/Monster Types, Sybtypes, and Special Abilities
+            die-count: 1
+            die-sides: 6
+            damage-types: [bludgeoning]
+      - id: actions
+        name: "Actions"
+        cards: [action-natural-attack, action-natural-attack-of-opportunity]
   - id: weapon-proficiency-kobold-tail-attachment-sweeper
     name: "Weapon Proficiency (Kobold Tail Attachment, Sweeper)"
     tags: [proficiency, weapon-proficiency/exotic]

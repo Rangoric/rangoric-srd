@@ -473,7 +473,7 @@ cards:
     name: "Hands Full or Pincers"
     tags: [query]
     steps:
-      - add-query: query-hands-full
+      - add-query: query-claw-hands-full
       - count-cards-by-template: shifter-pincers
   - id: query-shifter-alternates
     name: "Alternate Natural Attacks"
@@ -504,9 +504,38 @@ cards:
     name: "Benefits from Shifter Claws"
     tags: [query]
     steps:
-      - count-subject-tags: shifter-claw
+      - add-query: query-weapon-of-shifter-claws
       - subtract-query: query-weapon-beside-shifters-fury
       - at-least: 0
+  - id: query-weapon-of-shifter-claws # 1 for a shifter claw, an alternate natural attack, or the slap of a tail attachment while an aspect's tail slap is out
+    name: "Made with Shifter Claws"
+    tags: [query]
+    steps:
+      - count-subject-tags: shifter-claw
+      - add-query: query-weapon-attachment-turned-slap
+  - id: query-weapon-attachment-turned-slap # 1 for the slap of a tail attachment while an aspect's tail slap is out: the attachment changes that slap, so it works as her claw does
+    name: "Aspect's Tail Slap with an Attachment"
+    tags: [query]
+    steps:
+      - count-subject-tags: [tail, natural-weapon/tail-slap]
+      - multiply-query: query-shifter-tail-slaps
+      - multiply-query: query-no-forbidden-armor
+  - id: query-shifter-tail-slaps # an aspect's tail slap, also while a tail attachment stands in for it
+    name: "Aspect's Tail Slaps"
+    tags: [query]
+    include-carried: true
+    find:
+      - cards-by-template: shifter-tail-slap
+  - id: query-weapon-shifter-claw-gains-x3 # 1 for an attack her claws' x3 critical raises: one already x3 (a spiked tail attachment) stays x3
+    name: "Raised to x3 by Shifter Claws"
+    tags: [query]
+    steps:
+      - add-subject: multiplier
+      - at-least: 2
+      - multiply: -1
+      - add: 3
+      - at-least: 0
+      - multiply-query: query-weapon-shifter-claw
   - id: query-weapon-beside-shifters-fury
     name: "Natural Attack beside Shifter's Fury"
     tags: [query]
@@ -828,7 +857,7 @@ cards:
       - on: Multiplier
         type: untyped
         magnitude: 1
-        for-query: query-weapon-shifter-claw
+        for-query: query-weapon-shifter-claw-gains-x3
   - id: shifter-a-thousand-faces
     name: "A Thousand Faces"
     applies-when-query: query-no-forbidden-armor
