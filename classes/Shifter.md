@@ -519,6 +519,7 @@ cards:
     steps:
       - count-subject-tags: [tail, natural-weapon/tail-slap]
       - multiply-query: query-shifter-tail-slaps
+      - multiply-query: query-no-forbidden-armor
   - id: query-shifter-tail-slaps # an aspect's tail slap, also while a tail attachment stands in for it
     name: "Aspect's Tail Slaps"
     tags: [query]

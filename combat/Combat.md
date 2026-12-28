@@ -345,6 +345,8 @@ cards:
     prerequisites:
       - query: query-items-in-hands
         maximum: 1
+      - query: query-weapon-two-weapon-round
+        maximum: 0
       - query: query-weapon-made-for-wielder
         minimum: 1
     steps:
