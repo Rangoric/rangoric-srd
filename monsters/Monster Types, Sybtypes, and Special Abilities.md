@@ -128,6 +128,18 @@ cards:
         nonlethal-query: query-weapon-nonlethal
     recoil:
       - remove-card: shifter-claws-extending # her first natural attack ends the time to turn a claw
+      - add-card: no-hand-off-hand-active # opening a two-weapon round, it says what the off-hand attack will be, as the Attack's Recoil does (combat/Combat Actions)
+        deck: buffs
+        prerequisites:
+          - query: query-weapon-opens-no-hand-round
+            about: hit
+            minimum: 1
+      - add-card: held-off-hand-active # or, saying nothing, the other weapon held
+        deck: buffs
+        prerequisites:
+          - query: query-weapon-opens-held-round
+            about: hit
+            minimum: 1
       - add-card: natural-attacks-only
         deck: buffs
         prerequisites:
