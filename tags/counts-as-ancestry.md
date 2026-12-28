@@ -12,6 +12,8 @@ home: ["[[rangoric-srd/feats/Ancestral Heritage|Ancestral Heritage]]"]
 
 A card with the tag makes its holder count as that ancestry for any effects related to ancestry. Each `query-ancestry-<ancestry>` finds the ancestry's own card and every card with the tag.
 
+A character who only has an ancestry's subtype doesn't carry the tag: she counts as that ancestry for prerequisites and nothing else ([[rangoric-srd/ancestries/ancestry builder/Ancestry Builder|Ancestry Builder]], Humanoid). The ancestry's query names her card instead: the drow in `query-ancestry-elf`, the duergar in `query-ancestry-dwarf`, the svirfneblin in `query-ancestry-gnome`, the deep one hybrid and the gillman's Throwback in `query-ancestry-human`. So only a prerequisite asks these queries. An effect that is for members of an ancestry finds the ancestry's card and the tag itself.
+
 Written `counts-as-ancestry/<ancestry id>`. Elf Blood, Orc Blood and Scion of Humanity carry it, since a half-elf is considered both an elf and a human, a half-orc both a human and an orc, and an aasimar with Scion of Humanity a human, and each choice of Ancestral Heritage carries the chosen ancestry's. The values:
 
 - `counts-as-ancestry/catfolk`

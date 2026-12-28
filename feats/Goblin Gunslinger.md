@@ -10,9 +10,7 @@ cards:
     name: "Goblin Gunslinger"
     tags: [feat, fighter-bonus, ancestry-feat, magus-bonus, unique]
     prerequisites:
-      - query: query-card-by-id
-        query-params:
-          id: goblin
+      - query: query-ancestry-goblin
         count: 1
         as-of: levels
     on: Inappropriately Sized Weapon
