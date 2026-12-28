@@ -260,6 +260,12 @@ cards:
     overrides: query-size-steps
     steps:
       - add: 0
+  - id: query-ancestry-goblin
+    name: "Goblin Ancestry"
+    tags: [query]
+    find:
+      - cards-by-template: goblin
+      - cards-by-tags: counts-as-ancestry/goblin
 ---
 
 ## Goblins

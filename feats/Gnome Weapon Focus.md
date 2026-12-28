@@ -13,9 +13,7 @@ cards:
       - query: query-base-attack-bonus
         minimum: 1
         as-of: levels
-      - query: query-card-by-id
-        query-params:
-          id: gnome
+      - query: query-ancestry-gnome
         count: 1
         as-of: levels
       - query: query-has-martial-proficiency

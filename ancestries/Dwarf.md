@@ -314,6 +314,7 @@ cards:
     tags: [query]
     find:
       - cards-by-template: dwarf
+      - cards-by-template: duergar # has the dwarf subtype, so meets a dwarf prerequisite
       - cards-by-tags: counts-as-ancestry/dwarf
 ---
 

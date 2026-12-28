@@ -119,6 +119,8 @@ cards:
     tags: [query]
     find:
       - cards-by-template: human
+      - cards-by-template: deep-one-hybrid # has the human subtype, so meets a human prerequisite
+      - cards-by-template: gillman-throwback # has the human subtype, so meets a human prerequisite
       - cards-by-tags: counts-as-ancestry/human
 decks:
   - id: ancestry-ability-choice

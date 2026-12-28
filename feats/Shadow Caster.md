@@ -13,9 +13,7 @@ cards:
       - query: query-caster-level
         minimum: 1
         as-of: levels
-      - query: query-card-by-id
-        query-params:
-          id: drow
+      - query: query-ancestry-drow
         count: 1
         as-of: levels
 ---

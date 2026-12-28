@@ -226,6 +226,7 @@ cards:
     tags: [query]
     find:
       - cards-by-template: gnome
+      - cards-by-template: svirfneblin # has the gnome subtype, so meets a gnome prerequisite
       - cards-by-tags: counts-as-ancestry/gnome
 ---
 
