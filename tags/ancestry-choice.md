@@ -24,5 +24,7 @@ Written `ancestry-choice/<choice>`. The values:
 - `ancestry-choice/human-heart`: the human's "Heart of the ..." ancestry trait, and Mixed Heritage's second one
 - `ancestry-choice/ancestral-heritage`: the ancestry Ancestral Heritage chooses
 - `ancestry-choice/ancestral-arms`: the feat the half-elf's [[rangoric-srd/ancestries/ancestry-traits/Ancestral Arms|Ancestral Arms]] gives, Exotic Weapon Proficiency (its Firearms card too) or Martial Weapon Proficiency
+- `ancestry-choice/adoptive-parentage`: the ancestry that raised a human with [[rangoric-srd/ancestries/ancestry-traits/Adoptive Parentage|Adoptive Parentage]], one card for each humanoid ancestry without the human subtype
+- `ancestry-choice/adoptive-parentage-feat`: the feat [[rangoric-srd/ancestries/ancestry-traits/Adoptive Parentage|Adoptive Parentage]] gives when that ancestry has no weapon familiarity, Skill Focus or Weapon Focus
 - `ancestry-choice/halfling-polyglot-language`: the one other language of the halfling's Polyglot
 - `ancestry-choice/kobold-scale-color`: the kobold's scale color under [[rangoric-srd/ancestries/ancestry-traits/Dragon-Scaled|Dragon-Scaled]], one card for each of black, blue, green, red and white, each with its color's resistance 5
