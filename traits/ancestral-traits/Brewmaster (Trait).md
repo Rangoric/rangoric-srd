@@ -9,7 +9,7 @@ pi-review: 2026-11-24
 cards:
   - id: trait-brewmaster
     name: "Brewmaster"
-    tags: [trait, trait-type/ancestral]
+    tags: [trait, trait-type/ancestral, trait-ancestry/dwarf]
     prerequisites:
       - query: query-ancestry-dwarf
         count: 1

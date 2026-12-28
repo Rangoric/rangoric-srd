@@ -9,7 +9,7 @@ pi-review: 2026-11-24
 cards:
   - id: trait-elven-reflexes
     name: "Elven Reflexes"
-    tags: [trait, trait-type/ancestral]
+    tags: [trait, trait-type/ancestral, trait-ancestry/half-elf]
     prerequisites:
       - query: query-ancestry-half-elf
         count: 1

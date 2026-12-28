@@ -9,7 +9,7 @@ pi-review: 2026-11-24
 cards:
   - id: trait-tunnel-fighter
     name: "Tunnel Fighter"
-    tags: [trait, trait-type/ancestral]
+    tags: [trait, trait-type/ancestral, trait-ancestry/dwarf]
     prerequisites:
       - query: query-ancestry-dwarf
         count: 1

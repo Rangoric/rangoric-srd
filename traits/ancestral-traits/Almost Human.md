@@ -9,7 +9,7 @@ pi-review: 2026-11-24
 cards:
   - id: trait-almost-human
     name: "Almost Human"
-    tags: [trait, trait-type/ancestral]
+    tags: [trait, trait-type/ancestral, trait-ancestry/half-orc]
     prerequisites:
       - query: query-ancestry-half-orc
         count: 1

@@ -9,7 +9,7 @@ pi-review: 2026-11-24
 cards:
   - id: trait-failed-apprentice
     name: "Failed Apprentice"
-    tags: [trait, trait-type/ancestral]
+    tags: [trait, trait-type/ancestral, trait-ancestry/half-elf]
     prerequisites:
       - query: query-ancestry-half-elf
         count: 1

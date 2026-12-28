@@ -9,7 +9,7 @@ pi-review: 2026-11-24
 cards:
   - id: trait-forlorn
     name: "Forlorn"
-    tags: [trait, trait-type/ancestral]
+    tags: [trait, trait-type/ancestral, trait-ancestry/elf]
     prerequisites:
       - query: query-ancestry-elf
         count: 1
