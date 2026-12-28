@@ -18,6 +18,7 @@ cards:
     decks:
       - id: imperious-bloodline-features
         name: "Bloodline Features"
+        granted: true
         cards: [imperious-bloodline-performance-bonus, imperious-bloodline-arcana, imperious-bloodline-student-of-humanity]
       - id: imperious-bloodline-feats
         name: "Bloodline Feats"
@@ -31,6 +32,10 @@ cards:
   - id: imperious-bloodline-student-of-humanity
     name: "Student of Humanity"
     tags: [sorcerer-bloodline-power/1]
+    prerequisites:
+      - query: query-ancestry-human
+        count: 1
+        as-of: levels
   - id: imperious-bloodline-heroic-echo
     name: "Heroic Echo"
     tags: [sorcerer-bloodline-power/3]
