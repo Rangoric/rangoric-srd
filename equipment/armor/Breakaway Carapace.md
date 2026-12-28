@@ -23,4 +23,4 @@ A strange invention of elven snipers, a breakaway carapace consists of thick pla
 
 The carapace’s armor bonus stacks with the bonuses from one suit of armor and one shield. However, it is not truly armor so much as a shelter, meant to be worn only until the fight begins.
 
-All wearers are considered nonproficient with it (incurring a -9 penalty on attack rolls and on all skill checks that involve moving, including [[rangoric-srd/skills/Animal Handling|Animal Handling]] checks to ride). Donning a breakaway carapace takes 2 minutes. Shedding a breakaway carapace is a free action.
+All wearers are considered nonproficient with it; see _Nonproficient with Armor Worn_ in [[rangoric-srd/equipment/Equipment Armor#Armor Qualities|Equipment Armor]]. Donning a breakaway carapace takes 2 minutes. Shedding a breakaway carapace is a free action.
