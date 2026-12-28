@@ -14,6 +14,18 @@ cards:
   - id: rogue-talent-deadly-scratch
     name: "Deadly Scratch"
     tags: [option-type/rogue-talent, unique]
+    prerequisites:
+      - query: query-ancestry-catfolk
+        count: 1
+        as-of: levels
+      - query: query-card-by-id
+        query-params:
+          id: catfolk-cats-claws
+        count: 1
+        as-of: levels
+      - query: query-class-poison-use
+        minimum: 1
+        as-of: levels
 ---
 
 # Deadly Scratch

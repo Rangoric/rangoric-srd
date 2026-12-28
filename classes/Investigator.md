@@ -1127,6 +1127,7 @@ cards:
         conditional-minimum: 20
   - id: investigator-poison-lore
     name: "Poison Lore"
+    tags: [poison-use/class]
   - id: investigator-poison-resistance
     name: "Poison Resistance"
   - id: investigator-keen-recollection

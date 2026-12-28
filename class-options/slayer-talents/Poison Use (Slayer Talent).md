@@ -12,7 +12,7 @@ pi-review: 2026-11-15
 cards:
   - id: slayer-talent-poison-use
     name: "Poison Use"
-    tags: [option-type/slayer-talent, unique]
+    tags: [option-type/slayer-talent, poison-use/class, unique]
 ---
 
 # Poison Use

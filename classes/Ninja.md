@@ -399,6 +399,7 @@ cards:
     magnitude: 1
   - id: ninja-poison-use
     name: "Poison Use"
+    tags: [poison-use/class]
   - id: ninja-ki-pool
     base: ki-pool
     name: "Ki Pool"

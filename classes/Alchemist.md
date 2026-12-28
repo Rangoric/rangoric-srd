@@ -985,6 +985,7 @@ cards:
     name: "Poison Resistance"
   - id: alchemist-poison-use
     name: "Poison Use"
+    tags: [poison-use/class]
   - id: alchemist-swift-alchemy
     name: "Swift Alchemy"
   - id: alchemist-swift-poisoning

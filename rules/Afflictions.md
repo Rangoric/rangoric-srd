@@ -3,6 +3,12 @@ srd-type: "overview"
 section: "Rules"
 status: draft
 pi-review: 2026-11-22
+cards:
+  - id: query-class-poison-use
+    name: "Poison Use Class Feature"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: poison-use/class
 ---
 
 # Afflictions
