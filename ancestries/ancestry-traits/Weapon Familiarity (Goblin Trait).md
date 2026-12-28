@@ -9,6 +9,19 @@ cards:
   - id: goblin-weapon-familiarity
     name: "Weapon Familiarity"
     tags: [ancestry-slot/goblin-skilled]
+    effects:
+      - on: Familiar
+        type: base
+        magnitude: 1
+        for-tags: [weapon-familiarity/goblin]
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: dogslicer
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: horsechopper
 ---
 
 # Weapon Familiarity

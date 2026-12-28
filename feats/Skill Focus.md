@@ -6,7 +6,7 @@ pi-review: scanned 2026-10-15
 cards:
   - id: skill-focus
     name: "Skill Focus"
-    tags: [feat, skill-focus, unique]
+    tags: [ancestry-choice/adoptive-parentage-feat, feat, skill-focus, unique]
     pick-tags: [skill-rank]
     effects:
       - on: pick
