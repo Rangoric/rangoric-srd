@@ -117,21 +117,30 @@ cards:
             query-params:
               id: shield-hand-used
             maximum: 0
-      - add-card: shield-hand-traded # the weapon in a buckler's or contoured shield's hand made a primary attack beside another weapon, so that other one is in the shield's hand this round (equipment/armor/Buckler)
+      - add-card: shield-hand-traded # the weapon that says it is in a buckler's or contoured shield's hand made a primary attack beside the off-hand one, or one that doesn't say so made the off-hand attack: that other one is in the shield's hand this round (equipment/armor/Buckler)
         deck: buffs
         prerequisites:
           - query: query-shield-hand-holds-firearm # a buckler or contoured shield is on the arm
             minimum: 1
-          - query: query-weapon-beside-off-hand-weapon
-            about: hit
-            minimum: 1
-          - query: query-weapon-says-shield-hand
+          - query: query-weapon-trades-shield-hand
             about: hit
             minimum: 1
           - query: query-card-by-id
             query-params:
               id: shield-hand-traded
             maximum: 0
+      - add-card: no-hand-off-hand-active # with a weapon in each hand beside a buckler or contoured shield, a two-weapon round's first attack says what the off-hand attack will be: a kick or armor spikes (combat/Combat Special Attacks)
+        deck: buffs
+        prerequisites:
+          - query: query-weapon-opens-no-hand-round
+            about: hit
+            minimum: 1
+      - add-card: held-off-hand-active # or, saying nothing, the other weapon held
+        deck: buffs
+        prerequisites:
+          - query: query-weapon-opens-held-round
+            about: hit
+            minimum: 1
       - add-card: weapon-attack-made # natural attacks later this turn are secondary
         deck: buffs
         prerequisites:
