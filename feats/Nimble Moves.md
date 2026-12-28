@@ -4,6 +4,14 @@ section: "Feats"
 prerequisites: "Dex 13."
 status: draft
 pi-review: 2026-11-02
+cards:
+  - id: nimble-moves
+    name: "Nimble Moves"
+    tags: [feat, sorcerer-bonus/deep-earth, sorcerer-bonus/verdant, unique]
+    prerequisites:
+      - query: query-dexterity
+        minimum: 13
+        as-of: levels
 ---
 
 # Nimble Moves

@@ -106,6 +106,11 @@ cards:
   - id: dover-two-weapon-fighting
     name: "Two-Weapon Fighting"
     tags: [ancestry-slot/dover-two-weapon-fighting]
+    decks:
+      - id: dover-two-weapon-fighting-feat
+        name: "Bonus Feat"
+        granted: true
+        cards: [two-weapon-fighting]
   - id: dover-sensitive-ears
     name: "Sensitive Ears"
     tags: [ancestry-slot/dover-sensitive-ears]
