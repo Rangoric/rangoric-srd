@@ -117,6 +117,21 @@ cards:
             query-params:
               id: shield-hand-used
             maximum: 0
+      - add-card: shield-hand-traded # the weapon in a buckler's or contoured shield's hand made a primary attack beside another weapon, so that other one is in the shield's hand this round (equipment/armor/Buckler)
+        deck: buffs
+        prerequisites:
+          - query: query-shield-hand-holds-firearm # a buckler or contoured shield is on the arm
+            minimum: 1
+          - query: query-weapon-beside-off-hand-weapon
+            about: hit
+            minimum: 1
+          - query: query-weapon-says-shield-hand
+            about: hit
+            minimum: 1
+          - query: query-card-by-id
+            query-params:
+              id: shield-hand-traded
+            maximum: 0
       - add-card: weapon-attack-made # natural attacks later this turn are secondary
         deck: buffs
         prerequisites:

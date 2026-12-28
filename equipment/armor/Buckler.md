@@ -94,14 +94,54 @@ cards:
       - multiply-query: query-weapon-in-shield-hand
       - add-query: query-weapon-held-two-handed
       - at-most: 1
-  - id: query-weapon-in-shield-hand # 1 for an attack with a weapon that says it is in the shield's hand (in-shield-hand: 1), and for every off-hand attack
+  - id: query-weapon-in-shield-hand # 1 for every off-hand attack, and for an attack with a weapon that says it is in the shield's hand (in-shield-hand: 1); after Shield's Hand Traded, one that doesn't say so. A turn's primary attack beside another held weapon is 0: the off-hand weapon is then the one in that hand
     name: "In the Shield's Hand"
+    tags: [query]
+    steps: # the first five: the weapon says so, or the hand is traded, but not both
+      - add-query: query-card-by-id
+        query-params:
+          id: shield-hand-traded
+      - multiply: -2
+      - multiply-query: query-weapon-says-shield-hand
+      - add-query: query-card-by-id
+        query-params:
+          id: shield-hand-traded
+      - add-query: query-weapon-says-shield-hand
+      - subtract-query: query-weapon-beside-off-hand-weapon
+      - at-least: 0
+      - add-query: query-weapon-off-hand
+      - at-most: 1
+  - id: query-weapon-says-shield-hand # 1 for an attack with a weapon that says it is in the shield's hand
+    name: "Says It Is in the Shield's Hand"
     tags: [query]
     steps:
       - add-subject: in-shield-hand
       - at-least: 0
-      - add-query: query-weapon-off-hand
       - at-most: 1
+  - id: query-weapon-beside-off-hand-weapon # 1 for a primary attack on the turn of a two-weapon round while another held weapon is there to be the off-hand one, or was
+    name: "Beside an Off-Hand Weapon"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: [weapon, held]
+      - subtract: 1 # the attack's own
+      - at-least: 0
+      - add-query: query-card-by-id
+        query-params:
+          id: shield-hand-traded
+      - at-most: 1
+      - multiply-query: query-weapon-two-weapon-primary
+      - subtract-query: query-weapon-has-tag # an attack of opportunity isn't part of the turn
+        query-params:
+          tag: attack-of-opportunity
+      - at-least: 0
+  - id: shield-hand-traded # until the fighter's next round: the weapon that says it is in the shield's hand made a primary attack, so the other one is in that hand
+    name: "Shield's Hand Traded"
+    tags: [buff, unique]
+    scalars:
+      - id: duration-remaining
+        start: 1
+    each-round:
+      - count-down: duration-remaining
   - id: query-weapon-shield-hand-weapon # 1 for an attack the buckler's hand makes with a weapon (Buckler-Blade, Buckler Gun, Battle Gauntlet, Tekko-Kagi): its hand wields it, it is no bash
     name: "Shield Hand Weapon"
     tags: [query]
