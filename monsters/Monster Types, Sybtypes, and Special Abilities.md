@@ -84,7 +84,23 @@ cards:
         type: base
         magnitude: 1
         for-tags: natural-weapon/tail-slap
-    applies-when-query: query-own-tail-slap-kept # off without a card tagged has-tail, so a card that gives this one comes with it; an aspect's tail slap takes its place
+    applies-when-query: query-own-tail-slap-kept # off without a card tagged has-tail, so a card that gives this one comes with it; an aspect's tail slap or a tail attachment's takes its place
+  - id: attachment-tail-slap # the slap of a tail that wears an attachment: an attack card of the attachment, which is the attack's weapon
+    name: "Tail Slap"
+    tags: [abstract, natural-weapon, natural-weapon/tail-slap, secondary-attack, weapon-group/natural]
+    counts-as: tail-slap
+    attack-query: query-weapon-melee-attack
+    damage-query: query-weapon-strength-damage
+    effects:
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for-tags: natural-weapon/tail-slap
+      - on: Attack # a secondary attack
+        type: penalty
+        magnitude: -5
+        for: self
+        for-query: query-weapon-natural-secondary
   - id: claw
     base: natural-weapon
     name: "Claw"
@@ -97,11 +113,11 @@ cards:
         type: base
         magnitude: 1
         for-tags: natural-weapon/claw
-      - on: Attack Barred # both hands are full
+      - on: Attack Barred # both hands are full or wear claw blades (equipment/weapons/Claw Blades)
         type: base
         magnitude: 1
         for: self
-        conditional-when-query: query-hands-full
+        conditional-when-query: query-claw-hands-full
         conditional-minimum: 2
     applies-when-query: query-claws-not-grown # claws a feature grows on the hands take these ones' place
   - id: claw-second
@@ -109,11 +125,11 @@ cards:
     name: "Claw (second)"
     counts-as: claw
     effects:
-      - on: Attack Barred # a hand is full
+      - on: Attack Barred # a hand is full or wears claw blades
         type: base
         magnitude: 1
         for: self
-        conditional-when-query: query-hands-full
+        conditional-when-query: query-claw-hands-full
         conditional-minimum: 1
   - id: weapon-proficiency-claw # for a class whose claws come and go (the shifter's)
     name: "Weapon Proficiency (Claw)"
@@ -306,6 +322,8 @@ cards:
     tags: [query]
     steps:
       - count-subject-tags: secondary-attack
+      - subtract-query: query-weapon-attachment-turned-slap # an aspect's slap is primary, with an attachment on too (classes/Shifter)
+      - at-least: 0
       - multiply-query: query-weapon-natural-other-kinds
   - id: query-weapon-natural-secondary
     name: "Secondary Natural Attack"
@@ -353,6 +371,16 @@ cards:
           id: shifter-tail-slap
       - at-least: 0
       - multiply-query: query-has-tail
+      - multiply-query: query-tail-bare
+  - id: query-tail-bare # 0 while she wears a tail attachment she can use (equipment/weapons)
+    name: "Tail without an Attachment"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: [weapon, tail]
+      - at-most: 1
+      - multiply-query: query-kobold-tail-terror
+      - multiply: -1
+      - add: 1
   - id: query-has-tail # 1 for a character with a tail of her own; counting as an ancestry that has one gives none
     name: "Has a Tail"
     tags: [query]

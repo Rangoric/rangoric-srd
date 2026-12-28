@@ -17,19 +17,26 @@ cards:
   - id: kobold-tail-attachment-pounder
     base: breaks-as-light-metal-hafted
     name: "Kobold Tail Attachment, Pounder"
-    tags: [item, weapon, held, exotic, light-weapon, melee, weapon-group/kobold-tail-attachments]
+    tags: [item, weapon, tail, exotic, light-weapon, melee, weapon-group/kobold-tail-attachments]
     prerequisites: # to put on: anyone can carry it
       - query: query-kobold-tail-terror
         minimum: 1
     applies-when-query: query-kobold-tail-terror # worn, it does nothing once she no longer meets them
-    settable-values: [size, uses]
+    settable-values: [size]
     weight: 40
     cost: 100
-    die-count: 1
-    die-sides: 8
-    damage-types: [bludgeoning]
-    attack-query: query-weapon-melee-attack
-    damage-query: query-weapon-strength-damage
+    decks:
+      - id: attacks
+        name: "Attacks"
+        cards:
+          - id: kobold-tail-attachment-pounder-slap
+            base: attachment-tail-slap # monsters/Monster Types, Sybtypes, and Special Abilities
+            die-count: 1
+            die-sides: 8
+            damage-types: [bludgeoning]
+      - id: actions
+        name: "Actions"
+        cards: [action-natural-attack, action-natural-attack-of-opportunity]
   - id: weapon-proficiency-kobold-tail-attachment-pounder
     name: "Weapon Proficiency (Kobold Tail Attachment, Pounder)"
     tags: [proficiency, weapon-proficiency/exotic]

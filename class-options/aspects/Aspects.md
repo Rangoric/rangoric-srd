@@ -136,6 +136,7 @@ cards:
         type: base
         magnitude: 1
         for-tags: natural-weapon/tail-slap
+    applies-when-query: query-tail-bare # a tail attachment's slap takes this one's place, with everything her claws give it
   - id: shifter-alternate-tail-slap
     base: shifter-alternate-action
     name: "Alternate Natural Attack: Tail Slap"
@@ -223,7 +224,7 @@ cards:
         type: base
         magnitude: 1
         for: self
-        conditional-when-query: query-hands-full
+        conditional-when-query: query-claw-hands-full
         conditional-minimum: 2
     damage-types: [bludgeoning]
   - id: shifter-alternate-pincers

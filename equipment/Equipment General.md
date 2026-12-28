@@ -22,6 +22,8 @@ cards:
             value: 1
           - tag: waist
             value: 1
+          - tag: worn-on-claws # a set of claw blades on each hand; they leave the hand free
+            value: 2
           - tag: hands # one pair of gloves or gauntlets
             value: 1
           - tag: ring
@@ -30,6 +32,11 @@ cards:
             value: unlimited
           - tag: ammunition # arrows and rounds at hand beside the weapon that fires them
             value: unlimited
+      - id: natural-weapons # worn over a natural weapon, whose attack it changes; the Attack action never makes it
+        name: "Worn on Natural Weapons"
+        capacity:
+          - tag: tail
+            value: 1
   - id: inventory
     name: "Inventory"
     tags: [container]

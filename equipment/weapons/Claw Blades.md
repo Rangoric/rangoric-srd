@@ -17,12 +17,12 @@ cards:
   - id: claw-blades
     base: breaks-as-light-blade
     name: "Claw Blades"
-    tags: [item, weapon, held, exotic, light-weapon, melee, weapon-group/light-blades]
+    tags: [item, weapon, worn-on-claws, exotic, light-weapon, melee, weapon-group/light-blades]
     prerequisites: # to put on: anyone can carry it
       - query: query-catfolk-cats-claws
         minimum: 1
     applies-when-query: query-catfolk-cats-claws # worn, it does nothing once she no longer meets them
-    settable-values: [size, uses]
+    settable-values: [size]
     weight: 20
     cost: 500
     fixed-cost: 30000 # masterwork, the same at any size
@@ -31,6 +31,48 @@ cards:
     damage-types: [slashing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+    effects:
+      - on: Attack # the masterwork bonus
+        type: enhancement
+        magnitude: 1
+        for: self
+      - on: Attack Barred # both hands are full
+        type: base
+        magnitude: 1
+        for: self
+        conditional-when-query: query-hands-full
+        conditional-minimum: 2
+    decks:
+      - id: blades-hand
+        name: "Hand"
+        capacity:
+          - tag: hand-full
+            value: 1
+  - id: claw-blades-hand-full # in a worn set's Hand deck while the hand under it is the one that holds something: which hand that is, the wearer says
+    name: "Hand Full"
+    tags: [hand-full]
+    on: Attack Barred
+    type: base
+    magnitude: 1
+    for: self
+    conditional-when-query: query-hands-full
+  - id: query-claw-hands-full # hands with no bare claw to attack with: full ones, and ones that wear claw blades, each hand once
+    name: "Hands without a Bare Claw"
+    tags: [query]
+    steps:
+      - count-cards-by-template: claw-blades-hand-full
+      - multiply: -1
+      - add-query: query-hands-full
+      - at-least: 0
+      - count-cards-by-tags: worn-on-claws
+  - id: query-claw-blades-free # sets of claw blades worn on a hand that holds nothing
+    name: "Claw Blades Free to Attack"
+    tags: [query]
+    steps:
+      - add-query: query-claw-hands-full
+      - at-most: 2
+      - subtract-query: query-hands-full
+      - at-least: 0
   - id: weapon-proficiency-claw-blades
     name: "Weapon Proficiency (Claw Blades)"
     tags: [proficiency, weapon-proficiency/exotic]

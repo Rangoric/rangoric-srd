@@ -112,7 +112,7 @@ cards:
         type: base
         magnitude: 1
         for: self
-        conditional-when-query: query-hands-full
+        conditional-when-query: query-claw-hands-full
         conditional-minimum: 3
   - id: knuk-claw-fourth
     base: natural-weapon
@@ -131,7 +131,7 @@ cards:
         type: base
         magnitude: 1
         for: self
-        conditional-when-query: query-hands-full
+        conditional-when-query: query-claw-hands-full
         conditional-minimum: 4
   - id: knuk-multiweapon-fighting
     name: "Multiweapon Fighting"
