@@ -21,6 +21,7 @@ cards:
         cards: [class-skill-engineering]
       - id: kobold-bloodline-features
         name: "Bloodline Features"
+        granted: true
         cards: [kobold-bloodline-arcana, kobold-bloodline-trap-rune]
       - id: kobold-bloodline-feats
         name: "Bloodline Feats"
@@ -32,6 +33,10 @@ cards:
   - id: kobold-bloodline-trap-rune
     name: "Trap Rune"
     tags: [sorcerer-bloodline-power/1]
+    prerequisites:
+      - query: query-ancestry-kobold
+        count: 1
+        as-of: levels
   - id: kobold-bloodline-trap-sense
     name: "Trap Sense"
     tags: [sorcerer-bloodline-power/3]
