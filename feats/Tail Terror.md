@@ -22,6 +22,11 @@ cards:
         die-sides: 6
         for-tags: [shifter-alternate, natural-weapon/tail-slap]
         conditional-when-query: query-has-tail # monsters/Monster Types, Sybtypes, and Special Abilities
+      - on: Proficient # with the kobold tail attachments (equipment/weapons), for the attack roll too, not only feats
+        type: base
+        magnitude: 1
+        for-tags: weapon-group/kobold-tail-attachments
+        conditional-when-query: query-has-tail
     decks:
       - id: natural-weapons
         name: "Natural Weapons"
@@ -45,4 +50,4 @@ You have strengthened your tail enough to make slap attacks with it.
 
 **Prerequisites**: Base attack bonus +1, [[rangoric-srd/ancestries/Kobold|kobold]].
 
-**Benefit**: You can make a tail slap attack with your tail. This is a secondary [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^natural-weapons|natural attack]] that deals 1d4 points of bludgeoning damage.
+**Benefit**: You can make a tail slap attack with your tail. This is a secondary [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^natural-weapons|natural attack]] that deals 1d4 points of bludgeoning damage. Furthermore, you can augment your tail slap attack with a [[rangoric-srd/equipment/weapons/Kobold Tail Attachment, Sweeper|kobold tail attachment]]. For the purpose of weapon feats, you are considered proficient with all kobold tail attachments.
