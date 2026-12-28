@@ -22,6 +22,10 @@ cards:
         maximum: 0
         as-of: levels
         choosing-only: true
+      - query: query-weapon-is-firearm # firearms are one type, taken with the card below
+        about: pick
+        maximum: 0
+        choosing-only: true
     on: Proficient
     type: base
     magnitude: 1

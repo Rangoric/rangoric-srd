@@ -8,7 +8,7 @@ tags: [fighter-bonus]
 cards:
   - id: improved-overrun
     name: "Improved Overrun"
-    tags: [feat, fighter-bonus, unique]
+    tags: [feat, fighter-bonus, magus-bonus, unique]
     prerequisites:
       - query: query-strength
         minimum: 13

@@ -8,7 +8,7 @@ tags: [fighter-bonus]
 cards:
   - id: rapid-reload
     name: "Rapid Reload"
-    tags: [feat, fighter-bonus, unique]
+    tags: [feat, fighter-bonus, magus-bonus, unique]
     pick-tags: [weapon, weapon-group/firearms] # a type of firearm; crossbows join when their loading is carded
     prerequisites:
       - query: query-weapon-proficient
