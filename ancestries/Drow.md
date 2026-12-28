@@ -140,6 +140,12 @@ cards:
       - id: languages
         name: "Languages"
         cards: [language-elven, language-undercommon]
+  - id: query-ancestry-drow
+    name: "Drow Ancestry"
+    tags: [query]
+    find:
+      - cards-by-template: drow
+      - cards-by-tags: counts-as-ancestry/drow
 ---
 
 ## Drow

@@ -13,9 +13,7 @@ cards:
     name: "Scrap Bomb"
     tags: [option-type/discovery, unique]
     prerequisites:
-      - query: query-card-by-id
-        query-params:
-          id: goblin
+      - query: query-ancestry-goblin
         minimum: 1
 ---
 

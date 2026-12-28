@@ -13,9 +13,7 @@ cards:
     name: "Void Bomb"
     tags: [option-type/discovery, discovery-level/6, unique]
     prerequisites:
-      - query: query-card-by-id
-        query-params:
-          id: drow
+      - query: query-ancestry-drow
         minimum: 1
 ---
 

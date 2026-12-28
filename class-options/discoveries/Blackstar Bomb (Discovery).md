@@ -13,9 +13,7 @@ cards:
     name: "Blackstar Bomb"
     tags: [option-type/discovery, unique]
     prerequisites:
-      - query: query-card-by-id
-        query-params:
-          id: drow
+      - query: query-ancestry-drow
         minimum: 1
       - query: query-card-by-id
         query-params:

@@ -325,6 +325,7 @@ cards:
     tags: [query]
     find:
       - cards-by-template: elf
+      - cards-by-template: drow # has the elf subtype, so meets an elf prerequisite
       - cards-by-tags: counts-as-ancestry/elf
 ---
 

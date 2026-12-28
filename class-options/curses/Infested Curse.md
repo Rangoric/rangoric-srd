@@ -12,9 +12,7 @@ cards:
     name: "Infested Curse"
     tags: [option-type/curse]
     prerequisites:
-      - query: query-card-by-id
-        query-params:
-          id: goblin
+      - query: query-ancestry-goblin
         minimum: 1
 ---
 

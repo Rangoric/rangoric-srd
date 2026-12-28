@@ -14,9 +14,7 @@ cards:
     name: "Rocket Bomb"
     tags: [option-type/discovery, discovery-level/6, unique]
     prerequisites:
-      - query: query-card-by-id
-        query-params:
-          id: goblin
+      - query: query-ancestry-goblin
         minimum: 1
 ---
 
