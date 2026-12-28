@@ -11,6 +11,26 @@ cards:
   - id: drow-deep-stalker
     name: "Deep Stalker"
     tags: [ancestry-slot/drow-spell-like-abilities]
+    decks:
+      - id: drow-deep-stalker-dexterity
+        name: "With Dexterity 13"
+        cards:
+          - id: drow-deep-stalker-nimble-moves # not a conditional-grant: while she has the feat from here she can't choose it too
+            name: "Nimble Moves (Dexterity 13)"
+            applies-when-query: query-deep-stalker-dexterity
+            decks:
+              - id: drow-deep-stalker-feat
+                name: "Bonus Feat"
+                granted: true
+                cards: [nimble-moves]
+  - id: query-deep-stalker-dexterity # 1 with a Dexterity of 13 or higher, else 0
+    name: "Dexterity 13 or Higher"
+    tags: [query]
+    steps:
+      - add-query: query-dexterity
+      - subtract: 12
+      - at-least: 0
+      - at-most: 1
 ---
 
 # Deep Stalker

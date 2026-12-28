@@ -9,6 +9,11 @@ cards:
   - id: half-orc-shamans-apprentice
     name: "Shaman's Apprentice"
     tags: [ancestry-slot/half-orc-intimidating]
+    decks:
+      - id: half-orc-shamans-apprentice-feat
+        name: "Bonus Feat"
+        granted: true
+        cards: [endurance]
 ---
 
 # Shaman's Apprentice
