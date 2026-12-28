@@ -13,7 +13,8 @@ cards:
     tags: [option-type/curse]
     prerequisites:
       - query: query-ancestry-goblin
-        minimum: 1
+        count: 1
+        as-of: levels
 ---
 
 # Infested Curse

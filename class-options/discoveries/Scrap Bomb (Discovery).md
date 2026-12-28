@@ -14,7 +14,8 @@ cards:
     tags: [option-type/discovery, unique]
     prerequisites:
       - query: query-ancestry-goblin
-        minimum: 1
+        count: 1
+        as-of: levels
 ---
 
 # Scrap Bomb

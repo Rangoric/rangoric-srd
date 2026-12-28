@@ -14,6 +14,10 @@ cards:
   - id: rogue-talent-single-minded-appraiser
     name: "Single-Minded Appraiser"
     tags: [option-type/rogue-talent, unique]
+    prerequisites:
+      - query: query-ancestry-catfolk
+        count: 1
+        as-of: levels
 ---
 
 # Single-Minded Appraiser

@@ -109,6 +109,12 @@ cards:
       - id: languages
         name: "Languages"
         cards: [language-common, language-catfolk]
+  - id: query-ancestry-catfolk
+    name: "Catfolk Ancestry"
+    tags: [query]
+    find:
+      - cards-by-template: catfolk
+      - cards-by-tags: counts-as-ancestry/catfolk
 ---
 
 ## Catfolk

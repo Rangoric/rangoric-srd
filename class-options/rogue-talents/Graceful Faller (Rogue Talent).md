@@ -14,6 +14,10 @@ cards:
   - id: rogue-talent-graceful-faller
     name: "Graceful Faller"
     tags: [option-type/rogue-talent, unique]
+    prerequisites:
+      - query: query-ancestry-catfolk
+        count: 1
+        as-of: levels
     effects:
       - on: Lands On Feet # lands on her feet even when she takes lethal damage from a fall
         type: base

@@ -14,6 +14,10 @@ cards:
   - id: rogue-talent-nimble-climber-catfolk
     name: "Nimble Climber (Catfolk)"
     tags: [option-type/rogue-talent, unique]
+    prerequisites:
+      - query: query-ancestry-catfolk
+        count: 1
+        as-of: levels
     effects:
       - on: Athletics to climb
         type: untyped

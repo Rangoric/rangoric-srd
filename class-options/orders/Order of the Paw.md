@@ -11,6 +11,10 @@ cards:
   - id: order-of-the-paw
     name: "Order of the Paw"
     tags: [option-type/order]
+    prerequisites:
+      - query: query-ancestry-halfling
+        count: 1
+        as-of: levels
     on: Nature Untrained Use
     type: base
     magnitude: 1

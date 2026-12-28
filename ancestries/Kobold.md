@@ -201,6 +201,12 @@ cards:
       - on: Perception
         type: ancestry
         magnitude: 2
+  - id: query-ancestry-kobold
+    name: "Kobold Ancestry"
+    tags: [query]
+    find:
+      - cards-by-template: kobold
+      - cards-by-tags: counts-as-ancestry/kobold
 ---
 
 ## Kobolds
