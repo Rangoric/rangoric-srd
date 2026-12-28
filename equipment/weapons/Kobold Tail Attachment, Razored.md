@@ -18,6 +18,10 @@ cards:
     base: breaks-as-light-metal-hafted
     name: "Kobold Tail Attachment, Razored"
     tags: [item, weapon, held, exotic, light-weapon, melee, weapon-group/kobold-tail-attachments]
+    prerequisites: # to put on: anyone can carry it
+      - query: query-kobold-tail-terror
+        minimum: 1
+    applies-when-query: query-kobold-tail-terror # worn, it does nothing once she no longer meets them
     settable-values: [size, uses]
     weight: 20
     cost: 300

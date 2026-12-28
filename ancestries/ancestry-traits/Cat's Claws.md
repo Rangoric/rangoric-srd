@@ -9,10 +9,24 @@ cards:
   - id: catfolk-cats-claws
     name: "Cat's Claws"
     tags: [ancestry-slot/catfolk-natural-hunter]
+    on: Proficient # equipment/weapons/Claw Blades
+    type: base
+    magnitude: 1
+    for: claw-blades
     decks:
       - id: natural-weapons
         name: "Natural Weapons"
         cards: [claw, claw-second]
+  - id: query-catfolk-cats-claws # 1 for a catfolk, or one who counts as it, with this trait itself: claws from elsewhere don't count
+    name: "Catfolk with Cat's Claws"
+    tags: [query]
+    steps:
+      - add-query: query-ancestry-catfolk
+      - at-most: 1
+      - multiply-query: query-card-by-id
+        query-params:
+          id: catfolk-cats-claws
+      - at-most: 1
 ---
 
 # Cat's Claws

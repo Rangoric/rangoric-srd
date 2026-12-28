@@ -18,6 +18,10 @@ cards:
     base: breaks-as-light-blade
     name: "Claw Blades"
     tags: [item, weapon, held, exotic, light-weapon, melee, weapon-group/light-blades]
+    prerequisites: # to put on: anyone can carry it
+      - query: query-catfolk-cats-claws
+        minimum: 1
+    applies-when-query: query-catfolk-cats-claws # worn, it does nothing once she no longer meets them
     settable-values: [size, uses]
     weight: 20
     cost: 500

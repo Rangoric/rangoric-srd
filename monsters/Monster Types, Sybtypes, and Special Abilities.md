@@ -72,6 +72,19 @@ cards:
         magnitude: 1
         for-tags: natural-weapon/gore
     applies-when-query: query-own-gore-kept # one set of horns: an aspect's gore takes this one's place
+  - id: tail-slap
+    base: natural-weapon
+    name: "Tail Slap"
+    tags: [natural-weapon/tail-slap, secondary-attack]
+    die-count: 1
+    die-sides: 6
+    damage-types: [bludgeoning]
+    effects:
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for-tags: natural-weapon/tail-slap
+    applies-when-query: query-own-tail-slap-kept # off without a card tagged has-tail, so a card that gives this one comes with it; an aspect's tail slap takes its place
   - id: claw
     base: natural-weapon
     name: "Claw"
@@ -330,6 +343,22 @@ cards:
         query-params:
           id: shifter-gore
       - at-least: 0
+  - id: query-own-tail-slap-kept
+    name: "Own Tail Slap Kept"
+    tags: [query]
+    steps:
+      - add: 1
+      - subtract-query: query-shifter-alternate-out
+        query-params:
+          id: shifter-tail-slap
+      - at-least: 0
+      - multiply-query: query-has-tail
+  - id: query-has-tail # 1 for a character with a tail of her own; counting as an ancestry that has one gives none
+    name: "Has a Tail"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: has-tail
+      - at-most: 1
   - id: query-claws-chosen # 1 while a claw state she turned on is on: shifter claws, a sorcerer bloodline's
     name: "Claws Grown by Choice"
     tags: [query]

@@ -7,7 +7,7 @@ pi-review: 2026-11-10
 cards:
   - id: kobold
     name: "Kobold"
-    tags: [ancestry]
+    tags: [ancestry, has-tail]
     size: small
     creature-type: humanoid
     creature-subtype: reptilian

@@ -5,6 +5,38 @@ prerequisites: "Base attack bonus +1, kobold."
 status: draft
 pi-review: 2026-11-12
 tags: [fighter-bonus, ancestry-feat]
+cards:
+  - id: tail-terror
+    name: "Tail Terror"
+    tags: [ancestry-feat, feat, fighter-bonus, magus-bonus, unique]
+    prerequisites:
+      - query: query-base-attack-bonus
+        minimum: 1
+        as-of: levels
+      - query: query-ancestry-kobold
+        count: 1
+        as-of: levels
+    effects:
+      - on: Base Damage # an aspect's tail slap in this one's place keeps these dice when they are better
+        die-count: 1
+        die-sides: 6
+        for-tags: [shifter-alternate, natural-weapon/tail-slap]
+        conditional-when-query: query-has-tail # monsters/Monster Types, Sybtypes, and Special Abilities
+    decks:
+      - id: natural-weapons
+        name: "Natural Weapons"
+        cards: [tail-slap] # Medium dice: 1d4 for a Small kobold; off while she has no tail of her own
+  - id: query-kobold-tail-terror # 1 for a kobold, or one who counts as it, with this feat itself and a tail of her own: a tail slap from elsewhere doesn't count
+    name: "Kobold with Tail Terror and a Tail"
+    tags: [query]
+    steps:
+      - add-query: query-ancestry-kobold
+      - at-most: 1
+      - multiply-query: query-card-by-id
+        query-params:
+          id: tail-terror
+      - at-most: 1
+      - multiply-query: query-has-tail
 ---
 
 # Tail Terror
