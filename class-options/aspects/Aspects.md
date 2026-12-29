@@ -18,6 +18,8 @@ cards:
         query-params:
           id: shifter-claws-extending
         minimum: 1
+      - query: query-claw-attacked # nor after a claw's attack, before she extended them too
+        maximum: 0
   - id: shifter-bite
     base: shifter-alternate
     name: "Shifter Bite"
@@ -224,7 +226,7 @@ cards:
         type: base
         magnitude: 1
         for: self
-        conditional-when-query: query-claw-hands-full
+        conditional-when-query: query-hands-full
         conditional-minimum: 2
     damage-types: [bludgeoning]
   - id: shifter-alternate-pincers

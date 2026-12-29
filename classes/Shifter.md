@@ -441,13 +441,6 @@ cards:
     name: "Shifter Claw"
     tags: [shifter-claw, grown-claw-attack]
     counts-as: claw
-    effects:
-      - on: Attack Barred # her pincers have the one empty hand
-        type: base
-        magnitude: 1
-        for: self
-        conditional-when-query: query-shifter-hands-full-or-pincers
-        conditional-minimum: 2
     applies-when-query: query-shifter-claw-kept
   - id: shifter-claw-second
     base: claw-second
@@ -469,12 +462,16 @@ cards:
       - add: 1
       - subtract-query: query-shifter-alternates
       - at-least: 0
-  - id: query-shifter-hands-full-or-pincers # pincers are made with a hand, so they and the claw she keeps each need an empty one
+  - id: query-shifter-hands-full-or-pincers # pincers are made with a hand, so they and the claw she keeps each need an empty one; with two hands full they have none
     name: "Hands Full or Pincers"
     tags: [query]
     steps:
-      - add-query: query-claw-hands-full
+      - add-query: query-hands-full
       - count-cards-by-template: shifter-pincers
+      - at-most: 2
+      - subtract-query: query-hands-full
+      - at-least: 0
+      - add-query: query-hands-full
   - id: query-shifter-alternates
     name: "Alternate Natural Attacks"
     tags: [query]

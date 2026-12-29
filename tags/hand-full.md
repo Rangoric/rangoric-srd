@@ -10,4 +10,4 @@ home: ["[[rangoric-srd/Card Frontmatter#Weapons|Card Frontmatter]]"]
 
 # hand-full
 
-A card in the Hand deck of a weapon worn on the hand (claw blades, a gauntlet), there while that hand is the one that holds something or bears a shield.
+A card in the Hand deck of a weapon worn on the hand (claw blades, a gauntlet), there while that hand is the one that holds something, bears a shield, or had its claw turned into another attack by a shifter.
