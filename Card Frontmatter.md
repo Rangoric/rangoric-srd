@@ -4,7 +4,7 @@ tags: [overview]
 
 # Card Frontmatter
 
-How a note says what game cards it defines. The games read only a note's `cards` key and its top-level `decks` ([[#Top-level decks]]); everything else in its frontmatter (`srd-type`, `tags`, `status`, ...) is for Obsidian and the website. So tidying a note for Obsidian or the website can't break a character, and the other way round.
+How a note says what game cards it defines. The games read only a note's `cards` key, its top-level `decks` ([[#Top-level decks]]) and `shared_core_supported` ([[#Notes Shared Core doesn't handle]]); everything else in its frontmatter (`srd-type`, `tags`, `status`, ...) is for Obsidian and the website. So tidying a note for Obsidian or the website can't break a character, and the other way round.
 
 Any note can carry `cards`, and a note can define several cards (Bull's Armor has a +2 and a +4 version). A note without `cards` has no way into the Shared Core or the other games. How to write a card, so that every card is written the same way, is in [[#Writing cards]].
 
@@ -256,6 +256,17 @@ cards:
 - **Naming one**: a card that names a top-level deck gets that deck exactly as if it were written inside it, and each card made from it gets its own empty copy. A name no top-level deck has is `unknown_deck`, and the card is skipped.
 - **Checked once**: a top-level deck is checked on its own, even when no card names it yet. One with a problem (over capacity, an unknown card, a bad key) is reported once, with "deck `<id>`:" in front, and every card naming it is skipped with `unknown_deck`. A deck a card on a `base` adds to is checked again on that card, and a problem there is reported on that card.
 - A note's top-level `decks` that isn't a list is `decks_not_list`. Because the games read it, no note uses `decks` for anything else (vehicles say `vehicle-decks`).
+
+### Notes Shared Core doesn't handle
+
+`shared_core_supported: false`, at the top level of a note's frontmatter, says the Shared Core knows the note and doesn't handle it yet. None of the note's `cards` or `decks` load, none of their problems are reported, and a game that asks for one of its cards by id is told "known, not supported" with the note's path, so it can ask for it. Any note can have it, with cards or without.
+
+- **Only `false`**: a note that is handled leaves the key out. Any other value is `bad_supported`, and the note loads as if the key weren't there.
+- **Only on the cause**: mark the note that isn't handled, never one that works. What can't stand without it follows by itself: a card with a marked card as its `base`, a card whose deck starts with one, a card that names a marked top-level deck, and every card written inside one of those.
+- **What only reads a marked card still loads**, and does what it does for a card that isn't there. A count of the card finds none, a `conditional-when-card` never counts, a prerequisite about it is never met (Cleave can't be taken while Power Attack is marked) and an `add-card` adds nothing. A `pick-also` leaves the card out, and a list by tag (a shop, a feat picker, a capacity row) never offers it.
+- **A marked query takes the queries that read it along**, and whatever asks those. So a note whose queries others read (Power Attack's are part of every melee attack) isn't one to mark for a corner that isn't handled.
+- **Ids stay taken**: a card or top-level deck id a marked note shares with a working one is `duplicate_id` or `duplicate_deck` on the marked note, and the working one keeps the id, even when it has a problem of its own. So is a deck written inside a marked card (one with no `base`) with a working top-level deck's id.
+- **A character who holds a marked card** loads without it and keeps it in the file, so it is back when the mark comes off.
 
 ### Equipped and carried
 
@@ -934,11 +945,13 @@ Keys stay short; the unit belongs to the key's meaning here, not its name. A key
 
 ## Checking edits
 
-`rangoric-cli cards <SRD folder>` reads every note's `cards` and top-level `decks`, prints each problem as `path:line: code [id]: message`, and exits 1 if there are any. Its codes: `bad_effects`, `bad_steps`, `bad_prerequisites`, `bad_scalars`, `cards_not_list`, `entry_not_map`, `missing_id`, `bad_id`, `duplicate_id`, `bad_name`, `bad_tags`, `bad_decks`, `bad_capacity`, `bad_applies`, `bad_uses`, `bad_attack`, `decimal_value`, `unsupported_value`, `too_deep`, `unknown_card`, `card_cycle`, `over_capacity`, `too_many_cards`, `repeated_unique`, `decks_not_list`, `unknown_deck`, `duplicate_deck`, `bad_params`, `abstract_card`, `bad_action`, `bad_pick`, `bad_settable`. A note whose YAML doesn't parse at all shows up in `rangoric-cli srd` instead.
+`rangoric-cli cards <SRD folder>` reads every note's `cards` and top-level `decks`, prints each problem as `path:line: code [id]: message`, and exits 1 if there are any. Its codes: `bad_effects`, `bad_steps`, `bad_prerequisites`, `bad_scalars`, `cards_not_list`, `entry_not_map`, `missing_id`, `bad_id`, `duplicate_id`, `bad_name`, `bad_tags`, `bad_decks`, `bad_capacity`, `bad_applies`, `bad_uses`, `bad_attack`, `decimal_value`, `unsupported_value`, `too_deep`, `unknown_card`, `card_cycle`, `over_capacity`, `too_many_cards`, `repeated_unique`, `decks_not_list`, `unknown_deck`, `duplicate_deck`, `bad_params`, `abstract_card`, `bad_action`, `bad_pick`, `bad_settable`, `bad_supported`. A note whose YAML doesn't parse at all shows up in `rangoric-cli srd` instead.
 
 It then reads the query cards and prints each of their problems as `code [id]: message`, and exits 1 for those too: `no_steps`, `bad_step`, `unknown_key`, `unknown_query`, `query_cycle`, `too_deep`, `missing_type`, `bad_limit`, `unknown_template`, a `count-cards-by-template` step or `cards-by-template` item (or a value passed to one) naming no card, `not_a_list`, a `within` naming a number query, `bad_override`, and for `query-params` `unknown_param`, `missing_param` and `bad_param`, and `unknown_deck` for a capacity row's or a prerequisite's `as-of`, a card's `as-of-first`, a row's `from-deck`, or a `load-rounds`'s `round-deck`, naming a deck no card has. A row's `from-query` is reported on the card holding it too: `unknown_query`, `not_a_list` for a number query, `missing_param` for one taking params. An effect's `for-query` or `conditional-when-query`, or a defense's `evasion-query` or `improved-evasion-query`, or a `nonlethal` scalar's `immune-query` or `uncapped-query`, or a `damage` scalar's `resistance-query`, `immunity-query` or `vulnerability-query`, naming no usable number query is reported on the card holding it (`unknown_query`, `bad_step` for a list query, `missing_param` for one taking params, `unknown_param` for a `resistance-query`, `immunity-query` or `vulnerability-query` taking none), as is a `conditional-when-card` naming no card (`unknown_template`), and the card still loads. Steps on action and state cards are checked here too: `unknown_query` and the `query-params` codes for their prerequisites and `add-card` scalars, `unknown_template` for a card they name that doesn't exist, and `bad_step` for a scalar the named card doesn't declare, a scalar started from a list query, or an `ends-with` that isn't an action.
 
 Queries reading queries (through steps, `within`, overrides, an override's prerequisites, and effects' `for-query` and `conditional-when-query`) nested more than 24 deep are `too_deep`; the summary line ends with the depth of the deepest chain (`deepest chain 16 of 24`), and the next line, `Deepest query chain:`, lists its query cards from the top down, so a card writer can see how much room is left before adding a level.
+
+Last it prints what the notes marked `shared_core_supported: false` leave out ([[#Notes Shared Core doesn't handle]]): how many notes are marked, each card left out with the marked note that is the cause, and each use of one in another card (`code [id]: message`). None of that is a problem, so it doesn't change the exit code.
 
 ## Later
 
