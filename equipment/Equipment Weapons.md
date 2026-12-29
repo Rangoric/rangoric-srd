@@ -192,18 +192,37 @@ cards:
   - id: glove-struck-off-hand # the same for an off-hand attack, made with the glove on the other hand
     base: glove-struck
     name: "Struck with an Off-Hand Glove"
-  - id: claw-struck # until her turn ends, one for each claw she attacked with while wearing a glove weapon: with no claw left, no glove's hand is unused
+  - id: claw-struck # until her turn ends, one for each claw or pincers she attacked with: with no hand unused, neither a glove nor another claw can strike, such as the claws a shifter extends after using her own
     name: "Struck with a Claw"
     tags: [buff]
-    on: Attack Barred
-    type: base
-    magnitude: 1
-    for-query: query-weapon-glove-hand-used
+    effects:
+      - on: Attack Barred
+        type: base
+        magnitude: 1
+        for-query: query-weapon-glove-hand-used
+      - on: Attack Barred
+        type: base
+        magnitude: 1
+        for-query: query-weapon-claw-hand-used
     scalars:
       - id: duration-remaining
     each-round:
       - count-down: duration-remaining
     ends-at: turn-end
+  - id: claw-blades-struck # until her turn ends: she attacked with claw blades, whose attack is a claw's
+    name: "Struck with Claw Blades"
+    tags: [buff, unique]
+    scalars:
+      - id: duration-remaining
+    each-round:
+      - count-down: duration-remaining
+    ends-at: turn-end
+  - id: query-claw-attacked # over 0 once she has attacked with a claw or claw blades this turn: no claw can be turned into another attack
+    name: "Attacked with a Claw"
+    tags: [query]
+    steps:
+      - count-cards-by-template: claw-struck
+      - count-cards-by-template: claw-blades-struck
   - id: query-weapon-costs-claw # 1 for an attack on her turn with a glove weapon whose hand could claw instead
     name: "Costs a Claw"
     tags: [query]
@@ -225,29 +244,32 @@ cards:
       - count-subject-tags: natural-weapon/pincers
       - at-most: 1
       - multiply-query: query-weapon-natural-attack-on-turn
-  - id: query-weapon-claw-beside-glove # 1 for such an attack by someone who wears a glove weapon; claw blades are none
-    name: "Claw beside a Glove"
-    tags: [query]
-    steps:
-      - count-cards-by-template: claw-blades
-      - multiply: -1
-      - count-cards-by-tags: worn-on-hand
-      - at-most: 1
-      - multiply-query: query-weapon-made-with-claw-hand
   - id: query-hand-natural-weapons # claws and pincers, the natural weapons made with a hand
     name: "Natural Weapons of the Hands"
     tags: [query]
     steps:
       - count-cards-by-tags: natural-weapon/claw
       - count-cards-by-tags: natural-weapon/pincers
-  - id: query-claw-hands-unused # hands that could still claw this turn: two, or as many as she has claws, less the ones with no bare claw and the ones that have clawed or struck with a glove
+  - id: query-claw-hands-unused # hands that could still claw this turn: two, or as many as she has claws, less the ones that are full or wear claw blades and the ones that have clawed or struck with a glove; a claw turned into another attack costs none, since a glove may be on its hand
     name: "Claw Hands Unused"
     tags: [query]
     steps:
       - add-query: query-hand-natural-weapons
       - at-least: 2
-      - subtract-query: query-claw-hands-full # equipment/weapons/Claw Blades
+      - subtract-query: query-hands-full-or-bladed # equipment/weapons/Claw Blades
+      - add-query: query-pincers-under-blades
       - subtract-query: query-claw-hands-struck
+  - id: query-pincers-under-blades # 1 while her pincers are the claw under a set of claw blades: that hand can still strike
+    name: "Pincers under Claw Blades"
+    tags: [query]
+    steps:
+      - count-cards-by-template: claw-blades-hand-full
+      - subtract-query: query-hands-full
+      - at-least: 0
+      - at-most: 1
+      - multiply-query: query-card-by-id
+        query-params:
+          id: shifter-pincers
   - id: query-claw-hands-struck # hands that have clawed or struck with a glove this turn
     name: "Claw Hands Struck With"
     tags: [query]

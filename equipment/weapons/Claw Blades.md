@@ -17,7 +17,7 @@ cards:
   - id: claw-blades
     base: breaks-as-light-blade
     name: "Claw Blades"
-    tags: [item, weapon, worn-on-hand, exotic, light-weapon, melee, weapon-group/light-blades]
+    tags: [item, weapon, worn-on-hand, claw-attack, exotic, light-weapon, melee, weapon-group/light-blades]
     prerequisites: # to put on: anyone can carry it
       - query: query-catfolk-cats-claws
         minimum: 1
@@ -36,11 +36,11 @@ cards:
         type: enhancement
         magnitude: 1
         for: self
-      - on: Attack Barred # both hands are full
+      - on: Attack Barred # neither hand has a claw for them to change
         type: base
         magnitude: 1
         for: self
-        conditional-when-query: query-hands-full
+        conditional-when-query: query-claws-used-up
         conditional-minimum: 2
       - on: Claw Kept # its hand has no bare claw to lose (equipment/Equipment Weapons)
         type: base
@@ -52,16 +52,33 @@ cards:
         capacity:
           - tag: hand-full
             value: 1
-  - id: claw-blades-hand-full # in a worn set's Hand deck while the hand under it is the one that holds something: which hand that is, the wearer says
-    name: "Hand Full"
+  - id: claw-blades-hand-full # in a worn set's Hand deck while the hand under it is the one that holds something, or the one whose claw she turned into another attack: which hand that is, the wearer says
+    name: "Hand Full or Claw Turned"
     tags: [hand-full]
     on: Attack Barred
     type: base
     magnitude: 1
     for: self
-    conditional-when-query: query-hands-full
-  - id: query-claw-hands-full # hands with no bare claw to attack with: full ones, and ones that wear claw blades, each hand once
+    conditional-when-query: query-claws-used-up
+  - id: query-claws-used-up # hands with no claw attack for blades to change: full ones, and ones whose claw a shifter turned into another attack, which may be the same hand
+    name: "Hands with No Claw Attack"
+    tags: [query]
+    steps: # the higher of the two
+      - add-query: query-shifter-hands-full-or-pincers # classes/Shifter
+      - subtract-query: query-shifter-alternates
+      - at-least: 0
+      - add-query: query-shifter-alternates
+  - id: query-claw-hands-full # hands with no bare claw to attack with: ones with no claw attack, and ones that wear claw blades, each hand once
     name: "Hands without a Bare Claw"
+    tags: [query]
+    steps:
+      - count-cards-by-template: claw-blades-hand-full
+      - multiply: -1
+      - add-query: query-claws-used-up
+      - at-least: 0
+      - count-cards-by-template: claw-blades
+  - id: query-hands-full-or-bladed # the same without the claws a shifter turned: full hands, and ones that wear claw blades, each hand once
+    name: "Hands Full or with Claw Blades"
     tags: [query]
     steps:
       - count-cards-by-template: claw-blades-hand-full
@@ -69,13 +86,13 @@ cards:
       - add-query: query-hands-full
       - at-least: 0
       - count-cards-by-template: claw-blades
-  - id: query-claw-blades-free # sets of claw blades worn on a hand that holds nothing
+  - id: query-claw-blades-free # sets of claw blades worn on a hand that still has its claw attack
     name: "Claw Blades Free to Attack"
     tags: [query]
     steps:
       - add-query: query-claw-hands-full
       - at-most: 2
-      - subtract-query: query-hands-full
+      - subtract-query: query-claws-used-up
       - at-least: 0
   - id: weapon-proficiency-claw-blades
     name: "Weapon Proficiency (Claw Blades)"

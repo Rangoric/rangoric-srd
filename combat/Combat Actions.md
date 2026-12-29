@@ -158,6 +158,23 @@ cards:
             query-params:
               id: weapon-attack-made
             maximum: 0
+      - add-card: claw-blades-struck # an attack with claw blades is a claw's, so no claw can be turned after it (class-options/aspects/Aspects)
+        deck: buffs
+        prerequisites:
+          - query: query-weapon-has-tag
+            query-params:
+              tag: claw-attack
+            about: hit
+            minimum: 1
+          - query: query-weapon-has-tag
+            query-params:
+              tag: attack-of-opportunity
+            about: hit
+            maximum: 0
+          - query: query-card-by-id
+            query-params:
+              id: claw-blades-struck
+            maximum: 0
       - add-card: glove-struck # a blow with a glove weapon takes the place of its hand's claw this turn (equipment/Equipment Weapons)
         deck: buffs
         prerequisites:

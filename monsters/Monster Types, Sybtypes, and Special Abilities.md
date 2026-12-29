@@ -179,10 +179,10 @@ cards:
             query-params:
               id: natural-attacks-only
             maximum: 0
-      - add-card: claw-struck # a claw's hand can't strike with its glove too (equipment/Equipment Weapons)
+      - add-card: claw-struck # a claw's hand can't claw again or strike with its glove this turn (equipment/Equipment Weapons)
         deck: buffs
         prerequisites:
-          - query: query-weapon-claw-beside-glove
+          - query: query-weapon-made-with-claw-hand
             about: hit
             minimum: 1
   - id: action-natural-attack-of-opportunity
