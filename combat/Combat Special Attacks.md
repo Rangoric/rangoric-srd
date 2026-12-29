@@ -336,7 +336,7 @@ cards:
     steps:
       - count-subject-tags: double
       - multiply-query: query-weapon-off-hand
-  - id: query-weapon-off-hand-no-hand # 1 for an off-hand attack no hand makes: an unarmed strike or armor spikes, not a held weapon, a shield bash or a weapon fitted to a shield
+  - id: query-weapon-off-hand-no-hand # 1 for an off-hand attack no hand makes: an unarmed strike, armor spikes or a weapon worn off the hands (a boulder helmet, a sea-knife), not a held weapon, one worn on the hand, a shield bash or a weapon fitted to a shield
     name: "Off-Hand Attack with No Hand"
     tags: [query]
     steps:

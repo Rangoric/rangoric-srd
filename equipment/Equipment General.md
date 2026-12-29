@@ -18,11 +18,15 @@ cards:
             value: 1
           - tag: arms
             value: 1
+          - tag: head
+            value: 1
           - tag: body
             value: 1
           - tag: waist
             value: 1
           - tag: worn-on-hand # a gauntlet, a cestus or a set of claw blades on each hand; they leave the hand free
+            value: 2
+          - tag: worn-on-leg # a sea-knife on each leg
             value: 2
           - tag: hands # one pair of gloves or gauntlets
             value: 1
