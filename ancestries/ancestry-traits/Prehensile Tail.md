@@ -10,7 +10,7 @@ tags: [ancestry-trait/other, ancestry-trait/standard]
 cards:
   - id: prehensile-tail
     name: "Prehensile Tail"
-    tags: [ancestry-slot/prehensile-tail, ancestry-slot/tiefling-fiendish-sorcery]
+    tags: [has-tail, ancestry-slot/prehensile-tail, ancestry-slot/tiefling-fiendish-sorcery]
 ---
 
 # Prehensile Tail

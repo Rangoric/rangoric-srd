@@ -74,6 +74,7 @@ cards:
         type: base
         magnitude: 1
         for-tags: natural-weapon/gore
+    applies-when-query: query-horns-bare # the gore with serrated horncaps takes this one's place
   - id: shifter-alternate-gore
     base: shifter-alternate-action
     name: "Alternate Natural Attack: Gore"
@@ -138,10 +139,21 @@ cards:
         type: base
         magnitude: 1
         for-tags: natural-weapon/tail-slap
-    applies-when-query: query-tail-bare # a tail attachment's slap takes this one's place, with everything her claws give it
+    applies-when-query: query-tail-bare # a tail attachment's slap takes this one's place, with everything her claws give it; so does a tailblade, with nothing from them
   - id: shifter-alternate-tail-slap
     base: shifter-alternate-action
     name: "Alternate Natural Attack: Tail Slap"
+    actor-prerequisites: # the base's two, and no tailblade on the tail
+      - query: query-card-by-id
+        query-params:
+          id: shifter-claws-extending
+        minimum: 1
+      - query: query-claw-attacked
+        maximum: 0
+      - query: query-card-by-id
+        query-params:
+          id: tailblade
+        maximum: 0
     on: Proficient
     type: base
     magnitude: 1

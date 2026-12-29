@@ -6,7 +6,7 @@ pi-review: 2026-11-10
 cards:
   - id: ratfolk
     name: "Ratfolk"
-    tags: [ancestry]
+    tags: [ancestry, has-tail]
     size: small
     creature-type: humanoid
     creature-subtype: ratfolk
@@ -47,6 +47,10 @@ cards:
         type: base
         magnitude: 1
         for: language-undercommon
+      - on: Proficient # with tail attacks made with a tailblade, also while she wears none, so a feat can pick it
+        type: base
+        magnitude: 1
+        for: tailblade
     decks:
       - id: ancestry-traits
         name: "Ancestry Traits"
@@ -120,6 +124,19 @@ cards:
       - id: languages
         name: "Languages"
         cards: [language-common]
+  - id: query-ancestry-ratfolk
+    name: "Ratfolk Ancestry"
+    tags: [query]
+    find:
+      - cards-by-template: ratfolk
+      - cards-by-tags: counts-as-ancestry/ratfolk
+  - id: query-ratfolk-with-tail # 1 for a ratfolk, or one who counts as it, with a tail of her own: who attacks with a tailblade
+    name: "Ratfolk with a Tail"
+    tags: [query]
+    steps:
+      - add-query: query-ancestry-ratfolk
+      - at-most: 1
+      - multiply-query: query-has-tail
 ---
 
 ## Ratfolk
