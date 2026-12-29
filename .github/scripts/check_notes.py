@@ -174,7 +174,7 @@ BASELINE, FOLDER = opt('--baseline', False), opt('--folder')
 CHANGED = {l.strip() for l in open(changed_file, encoding='utf-8') if l.strip()} if changed_file else None
 ADDED = {l.strip() for l in open(added_file, encoding='utf-8') if l.strip()} if added_file else set()
 ROOT = args[0] if args else '.'
-if len(args) > 1 or not os.path.isdir(ROOT):  # a note's path here used to check nothing and pass
+if len(args) > 1 or not os.path.isdir(ROOT) or any((f or '').endswith('.md') for f in (changed_file, added_file)):  # a note's path here used to check nothing and pass
     sys.exit('usage: check_notes.py [<srd folder>] [--changed <file listing the notes>] [--added <file>]')
 PREFIX = 'rangoric-srd/'
 
