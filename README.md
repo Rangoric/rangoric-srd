@@ -18,24 +18,26 @@ Every note has these, except the root notes (this README, Rangoric SRD, the Tag 
 doesn't meet them yet is marked `sweep: failing`, with one line per problem under `sweep-issues`, and its folder's
 Note Rules note lists it.
 
-| Key            | Required                    | Values                                             |
-| -------------- | --------------------------- | -------------------------------------------------- |
-| `srd-type`     | yes                         | `text`                                             |
-| `status`       | yes                         | `base`, `draft`, `playtest`, `settled`, `replaced` |
-| `change`       | never                       | `copied`, `modified`, `new`                        |
-| `pi-review`    | yes                         |                                                    |
-| `tags`         | no                          | list of names from the Tag Register                |
-| `based-on`     | never                       |                                                    |
-| `replaced-by`  | when `status` is `replaced` |                                                    |
-| `saving-throw` | never                       |                                                    |
-| `saves`        | never                       |                                                    |
-| `save`         | never                       |                                                    |
-| `save-dc`      | never                       |                                                    |
-| `book`         | never                       |                                                    |
-| `page`         | never                       |                                                    |
+| Key                     | Required                    | Values                                             |
+| ----------------------- | --------------------------- | -------------------------------------------------- |
+| `srd-type`              | yes                         | `text`                                             |
+| `status`                | yes                         | `base`, `draft`, `playtest`, `settled`, `replaced` |
+| `change`                | never                       | `copied`, `modified`, `new`                        |
+| `pi-review`             | yes                         |                                                    |
+| `tags`                  | no                          | list of names from the Tag Register                |
+| `based-on`              | never                       |                                                    |
+| `replaced-by`           | when `status` is `replaced` |                                                    |
+| `saving-throw`          | never                       |                                                    |
+| `saves`                 | never                       |                                                    |
+| `save`                  | never                       |                                                    |
+| `save-dc`               | never                       |                                                    |
+| `book`                  | never                       |                                                    |
+| `page`                  | never                       |                                                    |
+| `shared_core_supported` | no                          | `false`                                            |
 
 Any note can also carry a `cards` list, the game cards it defines, and a top-level `decks` list, decks those cards share ([Card Frontmatter](Card%20Frontmatter.md)). A note
-without one has no way into the Shared Core or the other games.
+without one has no way into the Shared Core or the other games. `shared_core_supported: false` marks a note the
+Shared Core doesn't handle yet ([Card Frontmatter](Card%20Frontmatter.md#notes-shared-core-doesnt-handle)).
 
 Defenses replace saving throws ([Saving Throws](rules/Saving%20Throws.md)), so no note has the keys marked never, and no
 note says "save DC", "DC 15 Reflex save", "Reflex DC 15", "Reflex save for half" or "makes a saving throw": an
