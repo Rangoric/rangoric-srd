@@ -15,6 +15,8 @@ cards:
     name: "Wielder Larger than Weapon"
     tags: [query]
     steps:
+      - count-subject-tags: fitted-to-wearer # no wearer is the wrong size for it, whatever size its dice are read at
+      - multiply: -8 # as many steps as there are from fine to colossal
       - add-query: query-size-steps
       - subtract-subject: size
       - at-least: 0
@@ -22,6 +24,8 @@ cards:
     name: "Wielder Smaller than Weapon"
     tags: [query]
     steps:
+      - count-subject-tags: fitted-to-wearer
+      - multiply: -8
       - add-subject: size
       - subtract-query: query-size-steps
       - at-least: 0

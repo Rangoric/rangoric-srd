@@ -71,7 +71,7 @@ cards:
         type: base
         magnitude: 1
         for-tags: natural-weapon/gore
-    applies-when-query: query-own-gore-kept # one set of horns: an aspect's gore takes this one's place
+    applies-when-query: query-own-gore-kept # one set of horns: an aspect's gore or the one with serrated horncaps takes this one's place
   - id: tail-slap
     base: natural-weapon
     name: "Tail Slap"
@@ -84,23 +84,28 @@ cards:
         type: base
         magnitude: 1
         for-tags: natural-weapon/tail-slap
-    applies-when-query: query-own-tail-slap-kept # off without a card tagged has-tail, so a card that gives this one comes with it; an aspect's tail slap or a tail attachment's takes its place
-  - id: attachment-tail-slap # the slap of a tail that wears an attachment: an attack card of the attachment, which is the attack's weapon
-    name: "Tail Slap"
-    tags: [abstract, natural-weapon, natural-weapon/tail-slap, secondary-attack, weapon-group/natural]
-    counts-as: tail-slap
+    applies-when-query: query-own-tail-slap-kept # off without a card tagged has-tail, so a card that gives this one comes with it; an aspect's tail slap, a tail attachment's or a tailblade takes its place
+  - id: worn-natural-attack # a natural attack made with an item worn on the body: an attack card of the item, which is the attack's weapon
+    name: "Worn Natural Attack"
+    tags: [abstract, natural-weapon, weapon-group/natural]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
     effects:
-      - on: Proficient
-        type: base
-        magnitude: 1
-        for-tags: natural-weapon/tail-slap
       - on: Attack # a secondary attack
         type: penalty
         magnitude: -5
         for: self
         for-query: query-weapon-natural-secondary
+  - id: attachment-tail-slap # the slap of a tail that wears an attachment
+    base: worn-natural-attack
+    name: "Tail Slap"
+    tags: [abstract, natural-weapon/tail-slap, secondary-attack]
+    counts-as: tail-slap
+    effects:
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for-tags: natural-weapon/tail-slap
   - id: claw
     base: natural-weapon
     name: "Claw"
@@ -327,6 +332,8 @@ cards:
     name: "Secondary Kind"
     tags: [query]
     steps:
+      - count-subject-tags: tailblade-attack # secondary only as part of a full attack, not as an attack of opportunity
+      - multiply-query: query-weapon-natural-attack-on-turn
       - count-subject-tags: secondary-attack
       - subtract-query: query-weapon-attachment-turned-slap # an aspect's slap is primary, with an attachment on too (classes/Shifter)
       - at-least: 0
@@ -342,6 +349,8 @@ cards:
     name: "Only Natural Attack"
     tags: [query]
     steps:
+      - count-subject-tags: tailblade-attack # adds her Strength modifier once, also alone
+      - multiply: -1
       - add: 2
       - subtract-query: query-natural-attacks
       - at-least: 0
@@ -367,6 +376,22 @@ cards:
         query-params:
           id: shifter-gore
       - at-least: 0
+      - multiply-query: query-horns-bare
+  - id: query-horns-bare # 0 while he wears serrated horncaps (equipment/weapons/Serrated Horncaps)
+    name: "Horns without Horncaps"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: [weapon, horns]
+      - at-most: 1
+      - multiply-query: query-minotaur
+      - multiply: -1
+      - add: 1
+  - id: query-minotaur # 1 for a minotaur, or one who counts as it, with horns and a gore of his own; no card is one yet
+    name: "Minotaur"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: minotaur
+      - at-most: 1
   - id: query-own-tail-slap-kept
     name: "Own Tail Slap Kept"
     tags: [query]
@@ -378,17 +403,19 @@ cards:
       - at-least: 0
       - multiply-query: query-has-tail
       - multiply-query: query-tail-bare
-  - id: query-tail-bare # 0 while she wears a tail attachment she can use (equipment/weapons)
-    name: "Tail without an Attachment"
+  - id: query-tail-bare # 0 while she wears a tail attachment she can use, or a tailblade, whether or not she can attack with it (equipment/weapons)
+    name: "Tail Wears Nothing"
     tags: [query]
     steps:
       - count-cards-by-tags: [weapon, tail]
       - at-most: 1
       - multiply-query: query-kobold-tail-terror
+      - count-cards-by-template: tailblade
+      - at-most: 1
       - multiply: -1
       - add: 1
   - id: query-has-tail # 1 for a character with a tail of her own; counting as an ancestry that has one gives none
-    name: "Has a Tail"
+    name: "Character with a Tail"
     tags: [query]
     steps:
       - count-cards-by-tags: has-tail

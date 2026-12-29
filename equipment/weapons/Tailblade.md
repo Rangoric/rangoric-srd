@@ -17,15 +17,33 @@ cards:
   - id: tailblade
     base: breaks-as-light-blade
     name: "Tailblade"
-    tags: [item, weapon, held, martial, light-weapon, melee, weapon-group/light-blades]
-    settable-values: [size, uses]
+    tags: [item, weapon, tail, martial, light-weapon, melee, weapon-group/light-blades]
+    prerequisites: # to put on: anyone can carry it
+      - query: query-has-tail
+        minimum: 1
+    applies-when-query: query-ratfolk-with-tail # anyone else can wear it but not attack with it
+    settable-values: [size]
     weight: 5
     cost: 1100
-    die-count: 1
-    die-sides: 3
-    damage-types: [slashing]
-    attack-query: query-weapon-melee-attack
-    damage-query: query-weapon-strength-damage
+    decks:
+      - id: attacks
+        name: "Attacks"
+        cards:
+          - id: tailblade-attack
+            base: worn-natural-attack # monsters/Monster Types, Sybtypes, and Special Abilities
+            name: "Tail Attack"
+            tags: [natural-weapon/other, tailblade-attack]
+            die-count: 1
+            die-sides: 3
+            damage-types: [slashing]
+            effects:
+              - on: Proficient # with the item, not its kind: for one who counts as a ratfolk too
+                type: base
+                magnitude: 1
+                for: tailblade
+      - id: actions
+        name: "Actions"
+        cards: [action-natural-attack, action-natural-attack-of-opportunity]
   - id: weapon-proficiency-tailblade
     name: "Weapon Proficiency (Tailblade)"
     short-name: "Tailblade"

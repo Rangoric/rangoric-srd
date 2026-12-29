@@ -27,6 +27,11 @@ cards:
         magnitude: 1
         for-tags: weapon-group/kobold-tail-attachments
         conditional-when-query: query-has-tail
+      - on: Proficient # with her own tail slap, also while a tailblade keeps her from making it
+        type: base
+        magnitude: 1
+        for-tags: natural-weapon/tail-slap
+        conditional-when-query: query-has-tail
     decks:
       - id: natural-weapons
         name: "Natural Weapons"

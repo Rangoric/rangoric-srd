@@ -6,7 +6,7 @@ pi-review: 2026-11-10
 cards:
   - id: catfolk
     name: "Catfolk"
-    tags: [ancestry]
+    tags: [ancestry, has-tail]
     size: medium
     creature-type: humanoid
     creature-subtype: catfolk
