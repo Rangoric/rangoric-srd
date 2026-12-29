@@ -9,6 +9,64 @@ cards:
     tags: [query]
     steps:
       - add: 20000 # 200 gp (Step 5), in copper pieces like every cost
+  - id: query-ability-score-points # what a new character has to spend (Purchase): a Standard Fantasy campaign's
+    name: "Ability Score Points"
+    tags: [query]
+    steps:
+      - add: 15
+  - id: query-ability-score-start # what every score starts at (Purchase)
+    name: "Ability Score Start"
+    tags: [query]
+    steps:
+      - add: 10
+  - id: query-ability-score-lowest # the lowest score that can be bought (Purchase)
+    name: "Lowest Bought Ability Score"
+    tags: [query]
+    steps:
+      - add: 7
+  - id: query-ability-score-highest # the highest score that can be bought (Purchase)
+    name: "Highest Bought Ability Score"
+    tags: [query]
+    steps:
+      - add: 18
+  - id: query-ability-score-cost # Table: Ability Score Costs; check the lowest and highest first, since a score outside them still gets a number
+    name: "Ability Score Cost"
+    tags: [query]
+    params: [score]
+    steps:
+      - add: $score
+      - subtract: 10
+      - add-query: query-ability-score-past
+        query-params:
+          score: $score
+          past: 13
+      - add-query: query-ability-score-past
+        query-params:
+          score: $score
+          past: 15
+      - add-query: query-ability-score-past
+        query-params:
+          score: $score
+          past: 17
+      - subtract-query: query-ability-score-short
+        query-params:
+          score: $score
+  - id: query-ability-score-past # a point for each point the score is past `past`
+    name: "Ability Score Past"
+    tags: [query]
+    params: [score, past]
+    steps:
+      - add: $score
+      - subtract: $past
+      - at-least: 0
+  - id: query-ability-score-short # the point more that each point below 8 gives back
+    name: "Ability Score Short"
+    tags: [query]
+    params: [score]
+    steps:
+      - add: 8
+      - subtract: $score
+      - at-least: 0
 ---
 
 # Making a Character
