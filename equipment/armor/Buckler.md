@@ -91,7 +91,7 @@ cards:
     tags: [query]
     steps:
       - count-subject-tags: held
-      - count-subject-tags: worn-on-claws
+      - count-subject-tags: worn-on-hand
       - multiply-query: query-weapon-in-shield-hand
       - add-query: query-weapon-held-two-handed
       - at-most: 1
@@ -124,7 +124,7 @@ cards:
     tags: [query]
     steps:
       - count-cards-by-tags: [weapon, held]
-      - add-query: query-claw-blades-free # equipment/weapons/Claw Blades
+      - add-query: query-worn-weapons-free # equipment/Equipment Weapons
       - subtract: 1 # the attack's own
       - at-least: 0
       - add-query: query-card-by-id
@@ -142,7 +142,7 @@ cards:
     tags: [query]
     steps:
       - count-subject-tags: held
-      - count-subject-tags: worn-on-claws
+      - count-subject-tags: worn-on-hand
       - multiply-query: query-weapon-off-hand
       - subtract-query: query-weapon-held-two-handed # a double weapon's other end: both hands hold it
       - subtract-query: query-weapon-says-shield-hand
@@ -163,7 +163,7 @@ cards:
       - multiply: -1
       - count-cards-by-tags: [weapon, held]
       - count-cards-by-tags: [weapon, held]
-      - add-query: query-claw-blades-free # each set one weapon on one hand
+      - add-query: query-worn-weapons-free # each one weapon on one hand
       - subtract: 1
       - at-least: 0
       - at-most: 1

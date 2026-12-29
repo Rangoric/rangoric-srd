@@ -117,6 +117,171 @@ cards:
       - at-most: 1
       - multiply: -1
       - add: 1
+  - id: glove-hand-weapon # in a worn glove weapon's Hand deck while that hand wields a weapon: the glove is no second weapon; which hand that is, the wearer says
+    name: "Hand Wields a Weapon"
+    tags: [hand-full]
+    on: Claw Kept # a blow with the glove costs no claw: the full hand has none
+    type: base
+    magnitude: 1
+    for: self
+    conditional-when-query: query-hands-full
+  - id: glove-hand-holds # in a worn glove weapon's Hand deck while that hand holds something it doesn't wield: a wand, or a weapon in a hand that wears brass knuckles or a knuckle axe
+    base: glove-hand-weapon
+    name: "Hand Holds, Doesn't Wield"
+  - id: glove-hand-shield # in a worn glove weapon's Hand deck while its arm bears a shield whose hand can't use weapons
+    name: "Shield Arm"
+    tags: [hand-full]
+    on: Attack Barred
+    type: base
+    magnitude: 1
+    for: self
+    conditional-when-query: query-shield-hands
+  - id: query-shield-hands # hands that can't use a weapon for the shield on the arm: a light, heavy or tower one's, not a buckler's
+    name: "Shield Hands"
+    tags: [query]
+    steps:
+      - count-uses-by-tags: [shield, held]
+      - count-cards-by-tags: [shield, arms]
+      - subtract-query: query-shield-hand-holds-firearm
+      - at-least: 0
+  - id: query-weapon-hands-taken # hands that wield a held weapon or bear such a shield; a wand's or a potion's isn't one, nor one that only holds a weapon
+    name: "Weapon Hands Taken"
+    tags: [query]
+    steps:
+      - count-cards-by-template: glove-hand-holds
+      - multiply: -1
+      - count-uses-by-tags: [weapon, held]
+      - at-least: 0
+      - multiply-query: query-knuckles-leave-a-hand # equipment/weapons/Brass Knuckles
+      - add-query: query-shield-hands
+  - id: query-glove-weapons # worn glove weapons that can strike while their hand is full: all but claw blades and cat gloves
+    name: "Glove Weapons"
+    tags: [query]
+    steps:
+      - count-cards-by-template: claw-blades
+      - count-cards-by-template: cat-glove
+      - multiply: -1
+      - count-cards-by-tags: worn-on-hand
+  - id: query-worn-weapons-free # weapons worn on a hand that wields nothing else, each the weapon in that hand; its callers ask only whether there is one
+    name: "Worn Weapons on a Free Hand"
+    tags: [query]
+    steps:
+      - count-cards-by-template: glove-hand-weapon
+      - count-cards-by-template: glove-hand-shield
+      - multiply: -1
+      - add-query: query-weapon-hands-taken
+      - at-least: 0
+      - add-query: query-glove-weapons
+      - add-query: query-claw-blades-free # equipment/weapons/Claw Blades
+      - add-query: query-cat-gloves-free # equipment/weapons/Cat Glove
+      - at-most: 2
+      - subtract-query: query-weapon-hands-taken
+      - at-least: 0
+  - id: glove-struck # until her turn ends: a glove weapon struck on a hand with a claw, which has no claw attack this turn
+    name: "Struck with a Glove"
+    tags: [buff, unique]
+    on: Attack Barred
+    type: base
+    magnitude: 1
+    for-query: query-weapon-claw-hand-used
+    scalars:
+      - id: duration-remaining
+    each-round:
+      - count-down: duration-remaining
+    ends-at: turn-end
+  - id: glove-struck-off-hand # the same for an off-hand attack, made with the glove on the other hand
+    base: glove-struck
+    name: "Struck with an Off-Hand Glove"
+  - id: claw-struck # until her turn ends, one for each claw she attacked with while wearing a glove weapon: with no claw left, no glove's hand is unused
+    name: "Struck with a Claw"
+    tags: [buff]
+    on: Attack Barred
+    type: base
+    magnitude: 1
+    for-query: query-weapon-glove-hand-used
+    scalars:
+      - id: duration-remaining
+    each-round:
+      - count-down: duration-remaining
+    ends-at: turn-end
+  - id: query-weapon-costs-claw # 1 for an attack on her turn with a glove weapon whose hand could claw instead
+    name: "Costs a Claw"
+    tags: [query]
+    steps:
+      - count-subject-tags: worn-on-hand
+      - subtract-value: Claw Kept # claw blades, or a glove whose hand is full
+        best-of: [base]
+      - subtract-query: query-weapon-has-tag
+        query-params:
+          tag: attack-of-opportunity
+      - at-least: 0
+      - multiply-query: query-hand-natural-weapons
+      - at-most: 1
+  - id: query-weapon-made-with-claw-hand # 1 for a natural attack on her turn made with a hand: a claw or pincers
+    name: "Natural Attack of a Hand"
+    tags: [query]
+    steps:
+      - count-subject-tags: natural-weapon/claw
+      - count-subject-tags: natural-weapon/pincers
+      - at-most: 1
+      - multiply-query: query-weapon-natural-attack-on-turn
+  - id: query-weapon-claw-beside-glove # 1 for such an attack by someone who wears a glove weapon; claw blades are none
+    name: "Claw beside a Glove"
+    tags: [query]
+    steps:
+      - count-cards-by-template: claw-blades
+      - multiply: -1
+      - count-cards-by-tags: worn-on-hand
+      - at-most: 1
+      - multiply-query: query-weapon-made-with-claw-hand
+  - id: query-hand-natural-weapons # claws and pincers, the natural weapons made with a hand
+    name: "Natural Weapons of the Hands"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: natural-weapon/claw
+      - count-cards-by-tags: natural-weapon/pincers
+  - id: query-claw-hands-unused # hands that could still claw this turn: two, or as many as she has claws, less the ones with no bare claw and the ones that have clawed or struck with a glove
+    name: "Claw Hands Unused"
+    tags: [query]
+    steps:
+      - add-query: query-hand-natural-weapons
+      - at-least: 2
+      - subtract-query: query-claw-hands-full # equipment/weapons/Claw Blades
+      - subtract-query: query-claw-hands-struck
+  - id: query-claw-hands-struck # hands that have clawed or struck with a glove this turn
+    name: "Claw Hands Struck With"
+    tags: [query]
+    steps:
+      - count-cards-by-template: claw-struck
+      - count-cards-by-template: glove-struck
+      - count-cards-by-template: glove-struck-off-hand
+  - id: query-weapon-own-glove-struck # 1 for a glove whose own hand has struck: the off-hand one's mark for an off-hand attack, else the other mark
+    name: "Glove's Hand Has Struck"
+    tags: [query]
+    steps:
+      - count-cards-by-template: glove-struck
+      - multiply: -1
+      - count-cards-by-template: glove-struck-off-hand
+      - multiply-query: query-weapon-off-hand
+      - count-cards-by-template: glove-struck
+  - id: query-weapon-claw-hand-used # 1 for a claw when no hand is unused
+    name: "Claw's Hand Used"
+    tags: [query]
+    steps:
+      - add: 1
+      - subtract-query: query-claw-hands-unused
+      - at-least: 0
+      - at-most: 1
+      - multiply-query: query-weapon-made-with-claw-hand
+  - id: query-weapon-glove-hand-used # 1 for a glove when no hand is unused, unless its own hand is one that struck with it
+    name: "Glove's Hand Used"
+    tags: [query]
+    steps:
+      - add: 1
+      - subtract-query: query-claw-hands-unused
+      - subtract-query: query-weapon-own-glove-struck
+      - at-least: 0
+      - multiply-query: query-weapon-costs-claw
   - id: query-weapon-held-two-handed # 1 while the attack's weapon is held in two hands
     name: "Held in Two Hands"
     tags: [query]

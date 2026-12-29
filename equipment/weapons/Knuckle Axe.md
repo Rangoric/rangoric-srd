@@ -18,8 +18,8 @@ cards:
   - id: knuckle-axe
     base: breaks-as-light-metal-hafted
     name: "Knuckle Axe"
-    tags: [item, weapon, held, exotic, light-weapon, melee, monk, performance-weapon, weapon-group/axes]
-    settable-values: [size, uses]
+    tags: [item, weapon, worn-on-hand, exotic, light-weapon, melee, monk, performance-weapon, weapon-group/axes]
+    settable-values: [size]
     weight: 20
     cost: 900
     die-count: 1
@@ -28,6 +28,17 @@ cards:
     damage-types: [slashing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+    effects:
+      - on: Attack Barred # "hold, but not wield"
+        type: base
+        magnitude: 1
+        for-query: query-weapon-in-knuckled-hand
+    decks:
+      - id: glove-hand
+        name: "Hand"
+        capacity:
+          - tag: hand-full
+            value: 1
   - id: weapon-proficiency-knuckle-axe
     name: "Weapon Proficiency (Knuckle Axe)"
     tags: [proficiency, weapon-proficiency/exotic]

@@ -158,6 +158,32 @@ cards:
             query-params:
               id: weapon-attack-made
             maximum: 0
+      - add-card: glove-struck # a blow with a glove weapon takes the place of its hand's claw this turn (equipment/Equipment Weapons)
+        deck: buffs
+        prerequisites:
+          - query: query-weapon-costs-claw
+            about: hit
+            minimum: 1
+          - query: query-weapon-off-hand
+            about: hit
+            maximum: 0
+          - query: query-card-by-id
+            query-params:
+              id: glove-struck
+            maximum: 0
+      - add-card: glove-struck-off-hand
+        deck: buffs
+        prerequisites:
+          - query: query-weapon-costs-claw
+            about: hit
+            minimum: 1
+          - query: query-weapon-off-hand
+            about: hit
+            minimum: 1
+          - query: query-card-by-id
+            query-params:
+              id: glove-struck-off-hand
+            maximum: 0
   - id: action-attack
     base: action-attack-steps
     tags: [starts-full-attack, full-attack, iterative-attack] # its attack can be a full attack's first, or the full-bonus attack after an off-hand first (the game offers each card once)

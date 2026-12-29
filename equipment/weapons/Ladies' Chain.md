@@ -17,14 +17,20 @@ cards:
   - id: ladies-chain
     base: breaks-as-light-metal-hafted
     name: "Ladies' Chain"
-    tags: [item, weapon, held, simple, light-weapon, melee, unarmed, weapon-group/flails]
-    settable-values: [size, uses]
+    tags: [item, weapon, worn-on-hand, simple, light-weapon, melee, unarmed, weapon-group/flails]
+    settable-values: [size]
     cost: 500
     die-count: 1
     die-sides: 3
     damage-types: [bludgeoning]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+    decks:
+      - id: glove-hand
+        name: "Hand"
+        capacity:
+          - tag: hand-full
+            value: 1
   - id: weapon-proficiency-ladies-chain
     name: "Weapon Proficiency (Ladies' Chain)"
     short-name: "Ladies' Chain"

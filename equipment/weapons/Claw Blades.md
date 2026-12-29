@@ -17,7 +17,7 @@ cards:
   - id: claw-blades
     base: breaks-as-light-blade
     name: "Claw Blades"
-    tags: [item, weapon, worn-on-claws, exotic, light-weapon, melee, weapon-group/light-blades]
+    tags: [item, weapon, worn-on-hand, exotic, light-weapon, melee, weapon-group/light-blades]
     prerequisites: # to put on: anyone can carry it
       - query: query-catfolk-cats-claws
         minimum: 1
@@ -42,6 +42,10 @@ cards:
         for: self
         conditional-when-query: query-hands-full
         conditional-minimum: 2
+      - on: Claw Kept # its hand has no bare claw to lose (equipment/Equipment Weapons)
+        type: base
+        magnitude: 1
+        for: self
     decks:
       - id: blades-hand
         name: "Hand"
@@ -64,7 +68,7 @@ cards:
       - multiply: -1
       - add-query: query-hands-full
       - at-least: 0
-      - count-cards-by-tags: worn-on-claws
+      - count-cards-by-template: claw-blades
   - id: query-claw-blades-free # sets of claw blades worn on a hand that holds nothing
     name: "Claw Blades Free to Attack"
     tags: [query]
