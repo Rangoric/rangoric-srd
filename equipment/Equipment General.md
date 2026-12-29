@@ -22,7 +22,7 @@ cards:
             value: 1
           - tag: waist
             value: 1
-          - tag: worn-on-claws # a set of claw blades on each hand; they leave the hand free
+          - tag: worn-on-hand # a gauntlet, a cestus or a set of claw blades on each hand; they leave the hand free
             value: 2
           - tag: hands # one pair of gloves or gauntlets
             value: 1

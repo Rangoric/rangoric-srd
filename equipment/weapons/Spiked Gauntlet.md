@@ -17,8 +17,8 @@ cards:
   - id: spiked-gauntlet
     base: breaks-as-light-metal-hafted
     name: "Spiked Gauntlet"
-    tags: [item, weapon, held, simple, light-weapon, melee, weapon-group/close]
-    settable-values: [size, uses]
+    tags: [item, weapon, worn-on-hand, simple, light-weapon, melee, weapon-group/close]
+    settable-values: [size]
     weight: 10
     cost: 500
     die-count: 1
@@ -26,6 +26,12 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+    decks:
+      - id: glove-hand
+        name: "Hand"
+        capacity:
+          - tag: hand-full
+            value: 1
   - id: weapon-proficiency-spiked-gauntlet
     name: "Weapon Proficiency (Spiked Gauntlet)"
     short-name: "Spiked Gauntlet"

@@ -241,6 +241,11 @@ cards:
         magnitude: 1
         for: self
         for-query: query-weapon-held-two-handed-not-double
+      - on: Attack Barred # a glove on the hand that wields the only weapon is no second weapon, nor one beside a two-handed grip
+        type: base
+        magnitude: 1
+        for: self
+        for-query: query-weapon-worn-no-second-hand
   - id: action-off-hand-attack # the one off-hand attack a full attack may start with ("you can strike with either weapon first")
     base: action-off-hand-attack-steps
     name: "Two-Weapon Fighting: Off-Hand Attack"
@@ -301,6 +306,20 @@ cards:
       - multiply: -1
       - add-query: query-weapon-held-two-handed
       - at-least: 0
+  - id: query-weapon-worn-no-second-hand # 1 for an attack with a weapon worn on the hand while no worn weapon is on a free hand and fewer than two weapons are held
+    name: "Worn Weapon with No Second Hand"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: [weapon, held]
+      - subtract: 1
+      - at-least: 0
+      - add-query: query-worn-weapons-free # equipment/Equipment Weapons
+      - at-most: 1
+      - multiply: -1
+      - add: 1
+      - multiply-query: query-weapon-has-tag
+        query-params:
+          tag: worn-on-hand
   - id: query-weapon-double-as-one # 1 for an attack made with Double Weapon as One: its own, or while its state is on
     name: "Double Weapon as One"
     tags: [query]
@@ -322,7 +341,7 @@ cards:
     tags: [query]
     steps:
       - count-subject-tags: held
-      - count-subject-tags: worn-on-claws
+      - count-subject-tags: worn-on-hand
       - count-subject-tags: shield
       - at-most: 1
       - multiply: -1

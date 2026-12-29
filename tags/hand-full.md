@@ -4,10 +4,10 @@ section: "Tags"
 status: draft
 pi-review: 2026-12-28
 used-as: [card tag]
-goes-on: [the card that says a hand with claw blades is full]
-home: ["[[rangoric-srd/equipment/weapons/Claw Blades|Claw Blades]]"]
+goes-on: [the cards that say what the hand under a worn weapon does]
+home: ["[[rangoric-srd/Card Frontmatter#Weapons|Card Frontmatter]]"]
 ---
 
 # hand-full
 
-A card in a set of claw blades' own Hand deck, there while the hand under the blades is the one that holds something.
+A card in the Hand deck of a weapon worn on the hand (claw blades, a gauntlet), there while that hand is the one that holds something or bears a shield.

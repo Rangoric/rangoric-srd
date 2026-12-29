@@ -17,8 +17,8 @@ cards:
   - id: gauntlet
     base: breaks-as-light-metal-hafted
     name: "Gauntlet"
-    tags: [item, weapon, held, simple, light-weapon, melee, unarmed, weapon-group/close]
-    settable-values: [size, uses]
+    tags: [item, weapon, worn-on-hand, simple, light-weapon, melee, unarmed, weapon-group/close]
+    settable-values: [size]
     weight: 10
     cost: 200
     die-count: 1
@@ -26,6 +26,12 @@ cards:
     damage-types: [bludgeoning]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+    decks:
+      - id: glove-hand
+        name: "Hand"
+        capacity:
+          - tag: hand-full
+            value: 1
   - id: weapon-proficiency-gauntlet
     name: "Weapon Proficiency (Gauntlet)"
     short-name: "Gauntlet"

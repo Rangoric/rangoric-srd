@@ -17,8 +17,8 @@ cards:
   - id: claws-of-the-weasel
     base: breaks-as-light-metal-hafted
     name: "Claws of the Weasel"
-    tags: [item, weapon, held, simple, light-weapon, melee, weapon-group/close]
-    settable-values: [size, uses]
+    tags: [item, weapon, worn-on-hand, simple, light-weapon, melee, weapon-group/close]
+    settable-values: [size]
     weight: 10
     cost: 500
     die-count: 1
@@ -27,6 +27,12 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+    decks:
+      - id: glove-hand
+        name: "Hand"
+        capacity:
+          - tag: hand-full
+            value: 1
   - id: weapon-proficiency-claws-of-the-weasel
     name: "Weapon Proficiency (Claws of the Weasel)"
     short-name: "Claws of the Weasel"

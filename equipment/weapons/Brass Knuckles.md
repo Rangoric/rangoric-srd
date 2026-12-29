@@ -18,8 +18,8 @@ cards:
   - id: brass-knuckles
     base: breaks-as-light-metal-hafted
     name: "Brass Knuckles"
-    tags: [item, weapon, held, simple, light-weapon, melee, finesse, monk, unarmed, weapon-group/close, weapon-group/monk]
-    settable-values: [size, uses]
+    tags: [item, weapon, worn-on-hand, simple, light-weapon, melee, finesse, monk, unarmed, weapon-group/close, weapon-group/monk]
+    settable-values: [size]
     weight: 10
     cost: 100
     die-count: 1
@@ -27,6 +27,17 @@ cards:
     damage-types: [bludgeoning]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+    effects:
+      - on: Attack Barred # "hold, but not wield"
+        type: base
+        magnitude: 1
+        for-query: query-weapon-in-knuckled-hand
+    decks:
+      - id: glove-hand
+        name: "Hand"
+        capacity:
+          - tag: hand-full
+            value: 1
   - id: weapon-proficiency-brass-knuckles
     name: "Weapon Proficiency (Brass Knuckles)"
     short-name: "Brass Knuckles"
@@ -35,6 +46,32 @@ cards:
     type: base
     magnitude: 1
     for: brass-knuckles
+  - id: query-weapon-in-knuckled-hand # asked while brass knuckles or a knuckle axe are worn: 1 for an attack with something held in the hand that wears them: it says so (in-knuckled-hand: 1), both hands wear them, or it is held in two hands
+    name: "Held in a Knuckled Hand"
+    tags: [query]
+    steps:
+      - add-subject: in-knuckled-hand
+      - at-least: 0
+      - at-most: 1
+      - count-cards-by-template: brass-knuckles
+      - count-cards-by-template: knuckle-axe
+      - subtract: 1
+      - add-query: query-weapon-held-two-handed
+      - at-least: 0
+      - at-most: 1
+      - multiply-query: query-weapon-has-tag
+        query-params:
+          tag: held
+  - id: query-knuckles-leave-a-hand # 0 while both hands wear brass knuckles or knuckle axes, so neither can wield what it holds
+    name: "Knuckles Leave a Hand"
+    tags: [query]
+    steps:
+      - count-cards-by-template: brass-knuckles
+      - count-cards-by-template: knuckle-axe
+      - multiply: -1
+      - add: 2
+      - at-least: 0
+      - at-most: 1
 ---
 
 # Brass Knuckles

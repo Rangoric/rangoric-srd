@@ -18,8 +18,8 @@ cards:
   - id: cestus
     base: breaks-as-leather-weapon
     name: "Cestus"
-    tags: [item, weapon, held, simple, light-weapon, melee, monk, weapon-group/close, weapon-group/monk]
-    settable-values: [size, uses]
+    tags: [item, weapon, worn-on-hand, simple, light-weapon, melee, monk, weapon-group/close, weapon-group/monk]
+    settable-values: [size]
     weight: 10
     cost: 500
     effects:
@@ -47,6 +47,11 @@ cards:
             damage-types: [piercing]
             attack-query: query-weapon-melee-attack
             damage-query: query-weapon-strength-damage
+      - id: glove-hand
+        name: "Hand"
+        capacity:
+          - tag: hand-full
+            value: 1
   - id: weapon-proficiency-cestus
     name: "Weapon Proficiency (Cestus)"
     short-name: "Cestus"
