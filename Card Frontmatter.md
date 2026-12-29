@@ -265,7 +265,7 @@ cards:
 - **Only on the cause**: mark the note that isn't handled, never one that works. What can't stand without it follows by itself: a card with a marked card as its `base`, a card whose deck starts with one, a card that names a marked top-level deck, and every card written inside one of those.
 - **What only reads a marked card still loads**, and does what it does for a card that isn't there. A count of the card finds none, a `conditional-when-card` never counts, a prerequisite about it is never met (Cleave can't be taken while Power Attack is marked) and an `add-card` adds nothing. A `pick-also` leaves the card out, and a list by tag (a shop, a feat picker, a capacity row) never offers it.
 - **A marked query takes the queries that read it along**, and whatever asks those. So a note whose queries others read (Power Attack's are part of every melee attack) isn't one to mark for a corner that isn't handled.
-- **Ids stay taken**: a card or top-level deck id a marked note shares with a working one is `duplicate_id` or `duplicate_deck` on the marked note, and the working one loads.
+- **Ids stay taken**: a card or top-level deck id a marked note shares with a working one is `duplicate_id` or `duplicate_deck` on the marked note, and the working one keeps the id, even when it has a problem of its own. So is a deck written inside a marked card (one with no `base`) with a working top-level deck's id.
 - **A character who holds a marked card** loads without it and keeps it in the file, so it is back when the mark comes off.
 
 ### Equipped and carried
