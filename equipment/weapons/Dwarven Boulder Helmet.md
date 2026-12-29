@@ -26,8 +26,8 @@ cards:
   - id: dwarven-boulder-helmet
     base: breaks-as-light-metal-hafted
     name: "Dwarven Boulder Helmet"
-    tags: [item, weapon, held, exotic, light-weapon, melee, weapon-familiarity/dwarven, weapon-group/close]
-    settable-values: [size, uses]
+    tags: [item, weapon, head, exotic, light-weapon, melee, weapon-familiarity/dwarven, weapon-group/close]
+    settable-values: [size]
     weight: 100
     cost: 2000
     die-count: 1

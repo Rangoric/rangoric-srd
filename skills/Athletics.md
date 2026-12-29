@@ -194,6 +194,9 @@ cards:
       - add-value: Always Running Start
         best-of: [base]
       - at-most: 1
+  - id: swimming # while the character swims; the game adds it and takes it off, since a swim speed doesn't say it
+    name: "Swimming"
+    tags: [buff, unique]
   - id: class-skill-athletics
     name: "Class Skill: Athletics"
     short-name: "Athletics"

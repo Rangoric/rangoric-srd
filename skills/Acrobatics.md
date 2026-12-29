@@ -210,6 +210,9 @@ cards:
     steps:
       - add-query: query-acrobatics-unlock-tier
       - divide: 4
+  - id: flying # while the character flies; the game adds it and takes it off, since a fly speed doesn't say it
+    name: "Flying"
+    tags: [buff, unique]
   - id: class-skill-acrobatics
     name: "Class Skill: Acrobatics"
     short-name: "Acrobatics"

@@ -17,8 +17,8 @@ cards:
   - id: sea-knife
     base: breaks-as-light-blade
     name: "Sea-Knife"
-    tags: [item, weapon, held, martial, light-weapon, melee, weapon-group/light-blades]
-    settable-values: [size, uses]
+    tags: [item, weapon, worn-on-leg, martial, light-weapon, melee, weapon-group/light-blades]
+    settable-values: [size]
     weight: 10
     cost: 800
     die-count: 1
@@ -27,6 +27,26 @@ cards:
     damage-types: [slashing]
     attack-query: query-weapon-melee-attack
     damage-query: query-weapon-strength-damage
+    effects:
+      - on: Attack
+        type: penalty
+        magnitude: -2
+        for: self
+      - on: Attack Barred # it attacks only while its wearer is swimming, flying or prone
+        type: base
+        magnitude: 1
+        for: self
+        conditional-when-query: query-sea-knife-barred
+  - id: query-sea-knife-barred # 0 while its wearer is swimming, flying or prone, else 1
+    name: "Sea-Knife Barred"
+    tags: [query]
+    steps:
+      - count-cards-by-template: prone
+      - count-cards-by-template: swimming
+      - count-cards-by-template: flying
+      - at-most: 1
+      - multiply: -1
+      - add: 1
   - id: weapon-proficiency-sea-knife
     name: "Weapon Proficiency (Sea-Knife)"
     short-name: "Sea-Knife"
