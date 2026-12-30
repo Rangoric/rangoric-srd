@@ -5,6 +5,18 @@ ancestry: "Half-Elf"
 class: ["Fighter"]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: half-elf-fighter-bonus
+    name: "Half-Elf Fighter (Class Bonus)"
+    effects:
+      - on: CMD Per Fighter Level
+        type: untyped
+        magnitude: 1
+        for-tags: combat-maneuver/disarm
+      - on: CMD Per Fighter Level
+        type: untyped
+        magnitude: 1
+        for-tags: combat-maneuver/overrun
 ---
 
 # Half-Elf Fighter

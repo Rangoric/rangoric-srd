@@ -5,6 +5,12 @@ ancestry: "Half-Orc"
 class: ["Fighter"]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: half-orc-fighter-bonus
+    name: "Half-Orc Fighter (Class Bonus)"
+    on: Stabilizing Per Fighter Level
+    type: untyped
+    magnitude: 2
 ---
 
 # Half-Orc Fighter

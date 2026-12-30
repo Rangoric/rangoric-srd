@@ -198,10 +198,37 @@ cards:
     name: "Speed"
     tags: [query]
     steps:
+      - add-query: query-speed-with
+        query-params:
+          sprinting: 0
+  - id: query-sprinting-speed # the speed when charging, running or withdrawing (ancestries/ancestry-traits/Sprinter)
+    name: "Sprinting Speed"
+    tags: [query]
+    steps:
+      - add-query: query-speed-with
+        query-params:
+          sprinting: 1
+  - id: query-speed-with
+    name: "Speed, Sprinting or Not"
+    tags: [query]
+    params: [sprinting] # 1 when charging, running or withdrawing, else 0
+    steps:
       - add-query: query-armor-speed-second-step
+        query-params:
+          sprinting: $sprinting
       - multiply: -5
       - add-query: query-speed-after-first-armor-step
+        query-params:
+          sprinting: $sprinting
       - divide-query: query-speed-divisor # half speed (entangled), rounded down
+  - id: query-sprinting-speed-bonus
+    name: "Sprinting Speed Bonus"
+    tags: [query]
+    params: [sprinting]
+    steps:
+      - add-value: Sprinting Speed
+        best-of: [ancestry]
+      - multiply: $sprinting
   - id: query-speed-divisor # 2 while a card halves the character's speed or he is disabled, else 1
     name: "Speed Divisor"
     tags: [query]
@@ -233,11 +260,12 @@ cards:
     name: "Running Speed"
     tags: [query]
     steps:
-      - add-query: query-speed
+      - add-query: query-sprinting-speed
       - multiply-query: query-run-multiplier
   - id: query-speed-before-armor
     name: "Speed Before Armor"
     tags: [query]
+    params: [sprinting]
     steps:
       - add-value: Speed Without Heavy Armor
         sum-of: [untyped]
@@ -247,27 +275,41 @@ cards:
         sum-of: [untyped, penalty]
       - add-query: query-default-base-speed # 30 feet with no ancestry (combat/Combat Movement)
       - add-query: query-monk-fast-movement
+      - add-query: query-sprinting-speed-bonus
+        query-params:
+          sprinting: $sprinting
       - multiply-query: query-not-overloaded # overloaded, 5 feet whatever the base speed
       - add-query: query-overloaded-speed
   - id: query-armor-speed-first-step
     name: "Armor Speed First Step"
     tags: [query]
+    params: [sprinting]
     steps:
       - add-query: query-speed-before-armor
+        query-params:
+          sprinting: $sprinting
       - divide: 15
       - multiply-query: query-slowed
   - id: query-speed-after-first-armor-step
     name: "Speed After First Armor Step"
     tags: [query]
+    params: [sprinting]
     steps:
       - add-query: query-armor-speed-first-step
+        query-params:
+          sprinting: $sprinting
       - multiply: -5
       - add-query: query-speed-before-armor
+        query-params:
+          sprinting: $sprinting
   - id: query-armor-speed-second-step
     name: "Armor Speed Second Step"
     tags: [query]
+    params: [sprinting]
     steps:
       - add-query: query-speed-after-first-armor-step
+        query-params:
+          sprinting: $sprinting
       - divide: 15
       - multiply-query: query-armor-slows-twice
   - id: query-gear-carried # Basic Equipment and Inventory, carried contents included; never Dropped Items

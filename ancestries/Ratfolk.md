@@ -74,6 +74,9 @@ cards:
           - tag: ancestry-slot/ratfolk-languages
             value: 1
         cards: [ratfolk-base-speed, ratfolk-dexterity, ratfolk-intelligence, ratfolk-strength, darkvision, ratfolk-swarming, ratfolk-tinker, ratfolk-rodent-empathy, ratfolk-languages]
+      - id: class-bonuses
+        name: "Class Bonuses"
+        cards: [ratfolk-fighter-bonus]
   - id: ratfolk-base-speed
     name: "Base Speed 20 ft."
     tags: [ancestry-slot/ratfolk-base-speed]

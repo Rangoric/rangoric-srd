@@ -59,6 +59,9 @@ cards:
           - tag: ancestry-variant/orc
             value: 1
         cards: [orc-base-speed, orc-strength, orc-intelligence, orc-wisdom, orc-charisma, darkvision, light-sensitivity, orc-ferocity, orc-weapon-familiarity, orc-languages]
+      - id: class-bonuses
+        name: "Class Bonuses"
+        cards: [orc-fighter-bonus]
   - id: orc-base-speed
     name: "Base Speed 30 ft."
     tags: [ancestry-slot/orc-base-speed]

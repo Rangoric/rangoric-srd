@@ -230,7 +230,7 @@ cards:
       - add-query: query-intelligence-modifier
       - add-query: query-weapon-nonproficient
       - add-value: Attack
-        best-of: [enhancement, luck, morale, weapon-focus, greater-weapon-focus]
+        best-of: [enhancement, luck, morale, weapon-focus, greater-weapon-focus, ancestry]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
   - id: query-wood-splintered-spear-damage
@@ -239,7 +239,7 @@ cards:
     steps:
       - add-query: query-intelligence-modifier
       - add-value: Damage
-        best-of: [enhancement, weapon-specialization, greater-weapon-specialization, sickened]
+        best-of: [enhancement, weapon-specialization, greater-weapon-specialization, sickened, ancestry]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
   - id: wood-cooperative-defense

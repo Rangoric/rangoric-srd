@@ -11,6 +11,9 @@ cards:
   - id: sprinter
     name: "Sprinter"
     tags: [ancestry-slot/sprinter, ancestry-slot/tiefling-skilled]
+    on: Sprinting Speed
+    type: ancestry
+    magnitude: 10
 ---
 
 # Sprinter

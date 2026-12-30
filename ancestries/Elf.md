@@ -67,6 +67,9 @@ cards:
           - tag: ancestry-variant/elf
             value: 1
         cards: [elf-base-speed, elf-dexterity, elf-intelligence, elf-constitution, low-light-vision, elf-elven-immunities, elf-weapon-familiarity, elf-keen-senses, elf-elven-magic, elf-languages]
+      - id: class-bonuses
+        name: "Class Bonuses"
+        cards: [elf-fighter-bonus]
   - id: elf-base-speed
     name: "Base Speed 30 ft."
     tags: [ancestry-slot/elf-base-speed]

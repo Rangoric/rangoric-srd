@@ -54,6 +54,178 @@ cards:
       - multiply: 2
       - subtract-query: query-size-steps # twice that, less the signed difference: the difference without its sign
       - add: $size
+  - id: query-fighter-bonus-maneuvers # the human's and gillman's Fighter bonus: two maneuvers for each Fighter level
+    name: "Fighter Class Bonus Maneuvers"
+    tags: [query]
+    steps:
+      - add-query: query-class-levels
+        query-params:
+          class: class-level/fighter
+      - multiply: 2
+  - id: query-fighter-bonus-maneuver-room # "two combat maneuvers" at each level are two different ones: no more of one than Fighter levels
+    name: "Fighter Class Bonus Maneuver Room"
+    tags: [query]
+    params: [id]
+    steps:
+      - add-query: query-class-levels
+        query-params:
+          class: class-level/fighter
+      - subtract-query: query-card-by-id
+        query-params:
+          id: $id
+  - id: fighter-bonus-maneuver
+    name: "Fighter Class Bonus Maneuver"
+    tags: [abstract, fighter-class-bonus/maneuver]
+  - id: fighter-bonus-bull-rush
+    base: fighter-bonus-maneuver
+    name: "Fighter Class Bonus (Bull Rush)"
+    short-name: "Bull Rush"
+    prerequisites:
+      - query: query-fighter-bonus-maneuver-room
+        query-params:
+          id: fighter-bonus-bull-rush
+        minimum: 1
+    effects:
+      - on: CMD
+        type: untyped
+        magnitude: 1
+        for-tags: combat-maneuver/bull-rush
+      - on: CMD
+        type: untyped
+        magnitude: 1
+        for-tags: combat-maneuver/drag
+  - id: fighter-bonus-drag
+    base: fighter-bonus-maneuver
+    name: "Fighter Class Bonus (Drag)"
+    short-name: "Drag"
+    prerequisites:
+      - query: query-fighter-bonus-maneuver-room
+        query-params:
+          id: fighter-bonus-drag
+        minimum: 1
+    effects:
+      - on: CMD
+        type: untyped
+        magnitude: 1
+        for-tags: combat-maneuver/drag
+  - id: fighter-bonus-trip
+    base: fighter-bonus-maneuver
+    name: "Fighter Class Bonus (Trip)"
+    short-name: "Trip"
+    prerequisites:
+      - query: query-fighter-bonus-maneuver-room
+        query-params:
+          id: fighter-bonus-trip
+        minimum: 1
+    effects:
+      - on: CMD
+        type: untyped
+        magnitude: 1
+        for-tags: combat-maneuver/trip
+  - id: fighter-bonus-grapple
+    base: fighter-bonus-maneuver
+    name: "Fighter Class Bonus (Grapple)"
+    short-name: "Grapple"
+    prerequisites:
+      - query: query-fighter-bonus-maneuver-room
+        query-params:
+          id: fighter-bonus-grapple
+        minimum: 1
+    effects:
+      - on: CMD
+        type: untyped
+        magnitude: 1
+        for-tags: combat-maneuver/grapple
+  - id: fighter-bonus-overrun
+    base: fighter-bonus-maneuver
+    name: "Fighter Class Bonus (Overrun)"
+    short-name: "Overrun"
+    prerequisites:
+      - query: query-fighter-bonus-maneuver-room
+        query-params:
+          id: fighter-bonus-overrun
+        minimum: 1
+    effects:
+      - on: CMD
+        type: untyped
+        magnitude: 1
+        for-tags: combat-maneuver/overrun
+  - id: fighter-bonus-disarm
+    base: fighter-bonus-maneuver
+    name: "Fighter Class Bonus (Disarm)"
+    short-name: "Disarm"
+    prerequisites:
+      - query: query-fighter-bonus-maneuver-room
+        query-params:
+          id: fighter-bonus-disarm
+        minimum: 1
+    effects:
+      - on: CMD
+        type: untyped
+        magnitude: 1
+        for-tags: combat-maneuver/disarm
+  - id: fighter-bonus-sunder
+    base: fighter-bonus-maneuver
+    name: "Fighter Class Bonus (Sunder)"
+    short-name: "Sunder"
+    prerequisites:
+      - query: query-fighter-bonus-maneuver-room
+        query-params:
+          id: fighter-bonus-sunder
+        minimum: 1
+    effects:
+      - on: CMD
+        type: untyped
+        magnitude: 1
+        for-tags: combat-maneuver/sunder
+  - id: fighter-bonus-dirty-trick
+    base: fighter-bonus-maneuver
+    name: "Fighter Class Bonus (Dirty Trick)"
+    short-name: "Dirty Trick"
+    prerequisites:
+      - query: query-fighter-bonus-maneuver-room
+        query-params:
+          id: fighter-bonus-dirty-trick
+        minimum: 1
+    effects:
+      - on: CMD
+        type: untyped
+        magnitude: 1
+        for-tags: combat-maneuver/dirty-trick
+  - id: fighter-bonus-steal
+    base: fighter-bonus-maneuver
+    name: "Fighter Class Bonus (Steal)"
+    short-name: "Steal"
+    prerequisites:
+      - query: query-fighter-bonus-maneuver-room
+        query-params:
+          id: fighter-bonus-steal
+        minimum: 1
+    effects:
+      - on: CMD
+        type: untyped
+        magnitude: 1
+        for-tags: combat-maneuver/steal
+  - id: fighter-bonus-reposition
+    base: fighter-bonus-maneuver
+    name: "Fighter Class Bonus (Reposition)"
+    short-name: "Reposition"
+    prerequisites:
+      - query: query-fighter-bonus-maneuver-room
+        query-params:
+          id: fighter-bonus-reposition
+        minimum: 1
+    effects:
+      - on: CMD
+        type: untyped
+        magnitude: 1
+        for-tags: combat-maneuver/reposition
+decks:
+  - id: fighter-bonus-maneuvers
+    name: "Fighter Class Bonus"
+    capacity:
+      - tag: fighter-class-bonus/maneuver
+        value: query-fighter-bonus-maneuvers
 ---
 
 ## Ancestries

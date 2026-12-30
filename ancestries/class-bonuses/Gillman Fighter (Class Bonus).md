@@ -5,6 +5,10 @@ ancestry: "Gillman"
 class: ["Fighter"]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: gillman-fighter-bonus
+    name: "Gillman Fighter (Class Bonus)"
+    decks: [fighter-bonus-maneuvers]
 ---
 
 # Gillman Fighter

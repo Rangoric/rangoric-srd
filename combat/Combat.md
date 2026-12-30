@@ -201,7 +201,7 @@ cards:
       - add-query: query-weapon-size-penalty
       - add-query: query-weapon-shield-brace-penalty
       - add-value: Attack
-        best-of: [enhancement, luck, morale, weapon-focus, greater-weapon-focus]
+        best-of: [enhancement, luck, morale, weapon-focus, greater-weapon-focus, ancestry]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
   - id: query-weapon-not-melee # 1 for an attack that isn't a melee attack: a bow, a thrown dagger
@@ -220,7 +220,7 @@ cards:
       - add-query: query-weapon-size-penalty
       - add-query: query-weapon-shield-brace-penalty
       - add-value: Attack
-        best-of: [enhancement, luck, morale, weapon-focus, greater-weapon-focus]
+        best-of: [enhancement, luck, morale, weapon-focus, greater-weapon-focus, ancestry]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
   - id: query-weapon-composite-attack
@@ -305,7 +305,7 @@ cards:
       - subtract-query: query-weapon-off-hand-strength # an off-hand attack adds only half of it (Off-Hand Weapon)
       - add-query: query-weapon-two-handed-strength
       - add-value: Damage
-        best-of: [enhancement, weapon-specialization, greater-weapon-specialization, sickened]
+        best-of: [enhancement, weapon-specialization, greater-weapon-specialization, sickened, ancestry]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
       - add-query: query-power-attack-damage # feats/Power Attack
@@ -334,7 +334,7 @@ cards:
     steps:
       - add-query: query-dexterity-modifier
       - add-value: Damage
-        best-of: [enhancement, weapon-specialization, greater-weapon-specialization, sickened]
+        best-of: [enhancement, weapon-specialization, greater-weapon-specialization, sickened, ancestry]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
       - add-query: query-power-attack-damage # feats/Power Attack
@@ -396,7 +396,7 @@ cards:
       - add-query: query-strength-modifier
       - at-most-subject: strength-rating
       - add-value: Damage
-        best-of: [enhancement, weapon-specialization, greater-weapon-specialization, sickened]
+        best-of: [enhancement, weapon-specialization, greater-weapon-specialization, sickened, ancestry]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
   - id: query-weapon-bow-damage
@@ -405,7 +405,7 @@ cards:
     steps:
       - add-query: query-strength-penalty
       - add-value: Damage
-        best-of: [enhancement, weapon-specialization, greater-weapon-specialization, sickened]
+        best-of: [enhancement, weapon-specialization, greater-weapon-specialization, sickened, ancestry]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
   - id: query-weapon-no-strength-damage
@@ -413,7 +413,7 @@ cards:
     tags: [query]
     steps:
       - add-value: Damage
-        best-of: [enhancement, weapon-specialization, greater-weapon-specialization, sickened]
+        best-of: [enhancement, weapon-specialization, greater-weapon-specialization, sickened, ancestry]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
   - id: query-weapon-no-strength-dexterity-damage
@@ -423,7 +423,7 @@ cards:
     steps:
       - add-query: query-dexterity-modifier
       - add-value: Damage
-        best-of: [enhancement, weapon-specialization, greater-weapon-specialization, sickened]
+        best-of: [enhancement, weapon-specialization, greater-weapon-specialization, sickened, ancestry]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
   - id: query-weapon-threat

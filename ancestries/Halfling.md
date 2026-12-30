@@ -63,6 +63,9 @@ cards:
           - tag: ancestry-variant/halfling
             value: 1
         cards: [halfling-base-speed, halfling-dexterity, halfling-wisdom, halfling-strength, halfling-fearless, halfling-halfling-luck, halfling-thrown-weapons-and-slings, halfling-weapon-familiarity, halfling-keen-senses, halfling-sure-footed, halfling-sure-footed-stealth, halfling-languages]
+      - id: class-bonuses
+        name: "Class Bonuses"
+        cards: [halfling-fighter-bonus]
   - id: halfling-base-speed
     name: "Base Speed 20 ft."
     tags: [ancestry-slot/halfling-base-speed]
@@ -106,6 +109,15 @@ cards:
   - id: halfling-thrown-weapons-and-slings
     name: "Thrown Weapons and Slings"
     tags: [ancestry-slot/halfling-thrown-weapons-and-slings]
+    effects:
+      - on: Attack
+        type: ancestry
+        magnitude: 1
+        for-tags: thrown
+      - on: Attack
+        type: ancestry
+        magnitude: 1
+        for: sling
   - id: halfling-weapon-familiarity
     name: "Weapon Familiarity"
     tags: [ancestry-slot/halfling-weapon-familiarity]
@@ -183,6 +195,10 @@ cards:
         cards: [cold-endurance, halfling-arctic-halfling-thrown-weapons-and-slings]
   - id: halfling-arctic-halfling-thrown-weapons-and-slings
     name: "Thrown Weapons and Slings (Arctic Halfling)"
+    on: Attack
+    type: ancestry
+    magnitude: 1
+    for-tags: thrown
   - id: halfling-desert-halfling
     name: "Desert Halfling"
     tags: [ancestry-slot/halfling-sure-footed, ancestry-variant/halfling]
@@ -228,6 +244,10 @@ cards:
         cards: [halfling-jungle-halfling-thrown-weapons-and-slings, poison-use]
   - id: halfling-jungle-halfling-thrown-weapons-and-slings
     name: "Thrown Weapons and Slings (Jungle Halfling)"
+    on: Attack
+    type: ancestry
+    magnitude: 1
+    for-tags: thrown
   - id: halfling-deep-halfling
     name: "Deep Halfling"
     tags: [ancestry-slot/halfling-sure-footed, ancestry-slot/halfling-sure-footed-stealth, ancestry-variant/halfling]

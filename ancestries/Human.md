@@ -32,6 +32,9 @@ cards:
           - tag: ancestry-variant/human
             value: 1
         cards: [human-base-speed, human-ability-score, human-bonus-feat, human-skilled, human-languages]
+      - id: class-bonuses
+        name: "Class Bonuses"
+        cards: [human-fighter-bonus]
   - id: human-base-speed
     name: "Base Speed 30 ft."
     tags: [ancestry-slot/human-base-speed]
