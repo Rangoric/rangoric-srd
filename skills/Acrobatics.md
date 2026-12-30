@@ -86,7 +86,7 @@ cards:
     steps:
       - add-value: [Acrobatics, Acrobatics to tumble]
         best-of: [competence, enhancement, insight, skill-focus, trait, blinded]
-        sum-of: [ranks, ancestry, circumstance, untyped, penalty]
+        sum-of: [ranks, ancestry, circumstance, dodge, untyped, penalty]
       - add-query: query-skill-acrobatics-ability
       - add-query: query-skill-acrobatics-class-bonus
       - add-query: query-skill-armor-check-penalty
