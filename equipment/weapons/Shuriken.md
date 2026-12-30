@@ -50,3 +50,5 @@ _Exotic ranged weapon (monk)._ Cost 1 gp; Dmg 1 (S), 1d2 (M); Critical x2; Range
 A shuriken is a small piece of metal with sharpened edges, designed for throwing. A shuriken is a special monk weapon. This designation gives a monk wielding shuriken special options. A shuriken can’t be used as a melee weapon.
 
 Although they are thrown weapons, shuriken are treated as ammunition for the purposes of drawing them, crafting masterwork or otherwise special versions of them and what happens to them after they are thrown.
+
+This weapon uses the light metal-hafted row of [[rangoric-srd/rules/Carrying, Movement, and Exploration#Breaking Items|Breaking Items]].

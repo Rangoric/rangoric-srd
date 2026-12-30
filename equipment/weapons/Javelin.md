@@ -43,3 +43,5 @@ cards:
 _Simple ranged weapon._ Cost 1 gp; Dmg 1d4 (S), 1d6 (M); Critical x2; Range Increment 30 ft.; Weight 2 lb.; Type Piercing. ^stats
 
 A javelin is a thin throwing spear. Since it is not designed for melee, you are treated as nonproficient with it and take a –4 penalty on attack rolls if you use a javelin as a melee weapon.
+
+This weapon uses the one-handed hafted row of [[rangoric-srd/rules/Carrying, Movement, and Exploration#Breaking Items|Breaking Items]].

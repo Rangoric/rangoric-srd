@@ -66,3 +66,5 @@ _Martial ranged weapon._ Cost 5 gp; Dmg 1d6 (S), 1d8 (M); Critical x2; Range Inc
 The tip of this heavy [[rangoric-srd/equipment/weapons/Javelin|javelin]] is designed to break off and embed itself into a shield once it hits. Like ammunition, a thrown pilum that hits its target is destroyed. If you hit a shield-using opponent with a pilum, he loses the AC bonuses from that shield until he takes a standard action to pry the remnants of the pilum from his shield.
 
 See also the [[rangoric-srd/equipment/weapons/Pilam|pilam]], a similar javelin with a barbed spearhead.
+
+This weapon uses the one-handed hafted row of [[rangoric-srd/rules/Carrying, Movement, and Exploration#Breaking Items|Breaking Items]].

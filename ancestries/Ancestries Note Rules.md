@@ -46,6 +46,8 @@ Headings, in order:
 
 An ancestry note's lines under its `## <Ancestry>` heading, in order: Type, Size, Base Speed, then Ability Scores (one line, the ancestry's modifiers joined with commas, when it has any), then `Ancestry Traits:` and its list. The list is ordered by the [ancestry builder's](ancestry%20builder/Ancestry%20Builder%20Traits.md) trait categories: senses, defense, offense, movement, feat and skill, magical, other. A drawback sits with what it affects (light sensitivity with the senses, negative energy affinity with defense), not in a list of its own. Then Languages and Bonus Languages. There is no `Perks:` list.
 
+An ancestry note that describes class levels, as [Ogre](Ogre.md) does, has instead who can take them, what a character needs to know before the first one, and the table of what each level gives.
+
 ## aspect-of-nature
 
 | Key        | Required | Values             |

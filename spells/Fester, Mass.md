@@ -4,6 +4,7 @@ section: "Spells"
 school: "Necromancy"
 level:
   - "Inq 6"
+  - "Swamp 6"
   - "Wit 6"
 components:
   - "V"

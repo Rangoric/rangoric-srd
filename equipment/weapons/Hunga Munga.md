@@ -43,3 +43,5 @@ cards:
 _Martial ranged weapon._ Cost 4 gp; Dmg 1d4 (S), 1d6 (M); Critical x2; Range Increment 15 ft.; Weight 3 lb.; Type Piercing. ^stats
 
 Also called a mambele, danisco, goleyo, njiga, or any of many lesser-known names, this three-bladed dagger is intended for throwing but can be used as a melee weapon. Though the basic three-blade design is most common, hunga mungas can take a wide variety of forms.
+
+This weapon uses the light blade row of [[rangoric-srd/rules/Carrying, Movement, and Exploration#Breaking Items|Breaking Items]].
