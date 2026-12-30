@@ -37,6 +37,7 @@ cards:
         attack: equipped
         attack-query: query-universalist-hand-of-the-apprentice-attack
         attack-tags: [ranged, thrown]
+        ranged-within: 30
         threat-query: query-weapon-threat
         multiplier-query: query-weapon-multiplier
         confirm-query: query-weapon-automatic-confirmation

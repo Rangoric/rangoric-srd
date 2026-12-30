@@ -10,7 +10,7 @@ pi-review: 2026-11-09
 cards:
   - id: rage-power-ultimate-clarity
     name: "Ultimate Clarity"
-    tags: [option-type/rage-power, rage-power-level/6, skald-rage-power, unique]
+    tags: [option-type/rage-power, rage-power-level/6, skald-rage-power, skald-rage-power-level/6, unique]
 ---
 
 # Ultimate Clarity

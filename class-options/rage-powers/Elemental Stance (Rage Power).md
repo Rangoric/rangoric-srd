@@ -11,7 +11,7 @@ pi-review: 2026-11-06
 cards:
   - id: rage-power-elemental-stance
     name: "Elemental Stance"
-    tags: [option-type/rage-power, rage-power-level/4, skald-rage-power, unique]
+    tags: [option-type/rage-power, rage-power-level/4, skald-rage-power, skald-rage-power-level/4, unique]
 ---
 
 # Elemental Stance

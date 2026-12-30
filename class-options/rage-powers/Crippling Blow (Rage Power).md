@@ -10,7 +10,7 @@ pi-review: 2026-11-06
 cards:
   - id: rage-power-crippling-blow
     name: "Crippling Blow"
-    tags: [option-type/rage-power, rage-power-level/8, skald-rage-power, unique]
+    tags: [option-type/rage-power, rage-power-level/8, skald-rage-power, skald-rage-power-level/8, unique]
 ---
 
 # Crippling Blow
