@@ -41,16 +41,13 @@ cards:
     tags: [query]
     params: [bab, level]
     steps:
-      - add-query: query-base-attack-bonus-past
+      - add-query: query-base-attack-bonus-reached
         query-params:
           past: $bab
-      - add-query: query-brawler-level-past
+      - add-query: query-monk-level-reached
         query-params:
           past: $level
-      - add-query: query-monk-level-past
-        query-params:
-          past: $level
-  - id: query-base-attack-bonus-past # 1 or more once base attack bonus is at least `past`
+  - id: query-base-attack-bonus-reached # 1 or more once base attack bonus is at least `past`
     name: "Base Attack Bonus Reached"
     tags: [query]
     params: [past]
@@ -59,21 +56,13 @@ cards:
       - subtract: $past
       - add: 1
       - at-least: 0
-  - id: query-brawler-level-past
-    name: "Brawler Level Reached"
-    tags: [query]
-    params: [past]
-    steps:
-      - add-query: query-brawler-level
-      - subtract: $past
-      - add: 1
-      - at-least: 0
-  - id: query-monk-level-past
+  - id: query-monk-level-reached # monk and brawler levels together, as Martial Training counts them for feats
     name: "Monk Level Reached"
     tags: [query]
     params: [past]
     steps:
       - add-query: query-monk-level
+      - add-query: query-brawler-level
       - subtract: $past
       - add: 1
       - at-least: 0
