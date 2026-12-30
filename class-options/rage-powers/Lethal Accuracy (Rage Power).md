@@ -10,7 +10,7 @@ pi-review: 2026-11-06
 cards:
   - id: rage-power-lethal-accuracy
     name: "Lethal Accuracy"
-    tags: [option-type/rage-power, rage-power-level/16, skald-rage-power, unique]
+    tags: [option-type/rage-power, rage-power-level/16, skald-rage-power, skald-rage-power-level/16, unique]
 ---
 
 # Lethal Accuracy

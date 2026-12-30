@@ -10,7 +10,7 @@ pi-review: 2026-11-28
 cards:
   - id: rage-power-spellbreaker
     name: "Spellbreaker"
-    tags: [option-type/rage-power, rage-power-level/12, skald-rage-power, unique]
+    tags: [option-type/rage-power, rage-power-level/12, skald-rage-power, skald-rage-power-level/12, unique]
     prerequisites:
       - query: query-card-by-id
         query-params:

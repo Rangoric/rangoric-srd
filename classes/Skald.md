@@ -29,22 +29,22 @@ decks:
     capacity:
       - tag: skald-rage-power
         value: 1
-      - tag: rage-power-level/4
+      - tag: skald-rage-power-level/4
         value: query-rage-power-level-4
         as-of: levels
-      - tag: rage-power-level/6
+      - tag: skald-rage-power-level/6
         value: query-rage-power-level-6
         as-of: levels
-      - tag: rage-power-level/8
+      - tag: skald-rage-power-level/8
         value: query-rage-power-level-8
         as-of: levels
-      - tag: rage-power-level/10
+      - tag: skald-rage-power-level/10
         value: query-rage-power-level-10
         as-of: levels
-      - tag: rage-power-level/12
+      - tag: skald-rage-power-level/12
         value: query-rage-power-level-12
         as-of: levels
-      - tag: rage-power-level/16
+      - tag: skald-rage-power-level/16
         value: query-rage-power-level-16
         as-of: levels
   - id: skald-rage-power-6
@@ -52,16 +52,16 @@ decks:
     capacity:
       - tag: skald-rage-power
         value: 1
-      - tag: rage-power-level/8
+      - tag: skald-rage-power-level/8
         value: query-rage-power-level-8
         as-of: levels
-      - tag: rage-power-level/10
+      - tag: skald-rage-power-level/10
         value: query-rage-power-level-10
         as-of: levels
-      - tag: rage-power-level/12
+      - tag: skald-rage-power-level/12
         value: query-rage-power-level-12
         as-of: levels
-      - tag: rage-power-level/16
+      - tag: skald-rage-power-level/16
         value: query-rage-power-level-16
         as-of: levels
   - id: skald-rage-power-9
@@ -69,13 +69,13 @@ decks:
     capacity:
       - tag: skald-rage-power
         value: 1
-      - tag: rage-power-level/10
+      - tag: skald-rage-power-level/10
         value: query-rage-power-level-10
         as-of: levels
-      - tag: rage-power-level/12
+      - tag: skald-rage-power-level/12
         value: query-rage-power-level-12
         as-of: levels
-      - tag: rage-power-level/16
+      - tag: skald-rage-power-level/16
         value: query-rage-power-level-16
         as-of: levels
   - id: skald-rage-power-12
@@ -83,7 +83,7 @@ decks:
     capacity:
       - tag: skald-rage-power
         value: 1
-      - tag: rage-power-level/16
+      - tag: skald-rage-power-level/16
         value: query-rage-power-level-16
         as-of: levels
   - id: skald-rage-power-15
@@ -91,7 +91,7 @@ decks:
     capacity:
       - tag: skald-rage-power
         value: 1
-      - tag: rage-power-level/16
+      - tag: skald-rage-power-level/16
         value: query-rage-power-level-16
         as-of: levels
   - id: skald-rage-power-18

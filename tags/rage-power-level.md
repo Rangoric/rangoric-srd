@@ -21,4 +21,4 @@ Written `rage-power-level/<value>`. The values:
 - `rage-power-level/12`
 - `rage-power-level/16`
 
-A skald's rage power slots hold powers by the same tags, but read his barbarian level plus his skald level as of the level the slot came with ([[rangoric-srd/classes/Skald#^skald-rage-powers|Rage Powers]]).
+A skald's rage power slots don't read this tag: they read [[rangoric-srd/tags/skald-rage-power-level|skald-rage-power-level]], which a power a skald can take has beside it ([[rangoric-srd/classes/Skald#^skald-rage-powers|Rage Powers]]).
