@@ -1089,7 +1089,7 @@ A crowbar or portable ram improves a character’s chance of breaking open a doo
 - Bows, crossbows, firearms and anything else that launches ammunition use the projectile row.
 - A shield used as a weapon uses its shield row.
 - Any other weapon uses the metal-hafted row if it is mostly metal, or the hafted row if it isn’t.
-- A thrown weapon that isn’t light, one-handed or two-handed counts as light, except a javelin of any kind, which counts as one-handed.
+- A thrown weapon or object counts as light unless its note says otherwise.
 - Ammunition has no row.
 - A weapon made mostly of rope, cloth or leather has that substance’s hardness and 2 hit points, whatever its group and even if it launches ammunition, unless its note says otherwise.
 

@@ -25,13 +25,15 @@ While every monster has the statistics that a player would need to play the crea
 
 **Monsters with an ancestry note**: Many creatures that make good player characters, such as the [[rangoric-srd/ancestries/Drow|drow]], [[rangoric-srd/ancestries/Goblin|goblin]] or [[rangoric-srd/ancestries/Merfolk|merfolk]], have an ancestry note of their own, listed in [[rangoric-srd/ancestries/PC Ancestries|PC Ancestries]]. A character of such an ancestry uses its ancestry note (ancestry traits, alternate ancestry traits and any level adjustment) rather than building from the monster entry; the monster entry points to it.
 
-**Starting Level of a Monster PC**: Monsters suitable for play have a level adjustment given in their statistics. Add a monster’s level adjustment to its Hit Dice and class levels to get the creature’s effective character level, or ECL. Effectively, monsters with a level adjustment become multiclass characters when they take class levels.
+**Starting Level of a Monster PC**: Monsters suitable for play have a level adjustment line in their statistics. The number on it is only for a monster with 1 Hit Die or less; any other monster’s level adjustment comes from its CR (see [[rangoric-srd/monsters/Monsters as Ancestries#^level-adjustment|Level Adjustment and Effective Character Level]], below). Monsters become multiclass characters when they take class levels.
 
 **Humanoids and Class Levels**: Creatures with 1 or less HD replace their monster levels with their character levels. The monster loses the attack bonus, saving throw bonuses, skills, and feats granted by its 1 monster HD and gains the attack bonus, save bonuses, skills, feats, and other class abilities of a 1st-level character of the appropriate class.
 
 Characters with more than 1 Hit Die because of their ancestry do not get a feat for their first class level as members of the common ancestries do. Instead, they have already received a feat for their first Hit Die because of ancestry.
 
-**Level Adjustment and Effective Character Level**: To determine the effective character level (ECL) of a monster character, add its level adjustment to its ancestry Hit Dice and character class levels. ^level-adjustment
+**Level Adjustment and Effective Character Level**: Character level is the total of all a character’s Hit Dice, from its ancestry and its class levels. Effective character level (ECL) is character level plus any level adjustment. It is the level the character counts as for experience points, starting wealth and which party it fits. ^level-adjustment
+
+An ancestry with a level adjustment gives it in its note. The level adjustment of a monster with 2 or more Hit Dice is its CR minus those Hit Dice, so its ECL is its CR, and each class level it takes adds 1. A monster with 1 Hit Die or less uses the level adjustment in its statistics.
 
 A character can lower its level adjustment as it gains class levels, paying experience points: see [[rangoric-srd/unearthed-arcana/Reducing Level Adjustments|Reducing Level Adjustments]].
 
@@ -43,9 +45,9 @@ If a monster has 1 Hit Die or less, or if it is a template creature, it must sta
 
 Even if the creature is of a kind that normally advances by Hit Dice rather than class levels a PC can gain class levels rather than Hit Dice.
 
-**Monsters with class levels of their own**: Some monsters have their Hit Dice written out as class levels, taken one at a time like any other class. With all of those levels, the monster’s ECL equals its CR. If it has more Hit Dice than its CR, each of the last levels past the CR has a level adjustment of –1. If it has fewer, each of the first levels has +1, until the difference is made up. A character uses these levels rather than building from the monster entry, so the ability scores and level adjustment in the monster’s statistics aren’t used. For now only the [[rangoric-srd/ancestries/Ogre|ogre]] works this way. Future monster classes will too, and every other monster uses the rule above. ^monster-class-levels
+**Monsters with class levels of their own**: Some monsters have their Hit Dice written out as class levels, taken one at a time like any other class. With all of those levels, the monster’s ECL equals its CR. If it has more Hit Dice than its CR, each of the last levels past the CR has a level adjustment of –1. If it has fewer, each of the first levels has +1, until the difference is made up. A character uses these levels rather than building from the monster entry, so the ability scores and level adjustment in the monster’s statistics aren’t used. These levels take the place of its ancestry Hit Dice. For now only the [[rangoric-srd/ancestries/Ogre|ogre]] has them written out; any other monster has all its ancestry Hit Dice from the start. ^monster-class-levels
 
-**Hit Dice**: The creature’s Hit Dice equal the number of class levels it has plus its ancestry Hit Dice. Additional Hit Dice gained from taking levels in a character class never affect a creature’s size like additional ancestry Hit Dice do.
+**Hit Dice**: The creature’s Hit Dice equal the number of class levels it has plus its ancestry Hit Dice. Class levels don’t change a creature’s size, as additional ancestry Hit Dice can, unless the level says so.
 
 **Feat Acquisition and Ability Score Increases**: A monster’s total Hit Dice, not its ECL, govern its acquisition of feats and ability score increases.
 

@@ -1,6 +1,14 @@
 filters:
   and:
     - file.inFolder("rangoric-srd/spells")
+formulas:
+  link: file.asLink("Link")
+  spell-name: note.cards.filter(value.base == "spell")[0].name
+properties:
+  formula.link:
+    displayName: Link
+  formula.spell-name:
+    displayName: Spell Name
 views:
   - type: table
     name: "All spells"
@@ -39,6 +47,23 @@ views:
       - note.duration
     sort:
       - property: file.name
+        direction: ASC
+  - type: table
+    name: A to Z
+    filters:
+      and:
+        - note["srd-type"] == "spell"
+        - '!note.level.isEmpty()'
+    order:
+      - formula.link
+      - formula.spell-name
+      - note.school
+      - note.subschool
+      - note.descriptor
+      - note.level
+      - note.components
+    sort:
+      - property: formula.spell-name
         direction: ASC
   - type: table
     name: Failing

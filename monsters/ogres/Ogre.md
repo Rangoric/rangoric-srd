@@ -7,7 +7,7 @@ subtypes: ["Giant"]
 hit-dice: "4d8+12 (44 hp)"
 initiative: "–1"
 speed: "30 ft. (6 squares) (40 ft. base)"
-armor-class: "17 (+4 armor, –1 Dex, +5 natural, –1 size), touch 8, flat-footed 17"
+armor-class: "16 (+3 armor, –1 Dex, +5 natural, –1 size), touch 8, flat-footed 16"
 base-attack: "+3"
 cmb: "+9"
 cmd: "18"
@@ -103,7 +103,7 @@ cards:
 - **Hit Dice**: 4d8+12 (44 hp)
 - **Initiative**: –1
 - **Speed**: 30 ft. (6 squares) (40 ft. base)
-- **Armor Class**: 17 (+4 armor, –1 Dex, +5 natural, –1 size), touch 8, flat-footed 17
+- **Armor Class**: 16 (+3 armor, –1 Dex, +5 natural, –1 size), touch 8, flat-footed 16
 - **Base Attack**: +3; **CMB**: +9; **CMD**: 18
 - **Attack**: [[rangoric-srd/equipment/weapons/Greatclub|Greatclub]] +7 melee (2d8+7) or [[rangoric-srd/equipment/weapons/Javelin|javelin]] +1 ranged (1d8+5)
 - **Full Attack**: [[rangoric-srd/equipment/weapons/Greatclub|Greatclub]] +7 melee (2d8+7); or [[rangoric-srd/equipment/weapons/Javelin|javelin]] +1 ranged (1d8+5)
