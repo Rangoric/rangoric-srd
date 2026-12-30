@@ -8,7 +8,7 @@ pi-review: 2026-11-10
 cards:
   - id: aasimar-scion-of-humanity
     name: "Scion of Humanity"
-    tags: [ancestry-slot/aasimar-languages, counts-as-ancestry/human]
+    tags: [ancestry-slot/aasimar-languages, counts-as-ancestry/human, creature-type/humanoid, creature-subtype/human]
     decks:
       - id: languages
         name: "Languages"

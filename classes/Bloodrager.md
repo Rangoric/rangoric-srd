@@ -812,6 +812,9 @@ cards:
     magnitude: 1
   - id: bloodrager-improved-uncanny-dodge
     name: "Improved Uncanny Dodge"
+    on: Cannot Be Flanked
+    type: base
+    magnitude: 1
   - id: bloodrager-blood-sanctuary
     name: "Blood Sanctuary"
   - id: bloodrager-blood-casting

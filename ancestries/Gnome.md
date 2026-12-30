@@ -102,6 +102,10 @@ cards:
   - id: gnome-hatred
     name: "Hatred"
     tags: [ancestry-slot/gnome-hatred]
+    on: Attack
+    type: ancestry
+    magnitude: 1
+    for-query: query-foe-reptilian-or-goblinoid
   - id: gnome-weapon-familiarity
     name: "Weapon Familiarity"
     tags: [ancestry-slot/gnome-weapon-familiarity]
@@ -149,6 +153,10 @@ cards:
         cards: [air-ancestry-traits, gnome-air-gnome-defensive-training]
   - id: gnome-air-gnome-defensive-training
     name: "Defensive Training (Air Gnome)"
+    on: AC
+    type: dodge
+    magnitude: 4
+    for-query: query-foe-large-earth
   - id: gnome-aquatic-gnome
     name: "Aquatic Gnome"
     tags: [ancestry-slot/gnome-hatred, ancestry-slot/gnome-keen-senses, ancestry-slot/gnome-obsessive, ancestry-variant/gnome]
@@ -158,6 +166,10 @@ cards:
         cards: [aquatic-ancestry-traits, gnome-well-traveled, gnome-aquatic-gnome-hatred]
   - id: gnome-aquatic-gnome-hatred
     name: "Hatred (Aquatic Gnome)"
+    on: Attack
+    type: ancestry
+    magnitude: 1
+    for-query: query-foe-goblinoid
   - id: gnome-arctic-gnome
     name: "Arctic Gnome"
     tags: [ancestry-slot/gnome-obsessive, ancestry-variant/gnome]
@@ -206,12 +218,21 @@ cards:
         cards: [gnome-jungle-gnome-hatred]
   - id: gnome-jungle-gnome-hatred
     name: "Hatred (Jungle Gnome)"
+    on: Attack
+    type: ancestry
+    magnitude: 1
+    for-query: query-foe-goblinoid
   - id: gnome-forest-gnome
     name: "Forest Gnome"
     tags: [ancestry-slot/gnome-gnome-magic, ancestry-slot/gnome-languages, ancestry-variant/gnome]
-    on: Stealth
-    type: ancestry
-    magnitude: 4
+    effects:
+      - on: Stealth
+        type: ancestry
+        magnitude: 4
+      - on: Attack # hatred also covers orcs
+        type: ancestry
+        magnitude: 1
+        for-query: query-foe-orc
     decks:
       - id: gnome-forest-gnome-traits
         name: "Forest Gnome Traits"

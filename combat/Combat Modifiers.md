@@ -103,6 +103,21 @@ cards:
       - count-subject-tags: deadly
       - at-most: 1
       - multiply: 4
+  - id: query-weapon-flanking # 1 for a melee attack on a foe the attacker flanks, which the game says (the word `flanking`), unless the foe can't be flanked
+    name: "Flanking"
+    tags: [query]
+    steps:
+      - count-subject-tags: [melee, flanking]
+      - subtract-opponent-query: query-cannot-be-flanked
+      - at-least: 0
+  - id: query-cannot-be-flanked # 1 for a character who can't be flanked: improved uncanny dodge
+    name: "Can't Be Flanked"
+    tags: [query]
+    steps:
+      - add-value: Cannot Be Flanked
+        best-of: [base]
+      - at-least: 0
+      - at-most: 1
 ---
 
 ## Combat

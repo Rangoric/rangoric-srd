@@ -5,6 +5,13 @@ ancestry: "Strix"
 class: ["Fighter"]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: strix-fighter-bonus
+    name: "Strix Fighter (Class Bonus)"
+    on: Attack Per Four Fighter Levels
+    type: untyped
+    magnitude: 1
+    for-query: query-foe-human
 ---
 
 # Strix Fighter

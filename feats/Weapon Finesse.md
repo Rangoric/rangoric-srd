@@ -36,6 +36,7 @@ cards:
         best-of: [enhancement, luck, morale, weapon-focus, greater-weapon-focus, ancestry]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
+      - add-query: query-weapon-attack-against-opponent
   - id: query-weapon-finesse-shield-penalty
     name: "Shield Penalty (Weapon Finesse)"
     tags: [query]

@@ -5,6 +5,13 @@ ancestry: "Kobold"
 class: ["Fighter"]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: kobold-fighter-bonus
+    name: "Kobold Fighter (Class Bonus)"
+    on: Damage Per Two Fighter Levels
+    type: untyped
+    magnitude: 1
+    for-query: query-foe-flanked-or-without-dexterity
 ---
 
 # Kobold Fighter

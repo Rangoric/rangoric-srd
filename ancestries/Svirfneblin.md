@@ -137,6 +137,10 @@ cards:
   - id: svirfneblin-hatred
     name: "Hatred"
     tags: [ancestry-slot/svirfneblin-hatred]
+    on: Attack
+    type: untyped
+    magnitude: 1
+    for-query: query-foe-reptilian-or-dwarf
   - id: svirfneblin-weapon-familiarity
     name: "Weapon Familiarity"
     tags: [ancestry-slot/svirfneblin-weapon-familiarity]

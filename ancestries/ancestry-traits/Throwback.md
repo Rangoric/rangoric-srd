@@ -8,7 +8,7 @@ pi-review: 2026-11-10
 cards:
   - id: gillman-throwback
     name: "Throwback"
-    tags: [ancestry-slot/gillman-swim-speed, ancestry-slot/amphibious, ancestry-slot/gillman-water-dependent]
+    tags: [ancestry-slot/gillman-swim-speed, ancestry-slot/amphibious, ancestry-slot/gillman-water-dependent, creature-type/humanoid, creature-subtype/human]
     prerequisites:
       - query: query-card-by-id
         query-params:
