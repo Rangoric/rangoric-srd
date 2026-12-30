@@ -22,6 +22,9 @@ cards:
   - id: heavens-final-revelation
     name: "Final Revelation (Heavens)"
     tags: [oracle-final-revelation/heavens]
+    on: Stabilizes Automatically # no check to become stable (query-stabilizes-automatically, combat/Injury and Death)
+    type: base
+    magnitude: 1
 ---
 
 # Heavens Mystery

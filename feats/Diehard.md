@@ -14,6 +14,9 @@ cards:
           id: endurance
         count: 1
         as-of: levels
+    on: Stabilizes Automatically # no check to become stable (query-stabilizes-automatically, combat/Injury and Death)
+    type: base
+    magnitude: 1
 ---
 
 # Diehard
