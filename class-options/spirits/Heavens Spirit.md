@@ -45,6 +45,9 @@ cards:
         query-params:
           id: heavens-spirit
         count: 1
+    on: Stabilizes Automatically # no check to become stable (query-stabilizes-automatically, combat/Injury and Death)
+    type: base
+    magnitude: 1
   - id: heavens-wandering-spirit
     name: "Heavens Spirit (Wandering)"
     tags: [shaman-wandering-spirit]

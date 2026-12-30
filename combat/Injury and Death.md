@@ -44,7 +44,7 @@ cards:
       - add-query: query-constitution-gone
       - add-query: query-negative-levels-dead
       - at-most: 1
-  - id: query-stabilize-check # the bonus on the Constitution check to become stable, at 0 or negative hit points; the DC of 10, the natural 20 and the d20 are the game's
+  - id: query-stabilize-check # the bonus on the Constitution check to become stable, at 0 or negative hit points; action-stabilize-check rolls it
     name: "Stabilize Check"
     tags: [query]
     steps:
@@ -61,6 +61,44 @@ cards:
       - multiply-query: query-class-levels
         query-params:
           class: class-level/fighter
+  - id: query-stabilizes-automatically # 1 for one who becomes stable with no check (Diehard)
+    name: "Stabilizes Automatically"
+    tags: [query]
+    steps:
+      - add-value: Stabilizes Automatically
+        best-of: [base]
+      - at-least: 0
+      - at-most: 1
+  - id: action-stabilize-check # the game takes it for a dying character at the start of each of his turns; a failure costs 1 hit point
+    name: "Check to Stabilize"
+    tags: [action, taken-at-turn-start]
+    actor-prerequisites:
+      - query: query-is-dying
+        minimum: 1
+      - query: query-stabilizes-automatically
+        maximum: 0
+    do:
+      - id: stabilize
+        check: query-stabilize-check
+        dc: 10
+        natural-20-succeeds: true
+    recoil:
+      - add-card: stable
+        deck: penalties
+        on-success: stabilize
+      - lose-hit-points: 1
+        on-failure: stabilize
+  - id: action-stabilize-automatically # in place of the check for one who needs none
+    name: "Stabilize Automatically"
+    tags: [action, taken-at-turn-start]
+    actor-prerequisites:
+      - query: query-is-dying
+        minimum: 1
+      - query: query-stabilizes-automatically
+        minimum: 1
+    recoil:
+      - add-card: stable
+        deck: penalties
   - id: query-cannot-die-from-injury # 1 while neither hit points nor a `kill` step kills the character: working Regeneration
     name: "Can't Die from Injury"
     tags: [query]

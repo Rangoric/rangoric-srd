@@ -45,6 +45,9 @@ cards:
         query-params:
           id: bones-spirit
         count: 1
+    on: Stabilizes Automatically # no check to become stable (query-stabilizes-automatically, combat/Injury and Death)
+    type: base
+    magnitude: 1
   - id: bones-wandering-spirit
     name: "Bones Spirit (Wandering)"
     tags: [shaman-wandering-spirit]

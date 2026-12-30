@@ -22,6 +22,9 @@ cards:
   - id: bones-final-revelation
     name: "Final Revelation (Bones)"
     tags: [oracle-final-revelation/bones]
+    on: Stabilizes Automatically # no check to become stable (query-stabilizes-automatically, combat/Injury and Death)
+    type: base
+    magnitude: 1
 ---
 
 # Bones Mystery
