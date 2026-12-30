@@ -7,7 +7,6 @@ ability-type: "Ex"
 tags: [option-type/hunters-trick, ability-type/ex]
 status: draft
 pi-review: 2026-11-16
-shared_core_supported: false
 ---
 
 # Vengeance Strike

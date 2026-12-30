@@ -8,6 +8,7 @@ price: "+3 bonus"
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-ability]
+shared_core_supported: false
 ---
 
 # Lucky, Greater
