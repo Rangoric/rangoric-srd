@@ -62,6 +62,8 @@ cards:
     steps:
       - add: 1
       - add-query: query-combat-reflexes-attacks-of-opportunity
+      - add-value: Attacks Of Opportunity # Quick Reflexes while raging, Battle Master
+        sum-of: [untyped]
 ---
 
 ## Combat

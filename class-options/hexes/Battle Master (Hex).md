@@ -12,6 +12,9 @@ cards:
   - id: battle-master-hex
     name: "Battle Master (Hex)"
     tags: [option-type/hex, shaman-hex, unique]
+    on: Attacks Of Opportunity # its Weapon Specialization and Greater Weapon Focus at 8th and 16th level aren't given
+    type: untyped
+    magnitude: 1
     prerequisites:
       - query: query-card-by-id
         query-params:
