@@ -47,6 +47,14 @@ cards:
       - subtract-query: query-size-steps
       - subtract: $past
       - at-least: 0
+  - id: query-weapon-opponent-larger # 1 when the foe is larger than this character; about no foe 0
+    name: "Larger Foe"
+    tags: [query]
+    steps:
+      - add-opponent-query: query-size-steps
+      - subtract-query: query-size-steps
+      - at-least: 0
+      - at-most: 1
   - id: query-size-steps-apart # size categories between this character and a creature of `size` steps from Medium, either way
     name: "Size Steps Apart"
     tags: [query]

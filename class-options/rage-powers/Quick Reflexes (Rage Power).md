@@ -11,6 +11,10 @@ cards:
   - id: rage-power-quick-reflexes
     name: "Quick Reflexes"
     tags: [option-type/rage-power, skald-rage-power, unique]
+    on: Attacks Of Opportunity
+    type: untyped
+    magnitude: 1
+    conditional-when-tags: raging
 ---
 
 # Quick Reflexes

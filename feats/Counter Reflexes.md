@@ -5,6 +5,32 @@ prerequisites: "Anticipate Dodge, Dodge, Mobility; base attack bonus +9, brawler
 status: draft
 pi-review: 2026-11-08
 tags: [fighter-bonus]
+cards:
+  - id: counter-reflexes # Mobility asks for it (query-weapon-mobility-counts); Underfoot's and Defended Movement's bonuses stay
+    name: "Counter Reflexes"
+    tags: [feat, fighter-bonus, magus-bonus, unique]
+    prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: anticipate-dodge
+        count: 1
+        as-of: levels
+      - query: query-card-by-id
+        query-params:
+          id: dodge
+        count: 1
+        as-of: levels
+      - query: query-card-by-id
+        query-params:
+          id: mobility
+        count: 1
+        as-of: levels
+      - query: query-mobile-opponent-training
+        query-params:
+          bab: 9
+          level: 6
+        minimum: 1
+        as-of: levels
 ---
 
 # Counter Reflexes
