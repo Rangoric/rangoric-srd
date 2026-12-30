@@ -286,13 +286,13 @@ cards:
       - on: Opposed Perception
         type: blinded
         magnitude: -4
-  - id: stunned # drops everything held and can't take actions (not read yet); -2 AC (and CMD), loses the Dexterity bonus to AC; its own type, so two count once
+  - id: stunned # drops everything held (not read yet) and can't take actions (query-takes-no-actions); -2 AC (and CMD), loses the Dexterity bonus to AC; its own type, so two count once
     name: "Stunned"
     tags: [penalty, stunned, loses-dexterity-bonus]
     on: AC
     type: stunned
     magnitude: -2
-  - id: cowering # can take no actions (not read yet); -2 AC (and CMD), loses the Dexterity bonus to AC; its own type, so two count once
+  - id: cowering # can take no actions (query-takes-no-actions); -2 AC (and CMD), loses the Dexterity bonus to AC; its own type, so two count once
     name: "Cowering"
     tags: [penalty, cowering, loses-dexterity-bonus]
     on: AC
@@ -327,7 +327,7 @@ cards:
       - add-query: query-flat-footed
       - subtract-query: query-uncanny-dodge
       - at-least: 0
-  - id: dazed # can take no actions: query-dazed reads it (what a character may do isn't read yet)
+  - id: dazed # can take no actions (query-takes-no-actions); query-dazed reads it too
     name: "Dazed"
     tags: [penalty, dazed]
   - id: nauseated # the only action is a single move action a turn (query-nauseated reads it; the game keeps the budget)
@@ -397,6 +397,14 @@ cards:
     tags: [query]
     steps:
       - count-cards-by-tags: panicked
+      - at-most: 1
+  - id: query-takes-no-actions # 1 while the character holds a card of a state that can take no actions, purely mental ones included; a new such state adds its tag here
+    name: "Takes No Actions"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: stunned
+      - count-cards-by-tags: cowering
+      - count-cards-by-tags: dazed
       - at-most: 1
   - id: negative-level # one temporary negative level (Energy Drain and Negative Levels)
     name: "Negative Level"

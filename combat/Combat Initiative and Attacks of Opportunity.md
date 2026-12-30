@@ -46,6 +46,10 @@ cards:
     actor-prerequisites:
       - query: query-flat-footed-no-attacks-of-opportunity
         maximum: 0
+      - query: query-nauseated # "unable to attack"
+        maximum: 0
+      - query: query-panicked # can take no action but to flee, and doesn't attack even when cornered
+        maximum: 0
   - id: query-weapon-no-attack-of-opportunity # 1 for an attack that can't be an attack of opportunity
     name: "No Attack of Opportunity"
     tags: [query]

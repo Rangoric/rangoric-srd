@@ -5,8 +5,9 @@ status: draft
 pi-review: 2026-12-04
 cards:
   # 0 is never a total to reach, so check for it before comparing the character's points with the answer.
-  # query-effective-character-level says which 0 it is: at 0 the character has no level yet (1st level takes no
-  # points); at 20 or more the table gives no next level.
+  # Two others say which 0 it is: at 0 query-character-level, the character has no level yet (1st level takes no
+  # points), whatever his ECL, since a level adjustment counts before any level is taken; at 20 or more
+  # query-effective-character-level, the table gives no next level.
   - id: query-next-level-experience # Table: Experience: the total the character's next level takes, by ECL (monsters/Monsters as Ancestries)
     name: "Next Level Experience"
     tags: [query]
