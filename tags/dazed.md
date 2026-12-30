@@ -10,4 +10,4 @@ home: ["[[rangoric-srd/rules/Special Abilities and Conditions#^dazed|Special Abi
 
 # dazed
 
-A card that makes the character dazed: [[rangoric-srd/rules/Special Abilities and Conditions#^dazed|Dazed]] and the cards built on it, such as Dazing Touch's. `query-dazed` reads it, so the character is dazed once however many such cards it has.
+A card that makes the character dazed: [[rangoric-srd/rules/Special Abilities and Conditions#^dazed|Dazed]] and the cards built on it, such as Dazing Touch's. `query-dazed` reads it, so the character is dazed once however many such cards it has. `query-takes-no-actions` counts it too, so the character can take no actions and threatens no one.
