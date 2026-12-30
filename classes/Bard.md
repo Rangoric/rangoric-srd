@@ -1578,6 +1578,24 @@ cards:
           skill: "Performance (dance)"
       - add-query: query-acrobatics-fly-maneuverability
       - add-query: query-acrobatics-fly-size
+  - id: query-versatile-performance-dance-acrobatics-balance
+    name: "Acrobatics to balance by Performance (dance)"
+    tags: [query]
+    overrides: query-skill-acrobatics-balance
+    steps:
+      - add-query: query-skill-performance
+        query-params:
+          skill: "Performance (dance)"
+  - id: query-versatile-performance-dance-acrobatics-tumble
+    name: "Acrobatics to tumble by Performance (dance)"
+    tags: [query]
+    overrides: query-skill-acrobatics-tumble
+    steps:
+      - add-query: query-skill-performance
+        query-params:
+          skill: "Performance (dance)"
+      - add-value: Acrobatics to tumble
+        sum-of: [penalty]
   - id: versatile-performance-act
     name: "Versatile Performance: Act"
     short-name: "Act"
@@ -1599,6 +1617,8 @@ cards:
     effects:
       - override: query-versatile-performance-dance-acrobatics
       - override: query-versatile-performance-dance-acrobatics-fly
+      - override: query-versatile-performance-dance-acrobatics-balance
+      - override: query-versatile-performance-dance-acrobatics-tumble
   - id: versatile-performance-keyboard-instruments
     name: "Versatile Performance: Keyboard Instruments"
     short-name: "Keyboard Instruments"

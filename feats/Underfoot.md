@@ -6,7 +6,7 @@ status: draft
 pi-review: 2026-11-02
 tags: [fighter-bonus]
 cards:
-  - id: underfoot # its +4 on Acrobatics is for a check the game rolls against one foe, and isn't given
+  - id: underfoot
     name: "Underfoot"
     tags: [feat, fighter-bonus, magus-bonus, unique]
     prerequisites: # Small or smaller is asked live: a Small character an effect makes Medium is reported as not meeting it
@@ -23,11 +23,16 @@ cards:
       - query: query-size-steps
         maximum: -1
         as-of: levels
-    on: AC
-    type: dodge
-    magnitude: 2
-    for-tags: provoked-by-movement
-    for-query: query-weapon-opponent-larger
+    effects:
+      - on: AC
+        type: dodge
+        magnitude: 2
+        for-tags: provoked-by-movement
+        for-query: query-weapon-opponent-larger
+      - on: Acrobatics to tumble
+        type: dodge
+        magnitude: 4
+        for-query: query-weapon-opponent-larger
 ---
 
 # Underfoot
