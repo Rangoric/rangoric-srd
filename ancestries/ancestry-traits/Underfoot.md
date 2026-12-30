@@ -9,6 +9,10 @@ cards:
   - id: halfling-underfoot
     name: "Underfoot"
     tags: [ancestry-slot/halfling-halfling-luck]
+    on: AC # its bonus on Reflex Defense against trample waits for trample
+    type: dodge
+    magnitude: 1
+    for-query: query-weapon-opponent-larger
 ---
 
 # Underfoot

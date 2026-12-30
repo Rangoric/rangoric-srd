@@ -21,7 +21,35 @@ cards:
             value: query-domain-power-6
   - id: serpent-domain-slither
     name: "Slither"
-    tags: [domain-power]
+    tags: [domain-power, action]
+    action-type: free
+    target: self
+    scalars:
+      - id: uses-spent
+        max: query-serpent-domain-slither-uses
+    recoil:
+      - spend: uses-spent
+      - add-card: slithering
+        deck: buffs
+  - id: query-serpent-domain-slither-uses # 3 + the Wisdom modifier
+    name: "Slither Uses"
+    tags: [query]
+    steps:
+      - add-query: query-wisdom-modifier
+      - add: 3
+      - at-least: 0
+  - id: slithering # its bonus on CMB and Escape Artist to escape a grapple, and squeezing, wait for the grapple
+    name: "Slithering"
+    tags: [buff, unique]
+    scalars:
+      - id: duration-remaining
+        start: 1
+    each-round:
+      - count-down: duration-remaining
+    on: AC
+    type: dodge
+    magnitude: 2
+    for-tags: provoked-by-movement
   - id: serpent-domain-venom-immunity
     name: "Venom Immunity"
     tags: [domain-power, domain-power/venom-immunity]
