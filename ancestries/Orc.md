@@ -95,6 +95,9 @@ cards:
   - id: orc-ferocity
     name: "Ferocity"
     tags: [ancestry-slot/orc-ferocity]
+    on: Ferocity # conscious below 0 hit points (query-conscious-by-ferocity, combat/Injury and Death)
+    type: base
+    magnitude: 1
   - id: orc-weapon-familiarity
     name: "Weapon Familiarity"
     tags: [ancestry-slot/orc-weapon-familiarity]

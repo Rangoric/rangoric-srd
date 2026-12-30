@@ -200,7 +200,7 @@ cards:
   - id: paralyzed # helpless (query-is-helpless), with Strength and Dexterity 0 (query-is-paralyzed takes Strength), and barred from every action that isn't purely mental (the tag purely-mental, or query-cast-is-purely-mental)
     name: "Paralyzed"
     tags: [penalty, helpless, paralyzed]
-  - id: query-is-helpless # 1 while the character is helpless: unconscious (dying and stable too), or holding a helpless card (Paralyzed); a dead one isn't
+  - id: query-is-helpless # 1 while the character is helpless: unconscious (dying and stable too, but for one ferocity keeps conscious), or holding a helpless card (Paralyzed); a dead one isn't
     name: "Helpless"
     tags: [query]
     steps:

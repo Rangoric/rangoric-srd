@@ -136,16 +136,18 @@ cards:
       - subtract-value: Standard Action Without Damage # Unkillable (Vigilante Talent) 6th, Resiliency (Revelation) 11th
         best-of: [base]
       - at-least: 0
-  - id: query-standard-action-damage-ends # the cards the point ends: a stable character who takes it is dying again (Disabled)
+  - id: query-standard-action-damage-ends # the cards the point ends: a stable character who takes it is dying again (Disabled); named, as a half-orc's fighting on (also tagged stable) lasts
     name: "Ended by Standard Action Damage"
     tags: [query]
     find:
-      - cards-by-tags: stable
+      - cards-by-template: stable
+      - cards-by-template: stable-conscious
   - id: query-healing-ends # the cards healing to 0 hit points or more ends: one hurt below 0 again is dying, not stable
     name: "Ended by Healing"
     tags: [query]
     find:
-      - cards-by-tags: stable
+      - cards-by-template: stable
+      - cards-by-template: stable-conscious
   - id: query-nonlethal-damage
     name: "Nonlethal Damage"
     tags: [query]
@@ -269,7 +271,26 @@ cards:
       - subtract-query: query-nonlethal-damage
       - at-least: 0
       - at-most: 1
-  - id: query-is-unconscious # nonlethal damage past current hit points; negative hit points too (dying or stable), unless stable and conscious
+  - id: query-conscious-by-ferocity # 1 while ferocity keeps the character conscious below 0 hit points; any nonlethal damage is past them, and knocks him out
+    name: "Conscious by Ferocity"
+    tags: [query]
+    steps:
+      - add-value: Ferocity
+        best-of: [base]
+      - at-most: 1
+      - multiply-query: query-below-zero
+      - subtract-query: query-nonlethal-damage
+      - at-least: 0
+  - id: query-fighting-on-knocked-out # 1 while nonlethal damage knocks out a half-orc fighting on below 0 hit points, who is stable and conscious meanwhile
+    name: "Fighting On, Knocked Out"
+    tags: [query]
+    steps:
+      - count-cards-by-template: orc-ferocity-fighting-on
+      - at-most: 1
+      - multiply-query: query-below-zero
+      - multiply-query: query-nonlethal-damage
+      - at-most: 1
+  - id: query-is-unconscious # nonlethal damage past current hit points; negative hit points too (dying or stable), unless stable and conscious or kept conscious by ferocity
     name: "Unconscious"
     tags: [query]
     steps:
@@ -280,7 +301,10 @@ cards:
       - subtract-query: query-is-dead
       - at-least: 0
       - subtract-query: query-is-stable-conscious
+      - subtract-query: query-conscious-by-ferocity
       - at-least: 0
+      - add-query: query-fighting-on-knocked-out
+      - at-most: 1
   - id: query-is-staggered # nonlethal damage equal to current hit points (0 and 0 is disabled, also staggered), or a staggered card
     name: "Staggered"
     tags: [query]
