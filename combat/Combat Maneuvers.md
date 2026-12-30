@@ -100,6 +100,15 @@ cards:
       - add-query: query-cmd-dodge
       - add-query: query-dodge-in-light-or-no-armor
       - multiply-query: query-loses-dexterity-bonus
+  - id: query-cmd-for-fighter-levels
+    name: "CMD from Fighter Levels"
+    tags: [query]
+    steps:
+      - add-value: CMD Per Fighter Level
+        sum-of: [untyped]
+      - multiply-query: query-class-levels
+        query-params:
+          class: class-level/fighter
   - id: query-cmd
     name: "CMD"
     tags: [query]
@@ -111,6 +120,7 @@ cards:
       - add-query: query-special-size-modifier
       - add-value: CMD
         sum-of: [untyped]
+      - add-query: query-cmd-for-fighter-levels
       - add-query: query-cmd-bonuses
       - add-query: query-dodge-in-light-or-no-armor
       - add-query: query-monk-ac-bonus

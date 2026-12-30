@@ -37,7 +37,7 @@ cards:
       - subtract-query: query-weapon-off-hand-strength
       - add-query: query-weapon-two-handed-strength
       - add-value: Damage
-        best-of: [enhancement, weapon-specialization, greater-weapon-specialization, sickened]
+        best-of: [enhancement, weapon-specialization, greater-weapon-specialization, sickened, ancestry]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
       - add-query: query-power-attack-damage # feats/Power Attack

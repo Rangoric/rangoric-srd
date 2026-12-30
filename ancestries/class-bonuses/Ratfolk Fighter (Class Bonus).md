@@ -5,6 +5,22 @@ ancestry: "Ratfolk"
 class: ["Fighter"]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: ratfolk-fighter-bonus
+    name: "Ratfolk Fighter (Class Bonus)"
+    effects:
+      - on: CMD Per Fighter Level
+        type: untyped
+        magnitude: 1
+        for-tags: combat-maneuver/bull-rush
+      - on: CMD Per Fighter Level
+        type: untyped
+        magnitude: 1
+        for-tags: combat-maneuver/grapple
+      - on: CMD Per Fighter Level
+        type: untyped
+        magnitude: 1
+        for-tags: combat-maneuver/drag
 ---
 
 # Ratfolk Fighter

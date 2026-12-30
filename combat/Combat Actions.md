@@ -333,9 +333,9 @@ cards:
     base: action-withdraw
     name: "Withdraw (Restricted)"
     action-type: standard
-    moves: query-speed
+    moves: query-sprinting-speed
     # For a turn limited to a single action (staggered, disabled, a surprise round), the game's to know: up to the
-    # character's speed (query-speed), never beside a normal turn's standard action.
+    # character's sprinting speed (query-sprinting-speed), never beside a normal turn's standard action.
   - id: query-withdraw-multiplier # 2, or 1 while overloaded: 5 feet a round is all he moves
     name: "Withdraw Multiplier"
     tags: [query]
@@ -347,7 +347,7 @@ cards:
     name: "Withdraw Speed"
     tags: [query]
     steps:
-      - add-query: query-speed
+      - add-query: query-sprinting-speed
       - multiply-query: query-withdraw-multiplier
   - id: action-run
     name: "Run"

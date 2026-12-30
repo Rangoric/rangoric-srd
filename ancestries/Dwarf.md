@@ -73,6 +73,9 @@ cards:
           - tag: ancestry-variant/dwarf
             value: 1
         cards: [dwarf-base-speed, dwarf-constitution, dwarf-wisdom, dwarf-charisma, darkvision, defensive-training, dwarf-hardy, dwarf-stability, dwarf-hatred, dwarf-weapon-familiarity, slow-and-steady, dwarf-craftsman, dwarf-greed, dwarf-stonecunning, dwarf-languages]
+      - id: class-bonuses
+        name: "Class Bonuses"
+        cards: [dwarf-fighter-bonus]
   - id: dwarf-base-speed
     name: "Base Speed 20 ft."
     tags: [ancestry-slot/dwarf-base-speed]

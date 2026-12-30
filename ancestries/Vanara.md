@@ -58,6 +58,9 @@ cards:
           - tag: ancestry-slot/vanara-languages
             value: 1
         cards: [vanara-base-speed, vanara-dexterity, vanara-wisdom, vanara-charisma, low-light-vision, vanara-climb-speed, vanara-nimble, prehensile-tail, vanara-languages]
+      - id: class-bonuses
+        name: "Class Bonuses"
+        cards: [vanara-fighter-bonus]
   - id: vanara-base-speed
     name: "Base Speed 30 ft."
     tags: [ancestry-slot/vanara-base-speed]

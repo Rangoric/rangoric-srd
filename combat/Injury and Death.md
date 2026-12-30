@@ -9,6 +9,17 @@ cards:
     tags: [query]
     steps:
       - subtract-query: query-constitution
+      - subtract-query: query-constitution-against-death-for-fighter-levels
+  - id: query-constitution-against-death-for-fighter-levels
+    name: "Constitution against Death from Fighter Levels"
+    tags: [query]
+    steps:
+      - add-value: Constitution Against Death Per Fighter Level
+        sum-of: [untyped]
+      - multiply-query: query-class-levels
+        query-params:
+          class: class-level/fighter
+      - multiply-query: query-has-constitution # no Constitution score, nothing to add to
   - id: query-constitution-gone # never 1 for a creature with no Constitution score: it lacks the score, it didn't lose it
     name: "No Constitution Left"
     tags: [query]
@@ -33,6 +44,23 @@ cards:
       - add-query: query-constitution-gone
       - add-query: query-negative-levels-dead
       - at-most: 1
+  - id: query-stabilize-check # the bonus on the Constitution check to become stable, at 0 or negative hit points; the DC of 10, the natural 20 and the d20 are the game's
+    name: "Stabilize Check"
+    tags: [query]
+    steps:
+      - add-query: query-current-hit-points
+      - at-most: 0 # "a penalty on this roll equal to his negative hit point total"
+      - add-query: query-constitution-check
+      - add-query: query-stabilize-for-fighter-levels
+  - id: query-stabilize-for-fighter-levels
+    name: "Stabilize Bonus from Fighter Levels"
+    tags: [query]
+    steps:
+      - add-value: Stabilizing Per Fighter Level
+        sum-of: [untyped]
+      - multiply-query: query-class-levels
+        query-params:
+          class: class-level/fighter
   - id: query-cannot-die-from-injury # 1 while neither hit points nor a `kill` step kills the character: working Regeneration
     name: "Can't Die from Injury"
     tags: [query]

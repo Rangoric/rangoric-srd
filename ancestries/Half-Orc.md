@@ -55,6 +55,9 @@ cards:
           - tag: ancestry-variant/half-orc
             value: 1
         cards: [half-orc-base-speed, half-orc-ability-score, darkvision, half-orc-orc-ferocity, half-orc-weapon-familiarity, half-orc-intimidating, half-orc-orc-blood, half-orc-languages]
+      - id: class-bonuses
+        name: "Class Bonuses"
+        cards: [half-orc-fighter-bonus]
   - id: half-orc-base-speed
     name: "Base Speed 30 ft."
     tags: [ancestry-slot/half-orc-base-speed]

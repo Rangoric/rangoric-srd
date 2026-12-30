@@ -5,6 +5,12 @@ ancestry: "Orc"
 class: ["Fighter"]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: orc-fighter-bonus
+    name: "Orc Fighter (Class Bonus)"
+    on: Constitution Against Death Per Fighter Level
+    type: untyped
+    magnitude: 2
 ---
 
 # Orc Fighter

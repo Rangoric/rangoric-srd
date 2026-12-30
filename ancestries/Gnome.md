@@ -69,6 +69,9 @@ cards:
           - tag: ancestry-variant/gnome
             value: 1
         cards: [gnome-base-speed, gnome-constitution, gnome-charisma, gnome-strength, low-light-vision, defensive-training, gnome-illusion-resistance, gnome-hatred, gnome-weapon-familiarity, gnome-keen-senses, gnome-obsessive, gnome-gnome-magic, gnome-languages]
+      - id: class-bonuses
+        name: "Class Bonuses"
+        cards: [gnome-fighter-bonus]
   - id: gnome-base-speed
     name: "Base Speed 20 ft."
     tags: [ancestry-slot/gnome-base-speed]

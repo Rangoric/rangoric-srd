@@ -5,6 +5,12 @@ ancestry: "Dhampir"
 class: ["Fighter"]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: dhampir-fighter-bonus
+    name: "Dhampir Fighter (Class Bonus)"
+    on: Stabilizing Per Fighter Level
+    type: untyped
+    magnitude: 2
 ---
 
 # Dhampir Fighter

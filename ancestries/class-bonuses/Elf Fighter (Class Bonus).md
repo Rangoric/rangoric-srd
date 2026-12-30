@@ -5,6 +5,18 @@ ancestry: "Elf"
 class: ["Fighter"]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: elf-fighter-bonus
+    name: "Elf Fighter (Class Bonus)"
+    effects:
+      - on: CMD Per Fighter Level
+        type: untyped
+        magnitude: 1
+        for-tags: combat-maneuver/disarm
+      - on: CMD Per Fighter Level
+        type: untyped
+        magnitude: 1
+        for-tags: combat-maneuver/sunder
 ---
 
 # Elf Fighter

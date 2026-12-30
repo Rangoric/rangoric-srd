@@ -50,6 +50,9 @@ cards:
           - tag: ancestry-slot/gillman-languages
             value: 1
         cards: [gillman-base-speed, gillman-constitution, gillman-charisma, gillman-wisdom, gillman-enchantment-resistance, gillman-swim-speed, amphibious, gillman-water-dependent, gillman-languages]
+      - id: class-bonuses
+        name: "Class Bonuses"
+        cards: [gillman-fighter-bonus]
   - id: gillman-base-speed
     name: "Base Speed 30 ft."
     tags: [ancestry-slot/gillman-base-speed]

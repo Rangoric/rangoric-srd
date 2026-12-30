@@ -5,6 +5,18 @@ ancestry: "Halfling"
 class: ["Fighter"]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: halfling-fighter-bonus
+    name: "Halfling Fighter (Class Bonus)"
+    effects:
+      - on: CMD Per Fighter Level
+        type: untyped
+        magnitude: 1
+        for-tags: combat-maneuver/trip
+      - on: CMD Per Fighter Level
+        type: untyped
+        magnitude: 1
+        for-tags: combat-maneuver/grapple
 ---
 
 # Halfling Fighter

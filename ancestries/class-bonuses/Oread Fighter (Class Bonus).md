@@ -5,6 +5,18 @@ ancestry: "Oread"
 class: ["Fighter"]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: oread-fighter-bonus
+    name: "Oread Fighter (Class Bonus)"
+    effects:
+      - on: CMD Per Fighter Level
+        type: untyped
+        magnitude: 1
+        for-tags: combat-maneuver/bull-rush
+      - on: CMD Per Fighter Level
+        type: untyped
+        magnitude: 1
+        for-tags: combat-maneuver/drag
 ---
 
 # Oread Fighter

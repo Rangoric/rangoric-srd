@@ -66,6 +66,9 @@ cards:
           - tag: ancestry-slot/oread-languages
             value: 1
         cards: [oread-base-speed, oread-strength, oread-wisdom, oread-charisma, darkvision, oread-energy-resistance, oread-spell-like-ability, oread-earth-affinity, oread-languages]
+      - id: class-bonuses
+        name: "Class Bonuses"
+        cards: [oread-fighter-bonus]
   - id: oread-base-speed
     name: "Base Speed 20 ft."
     tags: [ancestry-slot/oread-base-speed]

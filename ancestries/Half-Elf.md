@@ -38,6 +38,9 @@ cards:
           - tag: ancestry-variant/half-elf
             value: 1
         cards: [half-elf-base-speed, half-elf-ability-score, low-light-vision, elf-elven-immunities, half-elf-adaptability, half-elf-keen-senses, half-elf-elf-blood, half-elf-languages]
+      - id: class-bonuses
+        name: "Class Bonuses"
+        cards: [half-elf-fighter-bonus]
   - id: half-elf-base-speed
     name: "Base Speed 30 ft."
     tags: [ancestry-slot/half-elf-base-speed]

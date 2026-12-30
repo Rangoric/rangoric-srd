@@ -5,6 +5,18 @@ ancestry: "Vanara"
 class: ["Fighter"]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: vanara-fighter-bonus
+    name: "Vanara Fighter (Class Bonus)"
+    effects:
+      - on: CMD Per Fighter Level
+        type: untyped
+        magnitude: 1
+        for-tags: combat-maneuver/reposition
+      - on: CMD Per Fighter Level
+        type: untyped
+        magnitude: 1
+        for-tags: combat-maneuver/trip
 ---
 
 # Vanara Fighter

@@ -5,6 +5,22 @@ ancestry: "Duergar"
 class: ["Fighter"]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: duergar-fighter-bonus
+    name: "Duergar Fighter (Class Bonus)"
+    effects:
+      - on: CMD Per Fighter Level
+        type: untyped
+        magnitude: 1
+        for-tags: combat-maneuver/bull-rush
+      - on: CMD Per Fighter Level
+        type: untyped
+        magnitude: 1
+        for-tags: combat-maneuver/trip
+      - on: CMD Per Fighter Level
+        type: untyped
+        magnitude: 1
+        for-tags: combat-maneuver/drag
 ---
 
 # Duergar Fighter

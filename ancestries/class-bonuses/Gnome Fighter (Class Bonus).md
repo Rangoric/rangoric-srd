@@ -5,6 +5,18 @@ ancestry: "Gnome"
 class: ["Fighter"]
 status: draft
 pi-review: 2026-11-16
+cards:
+  - id: gnome-fighter-bonus
+    name: "Gnome Fighter (Class Bonus)"
+    effects:
+      - on: CMD Per Fighter Level
+        type: untyped
+        magnitude: 1
+        for-tags: combat-maneuver/dirty-trick
+      - on: CMD Per Fighter Level
+        type: untyped
+        magnitude: 1
+        for-tags: combat-maneuver/steal
 ---
 
 # Gnome Fighter

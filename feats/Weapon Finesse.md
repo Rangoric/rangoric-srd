@@ -33,7 +33,7 @@ cards:
       - add-query: query-weapon-nonproficient
       - add-query: query-weapon-size-penalty
       - add-value: Attack
-        best-of: [enhancement, luck, morale, weapon-focus, greater-weapon-focus]
+        best-of: [enhancement, luck, morale, weapon-focus, greater-weapon-focus, ancestry]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
   - id: query-weapon-finesse-shield-penalty

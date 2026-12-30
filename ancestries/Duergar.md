@@ -70,6 +70,9 @@ cards:
           - tag: ancestry-slot/duergar-languages
             value: 1
         cards: [duergar-base-speed, duergar-constitution, duergar-wisdom, duergar-charisma, darkvision, light-sensitivity, duergar-duergar-immunities, dwarf-stability, slow-and-steady, duergar-stealthy, duergar-enlarge-person, duergar-invisibility, duergar-languages]
+      - id: class-bonuses
+        name: "Class Bonuses"
+        cards: [duergar-fighter-bonus]
   - id: duergar-base-speed
     name: "Base Speed 20 ft."
     tags: [ancestry-slot/duergar-base-speed]

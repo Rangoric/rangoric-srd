@@ -45,6 +45,9 @@ cards:
           - tag: ancestry-slot/dhampir-languages
             value: 1
         cards: [dhampir-base-speed, dhampir-dexterity, dhampir-charisma, dhampir-constitution, low-light-vision, darkvision, light-sensitivity, dhampir-undead-resistance, negative-energy-affinity, dhampir-resist-level-drain, dhampir-manipulative, dhampir-spell-like-ability, dhampir-languages]
+      - id: class-bonuses
+        name: "Class Bonuses"
+        cards: [dhampir-fighter-bonus]
   - id: dhampir-base-speed
     name: "Base Speed 30 ft."
     tags: [ancestry-slot/dhampir-base-speed]

@@ -39,6 +39,9 @@ cards:
           - tag: ancestry-slot/tengu-languages
             value: 1
         cards: [tengu-base-speed, tengu-dexterity, tengu-wisdom, tengu-constitution, low-light-vision, tengu-swordtrained, tengu-natural-weapon, tengu-sneaky, tengu-gifted-linguist, tengu-languages]
+      - id: class-bonuses
+        name: "Class Bonuses"
+        cards: [tengu-fighter-bonus]
   - id: tengu-base-speed
     name: "Base Speed 30 ft."
     tags: [ancestry-slot/tengu-base-speed]
@@ -66,6 +69,55 @@ cards:
   - id: tengu-swordtrained
     name: "Swordtrained"
     tags: [ancestry-slot/tengu-swordtrained]
+    effects:
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: bastard-sword
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: dagger
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: elven-curve-blade
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: falchion
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: greatsword
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: kukri
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: longsword
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: punching-dagger
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: rapier
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: scimitar
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: short-sword
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for: two-bladed-sword
   - id: tengu-natural-weapon
     name: "Natural Weapon"
     tags: [ancestry-slot/tengu-natural-weapon]

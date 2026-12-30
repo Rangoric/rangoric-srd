@@ -9,6 +9,10 @@ cards:
   - id: hulking-changeling
     name: "Hulking Changeling"
     tags: [ancestry-choice/changeling-hag]
+    on: Damage
+    type: ancestry
+    magnitude: 1
+    for-tags: melee
 ---
 
 # Hulking Changeling
