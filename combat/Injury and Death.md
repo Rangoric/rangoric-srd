@@ -78,7 +78,7 @@ cards:
       - at-most: 1
       - subtract-query: query-is-dead
       - at-least: 0
-  - id: query-below-zero # 1 at negative hit points while not dead: dying, stable, or stable and conscious
+  - id: query-below-zero # 1 at negative hit points while not dead: dying, stable, or stable and conscious (a half-orc fighting on too)
     name: "Below 0 Hit Points"
     tags: [query]
     steps:
@@ -87,13 +87,13 @@ cards:
       - at-most: 1
       - subtract-query: query-is-dead
       - at-least: 0
-  - id: query-holds-stable # 1 while a Stable or Stable and Conscious card is held (rules/Special Abilities and Conditions)
+  - id: query-holds-stable # 1 while a Stable or Stable and Conscious card is held, or a half-orc fights on (rules/Special Abilities and Conditions)
     name: "Holds Stable"
     tags: [query]
     steps:
       - count-cards-by-tags: stable
       - at-most: 1
-  - id: query-is-stable-conscious # 1 below 0 hit points, stable and conscious again: disabled
+  - id: query-is-stable-conscious # 1 below 0 hit points, stable and conscious again, or a half-orc fighting on: disabled
     name: "Stable and Conscious"
     tags: [query]
     steps:
