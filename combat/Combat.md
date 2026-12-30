@@ -111,6 +111,25 @@ cards:
       - subtract-query: query-dexterity-penalty
       - add-query: query-dodge-in-light-or-no-armor
       - multiply-query: query-loses-dexterity-bonus
+  - id: query-dodge-bonus # the dodge bonus on AC the character has against anything, 0 while he loses his Dexterity bonus
+    name: "Dodge Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-keeps-dexterity-bonus
+      - multiply-query: query-dodge-bonuses
+  - id: query-dodge-bonuses
+    name: "Dodge Bonuses"
+    tags: [query]
+    steps:
+      - add-value: AC
+        sum-of: [dodge]
+      - add-query: query-dodge-in-light-or-no-armor
+  - id: query-keeps-dexterity-bonus # 1 less query-loses-dexterity-bonus
+    name: "Keeps Dexterity Bonus"
+    tags: [query]
+    steps:
+      - add: 1
+      - subtract-query: query-loses-dexterity-bonus
   - id: query-dodge-in-light-or-no-armor
     name: "Dodge in Light or No Armor"
     tags: [query]
@@ -201,6 +220,7 @@ cards:
       - add-query: query-weapon-flanking # combat/Combat Modifiers
       - multiply: 2
       - add-query: query-weapon-attack-for-fighter-levels
+      - add-query: query-weapon-anticipate-dodge # feats/Anticipate Dodge
   - id: query-weapon-attack-for-fighter-levels # the strix's Fighter bonus: 1/4 for each Fighter level, against the foes its card names
     name: "Attack from Fighter Levels"
     tags: [query]

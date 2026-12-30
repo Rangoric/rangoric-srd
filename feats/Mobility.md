@@ -22,6 +22,16 @@ cards:
     type: dodge
     magnitude: 4
     for-tags: provoked-by-movement
+    for-query: query-weapon-mobility-counts
+  - id: query-weapon-mobility-counts # 1 unless the attacker has Counter Reflexes; about no attacker 0
+    name: "Mobility against This Foe"
+    tags: [query]
+    steps:
+      - add: 1
+      - subtract-opponent-query: query-card-by-id
+        query-params:
+          id: counter-reflexes
+      - at-least: 0
 ---
 
 # Mobility
