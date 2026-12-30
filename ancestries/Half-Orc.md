@@ -72,6 +72,37 @@ cards:
   - id: half-orc-orc-ferocity
     name: "Orc Ferocity"
     tags: [ancestry-slot/half-orc-orc-ferocity]
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [action-orc-ferocity]
+  - id: action-orc-ferocity # he "can" fight on: taken as he drops, so offered while dying (taken-while-dying); that it is only then is the game's to keep
+    name: "Orc Ferocity"
+    tags: [action, purely-mental, taken-while-dying]
+    actor-prerequisites:
+      - query: query-is-dying
+        minimum: 1
+    scalars:
+      - id: uses-spent
+        max: query-orc-ferocity-uses
+    recoil:
+      - spend: uses-spent
+      - add-card: orc-ferocity-fighting-on
+        deck: buffs
+  - id: query-orc-ferocity-uses
+    name: "Orc Ferocity Uses"
+    tags: [query]
+    steps:
+      - add: 1
+  - id: orc-ferocity-fighting-on # disabled below 0 hit points through his next turn; then dying and unconscious again
+    name: "Fighting On (Orc Ferocity)"
+    tags: [buff, stable, conscious, unique]
+    scalars:
+      - id: duration-remaining
+        start: 1
+    ends-at: turn-end # his own action's card, so it counts by his turn
+    each-round:
+      - count-down: duration-remaining
   - id: half-orc-weapon-familiarity
     name: "Weapon Familiarity"
     tags: [ancestry-slot/half-orc-weapon-familiarity]
