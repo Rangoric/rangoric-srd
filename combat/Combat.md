@@ -11,6 +11,7 @@ cards:
       - add-value: Hit Points
         sum-of: [hit-dice, untyped, penalty]
       - add-query: query-constitution-hit-points
+      - add-query: query-toughness-hit-points # feats/Toughness
       - add-query: query-negative-level-hit-points
   - id: query-constitution-hit-points
     name: "Hit Points from Constitution"
