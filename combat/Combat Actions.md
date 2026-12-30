@@ -498,6 +498,14 @@ cards:
     tags: [query]
     steps:
       - count-subject-tags: ranged
+  - id: query-cast-provokes # 1 for a spell that provokes from everyone who threatens its caster when cast (Cast a Spell), unless something lifts it for this one (Safe Curing); asked about the spell. A swift or immediate one never provokes: the code reads the type, which a query can't see
+    name: "Casting Provokes"
+    tags: [query]
+    steps:
+      - add: 1
+      - subtract-value: Casting Without Provoking
+        best-of: [base]
+      - at-least: 0
   - id: query-weapon-provokes-target # 1 for an unarmed attack whose attacker isn't considered armed: it provokes from its target alone, when she is armed (Unarmed Attacks); asked about an attack
     name: "Provokes from Target"
     tags: [query]

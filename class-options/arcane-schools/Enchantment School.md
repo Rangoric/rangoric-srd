@@ -111,7 +111,7 @@ cards:
         conditional-minimum: 20
   - id: enchantment-dazing-touch
     name: "Dazing Touch"
-    tags: [arcane-school-power, action]
+    tags: [arcane-school-power, action, provokes]
     action-type: standard
     scalars:
       - id: uses-spent
