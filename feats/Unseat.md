@@ -5,6 +5,7 @@ prerequisites: "Str 13, Animal Handling 1 rank, Mounted Combat, Power Attack, Im
 status: draft
 pi-review: 2026-11-02
 tags: [fighter-bonus]
+shared_core_supported: false
 ---
 
 # Unseat

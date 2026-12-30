@@ -13,6 +13,7 @@ price: "225 gp/2 oz"
 status: draft
 pi-review: 2026-11-10
 tags: [item]
+shared_core_supported: false
 ---
 
 # Philter of the Pack

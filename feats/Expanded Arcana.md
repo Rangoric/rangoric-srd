@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Caster level 1st, see Special."
 status: draft
 pi-review: 2026-11-06
+shared_core_supported: false
 ---
 
 # Expanded Arcana

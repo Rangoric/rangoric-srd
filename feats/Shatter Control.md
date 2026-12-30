@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Channel positive energy 4d6."
 status: draft
 pi-review: 2026-11-06
+shared_core_supported: false
 ---
 
 # Shatter Control

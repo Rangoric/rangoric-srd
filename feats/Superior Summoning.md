@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Augment Summoning, caster level 3rd."
 status: draft
 pi-review: 2026-11-06
+shared_core_supported: false
 ---
 
 # Superior Summoning

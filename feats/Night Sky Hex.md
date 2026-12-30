@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Hex class feature; moon, stars or winter patron."
 status: draft
 pi-review: 2026-11-08
+shared_core_supported: false
 ---
 
 # Night Sky Hex

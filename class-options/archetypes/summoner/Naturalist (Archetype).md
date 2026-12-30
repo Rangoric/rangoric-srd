@@ -13,6 +13,7 @@ replaces:
 tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-16
+shared_core_supported: false
 ---
 
 # Naturalist

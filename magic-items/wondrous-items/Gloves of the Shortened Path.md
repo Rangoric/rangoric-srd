@@ -9,6 +9,7 @@ cost: "13,500 gp"
 status: draft
 pi-review: 2026-11-16
 tags: [item, wondrous-item, hands]
+shared_core_supported: false
 ---
 
 # Gloves of the Shortened Path

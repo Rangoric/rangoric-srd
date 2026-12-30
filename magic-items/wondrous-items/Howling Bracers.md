@@ -10,6 +10,7 @@ weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
 tags: [item, wondrous-item, wrists]
+shared_core_supported: false
 ---
 
 # Howling Bracers

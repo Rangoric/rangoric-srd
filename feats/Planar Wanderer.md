@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Cartogramancer, Society 10 ranks, Theology 10 ranks, ability to cast greater teleport and plane shift."
 status: draft
 pi-review: 2026-11-06
+shared_core_supported: false
 ---
 
 # Planar Wanderer

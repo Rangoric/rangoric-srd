@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Skill Focus (Persuasion or Intimidation), frightening appearance class feature."
 status: draft
 pi-review: 2026-11-10
+shared_core_supported: false
 ---
 
 # Agent of Fear

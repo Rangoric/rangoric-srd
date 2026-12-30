@@ -5,6 +5,7 @@ prerequisites: "The ability to use a breath weapon or cast an offensive spell wi
 status: draft
 pi-review: 2026-11-10
 tags: [metamagic]
+shared_core_supported: false
 ---
 
 # Cone Control

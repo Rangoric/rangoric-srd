@@ -9,6 +9,7 @@ price: "+1 bonus for light or medium armor and +2 bonus for heavy armor"
 status: draft
 pi-review: 2026-11-11
 tags: [item, armor-ability]
+shared_core_supported: false
 ---
 
 # Weightless

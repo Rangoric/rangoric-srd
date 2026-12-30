@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Cha 13; aura class feature; channel energy 4d6; strong or overwhelming good or evil aura."
 status: draft
 pi-review: 2026-11-06
+shared_core_supported: false
 ---
 
 # Aura Flare

@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Mysticism 5 ranks, ability to cast bard spells, ability to cast an arcane fire spell from another spellcasting class."
 status: draft
 pi-review: 2026-11-06
+shared_core_supported: false
 ---
 
 # Fire Music

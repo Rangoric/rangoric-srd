@@ -5,6 +5,7 @@ prerequisites: "Hydraulic push spell-like ability, undine."
 status: draft
 pi-review: 2026-11-12
 tags: [ancestry-feat]
+shared_core_supported: false
 ---
 
 # Hydraulic Maneuver

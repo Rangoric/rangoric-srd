@@ -6,6 +6,7 @@ class: ["Hunter"]
 tags: [option-type/vermin-focus]
 status: draft
 pi-review: 2026-11-16
+shared_core_supported: false
 ---
 
 # Cockroach

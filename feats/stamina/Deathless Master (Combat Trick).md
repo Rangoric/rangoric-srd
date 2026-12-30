@@ -5,6 +5,7 @@ feat: "[[rangoric-srd/feats/Deathless Master|Deathless Master]]"
 status: draft
 pi-review: 2026-12-04
 tags: [stamina]
+shared_core_supported: false
 ---
 
 # Deathless Master

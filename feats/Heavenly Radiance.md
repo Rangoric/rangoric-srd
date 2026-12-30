@@ -5,6 +5,7 @@ prerequisites: "Aasimar, daylight spell-like ability, sufficiently high level (s
 status: draft
 pi-review: 2026-11-12
 tags: [ancestry-feat]
+shared_core_supported: false
 ---
 
 # Heavenly Radiance

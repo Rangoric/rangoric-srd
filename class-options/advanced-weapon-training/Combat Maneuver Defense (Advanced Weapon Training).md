@@ -7,6 +7,7 @@ level: 9
 tags: [option-type/advanced-weapon-training]
 status: draft
 pi-review: 2026-12-07
+shared_core_supported: false
 ---
 
 # Combat Maneuver Defense

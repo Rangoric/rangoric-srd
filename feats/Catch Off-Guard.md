@@ -4,6 +4,7 @@ section: "Feats"
 status: draft
 pi-review: 2026-11-06
 tags: [fighter-bonus]
+shared_core_supported: false
 ---
 
 # Catch Off-Guard

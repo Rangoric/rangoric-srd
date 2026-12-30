@@ -5,6 +5,7 @@ trait-type: "benefit and drawback"
 tags: [trait-type/benefit-and-drawback]
 status: draft
 pi-review: 2026-11-24
+shared_core_supported: false
 ---
 
 # Spellgifted

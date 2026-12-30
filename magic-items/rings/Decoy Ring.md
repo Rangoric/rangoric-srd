@@ -9,6 +9,7 @@ cost: "6,000 gp"
 status: draft
 pi-review: 2026-11-13
 tags: [item, ring]
+shared_core_supported: false
 ---
 
 # Decoy Ring

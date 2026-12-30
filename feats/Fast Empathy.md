@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Animal Handling 5 ranks, wild empathy class feature."
 status: draft
 pi-review: 2026-11-08
+shared_core_supported: false
 ---
 
 # Fast Empathy

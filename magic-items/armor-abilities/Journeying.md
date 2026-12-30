@@ -7,6 +7,7 @@ price: "+2 bonus"
 status: draft
 pi-review: 2026-11-10
 tags: [item, armor-ability]
+shared_core_supported: false
 ---
 
 # Journeying

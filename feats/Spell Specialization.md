@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Int 13, Spell Focus."
 status: draft
 pi-review: 2026-11-06
+shared_core_supported: false
 ---
 
 # Spell Specialization

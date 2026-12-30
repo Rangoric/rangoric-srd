@@ -5,6 +5,7 @@ prerequisites: "Fey Magic, caster level 4th."
 status: draft
 pi-review: 2026-11-11
 tags: [item-creation]
+shared_core_supported: false
 ---
 
 # Craft Fey Dusts

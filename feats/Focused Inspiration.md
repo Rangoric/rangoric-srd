@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Inspiration class feature, keen recollection class feature."
 status: draft
 pi-review: 2026-11-10
+shared_core_supported: false
 ---
 
 # Focused Inspiration

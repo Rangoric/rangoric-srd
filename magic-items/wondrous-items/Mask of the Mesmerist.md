@@ -10,6 +10,7 @@ weight: "4 lb."
 status: draft
 pi-review: 2026-11-17
 tags: [item, wondrous-item, head]
+shared_core_supported: false
 ---
 
 # Mask of the Mesmerist

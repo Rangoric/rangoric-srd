@@ -5,6 +5,7 @@ prerequisites: "Point Blank Shot, dancing lights ancestry spell-like ability."
 status: draft
 pi-review: 2026-11-24
 tags: [ancestry-feat]
+shared_core_supported: false
 ---
 
 # Sniper's Lantern

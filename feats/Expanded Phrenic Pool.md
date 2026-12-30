@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Phrenic pool class feature."
 status: draft
 pi-review: 2026-11-17
+shared_core_supported: false
 ---
 
 # Expanded Phrenic Pool

@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Shared consciousness class feature."
 status: draft
 pi-review: 2026-11-17
+shared_core_supported: false
 ---
 
 # Emotional Conduit

@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Nature 5 ranks, wild empathy class feature."
 status: draft
 pi-review: 2026-11-08
+shared_core_supported: false
 ---
 
 # Greater Wild Empathy

@@ -5,6 +5,7 @@ prerequisites: "Int 13, Psychic Sensitivity or the ability to cast psychic spell
 status: draft
 pi-review: 2026-11-17
 tags: [fighter-bonus]
+shared_core_supported: false
 ---
 
 # Psychic Combatant

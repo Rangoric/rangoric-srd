@@ -10,6 +10,7 @@ weight-adds: true
 status: base
 pi-review: scanned 2026-10-15
 tags: [item]
+shared_core_supported: false
 ---
 
 # Shield Spikes

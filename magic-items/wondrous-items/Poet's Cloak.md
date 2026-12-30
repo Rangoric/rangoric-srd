@@ -10,6 +10,7 @@ weight: "1 lb."
 status: draft
 pi-review: 2026-11-16
 tags: [item, wondrous-item, shoulders]
+shared_core_supported: false
 ---
 
 # Poet's Cloak

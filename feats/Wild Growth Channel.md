@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Channel positive energy class feature, Plant domain."
 status: draft
 pi-review: 2026-11-06
+shared_core_supported: false
 ---
 
 # Wild Growth Channel

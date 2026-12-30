@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Any neutral alignment, taken at 1st level."
 status: draft
 pi-review: 2026-11-01
+shared_core_supported: false
 ---
 
 # Wilding

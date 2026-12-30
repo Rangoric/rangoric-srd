@@ -5,6 +5,7 @@ prerequisites: "Alchemy 4 ranks or Background (herbalist) 3 ranks, Skill Focus i
 status: draft
 pi-review: 2026-11-10
 tags: [item-creation]
+shared_core_supported: false
 ---
 
 # Craft Powders & Dusts

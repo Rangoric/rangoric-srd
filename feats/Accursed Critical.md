@@ -5,6 +5,7 @@ prerequisites: "Critical Focus, ability to cast bestow curse or major curse, cas
 status: draft
 pi-review: 2026-11-09
 tags: [critical]
+shared_core_supported: false
 ---
 
 # Accursed Critical

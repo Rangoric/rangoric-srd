@@ -5,6 +5,7 @@ prerequisites: "Caster level 7th, Craft Wondrous Item, Shadehand."
 status: draft
 pi-review: 2026-11-10
 tags: [item-creation, shadetouched]
+shared_core_supported: false
 ---
 
 # Craft Necromantic Focus

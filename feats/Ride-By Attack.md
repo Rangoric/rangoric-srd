@@ -5,6 +5,7 @@ prerequisites: "Animal Handling 1 rank, Mounted Combat."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+shared_core_supported: false
 ---
 
 # Ride-By Attack

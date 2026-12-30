@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Improved Unarmed Strike, base attack bonus +11, ability to cast dispel magic, caster level 7th."
 status: draft
 pi-review: 2026-11-06
+shared_core_supported: false
 ---
 
 # Dispelling Fist

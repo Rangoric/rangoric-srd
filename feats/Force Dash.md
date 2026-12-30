@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Base attack bonus +4, ability to cast 2nd-level arcane spells, ability to cast at least one arcane force spell."
 status: draft
 pi-review: 2026-11-06
+shared_core_supported: false
 ---
 
 # Force Dash

@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Int 13, ability to cast detect chaos, detect evil, detect good, detect law or detect magic."
 status: draft
 pi-review: 2026-11-06
+shared_core_supported: false
 ---
 
 # Detect Expertise

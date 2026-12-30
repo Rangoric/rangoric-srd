@@ -5,6 +5,7 @@ prerequisites: "Catch Off-Guard or Throw Anything, base attack bonus +8."
 status: draft
 pi-review: 2026-11-06
 tags: [fighter-bonus]
+shared_core_supported: false
 ---
 
 # Improvised Weapon Mastery

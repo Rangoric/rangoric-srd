@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Spell-like ability at caster level 6th or higher."
 status: draft
 pi-review: scanned 2026-10-15
+shared_core_supported: false
 ---
 
 # Empower Spell-Like Ability

@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Channel energy 6d6 (positive energy)."
 status: draft
 pi-review: 2026-11-24
+shared_core_supported: false
 ---
 
 # Channeled Revival

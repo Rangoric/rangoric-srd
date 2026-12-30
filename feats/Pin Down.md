@@ -5,6 +5,7 @@ prerequisites: "Combat Reflexes, fighter level 11th."
 status: draft
 pi-review: 2026-11-06
 tags: [fighter-bonus]
+shared_core_supported: false
 ---
 
 # Pin Down

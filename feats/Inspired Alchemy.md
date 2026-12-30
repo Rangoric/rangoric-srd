@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Ability to create 2nd-level extracts, alchemy class feature, inspiration class feature."
 status: draft
 pi-review: 2026-11-10
+shared_core_supported: false
 ---
 
 # Inspired Alchemy

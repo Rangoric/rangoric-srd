@@ -14,6 +14,7 @@ power-points: "5"
 tags: [discipline/clairsentience]
 status: draft
 pi-review: scanned 2026-10-15
+shared_core_supported: false
 ---
 
 # Mental Barrier

@@ -5,6 +5,7 @@ feat: "[[rangoric-srd/feats/Horse Master|Horse Master]]"
 status: draft
 pi-review: 2026-12-04
 tags: [stamina]
+shared_core_supported: false
 ---
 
 # Horse Master

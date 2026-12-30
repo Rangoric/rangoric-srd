@@ -5,6 +5,7 @@ prerequisites: "Fey Magic."
 status: draft
 pi-review: 2026-11-12
 tags: [metamagic]
+shared_core_supported: false
 ---
 
 # Hypnotizing Magic

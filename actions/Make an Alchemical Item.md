@@ -8,6 +8,7 @@ provokes: false
 trained-only: true
 status: draft
 pi-review: 2026-11-28
+shared_core_supported: false
 ---
 
 # Make an Alchemical Item

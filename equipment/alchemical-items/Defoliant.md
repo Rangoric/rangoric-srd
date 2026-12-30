@@ -8,6 +8,7 @@ price: "30 gp"
 status: draft
 pi-review: 2026-11-22
 tags: [item]
+shared_core_supported: false
 ---
 
 # Defoliant

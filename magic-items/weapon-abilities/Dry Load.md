@@ -8,6 +8,7 @@ price: "30 gp per cartridge or 1,500 gp for 50 cartridges"
 status: draft
 pi-review: 2026-11-10
 tags: [item, ammunition-ability]
+shared_core_supported: false
 ---
 
 # Dry Load

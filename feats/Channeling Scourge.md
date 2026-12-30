@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Channel energy class feature, inquisitor level 1st."
 status: draft
 pi-review: 2026-11-10
+shared_core_supported: false
 ---
 
 # Channeling Scourge

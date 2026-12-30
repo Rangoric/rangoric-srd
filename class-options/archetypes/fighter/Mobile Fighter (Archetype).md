@@ -11,6 +11,7 @@ replaces:
 tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-18
+shared_core_supported: false
 ---
 
 # Mobile Fighter

@@ -6,6 +6,7 @@ class: ["Hunter"]
 tags: [option-type/animal-focus]
 status: draft
 pi-review: 2026-11-09
+shared_core_supported: false
 ---
 
 # Falcon

@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Phantom class feature, phantom with the magic attacks ability."
 status: draft
 pi-review: 2026-11-17
+shared_core_supported: false
 ---
 
 # Phantom Fighter

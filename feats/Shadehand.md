@@ -5,6 +5,7 @@ prerequisites: "Shadesight, Great Fortitude, Con 15."
 status: draft
 pi-review: 2026-11-10
 tags: [shadetouched]
+shared_core_supported: false
 ---
 
 # Shadehand

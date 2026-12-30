@@ -5,6 +5,7 @@ prerequisites: "Base attack bonus +1."
 status: draft
 pi-review: 2026-12-04
 tags: [fighter-bonus, stamina]
+shared_core_supported: false
 ---
 
 # Combat Stamina

@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Channel energy class feature, Channel Smite, base attack bonus +8."
 status: draft
 pi-review: 2026-11-06
+shared_core_supported: false
 ---
 
 # Greater Channel Smite

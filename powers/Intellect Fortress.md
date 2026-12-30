@@ -15,6 +15,7 @@ power-points: "7"
 tags: [discipline/psychokinesis]
 status: draft
 pi-review: scanned 2026-10-15
+shared_core_supported: false
 ---
 
 # Intellect Fortress

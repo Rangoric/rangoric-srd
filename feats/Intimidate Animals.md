@@ -5,6 +5,7 @@ prerequisites: "Greater Wild Empathy, Intimidation 5 ranks, Nature 5 ranks, wild
 status: draft
 pi-review: 2026-11-08
 tags: [fighter-bonus]
+shared_core_supported: false
 ---
 
 # Intimidate Animals
