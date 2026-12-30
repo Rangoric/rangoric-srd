@@ -7,6 +7,10 @@ cards:
   - id: defensive-training
     name: "Defensive Training"
     tags: [ancestry-slot/defensive-training]
+    on: AC
+    type: dodge
+    magnitude: 4
+    for-query: query-foe-giant
   - id: query-ancestries # how many ancestries the character has
     name: "Ancestries"
     tags: [query]
@@ -54,6 +58,139 @@ cards:
       - multiply: 2
       - subtract-query: query-size-steps # twice that, less the signed difference: the difference without its sign
       - add: $size
+  - id: query-is-creature # 1 for a creature of the type or subtype `kind` names (creature-type/dragon, creature-subtype/giant)
+    name: "Is a Creature of This Kind"
+    tags: [query]
+    params: [kind]
+    steps:
+      - count-cards-by-tags: $kind
+      - at-most: 1
+  - id: query-is-humanoid-of # 1 for a humanoid of the subtype `subtype` names (creature-subtype/human)
+    name: "Is a Humanoid of This Subtype"
+    tags: [query]
+    params: [subtype]
+    steps:
+      - count-cards-by-tags: [creature-type/humanoid, $subtype]
+      - at-most: 1
+  - id: query-foe-human # 1 when the foe is a humanoid of the human subtype. This one and the foe queries after it are asked about an attack, for an effect's `for-query`; about no attack each is 0
+    name: "Human Foe"
+    tags: [query]
+    steps:
+      - add-opponent-query: query-is-humanoid-of
+        query-params:
+          subtype: creature-subtype/human
+  - id: query-foe-elf # 1 when the foe is a humanoid of the elf subtype
+    name: "Elf Foe"
+    tags: [query]
+    steps:
+      - add-opponent-query: query-is-humanoid-of
+        query-params:
+          subtype: creature-subtype/elf
+  - id: query-foe-orc # 1 when the foe is an orc; a half-orc is one
+    name: "Orc Foe"
+    tags: [query]
+    steps:
+      - add-opponent-query: query-is-creature
+        query-params:
+          kind: creature-subtype/orc
+  - id: query-foe-goblinoid # 1 when the foe is a goblinoid
+    name: "Goblinoid Foe"
+    tags: [query]
+    steps:
+      - add-opponent-query: query-is-creature
+        query-params:
+          kind: creature-subtype/goblinoid
+  - id: query-foe-orc-or-goblinoid # 1 when the foe is an orc or a goblinoid
+    name: "Orc or Goblinoid Foe"
+    tags: [query]
+    steps:
+      - add-opponent-query: query-is-creature
+        query-params:
+          kind: creature-subtype/orc
+      - add-opponent-query: query-is-creature
+        query-params:
+          kind: creature-subtype/goblinoid
+      - at-most: 1
+  - id: query-foe-kobold-or-goblinoid # 1 when the foe is a kobold, or counts as one, or a goblinoid
+    name: "Kobold or Goblinoid Foe"
+    tags: [query]
+    steps:
+      - add-opponent-query: query-card-by-id
+        query-params:
+          id: kobold
+      - add-opponent-query: query-is-creature
+        query-params:
+          kind: counts-as-ancestry/kobold
+      - add-opponent-query: query-is-creature
+        query-params:
+          kind: creature-subtype/goblinoid
+      - at-most: 1
+  - id: query-foe-reptilian-or-goblinoid # 1 when the foe is a reptilian humanoid or a goblinoid
+    name: "Reptilian or Goblinoid Foe"
+    tags: [query]
+    steps:
+      - add-opponent-query: query-is-humanoid-of
+        query-params:
+          subtype: creature-subtype/reptilian
+      - add-opponent-query: query-is-creature
+        query-params:
+          kind: creature-subtype/goblinoid
+      - at-most: 1
+  - id: query-foe-reptilian-or-dwarf # 1 when the foe is a humanoid of the reptilian or dwarf subtype
+    name: "Reptilian or Dwarf Foe"
+    tags: [query]
+    steps:
+      - add-opponent-query: query-is-humanoid-of
+        query-params:
+          subtype: creature-subtype/reptilian
+      - add-opponent-query: query-is-humanoid-of
+        query-params:
+          subtype: creature-subtype/dwarf
+      - at-most: 1
+  - id: query-foe-dragon # 1 when the foe is a dragon or a half-dragon
+    name: "Dragon Foe"
+    tags: [query]
+    steps:
+      - add-opponent-query: query-is-creature
+        query-params:
+          kind: creature-type/dragon
+      - add-opponent-query: query-card-by-id
+        query-params:
+          id: half-dragon
+      - at-most: 1
+  - id: query-foe-reptilian-or-dragon # 1 when the foe is a reptilian humanoid, a dragon or a half-dragon
+    name: "Reptilian or Dragon Foe"
+    tags: [query]
+    steps:
+      - add-opponent-query: query-is-humanoid-of
+        query-params:
+          subtype: creature-subtype/reptilian
+      - add-query: query-foe-dragon
+      - at-most: 1
+  - id: query-foe-giant # 1 when the foe is of the giant subtype
+    name: "Giant Foe"
+    tags: [query]
+    steps:
+      - add-opponent-query: query-is-creature
+        query-params:
+          kind: creature-subtype/giant
+  - id: query-foe-large-earth # 1 when the foe is of the earth subtype and Large or larger
+    name: "Large Earth Foe"
+    tags: [query]
+    steps:
+      - add-opponent-query: query-size-steps
+      - at-least: 0
+      - at-most: 1
+      - multiply-opponent-query: query-is-creature
+        query-params:
+          kind: creature-subtype/earth
+  - id: query-foe-flanked-or-without-dexterity # 1 against a foe this attack flanks, or one without his Dexterity bonus to AC; once for both
+    name: "Flanked Foe, or One Denied His Dexterity Bonus"
+    tags: [query]
+    steps:
+      - add-query: query-weapon-flanking
+      - add-opponent-query: query-loses-dexterity-bonus
+      - at-most: 1
   - id: query-fighter-bonus-maneuvers # the human's and gillman's Fighter bonus: two maneuvers for each Fighter level
     name: "Fighter Class Bonus Maneuvers"
     tags: [query]

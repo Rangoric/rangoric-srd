@@ -53,6 +53,9 @@ cards:
           - tag: ancestry-variant/kobold
             value: 1
         cards: [kobold-base-speed, kobold-dexterity, kobold-strength, kobold-constitution, darkvision, light-sensitivity, kobold-armor, kobold-crafty, kobold-languages]
+      - id: class-bonuses
+        name: "Class Bonuses"
+        cards: [kobold-fighter-bonus]
   - id: kobold-base-speed
     name: "Base Speed 30 ft."
     tags: [ancestry-slot/kobold-base-speed]

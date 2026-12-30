@@ -9,6 +9,10 @@ cards:
   - id: dwarf-ancient-enmity
     name: "Ancient Enmity"
     tags: [ancestry-slot/dwarf-hatred]
+    on: Attack
+    type: ancestry
+    magnitude: 1
+    for-query: query-foe-elf
 ---
 
 # Ancient Enmity

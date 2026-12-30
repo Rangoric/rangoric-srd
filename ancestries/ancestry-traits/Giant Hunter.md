@@ -9,6 +9,10 @@ cards:
   - id: dwarf-giant-hunter
     name: "Giant Hunter"
     tags: [ancestry-slot/dwarf-hatred]
+    on: Attack
+    type: untyped
+    magnitude: 1
+    for-query: query-foe-giant
 ---
 
 # Giant Hunter

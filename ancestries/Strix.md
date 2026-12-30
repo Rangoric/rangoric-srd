@@ -64,6 +64,9 @@ cards:
           - tag: ancestry-slot/strix-languages
             value: 1
         cards: [strix-base-speed, strix-dexterity, strix-charisma, low-light-vision, darkvision, strix-suspicious, strix-hatred, strix-fly-speed, strix-nocturnal, strix-languages]
+      - id: class-bonuses
+        name: "Class Bonuses"
+        cards: [strix-fighter-bonus]
   - id: strix-base-speed
     name: "Base Speed 30 ft."
     tags: [ancestry-slot/strix-base-speed]
@@ -88,6 +91,10 @@ cards:
   - id: strix-hatred
     name: "Hatred"
     tags: [ancestry-slot/strix-hatred]
+    on: Attack
+    type: ancestry
+    magnitude: 1
+    for-query: query-foe-human
   - id: strix-fly-speed
     name: "Fly Speed"
     tags: [ancestry-slot/strix-fly-speed]

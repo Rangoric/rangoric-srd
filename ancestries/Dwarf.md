@@ -109,6 +109,10 @@ cards:
   - id: dwarf-hatred
     name: "Hatred"
     tags: [ancestry-slot/dwarf-hatred]
+    on: Attack
+    type: ancestry
+    magnitude: 1
+    for-query: query-foe-orc-or-goblinoid
   - id: dwarf-weapon-familiarity
     name: "Weapon Familiarity"
     tags: [ancestry-slot/dwarf-weapon-familiarity]
@@ -255,6 +259,10 @@ cards:
         cards: [cold-endurance, dwarf-icecunning, dwarf-arctic-dwarf-hatred]
   - id: dwarf-arctic-dwarf-hatred
     name: "Hatred (Arctic Dwarf)"
+    on: Attack
+    type: ancestry
+    magnitude: 1
+    for-query: query-foe-kobold-or-goblinoid
   - id: dwarf-desert-dwarf
     name: "Desert Dwarf"
     tags: [ancestry-slot/dwarf-constitution, ancestry-slot/dwarf-charisma, ancestry-slot/defensive-training, ancestry-slot/dwarf-hatred, ancestry-slot/dwarf-craftsman, ancestry-slot/dwarf-stonecunning, ancestry-variant/dwarf]
@@ -279,8 +287,16 @@ cards:
         cards: [heat-endurance, dwarf-desert-dwarf-defensive-training, dwarf-desert-dwarf-hatred]
   - id: dwarf-desert-dwarf-defensive-training
     name: "Defensive Training (Desert Dwarf)"
+    on: AC
+    type: dodge
+    magnitude: 4
+    for-query: query-foe-dragon
   - id: dwarf-desert-dwarf-hatred
     name: "Hatred (Desert Dwarf)"
+    on: Attack
+    type: ancestry
+    magnitude: 1
+    for-query: query-foe-reptilian-or-dragon
   - id: dwarf-jungle-dwarf
     name: "Jungle Dwarf"
     tags: [ancestry-slot/darkvision, ancestry-slot/dwarf-craftsman, ancestry-slot/dwarf-stonecunning, ancestry-variant/dwarf]
