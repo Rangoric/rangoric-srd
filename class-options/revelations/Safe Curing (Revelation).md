@@ -16,6 +16,99 @@ cards:
         query-params:
           id: life-mystery
         count: 1
+    effects: # "a spell that cures the target of hit point damage": the spells whose casting itself cures
+      - on: Casting Without Provoking
+        type: base
+        magnitude: 1
+        for: spell-cure-minor-wounds
+      - on: Casting Without Provoking
+        type: base
+        magnitude: 1
+        for: spell-cure-light-wounds
+      - on: Casting Without Provoking
+        type: base
+        magnitude: 1
+        for: spell-cure-moderate-wounds
+      - on: Casting Without Provoking
+        type: base
+        magnitude: 1
+        for: spell-cure-serious-wounds
+      - on: Casting Without Provoking
+        type: base
+        magnitude: 1
+        for: spell-cure-critical-wounds
+      - on: Casting Without Provoking
+        type: base
+        magnitude: 1
+        for: spell-cure-light-wounds-mass
+      - on: Casting Without Provoking
+        type: base
+        magnitude: 1
+        for: spell-cure-moderate-wounds-mass
+      - on: Casting Without Provoking
+        type: base
+        magnitude: 1
+        for: spell-cure-serious-wounds-mass
+      - on: Casting Without Provoking
+        type: base
+        magnitude: 1
+        for: spell-cure-critical-wounds-mass
+      - on: Casting Without Provoking
+        type: base
+        magnitude: 1
+        for: spell-heal
+      - on: Casting Without Provoking
+        type: base
+        magnitude: 1
+        for: spell-heal-mass
+      - on: Casting Without Provoking
+        type: base
+        magnitude: 1
+        for: spell-heal-mount
+      - on: Casting Without Provoking
+        type: base
+        magnitude: 1
+        for: spell-breath-of-life
+      - on: Casting Without Provoking
+        type: base
+        magnitude: 1
+        for: spell-cleanse
+      - on: Casting Without Provoking
+        type: base
+        magnitude: 1
+        for: spell-poisonous-balm
+      - on: Casting Without Provoking
+        type: base
+        magnitude: 1
+        for: spell-regenerate
+      - on: Casting Without Provoking
+        type: base
+        magnitude: 1
+        for: spell-rejuvenate-eidolon
+      - on: Casting Without Provoking
+        type: base
+        magnitude: 1
+        for: spell-rejuvenate-eidolon-lesser
+      - on: Casting Without Provoking
+        type: base
+        magnitude: 1
+        for: spell-rejuvenate-eidolon-greater
+      - on: Casting Without Provoking
+        type: base
+        magnitude: 1
+        for: spell-repair-undead
+      - on: Casting Without Provoking
+        type: base
+        magnitude: 1
+        for: spell-repair-undead-mass
+      - on: Casting Without Provoking
+        type: base
+        magnitude: 1
+        for: spell-divine-transfer
+      - on: Casting Without Provoking
+        type: base
+        magnitude: 1
+        for: spell-blaze-of-glory
 ---
 
 # Safe Curing

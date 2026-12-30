@@ -42,7 +42,7 @@ cards:
             value: 1
   - id: necromancy-grave-touch
     name: "Grave Touch"
-    tags: [arcane-school-power, action]
+    tags: [arcane-school-power, action, provokes]
     action-type: standard
     scalars:
       - id: uses-spent
