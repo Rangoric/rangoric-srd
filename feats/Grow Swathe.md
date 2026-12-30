@@ -5,6 +5,7 @@ prerequisites: "Background (herbalist) 9 ranks, Craft Powders & Dusts, ability t
 status: draft
 pi-review: 2026-11-10
 tags: [item-creation]
+shared_core_supported: false
 ---
 
 # Grow Swathe

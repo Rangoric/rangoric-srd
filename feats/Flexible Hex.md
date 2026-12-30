@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Wandering hex class feature."
 status: draft
 pi-review: 2026-11-08
+shared_core_supported: false
 ---
 
 # Flexible Hex

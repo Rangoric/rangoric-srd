@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Aura class feature, ability to cast summon monster."
 status: draft
 pi-review: 2026-11-08
+shared_core_supported: false
 ---
 
 # Sacred Summons

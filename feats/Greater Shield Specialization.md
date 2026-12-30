@@ -5,6 +5,7 @@ prerequisites: "Proficiency with selected shield, Greater Shield Focus, Shield F
 status: draft
 pi-review: 2026-11-02
 tags: [fighter-bonus]
+shared_core_supported: false
 ---
 
 # Greater Shield Specialization

@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Animal focus class feature."
 status: draft
 pi-review: 2026-11-09
+shared_core_supported: false
 ---
 
 # Extended Animal Focus

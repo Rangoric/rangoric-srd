@@ -5,6 +5,7 @@ prerequisites: "Dazzling Display, Weapon Focus, any nongood alignment, great ren
 status: draft
 pi-review: 2026-11-10
 tags: [fighter-bonus]
+shared_core_supported: false
 ---
 
 # Notorious Vigilante

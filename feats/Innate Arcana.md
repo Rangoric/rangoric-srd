@@ -5,6 +5,7 @@ prerequisites: "Arcane spellcaster, caster level 4th, serpentfolk."
 status: draft
 pi-review: 2026-11-24
 tags: [ancestry-feat]
+shared_core_supported: false
 ---
 
 # Innate Arcana

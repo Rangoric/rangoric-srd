@@ -5,6 +5,7 @@ prerequisites: "Dex 13, Wis 13, Improved Unarmed Strike, base attack bonus +8."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+shared_core_supported: false
 ---
 
 # Stunning Fist

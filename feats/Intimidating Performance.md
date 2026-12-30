@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Ability to start a performance (or raging song) as a move action, bardic performance or raging song class feature."
 status: draft
 pi-review: 2026-11-08
+shared_core_supported: false
 ---
 
 # Intimidating Performance

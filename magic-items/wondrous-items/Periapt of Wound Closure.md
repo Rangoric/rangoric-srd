@@ -8,6 +8,7 @@ price: "15,000 gp"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, wondrous-item, neck]
+shared_core_supported: false
 ---
 
 # Periapt of Wound Closure

@@ -9,6 +9,7 @@ weight: "2 lb."
 status: draft
 pi-review: 2026-11-09
 tags: [item, wondrous-item, head]
+shared_core_supported: false
 ---
 
 # Aspect Mask

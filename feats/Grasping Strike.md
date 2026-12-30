@@ -5,6 +5,7 @@ prerequisites: "Nature Magic or the ability to cast druid or ranger spells, Vita
 status: draft
 pi-review: 2026-11-06
 tags: [fighter-bonus]
+shared_core_supported: false
 ---
 
 # Grasping Strike

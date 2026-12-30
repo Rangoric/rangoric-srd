@@ -4,6 +4,7 @@ section: "Feats"
 status: draft
 pi-review: 2026-11-02
 tags: [metamagic]
+shared_core_supported: false
 ---
 
 # Fleeting Spell

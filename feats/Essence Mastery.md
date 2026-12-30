@@ -5,6 +5,7 @@ prerequisites: "Ability to perform mirror magic, Alchemy 10 ranks."
 status: draft
 pi-review: 2026-11-10
 tags: [metamagic]
+shared_core_supported: false
 ---
 
 # Essence Mastery

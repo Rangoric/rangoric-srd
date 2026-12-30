@@ -9,6 +9,7 @@ will: poor
 skill-points: "4 + Int modifier"
 status: draft
 pi-review: 2026-11-10
+shared_core_supported: false
 ---
 
 ## Prestige Classes

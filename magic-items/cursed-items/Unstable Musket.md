@@ -7,6 +7,7 @@ intended-item: "+1 musket"
 status: draft
 pi-review: 2026-11-16
 tags: [item, cursed]
+shared_core_supported: false
 ---
 
 # Unstable Musket

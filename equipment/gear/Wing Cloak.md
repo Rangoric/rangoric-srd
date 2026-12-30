@@ -7,6 +7,7 @@ weight: "1 lb."
 status: draft
 pi-review: 2026-11-24
 tags: [item]
+shared_core_supported: false
 ---
 
 # Wing Cloak

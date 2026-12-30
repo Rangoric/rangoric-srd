@@ -9,6 +9,7 @@ replaces:
 tags: [option-type/archetype]
 status: draft
 pi-review: 2026-11-15
+shared_core_supported: false
 ---
 
 # Wildblooded

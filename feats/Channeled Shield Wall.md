@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Channel energy 3d6, proficiency with a shield."
 status: draft
 pi-review: 2026-11-06
+shared_core_supported: false
 ---
 
 # Channeled Shield Wall

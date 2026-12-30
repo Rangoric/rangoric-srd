@@ -5,6 +5,7 @@ prerequisites: "Dex 13, Dodge, Mobility, Point Blank Shot, Shot on the Run, base
 status: draft
 pi-review: 2026-11-06
 tags: [fighter-bonus]
+shared_core_supported: false
 ---
 
 # Parting Shot

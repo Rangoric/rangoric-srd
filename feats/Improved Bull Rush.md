@@ -5,6 +5,7 @@ prerequisites: "Str 13, Power Attack, base attack bonus +1."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+shared_core_supported: false
 ---
 
 # Improved Bull Rush

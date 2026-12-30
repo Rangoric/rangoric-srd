@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Augment Summoning, Spell Focus (conjuration), ability to cast summon monster I."
 status: draft
 pi-review: 2026-11-10
+shared_core_supported: false
 ---
 
 # Evolved Summoned Monster

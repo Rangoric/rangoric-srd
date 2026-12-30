@@ -8,6 +8,7 @@ provokes: false
 trained-only: true
 status: draft
 pi-review: 2026-11-15
+shared_core_supported: false
 ---
 
 # Meditate

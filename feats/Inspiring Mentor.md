@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Cha 13, inspire competence bardic performance."
 status: draft
 pi-review: 2026-11-08
+shared_core_supported: false
 ---
 
 # Inspiring Mentor

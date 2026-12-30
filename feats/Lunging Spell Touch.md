@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Mysticism 6 ranks."
 status: draft
 pi-review: 2026-11-06
+shared_core_supported: false
 ---
 
 # Lunging Spell Touch

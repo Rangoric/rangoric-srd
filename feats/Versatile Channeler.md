@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Channel energy class feature, neutral cleric who chose which energy to channel."
 status: draft
 pi-review: 2026-11-06
+shared_core_supported: false
 ---
 
 # Versatile Channeler

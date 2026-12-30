@@ -6,6 +6,7 @@ kind: ["special attack", "attack rider"]
 tags: [ability-kind/special-attack, ability-kind/attack-rider, ability-type/su]
 status: draft
 pi-review: 2026-11-14
+shared_core_supported: false
 ---
 
 # Energy Drain

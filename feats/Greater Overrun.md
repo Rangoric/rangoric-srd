@@ -5,6 +5,7 @@ prerequisites: "Improved Overrun, Power Attack, base attack bonus +6, Str 13."
 status: draft
 pi-review: 2026-11-02
 tags: [fighter-bonus]
+shared_core_supported: false
 ---
 
 # Greater Overrun

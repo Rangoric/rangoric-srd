@@ -8,6 +8,7 @@ price: "varies (see above)"
 status: base
 pi-review: scanned 2026-10-15
 tags: [item, armor-ability]
+shared_core_supported: false
 ---
 
 # Fortification

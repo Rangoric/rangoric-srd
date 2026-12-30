@@ -5,6 +5,7 @@ prerequisites: "Wis 15, has gained a negative level from an undead creature’s 
 status: draft
 pi-review: 2026-11-10
 tags: [shadetouched]
+shared_core_supported: false
 ---
 
 # Shadesight

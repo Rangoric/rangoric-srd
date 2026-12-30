@@ -5,6 +5,7 @@ prerequisites: "Mesmerist level 13th, painful stare class feature."
 status: draft
 pi-review: 2026-11-17
 tags: [fighter-bonus]
+shared_core_supported: false
 ---
 
 # Compounded Pain

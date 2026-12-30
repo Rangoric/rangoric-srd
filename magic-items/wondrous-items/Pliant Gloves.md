@@ -9,6 +9,7 @@ cost: "5,000 gp"
 status: draft
 pi-review: 2026-11-16
 tags: [item, wondrous-item, hands]
+shared_core_supported: false
 ---
 
 # Pliant Gloves

@@ -4,6 +4,7 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [metamagic]
+shared_core_supported: false
 ---
 
 # Subdual Substitution

@@ -11,6 +11,7 @@ weight-lb: 5
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+shared_core_supported: false
 ---
 
 # Coward's Shield

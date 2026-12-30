@@ -5,6 +5,7 @@ prerequisites: "Alchemy 9 ranks, Create Alchana, ability to cast 4th-level spell
 status: draft
 pi-review: 2026-11-10
 tags: [item-creation]
+shared_core_supported: false
 ---
 
 # Perfect Materials

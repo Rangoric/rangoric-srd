@@ -9,6 +9,7 @@ weight: "1/2 lb."
 status: draft
 pi-review: 2026-11-09
 tags: [item, wondrous-item, forehead, headband]
+shared_core_supported: false
 ---
 
 # Headband of the Wolf

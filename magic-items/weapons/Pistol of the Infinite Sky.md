@@ -9,6 +9,7 @@ cost: "37,300 gp"
 status: draft
 pi-review: 2026-11-14
 tags: [item, weapon]
+shared_core_supported: false
 ---
 
 # Pistol of the Infinite Sky

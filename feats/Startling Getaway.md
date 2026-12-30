@@ -5,6 +5,7 @@ prerequisites: "Startling appearance class feature."
 status: draft
 pi-review: 2026-11-10
 tags: [fighter-bonus]
+shared_core_supported: false
 ---
 
 # Startling Getaway

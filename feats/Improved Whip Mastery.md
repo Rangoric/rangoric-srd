@@ -5,6 +5,7 @@ prerequisites: "Weapon Focus (whip), Whip Mastery, base attack bonus +5."
 status: draft
 pi-review: 2026-11-06
 tags: [fighter-bonus]
+shared_core_supported: false
 ---
 
 # Improved Whip Mastery

@@ -7,6 +7,7 @@ weight: "2 lb."
 status: draft
 pi-review: 2026-11-20
 tags: [item]
+shared_core_supported: false
 ---
 
 # Grooming Kit

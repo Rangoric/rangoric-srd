@@ -5,6 +5,7 @@ prerequisites: "Dex 15, Two-Weapon Fighting."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+shared_core_supported: false
 ---
 
 # Two-Weapon Defense

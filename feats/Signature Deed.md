@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Grit class feature, gunslinger level 11th."
 status: draft
 pi-review: 2026-11-09
+shared_core_supported: false
 ---
 
 # Signature Deed

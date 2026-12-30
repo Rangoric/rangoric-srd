@@ -5,6 +5,7 @@ prerequisites: "Str 25, Power Attack, Improved Bull Rush, size Large or larger."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+shared_core_supported: false
 ---
 
 # Awesome Blow

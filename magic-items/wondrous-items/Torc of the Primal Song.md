@@ -10,6 +10,7 @@ weight: "4 lbs."
 status: draft
 pi-review: 2026-11-15
 tags: [item, wondrous-item, neck]
+shared_core_supported: false
 ---
 
 # Torc of the Primal Song

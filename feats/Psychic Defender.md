@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Int 13, Psychic Sensitivity or the ability to cast psychic spells or use psychic spell-like abilities, character level 3rd."
 status: draft
 pi-review: 2026-11-17
+shared_core_supported: false
 ---
 
 # Psychic Defender

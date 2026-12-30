@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Arcanist level 1st."
 status: draft
 pi-review: 2026-11-09
+shared_core_supported: false
 ---
 
 # Expanded Preparation

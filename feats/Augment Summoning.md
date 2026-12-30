@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Spell Focus (conjuration)."
 status: draft
 pi-review: scanned 2026-10-15
+shared_core_supported: false
 ---
 
 # Augment Summoning

@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Spell Focus (divination), ability to cast at least one scrying spell."
 status: draft
 pi-review: 2026-11-06
+shared_core_supported: false
 ---
 
 # Superior Scryer

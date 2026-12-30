@@ -5,6 +5,7 @@ prerequisites: "Weapon Focus (crossbow or firearm), base attack bonus +1."
 status: draft
 pi-review: 2026-11-10
 tags: [fighter-bonus]
+shared_core_supported: false
 ---
 
 # Prone Shooter

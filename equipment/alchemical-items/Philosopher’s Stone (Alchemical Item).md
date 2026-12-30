@@ -13,6 +13,7 @@ price: "350,000 gp (minimum)"
 status: draft
 pi-review: 2026-11-10
 tags: [item]
+shared_core_supported: false
 ---
 
 # Philosopher’s Stone

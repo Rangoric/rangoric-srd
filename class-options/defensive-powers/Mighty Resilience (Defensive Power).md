@@ -6,6 +6,7 @@ class: ["Stalwart Defender"]
 tags: [option-type/defensive-power]
 status: draft
 pi-review: 2026-11-02
+shared_core_supported: false
 ---
 
 # Mighty Resilience

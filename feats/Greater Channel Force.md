@@ -5,6 +5,7 @@ prerequisites: "Channel Force, Improved Channel Force, aasimar, channel energy 6
 status: draft
 pi-review: 2026-11-12
 tags: [ancestry-feat]
+shared_core_supported: false
 ---
 
 # Greater Channel Force

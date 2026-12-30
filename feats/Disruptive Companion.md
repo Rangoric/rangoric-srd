@@ -5,6 +5,7 @@ prerequisites: "Animal companion."
 status: draft
 pi-review: 2026-11-08
 tags: [fighter-bonus]
+shared_core_supported: false
 ---
 
 # Disruptive Companion

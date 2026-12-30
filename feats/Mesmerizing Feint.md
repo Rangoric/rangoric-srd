@@ -5,6 +5,7 @@ prerequisites: "Hypnotic stare class feature."
 status: draft
 pi-review: 2026-11-17
 tags: [fighter-bonus]
+shared_core_supported: false
 ---
 
 # Mesmerizing Feint

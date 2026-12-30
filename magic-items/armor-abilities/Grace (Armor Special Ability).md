@@ -10,6 +10,7 @@ price: "+1 bonus"
 status: draft
 pi-review: 2026-11-11
 tags: [item, armor-ability]
+shared_core_supported: false
 ---
 
 # Grace

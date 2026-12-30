@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Spell-like ability at caster level 6th or higher."
 status: draft
 pi-review: 2026-11-02
+shared_core_supported: false
 ---
 
 # Sickening Spell-Like Ability

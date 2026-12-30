@@ -9,6 +9,7 @@ cost: "11,850 gp"
 status: draft
 pi-review: 2026-11-14
 tags: [item, armor]
+shared_core_supported: false
 ---
 
 # Hero’s Hauberk

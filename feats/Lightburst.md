@@ -5,6 +5,7 @@ prerequisites: "Ability to perform mirror magic."
 status: draft
 pi-review: 2026-11-10
 tags: [metamagic]
+shared_core_supported: false
 ---
 
 # Lightburst

@@ -9,6 +9,7 @@ cost: "6,160 gp"
 status: draft
 pi-review: 2026-11-22
 tags: [item, armor]
+shared_core_supported: false
 ---
 
 # Boneless Leather

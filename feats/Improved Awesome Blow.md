@@ -5,6 +5,7 @@ prerequisites: "Str 13; Awesome Blow or awesome blow class feature; Power Attack
 status: draft
 pi-review: 2026-11-08
 tags: [fighter-bonus]
+shared_core_supported: false
 ---
 
 # Improved Awesome Blow

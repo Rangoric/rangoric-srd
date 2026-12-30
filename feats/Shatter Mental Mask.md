@@ -5,6 +5,7 @@ prerequisites: "Psychic Sensitivity or ability to cast psychic spells or use psy
 status: draft
 pi-review: 2026-11-16
 tags: [fighter-bonus]
+shared_core_supported: false
 ---
 
 # Shatter Mental Mask

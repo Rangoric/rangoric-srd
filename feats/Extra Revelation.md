@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Revelation class feature."
 status: draft
 pi-review: 2026-11-10
+shared_core_supported: false
 ---
 
 # Extra Revelation

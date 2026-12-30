@@ -9,6 +9,7 @@ will: good
 skill-points: "8 + Int modifier"
 status: draft
 pi-review: 2026-11-02
+shared_core_supported: false
 ---
 
 ## Prestige Classes

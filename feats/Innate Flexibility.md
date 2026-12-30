@@ -5,6 +5,7 @@ prerequisites: "Duergar, two ancestry spell-like abilities usable once per day."
 status: draft
 pi-review: 2026-11-21
 tags: [ancestry-feat]
+shared_core_supported: false
 ---
 
 # Innate Flexibility

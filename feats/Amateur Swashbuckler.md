@@ -5,6 +5,7 @@ prerequisites: "No levels in a class that has the panache class feature."
 status: draft
 pi-review: 2026-11-09
 tags: [fighter-bonus]
+shared_core_supported: false
 ---
 
 # Amateur Swashbuckler

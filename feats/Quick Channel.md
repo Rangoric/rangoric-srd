@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Theology 5 ranks, channel energy class feature."
 status: draft
 pi-review: 2026-11-06
+shared_core_supported: false
 ---
 
 # Quick Channel

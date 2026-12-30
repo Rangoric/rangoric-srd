@@ -5,6 +5,7 @@ prerequisites: "Base attack bonus +6."
 status: draft
 pi-review: 2026-11-02
 tags: [fighter-bonus]
+shared_core_supported: false
 ---
 
 # Lunge

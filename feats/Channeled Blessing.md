@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Blessings class feature, channel energy class feature."
 status: draft
 pi-review: 2026-11-10
+shared_core_supported: false
 ---
 
 # Channeled Blessing

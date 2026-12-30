@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Cha 13, animal companion class feature."
 status: draft
 pi-review: 2026-11-10
+shared_core_supported: false
 ---
 
 # Evolved Companion

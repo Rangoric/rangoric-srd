@@ -18,6 +18,7 @@ power-points: "3"
 tags: [discipline/telepathy, subschool/compulsion, mind-affecting]
 status: draft
 pi-review: scanned 2026-10-15
+shared_core_supported: false
 ---
 
 # Id Insinuation

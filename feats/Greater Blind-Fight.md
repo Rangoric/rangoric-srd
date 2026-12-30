@@ -5,6 +5,7 @@ prerequisites: "Perception 15 ranks, Improved Blind-Fight."
 status: draft
 pi-review: 2026-11-06
 tags: [fighter-bonus]
+shared_core_supported: false
 ---
 
 # Greater Blind-Fight

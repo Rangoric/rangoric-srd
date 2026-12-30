@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Raging song class feature."
 status: draft
 pi-review: 2026-11-09
+shared_core_supported: false
 ---
 
 # Stouthearted

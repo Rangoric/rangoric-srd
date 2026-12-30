@@ -9,6 +9,7 @@ weight: "1 lb."
 status: draft
 pi-review: 2026-11-10
 tags: [item, wondrous-item, slotless]
+shared_core_supported: false
 ---
 
 # Dry Load Powder Horn

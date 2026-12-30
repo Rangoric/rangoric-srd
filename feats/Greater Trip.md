@@ -5,6 +5,7 @@ prerequisites: "Combat Expertise, Improved Trip, base attack bonus +6, Int 13."
 status: draft
 pi-review: 2026-11-02
 tags: [fighter-bonus]
+shared_core_supported: false
 ---
 
 # Greater Trip

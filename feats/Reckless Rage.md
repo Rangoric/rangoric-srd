@@ -4,6 +4,7 @@ section: "Feats"
 prerequisites: "Power Attack, rage or raging song class feature."
 status: draft
 pi-review: 2026-11-08
+shared_core_supported: false
 ---
 
 # Reckless Rage

@@ -9,6 +9,7 @@ weight: "1 lb."
 status: draft
 pi-review: 2026-11-22
 tags: [item]
+shared_core_supported: false
 ---
 
 # Armor Ointment

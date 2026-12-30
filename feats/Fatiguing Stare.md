@@ -5,6 +5,7 @@ prerequisites: "Mesmerist level 7th, painful stare class feature."
 status: draft
 pi-review: 2026-11-17
 tags: [fighter-bonus, stare]
+shared_core_supported: false
 ---
 
 # Fatiguing Stare

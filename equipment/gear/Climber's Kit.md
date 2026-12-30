@@ -7,6 +7,7 @@ weight: "5 lb."
 status: draft
 pi-review: 2026-11-17
 tags: [item]
+shared_core_supported: false
 ---
 
 # Climber's Kit

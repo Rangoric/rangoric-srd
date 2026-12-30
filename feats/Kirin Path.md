@@ -5,6 +5,7 @@ prerequisites: "Int 13, Kirin Strike, Kirin Style, Improved Unarmed Strike, Arca
 status: draft
 pi-review: 2026-11-06
 tags: [fighter-bonus]
+shared_core_supported: false
 ---
 
 # Kirin Path

@@ -11,6 +11,7 @@ special: ["hand-not-free"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item]
+shared_core_supported: false
 ---
 
 # Locked Gauntlet
