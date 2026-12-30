@@ -1403,6 +1403,9 @@ cards:
     magnitude: 1
   - id: skald-improved-uncanny-dodge
     name: "Improved Uncanny Dodge"
+    on: Cannot Be Flanked
+    type: base
+    magnitude: 1
   - id: skald-damage-reduction-1
     name: "Damage Reduction 1/—"
   - id: skald-damage-reduction-2

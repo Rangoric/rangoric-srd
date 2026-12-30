@@ -552,6 +552,9 @@ cards:
     magnitude: 1
   - id: rogue-improved-uncanny-dodge
     name: "Improved Uncanny Dodge"
+    on: Cannot Be Flanked
+    type: base
+    magnitude: 1
   - id: rogue-edge-1
     name: "Rogue’s Edge 1"
     decks: [rogue-edge]

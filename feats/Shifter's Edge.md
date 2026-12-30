@@ -40,6 +40,7 @@ cards:
         best-of: [enhancement, weapon-specialization, greater-weapon-specialization, sickened, ancestry]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
+      - add-query: query-weapon-damage-against-opponent
       - add-query: query-power-attack-damage # feats/Power Attack
       - add-query: query-shifters-edge-half-level
   - id: query-shifters-edge-half-level

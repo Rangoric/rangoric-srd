@@ -233,6 +233,7 @@ cards:
         best-of: [enhancement, luck, morale, weapon-focus, greater-weapon-focus, ancestry]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
+      - add-query: query-weapon-attack-against-opponent
   - id: query-wood-splintered-spear-damage
     name: "Splintered Spear Damage"
     tags: [query]
@@ -242,6 +243,7 @@ cards:
         best-of: [enhancement, weapon-specialization, greater-weapon-specialization, sickened, ancestry]
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
+      - add-query: query-weapon-damage-against-opponent
   - id: wood-cooperative-defense
     name: "Cooperative Defense"
     tags: [arcane-school-power, arcane-school-power/cooperative-defense]

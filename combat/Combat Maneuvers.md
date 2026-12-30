@@ -50,8 +50,9 @@ cards:
     steps:
       - add-query: query-cmb-without-bonuses
       - add-value: [CMB, Melee, Attack]
-        best-of: [enhancement, luck, morale, entangled, dazzled]
+        best-of: [enhancement, luck, morale, entangled, dazzled, ancestry]
         sum-of: [untyped, penalty]
+      - add-query: query-weapon-attack-against-opponent
   - id: query-maneuver-without-weapon # 1 for a combat maneuver made without a weapon, whose attack is its own action card; asked about an attack. A query that answers 1 for an attack that isn't something (not a bow) takes it off, if a bonus on Attack, Melee or CMB names it in `for-query`
     name: "Maneuver without a Weapon"
     tags: [query]

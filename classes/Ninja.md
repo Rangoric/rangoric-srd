@@ -512,6 +512,9 @@ cards:
     name: "Light Steps"
   - id: ninja-improved-uncanny-dodge
     name: "Improved Uncanny Dodge"
+    on: Cannot Be Flanked
+    type: base
+    magnitude: 1
   - id: ninja-hidden-master
     name: "Hidden Master"
     decks:
