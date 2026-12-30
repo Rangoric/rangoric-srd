@@ -8,7 +8,7 @@ tags: [fighter-bonus]
 cards:
   - id: counter-reflexes # Mobility asks for it (query-weapon-mobility-counts); Underfoot's and Defended Movement's bonuses stay
     name: "Counter Reflexes"
-    tags: [feat, fighter-bonus, unique]
+    tags: [feat, fighter-bonus, magus-bonus, unique]
     prerequisites:
       - query: query-card-by-id
         query-params:

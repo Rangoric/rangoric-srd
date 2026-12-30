@@ -8,7 +8,7 @@ tags: [fighter-bonus]
 cards:
   - id: underfoot # its +4 on Acrobatics is for a check the game rolls against one foe, and isn't given
     name: "Underfoot"
-    tags: [feat, fighter-bonus, unique]
+    tags: [feat, fighter-bonus, magus-bonus, unique]
     prerequisites: # Small or smaller is asked live: a Small character an effect makes Medium is reported as not meeting it
       - query: query-card-by-id
         query-params:

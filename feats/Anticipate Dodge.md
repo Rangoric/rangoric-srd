@@ -8,7 +8,7 @@ tags: [fighter-bonus]
 cards:
   - id: anticipate-dodge # its attack bonus is query-weapon-anticipate-dodge; knowing who has a dodge bonus is the game's
     name: "Anticipate Dodge"
-    tags: [feat, fighter-bonus, unique]
+    tags: [feat, fighter-bonus, magus-bonus, unique]
     prerequisites:
       - query: query-card-by-id
         query-params:
