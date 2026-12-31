@@ -20,7 +20,7 @@ cards:
   - id: training-whip
     base: breaks-as-leather-weapon
     name: "Training Whip"
-    tags: [item, weapon, held, exotic, one-handed, melee, disarm, nonlethal, reach, reach-adjacent, trip, no-attacks-of-opportunity, weapon-group/flails]
+    tags: [item, weapon, held, exotic, one-handed, melee, disarm, nonlethal, reach, reach-adjacent, trip, no-attacks-of-opportunity, whip, weapon-group/flails]
     settable-values: [size, uses]
     weight: 20
     cost: 500

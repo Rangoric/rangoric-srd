@@ -18,7 +18,7 @@ cards:
   - id: whip
     base: breaks-as-leather-weapon
     name: "Whip"
-    tags: [item, weapon, held, exotic, one-handed, melee, finesse, reach, reach-adjacent, nonlethal, disarm, trip, no-attacks-of-opportunity, weapon-group/flails]
+    tags: [item, weapon, held, exotic, one-handed, melee, finesse, reach, reach-adjacent, nonlethal, disarm, trip, no-attacks-of-opportunity, whip, weapon-group/flails]
     settable-values: [size, uses]
     weight: 20
     cost: 100

@@ -5,7 +5,29 @@ prerequisites: "Weapon Focus (whip), Whip Mastery, base attack bonus +5."
 status: draft
 pi-review: 2026-11-06
 tags: [fighter-bonus]
-shared_core_supported: false
+cards:
+  # The whip's other uses it gives (grabbing an object, swinging on it) change no number on a character: the game's.
+  - id: improved-whip-mastery
+    name: "Improved Whip Mastery"
+    tags: [feat, fighter-bonus, magus-bonus, unique]
+    prerequisites:
+      - query: query-weapon-focus
+        about: whip
+        minimum: 1
+        as-of: levels
+      - query: query-card-by-id
+        query-params:
+          id: whip-mastery
+        count: 1
+        as-of: levels
+      - query: query-base-attack-bonus
+        minimum: 5
+        as-of: levels
+    effects:
+      - on: Threatens Past Natural Reach # "your natural reach plus 5 feet"
+        type: base
+        magnitude: 5
+        for-tags: [whip]
 ---
 
 # Improved Whip Mastery

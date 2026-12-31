@@ -528,11 +528,16 @@ cards:
       - add-value: Considered Armed
         best-of: [base]
       - at-most: 1
-  - id: query-weapon-provokes # 1 for an attack that provokes from everyone who threatens its attacker: a ranged one, thrown ones and a supernatural or spell-like ability's included (Table: Actions in Combat; Ranged Touch Spells in Combat); asked about an attack
+  - id: query-weapon-provokes # 1 for an attack that provokes from everyone who threatens its attacker: a ranged one, thrown ones and a supernatural or spell-like ability's included (Table: Actions in Combat; Ranged Touch Spells in Combat), and a whip's ("just as if you had used a ranged weapon"); asked about an attack
     name: "Provokes"
     tags: [query]
     steps:
+      - count-subject-tags: whip
+      - subtract-value: Whip Without Provoking # Whip Mastery
+        best-of: [base]
+      - at-least: 0
       - count-subject-tags: ranged
+      - at-most: 1
   - id: query-cast-provokes # 1 for a spell that provokes from everyone who threatens its caster when cast (Cast a Spell), unless something lifts it for this one (Safe Curing); asked about the spell. A swift or immediate one never provokes: the code reads the type, which a query can't see
     name: "Casting Provokes"
     tags: [query]
