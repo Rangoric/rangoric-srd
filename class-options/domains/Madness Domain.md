@@ -89,13 +89,23 @@ cards:
       - count-cards-by-template: madness-domain-granted-power
       - multiply-query: query-domain-level
       - divide: 2
+  - id: query-wisdom-insanity # Wisdom plus Insanity, for spellcasting: Insanity once undoes its own penalty and once adds. The steps of query-wisdom (rules/Ability Scores) with Insanity before the score stops at 1
+    name: "Wisdom (Insanity)"
+    tags: [query]
+    steps:
+      - add-value: Wisdom
+        best-of: [base, enhancement, morale]
+        sum-of: [ancestry, untyped, penalty]
+      - subtract-query: query-wisdom-loss
+      - add-query: query-insanity
+      - add-query: query-insanity
+      - at-least: 1
+      - multiply-query: query-wisdom-left
   - id: query-wisdom-insanity-modifier
     name: "Wisdom Modifier (Insanity)"
     tags: [query]
     steps:
-      - add-query: query-wisdom
-      - add-query: query-insanity
-      - add-query: query-insanity
+      - add-query: query-wisdom-insanity
       - divide: 2
       - subtract: 5
   - id: query-bonus-spells-wisdom-insanity
@@ -115,9 +125,7 @@ cards:
     overrides: query-spellcasting-score-wisdom
     params: [class, ability-for]
     steps:
-      - add-query: query-wisdom
-      - add-query: query-insanity
-      - add-query: query-insanity
+      - add-query: query-wisdom-insanity
       - multiply-query: query-spellcasting-ability
         query-params:
           class: $class
