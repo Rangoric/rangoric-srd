@@ -211,6 +211,13 @@ cards:
       - subtract-value: Lethal By Choice # Deal Lethal Damage
         best-of: [base]
       - at-least: 0
+  - id: query-weapon-has-damage-dice # 1 for an attack with dice of its own: a touch or a net deals no damage
+    name: "Deals Damage"
+    tags: [query]
+    steps:
+      - add-subject: die-count
+      - at-least: 0
+      - at-most: 1
   - id: query-weapon-nonlethal-allowed # 1 for an attack that can be used to deal nonlethal damage by choice
     name: "Can Deal Nonlethal Damage by Choice"
     tags: [query]
@@ -221,6 +228,7 @@ cards:
       - at-most: 1
       - subtract-query: query-weapon-nonlethal-natively
       - at-least: 0
+      - multiply-query: query-weapon-has-damage-dice # no damage to make nonlethal
   - id: query-weapon-nonlethal-not-allowed # 1 for an attack that can't be used to deal nonlethal damage by choice (a bow): Deal Nonlethal Damage bars it
     name: "Can't Deal Nonlethal Damage by Choice"
     tags: [query]
@@ -251,6 +259,13 @@ cards:
       - at-most: 1
       - multiply: -1
       - add: 1
+  - id: query-weapon-form-barred # 1 for an attack that a named attack form doesn't fit: asked of each attack while a form is named
+    name: "Attack Form Barred"
+    tags: [query]
+    steps:
+      - add-value: Form Barred # Deal Nonlethal Damage, Deal Lethal Damage
+        best-of: [base]
+      - at-most: 1
   - id: attack-form-nonlethal # a melee weapon that deals lethal damage, used to deal nonlethal damage at -4
     name: "Deal Nonlethal Damage"
     tags: [attack-form]
@@ -264,7 +279,7 @@ cards:
         magnitude: -4
         for: self
         for-query: query-weapon-nonlethal-choice-penalized
-      - on: Attack Barred # an attack that can't deal nonlethal damage by choice
+      - on: Form Barred # an attack that can't deal nonlethal damage by choice
         type: base
         magnitude: 1
         for: self
@@ -282,7 +297,7 @@ cards:
         magnitude: -4
         for: self
         for-query: query-weapon-lethal-choice-penalized
-      - on: Attack Barred # a weapon that doesn't deal nonlethal damage
+      - on: Form Barred # a weapon that doesn't deal nonlethal damage
         type: base
         magnitude: 1
         for: self
