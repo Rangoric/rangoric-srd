@@ -13,6 +13,9 @@ cards:
       - query: query-feat-fighter-level
         minimum: 6
         as-of: levels
+    on: Defensive Casting DC
+    type: base
+    magnitude: 4
 ---
 
 # Disruptive

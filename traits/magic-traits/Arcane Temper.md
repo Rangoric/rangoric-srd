@@ -9,9 +9,13 @@ cards:
   - id: trait-arcane-temper
     name: "Arcane Temper"
     tags: [trait, trait-type/magic]
-    on: Initiative
-    type: trait
-    magnitude: 1
+    effects:
+      - on: Initiative
+        type: trait
+        magnitude: 1
+      - on: Concentration
+        type: trait
+        magnitude: 1
 ---
 
 # Arcane Temper

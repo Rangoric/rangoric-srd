@@ -907,6 +907,9 @@ cards:
     name: "Greater Spell Combat"
   - id: magus-counterstrike
     name: "Counterstrike"
+    on: Defensive Casting Provokes
+    type: base
+    magnitude: 1
   - id: magus-greater-spell-access
     name: "Greater Spell Access"
   - id: magus-true-magus

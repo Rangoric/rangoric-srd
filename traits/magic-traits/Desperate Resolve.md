@@ -9,6 +9,9 @@ cards:
   - id: trait-desperate-resolve
     name: "Desperate Resolve"
     tags: [trait, trait-type/magic]
+    on: Concentration
+    type: trait
+    magnitude: 1
 ---
 
 # Desperate Resolve

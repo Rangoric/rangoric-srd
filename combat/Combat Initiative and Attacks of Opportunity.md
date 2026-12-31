@@ -77,6 +77,27 @@ cards:
       - add-query: query-combat-reflexes-attacks-of-opportunity
       - add-value: Attacks Of Opportunity # Quick Reflexes while raging, Battle Master
         sum-of: [untyped]
+  - id: query-defensive-casting-dc-increase # asked of a foe who threatens the caster: how much harder he makes casting on the defensive (Disruptive); the most any one foe adds counts
+    name: "Defensive Casting DC Increase"
+    tags: [query]
+    steps:
+      - add-value: Defensive Casting DC
+        best-of: [base]
+        sum-of: [untyped]
+  - id: query-failed-defensive-casting-provokes # 1 for a foe whom a spell lost by casting it on the defensive gives an attack of opportunity (Spellbreaker)
+    name: "Failed Defensive Casting Provokes"
+    tags: [query]
+    steps:
+      - add-value: Failed Defensive Casting Provokes
+        best-of: [base]
+      - at-most: 1
+  - id: query-defensive-casting-provokes # 1 for a foe whom a spell cast on the defensive gives an attack of opportunity once it is complete (Counterstrike)
+    name: "Defensive Casting Provokes"
+    tags: [query]
+    steps:
+      - add-value: Defensive Casting Provokes
+        best-of: [base]
+      - at-most: 1
 ---
 
 ## Combat
