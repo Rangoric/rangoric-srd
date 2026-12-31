@@ -17,6 +17,14 @@ cards:
       - query: query-domain-or-mystery
         minimum: 1
         as-of: levels
+    effects:
+      - on: Initiative
+        type: untyped
+        magnitude: 1
+      - on: Concentration
+        type: untyped
+        magnitude: 2
+        for-tags: on-the-defensive
   - id: query-domain-or-mystery # 1 with a domain (or the subdomain in its place) or a mystery
     name: "Domain or Mystery"
     tags: [query]

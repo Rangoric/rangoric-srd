@@ -58,7 +58,7 @@ cards:
     tags: [melee]
     attack-query: query-melee-touch-attack
     defense: query-ac-touch
-  - id: counterspell-disruption-field # the extra concentration check to cast (DC 15 + twice the spell level) is #1888's; query-disruption-field reads it
+  - id: counterspell-disruption-field # whoever is in one makes an extra Concentration check to cast (query-concentration-dc-forced, which reads query-disruption-field)
     name: "Disruption (Field)"
     tags: [penalty]
     scalars:

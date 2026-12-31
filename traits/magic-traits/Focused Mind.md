@@ -9,6 +9,9 @@ cards:
   - id: trait-focused-mind
     name: "Focused Mind"
     tags: [trait, trait-type/magic]
+    on: Concentration
+    type: trait
+    magnitude: 2
 ---
 
 # Focused Mind

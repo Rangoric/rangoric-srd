@@ -18,6 +18,9 @@ cards:
       - query: query-feat-fighter-level
         minimum: 10
         as-of: levels
+    on: Failed Defensive Casting Provokes
+    type: base
+    magnitude: 1
 ---
 
 # Spellbreaker

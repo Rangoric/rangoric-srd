@@ -22,6 +22,10 @@ cards:
   - id: bloodrager-arcane-bloodline-disruptive-bloodrage
     name: "Disruptive Bloodrage"
     tags: [bloodrager-bloodline-power/1]
+    on: Defensive Casting DC # stacks with Disruptive's
+    type: untyped
+    magnitude: 2
+    conditional-when-card: bloodrager-bloodraging
   - id: bloodrager-arcane-bloodline-arcane-bloodrage
     name: "Arcane Bloodrage"
     tags: [bloodrager-bloodline-power/4]

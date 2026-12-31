@@ -3,6 +3,70 @@ srd-type: "rule"
 section: "Rules"
 status: draft
 pi-review: 2026-10-24
+cards:
+  - id: query-concentration # what is added to the d20 of a Concentration check made for a spell (The Check): the check's own bonus, or a Meditation check's when that is better; asked about the spell being cast
+    name: "Concentration"
+    tags: [query]
+    params: [caster-level]
+    steps:
+      - add-query: query-concentration-own
+        query-params:
+          caster-level: $caster-level
+      - add-query: query-meditation-over-concentration
+        query-params:
+          caster-level: $caster-level
+  - id: query-concentration-own # the check without Meditation; a negative level counts once, through the caster level
+    name: "Concentration (Own)"
+    tags: [query]
+    params: [caster-level]
+    steps:
+      - add: $caster-level
+      - add-query: query-concentration-ability
+      - add-value: Concentration
+        best-of: [competence, insight, luck, morale, sacred, trait]
+        sum-of: [ancestry, circumstance, untyped, penalty]
+  - id: query-concentration-ability # the Constitution modifier, or the Charisma modifier for an undead (Monster Types), whose Constitution modifier is 0
+    name: "Concentration Ability Modifier"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: creature-type/undead
+      - at-most: 1
+      - multiply-query: query-charisma-modifier
+      - add-query: query-constitution-modifier
+  - id: query-meditation-over-concentration # how much better a Meditation check is, against the same DC; a bonus on Concentration checks doesn't count on it
+    name: "Meditation over Concentration"
+    tags: [query]
+    params: [caster-level]
+    steps:
+      - add-query: query-skill-meditation
+      - subtract-query: query-concentration-own
+        query-params:
+          caster-level: $caster-level
+      - at-least: 0
+  - id: query-concentration-dc-on-the-defensive
+    name: "Concentration DC: On the Defensive"
+    tags: [query]
+    params: [spell-level]
+    steps:
+      - add: $spell-level
+      - multiply: 2
+      - add: 15
+  - id: query-concentration-dc-damage # the damage taken is added to this
+    name: "Concentration DC: Taking Damage"
+    tags: [query]
+    params: [spell-level]
+    steps:
+      - add: $spell-level
+      - add: 10
+  - id: query-concentration-dc-forced # the DC of a check the caster makes for every spell he casts, beside any other; 0 is no check. Disruption's field forces one, however many fields he is in
+    name: "Concentration DC: Forced"
+    tags: [query]
+    params: [spell-level]
+    steps:
+      - add: $spell-level
+      - multiply: 2
+      - add: 15
+      - multiply-query: query-disruption-field
 ---
 
 # Concentration (Check)
