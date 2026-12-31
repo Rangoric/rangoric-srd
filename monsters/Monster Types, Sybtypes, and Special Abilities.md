@@ -414,6 +414,14 @@ cards:
       - at-most: 1
       - multiply: -1
       - add: 1
+  - id: query-tail-without-tailblade # 0 while she wears a tailblade, whether or not she can attack with it: no turning a claw into a tail slap (class-options/aspects/Aspects)
+    name: "Character without a Tailblade"
+    tags: [query]
+    steps:
+      - count-cards-by-template: tailblade
+      - at-most: 1
+      - multiply: -1
+      - add: 1
   - id: query-has-tail # 1 for a character with a tail of her own; counting as an ancestry that has one gives none
     name: "Character with a Tail"
     tags: [query]

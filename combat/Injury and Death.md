@@ -116,7 +116,7 @@ cards:
       - at-most: 1
       - subtract-query: query-is-dead
       - at-least: 0
-  - id: query-below-zero # 1 at negative hit points while not dead: dying, stable, or stable and conscious (a half-orc fighting on too)
+  - id: query-below-zero # 1 at negative hit points while not dead: dying, stable, or stable and conscious (one fighting on too)
     name: "Below 0 Hit Points"
     tags: [query]
     steps:
@@ -125,13 +125,13 @@ cards:
       - at-most: 1
       - subtract-query: query-is-dead
       - at-least: 0
-  - id: query-holds-stable # 1 while a Stable or Stable and Conscious card is held, or a half-orc fights on (rules/Special Abilities and Conditions)
+  - id: query-holds-stable # 1 while a Stable or Stable and Conscious card is held, a half-orc fights on, or Diehard's holder acts as disabled (rules/Special Abilities and Conditions)
     name: "Holds Stable"
     tags: [query]
     steps:
       - count-cards-by-tags: stable
       - at-most: 1
-  - id: query-is-stable-conscious # 1 below 0 hit points, stable and conscious again, or a half-orc fighting on: disabled
+  - id: query-is-stable-conscious # 1 below 0 hit points, stable and conscious again, or fighting on (Orc Ferocity, Diehard): disabled
     name: "Stable and Conscious"
     tags: [query]
     steps:
@@ -174,18 +174,19 @@ cards:
       - subtract-value: Standard Action Without Damage # Unkillable (Vigilante Talent) 6th, Resiliency (Revelation) 11th
         best-of: [base]
       - at-least: 0
-  - id: query-standard-action-damage-ends # the cards the point ends: a stable character who takes it is dying again (Disabled); named, as a half-orc's fighting on (also tagged stable) lasts
+  - id: query-standard-action-damage-ends # the cards the point ends: a stable character who takes it is dying again (Disabled); named, as a half-orc's fighting on and Diehard's acting as disabled (also tagged stable) last
     name: "Ended by Standard Action Damage"
     tags: [query]
     find:
       - cards-by-template: stable
       - cards-by-template: stable-conscious
-  - id: query-healing-ends # the cards healing to 0 hit points or more ends: one hurt below 0 again is dying, not stable
+  - id: query-healing-ends # the cards healing to 0 hit points or more ends: one hurt below 0 again is dying, not stable, and Diehard's choice is made again
     name: "Ended by Healing"
     tags: [query]
     find:
       - cards-by-template: stable
       - cards-by-template: stable-conscious
+      - cards-by-template: diehard-acting-disabled
   - id: query-nonlethal-damage
     name: "Nonlethal Damage"
     tags: [query]
@@ -319,11 +320,12 @@ cards:
       - multiply-query: query-below-zero
       - subtract-query: query-nonlethal-damage
       - at-least: 0
-  - id: query-fighting-on-knocked-out # 1 while nonlethal damage knocks out a half-orc fighting on below 0 hit points, who is stable and conscious meanwhile
+  - id: query-fighting-on-knocked-out # 1 while nonlethal damage knocks out one fighting on below 0 hit points (a half-orc's Orc Ferocity, Diehard), who is stable and conscious meanwhile
     name: "Fighting On, Knocked Out"
     tags: [query]
     steps:
       - count-cards-by-template: orc-ferocity-fighting-on
+      - count-cards-by-template: diehard-acting-disabled
       - at-most: 1
       - multiply-query: query-below-zero
       - multiply-query: query-nonlethal-damage

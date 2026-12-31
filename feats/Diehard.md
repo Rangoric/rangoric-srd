@@ -17,6 +17,26 @@ cards:
     on: Stabilizes Automatically # no check to become stable (query-stabilizes-automatically, combat/Injury and Death)
     type: base
     magnitude: 1
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [action-diehard]
+  - id: action-diehard # he "may choose" as he drops, so offered while dying and unconscious (taken-while-dying); that it is only then is the game's to keep. Nonlethal damage would knock him out at once
+    name: "Diehard: Act as Disabled"
+    tags: [action, purely-mental, taken-while-dying]
+    actor-prerequisites:
+      - query: query-is-dying
+        minimum: 1
+      - query: query-is-unconscious # one kept conscious by ferocity has nothing to choose
+        minimum: 1
+      - query: query-nonlethal-damage
+        maximum: 0
+    recoil:
+      - add-card: diehard-acting-disabled
+        deck: buffs
+  - id: diehard-acting-disabled # disabled below 0 hit points, with no end but healing to 0 or more
+    name: "Acting as Disabled (Diehard)"
+    tags: [buff, stable, conscious, unique]
 ---
 
 # Diehard

@@ -143,17 +143,7 @@ cards:
   - id: shifter-alternate-tail-slap
     base: shifter-alternate-action
     name: "Alternate Natural Attack: Tail Slap"
-    actor-prerequisites: # the base's two, and no tailblade on the tail
-      - query: query-card-by-id
-        query-params:
-          id: shifter-claws-extending
-        minimum: 1
-      - query: query-claw-attacked
-        maximum: 0
-      - query: query-card-by-id
-        query-params:
-          id: tailblade
-        maximum: 0
+    applies-when-query: query-tail-without-tailblade # asked with nothing switched off, so it sees a tailblade its wearer can't attack with
     on: Proficient
     type: base
     magnitude: 1
