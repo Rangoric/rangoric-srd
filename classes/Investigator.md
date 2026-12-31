@@ -1182,6 +1182,9 @@ cards:
     name: "Swift Alchemy"
   - id: investigator-poison-immunity
     name: "Poison Immunity"
+    on: Poison Immunity
+    type: base
+    magnitude: 1
   - id: investigator-true-inspiration
     name: "True Inspiration"
   - id: query-investigator-talent-level-5

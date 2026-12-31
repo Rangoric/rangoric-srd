@@ -992,6 +992,9 @@ cards:
     name: "Swift Poisoning"
   - id: alchemist-poison-immunity
     name: "Poison Immunity"
+    on: Poison Immunity
+    type: base
+    magnitude: 1
   - id: alchemist-persistent-mutagen
     name: "Persistent Mutagen"
   - id: alchemist-instant-alchemy

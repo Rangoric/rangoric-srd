@@ -59,6 +59,10 @@ cards:
         query-params:
           id: bloodrager-aberrant-bloodline
         count: 1
+    on: Poison Immunity
+    type: base
+    magnitude: 1
+    conditional-when-card: bloodrager-bloodraging
   - id: bloodrager-aberrant-bloodline-aberrant-form
     name: "Aberrant Form"
     tags: [bloodrager-bloodline-power/20]
