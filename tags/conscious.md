@@ -10,4 +10,4 @@ home: ["[[rangoric-srd/rules/Special Abilities and Conditions#^stable|Special Ab
 
 # conscious
 
-A card that says a character below 0 hit points is conscious: Stable and Conscious, and a half-orc fighting on (Orc Ferocity), which make him [[rangoric-srd/rules/Special Abilities and Conditions#^disabled|disabled]] at negative hit points. `query-is-stable-conscious` ([[rangoric-srd/combat/Injury and Death|Injury and Death]]) reads it together with `stable`.
+A card that says a character below 0 hit points is conscious: Stable and Conscious, and one fighting on (a half-orc's Orc Ferocity, or Diehard's choice to act as disabled), which make him [[rangoric-srd/rules/Special Abilities and Conditions#^disabled|disabled]] at negative hit points. `query-is-stable-conscious` ([[rangoric-srd/combat/Injury and Death|Injury and Death]]) reads it together with `stable`.

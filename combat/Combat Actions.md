@@ -258,6 +258,10 @@ cards:
         query-params:
           id: fighting-defensively
         maximum: 0
+      - query: query-card-by-id # "You can't combine total defense with fighting defensively"
+        query-params:
+          id: total-defense-active
+        maximum: 0
     recoil:
       - add-card: fighting-defensively # its state: the later attacks of a full attack and any attack of opportunity take it too
         deck: buffs
@@ -275,6 +279,37 @@ cards:
         type: dodge
         magnitude: 1
         conditional-when-query: query-acrobatics-fighting-defensively
+    scalars:
+      - id: duration-remaining
+        start: 1
+    each-round:
+      - count-down: duration-remaining
+  - id: action-total-defense # "You can defend yourself as a standard action"; not beside fighting defensively
+    name: "Total Defense"
+    tags: [action]
+    action-type: standard
+    actor-prerequisites:
+      - query: query-card-by-id
+        query-params:
+          id: fighting-defensively
+        maximum: 0
+    recoil:
+      - add-card: total-defense-active
+        deck: buffs
+  - id: total-defense-active # until the start of the character's next turn: +4 dodge to AC (+6 with 2 Acrobatics ranks), no attacks of opportunity
+    name: "Total Defense (active)"
+    tags: [buff, unique]
+    effects:
+      - on: AC
+        type: dodge
+        magnitude: 4
+      - on: AC # 2 more with 2 or more ranks in Acrobatics; dodge bonuses add up
+        type: dodge
+        magnitude: 2
+        conditional-when-query: query-acrobatics-fighting-defensively
+      - on: No Attacks Of Opportunity # query-no-attacks-of-opportunity, combat/Combat Initiative and Attacks of Opportunity
+        type: base
+        magnitude: 1
     scalars:
       - id: duration-remaining
         start: 1
