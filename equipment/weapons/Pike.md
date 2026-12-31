@@ -17,7 +17,7 @@ cards:
   - id: pike
     base: breaks-as-two-handed-hafted
     name: "Pike"
-    tags: [item, weapon, held, martial, two-handed, melee, reach, weapon-group/spears]
+    tags: [item, weapon, held, two-handed, melee, reach, weapon-group/spears]
     uses: 2
     settable-values: [size, uses]
     weight: 130
@@ -28,7 +28,7 @@ cards:
         cards:
           - id: pike-long # the grip a pike is made for: no attacks of opportunity and no full attack
             name: "Long Grip"
-            tags: [no-attacks-of-opportunity, no-full-attacks]
+            tags: [martial, no-attacks-of-opportunity, no-full-attacks]
             die-count: 1
             die-sides: 8
             multiplier: 3
@@ -42,8 +42,9 @@ cards:
                 magnitude: 1
                 for: self
                 for-query: query-pike-held-as-longspear
-          - id: pike-as-longspear # gripped further up the pole. A masterwork pike's -2 isn't read, as no weapon's masterwork quality is. A character proficient with the pike and not the longspear would miss the longspear's -4; no class is so
+          - id: pike-as-longspear # gripped further up the pole. A masterwork pike's -2 isn't read, as no weapon's masterwork quality is. Proficiency in this grip is the longspear's: a simple weapon, and counts-as for a pick of it
             name: "As Longspear"
+            tags: [simple]
             counts-as: longspear
             die-count: 1
             die-sides: 8
@@ -138,7 +139,7 @@ cards:
     on: Proficient
     type: base
     magnitude: 1
-    for: pike
+    for: pike-long # the longspear grip asks for longspear proficiency
 ---
 
 # Pike

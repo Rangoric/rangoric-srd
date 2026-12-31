@@ -345,7 +345,7 @@ cards:
         start: 1
     each-round:
       - count-down: duration-remaining
-  - id: no-full-attack-made # until the turn ends: the attack made was with a weapon that can't make full attacks, so no other follows it (an attack of opportunity isn't part of the turn's attacks)
+  - id: no-full-attack-made # until the turn ends: the attack made was with a weapon that can't make full attacks, so no other follows it (an attack of opportunity isn't part of the turn's attacks). One left on another's turn (a readied attack, not built yet) would last through its maker's next turn
     name: "No Full Attack"
     tags: [buff, unique]
     on: Attack Barred
