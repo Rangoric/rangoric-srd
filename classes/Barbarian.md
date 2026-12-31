@@ -513,6 +513,9 @@ cards:
       - add-value: Constitution
         best-of: [base, enhancement]
         sum-of: [ancestry, untyped, penalty]
+      - subtract-query: query-constitution-loss # as query-constitution (rules/Ability Scores)
+      - at-least: 1
+      - multiply-query: query-constitution-left
       - divide: 2
       - subtract: 5
       - multiply-query: query-has-constitution # monsters/Monster Types, Sybtypes, and Special Abilities

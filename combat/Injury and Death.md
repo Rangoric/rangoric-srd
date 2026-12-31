@@ -330,7 +330,17 @@ cards:
       - multiply-query: query-below-zero
       - multiply-query: query-nonlethal-damage
       - at-most: 1
-  - id: query-is-unconscious # nonlethal damage past current hit points; negative hit points too (dying or stable), unless stable and conscious or kept conscious by ferocity
+  - id: query-mind-gone # 1 while Intelligence, Wisdom or Charisma is lost to 0: unconscious, and nothing that keeps him awake below 0 hit points helps; a dead one isn't
+    name: "Mind Gone"
+    tags: [query]
+    steps:
+      - add-query: query-intelligence-gone # rules/Ability Scores
+      - add-query: query-wisdom-gone
+      - add-query: query-charisma-gone
+      - at-most: 1
+      - subtract-query: query-is-dead
+      - at-least: 0
+  - id: query-is-unconscious # nonlethal damage past current hit points; negative hit points too (dying or stable), unless stable and conscious or kept conscious by ferocity; and Intelligence, Wisdom or Charisma lost to 0
     name: "Unconscious"
     tags: [query]
     steps:
@@ -344,6 +354,7 @@ cards:
       - subtract-query: query-conscious-by-ferocity
       - at-least: 0
       - add-query: query-fighting-on-knocked-out
+      - add-query: query-mind-gone
       - at-most: 1
   - id: query-is-staggered # nonlethal damage equal to current hit points (0 and 0 is disabled, also staggered), or a staggered card
     name: "Staggered"

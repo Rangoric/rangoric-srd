@@ -10,4 +10,4 @@ home: ["[[rangoric-srd/rules/Special Abilities and Conditions#^helpless|Special 
 
 # helpless
 
-A card that makes the character helpless: [[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed|Paralyzed]] and the cards built on it. `query-is-helpless` reads it, beside being unconscious.
+A card that makes the character helpless: [[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed|Paralyzed]] and the cards built on it. `query-is-helpless` reads it, beside being unconscious and being paralyzed, which a Strength or Dexterity score lost to 0 is with no such card.
