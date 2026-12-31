@@ -120,14 +120,14 @@ cards:
       - add-query: query-athletics-climb-jump-body-armor-check-penalty
       - add-query: query-athletics-climb-jump-load-past-armor # the worse figure of the suit's and the load's
       - add-query: query-shield-check-penalty
-  - id: query-athletics-climb-jump-body-armor-check-penalty # the suit's part, not doubled, or its own figure
+  - id: query-athletics-climb-jump-body-armor-check-penalty # the suit's part once, or its own figure
     name: "Athletics Body Armor Check Penalty to Climb or Jump"
     tags: [query]
     steps:
       - add-query: query-body-armor-check-penalty
       - multiply-query: query-armor-keeps-climb-jump-penalty
       - add-query: query-armor-climb-jump-penalty
-  - id: query-athletics-climb-jump-load-past-armor # the load's penalty, past the suit's part, else 0
+  - id: query-athletics-climb-jump-load-past-armor # the load's penalty once, past the suit's part, else 0
     name: "Athletics Load Check Penalty to Climb or Jump Past Armor"
     tags: [query]
     steps:
