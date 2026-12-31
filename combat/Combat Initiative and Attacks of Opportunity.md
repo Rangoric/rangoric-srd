@@ -67,8 +67,22 @@ cards:
       - subtract-query: query-weapon-considered-armed
       - at-least: 0
       - count-subject-tags: ranged # a single melee attack
-      - count-subject-tags: no-attacks-of-opportunity # the whip, the pike
+      - add-query: query-weapon-threatens-nothing
       - at-most: 1
+  - id: query-weapon-threatens-nothing # 1 or more for an attack whose weapon threatens no area (the whip, the pike), unless it threatens past its wielder's natural reach (Improved Whip Mastery); asked about an attack
+    name: "Threatens Nothing"
+    tags: [query]
+    steps:
+      - count-subject-tags: no-attacks-of-opportunity
+      - subtract-query: query-weapon-threatens-past-natural-reach
+      - at-least: 0
+  - id: query-weapon-threatens-past-natural-reach # how far past its wielder's natural reach an attack threatens, in feet (Improved Whip Mastery's 5), never farther than it reaches; 0 for one that threatens as far as it reaches; asked about an attack
+    name: "Threatens Past Natural Reach"
+    tags: [query]
+    steps:
+      - add-value: Threatens Past Natural Reach
+        best-of: [base]
+      - at-least: 0
   - id: query-attacks-of-opportunity # how many attacks of opportunity a character makes in a round; the game counts them
     name: "Attacks of Opportunity"
     tags: [query]

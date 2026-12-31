@@ -5,6 +5,29 @@ prerequisites: "Weapon Focus (whip), base attack bonus +2."
 status: draft
 pi-review: 2026-11-06
 tags: [fighter-bonus]
+cards:
+  # Its last benefit, damage despite a foe's armor, has no part yet: no card says a whip deals an armored foe no damage
+  # (workshop #2761).
+  - id: whip-mastery
+    name: "Whip Mastery"
+    tags: [feat, fighter-bonus, magus-bonus, unique]
+    prerequisites:
+      - query: query-weapon-focus
+        about: whip
+        minimum: 1
+        as-of: levels
+      - query: query-base-attack-bonus
+        minimum: 2
+        as-of: levels
+    effects:
+      - on: Whip Without Provoking # "You no longer provoke attacks of opportunity when attacking with a whip"
+        type: base
+        magnitude: 1
+        for-tags: [whip]
+      - on: Lethal Without Penalty # lethal or nonlethal damage at no penalty
+        type: base
+        magnitude: 1
+        for-tags: [whip]
 ---
 
 # Whip Mastery
