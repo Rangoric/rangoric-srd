@@ -10,6 +10,10 @@ cards:
   - id: crocodile-aspect
     name: "Crocodile Aspect"
     tags: [option-type/aspect, unique]
+    on: Proficient # here, not on her tail slap turn: she stays proficient while a tailblade switches that off
+    type: base
+    magnitude: 1
+    for-tags: natural-weapon/tail-slap
     decks:
       - id: actions
         name: "Actions"

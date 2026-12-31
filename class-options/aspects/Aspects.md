@@ -144,10 +144,6 @@ cards:
     base: shifter-alternate-action
     name: "Alternate Natural Attack: Tail Slap"
     applies-when-query: query-tail-without-tailblade # asked with nothing switched off, so it sees a tailblade its wearer can't attack with
-    on: Proficient
-    type: base
-    magnitude: 1
-    for-tags: natural-weapon/tail-slap
     recoil:
       - add-card: shifter-tail-slap
         deck: natural-weapons
