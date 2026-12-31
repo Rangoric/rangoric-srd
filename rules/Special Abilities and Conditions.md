@@ -200,11 +200,12 @@ cards:
   - id: paralyzed # helpless (query-is-helpless), with Strength and Dexterity 0 (query-is-paralyzed takes Strength), and barred from every action that isn't purely mental (the tag purely-mental, or query-cast-is-purely-mental)
     name: "Paralyzed"
     tags: [penalty, helpless, paralyzed]
-  - id: query-is-helpless # 1 while the character is helpless: unconscious (dying and stable too, but for one ferocity keeps conscious), or holding a helpless card (Paralyzed); a dead one isn't
+  - id: query-is-helpless # 1 while the character is helpless: unconscious (dying and stable too, but for one ferocity keeps conscious), paralyzed (a card, or Strength or Dexterity lost to 0), or holding a helpless card; a dead one isn't
     name: "Helpless"
     tags: [query]
     steps:
       - count-cards-by-tags: helpless
+      - add-query: query-is-paralyzed
       - add-query: query-is-unconscious
       - at-most: 1
       - subtract-query: query-is-dead
@@ -222,11 +223,13 @@ cards:
       - count-subject-tags: melee
       - multiply-query: query-is-helpless
       - multiply: 4
-  - id: query-is-paralyzed # 1 while the character is paralyzed, however many cards say so; a dead one isn't
+  - id: query-is-paralyzed # 1 while the character is paralyzed, however many cards say so, or has lost his Strength or Dexterity to 0 ("cannot move at all"); a dead one isn't
     name: "Paralyzed"
     tags: [query]
     steps:
       - count-cards-by-tags: paralyzed
+      - add-query: query-strength-gone # rules/Ability Scores
+      - add-query: query-dexterity-gone
       - at-most: 1
       - subtract-query: query-is-dead
       - at-least: 0
@@ -406,6 +409,60 @@ cards:
       - count-cards-by-tags: cowering
       - count-cards-by-tags: dazed
       - at-most: 1
+  - id: ability-loss # abstract: what ability damage and ability drain share (Ability Score Loss); one card is one loss, several add up, and the score queries (rules/Ability Scores) take the points off
+    name: "Ability Score Loss"
+    tags: [penalty, abstract]
+    scalars:
+      - id: points # healing takes points off, or the card
+        start: 1
+  - id: ability-damage-strength # temporary: 1 point a day comes back, which the game takes off
+    base: ability-loss
+    name: "Strength Damage"
+    tags: [ability-damage, ability-loss/strength]
+  - id: ability-damage-dexterity
+    base: ability-loss
+    name: "Dexterity Damage"
+    tags: [ability-damage, ability-loss/dexterity]
+  - id: ability-damage-constitution
+    base: ability-loss
+    name: "Constitution Damage"
+    tags: [ability-damage, ability-loss/constitution]
+  - id: ability-damage-intelligence
+    base: ability-loss
+    name: "Intelligence Damage"
+    tags: [ability-damage, ability-loss/intelligence]
+  - id: ability-damage-wisdom
+    base: ability-loss
+    name: "Wisdom Damage"
+    tags: [ability-damage, ability-loss/wisdom]
+  - id: ability-damage-charisma
+    base: ability-loss
+    name: "Charisma Damage"
+    tags: [ability-damage, ability-loss/charisma]
+  - id: ability-drain-strength # permanent: only magic gives it back
+    base: ability-loss
+    name: "Strength Drain"
+    tags: [ability-drain, ability-loss/strength]
+  - id: ability-drain-dexterity
+    base: ability-loss
+    name: "Dexterity Drain"
+    tags: [ability-drain, ability-loss/dexterity]
+  - id: ability-drain-constitution
+    base: ability-loss
+    name: "Constitution Drain"
+    tags: [ability-drain, ability-loss/constitution]
+  - id: ability-drain-intelligence
+    base: ability-loss
+    name: "Intelligence Drain"
+    tags: [ability-drain, ability-loss/intelligence]
+  - id: ability-drain-wisdom
+    base: ability-loss
+    name: "Wisdom Drain"
+    tags: [ability-drain, ability-loss/wisdom]
+  - id: ability-drain-charisma
+    base: ability-loss
+    name: "Charisma Drain"
+    tags: [ability-drain, ability-loss/charisma]
   - id: negative-level # one temporary negative level (Energy Drain and Negative Levels)
     name: "Negative Level"
     tags: [penalty, negative-level]

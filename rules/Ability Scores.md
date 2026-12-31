@@ -53,7 +53,10 @@ cards:
       - add-value: Strength
         best-of: [base, enhancement, morale]
         sum-of: [ancestry, untyped, penalty]
-  - id: query-strength-modifier # -5 while paralyzed: the score counts as 0
+      - subtract-query: query-strength-loss # points lost to ability damage and drain (rules/Special Abilities and Conditions)
+      - at-least: 1 # "Ability penalties never reduce an ability score to less than 1, unlike ability damage"
+      - multiply-query: query-strength-left # 0 once the loss alone takes every point
+  - id: query-strength-modifier # -5 while paralyzed: the score counts as 0, whatever is left of it
     name: "Strength Modifier"
     tags: [query]
     steps:
@@ -74,6 +77,9 @@ cards:
       - add-value: Dexterity
         best-of: [base, enhancement, morale, entangled]
         sum-of: [ancestry, untyped, penalty]
+      - subtract-query: query-dexterity-loss
+      - at-least: 1
+      - multiply-query: query-dexterity-left
   - id: query-dexterity-modifier # -5 while helpless: the score counts as 0
     name: "Dexterity Modifier"
     tags: [query]
@@ -95,6 +101,9 @@ cards:
       - add-value: Constitution
         best-of: [base, enhancement, morale]
         sum-of: [ancestry, untyped, penalty]
+      - subtract-query: query-constitution-loss
+      - at-least: 1
+      - multiply-query: query-constitution-left
       - multiply-query: query-has-constitution # monsters/Monster Types, Sybtypes, and Special Abilities
   - id: query-constitution-modifier
     name: "Constitution Modifier"
@@ -117,6 +126,9 @@ cards:
       - add-value: Intelligence
         best-of: [base, enhancement, morale]
         sum-of: [ancestry, untyped, penalty]
+      - subtract-query: query-intelligence-loss
+      - at-least: 1
+      - multiply-query: query-intelligence-left
   - id: query-intelligence-modifier
     name: "Intelligence Modifier"
     tags: [query]
@@ -137,6 +149,9 @@ cards:
       - add-value: Wisdom
         best-of: [base, enhancement, morale]
         sum-of: [ancestry, untyped, penalty]
+      - subtract-query: query-wisdom-loss
+      - at-least: 1
+      - multiply-query: query-wisdom-left
   - id: query-wisdom-modifier
     name: "Wisdom Modifier"
     tags: [query]
@@ -169,6 +184,9 @@ cards:
       - add-value: Charisma
         best-of: [base, enhancement, morale]
         sum-of: [ancestry, untyped, penalty]
+      - subtract-query: query-charisma-loss
+      - at-least: 1
+      - multiply-query: query-charisma-left
   - id: query-charisma-modifier
     name: "Charisma Modifier"
     tags: [query]
@@ -182,6 +200,178 @@ cards:
     steps:
       - add-query: query-charisma-modifier
       - at-most: 0
+  - id: query-strength-loss-cards # each card holding points lost from the score: ability damage and ability drain
+    name: "Strength Loss Cards"
+    tags: [query]
+    find:
+      - cards-by-tags: ability-loss/strength
+  - id: query-strength-loss # the points lost, damage and drain together
+    name: "Strength Lost"
+    tags: [query]
+    within: query-strength-loss-cards
+    steps:
+      - add-scalar: points
+      - at-least: 0
+  - id: query-strength-left # 1 while the loss leaves points of the score, its penalties not counted, else 0; reads the types the score does but `penalty`
+    name: "Strength Left"
+    tags: [query]
+    steps:
+      - add-value: Strength
+        best-of: [base, enhancement, morale]
+        sum-of: [ancestry, untyped]
+      - subtract-query: query-strength-loss
+      - at-least: 0
+      - at-most: 1
+  - id: query-strength-gone # 1 when the loss took the score to 0; 0 with no loss, since a score not set yet, or one a creature lacks, reads 0 too
+    name: "No Strength Left"
+    tags: [query]
+    steps:
+      - add-query: query-strength-loss
+      - at-most: 1
+      - subtract-query: query-strength-left
+      - at-least: 0
+  - id: query-dexterity-loss-cards
+    name: "Dexterity Loss Cards"
+    tags: [query]
+    find:
+      - cards-by-tags: ability-loss/dexterity
+  - id: query-dexterity-loss
+    name: "Dexterity Lost"
+    tags: [query]
+    within: query-dexterity-loss-cards
+    steps:
+      - add-scalar: points
+      - at-least: 0
+  - id: query-dexterity-left # as Strength; the entangled penalty is left out too
+    name: "Dexterity Left"
+    tags: [query]
+    steps:
+      - add-value: Dexterity
+        best-of: [base, enhancement, morale]
+        sum-of: [ancestry, untyped]
+      - subtract-query: query-dexterity-loss
+      - at-least: 0
+      - at-most: 1
+  - id: query-dexterity-gone
+    name: "No Dexterity Left"
+    tags: [query]
+    steps:
+      - add-query: query-dexterity-loss
+      - at-most: 1
+      - subtract-query: query-dexterity-left
+      - at-least: 0
+  - id: query-constitution-loss-cards
+    name: "Constitution Loss Cards"
+    tags: [query]
+    find:
+      - cards-by-tags: ability-loss/constitution
+  - id: query-constitution-loss
+    name: "Constitution Lost"
+    tags: [query]
+    within: query-constitution-loss-cards
+    steps:
+      - add-scalar: points
+      - at-least: 0
+  - id: query-constitution-left
+    name: "Constitution Left"
+    tags: [query]
+    steps:
+      - add-value: Constitution
+        best-of: [base, enhancement, morale]
+        sum-of: [ancestry, untyped]
+      - subtract-query: query-constitution-loss
+      - at-least: 0
+      - at-most: 1
+  - id: query-intelligence-loss-cards
+    name: "Intelligence Loss Cards"
+    tags: [query]
+    find:
+      - cards-by-tags: ability-loss/intelligence
+  - id: query-intelligence-loss
+    name: "Intelligence Lost"
+    tags: [query]
+    within: query-intelligence-loss-cards
+    steps:
+      - add-scalar: points
+      - at-least: 0
+  - id: query-intelligence-left
+    name: "Intelligence Left"
+    tags: [query]
+    steps:
+      - add-value: Intelligence
+        best-of: [base, enhancement, morale]
+        sum-of: [ancestry, untyped]
+      - subtract-query: query-intelligence-loss
+      - at-least: 0
+      - at-most: 1
+  - id: query-intelligence-gone
+    name: "No Intelligence Left"
+    tags: [query]
+    steps:
+      - add-query: query-intelligence-loss
+      - at-most: 1
+      - subtract-query: query-intelligence-left
+      - at-least: 0
+  - id: query-wisdom-loss-cards
+    name: "Wisdom Loss Cards"
+    tags: [query]
+    find:
+      - cards-by-tags: ability-loss/wisdom
+  - id: query-wisdom-loss
+    name: "Wisdom Lost"
+    tags: [query]
+    within: query-wisdom-loss-cards
+    steps:
+      - add-scalar: points
+      - at-least: 0
+  - id: query-wisdom-left
+    name: "Wisdom Left"
+    tags: [query]
+    steps:
+      - add-value: Wisdom
+        best-of: [base, enhancement, morale]
+        sum-of: [ancestry, untyped]
+      - subtract-query: query-wisdom-loss
+      - at-least: 0
+      - at-most: 1
+  - id: query-wisdom-gone
+    name: "No Wisdom Left"
+    tags: [query]
+    steps:
+      - add-query: query-wisdom-loss
+      - at-most: 1
+      - subtract-query: query-wisdom-left
+      - at-least: 0
+  - id: query-charisma-loss-cards
+    name: "Charisma Loss Cards"
+    tags: [query]
+    find:
+      - cards-by-tags: ability-loss/charisma
+  - id: query-charisma-loss
+    name: "Charisma Lost"
+    tags: [query]
+    within: query-charisma-loss-cards
+    steps:
+      - add-scalar: points
+      - at-least: 0
+  - id: query-charisma-left
+    name: "Charisma Left"
+    tags: [query]
+    steps:
+      - add-value: Charisma
+        best-of: [base, enhancement, morale]
+        sum-of: [ancestry, untyped]
+      - subtract-query: query-charisma-loss
+      - at-least: 0
+      - at-most: 1
+  - id: query-charisma-gone
+    name: "No Charisma Left"
+    tags: [query]
+    steps:
+      - add-query: query-charisma-loss
+      - at-most: 1
+      - subtract-query: query-charisma-left
+      - at-least: 0
   - id: query-charisma-at-least # 1 with a Charisma score of at least `score`, else 0
     name: "Charisma at Least"
     tags: [query]

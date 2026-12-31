@@ -82,6 +82,8 @@ cards:
     actor-prerequisites:
       - query: query-is-dying
         minimum: 1
+      - query: query-mind-gone # Intelligence, Wisdom or Charisma lost to 0: nothing wakes him (combat/Injury and Death)
+        maximum: 0
     scalars:
       - id: uses-spent
         max: query-orc-ferocity-uses
