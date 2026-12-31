@@ -30,7 +30,7 @@ cards:
       - multiply: -1
       - add: 1
       - at-least: 0
-  - id: natural-weapon # what every natural weapon shares (^natural-weapons): made for its wielder, always light; each kind writes its own `Proficient`
+  - id: natural-weapon-with-own-actions # what every natural weapon shares (^natural-weapons): made for its wielder, always light; each kind writes its own `Proficient`. A card built straight on this one writes its own `actions` deck (ancestries/Faerie, the poisoned bite)
     name: "Natural Weapon"
     tags: [abstract, weapon, melee, light-weapon, natural-weapon, weapon-group/natural]
     size-query: query-size-steps
@@ -42,6 +42,9 @@ cards:
         magnitude: -5
         for: self
         for-query: query-weapon-natural-secondary
+  - id: natural-weapon # with the two actions of nearly every one
+    base: natural-weapon-with-own-actions
+    tags: [abstract]
     decks:
       - id: actions
         name: "Actions"
