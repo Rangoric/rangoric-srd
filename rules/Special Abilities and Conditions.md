@@ -413,7 +413,7 @@ cards:
     name: "Ability Score Loss"
     tags: [penalty, abstract]
     scalars:
-      - id: points # healing takes points off, or the card
+      - id: points # healing takes points off, never below 0: the rest goes to the next card of the same kind and ability, and a card at 0 is removed
         start: 1
   - id: ability-damage-strength # temporary: 1 point a day comes back, which the game takes off
     base: ability-loss
