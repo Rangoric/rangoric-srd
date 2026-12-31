@@ -104,6 +104,4 @@ Ogre mage characters possess the following ancestry traits.
 
 - Automatic Languages: Common, Giant. Bonus Languages: Dwarven, Goblin, Infernal, Orc.
 
-- Level adjustment +7.
-
 **[[rangoric-srd/monsters/abilities/Spell-Like Abilities|Spell-Like Abilities]]** (CL 9th): Constant—_[[rangoric-srd/spells/Fly|fly]]_; At will—_[[rangoric-srd/spells/Darkness|darkness]], [[rangoric-srd/spells/Invisibility|invisibility]]_; 1/day—_[[rangoric-srd/spells/Charm Monster|charm monster]]_ (+7 vs Will), _[[rangoric-srd/spells/Cone of Cold|cone of cold]]_ (+8 vs Reflex), _[[rangoric-srd/spells/Gaseous Form|gaseous form]], [[rangoric-srd/spells/Deep Slumber|deep slumber]]_ (+6 vs Will).

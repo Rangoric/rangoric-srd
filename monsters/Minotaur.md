@@ -107,5 +107,3 @@ Minotaur characters possess the following ancestry traits.
 - Special Qualities (see above): Natural cunning, [[rangoric-srd/monsters/abilities/Scent|scent]].
 
 - Automatic Languages: Common, Giant. Bonus Languages: Orc, Goblin, Terran.
-
-- Level adjustment +2.

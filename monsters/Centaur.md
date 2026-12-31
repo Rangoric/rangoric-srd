@@ -93,5 +93,3 @@ A centaur druid is usually a tribe’s designated leader and speaker. Centaur ch
 - \+3 natural armor bonus.
 
 - Automatic Languages: Sylvan, Elven. Bonus Languages: Common, Gnome, Halfling.
-
-- Level adjustment +2.

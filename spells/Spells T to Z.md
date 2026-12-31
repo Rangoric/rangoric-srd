@@ -187,7 +187,7 @@ pi-review: scanned 2026-10-15
 - [[rangoric-srd/spells/Walk the Plank|Walk the Plank]]
 - [[rangoric-srd/spells/Walk Through Space|Walk Through Space]]
 - [[rangoric-srd/spells/Wall of Antimagic|Wall of Antimagic]]
-- [[rangoric-srd/spells/Wall of Blindness-Deafness|Wall of Blindness-Deafness]]
+- [[rangoric-srd/spells/Wall of Blindness-Deafness|Wall of Blindness/Deafness]]
 - [[rangoric-srd/spells/Wall of Ectoplasm (Spell)|Wall of Ectoplasm]]
 - [[rangoric-srd/spells/Wall of Fire|Wall of Fire]]
 - [[rangoric-srd/spells/Wall of Force|Wall of Force]]

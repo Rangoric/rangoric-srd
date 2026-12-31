@@ -98,8 +98,6 @@ Janni characters possess the following ancestry traits.
 
 - Automatic Languages: Common. Bonus Languages: Abyssal, Aquan, Auran, Celestial, Ignan, Infernal, Terran.
 
-- Level adjustment +5.
-
 **[[rangoric-srd/monsters/abilities/Spell-Like Abilities|Spell-Like Abilities]]** (CL 8th): 3/day—_[[rangoric-srd/spells/Invisibility|invisibility]]_ (self only), _[[rangoric-srd/spells/Plane Shift|plane shift]]_ (willing targets to elemental planes, Astral Plane, or Material Plane only), _[[rangoric-srd/spells/Speak with Animals|speak with animals]]_; 1/day—_[[rangoric-srd/spells/Create Food and Water|create food and water]]_, _[[rangoric-srd/spells/Ethereal Jaunt|ethereal jaunt]]_ (for 1 hour).
 
 **Change Size (Sp)**: Twice per day, a janni can magically change a creature's size. This works just like an _[[rangoric-srd/spells/Enlarge Person|enlarge person]]_ or _[[rangoric-srd/spells/Reduce Person|reduce person]]_ spell (the janni chooses when using the ability), except that the ability can work on the janni. It attacks at +3 vs Fortitude, and a miss negates the effect. The attack bonus is Charisma-based. This is the equivalent of a 2nd-level spell.

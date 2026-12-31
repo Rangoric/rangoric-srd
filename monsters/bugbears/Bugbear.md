@@ -129,5 +129,3 @@ Bugbear characters possess the following ancestry traits.
 - \+4 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks.
 
 - Automatic Languages: Common, Goblin. Bonus Languages: Draconic, Elven, Giant, Gnoll, Orc.
-
-- Level adjustment +1.

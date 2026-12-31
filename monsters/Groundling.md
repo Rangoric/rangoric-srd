@@ -89,7 +89,6 @@ Groundling characters possess the following ancestry traits.
 - Natural Weapons: 2 claws (1d4) and bite (1d6).
 - Special Qualities (see above): Undead cloak.
 - Automatic Languages: Gnoll. Bonus Languages: [[rangoric-srd/languages/Common|Common]], Dover, [[rangoric-srd/languages/Dwarven|Dwarven]], [[rangoric-srd/languages/Giant|Giant]], [[rangoric-srd/languages/Goblin|Goblin]], and [[rangoric-srd/languages/Undercommon|Undercommon]].
-- Level adjustment +2 (see [[rangoric-srd/monsters/Monsters as Ancestries#^level-adjustment|level adjustment]]).
 
 ### Campaign
 

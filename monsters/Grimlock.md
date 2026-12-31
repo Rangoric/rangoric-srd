@@ -93,5 +93,3 @@ Grimlock characters possess the following ancestry traits.
 - Special Qualities (see above): [[rangoric-srd/monsters/abilities/Blindsight|Blindsight]] 40 ft., immunities, [[rangoric-srd/monsters/abilities/Scent|scent]].
 
 - Automatic Languages: Common, Grimlock. Bonus Languages: Draconic, Dwarven, Gnome, Terran, Undercommon.
-
-- Level adjustment +2.

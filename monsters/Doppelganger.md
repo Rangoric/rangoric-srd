@@ -110,5 +110,3 @@ Doppelganger characters possess the following ancestry traits.
 - Special Qualities (see above): [[rangoric-srd/monsters/abilities/Change Shape|Change shape]], immunity to sleep and charm effects.
 
 - Automatic Languages: Common. Bonus Languages: Auran, Dwarven, Elven, Gnome, Halfling, Giant, Terran.
-
-- Level adjustment +4.

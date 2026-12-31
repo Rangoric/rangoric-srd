@@ -101,5 +101,3 @@ Stone giant characters possess the following ancestry traits.
 - Special Qualities (see above): Rock catching.
 
 - Automatic Languages: Giant. Bonus Languages: Common, Draconic, Elven, Goblin, Orc.
-
-- Level adjustment +4.

@@ -100,5 +100,3 @@ Gargoyle characters possess the following ancestry traits.
 - Special Qualities (see above): [[rangoric-srd/monsters/abilities/Damage Reduction|Damage reduction]] 10/magic, freeze.
 
 - Automatic Languages: Common. Bonus Languages: Auran, Dwarven, Elven, Gnome, Halfling, Giant, Terran.
-
-- Level adjustment +5.

@@ -201,7 +201,7 @@ pi-review: scanned 2026-10-15
 - [[rangoric-srd/spells/Blight|Blight]]
 - [[rangoric-srd/spells/Blinding Gaze|Blinding Gaze]]
 - [[rangoric-srd/spells/Blinding Ray|Blinding Ray]]
-- [[rangoric-srd/spells/Blindness-Deafness|Blindness-Deafness]]
+- [[rangoric-srd/spells/Blindness-Deafness|Blindness/Deafness]]
 - [[rangoric-srd/spells/Blink|Blink]]
 - [[rangoric-srd/spells/Blistering Invective|Blistering Invective]]
 - [[rangoric-srd/spells/Bloatbomb|Bloatbomb]]

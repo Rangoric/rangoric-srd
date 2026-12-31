@@ -183,7 +183,7 @@ pi-review: scanned 2026-10-15
 - [[rangoric-srd/spells/Rejuvenate Eidolon, Lesser|Rejuvenate Eidolon, Lesser]]
 - [[rangoric-srd/spells/Reloading Hands|Reloading Hands]]
 - [[rangoric-srd/spells/Remote Viewing (Spell)|Remote Viewing]]
-- [[rangoric-srd/spells/Remove Blindness-Deafness|Remove Blindness-Deafness]]
+- [[rangoric-srd/spells/Remove Blindness-Deafness|Remove Blindness/Deafness]]
 - [[rangoric-srd/spells/Remove Curse|Remove Curse]]
 - [[rangoric-srd/spells/Remove Disease|Remove Disease]]
 - [[rangoric-srd/spells/Remove Fear|Remove Fear]]

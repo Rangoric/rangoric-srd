@@ -95,7 +95,6 @@ Chromithian characters possess the following ancestry traits.
 - Special Attacks (see above): Spell-like abilities.
 - Special Qualities (see above): Glide and resistance to electricity 5.
 - Automatic Languages: [[rangoric-srd/languages/Common|Common]] and Draconic. Bonus Languages: Asherake, Dover, [[rangoric-srd/languages/Goblin|Goblin]], and [[rangoric-srd/languages/Undercommon|Undercommon]].
-- Level adjustment +3 (see [[rangoric-srd/monsters/Monsters as Ancestries#^level-adjustment|level adjustment]]).
 
 ### Campaign
 
