@@ -70,6 +70,11 @@ cards:
         magnitude: 2
         for: self
         for-query: query-weapon-off-hand-light
+      - on: Attack Barred # a weapon that can't make full attacks (the pike at full reach)
+        type: base
+        magnitude: 1
+        for: self
+        for-query: query-weapon-no-full-attack
     actor-prerequisites:
       - query: query-card-by-id
         query-params:
@@ -161,6 +166,10 @@ cards:
         type: untyped
         magnitude: 2
         for-query: query-weapon-off-hand-light
+      - on: Attack Barred # a weapon that can't make full attacks (the pike at full reach)
+        type: base
+        magnitude: 1
+        for-query: query-weapon-no-full-attack
     scalars:
       - id: duration-remaining
         start: 1
