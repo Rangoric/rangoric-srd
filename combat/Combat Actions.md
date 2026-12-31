@@ -158,6 +158,21 @@ cards:
             query-params:
               id: weapon-attack-made
             maximum: 0
+      - add-card: no-full-attack-made # an attack with a weapon that can't make full attacks (the pike at full reach): no other attack this turn
+        deck: buffs
+        prerequisites:
+          - query: query-weapon-no-full-attack
+            about: hit
+            minimum: 1
+          - query: query-weapon-has-tag # an attack of opportunity isn't part of the full attack
+            query-params:
+              tag: attack-of-opportunity
+            about: hit
+            maximum: 0
+          - query: query-card-by-id
+            query-params:
+              id: no-full-attack-made
+            maximum: 0
       - add-card: claw-blades-struck # an attack with claw blades is a claw's, so no claw can be turned after it (class-options/aspects/Aspects)
         deck: buffs
         prerequisites:
@@ -215,6 +230,11 @@ cards:
         type: penalty
         magnitude: -5
         for: self
+      - on: Attack Barred # a weapon that can't make full attacks (the pike at full reach)
+        type: base
+        magnitude: 1
+        for: self
+        for-query: query-weapon-no-full-attack
     actor-prerequisites:
       - query: query-base-attack-bonus
         minimum: 6
@@ -228,6 +248,11 @@ cards:
         type: penalty
         magnitude: -10
         for: self
+      - on: Attack Barred # a weapon that can't make full attacks (the pike at full reach)
+        type: base
+        magnitude: 1
+        for: self
+        for-query: query-weapon-no-full-attack
     actor-prerequisites:
       - query: query-base-attack-bonus
         minimum: 11
@@ -241,6 +266,11 @@ cards:
         type: penalty
         magnitude: -15
         for: self
+      - on: Attack Barred # a weapon that can't make full attacks (the pike at full reach)
+        type: base
+        magnitude: 1
+        for: self
+        for-query: query-weapon-no-full-attack
     actor-prerequisites:
       - query: query-base-attack-bonus
         minimum: 16
@@ -315,6 +345,32 @@ cards:
         start: 1
     each-round:
       - count-down: duration-remaining
+  - id: no-full-attack-made # until the turn ends: the attack made was with a weapon that can't make full attacks, so no other follows it (an attack of opportunity isn't part of the turn's attacks)
+    name: "No Full Attack"
+    tags: [buff, unique]
+    on: Attack Barred
+    type: base
+    magnitude: 1
+    for-query: query-weapon-not-attack-of-opportunity
+    scalars:
+      - id: duration-remaining
+    each-round:
+      - count-down: duration-remaining
+    ends-at: turn-end
+  - id: query-weapon-no-full-attack # 1 for an attack with a weapon that can't make full attacks; asked about an attack
+    name: "No Full Attack"
+    tags: [query]
+    steps:
+      - count-subject-tags: no-full-attacks
+  - id: query-weapon-not-attack-of-opportunity # 1 for an attack that isn't an attack of opportunity
+    name: "Not an Attack of Opportunity"
+    tags: [query]
+    steps:
+      - add: 1
+      - subtract-query: query-weapon-has-tag
+        query-params:
+          tag: attack-of-opportunity
+      - at-least: 0
   - id: action-move
     name: "Move"
     tags: [action]
@@ -536,8 +592,16 @@ cards:
       - subtract-value: Whip Without Provoking # Whip Mastery
         best-of: [base]
       - at-least: 0
-      - count-subject-tags: ranged
+      - add-query: query-weapon-ranged-provokes # its own query, so lifting it doesn't take the whip's part off
       - at-most: 1
+  - id: query-weapon-ranged-provokes # 1 for a ranged attack that provokes: not with a weapon that says it doesn't (Point Blank Master, Close-Quarters Thrower); asked about an attack
+    name: "Ranged Provokes"
+    tags: [query]
+    steps:
+      - count-subject-tags: ranged
+      - subtract-value: Ranged Without Provoking
+        best-of: [base]
+      - at-least: 0
   - id: query-cast-provokes # 1 for a spell that provokes from everyone who threatens its caster when cast (Cast a Spell), unless something lifts it for this one (Safe Curing); asked about the spell. A swift or immediate one never provokes: the code reads the type, which a query can't see
     name: "Casting Provokes"
     tags: [query]

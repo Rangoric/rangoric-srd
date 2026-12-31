@@ -221,6 +221,10 @@ cards:
   - id: weapon-attack-made
     name: "Attacking with Weapons"
     tags: [buff, unique]
+    on: Attack Barred # beside natural attacks it is a full attack, so not with a weapon that can't make one (the pike at full reach)
+    type: base
+    magnitude: 1
+    for-query: query-weapon-no-full-attack
     scalars:
       - id: duration-remaining
         start: 1

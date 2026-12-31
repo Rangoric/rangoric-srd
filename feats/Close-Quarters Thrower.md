@@ -5,6 +5,29 @@ prerequisites: "Dex 13, Dodge, Weapon Focus with selected thrown weapon."
 status: draft
 pi-review: 2026-11-06
 tags: [fighter-bonus]
+cards:
+  - id: close-quarters-thrower
+    name: "Close-Quarters Thrower"
+    tags: [feat, fighter-bonus, magus-bonus, unique]
+    pick-tags: [weapon, thrown]
+    prerequisites:
+      - query: query-dexterity
+        minimum: 13
+        as-of: levels
+      - query: query-card-by-id
+        query-params:
+          id: dodge
+        minimum: 1
+        as-of: levels
+      - query: query-weapon-focus
+        about: pick
+        minimum: 1
+        as-of: levels
+    effects:
+      - on: Ranged Without Provoking
+        type: base
+        magnitude: 1
+        for: pick
 ---
 
 # Close-Quarters Thrower

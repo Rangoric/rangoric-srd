@@ -17,18 +17,120 @@ cards:
   - id: pike
     base: breaks-as-two-handed-hafted
     name: "Pike"
-    tags: [item, weapon, held, martial, two-handed, melee, reach, no-attacks-of-opportunity, weapon-group/spears]
+    tags: [item, weapon, held, martial, two-handed, melee, reach, weapon-group/spears]
     uses: 2
     settable-values: [size, uses]
     weight: 130
     cost: 700
-    die-count: 1
-    die-sides: 8
-    multiplier: 3
-    reach: 15
-    damage-types: [piercing]
-    attack-query: query-weapon-melee-attack
-    damage-query: query-weapon-strength-damage
+    decks:
+      - id: attacks
+        name: "Attacks"
+        cards:
+          - id: pike-long # the grip a pike is made for: no attacks of opportunity and no full attack
+            name: "Long Grip"
+            tags: [no-attacks-of-opportunity, no-full-attacks]
+            die-count: 1
+            die-sides: 8
+            multiplier: 3
+            reach: 15
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+            effects:
+              - on: Attack Barred
+                type: base
+                magnitude: 1
+                for: self
+                for-query: query-pike-held-as-longspear
+          - id: pike-as-longspear # gripped further up the pole. A masterwork pike's -2 isn't read, as no weapon's masterwork quality is. A character proficient with the pike and not the longspear would miss the longspear's -4; no class is so
+            name: "As Longspear"
+            counts-as: longspear
+            die-count: 1
+            die-sides: 8
+            multiplier: 3
+            reach: 10
+            damage-types: [piercing]
+            attack-query: query-weapon-melee-attack
+            damage-query: query-weapon-strength-damage
+            effects:
+              - on: Attack
+                type: penalty
+                magnitude: -4
+                for: self
+              - on: Attack Barred
+                type: base
+                magnitude: 1
+                for: self
+                for-query: query-pike-not-held-as-longspear
+      - id: grip # holds Pike Held as a Longspear while it is. Two pikes held at once (one-handed, by a Large character) share one grip
+        name: "Grip"
+        capacity: unlimited
+      - id: actions
+        name: "Actions"
+        cards: [action-grip-pike-as-longspear, action-grip-pike-full-reach, action-grip-pike-as-longspear-quick-draw, action-grip-pike-full-reach-quick-draw]
+  - id: pike-held-as-longspear
+    name: "Pike Held as a Longspear"
+    tags: [unique]
+  - id: query-pike-held-as-longspear # 1 while the pike is held as a longspear
+    name: "Pike Held as a Longspear"
+    tags: [query]
+    steps:
+      - count-cards-by-template: pike-held-as-longspear
+      - at-most: 1
+  - id: query-pike-not-held-as-longspear
+    name: "Pike Held at Full Reach"
+    tags: [query]
+    steps:
+      - add: 1
+      - subtract-query: query-pike-held-as-longspear
+  - id: action-grip-pike-as-longspear # "an action equivalent to drawing a weapon"; a free one with Quick Draw, below
+    name: "Grip the Pike as a Longspear"
+    tags: [action]
+    action-type: move
+    actor-prerequisites:
+      - query: query-pike-held-as-longspear
+        maximum: 0
+      - query: query-card-by-id
+        query-params:
+          id: quick-draw
+        maximum: 0
+    recoil:
+      - add-card: pike-held-as-longspear
+        deck: grip
+        of: pike
+  - id: action-grip-pike-full-reach
+    name: "Grip the Pike at Full Reach"
+    tags: [action]
+    action-type: move
+    actor-prerequisites:
+      - query: query-pike-held-as-longspear
+        minimum: 1
+      - query: query-card-by-id
+        query-params:
+          id: quick-draw
+        maximum: 0
+    recoil:
+      - remove-card: pike-held-as-longspear
+  - id: action-grip-pike-as-longspear-quick-draw
+    base: action-grip-pike-as-longspear
+    action-type: free
+    actor-prerequisites:
+      - query: query-pike-held-as-longspear
+        maximum: 0
+      - query: query-card-by-id
+        query-params:
+          id: quick-draw
+        minimum: 1
+  - id: action-grip-pike-full-reach-quick-draw
+    base: action-grip-pike-full-reach
+    action-type: free
+    actor-prerequisites:
+      - query: query-pike-held-as-longspear
+        minimum: 1
+      - query: query-card-by-id
+        query-params:
+          id: quick-draw
+        minimum: 1
   - id: weapon-proficiency-pike
     name: "Weapon Proficiency (Pike)"
     short-name: "Pike"
