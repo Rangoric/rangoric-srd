@@ -32,7 +32,7 @@ tags: [creature-type/humanoid, giant]
 status: draft
 pi-review: 2026-11-15
 cards:
-  - id: ogre # the ready-made ogre: a character created from it has the statistics below; its ability increase and skill points are open
+  - id: ogre # the ready-made ogre: a character created from it has the statistics below; its ability increase and flavor skill points are open
     name: "Ogre"
     base: new-character
     decks:
@@ -49,12 +49,20 @@ cards:
                 cards: [ogre-level-1]
               - id: character-level-feat
                 cards: [iron-will]
+            fills:
+              - of: skill-points-2
+                deck: skills
+                cards: [athletics-rank]
           - id: ogre-character-level-2
             base: character-level-2
             name: "Character Level 2 (Ogre)"
             decks:
               - id: character-level-slot
                 cards: [ogre-level-2]
+            fills:
+              - of: skill-points-2
+                deck: skills
+                cards: [perception-rank]
           - id: ogre-character-level-3
             base: character-level-3
             name: "Character Level 3 (Ogre)"
@@ -63,12 +71,20 @@ cards:
                 cards: [ogre-level-3]
               - id: character-level-feat
                 cards: [toughness]
+            fills:
+              - of: skill-points-2
+                deck: skills
+                cards: [athletics-rank]
           - id: ogre-character-level-4
             base: character-level-4
             name: "Character Level 4 (Ogre)"
             decks:
               - id: character-level-slot
                 cards: [ogre-level-4]
+            fills:
+              - of: skill-points-2
+                deck: skills
+                cards: [perception-rank]
       - id: attributes # the scores below, less what Ogre 1 and 3 give
         cards:
           - id: ogre-strength
