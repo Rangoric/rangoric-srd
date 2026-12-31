@@ -54,7 +54,6 @@ cards:
       - add-query: query-skill-athletics-ability
       - add-query: query-skill-athletics-class-bonus
       - add-query: query-armor-check-penalty
-      - add-query: query-armor-check-penalty
       - add-query: query-negative-level-penalty
       - add-query: query-condition-penalty
   - id: query-skill-athletics-climb
@@ -121,21 +120,18 @@ cards:
       - add-query: query-athletics-climb-jump-body-armor-check-penalty
       - add-query: query-athletics-climb-jump-load-past-armor # the worse figure of the suit's and the load's
       - add-query: query-shield-check-penalty
-      - add-query: query-shield-check-penalty
-  - id: query-athletics-climb-jump-body-armor-check-penalty # the suit's part, doubled or its own figure
+  - id: query-athletics-climb-jump-body-armor-check-penalty # the suit's part once, or its own figure
     name: "Athletics Body Armor Check Penalty to Climb or Jump"
     tags: [query]
     steps:
       - add-query: query-body-armor-check-penalty
-      - multiply: 2
       - multiply-query: query-armor-keeps-climb-jump-penalty
       - add-query: query-armor-climb-jump-penalty
-  - id: query-athletics-climb-jump-load-past-armor # twice the load's penalty, past the suit's part, else 0
+  - id: query-athletics-climb-jump-load-past-armor # the load's penalty once, past the suit's part, else 0
     name: "Athletics Load Check Penalty to Climb or Jump Past Armor"
     tags: [query]
     steps:
       - add-query: query-load-check-penalty
-      - multiply: 2
       - subtract-query: query-athletics-climb-jump-body-armor-check-penalty
       - at-most: 0
   - id: query-athletics-swim-armor-check-penalty
@@ -364,7 +360,7 @@ Each hour that you swim, you must make a DC 20 Athletics check or take 1d6 point
 
 **Action**: A successful Athletics check allows you to swim one-quarter of your speed as a move action or one-half your speed as a full action.
 
-**Special**: Athletics checks are subject to double the normal armor check penalty and encumbrance penalty.
+**Special**: Athletics checks to swim are subject to double the normal armor check penalty and encumbrance penalty.
 
 The [[rangoric-srd/feats/Endurance|Endurance]] feat gives a bonus on Athletics checks made to avoid taking nonlethal damage from fatigue.
 

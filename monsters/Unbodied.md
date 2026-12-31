@@ -106,5 +106,3 @@ Unbodied characters possess the following ancestry traits.
 - Ancestry Skills: An unbodied’s monstrous Humanoid levels give it skill points equal to 4 x (2 + Int modifier). Its class skills are [[rangoric-srd/skills/Deception|Deception]], [[rangoric-srd/skills/Imitation|Imitation]], [[rangoric-srd/skills/Intimidation|Intimidation]], [[rangoric-srd/skills/Perception|Perception]], [[rangoric-srd/skills/Persuasion|Persuasion]], and [[rangoric-srd/skills/Sense Motive|Sense Motive]]. Unbodied have a +4 ancestry bonus on Deception checks and Imitation checks. When using its assume likeness ability, an unbodied gets an additional +10 circumstance bonus on Imitation checks. If it can read an opponent’s mind, it gets a further +4 circumstance bonus on Deception and Imitation checks.
 
 - Ancestry Feats: An unbodied’s monstrous humanoid levels give it two feats.
-
-- Level Adjustment: +4.

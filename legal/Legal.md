@@ -10,7 +10,9 @@ The Open Game License for the [[Rangoric SRD]]. Section 15 combines the copyrigh
 
 _To be decided before publishing. Suggested wording, modelled on the source books:_
 
-**Product Identity:** The following are Product Identity as defined in the Open Game License 1.0a, Section 1(e), and are not Open Content: the name Rangoric, all game titles in the series, logos, artwork, trade dress, and all proper names, characters, places, dialogue and storylines.
+**Product Identity:** The following are Product Identity as defined in the Open Game License 1.0a, Section 1(e), and are not Open Content: the name Rangoric, all game titles in the series, logos, trade dress, all proper names, characters, places, dialogue and storylines, and the artwork, card frames and layouts that Rangoric owns.
+
+**Artwork:** Artwork, card frames and layouts are not Open Game Content. Those Rangoric owns are its Product Identity. The rest is used under license or with permission, or is public domain.
 
 **Open Content:** Except for material designated as Product Identity, the game mechanics of the Rangoric SRD are Open Game Content, as defined in the Open Game License 1.0a, Section 1(d).
 

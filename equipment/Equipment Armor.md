@@ -246,7 +246,7 @@ Your character’s encumbrance (the amount of gear he or she carries) may also r
 
 _Shields_: Shields do not affect a character’s maximum Dexterity bonus.
 
-**Armor Check Penalty**: Any armor heavier than leather hurts a character’s ability to use some skills. An armor check penalty number is the penalty that applies to Acrobatics, Athletics, Escape Artist, Sleight of Hand, and Stealth checks by a character wearing a certain kind of armor. Double the normal armor check penalty is applied to Athletics checks. A character’s encumbrance (the amount of gear carried, including armor) may also apply an armor check penalty.
+**Armor Check Penalty**: Any armor heavier than leather hurts a character’s ability to use some skills. An armor check penalty number is the penalty that applies to Acrobatics, Athletics, Escape Artist, Sleight of Hand, and Stealth checks by a character wearing a certain kind of armor. Double the normal armor check penalty is applied to Athletics checks to swim. A character’s encumbrance (the amount of gear carried, including armor) may also apply an armor check penalty.
 
 _Shields_: If a character is wearing armor and using a shield, both armor check penalties apply.
 

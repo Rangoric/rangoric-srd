@@ -481,7 +481,7 @@ pi-review: scanned 2026-10-15
 | [[rangoric-srd/spells/Vicarious View\|Vicarious View]]:                         | Plant a scrying sensor that you can use to spy on a creature, object, or location.                                      |
 | [[rangoric-srd/spells/Vigilant Rest\|Vigilant Rest]] (M):                       | Cause a sleeping creature to retain some perception of its surroundings                                                 |
 | [[rangoric-srd/spells/Virtuoso Performance\|Virtuoso Performance]]:             | Start a second bardic performance while maintaining the first.                                                          |
-| [[rangoric-srd/spells/Wall of Blindness-Deafness\|Wall of Blindness-Deafness]]: | Creatures that pass through a translucent wall are blinded or deafened.                                                 |
+| [[rangoric-srd/spells/Wall of Blindness-Deafness\|Wall of Blindness/Deafness]]: | Creatures that pass through a translucent wall are blinded or deafened.                                                 |
 | [[rangoric-srd/spells/Wall of Sound\|Wall of Sound]] (M):                       | Sonic wall deflects and damages creatures.                                                                              |
 | [[rangoric-srd/spells/Wandering Star Motes\|Wandering Star Motes]] (M):         | Outlines subject and produces light as a sunrod.                                                                        |
 | [[rangoric-srd/spells/Zone of Silence\|Zone of Silence]]:                       | Keeps eavesdroppers from overhearing conversations.                                                                     |

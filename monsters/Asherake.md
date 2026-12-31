@@ -104,7 +104,6 @@ Asherake characters possess the following ancestry traits.
 - Special Attacks (see above): Flying grapple.
 - Special Qualities: [[rangoric-srd/monsters/abilities/Scent|Scent]].
 - Automatic Languages: [[rangoric-srd/languages/Common|Common]] and Asherake. Bonus Languages: Abyssal, Dover, Infernal, and [[rangoric-srd/languages/Undercommon|Undercommon]].
-- Level adjustment +3 (see [[rangoric-srd/monsters/Monsters as Ancestries#^level-adjustment|level adjustment]]).
 
 ### Campaign
 

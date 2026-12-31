@@ -33,7 +33,7 @@ Characters with more than 1 Hit Die because of their ancestry do not get a feat 
 
 **Level Adjustment and Effective Character Level**: Character level is the total of all a character’s Hit Dice, from its ancestry and its class levels. Effective character level (ECL) is character level plus any level adjustment. It is the level the character counts as for experience points, starting wealth and which party it fits. ^level-adjustment
 
-An ancestry with a level adjustment gives it in its note. The level adjustment of a monster with 2 or more Hit Dice is its CR minus those Hit Dice, so its ECL is its CR, and each class level it takes adds 1. A monster with 1 Hit Die or less uses the level adjustment in its statistics.
+An ancestry with a level adjustment gives it in its note. The level adjustment of a monster with 2 or more Hit Dice is its CR minus those Hit Dice, so its ECL is its CR, and each class level it takes adds 1. A CR below 1 counts as 1. A monster with 1 Hit Die or less uses the level adjustment in its statistics.
 
 A character can lower its level adjustment as it gains class levels, paying experience points: see [[rangoric-srd/unearthed-arcana/Reducing Level Adjustments|Reducing Level Adjustments]].
 

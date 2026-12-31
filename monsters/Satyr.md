@@ -111,5 +111,3 @@ Satyr characters possess the following ancestry traits.
 - Special Qualities (see above): [[rangoric-srd/monsters/abilities/Damage Reduction|Damage reduction]] 5/cold iron.
 
 - Automatic Languages: Sylvan. Bonus Languages: Common, Elven, Gnome.
-
-- Level adjustment +2.

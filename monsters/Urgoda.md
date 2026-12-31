@@ -94,7 +94,6 @@ Urgoda favor the [[rangoric-srd/classes/Barbarian|barbarian]] class. However, th
 - Special Attacks (see above): [[rangoric-srd/monsters/abilities/Pounce|Pounce]] and [[rangoric-srd/monsters/abilities/Rake|rake]].
 - Special Qualities (see above): [[rangoric-srd/monsters/abilities/Scent|Scent]], [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 11, and uncanny dodge.
 - Automatic Languages: [[rangoric-srd/languages/Undercommon|Undercommon]]. Bonus Languages: [[rangoric-srd/languages/Common|Common]], [[rangoric-srd/languages/Dwarven|Dwarven]], Elven, [[rangoric-srd/languages/Giant|Giant]], and [[rangoric-srd/languages/Gnome|Gnome]].
-- Level adjustment +3 (see [[rangoric-srd/monsters/Monsters as Ancestries#^level-adjustment|level adjustment]]).
 
 ### Campaign
 

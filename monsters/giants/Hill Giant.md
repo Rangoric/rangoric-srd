@@ -101,5 +101,3 @@ Hill giant characters possess the following ancestry traits.
 - Weapon and Armor Proficiency: A hill giant is automatically proficient with simple weapons, martial weapons, light and medium armor, and shields.
 
 - Automatic Languages: Giant. Bonus Languages: Common, Draconic, Elven, Goblin, Orc.
-
-- Level adjustment +4.

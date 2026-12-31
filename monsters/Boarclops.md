@@ -100,7 +100,6 @@ Boarclops characters possess the following ancestry traits.
 - Special Attacks (see above): Powerful charge.
 - Special Qualities (see above): Bloodlust, poor depth perception, and [[rangoric-srd/monsters/abilities/Scent|scent]].
 - Automatic Languages: [[rangoric-srd/languages/Giant|Giant]]. Bonus Languages: Dover, [[rangoric-srd/languages/Dwarven|Dwarven]], [[rangoric-srd/languages/Giant|Giant]], [[rangoric-srd/languages/Orc|Orc]], Gnoll, [[rangoric-srd/languages/Goblin|Goblin]].
-- Level adjustment +3 (see [[rangoric-srd/monsters/Monsters as Ancestries#^level-adjustment|level adjustment]]).
 
 ### Campaign
 

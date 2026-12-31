@@ -116,8 +116,6 @@ Ith'n ya'roo characters possess the following ancestry traits.
 
 - Automatic Languages: Ith'n Ya'roo. Bonus Languages: Common, Giant, Undercommon.
 
-- Level adjustment +2.
-
 ### Campaign
 
 Adventuring parties are not normally on good terms with the ith'n ya'roo at the start of their careers. Their first encounter with the race is likely to be an attack. If the heroes move through the territory of the creatures and survive multiple assaults, they are likely to be approached by the ith'n ya'roo in an attempt to trade. This may be difficult due to the language barrier, but the ith'n ya'roo are skilled enough at pantomime that they should be able to get across that they are interested in wine and gold. Anyone who gains the trust of the ith'n ya'roo finds them a powerful ally.

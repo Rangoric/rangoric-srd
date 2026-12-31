@@ -108,5 +108,3 @@ Pixie characters possess the following ancestry traits.
 - Special Qualities (see above): [[rangoric-srd/monsters/abilities/Damage Reduction|Damage reduction]] 10/cold iron, invisibility, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] equal to 15 + class levels.
 
 - Automatic Languages: Common, Sylvan. Bonus Languages: Elven, Gnome, Halfling.
-
-- Level adjustment +4 (+6 if the pixie can use [[rangoric-srd/spells/Irresistible Dance|irresistible dance]]).

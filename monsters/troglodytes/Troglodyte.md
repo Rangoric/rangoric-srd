@@ -127,5 +127,3 @@ Troglodyte characters possess the following ancestry traits.
 - Special Attacks (see above): Stench.
 
 - Automatic Languages: Draconic. Bonus Languages: Common, Giant, Goblin, Orc.
-
-- Level adjustment +2.

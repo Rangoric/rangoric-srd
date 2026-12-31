@@ -112,8 +112,6 @@ Nightling characters possess the following ancestry traits.
 
 - Automatic Languages: Nightling, Common. Bonus Languages: Asherake, Gnoll, Goblin, Orc, Undercommon.
 
-- Level adjustment +1.
-
 ### Campaign
 
 Nightlings are as intelligent and as clever as humans and other PC ancestries. While they work well as single encounters and roadside ambushes, it is best to integrate them into the world. Find a place for their strongholds in dense forests or areas with natural shelter located along caravan routes and roads. Then figure out what else is around them, and how the nightling interacts with the other powers.

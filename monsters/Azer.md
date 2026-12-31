@@ -98,5 +98,3 @@ Azer characters possess the following ancestry traits.
 - Special Qualities (see above): Immunity to fire, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] equal to 13 + class levels, [[rangoric-srd/monsters/abilities/Vulnerabilities|vulnerability to cold]].
 
 - Automatic Languages: Common, Ignan. Bonus Languages: Abyssal, Aquan, Auran, Celestial, Infernal, Terran.
-
-- Level adjustment +4.
