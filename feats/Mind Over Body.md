@@ -1,10 +1,11 @@
 ---
 srd-type: "feat"
 section: "Feats"
+prerequisites: "Con 13."
 status: draft
 pi-review: scanned 2026-10-15
 kind: "Feat"
-summary: "Your ability damage heals more rapidly."
+summary: "You heal ability damage and ability burn damage more quickly than normal. You heal a number of ability points per day equal to 1 + your Constitution bonus."
 cssclasses: [srd-card, srd-feat]
 ---
 
@@ -12,10 +13,10 @@ cssclasses: [srd-card, srd-feat]
 
 _Feat_
 
+- **Prerequisites** Con 13
+
 Your ability damage heals more rapidly.
 
-Prerequisite: Con 13.
+**Benefit**: You heal [[rangoric-srd/rules/conditions/Ability Damaged (Condition)|ability damage]] and ability burn damage more quickly than normal. You heal a number of ability points per day equal to 1 + your Constitution bonus.
 
-Benefit: You heal [[rangoric-srd/rules/conditions/Ability Damaged (Condition)|ability damage]] and ability burn damage more quickly than normal. You heal a number of ability points per day equal to 1 + your Constitution bonus.
-
-Normal: You heal ability damage and ability burn damage at a rate of 1 point per day.
+**Normal**: You heal ability damage and ability burn damage at a rate of 1 point per day.

@@ -1,10 +1,11 @@
 ---
 srd-type: "feat"
 section: "Feats"
+prerequisites: "You must be at least 6th level."
 status: draft
 pi-review: scanned 2026-10-15
 kind: "Feat"
-summary: "Prerequisite: You must be at least 6th level."
+summary: "You can use any skill untrained, even those that normally require training."
 cssclasses: [srd-card, srd-feat]
 ---
 
@@ -12,6 +13,6 @@ cssclasses: [srd-card, srd-feat]
 
 _Feat_
 
-Prerequisite: You must be at least 6th level.
+- **Prerequisites** You must be at least 6th level
 
-Benefit: You can use any skill untrained, even those that normally require training.
+**Benefit**: You can use any skill untrained, even those that normally require training.

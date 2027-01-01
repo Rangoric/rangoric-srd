@@ -6,7 +6,7 @@ tags: [trait-type/benefit-and-drawback]
 status: draft
 pi-review: 2026-11-24
 kind: "Benefit-and-drawback trait, an optional rule"
-summary: "You gain an additional +1 dodge bonus to Armor Class whenever you fight defensively or take the total defense action."
+summary: "You gain an additional +1 dodge bonus to Armor Class whenever you fight defensively or take the total defense action. Drawback: You take a -1 penalty on defenses against fear effects."
 cssclasses: [srd-card, srd-trait]
 ---
 

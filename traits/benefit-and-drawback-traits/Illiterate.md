@@ -6,7 +6,7 @@ tags: [trait-type/benefit-and-drawback]
 status: draft
 pi-review: 2026-11-24
 kind: "Benefit-and-drawback trait, an optional rule"
-summary: "Choose any one skill except Linguistics or Imitation. You gain a +1 bonus on checks using that skill."
+summary: "Choose any one skill except Linguistics or Imitation. You gain a +1 bonus on checks using that skill. Drawback: You are illiterate."
 cssclasses: [srd-card, srd-trait]
 ---
 

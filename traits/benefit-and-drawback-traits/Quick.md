@@ -6,7 +6,7 @@ tags: [trait-type/benefit-and-drawback]
 status: draft
 pi-review: 2026-11-24
 kind: "Benefit-and-drawback trait, an optional rule"
-summary: "Your base land speed increases by 10 feet (if you don't have a land speed, apply the benefit to whichever of your speeds is highest)."
+summary: "Your base land speed increases by 10 feet (if you don't have a land speed, apply the benefit to whichever of your speeds is highest). Drawback: Subtract 1 from your hit points gained at each level, including 1st (a result of 0 is possible)."
 cssclasses: [srd-card, srd-trait]
 ---
 

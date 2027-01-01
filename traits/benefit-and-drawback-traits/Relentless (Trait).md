@@ -6,7 +6,7 @@ tags: [trait-type/benefit-and-drawback]
 status: draft
 pi-review: 2026-11-24
 kind: "Benefit-and-drawback trait, an optional rule"
-summary: "You gain a +2 bonus on Constitution checks and similar checks made to continue tiring activities (see the Endurance feat for all the checks and defenses to which this benefit applies)."
+summary: "You gain a +2 bonus on Constitution checks and similar checks made to continue tiring activities (see the Endurance feat for all the checks and defenses to which this benefit applies). Drawback: Any effect or condition that would normally cause you to become fatigued instead causes you to become exhausted."
 cssclasses: [srd-card, srd-trait]
 ---
 

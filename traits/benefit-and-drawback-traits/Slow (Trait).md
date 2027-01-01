@@ -6,7 +6,7 @@ tags: [trait-type/benefit-and-drawback]
 status: draft
 pi-review: 2026-11-24
 kind: "Benefit-and-drawback trait, an optional rule"
-summary: "Add +1 to your hit points gained at each level."
+summary: "Add +1 to your hit points gained at each level. Drawback: Your base land speed is halved (round down to the nearest 5-foot interval)."
 cssclasses: [srd-card, srd-trait]
 ---
 

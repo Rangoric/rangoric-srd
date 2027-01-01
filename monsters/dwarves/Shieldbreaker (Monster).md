@@ -46,7 +46,7 @@ pi-review: 2026-11-24
 - **Full Attack**: +1 adamantine guisarme +21/+16/+11 melee (2d4+9/×3); or masterwork spiked gauntlet +17/+12/+7 melee (1d4+5); or [[rangoric-srd/equipment/weapons/Javelin|javelin]] +15 ranged (1d6+6)
 - **Space/Reach**: 5 ft./5 ft. (10 ft. with guisarme)
 - **Special Attacks**: [[rangoric-srd/ancestries/Dwarf|+1 on attack rolls against goblinoid and orc humanoids]], [[rangoric-srd/classes/Fighter#^fighter-weapon-training|weapon training]] (polearms +2, thrown +1)
-- **Special Qualities**: [[rangoric-srd/classes/Fighter#^fighter-bravery|Bravery]] +3, [[rangoric-srd/ancestries/Dwarf#^defensive-training|defensive training]] (+4 dodge bonus to AC vs. giants), [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] 3
+- **Special Qualities**: [[rangoric-srd/classes/Fighter#^fighter-bravery|Bravery]] +3, [[rangoric-srd/ancestries/PC Ancestries#^defensive-training|defensive training]] (+4 dodge bonus to AC vs. giants), [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] 3
 - **Defenses**: Fort 24, Ref 18, Will 17 (+2 vs. poison, spells, and spell-like abilities; +3 vs. fear)
 - **Abilities**: Str 19, Dex 17, Con 20, Int 13, Wis 10, Cha 8
 - **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +2, [[rangoric-srd/skills/Athletics|Athletics]] +4 (+9 jumping), [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +15, [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +11, [[rangoric-srd/skills/Intimidation|Intimidation]] +14, [[rangoric-srd/skills/Investigation|Investigation]] +1 (+3 to notice unusual stonework), [[rangoric-srd/skills/Perception|Perception]] +12

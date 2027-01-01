@@ -6,7 +6,7 @@ tags: [trait-type/benefit-and-drawback]
 status: draft
 pi-review: 2026-11-24
 kind: "Benefit-and-drawback trait, an optional rule"
-summary: "You gain a +1 bonus on Escape Artist checks to escape a grapple and on grapple checks to escape a grapple, and to your CMD against being grappled."
+summary: "You gain a +1 bonus on Escape Artist checks to escape a grapple and on grapple checks to escape a grapple, and to your CMD against being grappled. Drawback: You take a -1 penalty on all other grapple checks."
 cssclasses: [srd-card, srd-trait]
 ---
 

@@ -3,6 +3,7 @@ srd-type: "class"
 section: "Classes"
 alignment: "Always chaotic good"
 hit-die: "d6"
+skill-points: "6 + Int modifier"
 bab: weak
 fort: poor
 ref: good
@@ -383,6 +384,7 @@ _Ancestry class_
 - **Hit Die** d6
 - **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 1/2
 - **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Reflex, Will
+- **Skill Points** 6 + Int
 - **Alignment** Always chaotic good
 
 **Ancestry**: only [[rangoric-srd/ancestries/Nymph|nymphs]] can take levels in this class. A nymph who takes it has level adjustment +1 (see the ancestry).
@@ -390,6 +392,8 @@ _Ancestry class_
 **Ancestry classes**: as a rule of thumb, any monster can be played as a PC if the appropriate level adjustment can be determined (see [[rangoric-srd/monsters/Monsters as Ancestries|Monsters as Ancestries]]). That isn’t the only approach: a monster can also be broken down as if it were a class or prestige class, without the special abilities it gained through Hit Dice advancement, so that a character grows into the full monster level by level. The nymph ancestry class is built that way from the monster [[rangoric-srd/monsters/nymphs/Nymph|nymph]]. ^racial-class
 
 ## Game Rule Information
+
+**Skill Points at Each Level**: 6 + Int modifier, as the [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|fey type]].
 
 **Table: The Nymph Ancestry Class**
 

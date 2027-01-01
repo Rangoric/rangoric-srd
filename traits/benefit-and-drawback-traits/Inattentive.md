@@ -6,7 +6,7 @@ tags: [trait-type/benefit-and-drawback]
 status: draft
 pi-review: 2026-11-24
 kind: "Benefit-and-drawback trait, an optional rule"
-summary: "Choose a skill that allows complex skill checks. You gain a +1 bonus on simple skill checks made using the chosen skill."
+summary: "Choose a skill that allows complex skill checks. You gain a +1 bonus on simple skill checks made using the chosen skill. Drawback: You take a -4 penalty on any complex skill checks made with the chosen skill."
 cssclasses: [srd-card, srd-trait]
 ---
 

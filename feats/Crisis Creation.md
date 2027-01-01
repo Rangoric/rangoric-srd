@@ -6,7 +6,7 @@ status: draft
 pi-review: 2026-11-10
 tags: [item-creation]
 kind: "Item creation feat"
-summary: "You have the ability to create items in an emergency. This can be used in either of two ways:"
+summary: "You have the ability to create items in an emergency."
 cssclasses: [srd-card, srd-feat]
 ---
 
