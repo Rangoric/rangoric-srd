@@ -49,6 +49,11 @@ cards:
         attack: conjuration-acid-dart-attack
     apply:
       - damage: hit
+      - remove-card: feinted # a feint is used up by the next melee attack at the target, hit or miss (combat/Combat Special Attacks, Feint)
+        prerequisites:
+          - query: query-weapon-melee-not-maneuver
+            about: hit
+            minimum: 1
     recoil:
       - spend: uses-spent
   - id: conjuration-acid-dart-dart # a ranged touch attack within 30 feet; threatens on a 20, x2 (combat/Combat Actions)

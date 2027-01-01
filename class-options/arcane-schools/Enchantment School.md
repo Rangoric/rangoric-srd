@@ -133,6 +133,11 @@ cards:
             minimum: 1
           - query: query-hit-dice
             maximum-query: query-arcane-school-level
+      - remove-card: feinted # a feint is used up by the next melee attack at the target, hit or miss (combat/Combat Special Attacks, Feint)
+        prerequisites:
+          - query: query-weapon-melee-not-maneuver
+            about: hit
+            minimum: 1
     recoil:
       - spend: uses-spent
   - id: enchantment-dazing-touch-touch # a melee touch attack; it deals no damage

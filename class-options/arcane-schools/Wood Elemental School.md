@@ -147,6 +147,11 @@ cards:
         confirm-query: query-weapon-automatic-confirmation
     apply:
       - damage: hit
+      - remove-card: feinted # a feint is used up by the next melee attack at the target, hit or miss (combat/Combat Special Attacks, Feint)
+        prerequisites:
+          - query: query-weapon-melee-not-maneuver
+            about: hit
+            minimum: 1
     recoil:
       - spend: uses-spent
   - id: wood-splintered-spear-shortspear

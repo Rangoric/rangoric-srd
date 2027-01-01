@@ -400,6 +400,83 @@ cards:
       - multiply-query: query-weapon-two-weapon-round
       - subtract-query: query-weapon-double-as-one
       - at-least: 0
+  - id: action-feint # Improved Feint's takes a move action instead (feats/Improved Feint)
+    name: "Feint"
+    tags: [action]
+    action-type: standard
+    target: other
+    target-prerequisites:
+      - query: query-intelligence # "Against a nonintelligent creature, it's impossible"
+        minimum: 1
+    do:
+      - id: feint
+        attack-defense: query-feint-dc
+        attack-query: query-feint
+    apply:
+      - add-card: feinted
+        deck: penalties
+        on-hit: feint
+  - id: feinted # on the foe, until the feinter's next melee attack on him (every attack action's last Apply step removes it) or the end of the feinter's next turn
+    name: "Feinted"
+    tags: [penalty] # not unique: two characters may feint at one foe, each for his own attack
+    effects:
+      - on: Loses Dexterity Bonus
+        type: base
+        magnitude: 1
+        for-maker: true
+        for-query: query-weapon-melee-not-maneuver
+    scalars:
+      - id: duration-remaining
+        start: 1 # "on or before your next turn": held at 0 through it
+    ends-at: turn-end
+    each-round:
+      - count-down: duration-remaining
+  - id: query-feint # the Deception check to feint, less what the foe's nature takes off it
+    name: "Feint"
+    tags: [query]
+    steps:
+      - add-query: query-skill-deception
+      - subtract-opponent-query: query-feint-penalty
+  - id: query-feint-penalty # asked of the foe: 8 with animal Intelligence, in place of the 4 for a nonhumanoid
+    name: "Feint Penalty"
+    tags: [query]
+    steps:
+      - add-query: query-is-creature
+        query-params:
+          kind: creature-type/humanoid
+      - multiply: -1
+      - add: 1
+      - add-query: query-animal-intelligence
+      - add-query: query-animal-intelligence
+      - at-most: 2
+      - multiply: 4
+  - id: query-animal-intelligence # 1 with an Intelligence score of 1 or 2
+    name: "Animal Intelligence"
+    tags: [query]
+    steps:
+      - add-query: query-intelligence
+      - multiply: -1
+      - add: 3
+      - at-least: 0
+      - multiply-query: query-intelligence # 0 without a score
+      - at-most: 1
+  - id: query-feint-dc # asked of the foe
+    name: "Feint DC"
+    tags: [query]
+    steps:
+      - add: 10
+      - add-query: query-base-attack-bonus
+      - add-query: query-wisdom-modifier
+      - add-query: query-feint-dc-sense-motive
+  - id: query-feint-dc-sense-motive # how much higher the DC is for a foe trained in Sense Motive: what his bonus has over his base attack bonus and Wisdom modifier
+    name: "Feint DC from Sense Motive"
+    tags: [query]
+    steps:
+      - add-query: query-skill-sense-motive
+      - subtract-query: query-base-attack-bonus
+      - subtract-query: query-wisdom-modifier
+      - at-least: 0
+      - multiply-query: query-skill-sense-motive-trained
 ---
 
 ## Combat

@@ -61,6 +61,11 @@ cards:
         prerequisites:
           - query: query-hit-dice-minus-1
             minimum-query: query-arcane-school-level
+      - remove-card: feinted # a feint is used up by the next melee attack at the target, hit or miss (combat/Combat Special Attacks, Feint)
+        prerequisites:
+          - query: query-weapon-melee-not-maneuver
+            about: hit
+            minimum: 1
     recoil:
       - spend: uses-spent
   - id: illusion-blinding-ray-ray # a ranged touch attack within 30 feet; it deals no damage
