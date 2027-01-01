@@ -21,7 +21,7 @@ cards:
   - id: firearm # what every firearm shares: a deck of the rounds loaded in it, up to its capacity (each card writes its own), a Conditions deck, and a broken firearm's higher misfire value
     base: breaks-as-projectile-weapon
     name: "Firearm"
-    tags: [abstract]
+    tags: [abstract, rapid-reload-type]
     decks:
       - id: loaded
         name: "Loaded"
