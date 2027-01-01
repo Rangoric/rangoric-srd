@@ -5,7 +5,7 @@ status: draft
 pi-review: 2026-12-24
 used-as: [card tag]
 goes-on: [action cards, spell cards]
-home: ["[[rangoric-srd/rules/conditions/Paralyzed (Condition)|Special Abilities and Conditions]]"]
+home: ["[[rangoric-srd/rules/conditions/Paralyzed (Condition)|Paralyzed]]"]
 ---
 
 # purely-mental

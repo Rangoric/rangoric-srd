@@ -5,7 +5,7 @@ status: draft
 pi-review: 2026-12-31
 used-as: [card tag]
 goes-on: [cards]
-home: ["[[rangoric-srd/rules/conditions/Ability Drained (Condition)|Special Abilities and Conditions]]"]
+home: ["[[rangoric-srd/rules/conditions/Ability Drained (Condition)|Ability Drained]]"]
 ---
 
 # ability-drain

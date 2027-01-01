@@ -5,7 +5,7 @@ status: draft
 pi-review: 2026-12-19
 used-as: [card tag]
 goes-on: [cards]
-home: ["[[rangoric-srd/rules/conditions/Stable (Condition)|Special Abilities and Conditions]]"]
+home: ["[[rangoric-srd/rules/conditions/Stable (Condition)|Stable]]"]
 ---
 
 # stable
