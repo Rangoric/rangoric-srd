@@ -130,12 +130,14 @@ cards:
         type: untyped
         die-count-query: query-sneak-attack-dice
         die-sides: 6
+        first-roll-only: true # precision damage: once, however many arrows or bolts the attack fires (feats/Manyshot)
         for-query: query-weapon-sneak-attack
         conditional-when-query: query-not-stalker
       - on: Damage
         type: untyped
         die-count-query: query-sneak-attack-dice
         die-sides: 4 # "the damage dice are reduced to d4s" (classes/Vigilante, Hidden Strike)
+        first-roll-only: true # precision damage: once, however many arrows or bolts the attack fires (feats/Manyshot)
         for-query: query-weapon-sneak-attack
         conditional-when-tags: vigilante-specialization/stalker
   - id: query-weapon-sneak-attack # 1 for a sneak attack: on a flanked foe or one denied his Dexterity bonus, who can be sneak attacked
@@ -153,11 +155,12 @@ cards:
     tags: [query]
     steps:
       - count-subject-tags: foe-loses-dexterity # asked of the foe once, when the attack is worked out
-  - id: query-weapon-can-sneak-attack # 1 for a melee attack with dice of its own, not turned nonlethal, by one who can see. Ranged attacks wait for distance (within 30 feet)
+  - id: query-weapon-can-sneak-attack # 1 for a melee attack, or a ranged one within 30 feet, with dice of its own, not turned nonlethal, by one who can see
     name: "Can Sneak Attack With It"
     tags: [query]
     steps:
       - count-subject-tags: melee
+      - add-query: query-weapon-ranged-within-30 # combat/Combat
       - multiply-query: query-weapon-has-damage-dice # a touch that deals no damage has nothing to add to
       - subtract-value: Nonlethal By Choice # a lethal weapon turned nonlethal
         best-of: [base]

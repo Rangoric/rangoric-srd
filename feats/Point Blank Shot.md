@@ -10,7 +10,16 @@ cssclasses: [srd-card, srd-feat]
 cards:
   - id: point-blank-shot
     name: "Point Blank Shot"
-    tags: [combat-style/archery, feat, fighter-bonus, magus-bonus, sorcerer-bonus/fey, sorcerer-bonus/stormborn, unique] # the +1 within 30 feet waits on ranges in targeting (workshop #1725)
+    tags: [combat-style/archery, feat, fighter-bonus, magus-bonus, sorcerer-bonus/fey, sorcerer-bonus/stormborn, unique]
+    effects:
+      - on: Attack
+        type: untyped
+        magnitude: 1
+        for-query: query-weapon-ranged-within-30
+      - on: Damage
+        type: untyped
+        magnitude: 1
+        for-query: query-weapon-ranged-within-30
 ---
 
 # Point Blank Shot
