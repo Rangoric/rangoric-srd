@@ -15,7 +15,7 @@ special: ["brace"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/spears, weapon-group/thrown]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/trident.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: trident
@@ -60,7 +60,7 @@ cards:
 
 _Martial one-handed melee weapon (brace)_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/trident.png|300]]
 
 - **Damage** 1d8 (Small 1d6)
 - **Critical** x2

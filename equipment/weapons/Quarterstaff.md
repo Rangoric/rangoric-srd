@@ -13,7 +13,7 @@ special: ["double", "monk"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/double, weapon-group/monk]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/quarterstaff.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: quarterstaff
@@ -56,7 +56,7 @@ cards:
 
 _Simple two-handed melee weapon (double, monk)_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/quarterstaff.png|300]]
 
 - **Damage** 1d6/1d6 (Small 1d4/1d4)
 - **Critical** x2
