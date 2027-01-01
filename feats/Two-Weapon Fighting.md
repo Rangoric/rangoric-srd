@@ -42,12 +42,20 @@ cards:
         count: 2
         from-deck: carried
         deck: equipped
+  - id: query-item-effort # 0 light, 1 one-handed, 2 two-handed, for its wielder; a weapon with its effort on its grips' attack cards says it with weapon-category
+    name: "Effort of an Item"
+    tags: [query]
+    steps:
+      - add-query: query-weapon-effort
+      - count-subject-tags: weapon-category/one-handed
+      - count-subject-tags: weapon-category/two-handed
+      - count-subject-tags: weapon-category/two-handed
   - id: query-item-held-light-or-one-handed # 1 for a held weapon light or one-handed for its wielder; asked about an item, held or not
     name: "Held Light or One-Handed Weapon"
     tags: [query]
     steps:
       - add: 2
-      - subtract-query: query-weapon-effort
+      - subtract-query: query-item-effort
       - at-least: 0
       - at-most: 1
       - multiply-query: query-item-held-weapon

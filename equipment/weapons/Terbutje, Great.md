@@ -17,7 +17,7 @@ cards:
   - id: terbutje-great
     base: breaks-as-one-handed-hafted
     name: "Terbutje, Great"
-    tags: [item, weapon, held, melee, weapon-group/heavy-blades]
+    tags: [item, weapon, held, melee, weapon-group/heavy-blades, weapon-category/one-handed]
     settable-values: [size, uses]
     weight: 40
     cost: 1200

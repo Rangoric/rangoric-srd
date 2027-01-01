@@ -17,7 +17,7 @@ cards:
   - id: jump-spear
     base: breaks-as-two-handed-hafted
     name: "Jump Spear"
-    tags: [item, weapon, held, melee, weapon-group/spears]
+    tags: [item, weapon, held, melee, weapon-group/spears, weapon-category/two-handed]
     uses: 2
     settable-values: [size, uses]
     weight: 70

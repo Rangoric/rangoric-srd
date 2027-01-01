@@ -18,7 +18,7 @@ cards:
   - id: katana
     base: breaks-as-one-handed-blade
     name: "Katana"
-    tags: [item, weapon, held, melee, deadly, weapon-group/heavy-blades]
+    tags: [item, weapon, held, melee, deadly, weapon-group/heavy-blades, weapon-category/one-handed]
     settable-values: [size, uses]
     weight: 60
     cost: 5000

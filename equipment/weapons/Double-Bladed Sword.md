@@ -17,7 +17,7 @@ cards:
   - id: double-bladed-sword
     base: breaks-as-two-handed-blade
     name: "Double-Bladed Sword"
-    tags: [item, weapon, held, melee, weapon-group/heavy-blades]
+    tags: [item, weapon, held, melee, weapon-group/heavy-blades, weapon-category/two-handed]
     uses: 2
     settable-values: [size, uses]
     weight: 80

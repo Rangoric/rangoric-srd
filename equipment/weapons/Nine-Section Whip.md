@@ -18,7 +18,7 @@ cards:
   - id: nine-section-whip
     base: breaks-as-one-handed-metal-hafted
     name: "Nine-Section Whip"
-    tags: [item, weapon, held, exotic, melee, blocking, distracting, monk, trip, weapon-group/flails, weapon-group/monk]
+    tags: [item, weapon, held, exotic, melee, blocking, distracting, monk, trip, weapon-group/flails, weapon-group/monk, weapon-category/one-handed]
     settable-values: [size, uses]
     weight: 30
     cost: 800
