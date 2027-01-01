@@ -16,6 +16,8 @@ damage-reduction: "1/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: double-leather
     base: breaks-as-leather-armor
@@ -44,6 +46,18 @@ cards:
 
 # Double Leather
 
-_Light armor._ Cost 20 gp; Armor Bonus +3; Maximum Dex Bonus +4; Armor Check Penalty –3; Arcane Spell Failure 20%; Speed 30 ft. (30 ft.), 20 ft. (20 ft.); Weight 20 lb. ^stats
+_Light armor_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +3
+- **Max Dex Bonus** +4
+- **Check Penalty** –3
+- **Arcane Spell Failure** 20%
+- **Speed** Not reduced
+- **Cost** 20 gp
+- **Weight** 20 lb.
+
+^stats
 
 This armor is made from two layers of leather. The inner side is softer, usually made from deer or moose. The outer layer is tanned and strengthened, giving it greater durability. Barbarians often decorate this armor with animal skins or furs to denote their tribe and rank.

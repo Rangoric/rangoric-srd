@@ -15,6 +15,8 @@ damage-reduction: "none"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/fetish-armor.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: fetish-armor
     base: breaks-as-leather-armor
@@ -36,7 +38,18 @@ cards:
 
 # Fetish Armor
 
-_Light armor._ Cost 25 gp; Armor Bonus 0; Maximum Dex Bonus +8; Armor Check Penalty 0; Speed 30 ft. (30 ft.), 20 ft. (20 ft.); Weight 5 lb. ^stats
+_Light armor_
+
+![[rangoric-art/pictures/fetish-armor.png|300]]
+
+- **Armor Bonus** 0
+- **Max Dex Bonus** +8
+- **Check Penalty** 0
+- **Speed** Not reduced
+- **Cost** 25 gp
+- **Weight** 5 lb.
+
+^stats
 
 Fetish armor is made up of tiny pouches holding divine spell components and tied onto a leather harness. Nonmagical fetish armor provides no protection whatsoever, and most suits are therefore magical.
 

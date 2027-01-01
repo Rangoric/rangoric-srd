@@ -16,6 +16,8 @@ damage-reduction: "1/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: barkskin-armor
     base: breaks-as-wooden-armor
@@ -44,6 +46,18 @@ cards:
 
 # Barkskin Armor
 
-_Light armor._ Cost 20 gp; Armor Bonus +2; Maximum Dex Bonus +6; Armor Check Penalty –1; Arcane Spell Failure 12%; Speed 30 ft. (30 ft.), 20 ft. (20 ft.); Weight 15 lb. ^stats
+_Light armor_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +2
+- **Max Dex Bonus** +6
+- **Check Penalty** –1
+- **Arcane Spell Failure** 12%
+- **Speed** Not reduced
+- **Cost** 20 gp
+- **Weight** 15 lb.
+
+^stats
 
 This strangely thin, yet durable armor is typically made from the bark of an oak or yew tree, though armor made from other trees is not uncommon.

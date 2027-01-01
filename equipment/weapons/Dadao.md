@@ -13,7 +13,7 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/heavy-blades]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/dadao.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: dadao
@@ -44,7 +44,7 @@ cards:
 
 _Martial one-handed melee weapon_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/dadao.png|300]]
 
 - **Damage** 1d6 (Small 1d4)
 - **Critical** 19–20/x3

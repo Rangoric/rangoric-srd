@@ -16,6 +16,8 @@ damage-reduction: "1/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: elven-leafweave
     base: breaks-as-leather-armor
@@ -44,6 +46,18 @@ cards:
 
 # Elven Leafweave
 
-_Light armor._ Cost 1,350 gp; Armor Bonus +2; Maximum Dex Bonus +6; Armor Check Penalty –2; Arcane Spell Failure 10%; Speed 30 ft. (30 ft.), 20 ft. (20 ft.); Weight 10 lb. ^stats
+_Light armor_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +2
+- **Max Dex Bonus** +6
+- **Check Penalty** –2
+- **Arcane Spell Failure** 10%
+- **Speed** Not reduced
+- **Cost** 1,350 gp
+- **Weight** 10 lb.
+
+^stats
 
 Made from lacquered leaves by elven crafters, this armor is light, durable, and extremely flexible. Its only disadvantage compared to other light armor is its high price, due mainly to the intricate craftsmanship and rare materials used in its creation. This armor may be worn by druids without penalty.

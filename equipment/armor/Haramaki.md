@@ -13,6 +13,8 @@ weight-lb: 1
 status: draft
 pi-review: 2026-11-23
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: haramaki
     base: breaks-as-metal-armor
@@ -34,6 +36,17 @@ cards:
 
 # Haramaki
 
-_Light armor._ Cost 3 gp; Armor Bonus +1; Armor Check Penalty 0; Arcane Spell Failure 0%; Speed 30 ft. (30 ft.), 20 ft. (20 ft.); Weight 1 lb. ^stats
+_Light armor_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +1
+- **Check Penalty** 0
+- **Arcane Spell Failure** 0%
+- **Speed** Not reduced
+- **Cost** 3 gp
+- **Weight** 1 lb.
+
+^stats
 
 Also called a belly-warmer, a haramaki is a simple silken sash lined with chainmail or articulated metal plates and tied about the stomach to protect it.

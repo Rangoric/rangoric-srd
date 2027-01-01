@@ -14,6 +14,8 @@ weight-lb: 15
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item]
+image: "[[rangoric-art/pictures/leather-armor.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: leather-armor
     base: breaks-as-leather-armor
@@ -39,4 +41,16 @@ cards:
 
 # Leather Armor
 
-_Light armor._ Cost 10 gp; Armor Bonus +2; Maximum Dex Bonus +6; Armor Check Penalty 0; Arcane Spell Failure 10%; Speed 30 ft. (30 ft.), 20 ft. (20 ft.); Weight 15 lb. ^stats
+_Light armor_
+
+![[rangoric-art/pictures/leather-armor.png|300]]
+
+- **Armor Bonus** +2
+- **Max Dex Bonus** +6
+- **Check Penalty** 0
+- **Arcane Spell Failure** 10%
+- **Speed** Not reduced
+- **Cost** 10 gp
+- **Weight** 15 lb.
+
+^stats

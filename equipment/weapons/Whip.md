@@ -14,7 +14,7 @@ special: ["reach", "nonlethal", "disarm", "trip"]
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/flails]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/whip.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: whip
@@ -43,7 +43,7 @@ cards:
 
 _Exotic one-handed melee weapon (reach, nonlethal, disarm, trip)_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/whip.png|300]]
 
 - **Damage** 1d3 (Small 1d2)
 - **Critical** x2

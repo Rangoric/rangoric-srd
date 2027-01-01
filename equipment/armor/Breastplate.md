@@ -14,6 +14,8 @@ weight-lb: 30
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item]
+image: "[[rangoric-art/pictures/breastplate.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: breastplate
     base: breaks-as-metal-armor
@@ -42,6 +44,18 @@ cards:
 
 # Breastplate
 
-_Medium armor._ Cost 200 gp; Armor Bonus +5; Maximum Dex Bonus +3; Armor Check Penalty –4; Arcane Spell Failure 25%; Speed 20 ft. (30 ft.), 15 ft. (20 ft.); Weight 30 lb. ^stats
+_Medium armor_
+
+![[rangoric-art/pictures/breastplate.png|300]]
+
+- **Armor Bonus** +5
+- **Max Dex Bonus** +3
+- **Check Penalty** –4
+- **Arcane Spell Failure** 25%
+- **Speed** 20 ft. (15 ft. if base is 20 ft.)
+- **Cost** 200 gp
+- **Weight** 30 lb.
+
+^stats
 
 Covering only the torso, a breastplate is made up of a single piece of sculpted metal. It comes with a helmet and greaves.

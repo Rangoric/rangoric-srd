@@ -11,6 +11,8 @@ weight-lb: 6
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item]
+image: "[[rangoric-art/pictures/light-shield.png]]"
+cssclasses: [srd-card, srd-shield]
 cards:
   - id: light-steel-shield
     base: breaks-as-light-steel-shield
@@ -36,7 +38,17 @@ cards:
 
 # Light Steel Shield
 
-_Shield._ Cost 9 gp; Shield Bonus +1; Armor Check Penalty –1; Arcane Spell Failure 5%; Weight 6 lb. ^stats
+_Shield_
+
+![[rangoric-art/pictures/light-shield.png|300]]
+
+- **Shield Bonus** +1
+- **Check Penalty** –1
+- **Arcane Spell Failure** 5%
+- **Cost** 9 gp
+- **Weight** 6 lb.
+
+^stats
 
 You strap a light steel shield to your forearm and grip it with your hand. A light shield’s weight lets you carry other items in that hand, although you cannot use weapons with it. Whether wooden or steel, a light shield offers the same basic protection and attack benefits, though the two varieties respond differently to some spells and effects (such as _[[rangoric-srd/spells/Rusting Grasp|rusting grasp]]_).
 

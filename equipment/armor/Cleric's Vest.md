@@ -16,6 +16,8 @@ damage-reduction: "none"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: clerics-vest
     base: breaks-as-leather-armor
@@ -41,6 +43,18 @@ cards:
 
 # Cleric's Vest
 
-_Light armor._ Cost 10 gp; Armor Bonus +1; Maximum Dex Bonus +8; Armor Check Penalty 0; Arcane Spell Failure 10%; Speed 30 ft. (30 ft.), 20 ft. (20 ft.); Weight 10 lb. ^stats
+_Light armor_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +1
+- **Max Dex Bonus** +8
+- **Check Penalty** 0
+- **Arcane Spell Failure** 10%
+- **Speed** Not reduced
+- **Cost** 10 gp
+- **Weight** 10 lb.
+
+^stats
 
 Cleric’s vests are crafted from bark or leather, and are designed to fit easily under robes. While not the most effective form of protection, their light weight and flexibility provide a decent cover for clerics in the field or wandering the city streets. Many cleric’s vests have a holy symbol tooled into them, identifying the wearer’s religion.

@@ -16,6 +16,8 @@ damage-reduction: "none"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/armored-robe.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: armored-robe
     base: breaks-as-cloth-armor
@@ -41,6 +43,18 @@ cards:
 
 # Armored Robe
 
-_Light armor._ Cost 2 gp; Armor Bonus +1; Maximum Dex Bonus +8; Armor Check Penalty 0; Arcane Spell Failure 3%; Speed 30 ft. (30 ft.), 20 ft. (20 ft.); Weight 5 lb. ^stats
+_Light armor_
+
+![[rangoric-art/pictures/armored-robe.png|300]]
+
+- **Armor Bonus** +1
+- **Max Dex Bonus** +8
+- **Check Penalty** 0
+- **Arcane Spell Failure** 3%
+- **Speed** Not reduced
+- **Cost** 2 gp
+- **Weight** 5 lb.
+
+^stats
 
 This nonmagical robe is designed to provide arcane spellcasters slight protection against harm without interfering too much in their spellcasting. It is essentially an ordinary wizard’s robe with leather strips sewn within the lining of the fabric. The arms of the robe are unarmored, leaving the arms of the wearer free for somatic gestures.

@@ -13,7 +13,7 @@ special: ["distracting", "monk"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/close, weapon-group/monk, eastern]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/fighting-fan.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: fighting-fan
@@ -55,7 +55,7 @@ cards:
 
 _Exotic light melee weapon (distracting, monk)_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/fighting-fan.png|300]]
 
 - **Damage** 1d4 (Small 1d3)
 - **Critical** x3

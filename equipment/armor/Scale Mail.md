@@ -14,6 +14,8 @@ weight-lb: 30
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item]
+image: "[[rangoric-art/pictures/scale-mail.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: scale-mail
     base: breaks-as-metal-armor
@@ -42,6 +44,18 @@ cards:
 
 # Scale Mail
 
-_Medium armor._ Cost 50 gp; Armor Bonus +4; Maximum Dex Bonus +3; Armor Check Penalty –4; Arcane Spell Failure 25%; Speed 20 ft. (30 ft.), 15 ft. (20 ft.); Weight 30 lb. ^stats
+_Medium armor_
+
+![[rangoric-art/pictures/scale-mail.png|300]]
+
+- **Armor Bonus** +4
+- **Max Dex Bonus** +3
+- **Check Penalty** –4
+- **Arcane Spell Failure** 25%
+- **Speed** 20 ft. (15 ft. if base is 20 ft.)
+- **Cost** 50 gp
+- **Weight** 30 lb.
+
+^stats
 
 Scale mail is made up of dozens of small overlapping metal plates. The suit includes gauntlets.

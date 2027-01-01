@@ -16,6 +16,8 @@ damage-reduction: "1/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/reinforced-clerics-robe.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: reinforced-clerics-robe
     base: breaks-as-leather-armor
@@ -44,6 +46,18 @@ cards:
 
 # Reinforced Cleric's Robe
 
-_Light armor._ Cost 30 gp; Armor Bonus +2; Maximum Dex Bonus +6; Armor Check Penalty –1; Arcane Spell Failure 10%; Speed 30 ft. (30 ft.), 20 ft. (20 ft.); Weight 5 lb. ^stats
+_Light armor_
+
+![[rangoric-art/pictures/reinforced-clerics-robe.png|300]]
+
+- **Armor Bonus** +2
+- **Max Dex Bonus** +6
+- **Check Penalty** –1
+- **Arcane Spell Failure** 10%
+- **Speed** Not reduced
+- **Cost** 30 gp
+- **Weight** 5 lb.
+
+^stats
 
 These clerical robes have been reinforced with several plates of hardened leather. Their lightweight and nonmetal composition makes them an ideal choice for clerics in the field.

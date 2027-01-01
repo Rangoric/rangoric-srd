@@ -16,6 +16,8 @@ damage-reduction: "5/–"
 status: draft
 pi-review: 2026-12-01
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: dwarven-plate
     base: breaks-as-metal-armor
@@ -44,6 +46,19 @@ cards:
 
 # Dwarven Plate
 
-_Heavy armor._ Cost 2,500 gp; Armor Bonus +10; Maximum Dex Bonus +2; Armor Check Penalty –6; Arcane Spell Failure 35%; Speed 20 ft. (2) (30 ft.), 15 ft. (2) (20 ft.); Weight 55 lb. ^stats
+_Heavy armor_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +10
+- **Max Dex Bonus** +2
+- **Check Penalty** –6
+- **Arcane Spell Failure** 35%
+- **Speed** 20 ft. (15 ft. if base is 20 ft.)
+- **Run** x3
+- **Cost** 2,500 gp
+- **Weight** 55 lb.
+
+^stats
 
 The pinnacle of dwarven armorsmithing, this is the preferred armor of many dwarf paladins and knights. Without training in the use of such heavy armor, it is difficult to do anything other than walk while wearing dwarven plate.

@@ -12,12 +12,25 @@ weight-lb: 10
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 shared_core_supported: false
 ---
 
 # Tonlet
 
-_Armor extra._ Cost 50 gp; Armor Bonus +2; Maximum Dex Bonus –4; Armor Check Penalty –3; Arcane Spell Failure 10%; Weight 10 lb. ^stats
+_Armor extra_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +2
+- **Max Dex Bonus** –4
+- **Check Penalty** –3
+- **Arcane Spell Failure** 10%
+- **Cost** 50 gp
+- **Weight** 10 lb.
+
+^stats
 
 A tonlet is a skirt of sorts made from chain links. It is often used by foot soldiers for additional protection, and is typically hung over their legs and any other armor they might be wearing, reaching almost to their feet. The primary drawback to wearing the tonlet is that it significantly reduces mobility by adding extra weight as well as by limiting movement.
 

@@ -16,6 +16,8 @@ damage-reduction: "1/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/buckskin-armor.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: buckskin-armor
     base: breaks-as-leather-armor
@@ -41,7 +43,19 @@ cards:
 
 # Buckskin Armor
 
-_Light armor._ Cost 15 gp; Armor Bonus +3; Maximum Dex Bonus +6; Armor Check Penalty 0; Arcane Spell Failure 10%; Speed 30 ft. (30 ft.), 20 ft. (20 ft.); Weight 15 lb. ^stats
+_Light armor_
+
+![[rangoric-art/pictures/buckskin-armor.png|300]]
+
+- **Armor Bonus** +3
+- **Max Dex Bonus** +6
+- **Check Penalty** 0
+- **Arcane Spell Failure** 10%
+- **Speed** Not reduced
+- **Cost** 15 gp
+- **Weight** 15 lb.
+
+^stats
 
 This armor is composed of reinforced buckskin.
 

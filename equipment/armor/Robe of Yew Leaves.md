@@ -16,6 +16,8 @@ damage-reduction: "1/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/robe-of-yew-leaves.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: robe-of-yew-leaves
     base: breaks-as-leather-armor
@@ -41,6 +43,18 @@ cards:
 
 # Robe of Yew Leaves
 
-_Light armor._ Cost 50 gp; Armor Bonus +2; Maximum Dex Bonus +6; Armor Check Penalty 0; Arcane Spell Failure 10%; Speed 30 ft. (30 ft.), 20 ft. (20 ft.); Weight 5 lb. ^stats
+_Light armor_
+
+![[rangoric-art/pictures/robe-of-yew-leaves.png|300]]
+
+- **Armor Bonus** +2
+- **Max Dex Bonus** +6
+- **Check Penalty** 0
+- **Arcane Spell Failure** 10%
+- **Speed** Not reduced
+- **Cost** 50 gp
+- **Weight** 5 lb.
+
+^stats
 
 Druids have long fashioned their own armor from the bounties of nature, and this unique set of armor is no exception. Fashioned from the leaves of the yew tree and reinforced with thin strips of tanned leather, this armor is both functional and often quite beautiful.

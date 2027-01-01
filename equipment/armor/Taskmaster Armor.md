@@ -16,6 +16,8 @@ damage-reduction: "3/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: taskmaster-armor
     base: breaks-as-metal-armor
@@ -44,6 +46,19 @@ cards:
 
 # Taskmaster Armor
 
-_Heavy armor._ Cost 400 gp; Armor Bonus +6; Maximum Dex Bonus +1; Armor Check Penalty –5; Arcane Spell Failure 40%; Speed 20 ft. (2) (30 ft.), 15 ft. (2) (20 ft.); Weight 40 lb. ^stats
+_Heavy armor_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +6
+- **Max Dex Bonus** +1
+- **Check Penalty** –5
+- **Arcane Spell Failure** 40%
+- **Speed** 20 ft. (15 ft. if base is 20 ft.)
+- **Run** x3
+- **Cost** 400 gp
+- **Weight** 40 lb.
+
+^stats
 
 Taskmaster armor is constructed of light copper and etched with silver streaks. The suit is often custom fitted to the wearer.

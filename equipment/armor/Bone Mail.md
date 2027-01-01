@@ -16,6 +16,8 @@ damage-reduction: "2/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: bone-mail
     base: breaks-as-bone-armor
@@ -44,6 +46,18 @@ cards:
 
 # Bone Mail
 
-_Medium armor._ Cost 100 gp; Armor Bonus +5; Maximum Dex Bonus +2; Armor Check Penalty –5; Arcane Spell Failure 27%; Speed 20 ft. (30 ft.), 15 ft. (20 ft.); Weight 35 lb. ^stats
+_Medium armor_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +5
+- **Max Dex Bonus** +2
+- **Check Penalty** –5
+- **Arcane Spell Failure** 27%
+- **Speed** 20 ft. (15 ft. if base is 20 ft.)
+- **Cost** 100 gp
+- **Weight** 35 lb.
+
+^stats
 
 An unusual twist in chainmail design, the bone armor has become the pride of many barbarians. Over the course of their adventuring, many of these warriors take to collecting the bones of their hunting targets. Once they have collected enough bones, they can be crafted into an ornamental suit of bone mail.

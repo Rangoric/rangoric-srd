@@ -14,6 +14,8 @@ weight-lb: 75
 status: draft
 pi-review: 2026-11-22
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: stoneplate
     base: breaks-as-stone-armor
@@ -45,6 +47,19 @@ cards:
 
 # Stoneplate
 
-_Heavy armor._ Cost 1,800 gp; Armor Bonus +9; Maximum Dex Bonus +1; Armor Check Penalty –6; Arcane Spell Failure 35%; Speed 15 ft. (2) (30 ft.), 10 ft. (2) (20 ft.); Weight 75 lb. ^stats
+_Heavy armor_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +9
+- **Max Dex Bonus** +1
+- **Check Penalty** –6
+- **Arcane Spell Failure** 35%
+- **Speed** 15 ft. (10 ft. if base is 20 ft.)
+- **Run** x3
+- **Cost** 1,800 gp
+- **Weight** 75 lb.
+
+^stats
 
 This armor is crafted by dwarven stonesmiths from alchemically strengthened plates of basalt. Stoneplate is heavy and unwieldy, but offers incredible protection to its wearer. It is primarily used by dwarven druids who cannot wear metal armor.
