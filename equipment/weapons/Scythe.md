@@ -14,6 +14,8 @@ special: ["trip"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/heavy-blades]
+image: "[[rangoric-art/pictures/scythe.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: scythe
     base: breaks-as-two-handed-hafted
@@ -54,6 +56,8 @@ cards:
 ---
 
 # Scythe
+
+![[rangoric-art/pictures/scythe.png|300]]
 
 _Martial two-handed melee weapon (trip)._ Cost 18 gp; Dmg 1d6 (S), 2d4 (M); Critical x4; Weight 10 lb.; Type Piercing or slashing. ^stats
 

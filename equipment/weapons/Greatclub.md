@@ -13,6 +13,8 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/hammers]
+image: "[[rangoric-art/pictures/greatclub.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: greatclub
     base: breaks-as-two-handed-hafted
@@ -38,6 +40,8 @@ cards:
 ---
 
 # Greatclub
+
+![[rangoric-art/pictures/greatclub.png|300]]
 
 _Martial two-handed melee weapon._ Cost 5 gp; Dmg 1d8 (S), 1d10 (M); Critical x2; Weight 8 lb.; Type Bludgeoning. ^stats
 

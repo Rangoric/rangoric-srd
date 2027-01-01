@@ -14,6 +14,8 @@ damage-type: "Piercing or slashing"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/light-blades, weapon-group/thrown]
+image: "[[rangoric-art/pictures/dagger.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: dagger
     base: breaks-as-light-blade
@@ -75,6 +77,8 @@ cards:
 ---
 
 # Dagger
+
+![[rangoric-art/pictures/dagger.png|300]]
 
 _Simple light melee weapon._ Cost 2 gp; Dmg 1d3 (S), 1d4 (M); Critical 19–20/x2; Range Increment 10 ft.; Weight 1 lb.; Type Piercing or slashing. ^stats
 
