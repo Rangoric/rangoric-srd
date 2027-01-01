@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [psionic]
+kind: "Psionic feat"
+summary: "You can gain a supernatural ability of a metamorphed form."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Metamorphic Transfer
+
+_Psionic feat_
 
 You can gain a supernatural ability of a metamorphed form.
 

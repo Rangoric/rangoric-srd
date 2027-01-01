@@ -9,6 +9,9 @@ will: poor
 skill-points: "2 + Int modifier"
 status: draft
 pi-review: 2026-11-01
+kind: "NPC class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: commoner-features
     name: "Class Features"
@@ -306,17 +309,18 @@ cards:
 
 # Commoner
 
-**Hit Die**: d6.
+_NPC class_
 
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Weak (1/2 per level).
+![[rangoric-art/pictures/class-default.png|300]]
 
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: All poor.
+- **Hit Die** d6
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 1/2
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** None
+- **Skill Points** 2 + Int
 
 ## Class Skills
 
 The commoner’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Athletics|Athletics]] (Str), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] (Wis), [[rangoric-srd/skills/Investigation|Investigation]] (Int), and [[rangoric-srd/skills/Perception|Perception]] (Wis).
-
-**Skill Points at Each Level**: 2 + Int modifier.
 
 **Table: The Commoner**
 

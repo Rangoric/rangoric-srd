@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [psionic]
+kind: "Psionic feat"
+summary: "You burn your life force to strengthen your powers."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Overchannel
+
+_Psionic feat_
 
 You burn your life force to strengthen your powers.
 

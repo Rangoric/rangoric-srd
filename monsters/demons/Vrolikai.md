@@ -70,6 +70,6 @@ A vrolikai is 14 feet tall but weighs only 500 pounds. Unlike other demons, it d
 
 **[[rangoric-srd/monsters/abilities/Death-Stealing Gaze|Death-Stealing Gaze]] (Su)**: 1 permanent negative level, 30 ft., +17 vs Fortitude. Creatures slain by these negative levels become juju zombies under the vrolikai's control. The attack bonus is Charisma-based.
 
-**Madness (Su)**: A creature stung by a vrolikai's tail is attacked at +17 vs Will, and on a hit takes 1d6 points of Charisma drain and becomes [[rangoric-srd/rules/Special Abilities and Conditions#^confused|confused]] for 1d4 rounds. On a miss, the victim is instead [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] for 1d4 rounds as strange visions assault its mind. This is a mind-affecting effect. The attack bonus is Charisma-based.
+**Madness (Su)**: A creature stung by a vrolikai's tail is attacked at +17 vs Will, and on a hit takes 1d6 points of Charisma drain and becomes [[rangoric-srd/rules/conditions/Confused (Condition)|confused]] for 1d4 rounds. On a miss, the victim is instead [[rangoric-srd/rules/conditions/Staggered (Condition)|staggered]] for 1d4 rounds as strange visions assault its mind. This is a mind-affecting effect. The attack bonus is Charisma-based.
 
 **[[rangoric-srd/monsters/abilities/Multiweapon Mastery|Multiweapon Mastery]] (Ex)**: A vrolikai never takes penalties on its attack roll when fighting with multiple weapons.

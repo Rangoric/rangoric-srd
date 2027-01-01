@@ -5,9 +5,14 @@ feat-type: "General"
 status: draft
 pi-review: 2026-11-10
 tags: [sign]
+kind: "Sign feat"
+summary: "Once per day as a standard action, you can call down doom."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Sign of the Trumpet
+
+_Sign feat_
 
 The Trumpet sounds in your blood, and doom follows those who hunt you.
 

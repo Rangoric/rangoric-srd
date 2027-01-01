@@ -6,13 +6,18 @@ status: draft
 pi-review: 2026-11-10
 tags: [shadetouched]
 shared_core_supported: false
+kind: "Shadetouched feat"
+summary: "You can generate necromantic energy within your body and release it in a variety of ways. By expending a full action and making a Constitution check (DC 15), you generate one charge of necromantic energy."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Shadehand
 
-You generate, store, and project necromantic energy from your body.
+_Shadetouched feat_
 
-**Prerequisites**: [[rangoric-srd/feats/Shadesight|Shadesight]], [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], Con 15.
+- **Prerequisites** [[rangoric-srd/feats/Shadesight|Shadesight]], [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], Con 15
+
+You generate, store, and project necromantic energy from your body.
 
 **Benefit**: You can generate necromantic energy within your body and release it in a variety of ways. By expending a full action and making a Constitution check (DC 15), you generate one charge of necromantic energy. For every 5 points by which the check exceeds the base DC, you generate an additional charge. For each charge generated, you take 1d4 points of [[rangoric-srd/combat/Injury and Death#Nonlethal Damage|nonlethal damage]].
 
@@ -24,7 +29,7 @@ The available charge effects are:
 - **1 charge**: A touch attack that creates a _[[rangoric-srd/spells/Cause Fear|cause fear]]_ effect, as the spell. It also attacks the target’s Will, its attack bonus your Charisma bonus, and a miss negates the effect.
 - **1 charge**: Deliver either the negative energy or _cause fear_ effect as a 30-foot ranged touch attack.
 - **1 charge**: Increase the attack bonus against Will for a negative energy or _cause fear_ effect by 5.
-- **2 charges**: A touch attack dealing 1d4 points of Strength [[rangoric-srd/rules/Special Abilities and Conditions#^ability-damaged|damage]].
+- **2 charges**: A touch attack dealing 1d4 points of Strength [[rangoric-srd/rules/conditions/Ability Damaged (Condition)|damage]].
 - **2 charges**: Project the damage or _cause fear_ effect as a 20-foot cone.
 - **3 charges**: Project the damage or _cause fear_ effect as a 10-foot-radius burst centered on you.
 

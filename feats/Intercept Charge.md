@@ -4,6 +4,9 @@ section: "Feats"
 status: draft
 pi-review: 2026-11-09
 tags: [fighter-bonus, teamwork]
+kind: "Fighter bonus, teamwork feat"
+summary: "When an opponent charges your ally with this feat, as an immediate action you can move up to your speed toward any square in the path of the charge."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: intercept-charge
     name: "Intercept Charge"
@@ -11,6 +14,8 @@ cards:
 ---
 
 # Intercept Charge
+
+_Fighter bonus, teamwork feat_
 
 You can get in the way of an opponent charging your ally.
 

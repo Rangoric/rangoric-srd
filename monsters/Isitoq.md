@@ -70,7 +70,7 @@ Isitoqs understand Common but can't speak.
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Daze|Daze]] (Ex)**: An isitoq's nerves form grotesque wings. Any creature struck by the creature's wings is attacked at +1 vs Will, and on a hit is [[rangoric-srd/rules/Special Abilities and Conditions#^dazed|dazed]] for 1 round as the target's mind is flooded with images of the last seconds of the isitoq's existence as a living creature. This is a mind-affecting fear effect. The attack bonus is Charisma-based.
+**[[rangoric-srd/monsters/abilities/Daze|Daze]] (Ex)**: An isitoq's nerves form grotesque wings. Any creature struck by the creature's wings is attacked at +1 vs Will, and on a hit is [[rangoric-srd/rules/conditions/Dazed (Condition)|dazed]] for 1 round as the target's mind is flooded with images of the last seconds of the isitoq's existence as a living creature. This is a mind-affecting fear effect. The attack bonus is Charisma-based.
 
 **[[rangoric-srd/monsters/abilities/Tears of Anguish|Tears of Anguish]] (Su)**: As a full action, an isitoq can make a ranged touch attack to squirt tears into the eyes of a creature within 30 feet. If the touch attack hits, the tears attack the target at +1 vs Will, and on a hit it experiences the effect of the isitoq's daze ability. The attack bonus is Charisma-based.
 

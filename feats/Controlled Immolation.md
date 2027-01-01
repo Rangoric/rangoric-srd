@@ -5,13 +5,18 @@ prerequisites: "Exposure to fireball or delayed blast fireball spell."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [spelltouched]
+kind: "Spelltouched feat"
+summary: "If you catch on fire, you take no damage from the flames. A creature striking you with its body or a handheld weapon takes 1d6 points of fire damage. The fire persists on your body for 1d4 rounds."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Controlled Immolation
 
-If you catch on fire, the flames don't hurt you.
+_Spelltouched feat_
 
-**Prerequisite:** Exposure to [[rangoric-srd/spells/Fireball|fireball]] or [[rangoric-srd/spells/Delayed Blast Fireball|delayed blast fireball]] spell.
+- **Prerequisites** Exposure to [[rangoric-srd/spells/Fireball|fireball]] or [[rangoric-srd/spells/Delayed Blast Fireball|delayed blast fireball]] spell
+
+If you catch on fire, the flames don't hurt you.
 
 **Benefit:** If you [[rangoric-srd/rules/Wilderness, Weather, and Environment#Catching on Fire|catch on fire]], you take no damage from the flames. A creature striking you with its body or a handheld weapon takes 1d6 points of fire damage. The fire persists on your body for 1d4 rounds.
 

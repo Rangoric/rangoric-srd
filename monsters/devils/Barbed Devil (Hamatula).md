@@ -74,7 +74,7 @@ Barbed devils eagerly fight with their claws, trying to impale their opponents. 
 
 **Barbed Defense (Su)**: A creature that strikes a hamatula with a melee weapon, an unarmed strike, or a natural weapon takes 1d8+6 points of piercing damage from the devil's barbs. Melee weapons with reach do not endanger a user in this way.
 
-**Fear (Su)**: A barbed devil's fear attack affects any creature it damages with its claws. It attacks at +10 vs Will, and a miss resists this effect; on a hit, the victim becomes [[rangoric-srd/rules/Special Abilities and Conditions#^frightened|frightened]] for 1d4 rounds. This is a mind-affecting fear effect. The attack bonus is Charisma-based.
+**Fear (Su)**: A barbed devil's fear attack affects any creature it damages with its claws. It attacks at +10 vs Will, and a miss resists this effect; on a hit, the victim becomes [[rangoric-srd/rules/conditions/Frightened (Condition)|frightened]] for 1d4 rounds. This is a mind-affecting fear effect. The attack bonus is Charisma-based.
 
 **Grab (Ex)**: A barbed devil can use its grab attack against a foe of up to Medium size.
 

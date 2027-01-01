@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [psionic]
+kind: "Psionic feat"
+summary: "You know when others lie."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Inquisitor
+
+_Psionic feat_
 
 You know when others lie.
 

@@ -4,13 +4,18 @@ section: "Feats"
 prerequisites: "Weapon Focus with the chosen weapon, studied combat class feature."
 status: draft
 pi-review: 2026-11-10
+kind: "Feat"
+summary: "Choose one kind of ranged weapon. You gain the bonuses for studied combat with your chosen weapon and can use studied strike with your chosen weapon as long as the target of your studied strike is within 30 feet of you."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Ranged Study
 
-You can use a limited form of studied combat and studied strike with a weapon of your choice.
+_Feat_
 
-**Prerequisites**: [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] with the chosen weapon, [[rangoric-srd/classes/Investigator#^investigator-studied-combat|studied combat]] class feature.
+- **Prerequisites** [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] with the chosen weapon, [[rangoric-srd/classes/Investigator#^investigator-studied-combat|studied combat]] class feature
+
+You can use a limited form of studied combat and studied strike with a weapon of your choice.
 
 **Benefit**: Choose one kind of ranged weapon. You gain the bonuses for [[rangoric-srd/classes/Investigator#^investigator-studied-combat|studied combat]] with your chosen weapon and can use [[rangoric-srd/classes/Investigator#^investigator-studied-strike|studied strike]] with your chosen weapon as long as the target of your studied strike is within 30 feet of you.
 

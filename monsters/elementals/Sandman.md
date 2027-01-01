@@ -60,7 +60,7 @@ pi-review: 2026-11-24
 - **Advancement**: —
 - **Level Adjustment**: —
 
-Stealthy and unpredictable, the sandman is a terror to all travelers in the desert, whether they be traders, messengers, or adventurers. When at rest, sandmen resemble ordinary piles of sand, blending in perfectly with barren surroundings or ancient tombs. They rely on their soporific powers in most situations, putting their enemies to sleep and killing their [[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]] opponents or dragging them back to their [[rangoric-srd/classes/Summoner|summoner]].
+Stealthy and unpredictable, the sandman is a terror to all travelers in the desert, whether they be traders, messengers, or adventurers. When at rest, sandmen resemble ordinary piles of sand, blending in perfectly with barren surroundings or ancient tombs. They rely on their soporific powers in most situations, putting their enemies to sleep and killing their [[rangoric-srd/rules/conditions/Unconscious (Condition)|unconscious]] opponents or dragging them back to their [[rangoric-srd/classes/Summoner|summoner]].
 
 Although they themselves are elementals, sandmen don't typically associate with other elementals, seeing their unquestioning obedience as weak. Sandmen pride themselves as free thinkers, and when given a task by a [[rangoric-srd/classes/Summoner|summoner]], often interpret the task as they see fit. Because of their arrogance, usually only the most confident or most desperate mages bother with sandmen. It is not uncommon for sandmen to voluntarily stay on the Material Plane, fiendishly playing with its inhabitants as they wreak silent havoc.
 

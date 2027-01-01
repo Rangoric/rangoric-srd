@@ -773,7 +773,7 @@ Spells, magic items, and certain monsters can affect characters with fear. In mo
 
 **Frightened**: Characters who are frightened are shaken, and in addition they flee from the source of their fear as quickly as they can. They can choose the path of their flight. Other than that stipulation, once they are out of sight (or hearing) of the source of their fear, they can act as they want. However, if the duration of their fear continues, characters can be forced to flee once more if the source of their fear presents itself again. Characters unable to flee can fight (though they are still shaken). ^fear-frightened
 
-**Panicked**: See the [[#^panicked|panicked]] condition. ^fear-panicked
+**Panicked**: See the [[rangoric-srd/rules/conditions/Panicked (Condition)|panicked]] condition. ^fear-panicked
 
 **Becoming Even More Fearful**: Fear effects are cumulative. A shaken character who is made shaken again becomes frightened, and a shaken character who is made frightened becomes panicked instead. A frightened character who is made shaken or frightened becomes panicked instead. ^fear-becoming-even-more-frightful
 
@@ -851,11 +851,11 @@ Incorporeal creatures do not leave footprints, have no scent, and make no noise 
 
 #### Light Blindness
 
-Abrupt exposure to bright light [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinds]] a creature with light blindness for 1 round. On later rounds, it is [[rangoric-srd/rules/Special Abilities and Conditions#^dazzled|dazzled]] as long as it remains in the bright light.
+Abrupt exposure to bright light [[rangoric-srd/rules/conditions/Blinded (Condition)|blinds]] a creature with light blindness for 1 round. On later rounds, it is [[rangoric-srd/rules/conditions/Dazzled (Condition)|dazzled]] as long as it remains in the bright light.
 
 #### Light Sensitivity
 
-A creature with light sensitivity is [[rangoric-srd/rules/Special Abilities and Conditions#^dazzled|dazzled]] in areas of bright light or within the radius of a _[[rangoric-srd/spells/Daylight|daylight]]_ spell.
+A creature with light sensitivity is [[rangoric-srd/rules/conditions/Dazzled (Condition)|dazzled]] in areas of bright light or within the radius of a _[[rangoric-srd/spells/Daylight|daylight]]_ spell.
 
 #### Low-Light Vision
 
@@ -996,107 +996,164 @@ As long as the other creatures are taking physical actions, including casting sp
 
 If more than one condition affects a character, apply them all. If certain effects can’t combine, apply the most severe effect.
 
-**Ability Damaged**: The character has temporarily lost 1 or more ability score points. Lost points return at a rate of 1 per day unless noted otherwise by the condition dealing the damage. A character with Strength 0 falls to the ground and is [[#^helpless|helpless]]. A character with Dexterity 0 is [[#^paralyzed|paralyzed]]. A character with Constitution 0 is [[#^dead|dead]]. A character with Intelligence, Wisdom, or Charisma 0 is [[#^unconscious|unconscious]]. Ability damage is different from penalties to ability scores, which go away when the conditions causing them go away.  
-Also see [[#Ability Score Loss|Ability Score Loss]].  
- ^ability-damaged
+![[rangoric-srd/rules/conditions/Ability Damaged (Condition)]]
 
-**Ability Drained**: The character has permanently lost 1 or more ability score points. The character can regain these points only through magical means. A character with Strength 0 falls to the ground and is [[#^helpless|helpless]]. A character with Dexterity 0 is [[#^paralyzed|paralyzed]]. A character with Constitution 0 is [[#^dead|dead]]. A character with Intelligence, Wisdom, or Charisma 0 is [[#^unconscious|unconscious]].  
-Also see [[#Ability Score Loss|Ability Score Loss]].  
- ^ability-drained
+^ability-damaged
 
-**Bleed**: Takes damage at the beginning of each turn; see [[rangoric-srd/rules/conditions/Bleed (Condition)|bleed]]. ^bleed
+![[rangoric-srd/rules/conditions/Ability Drained (Condition)]]
 
-**Blinded**: The character cannot see. He takes a –2 penalty to Armor Class, loses his Dexterity bonus to AC (if any), moves at half speed, and takes a –4 penalty on [[rangoric-srd/skills/Investigation|Investigation]] checks, on all Strength- and Dexterity-based skill checks, and on [[rangoric-srd/skills/Skills Overview#Opposed Checks|opposed]] Perception checks. Blind creatures must make a DC 10 [[rangoric-srd/skills/Acrobatics|Acrobatics]] check to move faster than half speed. Creatures that fail this check fall [[#^prone|prone]]. All checks and activities that rely on vision (such as reading and [[rangoric-srd/skills/Perception|Perception]] checks based on sight) automatically fail. All opponents are considered to have total concealment (50% miss chance) to the blinded character. Characters who remain blinded for a long time grow accustomed to these drawbacks and can overcome some of them. ^blinded
+^ability-drained
 
-**Blown Away**: Depending on its size, a creature can be blown away by winds of high velocity. A creature on the ground that is blown away is [[#^knocked-down|knocked down]] and rolls 1d4 x 10 feet, taking 1d4 points of nonlethal damage per 10 feet. A flying creature that is blown away is blown back 2d6 x 10 feet and takes 2d6 points of nonlethal damage due to battering and buffering. ^blown-away
+![[rangoric-srd/rules/conditions/Bleed (Condition)]]
 
-**Broken**: An item that works less well; see [[rangoric-srd/rules/conditions/Broken (Condition)|broken]]. ^broken
+^bleed
 
-**Checked**: Prevented from achieving forward motion by an applied force, such as wind. Checked creatures on the ground merely stop. Checked flying creatures move back a distance specified in the description of the effect. ^checked
+![[rangoric-srd/rules/conditions/Blinded (Condition)]]
 
-**Confused**: A confused character is mentally befuddled and cannot act normally. A confused character cannot tell the difference between ally and foe, treating all creatures as enemies. Allies wishing to cast a beneficial spell that requires a touch on a confused character must succeed on a melee touch attack. If a confused character is attacked, it attacks the creature that last attacked it until that creature is dead or out of sight. A confused character’s actions are determined by rolling d% at the beginning of his turn: 01–25, act normally; 26–50, do nothing but babble incoherently; 51–75, deal 1d8 points of damage + Str modifier to self with item in hand; 76–100, attack nearest creature (for this purpose, a familiar counts as part of the subject’s self). A confused character who can’t carry out the indicated action does nothing but babble incoherently. Attackers are not at any special advantage when attacking a confused character. Any confused character who is attacked automatically attacks its attackers on its next turn, as long as it is still confused when its turn comes. A confused character does not make attacks of opportunity against any creature that it is not already devoted to attacking (either because of its most recent action or because it has just been attacked). ^confused
+^blinded
 
-**Cowering**: The character is frozen in fear and can take no actions. A cowering character takes a –2 penalty to Armor Class and loses her Dexterity bonus (if any). ^cowering
+![[rangoric-srd/rules/conditions/Blown Away (Condition)]]
 
-**Dazed**: The creature is unable to act normally. A dazed creature can take no actions, but has no penalty to AC.  
-A dazed condition typically lasts 1 round. ^dazed
+^blown-away
 
-**Dazzled**: The creature is unable to see well because of overstimulation of the eyes. A dazzled creature takes a –1 penalty on attack rolls, [[rangoric-srd/skills/Investigation|Investigation]] checks, and [[rangoric-srd/skills/Perception|Perception]] checks. ^dazzled
+![[rangoric-srd/rules/conditions/Broken (Condition)]]
 
-**Dead**: The character’s hit points fall low enough to [[rangoric-srd/combat/Injury and Death#^death|kill him]], his Constitution drops to 0, or he is killed outright by a spell or effect. The character’s soul leaves his body. Dead characters cannot benefit from normal or magical healing, but they can be restored to life via magic. A dead body decays normally unless magically preserved, but magic that restores a dead character to life also restores the body either to full health or to its condition at the time of death (depending on the spell or device). Either way, resurrected characters need not worry about rigor mortis, decomposition, and other conditions that affect dead bodies. ^dead
+^broken
 
-**Deafened**: A deafened character cannot hear. She takes a –4 penalty on initiative checks, automatically fails [[rangoric-srd/skills/Perception|Perception]] checks based on sound, takes a –4 penalty on opposed Perception checks, and has a 20% chance of spell failure when casting spells with verbal components. Characters who remain deafened for a long time grow accustomed to these drawbacks and can overcome some of them. ^deafened
+![[rangoric-srd/rules/conditions/Checked (Condition)]]
 
-**Disabled**: A character with 0 hit points, or one who has negative hit points but has become [[#^stable|stable]] and conscious, is disabled. A disabled character is [[#^staggered|staggered]] and may take a single move action or standard action each round (but not both, nor can she take full actions). She moves at half speed. Taking move actions doesn’t risk further injury, but performing any standard action (or any other action the DM deems strenuous, including some free or swift actions such as casting a quickened spell) deals 1 point of damage after the completion of the act. Unless the action increased the disabled character’s hit points, she is now in negative hit points and dying. ^disabled
+^checked
 
-A disabled character with negative hit points recovers hit points naturally if she is being helped. Otherwise, once a day after resting for 8 hours, she makes a [[rangoric-srd/combat/Injury and Death#Stable Characters and Recovery|Constitution check]] to begin recovering hit points naturally; failing it costs her 1 hit point, but doesn’t make her unconscious. Once an unaided character makes this check, she is no longer in danger of losing hit points (even if her current hit points are negative).
+![[rangoric-srd/rules/conditions/Confused (Condition)]]
 
-**Dying**: A dying character is [[#^unconscious|unconscious]] and near death: she has negative hit points, isn’t dead, and hasn’t become [[#^stable|stable]]. A dying character can take no actions. Each turn she makes a [[rangoric-srd/combat/Injury and Death#^stabilizing|Constitution check to become stable]]; if she fails, she loses 1 hit point. If her hit points fall low enough to [[rangoric-srd/combat/Injury and Death#^death|kill her]], she is dead. ^dying
+^confused
 
-**Energy Drained**: The character gains one or more [[#^negative-levels|negative levels]], which might become [[#^permanent-negative-levels|permanent]]. If the subject has at least as many negative levels as Hit Dice, he dies. See [[#Energy Drain and Negative Levels|Energy Drain and Negative Levels]] for the penalties and how negative levels go away. ^energy-drained
+![[rangoric-srd/rules/conditions/Cowering (Condition)]]
 
-**Entangled**: The character is ensnared. Being entangled impedes movement, but does not entirely prevent it unless the bonds are anchored to an immobile object or tethered by an opposing force. An entangled creature moves at half speed, cannot run or [[rangoric-srd/combat/Combat Special Attacks#Charge|charge]], and takes a –2 penalty on all attack rolls and a –4 penalty to Dexterity. An entangled character who attempts to cast a spell or manifest a power must make a [[rangoric-srd/rules/Concentration (Check)|Concentration check]] or lose it. ^entangled
+^cowering
 
-**Exhausted**: An exhausted character moves at half speed, cannot run or charge, and takes a –6 penalty to Strength and Dexterity. After 1 hour of complete rest, an exhausted character becomes [[#^fatigued|fatigued]]. A fatigued character becomes exhausted by doing something else that would normally cause fatigue. ^exhausted
+![[rangoric-srd/rules/conditions/Dazed (Condition)]]
 
-**Fascinated**: A fascinated creature is entranced by a supernatural or spell effect. The creature stands or sits quietly, taking no actions other than to pay attention to the fascinating effect, for as long as the effect lasts. It takes a –4 penalty on skill checks made as reactions, such as [[rangoric-srd/skills/Perception|Perception]] checks. Any potential threat, such as a hostile creature approaching, makes the fascinating effect attack the fascinated creature again, and if it misses, the effect ends. Any obvious threat, such as someone drawing a weapon, casting a spell, or aiming a ranged weapon at the fascinated creature, automatically breaks the effect. A fascinated creature’s ally may shake it free of the spell as a standard action. ^fascinated
+^dazed
 
-**Fatigued**: A fatigued character can neither run nor [[rangoric-srd/combat/Combat Special Attacks#Charge|charge]] and takes a –2 penalty to Strength and Dexterity. Doing anything that would normally cause fatigue causes the fatigued character to become [[#^exhausted|exhausted]]. After 8 hours of complete rest, fatigued characters are no longer fatigued. ^fatigued
+![[rangoric-srd/rules/conditions/Dazzled (Condition)]]
 
-**Flat-Footed**: A character who has not yet acted during a combat is flat-footed, not yet reacting normally to the situation. A flat-footed character loses his Dexterity bonus to AC (if any) and cannot make attacks of opportunity. ^flat-footed
+^dazzled
 
-**Frightened**: A frightened creature flees from the source of its fear as best it can. If unable to flee, it may fight. A frightened creature takes a –2 penalty on all attack rolls, defenses, skill checks, and ability checks. A frightened creature can use special abilities, including spells, to flee; indeed, the creature must use such means if they are the only way to escape.  
-Frightened is like [[#^shaken|shaken]], except that the creature must flee if possible. [[#^panicked|Panicked]] is a more extreme state of fear. ^frightened
+![[rangoric-srd/rules/conditions/Dead (Condition)]]
 
-**Grappled**: Held in a grapple; see [[rangoric-srd/rules/conditions/Grappled (Condition)|grappled]]. ^grappling
+^dead
 
-**Helpless**: A helpless character is [[#^paralyzed|paralyzed]], held, bound, sleeping, [[#^unconscious|unconscious]], or otherwise completely at an opponent’s mercy. A helpless target is treated as having a Dexterity of 0 (–5 modifier). Melee attacks against a helpless target get a +4 bonus (equivalent to attacking a [[#^prone|prone]] target). Ranged attacks get no special bonus against helpless targets. Rogues can sneak attack helpless targets. ^helpless
+![[rangoric-srd/rules/conditions/Deafened (Condition)]]
 
-As a full action, an enemy can use a melee weapon to deliver a coup de grace to a helpless foe. An enemy can also use a bow or crossbow, provided he is adjacent to the target. The attacker automatically hits and scores a critical hit. (A rogue also gets her sneak attack damage bonus against a helpless foe when delivering a coup de grace.) If the defender survives, the coup de grace attacks his Fortitude with an attack bonus equal to the damage dealt, and on a hit, he dies.
+^deafened
 
-Delivering a coup de grace provokes attacks of opportunity.
+![[rangoric-srd/rules/conditions/Disabled (Condition)]]
 
-Creatures that are immune to critical hits do not take critical damage, nor can a coup de grace attack their Fortitude to kill them.
+^disabled
 
-**Incorporeal**: Having no physical body. Incorporeal creatures are immune to all nonmagical attack forms. They can be harmed only by other incorporeal creatures, +1 or better magic weapons, spells, spell-like effects, or supernatural effects.  
-Also see [[#Incorporeality|Incorporeality]].  
- ^incorporeal
+![[rangoric-srd/rules/conditions/Dying (Condition)]]
+
+^dying
+
+![[rangoric-srd/rules/conditions/Energy Drained (Condition)]]
+
+^energy-drained
+
+![[rangoric-srd/rules/conditions/Entangled (Condition)]]
+
+^entangled
+
+![[rangoric-srd/rules/conditions/Exhausted (Condition)]]
+
+^exhausted
+
+![[rangoric-srd/rules/conditions/Fascinated (Condition)]]
+
+^fascinated
+
+![[rangoric-srd/rules/conditions/Fatigued (Condition)]]
+
+^fatigued
+
+![[rangoric-srd/rules/conditions/Flat-Footed (Condition)]]
+
+^flat-footed
+
+![[rangoric-srd/rules/conditions/Frightened (Condition)]]
+
+^frightened
+
+![[rangoric-srd/rules/conditions/Grappled (Condition)]]
+
+^grappling
+
+![[rangoric-srd/rules/conditions/Helpless (Condition)]]
+
+^helpless
+
+![[rangoric-srd/rules/conditions/Incorporeal (Condition)]]
+
+^incorporeal
 
 **Invisible**: Visually undetectable; see [[rangoric-srd/rules/conditions/Invisibility (Condition)|invisibility]].
 
-**Knocked Down**: Depending on their size, creatures can be knocked down by winds of high velocity. Creatures on the ground are knocked [[#^prone|prone]] by the force of the wind. Flying creatures are instead blown back 1d6 x 10 feet. ^knocked-down
+![[rangoric-srd/rules/conditions/Knocked Down (Condition)]]
 
-**Nauseated**: Experiencing stomach distress. Nauseated creatures are unable to attack, cast spells, concentrate on spells, or do anything else requiring attention. The only action such a character can take is a single move action per turn. ^nauseated
+^knocked-down
 
-**Panicked**: A panicked creature must drop anything it holds and flee at top speed from the source of its fear, as well as any other dangers it encounters, along a random path. It can’t take any other actions. In addition, the creature takes a –2 penalty on all defenses, skill checks, and ability checks. If cornered, a panicked creature [[#^cowering|cowers]] and does not attack, typically using the total defense action in combat. A panicked creature can use special abilities, including spells, to flee; indeed, the creature must use such means if they are the only way to escape.  
-Panicked is a more extreme state of fear than [[#^shaken|shaken]] or [[#^frightened|frightened]]. ^panicked
+![[rangoric-srd/rules/conditions/Nauseated (Condition)]]
 
-**Paralyzed**: A paralyzed character is frozen in place and unable to move or act. A paralyzed character has effective Dexterity and Strength scores of 0 and is [[#^helpless|helpless]], but can take purely mental actions. A winged creature flying in the air at the time that it becomes paralyzed cannot flap its wings and falls. A paralyzed swimmer can’t swim and may drown. A creature can move through a space occupied by a paralyzed creature, ally or not. Each square occupied by a paralyzed creature that isn’t dead, however, counts as 2 squares. ^paralyzed
+^nauseated
 
-**Petrified**: A petrified character has been turned to stone and is considered [[#^unconscious|unconscious]]. If a petrified character cracks or breaks, but the broken pieces are joined with the body as he returns to flesh, he is unharmed. If the character’s petrified body is incomplete when it returns to flesh, the body is likewise incomplete and there is some amount of permanent hit point loss and/or debilitation. ^petrified
+![[rangoric-srd/rules/conditions/Panicked (Condition)]]
 
-**Pinned**: Held tightly in a grapple; see [[rangoric-srd/rules/conditions/Pinned (Condition)|pinned]]. ^pinned
+^panicked
 
-**Prone**: The character is on the ground. He can move only by [[rangoric-srd/combat/Combat Actions#^crawling|crawling]], so he can’t take a 5-foot step, charge, run, or withdraw. An attacker who is prone has a –4 penalty on melee attack rolls and cannot use a ranged weapon (except for a crossbow). A defender who is prone gains a +4 bonus to Armor Class against ranged attacks, but takes a –4 penalty to AC against melee attacks.  
-Standing up is a move-equivalent action that provokes an attack of opportunity. ^prone
+![[rangoric-srd/rules/conditions/Paralyzed (Condition)]]
 
-**Shaken**: A shaken character takes a –2 penalty on attack rolls, defenses, skill checks, and ability checks.  
-Shaken is a less severe state of fear than [[#^frightened|frightened]] or [[#^panicked|panicked]]. ^shaken
+^paralyzed
 
-**Sickened**: The character takes a –2 penalty on all attack rolls, weapon damage rolls, defenses, skill checks, and ability checks. ^sickened
+![[rangoric-srd/rules/conditions/Petrified (Condition)]]
 
-**Spent**: Maximum hit points lowered for a time; see [[rangoric-srd/rules/conditions/Spent (Condition)|spent]]. ^spent
+^petrified
 
-**Stable**: A character who was [[#^dying|dying]] but who has stopped losing hit points and still has negative hit points is stable. The character is no longer dying, but is still [[#^unconscious|unconscious]]. If the character has become stable because of aid from another character (such as a [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] check or magical healing), then the character no longer loses hit points. Each hour, he makes a [[rangoric-srd/combat/Injury and Death#Stable Characters and Recovery|Constitution check]] to become conscious and [[#^disabled|disabled]] (even though his hit points are still negative). ^stable
+![[rangoric-srd/rules/conditions/Pinned (Condition)]]
 
-If the character became stable on his own and hasn’t had help, he is still at risk of losing hit points. He makes the same check each hour, but each failed check costs him 1 hit point.
+^pinned
 
-**Staggered**: A character whose nonlethal damage exactly equals his current hit points is staggered. A staggered character may take a single move action or standard action each round (but not both, nor can she take full actions). A staggered character can still take free, swift, and immediate actions. ^staggered
+![[rangoric-srd/rules/conditions/Prone (Condition)]]
 
-A character whose current hit points exceed his nonlethal damage is no longer staggered; a character whose nonlethal damage exceeds his hit points becomes unconscious.
+^prone
 
-**Stunned**: A stunned creature drops everything held, can’t take actions, takes a –2 penalty to AC, and loses his Dexterity bonus to AC (if any). ^stunned
+![[rangoric-srd/rules/conditions/Shaken (Condition)]]
 
-**Turned**: Affected by a turn undead attempt. Turned undead flee for 10 rounds (1 minute) by the best and fastest means available to them. If they cannot flee, they cower. ^turned
+^shaken
 
-**Unconscious**: Knocked out and [[#^helpless|helpless]]. Unconsciousness can result from having negative hit points (but not enough to [[rangoric-srd/combat/Injury and Death#^death|kill]]), or from nonlethal damage in excess of current hit points. ^unconscious
+![[rangoric-srd/rules/conditions/Sickened (Condition)]]
+
+^sickened
+
+![[rangoric-srd/rules/conditions/Spent (Condition)]]
+
+^spent
+
+![[rangoric-srd/rules/conditions/Stable (Condition)]]
+
+^stable
+
+![[rangoric-srd/rules/conditions/Staggered (Condition)]]
+
+^staggered
+
+![[rangoric-srd/rules/conditions/Stunned (Condition)]]
+
+^stunned
+
+![[rangoric-srd/rules/conditions/Turned (Condition)]]
+
+^turned
+
+![[rangoric-srd/rules/conditions/Unconscious (Condition)]]
+
+^unconscious

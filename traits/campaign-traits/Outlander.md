@@ -5,6 +5,9 @@ trait-type: "campaign"
 tags: [trait-type/campaign]
 status: draft
 pi-review: 2026-11-24
+kind: "Campaign trait"
+summary: "You've studied magic intensely, and hope to increase that knowledge by adding ancient lore."
+cssclasses: [srd-card, srd-trait]
 cards:
   - id: trait-outlander-lore-seeker
     name: "Outlander (Lore Seeker)"
@@ -95,7 +98,7 @@ cards:
 
 # Outlander
 
-**Category**: [[rangoric-srd/traits/Character Traits#Campaign Traits|campaign trait]].
+_[[rangoric-srd/traits/Character Traits#Campaign Traits|Campaign trait]]_
 
 You are not from town; you've recently come from somewhere else and are hoping to make your fortune here. Pick one of the following reasons to be a newcomer to the area.
 

@@ -54,10 +54,10 @@ _Approach_: On its turn, the subject moves toward you as quickly and directly as
 
 _Drop_: On its turn, the subject drops whatever it is holding. It can’t pick up any dropped item until its next turn.
 
-_Fall_: On its turn, the subject falls to the ground and remains [[rangoric-srd/rules/Special Abilities and Conditions#^prone|prone]] for 1 round. It may act normally while prone but takes any appropriate penalties.
+_Fall_: On its turn, the subject falls to the ground and remains [[rangoric-srd/rules/conditions/Prone (Condition)|prone]] for 1 round. It may act normally while prone but takes any appropriate penalties.
 
 _Flee_: On its turn, the subject moves away from you as quickly as possible for 1 round. It may do nothing but move during its turn, and it provokes attacks of opportunity for this movement as normal.
 
-_Halt_: The subject stands in place for 1 round. It may not take any actions but is not considered [[rangoric-srd/rules/Special Abilities and Conditions#^helpless|helpless]].
+_Halt_: The subject stands in place for 1 round. It may not take any actions but is not considered [[rangoric-srd/rules/conditions/Helpless (Condition)|helpless]].
 
 If the subject can’t carry out your command on its next turn, the spell automatically fails.

@@ -10,6 +10,9 @@ will: good
 skill-points: "4 + Int modifier"
 status: draft
 pi-review: 2026-11-10
+kind: "Class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: oracle-spellcasting-level
     name: "Spellcasting"
@@ -1367,27 +1370,25 @@ cards:
       - spend: spent
 ---
 
-## Character Classes
+# Oracle
 
-### Oracle
+_Class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d8
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 3/4
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Will
+- **Skill Points** 4 + Int
+- **Alignment** Any
 
 Although the gods work through many agents, perhaps none is more mysterious than the oracle. These divine vessels are granted power without their choice, selected by providence to wield powers that even they do not fully understand. Unlike a cleric, who draws her magic through devotion to a deity, oracles garner strength and power from many sources, namely those patron deities who support their ideals. Instead of worshiping a single source, oracles tend to venerate all of the gods that share their beliefs. While some see the powers of the oracle as a gift, others view them as a curse, changing the life of the chosen in unforeseen ways.
 
 **Role**: Oracles do not usually associate with any one church or temple, instead preferring to strike out on their own, or with a small group of like-minded individuals. Oracles typically use their spells and revelations to further their understanding of their mystery, be it through fighting mighty battles or tending to the poor and sick.
 
-**Alignment**: Any.
-
-**Hit Die**: d8.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Medium (3/4 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Will, poor Fortitude and Reflex.
-
-###### Class Skills
+## Class Skills
 
 The oracle’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Arcana|Arcana]] (Int), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] (Wis), [[rangoric-srd/skills/Medicine|Medicine]] (Int), [[rangoric-srd/skills/Mysticism|Mysticism]] (Int), [[rangoric-srd/skills/Persuasion|Persuasion]] (Cha), [[rangoric-srd/skills/Sense Motive|Sense Motive]] (Wis), [[rangoric-srd/skills/Society|Society]] (Int), and [[rangoric-srd/skills/Theology|Theology]] (Int). In addition, oracles receive additional class skills depending upon their [[rangoric-srd/class-options/mysteries/Mysteries|oracle mystery]].
-
-**Skill Points at Each Level**: 4 + Int modifier.
 
 **Table: The Oracle** ^table-the-oracle
 
@@ -1439,7 +1440,7 @@ The oracle’s class skills (and the key ability for each skill) are [[rangoric-
 | 19th  | 9               | 5                 | 5                 | 4                 | 4                 | 4                 | 3                 | 3                 | 3                 | 2                 |
 | 20th  | 9               | 5                 | 5                 | 4                 | 4                 | 4                 | 3                 | 3                 | 3                 | 3                 |
 
-###### Class Features
+## Class Features
 
 All of the following are class features of the oracle.
 

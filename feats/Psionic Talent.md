@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [psionic]
+kind: "Psionic feat"
+summary: "You gain additional power points to supplement those you already had."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Psionic Talent
+
+_Psionic feat_
 
 You gain additional power points to supplement those you already had.
 

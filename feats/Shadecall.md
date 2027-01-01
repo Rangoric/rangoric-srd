@@ -5,13 +5,18 @@ prerequisites: "Shadehand, Shadetongue, Cha 15."
 status: draft
 pi-review: 2026-11-10
 tags: [shadetouched]
+kind: "Shadetouched feat"
+summary: "By focusing necromantic energy into a corpse, you can create undead. You must concentrate on the corpse to be animated for 5 uninterrupted rounds."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Shadecall
 
-You can create undead.
+_Shadetouched feat_
 
-**Prerequisites**: [[rangoric-srd/feats/Shadehand|Shadehand]], [[rangoric-srd/feats/Shadetongue|Shadetongue]], Cha 15.
+- **Prerequisites** [[rangoric-srd/feats/Shadehand|Shadehand]], [[rangoric-srd/feats/Shadetongue|Shadetongue]], Cha 15
+
+You can create undead.
 
 **Benefit**: By focusing necromantic energy into a corpse, you can create undead. You must concentrate on the corpse to be animated for 5 uninterrupted rounds. At the end of those 5 rounds, you must make a Charisma check (DC 20) to create a [[rangoric-srd/monsters/zombies/Zombie|zombie]] or a [[rangoric-srd/monsters/skeletons/Skeleton|skeleton]], or a Charisma check (DC 25) to create a [[rangoric-srd/monsters/shadows/Shadow|shadow]]. The undead creature created by this ability rises at the end of the round in which the successful check was made, under the control of its creator. Undead created by this ability respond to vocal commands, and remain under their creator’s control indefinitely, until they are released. Regardless of the type of undead, you cannot create an undead creature with more HD than you have character levels with this ability.
 

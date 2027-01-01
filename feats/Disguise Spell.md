@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [metamagic]
+kind: "Metamagic feat"
+summary: "Prerequisites: Bardic music, Performance 9 ranks."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Disguise Spell
+
+_Metamagic feat_
 
 Prerequisites: Bardic music, [[rangoric-srd/skills/Performance|Performance]] 9 ranks.
 

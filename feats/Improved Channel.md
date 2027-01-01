@@ -4,6 +4,9 @@ section: "Feats"
 prerequisites: "Channel energy class feature."
 status: draft
 pi-review: 2026-11-06
+kind: "Feat"
+summary: "The attack bonus of your channel energy is 2 higher."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: improved-channel
     name: "Improved Channel"
@@ -19,8 +22,10 @@ cards:
 
 # Improved Channel
 
-Your channeled energy is harder to resist.
+_Feat_
 
-**Prerequisites**: [[rangoric-srd/combat/Combat Special Attacks#^channel-energy|Channel energy]] class feature.
+- **Prerequisites** [[rangoric-srd/combat/Combat Special Attacks#^channel-energy|Channel energy]] class feature
+
+Your channeled energy is harder to resist.
 
 **Benefit**: The attack bonus of your channel energy is 2 higher.

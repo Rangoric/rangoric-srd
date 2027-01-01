@@ -3,9 +3,14 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "Your mind recoils violently against those who use psionics against you."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Hostile Mind
+
+_Feat_
 
 Your mind recoils violently against those who use psionics against you.
 

@@ -29,7 +29,7 @@ tags: [item, affliction-type/poison]
 - **Type**: poison, ingested
 - **Attack**: +7 vs Fortitude (berries; leaves and flowers +6, stalks or root +4)
 - **Frequency**: 1/minute for 2 minutes
-- **Effect**: [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]] for 1 minute/1d3 Str damage and 1d2 Con damage
+- **Effect**: [[rangoric-srd/rules/conditions/Nauseated (Condition)|nauseated]] for 1 minute/1d3 Str damage and 1d2 Con damage
 
 Bryony is a thick-rooted and fast-growing plant that climbs and clambers over most things in its path or along its rootpath, its brittle stems shooting up from the base with hairy leaves and greenish flowers (that become orange berries in early summer). All parts of this plant are poisonous, some more than others: stalks or root attack at +4, leaves and flowers at +6, and berries at +7, with the effects above.
 

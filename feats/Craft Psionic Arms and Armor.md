@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item-creation, psionic-item-creation]
+kind: "Item creation, psionic item creation feat"
+summary: "You can create psionic weapons, armor, and shields."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Craft Psionic Arms and Armor
+
+_Item creation, psionic item creation feat_
 
 You can create psionic weapons, armor, and shields.
 

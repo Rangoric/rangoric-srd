@@ -42,4 +42,4 @@ _Abjuration \[Force\]_
 - **Target**: You
 - **Duration**: 1 min./level (D)
 
-Shield creates an [[rangoric-srd/rules/conditions/Invisibility (Condition)|invisible]] shield of force that hovers in front of you. It negates magic missile attacks directed at you. The shield also provides a +4 shield bonus to AC. This bonus applies against [[rangoric-srd/rules/Special Abilities and Conditions#^incorporeal|incorporeal]] touch attacks, since it is a force effect. The shield has no armor check penalty or arcane spell failure chance.
+Shield creates an [[rangoric-srd/rules/conditions/Invisibility (Condition)|invisible]] shield of force that hovers in front of you. It negates magic missile attacks directed at you. The shield also provides a +4 shield bonus to AC. This bonus applies against [[rangoric-srd/rules/conditions/Incorporeal (Condition)|incorporeal]] touch attacks, since it is a force effect. The shield has no armor check penalty or arcane spell failure chance.

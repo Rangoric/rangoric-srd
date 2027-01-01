@@ -3,9 +3,14 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "You are skilled at dodging past charging opponents and taking advantage when they miss."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Sidestep Charge
+
+_Feat_
 
 You are skilled at dodging past charging opponents and taking advantage when they miss.
 

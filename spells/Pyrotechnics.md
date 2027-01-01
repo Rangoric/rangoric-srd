@@ -44,7 +44,7 @@ _Transmutation_
 - **Defense**: Will or Fortitude; see text
 - **Spell Resistance**: Yes or No; see text
 
-Pyrotechnics turns a fire into a burst of [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinding]] fireworks or a thick cloud of choking smoke, depending on your choice. The spell uses one fire source, which is immediately extinguished. A fire so large that it exceeds a 20-foot cube is only partly extinguished. Magical fires are not extinguished, although a fire-based creature used as a source takes 1 point of damage per caster level.
+Pyrotechnics turns a fire into a burst of [[rangoric-srd/rules/conditions/Blinded (Condition)|blinding]] fireworks or a thick cloud of choking smoke, depending on your choice. The spell uses one fire source, which is immediately extinguished. A fire so large that it exceeds a 20-foot cube is only partly extinguished. Magical fires are not extinguished, although a fire-based creature used as a source takes 1 point of damage per caster level.
 
 _Fireworks_: The fireworks are a flashing, fiery, momentary burst of glowing, colored aerial lights. This effect causes creatures within 120 feet of the fire source to become blinded for 1d4+1 rounds (vs Will). These creatures must have line of sight to the fire to be affected. Spell resistance can prevent blindness.
 

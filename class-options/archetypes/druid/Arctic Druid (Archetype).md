@@ -25,7 +25,7 @@ An arctic druid watches over the stark landscape of the far frozen reaches of th
 
 **Icewalking (Ex)**: At 3rd level, an arctic druid suffers no penalty to speed or on [[rangoric-srd/skills/Acrobatics|Acrobatics]], [[rangoric-srd/skills/Athletics|Athletics]] (climbing), or [[rangoric-srd/skills/Stealth|Stealth]] checks in snowy or icy terrain or weather conditions and can walk across snow crusts or thin ice without breaking through. This ability replaces [[rangoric-srd/classes/Druid#^druid-trackless-step|trackless step]].
 
-**Arctic Endurance (Ex)**: At 4th level, an arctic druid ignores the effects of a cold climate as if using _[[rangoric-srd/spells/Endure Elements|endure elements]]_. She is also immune to being [[rangoric-srd/rules/Special Abilities and Conditions#^dazzled|dazzled]]. This ability replaces [[rangoric-srd/classes/Druid#^druid-resist-natures-lure|resist nature’s lure]].
+**Arctic Endurance (Ex)**: At 4th level, an arctic druid ignores the effects of a cold climate as if using _[[rangoric-srd/spells/Endure Elements|endure elements]]_. She is also immune to being [[rangoric-srd/rules/conditions/Dazzled (Condition)|dazzled]]. This ability replaces [[rangoric-srd/classes/Druid#^druid-resist-natures-lure|resist nature’s lure]].
 
 **Wild Shape (Su)**: An arctic druid gains [[rangoric-srd/classes/Druid#^druid-wild-shape|this ability]] at 6th level, except that her effective druid level for this ability is equal to her druid level – 2.
 

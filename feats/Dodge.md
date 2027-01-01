@@ -5,6 +5,9 @@ prerequisites: "Dex 13."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "During your action, you designate an opponent and receive a +1 dodge bonus to Armor Class against attacks from that opponent. You can select a new opponent on any action."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: dodge
     name: "Dodge"
@@ -20,7 +23,9 @@ cards:
 
 # Dodge
 
-**Prerequisite**: Dex 13.
+_Fighter bonus feat_
+
+- **Prerequisites** Dex 13
 
 **Benefit**: During your action, you designate an opponent and receive a +1 dodge bonus to Armor Class against attacks from that opponent. You can select a new opponent on any action.
 

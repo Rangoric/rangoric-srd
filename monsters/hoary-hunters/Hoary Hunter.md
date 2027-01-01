@@ -68,7 +68,7 @@ A hoary hunter’s natural weapons are treated as epic for the purpose of overco
 
 #### Combat
 
-A critical hit (or the blow that would kill or render a foe [[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]]) from the hoary hunter’s blade does not wound the hunter’s prey. Instead, the victim is bodily transported as per a [[rangoric-srd/spells/Soul Bind|soul binding]] spell heightened to 16th level (+20 vs Will) into a diamond at the end of the sword’s hilt.
+A critical hit (or the blow that would kill or render a foe [[rangoric-srd/rules/conditions/Unconscious (Condition)|unconscious]]) from the hoary hunter’s blade does not wound the hunter’s prey. Instead, the victim is bodily transported as per a [[rangoric-srd/spells/Soul Bind|soul binding]] spell heightened to 16th level (+20 vs Will) into a diamond at the end of the sword’s hilt.
 
 Spell-Like Abilities: Caster level 23rd; attack bonus +8 + spell level.
 

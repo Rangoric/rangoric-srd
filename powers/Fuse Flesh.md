@@ -34,6 +34,6 @@ You cause the touched subject’s flesh to ripple, grow together, and fuse into 
 
 If the power hits the target’s Fortitude, it immediately attacks the subject’s Fortitude a second time. If this second attack hits, the creature’s eyes and ears fuse over, effectively blinding and deafening it. Moreover, it loses its extraordinary, supernatural, and spell-like abilities, as well as its ability to manifest powers (if any), and is generally in sorry shape.
 
-[[rangoric-srd/rules/Special Abilities and Conditions#^incorporeal|Incorporeal]] or gaseous creatures and creatures not composed of flesh are immune to fuse flesh, and a [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^shapechanger|shapechanger]] can revert to its unfused form as a standard action.
+[[rangoric-srd/rules/conditions/Incorporeal (Condition)|Incorporeal]] or gaseous creatures and creatures not composed of flesh are immune to fuse flesh, and a [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^shapechanger|shapechanger]] can revert to its unfused form as a standard action.
 
 Augment: For every 2 additional power points you spend, this power’s attack bonus increases by 1.

@@ -50,14 +50,14 @@ In place of the powers above, you can [[rangoric-srd/class-options/domains/Domai
 
 ## Domain Spells
 
-| Level | Spell                                                      | Brief Description                                                                                             |
-| ----- | ---------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
-| 1st   | [[rangoric-srd/spells/Endure Elements\|Endure Elements]]   | Exist comfortably in hot or cold environments.                                                                |
-| 2nd   | [[rangoric-srd/spells/Heat Metal\|Heat Metal]]             | Make metal so hot it damages those who touch it.                                                              |
-| 3rd   | [[rangoric-srd/spells/Searing Light\|Searing Light]]       | Ray deals 1d8/two levels, more against undead.                                                                |
-| 4th   | [[rangoric-srd/spells/Fire Shield\|Fire Shield]]           | Creatures attacking you take fire damage; you’re protected from heat or cold.                                 |
-| 5th   | [[rangoric-srd/spells/Flame Strike\|Flame Strike]]         | Smite foes with divine fire (1d6/level damage).                                                               |
-| 6th   | [[rangoric-srd/spells/Fire Seeds\|Fire Seeds]]             | Acorns and berries become grenades and bombs.                                                                 |
-| 7th   | [[rangoric-srd/spells/Sunbeam\|Sunbeam]]                   | Beam [[rangoric-srd/rules/Special Abilities and Conditions#^blinded\|blinds]] and deals 4d6 damage.           |
-| 8th   | [[rangoric-srd/spells/Sunburst\|Sunburst]]                 | [[rangoric-srd/rules/Special Abilities and Conditions#^blinded\|Blinds]] all within 10 ft., deals 6d6 damage. |
-| 9th   | [[rangoric-srd/spells/Prismatic Sphere\|Prismatic Sphere]] | As prismatic wall, but surrounds on all sides.                                                                |
+| Level | Spell                                                      | Brief Description                                                                                  |
+| ----- | ---------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| 1st   | [[rangoric-srd/spells/Endure Elements\|Endure Elements]]   | Exist comfortably in hot or cold environments.                                                     |
+| 2nd   | [[rangoric-srd/spells/Heat Metal\|Heat Metal]]             | Make metal so hot it damages those who touch it.                                                   |
+| 3rd   | [[rangoric-srd/spells/Searing Light\|Searing Light]]       | Ray deals 1d8/two levels, more against undead.                                                     |
+| 4th   | [[rangoric-srd/spells/Fire Shield\|Fire Shield]]           | Creatures attacking you take fire damage; you’re protected from heat or cold.                      |
+| 5th   | [[rangoric-srd/spells/Flame Strike\|Flame Strike]]         | Smite foes with divine fire (1d6/level damage).                                                    |
+| 6th   | [[rangoric-srd/spells/Fire Seeds\|Fire Seeds]]             | Acorns and berries become grenades and bombs.                                                      |
+| 7th   | [[rangoric-srd/spells/Sunbeam\|Sunbeam]]                   | Beam [[rangoric-srd/rules/conditions/Blinded (Condition)\|blinds]] and deals 4d6 damage.           |
+| 8th   | [[rangoric-srd/spells/Sunburst\|Sunburst]]                 | [[rangoric-srd/rules/conditions/Blinded (Condition)\|Blinds]] all within 10 ft., deals 6d6 damage. |
+| 9th   | [[rangoric-srd/spells/Prismatic Sphere\|Prismatic Sphere]] | As prismatic wall, but surrounds on all sides.                                                     |

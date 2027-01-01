@@ -3,9 +3,14 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "You are naturally able to reroute your memory, mind, and skill expertise."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Open Minded
+
+_Feat_
 
 You are naturally able to reroute your memory, mind, and skill expertise.
 

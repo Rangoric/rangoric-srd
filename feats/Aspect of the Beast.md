@@ -5,13 +5,18 @@ prerequisites: "Wild shape class feature, see Special."
 status: draft
 pi-review: 2026-11-08
 tags: [wild]
+kind: "Wild feat"
+summary: "Your bestial nature manifests itself in one of the following ways. You choose the manifestation when you choose the feat, and then you cannot change it."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Aspect of the Beast
 
-Whether by magic or a curse of your blood, some part of you is more beast than man.
+_Wild feat_
 
-**Prerequisites**: [[rangoric-srd/classes/Druid#^druid-wild-shape|Wild shape]] class feature, see Special.
+- **Prerequisites** [[rangoric-srd/classes/Druid#^druid-wild-shape|Wild shape]] class feature, see Special
+
+Whether by magic or a curse of your blood, some part of you is more beast than man.
 
 **Benefit**: Your bestial nature manifests itself in one of the following ways. You choose the manifestation when you choose the feat, and then you cannot change it.
 

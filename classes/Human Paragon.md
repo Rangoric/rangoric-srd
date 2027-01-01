@@ -11,6 +11,9 @@ skill-points: "4 + Int modifier. (Does not include the human's bonus skill point
 ancestry: "[[rangoric-srd/ancestries/Human|humans]]"
 status: draft
 pi-review: 2026-11-09
+kind: "Ancestry class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: human-paragon-features
     name: "Class Features"
@@ -134,9 +137,17 @@ cards:
             value: 0
 ---
 
-## Character Classes
+# Human Paragon
 
-### Human Paragon
+_Ancestry class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d8
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 3/4
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Will
+- **Skill Points** 4 + Int. (Does not include the human's bonus skill point at each level.)
+- **Alignment** Any
 
 **Ancestry**: only [[rangoric-srd/ancestries/Human|humans]] can take levels in this class. It is a [[rangoric-srd/unearthed-arcana/Ancestry Paragon|ancestry paragon]] class; the rules all paragon classes share are there.
 
@@ -158,7 +169,7 @@ If human paragons have a downfall, it is that they see themselves capable of ove
 
 **Other Classes:** Human paragons are widely accepting of other classes. They value the presence of [[rangoric-srd/classes/Fighter|fighters]], [[rangoric-srd/classes/Ranger|rangers]], and other skilled combatants, knowing that they are more likely to survive a battle when teamed with such characters. They also understand the value of knowledge, and they regard spellcasters with a bit of awe. [[rangoric-srd/classes/Rogue|Rogues]] and [[rangoric-srd/classes/Bard|bards]], closest in ability (if not in spirit) to human paragons, usually have skills that overlap the paragon's in several areas, allowing the paragon to diversify his learning rather than become overly specialized. ^human-paragon-other-classes
 
-##### Game Rule Information
+## Game Rule Information
 
 **Table: The Human Paragon**
 
@@ -174,19 +185,13 @@ Human paragons have the following game statistics.
 
 **Alignment:** Any.
 
-**Hit Die:** d8.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Medium (3/4 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Will, poor Fortitude and Reflex.
-
-###### Class Skills
+## Class Skills
 
 The human paragon can choose any ten [[rangoric-srd/skills/Skills All|skills]] as class skills. ([[rangoric-srd/skills/Knowledge|Knowledge]] skills must be selected individually.)
 
 **Skill Points at Each Level:** 4 + Int modifier. (Does not include the human's bonus skill point at each level.)
 
-###### Class Features
+## Class Features
 
 All of the following are class features of the human paragon.
 

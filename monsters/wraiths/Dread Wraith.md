@@ -65,6 +65,6 @@ The oldest and most malevolent wraiths lurk in the depths of forgotten temples a
 
 **Lifesense (Su)**: A dread wraith notices and locates living creatures within 60 feet, just as if it possessed the [[rangoric-srd/monsters/abilities/Blindsight|blindsight]] ability. It also senses the strength of their life force automatically, as if it had cast [[rangoric-srd/spells/Deathwatch|deathwatch]].
 
-**Constitution Drain (Su)**: Living creatures hit by a dread wraith’s incorporeal touch attack are attacked at +15 vs Fortitude, and on a hit take 1d8 points of Constitution [[rangoric-srd/rules/Special Abilities and Conditions#^ability-drained|drain]]. The attack bonus is Charisma-based. On each such successful attack, the dread wraith gains 5 temporary hit points.
+**Constitution Drain (Su)**: Living creatures hit by a dread wraith’s incorporeal touch attack are attacked at +15 vs Fortitude, and on a hit take 1d8 points of Constitution [[rangoric-srd/rules/conditions/Ability Drained (Condition)|drain]]. The attack bonus is Charisma-based. On each such successful attack, the dread wraith gains 5 temporary hit points.
 
 **Create Spawn (Su)**: Any humanoid slain by a dread wraith becomes a wraith in 1d4 rounds. Its body remains intact and inanimate, but its spirit is torn free from its corpse and transformed. Spawn are under the command of the wraith that created them and remain enslaved until its death. They do not possess any of the abilities they had in life.

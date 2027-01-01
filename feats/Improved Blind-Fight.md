@@ -6,13 +6,18 @@ status: draft
 pi-review: 2026-11-06
 tags: [fighter-bonus]
 shared_core_supported: false
+kind: "Fighter bonus feat"
+summary: "Your melee attacks ignore the miss chance for less than total concealment. You can still reroll your miss chance for total concealment."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Improved Blind-Fight
 
-Your keen senses guide your hand against hidden foes.
+_Fighter bonus feat_
 
-**Prerequisites**: [[rangoric-srd/skills/Perception|Perception]] 10 ranks, [[rangoric-srd/feats/Blind-Fight|Blind-Fight]].
+- **Prerequisites** [[rangoric-srd/skills/Perception|Perception]] 10 ranks, [[rangoric-srd/feats/Blind-Fight|Blind-Fight]]
+
+Your keen senses guide your hand against hidden foes.
 
 **Benefit**: Your melee attacks ignore the miss chance for less than total concealment. You can still reroll your miss chance for total concealment.
 

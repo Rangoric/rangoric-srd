@@ -10,6 +10,9 @@ will: good
 skill-points: "2 + Int modifier"
 status: draft
 pi-review: 2026-11-02
+kind: "Class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: paladin-spellcasting-level
     name: "Spellcasting"
@@ -1054,27 +1057,25 @@ cards:
         of-cast: cast
 ---
 
-## Character Classes
+# Paladin
 
-### Paladin
+_Class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d10
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** Full
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Fortitude, Will
+- **Skill Points** 2 + Int
+- **Alignment** Lawful good
 
 Through a select, worthy few shines the power of the divine. Called paladins, these noble souls dedicate their swords and lives to the battle against evil. Knights, crusaders, and law-bringers, paladins seek not just to spread divine justice but to embody the teachings of the virtuous deities they serve. In pursuit of their lofty goals, they adhere to ironclad laws of morality and discipline. As reward for their righteousness, these holy champions are blessed with boons to aid them in their quests: powers to banish evil, heal the innocent, and inspire the faithful. Although their convictions might lead them into conflict with the very souls they would save, paladins weather endless challenges of faith and dark temptations, risking their lives to do right and fighting to bring about a brighter future.
 
 **Role**: Paladins serve as beacons for their allies within the chaos of battle. While deadly opponents of evil, they can also empower goodly souls to aid in their crusades. Their magic and martial skills also make them well suited to defending others and blessing the fallen with the strength to continue fighting.
 
-**Alignment**: Lawful good.
-
-**Hit Die**: d10.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Full (1 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Fortitude and Will, poor Reflex.
-
-###### Class Skills
+## Class Skills
 
 The paladin’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Arcana|Arcana]] (Int), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] (Wis), [[rangoric-srd/skills/Medicine|Medicine]] (Int), [[rangoric-srd/skills/Mysticism|Mysticism]] (Int), [[rangoric-srd/skills/Persuasion|Persuasion]] (Cha), [[rangoric-srd/skills/Sense Motive|Sense Motive]] (Wis), [[rangoric-srd/skills/Society|Society]] (Int), [[rangoric-srd/skills/Tactics|Tactics]] (Int), and [[rangoric-srd/skills/Theology|Theology]] (Int).
-
-**Skill Points at Each Level**: 2 + Int modifier.
 
 **Table: The Paladin** ^table-the-paladin
 
@@ -1101,7 +1102,7 @@ The paladin’s class skills (and the key ability for each skill) are [[rangoric
 | 19th  | Smite evil 7/day                            | 4                   | 3                   | 3                   | 2                   |
 | 20th  | Holy champion                               | 4                   | 4                   | 3                   | 3                   |
 
-###### Class Features
+## Class Features
 
 All of the following are class features of the paladin.
 
@@ -1123,7 +1124,7 @@ The smite evil effect remains until the target of the smite is dead or the next 
 
 Alternatively, a paladin can use this healing power to deal damage to undead creatures, dealing 1d6 points of damage for every two levels the paladin possesses. Using lay on hands in this way requires a successful melee touch attack and doesn't provoke an attack of opportunity. Undead have no defense against this damage.
 
-**Aura of Courage (Su)**: Beginning at 3rd level, a paladin is immune to fear (magical or otherwise). Each ally within 10 feet of her gains a +4 morale bonus on defenses against fear effects. This ability functions while the paladin is conscious, but not if she is [[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]] or [[rangoric-srd/rules/Special Abilities and Conditions#^dead|dead]]. ^paladin-aura-of-courage
+**Aura of Courage (Su)**: Beginning at 3rd level, a paladin is immune to fear (magical or otherwise). Each ally within 10 feet of her gains a +4 morale bonus on defenses against fear effects. This ability functions while the paladin is conscious, but not if she is [[rangoric-srd/rules/conditions/Unconscious (Condition)|unconscious]] or [[rangoric-srd/rules/conditions/Dead (Condition)|dead]]. ^paladin-aura-of-courage
 
 **Divine Health (Ex)**: At 3rd level, a paladin gains immunity to all diseases, including supernatural and magical diseases, including [[rangoric-srd/rules/afflictions/Mummy Rot|mummy rot]]. ^paladin-divine-health
 
@@ -1181,11 +1182,11 @@ Should the paladin’s mount die, it immediately disappears, leaving behind any 
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Paladin]]
 
-###### Ex-Paladins
+### Ex-Paladins
 
 A paladin who ceases to be lawful good, who willfully commits an evil act, or who grossly violates the code of conduct loses all paladin spells and class features (including the service of the paladin’s mount and her divine bond, but not weapon, armor, and shield proficiencies). She may not progress any farther in levels as a paladin. She regains her abilities and advancement potential if she atones for her violations (see the _[[rangoric-srd/spells/Atonement|atonement]]_ spell description), as appropriate.
 
-##### The Paladin’s Mount
+### The Paladin’s Mount
 
 The paladin’s mount is superior to a normal mount of its kind and has special powers, as described below. The standard mount for a Medium paladin is a heavy warhorse, and the standard mount for a Small paladin is a warpony. Another kind of mount, such as a riding dog (for a halfling paladin) or a Large shark (for a paladin in an aquatic campaign) may be allowed as well. A paladin’s mount is treated as a magical beast, not an animal, for the purpose of all effects that depend on its type (though it retains an animal’s HD, base attack bonus, saves, skill points, and feats).
 

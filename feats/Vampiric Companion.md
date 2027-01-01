@@ -5,13 +5,18 @@ prerequisites: "Dhampir or vampire, nongood alignment, 10th level in a class tha
 status: draft
 pi-review: 2026-11-12
 tags: [ancestry-feat]
+kind: "Ancestry feat"
+summary: "Your animal companion or familiar’s type changes to undead. The creature gains fast healing 5 as well as your vampire or dhampir weaknesses."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Vampiric Companion
 
-Just as your undead existence mocks nature, so too does your twisted companion reflect the vile nature of vampirism.
+_Ancestry feat_
 
-**Prerequisites**: [[rangoric-srd/ancestries/Dhampir|Dhampir]] or [[rangoric-srd/monsters/vampires/Vampire|vampire]], nongood alignment, 10th level in a class that grants a [[rangoric-srd/class-options/familiars/Familiars|familiar]] or [[rangoric-srd/classes/Druid#^druid-animal-companion|animal companion]].
+- **Prerequisites** [[rangoric-srd/ancestries/Dhampir|Dhampir]] or [[rangoric-srd/monsters/vampires/Vampire|vampire]], nongood alignment, 10th level in a class that grants a [[rangoric-srd/class-options/familiars/Familiars|familiar]] or [[rangoric-srd/classes/Druid#^druid-animal-companion|animal companion]]
+
+Just as your undead existence mocks nature, so too does your twisted companion reflect the vile nature of vampirism.
 
 **Benefit**: Your [[rangoric-srd/classes/Druid#^druid-animal-companion|animal companion]] or [[rangoric-srd/class-options/familiars/Familiars|familiar’s]] type changes to [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^undead|undead]]. The creature gains [[rangoric-srd/monsters/abilities/Fast Healing|fast healing]] 5 as well as your [[rangoric-srd/monsters/vampires/Vampire#Vampire Weaknesses|vampire]] or [[rangoric-srd/ancestries/Dhampir|dhampir]] weaknesses. If you are a vampire, the creature also gains the following abilities, depending on what type of vampire you are.
 

@@ -4,6 +4,12 @@ section: "Ancestries"
 ancestry-points: 9
 status: draft
 pi-review: 2026-11-10
+kind: "Humanoid (goblinoid)"
+ability-scores: "+2 Dex, +2 Con"
+size: "Medium"
+speed: "30 ft."
+image: "[[rangoric-art/pictures/ancestry-default.png]]"
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: hobgoblin
     name: "Hobgoblin"
@@ -118,33 +124,28 @@ cards:
       - cards-by-tags: counts-as-ancestry/hobgoblin
 ---
 
-## Hobgoblins
+# Hobgoblin
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^goblinoid|goblinoid]])
-Size: Medium
-Base Speed: 30ft
-Ability Scores: +2 Dexterity, +2 Constitution
-Ancestry Traits:
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^goblinoid|goblinoid]])_
 
-- Darkvision: Hobgoblins can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
-- Sneaky: +4 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks.
+![[rangoric-art/pictures/ancestry-default.png|300]]
 
-Languages:
+- **Ability Scores** +2 Dex, +2 Con
+- **Size** Medium
+- **Speed** 30 ft.
 
-- [[rangoric-srd/languages/Common|Common]]
-- [[rangoric-srd/languages/Goblin|Goblin]]
+## Ancestry Traits
 
-Bonus Languages:
+- **Darkvision**: Hobgoblins can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
+- **Sneaky**: +4 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks.
 
-- Draconic
-- [[rangoric-srd/languages/Dwarven|Dwarven]]
-- [[rangoric-srd/languages/Giant|Giant]]
-- Infernal
-- [[rangoric-srd/languages/Orc|Orc]]
+**Languages**: [[rangoric-srd/languages/Common|Common]], [[rangoric-srd/languages/Goblin|Goblin]]
+
+**Bonus Languages**: Draconic, [[rangoric-srd/languages/Dwarven|Dwarven]], [[rangoric-srd/languages/Giant|Giant]], Infernal, [[rangoric-srd/languages/Orc|Orc]]
 
 Level Adjustment: +1 (see [[rangoric-srd/monsters/Monsters as Ancestries#^level-adjustment|level adjustment]])
 
-### Age, Height and Weight
+## Age, Height and Weight
 
 How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#Vital Statistics|Vital Statistics]]. Starting age dice are by [[rangoric-srd/rules/Alignment and Description#^starting-age-groups|class group]]; each age category brings the [[rangoric-srd/rules/Alignment and Description#^aging-effects|aging effects]].
 
@@ -161,7 +162,7 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 | Male   | 4 ft. 2 in. | +2d8            | 165 lb.     | × 5 lb.         |
 | Female | 4 ft. 0 in. | +2d8            | 145 lb.     | × 5 lb.         |
 
-### Description
+## Description
 
 Fierce and militaristic, hobgoblins survive by conquest. The raw materials to fuel their war machines come from raids, their armaments and buildings from the toil of slaves worked to death. Naturally ambitious and envious, hobgoblins seek to better themselves at the expense of others of their kind, yet in battle they put aside petty differences and fight with discipline rivaling that of the finest soldiers. Hobgoblins have little love or trust for one another, and even less for outsiders. Life for these brutes consists of duty to those of higher station, domination of those below, and the rare opportunities to seize personal glory and elevate their status.
 
@@ -175,7 +176,7 @@ Fierce and militaristic, hobgoblins survive by conquest. The raw materials to fu
 
 **Adventurers**: Hobgoblin adventurers tend to be iconoclasts, loners who chafe under the strict hierarchy of military life. Others have fled or been exiled in disgrace for showing weakness or cowardice. Some harbor dreams of one day returning to the hobgoblin flock flush with wealth and tales of great deeds. A few serve farsighted hobgoblin generals, who send the most promising youths out into the world that they might someday return as mighty heroes for the hobgoblin cause. Hobgoblins lean toward martial classes, particularly [[rangoric-srd/classes/Cavalier|cavaliers]], [[rangoric-srd/classes/Fighter|fighters]], [[rangoric-srd/classes/Monk|monks]], and [[rangoric-srd/classes/Rogue|rogues]]. The arcane arts are distrusted in hobgoblin society and consequently their practitioners are rare, save for [[rangoric-srd/classes/Alchemist|alchemists]], who gain grudging praise and admiration for their pyrotechnic talents.
 
-### Alternate Ancestry Traits
+## Alternate Ancestry Traits
 
 A hobgoblin can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
@@ -191,19 +192,19 @@ A hobgoblin can take any of these in place of the traits they replace (see [[ran
 | [[rangoric-srd/ancestries/ancestry-traits/Slave Hunter\|Slave Hunter]]       | Sneaky       |
 | [[rangoric-srd/ancestries/ancestry-traits/Unfit\|Unfit]]                     | Sneaky       |
 
-### Subtypes
+## Subtypes
 
 **Ancestry variants.** A variant's ability scores take the place of the hobgoblin's.
 
 - **Fire Hobgoblin**: Fire hobgoblins revel in pain and the sensations of battle; their favorite arts are strategy and tactics. [[rangoric-srd/ancestries/ancestry-traits/Fire Ancestry Traits|Fire Ancestry Traits]]. +2 Dexterity, +2 Constitution, +2 Intelligence, −2 Charisma. [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|Low-light vision]] in place of darkvision (torchlight is their preferred lighting). No sneaky (no ancestry bonus on Stealth checks).
 
-### Class Bonuses
+## Class Bonuses
 
 A hobgoblin gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonuses]] for each level in the class each one names.
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Hobgoblin]]
 
-### Ancestry Archetypes
+## Ancestry Archetypes
 
 The [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetypes]] available to members of this ancestry.
 

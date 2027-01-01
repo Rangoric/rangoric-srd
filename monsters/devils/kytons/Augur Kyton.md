@@ -76,4 +76,4 @@ Augur kytons understand Common and Infernal but can't speak.
 
 **[[rangoric-srd/monsters/abilities/Spell-Like Abilities|Spell-Like Abilities]]** (CL 6th; concentration +4): Constant—_[[rangoric-srd/spells/Deathwatch|deathwatch]]_; At will—_[[rangoric-srd/spells/Bleed|bleed]]_ (−2 vs Will), _[[rangoric-srd/spells/Mage Hand|mage hand]]_, _[[rangoric-srd/spells/Open-Close|open/close]]_; 3/day—_[[rangoric-srd/spells/Inflict Light Wounds|inflict light wounds]]_ (−1 vs Will); 1/week—_[[rangoric-srd/spells/Commune|commune]]_ (CL 12th, 6 questions).
 
-**[[rangoric-srd/monsters/abilities/Unnerving Gaze (Augur Kyton)|Unnerving Gaze]] (Ex)**: A creature that succumbs to an augur's unnerving gaze becomes [[rangoric-srd/rules/Special Abilities and Conditions#^shaken|shaken]] for 1 round.
+**[[rangoric-srd/monsters/abilities/Unnerving Gaze (Augur Kyton)|Unnerving Gaze]] (Ex)**: A creature that succumbs to an augur's unnerving gaze becomes [[rangoric-srd/rules/conditions/Shaken (Condition)|shaken]] for 1 round.

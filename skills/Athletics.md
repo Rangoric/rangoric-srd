@@ -274,7 +274,7 @@ All Athletics DCs given here assume that you get a running start, which requires
 
 Distance moved by jumping is counted against your normal maximum movement in a round.
 
-If you have ranks in Athletics and you succeed on an Athletics check, you land on your feet (when appropriate). If you attempt an Athletics check untrained, you land [[rangoric-srd/rules/Special Abilities and Conditions#^prone|prone]] unless you beat the DC by 5 or more.
+If you have ranks in Athletics and you succeed on an Athletics check, you land on your feet (when appropriate). If you attempt an Athletics check untrained, you land [[rangoric-srd/rules/conditions/Prone (Condition)|prone]] unless you beat the DC by 5 or more.
 
 _Long Athletics_: A long jump is a horizontal jump, made across a gap like a chasm or stream. At the midpoint of the jump, you attain a vertical height equal to one-quarter of the horizontal distance. The DC for the jump is equal to the distance jumped (in feet).
 

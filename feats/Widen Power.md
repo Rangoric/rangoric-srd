@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [metapsionic]
+kind: "Metapsionic feat"
+summary: "You can increase the area of your powers."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Widen Power
+
+_Metapsionic feat_
 
 You can increase the area of your powers.
 

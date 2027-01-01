@@ -4,6 +4,12 @@ section: "Ancestries"
 ancestry-points: 12
 status: draft
 pi-review: 2026-11-15
+image: "[[rangoric-art/pictures/fighter-dwarf-beard.png]]"
+kind: "Humanoid (dwarf)"
+ability-scores: "+2 Con, +2 Wis, –2 Cha"
+size: "Medium"
+speed: "20 ft."
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: dwarf
     name: "Dwarf"
@@ -337,42 +343,36 @@ cards:
       - cards-by-tags: counts-as-ancestry/dwarf
 ---
 
-## Dwarves
+# Dwarf
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dwarf|dwarf]])
-Size: Medium
-Base Speed: 20ft
-Ability Scores: +2 Constitution, +2 Wisdom, -2 Charisma
-Ancestry Traits:
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dwarf|dwarf]])_
 
-- Darkvision: Dwarves can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works. ^dwarf-darkvision
-- Defensive Training: Dwarves have [[rangoric-srd/ancestries/PC Ancestries#^defensive-training|defensive training]].
-- Hardy: +2 ancestry bonus on defenses against poison, spells, and spell-like effects.
-- Stability: A dwarf gains a +4 bonus to its [[rangoric-srd/combat/Combat Maneuvers#Combat Maneuver Defense|CMD]] against [[rangoric-srd/combat/Combat Maneuvers#Bull Rush|bull rush]] and [[rangoric-srd/combat/Combat Maneuvers#Trip|trip]] when standing on the ground (but not when climbing, flying, riding, or otherwise not standing firmly on the ground). ^stability
-- Hatred: +1 ancestry bonus on attack rolls against orcs and goblinoids.
-- Weapon Familiarity: Dwarves are proficient with battleaxes, heavy picks, and warhammers, and treat any weapon with the word “dwarven” in its name as a martial weapon. ^dwarf-weapon-familiarity
-- Slow and Steady: A dwarf's speed is never modified by armor or encumbrance.
-- Craftsman: +2 ancestry bonus on [[rangoric-srd/skills/Background#Making Things|Background]] checks to make things that are related to stone or metal.
-- Greed: +2 ancestry bonus on [[rangoric-srd/skills/Appraise|Appraise]] checks that are related to stone or metal items, or made to determine the price of nonmagical goods that contain precious metals or gemstones.
-- Stonecunning: This ability grants a dwarf a +2 ancestry bonus on [[rangoric-srd/skills/Investigation|Investigation]] checks to notice unusual stonework, such as sliding walls, stonework traps, new construction (even when built to match the old), unsafe stone surfaces, shaky stone ceilings, and the like. Something that isn’t stone but that is disguised as stone also counts as unusual stonework. A dwarf who merely comes within 10 feet of unusual stonework can make an Investigation check as if he were actively searching, and a dwarf can use the Investigation skill to find stonework traps as a rogue can. A dwarf can also intuit depth, sensing his approximate depth underground as naturally as a human can sense which way is up. ^dwarf-stonecunning
+![[rangoric-art/pictures/fighter-dwarf-beard.png|300]]
 
-Languages:
+- **Ability Scores** +2 Con, +2 Wis, –2 Cha
+- **Size** Medium
+- **Speed** 20 ft.
 
-- [[rangoric-srd/languages/Common|Common]]
-- [[rangoric-srd/languages/Dwarven|Dwarven]]
+## Ancestry Traits
 
-Bonus Languages:
+- **Darkvision**: Dwarves can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works. ^dwarf-darkvision
+- **Defensive Training**: Dwarves have [[rangoric-srd/ancestries/PC Ancestries#^defensive-training|defensive training]].
+- **Hardy**: +2 ancestry bonus on defenses against poison, spells, and spell-like effects.
+- **Stability**: A dwarf gains a +4 bonus to its [[rangoric-srd/combat/Combat Maneuvers#Combat Maneuver Defense|CMD]] against [[rangoric-srd/combat/Combat Maneuvers#Bull Rush|bull rush]] and [[rangoric-srd/combat/Combat Maneuvers#Trip|trip]] when standing on the ground (but not when climbing, flying, riding, or otherwise not standing firmly on the ground). ^stability
+- **Hatred**: +1 ancestry bonus on attack rolls against orcs and goblinoids.
+- **Weapon Familiarity**: Dwarves are proficient with battleaxes, heavy picks, and warhammers, and treat any weapon with the word “dwarven” in its name as a martial weapon. ^dwarf-weapon-familiarity
+- **Slow and Steady**: A dwarf's speed is never modified by armor or encumbrance.
+- **Craftsman**: +2 ancestry bonus on [[rangoric-srd/skills/Background#Making Things|Background]] checks to make things that are related to stone or metal.
+- **Greed**: +2 ancestry bonus on [[rangoric-srd/skills/Appraise|Appraise]] checks that are related to stone or metal items, or made to determine the price of nonmagical goods that contain precious metals or gemstones.
+- **Stonecunning**: This ability grants a dwarf a +2 ancestry bonus on [[rangoric-srd/skills/Investigation|Investigation]] checks to notice unusual stonework, such as sliding walls, stonework traps, new construction (even when built to match the old), unsafe stone surfaces, shaky stone ceilings, and the like. Something that isn’t stone but that is disguised as stone also counts as unusual stonework. A dwarf who merely comes within 10 feet of unusual stonework can make an Investigation check as if he were actively searching, and a dwarf can use the Investigation skill to find stonework traps as a rogue can. A dwarf can also intuit depth, sensing his approximate depth underground as naturally as a human can sense which way is up. ^dwarf-stonecunning
 
-- [[rangoric-srd/languages/Giant|Giant]]
-- [[rangoric-srd/languages/Gnome|Gnome]]
-- [[rangoric-srd/languages/Goblin|Goblin]]
-- [[rangoric-srd/languages/Orc|Orc]]
-- [[rangoric-srd/languages/Terran|Terran]]
-- [[rangoric-srd/languages/Undercommon|Undercommon]]
+**Languages**: [[rangoric-srd/languages/Common|Common]], [[rangoric-srd/languages/Dwarven|Dwarven]]
 
-Paragon Class: [[rangoric-srd/classes/Dwarf Paragon|Dwarf Paragon]]
+**Bonus Languages**: [[rangoric-srd/languages/Giant|Giant]], [[rangoric-srd/languages/Gnome|Gnome]], [[rangoric-srd/languages/Goblin|Goblin]], [[rangoric-srd/languages/Orc|Orc]], [[rangoric-srd/languages/Terran|Terran]], [[rangoric-srd/languages/Undercommon|Undercommon]]
 
-### Age, Height and Weight
+**Paragon Class**: [[rangoric-srd/classes/Dwarf Paragon|Dwarf Paragon]]
+
+## Age, Height and Weight
 
 How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#Vital Statistics|Vital Statistics]]. Starting age dice are by [[rangoric-srd/rules/Alignment and Description#^starting-age-groups|class group]]; each age category brings the [[rangoric-srd/rules/Alignment and Description#^aging-effects|aging effects]].
 
@@ -389,7 +389,7 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 | Male   | 3 ft. 9 in. | +2d4            | 150 lb.     | × 7 lb.         |
 | Female | 3 ft. 7 in. | +2d4            | 120 lb.     | × 7 lb.         |
 
-### Description
+## Description
 
 Dwarves are a stoic but stern ancestry, ensconced in cities carved from the hearts of mountains and fiercely determined to repel the depredations of savage ancestries like orcs and goblins. More than any other ancestry, dwarves have acquired a reputation as dour and humorless artisans of the earth. It could be said that their history shapes the dark disposition of many dwarves, for they reside in high mountains and dangerous realms below the earth, constantly at war with giants, goblins, and other such horrors.
 
@@ -429,7 +429,7 @@ While it is said that dwarves are not venturesome or inventive, it would be more
 - [[rangoric-srd/classes/Witch|Witch]]: Dwarves who form a pact with a familiar and take on the title of witch do so in secret. Their kin distrust such agreements, preferring to rely on the power of their deities.
 - [[rangoric-srd/classes/Wizard|Wizard]]: Dwarves have never had a long tradition of arcane magic, and its study is rare, though still more common than natural-born sorcery. Giving up traditional dwarven training for arcane study marks most young wizards as outsiders among their peers, though aged and learned wizards are well respected.
 
-### Alternate Ancestry Traits
+## Alternate Ancestry Traits
 
 A dwarf can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]). Not every dwarf lives close to the surface and trains to fight giants, and not every dwarf comes of age fighting goblins and orcs; dwarves raised facing other foes may have other ancestry traits.
 
@@ -452,11 +452,11 @@ A dwarf can take any of these in place of the traits they replace (see [[rangori
 | [[rangoric-srd/ancestries/ancestry-traits/Wyrmscourged\|Wyrmscourged]]                | Defensive training, hatred, and stonecunning |
 | [[rangoric-srd/ancestries/ancestry-traits/Xenophobic\|Xenophobic]]                    | The dwarf's normal languages                 |
 
-### Ancestral Traits
+## Ancestral Traits
 
 Only dwarves can select these [[rangoric-srd/traits/Character Traits#Ancestral Traits|ancestral traits]]: [[rangoric-srd/traits/ancestral-traits/Brewmaster (Trait)|Brewmaster]], [[rangoric-srd/traits/ancestral-traits/Goldsniffer|Goldsniffer]] and [[rangoric-srd/traits/ancestral-traits/Tunnel Fighter|Tunnel Fighter]]. Any ancestry can select a [[rangoric-srd/traits/Character Traits#Bloodline Ancestral Traits|bloodline ancestral trait]].
 
-### Subtypes
+## Subtypes
 
 Bundles of alternate traits for dwarves of a particular background.
 
@@ -477,13 +477,13 @@ Bundles of alternate traits for dwarves of a particular background.
 
 - **Deep Dwarf**: Leaner dwarves of the far underground, standoffish with non-dwarves, with a reddish tinge to their skin, large washed-out blue eyes, and hair from bright red to straw blond. Hardy gives +3 in place of +2. Darkvision out to 90 feet. [[rangoric-srd/rules/Special Abilities and Conditions#Light Sensitivity|Light sensitivity]].
 
-### Class Bonuses
+## Class Bonuses
 
 A dwarf gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonuses]] for each level in the class each one names.
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Dwarf]]
 
-### Ancestry Archetypes
+## Ancestry Archetypes
 
 The [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetypes]] available to members of this ancestry.
 

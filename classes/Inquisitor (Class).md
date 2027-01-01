@@ -10,6 +10,9 @@ will: good
 skill-points: "6 + Int modifier"
 status: draft
 pi-review: 2026-11-10
+kind: "Class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: inquisitor-spellcasting-level
     name: "Spellcasting"
@@ -1360,9 +1363,17 @@ cards:
       - spend: spent
 ---
 
-## Character Classes
+# Inquisitor
 
-### Inquisitor
+_Class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d8
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 3/4
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Fortitude, Will
+- **Skill Points** 6 + Int
+- **Alignment** Within one step of her deity’s
 
 Grim and determined, the inquisitor roots out enemies of the faith, using trickery and guile when righteousness and purity is not enough. Although inquisitors are dedicated to a deity, they are above many of the normal rules and conventions of the church. They answer to their deity and their own sense of justice alone, and are willing to take extreme measures to meet their goals.
 
@@ -1370,17 +1381,9 @@ Grim and determined, the inquisitor roots out enemies of the faith, using tricke
 
 **Alignment**: An inquisitor’s alignment must be within one step of her deity’s, along either the law/chaos axis or the good/evil axis.
 
-**Hit Die**: d8.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Medium (3/4 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Fortitude and Will, poor Reflex.
-
-###### Class Skills
+## Class Skills
 
 The inquisitor’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Arcana|Arcana]] (Int), [[rangoric-srd/skills/Athletics|Athletics]] (Str), [[rangoric-srd/skills/Deception|Deception]] (Cha), [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] (Int), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] (Wis), [[rangoric-srd/skills/Imitation|Imitation]] (Int), [[rangoric-srd/skills/Intimidation|Intimidation]] (Cha), [[rangoric-srd/skills/Investigation|Investigation]] (Int), [[rangoric-srd/skills/Medicine|Medicine]] (Int), [[rangoric-srd/skills/Mysticism|Mysticism]] (Int), [[rangoric-srd/skills/Nature|Nature]] (Int), [[rangoric-srd/skills/Perception|Perception]] (Wis), [[rangoric-srd/skills/Persuasion|Persuasion]] (Cha), [[rangoric-srd/skills/Sense Motive|Sense Motive]] (Wis), [[rangoric-srd/skills/Stealth|Stealth]] (Dex), and [[rangoric-srd/skills/Theology|Theology]] (Int).
-
-**Skill Points at Each Level**: 6 + Int modifier.
 
 **Table: The Inquisitor** ^table-the-inquisitor
 
@@ -1432,7 +1435,7 @@ The inquisitor’s class skills (and the key ability for each skill) are [[rango
 | 19th  | 6               | 6                 | 6                 | 6                 | 5                 | 5                 | 4                 |
 | 20th  | 6               | 6                 | 6                 | 6                 | 6                 | 5                 | 5                 |
 
-###### Class Features
+## Class Features
 
 All of the following are class features of the inquisitor.
 
@@ -1454,7 +1457,7 @@ Each domain grants a number of domain powers, depending on the level of the inqu
 
 **Judgment (Su)**: Starting at 1st level, an inquisitor can pronounce judgment upon her foes as a swift action. Starting when the judgment is made, the inquisitor receives a bonus or special ability based on the type of judgment made. ^inquisitor-judgment
 
-At 1st level, an inquisitor can use this ability once per day. At 4th level and every three levels thereafter, the inquisitor can use this ability one additional time per day. Once activated, this ability lasts until the combat ends, at which point all of the bonuses immediately end. The inquisitor must participate in the combat to gain these bonuses. If she is [[rangoric-srd/rules/Special Abilities and Conditions#^frightened|frightened]], [[rangoric-srd/rules/Special Abilities and Conditions#^panicked|panicked]], [[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed|paralyzed]], [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]], [[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]], or otherwise prevented from participating in the combat, the ability does not end, but the bonuses do not resume until she can participate in the combat again.
+At 1st level, an inquisitor can use this ability once per day. At 4th level and every three levels thereafter, the inquisitor can use this ability one additional time per day. Once activated, this ability lasts until the combat ends, at which point all of the bonuses immediately end. The inquisitor must participate in the combat to gain these bonuses. If she is [[rangoric-srd/rules/conditions/Frightened (Condition)|frightened]], [[rangoric-srd/rules/conditions/Panicked (Condition)|panicked]], [[rangoric-srd/rules/conditions/Paralyzed (Condition)|paralyzed]], [[rangoric-srd/rules/conditions/Stunned (Condition)|stunned]], [[rangoric-srd/rules/conditions/Unconscious (Condition)|unconscious]], or otherwise prevented from participating in the combat, the ability does not end, but the bonuses do not resume until she can participate in the combat again.
 
 When the inquisitor uses this ability, she must select one type of judgment to make (the judgments are in [[rangoric-srd/class-options/judgments/Judgments|Judgments]], each with its own note). As a swift action, she can change this judgment to another type. If the inquisitor is evil, she receives profane bonuses instead of sacred, as appropriate. Neutral inquisitors must select profane or sacred bonuses. Once made, this choice cannot be changed.
 
@@ -1500,7 +1503,7 @@ As a standard action, the inquisitor can choose to learn a new bonus teamwork fe
 
 **Second Judgment (Ex)**: At 8th level, whenever an inquisitor uses her judgment ability, she selects two different judgments, instead of one. This only consumes one use of her judgment ability. As a swift action, she can change one of these judgments to another type. ^inquisitor-second-judgment
 
-**Stalwart (Ex)**: At 11th level, an inquisitor can use mental and physical resiliency to avoid certain attacks. If an attack against her Fortitude or Will Defense that has a reduced effect on a miss misses her, she instead avoids the effect entirely. This ability can only be used if the inquisitor is wearing light armor, medium armor, or no armor. A [[rangoric-srd/rules/Special Abilities and Conditions#^helpless|helpless]] inquisitor does not gain the benefit of the stalwart ability. ^inquisitor-stalwart
+**Stalwart (Ex)**: At 11th level, an inquisitor can use mental and physical resiliency to avoid certain attacks. If an attack against her Fortitude or Will Defense that has a reduced effect on a miss misses her, she instead avoids the effect entirely. This ability can only be used if the inquisitor is wearing light armor, medium armor, or no armor. A [[rangoric-srd/rules/conditions/Helpless (Condition)|helpless]] inquisitor does not gain the benefit of the stalwart ability. ^inquisitor-stalwart
 
 **Greater Bane (Su)**: At 12th level, whenever an inquisitor uses her bane ability, the amount of bonus damage dealt by the weapon against creatures of the selected type increases to 4d6. ^inquisitor-greater-bane
 

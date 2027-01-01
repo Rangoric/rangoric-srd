@@ -68,9 +68,9 @@ Slithervines not well treated by their masters often provide incomplete or misle
 
 A slithervine is not well equipped for combat. It can defend itself from small predators with its thorny vines, but against larger foes it is ineffective. If cornered, the slithervine releases a cloud of blinding pollen and tries to slip away in the resulting confusion. Fleeing slithervines normally head for foliage to hide.
 
-**Tear Cloud (Ex)**: A slithervine can release a cloud of stinging pollen into the air as a standard action. The slithervine attacks the Fortitude of each creature within 15 feet at +2; on a hit, the creature is [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]] for 1d4 rounds. The attack bonus is Constitution-based and includes the slithervine's Ability Focus feat.
+**Tear Cloud (Ex)**: A slithervine can release a cloud of stinging pollen into the air as a standard action. The slithervine attacks the Fortitude of each creature within 15 feet at +2; on a hit, the creature is [[rangoric-srd/rules/conditions/Blinded (Condition)|blinded]] for 1d4 rounds. The attack bonus is Constitution-based and includes the slithervine's Ability Focus feat.
 
-**Blindsight (Ex)**: A slithervine has no eyes, but uses heat, sound, and telepathy to view its surroundings up to a range of 60 feet. Beyond that range, it is considered [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]]. A slithervine is invulnerable to gaze attacks, visual effects of spells such as illusions, and other attack forms that rely on sight.
+**Blindsight (Ex)**: A slithervine has no eyes, but uses heat, sound, and telepathy to view its surroundings up to a range of 60 feet. Beyond that range, it is considered [[rangoric-srd/rules/conditions/Blinded (Condition)|blinded]]. A slithervine is invulnerable to gaze attacks, visual effects of spells such as illusions, and other attack forms that rely on sight.
 
 **Camouflage (Ex)**: Unless a slithervine is moving, it is unlikely that characters see it as anything other than an ordinary plant. A character can recognize a slithervine with a DC 15 [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] or [[rangoric-srd/skills/Nature|Nature]] check.
 

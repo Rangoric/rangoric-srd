@@ -23,6 +23,6 @@ cards:
 
 _A [[rangoric-srd/classes/Antipaladin#^antipaladin-cruelty|cruelty]], available from 9th level._
 
-The target is [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]] for 1 round per three levels of the antipaladin.
+The target is [[rangoric-srd/rules/conditions/Nauseated (Condition)|nauseated]] for 1 round per three levels of the antipaladin.
 
 The antipaladin must have the [[rangoric-srd/class-options/cruelties/Sickened (Cruelty)|sickened]] cruelty before selecting this cruelty.

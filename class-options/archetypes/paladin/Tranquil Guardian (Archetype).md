@@ -30,7 +30,7 @@ A tranquil guardian is a missionary of peace and tranquility, a soothing voice o
 
 **Aura of Calm (Su)**: At 8th level, a tranquil guardian is immune to all spells and spell-like abilities with the emotion descriptor, as well as all [[rangoric-srd/rules/Special Abilities and Conditions#Fear|fear]] effects. Each ally within 10 feet of her gains a +4 morale bonus on defenses against these effects.
 
-This ability functions only while the tranquil guardian is conscious, not if she is [[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]] or [[rangoric-srd/rules/Special Abilities and Conditions#^dead|dead]]. This ability replaces [[rangoric-srd/classes/Paladin#^paladin-aura-of-resolve|aura of resolve]].
+This ability functions only while the tranquil guardian is conscious, not if she is [[rangoric-srd/rules/conditions/Unconscious (Condition)|unconscious]] or [[rangoric-srd/rules/conditions/Dead (Condition)|dead]]. This ability replaces [[rangoric-srd/classes/Paladin#^paladin-aura-of-resolve|aura of resolve]].
 
 **Waves of Peace (Su)**: At 11th level, a tranquil guardian may expend 2 uses of her Touch of Serenity to affect each opponent within 5 feet of her with that effect. She does not need to touch the creature for the effect to take hold. This ability replaces [[rangoric-srd/classes/Paladin#^paladin-aura-of-justice|aura of justice]].
 

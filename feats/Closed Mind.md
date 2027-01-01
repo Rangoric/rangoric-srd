@@ -3,9 +3,14 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "Your mind is better able to resist psionics than normal."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Closed Mind
+
+_Feat_
 
 Your mind is better able to resist psionics than normal.
 

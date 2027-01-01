@@ -22,8 +22,8 @@ _Divination; [[rangoric-srd/rules/occult-rituals/Occult Rituals|occult ritual]] 
 - **Duration**: instantaneous
 - **Defense**: none
 - **Spell Resistance**: no
-- **Backlash**: All casters are [[rangoric-srd/rules/Special Abilities and Conditions#^exhausted|exhausted]].
-- **Failure**: The primary caster, and any secondary caster who failed a skill check, is [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]], [[rangoric-srd/rules/Special Abilities and Conditions#^deafened|deafened]] and unable to speak. This is a [[rangoric-srd/rules/Special Abilities and Conditions#Curses|curse effect]] that can be removed with _[[rangoric-srd/spells/Remove Curse|remove curse]]_ and similar effects.
+- **Backlash**: All casters are [[rangoric-srd/rules/conditions/Exhausted (Condition)|exhausted]].
+- **Failure**: The primary caster, and any secondary caster who failed a skill check, is [[rangoric-srd/rules/conditions/Blinded (Condition)|blinded]], [[rangoric-srd/rules/conditions/Deafened (Condition)|deafened]] and unable to speak. This is a [[rangoric-srd/rules/Special Abilities and Conditions#Curses|curse effect]] that can be removed with _[[rangoric-srd/spells/Remove Curse|remove curse]]_ and similar effects.
 
 This ritual is the initiation ceremony of a secret society. Other organizations can have their own versions, replacing Perception and Stealth with two skills that suit the organization (such as Theology for a church). The primary caster and all secondary casters but one must be members of the organization, and exactly one secondary caster, the initiate, must not be.
 

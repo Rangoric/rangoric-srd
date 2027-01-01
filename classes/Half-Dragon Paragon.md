@@ -11,6 +11,9 @@ skill-points: "4 + Int modifier"
 ancestry: "[[rangoric-srd/monsters/half-dragons/Half-Dragon|half-dragons]]"
 status: draft
 pi-review: 2026-11-09
+kind: "Ancestry class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: half-dragon-paragon-features
     name: "Class Features"
@@ -284,9 +287,17 @@ cards:
     magnitude: 2
 ---
 
-## Character Classes
+# Half-Dragon Paragon
 
-### Half-Dragon Paragon
+_Ancestry class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d12
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** Full
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Fortitude, Will
+- **Skill Points** 4 + Int
+- **Alignment** Any
 
 **Ancestry**: only [[rangoric-srd/monsters/half-dragons/Half-Dragon|half-dragons]] (characters with the half-dragon template) can take levels in this class. It is a [[rangoric-srd/unearthed-arcana/Ancestry Paragon|ancestry paragon]] class; the rules all paragon classes share are there.
 
@@ -306,7 +317,7 @@ Half-dragons are a diverse lot. Their dragon parents differ in attitudes and abi
 
 **Other Classes:** Because half-dragon paragons are blessed with substantial physical prowess, they tend to favor martial classes for multiclass options, and they have a higher regard for those who stand toe-to-toe with their enemies than for those who strike from afar. Although they admit that spellcasters can indeed grow mighty, they scoff at sorcerers, who owe their abilities to a mere trace of dragon ancestry. ^half-dragon-paragon-other-classes
 
-##### Game Rule Information
+## Game Rule Information
 
 **Table: The Half-Dragon Paragon**
 
@@ -322,13 +333,7 @@ Half-dragon paragons have the following game statistics.
 
 **Alignment:** Any.
 
-**Hit Die:** d12.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Full (1 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Fortitude and Will, poor Reflex.
-
-###### Class Skills
+## Class Skills
 
 The half-dragon paragon's class skills (and the key ability for each skill) are [[rangoric-srd/skills/Intimidation|Intimidation]] (Cha), [[rangoric-srd/skills/Investigation|Investigation]] (Int), all [[rangoric-srd/skills/Knowledge|Knowledge skills]] (Int), [[rangoric-srd/skills/Mysticism|Mysticism]] (Int), [[rangoric-srd/skills/Perception|Perception]] (Wis), [[rangoric-srd/skills/Persuasion|Persuasion]] (Cha), and [[rangoric-srd/skills/Sense Motive|Sense Motive]] (Wis).
 
@@ -354,9 +359,7 @@ In addition, each half-dragon paragon gains class skills based on its parent dra
 
 **White:** [[rangoric-srd/skills/Stealth|Stealth]] (Dex) and [[rangoric-srd/skills/Athletics|Athletics]] (Str).
 
-**Skill Points at Each Level:** 4 + Int modifier.
-
-###### Class Features
+## Class Features
 
 All of the following are class features of the half-dragon paragon class.
 

@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [psionic]
+kind: "Psionic feat"
+summary: "Your mind reinforces your body."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Psionic Body
+
+_Psionic feat_
 
 Your mind reinforces your body.
 

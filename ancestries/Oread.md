@@ -3,6 +3,12 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+kind: "Outsider (native)"
+ability-scores: "+2 Str, +2 Wis, –2 Cha"
+size: "Medium"
+speed: "20 ft."
+image: "[[rangoric-art/pictures/ancestry-default.png]]"
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: oread
     name: "Oread"
@@ -114,36 +120,28 @@ cards:
         cards: [language-common, language-terran]
 ---
 
-## Oreads
+# Oread
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^native|native]])
-Size: Medium
-Base Speed: 20ft
-Ability Scores: +2 Strength, +2 Wisdom, -2 Charisma
-Ancestry Traits:
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^native|native]])_
 
-- Darkvision: Oreads can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
-- Energy Resistance: Oreads have acid resistance 5 (see [[rangoric-srd/rules/Special Abilities and Conditions#Resistance to Energy|resistance to energy]]).
-- Spell-Like Ability: _[[rangoric-srd/spells/Magic Stone|Magic stone]]_ 1/day (caster level equal to the oread's character level).
-- Earth Affinity: Oread [[rangoric-srd/classes/Sorcerer|sorcerers]] with the [[rangoric-srd/class-options/bloodlines/Elemental Bloodline|elemental (earth) bloodline]] treat their Charisma score as 2 points higher for all sorcerer spells and class abilities. Oread spellcasters with the [[rangoric-srd/class-options/domains/Earth Domain|Earth domain]] use their domain powers and spells at +1 caster level.
+![[rangoric-art/pictures/ancestry-default.png|300]]
 
-Languages:
+- **Ability Scores** +2 Str, +2 Wis, –2 Cha
+- **Size** Medium
+- **Speed** 20 ft.
 
-- [[rangoric-srd/languages/Common|Common]]
-- [[rangoric-srd/languages/Terran|Terran]]
+## Ancestry Traits
 
-Bonus Languages:
+- **Darkvision**: Oreads can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
+- **Energy Resistance**: Oreads have acid resistance 5 (see [[rangoric-srd/rules/Special Abilities and Conditions#Resistance to Energy|resistance to energy]]).
+- **Spell-Like Ability**: _[[rangoric-srd/spells/Magic Stone|Magic stone]]_ 1/day (caster level equal to the oread's character level).
+- **Earth Affinity**: Oread [[rangoric-srd/classes/Sorcerer|sorcerers]] with the [[rangoric-srd/class-options/bloodlines/Elemental Bloodline|elemental (earth) bloodline]] treat their Charisma score as 2 points higher for all sorcerer spells and class abilities. Oread spellcasters with the [[rangoric-srd/class-options/domains/Earth Domain|Earth domain]] use their domain powers and spells at +1 caster level.
 
-- Aquan
-- Auran
-- [[rangoric-srd/languages/Dwarven|Dwarven]]
-- Elven
-- [[rangoric-srd/languages/Gnome|Gnome]]
-- Halfling
-- Ignan
-- [[rangoric-srd/languages/Undercommon|Undercommon]]
+**Languages**: [[rangoric-srd/languages/Common|Common]], [[rangoric-srd/languages/Terran|Terran]]
 
-### Age, Height and Weight
+**Bonus Languages**: Aquan, Auran, [[rangoric-srd/languages/Dwarven|Dwarven]], Elven, [[rangoric-srd/languages/Gnome|Gnome]], Halfling, Ignan, [[rangoric-srd/languages/Undercommon|Undercommon]]
+
+## Age, Height and Weight
 
 How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#Vital Statistics|Vital Statistics]]. Starting age dice are by [[rangoric-srd/rules/Alignment and Description#^starting-age-groups|class group]]; each age category brings the [[rangoric-srd/rules/Alignment and Description#^aging-effects|aging effects]].
 
@@ -160,7 +158,7 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 | Male   | 4 ft. 0 in. | +2d6            | 150 lb.     | × 7 lb.         |
 | Female | 3 ft. 9 in. | +2d6            | 120 lb.     | × 7 lb.         |
 
-### Description
+## Description
 
 Oreads are humans whose ancestry includes the touch of an elemental being of earth somewhere along the line, often that of a shaitan genie. Stoic and contemplative, oreads are a race not easily moved, yet almost unstoppable when spurred to action. They remain a mystery to most of the world thanks to their reclusive nature, but those who seek them out in their secluded mountain hideaways find oreads to be quiet, dependable, and protective of their friends.
 
@@ -174,7 +172,7 @@ Oreads are humans whose ancestry includes the touch of an elemental being of ear
 
 **Adventurers**: Oreads are initially hesitant adventurers. They dislike leaving their homes and don't handle the shock of new experiences well. Usually it takes some outside force to rouse oreads into action, often by threatening their homes, lives, or friends. Once the initial threat is dealt with, however, oreads often find they've grown accustomed to the adventuring life, and continue to pursue it through the rest of their days. Oreads make good [[rangoric-srd/classes/Monk|monks]] and [[rangoric-srd/classes/Fighter|fighters]] thanks to their prodigious strength and self-discipline.
 
-### Alternate Ancestry Traits
+## Alternate Ancestry Traits
 
 An oread can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
@@ -189,13 +187,13 @@ An oread can take any of these in place of the traits they replace (see [[rangor
 | [[rangoric-srd/ancestries/ancestry-traits/Elemental Vitality\|Stone in the Blood]] | Earth affinity     |
 | [[rangoric-srd/ancestries/ancestry-traits/Treacherous Earth\|Treacherous Earth]]   | Spell-like ability |
 
-### Class Bonuses
+## Class Bonuses
 
 An oread gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonuses]] for each level in the class each one names.
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Oread]]
 
-### Ancestry Archetypes
+## Ancestry Archetypes
 
 The [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetypes]] available to members of this ancestry.
 

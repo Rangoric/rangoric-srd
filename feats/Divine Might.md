@@ -5,9 +5,14 @@ status: draft
 pi-review: scanned 2026-10-15
 tags: [divine]
 shared_core_supported: false
+kind: "Divine feat"
+summary: "Prerequisites: Str 13, channel energy class feature, Power Attack."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Divine Might
+
+_Divine feat_
 
 Prerequisites: Str 13, [[rangoric-srd/combat/Combat Special Attacks#Channel Energy|channel energy]] class feature, [[rangoric-srd/feats/Power Attack|Power Attack]].
 

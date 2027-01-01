@@ -5,6 +5,9 @@ prerequisites: "Fieldcraft 1 rank."
 status: draft
 pi-review: 2026-11-09
 tags: [teamwork]
+kind: "Teamwork feat"
+summary: "When traveling through terrain in which you can leave no trail and be impossible to track (as a result of favored terrain, trackless step, or a similar class feature), you grant that ability to allies within 60 feet who also have this feat."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: scion-of-the-land
     name: "Scion of the Land"
@@ -19,9 +22,11 @@ cards:
 
 # Scion of the Land
 
-You are strongly linked to natural terrain and to others who share your link.
+_Teamwork feat_
 
-**Prerequisites**: [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] 1 rank.
+- **Prerequisites** [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] 1 rank
+
+You are strongly linked to natural terrain and to others who share your link.
 
 **Benefit**: When traveling through terrain in which you can leave no trail and be impossible to track (as a result of [[rangoric-srd/classes/Ranger#^ranger-favored-terrain|favored terrain]], [[rangoric-srd/classes/Druid#^druid-trackless-step|trackless step]], or a similar class feature), you grant that ability to allies within 60 feet who also have this feat.
 

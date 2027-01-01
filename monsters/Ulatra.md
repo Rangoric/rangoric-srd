@@ -70,7 +70,7 @@ The ulatra is an efficient killing machine. If attacking a single opponent, it g
 
 **Improved Grab (Ex)**: To use this ability, an ulatra must hit a Large or smaller opponent with its eyestalks attack. It can then attempt to start a [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]] as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can rake.
 
-**Paralysis (Ex)**: Due to natural toxins excreted by the ulatra's body, the ulatra attacks the Fortitude of a creature struck by its spines at +13; on a hit, the creature becomes [[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed|paralyzed]] for 2d4 rounds. The attack bonus is Constitution-based.
+**Paralysis (Ex)**: Due to natural toxins excreted by the ulatra's body, the ulatra attacks the Fortitude of a creature struck by its spines at +13; on a hit, the creature becomes [[rangoric-srd/rules/conditions/Paralyzed (Condition)|paralyzed]] for 2d4 rounds. The attack bonus is Constitution-based.
 
 **Rake (Ex)**: Attack bonus +25 melee, damage 3d8+6.
 

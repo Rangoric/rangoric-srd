@@ -835,7 +835,7 @@ Characters covering long distances cross-country use overland movement. Overland
 
 **Walk**: A character can walk 8 hours in a day of travel without a problem. Walking for longer than that can wear him or her out (see Forced March, below).
 
-**Hustle**: A character can hustle for 1 hour without a problem. Hustling for a second hour in between sleep cycles deals 1 point of nonlethal damage, and each additional hour deals twice the damage taken during the previous hour of hustling. A character who takes any nonlethal damage from hustling becomes [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]].
+**Hustle**: A character can hustle for 1 hour without a problem. Hustling for a second hour in between sleep cycles deals 1 point of nonlethal damage, and each additional hour deals twice the damage taken during the previous hour of hustling. A character who takes any nonlethal damage from hustling becomes [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigued]].
 
 A fatigued character can’t run or [[rangoric-srd/combat/Combat Special Attacks#Charge|charge]] and takes a penalty of –2 to Strength and Dexterity. Eliminating the nonlethal damage also eliminates the fatigue.
 
@@ -847,9 +847,9 @@ Attempts to run and rest in cycles effectively work out to a hustle.
 
 **Forced March**: In a day of normal walking, a character walks for 8 hours. The rest of the daylight time is spent making and breaking camp, resting, and eating.
 
-A character can walk for more than 8 hours in a day by making a forced march. For each hour of marching beyond 8 hours, a Constitution check (DC 10, +2 per extra hour) is required. If the check fails, the character takes 1d6 points of nonlethal damage. A character who takes any nonlethal damage from a forced march becomes [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]]. Eliminating the nonlethal damage also eliminates the fatigue. It’s possible for a character to march into unconsciousness by pushing himself too hard.
+A character can walk for more than 8 hours in a day by making a forced march. For each hour of marching beyond 8 hours, a Constitution check (DC 10, +2 per extra hour) is required. If the check fails, the character takes 1d6 points of nonlethal damage. A character who takes any nonlethal damage from a forced march becomes [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigued]]. Eliminating the nonlethal damage also eliminates the fatigue. It’s possible for a character to march into unconsciousness by pushing himself too hard.
 
-**Mounted Movement**: A mount bearing a rider can move at a hustle. The damage it takes when doing so, however, is lethal damage, not nonlethal damage. The creature can also be ridden in a forced march, but its Constitution checks automatically fail, and, again, the damage it takes is lethal damage. Mounts also become [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]] when they take any damage from hustling or forced marches.
+**Mounted Movement**: A mount bearing a rider can move at a hustle. The damage it takes when doing so, however, is lethal damage, not nonlethal damage. The creature can also be ridden in a forced march, but its Constitution checks automatically fail, and, again, the damage it takes is lethal damage. Mounts also become [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigued]] when they take any damage from hustling or forced marches.
 
 See Table: Mounts and Vehicles for mounted speeds and speeds for vehicles pulled by draft animals.
 
@@ -977,7 +977,7 @@ Normal light functions just like bright light, but characters with light sensiti
 
 In an area of dim light, a character can see somewhat. Creatures within this area have concealment (20% miss chance in combat) from those without darkvision or the ability to see in darkness. A creature within an area of dim light can make a Stealth check to conceal itself. Areas of dim light include outside at night with a moon in the sky, bright starlight, and the area between 20 and 40 feet from a torch.
 
-In areas of darkness, creatures without darkvision are effectively [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]]. In addition to the obvious effects, a blinded creature has a 50% miss chance in combat (all opponents have total concealment), loses any Dexterity bonus to AC, takes a –2 penalty to AC, moves at half speed, and takes a –4 penalty on [[rangoric-srd/skills/Investigation|Investigation]] checks and all Strength- and Dexterity-based skill checks. Areas of darkness include an unlit dungeon chamber, most caverns, and outside on a cloudy, moonless night.
+In areas of darkness, creatures without darkvision are effectively [[rangoric-srd/rules/conditions/Blinded (Condition)|blinded]]. In addition to the obvious effects, a blinded creature has a 50% miss chance in combat (all opponents have total concealment), loses any Dexterity bonus to AC, takes a –2 penalty to AC, moves at half speed, and takes a –4 penalty on [[rangoric-srd/skills/Investigation|Investigation]] checks and all Strength- and Dexterity-based skill checks. Areas of darkness include an unlit dungeon chamber, most caverns, and outside on a cloudy, moonless night.
 
 Characters with low-light vision (elves, gnomes, and half-elves) can see objects twice as far away as the given radius. Double the effective radius of bright light, normal light, and dim light for such characters.
 

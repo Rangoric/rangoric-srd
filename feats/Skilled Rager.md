@@ -4,13 +4,18 @@ section: "Feats"
 prerequisites: "Rage class feature."
 status: draft
 pi-review: 2026-11-07
+kind: "Feat"
+summary: "Choose one Charisma-, Dexterity- or Intelligence-based skill. While you are raging, you can use this skill."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Skilled Rager
 
-With practice, you’ve mastered your rage to allow yourself more versatility.
+_Feat_
 
-**Prerequisites**: [[rangoric-srd/classes/Barbarian#^barbarian-rage|Rage]] class feature.
+- **Prerequisites** [[rangoric-srd/classes/Barbarian#^barbarian-rage|Rage]] class feature
+
+With practice, you’ve mastered your rage to allow yourself more versatility.
 
 **Benefit**: Choose one Charisma-, Dexterity- or Intelligence-based skill. While you are raging, you can use this skill.
 

@@ -23,7 +23,7 @@ _Evocation; [[rangoric-srd/rules/occult-rituals/Occult Rituals|occult ritual]] l
 - **Defense**: Reflex
 - **Spell Resistance**: no
 - **Backlash**: The caster takes 4d6 points of damage.
-- **Failure**: The caster gains the [[rangoric-srd/rules/Special Abilities and Conditions#^incorporeal|incorporeal]] subtype and is [[rangoric-srd/rules/Special Abilities and Conditions#^confused|confused]] for 24 hours.
+- **Failure**: The caster gains the [[rangoric-srd/rules/conditions/Incorporeal (Condition)|incorporeal]] subtype and is [[rangoric-srd/rules/conditions/Confused (Condition)|confused]] for 24 hours.
 
 When the ritual is complete, the focus dagger can cut a momentary rift between the [[rangoric-srd/rules/planes/Material Plane|Material Plane]] and the [[rangoric-srd/rules/planes/Ethereal Plane|Ethereal Plane]], if the caster keeps to the ritual’s restrictions.
 

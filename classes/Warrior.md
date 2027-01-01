@@ -9,6 +9,9 @@ will: poor
 skill-points: "2 + Int modifier"
 status: draft
 pi-review: 2026-11-01
+kind: "NPC class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: warrior-features
     name: "Class Features"
@@ -306,17 +309,18 @@ cards:
 
 # Warrior
 
-**Hit Die**: d10.
+_NPC class_
 
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Full (1 per level).
+![[rangoric-art/pictures/class-default.png|300]]
 
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Fortitude, poor Reflex and Will.
+- **Hit Die** d10
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** Full
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Fortitude
+- **Skill Points** 2 + Int
 
 ## Class Skills
 
 The warrior’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Athletics|Athletics]] (Str), [[rangoric-srd/skills/Intimidation|Intimidation]] (Cha), and [[rangoric-srd/skills/Tactics|Tactics]] (Int).
-
-**Skill Points at Each Level**: 2 + Int modifier.
 
 **Table: The Warrior**
 

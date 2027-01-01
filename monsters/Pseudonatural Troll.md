@@ -71,7 +71,7 @@ Improved Grab (Ex): If a pseudonatural troll hits an opponent smaller than it wi
 
 Rend (Ex): If a pseudotroll hits with two or more tentacle rake attacks, it latches onto the opponent’s body and tears the flesh. This attack automatically deals an additional 4d8+25 points of Damage, and can be used concurrently with its improved grab ability.
 
-Rotting Constriction (Ex): Once a pseudotroll has hold of an opponent, each successful [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]] check it makes during subsequent rounds automatically [[rangoric-srd/rules/Special Abilities and Conditions#^ability-drained|drains]] 2d4 points of Constitution. At the same time, the pseudotroll regains 10 lost hit points.
+Rotting Constriction (Ex): Once a pseudotroll has hold of an opponent, each successful [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]] check it makes during subsequent rounds automatically [[rangoric-srd/rules/conditions/Ability Drained (Condition)|drains]] 2d4 points of Constitution. At the same time, the pseudotroll regains 10 lost hit points.
 
 Regeneration (Ex): Fire and acid cause a pseudotroll’s regeneration to stop functioning for 1 round. If a pseudotroll loses a tentacle or body part, the lost portion regrows in 1 minute. The creature can reattach the severed member instantly by holding it to the stump.
 
@@ -103,7 +103,7 @@ Constant Insight (Su): The creature makes all its attacks with a +15 insight bon
 
 Improved Grab (Ex): If the creature hits an opponent smaller than it with a tentacle, it deals normal Damage and attempts to start a [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]] as a free action without provoking an attack of opportunity.
 
-Rotting Constriction (Ex): Once the creature has hold of an opponent, each successful [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]] check it makes during subsequent rounds permanently [[rangoric-srd/rules/Special Abilities and Conditions#^ability-drained|drains]] 2d4 points of Constitution. At the same time, the creature regains 10 lost hit points.
+Rotting Constriction (Ex): Once the creature has hold of an opponent, each successful [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]] check it makes during subsequent rounds permanently [[rangoric-srd/rules/conditions/Ability Drained (Condition)|drains]] 2d4 points of Constitution. At the same time, the creature regains 10 lost hit points.
 
 Spell-Like Abilities: Caster level 20th.  The attack bonuses are Charisma-based.
 

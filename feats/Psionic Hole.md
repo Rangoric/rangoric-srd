@@ -3,9 +3,14 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "You are anathema to psionic creatures and characters."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Psionic Hole
+
+_Feat_
 
 You are anathema to psionic creatures and characters.
 

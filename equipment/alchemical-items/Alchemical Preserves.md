@@ -12,6 +12,6 @@ tags: [item]
 
 # Alchemical Preserves
 
-Each small tin of this specially treated jam contains just enough of the gooey stuff to provide a halfling with a single serving of revitalizing nourishment. While any creature can eat these preserves as a standard action, it only affects halflings in a beneficial way. Halflings who eat the preserves recover from fatigue. Non-halflings who eat alchemical preserves become [[rangoric-srd/rules/Special Abilities and Conditions#^sickened|sickened]] for 1 round.
+Each small tin of this specially treated jam contains just enough of the gooey stuff to provide a halfling with a single serving of revitalizing nourishment. While any creature can eat these preserves as a standard action, it only affects halflings in a beneficial way. Halflings who eat the preserves recover from fatigue. Non-halflings who eat alchemical preserves become [[rangoric-srd/rules/conditions/Sickened (Condition)|sickened]] for 1 round.
 
 [[rangoric-srd/skills/Alchemy|Alchemy]] DC 20; Price 50 gp.

@@ -33,7 +33,7 @@ Defense: Will
 Power Resistance: Yes  
 Power Points: 3
 
-The subject’s higher mind is locked away. He is [[rangoric-srd/rules/Special Abilities and Conditions#^dazed|dazed]] and cannot take psionic actions (including manifesting powers or using psionic feats that require a decision to be used) for the duration of the power.
+The subject’s higher mind is locked away. He is [[rangoric-srd/rules/conditions/Dazed (Condition)|dazed]] and cannot take psionic actions (including manifesting powers or using psionic feats that require a decision to be used) for the duration of the power.
 
 A brain locked subject is not stunned, so attackers get no special advantage against him.
 

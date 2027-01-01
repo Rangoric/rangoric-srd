@@ -66,7 +66,7 @@ They lie mostly submerged in rivers or marshes, with only their eyes and nostril
 
 ### Combat
 
-**Death Roll (Ex)**: When grappling a foe of its size or smaller, a crocodile can perform a death roll upon making a successful grapple check. As it clings to its foe, it tucks in its legs and rolls rapidly, twisting and wrenching its victim. The crocodile inflicts its bite damage and knocks the creature [[rangoric-srd/rules/Special Abilities and Conditions#^prone|prone]]. If successful, the crocodile maintains its grapple.
+**Death Roll (Ex)**: When grappling a foe of its size or smaller, a crocodile can perform a death roll upon making a successful grapple check. As it clings to its foe, it tucks in its legs and rolls rapidly, twisting and wrenching its victim. The crocodile inflicts its bite damage and knocks the creature [[rangoric-srd/rules/conditions/Prone (Condition)|prone]]. If successful, the crocodile maintains its grapple.
 
 **Hold Breath (Ex)**: A crocodile can hold its breath for a number of rounds equal to 4 times its Constitution score before it risks drowning.
 

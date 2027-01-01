@@ -72,7 +72,7 @@ Dark slayers speak Dark Folk.
 
 **[[rangoric-srd/monsters/abilities/Spell-Like Abilities|Spell-Like Abilities]]** (CL 4th; concentration +6): Constant—_[[rangoric-srd/spells/Detect Magic|detect magic]]_; At will—_[[rangoric-srd/spells/Bleed|bleed]]_ (+2 vs Will), _[[rangoric-srd/spells/Chill Touch|chill touch]]_ (+3), _[[rangoric-srd/spells/Darkness|darkness]], [[rangoric-srd/spells/Spectral Hand|spectral hand]]_; 3/day—_[[rangoric-srd/spells/Daze Monster|daze monster]]_ (+4 vs Will), _[[rangoric-srd/spells/Death Knell|death knell]]_ (+4 vs Will), _[[rangoric-srd/spells/Inflict Moderate Wounds|inflict moderate wounds]]_ (+4 vs Will).
 
-**Death Throes (Su)**: When a dark slayer is slain, its body implodes violently into nothingness, leaving its gear in a heap on the ground. All creatures within a 10-foot burst take 1d8 points of sonic damage and are attacked at +3 vs Fortitude, and on a hit are [[rangoric-srd/rules/Special Abilities and Conditions#^deafened|deafened]] for 2d4 rounds. The attack bonus is Constitution-based.
+**Death Throes (Su)**: When a dark slayer is slain, its body implodes violently into nothingness, leaving its gear in a heap on the ground. All creatures within a 10-foot burst take 1d8 points of sonic damage and are attacked at +3 vs Fortitude, and on a hit are [[rangoric-srd/rules/conditions/Deafened (Condition)|deafened]] for 2d4 rounds. The attack bonus is Constitution-based.
 
 **[[rangoric-srd/monsters/abilities/Magical Knack|Magical Knack]] (Ex)**: Emulation and [[rangoric-srd/skills/Mysticism|Mysticism]] are always class skills for dark slayers.
 

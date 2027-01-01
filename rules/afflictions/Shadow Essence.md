@@ -21,6 +21,6 @@ A poison; how afflictions work, and what each line means, is in [[rangoric-srd/r
 - **Type**: poison, injury
 - **Attack**: +7 vs Fortitude
 - **Frequency**: 1/round for 6 rounds
-- **Effect**: 1 Str [[rangoric-srd/rules/Special Abilities and Conditions#^ability-drained|drain]]/1d2 Str damage
+- **Effect**: 1 Str [[rangoric-srd/rules/conditions/Ability Drained (Condition)|drain]]/1d2 Str damage
 - **Cure**: 1 miss
 - **Price**: 250 gp

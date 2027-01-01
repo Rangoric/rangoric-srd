@@ -4,6 +4,9 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "You get a +4 bonus on initiative checks."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: improved-initiative
     name: "Improved Initiative"
@@ -14,5 +17,7 @@ cards:
 ---
 
 # Improved Initiative
+
+_Fighter bonus feat_
 
 **Benefit**: You get a +4 bonus on initiative checks.

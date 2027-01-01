@@ -90,14 +90,14 @@ There is a taint in your blood that is both alien and bizarre. When you bloodrag
 
 While bloodraging, you gain the abilities and immunities of some aberrations, but show signs of your tainted heritage.
 
-**Staggering Strike (Su)**: At 1st level, when you confirm a critical hit it attacks the target’s Fortitude, and on a hit the target is [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] for 1 round. Its attack bonus is equal to 1/2 your bloodrager level + your Constitution modifier. These effects stack with the [[rangoric-srd/feats/Staggering Critical|Staggering Critical]] feat; each effect attacks the target separately.
+**Staggering Strike (Su)**: At 1st level, when you confirm a critical hit it attacks the target’s Fortitude, and on a hit the target is [[rangoric-srd/rules/conditions/Staggered (Condition)|staggered]] for 1 round. Its attack bonus is equal to 1/2 your bloodrager level + your Constitution modifier. These effects stack with the [[rangoric-srd/feats/Staggering Critical|Staggering Critical]] feat; each effect attacks the target separately.
 
 **Abnormal Reach (Su)**: At 4th level, your limbs elongate; your reach increases by 5 feet.
 
-**Aberrant Fortitude (Su)**: At 8th level, you become immune to the [[rangoric-srd/rules/Special Abilities and Conditions#^sickened|sickened]] and [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]] conditions.
+**Aberrant Fortitude (Su)**: At 8th level, you become immune to the [[rangoric-srd/rules/conditions/Sickened (Condition)|sickened]] and [[rangoric-srd/rules/conditions/Nauseated (Condition)|nauseated]] conditions.
 
 **Unusual Anatomy (Su)**: At 12th level, your internal anatomy shifts and changes, giving you a 50% chance to negate any critical hit or sneak attack that hits you. The damage is instead rolled normally.
 
-**Aberrant Resistance (Su)**: At 16th level, you are immune to disease, exhaustion, fatigue, and poison, and to the [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] condition.
+**Aberrant Resistance (Su)**: At 16th level, you are immune to disease, exhaustion, fatigue, and poison, and to the [[rangoric-srd/rules/conditions/Staggered (Condition)|staggered]] condition.
 
 **Aberrant Form (Su)**: At 20th level, your body becomes truly unnatural. You are immune to critical hits and sneak attacks. In addition, you gain blindsight with a range of 60 feet and your bloodrager [[rangoric-srd/classes/Bloodrager#^bloodrager-damage-reduction|damage reduction]] increases by 1. You have these benefits constantly, even while not bloodraging.

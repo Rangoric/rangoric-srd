@@ -3,9 +3,14 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "Prerequisites: Base attack bonus +2, Improved Trip, Str 15."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Knock-Down
+
+_Feat_
 
 Prerequisites: Base attack bonus +2, [[rangoric-srd/feats/Improved Trip|Improved Trip]], Str 15.
 

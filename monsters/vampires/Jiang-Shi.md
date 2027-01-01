@@ -98,7 +98,7 @@ A jiang-shi is created when a restless spirit does not leave its corpse at the t
 
 **Brutal Claws (Ex)**: A jiang-shi's nails are brutally sharp and can extend and retract at will. They threaten a critical hit on a roll of 19–20 and grant the grab ability. A jiang-shi with [[rangoric-srd/classes/Monk|monk]] levels gains this enhanced critical threat range and grab ability with its unarmed attacks, and uses its unarmed monk damage or its claw damage, whichever is higher, when making such attacks. ^brutal-claws
 
-**Drain Chi (Su)**: Instead of draining blood, a jiang-shi vampire drains “chi,” or life energy, from a victim's breath. When a jiang-shi makes a successful grapple check (in addition to any other effects caused by a successful check, including additional damage), the jiang-shi can attempt to drain chi by drinking the victim's breath. The drain attacks the victim's Fortitude, and a miss resists it. On a hit, the victim gains 1 negative level and is [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] for 1d4 rounds. ^drain-chi
+**Drain Chi (Su)**: Instead of draining blood, a jiang-shi vampire drains “chi,” or life energy, from a victim's breath. When a jiang-shi makes a successful grapple check (in addition to any other effects caused by a successful check, including additional damage), the jiang-shi can attempt to drain chi by drinking the victim's breath. The drain attacks the victim's Fortitude, and a miss resists it. On a hit, the victim gains 1 negative level and is [[rangoric-srd/rules/conditions/Staggered (Condition)|staggered]] for 1d4 rounds. ^drain-chi
 
 **Ability Scores**: Str +4, Dex +6, Int +2, Wis +4, Cha +2. As an undead creature, a jiang-shi has no Constitution score.
 

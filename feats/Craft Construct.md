@@ -5,6 +5,9 @@ prerequisites: "Craft Magic Arms and Armor, Craft Wondrous Item."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item-creation]
+kind: "Item creation feat"
+summary: "A creature with this feat can create any construct whose prerequisites it meets."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: craft-construct
     name: "Craft Construct"
@@ -24,7 +27,9 @@ cards:
 
 # Craft Construct
 
-**Prerequisites**: Craft Magic Arms and Armor, Craft Wondrous Item.
+_Item creation feat_
+
+- **Prerequisites** Craft Magic Arms and Armor, Craft Wondrous Item
 
 **Benefit**: A creature with this feat can create any construct whose prerequisites it meets. To enchant a construct, a spellcaster must spend 1/25 the item’s price in XP and use up raw materials costing half of this price (see individual construct monster entries for details).
 

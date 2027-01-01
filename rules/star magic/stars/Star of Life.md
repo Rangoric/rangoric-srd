@@ -32,6 +32,6 @@ _[[rangoric-srd/rules/star magic/Star Magic|Star]]_
 - **Defense**: Will (harmless)
 - **Spell Resistance**: Yes (harmless)
 
-For 1 day per call level, the targets don't need to sleep and don't become [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]] from work, travel or other effort. Magic, poison and the like can still fatigue or exhaust them.
+For 1 day per call level, the targets don't need to sleep and don't become [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigued]] from work, travel or other effort. Magic, poison and the like can still fatigue or exhaust them.
 
-When the star ends, each target becomes [[rangoric-srd/rules/Special Abilities and Conditions#^exhausted|exhausted]] and recovers only after complete rest for twice as many days as the star lasted.
+When the star ends, each target becomes [[rangoric-srd/rules/conditions/Exhausted (Condition)|exhausted]] and recovers only after complete rest for twice as many days as the star lasted.

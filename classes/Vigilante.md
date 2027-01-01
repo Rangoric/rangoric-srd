@@ -10,6 +10,9 @@ will: good
 skill-points: "6 + Int modifier"
 status: draft
 pi-review: 2026-11-10
+kind: "Class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: vigilante-features
     name: "Class Features"
@@ -668,9 +671,17 @@ cards:
     name: "Vengeance Strike"
 ---
 
-## Character Classes
+# Vigilante
 
-### Vigilante
+_Class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d8
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 3/4
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Reflex, Will
+- **Skill Points** 6 + Int
+- **Alignment** Any
 
 Being a renowned hero can be dangerous to your health and prosperity. Fighting against corruption and the evil that lurks within society makes you a target and, even worse, puts your friends and family in danger. For those who must maintain a social persona, being a part of the greater community while secretly fighting against powerful forces within it requires leading a double life.
 
@@ -690,19 +701,9 @@ Not all vigilantes are out to make the world a better place. Some criminals hide
 
 **Role**: A vigilante can take on many tasks within a group. Most are skilled at negotiating delicate social situations and courtly intrigue, but they can also serve as stealthy spies or even brutish warriors in dangerous environments.
 
-**Alignment**: Any.
-
-**Hit Die**: d8.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Medium (3/4 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Reflex and Will, poor Fortitude.
-
-###### Class Skills
+## Class Skills
 
 The vigilante’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Acrobatics|Acrobatics]] (Dex), [[rangoric-srd/skills/Athletics|Athletics]] (Str), [[rangoric-srd/skills/Deception|Deception]] (Cha), [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] (Int), [[rangoric-srd/skills/Emulation|Emulation]] (Cha), [[rangoric-srd/skills/Engineering|Engineering]] (Int), [[rangoric-srd/skills/Escape Artist|Escape Artist]] (Dex), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] (Wis), [[rangoric-srd/skills/Imitation|Imitation]] (Int), [[rangoric-srd/skills/Intimidation|Intimidation]] (Cha), [[rangoric-srd/skills/Investigation|Investigation]] (Int), [[rangoric-srd/skills/Perception|Perception]] (Wis), [[rangoric-srd/skills/Persuasion|Persuasion]] (Cha), [[rangoric-srd/skills/Sense Motive|Sense Motive]] (Wis), [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] (Dex), [[rangoric-srd/skills/Society|Society]] (Int), and [[rangoric-srd/skills/Stealth|Stealth]] (Dex).
-
-**Skill Points at Each Level**: 6 + Int modifier.
 
 **Table: The Vigilante** ^table-the-vigilante
 
@@ -731,7 +732,7 @@ The vigilante’s class skills (and the key ability for each skill) are [[rangor
 
 An avenger uses his vigilante level as his base attack bonus instead (see [[rangoric-srd/classes/Vigilante#^vigilante-specialization|vigilante specialization]]).
 
-###### Class Features
+## Class Features
 
 All of the following are class features of the vigilante.
 
@@ -803,7 +804,7 @@ The social talents are below; each has its own note in [[rangoric-srd/class-opti
 
 An **avenger** gains a base attack bonus equal to his vigilante level instead of the medium base attack bonus in his Base Attack Bonus line. He adds this value to any other base attack bonus gained from other classes or ancestry Hit Dice as normal.
 
-A **stalker** gains an ability called **hidden strike**, which allows him to deal an extra 1d8 points of precision damage on melee attacks (or ranged attacks from within 30 feet) against foes who are unaware of his presence, who consider him an ally, or who are made [[rangoric-srd/rules/Special Abilities and Conditions#^flat-footed|flat-footed]] by [[rangoric-srd/classes/Vigilante#^vigilante-startling-appearance|startling appearance]]. This extra damage increases by 1d8 at 3rd level and every 2 vigilante levels thereafter. A stalker vigilante can also deal hidden strike damage to a target that he is flanking or that is denied its Dexterity bonus to AC, but in these cases, the damage dice are reduced to d4s. A stalker can deal hidden strike damage against targets with concealment (but not total concealment).
+A **stalker** gains an ability called **hidden strike**, which allows him to deal an extra 1d8 points of precision damage on melee attacks (or ranged attacks from within 30 feet) against foes who are unaware of his presence, who consider him an ally, or who are made [[rangoric-srd/rules/conditions/Flat-Footed (Condition)|flat-footed]] by [[rangoric-srd/classes/Vigilante#^vigilante-startling-appearance|startling appearance]]. This extra damage increases by 1d8 at 3rd level and every 2 vigilante levels thereafter. A stalker vigilante can also deal hidden strike damage to a target that he is flanking or that is denied its Dexterity bonus to AC, but in these cases, the damage dice are reduced to d4s. A stalker can deal hidden strike damage against targets with concealment (but not total concealment).
 
 Hidden strike counts as sneak attack for anything that requires or changes sneak attack. It meets a sneak attack requirement with the same number of dice (hidden strike +2d8 meets sneak attack +2d6), and anything that lets you deal sneak attack damage, adds to it or prevents it works the same way with hidden strike damage. Sneak attack from another class adds its dice to hidden strike as d8s, and they work as hidden strike's dice do.
 
@@ -911,12 +912,12 @@ The vigilante talents are below; each has its own note in [[rangoric-srd/class-o
 
 **Unshakable (Ex)**: Starting at 3rd level, a vigilante adds his class level to the DC of any attempts to [[rangoric-srd/skills/Intimidation|intimidate]] him. ^vigilante-unshakable
 
-**Startling Appearance (Ex)**: At 5th level, a vigilante learns to use the element of surprise to his advantage, startling foes that are unaware of his presence. Whenever a vigilante with this ability attempts an attack against a foe that is completely unaware of the vigilante’s presence (usually due to [[rangoric-srd/skills/Stealth|Stealth]] or [[rangoric-srd/rules/conditions/Invisibility (Condition)|invisibility]]), the foe is treated as [[rangoric-srd/rules/Special Abilities and Conditions#^flat-footed|flat-footed]] for the rest of the vigilante’s turn ([[rangoric-srd/classes/Rogue#^rogue-uncanny-dodge|uncanny dodge]] or a similar ability prevents this effect unless the vigilante is at least 4 levels higher than the foe with uncanny dodge). The foe also takes a –4 penalty on attacks made against the vigilante until the start of the vigilante’s next turn. ^vigilante-startling-appearance
+**Startling Appearance (Ex)**: At 5th level, a vigilante learns to use the element of surprise to his advantage, startling foes that are unaware of his presence. Whenever a vigilante with this ability attempts an attack against a foe that is completely unaware of the vigilante’s presence (usually due to [[rangoric-srd/skills/Stealth|Stealth]] or [[rangoric-srd/rules/conditions/Invisibility (Condition)|invisibility]]), the foe is treated as [[rangoric-srd/rules/conditions/Flat-Footed (Condition)|flat-footed]] for the rest of the vigilante’s turn ([[rangoric-srd/classes/Rogue#^rogue-uncanny-dodge|uncanny dodge]] or a similar ability prevents this effect unless the vigilante is at least 4 levels higher than the foe with uncanny dodge). The foe also takes a –4 penalty on attacks made against the vigilante until the start of the vigilante’s next turn. ^vigilante-startling-appearance
 
-**Frightening Appearance (Ex)**: At 11th level, whenever a vigilante with this ability makes an attack against a foe that is unaware of the vigilante’s presence (see [[rangoric-srd/classes/Vigilante#^vigilante-startling-appearance|startling appearance]] above), the vigilante can, as a free action, attempt an [[rangoric-srd/skills/Intimidation|Intimidation]] check to demoralize the target of his attack and any enemies within 10 feet who can see the attack. This check is attempted before the attack roll against the foe is made and resolved. The vigilante rolls only one Intimidation check and applies the result to all the targets. If the check succeeds against the target of the vigilante’s attack, that foe is also [[rangoric-srd/rules/Special Abilities and Conditions#^frightened|frightened]] for 1 round, in addition to being [[rangoric-srd/rules/Special Abilities and Conditions#^shaken|shaken]] as normal, if the vigilante’s appearance also hits the foe’s Will, its attack bonus 1/2 the vigilante’s class level + his Charisma modifier. ^vigilante-frightening-appearance
+**Frightening Appearance (Ex)**: At 11th level, whenever a vigilante with this ability makes an attack against a foe that is unaware of the vigilante’s presence (see [[rangoric-srd/classes/Vigilante#^vigilante-startling-appearance|startling appearance]] above), the vigilante can, as a free action, attempt an [[rangoric-srd/skills/Intimidation|Intimidation]] check to demoralize the target of his attack and any enemies within 10 feet who can see the attack. This check is attempted before the attack roll against the foe is made and resolved. The vigilante rolls only one Intimidation check and applies the result to all the targets. If the check succeeds against the target of the vigilante’s attack, that foe is also [[rangoric-srd/rules/conditions/Frightened (Condition)|frightened]] for 1 round, in addition to being [[rangoric-srd/rules/conditions/Shaken (Condition)|shaken]] as normal, if the vigilante’s appearance also hits the foe’s Will, its attack bonus 1/2 the vigilante’s class level + his Charisma modifier. ^vigilante-frightening-appearance
 
 Once a creature has been the target of this ability (either as the target of the attack or as a nearby creature, regardless of whether or not it was successful), it is immune to that vigilante’s frightening appearance for 24 hours. This effect is in addition to the bonuses gained from the startling appearance ability. This is a mind-affecting fear effect.
 
-**Stunning Appearance (Ex)**: At 17th level, a vigilante can leave his foes unable to respond when he appears. Whenever a vigilante with this ability makes a successful attack against a foe that is unaware of the vigilante’s presence (see startling appearance), the vigilante’s appearance attacks the foe’s Will, its attack bonus 1/2 the vigilante’s class level + his Charisma modifier, and on a hit the foe is [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]] until the end of the vigilante’s next turn. If the creature has more HD than the vigilante’s class level, it receives a +4 circumstance bonus on its Will Defense against this attack. This ability is in addition to the effects of startling appearance and frightening appearance. Once a creature has been the target of this ability (whether the attack hits or misses), it is immune to that vigilante’s stunning appearance for 24 hours. This is a mind-affecting fear effect. ^vigilante-stunning-appearance
+**Stunning Appearance (Ex)**: At 17th level, a vigilante can leave his foes unable to respond when he appears. Whenever a vigilante with this ability makes a successful attack against a foe that is unaware of the vigilante’s presence (see startling appearance), the vigilante’s appearance attacks the foe’s Will, its attack bonus 1/2 the vigilante’s class level + his Charisma modifier, and on a hit the foe is [[rangoric-srd/rules/conditions/Stunned (Condition)|stunned]] until the end of the vigilante’s next turn. If the creature has more HD than the vigilante’s class level, it receives a +4 circumstance bonus on its Will Defense against this attack. This ability is in addition to the effects of startling appearance and frightening appearance. Once a creature has been the target of this ability (whether the attack hits or misses), it is immune to that vigilante’s stunning appearance for 24 hours. This is a mind-affecting fear effect. ^vigilante-stunning-appearance
 
 **Vengeance Strike (Ex)**: At 20th level, a vigilante can study a target to strike more viciously. He can spend up to 5 standard actions, which all must be in consecutive rounds. On the following round, he can make a vengeance strike against the studied creature. The target must remain unaware of the vigilante’s presence (or not see him as a threat) until the attack. For each round spent studying the target, the vigilante grants himself one of the following benefits on his vengeance strike: gain a +4 circumstance bonus on the attack roll, deal an additional 3d6 points of precision damage if he hits, or treat the attack roll as if it were 2 higher for the purposes of determining whether the attack hit or threatens a critical hit (to maximum effective roll of 20). Each round of study can be spent in a different way or the same way (they stack with each other), but each round of study must be allocated before the attack roll is made. If the vigilante is an avenger, he automatically confirms any critical hits threatened by his vengeance strike. If the vigilante is a stalker and would normally be able to add a special effect from a vigilante talent with an asterisk (\*) to this attack, he can instead add two special effects to his vengeance strike. ^vigilante-vengeance-strike

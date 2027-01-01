@@ -3,6 +3,12 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+kind: "Humanoid (aquatic)"
+ability-scores: "+2 Con, +2 Cha, –2 Wis"
+size: "Medium"
+speed: "30 ft., swim 30 ft."
+image: "[[rangoric-art/pictures/ancestry-default.png]]"
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: gillman
     name: "Gillman"
@@ -95,32 +101,28 @@ cards:
         cards: [language-common, language-aboleth]
 ---
 
-## Gillmen
+# Gillman
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aquatic|aquatic]])
-Size: Medium
-Base Speed: 30ft, swim 30ft
-Ability Scores: +2 Constitution, +2 Charisma, -2 Wisdom
-Ancestry Traits:
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aquatic|aquatic]])_
 
-- Enchantment Resistance: Gillmen gain a +2 ancestry bonus on defenses against non-aboleth enchantment spells and effects, but take a –2 penalty on those defenses against aboleth sources.
-- Swim Speed: Gillmen have a swim speed of 30 feet, which works as described under [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|movement modes]], and [[rangoric-srd/skills/Athletics|Athletics]] is always a class skill for them.
-- Amphibious: Gillmen have the [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aquatic|aquatic subtype]], but can breathe both water and air (see [[rangoric-srd/monsters/abilities/Amphibious|amphibious]]).
-- Water Dependent: A gillman's body requires constant submersion in fresh or salt water. Gillmen who spend more than 1 day without fully submerging themselves in water risk internal organ failure, painful cracking of the skin, and death within 4d6 hours.
+![[rangoric-art/pictures/ancestry-default.png|300]]
 
-Languages:
+- **Ability Scores** +2 Con, +2 Cha, –2 Wis
+- **Size** Medium
+- **Speed** 30 ft., swim 30 ft.
 
-- [[rangoric-srd/languages/Common|Common]]
-- Aboleth
+## Ancestry Traits
 
-Bonus Languages:
+- **Enchantment Resistance**: Gillmen gain a +2 ancestry bonus on defenses against non-aboleth enchantment spells and effects, but take a –2 penalty on those defenses against aboleth sources.
+- **Swim Speed**: Gillmen have a swim speed of 30 feet, which works as described under [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|movement modes]], and [[rangoric-srd/skills/Athletics|Athletics]] is always a class skill for them.
+- **Amphibious**: Gillmen have the [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aquatic|aquatic subtype]], but can breathe both water and air (see [[rangoric-srd/monsters/abilities/Amphibious|amphibious]]).
+- **Water Dependent**: A gillman's body requires constant submersion in fresh or salt water. Gillmen who spend more than 1 day without fully submerging themselves in water risk internal organ failure, painful cracking of the skin, and death within 4d6 hours.
 
-- Aklo
-- Aquan
-- Draconic
-- Elven
+**Languages**: [[rangoric-srd/languages/Common|Common]], Aboleth
 
-### Age, Height and Weight
+**Bonus Languages**: Aklo, Aquan, Draconic, Elven
+
+## Age, Height and Weight
 
 How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#Vital Statistics|Vital Statistics]]. Starting age dice are by [[rangoric-srd/rules/Alignment and Description#^starting-age-groups|class group]]; each age category brings the [[rangoric-srd/rules/Alignment and Description#^aging-effects|aging effects]].
 
@@ -137,11 +139,11 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 | Male   | 4 ft. 10 in. | +2d10           | 120 lb.     | × 5 lb.         |
 | Female | 4 ft. 5 in.  | +2d10           | 85 lb.      | × 5 lb.         |
 
-### Description
+## Description
 
 Gillmen are the remnants of a race of surface-dwelling humanoids whose homeland was drowned in a great cataclysm at the hands of the aboleth. The aboleths rescued a few survivors, warping them into an amphibious ancestry to serve as emissaries to the surface world. Modern gillmen remain reclusive and suspicious, scarred by both the loss of their ancient heritage and the sure knowledge that aboleths do nothing without expecting to profit from it. Physically gillmen have expressive brows, pale skin, dark hair, and bright purple eyes. Three slim gills mark each side of their necks, near the shoulder, but they are otherwise close enough in appearance to humans that they can pass as such (for a time) without fear of detection.
 
-### Alternate Ancestry Traits
+## Alternate Ancestry Traits
 
 A gillman can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
@@ -151,13 +153,13 @@ A gillman can take any of these in place of the traits they replace (see [[rango
 | [[rangoric-srd/ancestries/ancestry-traits/Slimehunter\|Slimehunter]] | Enchantment resistance                                  |
 | [[rangoric-srd/ancestries/ancestry-traits/Throwback\|Throwback]]     | Aquatic, amphibious, the swim speed and water dependent |
 
-### Class Bonuses
+## Class Bonuses
 
 A gillman gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonuses]] for each level in the class each one names.
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Gillman]]
 
-### Ancestry Archetypes
+## Ancestry Archetypes
 
 The [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetypes]] available to members of this ancestry.
 

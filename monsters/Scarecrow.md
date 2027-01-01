@@ -65,9 +65,9 @@ In combat, a scarecrow uses its fascinating gaze, then chooses the largest foe t
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Fascinating Gaze|Fascinating Gaze]] (Su)**: Target is [[rangoric-srd/rules/Special Abilities and Conditions#^fascinated|fascinated]], 30 feet, +4 vs Will. Fascination lasts as long as the scarecrow remains within 300 feet of the fascinated creature. The approach or animation of the scarecrow does not count as an obvious threat to the victim of this particular fascination effect (although the scarecrow's attack does count as an obvious threat and ends the fascination immediately). This is a mind-affecting effect. The attack bonus is Charisma-based.
+**[[rangoric-srd/monsters/abilities/Fascinating Gaze|Fascinating Gaze]] (Su)**: Target is [[rangoric-srd/rules/conditions/Fascinated (Condition)|fascinated]], 30 feet, +4 vs Will. Fascination lasts as long as the scarecrow remains within 300 feet of the fascinated creature. The approach or animation of the scarecrow does not count as an obvious threat to the victim of this particular fascination effect (although the scarecrow's attack does count as an obvious threat and ends the fascination immediately). This is a mind-affecting effect. The attack bonus is Charisma-based.
 
-**[[rangoric-srd/monsters/abilities/Fear|Fear]] (Su)**: A scarecrow's touch infuses its target with overwhelming waves of fear. The touch attacks the victim at +4 vs Will; on a hit she cowers and can take no actions, and at the end of the following round (and each round thereafter) it attacks again, a miss ending this fear. A first miss leaves the victim [[rangoric-srd/rules/Special Abilities and Conditions#^shaken|shaken]] for 1 round. This is a mind-affecting fear effect. The attack bonus is Charisma-based.
+**[[rangoric-srd/monsters/abilities/Fear|Fear]] (Su)**: A scarecrow's touch infuses its target with overwhelming waves of fear. The touch attacks the victim at +4 vs Will; on a hit she cowers and can take no actions, and at the end of the following round (and each round thereafter) it attacks again, a miss ending this fear. A first miss leaves the victim [[rangoric-srd/rules/conditions/Shaken (Condition)|shaken]] for 1 round. This is a mind-affecting fear effect. The attack bonus is Charisma-based.
 
 ### Construction
 

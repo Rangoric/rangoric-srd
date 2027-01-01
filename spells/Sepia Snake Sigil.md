@@ -50,7 +50,7 @@ You cause a small symbol to appear in the text of a written work. The text conta
 
 Simply seeing the enspelled text is not sufficient to trigger the spell; the subject must deliberately read it. The snake attacks the target’s Reflex. If it misses, the sepia snake dissipates in a flash of brown light accompanied by a puff of dun-colored smoke and a loud noise. If it hits, the target is engulfed in a shimmering amber field of force and immobilized until released, either at your command or when 1d4 days + 1 day per caster level have elapsed.
 
-While trapped in the amber field of force, the subject does not age, breathe, grow hungry, sleep, or regain spells. It is preserved in a state of suspended animation, unaware of its surroundings. It can be damaged by outside forces (and perhaps even killed), since the field provides no protection against physical injury. However, a [[rangoric-srd/rules/Special Abilities and Conditions#^dying|dying]] subject does not lose hit points or become [[rangoric-srd/rules/Special Abilities and Conditions#^stable|stable]] until the spell ends.
+While trapped in the amber field of force, the subject does not age, breathe, grow hungry, sleep, or regain spells. It is preserved in a state of suspended animation, unaware of its surroundings. It can be damaged by outside forces (and perhaps even killed), since the field provides no protection against physical injury. However, a [[rangoric-srd/rules/conditions/Dying (Condition)|dying]] subject does not lose hit points or become [[rangoric-srd/rules/conditions/Stable (Condition)|stable]] until the spell ends.
 
 The hidden sigil cannot be detected by normal observation, and detect magic reveals only that the entire text is magical.
 

@@ -19,4 +19,4 @@ cards:
 
 _A [[rangoric-srd/classes/Rogue#^rogue-talents|rogue talent]] (Ex)._
 
-A rogue with this ability can stand up from a [[rangoric-srd/rules/Special Abilities and Conditions#^prone|prone]] position as a free action. This still provokes attacks of opportunity for standing up while threatened by a foe.
+A rogue with this ability can stand up from a [[rangoric-srd/rules/conditions/Prone (Condition)|prone]] position as a free action. This still provokes attacks of opportunity for standing up while threatened by a foe.

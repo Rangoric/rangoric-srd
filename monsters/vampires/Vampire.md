@@ -45,7 +45,7 @@ A vampire uses all the base creature’s statistics and special abilities except
 
 **Special Attacks**: A vampire retains all the special attacks of the base creature and gains those described below. Their attack bonus is 1/2 vampire’s HD + vampire’s Cha modifier unless noted otherwise.
 
-_Blood Drain (Ex)_: A vampire can suck blood from a living victim with its fangs by making a successful [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]] check. If it pins the foe, it drains blood, dealing 1d4 points of Constitution [[rangoric-srd/rules/Special Abilities and Conditions#^ability-drained|drain]] each round the pin is maintained. On each such successful attack, the vampire gains 5 temporary hit points.
+_Blood Drain (Ex)_: A vampire can suck blood from a living victim with its fangs by making a successful [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]] check. If it pins the foe, it drains blood, dealing 1d4 points of Constitution [[rangoric-srd/rules/conditions/Ability Drained (Condition)|drain]] each round the pin is maintained. On each such successful attack, the vampire gains 5 temporary hit points.
 
 _Children of the Night (Su)_: Vampires command the lesser creatures of the world and once per day can call forth 1d6+1 [[rangoric-srd/monsters/swarms/Rat Swarm|rat swarms]], 1d4+1 [[rangoric-srd/monsters/swarms/Bat Swarm|bat swarms]], or a pack of 3d6 [[rangoric-srd/monsters/Wolf|wolves]] as a standard action. (If the base creature is not terrestrial, this power might summon other creatures of similar power.) These creatures arrive in 2d6 rounds and serve the vampire for up to 1 hour.
 
@@ -63,7 +63,7 @@ _Alternate Form (Su)_: A vampire can assume the shape of a [[rangoric-srd/monste
 
 _Damage Reduction (Su)_: A vampire has [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/silver and magic. A vampire’s natural weapons are treated as magic weapons for the purpose of overcoming damage reduction.
 
-_Fast Healing (Ex)_: A vampire heals 5 points of damage each round so long as it has at least 1 hit point. If reduced to 0 hit points in combat, it automatically assumes [[rangoric-srd/spells/Gaseous Form|gaseous form]] and attempts to escape. It must reach its coffin home within 2 hours or be utterly destroyed. (It can travel up to nine miles in 2 hours.) Any additional damage dealt to a vampire forced into gaseous form has no effect. Once at rest in its coffin, a vampire is [[rangoric-srd/rules/Special Abilities and Conditions#^helpless|helpless]]. It regains 1 hit point after 1 hour, then is no longer helpless and resumes healing at the rate of 5 hit points per round.
+_Fast Healing (Ex)_: A vampire heals 5 points of damage each round so long as it has at least 1 hit point. If reduced to 0 hit points in combat, it automatically assumes [[rangoric-srd/spells/Gaseous Form|gaseous form]] and attempts to escape. It must reach its coffin home within 2 hours or be utterly destroyed. (It can travel up to nine miles in 2 hours.) Any additional damage dealt to a vampire forced into gaseous form has no effect. Once at rest in its coffin, a vampire is [[rangoric-srd/rules/conditions/Helpless (Condition)|helpless]]. It regains 1 hit point after 1 hour, then is no longer helpless and resumes healing at the rate of 5 hit points per round.
 
 _Gaseous Form (Su)_: As a standard action, a vampire can assume [[rangoric-srd/spells/Gaseous Form|gaseous form]] at will as the spell (caster level 5th), but it can remain gaseous indefinitely and has a fly speed of 20 feet with perfect maneuverability.
 

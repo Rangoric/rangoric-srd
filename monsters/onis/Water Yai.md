@@ -67,7 +67,7 @@ Water yais speak Common and Giant.
 
 **[[rangoric-srd/monsters/abilities/Spell-Like Abilities|Spell-Like Abilities]]** (CL 18th; concentration +24): Constant—_[[rangoric-srd/spells/Fly|fly]]_, _[[rangoric-srd/spells/Freedom of Movement|freedom of movement]]_, _[[rangoric-srd/spells/Water Walk|water walk]]_; At will—_[[rangoric-srd/spells/Invisibility|invisibility]]_ (self only), _liquid form_, _[[rangoric-srd/spells/Water Breathing|water breathing]]_; 3/day—_[[rangoric-srd/spells/Charm Monster|charm monster]]_ (+10 vs Will), _[[rangoric-srd/spells/Cone of Cold|cone of cold]]_ (+11 vs Reflex), _[[rangoric-srd/spells/Control Water|control water]]_, _[[rangoric-srd/spells/Polar Ray|polar ray]]_.
 
-**Acidic Missile (Su)**: As a swift action, a water yai can launch a bolt of acid from its third eye. Any creature struck by this bolt is also attacked at +19 vs Fortitude, and on a hit becomes [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]] for 1 round by the overwhelming stench of the acid. This attack has a range of 180 feet with no range increment. The attack bonus is Constitution-based.
+**Acidic Missile (Su)**: As a swift action, a water yai can launch a bolt of acid from its third eye. Any creature struck by this bolt is also attacked at +19 vs Fortitude, and on a hit becomes [[rangoric-srd/rules/conditions/Nauseated (Condition)|nauseated]] for 1 round by the overwhelming stench of the acid. This attack has a range of 180 feet with no range increment. The attack bonus is Constitution-based.
 
 **Flowing Robes (Su)**: A water yai wears a special silk kimono infused with magical water. This kimono grants a +6 armor bonus. These robes function as armor only for water yai.
 

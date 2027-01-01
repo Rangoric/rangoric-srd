@@ -11,6 +11,9 @@ skill-points: "4 + Int modifier"
 ancestry: "[[rangoric-srd/ancestries/Half-Orc|half-orcs]]"
 status: draft
 pi-review: 2026-11-09
+kind: "Ancestry class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: half-orc-paragon-features
     name: "Class Features"
@@ -135,9 +138,17 @@ cards:
     magnitude: 2
 ---
 
-## Character Classes
+# Half-Orc Paragon
 
-### Half-Orc Paragon
+_Ancestry class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d8
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** Full
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Fortitude
+- **Skill Points** 4 + Int
+- **Alignment** Any, although predominantly chaotic
 
 **Ancestry**: only [[rangoric-srd/ancestries/Half-Orc|half-orcs]] can take levels in this class. It is a [[rangoric-srd/unearthed-arcana/Ancestry Paragon|ancestry paragon]] class; the rules all paragon classes share are there.
 
@@ -159,7 +170,7 @@ Successful half-orc paragon adventurers often attract others of their ancestry. 
 
 **Other Classes:** Half-orc paragons understand the harsh life and ferocity of [[rangoric-srd/classes/Barbarian|barbarians]], particularly those paragons who hail from regions populated by barbarian tribes. Half-orc paragons admire classes that are proficient in battle, considering the practiced skills of a [[rangoric-srd/classes/Fighter|fighter]] and the woods lore of the [[rangoric-srd/classes/Ranger|ranger]] equally valid choices for a warrior. Although half-orc paragons can admire the effects of powerful spells wielded by [[rangoric-srd/classes/Cleric|clerics]], [[rangoric-srd/classes/Wizard|wizards]], and other spellcasters, they often look on members of such classes with suspicion or even contempt, seeing magic as little more than a cover for physical weakness. ^half-orc-paragon-other-classes
 
-##### Game Rule Information
+## Game Rule Information
 
 **Table: The Half-Orc Paragon**
 
@@ -175,19 +186,11 @@ Half-orc paragons have the following game statistics.
 
 **Alignment:** Any, although predominantly chaotic.
 
-**Hit Die:** d8.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Full (1 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Fortitude, poor Reflex and Will.
-
-###### Class Skills
+## Class Skills
 
 The half-orc paragon's class skills (and the key ability for each skill) are [[rangoric-srd/skills/Athletics|Athletics]] (Str), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] (Wis), and [[rangoric-srd/skills/Intimidation|Intimidation]] (Cha).
 
-**Skill Points at Each Level:** 4 + Int modifier.
-
-###### Class Features
+## Class Features
 
 All of the following are class features of the half-orc paragon class.
 

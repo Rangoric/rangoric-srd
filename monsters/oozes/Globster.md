@@ -69,4 +69,4 @@ Globsters usually wash up on a beach or float to the shore to feed on terrestria
 
 **[[rangoric-srd/monsters/abilities/Decompose|Decompose]] (Ex)**: A slain globster decays into a mass of goo in the span of 24 hours. However, the corpse retains the creature's stench aura for 1d10 days after its death.
 
-**Nausea (Ex)**: Any creature struck by a globster is attacked at +8 vs Fortitude, and on a hit is [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]] for 1 round. Once this attack misses a creature, it is immune to further nausea effects from that particular globster for 24 hours. This is a poison effect. The attack bonus is Constitution-based.
+**Nausea (Ex)**: Any creature struck by a globster is attacked at +8 vs Fortitude, and on a hit is [[rangoric-srd/rules/conditions/Nauseated (Condition)|nauseated]] for 1 round. Once this attack misses a creature, it is immune to further nausea effects from that particular globster for 24 hours. This is a poison effect. The attack bonus is Constitution-based.

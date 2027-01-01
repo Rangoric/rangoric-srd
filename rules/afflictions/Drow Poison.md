@@ -21,6 +21,6 @@ A poison; how afflictions work, and what each line means, is in [[rangoric-srd/r
 - **Type**: poison, injury
 - **Attack**: +3 vs Fortitude
 - **Frequency**: 1/minute for 2 minutes
-- **Effect**: [[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]] for 1 minute/[[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]] for 2d4 hours
+- **Effect**: [[rangoric-srd/rules/conditions/Unconscious (Condition)|unconscious]] for 1 minute/[[rangoric-srd/rules/conditions/Unconscious (Condition)|unconscious]] for 2d4 hours
 - **Cure**: 1 miss
 - **Price**: 75 gp

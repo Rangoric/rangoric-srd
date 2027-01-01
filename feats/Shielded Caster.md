@@ -4,6 +4,9 @@ section: "Feats"
 status: draft
 pi-review: 2026-11-09
 tags: [teamwork]
+kind: "Teamwork feat"
+summary: "Whenever you are adjacent to an ally who also has this feat, you receive a +4 competence bonus on concentration checks. If your ally is wielding a buckler or a light shield, this bonus increases by +1."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: shielded-caster
     name: "Shielded Caster"
@@ -11,6 +14,8 @@ cards:
 ---
 
 # Shielded Caster
+
+_Teamwork feat_
 
 Your allies cover you while you cast complicated spells.
 

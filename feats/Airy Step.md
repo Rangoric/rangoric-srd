@@ -5,6 +5,9 @@ prerequisites: "Sylph."
 status: draft
 pi-review: 2026-11-12
 tags: [ancestry-feat]
+kind: "Ancestry feat"
+summary: "You gain a +2 bonus on defenses against effects with the air or electricity descriptors and effects that deal electricity damage. You may ignore the first 30 feet of any fall when determining falling damage."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: airy-step
     name: "Airy Step"
@@ -22,8 +25,10 @@ cards:
 
 # Airy Step
 
-The air responds to your innate elemental nature, protecting you from harm and cushioning your falls.
+_Ancestry feat_
 
-**Prerequisites**: [[rangoric-srd/ancestries/Sylph|Sylph]].
+- **Prerequisites** [[rangoric-srd/ancestries/Sylph|Sylph]]
+
+The air responds to your innate elemental nature, protecting you from harm and cushioning your falls.
 
 **Benefit**: You gain a +2 bonus on defenses against effects with the air or electricity descriptors and effects that deal electricity damage. You may ignore the first 30 feet of any fall when determining falling damage.

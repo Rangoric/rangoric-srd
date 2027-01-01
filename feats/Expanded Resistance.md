@@ -5,13 +5,18 @@ prerequisites: "Gnome, illusion resistance ancestry trait."
 status: draft
 pi-review: 2026-11-10
 tags: [ancestry-feat]
+kind: "Ancestry feat"
+summary: "Select one school of magic other than illusion. You gain a +2 ancestry bonus on defenses against spells or effects from the selected school."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Expanded Resistance
 
-You have expanded your natural resistance to magic to encompass different kinds of magic.
+_Ancestry feat_
 
-**Prerequisites**: [[rangoric-srd/ancestries/Gnome|Gnome]], [[rangoric-srd/ancestries/Gnome|illusion resistance]] ancestry trait.
+- **Prerequisites** [[rangoric-srd/ancestries/Gnome|Gnome]], [[rangoric-srd/ancestries/Gnome|illusion resistance]] ancestry trait
+
+You have expanded your natural resistance to magic to encompass different kinds of magic.
 
 **Benefit**: Select one school of magic other than illusion. You gain a +2 ancestry bonus on defenses against spells or effects from the selected school.
 

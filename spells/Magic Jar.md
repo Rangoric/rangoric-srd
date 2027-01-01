@@ -53,7 +53,7 @@ If you are successful, your life force occupies the host body, and the host’s 
 
 As a standard action, you can shift freely from a host to the magic jar if within range, sending the trapped soul back to its body. The spell ends when you shift from the jar to your own body.
 
-If the host body is slain, you return to the magic jar, if within range, and the life force of the host departs (it is [[rangoric-srd/rules/Special Abilities and Conditions#^dead|dead]]). If the host body is slain beyond the range of the spell, both you and the host die. Any life force with nowhere to go is treated as slain.
+If the host body is slain, you return to the magic jar, if within range, and the life force of the host departs (it is [[rangoric-srd/rules/conditions/Dead (Condition)|dead]]). If the host body is slain beyond the range of the spell, both you and the host die. Any life force with nowhere to go is treated as slain.
 
 If the spell ends while you are in the magic jar, you return to your body (or die if your body is out of range or destroyed). If the spell ends while you are in a host, you return to your body (or die, if it is out of range of your current position), and the soul in the magic jar returns to its body (or dies if it is out of range). Destroying the receptacle ends the spell, and the spell can be dispelled at either the magic jar or the host’s location.
 

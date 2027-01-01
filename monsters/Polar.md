@@ -64,7 +64,7 @@ It is somewhat of a mystery as to how these creatures generate their psychic fie
 
 ### Combat
 
-The mental field of the polar is functioning constantly. Once in combat, the polar attacks with its claws and bite. It typically attacks enemies not affected by its polarizing field first, leaving [[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed|paralyzed]] opponents for later. If several of the beasts are encountered, polars not engaged begin to feed on those poor souls unable to defend themselves.
+The mental field of the polar is functioning constantly. Once in combat, the polar attacks with its claws and bite. It typically attacks enemies not affected by its polarizing field first, leaving [[rangoric-srd/rules/conditions/Paralyzed (Condition)|paralyzed]] opponents for later. If several of the beasts are encountered, polars not engaged begin to feed on those poor souls unable to defend themselves.
 
 **Polarizing Field (Su)**: A polar emits a constant buzz of mental energy. This field extends 30 feet in all directions, polarizing the brain waves of anyone within it. Upon entering the field, any non-polar is attacked at +6 against its Will; on a hit, it collapses, paralyzed and unable to think or act for 1d3 rounds. The attack bonus is Charisma-based and includes the polar's [[rangoric-srd/feats/Ability Focus|Ability Focus]] feat, but increases by +1 for every polar beyond the first. If different polars have different attack bonuses for their fields, use the highest attack bonus as the base. The polarizing field remains effective through up to 1 foot of stone or earth and 6 inches of metal. Creatures who escape the field return to normal (though entering the field again means another attack). This is a mind-affecting compulsion effect.
 

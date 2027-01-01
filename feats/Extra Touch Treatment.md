@@ -4,6 +4,9 @@ section: "Feats"
 prerequisites: "Touch treatment class feature."
 status: draft
 pi-review: 2026-11-17
+kind: "Feat"
+summary: "You can use touch treatment two additional times per day."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: extra-touch-treatment
     name: "Extra Touch Treatment"
@@ -21,8 +24,10 @@ cards:
 
 # Extra Touch Treatment
 
-You can use your touch treatment more often.
+_Feat_
 
-**Prerequisites**: [[rangoric-srd/classes/Mesmerist#^mesmerist-touch-treatment|touch treatment]] class feature.
+- **Prerequisites** [[rangoric-srd/classes/Mesmerist#^mesmerist-touch-treatment|touch treatment]] class feature
+
+You can use your touch treatment more often.
 
 **Benefit**: You can use touch treatment two additional times per day.

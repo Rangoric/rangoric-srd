@@ -5,6 +5,9 @@ trait-type: "bloodline"
 tags: [trait-type/bloodline]
 status: draft
 pi-review: 2026-11-24
+kind: "Bloodline ancestral trait"
+summary: "Choose one of the following: gain a +1 trait bonus on Perception checks, gain low-light vision, or gain a +2 trait bonus on defenses against effects that cause sleep or paralysis."
+cssclasses: [srd-card, srd-trait]
 cards:
   - id: trait-blood-of-dragons
     name: "Blood of Dragons"
@@ -38,6 +41,6 @@ cards:
 
 # Blood of Dragons
 
-**Category**: [[rangoric-srd/traits/Character Traits#Bloodline Ancestral Traits|bloodline ancestral trait]].
+_[[rangoric-srd/traits/Character Traits#Bloodline Ancestral Traits|Bloodline ancestral trait]]_
 
 Long ago, your ancestors' blood mixed with that of dragons. Choose one of the following: gain a +1 [[rangoric-srd/traits/Character Traits#^trait-bonus|trait bonus]] on [[rangoric-srd/skills/Perception|Perception]] checks, gain low-light vision, or gain a +2 trait bonus on defenses against effects that cause sleep or paralysis.

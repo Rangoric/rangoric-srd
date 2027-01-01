@@ -36,7 +36,7 @@ Duergar characters possess the following ancestry traits.
 
 - Darkvision out to 120 feet.
 
-- Immunity to [[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed|paralysis]], phantasms, and [[rangoric-srd/rules/Afflictions#Poison|poison]].
+- Immunity to [[rangoric-srd/rules/conditions/Paralyzed (Condition)|paralysis]], phantasms, and [[rangoric-srd/rules/Afflictions#Poison|poison]].
 
 - \+2 ancestry bonus on defenses against spells and spell-like effects.
 

@@ -25,7 +25,7 @@ While the axe is the most famous dwarven weapon, the hammer is at the heart of d
 
 **Hammer to the Ground (Ex)**: At 7th level, when a foehammer succeeds at a bull rush combat maneuver, he can make a trip combat maneuver at the end of the bull rush. If he does not move with the target, the force of his blow may still trip his foe, but he takes a –5 penalty on the combat maneuver check to trip.
 
-At 15th level, any creature a foehammer successfully bull rushes is automatically knocked [[rangoric-srd/rules/Special Abilities and Conditions#^prone|prone]] at the end of the bull rush. This ability replaces [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] 2 and 4.
+At 15th level, any creature a foehammer successfully bull rushes is automatically knocked [[rangoric-srd/rules/conditions/Prone (Condition)|prone]] at the end of the bull rush. This ability replaces [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] 2 and 4.
 
 **Rhythmic Blows (Ex)**: At 9th level, each time that a foehammer hits a target, he gains a +1 bonus on attack rolls against that target. This bonus stacks with each hit against that target, but lasts only until the end of the foehammer's turn. This ability replaces [[rangoric-srd/classes/Fighter#^fighter-weapon-training|weapon training]] 2.
 

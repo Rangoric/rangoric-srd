@@ -38,7 +38,7 @@ Adding the lurking menace to nonmagical ingestibles is useless, as the toxin is 
 - **Attack**: +5 vs Fortitude
 - **Onset**: when the potion’s magic ends or is dispelled
 - **Frequency**: 1/round for 2d4 rounds
-- **Effect**: 1d8 damage and [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]] for 1 round/1d4+1 damage
+- **Effect**: 1d8 damage and [[rangoric-srd/rules/conditions/Nauseated (Condition)|nauseated]] for 1 round/1d4+1 damage
 
 **Construction**: No aura; CL 11th; [[rangoric-srd/feats/Brew Ingestibles|Brew Ingestibles]], [[rangoric-srd/feats/Craft Toxins|Craft Toxins]]; DC: 25; Price: 350 gp/1 oz.
 

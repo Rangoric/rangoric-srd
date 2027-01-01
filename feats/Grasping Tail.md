@@ -5,13 +5,18 @@ prerequisites: "Tiefling, you must have a tail."
 status: draft
 pi-review: 2026-11-12
 tags: [ancestry-feat]
+kind: "Ancestry feat"
+summary: "You can use your tail to grab stowed items. While you cannot wield weapons with your tail, you can use it to retrieve small, stowed objects carried on your person as a swift action."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Grasping Tail
 
-Your tail becomes more useful.
+_Ancestry feat_
 
-**Prerequisites**: [[rangoric-srd/ancestries/Tiefling|Tiefling]], you must have a tail.
+- **Prerequisites** [[rangoric-srd/ancestries/Tiefling|Tiefling]], you must have a tail
+
+Your tail becomes more useful.
 
 **Benefit**: You can use your tail to grab stowed items. While you cannot wield weapons with your tail, you can use it to retrieve small, stowed objects carried on your person as a swift action.
 

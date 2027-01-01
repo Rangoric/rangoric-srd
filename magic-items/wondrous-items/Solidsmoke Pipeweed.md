@@ -17,6 +17,6 @@ When smoked in any pipe, this pinch of magical tobacco produces a languid, milky
 
 A halfling cannot create an object designed to exactly duplicate or replace another specific object. For instance, while she could create a smoky lock with its own key, she could not puff smoke into an existing keyhole and then create a key that would open that particular lock.
 
-This smoke is caustic and chokes non-halflings. It grants non-halflings no benefits, and each time they spend a standard action to smoke the pipeweed, they are [[rangoric-srd/rules/Special Abilities and Conditions#^sickened|sickened]] for 1 round.
+This smoke is caustic and chokes non-halflings. It grants non-halflings no benefits, and each time they spend a standard action to smoke the pipeweed, they are [[rangoric-srd/rules/conditions/Sickened (Condition)|sickened]] for 1 round.
 
 Moderate conjuration; CL 7th; [[rangoric-srd/feats/Craft Wondrous Item|Craft Wondrous Item]], _[[rangoric-srd/spells/Minor Creation|minor creation]]_, creator must be a [[rangoric-srd/ancestries/Halfling|halfling]]; Price 1,000 gp; Cost 500 gp.

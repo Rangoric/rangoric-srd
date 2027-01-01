@@ -84,7 +84,7 @@ While his stigmata are bleeding, the vindicator ignores blood drain and bleed da
 
 **Divine Wrath (Sp)**: At 4th level, when a vindicator confirms a critical hit, he may sacrifice a prepared 1st-level spell or available 1st-level spell slot to invoke _[[rangoric-srd/spells/Doom|doom]]_ upon the target as an immediate action (using the vindicator's caster level). The attack bonus is increased by +2 if his weapon has a ×3 damage multiplier, or by +4 if it is ×4. The vindicator can also use this ability in response to being critically hit, even if the attack incapacitates or kills the vindicator.
 
-**Bloodfire (Su)**: At 5th level, while a vindicator's stigmata are bleeding, his blood runs down his weapons like sacred or profane liquid energy; when he uses Channel Smite, the damage increases by 1d6, and if the smite hits the target’s Will, it is [[rangoric-srd/rules/Special Abilities and Conditions#^sickened|sickened]] and takes 1d6 points of bleed damage each round on its turn. The smite attacks the target again every round, ending the sickened and bleed effects on a miss.
+**Bloodfire (Su)**: At 5th level, while a vindicator's stigmata are bleeding, his blood runs down his weapons like sacred or profane liquid energy; when he uses Channel Smite, the damage increases by 1d6, and if the smite hits the target’s Will, it is [[rangoric-srd/rules/conditions/Sickened (Condition)|sickened]] and takes 1d6 points of bleed damage each round on its turn. The smite attacks the target again every round, ending the sickened and bleed effects on a miss.
 
 **Channel Smite**: At 5th level, a vindicator gains [[rangoric-srd/feats/Channel Smite|Channel Smite]] as a bonus feat.
 

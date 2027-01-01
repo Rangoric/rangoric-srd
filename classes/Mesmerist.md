@@ -10,6 +10,9 @@ will: good
 skill-points: "6 + Int modifier"
 status: draft
 pi-review: 2026-11-17
+kind: "Class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: mesmerist-spellcasting-level
     name: "Spellcasting"
@@ -1245,27 +1248,25 @@ cards:
       - spend: spent
 ---
 
-## Character Classes
+# Mesmerist
 
-### Mesmerist
+_Class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d8
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 3/4
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Reflex, Will
+- **Skill Points** 6 + Int
+- **Alignment** Any
 
 Experts at charm and deceit, mesmerists compel others to heed their words and bend to their will. Psychic powers, primarily those of enchantment and illusion, give mesmerists the tools they need to manipulate others—usually for their own personal gain. The very gaze of a mesmerist can hypnotize someone into following his whims. Mesmerists frequently form cults of personality around themselves, and they develop skills and contingency plans in case their ploys are discovered. They draw their [[rangoric-srd/spells/Magic Overview#Psychic Magic|psychic magic]] from the Astral Plane, and many consider their minds to be conduits to enigmatic spaces others can’t comprehend.
 
 **Role**: Mesmerists wield power over lesser minds, suppressing foes’ wills to weaken them. Priding themselves on their trickery and inventiveness, they also support their allies—and often themselves—with magical tricks, most of which offer protection. Their limited healing ability primarily provides temporary hit points, so mesmerists aren’t the strongest primary healers, but they can easily remove conditions that typically affect the mind.
 
-**Alignment**: Any.
-
-**Hit Die**: d8.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Medium (3/4 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Reflex and Will, poor Fortitude.
-
-###### Class Skills
+## Class Skills
 
 The mesmerist’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Arcana|Arcana]] (Int), [[rangoric-srd/skills/Deception|Deception]] (Cha), [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] (Int), [[rangoric-srd/skills/Emulation|Emulation]] (Cha), [[rangoric-srd/skills/Escape Artist|Escape Artist]] (Dex), [[rangoric-srd/skills/Imitation|Imitation]] (Cha), [[rangoric-srd/skills/Intimidation|Intimidation]] (Cha), [[rangoric-srd/skills/Investigation|Investigation]] (Int), [[rangoric-srd/skills/Mysticism|Mysticism]] (Int), [[rangoric-srd/skills/Perception|Perception]] (Wis), [[rangoric-srd/skills/Persuasion|Persuasion]] (Cha), [[rangoric-srd/skills/Sense Motive|Sense Motive]] (Wis), [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] (Dex), [[rangoric-srd/skills/Society|Society]] (Int), [[rangoric-srd/skills/Stealth|Stealth]] (Dex), and [[rangoric-srd/skills/Theology|Theology]] (Int).
-
-**Skill Points at Each Level**: 6 + Int modifier.
 
 **Table: The Mesmerist** ^table-the-mesmerist
 
@@ -1317,7 +1318,7 @@ The mesmerist’s class skills (and the key ability for each skill) are [[rangor
 | 19th  | 6               | 6                 | 6                 | 6                 | 5                 | 5                 | 4                 |
 | 20th  | 6               | 6                 | 6                 | 6                 | 6                 | 5                 | 5                 |
 
-###### Class Features
+## Class Features
 
 All of the following are class features of the mesmerist.
 
@@ -1403,9 +1404,9 @@ The mesmerist knows one trick at 1st level, and learns another trick at 2nd leve
 
 **Touch Treatment (Su)**: At 3rd level, the mesmerist can help allies shake off harmful conditions—especially those that affect their minds—by channeling psychic energy through his healing hands. He can use touch treatment a number of times per day equal to 3 + his Charisma modifier. Using the ability is a standard action (or a swift action if the mesmerist uses it on himself), and the mesmerist must be able to touch his target. He can remove one condition from one target each time he uses this ability. At 3rd level, he can remove any condition on the minor conditions list. At 6th level, he can remove any condition on the minor or moderate conditions list, and at 10th level, he can remove any condition on the minor, moderate, or greater conditions list. ^mesmerist-touch-treatment
 
-- **Minor Conditions**: [[rangoric-srd/rules/Special Abilities and Conditions#^fascinated|fascinated]], [[rangoric-srd/rules/Special Abilities and Conditions#^shaken|shaken]].
-- **Moderate Conditions**: [[rangoric-srd/rules/Special Abilities and Conditions#^confused|confused]], [[rangoric-srd/rules/Special Abilities and Conditions#^dazed|dazed]], [[rangoric-srd/rules/Special Abilities and Conditions#^frightened|frightened]], [[rangoric-srd/rules/Special Abilities and Conditions#^sickened|sickened]].
-- **Greater Conditions**: [[rangoric-srd/rules/Special Abilities and Conditions#^cowering|cowering]], [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]], [[rangoric-srd/rules/Special Abilities and Conditions#^panicked|panicked]], [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]].
+- **Minor Conditions**: [[rangoric-srd/rules/conditions/Fascinated (Condition)|fascinated]], [[rangoric-srd/rules/conditions/Shaken (Condition)|shaken]].
+- **Moderate Conditions**: [[rangoric-srd/rules/conditions/Confused (Condition)|confused]], [[rangoric-srd/rules/conditions/Dazed (Condition)|dazed]], [[rangoric-srd/rules/conditions/Frightened (Condition)|frightened]], [[rangoric-srd/rules/conditions/Sickened (Condition)|sickened]].
+- **Greater Conditions**: [[rangoric-srd/rules/conditions/Cowering (Condition)|cowering]], [[rangoric-srd/rules/conditions/Nauseated (Condition)|nauseated]], [[rangoric-srd/rules/conditions/Panicked (Condition)|panicked]], [[rangoric-srd/rules/conditions/Stunned (Condition)|stunned]].
 
 At 14th level, the mesmerist can instead expend one use of touch treatment to replicate the effects of _[[rangoric-srd/spells/Break Enchantment|break enchantment]]_. This targets only one creature the mesmerist is touching and follows all other restrictions of touch treatment.
 

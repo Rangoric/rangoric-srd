@@ -17,4 +17,4 @@ cards:
 
 _A [[rangoric-srd/classes/Antipaladin#^antipaladin-cruelty|cruelty]], available from 6th level._
 
-The target is [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] for 1 round per two levels of the antipaladin.
+The target is [[rangoric-srd/rules/conditions/Staggered (Condition)|staggered]] for 1 round per two levels of the antipaladin.

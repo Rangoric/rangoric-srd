@@ -64,7 +64,7 @@ Resembling a beautifully colored, softly glowing, transparent jellyfish, the qui
 
 Quinnilips avoid battle whenever possible, fleeing or dimming their glow to escape attacks.
 
-**Blindsight (Ex)**: A quinnilip has no visual organs, but can ascertain all objects within 120 feet using sound, scent, and sensitive tissues. Beyond that range, it is considered [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]]. A quinnilip is invulnerable to gaze attacks, visual effects of spells such as illusions, and other attack forms that rely on sight.
+**Blindsight (Ex)**: A quinnilip has no visual organs, but can ascertain all objects within 120 feet using sound, scent, and sensitive tissues. Beyond that range, it is considered [[rangoric-srd/rules/conditions/Blinded (Condition)|blinded]]. A quinnilip is invulnerable to gaze attacks, visual effects of spells such as illusions, and other attack forms that rely on sight.
 
 **Cure Light Wounds (Sp)**: Once per day, caster level 3rd.
 

@@ -66,7 +66,7 @@ Greater satyrs rarely run from a fight and are the most apt of the satyrkin to e
 
 Once melee is engaged, greater satyrs begin with head butts and goring foes with their horns or wielding their cudgels and clubs with almost utter abandon. A greater satyr can unleash its _laugh_ in the midst of battle if it begins to be overwhelmed or outnumbered.
 
-**Laugh (Su)**: A greater satyr’s laugh is both enchanting and disturbing. When a greater satyr laughs, all creatures (other than greater satyrs) within a 100-foot spread are attacked at +5 vs Will, and on a hit are [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]] for 1d4+1 rounds. This ability can be used up to three times per day.
+**Laugh (Su)**: A greater satyr’s laugh is both enchanting and disturbing. When a greater satyr laughs, all creatures (other than greater satyrs) within a 100-foot spread are attacked at +5 vs Will, and on a hit are [[rangoric-srd/rules/conditions/Stunned (Condition)|stunned]] for 1d4+1 rounds. This ability can be used up to three times per day.
 
 **Spell-Like Abilities (Sp)**: A greater satyr has a number of special abilities that are cast as if he were a 12th level spellcaster.
 

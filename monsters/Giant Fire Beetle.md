@@ -63,7 +63,7 @@ Other variations on the common fire beetle exist. The two most common variants a
 
 **Mining Beetle (CR 1/2)**: A mining beetle is an advanced fire beetle with the [[rangoric-srd/monsters/simple-templates/Advanced Creature|advanced simple template]] and a burrowing speed of 20 feet.
 
-**Flash Beetle (CR 1/2)**: A flash beetle is an advanced fire beetle that can create a bright flash of light once an hour. When a flash beetle does so, all creatures in a 10-foot burst are attacked at +2 vs Fortitude, and on a hit are [[rangoric-srd/rules/Special Abilities and Conditions#^dazzled|dazzled]] for 1d3 rounds. The attack bonus is Constitution-based.
+**Flash Beetle (CR 1/2)**: A flash beetle is an advanced fire beetle that can create a bright flash of light once an hour. When a flash beetle does so, all creatures in a 10-foot burst are attacked at +2 vs Fortitude, and on a hit are [[rangoric-srd/rules/conditions/Dazzled (Condition)|dazzled]] for 1d3 rounds. The attack bonus is Constitution-based.
 
 Giant fire beetles are about 2 feet long.
 

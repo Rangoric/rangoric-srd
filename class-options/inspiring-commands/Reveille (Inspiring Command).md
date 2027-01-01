@@ -13,4 +13,4 @@ pi-review: 2026-11-09
 
 _A [[rangoric-srd/prestige-classes/Battle Herald#^battle-herald-inspiring-command|battle herald inspiring command]] (Ex)._
 
-Allies affected by [[rangoric-srd/rules/Special Abilities and Conditions#^exhausted|exhaustion]], [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigue]], or sleep effects may make each such effect attack them again, a miss ending it; they gain a bonus to their defenses against these attacks equal to the battle herald's inspiring command bonus. Allies who are sleeping normally automatically awaken when this ability is used.
+Allies affected by [[rangoric-srd/rules/conditions/Exhausted (Condition)|exhaustion]], [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigue]], or sleep effects may make each such effect attack them again, a miss ending it; they gain a bonus to their defenses against these attacks equal to the battle herald's inspiring command bonus. Allies who are sleeping normally automatically awaken when this ability is used.

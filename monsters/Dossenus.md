@@ -74,6 +74,6 @@ Once every few generations, dossenuses gather in great numbers, sometimes in the
 
 **[[rangoric-srd/monsters/abilities/Devastating Maw|Devastating Maw]] (Ex)**: A dossenus' bite attack counts as adamantine for the purposes of overcoming DR and bypassing hardness.
 
-**[[rangoric-srd/monsters/abilities/Hydrophobia|Hydrophobia]] (Ex)**: A dossenus cannot swim and always fails Athletics checks. If a dossenus becomes completely submerged in water, the water attacks it at +5 vs Will on its turn each round, and on a hit it is [[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed|paralyzed]] with fear until it is no longer submerged.
+**[[rangoric-srd/monsters/abilities/Hydrophobia|Hydrophobia]] (Ex)**: A dossenus cannot swim and always fails Athletics checks. If a dossenus becomes completely submerged in water, the water attacks it at +5 vs Will on its turn each round, and on a hit it is [[rangoric-srd/rules/conditions/Paralyzed (Condition)|paralyzed]] with fear until it is no longer submerged.
 
 **[[rangoric-srd/monsters/abilities/Swarming|Swarming]] (Ex)**: Dossenuses are brutally efficient at swarming foes and often skitter atop one another in their haste to overwhelm and devour prey. Up to two dossenuses can share the same square at the same time. If two dossenuses sharing the same square attack the same foe, they are considered to be flanking that foe as if they were in two opposite squares.

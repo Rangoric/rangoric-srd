@@ -10,6 +10,9 @@ will: poor
 skill-points: "4 + Int modifier"
 status: draft
 pi-review: 2026-11-10
+kind: "Class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: gunslinger-features
     name: "Class Features"
@@ -431,9 +434,17 @@ cards:
             value: 1
 ---
 
-## Character Classes
+# Gunslinger
 
-### Gunslinger
+_Class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d10
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** Full
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Fortitude, Reflex
+- **Skill Points** 4 + Int
+- **Alignment** Any
 
 For a renegade few, battle sounds different than it does for the typical fighter. The clash of steel and the sizzle of spell energy are drowned out by the thunderous rhythm of gunfire—the pounding beat of the gunslinger.
 
@@ -441,19 +452,9 @@ Gunslingers are a bold and mysterious lot. While many treat the secrets of black
 
 **Role**: Gunslingers are thunderous artillery, often found where the fighting is fiercest. Brave, clever, and frequently foolhardy, many gunslingers push to position themselves at close range, barrels blazing, to take down their foes and demoralize their enemies. Other gunslingers are masters of distant death, picking off enemies from afar with their strange and wondrous weapons.
 
-**Alignment**: Any.
-
-**Hit Die**: d10.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Full (1 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Fortitude and Reflex, poor Will.
-
-###### Class Skills
+## Class Skills
 
 The gunslinger’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Acrobatics|Acrobatics]] (Dex), [[rangoric-srd/skills/Athletics|Athletics]] (Str), [[rangoric-srd/skills/Deception|Deception]] (Cha), [[rangoric-srd/skills/Engineering|Engineering]] (Int), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] (Wis), [[rangoric-srd/skills/Intimidation|Intimidation]] (Cha), [[rangoric-srd/skills/Investigation|Investigation]] (Int), [[rangoric-srd/skills/Medicine|Medicine]] (Int), [[rangoric-srd/skills/Perception|Perception]] (Wis), [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] (Dex), and [[rangoric-srd/skills/Society|Society]] (Int).
-
-**Skill Points at Each Level**: 4 + Int modifier.
 
 **Table: The Gunslinger** ^table-the-gunslinger
 
@@ -480,7 +481,7 @@ The gunslinger’s class skills (and the key ability for each skill) are [[rango
 | 19th  | deeds                 |
 | 20th  | bonus feat, true grit |
 
-###### Class Features
+## Class Features
 
 All of the following are class features of the gunslinger. Firearms follow their own rules: see [[rangoric-srd/equipment/Firearms|Firearms]].
 

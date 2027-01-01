@@ -41,7 +41,7 @@ _Abjuration \[Good\]_
 - **Defense**: See text
 - **Spell Resistance**: Yes (harmless)
 
-A brilliant divine radiance surrounds the subjects, protecting them from attacks, granting them resistance to spells cast by evil creatures, and causing evil creatures to become [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]] when they strike the subjects. This abjuration has four effects.
+A brilliant divine radiance surrounds the subjects, protecting them from attacks, granting them resistance to spells cast by evil creatures, and causing evil creatures to become [[rangoric-srd/rules/conditions/Blinded (Condition)|blinded]] when they strike the subjects. This abjuration has four effects.
 
 First, each warded creature gains a +4 deflection bonus to AC and a +4 resistance bonus on defenses. Unlike protection from evil, this benefit applies against all attacks, not just against attacks by evil creatures.
 
@@ -49,6 +49,6 @@ Second, each warded creature gains spell resistance 25 against evil spells and s
 
 Third, the abjuration protects the recipient from possession and mental influence, just as protection from evil does.
 
-Finally, if an evil creature succeeds on a melee attack against a warded creature, the offending attacker is [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]] (vs Fortitude, as blindness/deafness, but with holy aura’s attack bonus).
+Finally, if an evil creature succeeds on a melee attack against a warded creature, the offending attacker is [[rangoric-srd/rules/conditions/Blinded (Condition)|blinded]] (vs Fortitude, as blindness/deafness, but with holy aura’s attack bonus).
 
 _Focus_: A tiny reliquary containing some sacred relic. The reliquary costs at least 500 gp.

@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [psionic]
+kind: "Psionic feat"
+summary: "You are adept at manifesting powers in combat."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Combat Manifestation
+
+_Psionic feat_
 
 You are adept at manifesting powers in combat.
 

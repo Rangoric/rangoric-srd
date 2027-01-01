@@ -24,5 +24,5 @@ A drug: a dose gives its effect and its ability damage at once, and risks [[rang
 - **Type**: inhaled or ingested
 - **Addiction**: [[rangoric-srd/rules/afflictions/Minor Addiction|minor]], +2 vs Fortitude
 - **Price**: 10 gp
-- **Effect**: 1 hour; +2 alchemical bonus on defenses against mind-affecting effects, [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]]
+- **Effect**: 1 hour; +2 alchemical bonus on defenses against mind-affecting effects, [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigued]]
 - **Damage**: 1 Wis damage

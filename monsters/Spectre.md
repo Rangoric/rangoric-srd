@@ -73,6 +73,6 @@ In close combat a spectre attacks with its numbing, life-draining touch. It make
 
 **Resurrection Vulnerability (Su)**: A raise dead or similar spell cast on a spectre destroys it (vs Will). Using the spell in this way does not require a material component.
 
-**Sunlight Powerlessness (Ex)**: Spectres are powerless in natural sunlight (not merely a daylight spell) and flee from it. A spectre caught in sunlight cannot attack and is [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]].
+**Sunlight Powerlessness (Ex)**: Spectres are powerless in natural sunlight (not merely a daylight spell) and flee from it. A spectre caught in sunlight cannot attack and is [[rangoric-srd/rules/conditions/Staggered (Condition)|staggered]].
 
-**Unnatural Aura (Su)**: Animals, whether wild or domesticated, can sense the unnatural presence of a spectre at a distance of 30 feet. They do not willingly approach nearer than that and panic if forced to do so unless a master succeeds at a DC 25 Animal Handling or wild empathy check. A [[rangoric-srd/rules/Special Abilities and Conditions#^panicked|panicked]] animal remains so as long as it is within 30 feet of the spectre.
+**Unnatural Aura (Su)**: Animals, whether wild or domesticated, can sense the unnatural presence of a spectre at a distance of 30 feet. They do not willingly approach nearer than that and panic if forced to do so unless a master succeeds at a DC 25 Animal Handling or wild empathy check. A [[rangoric-srd/rules/conditions/Panicked (Condition)|panicked]] animal remains so as long as it is within 30 feet of the spectre.

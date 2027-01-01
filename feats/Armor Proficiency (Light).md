@@ -4,6 +4,9 @@ section: "Feats"
 status: draft
 pi-review: 2026-11-15
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "When you wear a type of armor with which you are proficient, the armor check penalty for that armor applies only to Acrobatics, Athletics, Escape Artist, Sleight of Hand, and Stealth checks."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: armor-proficiency-light
     name: "Light Armor"
@@ -27,6 +30,8 @@ cards:
 ---
 
 # Armor Proficiency (Light)
+
+_Fighter bonus feat_
 
 **Benefit**: When you wear a type of armor with which you are proficient, the armor check penalty for that armor applies only to [[rangoric-srd/skills/Acrobatics|Acrobatics]], [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Escape Artist|Escape Artist]], [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]], and [[rangoric-srd/skills/Stealth|Stealth]] checks.
 

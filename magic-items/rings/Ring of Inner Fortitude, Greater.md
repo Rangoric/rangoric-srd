@@ -19,6 +19,6 @@ A _major ring of inner fortitude_ reduces ability damage or temporary penalties 
 
 A _greater ring of inner fortitude_ reduces ability damage or temporary penalties by 6 points and reduces ability drain by 3 points.
 
-Wearing a _ring of inner fortitude_ ring does not make the wearer immune to conditions such as [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]] or [[rangoric-srd/rules/Special Abilities and Conditions#^exhausted|exhausted]] even if the wearer ignores all ability damage, drain, or penalties from the condition.
+Wearing a _ring of inner fortitude_ ring does not make the wearer immune to conditions such as [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigued]] or [[rangoric-srd/rules/conditions/Exhausted (Condition)|exhausted]] even if the wearer ignores all ability damage, drain, or penalties from the condition.
 
 Moderate conjuration; CL 7th; [[rangoric-srd/feats/Forge Ring|Forge Ring]], _[[rangoric-srd/spells/Restoration|restoration]]_; Price 66,000 gp; Cost 33,000 gp.

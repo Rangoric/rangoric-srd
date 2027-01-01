@@ -10,6 +10,9 @@ will: good
 skill-points: "4 + Int modifier"
 status: draft
 pi-review: 2026-11-09
+kind: "Class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: skald-spellcasting-level
     name: "Spellcasting"
@@ -1760,9 +1763,17 @@ cards:
       - spend: spent
 ---
 
-## Character Classes
+# Skald
 
-### Skald
+_Class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d8
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 3/4
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Fortitude, Will
+- **Skill Points** 4 + Int
+- **Alignment** Any
 
 Skalds are poets, historians, and keepers of lore who use their gifts for oration and song to inspire allies into a frenzied rage. They balance a violent spirit with the veneer of civilization, recording events such as heroic battles and the deeds of great leaders, enhancing these stories in the retelling to earn bloodier victories in combat. A skald's poetry is nuanced and often has multiple overlapping meanings, and he applies similar talents to emulate magic from other spellcasters.
 
@@ -1770,19 +1781,9 @@ Skalds are poets, historians, and keepers of lore who use their gifts for oratio
 
 **Parent Classes**: [[rangoric-srd/classes/Barbarian|Barbarian]] and [[rangoric-srd/classes/Bard|bard]].
 
-**Alignment**: Any.
-
-**Hit Die**: d8.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Medium (3/4 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Fortitude and Will, poor Reflex.
-
-###### Class Skills
+## Class Skills
 
 The skald’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Acrobatics|Acrobatics]] (Dex), [[rangoric-srd/skills/Athletics|Athletics]] (Str), [[rangoric-srd/skills/Deception|Deception]] (Cha), [[rangoric-srd/skills/Emulation|Emulation]] (Cha), [[rangoric-srd/skills/Escape Artist|Escape Artist]] (Dex), [[rangoric-srd/skills/Intimidation|Intimidation]] (Cha), [[rangoric-srd/skills/Investigation|Investigation]] (Int), all [[rangoric-srd/skills/Knowledge|Knowledge skills]] (Int), [[rangoric-srd/skills/Mysticism|Mysticism]] (Int), [[rangoric-srd/skills/Perception|Perception]] (Wis), [[rangoric-srd/skills/Persuasion|Persuasion]] (Cha), and [[rangoric-srd/skills/Sense Motive|Sense Motive]] (Wis).
-
-**Skill Points at Each Level**: 4 + Int modifier.
 
 **Table: The Skald** ^table-the-skald
 
@@ -1834,7 +1835,7 @@ The skald’s class skills (and the key ability for each skill) are [[rangoric-s
 | 19th  | 6               | 6                 | 6                 | 6                 | 5                 | 5                 | 4                 |
 | 20th  | 6               | 6                 | 6                 | 6                 | 6                 | 5                 | 5                 |
 
-###### Class Features
+## Class Features
 
 All of the following are class features of the skald.
 
@@ -1856,7 +1857,7 @@ A skald need not prepare his spells in advance. He can cast any spell he knows a
 
 **Raging Song (Su)**: A skald is trained to use music, oration, and similar performances to inspire his allies to feats of strength and ferocity. At 1st level, a skald can use this ability for a number of rounds per day equal to 3 + his Charisma modifier. For each level thereafter, he can use raging song for 2 additional rounds per day. ^skald-raging-song
 
-Starting a raging song is a standard action, but it can be maintained each round as a free action. A raging song cannot be disrupted, but it ends immediately if the skald is killed, [[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed|paralyzed]], [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]], knocked [[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]], or otherwise prevented from taking a free action each round to maintain it. A raging song counts as the [[rangoric-srd/classes/Bard#^bardic-music|bard’s bardic performance]] special ability for any effect that affects bardic performances. A skald may learn bard [[rangoric-srd/class-options/masterpieces/Masterpieces|masterpieces]], paying with a skald spell known in place of a bard spell known and spending rounds of raging song for its rounds of bardic performance; he counts his skald levels as bard levels for them.
+Starting a raging song is a standard action, but it can be maintained each round as a free action. A raging song cannot be disrupted, but it ends immediately if the skald is killed, [[rangoric-srd/rules/conditions/Paralyzed (Condition)|paralyzed]], [[rangoric-srd/rules/conditions/Stunned (Condition)|stunned]], knocked [[rangoric-srd/rules/conditions/Unconscious (Condition)|unconscious]], or otherwise prevented from taking a free action each round to maintain it. A raging song counts as the [[rangoric-srd/classes/Bard#^bardic-music|bard’s bardic performance]] special ability for any effect that affects bardic performances. A skald may learn bard [[rangoric-srd/class-options/masterpieces/Masterpieces|masterpieces]], paying with a skald spell known in place of a bard spell known and spending rounds of raging song for its rounds of bardic performance; he counts his skald levels as bard levels for them.
 
 A raging song has audible components, but not visual components. Affected allies must be able to hear the skald for the song to have any effect. A deaf skald has a 20% chance to fail when attempting to use a raging song. If he fails this check, the attempt still counts against his daily limit. Deaf creatures are immune to raging songs.
 
@@ -1864,7 +1865,7 @@ If a raging song affects allies, when the skald begins a raging song and at the 
 
 At 7th level, a skald can start a raging song as a move action instead of a standard action. At 13th level, a skald can start a raging song as a swift action instead.
 
-**Inspired Rage (Su)**: At 1st level, affected allies gain a +2 morale bonus to Strength and Constitution and a +1 morale bonus on Will Defense, but also take a –1 penalty to AC. While under the effects of inspired rage, allies other than the skald cannot use any Charisma-, Dexterity-, or Intelligence-based skills (except [[rangoric-srd/skills/Acrobatics|Acrobatics]], [[rangoric-srd/skills/Animal Handling|Animal Handling]], and [[rangoric-srd/skills/Intimidation|Intimidation]]) or any ability that requires patience or concentration. At 4th level and every 4 levels thereafter, the song's bonuses on Will Defense increase by 1; the penalty to AC doesn't change. At 8th and 16th levels, the song's bonuses to Strength and Constitution increase by 2. (Unlike the [[rangoric-srd/classes/Barbarian#^barbarian-rage|barbarian’s rage]] ability, those affected are not [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]] after the song ends.) ^skald-inspired-rage
+**Inspired Rage (Su)**: At 1st level, affected allies gain a +2 morale bonus to Strength and Constitution and a +1 morale bonus on Will Defense, but also take a –1 penalty to AC. While under the effects of inspired rage, allies other than the skald cannot use any Charisma-, Dexterity-, or Intelligence-based skills (except [[rangoric-srd/skills/Acrobatics|Acrobatics]], [[rangoric-srd/skills/Animal Handling|Animal Handling]], and [[rangoric-srd/skills/Intimidation|Intimidation]]) or any ability that requires patience or concentration. At 4th level and every 4 levels thereafter, the song's bonuses on Will Defense increase by 1; the penalty to AC doesn't change. At 8th and 16th levels, the song's bonuses to Strength and Constitution increase by 2. (Unlike the [[rangoric-srd/classes/Barbarian#^barbarian-rage|barbarian’s rage]] ability, those affected are not [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigued]] after the song ends.) ^skald-inspired-rage
 
 If an ally has her own rage class ability (such as [[rangoric-srd/classes/Barbarian#^barbarian-rage|barbarian’s rage]], bloodrager's bloodrage, or skald's inspired rage), she may use the Strength, Constitution, and Will Defense bonuses, as well as AC penalties, based on her own ability and level instead of those from the skald (still suffering no fatigue afterward). However, inspired rage does not allow the ally to activate abilities dependent on other rage class abilities, such as [[rangoric-srd/class-options/rage-powers/Rage Powers|rage powers]], blood casting, or bloodrager bloodlines; the ally must activate her own rage class ability in order to use these features.
 
@@ -1872,9 +1873,9 @@ If an ally has her own rage class ability (such as [[rangoric-srd/classes/Barbar
 
 **Song of Strength (Su)**: At 6th level, a skald can use raging song to inspire his allies to superhuman feats of strength. Once each round while the skald uses this performance, allies within 60 feet who can hear the skald may add 1/2 the skald's level to a Strength check or Strength-based skill check. ^skald-song-of-strength
 
-**Dirge of Doom (Su)**: At 10th level, a skald can create a sense of growing dread in his enemies, causing them to become [[rangoric-srd/rules/Special Abilities and Conditions#^shaken|shaken]]. This only affects enemies that are within 30 feet and able to hear the skald's performance. The effect persists for as long as the enemy is within 30 feet and the skald continues his performance. This cannot cause a creature to become [[rangoric-srd/rules/Special Abilities and Conditions#^frightened|frightened]] or [[rangoric-srd/rules/Special Abilities and Conditions#^panicked|panicked]], even if the targets are already shaken from another effect. This is a sonic mind-affecting fear effect, and relies on audible components. ^skald-dirge-of-doom
+**Dirge of Doom (Su)**: At 10th level, a skald can create a sense of growing dread in his enemies, causing them to become [[rangoric-srd/rules/conditions/Shaken (Condition)|shaken]]. This only affects enemies that are within 30 feet and able to hear the skald's performance. The effect persists for as long as the enemy is within 30 feet and the skald continues his performance. This cannot cause a creature to become [[rangoric-srd/rules/conditions/Frightened (Condition)|frightened]] or [[rangoric-srd/rules/conditions/Panicked (Condition)|panicked]], even if the targets are already shaken from another effect. This is a sonic mind-affecting fear effect, and relies on audible components. ^skald-dirge-of-doom
 
-**Song of the Fallen (Su)**: At 14th level, a skald can temporarily revive dead allies to continue fighting, with the same limitations as _[[rangoric-srd/spells/Raise Dead|raise dead]]_. The skald selects a dead ally within 60 feet and expends 1 round of raging song to bring that ally back to life. The revived ally is alive but [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]]. Each round, the skald may expend another 1 round of raging song to keep that ally alive for another round. The ally automatically dies if the skald ends this performance or is interrupted. The skald may revive multiple allies with this ability (either at the same time or over successive rounds) but must expend 1 round of raging song per revived ally per round to maintain the effect. ^skald-song-of-the-fallen
+**Song of the Fallen (Su)**: At 14th level, a skald can temporarily revive dead allies to continue fighting, with the same limitations as _[[rangoric-srd/spells/Raise Dead|raise dead]]_. The skald selects a dead ally within 60 feet and expends 1 round of raging song to bring that ally back to life. The revived ally is alive but [[rangoric-srd/rules/conditions/Staggered (Condition)|staggered]]. Each round, the skald may expend another 1 round of raging song to keep that ally alive for another round. The ally automatically dies if the skald ends this performance or is interrupted. The skald may revive multiple allies with this ability (either at the same time or over successive rounds) but must expend 1 round of raging song per revived ally per round to maintain the effect. ^skald-song-of-the-fallen
 
 **Scribe Scroll**: At 1st level, a skald gains [[rangoric-srd/feats/Scribe Scroll|Scribe Scroll]] as a bonus feat. ^skald-scribe-scroll
 
@@ -1898,7 +1899,7 @@ If the skald has rage powers from another source, he (but not his allies) can us
 
 If the skald has the ability to rage from another source, he can use his skald rage powers during that rage as well.
 
-**Uncanny Dodge (Ex)**: At 4th level, a skald gains the ability to react to danger before his senses would normally allow him to do so. He cannot be caught [[rangoric-srd/rules/Special Abilities and Conditions#^flat-footed|flat-footed]], nor does he lose his Dex bonus to AC if the attacker is [[rangoric-srd/rules/conditions/Invisibility (Condition)|invisible]]. He still loses his Dexterity bonus to AC if he is immobilized. A skald with this ability can still lose his Dexterity bonus to AC if an opponent successfully uses the [[rangoric-srd/combat/Combat Special Attacks#Feint|feint]] action against him. ^skald-uncanny-dodge
+**Uncanny Dodge (Ex)**: At 4th level, a skald gains the ability to react to danger before his senses would normally allow him to do so. He cannot be caught [[rangoric-srd/rules/conditions/Flat-Footed (Condition)|flat-footed]], nor does he lose his Dex bonus to AC if the attacker is [[rangoric-srd/rules/conditions/Invisibility (Condition)|invisible]]. He still loses his Dexterity bonus to AC if he is immobilized. A skald with this ability can still lose his Dexterity bonus to AC if an opponent successfully uses the [[rangoric-srd/combat/Combat Special Attacks#Feint|feint]] action against him. ^skald-uncanny-dodge
 
 If a skald already has uncanny dodge from a different class, he automatically gains [[rangoric-srd/classes/Skald#^skald-improved-uncanny-dodge|improved uncanny dodge]] (see below) instead.
 

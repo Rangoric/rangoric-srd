@@ -10,4 +10,4 @@ home: ["[[rangoric-srd/combat/Combat Actions#Stand Up|Combat Actions]]"]
 
 # stands-up
 
-An action that gets the character up from [[rangoric-srd/rules/Special Abilities and Conditions#^prone|prone]] (Stand Up). Its Recoil removes his Prone card.
+An action that gets the character up from [[rangoric-srd/rules/conditions/Prone (Condition)|prone]] (Stand Up). Its Recoil removes his Prone card.

@@ -5,13 +5,18 @@ prerequisites: "Base attack bonus +1, orc."
 status: draft
 pi-review: 2026-11-12
 tags: [fighter-bonus, ancestry-feat]
+kind: "Fighter bonus, ancestry feat"
+summary: "When you take this feat, choose one of the benefits below. Whenever you wield a weapon that has “orc” in its name, you gain the benefit you chose so long as you are actually proficient with that weapon."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Orc Weapon Expertise
 
-You can do more with the weapons orcs favor the most.
+_Fighter bonus, ancestry feat_
 
-**Prerequisites**: Base attack bonus +1, [[rangoric-srd/ancestries/Orc|orc]].
+- **Prerequisites** Base attack bonus +1, [[rangoric-srd/ancestries/Orc|orc]]
+
+You can do more with the weapons orcs favor the most.
 
 **Benefit**: When you take this feat, choose one of the benefits below. Whenever you wield a weapon that has “orc” in its name, you gain the benefit you chose so long as you are actually proficient with that weapon.
 

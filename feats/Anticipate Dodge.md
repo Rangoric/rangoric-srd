@@ -5,6 +5,9 @@ prerequisites: "Dodge, Mobility; base attack bonus +7, brawler level 4th, or mon
 status: draft
 pi-review: 2026-11-08
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "You automatically know whether a creature you can see has a dodge bonus to its AC. You gain up to a +2 bonus on attack rolls against a target that has a dodge bonus. This bonus cannot exceed the dodge bonus of the creature you attack."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: anticipate-dodge # its attack bonus is query-weapon-anticipate-dodge; knowing who has a dodge bonus is the game's
     name: "Anticipate Dodge"
@@ -70,8 +73,10 @@ cards:
 
 # Anticipate Dodge
 
-Your knowledge of mobility and your attack prowess allow you to thwart elusive opponents.
+_Fighter bonus feat_
 
-**Prerequisites**: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Mobility|Mobility]]; base attack bonus +7, [[rangoric-srd/classes/Brawler|brawler]] level 4th, or [[rangoric-srd/classes/Monk|monk]] level 4th.
+- **Prerequisites** [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Mobility|Mobility]]; base attack bonus +7, [[rangoric-srd/classes/Brawler|brawler]] level 4th, or [[rangoric-srd/classes/Monk|monk]] level 4th
+
+Your knowledge of mobility and your attack prowess allow you to thwart elusive opponents.
 
 **Benefit**: You automatically know whether a creature you can see has a dodge bonus to its AC. You gain up to a +2 bonus on attack rolls against a target that has a dodge bonus. This bonus cannot exceed the dodge bonus of the creature you attack.

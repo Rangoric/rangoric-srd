@@ -11,6 +11,6 @@ tags: [item, cursed, eyes]
 
 # Eyes of Blindness
 
-These normal-looking glasses appear harmless and nondescript. When they are worn, the wearer becomes [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]] as if subject to the _[[rangoric-srd/spells/Blindness-Deafness|blindness/deafness]]_ spell (hitting automatically).
+These normal-looking glasses appear harmless and nondescript. When they are worn, the wearer becomes [[rangoric-srd/rules/conditions/Blinded (Condition)|blinded]] as if subject to the _[[rangoric-srd/spells/Blindness-Deafness|blindness/deafness]]_ spell (hitting automatically).
 
 Faint necromancy; CL 5th; Intended magic item: any glasses or lenses.

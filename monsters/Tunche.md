@@ -72,4 +72,4 @@ Tunches speak Aklo and Sylvan.
 
 **Feather Step (Su)**: A tunche in a forest ignores the adverse movement effects of difficult terrain, and can even take 5-foot steps in difficult terrain.
 
-**[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: Bite—injury; attack +19 vs Fortitude; frequency 1/round for 6 rounds; effect 1d4 Con and 1d4 Wis plus [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]] for 1 round; cure 2 consecutive misses.
+**[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: Bite—injury; attack +19 vs Fortitude; frequency 1/round for 6 rounds; effect 1d4 Con and 1d4 Wis plus [[rangoric-srd/rules/conditions/Nauseated (Condition)|nauseated]] for 1 round; cure 2 consecutive misses.

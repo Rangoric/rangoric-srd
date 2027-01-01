@@ -3,6 +3,12 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+kind: "Humanoid (catfolk)"
+ability-scores: "+2 Dex, +2 Cha, –2 Wis"
+size: "Medium"
+speed: "30 ft."
+image: "[[rangoric-art/pictures/ancestry-default.png]]"
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: catfolk
     name: "Catfolk"
@@ -117,35 +123,28 @@ cards:
       - cards-by-tags: counts-as-ancestry/catfolk
 ---
 
-## Catfolk
+# Catfolk
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^catfolk|catfolk]])
-Size: Medium
-Base Speed: 30ft
-Ability Scores: +2 Dexterity, +2 Charisma, -2 Wisdom
-Ancestry Traits:
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^catfolk|catfolk]])_
 
-- Low-Light Vision: Catfolk have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
-- Cat's Luck: Once per day when an effect attacks a catfolk’s Reflex Defense, he can make the attacker [[rangoric-srd/rules/Basics#Fortune and Misfortune|roll twice and take the worse result]]. He must decide to use this ability before the attack is rolled.
-- Sprinter: Catfolk have [[rangoric-srd/ancestries/ancestry-traits/Sprinter|sprinter]].
-- Natural Hunter: +2 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]], [[rangoric-srd/skills/Stealth|Stealth]], and [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] checks.
+![[rangoric-art/pictures/ancestry-default.png|300]]
 
-Languages:
+- **Ability Scores** +2 Dex, +2 Cha, –2 Wis
+- **Size** Medium
+- **Speed** 30 ft.
 
-- [[rangoric-srd/languages/Common|Common]]
-- Catfolk
+## Ancestry Traits
 
-Bonus Languages:
+- **Low-Light Vision**: Catfolk have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
+- **Cat's Luck**: Once per day when an effect attacks a catfolk’s Reflex Defense, he can make the attacker [[rangoric-srd/rules/Basics#Fortune and Misfortune|roll twice and take the worse result]]. He must decide to use this ability before the attack is rolled.
+- **Sprinter**: Catfolk have [[rangoric-srd/ancestries/ancestry-traits/Sprinter|sprinter]].
+- **Natural Hunter**: +2 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]], [[rangoric-srd/skills/Stealth|Stealth]], and [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] checks.
 
-- Elven
-- Gnoll
-- [[rangoric-srd/languages/Gnome|Gnome]]
-- [[rangoric-srd/languages/Goblin|Goblin]]
-- Halfling
-- [[rangoric-srd/languages/Orc|Orc]]
-- Sylvan
+**Languages**: [[rangoric-srd/languages/Common|Common]], Catfolk
 
-### Age, Height and Weight
+**Bonus Languages**: Elven, Gnoll, [[rangoric-srd/languages/Gnome|Gnome]], [[rangoric-srd/languages/Goblin|Goblin]], Halfling, [[rangoric-srd/languages/Orc|Orc]], Sylvan
+
+## Age, Height and Weight
 
 How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#Vital Statistics|Vital Statistics]]. Starting age dice are by [[rangoric-srd/rules/Alignment and Description#^starting-age-groups|class group]]; each age category brings the [[rangoric-srd/rules/Alignment and Description#^aging-effects|aging effects]].
 
@@ -162,7 +161,7 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 | Male   | 4 ft. 10 in. | +2d8            | 120 lb.     | × 5 lb.         |
 | Female | 4 ft. 5 in.  | +2d8            | 85 lb.      | × 5 lb.         |
 
-### Description
+## Description
 
 Catfolk are a race of natural explorers who rarely tire of trailblazing, but such trailblazing is not limited merely to the search for new horizons in distant lands. Many catfolk see personal growth and development as equally valid avenues of exploration. While most catfolk are nimble, capable, and often active creatures, there is also a strong tendency among some catfolk to engage in quiet contemplation and study. Such individuals are interested in finding new solutions to age-old problems and questioning even the most steadfast philosophical certainties of the day. They are curious by nature, and catfolk culture never discourages inquisitiveness, but rather fosters and encourages it. Many are seen as quirky extroverts by members of other ancestries, but within catfolk tribes there is no shame attached to minor peculiarities, eccentricities, or foolhardiness. All but the most inwardly focused catfolk enjoy being the center of attention, but not at the expense of their tribe, whether it's the one the catfolk are born into or the tribe they choose through the bonds of friendship with other creatures. Catfolk tend to be both generous and loyal to their family and friends.
 
@@ -178,7 +177,7 @@ Catfolk prefer to be led by their most competent members, usually a council of s
 
 **Adventurers**: Natural born trackers, the hunter-gatherer aspect of their tribes pushes many catfolk toward occupations as [[rangoric-srd/classes/Ranger|rangers]] and [[rangoric-srd/classes/Druid|druids]] by default, but such roles don't always speak to their love of performance art, be it song, dance, or storytelling. Catfolk legends also speak of a rich tradition of great [[rangoric-srd/classes/Sorcerer|sorcerer]] heroes. Those catfolk who internalize their wanderlust often become [[rangoric-srd/classes/Wizard|wizards]] and [[rangoric-srd/classes/Monk|monks]], with many of those monks taking the path of the nimble guardian. While catfolk [[rangoric-srd/classes/Cavalier|cavaliers]] and [[rangoric-srd/classes/Inquisitor (Class)|inquisitors]] are rare (steadfast dedication to a cause is often alien to the catfolk mindset) individuals who choose these paths are never looked down upon. Catfolk understand that exploration and self-knowledge can lead down many roads, and are accepting of nearly all professions and ways of life.
 
-### Alternate Ancestry Traits
+## Alternate Ancestry Traits
 
 A catfolk can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
@@ -191,13 +190,13 @@ A catfolk can take any of these in place of the traits they replace (see [[rango
 | [[rangoric-srd/ancestries/ancestry-traits/Nimble Faller\|Nimble Faller]] | Sprinter         |
 | [[rangoric-srd/ancestries/ancestry-traits/Scent (Catfolk Trait)\|Scent]] | Low-light vision |
 
-### Class Bonuses
+## Class Bonuses
 
 A catfolk gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonuses]] for each level in the class each one names.
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Catfolk]]
 
-### Ancestry Archetypes
+## Ancestry Archetypes
 
 The [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetypes]] available to members of this ancestry.
 

@@ -44,4 +44,4 @@ _Enchantment (Compulsion) \[Mind-Affecting\]_
 - **Defense**: Will
 - **Spell Resistance**: Yes
 
-This spell causes a single creature to become [[rangoric-srd/rules/Special Abilities and Conditions#^confused|confused]] for 1 round.
+This spell causes a single creature to become [[rangoric-srd/rules/conditions/Confused (Condition)|confused]] for 1 round.

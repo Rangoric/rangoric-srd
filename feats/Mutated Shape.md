@@ -5,13 +5,18 @@ prerequisites: "Wis 19, base attack bonus +6, wild shape class feature."
 status: draft
 pi-review: 2026-11-08
 tags: [wild]
+kind: "Wild feat"
+summary: "When you use wild shape, you grow an additional appendage of your choice that can be used to make one of the following attacks: bite, claw, gore, slam, sting or talons."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Mutated Shape
 
-Your wild shape form gains an additional appendage you can use to attack your foes.
+_Wild feat_
 
-**Prerequisites**: Wis 19, base attack bonus +6, [[rangoric-srd/classes/Druid#^druid-wild-shape|wild shape]] class feature.
+- **Prerequisites** Wis 19, base attack bonus +6, [[rangoric-srd/classes/Druid#^druid-wild-shape|wild shape]] class feature
+
+Your wild shape form gains an additional appendage you can use to attack your foes.
 
 **Benefit**: When you use wild shape, you grow an additional appendage of your choice that can be used to make one of the following attacks: bite, claw, gore, slam, sting or talons. The appendage can be used as part of a full attack using your highest base attack bonus, and it deals damage as shown on the table below. This appendage lasts for as long as you stay in the same form with this use of wild shape.
 

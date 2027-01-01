@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "Prerequisites: Weapon focus (chosen weapon), base attack bonus +4"
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Power Critical
+
+_Fighter bonus feat_
 
 Prerequisites: [[rangoric-srd/feats/Weapon Focus|Weapon focus]] (chosen weapon), base attack bonus +4
 

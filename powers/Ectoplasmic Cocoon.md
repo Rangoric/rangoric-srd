@@ -30,7 +30,7 @@ Defense: Reflex
 Power Resistance: No  
 Power Points: 5
 
-You draw writhing strands of ectoplasm from the Astral Plane that wrap up the subject like a mummy. The subject can still breathe but is otherwise [[rangoric-srd/rules/Special Abilities and Conditions#^helpless|helpless]], unable to see outside the cocoon, speak, or take any physical actions. The subject’s nostrils are clear (air passes through the cocoon normally). The subject can execute purely mental actions (such as manifesting powers or casting spells with no verbal, somatic, or material components).
+You draw writhing strands of ectoplasm from the Astral Plane that wrap up the subject like a mummy. The subject can still breathe but is otherwise [[rangoric-srd/rules/conditions/Helpless (Condition)|helpless]], unable to see outside the cocoon, speak, or take any physical actions. The subject’s nostrils are clear (air passes through the cocoon normally). The subject can execute purely mental actions (such as manifesting powers or casting spells with no verbal, somatic, or material components).
 
 Cutting or damaging the cocoon can free a victim. The cocoon has hardness 8 and 20 hit points. Teleportation and other forms of travel provide a means of escape, but the cocoon extends into the Ethereal Plane, blocking ethereal travel. An ectoplasmic cocoon can’t be affected by [[rangoric-srd/powers/Dispel Psionics|dispel psionics]], but it can be dismissed with [[rangoric-srd/powers/Dismiss Ectoplasm|dismiss ectoplasm]], or otherwise destroyed by extreme measures or items.
 

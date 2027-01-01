@@ -5,6 +5,9 @@ prerequisites: "Armor Proficiency (light), Armor Proficiency (medium)."
 status: draft
 pi-review: 2026-11-15
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "See Armor Proficiency (light)."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: armor-proficiency-heavy
     name: "Heavy Armor"
@@ -39,7 +42,9 @@ cards:
 
 # Armor Proficiency (Heavy)
 
-**Prerequisites**: [[rangoric-srd/feats/Armor Proficiency (Light)|Armor Proficiency (light)]], [[rangoric-srd/feats/Armor Proficiency (Medium)|Armor Proficiency (medium)]].
+_Fighter bonus feat_
+
+- **Prerequisites** [[rangoric-srd/feats/Armor Proficiency (Light)|Armor Proficiency (light)]], [[rangoric-srd/feats/Armor Proficiency (Medium)|Armor Proficiency (medium)]]
 
 **Benefit**: See [[rangoric-srd/feats/Armor Proficiency (Light)|Armor Proficiency (light)]].
 

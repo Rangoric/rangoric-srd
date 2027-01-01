@@ -3,9 +3,14 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "Prerequisites: Plant Defiance, ability to cast speak with plants."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Plant Control
+
+_Feat_
 
 Prerequisites: [[rangoric-srd/feats/Plant Defiance|Plant Defiance]], ability to cast [[rangoric-srd/spells/Speak with Plants|speak with plants]].
 

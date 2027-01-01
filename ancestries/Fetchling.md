@@ -3,6 +3,12 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+kind: "Outsider (native)"
+ability-scores: "+2 Dex, +2 Cha, –2 Wis"
+size: "Medium"
+speed: "30 ft."
+image: "[[rangoric-art/pictures/ancestry-default.png]]"
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: fetchling
     name: "Fetchling"
@@ -135,35 +141,30 @@ cards:
         cards: [language-common]
 ---
 
-## Fetchlings
+# Fetchling
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^native|native]])
-Size: Medium
-Base Speed: 30ft
-Ability Scores: +2 Dexterity, +2 Charisma, -2 Wisdom
-Ancestry Traits:
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^native|native]])_
 
-- Darkvision: Fetchlings can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
-- Low-Light Vision: Fetchlings have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
-- Shadow Blending: Attacks against a fetchling in dim light have a 50% [[rangoric-srd/combat/Combat Modifiers#Concealment|miss chance]] instead of the normal 20% miss chance. This ability does not grant total concealment; it just increases the miss chance. This is a supernatural ability.
-- Shadowy Resistance: Fetchlings have cold resistance 5 and electricity resistance 5 (see [[rangoric-srd/rules/Special Abilities and Conditions#Resistance to Energy|resistance to energy]]).
-- Skilled: +2 ancestry bonus on [[rangoric-srd/skills/Theology|Theology]] and [[rangoric-srd/skills/Stealth|Stealth]] checks.
-- Spell-Like Abilities: Fetchlings can use _[[rangoric-srd/spells/Disguise Self|disguise self]]_ once per day as a spell-like ability, assuming the form of any humanoid creature. At 9th level (in any combination of classes), a fetchling gains _[[rangoric-srd/spells/Shadow Walk|shadow walk]]_ (self only) as a spell-like ability usable once per day, and at 13th level _[[rangoric-srd/spells/Plane Shift|plane shift]]_ (self only, to the [[rangoric-srd/rules/planes/Plane of Shadows|Plane of Shadows]] or the Material Plane only) usable once per day (caster level equal to the fetchling's character level).
+![[rangoric-art/pictures/ancestry-default.png|300]]
 
-Languages:
+- **Ability Scores** +2 Dex, +2 Cha, –2 Wis
+- **Size** Medium
+- **Speed** 30 ft.
 
-- [[rangoric-srd/languages/Common|Common]]
+## Ancestry Traits
 
-Bonus Languages:
+- **Darkvision**: Fetchlings can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
+- **Low-Light Vision**: Fetchlings have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
+- **Shadow Blending**: Attacks against a fetchling in dim light have a 50% [[rangoric-srd/combat/Combat Modifiers#Concealment|miss chance]] instead of the normal 20% miss chance. This ability does not grant total concealment; it just increases the miss chance. This is a supernatural ability.
+- **Shadowy Resistance**: Fetchlings have cold resistance 5 and electricity resistance 5 (see [[rangoric-srd/rules/Special Abilities and Conditions#Resistance to Energy|resistance to energy]]).
+- **Skilled**: +2 ancestry bonus on [[rangoric-srd/skills/Theology|Theology]] and [[rangoric-srd/skills/Stealth|Stealth]] checks.
+- **Spell-Like Abilities**: Fetchlings can use _[[rangoric-srd/spells/Disguise Self|disguise self]]_ once per day as a spell-like ability, assuming the form of any humanoid creature. At 9th level (in any combination of classes), a fetchling gains _[[rangoric-srd/spells/Shadow Walk|shadow walk]]_ (self only) as a spell-like ability usable once per day, and at 13th level _[[rangoric-srd/spells/Plane Shift|plane shift]]_ (self only, to the [[rangoric-srd/rules/planes/Plane of Shadows|Plane of Shadows]] or the Material Plane only) usable once per day (caster level equal to the fetchling's character level).
 
-- Aklo
-- Aquan
-- Auran
-- Draconic
-- Ignan
-- [[rangoric-srd/languages/Terran|Terran]]
+**Languages**: [[rangoric-srd/languages/Common|Common]]
 
-### Age, Height and Weight
+**Bonus Languages**: Aklo, Aquan, Auran, Draconic, Ignan, [[rangoric-srd/languages/Terran|Terran]]
+
+## Age, Height and Weight
 
 How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#Vital Statistics|Vital Statistics]]. Starting age dice are by [[rangoric-srd/rules/Alignment and Description#^starting-age-groups|class group]]; each age category brings the [[rangoric-srd/rules/Alignment and Description#^aging-effects|aging effects]].
 
@@ -180,7 +181,7 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 | Male   | 5 ft. 4 in. | +2d6            | 90 lb.      | × 3 lb.         |
 | Female | 5 ft. 2 in. | +2d6            | 80 lb.      | × 3 lb.         |
 
-### Description
+## Description
 
 Descended from humans trapped on the Plane of Shadows, fetchlings are creatures of darkness and light intertwined. Generations of contact with that strange plane and its denizens have made fetchlings a race apart from humanity. While fetchlings acknowledge their origins, they exhibit little physical or cultural resemblance to their ancestors on the Material Plane, and are often insulted when compared to humans. Some members of the ancestry also take offense at the name fetchling, as it was given to them by humans who saw them as little more than fetchers of rare materials from the Plane of Shadows.
 
@@ -196,7 +197,7 @@ Infused with the essence of the Plane of Shadows and possessing human blood comm
 
 **Adventurers**: The Plane of Shadows' ever-present hazards pose great danger to fetchling adventurers, but also great opportunity. Because of their servile status on their home plane, however, most fetchlings prefer to adventure on the Material Plane, which often offers more freedom and trading opportunities between the two planes. Fetchlings make excellent [[rangoric-srd/classes/Ninja|ninjas]], [[rangoric-srd/classes/Oracle|oracles]], [[rangoric-srd/classes/Ranger|rangers]], [[rangoric-srd/classes/Rogue|rogues]], and [[rangoric-srd/classes/Summoner|summoners]].
 
-### Alternate Ancestry Traits
+## Alternate Ancestry Traits
 
 A fetchling can take any of these in place of the traits they replace or modify (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
@@ -208,13 +209,13 @@ A fetchling can take any of these in place of the traits they replace or modify 
 | [[rangoric-srd/ancestries/ancestry-traits/Subtle Manipulator\|Subtle Manipulator]] | Modifies: spell-like abilities |
 | [[rangoric-srd/ancestries/ancestry-traits/World Walker\|World Walker]]             | Modifies: skilled              |
 
-### Class Bonuses
+## Class Bonuses
 
 A fetchling gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonuses]] for each level in the class each one names.
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Fetchling]]
 
-### Ancestry Archetypes
+## Ancestry Archetypes
 
 The [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetypes]] available to members of this ancestry.
 

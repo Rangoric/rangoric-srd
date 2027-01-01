@@ -79,6 +79,6 @@ Both the wraith and the dread wraith share the following abilities.
 
 **Lifesense (Su)**: A wraith notices and locates living creatures within 60 feet, just as if it possessed the blindsight ability.
 
-**Sunlight Powerlessness (Ex)**: A wraith caught in sunlight cannot attack and is [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]].
+**Sunlight Powerlessness (Ex)**: A wraith caught in sunlight cannot attack and is [[rangoric-srd/rules/conditions/Staggered (Condition)|staggered]].
 
 **Unnatural Aura (Su)**: Animals do not willingly approach within 30 feet of a wraith, unless a master makes a DC 25 Animal Handling or wild empathy check.

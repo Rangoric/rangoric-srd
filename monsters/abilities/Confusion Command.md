@@ -12,4 +12,4 @@ pi-review: 2026-11-22
 
 _[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^special-abilities|Supernatural]] (Su). In a stat block_: “confusion command”, on the Special Attacks line.
 
-As an immediate action, a seugathi can issue a telepathic command to a [[rangoric-srd/rules/Special Abilities and Conditions#^confused|confused]] creature within 30 feet. This allows the seugathi to pick a result from the confusion behavior table, rather than the confused creature rolling randomly for its actions that round. The [[rangoric-srd/monsters/Seugathi|seugathi]] has it.
+As an immediate action, a seugathi can issue a telepathic command to a [[rangoric-srd/rules/conditions/Confused (Condition)|confused]] creature within 30 feet. This allows the seugathi to pick a result from the confusion behavior table, rather than the confused creature rolling randomly for its actions that round. The [[rangoric-srd/monsters/Seugathi|seugathi]] has it.

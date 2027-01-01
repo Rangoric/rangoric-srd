@@ -5,13 +5,18 @@ prerequisites: "Sense Motive 2 ranks, base attack bonus +1."
 status: draft
 pi-review: 2026-11-06
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "You can make a Sense Motive check as a free action to judge a foe’s martial training after watching its movements for at least 1 minute or its attacks for at least 2 rounds."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Measure Foe
 
-You can read a foe's martial skill from its body language.
+_Fighter bonus feat_
 
-**Prerequisites**: [[rangoric-srd/skills/Sense Motive|Sense Motive]] 2 ranks, base attack bonus +1.
+- **Prerequisites** [[rangoric-srd/skills/Sense Motive|Sense Motive]] 2 ranks, base attack bonus +1
+
+You can read a foe's martial skill from its body language.
 
 **Benefit**: You can make a Sense Motive check as a free action to judge a foe’s martial training after watching its movements for at least 1 minute or its attacks for at least 2 rounds. You take a –10 penalty if you are watching movements rather than attacks. The DC is 20 + the creature’s base attack bonus, or 10 + its Deception or Imitation modifier, whichever is highest.
 

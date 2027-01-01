@@ -31,6 +31,6 @@ Metacreativity (Creation)
 **Power Resistance:** No  
 **Power Points:** 1
 
-You draw forth a glob of ectoplasmic goo from the Astral Plane and immediately throw it as a ranged touch attack at any creature in range. On a successful hit, the subject is covered in goo and becomes [[rangoric-srd/rules/Special Abilities and Conditions#^entangled|entangled]]. The goo evaporates at the end of the power’s duration.
+You draw forth a glob of ectoplasmic goo from the Astral Plane and immediately throw it as a ranged touch attack at any creature in range. On a successful hit, the subject is covered in goo and becomes [[rangoric-srd/rules/conditions/Entangled (Condition)|entangled]]. The goo evaporates at the end of the power’s duration.
 
 Augment: For every 2 additional power points you spend, this power can affect a target one size category larger.

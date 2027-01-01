@@ -4,6 +4,12 @@ section: "Ancestries"
 ancestry-points: 13
 status: draft
 pi-review: 2026-11-10
+kind: "Outsider (native)"
+ability-scores: "+2 Dex, +2 Int, –2 Cha"
+size: "Medium"
+speed: "30 ft."
+image: "[[rangoric-art/pictures/ancestry-default.png]]"
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: tiefling
     name: "Tiefling"
@@ -143,42 +149,33 @@ cards:
             value: 1
 ---
 
-## Tieflings
+# Tiefling
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^native|native]])
-Size: Medium
-Base Speed: 30ft
-Ability Scores: +2 Dexterity, +2 Intelligence, -2 Charisma
-Ancestry Traits:
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^native|native]])_
 
-- Darkvision: Tieflings can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
-- Fiendish Resistance: Tieflings have cold resistance 5, electricity resistance 5, and fire resistance 5 (see [[rangoric-srd/rules/Special Abilities and Conditions#Resistance to Energy|resistance to energy]]).
-- Skilled: +2 ancestry bonus on [[rangoric-srd/skills/Deception|Deception]] and [[rangoric-srd/skills/Stealth|Stealth]] checks.
-- Spell-Like Ability: Tieflings can use _[[rangoric-srd/spells/Darkness|darkness]]_ once per day as a spell-like ability (caster level equal to the tiefling's character level).
-- Fiendish Sorcery: Tiefling [[rangoric-srd/classes/Sorcerer|sorcerers]] with the [[rangoric-srd/class-options/bloodlines/Abyssal Bloodline|Abyssal]] or [[rangoric-srd/class-options/bloodlines/Infernal Bloodline|Infernal]] bloodline treat their Charisma score as 2 points higher for all sorcerer class abilities.
+![[rangoric-art/pictures/ancestry-default.png|300]]
 
-Languages:
+- **Ability Scores** +2 Dex, +2 Int, –2 Cha
+- **Size** Medium
+- **Speed** 30 ft.
 
-- [[rangoric-srd/languages/Common|Common]]
-- Abyssal or Infernal
+## Ancestry Traits
 
-Bonus Languages:
+- **Darkvision**: Tieflings can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
+- **Fiendish Resistance**: Tieflings have cold resistance 5, electricity resistance 5, and fire resistance 5 (see [[rangoric-srd/rules/Special Abilities and Conditions#Resistance to Energy|resistance to energy]]).
+- **Skilled**: +2 ancestry bonus on [[rangoric-srd/skills/Deception|Deception]] and [[rangoric-srd/skills/Stealth|Stealth]] checks.
+- **Spell-Like Ability**: Tieflings can use _[[rangoric-srd/spells/Darkness|darkness]]_ once per day as a spell-like ability (caster level equal to the tiefling's character level).
+- **Fiendish Sorcery**: Tiefling [[rangoric-srd/classes/Sorcerer|sorcerers]] with the [[rangoric-srd/class-options/bloodlines/Abyssal Bloodline|Abyssal]] or [[rangoric-srd/class-options/bloodlines/Infernal Bloodline|Infernal]] bloodline treat their Charisma score as 2 points higher for all sorcerer class abilities.
 
-- Abyssal
-- Draconic
-- [[rangoric-srd/languages/Dwarven|Dwarven]]
-- Elven
-- [[rangoric-srd/languages/Gnome|Gnome]]
-- [[rangoric-srd/languages/Goblin|Goblin]]
-- Halfling
-- Infernal
-- [[rangoric-srd/languages/Orc|Orc]]
+**Languages**: [[rangoric-srd/languages/Common|Common]], Abyssal or Infernal
+
+**Bonus Languages**: Abyssal, Draconic, [[rangoric-srd/languages/Dwarven|Dwarven]], Elven, [[rangoric-srd/languages/Gnome|Gnome]], [[rangoric-srd/languages/Goblin|Goblin]], Halfling, Infernal, [[rangoric-srd/languages/Orc|Orc]]
 
 Level Adjustment: +1 (see [[rangoric-srd/monsters/Monsters as Ancestries#^level-adjustment|level adjustment]])
 
-Paragon Class: [[rangoric-srd/classes/Tiefling Paragon|Tiefling Paragon]]
+**Paragon Class**: [[rangoric-srd/classes/Tiefling Paragon|Tiefling Paragon]]
 
-### Age, Height and Weight
+## Age, Height and Weight
 
 How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#Vital Statistics|Vital Statistics]]. Starting age dice are by [[rangoric-srd/rules/Alignment and Description#^starting-age-groups|class group]]; each age category brings the [[rangoric-srd/rules/Alignment and Description#^aging-effects|aging effects]].
 
@@ -195,7 +192,7 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 | Male   | 4 ft. 10 in. | +2d10           | 120 lb.     | × 5 lb.         |
 | Female | 4 ft. 5 in.  | +2d10           | 85 lb.      | × 5 lb.         |
 
-### Description
+## Description
 
 Simultaneously more and less than mortal, tieflings are the offspring of humans and fiends. With otherworldly blood and traits to match, tieflings are often shunned and despised out of reactionary fear. Most tieflings never know their fiendish sire, as the coupling that produced their curse occurred generations earlier. The taint is long-lasting and persistent, often manifesting at birth or sometimes later in life, as a powerful, though often unwanted, boon. Despite their fiendish appearance and netherworld origins, tieflings have a human's capacity of choosing their fate, and while many embrace their dark heritage and side with fiendish powers, others reject their darker predilections. Though the power of their blood calls nearly every tiefling to fury, destruction, and wrath, even the spawn of a succubus can become a saint and the grandchild of a pit fiend an unsuspecting hero.
 
@@ -211,7 +208,7 @@ Tieflings seldom see another of their own kind, and thus they usually simply ado
 
 **Adventurers**: Tieflings rarely integrate into the mortal societies they call home. Drawn to the adventuring life as a method of escape, they hope to make a better life for themselves, to prove their freedom from their blood's taint, or to punish a world that fears and rejects them. Tieflings make skilled [[rangoric-srd/classes/Rogue|rogues]], powerful [[rangoric-srd/classes/Wizard|wizards]] and [[rangoric-srd/classes/Magus|magi]], and especially puissant [[rangoric-srd/classes/Sorcerer|sorcerers]] as their potent blood empowers them. Those who succumb to the evil within often become powerful [[rangoric-srd/classes/Cleric|clerics]] of fiendish powers.
 
-### Alternate Ancestry Traits
+## Alternate Ancestry Traits
 
 A tiefling can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
@@ -225,13 +222,13 @@ A tiefling can take any of these in place of the traits they replace (see [[rang
 | [[rangoric-srd/ancestries/ancestry-traits/Soul Seer\|Soul Seer]]             | Spell-like ability and fiendish sorcery |
 | [[rangoric-srd/ancestries/ancestry-traits/Vestigial Wings\|Vestigial Wings]] | Skilled                                 |
 
-### Class Bonuses
+## Class Bonuses
 
 A tiefling gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonuses]] for each level in the class each one names.
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Tiefling]]
 
-### Ancestry Archetypes
+## Ancestry Archetypes
 
 The [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetypes]] available to members of this ancestry.
 

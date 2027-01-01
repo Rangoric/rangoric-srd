@@ -82,4 +82,4 @@ They fight intelligently, aiding those under them (if any such are present) and 
 
 **Inspire Hive (Su)**: Once per day, a myrmarch can affect all warriors and workers in its telepathic range as if they were under the effect of a _[[rangoric-srd/spells/Heroism, Greater|greater heroism]]_ spell (CL 12th).
 
-**Poison (Ex)**: Javelin or sting—injury; attack +11 vs Fortitude; frequency 1/round for 6 rounds; effect 1d4 Dex and [[rangoric-srd/rules/Special Abilities and Conditions#^sickened|sickened]]; cure 2 misses. The attack bonus is Constitution-based.
+**Poison (Ex)**: Javelin or sting—injury; attack +11 vs Fortitude; frequency 1/round for 6 rounds; effect 1d4 Dex and [[rangoric-srd/rules/conditions/Sickened (Condition)|sickened]]; cure 2 misses. The attack bonus is Constitution-based.

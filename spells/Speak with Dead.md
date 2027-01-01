@@ -41,7 +41,7 @@ _Necromancy \[Language-Dependent\]_
 - **Components**: V, S
 - **Casting Time**: 10 minutes
 - **Range**: 10 ft.
-- **Target**: One [[rangoric-srd/rules/Special Abilities and Conditions#^dead|dead]] creature
+- **Target**: One [[rangoric-srd/rules/conditions/Dead (Condition)|dead]] creature
 - **Duration**: 1 min./level
 - **Defense**: Will; see text
 - **Spell Resistance**: No

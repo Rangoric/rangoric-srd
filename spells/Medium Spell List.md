@@ -272,53 +272,53 @@ The spells a [[rangoric-srd/classes/Medium (Class)#^medium-spells|medium]] can l
 
 ##### 4th-Level Medium Spells
 
-| Spell Name                                                                            | Brief Description                                                                                         |
-| ------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
-| [[rangoric-srd/spells/Adjustable Polymorph\|Adjustable Polymorph]] (M):               | As alter self, but you can change the shape as a swift action.                                            |
-| [[rangoric-srd/spells/Appearance of Life, Greater\|Appearance of Life, Greater]] (M): | As appearance of life, but deceiveing all of the senses                                                   |
-| [[rangoric-srd/spells/Battlemind Link\|Battlemind Link]]:                             | You and an ally gain attack and AC bonuses.                                                               |
-| [[rangoric-srd/spells/Bestow Planar Infusion II\|Bestow Planar Infusion II]]:         | Grants the target the benefits of an improved planar infusion                                             |
-| [[rangoric-srd/spells/Break Enchantment\|Break Enchantment]]:                         | Frees subjects from enchantments, alterations, curses, and petrification.                                 |
-| [[rangoric-srd/spells/Command, Greater\|Command, Greater]]:                           | As command, but affects one subject/level.                                                                |
-| [[rangoric-srd/spells/Conjuration Foil\|Conjuration Foil]]:                           | Interfere with nearby teleportation effects.                                                              |
-| [[rangoric-srd/spells/Create Mindscape\|Create Mindscape]]:                           | Form an immersive mindscape.                                                                              |
-| [[rangoric-srd/spells/Darkvision, Greater\|Darkvision, Greater]] (M):                 | See 120 ft. in total darkness.                                                                            |
-| [[rangoric-srd/spells/Death Ward\|Death Ward]]:                                       | Grants immunity to death spells and negative energy effects.                                              |
-| [[rangoric-srd/spells/Death Ward (Alternate)\|Death Ward (Alternate)]]:               | +4 on defenses against death effects; immunity to negative energy effects.                                |
-| [[rangoric-srd/spells/Deathless\|Deathless]]:                                         | Prevents target from dying due to hit point damage.                                                       |
-| [[rangoric-srd/spells/Dismissal\|Dismissal]]:                                         | Forces a creature to return to native plane.                                                              |
-| [[rangoric-srd/spells/Dream Council\|Dream Council]]:                                 | Communicate with multiple sleeping creatures.                                                             |
-| [[rangoric-srd/spells/Dream Scan\|Dream Scan]]:                                       | Read a dreaming creature’s thoughts.                                                                      |
-| [[rangoric-srd/spells/Entrap Spirit\|Entrap Spirit]] (F):                             | Trap an incorporeal creature or a haunt in a mirror.                                                      |
-| [[rangoric-srd/spells/False Vision\|False Vision]] (M):                               | Fools scrying with an illusion.                                                                           |
-| [[rangoric-srd/spells/Fear\|Fear]]:                                                   | Subjects within cone flee for 1 round/level.                                                              |
-| [[rangoric-srd/spells/Feeblemind\|Feeblemind]]:                                       | Subject’s Int and Cha drop to 1.                                                                          |
-| [[rangoric-srd/spells/Freedom of Movement\|Freedom of Movement]]:                     | Subject moves normally despite impediments.                                                               |
-| [[rangoric-srd/spells/Hold Monster\|Hold Monster]]:                                   | As hold person, but any creature.                                                                         |
-| [[rangoric-srd/spells/Inflict Pain, Mass\|Inflict Pain, Mass]]:                       | As inflict pain, but affecting one creature per level.                                                    |
-| [[rangoric-srd/spells/Invoke Deity\|Invoke Deity]] (M F):                             | Infuse yourself with the powers of your deity's planar realm                                              |
-| [[rangoric-srd/spells/Legend Lore\|Legend Lore]] (M F):                               | Lets you learn tales about a person, place, or thing.                                                     |
-| [[rangoric-srd/spells/Mage’s Private Sanctum\|Mage’s Private Sanctum]]:               | Prevents anyone from viewing or scrying an area for 24 hours.                                             |
-| [[rangoric-srd/spells/Majestic Image\|Majestic Image]] (M):                           | As enter image, but also gain bonuses on social skills while in the image.                                |
-| [[rangoric-srd/spells/Mindwipe (Spell)\|Mindwipe (Spell)]]:                           | Erase a portion of the target’s mind and experiences, inflicting negative levels.                         |
-| [[rangoric-srd/spells/Modify Memory\|Modify Memory]]:                                 | Changes 5 minutes of subject’s memories.                                                                  |
-| [[rangoric-srd/spells/Nightmare (Spell)\|Nightmare (Spell)]]:                         | Sends vision dealing 1d10 damage, fatigue.                                                                |
-| [[rangoric-srd/spells/Object Possession\|Object Possession]]:                         | As lesser object possession, but with a larger object.                                                    |
-| [[rangoric-srd/spells/Persistent Image\|Persistent Image]]:                           | As major image, but no concentration required.                                                            |
-| [[rangoric-srd/spells/Planar Adaptation\|Planar Adaptation]]:                         | Resist harmful effects of other plane.                                                                    |
-| [[rangoric-srd/spells/Planar Binding, Lesser\|Planar Binding, Lesser]]:               | Traps extraplanar creature of 6 HD or less until it performs a task.                                      |
-| [[rangoric-srd/spells/Plane Shift\|Plane Shift]] (F):                                 | As many as eight subjects travel to another plane.                                                        |
-| [[rangoric-srd/spells/Prognostication\|Prognostication]] (M):                         | Gain cryptic information from further in the future than divination.                                      |
-| [[rangoric-srd/spells/Reincarnate\|Reincarnate]]:                                     | Brings [[rangoric-srd/rules/Special Abilities and Conditions#^dead\|dead]] subject back in a random body. |
-| [[rangoric-srd/spells/Remote Viewing (Spell)\|Remote Viewing (Spell)]] (M):           | Gain psychic impressions from a distant location.                                                         |
-| [[rangoric-srd/spells/Scripted Hallucination\|Scripted Hallucination]]:               | As complex hallucination, but without concentration.                                                      |
-| [[rangoric-srd/spells/Seeming\|Seeming]]:                                             | Changes appearance of one person per two levels.                                                          |
-| [[rangoric-srd/spells/Speak with Soul\|Speak with Soul]] (M):                         | Hold an extended conversation with a soul                                                                 |
-| [[rangoric-srd/spells/Spirit-Bound Blade\|Spirit-Bound Blade]]:                       | Weapon becomes ghost touch and gains an ability by the emotion you choose.                                |
-| [[rangoric-srd/spells/Spiritual Ally\|Spiritual Ally]]:                               | Creates a divine ally to aid you.                                                                         |
-| [[rangoric-srd/spells/Summon Monster V\|Summon Monster V]]:                           | Calls extraplanar creature to fight for you.                                                              |
-| [[rangoric-srd/spells/Telepathic Bond\|Telepathic Bond]]:                             | Link lets allies communicate.                                                                             |
-| [[rangoric-srd/spells/Telepathy\|Telepathy]]:                                         | Communicate mentally with creatures within 100 ft.                                                        |
-| [[rangoric-srd/spells/Teleport\|Teleport]]:                                           | Instantly transports you as far as 100 miles/level.                                                       |
-| [[rangoric-srd/spells/Thoughtsense\|Thoughtsense]] (M):                               | Automatically detect nearby conscious creatures.                                                          |
-| [[rangoric-srd/spells/True Seeing\|True Seeing]] (M):                                 | Lets you see all things as they really are.                                                               |
+| Spell Name                                                                            | Brief Description                                                                              |
+| ------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| [[rangoric-srd/spells/Adjustable Polymorph\|Adjustable Polymorph]] (M):               | As alter self, but you can change the shape as a swift action.                                 |
+| [[rangoric-srd/spells/Appearance of Life, Greater\|Appearance of Life, Greater]] (M): | As appearance of life, but deceiveing all of the senses                                        |
+| [[rangoric-srd/spells/Battlemind Link\|Battlemind Link]]:                             | You and an ally gain attack and AC bonuses.                                                    |
+| [[rangoric-srd/spells/Bestow Planar Infusion II\|Bestow Planar Infusion II]]:         | Grants the target the benefits of an improved planar infusion                                  |
+| [[rangoric-srd/spells/Break Enchantment\|Break Enchantment]]:                         | Frees subjects from enchantments, alterations, curses, and petrification.                      |
+| [[rangoric-srd/spells/Command, Greater\|Command, Greater]]:                           | As command, but affects one subject/level.                                                     |
+| [[rangoric-srd/spells/Conjuration Foil\|Conjuration Foil]]:                           | Interfere with nearby teleportation effects.                                                   |
+| [[rangoric-srd/spells/Create Mindscape\|Create Mindscape]]:                           | Form an immersive mindscape.                                                                   |
+| [[rangoric-srd/spells/Darkvision, Greater\|Darkvision, Greater]] (M):                 | See 120 ft. in total darkness.                                                                 |
+| [[rangoric-srd/spells/Death Ward\|Death Ward]]:                                       | Grants immunity to death spells and negative energy effects.                                   |
+| [[rangoric-srd/spells/Death Ward (Alternate)\|Death Ward (Alternate)]]:               | +4 on defenses against death effects; immunity to negative energy effects.                     |
+| [[rangoric-srd/spells/Deathless\|Deathless]]:                                         | Prevents target from dying due to hit point damage.                                            |
+| [[rangoric-srd/spells/Dismissal\|Dismissal]]:                                         | Forces a creature to return to native plane.                                                   |
+| [[rangoric-srd/spells/Dream Council\|Dream Council]]:                                 | Communicate with multiple sleeping creatures.                                                  |
+| [[rangoric-srd/spells/Dream Scan\|Dream Scan]]:                                       | Read a dreaming creature’s thoughts.                                                           |
+| [[rangoric-srd/spells/Entrap Spirit\|Entrap Spirit]] (F):                             | Trap an incorporeal creature or a haunt in a mirror.                                           |
+| [[rangoric-srd/spells/False Vision\|False Vision]] (M):                               | Fools scrying with an illusion.                                                                |
+| [[rangoric-srd/spells/Fear\|Fear]]:                                                   | Subjects within cone flee for 1 round/level.                                                   |
+| [[rangoric-srd/spells/Feeblemind\|Feeblemind]]:                                       | Subject’s Int and Cha drop to 1.                                                               |
+| [[rangoric-srd/spells/Freedom of Movement\|Freedom of Movement]]:                     | Subject moves normally despite impediments.                                                    |
+| [[rangoric-srd/spells/Hold Monster\|Hold Monster]]:                                   | As hold person, but any creature.                                                              |
+| [[rangoric-srd/spells/Inflict Pain, Mass\|Inflict Pain, Mass]]:                       | As inflict pain, but affecting one creature per level.                                         |
+| [[rangoric-srd/spells/Invoke Deity\|Invoke Deity]] (M F):                             | Infuse yourself with the powers of your deity's planar realm                                   |
+| [[rangoric-srd/spells/Legend Lore\|Legend Lore]] (M F):                               | Lets you learn tales about a person, place, or thing.                                          |
+| [[rangoric-srd/spells/Mage’s Private Sanctum\|Mage’s Private Sanctum]]:               | Prevents anyone from viewing or scrying an area for 24 hours.                                  |
+| [[rangoric-srd/spells/Majestic Image\|Majestic Image]] (M):                           | As enter image, but also gain bonuses on social skills while in the image.                     |
+| [[rangoric-srd/spells/Mindwipe (Spell)\|Mindwipe (Spell)]]:                           | Erase a portion of the target’s mind and experiences, inflicting negative levels.              |
+| [[rangoric-srd/spells/Modify Memory\|Modify Memory]]:                                 | Changes 5 minutes of subject’s memories.                                                       |
+| [[rangoric-srd/spells/Nightmare (Spell)\|Nightmare (Spell)]]:                         | Sends vision dealing 1d10 damage, fatigue.                                                     |
+| [[rangoric-srd/spells/Object Possession\|Object Possession]]:                         | As lesser object possession, but with a larger object.                                         |
+| [[rangoric-srd/spells/Persistent Image\|Persistent Image]]:                           | As major image, but no concentration required.                                                 |
+| [[rangoric-srd/spells/Planar Adaptation\|Planar Adaptation]]:                         | Resist harmful effects of other plane.                                                         |
+| [[rangoric-srd/spells/Planar Binding, Lesser\|Planar Binding, Lesser]]:               | Traps extraplanar creature of 6 HD or less until it performs a task.                           |
+| [[rangoric-srd/spells/Plane Shift\|Plane Shift]] (F):                                 | As many as eight subjects travel to another plane.                                             |
+| [[rangoric-srd/spells/Prognostication\|Prognostication]] (M):                         | Gain cryptic information from further in the future than divination.                           |
+| [[rangoric-srd/spells/Reincarnate\|Reincarnate]]:                                     | Brings [[rangoric-srd/rules/conditions/Dead (Condition)\|dead]] subject back in a random body. |
+| [[rangoric-srd/spells/Remote Viewing (Spell)\|Remote Viewing (Spell)]] (M):           | Gain psychic impressions from a distant location.                                              |
+| [[rangoric-srd/spells/Scripted Hallucination\|Scripted Hallucination]]:               | As complex hallucination, but without concentration.                                           |
+| [[rangoric-srd/spells/Seeming\|Seeming]]:                                             | Changes appearance of one person per two levels.                                               |
+| [[rangoric-srd/spells/Speak with Soul\|Speak with Soul]] (M):                         | Hold an extended conversation with a soul                                                      |
+| [[rangoric-srd/spells/Spirit-Bound Blade\|Spirit-Bound Blade]]:                       | Weapon becomes ghost touch and gains an ability by the emotion you choose.                     |
+| [[rangoric-srd/spells/Spiritual Ally\|Spiritual Ally]]:                               | Creates a divine ally to aid you.                                                              |
+| [[rangoric-srd/spells/Summon Monster V\|Summon Monster V]]:                           | Calls extraplanar creature to fight for you.                                                   |
+| [[rangoric-srd/spells/Telepathic Bond\|Telepathic Bond]]:                             | Link lets allies communicate.                                                                  |
+| [[rangoric-srd/spells/Telepathy\|Telepathy]]:                                         | Communicate mentally with creatures within 100 ft.                                             |
+| [[rangoric-srd/spells/Teleport\|Teleport]]:                                           | Instantly transports you as far as 100 miles/level.                                            |
+| [[rangoric-srd/spells/Thoughtsense\|Thoughtsense]] (M):                               | Automatically detect nearby conscious creatures.                                               |
+| [[rangoric-srd/spells/True Seeing\|True Seeing]] (M):                                 | Lets you see all things as they really are.                                                    |

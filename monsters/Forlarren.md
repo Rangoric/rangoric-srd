@@ -76,4 +76,4 @@ Forlarrens speak Common and Sylvan.
 
 **[[rangoric-srd/monsters/abilities/Spell-Like Abilities|Spell-Like Abilities]]** (CL 4th; concentration +3): 3/day—_[[rangoric-srd/spells/Heat Metal|heat metal]]_ (+1 vs Will).
 
-**[[rangoric-srd/monsters/abilities/Remorse|Remorse]] (Ex)**: Whenever a forlarren kills a living creature, its remorse attacks it at +5 vs Will, and a miss avoids becoming overwhelmed. On a hit, the forlarren becomes [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]] for 1d6 rounds. This is a mind-affecting effect.
+**[[rangoric-srd/monsters/abilities/Remorse|Remorse]] (Ex)**: Whenever a forlarren kills a living creature, its remorse attacks it at +5 vs Will, and a miss avoids becoming overwhelmed. On a hit, the forlarren becomes [[rangoric-srd/rules/conditions/Nauseated (Condition)|nauseated]] for 1d6 rounds. This is a mind-affecting effect.

@@ -39,7 +39,7 @@ If a person falls unconscious due to lack of air and the second attack hits, the
 - **Attack**: +10 vs Fortitude
 - **Onset**: 1 round
 - **Frequency**: 1/minute for 2 minutes
-- **Effect**: [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]] for 1d4 rounds and 1d3 Con damage/[[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]] and 2d4 Con damage
+- **Effect**: [[rangoric-srd/rules/conditions/Nauseated (Condition)|nauseated]] for 1d4 rounds and 1d3 Con damage/[[rangoric-srd/rules/conditions/Unconscious (Condition)|unconscious]] and 2d4 Con damage
 
 **Construction**: No aura; CL 3rd; [[rangoric-srd/feats/Craft Toxins|Craft Toxins]]; DC: 20; Price: 75 gp/ oz.
 

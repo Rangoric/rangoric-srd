@@ -6,13 +6,18 @@ status: draft
 pi-review: 2026-11-10
 tags: [shadetouched]
 shared_core_supported: false
+kind: "Shadetouched feat"
+summary: "You can sense the aura of death and necromantic energy in a 20-foot radius centered on you as a full action. The longer you concentrate, the more information you reveal."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Shadesight
 
-You can sense the aura of death and necromantic energy.
+_Shadetouched feat_
 
-**Prerequisites**: Wis 15, has gained a [[rangoric-srd/rules/Special Abilities and Conditions#Energy Drain and Negative Levels|negative level]] from an undead creature’s attack.
+- **Prerequisites** Wis 15, has gained a [[rangoric-srd/rules/Special Abilities and Conditions#Energy Drain and Negative Levels|negative level]] from an undead creature’s attack
+
+You can sense the aura of death and necromantic energy.
 
 **Benefit**: You can sense the aura of death and necromantic energy in a 20-foot radius centered on you as a full action. The longer you concentrate, the more information you reveal.
 

@@ -10,6 +10,9 @@ will: poor
 skill-points: "6 + Int modifier"
 status: draft
 pi-review: 2026-11-08
+kind: "Class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: slayer-features
     name: "Class Features"
@@ -499,9 +502,17 @@ cards:
     name: "Master Slayer"
 ---
 
-## Character Classes
+# Slayer
 
-### Slayer
+_Class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d10
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** Full
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Fortitude, Reflex
+- **Skill Points** 6 + Int
+- **Alignment** Any
 
 Skilled at tracking down targets, slayers are consummate hunters, living for the chase and the deadly stroke that brings it to a close. Slayers spend most of their time honing their weapon skills, studying the habits and anatomy of foes, and practicing combat maneuvers.
 
@@ -509,19 +520,9 @@ Skilled at tracking down targets, slayers are consummate hunters, living for the
 
 **Parent Classes**: [[rangoric-srd/classes/Ranger|Ranger]] and [[rangoric-srd/classes/Rogue|rogue]].
 
-**Alignment**: Any.
-
-**Hit Die**: d10.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Full (1 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Fortitude and Reflex, poor Will.
-
-###### Class Skills
+## Class Skills
 
 The slayer’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Acrobatics|Acrobatics]] (Dex), [[rangoric-srd/skills/Athletics|Athletics]] (Str), [[rangoric-srd/skills/Deception|Deception]] (Cha), [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] (Int), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] (Wis), [[rangoric-srd/skills/Imitation|Imitation]] (Int), [[rangoric-srd/skills/Intimidation|Intimidation]] (Cha), [[rangoric-srd/skills/Investigation|Investigation]] (Int), [[rangoric-srd/skills/Medicine|Medicine]] (Int), [[rangoric-srd/skills/Perception|Perception]] (Wis), [[rangoric-srd/skills/Sense Motive|Sense Motive]] (Wis), [[rangoric-srd/skills/Society|Society]] (Int), and [[rangoric-srd/skills/Stealth|Stealth]] (Dex).
-
-**Skill Points at Each Level**: 6 + Int modifier.
 
 **Table: The Slayer** ^table-the-slayer
 
@@ -548,7 +549,7 @@ The slayer’s class skills (and the key ability for each skill) are [[rangoric-
 | 19th  | Improved quarry                                     |
 | 20th  | 5th studied target, master slayer, slayer talent    |
 
-###### Class Features
+## Class Features
 
 All of the following are class features of the slayer.
 

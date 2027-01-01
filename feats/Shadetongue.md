@@ -5,13 +5,18 @@ prerequisites: "Shadesight, Cha 15."
 status: draft
 pi-review: 2026-11-10
 tags: [shadetouched]
+kind: "Shadetouched feat"
+summary: "You may command undead as the Command Undead feat does, with an effective cleric level of half your total character level. You must speak, and the undead must hear you."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Shadetongue
 
-You can command the undead.
+_Shadetouched feat_
 
-**Prerequisites**: [[rangoric-srd/feats/Shadesight|Shadesight]], Cha 15.
+- **Prerequisites** [[rangoric-srd/feats/Shadesight|Shadesight]], Cha 15
+
+You can command the undead.
 
 **Benefit**: You may command undead as the [[rangoric-srd/feats/Command Undead (Feat)|Command Undead]] feat does, with an effective cleric level of half your total character level. You must speak, and the undead must hear you.
 

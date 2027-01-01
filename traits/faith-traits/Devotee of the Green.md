@@ -5,6 +5,9 @@ trait-type: "faith"
 tags: [trait-type/faith]
 status: draft
 pi-review: 2026-11-24
+kind: "Faith trait"
+summary: "You gain a +1 trait bonus on Nature checks, and Nature is always a class skill for you."
+cssclasses: [srd-card, srd-trait]
 cards:
   - id: trait-devotee-of-the-green
     name: "Devotee of the Green"
@@ -20,6 +23,6 @@ cards:
 
 # Devotee of the Green
 
-**Category**: [[rangoric-srd/traits/Character Traits#Faith Traits|faith trait]].
+_[[rangoric-srd/traits/Character Traits#Faith Traits|Faith trait]]_
 
 Your faith in the natural world or one of the gods of nature makes it easy for you to pick up on related concepts. You gain a +1 [[rangoric-srd/traits/Character Traits#^trait-bonus|trait bonus]] on [[rangoric-srd/skills/Nature|Nature]] checks, and Nature is always a class skill for you.

@@ -50,14 +50,14 @@ In place of the powers above, you can [[rangoric-srd/class-options/domains/Domai
 
 ## Domain Spells
 
-| Level | Spell                                                      | Brief Description                                                                                        |
-| ----- | ---------------------------------------------------------- | -------------------------------------------------------------------------------------------------------- |
-| 1st   | [[rangoric-srd/spells/Charm Person\|Charm Person]]         | Makes one person your friend.                                                                            |
-| 2nd   | [[rangoric-srd/spells/Calm Emotions\|Calm Emotions]]       | Calms creatures, negating emotion effects.                                                               |
-| 3rd   | [[rangoric-srd/spells/Suggestion\|Suggestion]]             | Compels subject to follow stated course of action.                                                       |
-| 4th   | [[rangoric-srd/spells/Heroism\|Heroism]]                   | Gives +2 on attack rolls, defenses, skill checks.                                                        |
-| 5th   | [[rangoric-srd/spells/Charm Monster\|Charm Monster]]       | Makes monster believe it is your ally.                                                                   |
-| 6th   | [[rangoric-srd/spells/Geas-Quest\|Geas/Quest]]             | As lesser geas, plus it affects any creature.                                                            |
-| 7th   | [[rangoric-srd/spells/Insanity (Spell)\|Insanity]]         | Subject suffers continuous [[rangoric-srd/rules/Special Abilities and Conditions#^confused\|confusion]]. |
-| 8th   | [[rangoric-srd/spells/Demand\|Demand]]                     | As sending, plus you can send suggestion.                                                                |
-| 9th   | [[rangoric-srd/spells/Dominate Monster\|Dominate Monster]] | As dominate person, but any creature.                                                                    |
+| Level | Spell                                                      | Brief Description                                                                             |
+| ----- | ---------------------------------------------------------- | --------------------------------------------------------------------------------------------- |
+| 1st   | [[rangoric-srd/spells/Charm Person\|Charm Person]]         | Makes one person your friend.                                                                 |
+| 2nd   | [[rangoric-srd/spells/Calm Emotions\|Calm Emotions]]       | Calms creatures, negating emotion effects.                                                    |
+| 3rd   | [[rangoric-srd/spells/Suggestion\|Suggestion]]             | Compels subject to follow stated course of action.                                            |
+| 4th   | [[rangoric-srd/spells/Heroism\|Heroism]]                   | Gives +2 on attack rolls, defenses, skill checks.                                             |
+| 5th   | [[rangoric-srd/spells/Charm Monster\|Charm Monster]]       | Makes monster believe it is your ally.                                                        |
+| 6th   | [[rangoric-srd/spells/Geas-Quest\|Geas/Quest]]             | As lesser geas, plus it affects any creature.                                                 |
+| 7th   | [[rangoric-srd/spells/Insanity (Spell)\|Insanity]]         | Subject suffers continuous [[rangoric-srd/rules/conditions/Confused (Condition)\|confusion]]. |
+| 8th   | [[rangoric-srd/spells/Demand\|Demand]]                     | As sending, plus you can send suggestion.                                                     |
+| 9th   | [[rangoric-srd/spells/Dominate Monster\|Dominate Monster]] | As dominate person, but any creature.                                                         |

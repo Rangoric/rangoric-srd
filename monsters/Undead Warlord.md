@@ -68,7 +68,7 @@ If engaged in single combat, the undead warlord fights well and honorably, attac
 
 A warrior that uses trickery to defeat the warlord in single combat is not rewarded, and the warlord's soul does not move on. Such trickery includes using magic items with spell-like properties, being untruthful during combat, using sneak attacks or dirty tricks, or being generally dishonorable. Entering combat under the effects of spells is also not honorable, although warriors with spellcasting powers (such as paladins and rangers) can use them during the battle without violating the undead warrior's code.
 
-**Frightful Presence (Su)**: During a duel, all those not involved with the fight are subject to the frightful presence of the warlord if they attempt to interfere in any way. The warlord attacks at +8 the Will of each intervening creature that has fewer Hit Dice than the warlord; on a hit, the creature becomes [[rangoric-srd/rules/Special Abilities and Conditions#^panicked|panicked]] for 2d6 rounds. An opponent the warlord misses is immune to that warlord's frightful presence for 24 hours. The attack bonus is Charisma-based.
+**Frightful Presence (Su)**: During a duel, all those not involved with the fight are subject to the frightful presence of the warlord if they attempt to interfere in any way. The warlord attacks at +8 the Will of each intervening creature that has fewer Hit Dice than the warlord; on a hit, the creature becomes [[rangoric-srd/rules/conditions/Panicked (Condition)|panicked]] for 2d6 rounds. An opponent the warlord misses is immune to that warlord's frightful presence for 24 hours. The attack bonus is Charisma-based.
 
 **Rejuvenation (Su)**: A destroyed undead warlord not defeated in an honorable duel reforms after 24 hours.
 

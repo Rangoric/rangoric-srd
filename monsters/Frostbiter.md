@@ -63,9 +63,9 @@ Frostbiters live in small tunnels dug into frozen tundra, snow, and ice. Frostbi
 
 ### Combat
 
-A frostbiter typically hides in the snow near a road, waiting for prey to walk by. When a creature passes its hiding place, it lashes out and attacks with its bite. When one opponent is [[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]], the snake moves on to another target. It continues the attack until all resistance has been eliminated.
+A frostbiter typically hides in the snow near a road, waiting for prey to walk by. When a creature passes its hiding place, it lashes out and attacks with its bite. When one opponent is [[rangoric-srd/rules/conditions/Unconscious (Condition)|unconscious]], the snake moves on to another target. It continues the attack until all resistance has been eliminated.
 
-**Cold (Su)**: In addition to inflicting cold damage on its victim, the bite of the frostbiter steals the body heat of its victim, possibly knocking it unconscious. The frostbiter attacks the Fortitude of any Large or smaller creature that suffers cold damage from the beast at +4; on a hit, the creature suffers nonlethal damage equal to its hit point total. The creature is [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]] until it heals all the nonlethal damage, as it suffers from the effects of frostbite. The attack bonus is Constitution-based.
+**Cold (Su)**: In addition to inflicting cold damage on its victim, the bite of the frostbiter steals the body heat of its victim, possibly knocking it unconscious. The frostbiter attacks the Fortitude of any Large or smaller creature that suffers cold damage from the beast at +4; on a hit, the creature suffers nonlethal damage equal to its hit point total. The creature is [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigued]] until it heals all the nonlethal damage, as it suffers from the effects of frostbite. The attack bonus is Constitution-based.
 
 **Skills**: Due to its coloration, a frostbiter has a +10 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks in snow or ice (marked \*).
 

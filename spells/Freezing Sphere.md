@@ -43,7 +43,7 @@ Duration: Instantaneous or 1 round/level; see text
 Defense: Reflex half; see text  
 Spell Resistance: Yes
 
-Freezing sphere creates a frigid globe of cold energy that streaks from your fingertips to the location you select, where it explodes in a 40-foot-radius burst, dealing 1d6 points of cold damage per caster level (maximum 15d6) to each creature in the area. A creature of the water subtype instead takes 1d8 points of cold damage per caster level (maximum 15d8) and is [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] for 1d4 rounds.
+Freezing sphere creates a frigid globe of cold energy that streaks from your fingertips to the location you select, where it explodes in a 40-foot-radius burst, dealing 1d6 points of cold damage per caster level (maximum 15d6) to each creature in the area. A creature of the water subtype instead takes 1d8 points of cold damage per caster level (maximum 15d8) and is [[rangoric-srd/rules/conditions/Staggered (Condition)|staggered]] for 1d4 rounds.
 
 If the freezing sphere strikes a body of water or a liquid that is principally water (not including water-based creatures), it freezes the liquid to a depth of 6 inches in a 40-foot radius. This ice lasts for 1 round per caster level. Creatures that were swimming on the surface of a targeted body of water become trapped in the ice. Attempting to break free is a full action. A trapped creature must make a DC 25 Strength check or a DC 25 [[rangoric-srd/skills/Escape Artist|Escape Artist]] check to do so.
 

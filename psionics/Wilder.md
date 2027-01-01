@@ -81,7 +81,7 @@ At 3rd level, a wilder can choose to boost her manifester level by two instead o
 In all cases, the wild surge effectively pays the extra power point cost that is normally required to augment the power; only the unaugmented power point cost is subtracted from the wilder’s power point reserve.
 
 Psychic Enervation (Ex): Pushing oneself by invoking a wild surge is dangerous. Immediately following each wild surge, a wilder may be overcome by the strain of her effort. The chance of suffering psychic enervation is equal to 5% per manifester level added with the wild surge.  
-A wilder who is overcome by psychic enervation is [[rangoric-srd/rules/Special Abilities and Conditions#^dazed|dazed]] until the end of her next turn and loses a number of power points equal to her wilder level.
+A wilder who is overcome by psychic enervation is [[rangoric-srd/rules/conditions/Dazed (Condition)|dazed]] until the end of her next turn and loses a number of power points equal to her wilder level.
 
 Elude Touch (Ex): Starting at 2nd level, a wilder’s intuition supersedes her intellect, alerting her to danger from touch attacks (including rays). She gains a bonus to Armor Class against all touch attacks equal to her Charisma bonus; however, her touch AC can never exceed her Armor Class against normal attacks.
 

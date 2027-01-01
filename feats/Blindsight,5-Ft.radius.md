@@ -3,9 +3,14 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "Prerequisites: Base attack bonus +4, Blind-Fight, Wisdom 19."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Blindsight,5-Ft.radius
+
+_Feat_
 
 Prerequisites: Base attack bonus +4, [[rangoric-srd/feats/Blind-Fight|Blind-Fight]], Wisdom 19.
 

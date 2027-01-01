@@ -71,7 +71,7 @@ A vampire warrior speaks Common and Vishkanya.
 
 **During Combat**: The warrior vampire uses her scabbard of vigor to grant her katana a +3 enhancement bonus for 3 rounds. Once that expires, or if her katana attacks are ineffective, she resorts to natural attacks, grappling, and her drain chi ability.
 
-**Drain Chi (Su)**: Instead of draining blood, a jiang-shi vampire drains "chi," or life energy, from a victim's breath. When a jiang-shi makes a successful grapple check (in addition to any other effects caused by a successful check, including additional damage), the jiang-shi can attempt to drain chi by drinking the victim's breath. The drain attacks the victim at +7 vs Fortitude, and a miss resists it. On a hit, the victim gains 1 negative level and is [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] for 1d4 rounds.
+**Drain Chi (Su)**: Instead of draining blood, a jiang-shi vampire drains "chi," or life energy, from a victim's breath. When a jiang-shi makes a successful grapple check (in addition to any other effects caused by a successful check, including additional damage), the jiang-shi can attempt to drain chi by drinking the victim's breath. The drain attacks the victim at +7 vs Fortitude, and a miss resists it. On a hit, the victim gains 1 negative level and is [[rangoric-srd/rules/conditions/Staggered (Condition)|staggered]] for 1d4 rounds.
 
 **Poison (Ex)**: Vishkanya Venom: Weapon—injury; attack +7 vs Fortitude; frequency 1/round for 6 rounds; effect 1d2 Dex; cure 1 miss.
 

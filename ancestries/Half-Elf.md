@@ -4,6 +4,12 @@ section: "Ancestries"
 ancestry-points: 10
 status: draft
 pi-review: 2026-11-15
+kind: "Humanoid (elf, human)"
+ability-scores: "+2 to one, chosen at creation"
+size: "Medium"
+speed: "30 ft."
+image: "[[rangoric-art/pictures/ancestry-default.png]]"
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: half-elf
     name: "Half-Elf"
@@ -138,32 +144,31 @@ cards:
       - cards-by-tags: counts-as-ancestry/half-elf
 ---
 
-## Half-Elves
+# Half-Elf
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^elf|elf]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^human|human]])
-Size: Medium
-Base Speed: 30ft
-Ability Scores: +2 to one ability score of the player's choice, chosen at character creation.
-Ancestry Traits:
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^elf|elf]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^human|human]])_
 
-- Low-Light Vision: Half-elves have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]]. ^half-elf-low-light-vision
-- Elven Immunities: Half-elves have the [[rangoric-srd/ancestries/Elf#^elf-elven-immunities|elf’s elven immunities]].
-- Adaptability: Half-elves receive [[rangoric-srd/feats/Skill Focus|Skill Focus]] as a bonus feat at 1st level.
-- Keen Senses: +2 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Investigation|Investigation]] checks.
-- Elf Blood: For all effects related to ancestry, a half-elf is considered both an [[rangoric-srd/ancestries/Elf|elf]] and a [[rangoric-srd/ancestries/Human|human]]. ^half-elf-elven-blood
+![[rangoric-art/pictures/ancestry-default.png|300]]
 
-Languages:
+- **Ability Scores** +2 to one, chosen at creation
+- **Size** Medium
+- **Speed** 30 ft.
 
-- [[rangoric-srd/languages/Common|Common]]
-- Elven
+## Ancestry Traits
 
-Bonus Languages:
+- **Low-Light Vision**: Half-elves have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]]. ^half-elf-low-light-vision
+- **Elven Immunities**: Half-elves have the [[rangoric-srd/ancestries/Elf#^elf-elven-immunities|elf’s elven immunities]].
+- **Adaptability**: Half-elves receive [[rangoric-srd/feats/Skill Focus|Skill Focus]] as a bonus feat at 1st level.
+- **Keen Senses**: +2 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Investigation|Investigation]] checks.
+- **Elf Blood**: For all effects related to ancestry, a half-elf is considered both an [[rangoric-srd/ancestries/Elf|elf]] and a [[rangoric-srd/ancestries/Human|human]]. ^half-elf-elven-blood
 
-- Any (other than secret languages, such as Druidic)
+**Languages**: [[rangoric-srd/languages/Common|Common]], Elven
 
-Paragon Class: [[rangoric-srd/classes/Half-Elf Paragon|Half-Elf Paragon]]; after a level of it, [[rangoric-srd/classes/Elf Paragon|Elf Paragon]] or [[rangoric-srd/classes/Human Paragon|Human Paragon]] (divided ancestry)
+**Bonus Languages**: Any (other than secret languages, such as Druidic)
 
-### Age, Height and Weight
+**Paragon Class**: [[rangoric-srd/classes/Half-Elf Paragon|Half-Elf Paragon]]; after a level of it, [[rangoric-srd/classes/Elf Paragon|Elf Paragon]] or [[rangoric-srd/classes/Human Paragon|Human Paragon]] (divided ancestry)
+
+## Age, Height and Weight
 
 How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#Vital Statistics|Vital Statistics]]. Starting age dice are by [[rangoric-srd/rules/Alignment and Description#^starting-age-groups|class group]]; each age category brings the [[rangoric-srd/rules/Alignment and Description#^aging-effects|aging effects]].
 
@@ -180,7 +185,7 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 | Male   | 5 ft. 2 in. | +2d8            | 110 lb.     | × 5 lb.         |
 | Female | 5 ft. 0 in. | +2d8            | 90 lb.      | × 5 lb.         |
 
-### Description
+## Description
 
 Elves have long drawn the covetous gazes of other ancestries. Their generous lifespans, magical affinity, and inherent grace each contribute to the admiration or bitter envy of their neighbors. Of all their traits, however, none so entrance their human associates as their beauty. Since the two ancestries first came into contact with each other, humans have held up elves as models of physical perfection, seeing in these fair folk idealized versions of themselves. For their part, many elves find humans attractive despite their comparatively barbaric ways, and are drawn to the passion and impetuosity with which members of the younger ancestry play out their brief lives.
 
@@ -228,7 +233,7 @@ Some half-elves feel the pull of the divine but live beyond the formal religious
 - [[rangoric-srd/classes/Witch|Witch]]: Whether out of bitterness or a lust for greater magical power, half-elves are just as adept at wielding a witch's power as other forms of magic. Many adopt wounded or otherwise distinctive familiars, often creatures considered outcasts in their own right.
 - [[rangoric-srd/classes/Wizard|Wizard]]: Many half-elves inherit magical talent from their lineage, finding both solace and respect in mastering the arcane. While every school of magic is open to them, many are drawn to spells of explosive power, spells that cloak them in mystery, or spells that otherwise help them manipulate the world around them.
 
-### Alternate Ancestry Traits
+## Alternate Ancestry Traits
 
 A half-elf can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]). Half-elves' talents vary a great deal depending on their upbringing, the nature of their bloodlines, the strength of their minds, and how they live with their dual nature, so some half-elves have other ancestry traits.
 
@@ -244,11 +249,11 @@ A half-elf can take any of these in place of the traits they replace (see [[rang
 | [[rangoric-srd/ancestries/ancestry-traits/Wary\|Wary]]                       | Keen senses      |
 | [[rangoric-srd/ancestries/ancestry-traits/Water Child\|Water Child]]         | Adaptability     |
 
-### Ancestral Traits
+## Ancestral Traits
 
 Only half-elves can select these [[rangoric-srd/traits/Character Traits#Ancestral Traits|ancestral traits]]: [[rangoric-srd/traits/ancestral-traits/Elven Reflexes|Elven Reflexes]] and [[rangoric-srd/traits/ancestral-traits/Failed Apprentice|Failed Apprentice]]. Any ancestry can select a [[rangoric-srd/traits/Character Traits#Bloodline Ancestral Traits|bloodline ancestral trait]].
 
-### Subtypes
+## Subtypes
 
 Bundles of alternate traits for half-elves of a particular background.
 
@@ -264,13 +269,13 @@ Bundles of alternate traits for half-elves of a particular background.
 - **Desert Half-Elf**: Diplomats and negotiators for their human or elf communities. [[rangoric-srd/ancestries/ancestry-traits/Heat Endurance|Heat Endurance]]. +2 ancestry bonus on [[rangoric-srd/skills/Sense Motive|Sense Motive]] checks. Keen senses covers Investigation only.
 - **Jungle Half-Elf**: Born where elves bring in human blood to invigorate their families, or want a mixed-ancestry emissary. +2 ancestry bonus on [[rangoric-srd/skills/Deception|Deception]] and [[rangoric-srd/skills/Sense Motive|Sense Motive]] checks.
 
-### Class Bonuses
+## Class Bonuses
 
 A half-elf gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonuses]] for each level in the class each one names.
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Half-Elf]]
 
-### Ancestry Archetypes
+## Ancestry Archetypes
 
 The [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetypes]] available to members of this ancestry.
 

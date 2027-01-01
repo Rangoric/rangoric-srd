@@ -58,7 +58,7 @@ pi-review: 2026-11-22
 - **Advancement**: —
 - **Level Adjustment**: —
 
-Sagaris haunt forest trails, hanging upside-down from tree branches by the grotesque tentacles that make up their necks. Unexpectedly intelligent, these cruel aberrations swoop down from their perches to attack unsuspecting travelers wandering through the forests. Their piercing whinny causes sickness within those who hear it, the sound waves reverberating within the victims' chests and causing them to feel unwell. Groups of sagaris are particularly dangerous, filling the air with their terrifying neighs and diving upon utterly [[rangoric-srd/rules/Special Abilities and Conditions#^helpless|helpless]], [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]] victims in a rush.
+Sagaris haunt forest trails, hanging upside-down from tree branches by the grotesque tentacles that make up their necks. Unexpectedly intelligent, these cruel aberrations swoop down from their perches to attack unsuspecting travelers wandering through the forests. Their piercing whinny causes sickness within those who hear it, the sound waves reverberating within the victims' chests and causing them to feel unwell. Groups of sagaris are particularly dangerous, filling the air with their terrifying neighs and diving upon utterly [[rangoric-srd/rules/conditions/Helpless (Condition)|helpless]], [[rangoric-srd/rules/conditions/Nauseated (Condition)|nauseated]] victims in a rush.
 
 The tentacle of a sagari is not strong enough to grab or strangle enemies, but serves the creature well as an additional attack to augment its bite. Sagaris are strictly carnivorous, and while they resort to feeding on carrion if necessary, they greatly prefer fresh meat. When a sagari makes its way into a settlement either to wreak havoc or by accident, it can be found hanging from the rafters of a barn or some other structure with a tall ceiling. Stabled livestock are ideal prey for sagaris, who can swiftly kill and devour the flesh of a trapped animal in minutes. A sagari will not attack a creature that it suspects is much stronger, though it will sometimes assault groups of creatures, hoping to sicken enough of its foes to distract them while it attacks the weakest individual.
 
@@ -68,7 +68,7 @@ A sagari is 3 feet long from mouth to tentacle and weighs 30 pounds.
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Baleful Whinny|Baleful Whinny]] (Su)**: As a standard action, a sagari can emit a monstrous whinny. Any creature within 60 feet is attacked at +2 vs Will, and on a hit becomes [[rangoric-srd/rules/Special Abilities and Conditions#^sickened|sickened]] for 1d4 rounds by the hideous sound. This is a sonic, mind-affecting effect. Whether the attack hits or misses, the affected creature is immune to the same sagari's baleful whinny for 24 hours. The attack bonus is Charisma-based.
+**[[rangoric-srd/monsters/abilities/Baleful Whinny|Baleful Whinny]] (Su)**: As a standard action, a sagari can emit a monstrous whinny. Any creature within 60 feet is attacked at +2 vs Will, and on a hit becomes [[rangoric-srd/rules/conditions/Sickened (Condition)|sickened]] for 1d4 rounds by the hideous sound. This is a sonic, mind-affecting effect. Whether the attack hits or misses, the affected creature is immune to the same sagari's baleful whinny for 24 hours. The attack bonus is Charisma-based.
 
 **[[rangoric-srd/monsters/abilities/Flight|Flight]] (Su)**: A sagari's flight is supernatural in nature.
 

@@ -3,6 +3,9 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "Add +1 to the attack bonus of all spells from the school of magic you select. This bonus stacks with the bonus from Spell Focus."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: greater-spell-focus
     name: "Greater Spell Focus"
@@ -134,6 +137,8 @@ cards:
 ---
 
 # Greater Spell Focus
+
+_Feat_
 
 Choose a school of magic to which you already have applied the Spell Focus feat.
 

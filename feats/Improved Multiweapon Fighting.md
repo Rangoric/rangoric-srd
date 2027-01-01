@@ -3,9 +3,14 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "Prerequisites: Dex 15, three or more arms, Multiweapon Fighting, base attack bonus +9."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Improved Multiweapon Fighting
+
+_Feat_
 
 Prerequisites: Dex 15, three or more arms, Multiweapon Fighting, base attack bonus +9.
 

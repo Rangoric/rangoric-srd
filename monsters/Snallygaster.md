@@ -62,7 +62,7 @@ The snallygaster is a hideous amalgamation of lizard and bird that preys on unwa
 
 A typical snallygaster measures 9 feet from the tip of its tail to the point of its beak, with a wingspan of 15 feet and a weight of approximately 200 pounds.
 
-The snallygaster is an ambush predator, attacking its prey from above. Once it spots a potential victim, it dives toward its unsuspecting foe, using the fall to build up momentum. Once its foe lies dead or [[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]], the snallygaster uses its tonguelike tentacles to slurp up the victim's blood. The only thing a snallygaster craves more than blood is alcohol, and it spends much of each autumn scouring its territory for fermenting fruit, on which it gorges itself until thoroughly inebriated. Intoxicated snallygasters are extremely aggressive.
+The snallygaster is an ambush predator, attacking its prey from above. Once it spots a potential victim, it dives toward its unsuspecting foe, using the fall to build up momentum. Once its foe lies dead or [[rangoric-srd/rules/conditions/Unconscious (Condition)|unconscious]], the snallygaster uses its tonguelike tentacles to slurp up the victim's blood. The only thing a snallygaster craves more than blood is alcohol, and it spends much of each autumn scouring its territory for fermenting fruit, on which it gorges itself until thoroughly inebriated. Intoxicated snallygasters are extremely aggressive.
 
 Snallygasters prefer to nest in wooded, mountainous regions. They are primarily active during the day, which they spend searching for food or scaring off rivals. Whether or not a female snallygaster finds a mate, it lays one to two eggs per year.
 

@@ -5,12 +5,17 @@ prerequisites: "Con 13, Wis 15, Elemental Fist, Improved Unarmed Strike, base at
 status: draft
 pi-review: 2026-11-06
 tags: [fighter-bonus, style]
+kind: "Fighter bonus, style feat"
+summary: "You gain one more Elemental Fist attempt per day. While using this style and Elemental Fist to deal fire damage, you gain a bonus on fire damage rolls equal to your Wisdom bonus."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Efreeti Style
 
-Your mastery of the unpredictable power of flames allows you to unleash scorching strikes that burn your enemies even when you fail to make contact.
+_Fighter bonus, style feat_
 
-**Prerequisites**: Con 13, Wis 15, [[rangoric-srd/feats/Elemental Fist|Elemental Fist]], [[rangoric-srd/feats/Improved Unarmed Strike|Improved Unarmed Strike]], base attack bonus +9 or monk level 5th.
+- **Prerequisites** Con 13, Wis 15, [[rangoric-srd/feats/Elemental Fist|Elemental Fist]], [[rangoric-srd/feats/Improved Unarmed Strike|Improved Unarmed Strike]], base attack bonus +9 or monk level 5th
+
+Your mastery of the unpredictable power of flames allows you to unleash scorching strikes that burn your enemies even when you fail to make contact.
 
 **Benefit**: You gain one more Elemental Fist attempt per day. While using this style and Elemental Fist to deal fire damage, you gain a bonus on fire damage rolls equal to your Wisdom bonus. If your Elemental Fist attack misses while you are using it to deal fire damage, you still deal 1d6 points of fire damage to your target.

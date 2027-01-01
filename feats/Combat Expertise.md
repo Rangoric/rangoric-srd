@@ -5,6 +5,9 @@ prerequisites: "Int 13."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "When you make an attack or a full attack with a melee weapon, you can take a penalty on melee attack rolls and combat maneuver checks and gain the same number as a dodge bonus to AC."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: combat-expertise
     name: "Combat Expertise"
@@ -17,7 +20,9 @@ cards:
 
 # Combat Expertise
 
-**Prerequisites**: Int 13.
+_Fighter bonus feat_
+
+- **Prerequisites** Int 13
 
 **Benefit**: When you make an attack or a full attack with a melee weapon, you can take a penalty on melee attack rolls and combat maneuver checks and gain the same number as a dodge bonus to AC. The most you can choose is 1, plus 1 more for every 4 points of base attack bonus (2 at +4, 3 at +8, and so on). You choose the number when you declare the attack, and the effects last until your next turn.
 

@@ -4,11 +4,16 @@ section: "Feats"
 prerequisites: "Spell-like ability at caster level 10th or higher."
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "Choose one of the creature’s spell-like abilities, subject to the restrictions described below."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Quicken Spell-Like Ability
 
-**Prerequisite**: Spell-like ability at caster level 10th or higher.
+_Feat_
+
+- **Prerequisites** Spell-like ability at caster level 10th or higher
 
 **Benefit**: Choose one of the creature’s spell-like abilities, subject to the restrictions described below. The creature can use that ability as a quickened spell-like ability three times per day (or less, if the ability is normally usable only once or twice per day).
 

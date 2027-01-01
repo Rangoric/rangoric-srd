@@ -5,6 +5,9 @@ trait-type: "magic"
 tags: [trait-type/magic]
 status: draft
 pi-review: 2026-11-24
+kind: "Magic trait"
+summary: "You gain a +2 trait bonus on all Alchemy checks and on Mysticism checks made to brew potions."
+cssclasses: [srd-card, srd-trait]
 cards:
   - id: trait-perfectionists-brew
     name: "Perfectionist's Brew"
@@ -16,6 +19,6 @@ cards:
 
 # Perfectionist's Brew
 
-**Category**: [[rangoric-srd/traits/Character Traits#Magic Traits|magic trait]].
+_[[rangoric-srd/traits/Character Traits#Magic Traits|Magic trait]]_
 
 You know that potion recipes should be followed with exact precision. You gain a +2 [[rangoric-srd/traits/Character Traits#^trait-bonus|trait bonus]] on all [[rangoric-srd/skills/Alchemy|Alchemy]] checks and on [[rangoric-srd/skills/Mysticism|Mysticism]] checks made to brew potions.

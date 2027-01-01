@@ -34,7 +34,7 @@ You can affect an unattended object but not an object held, carried, or worn by 
 
 While under the effect of this power, you cannot enter an area protected by a [[rangoric-srd/powers/Powers G to P|null psionics field]] or by a power or spell that neutralizes high-level powers or spells. Normal and magical fire, cold, acid, and the like can still harm you.
 
-When your temporal acceleration expires, you resume acting during your current turn in the standard time frame. You are [[rangoric-srd/rules/Special Abilities and Conditions#^shaken|shaken]] for 1 round upon your return to the standard time frame.
+When your temporal acceleration expires, you resume acting during your current turn in the standard time frame. You are [[rangoric-srd/rules/conditions/Shaken (Condition)|shaken]] for 1 round upon your return to the standard time frame.
 
 Splintered or partitioned minds within your own mind, such as might be in effect through the use of powers such as [[rangoric-srd/powers/Schism|schism]], are not temporally speeded up, even if your second mind manifested this power (your primary mind gains the benefit, while your second mind remains stuck in the standard time frame).
 

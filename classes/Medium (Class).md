@@ -12,6 +12,9 @@ will: good
 skill-points: "4 + Int modifier"
 status: draft
 pi-review: 2026-11-17
+kind: "Class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: medium-spellcasting-level
     name: "Spellcasting"
@@ -1035,27 +1038,25 @@ cards:
       - spend: spent
 ---
 
-## Character Classes
+# Medium
 
-### Medium
+_Class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d8
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 3/4
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Will
+- **Skill Points** 4 + Int
+- **Alignment** Any
 
 A medium channels spirits of legend into his own body, gaining their power at the risk of their influence over his mind. Mediums cast [[rangoric-srd/spells/Magic Overview#Psychic Magic|psychic magic]].
 
 **Role**: Mediums are very versatile, filling whatever role the party needs at the moment by channeling the right spirit.
 
-**Alignment**: Any.
-
-**Hit Die**: d8.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Medium (3/4 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Will, poor Fortitude and Reflex.
-
-###### Class Skills
+## Class Skills
 
 The medium’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Acrobatics|Acrobatics]] (Dex), [[rangoric-srd/skills/Arcana|Arcana]] (Int), [[rangoric-srd/skills/Deception|Deception]] (Cha), [[rangoric-srd/skills/Emulation|Emulation]] (Cha), [[rangoric-srd/skills/Intimidation|Intimidation]] (Cha), [[rangoric-srd/skills/Investigation|Investigation]] (Int), [[rangoric-srd/skills/Medicine|Medicine]] (Int), [[rangoric-srd/skills/Mysticism|Mysticism]] (Int), [[rangoric-srd/skills/Perception|Perception]] (Wis), [[rangoric-srd/skills/Persuasion|Persuasion]] (Cha), [[rangoric-srd/skills/Sense Motive|Sense Motive]] (Wis), and [[rangoric-srd/skills/Theology|Theology]] (Int).
-
-**Skill Points at Each Level**: 4 + Int modifier.
 
 **Table: The Medium** ^table-the-medium
 
@@ -1107,7 +1108,7 @@ The medium’s class skills (and the key ability for each skill) are [[rangoric-
 | 19th  | 6               | 6                 | 6                 | 6                 | 5                 |
 | 20th  | 6               | 6                 | 6                 | 6                 | 5                 |
 
-###### Class Features
+## Class Features
 
 All of the following are class features of the medium.
 
@@ -1165,7 +1166,7 @@ During his seance, the medium can choose to channel a weaker spirit to gain its 
 
 ![[rangoric-srd/class-options/archetypes/Archetypes Index.base#Medium]]
 
-###### Spirits
+### Spirits
 
 A medium’s spirits are entities from the Astral Plane, echoes of heroes and villains from the distant past. All spirits arise from one of six legends: [[rangoric-srd/class-options/medium-spirits/Archmage Spirit|archmage]], [[rangoric-srd/class-options/medium-spirits/Champion Spirit|champion]], [[rangoric-srd/class-options/medium-spirits/Guardian Spirit|guardian]], [[rangoric-srd/class-options/medium-spirits/Hierophant Spirit|hierophant]], [[rangoric-srd/class-options/medium-spirits/Marshal Spirit|marshal]], or [[rangoric-srd/class-options/medium-spirits/Trickster Spirit|trickster]]. ^medium-spirits
 

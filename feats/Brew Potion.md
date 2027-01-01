@@ -5,6 +5,9 @@ prerequisites: "Caster level 3rd."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item-creation]
+kind: "Item creation feat"
+summary: "You can create a potion of any 3rd-level or lower spell that you know and that targets one or more creatures."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: brew-potion
     name: "Brew Potion"
@@ -17,7 +20,9 @@ cards:
 
 # Brew Potion
 
-**Prerequisite**: Caster level 3rd.
+_Item creation feat_
+
+- **Prerequisites** Caster level 3rd
 
 **Benefit**: You can create a potion of any 3rd-level or lower spell that you know and that targets one or more creatures. When you create a potion, you set the caster level, which must be sufficient to cast the spell in question and no higher than your own level. The base price of a potion is its spell level x its caster level x 50 gp. To brew a potion, you must spend 1/25 of this base price in XP and use up raw materials costing one half this base price.
 

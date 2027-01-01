@@ -3,6 +3,12 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+kind: "Fey"
+ability-scores: "+3 Cha, +1 Wis, –2 Str, –1 Con"
+size: "Medium"
+speed: "30 ft."
+image: "[[rangoric-art/pictures/ancestry-default.png]]"
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: nymph
     name: "Nymph"
@@ -102,36 +108,32 @@ cards:
         cards: [language-fae, language-sylvan]
 ---
 
-## Nymphs
+# Nymph
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-Size: Medium
-Base Speed: 30ft
-Ability Scores: +3 Charisma, +1 Wisdom, -2 Strength, -1 Constitution
-Ancestry Traits:
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]_
 
-- Low-Light Vision: Nymphs have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
-- Fey Blood: Nymphs have a +2 ancestry bonus on defenses against illusion and enchantment spells and spell-like abilities, which increases by +1 for every two levels they attain (see [[rangoric-srd/ancestries/ancestry-traits/Fey Blood|fey blood]]).
-- Spell-Like Abilities: A nymph gains her spellcasting and spell-like abilities from the [[rangoric-srd/classes/Nymph (Ancestry Class)|Nymph (Ancestry Class)]].
-- Ageless: Nymphs do not age like mortals, and cannot die from old age. Upon reaching young adulthood (roughly 20 human years), nymphs cease to age. Unlike other fey species, they have no control over this part of their physiology.
+![[rangoric-art/pictures/ancestry-default.png|300]]
 
-Languages:
+- **Ability Scores** +3 Cha, +1 Wis, –2 Str, –1 Con
+- **Size** Medium
+- **Speed** 30 ft.
 
-- Fae
-- Sylvan
+## Ancestry Traits
 
-Bonus Languages:
+- **Low-Light Vision**: Nymphs have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
+- **Fey Blood**: Nymphs have a +2 ancestry bonus on defenses against illusion and enchantment spells and spell-like abilities, which increases by +1 for every two levels they attain (see [[rangoric-srd/ancestries/ancestry-traits/Fey Blood|fey blood]]).
+- **Spell-Like Abilities**: A nymph gains her spellcasting and spell-like abilities from the [[rangoric-srd/classes/Nymph (Ancestry Class)|Nymph (Ancestry Class)]].
+- **Ageless**: Nymphs do not age like mortals, and cannot die from old age. Upon reaching young adulthood (roughly 20 human years), nymphs cease to age. Unlike other fey species, they have no control over this part of their physiology.
 
-- Auran
-- Celestial
-- [[rangoric-srd/languages/Common|Common]]
-- Elven
+**Languages**: Fae, Sylvan
+
+**Bonus Languages**: Auran, Celestial, [[rangoric-srd/languages/Common|Common]], Elven
 
 Level Adjustment: +1 (see [[rangoric-srd/monsters/Monsters as Ancestries#^level-adjustment|level adjustment]]) with the ancestry class. A nymph that starts play with a regular class and all the abilities of her ancestry instead has level adjustment +12.
 
 Ancestry Class: [[rangoric-srd/classes/Nymph (Ancestry Class)|Nymph (Ancestry Class)]]
 
-### Description
+## Description
 
 The parable “beauty is only skin deep” is often applied to nymphs, but those who learn more about them soon learn that they are more than meets the eye. While nymphs are unnaturally beautiful, they also represent the beauty of personality and belief. They are so stunningly beautiful in body and soul that they can blind and even kill if someone lays eyes on them.
 

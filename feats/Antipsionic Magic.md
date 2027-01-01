@@ -3,9 +3,14 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "Your spells are more potent when used against psionic characters and creatures."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Antipsionic Magic
+
+_Feat_
 
 Your spells are more potent when used against psionic characters and creatures.
 

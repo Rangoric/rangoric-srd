@@ -21,6 +21,6 @@ A poison; how afflictions work, and what each line means, is in [[rangoric-srd/r
 - **Type**: poison, inhaled
 - **Attack**: +5 vs Fortitude
 - **Frequency**: 1/round for 4 rounds
-- **Effect**: 1 Cha [[rangoric-srd/rules/Special Abilities and Conditions#^ability-drained|drain]]/1d2 Cha damage
+- **Effect**: 1 Cha [[rangoric-srd/rules/conditions/Ability Drained (Condition)|drain]]/1d2 Cha damage
 - **Cure**: 1 miss
 - **Price**: 1,000 gp

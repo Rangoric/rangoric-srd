@@ -5,6 +5,9 @@ prerequisites: "Proficient with weapon, base attack bonus +8."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "When using the weapon you selected, your threat range is doubled."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: improved-critical
     name: "Improved Critical"
@@ -26,9 +29,11 @@ cards:
 
 # Improved Critical
 
-Choose one type of weapon.
+_Fighter bonus feat_
 
-**Prerequisite**: Proficient with weapon, base attack bonus +8.
+- **Prerequisites** Proficient with weapon, base attack bonus +8
+
+Choose one type of weapon.
 
 **Benefit**: When using the weapon you selected, your threat range is doubled.
 

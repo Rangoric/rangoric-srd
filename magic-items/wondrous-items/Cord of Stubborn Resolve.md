@@ -16,6 +16,6 @@ tags: [item, wondrous-item, waist, belt]
 
 When fastened about the waist, this stout length of rope grants a +2 enhancement bonus to Constitution along with prodigious stamina. Treat the enhancement bonus to Constitution as a temporary ability bonus for the first 24 hours the belt is worn.
 
-Any effect which would cause the wearer to become [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]] deals an additional 1d6 points of nonlethal damage instead. Any effect that would cause [[rangoric-srd/rules/Special Abilities and Conditions#^exhausted|exhaustion]] likewise causes 1d6 points of nonlethal damage, and leaves the wearer fatigued instead of [[rangoric-srd/rules/Special Abilities and Conditions#^exhausted|exhausted]].
+Any effect which would cause the wearer to become [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigued]] deals an additional 1d6 points of nonlethal damage instead. Any effect that would cause [[rangoric-srd/rules/conditions/Exhausted (Condition)|exhaustion]] likewise causes 1d6 points of nonlethal damage, and leaves the wearer fatigued instead of [[rangoric-srd/rules/conditions/Exhausted (Condition)|exhausted]].
 
 Moderate transmutation; CL 8th; [[rangoric-srd/feats/Craft Wondrous Item|Craft Wondrous Item]], _[[rangoric-srd/spells/Bear’s Endurance|bear's endurance]]_, _[[rangoric-srd/spells/Restoration, Lesser|lesser restoration]]_; Price 15,000 gp; Cost 7,500 gp; Weight 1 lb.

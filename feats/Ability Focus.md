@@ -4,13 +4,18 @@ section: "Feats"
 prerequisites: "Special attack."
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "Add +2 to the attack bonus of the special attack on which the creature focuses."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Ability Focus
 
-Choose one of the creature’s special attacks.
+_Feat_
 
-**Prerequisite**: Special attack.
+- **Prerequisites** Special attack
+
+Choose one of the creature’s special attacks.
 
 **Benefit**: Add +2 to the attack bonus of the special attack on which the creature focuses.
 

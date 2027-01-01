@@ -4,11 +4,16 @@ section: "Feats"
 prerequisites: "Size Huge or larger."
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "The creature can choose to start a grapple when it hits with a claw or bite attack, as though it had the improved grab special attack."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Snatch
 
-**Prerequisite**: Size Huge or larger.
+_Feat_
+
+- **Prerequisites** Size Huge or larger
 
 **Benefits**: The creature can choose to start a grapple when it hits with a claw or bite attack, as though it had the improved grab special attack. If the creature gets a hold on a creature three or more sizes smaller, it squeezes each round for automatic bite or claw damage. A snatched opponent held in the creature’s mouth is automatically hit by the creature’s breath weapon, if it has one.
 

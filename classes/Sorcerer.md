@@ -10,6 +10,9 @@ will: good
 skill-points: "2 + Int modifier"
 status: draft
 pi-review: 2026-11-02
+kind: "Class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: sorcerer-spellcasting-level
     name: "Spellcasting"
@@ -1384,23 +1387,21 @@ cards:
       - spend: spent
 ---
 
-## Character Classes
+# Sorcerer
 
-### Sorcerer
+_Class_
 
-**Alignment**: Any.
+![[rangoric-art/pictures/class-default.png|300]]
 
-**Hit Die**: d6.
+- **Hit Die** d6
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 1/2
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Will
+- **Skill Points** 2 + Int
+- **Alignment** Any
 
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Weak (1/2 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Will, poor Fortitude and Reflex.
-
-###### Class Skills
+## Class Skills
 
 The sorcerer’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Acrobatics|Acrobatics]] (Dex), [[rangoric-srd/skills/Arcana|Arcana]] (Int), [[rangoric-srd/skills/Deception|Deception]] (Cha), [[rangoric-srd/skills/Emulation|Emulation]] (Cha), [[rangoric-srd/skills/Intimidation|Intimidation]] (Cha), and [[rangoric-srd/skills/Mysticism|Mysticism]] (Int).
-
-**Skill Points at Each Level**: 2 + Int modifier.
 
 **Table: The Sorcerer** ^table-the-sorcerer
 
@@ -1453,7 +1454,7 @@ The sorcerer’s class skills (and the key ability for each skill) are [[rangori
 | 19th  | 9            | 5            | 5            | 4            | 4            | 4            | 3            | 3            | 3            | 2            |
 | 20th  | 9            | 5            | 5            | 4            | 4            | 4            | 3            | 3            | 3            | 3            |
 
-###### Class Features
+## Class Features
 
 All of the following are class features of the sorcerer.
 

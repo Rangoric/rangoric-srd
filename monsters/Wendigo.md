@@ -71,7 +71,7 @@ Wendigos speak Aklo, Common and Giant.
 
 **[[rangoric-srd/monsters/abilities/Dream Haunting|Dream Haunting]] (Su)**: When a wendigo uses its nightmare spell-like ability, the victim is also exposed to wendigo psychosis.
 
-**[[rangoric-srd/monsters/abilities/Howl|Howl]] (Ex)**: Three times per day as a standard action, a wendigo can emit a forlorn howl that can be heard up to a mile away. Any who hear the howl are attacked at +18 vs Will, and on a hit become [[rangoric-srd/rules/Special Abilities and Conditions#^shaken|shaken]] for an hour. Creatures within 120 feet become [[rangoric-srd/rules/Special Abilities and Conditions#^panicked|panicked]] for 1d4+4 rounds, and those within 30 feet cower with fear for 1d4 rounds. This is a mind-affecting fear effect. The attack bonus is Charisma-based.
+**[[rangoric-srd/monsters/abilities/Howl|Howl]] (Ex)**: Three times per day as a standard action, a wendigo can emit a forlorn howl that can be heard up to a mile away. Any who hear the howl are attacked at +18 vs Will, and on a hit become [[rangoric-srd/rules/conditions/Shaken (Condition)|shaken]] for an hour. Creatures within 120 feet become [[rangoric-srd/rules/conditions/Panicked (Condition)|panicked]] for 1d4+4 rounds, and those within 30 feet cower with fear for 1d4 rounds. This is a mind-affecting fear effect. The attack bonus is Charisma-based.
 
 **[[rangoric-srd/monsters/abilities/Wendigo Psychosis|Wendigo Psychosis]] (Su)**: The attack bonus is Charisma-based. [[rangoric-srd/rules/afflictions/Wendigo Psychosis|Wendigo Psychosis]]: Curse—nightmare or wind walk; _attack_ +16 vs Will; _onset_ 1 minute; _frequency_ 1/day; _effect_ 1d4 Wis drain (minimum Wis 1); _cure_ 3 consecutive misses.
 

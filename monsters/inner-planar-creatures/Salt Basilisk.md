@@ -45,7 +45,7 @@ pi-review: 2026-12-05
 - **Full Attack**: Bite +0 melee (1d4–2)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: Petrifying [[rangoric-srd/monsters/abilities/Gaze|gaze]]
-- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Immunity|immunity]] to [[rangoric-srd/rules/Special Abilities and Conditions#^petrified|petrification]], [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]]
+- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Immunity|immunity]] to [[rangoric-srd/rules/conditions/Petrified (Condition)|petrification]], [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]]
 - **Defenses**: Fort 15, Ref 15, Will 11
 - **Abilities**: Str 7, Dex 16, Con 13, Int 3, Wis 12, Cha 10
 - **Skills**: [[rangoric-srd/skills/Perception|Perception]] +1, [[rangoric-srd/skills/Stealth|Stealth]] +11\*

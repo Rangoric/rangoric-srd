@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: 2026-11-06
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "You take no penalty on attack rolls for using a lethal bludgeoning weapon to deal nonlethal damage."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Bludgeoner
+
+_Fighter bonus feat_
 
 You can knock foes out cold with just about any blunt instrument.
 

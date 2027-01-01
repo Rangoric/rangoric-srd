@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: 2026-11-17
 tags: [metamagic]
+kind: "Metamagic feat"
+summary: "A furious spell that deals hit point damage adds twice the spell’s original level to the amount of damage dealt by the spell."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Furious Spell
+
+_Metamagic feat_
 
 Your spells seethe with the ferocious intensity of your rage.
 

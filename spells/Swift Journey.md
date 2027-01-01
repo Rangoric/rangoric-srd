@@ -48,4 +48,4 @@ _Transmutation_
 
 Created by fey spellcasters seeking a way around the physical laws of the mortal worlds, this spell enables the caster and one creature per level to travel at twice their swiftest normal speed while moving across land. The change in speed has no impact on combat movement and cannot be augmented by a _[[rangoric-srd/spells/Haste|haste]]_ or _[[rangoric-srd/spells/Slow|slow]]_ spell.
 
-Once the spell (and the travel) is complete, all recipients of the spell need to completely rest for the same amount of time traveled or take 1 point of Strength and Constitution [[rangoric-srd/rules/Special Abilities and Conditions#^ability-damaged|damage]] each. Such penalties heal at the normal rate.
+Once the spell (and the travel) is complete, all recipients of the spell need to completely rest for the same amount of time traveled or take 1 point of Strength and Constitution [[rangoric-srd/rules/conditions/Ability Damaged (Condition)|damage]] each. Such penalties heal at the normal rate.

@@ -5,6 +5,9 @@ prerequisites: "Shield Focus; base attack bonus +3 or fighter level 1st; profici
 status: draft
 pi-review: 2026-12-07
 tags: [fighter-bonus, shield-mastery]
+kind: "Fighter bonus, shield mastery feat"
+summary: "You can use a two-handed weapon sized appropriately for you from the pole arms or spears weapon group while also using a light, heavy, or tower shield with which you are proficient."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: shield-brace
     name: "Shield Brace"
@@ -53,8 +56,10 @@ cards:
 
 # Shield Brace
 
-You’ve mastered the art of balancing a pole arm’s weight against a shield’s stability.
+_Fighter bonus, shield mastery feat_
 
-**Prerequisites**: [[rangoric-srd/feats/Shield Focus|Shield Focus]]; base attack bonus +3 or fighter level 1st; proficiency with light shields, heavy shields, or tower shields.
+- **Prerequisites** [[rangoric-srd/feats/Shield Focus|Shield Focus]]; base attack bonus +3 or fighter level 1st; proficiency with light shields, heavy shields, or tower shields
+
+You’ve mastered the art of balancing a pole arm’s weight against a shield’s stability.
 
 **Benefit**: You can use a two-handed weapon sized appropriately for you from the pole arms or spears [[rangoric-srd/equipment/Equipment Weapons#^weapon-groups|weapon group]] while also using a light, heavy, or tower shield with which you are proficient. The shield’s armor check penalty (if any) applies to attacks made with the weapon.

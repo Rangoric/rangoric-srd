@@ -5,6 +5,9 @@ trait-type: "social"
 tags: [trait-type/social]
 status: draft
 pi-review: 2026-11-24
+kind: "Social trait"
+summary: "You gain a +1 bonus on Fieldcraft checks, and Fieldcraft is always a class skill for you."
+cssclasses: [srd-card, srd-trait]
 cards:
   - id: trait-poverty-stricken
     name: "Poverty-Stricken"
@@ -20,6 +23,6 @@ cards:
 
 # Poverty-Stricken
 
-**Category**: [[rangoric-srd/traits/Character Traits#Social Traits|social trait]].
+_[[rangoric-srd/traits/Character Traits#Social Traits|Social trait]]_
 
 Your childhood was tough, and your parents had to make every copper piece count. Hunger was your constant companion, and you often had to live off the land or sleep in the wild. You gain a +1 bonus on [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] checks, and Fieldcraft is always a class skill for you.

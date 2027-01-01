@@ -3,6 +3,9 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "You gain +1 hit point per level, with a minimum of +3."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: toughness # its hit points are query-toughness-hit-points, which counts Hit Dice
     name: "Toughness"
@@ -19,5 +22,7 @@ cards:
 ---
 
 # Toughness
+
+_Feat_
 
 **Benefit**: You gain +1 hit point per level, with a minimum of +3.

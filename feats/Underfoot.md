@@ -5,6 +5,9 @@ prerequisites: "Dodge, Mobility, Small size or smaller."
 status: draft
 pi-review: 2026-11-02
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "You gain a +4 dodge bonus on Acrobatics checks to move past opponents larger than you without provoking attacks of opportunity."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: underfoot
     name: "Underfoot"
@@ -37,8 +40,10 @@ cards:
 
 # Underfoot
 
-You use your small size to slip past larger foes.
+_Fighter bonus feat_
 
-**Prerequisites**: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Mobility|Mobility]], Small size or smaller.
+- **Prerequisites** [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Mobility|Mobility]], Small size or smaller
+
+You use your small size to slip past larger foes.
 
 **Benefit**: You gain a +4 dodge bonus on [[rangoric-srd/skills/Acrobatics#Tumbling|Acrobatics]] checks to move past opponents larger than you without provoking attacks of opportunity. You also gain a +2 dodge bonus to AC against attacks of opportunity provoked when you move out of or within a larger opponent’s threatened area; this stacks with Mobility’s bonus.

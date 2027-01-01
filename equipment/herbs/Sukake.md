@@ -32,7 +32,7 @@ Also called citron.
 - **Type**: poison, ingested
 - **Attack**: +3 vs Fortitude
 - **Frequency**: 1/minute for 2 minutes
-- **Effect**: 1 Int damage and 1 Wis damage/asleep ([[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]]) for 1d4 hours
+- **Effect**: 1 Int damage and 1 Wis damage/asleep ([[rangoric-srd/rules/conditions/Unconscious (Condition)|unconscious]]) for 1d4 hours
 
 Sukake is a small, unassuming tree that produces emerald green waxen tearshaped leaves and small yellow fruit every second year. The fruit, to a commoner, tastes like lemons though their flesh inside the rind is a pale orange to dark yellow, and the fruit only serves to induce hallucinations or drop the victim into a dream-filled sleep of wild visions. If properly prepared, priests and other spellcasters can eat a sukake as a free action while casting a divination to make the spell act as if cast with a Maximize Spell feat. However, they also must ride out the effects of the fruit and fall into a comalike sleep for 1d4 hours before they can report on the divination’s effectiveness.
 

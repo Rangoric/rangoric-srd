@@ -5,13 +5,18 @@ prerequisites: "Quick Draw, swashbuckler initiative deed, swashbuckler level 7th
 status: draft
 pi-review: 2026-11-09
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "You can spend 1 panache point to draw one or more light or one-handed piercing weapons, whether hidden or not, when you roll initiative, even at the start of a surprise round in which you can’t act."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Lightning Draw
 
-You can draw your weapon with startling speed.
+_Fighter bonus feat_
 
-**Prerequisites**: [[rangoric-srd/feats/Quick Draw|Quick Draw]], [[rangoric-srd/class-options/deeds/Swashbuckler Initiative (Deed)|swashbuckler initiative]] deed, [[rangoric-srd/classes/Swashbuckler|swashbuckler]] level 7th.
+- **Prerequisites** [[rangoric-srd/feats/Quick Draw|Quick Draw]], [[rangoric-srd/class-options/deeds/Swashbuckler Initiative (Deed)|swashbuckler initiative]] deed, [[rangoric-srd/classes/Swashbuckler|swashbuckler]] level 7th
+
+You can draw your weapon with startling speed.
 
 **Benefit**: You can spend 1 panache point to draw one or more light or one-handed piercing weapons, whether hidden or not, when you roll initiative, even at the start of a surprise round in which you can’t act. Drawing these weapons does not take an action.
 

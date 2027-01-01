@@ -5,11 +5,14 @@ trait-type: "benefit and drawback"
 tags: [trait-type/benefit-and-drawback]
 status: draft
 pi-review: 2026-11-24
+kind: "Benefit-and-drawback trait, an optional rule"
+summary: "Add 10 feet to the range of your darkvision."
+cssclasses: [srd-card, srd-trait]
 ---
 
 # Nightsighted
 
-**Category**: [[rangoric-srd/unearthed-arcana/Traits|benefit-and-drawback trait]], an optional rule.
+_[[rangoric-srd/unearthed-arcana/Traits|Benefit-and-drawback trait]], an optional rule_
 
 Your eyes are particularly well suited to using darkvision, but they are less well adapted to what others consider normal light.
 

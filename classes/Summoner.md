@@ -10,6 +10,9 @@ will: good
 skill-points: "2 + Int modifier"
 status: draft
 pi-review: 2026-11-10
+kind: "Class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: summoner-spellcasting-level
     name: "Spellcasting"
@@ -1166,27 +1169,25 @@ cards:
       - spend: spent
 ---
 
-## Character Classes
+# Summoner
 
-### Summoner
+_Class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d8
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 3/4
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Will
+- **Skill Points** 2 + Int
+- **Alignment** Any
 
 There are those who take a different path when pursuing the arcane arts, reaching across the boundaries of the world to the far-flung planes to call forth all manner of creatures to do their bidding. Known as summoners, these arcane practitioners form close bonds with particular outsiders, known as eidolons, which increase in power along with their callers. In the end, summoners and their eidolons become linked, sharing shards of the same souls.
 
 **Role**: Summoners spend much of their time exploring the arcane arts alongside their eidolons. While their power comes from within, they rely heavily on their eidolon companions in dangerous situations. While a summoner and his eidolon function as individuals, their true power lies in what they can accomplish together.
 
-**Alignment**: Any.
-
-**Hit Die**: d8.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Medium (3/4 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Will, poor Fortitude and Reflex.
-
-###### Class Skills
+## Class Skills
 
 The summoner’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Acrobatics|Acrobatics]] (Dex), [[rangoric-srd/skills/Emulation|Emulation]] (Cha), [[rangoric-srd/skills/Engineering|Engineering]] (Int), all [[rangoric-srd/skills/Knowledge|Knowledge skills]] (Int), and [[rangoric-srd/skills/Mysticism|Mysticism]] (Int).
-
-**Skill Points at Each Level**: 2 + Int modifier.
 
 **Table: The Summoner** ^table-the-summoner
 
@@ -1238,7 +1239,7 @@ The summoner’s class skills (and the key ability for each skill) are [[rangori
 | 19th  | 6               | 6                 | 6                 | 6                 | 5                 | 5                 | 4                 |
 | 20th  | 6               | 6                 | 6                 | 6                 | 6                 | 5                 | 5                 |
 
-###### Class Features
+## Class Features
 
 All of the following are class features of the summoner.
 
@@ -1304,7 +1305,7 @@ The summoner can use this ability for a number of rounds per day equal to his su
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Summoner]]
 
-###### Eidolons
+### Eidolons
 
 An eidolon’s abilities are determined by the summoner’s level and by the choices made using its evolution pool. [[rangoric-srd/classes/Summoner#^table-eidolon-base-statistics|Table: Eidolon Base Statistics]] determines many of the base statistics of the eidolon. Each eidolon possesses a base form that modifies these base statistics. Eidolons are outsiders for the purpose of determining which spells affect them. ^summoner-eidolons
 
@@ -1403,7 +1404,7 @@ Alternatively, any one of these base forms can be used to make a Small eidolon. 
 
 **Aquatic Base Form**: The eidolon can also take the [[rangoric-srd/classes/Summoner#^summoner-aquatic-base-form|aquatic base form]] (2026-11-10). It uses that form’s starting statistics but not its free evolutions: as with the base forms above, the eidolon’s subtype gives its base evolutions. ^summoner-subtype-aquatic-base-form
 
-###### Eidolon Without a Subtype
+### Eidolon Without a Subtype
 
 Instead of choosing a subtype, a summoner can call an eidolon without one (2026-12-02). Such an eidolon has the same alignment as the summoner that calls it, uses [[rangoric-srd/classes/Summoner#^table-eidolon-without-a-subtype|Table: Eidolon Without a Subtype]] in place of [[rangoric-srd/classes/Summoner#^table-eidolon-base-statistics|Table: Eidolon Base Statistics]], takes one of the base forms below with their free evolutions, and ignores evolutions’ subtype requirements. ^summoner-eidolon-without-a-subtype
 
@@ -1444,7 +1445,7 @@ These base forms also note any free evolutions that base form possesses. The bon
 
 **Aquatic**: **Size** Medium; **Speed** 20 ft., swim 40 ft.; **AC** +4 natural armor; **Saves** Fort (good), Ref (good), Will (bad); **Attack** bite (1d6); **Ability Scores** Str 16, Dex 12, Con 13, Int 7, Wis 10, Cha 11; **Free Evolutions** [[rangoric-srd/class-options/evolutions/Bite (Evolution)|bite]], [[rangoric-srd/class-options/evolutions/Improved Natural Armor (Evolution)|improved natural armor]], [[rangoric-srd/class-options/evolutions/Gills (Evolution)|gills]], [[rangoric-srd/class-options/evolutions/Swim (Evolution)|swim (2)]].
 
-###### Evolutions
+### Evolutions
 
 Each eidolon gains a number of evolution points that can be spent to give the eidolon new abilities, powers, and other upgrades. These abilities, called evolutions, can be changed whenever the summoner gains a new level, but they are otherwise set. Some evolutions require that the eidolon have a specific base form or the summoner be of a specific level before they can be chosen. A number of evolutions grant the eidolon additional natural attacks. Natural attacks listed as primary are made using the eidolon’s full base attack bonus and add the eidolon’s Strength modifier on damage rolls. Natural attacks listed as secondary are made using the eidolon’s base attack bonus – 5 and add 1/2 the eidolon’s Strength modifier on damage rolls (if positive). If the eidolon has only a single natural attack, the attack is made using its full base attack bonus, and it adds 1-1/2 times its Strength modifier on damage rolls made with that attack, regardless of the attack’s type. ^summoner-evolutions
 
@@ -1454,7 +1455,7 @@ The evolutions are in [[rangoric-srd/class-options/evolutions/Evolutions|Evoluti
 
 ![[rangoric-srd/class-options/evolutions/Evolutions#Summoner Evolutions]]
 
-###### Eidolon Models
+### Eidolon Models
 
 Examples, not rules of their own, for the summoner’s eidolon (2026-11-10).
 

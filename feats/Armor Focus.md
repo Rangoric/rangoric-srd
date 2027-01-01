@@ -5,6 +5,9 @@ prerequisites: "Base attack bonus +1, proficiency with selected armor."
 status: draft
 pi-review: 2026-12-07
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "Select one type of armor, such as chain shirt or splint mail. The AC bonus granted by the selected armor increases by 1."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: armor-focus
     name: "Armor Focus"
@@ -31,9 +34,11 @@ cards:
 
 # Armor Focus
 
-Your familiarity with a specific type of armor increases the amount of protection you receive from it.
+_Fighter bonus feat_
 
-**Prerequisites**: Base attack bonus +1, proficiency with selected armor.
+- **Prerequisites** Base attack bonus +1, proficiency with selected armor
+
+Your familiarity with a specific type of armor increases the amount of protection you receive from it.
 
 **Benefit**: Select one type of armor, such as chain shirt or splint mail. The AC bonus granted by the selected armor increases by 1.
 

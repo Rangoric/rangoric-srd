@@ -62,7 +62,7 @@ These notorious predators have an undeniable thirst for blood. Chupacabras prefe
 
 With a preference for lone travelers and farm animals (particularly goats), chupacabras leave little evidence of their presence apart from the grisly blood-drained husks of their meals, often leading locals to believe a reckless vampire lives in the area.
 
-A typical chupacabra measures nearly 5-1/2 feet from muzzle to tail tip and stands just under 4 feet tall. Slightly built and light of bone, most weigh close to a hundred pounds. They mate rarely and only during the hottest months, with the females each producing a single egg that hatches into a tiny, dehydrated creature. The mother typically leaves [[rangoric-srd/rules/Special Abilities and Conditions#^helpless|helpless]] prey in her cave so the hatchling can immediately feed.
+A typical chupacabra measures nearly 5-1/2 feet from muzzle to tail tip and stands just under 4 feet tall. Slightly built and light of bone, most weigh close to a hundred pounds. They mate rarely and only during the hottest months, with the females each producing a single egg that hatches into a tiny, dehydrated creature. The mother typically leaves [[rangoric-srd/rules/conditions/Helpless (Condition)|helpless]] prey in her cave so the hatchling can immediately feed.
 
 Although chupacabras are typically solitary, in bountiful areas small gangs of the beasts can form. These groups work well together, becoming bold enough to attack larger groups of animals and more dangerous prey. Stories of chupacabras attacking travelers or laying siege to farmhouses typically stem from the hunting practices of such gangs.
 

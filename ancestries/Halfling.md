@@ -4,6 +4,12 @@ section: "Ancestries"
 ancestry-points: 12
 status: draft
 pi-review: 2026-11-15
+image: "[[rangoric-art/pictures/fighter-halfling-hood.png]]"
+kind: "Humanoid (halfling)"
+ability-scores: "+2 Dex, +2 Wis, –2 Str"
+size: "Small"
+speed: "20 ft."
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: halfling
     name: "Halfling"
@@ -279,39 +285,34 @@ cards:
       - cards-by-tags: counts-as-ancestry/halfling
 ---
 
-## Halflings
+# Halfling
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^halfling|halfling]])
-Size: [[rangoric-srd/ancestries/PC Ancestries#Small Characters|Small]]
-Base Speed: 20ft
-Ability Scores: +2 Dexterity, +2 Wisdom, -2 Strength
-Ancestry Traits:
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^halfling|halfling]])_
 
-- Fearless: +2 ancestry bonus on all defenses against fear. This bonus stacks with the bonus granted by halfling luck.
-- Halfling Luck: +1 ancestry bonus on all defenses.
+![[rangoric-art/pictures/fighter-halfling-hood.png|300]]
+
+- **Ability Scores** +2 Dex, +2 Wis, –2 Str
+- **Size** [[rangoric-srd/ancestries/PC Ancestries#Small Characters|Small]]
+- **Speed** 20 ft.
+
+## Ancestry Traits
+
+- **Fearless**: +2 ancestry bonus on all defenses against fear. This bonus stacks with the bonus granted by halfling luck.
+- **Halfling Luck**: +1 ancestry bonus on all defenses.
 - +1 ancestry bonus on attack rolls with thrown weapons and slings.
-- Weapon Familiarity: Halflings are proficient with slings and treat any weapon with the word “halfling” in its name as a martial weapon.
-- Keen Senses: +2 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] checks.
-- Sure-Footed: +2 ancestry bonus on [[rangoric-srd/skills/Acrobatics|Acrobatics]], [[rangoric-srd/skills/Athletics|Athletics]], and [[rangoric-srd/skills/Stealth|Stealth]] checks.
+- **Weapon Familiarity**: Halflings are proficient with slings and treat any weapon with the word “halfling” in its name as a martial weapon.
+- **Keen Senses**: +2 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] checks.
+- **Sure-Footed**: +2 ancestry bonus on [[rangoric-srd/skills/Acrobatics|Acrobatics]], [[rangoric-srd/skills/Athletics|Athletics]], and [[rangoric-srd/skills/Stealth|Stealth]] checks.
 
-Languages:
+**Languages**: [[rangoric-srd/languages/Common|Common]], Halfling
 
-- [[rangoric-srd/languages/Common|Common]]
-- Halfling
-
-Bonus Languages:
-
-- [[rangoric-srd/languages/Dwarven|Dwarven]]
-- Elven
-- [[rangoric-srd/languages/Gnome|Gnome]]
-- [[rangoric-srd/languages/Goblin|Goblin]]
-- [[rangoric-srd/languages/Orc|Orc]]
+**Bonus Languages**: [[rangoric-srd/languages/Dwarven|Dwarven]], Elven, [[rangoric-srd/languages/Gnome|Gnome]], [[rangoric-srd/languages/Goblin|Goblin]], [[rangoric-srd/languages/Orc|Orc]]
 
 Cavalier Order: halfling [[rangoric-srd/classes/Cavalier|cavaliers]] can take the [[rangoric-srd/class-options/orders/Order of the Paw|order of the paw]].
 
-Paragon Class: [[rangoric-srd/classes/Halfling Paragon|Halfling Paragon]]
+**Paragon Class**: [[rangoric-srd/classes/Halfling Paragon|Halfling Paragon]]
 
-### Age, Height and Weight
+## Age, Height and Weight
 
 How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#Vital Statistics|Vital Statistics]]. Starting age dice are by [[rangoric-srd/rules/Alignment and Description#^starting-age-groups|class group]]; each age category brings the [[rangoric-srd/rules/Alignment and Description#^aging-effects|aging effects]].
 
@@ -328,7 +329,7 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 | Male   | 2 ft. 8 in. | +2d4            | 30 lb.      | × 1 lb.         |
 | Female | 2 ft. 6 in. | +2d4            | 25 lb.      | × 1 lb.         |
 
-### Description
+## Description
 
 Optimistic and cheerful by nature, blessed with uncanny luck, and driven by a powerful wanderlust, halflings make up for their short stature with an abundance of bravado and curiosity. At once excitable and easy-going, halflings like to keep an even temper and a steady eye on opportunity, and are not as prone to violent or emotional outbursts as some of the more volatile ancestries. Even in the jaws of catastrophe, halflings almost never lose their sense of humor. Their ability to find humor in the absurd, no matter how dire the situation, often allows halflings to distance themselves ever so slightly from the dangers that surround them. This sense of detachment can also help shield them from terrors that might immobilize their allies.
 
@@ -376,7 +377,7 @@ Other such vagabonds often put up with this curious ancestry in hopes that some 
 - [[rangoric-srd/classes/Witch|Witch]]: Though halflings have a reputation for wide-eyed naiveté, they also tend to collect secrets, and some follow this road to the superstitious calling of the witch, becoming wise women, herbalists and crazed knowledge-seekers.
 - [[rangoric-srd/classes/Wizard|Wizard]]: Halfling wizards often seek arcane secrets out of a mix of curiosity and a desire to rise above their size and make other ancestries take notice. As a result, they tend to prefer flashy spells and flagrant displays of power.
 
-### Alternate Ancestry Traits
+## Alternate Ancestry Traits
 
 A halfling can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]). A trait that replaces sure-footed replaces only its Acrobatics and Athletics bonus; the +2 on Stealth stays.
 
@@ -396,11 +397,11 @@ A halfling can take any of these in place of the traits they replace (see [[rang
 | [[rangoric-srd/ancestries/ancestry-traits/Wanderlust\|Wanderlust]]             | Fearless and halfling luck                                  |
 | [[rangoric-srd/ancestries/ancestry-traits/Warslinger\|Warslinger]]             | Sure-footed (Acrobatics and Athletics only)                 |
 
-### Ancestral Traits
+## Ancestral Traits
 
 Only halflings can select these [[rangoric-srd/traits/Character Traits#Ancestral Traits|ancestral traits]]: [[rangoric-srd/traits/ancestral-traits/Freedom Fighter|Freedom Fighter]] and [[rangoric-srd/traits/ancestral-traits/Well-Informed|Well-Informed]]. Any ancestry can select a [[rangoric-srd/traits/Character Traits#Bloodline Ancestral Traits|bloodline ancestral trait]].
 
-### Subtypes
+## Subtypes
 
 Bundles of alternate traits for halflings of a particular background.
 
@@ -421,13 +422,13 @@ Bundles of alternate traits for halflings of a particular background.
 - **Deep Halfling**: Shorter and stockier halflings, about 2½ feet tall, who speak Dwarven fluently. Darkvision out to 60 feet (see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]]). [[rangoric-srd/ancestries/Dwarf#^dwarf-stonecunning|Stonecunning]], as the dwarf's. +2 ancestry bonus on [[rangoric-srd/skills/Appraise|Appraise]] and [[rangoric-srd/skills/Background#Making Things|Background]] checks to make things related to stone or metal. No sure-footed.
 - **Tallfellow**: Rare halflings, 4 feet tall or more, who generally speak Elven as well. Keen senses also gives +2 on [[rangoric-srd/skills/Investigation|Investigation]] checks, and a tallfellow who merely passes within 5 feet of a secret or concealed door is entitled to an Investigation check to notice it as if actively looking for it. No sure-footed.
 
-### Class Bonuses
+## Class Bonuses
 
 A halfling gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonuses]] for each level in the class each one names.
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Halfling]]
 
-### Ancestry Archetypes
+## Ancestry Archetypes
 
 The [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetypes]] available to members of this ancestry.
 

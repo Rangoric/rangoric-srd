@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: 2026-11-02
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "You gain a +1 bonus on attack rolls and damage rolls against creatures whose ancestry bonus against your kind, or whose favored enemy class feature, applies to you."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Mutual Hatred
+
+_Fighter bonus feat_
 
 Others hate you, and their hatred feeds your own.
 

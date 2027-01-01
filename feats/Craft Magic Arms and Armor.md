@@ -5,6 +5,9 @@ prerequisites: "Caster level 5th."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item-creation]
+kind: "Item creation feat"
+summary: "You can create any magic weapon, armor, or shield whose prerequisites you meet."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: craft-magic-arms-and-armor
     name: "Craft Magic Arms and Armor"
@@ -17,7 +20,9 @@ cards:
 
 # Craft Magic Arms and Armor
 
-**Prerequisite**: Caster level 5th.
+_Item creation feat_
+
+- **Prerequisites** Caster level 5th
 
 **Benefit**: You can create any magic weapon, armor, or shield whose prerequisites you meet. To enhance a weapon, suit of armor, or shield, you must spend 1/25 of its features’ total price in XP and use up raw materials costing one-half of this total price.
 

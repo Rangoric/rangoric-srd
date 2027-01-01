@@ -64,7 +64,7 @@ Grimlocks are blind, but their exceptional senses of smell and hearing allow the
 
 **Blindsight (Ex)**: Grimlocks can sense all foes within 40 feet as a sighted creature would. Beyond that range, they treat all targets as having total concealment.
 
-Grimlocks are susceptible to sound- and scent-based attacks, however, and are affected normally by loud noises and sonic spells (such as [[rangoric-srd/spells/Ghost Sound|ghost sound]] or [[rangoric-srd/spells/Silence|silence]]) and overpowering odors (such as [[rangoric-srd/spells/Stinking Cloud|stinking cloud]] or incense-heavy air). Negating a grimlock’s sense of smell or hearing reduces this ability to normal [[rangoric-srd/feats/Blind-Fight|Blind-Fight]] (as the feat). If both these senses are negated, a grimlock is effectively [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]].
+Grimlocks are susceptible to sound- and scent-based attacks, however, and are affected normally by loud noises and sonic spells (such as [[rangoric-srd/spells/Ghost Sound|ghost sound]] or [[rangoric-srd/spells/Silence|silence]]) and overpowering odors (such as [[rangoric-srd/spells/Stinking Cloud|stinking cloud]] or incense-heavy air). Negating a grimlock’s sense of smell or hearing reduces this ability to normal [[rangoric-srd/feats/Blind-Fight|Blind-Fight]] (as the feat). If both these senses are negated, a grimlock is effectively [[rangoric-srd/rules/conditions/Blinded (Condition)|blinded]].
 
 **Immunities**: Grimlocks are immune to [[rangoric-srd/monsters/abilities/Gaze|gaze]] attacks, visual effects, illusions, and other attack forms that rely on sight.
 

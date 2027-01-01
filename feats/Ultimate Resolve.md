@@ -4,13 +4,18 @@ section: "Feats"
 prerequisites: "Aura of resolve class feature."
 status: draft
 pi-review: 2026-11-08
+kind: "Feat"
+summary: "Your aura of resolve is a 20-foot emanation, and does not end if you fall unconscious."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Ultimate Resolve
 
-Your aura of resolve does not fall with you.
+_Feat_
 
-**Prerequisites**: [[rangoric-srd/classes/Paladin#^paladin-aura-of-resolve|Aura of resolve]] class feature.
+- **Prerequisites** [[rangoric-srd/classes/Paladin#^paladin-aura-of-resolve|Aura of resolve]] class feature
+
+Your aura of resolve does not fall with you.
 
 **Benefit**: Your aura of resolve is a 20-foot emanation, and does not end if you fall unconscious.
 

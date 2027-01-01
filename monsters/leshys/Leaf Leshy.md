@@ -72,7 +72,7 @@ Leaf leshys speak Druidic and Sylvan.
 
 **[[rangoric-srd/monsters/abilities/Glide|Glide]] (Ex)**: A leaf leshy cannot use its fly speed to hover. When flying, a leaf leshy must end its movement at least 5 feet lower in elevation than it started.
 
-**Seedpods (Ex)**: Leaf leshys sprout explosive acorns, pine cones, or other seedpods, and can hurl these as ranged attacks. A seedpod has a range increment of 10 feet and detonates on contact to deal 1 point of bludgeoning damage (this damage is not modified by Strength). A seedpod attacks anyone it strikes at +1 vs Fortitude, and on a hit they are [[rangoric-srd/rules/Special Abilities and Conditions#^deafened|deafened]] for 1 round. The attack bonus is Constitution-based.
+**Seedpods (Ex)**: Leaf leshys sprout explosive acorns, pine cones, or other seedpods, and can hurl these as ranged attacks. A seedpod has a range increment of 10 feet and detonates on contact to deal 1 point of bludgeoning damage (this damage is not modified by Strength). A seedpod attacks anyone it strikes at +1 vs Fortitude, and on a hit they are [[rangoric-srd/rules/conditions/Deafened (Condition)|deafened]] for 1 round. The attack bonus is Constitution-based.
 
 ### Creation
 

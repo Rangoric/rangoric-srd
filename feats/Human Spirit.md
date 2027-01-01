@@ -5,13 +5,18 @@ prerequisites: "Half-elf."
 status: draft
 pi-review: 2026-11-10
 tags: [ancestry-feat]
+kind: "Ancestry feat"
+summary: "You receive 1 bonus skill rank. Whenever you gain another Hit Die, you gain an additional skill rank. You cannot gain more than four skill ranks in this way."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Human Spirit
 
-Your blood burns with the passion and unyielding quest for self-improvement displayed so prominently by your human relatives.
+_Ancestry feat_
 
-**Prerequisites**: [[rangoric-srd/ancestries/Half-Elf|Half-elf]].
+- **Prerequisites** [[rangoric-srd/ancestries/Half-Elf|Half-elf]]
+
+Your blood burns with the passion and unyielding quest for self-improvement displayed so prominently by your human relatives.
 
 **Benefit**: You receive 1 bonus [[rangoric-srd/skills/Skills Overview#^skill-points|skill rank]]. Whenever you gain another Hit Die, you gain an additional skill rank. You cannot gain more than four skill ranks in this way.
 

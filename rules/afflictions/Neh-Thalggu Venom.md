@@ -20,5 +20,5 @@ A poison; how afflictions work, and what each line means, is in [[rangoric-srd/r
 - **Type**: poison, injury
 - **Attack**: +11 vs Fortitude
 - **Frequency**: 1/round for 6 rounds
-- **Effect**: 1d2 Str damage and [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]]
+- **Effect**: 1d2 Str damage and [[rangoric-srd/rules/conditions/Staggered (Condition)|staggered]]
 - **Cure**: 2 consecutive misses

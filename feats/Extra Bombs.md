@@ -4,6 +4,9 @@ section: "Feats"
 prerequisites: "Bomb class feature."
 status: draft
 pi-review: 2026-11-10
+kind: "Feat"
+summary: "You can throw two additional bombs per day."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: extra-bombs
     name: "Extra Bombs"
@@ -21,9 +24,11 @@ cards:
 
 # Extra Bombs
 
-You can throw more bombs per day.
+_Feat_
 
-**Prerequisites**: [[rangoric-srd/classes/Alchemist#^alchemist-bomb|Bomb]] class feature.
+- **Prerequisites** [[rangoric-srd/classes/Alchemist#^alchemist-bomb|Bomb]] class feature
+
+You can throw more bombs per day.
 
 **Benefit**: You can throw two additional [[rangoric-srd/classes/Alchemist#^alchemist-bomb|bombs]] per day.
 

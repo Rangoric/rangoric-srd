@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [psionic]
+kind: "Psionic feat"
+summary: "Your astral constructs have more abilities."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Boost Construct
+
+_Psionic feat_
 
 Your astral constructs have more abilities.
 

@@ -3,6 +3,12 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+kind: "As the mortal parent’s ancestry (counts as Fey for all special abilities and effects)"
+ability-scores: "As the mortal parent's"
+size: "Medium"
+speed: "30 ft."
+image: "[[rangoric-art/pictures/ancestry-default.png]]"
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: half-fey
     name: "Half-Fey"
@@ -52,31 +58,32 @@ cards:
         cards: [language-common]
 ---
 
-## Half-Fey
+# Half-Fey
 
-Type: As the mortal parent’s ancestry (counts as [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]] for all special abilities and effects)
-Size: Medium
-Base Speed: 30ft
-Ability Scores: Half-fey have the ability score modifiers of their mortal parent’s ancestry, not their fey parent’s.
-Ancestry Traits:
+_As the mortal parent’s ancestry (counts as [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]] for all special abilities and effects)_
 
-- Low-Light Vision: Half-fey have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
-- Fey Blood: Half-fey have a +1 ancestry bonus on defenses against illusion and enchantment spells and spell-like abilities, which increases by +1 for every four levels they attain (see [[rangoric-srd/ancestries/ancestry-traits/Fey Blood|fey blood]]). For all special abilities and effects, half-fey are considered fey: for example, they can use special fey weapons and magic items with racially specific powers as if they were fey.
-- Spell-Like Ability: 3/day—_[[rangoric-srd/spells/Good Luck|good luck]]_ or _[[rangoric-srd/spells/Bad Luck|bad luck]]_ (its choice each time) (caster level equal to the half-fey’s character level).
-- Ageless: Half-fey, despite their mixed heritage, do not age like mortals and cannot die from old age. When they reach young adulthood, half-fey age normally for 3d20 years, and then their appearance doesn’t change. Thus, some stop aging in their twenties or thirties while others gain an aged and wizened appearance. No matter what age a half-fey appears to be, it suffers no aging-related benefits or penalties to ability scores.
+![[rangoric-art/pictures/ancestry-default.png|300]]
 
-Languages:
+- **Ability Scores** As the mortal parent's
+- **Size** Medium
+- **Speed** 30 ft.
 
-- [[rangoric-srd/languages/Common|Common]]
-- Fae and Sylvan, if raised by the fey parent
+Half-fey have the ability score modifiers of their mortal parent’s ancestry, not their fey parent’s.
 
-Bonus Languages:
+## Ancestry Traits
 
-- Any language spoken by either parent
+- **Low-Light Vision**: Half-fey have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
+- **Fey Blood**: Half-fey have a +1 ancestry bonus on defenses against illusion and enchantment spells and spell-like abilities, which increases by +1 for every four levels they attain (see [[rangoric-srd/ancestries/ancestry-traits/Fey Blood|fey blood]]). For all special abilities and effects, half-fey are considered fey: for example, they can use special fey weapons and magic items with racially specific powers as if they were fey.
+- **Spell-Like Ability**: 3/day—_[[rangoric-srd/spells/Good Luck|good luck]]_ or _[[rangoric-srd/spells/Bad Luck|bad luck]]_ (its choice each time) (caster level equal to the half-fey’s character level).
+- **Ageless**: Half-fey, despite their mixed heritage, do not age like mortals and cannot die from old age. When they reach young adulthood, half-fey age normally for 3d20 years, and then their appearance doesn’t change. Thus, some stop aging in their twenties or thirties while others gain an aged and wizened appearance. No matter what age a half-fey appears to be, it suffers no aging-related benefits or penalties to ability scores.
+
+**Languages**: [[rangoric-srd/languages/Common|Common]], Fae and Sylvan, if raised by the fey parent
+
+**Bonus Languages**: Any language spoken by either parent
 
 Level Adjustment: +1 (see [[rangoric-srd/monsters/Monsters as Ancestries#^level-adjustment|level adjustment]])
 
-### Description
+## Description
 
 Half-fey are born of the passionate union between a feeorin and a mortal, the mortal attracted to the utter grace of the fey, and the feeorin to the intense ardor of the mortal. Unfortunately, these relationships seldom last beyond a fleeting moment in each other’s arms, and mortal women find the labor and birth extremely difficult if not dangerous. A successful Con check of DC 20 is required to survive. If successful, the mother takes 2d4+2 points of Constitution damage.
 

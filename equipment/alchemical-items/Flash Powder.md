@@ -12,6 +12,6 @@ tags: [item]
 
 # Flash Powder
 
-This coarse gray powder ignites and burns almost instantly if exposed to flame, significant friction, or even a simple force such as throwing it against a floor (a standard action). Creatures within the 10-foot-radius burst are [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]] for 1 round (+3 vs Fortitude).
+This coarse gray powder ignites and burns almost instantly if exposed to flame, significant friction, or even a simple force such as throwing it against a floor (a standard action). Creatures within the 10-foot-radius burst are [[rangoric-srd/rules/conditions/Blinded (Condition)|blinded]] for 1 round (+3 vs Fortitude).
 
 [[rangoric-srd/skills/Alchemy|Alchemy]] DC 20; Price 50 gp.

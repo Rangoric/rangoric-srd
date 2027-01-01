@@ -12,4 +12,4 @@ pi-review: 2026-11-23
 
 _[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^special-abilities|Supernatural]] (Su). In a stat block_: “stench”, on the Special Qualities line.
 
-The iathavos's stench ability is supernaturally disgusting—creatures it hits are [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]], while those it misses are still [[rangoric-srd/rules/Special Abilities and Conditions#^sickened|sickened]]. The [[rangoric-srd/monsters/qlippoth/Iathavos|iathavos]] has it.
+The iathavos's stench ability is supernaturally disgusting—creatures it hits are [[rangoric-srd/rules/conditions/Nauseated (Condition)|nauseated]], while those it misses are still [[rangoric-srd/rules/conditions/Sickened (Condition)|sickened]]. The [[rangoric-srd/monsters/qlippoth/Iathavos|iathavos]] has it.

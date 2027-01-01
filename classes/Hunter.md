@@ -10,6 +10,9 @@ will: poor
 skill-points: "6 + Int modifier"
 status: draft
 pi-review: 2026-11-09
+kind: "Class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: hunter-spellcasting-level
     name: "Spellcasting"
@@ -1245,9 +1248,17 @@ cards:
       - spend: spent
 ---
 
-## Character Classes
+# Hunter
 
-### Hunter
+_Class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d8
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 3/4
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Fortitude, Reflex
+- **Skill Points** 6 + Int
+- **Alignment** Any neutral
 
 Hunters are warriors of the wilds that have forged close bonds with trusted animal companions. They focus their tactics on fighting alongside their companion animals as a formidable team of two. Able to cast a wide variety of nature spells and take on the abilities and attributes of beasts, hunters magically improve both themselves and their animal companions.
 
@@ -1255,19 +1266,9 @@ Hunters are warriors of the wilds that have forged close bonds with trusted anim
 
 **Parent Classes**: [[rangoric-srd/classes/Druid|Druid]] and [[rangoric-srd/classes/Ranger|ranger]].
 
-**Alignment**: Any neutral.
-
-**Hit Die**: d8.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Medium (3/4 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Fortitude and Reflex, poor Will.
-
-###### Class Skills
+## Class Skills
 
 The hunter’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Arcana|Arcana]] (Int), [[rangoric-srd/skills/Athletics|Athletics]] (Str), [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] (Int), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] (Wis), [[rangoric-srd/skills/Intimidation|Intimidation]] (Cha), [[rangoric-srd/skills/Investigation|Investigation]] (Int), [[rangoric-srd/skills/Medicine|Medicine]] (Int), [[rangoric-srd/skills/Mysticism|Mysticism]] (Int), [[rangoric-srd/skills/Nature|Nature]] (Int), [[rangoric-srd/skills/Perception|Perception]] (Wis), [[rangoric-srd/skills/Society|Society]] (Int), and [[rangoric-srd/skills/Stealth|Stealth]] (Dex).
-
-**Skill Points at Each Level**: 6 + Int modifier.
 
 **Table: The Hunter** ^table-the-hunter
 
@@ -1319,7 +1320,7 @@ The hunter’s class skills (and the key ability for each skill) are [[rangoric-
 | 19th  | 6   | 6   | 6   | 6   | 5   | 5   | 4   |
 | 20th  | 6   | 6   | 6   | 6   | 6   | 5   | 5   |
 
-###### Class Features
+## Class Features
 
 All of the following are class features of the hunter.
 
@@ -1395,7 +1396,7 @@ The animals a hunter can emulate are below; each has its own note in [[rangoric-
 
 As a standard action, the hunter can choose to learn a new bonus teamwork feat in place of the most recent bonus teamwork feat she has already learned. In effect, the hunter loses the bonus feat in exchange for the new one. She can change only the most recent teamwork feat gained, and must meet the prerequisites for the newly selected feat. A hunter can change her most recent teamwork feat a number of times per day equal to her Wisdom modifier (minimum 1). Whenever she gains a new teamwork feat, her previous teamwork feats become permanent.
 
-**Improved Empathic Link (Su)**: At 4th level, the hunter gains an empathic link with her animal companion. This functions like an [[rangoric-srd/class-options/familiars/Familiars#^familiar-empathic-link|empathic link]] with a familiar, except the hunter can also see through a companion's eyes as a swift action, maintaining this connection as long as she likes (as long as the companion is within 1 mile) and ending it as a free action. The hunter is [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]] while maintaining this connection. ^hunter-improved-empathic-link
+**Improved Empathic Link (Su)**: At 4th level, the hunter gains an empathic link with her animal companion. This functions like an [[rangoric-srd/class-options/familiars/Familiars#^familiar-empathic-link|empathic link]] with a familiar, except the hunter can also see through a companion's eyes as a swift action, maintaining this connection as long as she likes (as long as the companion is within 1 mile) and ending it as a free action. The hunter is [[rangoric-srd/rules/conditions/Blinded (Condition)|blinded]] while maintaining this connection. ^hunter-improved-empathic-link
 
 **Woodland Stride (Ex)**: At 5th level, a hunter and her animal companion may move through any sort of undergrowth (such as natural thorns, briars, overgrown areas, and similar terrain) at their normal speed and without taking damage or suffering any other impairment. ^hunter-woodland-stride
 

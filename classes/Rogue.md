@@ -10,6 +10,9 @@ will: poor
 skill-points: "8 + Int modifier"
 status: draft
 pi-review: 2026-11-06
+kind: "Class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: rogue-features
     name: "Class Features"
@@ -571,27 +574,25 @@ cards:
     name: "Master Strike"
 ---
 
-## Character Classes
+# Rogue
 
-### Rogue
+_Class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d8
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 3/4
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Reflex
+- **Skill Points** 8 + Int
+- **Alignment** Any
 
 Life is an endless adventure for those who live by their wits. Ever just one step ahead of danger, rogues bank on their cunning, skill, and charm to bend fate to their favor. Never knowing what to expect, they prepare for everything, becoming masters of a wide variety of skills, training themselves to be adept manipulators, agile acrobats, shadowy stalkers, or masters of any of dozens of other professions or talents. Thieves and gamblers, fast talkers and diplomats, bandits and bounty hunters, and explorers and investigators all might be considered rogues, as well as countless other professions that rely upon wits, prowess, or luck. Although many rogues favor cities and the innumerable opportunities of civilization, some embrace lives on the road, journeying far, meeting exotic people, and facing fantastic danger in pursuit of equally fantastic riches. In the end, any who desire to shape their fates and live life on their own terms might come to be called rogues.
 
 **Role**: Rogues excel at moving about unseen and catching foes unaware, and tend to avoid head-to-head combat. Their varied skills and abilities allow them to be highly versatile, with great variations in expertise existing between different rogues. Most, however, excel in overcoming hindrances of all types, from unlocking doors and disarming traps to outwitting magical hazards and conning dull-witted opponents.
 
-**Alignment**: Any.
-
-**Hit Die**: d8.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Medium (3/4 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Reflex, poor Fortitude and Will.
-
-###### Class Skills
+## Class Skills
 
 The rogue’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Acrobatics|Acrobatics]] (Dex), [[rangoric-srd/skills/Athletics|Athletics]] (Str), [[rangoric-srd/skills/Deception|Deception]] (Cha), [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] (Int), [[rangoric-srd/skills/Emulation|Emulation]] (Cha), [[rangoric-srd/skills/Engineering|Engineering]] (Int), [[rangoric-srd/skills/Escape Artist|Escape Artist]] (Dex), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] (Wis), [[rangoric-srd/skills/Imitation|Imitation]] (Int), [[rangoric-srd/skills/Intimidation|Intimidation]] (Cha), [[rangoric-srd/skills/Investigation|Investigation]] (Int), [[rangoric-srd/skills/Perception|Perception]] (Wis), [[rangoric-srd/skills/Persuasion|Persuasion]] (Cha), [[rangoric-srd/skills/Sense Motive|Sense Motive]] (Wis), [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] (Dex), [[rangoric-srd/skills/Society|Society]] (Int), and [[rangoric-srd/skills/Stealth|Stealth]] (Dex).
-
-**Skill Points at Each Level**: 8 + Int modifier.
 
 **Table: The Rogue** ^table-the-rogue
 
@@ -618,7 +619,7 @@ The rogue’s class skills (and the key ability for each skill) are [[rangoric-s
 | 19th  | Finesse training, sneak attack +10d6                 |
 | 20th  | Master strike, rogue talent, rogue’s edge            |
 
-###### Class Features
+## Class Features
 
 All of the following are class features of the rogue.
 
@@ -630,7 +631,7 @@ Ranged attacks can count as sneak attacks only if the target is within 30 feet.
 
 With a sap (blackjack) or an unarmed strike, a rogue can make a sneak attack that deals nonlethal damage instead of lethal damage. She cannot use a weapon that deals lethal damage to deal nonlethal damage in a sneak attack, not even with the usual –4 penalty.
 
-Any creature that is immune to critical hits (such as an [[rangoric-srd/rules/Special Abilities and Conditions#^incorporeal|incorporeal]] creature) is not vulnerable to sneak attacks. The rogue must be able to see the target well enough to pick out a vital spot and must be able to reach such a spot. A rogue cannot sneak attack while striking a creature with concealment or striking the limbs of a creature whose vitals are beyond reach.
+Any creature that is immune to critical hits (such as an [[rangoric-srd/rules/conditions/Incorporeal (Condition)|incorporeal]] creature) is not vulnerable to sneak attacks. The rogue must be able to see the target well enough to pick out a vital spot and must be able to reach such a spot. A rogue cannot sneak attack while striking a creature with concealment or striking the limbs of a creature whose vitals are beyond reach.
 
 **Finesse Training (Ex)**: At 1st level, a rogue gains [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]] as a bonus feat. In addition, starting at 3rd level, she can select any one type of weapon that can be used with Weapon Finesse (such as rapiers or daggers). Once this choice is made, it cannot be changed. Whenever she makes a successful melee attack with the selected weapon, she adds her Dexterity modifier instead of her Strength modifier to the damage roll. If any effect would prevent the rogue from adding her Strength modifier to the damage roll, she does not add her Dexterity modifier. The rogue can select a second weapon at 11th level and a third at 19th level. ^rogue-finesse-training
 
@@ -642,7 +643,7 @@ A character with trapfinding who beats a trap’s DC by 10 or more with an Engin
 
 A rogue also adds 1/2 her level (minimum +1) to [[rangoric-srd/skills/Investigation|Investigation]] checks made to locate traps and to [[rangoric-srd/skills/Engineering|Engineering]] checks made to disarm them.
 
-**Evasion (Ex)**: At 2nd level and higher, a rogue can avoid even magical and unusual attacks with great agility. If an attack against her Reflex Defense that normally deals half damage on a miss misses her, she instead takes no damage. Evasion can be used only if the rogue is wearing light armor or no armor. A [[rangoric-srd/rules/Special Abilities and Conditions#^helpless|helpless]] rogue does not gain the benefit of evasion. ^rogue-evasion
+**Evasion (Ex)**: At 2nd level and higher, a rogue can avoid even magical and unusual attacks with great agility. If an attack against her Reflex Defense that normally deals half damage on a miss misses her, she instead takes no damage. Evasion can be used only if the rogue is wearing light armor or no armor. A [[rangoric-srd/rules/conditions/Helpless (Condition)|helpless]] rogue does not gain the benefit of evasion. ^rogue-evasion
 
 **Rogue Talents**: As a rogue gains experience, she learns a number of talents that aid her and confound her foes. Starting at 2nd level, a rogue gains one rogue talent. She gains an additional rogue talent for every 2 levels of rogue attained after 2nd level. A rogue cannot select an individual talent more than once. ^rogue-talents
 
@@ -662,7 +663,7 @@ _Hampered_: All of the target's speeds are reduced by half (to a minimum of 5 fe
 
 These penalties do not stack with themselves, but additional attacks that deal sneak attack damage extend the duration by 1 round. A creature cannot suffer from more than one penalty from this ability at a time. If a new penalty is applied, the old penalty immediately ends. Any form of healing applied to a target suffering from one of these penalties also removes the penalty.
 
-**Uncanny Dodge (Ex)**: Starting at 4th level, a rogue can react to danger before her senses would normally allow her to do so. She retains her Dexterity bonus to AC (if any) even if she is caught [[rangoric-srd/rules/Special Abilities and Conditions#^flat-footed|flat-footed]] or struck by an [[rangoric-srd/rules/conditions/Invisibility (Condition)|invisible]] attacker. However, she still loses her Dexterity bonus to AC if immobilized. ^rogue-uncanny-dodge
+**Uncanny Dodge (Ex)**: Starting at 4th level, a rogue can react to danger before her senses would normally allow her to do so. She retains her Dexterity bonus to AC (if any) even if she is caught [[rangoric-srd/rules/conditions/Flat-Footed (Condition)|flat-footed]] or struck by an [[rangoric-srd/rules/conditions/Invisibility (Condition)|invisible]] attacker. However, she still loses her Dexterity bonus to AC if immobilized. ^rogue-uncanny-dodge
 
 If a rogue already has uncanny dodge from a different class she automatically gains improved uncanny dodge (see below) instead.
 
@@ -674,7 +675,7 @@ If a character already has uncanny dodge (see above) from a second class, the ch
 
 **Advanced Talents**: At 10th level, and every two levels thereafter, a rogue can choose one of the following advanced talents in place of a rogue talent. The advanced talents are listed with the rogue talents in [[rangoric-srd/class-options/rogue-talents/Rogue Talents|Rogue Talents]]; they include crippling strike, defensive roll, improved evasion, opportunist, skill mastery, slippery mind, and a feat. ^rogue-advanced-talents
 
-**Master Strike (Ex)**: Upon reaching 20th level, a rogue becomes incredibly deadly when dealing sneak attack damage. Each time the rogue deals sneak attack damage, she can choose one of the following three effects: the target can be put to sleep for 1d4 hours, [[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed|paralyzed]] for 2d6 rounds, or slain. Regardless of the effect chosen, the strike attacks the target's Fortitude, its attack bonus 1/2 the rogue's level + the rogue's Intelligence modifier, and a miss negates the additional effect. Once a creature has been the target of a master strike, whether that attack hits or misses, that creature is immune to that rogue's master strike for 24 hours. Creatures that are immune to sneak attack damage are also immune to this ability. ^rogue-master-strike
+**Master Strike (Ex)**: Upon reaching 20th level, a rogue becomes incredibly deadly when dealing sneak attack damage. Each time the rogue deals sneak attack damage, she can choose one of the following three effects: the target can be put to sleep for 1d4 hours, [[rangoric-srd/rules/conditions/Paralyzed (Condition)|paralyzed]] for 2d6 rounds, or slain. Regardless of the effect chosen, the strike attacks the target's Fortitude, its attack bonus 1/2 the rogue's level + the rogue's Intelligence modifier, and a miss negates the additional effect. Once a creature has been the target of a master strike, whether that attack hits or misses, that creature is immune to that rogue's master strike for 24 hours. Creatures that are immune to sneak attack damage are also immune to this ability. ^rogue-master-strike
 
 **Archetypes**: A rogue can take one or more [[rangoric-srd/class-options/archetypes/Archetypes|archetypes]], which replace some of the class features above with others. The rogue’s archetypes, with what each replaces: ^rogue-archetypes
 

@@ -6,13 +6,18 @@ status: draft
 pi-review: 2026-11-10
 tags: [item-creation]
 shared_core_supported: false
+kind: "Item creation feat"
+summary: "You can create miscellaneous creations of alchemy unavailable to magic (or Craft Wondrous Item) or alchemy alone."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Create Alchana
 
-You can create alchemical and magical items beyond those possible by magic or alchemy alone.
+_Item creation feat_
 
-**Prerequisites**: [[rangoric-srd/skills/Alchemy|Alchemy]] 6 ranks, [[rangoric-srd/feats/Endurance|Endurance]], [[rangoric-srd/feats/Craft Chymicals|Craft Chymicals]], [[rangoric-srd/feats/Craft Wondrous Item|Craft Wondrous Item]].
+- **Prerequisites** [[rangoric-srd/skills/Alchemy|Alchemy]] 6 ranks, [[rangoric-srd/feats/Endurance|Endurance]], [[rangoric-srd/feats/Craft Chymicals|Craft Chymicals]], [[rangoric-srd/feats/Craft Wondrous Item|Craft Wondrous Item]]
+
+You can create alchemical and magical items beyond those possible by magic or alchemy alone.
 
 **Benefit**: You can create miscellaneous creations of alchemy unavailable to magic (or Craft Wondrous Item) or alchemy alone. Effectively, this feat allows you to create any new and wondrous alchemagical items, provided they are not arms and armor, wands, staves, rods, potions, or rings. The proof that an item is an alchana rather than just a miscellaneous magical item is this—its effects or usefulness are not canceled by _[[rangoric-srd/spells/Dispel Magic|dispel magic]]_ spells.
 

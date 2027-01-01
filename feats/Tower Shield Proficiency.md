@@ -5,6 +5,9 @@ prerequisites: "Shield Proficiency."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "You can use a tower shield and suffer only the standard penalties."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: tower-shield-proficiency
     name: "Tower Shields"
@@ -34,7 +37,9 @@ cards:
 
 # Tower Shield Proficiency
 
-**Prerequisite**: Shield Proficiency.
+_Fighter bonus feat_
+
+- **Prerequisites** Shield Proficiency
 
 **Benefit**: You can use a tower shield and suffer only the standard penalties.
 

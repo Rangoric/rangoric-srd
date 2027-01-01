@@ -54,10 +54,10 @@ Fey creatures of an alignment other than yours can suffer ill effects from the f
 | Less than 8  | Frightened and deafened          |
 | Less than 4  | Wounded and cowered and deafened |
 
-**Deafened**: The creature is struck [[rangoric-srd/rules/Special Abilities and Conditions#^deafened|deaf]] (see _[[rangoric-srd/spells/Blindness-Deafness|blindness/deafness]]_) for 1d4 rounds.
+**Deafened**: The creature is struck [[rangoric-srd/rules/conditions/Deafened (Condition)|deaf]] (see _[[rangoric-srd/spells/Blindness-Deafness|blindness/deafness]]_) for 1d4 rounds.
 
-**Cowered**: The creature is [[rangoric-srd/rules/Special Abilities and Conditions#^cowering|frozen in fear]], losing his Dexterity bonus to AC (if any), and can take no actions. Foes gain a +2 bonus to hit cowering creatures.
+**Cowered**: The creature is [[rangoric-srd/rules/conditions/Cowering (Condition)|frozen in fear]], losing his Dexterity bonus to AC (if any), and can take no actions. Foes gain a +2 bonus to hit cowering creatures.
 
-**Frightened**: The creature is [[rangoric-srd/rules/Special Abilities and Conditions#^frightened|frightened]] and flees as well as it can. If unable to flee, the creature may fight. It suffers a –2 morale penalty on attack rolls, weapon damage rolls, and defenses. A frightened creature can use special abilities, including spells, to flee; indeed, the creature must use every such means to escape.
+**Frightened**: The creature is [[rangoric-srd/rules/conditions/Frightened (Condition)|frightened]] and flees as well as it can. If unable to flee, the creature may fight. It suffers a –2 morale penalty on attack rolls, weapon damage rolls, and defenses. A frightened creature can use special abilities, including spells, to flee; indeed, the creature must use every such means to escape.
 
 **Wounded**: The power of the _fey decree_ can inflict 1d4 points of damage +1 point per caster level on living creatures of less than 4 HD. It attacks their Fortitude at +8, and on a miss the damage stops just short of killing them and leaves them with at least 1 hp.

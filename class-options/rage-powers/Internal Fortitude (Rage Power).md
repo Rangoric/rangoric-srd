@@ -17,4 +17,4 @@ cards:
 
 _A [[rangoric-srd/class-options/rage-powers/Rage Powers|rage power]] (Ex) of the [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|barbarian]] and the [[rangoric-srd/classes/Skald#^skald-rage-powers|skald]]._
 
-While raging, the barbarian is immune to the [[rangoric-srd/rules/Special Abilities and Conditions#^sickened|sickened]] and [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]] conditions. A barbarian must be at least 8th level before selecting this rage power.
+While raging, the barbarian is immune to the [[rangoric-srd/rules/conditions/Sickened (Condition)|sickened]] and [[rangoric-srd/rules/conditions/Nauseated (Condition)|nauseated]] conditions. A barbarian must be at least 8th level before selecting this rage power.

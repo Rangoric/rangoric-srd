@@ -4,6 +4,12 @@ section: "Ancestries"
 ancestry-points: 14
 status: draft
 pi-review: 2026-11-10
+kind: "Humanoid (elf)"
+ability-scores: "+2 Dex, +2 Cha, –2 Con"
+size: "Medium"
+speed: "30 ft."
+image: "[[rangoric-art/pictures/ancestry-default.png]]"
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: drow
     name: "Drow"
@@ -148,44 +154,36 @@ cards:
       - cards-by-tags: counts-as-ancestry/drow
 ---
 
-## Drow
+# Drow
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^elf|elf]])
-Size: Medium
-Base Speed: 30ft
-Ability Scores: +2 Dexterity, +2 Charisma, -2 Constitution
-Ancestry Traits:
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^elf|elf]])_
 
-- Darkvision: Drow can see in the dark up to 120 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
-- Light Blindness: Drow have [[rangoric-srd/rules/Special Abilities and Conditions#Light Blindness|light blindness]].
-- Drow Immunities: Drow are immune to magic sleep effects and gain a +2 ancestry bonus on defenses against enchantment spells and effects.
-- Spell Resistance: Drow have [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] equal to 6 plus their class levels.
-- Poison Use: Drow have [[rangoric-srd/ancestries/ancestry-traits/Poison Use|poison use]].
-- Weapon Familiarity: Drow are proficient with the hand crossbow, rapier, and short sword.
-- Keen Senses: +2 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] checks.
-- Spell-Like Abilities: Drow can use _[[rangoric-srd/spells/Dancing Lights|dancing lights]]_, _[[rangoric-srd/spells/Darkness|darkness]]_, and _[[rangoric-srd/spells/Faerie Fire|faerie fire]]_ once each per day as spell-like abilities (caster level equal to the drow's character level).
+![[rangoric-art/pictures/ancestry-default.png|300]]
 
-Languages:
+- **Ability Scores** +2 Dex, +2 Cha, –2 Con
+- **Size** Medium
+- **Speed** 30 ft.
 
-- Elven
-- [[rangoric-srd/languages/Undercommon|Undercommon]]
+## Ancestry Traits
 
-Bonus Languages:
+- **Darkvision**: Drow can see in the dark up to 120 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
+- **Light Blindness**: Drow have [[rangoric-srd/rules/Special Abilities and Conditions#Light Blindness|light blindness]].
+- **Drow Immunities**: Drow are immune to magic sleep effects and gain a +2 ancestry bonus on defenses against enchantment spells and effects.
+- **Spell Resistance**: Drow have [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] equal to 6 plus their class levels.
+- **Poison Use**: Drow have [[rangoric-srd/ancestries/ancestry-traits/Poison Use|poison use]].
+- **Weapon Familiarity**: Drow are proficient with the hand crossbow, rapier, and short sword.
+- **Keen Senses**: +2 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] checks.
+- **Spell-Like Abilities**: Drow can use _[[rangoric-srd/spells/Dancing Lights|dancing lights]]_, _[[rangoric-srd/spells/Darkness|darkness]]_, and _[[rangoric-srd/spells/Faerie Fire|faerie fire]]_ once each per day as spell-like abilities (caster level equal to the drow's character level).
 
-- Abyssal
-- Aklo
-- Aquan
-- [[rangoric-srd/languages/Common|Common]]
-- Draconic
-- Drow Sign Language
-- [[rangoric-srd/languages/Gnome|Gnome]]
-- [[rangoric-srd/languages/Goblin|Goblin]]
+**Languages**: Elven, [[rangoric-srd/languages/Undercommon|Undercommon]]
+
+**Bonus Languages**: Abyssal, Aklo, Aquan, [[rangoric-srd/languages/Common|Common]], Draconic, Drow Sign Language, [[rangoric-srd/languages/Gnome|Gnome]], [[rangoric-srd/languages/Goblin|Goblin]]
 
 Level Adjustment: +1 (see [[rangoric-srd/monsters/Monsters as Ancestries#^level-adjustment|level adjustment]])
 
-Paragon Class: [[rangoric-srd/classes/Drow Paragon|Drow Paragon]]
+**Paragon Class**: [[rangoric-srd/classes/Drow Paragon|Drow Paragon]]
 
-### Age, Height and Weight
+## Age, Height and Weight
 
 How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#Vital Statistics|Vital Statistics]]. Starting age dice are by [[rangoric-srd/rules/Alignment and Description#^starting-age-groups|class group]]; each age category brings the [[rangoric-srd/rules/Alignment and Description#^aging-effects|aging effects]].
 
@@ -202,7 +200,7 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 | Male   | 5 ft. 4 in. | +2d6            | 90 lb.      | × 3 lb.         |
 | Female | 5 ft. 4 in. | +2d8            | 100 lb.     | × 3 lb.         |
 
-### Description
+## Description
 
 Cruel and cunning, drow are a dark reflection of the elven ancestry. Also called dark elves, they dwell deep underground in elaborate cities shaped from the rock of cyclopean caverns. Drow seldom make themselves known to surface folk, preferring to remain legends while advancing their sinister agendas through proxies and agents. Drow have no love for anyone but themselves, and are adept at manipulating other creatures. While they are not born evil, malignancy is deep-rooted in their culture and society, and nonconformists rarely survive for long. Some stories tell that given the right circumstances, a particularly hateful elf might turn into a drow, though such a transformation would require a truly heinous individual.
 
@@ -216,7 +214,7 @@ Cruel and cunning, drow are a dark reflection of the elven ancestry. Also called
 
 **Adventurers**: Conquerors and slavers, drow are driven to expand their territory, and many seek to settle ancient grudges upon elven and dwarven nations in ruinous and dreary sites of contested power on the surface. Male drow favor martial or stealth classes that put them close to their enemies and their homes, as either soldiers or spies. Female drow typically assume classes that lend themselves to leadership, such as [[rangoric-srd/classes/Bard|bards]] and especially [[rangoric-srd/classes/Cleric|clerics]]. Both genders have an innate talent for the arcane arts, and may be [[rangoric-srd/classes/Wizard|wizards]] or [[rangoric-srd/classes/Summoner|summoners]]. Drow make natural [[rangoric-srd/classes/Antipaladin|antipaladins]], but males are often discouraged from this path, as the feminine nobility feel discomforted by the idea of strong-willed males with autonomous instincts and a direct relationship with a demon lord.
 
-### Alternate Ancestry Traits
+## Alternate Ancestry Traits
 
 A drow can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
@@ -229,13 +227,13 @@ A drow can take any of these in place of the traits they replace (see [[rangoric
 | [[rangoric-srd/ancestries/ancestry-traits/Seducer\|Seducer]]                           | Drow immunities                |
 | [[rangoric-srd/ancestries/ancestry-traits/Surface Infiltrator\|Surface Infiltrator]]   | Darkvision and light blindness |
 
-### Class Bonuses
+## Class Bonuses
 
 A drow gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonuses]] for each level in the class each one names.
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Drow]]
 
-### Ancestry Archetypes
+## Ancestry Archetypes
 
 The [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetypes]] available to members of this ancestry.
 

@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [psionic]
+kind: "Psionic feat"
+summary: "You can make an unarmed strike or use a natural weapon against your foe as if delivering a touch attack."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Unavoidable Strike
+
+_Psionic feat_
 
 You can make an unarmed strike or use a natural weapon against your foe as if delivering a touch attack.
 

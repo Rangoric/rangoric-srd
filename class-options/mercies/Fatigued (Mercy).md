@@ -17,4 +17,4 @@ cards:
 
 _A [[rangoric-srd/classes/Paladin#^paladin-mercy|mercy]], available from 3rd level._
 
-The target is no longer [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]].
+The target is no longer [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigued]].

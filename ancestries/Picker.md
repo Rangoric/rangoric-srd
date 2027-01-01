@@ -3,6 +3,12 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-12-04
+kind: "Humanoid (reptilian)"
+ability-scores: "+2 Dex, +2 Int, –2 Con, –2 Wis"
+size: "Small"
+speed: "20 ft."
+image: "[[rangoric-art/pictures/ancestry-default.png]]"
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: picker
     name: "Picker"
@@ -107,31 +113,27 @@ cards:
         cards: [language-common, language-draconic]
 ---
 
-## Pickers
+# Picker
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^reptilian|reptilian]])
-Size: [[rangoric-srd/ancestries/PC Ancestries#Small Characters|Small]]
-Base Speed: 20ft
-Ability Scores: +2 Dexterity, +2 Intelligence, -2 Constitution, -2 Wisdom
-Ancestry Traits:
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^reptilian|reptilian]])_
 
-- Low-Light Vision: Pickers have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
-- Skilled: Pickers have a +2 ancestry bonus on [[rangoric-srd/skills/Appraise|Appraise]] and [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] checks.
-- Detect Magic: Pickers can use _[[rangoric-srd/spells/Detect Magic|detect magic]]_ at will as a spell-like ability (caster level equal to the picker's character level).
-- Enhanced Memory: A picker can recall with great precision every detail that it knows about any object of interest that it has seen, heard of, or read about. This only applies to items; a picker's memory is normal in regards to everything else.
+![[rangoric-art/pictures/ancestry-default.png|300]]
 
-Languages:
+- **Ability Scores** +2 Dex, +2 Int, –2 Con, –2 Wis
+- **Size** [[rangoric-srd/ancestries/PC Ancestries#Small Characters|Small]]
+- **Speed** 20 ft.
 
-- [[rangoric-srd/languages/Common|Common]]
-- Draconic
+## Ancestry Traits
 
-Bonus Languages:
+- **Low-Light Vision**: Pickers have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
+- **Skilled**: Pickers have a +2 ancestry bonus on [[rangoric-srd/skills/Appraise|Appraise]] and [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] checks.
+- **Detect Magic**: Pickers can use _[[rangoric-srd/spells/Detect Magic|detect magic]]_ at will as a spell-like ability (caster level equal to the picker's character level).
+- **Enhanced Memory**: A picker can recall with great precision every detail that it knows about any object of interest that it has seen, heard of, or read about. This only applies to items; a picker's memory is normal in regards to everything else.
 
-- Dover
-- [[rangoric-srd/languages/Dwarven|Dwarven]]
-- Elven
-- [[rangoric-srd/languages/Undercommon|Undercommon]]
+**Languages**: [[rangoric-srd/languages/Common|Common]], Draconic
 
-### Description
+**Bonus Languages**: Dover, [[rangoric-srd/languages/Dwarven|Dwarven]], Elven, [[rangoric-srd/languages/Undercommon|Undercommon]]
+
+## Description
 
 Pickers are easily adaptable as player characters. They are commonly [[rangoric-srd/classes/Rogue|rogues]], although some prefer wizardry. Their looks, ways and camps are described with the [[rangoric-srd/monsters/Picker|picker]].

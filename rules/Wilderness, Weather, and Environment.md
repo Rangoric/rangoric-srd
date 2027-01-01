@@ -518,7 +518,7 @@ Most campfire sparks ignite nothing, but if conditions are dry, winds are strong
 
 A forest fire can be spotted from as far away as 2d6×100 feet by a character who makes a [[rangoric-srd/skills/Perception|Perception]] check, treating the fire as a Colossal creature (reducing the DC by 16). If all characters fail their Perception checks, the fire moves closer to them. They automatically see it when it closes to half the original distance.
 
-Characters who are [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]] or otherwise unable to make Perception checks can feel the heat of the fire (and thus automatically “spot” it) when it is 100 feet away.
+Characters who are [[rangoric-srd/rules/conditions/Blinded (Condition)|blinded]] or otherwise unable to make Perception checks can feel the heat of the fire (and thus automatically “spot” it) when it is 100 feet away.
 
 The leading edge of a fire (the downwind side) can advance faster than a human can run (assume 120 feet per round for winds of moderate strength). Once a particular portion of the forest is ablaze, it remains so for 2d4×10 minutes before dying to a smoking smolder. Characters overtaken by a forest fire may find the leading edge of the fire advancing away from them faster than they can keep up, trapping them deeper and deeper in its grasp.
 
@@ -594,7 +594,7 @@ A hill can exist in most other types of terrain, but hills can also dominate the
 
 **Gradual Slope**: This incline isn’t steep enough to affect movement, but characters gain a +1 bonus on melee attacks against foes downhill from them.
 
-**Steep Slope**: Characters moving uphill (to an adjacent square of higher elevation) must spend 2 squares of movement to enter each square of steep slope. Characters running or charging downhill (moving to an adjacent square of lower elevation) must succeed on a DC 10 [[rangoric-srd/skills/Acrobatics|Acrobatics]] check upon entering the first steep slope square. Mounted characters make a DC 10 [[rangoric-srd/skills/Animal Handling|Animal Handling]] check instead. Characters who fail this check stumble and must end their movement 1d2×5 feet later. Characters who fail by 5 or more fall [[rangoric-srd/rules/Special Abilities and Conditions#^prone|prone]] in the square where they end their movement.
+**Steep Slope**: Characters moving uphill (to an adjacent square of higher elevation) must spend 2 squares of movement to enter each square of steep slope. Characters running or charging downhill (moving to an adjacent square of lower elevation) must succeed on a DC 10 [[rangoric-srd/skills/Acrobatics|Acrobatics]] check upon entering the first steep slope square. Mounted characters make a DC 10 [[rangoric-srd/skills/Animal Handling|Animal Handling]] check instead. Characters who fail this check stumble and must end their movement 1d2×5 feet later. Characters who fail by 5 or more fall [[rangoric-srd/rules/conditions/Prone (Condition)|prone]] in the square where they end their movement.
 
 A steep slope increases the DC of [[rangoric-srd/skills/Acrobatics|Acrobatics]] checks by 2.
 
@@ -668,7 +668,7 @@ Characters in the bury zone take 8d6 points of damage, or half that amount if it
 
 Characters in the slide zone take 3d6 points of damage, or no damage if it misses (+5 vs Reflex). Those it hits are buried.
 
-Buried characters take 1d6 points of nonlethal damage per minute. If a buried character falls [[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]], he or she must make a DC 15 Constitution check or take 1d6 points of lethal damage each minute thereafter until freed or [[rangoric-srd/rules/Special Abilities and Conditions#^dead|dead]].
+Buried characters take 1d6 points of nonlethal damage per minute. If a buried character falls [[rangoric-srd/rules/conditions/Unconscious (Condition)|unconscious]], he or she must make a DC 15 Constitution check or take 1d6 points of lethal damage each minute thereafter until freed or [[rangoric-srd/rules/conditions/Dead (Condition)|dead]].
 
 The typical avalanche has a width of 1d6×100 feet, from one edge of the slide zone to the opposite edge. The bury zone in the center of the avalanche is half as wide as the avalanche’s full width. To determine the precise location of characters in the path of an avalanche, roll 1d6×20; the result is the number of feet from the center of the path taken by the bury zone to the center of the party’s location. Avalanches of snow and ice advance at a speed of 500 feet per round, and rock avalanches travel at a speed of 250 feet per round.
 
@@ -682,7 +682,7 @@ High altitude can be extremely fatiguing—or sometimes deadly—to creatures th
 
 _Low Pass (lower than 5,000 feet)_: Most travel in low mountains takes place in low passes, a zone consisting largely of alpine meadows and forests. Travelers may find the going difficult (which is reflected in the movement modifiers for traveling through mountains), but the altitude itself has no game effect.
 
-_Low Peak or High Pass (5,000 to 15,000 feet)_: Ascending to the highest slopes of low mountains, or most normal travel through high mountains, falls into this category. All nonacclimated creatures labor to breathe in the thin air at this altitude. The thin air attacks characters’ Fortitude each hour (+5, +1 per previous attack), and those it hits are [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]]. The fatigue ends when the character descends to an altitude with more air.
+_Low Peak or High Pass (5,000 to 15,000 feet)_: Ascending to the highest slopes of low mountains, or most normal travel through high mountains, falls into this category. All nonacclimated creatures labor to breathe in the thin air at this altitude. The thin air attacks characters’ Fortitude each hour (+5, +1 per previous attack), and those it hits are [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigued]]. The fatigue ends when the character descends to an altitude with more air.
 
 The thin air does not attack acclimated characters.
 
@@ -1090,31 +1090,31 @@ _Windstorm_: Powerful enough to bring down branches if not whole trees, windstor
 
 _Hurricane-Force Wind_: All flames are extinguished. Ranged attacks are impossible (except with siege weapons, which have a –8 penalty on attack rolls). Perception checks are impossible: All characters can hear is the roaring of the wind. Hurricane-force winds often fell trees.
 
-_Tornado (CR 10)_: All flames are extinguished. All ranged attacks are impossible (even with siege weapons), as are Perception checks. Instead of being [[rangoric-srd/rules/Special Abilities and Conditions#^blown-away|blown away]] (see Table: Wind Effects), characters in close proximity to a tornado whose Fortitude the wind hits are sucked toward the tornado. Those who come in contact with the actual funnel cloud are picked up and whirled around for 1d10 rounds, taking 6d6 points of damage per round, before being violently expelled (falling damage may apply). While a tornado’s rotational speed can be as great as 300 mph, the funnel itself moves forward at an average of 30 mph (roughly 250 feet per round). A tornado uproots trees, destroys buildings, and causes other similar forms of major destruction.
+_Tornado (CR 10)_: All flames are extinguished. All ranged attacks are impossible (even with siege weapons), as are Perception checks. Instead of being [[rangoric-srd/rules/conditions/Blown Away (Condition)|blown away]] (see Table: Wind Effects), characters in close proximity to a tornado whose Fortitude the wind hits are sucked toward the tornado. Those who come in contact with the actual funnel cloud are picked up and whirled around for 1d10 rounds, taking 6d6 points of damage per round, before being violently expelled (falling damage may apply). While a tornado’s rotational speed can be as great as 300 mph, the funnel itself moves forward at an average of 30 mph (roughly 250 feet per round). A tornado uproots trees, destroys buildings, and causes other similar forms of major destruction.
 
 **Table: WIND EFFECTS**
 
-| Wind Force | Wind Speed  | Ranged Attacks Normal/Siege Weapons (1) | Creature Size (2)      | Wind Effect on Creatures                                                            | Attack vs Fort |
-| ---------- | ----------- | --------------------------------------- | ---------------------- | ----------------------------------------------------------------------------------- | -------------- |
-| Light      | 0–10 mph    | —/—                                     | Any                    | None                                                                                | —              |
-| Moderate   | 11–20 mph   | —/—                                     | Any                    | None                                                                                | —              |
-| Strong     | 21–30 mph   | –2/—                                    | Tiny or smaller        | [[rangoric-srd/rules/Special Abilities and Conditions#^knocked-down\|Knocked down]] | +0             |
-|            |             |                                         | Small or larger        | None                                                                                |                |
-| Severe     | 31–50 mph   | –4/—                                    | Tiny                   | Blown away                                                                          | +5             |
-|            |             |                                         | Small                  | Knocked down                                                                        |                |
-|            |             |                                         | Medium                 | [[rangoric-srd/rules/Special Abilities and Conditions#^checked\|Checked]]           |                |
-|            |             |                                         | Large or larger        | None                                                                                |                |
-| Windstorm  | 51–74 mph   | Impossible/–4                           | Small or smaller       | Blown away                                                                          | +8             |
-|            |             |                                         | Medium                 | Knocked down                                                                        |                |
-|            |             |                                         | Large or Huge          | Checked                                                                             |                |
-|            |             |                                         | Gargantuan or Colossal | None                                                                                |                |
-| Hurricane  | 75–174 mph  | Impossible/–8                           | Medium or smaller      | Blown away                                                                          | +10            |
-|            |             |                                         | Large                  | Knocked down                                                                        |                |
-|            |             |                                         | Huge                   | Checked                                                                             |                |
-|            |             |                                         | Gargantuan or Colossal | None                                                                                |                |
-| Tornado    | 175–300 mph | Impossible/impossible                   | Large or smaller       | Blown away                                                                          | +20            |
-|            |             |                                         | Huge                   | Knocked down                                                                        |                |
-|            |             |                                         | Gargantuan or Colossal | Checked                                                                             |                |
+| Wind Force | Wind Speed  | Ranged Attacks Normal/Siege Weapons (1) | Creature Size (2)      | Wind Effect on Creatures                                                 | Attack vs Fort |
+| ---------- | ----------- | --------------------------------------- | ---------------------- | ------------------------------------------------------------------------ | -------------- |
+| Light      | 0–10 mph    | —/—                                     | Any                    | None                                                                     | —              |
+| Moderate   | 11–20 mph   | —/—                                     | Any                    | None                                                                     | —              |
+| Strong     | 21–30 mph   | –2/—                                    | Tiny or smaller        | [[rangoric-srd/rules/conditions/Knocked Down (Condition)\|Knocked down]] | +0             |
+|            |             |                                         | Small or larger        | None                                                                     |                |
+| Severe     | 31–50 mph   | –4/—                                    | Tiny                   | Blown away                                                               | +5             |
+|            |             |                                         | Small                  | Knocked down                                                             |                |
+|            |             |                                         | Medium                 | [[rangoric-srd/rules/conditions/Checked (Condition)\|Checked]]           |                |
+|            |             |                                         | Large or larger        | None                                                                     |                |
+| Windstorm  | 51–74 mph   | Impossible/–4                           | Small or smaller       | Blown away                                                               | +8             |
+|            |             |                                         | Medium                 | Knocked down                                                             |                |
+|            |             |                                         | Large or Huge          | Checked                                                                  |                |
+|            |             |                                         | Gargantuan or Colossal | None                                                                     |                |
+| Hurricane  | 75–174 mph  | Impossible/–8                           | Medium or smaller      | Blown away                                                               | +10            |
+|            |             |                                         | Large                  | Knocked down                                                             |                |
+|            |             |                                         | Huge                   | Checked                                                                  |                |
+|            |             |                                         | Gargantuan or Colossal | None                                                                     |                |
+| Tornado    | 175–300 mph | Impossible/impossible                   | Large or smaller       | Blown away                                                               | +20            |
+|            |             |                                         | Huge                   | Knocked down                                                             |                |
+|            |             |                                         | Gargantuan or Colossal | Checked                                                                  |                |
 
 1 _The siege weapon category includes ballista and catapult attacks as well as boulders tossed by giants._
 
@@ -1140,13 +1140,13 @@ Creatures immune to acid’s caustic properties might still drown in it if they 
 
 #### Cold Dangers
 
-Cold and exposure deal nonlethal damage to the victim. This nonlethal damage cannot be recovered until the character gets out of the cold and warms up again. Once a character is rendered [[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]] through the accumulation of nonlethal damage, the cold and exposure begins to deal lethal damage at the same rate.
+Cold and exposure deal nonlethal damage to the victim. This nonlethal damage cannot be recovered until the character gets out of the cold and warms up again. Once a character is rendered [[rangoric-srd/rules/conditions/Unconscious (Condition)|unconscious]] through the accumulation of nonlethal damage, the cold and exposure begins to deal lethal damage at the same rate.
 
 Cold weather (below 40° F) attacks an unprotected character’s Fortitude each hour (+5, +1 per previous attack), dealing 1d6 points of nonlethal damage on a hit. A character who has the [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] skill may receive a bonus on Fortitude Defense against it and may be able to apply this bonus to other characters as well (see the skill Description).
 
 In conditions of severe cold or exposure (below 0° F), the cold attacks an unprotected character’s Fortitude once every 10 minutes (+5, +1 per previous attack), dealing 1d6 points of nonlethal damage on each hit. A character who has the Fieldcraft skill may receive a bonus on Fortitude Defense against it and may be able to apply this bonus to other characters as well (see the skill description). Characters wearing winter clothing only need check once per hour for cold and exposure damage.
 
-A character who takes any nonlethal damage from cold or exposure is beset by frostbite or hypothermia (treat her as [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]]). These penalties end when the character recovers the nonlethal damage she took from the cold and exposure.
+A character who takes any nonlethal damage from cold or exposure is beset by frostbite or hypothermia (treat her as [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigued]]). These penalties end when the character recovers the nonlethal damage she took from the cold and exposure.
 
 Extreme cold (below –20° F) deals 1d6 points of lethal damage per minute (no defense). In addition, the cold attacks a character’s Fortitude (+5, +1 per previous attack), dealing 1d4 points of nonlethal damage on a hit. Those wearing metal armor or coming into contact with very cold metal are affected as if by a chill metal spell.
 
@@ -1156,13 +1156,13 @@ Characters walking on ice must spend 2 squares of movement to enter a square cov
 
 #### Darkness
 
-Darkvision allows many characters and monsters to see perfectly well without any light at all, but characters with normal vision (or low-light vision, for that matter) can be rendered completely [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blind]] by putting out the lights. Torches or lanterns can be blown out by sudden gusts of subterranean wind, magical light sources can be dispelled or countered, or magical traps might create fields of impenetrable darkness.
+Darkvision allows many characters and monsters to see perfectly well without any light at all, but characters with normal vision (or low-light vision, for that matter) can be rendered completely [[rangoric-srd/rules/conditions/Blinded (Condition)|blind]] by putting out the lights. Torches or lanterns can be blown out by sudden gusts of subterranean wind, magical light sources can be dispelled or countered, or magical traps might create fields of impenetrable darkness.
 
 In many cases, some characters or monsters might be able to see, while others are blinded. For purposes of the following points, a blinded creature is one who simply can’t see through the surrounding darkness.
 
 —Creatures blinded by darkness lose the ability to deal extra damage due to precision (for example, a ranger’s favored enemy or a sneak attack).
 
-—Blinded creatures are hampered in their movement, and pay 2 squares of movement per square moved into (double normal cost). Blind creatures must make a DC 10 [[rangoric-srd/skills/Acrobatics|Acrobatics]] check to move faster than half speed. Creatures that fail this check fall [[rangoric-srd/rules/Special Abilities and Conditions#^prone|prone]]. Blinded creatures can’t run or [[rangoric-srd/combat/Combat Special Attacks#Charge|charge]].
+—Blinded creatures are hampered in their movement, and pay 2 squares of movement per square moved into (double normal cost). Blind creatures must make a DC 10 [[rangoric-srd/skills/Acrobatics|Acrobatics]] check to move faster than half speed. Creatures that fail this check fall [[rangoric-srd/rules/conditions/Prone (Condition)|prone]]. Blinded creatures can’t run or [[rangoric-srd/combat/Combat Special Attacks#Charge|charge]].
 
 —All opponents have total concealment from a blinded creature, so the blinded creature has a 50% miss chance in combat. A blinded creature must first pinpoint the location of an opponent in order to attack the right square; if the blinded creature launches an attack without pinpointing its foe, it attacks a random square within its reach. For ranged attacks or spells against a foe whose location is not pinpointed, roll to determine which adjacent square the blinded creature is facing; its attack is directed at the closest target that lies in that direction.
 
@@ -1182,7 +1182,7 @@ A creature blinded by darkness can make a [[rangoric-srd/skills/Perception|Perce
 
 #### Falling
 
-**Falling Damage**: The basic rule is simple: 1d6 points of damage per 10 feet fallen, to a maximum of 20d6. Creatures that take lethal damage from a fall land in a [[rangoric-srd/rules/Special Abilities and Conditions#^prone|prone]] position.
+**Falling Damage**: The basic rule is simple: 1d6 points of damage per 10 feet fallen, to a maximum of 20d6. Creatures that take lethal damage from a fall land in a [[rangoric-srd/rules/conditions/Prone (Condition)|prone]] position.
 
 If a character deliberately jumps instead of merely slipping or falling, the damage is the same but the first 1d6 is nonlethal damage. A DC 15 [[rangoric-srd/skills/Athletics|Athletics]] check or DC 15 [[rangoric-srd/skills/Acrobatics|Acrobatics]] check allows the character to avoid any damage from the first 10 feet fallen and converts any damage from the second 10 feet to nonlethal damage. Thus, a character who slips from a ledge 30 feet up takes 3d6 damage. If the same character deliberately jumped, he takes 1d6 points of nonlethal damage and 2d6 points of lethal damage. And if the character leaps down with a successful Athletics or Acrobatics check, he takes only 1d6 points of nonlethal damage and 1d6 points of lethal damage from the plunge.
 
@@ -1216,13 +1216,13 @@ Dropping an object on a creature requires a ranged touch attack. Such attacks ge
 
 #### Heat Dangers
 
-Heat deals nonlethal damage that cannot be recovered until the character gets cooled off (reaches shade, survives until nightfall, gets doused in water, is targeted by endure elements, and so forth). Once rendered [[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]] through the accumulation of nonlethal damage, the character begins to take lethal damage at the same rate.
+Heat deals nonlethal damage that cannot be recovered until the character gets cooled off (reaches shade, survives until nightfall, gets doused in water, is targeted by endure elements, and so forth). Once rendered [[rangoric-srd/rules/conditions/Unconscious (Condition)|unconscious]] through the accumulation of nonlethal damage, the character begins to take lethal damage at the same rate.
 
 Very hot conditions (above 90° F) attack a character’s Fortitude each hour (+5, +1 for each previous attack), dealing 1d4 points of nonlethal damage on a hit. Characters wearing heavy clothing or armor of any sort take a –4 penalty on Fortitude Defense against it. A character with the [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] skill may receive a bonus on Fortitude Defense against it and may be able to apply this bonus to other characters as well (see the skill description). Characters reduced to unconsciousness begin taking lethal damage (1d4 points per hour).
 
 In severe heat (above 110° F), the heat attacks a character’s Fortitude once every 10 minutes (+5, +1 for each previous attack), dealing 1d4 points of nonlethal damage on a hit. Characters wearing heavy clothing or armor of any sort take a –4 penalty on Fortitude Defense against it. A character with the Fieldcraft skill may receive a bonus on Fortitude Defense against it and may be able to apply this bonus to other characters as well. Characters reduced to unconsciousness begin taking lethal damage (1d4 points per each 10-minute period).
 
-A character who takes any nonlethal damage from heat exposure now suffers from heatstroke and is [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]]. These penalties end when the character recovers the nonlethal damage she took from the heat.
+A character who takes any nonlethal damage from heat exposure now suffers from heatstroke and is [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigued]]. These penalties end when the character recovers the nonlethal damage she took from the heat.
 
 Extreme heat (air temperature over 140° F, fire, boiling water, lava) deals lethal damage. Breathing air in these temperatures deals 1d6 points of fire damage per minute (no defense). In addition, the heat attacks a character’s Fortitude every 5 minutes (+5, +1 per previous attack), dealing 1d4 points of nonlethal damage on a hit. Those wearing heavy clothing or any sort of armor take a –4 penalty on Fortitude Defense against it. In addition, those wearing metal armor or coming into contact with very hot metal are affected as if by a [[rangoric-srd/spells/Heat Metal|heat metal]] spell.
 
@@ -1260,13 +1260,13 @@ A character can go without water for 1 day plus a number of hours equal to his C
 
 A character can go without food for 3 days, in growing discomfort. After this time, the character must make a Constitution check each day (DC 10, +1 for each previous check) or take 1d6 points of nonlethal damage.
 
-Characters who have taken nonlethal damage from lack of food or water are [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]]. Nonlethal damage from thirst or starvation cannot be recovered until the character gets food or water, as needed—not even magic that restores hit points heals this damage.
+Characters who have taken nonlethal damage from lack of food or water are [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigued]]. Nonlethal damage from thirst or starvation cannot be recovered until the character gets food or water, as needed—not even magic that restores hit points heals this damage.
 
 #### Suffocation
 
 A character who has no air to breathe can hold her breath for 2 rounds per point of Constitution. If she takes a standard action or a full action (such as making an attack) while holding her breath, the remainder of the duration for which she can hold her breath is reduced by 1 round. (Effectively, a character in combat can hold her breath only half as long as normal.) After this period of time, the character must make a DC 10 Constitution check in order to continue holding her breath. The check must be repeated each round, with the DC increasing by +1 for each previous success. ^hold-breath
 
-When the character fails one of these Constitution checks, she begins to suffocate. In the first round, she falls [[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]] (0 hit points). In the following round, she drops to –1 hit points and is [[rangoric-srd/rules/Special Abilities and Conditions#^dying|dying]]. In the third round, she suffocates.
+When the character fails one of these Constitution checks, she begins to suffocate. In the first round, she falls [[rangoric-srd/rules/conditions/Unconscious (Condition)|unconscious]] (0 hit points). In the following round, she drops to –1 hit points and is [[rangoric-srd/rules/conditions/Dying (Condition)|dying]]. In the third round, she suffocates.
 
 **Slow Suffocation**: A Medium character can breathe easily for 6 hours in a sealed chamber measuring 10 feet on a side. After that time, the character takes 1d6 points of nonlethal damage every 15 minutes. Each additional Medium character or significant fire source (a torch, for example) proportionally reduces the time the air will last. When a character falls unconscious from this nonlethal damage, she drops to –1 hit points and is dying. In the next round, she suffocates.
 
@@ -1286,6 +1286,6 @@ Very cold water deals 1d6 points of nonlethal damage from hypothermia per minute
 
 A character underwater holds her breath as described under [[rangoric-srd/rules/Wilderness, Weather, and Environment#^hold-breath|Suffocation]].
 
-When the character finally fails her Constitution check, she begins to drown. In the first round, she falls [[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]] (0 hp). In the following round, she drops to –1 hit points and is [[rangoric-srd/rules/Special Abilities and Conditions#^dying|dying]]. In the third round, she drowns.
+When the character finally fails her Constitution check, she begins to drown. In the first round, she falls [[rangoric-srd/rules/conditions/Unconscious (Condition)|unconscious]] (0 hp). In the following round, she drops to –1 hit points and is [[rangoric-srd/rules/conditions/Dying (Condition)|dying]]. In the third round, she drowns.
 
 It is possible to drown in substances other than water, such as sand, quicksand, fine dust, and silos full of grain.

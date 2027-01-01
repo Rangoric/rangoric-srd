@@ -4,13 +4,18 @@ section: "Feats"
 prerequisites: "Cha 15, Brew Potion, Alchemy 12 ranks, sorcerer level 3rd."
 status: draft
 pi-review: 2026-11-06
+kind: "Feat"
+summary: "Once per day, when you rest to regain spell slots, you can make a sanguine elixir. Choose one of your bloodline powers and pour it into a small potion that any creature can drink to gain that power for a short time."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Create Sanguine Elixir
 
-You can condense a fraction of your bloodline's power into a powerful elixir.
+_Feat_
 
-**Prerequisites**: Cha 15, [[rangoric-srd/feats/Brew Potion|Brew Potion]], [[rangoric-srd/skills/Alchemy|Alchemy]] 12 ranks, [[rangoric-srd/classes/Sorcerer|sorcerer]] level 3rd.
+- **Prerequisites** Cha 15, [[rangoric-srd/feats/Brew Potion|Brew Potion]], [[rangoric-srd/skills/Alchemy|Alchemy]] 12 ranks, [[rangoric-srd/classes/Sorcerer|sorcerer]] level 3rd
+
+You can condense a fraction of your bloodline's power into a powerful elixir.
 
 **Benefit**: Once per day, when you rest to regain spell slots, you can make a sanguine elixir. Choose one of your bloodline powers and pour it into a small potion that any creature can drink to gain that power for a short time. Making it takes 1 hour and special oils and distillates worth 100 gp, and you lose that bloodline power until the next time you rest to regain spell slots.
 

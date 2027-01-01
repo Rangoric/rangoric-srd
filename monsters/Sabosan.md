@@ -72,4 +72,4 @@ Sabosans speak Abyssal.
 
 **[[rangoric-srd/monsters/abilities/Dust Cloud|Dust Cloud]] (Ex)**: A sabosan gains Hover as a bonus feat, and can use this feat to create a dust cloud even though it is not Large. The resulting dust cloud has only a 30-foot radius.
 
-**[[rangoric-srd/monsters/abilities/Fell Shriek|Fell Shriek]] (Su)**: As a standard action, a sabosan can emit a deafening cry in a 30-foot cone. Creatures in this area are attacked at +5 vs Fortitude, and on a hit are [[rangoric-srd/rules/Special Abilities and Conditions#^deafened|deafened]] for 1 minute. Sabosan are immune to this ability. The attack bonus is Constitution-based.
+**[[rangoric-srd/monsters/abilities/Fell Shriek|Fell Shriek]] (Su)**: As a standard action, a sabosan can emit a deafening cry in a 30-foot cone. Creatures in this area are attacked at +5 vs Fortitude, and on a hit are [[rangoric-srd/rules/conditions/Deafened (Condition)|deafened]] for 1 minute. Sabosan are immune to this ability. The attack bonus is Constitution-based.

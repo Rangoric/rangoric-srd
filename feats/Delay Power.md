@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [metapsionic]
+kind: "Metapsionic feat"
+summary: "You can manifest powers that go off up to 5 rounds later."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Delay Power
+
+_Metapsionic feat_
 
 You can manifest powers that go off up to 5 rounds later.
 

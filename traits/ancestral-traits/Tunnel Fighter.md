@@ -6,6 +6,9 @@ ancestry: "[[rangoric-srd/ancestries/Dwarf|Dwarf]]"
 tags: [trait-type/ancestral]
 status: draft
 pi-review: 2026-11-24
+kind: "Ancestral trait"
+summary: "While underground, you receive a +2 trait bonus on initiative checks and a +1 trait bonus on weapon damage rolls for critical hits (this damage is multiplied on a critical hit)."
+cssclasses: [srd-card, srd-trait]
 cards:
   - id: trait-tunnel-fighter
     name: "Tunnel Fighter"
@@ -17,6 +20,8 @@ cards:
 
 # Tunnel Fighter
 
-**Category**: [[rangoric-srd/traits/Character Traits#Ancestral Traits|ancestral trait]]. **Ancestry**: [[rangoric-srd/ancestries/Dwarf|Dwarf]].
+_[[rangoric-srd/traits/Character Traits#Ancestral Traits|Ancestral trait]]_
+
+- **Ancestry** [[rangoric-srd/ancestries/Dwarf|Dwarf]]
 
 Caves and tunnels are a second home to you. While underground, you receive a +2 [[rangoric-srd/traits/Character Traits#^trait-bonus|trait bonus]] on initiative checks and a +1 trait bonus on weapon damage rolls for critical hits (this damage is multiplied on a critical hit).

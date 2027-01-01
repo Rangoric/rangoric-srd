@@ -74,4 +74,4 @@ Dire corbies speak Undercommon.
 
 **Dread Corby**: These powerful dire corbies are the offspring of dire corbies and [[rangoric-srd/monsters/harpies/Harpy|harpies]]. They have the [[rangoric-srd/monsters/simple-templates/Advanced Creature|advanced]] template and gain the following special attack.
 
-**Screech of Doom (Su)**: Once per day, a dread corby can shriek at a target within 30 feet. The target is attacked at +2 vs Will, and on a hit becomes [[rangoric-srd/rules/Special Abilities and Conditions#^frightened|frightened]] for 1d4 rounds. This is a sonic, mind-affecting fear effect. The attack bonus is Charisma-based.
+**Screech of Doom (Su)**: Once per day, a dread corby can shriek at a target within 30 feet. The target is attacked at +2 vs Will, and on a hit becomes [[rangoric-srd/rules/conditions/Frightened (Condition)|frightened]] for 1d4 rounds. This is a sonic, mind-affecting fear effect. The attack bonus is Charisma-based.

@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [psionic]
+kind: "Psionic feat"
+summary: "Your vicious attacks wound your foe."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Wounding Attack
+
+_Psionic feat_
 
 Your vicious attacks wound your foe.
 

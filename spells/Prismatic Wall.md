@@ -38,7 +38,7 @@ _Abjuration_
 - **Defense**: See text
 - **Spell Resistance**: See text
 
-Prismatic wall creates a vertical, opaque wall—a shimmering, multicolored plane of light that protects you from all forms of attack. The wall flashes with seven colors, each of which has a distinct power and purpose. The wall is immobile, and you can pass through and remain near the wall without harm. Any other creature with less than 8 HD that is within 20 feet of the wall is [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]] by the colors for 2d4 rounds if it looks at the wall.
+Prismatic wall creates a vertical, opaque wall—a shimmering, multicolored plane of light that protects you from all forms of attack. The wall flashes with seven colors, each of which has a distinct power and purpose. The wall is immobile, and you can pass through and remain near the wall without harm. Any other creature with less than 8 HD that is within 20 feet of the wall is [[rangoric-srd/rules/conditions/Blinded (Condition)|blinded]] by the colors for 2d4 rounds if it looks at the wall.
 
 The wall’s maximum proportions are 4 feet wide per caster level and 2 feet high per caster level. A prismatic wall spell cast to materialize in a space occupied by a creature is disrupted, and the spell is wasted.
 

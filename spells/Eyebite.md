@@ -47,17 +47,17 @@ _Necromancy \[Evil\]_
 
 Each round, you can target a single living creature, striking it with waves of power. Depending on the target’s HD, this attack has as many as three effects.
 
-| HD         | Effect                                                                                |
-| ---------- | ------------------------------------------------------------------------------------- |
-| 10 or more | [[rangoric-srd/rules/Special Abilities and Conditions#^sickened\|Sickened]]           |
-| 5–9        | [[rangoric-srd/rules/Special Abilities and Conditions#^panicked\|Panicked]], sickened |
-| 4 or less  | Comatose, panicked, sickened                                                          |
+| HD         | Effect                                                                     |
+| ---------- | -------------------------------------------------------------------------- |
+| 10 or more | [[rangoric-srd/rules/conditions/Sickened (Condition)\|Sickened]]           |
+| 5–9        | [[rangoric-srd/rules/conditions/Panicked (Condition)\|Panicked]], sickened |
+| 4 or less  | Comatose, panicked, sickened                                               |
 
 The effects are cumulative and concurrent.
 
 _Sickened_: Sudden pain and fever sweeps over the subject’s body. A creature affected by this spell remains sickened for 10 minutes per caster level. The effects cannot be negated by a remove disease or heal spell, but a remove curse is effective.
 
-_Panicked_: The subject becomes panicked for 1d4 rounds. Even after the panic ends, the creature remains [[rangoric-srd/rules/Special Abilities and Conditions#^shaken|shaken]] for 10 minutes per caster level, and it automatically becomes panicked again if it comes within sight of you during that time. This is a fear effect.
+_Panicked_: The subject becomes panicked for 1d4 rounds. Even after the panic ends, the creature remains [[rangoric-srd/rules/conditions/Shaken (Condition)|shaken]] for 10 minutes per caster level, and it automatically becomes panicked again if it comes within sight of you during that time. This is a fear effect.
 
 _Comatose_: The subject falls into a catatonic coma for 10 minutes per caster level. During this time, it cannot be awakened by any means short of dispelling the effect. This is not a sleep effect, and thus elves are not immune to it.
 

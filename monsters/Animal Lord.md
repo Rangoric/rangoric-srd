@@ -115,7 +115,7 @@ Bear lords have broad shoulders, sharp teeth, and thick fingers. Bear lords gain
 
 Canine lords are hirsute, have pronounced canines, and have slightly pointed ears. Canine lords gain the following additional ability.
 
-**Savage (Ex)**: A canine lord deals +1d6 extra points of damage on its first attack in a round against a [[rangoric-srd/rules/Special Abilities and Conditions#^prone|prone]] opponent. ^savage
+**Savage (Ex)**: A canine lord deals +1d6 extra points of damage on its first attack in a round against a [[rangoric-srd/rules/conditions/Prone (Condition)|prone]] opponent. ^savage
 
 ##### Cat Lord (Leopard, Lion, Tiger)
 

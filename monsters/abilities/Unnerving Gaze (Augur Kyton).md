@@ -12,4 +12,4 @@ pi-review: 2026-11-23
 
 _[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^special-abilities|Extraordinary]] (Ex). In a stat block_: “unnerving gaze”, on the Special Attacks line.
 
-A creature that succumbs to an augur's unnerving gaze becomes [[rangoric-srd/rules/Special Abilities and Conditions#^shaken|shaken]] for 1 round. The [[rangoric-srd/monsters/devils/kytons/Augur Kyton|augur kyton]] has it.
+A creature that succumbs to an augur's unnerving gaze becomes [[rangoric-srd/rules/conditions/Shaken (Condition)|shaken]] for 1 round. The [[rangoric-srd/monsters/devils/kytons/Augur Kyton|augur kyton]] has it.

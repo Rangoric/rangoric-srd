@@ -103,7 +103,7 @@ The sample juggernaut is keyed to the domains of Death and War—a juggernaut de
 
 **[[rangoric-srd/class-options/domains/Good Domain|Good]] (Su)**: _Good Attacks_ —The juggernaut's slam and vicious trample attacks are treated as good-aligned. Its vicious trample deals an additional 2d6 points of damage to evil targets.
 
-**[[rangoric-srd/class-options/domains/Healing Domain|Healing]] (Su)**: _Resurgence_ —Five times per day, the juggernaut can remove the [[rangoric-srd/rules/Special Abilities and Conditions#^dazed|dazed]], [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]], [[rangoric-srd/rules/Special Abilities and Conditions#^shaken|shaken]], [[rangoric-srd/rules/Special Abilities and Conditions#^sickened|sickened]], or [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] condition from an ally within 30 feet.
+**[[rangoric-srd/class-options/domains/Healing Domain|Healing]] (Su)**: _Resurgence_ —Five times per day, the juggernaut can remove the [[rangoric-srd/rules/conditions/Dazed (Condition)|dazed]], [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigued]], [[rangoric-srd/rules/conditions/Shaken (Condition)|shaken]], [[rangoric-srd/rules/conditions/Sickened (Condition)|sickened]], or [[rangoric-srd/rules/conditions/Staggered (Condition)|staggered]] condition from an ally within 30 feet.
 
 **[[rangoric-srd/class-options/domains/Knowledge Domain|Knowledge]] (Su)**: _Absorb Thoughts_ —When the juggernaut confirms a critical hit with its slam, the ability attacks the target's Will, and on a hit the target takes 1d8 points of Intelligence damage.
 

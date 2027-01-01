@@ -5,6 +5,9 @@ prerequisites: "Base attack bonus +6 or fighter level 4th, armor training class 
 status: draft
 pi-review: 2026-12-07
 tags: [fighter-bonus, armor-mastery]
+kind: "Fighter bonus, armor mastery feat"
+summary: "Once per round when a foe successfully hits you with an attack of opportunity, you can expend a use of an attack of opportunity to take a 5-foot step. You can do this even if you have already taken a 5-foot step."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: ironclad-reactions
     name: "Ironclad Reactions"
@@ -28,8 +31,10 @@ cards:
 
 # Ironclad Reactions
 
-You are able to quickly react to attacks.
+_Fighter bonus, armor mastery feat_
 
-**Prerequisites**: Base attack bonus +6 or fighter level 4th, [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] class feature, [[rangoric-srd/feats/Armor Proficiency (Medium)|proficiency with medium armor]].
+- **Prerequisites** Base attack bonus +6 or fighter level 4th, [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] class feature, [[rangoric-srd/feats/Armor Proficiency (Medium)|proficiency with medium armor]]
+
+You are able to quickly react to attacks.
 
 **Benefit**: Once per round when a foe successfully hits you with an attack of opportunity, you can expend a use of an attack of opportunity to take a 5-foot step. You can do this even if you have already taken a 5-foot step.

@@ -5,13 +5,18 @@ prerequisites: "Eidolon class feature."
 status: draft
 pi-review: 2026-11-10
 shared_core_supported: false
+kind: "Feat"
+summary: "Your eidolon’s evolution pool increases by 1."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Extra Evolution
 
-Your eidolon has more evolutions.
+_Feat_
 
-**Prerequisites**: [[rangoric-srd/classes/Summoner#^summoner-eidolon|Eidolon]] class feature.
+- **Prerequisites** [[rangoric-srd/classes/Summoner#^summoner-eidolon|Eidolon]] class feature
+
+Your eidolon has more evolutions.
 
 **Benefit**: Your eidolon’s [[rangoric-srd/classes/Summoner#^summoner-evolutions|evolution pool]] increases by 1.
 

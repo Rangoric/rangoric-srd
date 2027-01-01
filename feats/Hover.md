@@ -4,11 +4,16 @@ section: "Feats"
 prerequisites: "Fly speed."
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "When flying, the creature can halt its movement and hover in place without an Acrobatics check. It can then fly in any direction, including straight down or straight up, at half speed."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Hover
 
-**Prerequisite**: Fly speed.
+_Feat_
+
+- **Prerequisites** Fly speed
 
 **Benefit**: When flying, the creature can halt its movement and hover in place without an Acrobatics check. It can then fly in any direction, including straight down or straight up, at half speed.
 

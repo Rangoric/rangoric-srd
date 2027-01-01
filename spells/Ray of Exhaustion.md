@@ -45,9 +45,9 @@ _Necromancy_
 
 A black ray projects from your pointing finger. You must succeed on a ranged touch attack with the ray to strike a target.
 
-The subject is immediately [[rangoric-srd/rules/Special Abilities and Conditions#^exhausted|exhausted]] for the spell’s duration. A miss against Fortitude means the creature is only [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]].
+The subject is immediately [[rangoric-srd/rules/conditions/Exhausted (Condition)|exhausted]] for the spell’s duration. A miss against Fortitude means the creature is only [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigued]].
 
-A character that is already fatigued instead becomes [[rangoric-srd/rules/Special Abilities and Conditions#^exhausted|exhausted]].
+A character that is already fatigued instead becomes [[rangoric-srd/rules/conditions/Exhausted (Condition)|exhausted]].
 
 This spell has no effect on a creature that is already exhausted. Unlike normal exhaustion or fatigue, the effect ends as soon as the spell’s duration expires.
 

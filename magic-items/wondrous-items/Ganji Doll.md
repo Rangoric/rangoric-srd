@@ -18,7 +18,7 @@ A ganji doll is a fetish bound so closely to its victim that good or ill can be 
 
 Three times per day, any bearer can use the doll to create one of the following effects, which target only the bound creature. The target takes a –2 penalty on defenses against them.
 
-_Blind_: Covering the doll's head with a cloth [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinds]] the target for 1 minute (+6 vs Will).
+_Blind_: Covering the doll's head with a cloth [[rangoric-srd/rules/conditions/Blinded (Condition)|blinds]] the target for 1 minute (+6 vs Will).
 
 _Damage_: Stabbing the doll with something sharp, holding it over a flame, wrapping a cord around its neck or otherwise damaging it deals 3d6 points of damage to the target (+6 vs Fortitude; a miss halves). This damage ignores all resistances and immunities.
 

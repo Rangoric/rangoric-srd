@@ -4,11 +4,16 @@ section: "Feats"
 prerequisites: "Natural armor, Con 13."
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "The creature’s natural armor bonus increases by 1."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Improved Natural Armor
 
-**Prerequisites**: Natural armor, Con 13.
+_Feat_
+
+- **Prerequisites** Natural armor, Con 13
 
 **Benefit**: The creature’s natural armor bonus increases by 1.
 

@@ -23,8 +23,8 @@ _Conjuration (Calling); [[rangoric-srd/rules/occult-rituals/Occult Rituals|occul
 - **Duration**: concentration of the primary caster
 - **Defense**: Will
 - **Spell Resistance**: no
-- **Backlash**: All casters become [[rangoric-srd/rules/Special Abilities and Conditions#^exhausted|exhausted]] and gain 1 temporary [[rangoric-srd/rules/Special Abilities and Conditions#^negative-levels|negative level]] (attacking again each day after the first at +6 + the primary caster’s Charisma bonus).
-- **Failure**: All casters gain 1 permanent [[rangoric-srd/rules/Special Abilities and Conditions#^negative-levels|negative level]] and are [[rangoric-srd/rules/Special Abilities and Conditions#^exhausted|exhausted]] until that negative level is removed.
+- **Backlash**: All casters become [[rangoric-srd/rules/conditions/Exhausted (Condition)|exhausted]] and gain 1 temporary [[rangoric-srd/rules/Special Abilities and Conditions#^negative-levels|negative level]] (attacking again each day after the first at +6 + the primary caster’s Charisma bonus).
+- **Failure**: All casters gain 1 permanent [[rangoric-srd/rules/Special Abilities and Conditions#^negative-levels|negative level]] and are [[rangoric-srd/rules/conditions/Exhausted (Condition)|exhausted]] until that negative level is removed.
 
 The primary caster compels the spirit of a specific individual, or a psychic entity, to manifest from its final rest or extraplanar location. The ritual attacks an unwilling spirit or entity’s Will; on a miss it doesn’t manifest, but the ritual still counts as a success. A spirit or entity the ritual hits, or that lowers its defense, is summoned into the primary caster’s body and speaks through the caster’s voice, which takes on an otherworldly timbre. It has no further control of that caster’s mind or body, and can’t use any spells, spell-like abilities or purely mental supernatural abilities it has. It must leave the primary caster when that caster ends his concentration.
 

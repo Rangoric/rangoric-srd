@@ -3,9 +3,17 @@ srd-type: "condition"
 section: "Conditions"
 status: draft
 pi-review: 2026-10-20
+effects: "Attack rolls: +2 · Foes' Dex bonus to AC: ignored"
+kind: "Condition"
+cssclasses: [srd-card, srd-condition]
 ---
 
 # Invisibility
+
+_Condition_
+
+- **Attack rolls** +2
+- **Foes' Dex bonus to AC** Ignored
 
 **Invisible**: Visually undetectable. An invisible creature gains a +2 bonus on attack rolls against sighted opponents, and ignores its opponents’ Dexterity bonuses to AC (if any). ^invisible
 

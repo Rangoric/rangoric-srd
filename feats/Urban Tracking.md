@@ -4,9 +4,14 @@ section: "Feats"
 feat-type: "General"
 status: draft
 pi-review: 2026-12-07
+kind: "Feat"
+summary: "To find the trail of an individual or to follow it for 1 hour requires a Persuasion check."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Urban Tracking
+
+_Feat_
 
 You can track down the location of missing persons or wanted individuals within communities.
 

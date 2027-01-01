@@ -4,6 +4,12 @@ section: "Ancestries"
 ancestry-points: 12
 status: draft
 pi-review: 2026-11-15
+image: "[[rangoric-art/pictures/fighter-elf-profile.png]]"
+kind: "Humanoid (elf)"
+ability-scores: "+2 Dex, +2 Int, –2 Con"
+size: "Medium"
+speed: "30 ft."
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: elf
     name: "Elf"
@@ -332,38 +338,31 @@ cards:
       - cards-by-tags: counts-as-ancestry/elf
 ---
 
-## Elves
+# Elf
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^elf|elf]])
-Size: Medium
-Base Speed: 30ft
-Ability Scores: +2 Dexterity, +2 Intelligence, -2 Constitution
-Ancestry Traits:
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^elf|elf]])_
 
-- Low-Light Vision: Elves have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]]. ^elf-low-light-vision
-- Elven Immunities: Immunity to magic sleep effects, and a +2 ancestry bonus on defenses against enchantment spells or effects. ^elf-elven-immunities
-- Weapon Familiarity: Elves are proficient with longbows (including composite longbows), longswords, rapiers, and shortbows (including composite shortbows), and treat any weapon with the word “elven” in its name as a martial weapon.
-- Keen Senses: +2 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Investigation|Investigation]] checks. An elf who merely passes within 5 feet of a secret or concealed door is entitled to an Investigation check to notice it as if she were actively looking for it.
-- Elven Magic: +2 ancestry bonus on caster level checks made to overcome spell resistance, and a +2 ancestry bonus on skill checks made to identify the properties of magic items.
+![[rangoric-art/pictures/fighter-elf-profile.png|300]]
 
-Languages:
+- **Ability Scores** +2 Dex, +2 Int, –2 Con
+- **Size** Medium
+- **Speed** 30 ft.
 
-- [[rangoric-srd/languages/Common|Common]]
-- Elven
+## Ancestry Traits
 
-Bonus Languages:
+- **Low-Light Vision**: Elves have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]]. ^elf-low-light-vision
+- **Elven Immunities**: Immunity to magic sleep effects, and a +2 ancestry bonus on defenses against enchantment spells or effects. ^elf-elven-immunities
+- **Weapon Familiarity**: Elves are proficient with longbows (including composite longbows), longswords, rapiers, and shortbows (including composite shortbows), and treat any weapon with the word “elven” in its name as a martial weapon.
+- **Keen Senses**: +2 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Investigation|Investigation]] checks. An elf who merely passes within 5 feet of a secret or concealed door is entitled to an Investigation check to notice it as if she were actively looking for it.
+- **Elven Magic**: +2 ancestry bonus on caster level checks made to overcome spell resistance, and a +2 ancestry bonus on skill checks made to identify the properties of magic items.
 
-- Celestial
-- Draconic
-- Gnoll
-- [[rangoric-srd/languages/Gnome|Gnome]]
-- [[rangoric-srd/languages/Goblin|Goblin]]
-- [[rangoric-srd/languages/Orc|Orc]]
-- Sylvan
+**Languages**: [[rangoric-srd/languages/Common|Common]], Elven
 
-Paragon Class: [[rangoric-srd/classes/Elf Paragon|Elf Paragon]]
+**Bonus Languages**: Celestial, Draconic, Gnoll, [[rangoric-srd/languages/Gnome|Gnome]], [[rangoric-srd/languages/Goblin|Goblin]], [[rangoric-srd/languages/Orc|Orc]], Sylvan
 
-### Age, Height and Weight
+**Paragon Class**: [[rangoric-srd/classes/Elf Paragon|Elf Paragon]]
+
+## Age, Height and Weight
 
 How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#Vital Statistics|Vital Statistics]]. Starting age dice are by [[rangoric-srd/rules/Alignment and Description#^starting-age-groups|class group]]; each age category brings the [[rangoric-srd/rules/Alignment and Description#^aging-effects|aging effects]].
 
@@ -380,7 +379,7 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 | Male   | 5 ft. 4 in. | +2d8            | 100 lb.     | × 3 lb.         |
 | Female | 5 ft. 4 in. | +2d6            | 90 lb.      | × 3 lb.         |
 
-### Description
+## Description
 
 The long-lived elves are children of the natural world, similar in many superficial ways to fey creatures, though with key differences. While fey are truly linked to the flora and fauna of their homes, existing as the nearly immortal voices and guardians of the wilderness, elves are instead mortals who are in tune with the natural world around them. Elves seek to live in balance with the wild and understand it better than most other mortals. Some of this understanding is mystical, but an equal part comes from the elves' long lifespans, which in turn gives them long-ranging outlooks. Elves can expect to remain active in the same locale for centuries. By necessity, they must learn to maintain sustainable lifestyles, and this is most easily done when they work with nature, rather than attempting to bend it to their will.
 
@@ -428,7 +427,7 @@ Elves generally eschew melee because of their relative frailty, preferring inste
 - [[rangoric-srd/classes/Witch|Witch]]: Treating with ageless, inscrutable powers of the land, elf witches blend their understanding of nature and mastery of magic into potent hexes and strange arcana. Many develop ties with creatures of their homelands, taking them as familiars to strengthen their ties to the earth.
 - [[rangoric-srd/classes/Wizard|Wizard]]: Elves cultivate an ancient tradition of magical lore and research in every field of specialization. For those with the talent to excel, wizardry is one of the surest paths to prestige in elven society.
 
-### Alternate Ancestry Traits
+## Alternate Ancestry Traits
 
 An elf can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]). The picture of elves as wardens of the forest is accurate but incomplete: elves adapt readily to many environments, from the harshest desert to the deepest sea, and some tap into magic outside what their kindred usually embrace. Such elves may have other ancestry traits.
 
@@ -448,11 +447,11 @@ An elf can take any of these in place of the traits they replace (see [[rangoric
 | [[rangoric-srd/ancestries/ancestry-traits/Urbanite\|Urbanite]]                         | Keen senses                        |
 | [[rangoric-srd/ancestries/ancestry-traits/Woodcraft\|Woodcraft]]                       | Elven magic                        |
 
-### Ancestral Traits
+## Ancestral Traits
 
 Only elves can select these [[rangoric-srd/traits/Character Traits#Ancestral Traits|ancestral traits]]: [[rangoric-srd/traits/ancestral-traits/Forlorn|Forlorn]] and [[rangoric-srd/traits/ancestral-traits/Warrior of Old|Warrior of Old]]. Any ancestry can select a [[rangoric-srd/traits/Character Traits#Bloodline Ancestral Traits|bloodline ancestral trait]].
 
-### Subtypes
+## Subtypes
 
 Bundles of alternate traits for elves of a particular background.
 
@@ -475,13 +474,13 @@ Bundles of alternate traits for elves of a particular background.
 - **Wild Elf**: Barbaric and tribal, dressed in animal skins and simple plant weaves, with hair from black to light brown that turns silvery white with age. +2 Dexterity.
 - **Wood Elf**: More muscular than other elves, with yellow to coppery red hair, dressed in dark greens and earth tones to blend in with the forest. +2 Strength, +2 Dexterity, −2 Constitution.
 
-### Class Bonuses
+## Class Bonuses
 
 An elf gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonuses]] for each level in the class each one names.
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Elf]]
 
-### Ancestry Archetypes
+## Ancestry Archetypes
 
 The [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetypes]] available to members of this ancestry.
 

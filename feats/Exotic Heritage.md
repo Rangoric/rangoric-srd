@@ -3,6 +3,9 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: 2026-11-08
+kind: "Feat"
+summary: "Choose a skill. You gain a +3 bonus on all checks involving that skill. If you have 10 or more ranks in the chosen skill, this bonus increases to +6. This bonus does not stack with that granted by Skill Focus."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: exotic-heritage
     name: "Exotic Heritage"
@@ -29,6 +32,8 @@ cards:
 ---
 
 # Exotic Heritage
+
+_Feat_
 
 Your blood carries hints of an extraplanar ancestor, granting you a talent for a certain skill.
 

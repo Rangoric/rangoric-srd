@@ -36,6 +36,6 @@ You can spend as many as 5 additional power points to augment this power, with e
 
 This power also gives you the ability to alter the direction of the wind by as much as 90 degrees.
 
-Powerful enough winds can cause creatures to be [[rangoric-srd/rules/Special Abilities and Conditions#^blown-away|blown away]], [[rangoric-srd/rules/Special Abilities and Conditions#^knocked-down|knocked down]], or [[rangoric-srd/rules/Special Abilities and Conditions#^checked|checked]].
+Powerful enough winds can cause creatures to be [[rangoric-srd/rules/conditions/Blown Away (Condition)|blown away]], [[rangoric-srd/rules/conditions/Knocked Down (Condition)|knocked down]], or [[rangoric-srd/rules/conditions/Checked (Condition)|checked]].
 
 Augment: See above.

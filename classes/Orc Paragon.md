@@ -11,6 +11,9 @@ skill-points: "2 + Int modifier"
 ancestry: "[[rangoric-srd/ancestries/Orc|orcs]]"
 status: draft
 pi-review: 2026-11-09
+kind: "Ancestry class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: orc-paragon-features
     name: "Class Features"
@@ -99,9 +102,17 @@ cards:
     magnitude: 2
 ---
 
-## Character Classes
+# Orc Paragon
 
-### Orc Paragon
+_Ancestry class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d10
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** Full
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Fortitude
+- **Skill Points** 2 + Int
+- **Alignment** Any
 
 **Ancestry**: only [[rangoric-srd/ancestries/Orc|orcs]] can take levels in this class. It is a [[rangoric-srd/unearthed-arcana/Ancestry Paragon|ancestry paragon]] class; the rules all paragon classes share are there.
 
@@ -121,7 +132,7 @@ Aggressive, brutal, and often at odds with the other humanoid ancestries, orcs v
 
 **Other Classes:** Orc paragons respect those with strength and physical power, especially [[rangoric-srd/classes/Barbarian|barbarians]] and [[rangoric-srd/classes/Fighter|fighters]]. [[rangoric-srd/classes/Ranger|Rangers]] are more often opponents of orc paragons than allies, but even so the two classes share a grudging respect for each other's skills and martial proficiency. Orc paragons care little for arcane spellcasters, but quickly learn to value powerful [[rangoric-srd/classes/Wizard|wizards]] and [[rangoric-srd/classes/Sorcerer|sorcerers]] capable of taking down multiple foes with a single spell. ^orc-paragon-other-classes
 
-##### Game Rule Information
+## Game Rule Information
 
 **Table: The Orc Paragon**
 
@@ -137,19 +148,11 @@ Orc paragons have the following game statistics.
 
 **Alignment:** Any.
 
-**Hit Die:** d10.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Full (1 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Fortitude, poor Reflex and Will.
-
-###### Class Skills
+## Class Skills
 
 The orc paragon's class skills (and the key ability for each skill) are [[rangoric-srd/skills/Athletics|Athletics]] (Str), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] (Wis), [[rangoric-srd/skills/Intimidation|Intimidation]] (Cha), and [[rangoric-srd/skills/Perception|Perception]] (Wis).
 
-**Skill Points at Each Level:** 2 + Int modifier.
-
-###### Class Features
+## Class Features
 
 All of the following are class features of the orc paragon class.
 

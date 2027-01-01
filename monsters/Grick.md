@@ -76,4 +76,4 @@ Gricks attack when hungry or threatened. They hunt by holing up near high-traffi
 
 A grick’s natural weapons are treated as magic weapons for the purpose of overcoming [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]].
 
-Multiple gricks do not fight in concert. Each attacks the prey closest to it, and breaks off the fight as soon as it can drag [[rangoric-srd/rules/Special Abilities and Conditions#^dead|dead]] or [[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]] prey away.
+Multiple gricks do not fight in concert. Each attacks the prey closest to it, and breaks off the fight as soon as it can drag [[rangoric-srd/rules/conditions/Dead (Condition)|dead]] or [[rangoric-srd/rules/conditions/Unconscious (Condition)|unconscious]] prey away.

@@ -33,6 +33,6 @@ An avenger does not gain the [[rangoric-srd/classes/Barbarian#^barbarian-greater
 
 **Spontaneous Casting**: An avenger cannot channel stored spell energy into [[rangoric-srd/spells/Summon Nature’s Ally I|summoning]] spells.
 
-**Tireless Rage (Ex)**: At 17th level and higher, an avenger no longer becomes [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]] at the end of her rage.
+**Tireless Rage (Ex)**: At 17th level and higher, an avenger no longer becomes [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigued]] at the end of her rage.
 
 **Wild Empathy**: A druidic avenger takes a -4 penalty on [[rangoric-srd/classes/Druid#^druid-wild-empathy|wild empathy]] checks.

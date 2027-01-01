@@ -45,4 +45,4 @@ _Necromancy \[Fear, Mind-Affecting\]_
 - **Defense**: Will
 - **Spell Resistance**: Yes
 
-This spell fills a single subject with a feeling of horrible dread that causes it to become [[rangoric-srd/rules/Special Abilities and Conditions#^shaken|shaken]].
+This spell fills a single subject with a feeling of horrible dread that causes it to become [[rangoric-srd/rules/conditions/Shaken (Condition)|shaken]].

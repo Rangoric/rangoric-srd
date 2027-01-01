@@ -5,11 +5,16 @@ prerequisites: "Character level 3rd, Skill Focus (Alchemy or Background (herbali
 status: draft
 pi-review: 2026-11-10
 tags: [item-creation]
+kind: "Item creation feat"
+summary: "You have the ability to create items in an emergency. This can be used in either of two ways:"
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Crisis Creation
 
-**Prerequisites**: Character level 3rd, [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Alchemy or Background (herbalist)), any one [[rangoric-srd/feats/Feats Overview#Item Creation Feats|item creation feat]].
+_Item creation feat_
+
+- **Prerequisites** Character level 3rd, [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Alchemy or Background (herbalist)), any one [[rangoric-srd/feats/Feats Overview#Item Creation Feats|item creation feat]]
 
 **Benefit**: You have the ability to create items in an emergency. This can be used in either of two ways:
 

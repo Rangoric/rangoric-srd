@@ -3,6 +3,12 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+kind: "Fey"
+ability-scores: "+2 Dex, +2 Cha, –2 Wis, –2 Str"
+size: "By its traits"
+speed: "By its size"
+image: "[[rangoric-art/pictures/ancestry-default.png]]"
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: faerie
     name: "Faerie"
@@ -835,35 +841,33 @@ cards:
       - divide: 4
 ---
 
-## Faeries
+# Faerie
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-Size: By the [[rangoric-srd/ancestries/Faerie#Faerie Traits|faerie traits]] chosen (Medium without a size trait); most faeries are two to five feet tall
-Base Speed: 30ft for Medium and Large faeries, 20ft for Small and Tiny ones, unless a picked trait changes it
-Ability Scores: +2 Dexterity, +2 Charisma, -2 Wisdom, -2 Strength
-Ancestry Traits:
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]_
 
-- Low-Light Vision: Faeries have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
-- Fey Blood: Faeries have a +1 ancestry bonus on defenses against illusion and enchantment spells and spell-like abilities, which increases by +1 for every four levels they attain (see [[rangoric-srd/ancestries/ancestry-traits/Fey Blood|fey blood]]).
-- Weapon Familiarity: Given their nature of sneaking about, faeries are adept at using weapons that do not interfere with stealth. Faeries are proficient with the short sword and the shortbow.
-- Ageless: Faeries do not age like mortals, and cannot die from old age. Upon reaching adulthood by roughly 20 human years, they gain the ability to halt their physical aging at any point. Since the appearances of faeries differ considerably, many halt their aging at a point where they feel most comfortable with their appearance.
-- Faerie Traits: At 3rd level, a faerie may pick one ECL point’s worth of [[rangoric-srd/ancestries/Faerie#Faerie Traits|faerie traits]] (including spell-like abilities). Every three levels after that, a faerie can select another half ECL point’s worth of traits, or save them to buy more expensive traits later.
+![[rangoric-art/pictures/ancestry-default.png|300]]
 
-Languages:
+- **Ability Scores** +2 Dex, +2 Cha, –2 Wis, –2 Str
+- **Size** By its traits
+- **Speed** By its size
 
-- [[rangoric-srd/languages/Common|Common]]
-- Fae
-- Sylvan
+A faerie's size comes from the faerie traits chosen (Medium without a size trait); most faeries are two to five feet tall. Its base speed is 30 ft. for Medium and Large faeries, 20 ft. for Small and Tiny ones, unless a picked trait changes it.
 
-Bonus Languages:
+## Ancestry Traits
 
-- Aquan
-- Auran
-- [[rangoric-srd/languages/Terran|Terran]]
+- **Low-Light Vision**: Faeries have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
+- **Fey Blood**: Faeries have a +1 ancestry bonus on defenses against illusion and enchantment spells and spell-like abilities, which increases by +1 for every four levels they attain (see [[rangoric-srd/ancestries/ancestry-traits/Fey Blood|fey blood]]).
+- **Weapon Familiarity**: Given their nature of sneaking about, faeries are adept at using weapons that do not interfere with stealth. Faeries are proficient with the short sword and the shortbow.
+- **Ageless**: Faeries do not age like mortals, and cannot die from old age. Upon reaching adulthood by roughly 20 human years, they gain the ability to halt their physical aging at any point. Since the appearances of faeries differ considerably, many halt their aging at a point where they feel most comfortable with their appearance.
+- **Faerie Traits**: At 3rd level, a faerie may pick one ECL point’s worth of [[rangoric-srd/ancestries/Faerie#Faerie Traits|faerie traits]] (including spell-like abilities). Every three levels after that, a faerie can select another half ECL point’s worth of traits, or save them to buy more expensive traits later.
+
+**Languages**: [[rangoric-srd/languages/Common|Common]], Fae, Sylvan
+
+**Bonus Languages**: Aquan, Auran, [[rangoric-srd/languages/Terran|Terran]]
 
 Level Adjustment: +X (see [[rangoric-srd/monsters/Monsters as Ancestries#^level-adjustment|level adjustment]]): add up the ECL modifiers of the faerie’s traits and round up to the nearest whole number (see [[rangoric-srd/ancestries/Faerie#Faerie Traits|faerie traits]]).
 
-### Faerie Traits
+## Faerie Traits
 
 A faerie is built from the physical characteristics and spell-like abilities below. Its level adjustment is the ECL modifiers of the traits it has, added up and rounded up to the nearest whole number. A faerie that takes no size trait is Medium. Faeries, feeorin, sprites and bogies that pick more faerie traits as they gain levels pick them from these tables; those later traits don’t raise the level adjustment, which already accounts for them. [[rangoric-srd/ancestries/ancestry builder/Building a Faerie|Building a Faerie]] prices them in ancestry points. ^faerie-traits
 
@@ -938,7 +942,7 @@ A faerie is built from the physical characteristics and spell-like abilities bel
 
 Spell-like abilities use a caster level equal to the faerie’s character level.
 
-### Description
+## Description
 
 Faeries, or “common fey” as mortals often call them, are found on both the mortal planes and in the fey realm. As their colloquial name might suggest, common fey represent the vast majority of fey that mortals regularly encounter. The number of varieties nearly equals their population, since most faeries have some unique combination of abilities setting them apart from others of their kind. Adding to the confusion is the fact that mortal ancestries see many faeries as reflections of their own ancestry. For instance, a faerie may appear taller to a human, where an elven onlooker would perceive longer pointed ears and a slender build, while a dwarf would see a stout frame and a finely braided beard.
 

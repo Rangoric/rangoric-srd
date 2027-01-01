@@ -3,9 +3,14 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "Your mind wakes to a previously unrealized talent for psionics."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Wild Talent
+
+_Feat_
 
 Your mind wakes to a previously unrealized talent for psionics.
 

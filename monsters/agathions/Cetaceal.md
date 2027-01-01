@@ -73,4 +73,4 @@ Cetaceals speak Celestial, Draconic and Infernal.
 
 **[[rangoric-srd/monsters/abilities/Shockwave (Cetaceal)|Shockwave]] (Su)**: Once per day, a cetaceal can release a 100-foot-radius burst of energy. All creatures in the area take 17d6 damage; half of this damage is cold, and half is electricity (+15 vs Reflex; a miss halves). The attack bonus is Constitution-based.
 
-**Stun (Ex)**: Any creature moved by a cetaceal's push attack is attacked at +15 vs Fortitude, and on a hit is [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]] for 1 round. The attack bonus is Constitution-based.
+**Stun (Ex)**: Any creature moved by a cetaceal's push attack is attacked at +15 vs Fortitude, and on a hit is [[rangoric-srd/rules/conditions/Stunned (Condition)|stunned]] for 1 round. The attack bonus is Constitution-based.

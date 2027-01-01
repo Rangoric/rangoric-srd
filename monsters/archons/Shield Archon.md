@@ -71,4 +71,4 @@ Shield archons speak Celestial, Draconic and Infernal.
 
 **[[rangoric-srd/monsters/abilities/Stability|Stability]] (Ex)**: Shield archons receive a +4 ancestry bonus to CMD when resisting a bull rush or trip attempt.
 
-**[[rangoric-srd/monsters/abilities/Transpose Ally|Transpose Ally]] (Su)**: Once per day as a standard action, a shield archon can teleport to the location of a willing (or [[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]]) ally and immediately teleport that ally to the archon's previous position, in effect switching places with the ally. The archon must have line of effect to the target.
+**[[rangoric-srd/monsters/abilities/Transpose Ally|Transpose Ally]] (Su)**: Once per day as a standard action, a shield archon can teleport to the location of a willing (or [[rangoric-srd/rules/conditions/Unconscious (Condition)|unconscious]]) ally and immediately teleport that ally to the archon's previous position, in effect switching places with the ally. The archon must have line of effect to the target.

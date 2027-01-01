@@ -25,7 +25,7 @@ _Abjuration \[Curse, Evil\]; [[rangoric-srd/rules/occult-rituals/Occult Rituals|
 - **Duration**: permanent
 - **Defense**: Will; see text
 - **Spell Resistance**: no
-- **Backlash**: All casters take 3d6 points of damage and are [[rangoric-srd/rules/Special Abilities and Conditions#^sickened|sickened]] for 1 hour.
+- **Backlash**: All casters take 3d6 points of damage and are [[rangoric-srd/rules/conditions/Sickened (Condition)|sickened]] for 1 hour.
 - **Failure**: For 1 year, the primary caster needs twice as much food and water as a normal creature of its kind (this is a [[rangoric-srd/rules/Special Abilities and Conditions#Curses|curse effect]], and can be removed with _[[rangoric-srd/spells/Remove Curse|remove curse]]_ and similar effects).
 
 The primary caster recites false litanies of the deities whose holy symbols are the focus. The ritual has no visible effect, but makes a rending cut in the world of spirits. When it succeeds, the caster achieves one of two goals:

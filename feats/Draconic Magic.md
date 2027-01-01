@@ -5,13 +5,18 @@ prerequisites: "Draconic Aspect, kobold."
 status: draft
 pi-review: 2026-11-12
 tags: [ancestry-feat]
+kind: "Ancestry feat"
+summary: "You gain a group of spell-like abilities based on the color of your dragon aspect. Each spell-like ability can be used once per day, and the DC of any of these spell-like abilities is 10 + 1/2 your Hit Dice + your Charisma modifier."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Draconic Magic
 
-Your draconic aspect manifests as magical might.
+_Ancestry feat_
 
-**Prerequisites**: [[rangoric-srd/feats/Draconic Aspect|Draconic Aspect]], [[rangoric-srd/ancestries/Kobold|kobold]].
+- **Prerequisites** [[rangoric-srd/feats/Draconic Aspect|Draconic Aspect]], [[rangoric-srd/ancestries/Kobold|kobold]]
+
+Your draconic aspect manifests as magical might.
 
 **Benefit**: You gain a group of spell-like abilities based on the color of your dragon aspect. Each spell-like ability can be used once per day, and the DC of any of these spell-like abilities is 10 + 1/2 your Hit Dice + your Charisma modifier.
 

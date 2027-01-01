@@ -73,7 +73,7 @@ Brain oozes understand Aklo but can't speak.
 
 **[[rangoric-srd/monsters/abilities/Spell-Like Abilities|Spell-Like Abilities]]** (CL 10th; concentration +14): Constant—_[[rangoric-srd/spells/Detect Thoughts|detect thoughts]]_, _[[rangoric-srd/spells/Mage Armor|mage armor]]_; At will—_[[rangoric-srd/spells/Charm Monster|charm monster]]_ (+8 vs Will), _[[rangoric-srd/spells/Dominate Animal|dominate animal]]_ (+7 vs Will), _[[rangoric-srd/spells/Dominate Person|dominate person]]_ (+9 vs Will); 3/day—_[[rangoric-srd/spells/Dispel Magic|dispel magic]]_, _[[rangoric-srd/spells/Modify Memory|modify memory]]_ (+8 vs Will).
 
-**Neural Pulse (Su)**: Creatures hit by a brain ooze's tentacle is attacked at +8 vs Fortitude, and on a hit takes 1d6 points of Intelligence damage and be [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] for 1d4 rounds. Each time a brain ooze causes Intelligence damage, it gains 5 temporary hit points. The attack bonus is Constitution-based.
+**Neural Pulse (Su)**: Creatures hit by a brain ooze's tentacle is attacked at +8 vs Fortitude, and on a hit takes 1d6 points of Intelligence damage and be [[rangoric-srd/rules/conditions/Staggered (Condition)|staggered]] for 1d4 rounds. Each time a brain ooze causes Intelligence damage, it gains 5 temporary hit points. The attack bonus is Constitution-based.
 
 **[[rangoric-srd/monsters/abilities/Prescience (Brain Ooze)|Prescience]] (Su)**: Limited precognitive abilities grant a brain ooze a +2 insight bonus on initiative checks, to Reflex Defense, and to its Armor Class. Brain oozes are never surprised or flat-footed.
 

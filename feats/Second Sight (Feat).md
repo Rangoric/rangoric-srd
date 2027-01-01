@@ -3,9 +3,14 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: 2026-11-12
+kind: "Feat"
+summary: "The character has the ability to see fey doorways and fey under the influence of the fey mask spell. All masked creatures seen using this ability appear as ghostly images, allowing objects and creatures beyond to be seen as well."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Second Sight (Feat)
+
+_Feat_
 
 You can see _fey masked_ creatures and _fey doorways_ when others cannot.
 

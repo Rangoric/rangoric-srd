@@ -10,6 +10,9 @@ will: poor
 skill-points: "4 + Int modifier"
 status: draft
 pi-review: 2026-11-16
+kind: "Class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: kineticist-features
     name: "Class Features"
@@ -715,9 +718,17 @@ cards:
       - count-cards-by-tags: expanded-element-primary
 ---
 
-## Character Classes
+# Kineticist
 
-### Kineticist
+_Class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d8
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 3/4
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Fortitude, Reflex
+- **Skill Points** 4 + Int
+- **Alignment** Any
 
 Kineticists are living channels for elemental matter and energy, manipulating the world around them by drawing upon inner reserves from their own bodies. Kineticists often awaken to their kinetic abilities during a violent or traumatic experience, releasing their power involuntarily. As kinetic power is seldom inherited, kineticists are rarely able to find mentors to guide them, so they must delve into these mysteries on their own to learn to control their gifts.
 
@@ -725,19 +736,9 @@ Kineticists are living channels for elemental matter and energy, manipulating th
 
 The kineticist class isn’t the [[rangoric-srd/psionics/Psion|psion]]’s kineticist: a psion who specializes in psychokinesis is also called a kineticist, and the “Kineticist” levels on psionic powers are that psion’s.
 
-**Alignment**: Any.
-
-**Hit Die**: d8.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Medium (3/4 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Fortitude and Reflex, poor Will.
-
-###### Class Skills
+## Class Skills
 
 The kineticist’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Acrobatics|Acrobatics]] (Dex), [[rangoric-srd/skills/Emulation|Emulation]] (Cha), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] (Wis), [[rangoric-srd/skills/Intimidation|Intimidation]] (Cha), [[rangoric-srd/skills/Investigation|Investigation]] (Int), [[rangoric-srd/skills/Medicine|Medicine]] (Int), [[rangoric-srd/skills/Perception|Perception]] (Wis), and [[rangoric-srd/skills/Stealth|Stealth]] (Dex). Her [[rangoric-srd/class-options/elements/Elements|element]] adds two more.
-
-**Skill Points at Each Level**: 4 + Int modifier.
 
 **Table: The Kineticist** ^table-the-kineticist
 
@@ -764,7 +765,7 @@ The kineticist’s class skills (and the key ability for each skill) are [[rango
 | 19th  | Infusion, metakinetic master                                        |
 | 20th  | Infusion specialization 6, omnikinesis, utility wild talent         |
 
-###### Class Features
+## Class Features
 
 All of the following are class features of the kineticist.
 

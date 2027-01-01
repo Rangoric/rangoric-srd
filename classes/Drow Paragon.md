@@ -11,6 +11,9 @@ skill-points: "4 + Int modifier"
 ancestry: "[[rangoric-srd/ancestries/Drow|drow]]"
 status: draft
 pi-review: 2026-11-09
+kind: "Ancestry class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: drow-paragon-features
     name: "Class Features"
@@ -117,9 +120,17 @@ cards:
     magnitude: 2
 ---
 
-## Character Classes
+# Drow Paragon
 
-### Drow Paragon
+_Ancestry class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d6
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 3/4
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Reflex
+- **Skill Points** 4 + Int
+- **Alignment** Any
 
 **Ancestry**: only [[rangoric-srd/ancestries/Drow|drow]] can take levels in this class. It is a [[rangoric-srd/unearthed-arcana/Ancestry Paragon|ancestry paragon]] class; the rules all paragon classes share are there.
 
@@ -143,7 +154,7 @@ Drow society is full of intrigue and fierce competition. Even the most able drow
 
 That said, drow paragons often see fighters as ideal companions because they combine great martial proficiency with physical prowess, while at the same time they are typically incapable of matching the drow's stealth and subtlety—ensuring that the drow paragon can gain the upper hand whenever desired.
 
-##### Game Rule Information
+## Game Rule Information
 
 **Table: The Drow Paragon**
 
@@ -159,19 +170,11 @@ Drow paragons have the following game statistics.
 
 **Alignment:** Any.
 
-**Hit Die:** d6.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Medium (3/4 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Reflex, poor Fortitude and Will.
-
-###### Class Skills
+## Class Skills
 
 The drow paragon's class skills (and the key ability for each skill) are [[rangoric-srd/skills/Athletics|Athletics]] (Str), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] (Wis), [[rangoric-srd/skills/Intimidation|Intimidation]] (Cha), all [[rangoric-srd/skills/Knowledge|Knowledge skills]] (Int), [[rangoric-srd/skills/Mysticism|Mysticism]] (Int), [[rangoric-srd/skills/Perception|Perception]] (Wis), and [[rangoric-srd/skills/Stealth|Stealth]] (Dex).
 
-**Skill Points at Each Level:** 4 + Int modifier.
-
-###### Class Features
+## Class Features
 
 All of the following are class features of the drow paragon class.
 

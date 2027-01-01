@@ -10,6 +10,9 @@ will: good
 skill-points: "2 + Int modifier"
 status: draft
 pi-review: 2026-11-09
+kind: "Class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: arcanist-spellcasting-level
     name: "Spellcasting"
@@ -1396,9 +1399,17 @@ cards:
       - spend: spent
 ---
 
-## Character Classes
+# Arcanist
 
-### Arcanist
+_Class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d6
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 1/2
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Will
+- **Skill Points** 2 + Int
+- **Alignment** Any
 
 Some spellcasters seek the secrets of magic, pursuing the power to make the impossible possible. Others are born with magic in their blood, commanding unbelievable forces as effortlessly as they breathe. Yet still others seek to meld the science of arcane scholars with the natural might of innate casters. These arcanists seek to discover the mysterious laws of magic and through will and expertise bend those forces to their whims. Arcanists are the shapers and tinkers of the arcane world, and no magic can resist their control.
 
@@ -1406,19 +1417,9 @@ Some spellcasters seek the secrets of magic, pursuing the power to make the impo
 
 **Parent Classes**: [[rangoric-srd/classes/Sorcerer|Sorcerer]] and [[rangoric-srd/classes/Wizard|Wizard]].
 
-**Alignment**: Any.
-
-**Hit Die**: d6.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Weak (1/2 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Will, poor Fortitude and Reflex.
-
-###### Class Skills
+## Class Skills
 
 The arcanist’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Acrobatics|Acrobatics]] (Dex), [[rangoric-srd/skills/Emulation|Emulation]] (Cha), [[rangoric-srd/skills/Engineering|Engineering]] (Int), all [[rangoric-srd/skills/Knowledge|Knowledge skills]] (Int), and [[rangoric-srd/skills/Mysticism|Mysticism]] (Int).
-
-**Skill Points at Each Level**: 2 + Int modifier.
 
 **Table: The Arcanist** ^table-the-arcanist
 
@@ -1470,7 +1471,7 @@ The arcanist’s class skills (and the key ability for each skill) are [[rangori
 | 19th  | 9   | 5   | 5   | 4   | 4   | 4   | 3   | 3   | 3   | 2   |
 | 20th  | 9   | 5   | 5   | 4   | 4   | 4   | 3   | 3   | 3   | 3   |
 
-###### Class Features
+## Class Features
 
 All of the following are class features of the arcanist.
 

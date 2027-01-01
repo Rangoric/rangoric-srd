@@ -6,11 +6,14 @@ tags: [trait-type/benefit-and-drawback]
 status: draft
 pi-review: 2026-11-24
 shared_core_supported: false
+kind: "Benefit-and-drawback trait, an optional rule"
+summary: "Choose a school of magic. Add 1 to your caster level when casting spells from that school."
+cssclasses: [srd-card, srd-trait]
 ---
 
 # Spellgifted
 
-**Category**: [[rangoric-srd/unearthed-arcana/Traits|benefit-and-drawback trait]], an optional rule.
+_[[rangoric-srd/unearthed-arcana/Traits|Benefit-and-drawback trait]], an optional rule_
 
 You have a gift for casting spells from a certain school. Although your spells from this school are more potent than those of other casters, you are not as effective at casting spells from other schools.
 

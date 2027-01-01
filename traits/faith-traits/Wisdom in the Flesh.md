@@ -5,6 +5,9 @@ trait-type: "religion"
 tags: [trait-type/religion]
 status: draft
 pi-review: 2026-11-24
+kind: "Religion trait"
+summary: "Your hours of meditation on inner perfection and the nature of strength and speed allows you to focus your thoughts to achieve things your body might not normally be able to do on its own."
+cssclasses: [srd-card, srd-trait]
 cards:
   - id: trait-wisdom-in-the-flesh
     name: "Wisdom in the Flesh"
@@ -24,6 +27,6 @@ cards:
 
 # Wisdom in the Flesh
 
-**Category**: [[rangoric-srd/traits/Character Traits#Religion Traits|religion trait]].
+_[[rangoric-srd/traits/Character Traits#Religion Traits|Religion trait]]_
 
 Your hours of meditation on inner perfection and the nature of strength and speed allows you to focus your thoughts to achieve things your body might not normally be able to do on its own. Select any Strength, Constitution, or Dexterity-based skill. You make checks with that skill using your Wisdom modifier instead of the skill's normal ability score. That skill is always a class skill for you.

@@ -35,7 +35,7 @@ Animated objects fight only as directed by the animator. They follow orders with
 
 An animated object can have one or more of the following special abilities, depending on its form.
 
-**Blind (Ex)**: A sheetlike animated object such as a carpet or tapestry can [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]] an opponent up to three sizes larger than itself. The object makes a normal grapple check. If it wins, it wraps itself around the opponent’s head, causing that creature to be [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]] until removed.
+**Blind (Ex)**: A sheetlike animated object such as a carpet or tapestry can [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]] an opponent up to three sizes larger than itself. The object makes a normal grapple check. If it wins, it wraps itself around the opponent’s head, causing that creature to be [[rangoric-srd/rules/conditions/Blinded (Condition)|blinded]] until removed.
 
 ### Construction Points
 

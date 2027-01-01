@@ -5,9 +5,14 @@ status: draft
 pi-review: scanned 2026-10-15
 tags: [metamagic]
 shared_core_supported: false
+kind: "Metamagic feat"
+summary: "Prerequisites: Any other metamagic feat, Arcana 2 ranks."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Energy Substitution
+
+_Metamagic feat_
 
 Prerequisites: Any other metamagic feat, [[rangoric-srd/skills/Arcana|Arcana]] 2 ranks.
 

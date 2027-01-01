@@ -5,13 +5,18 @@ prerequisites: "Base attack bonus +11, ability to cast divine spells, alignment 
 status: draft
 pi-review: 2026-11-06
 shared_core_supported: false
+kind: "Feat"
+summary: "All your attacks count as having the alignments you share with your deity for overcoming damage reduction."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Blessed Striker
 
-You attacks are augmented by the strength of your and your deity's shared alignment.
+_Feat_
 
-**Prerequisites**: Base attack bonus +11, ability to cast divine spells, alignment within one step of your deity’s.
+- **Prerequisites** Base attack bonus +11, ability to cast divine spells, alignment within one step of your deity’s
+
+You attacks are augmented by the strength of your and your deity's shared alignment.
 
 **Benefit**: All your attacks count as having the alignments you share with your deity for overcoming damage reduction.
 

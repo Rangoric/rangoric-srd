@@ -20,5 +20,5 @@ A poison; how afflictions work, and what each line means, is in [[rangoric-srd/r
 - **Type**: poison, contact
 - **Attack**: +3 vs Fortitude
 - **Onset**: 1 hour
-- **Effect**: 1d4 Dex damage, and [[rangoric-srd/rules/Special Abilities and Conditions#^sickened|sickened]] until the damage is healed
+- **Effect**: 1d4 Dex damage, and [[rangoric-srd/rules/conditions/Sickened (Condition)|sickened]] until the damage is healed
 - **Cure**: 1 miss

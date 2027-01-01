@@ -18,7 +18,7 @@ A primordial symbol is a polished stone bearing a mystic sign like a lopsided, t
 - All [[rangoric-srd/classes/Summoner#^summoner-eidolon|eidolons]], [[rangoric-srd/classes/Medium (Class)#^medium-spirits|medium spirits]] and [[rangoric-srd/classes/Spiritualist (Class)#^spiritualist-phantom|phantoms]] are dismissed.
 - All psychic spells in the area are dispelled as though by _[[rangoric-srd/spells/Dispel Magic, Greater|greater dispel magic]]_, with no caster level check needed.
 - All abjuration effects and magic circles in the area are dispelled the same way.
-- All creatures are [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]] for 1 round (_attack_ +12 vs Reflex).
+- All creatures are [[rangoric-srd/rules/conditions/Blinded (Condition)|blinded]] for 1 round (_attack_ +12 vs Reflex).
 
 Other creatures and objects in the area are unharmed. When the symbol is activated, its wielder takes 2d6 points of Intelligence, Wisdom and Charisma damage, rolled separately for each. The symbol then collapses in on itself and vanishes, only to reappear unharmed in a distant land or world.
 

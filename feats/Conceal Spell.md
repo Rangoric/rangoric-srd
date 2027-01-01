@@ -4,13 +4,18 @@ section: "Feats"
 prerequisites: "Skill Focus (Deception or Imitation), Deception 1 rank, Imitation 1 rank, Sleight of Hand 1 rank."
 status: draft
 pi-review: 2026-11-06
+kind: "Feat"
+summary: "When you cast a spell or use a spell-like ability, you can try to hide its verbal and somatic components among other speech and gestures, and hide the sight of casting, so others don’t realize you are casting until it’s too late."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Conceal Spell
 
-You can hide the evidence of spells you cast.
+_Feat_
 
-**Prerequisites**: [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Deception or Imitation), [[rangoric-srd/skills/Deception|Deception]] 1 rank, [[rangoric-srd/skills/Imitation|Imitation]] 1 rank, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] 1 rank.
+- **Prerequisites** [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Deception or Imitation), [[rangoric-srd/skills/Deception|Deception]] 1 rank, [[rangoric-srd/skills/Imitation|Imitation]] 1 rank, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] 1 rank
+
+You can hide the evidence of spells you cast.
 
 **Benefit**: When you cast a spell or use a spell-like ability, you can try to hide its verbal and somatic components among other speech and gestures, and hide the sight of casting, so others don’t realize you are casting until it’s too late. Hiding it slows your casting: a standard-action spell takes a full action, and a longer spell takes twice as long (swift-action spells still take a swift action). To see through it, a creature must succeed at a Perception, Sense Motive or Mysticism check (it rolls whichever has the highest bonus) against a DC of 15 + your ranks in Deception or Imitation (whichever is higher) + your Charisma modifier. It gains a bonus on the check equal to the spell’s level.
 

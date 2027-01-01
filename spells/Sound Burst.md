@@ -43,7 +43,7 @@ _Evocation \[Sonic\]_
 - **Defense**: Fortitude partial
 - **Spell Resistance**: Yes
 
-You blast an area with a tremendous cacophony. Every creature in the area takes 1d8 points of sonic damage and is attacked against Fortitude, and on a hit is [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]] for 1 round.
+You blast an area with a tremendous cacophony. Every creature in the area takes 1d8 points of sonic damage and is attacked against Fortitude, and on a hit is [[rangoric-srd/rules/conditions/Stunned (Condition)|stunned]] for 1 round.
 
 Creatures that cannot hear are not stunned but are still damaged.
 

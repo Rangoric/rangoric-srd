@@ -3,9 +3,14 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "Prerequisite: Fly speed, Dodge, Flyby Attack, Mobility."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Improved Flyby Attack
+
+_Feat_
 
 Prerequisite: Fly speed, Dodge, Flyby Attack, Mobility.
 

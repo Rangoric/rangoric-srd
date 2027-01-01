@@ -4,13 +4,18 @@ section: "Feats"
 prerequisites: "Sense Motive 2 ranks."
 status: draft
 pi-review: 2026-11-06
+kind: "Feat"
+summary: "After 1 minute or more of talking with or watching two creatures together, you can attempt a DC 20 Sense Motive check to get a hunch about their relationship."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Sense Relationships
 
-You can quickly sense relationships between others and use that knowledge to manipulate them.
+_Feat_
 
-**Prerequisites**: [[rangoric-srd/skills/Sense Motive|Sense Motive]] 2 ranks.
+- **Prerequisites** [[rangoric-srd/skills/Sense Motive|Sense Motive]] 2 ranks
+
+You can quickly sense relationships between others and use that knowledge to manipulate them.
 
 **Benefit**: After 1 minute or more of talking with or watching two creatures together, you can attempt a DC 20 Sense Motive check to get a hunch about their relationship. You take a –5 penalty if you don’t understand the language they speak, and another –5 if they are a different type of creature from you.
 
