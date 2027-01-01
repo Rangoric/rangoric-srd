@@ -21,7 +21,7 @@ cards:
   - id: heavy-crossbow
     base: breaks-as-projectile-weapon
     name: "Heavy Crossbow"
-    tags: [item, weapon, held, simple, ranged, projectile, weapon-group/crossbows]
+    tags: [item, weapon, held, simple, ranged, projectile, weapon-group/crossbows, rapid-reload-type]
     uses: 2
     settable-values: [size]
     takes-ammunition: ammunition-kind/crossbow-bolts
@@ -34,6 +34,31 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-ranged-attack
     damage-query: query-weapon-no-strength-damage
+    decks:
+      - id: loaded
+        name: "Loaded"
+        capacity:
+          - tag: ammunition
+            value: 1
+      - id: actions
+        name: "Actions"
+        cards: [action-load-heavy-crossbow]
+  - id: action-load-heavy-crossbow # a full action, a move action with Rapid Reload, and it provokes
+    name: "Load"
+    tags: [action, provokes]
+    action-type: full
+    quicker-query: query-load-heavy-crossbow-quicker
+    recoil:
+      - load-rounds: 1
+        prerequisites:
+          - query: query-hands-full # the weapon's own hands, nothing else in the other
+            maximum: 2
+  - id: query-load-heavy-crossbow-quicker # Rapid Reload takes a heavy crossbow from a full action to a move action, two steps
+    name: "Load Heavy Crossbow Quicker"
+    tags: [query]
+    steps:
+      - add-query: query-load-quicker
+      - multiply: 2
   - id: weapon-proficiency-heavy-crossbow
     name: "Weapon Proficiency (Heavy Crossbow)"
     short-name: "Heavy Crossbow"

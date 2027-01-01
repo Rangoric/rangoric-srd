@@ -8,15 +8,15 @@ tags: [fighter-bonus]
 cards:
   - id: rapid-reload
     name: "Rapid Reload"
-    tags: [feat, fighter-bonus, magus-bonus, unique]
-    pick-tags: [weapon, weapon-group/firearms] # a type of firearm; crossbows join when their loading is carded
+    tags: [combat-style/crossbow, feat, fighter-bonus, magus-bonus, unique]
+    pick-tags: [weapon, rapid-reload-type] # a type of firearm, or the hand, light or heavy crossbow
     prerequisites:
       - query: query-weapon-proficient
         about: pick
         minimum: 1
         as-of: levels
     effects:
-      - on: Load Quicker # a Load of the firearm picked is one step quicker: a one-handed firearm's move action, a two-handed firearm's standard action
+      - on: Load Quicker # a Load of the weapon picked is one step quicker: a light or hand crossbow's free action, a one-handed firearm's move action, a two-handed firearm's standard action; the heavy crossbow's own query counts it twice
         type: rapid-reload
         magnitude: 1
         for: pick
