@@ -14,6 +14,8 @@ special: ["performance"]
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/flails]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: scorpion-whip
     base: breaks-as-leather-weapon
@@ -38,7 +40,17 @@ cards:
 
 # Scorpion Whip
 
-_Exotic light melee weapon (performance)._ Cost 5 gp; Dmg 1d3 (S), 1d4 (M); Critical x2; Weight 3 lb.; Type Slashing. ^stats
+_Exotic light melee weapon (performance)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4 (Small 1d3)
+- **Critical** x2
+- **Type** Slashing
+- **Cost** 5 gp
+- **Weight** 3 lb.
+
+^stats
 
 This whip has a series of razor-sharp blades and fangs inset along its tip. It deals lethal damage, even to creatures with armor bonuses. If you are proficient with whips, you can use a scorpion whip as a [[rangoric-srd/equipment/weapons/Whip|whip]].
 

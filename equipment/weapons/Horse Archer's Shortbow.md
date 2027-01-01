@@ -15,6 +15,8 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Arrows|Arrows]]"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/bows]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: horse-archers-shortbow
     base: breaks-as-projectile-weapon
@@ -43,7 +45,18 @@ cards:
 
 # Horse Archer's Shortbow
 
-_Exotic ranged weapon._ Cost 90 gp; Dmg 1d4 (S), 1d6 (M); Critical x3; Range Increment 80 ft.; Weight 2 lb.; Type Piercing. ^stats
+_Exotic ranged weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** x3
+- **Type** Piercing
+- **Range** 80 ft.
+- **Cost** 90 gp
+- **Weight** 2 lb.
+
+^stats
 
 This shortbow is designed to be fired from the back of any mount. Its unique balance and design make it especially stable in such a circumstance, reducing the penalties for firing to -2 instead of -4 if your mount is making a double move, or -4 instead of -8 if your mount is running. If used in combination with the Mounted Archery feat, the double move penalty is eliminated, and a -2 penalty is assessed instead of the -4 for a mount that is running.
 

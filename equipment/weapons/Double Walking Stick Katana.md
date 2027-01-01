@@ -16,6 +16,8 @@ special: ["double"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/heavy-blades, weapon-group/double, eastern]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: double-walking-stick-katana
     base: breaks-as-two-handed-blade
@@ -56,7 +58,17 @@ cards:
 
 # Double Walking Stick Katana
 
-_Exotic two-handed melee weapon (double)._ Cost 50 gp; Dmg 1d4/1d4 (S), 1d6/1d6 (M); Critical 19–20/x2; Weight 6 lb.; Type Slashing. ^stats
+_Exotic two-handed melee weapon (double)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6/1d6 (Small 1d4/1d4)
+- **Critical** 19–20/x2
+- **Type** Slashing
+- **Cost** 50 gp
+- **Weight** 6 lb.
+
+^stats
 
 This single case conceals a pair of matched fighting swords perfectly balanced to be wielded as a pair. Despite their name, the blades more closely resemble the shorter [[rangoric-srd/equipment/weapons/Wakizashi|wakizashi]]. When drawn, the blades use the statistics given here, one blade at each end of a double weapon. When the blades are concealed in their case, this weapon can be used as a [[rangoric-srd/equipment/weapons/Quarterstaff|quarterstaff]].
 

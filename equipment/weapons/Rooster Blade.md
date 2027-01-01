@@ -13,6 +13,8 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/heavy-blades]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: rooster-blade
     base: breaks-as-one-handed-blade
@@ -38,6 +40,16 @@ cards:
 
 # Rooster Blade
 
-_Exotic one-handed melee weapon._ Cost 16 gp; Dmg 1d4 (S), 1d6 (M); Critical x3; Weight 2 lb.; Type Piercing. ^stats
+_Exotic one-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** x3
+- **Type** Piercing
+- **Cost** 16 gp
+- **Weight** 2 lb.
+
+^stats
 
 (Xiong Dao) Resembling a flattened all-metal tonfa with elaborate protrusions and a spear-like thrusting head, the rooster blade is used to stab. Rooster blades are normally used in pairs.

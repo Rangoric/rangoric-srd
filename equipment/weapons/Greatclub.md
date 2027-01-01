@@ -41,8 +41,16 @@ cards:
 
 # Greatclub
 
+_Martial two-handed melee weapon_
+
 ![[rangoric-art/pictures/greatclub.png|300]]
 
-_Martial two-handed melee weapon._ Cost 5 gp; Dmg 1d8 (S), 1d10 (M); Critical x2; Weight 8 lb.; Type Bludgeoning. ^stats
+- **Damage** 1d10 (Small 1d8)
+- **Critical** x2
+- **Type** Bludgeoning
+- **Cost** 5 gp
+- **Weight** 8 lb.
+
+^stats
 
 This larger, bulkier version of the common club is heavy enough that you can’t wield it with one hand. It may be ornate and carved, reinforced with metal, or a simple branch from a tree. Like simple clubs, greatclubs have many names, such as cudgels, bludgeons, shillelaghs, and more.

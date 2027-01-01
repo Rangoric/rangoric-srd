@@ -14,6 +14,8 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/spears, weapon-group/thrown]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: pilum
     base: breaks-as-one-handed-hafted
@@ -61,7 +63,18 @@ cards:
 
 # Pilum
 
-_Martial ranged weapon._ Cost 5 gp; Dmg 1d6 (S), 1d8 (M); Critical x2; Range Increment 20 ft.; Weight 4 lb.; Type Piercing. ^stats
+_Martial ranged weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x2
+- **Type** Piercing
+- **Range** 20 ft.
+- **Cost** 5 gp
+- **Weight** 4 lb.
+
+^stats
 
 The tip of this heavy [[rangoric-srd/equipment/weapons/Javelin|javelin]] is designed to break off and embed itself into a shield once it hits. Like ammunition, a thrown pilum that hits its target is destroyed. If you hit a shield-using opponent with a pilum, he loses the AC bonuses from that shield until he takes a standard action to pry the remnants of the pilum from his shield.
 

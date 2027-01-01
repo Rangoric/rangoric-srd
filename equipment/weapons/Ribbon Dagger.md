@@ -14,6 +14,8 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades, weapon-group/thrown]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: ribbon-dagger
     base: breaks-as-light-blade
@@ -54,6 +56,17 @@ cards:
 
 # Ribbon Dagger
 
-_Exotic light melee weapon._ Cost 1 gp; Dmg 1d2 (S), 1d3 (M); Critical x2; Range Increment 20 ft.; Weight 2 lb.; Type Piercing. ^stats
+_Exotic light melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d3 (Small 1d2)
+- **Critical** x2
+- **Type** Piercing
+- **Range** 20 ft.
+- **Cost** 1 gp
+- **Weight** 2 lb.
+
+^stats
 
 Ribbon daggers consist of a small flat blade and a series of ribbons or strings for the handle. The user spins the weapon much like a sling. The benefit of these weapons is in concealment. Because the blade is so small, it can be placed on or in clothing, leaving only brightly colored ribbons showing. This weapon is used mostly by entertainers who want that extra protection, but they can also be worn as a fashion statement in long hair.

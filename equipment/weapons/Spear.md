@@ -15,6 +15,8 @@ special: ["brace"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/spears, weapon-group/thrown]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: spear
     base: breaks-as-two-handed-hafted
@@ -59,6 +61,17 @@ cards:
 
 # Spear
 
-_Simple two-handed melee weapon (brace)._ Cost 2 gp; Dmg 1d6 (S), 1d8 (M); Critical x3; Range Increment 20 ft.; Weight 6 lb.; Type Piercing. ^stats
+_Simple two-handed melee weapon (brace)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x3
+- **Type** Piercing
+- **Range** 20 ft.
+- **Cost** 2 gp
+- **Weight** 6 lb.
+
+^stats
 
 A spear can be thrown. If you use a ready action to set a spear against a charge, you deal double damage on a successful hit against a charging character.

@@ -14,6 +14,8 @@ special: ["brace", "reach"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/pole-arms]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: bardiche
     base: breaks-as-two-handed-hafted
@@ -42,7 +44,17 @@ cards:
 
 # Bardiche
 
-_Martial two-handed melee weapon (brace, reach)._ Cost 13 gp; Dmg 1d8 (S), 1d10 (M); Critical 19–20/x2; Weight 14 lb.; Type Slashing. ^stats
+_Martial two-handed melee weapon (brace, reach)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d10 (Small 1d8)
+- **Critical** 19–20/x2
+- **Type** Slashing
+- **Cost** 13 gp
+- **Weight** 14 lb.
+
+^stats
 
 This is a heavy axe with a long, broad blade 2 to 3 ft. in length mounted by two rings onto a 4 ft. shaft. This is a two-handed weapon when wielded by a medium-sized or smaller creature.
 

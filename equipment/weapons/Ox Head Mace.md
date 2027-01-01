@@ -13,6 +13,8 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/hammers]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: ox-head-mace
     base: breaks-as-one-handed-hafted
@@ -38,6 +40,16 @@ cards:
 
 # Ox Head Mace
 
-_Exotic one-handed melee weapon._ Cost 15 gp; Dmg 1d6 (S), 1d8 (M); Critical x3; Weight 12 lb.; Type Bludgeoning. ^stats
+_Exotic one-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x3
+- **Type** Bludgeoning
+- **Cost** 15 gp
+- **Weight** 12 lb.
+
+^stats
 
 Typically wielded by priests and carried as a scepter or badge of office, the head of this weapon is made in the form of the head of an ox or other animal. This two-flanged mace is also worked in such a fashion that the animal’s nostrils make a whistling noise when the weapon is swung. This sound has the effect of unnerving opponents when wielded by an expert, offering a +4 circumstance bonus on [[rangoric-srd/skills/Intimidation|Intimidation]] checks.

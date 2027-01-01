@@ -18,6 +18,8 @@ damage-type: "Bludgeoning and piercing"
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/firearms]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: warhammer-musket
     name: "Warhammer Musket"
@@ -62,6 +64,19 @@ cards:
 
 # Warhammer Musket
 
-_Exotic two-handed early firearm._ Cost 1,600 gp; Dmg 1d6 (S), 1d8 (M); Critical x4; Range Increment 30 ft.; Misfire 1–2 (5 ft.); Capacity 1; Weight 6 lb.; Type Bludgeoning and piercing. ^stats
+_Exotic two-handed early firearm_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x4
+- **Type** Bludgeoning and piercing
+- **Range** 30 ft.
+- **Misfire** 1–2 (5 ft.)
+- **Capacity** 1
+- **Cost** 1,600 gp
+- **Weight** 6 lb.
+
+^stats
 
 This musket has a warhammer head at the end of its barrel, which allows it to be used as both a musket and a warhammer. It is considered a double weapon for purposes of creating masterwork or magical versions of this weapon. If this firearm gains the broken condition, both the firearm component and the warhammer are considered [[rangoric-srd/rules/conditions/Broken (Condition)|broken]]. A warhammer musket uses either a bullet and a single dose of black powder or an alchemical cartridge as ammunition.

@@ -9,6 +9,8 @@ used-with: "firearms"
 status: draft
 pi-review: 2026-11-10
 tags: [item]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: gunsmiths-kit
     name: "Gunsmith's Kit"
@@ -19,6 +21,13 @@ cards:
 
 # Gunsmith's Kit
 
-_Accessory for firearms._ Cost 15 gp; Weight 2 lb. ^stats
+_Accessory for firearms_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Cost** 15 gp
+- **Weight** 2 lb.
+
+^stats
 
 This small kit has all the tools a person needs to create, repair, and restore firearms, except for the necessary raw materials. Without such a kit, you cannot properly construct or provide upkeep for firearms.

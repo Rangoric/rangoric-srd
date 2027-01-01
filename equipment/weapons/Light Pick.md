@@ -13,6 +13,8 @@ damage-type: "Piercing"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/axes]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: light-pick
     base: breaks-as-light-hafted
@@ -39,6 +41,16 @@ cards:
 
 # Light Pick
 
-_Martial light melee weapon._ Cost 4 gp; Dmg 1d3 (S), 1d4 (M); Critical x4; Weight 3 lb.; Type Piercing. ^stats
+_Martial light melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4 (Small 1d3)
+- **Critical** x4
+- **Type** Piercing
+- **Cost** 4 gp
+- **Weight** 3 lb.
+
+^stats
 
 This weapon, adapted from the pickaxe tool, has a head with a slightly curved, armor-piercing spike and a hammerlike counterweight.

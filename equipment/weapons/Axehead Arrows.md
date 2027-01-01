@@ -14,6 +14,8 @@ used-with: "bows"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: axehead-arrows
     name: "Axehead Arrows"
@@ -29,6 +31,16 @@ cards:
 
 # Axehead Arrows
 
-_Ammunition (20) for bows._ Cost 5 gp; Critical x2; Range Increment Per bow; Weight 7 lb.; Type Piercing. ^stats
+_Ammunition (20) for bows_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Critical** x2
+- **Type** Piercing
+- **Range** Per bow
+- **Cost** 5 gp
+- **Weight** 7 lb.
+
+^stats
 
 This arrow has a small curved blade affixed to the head of the shaft. In addition to causing Slashing damage instead of Piercing damage, axehead arrows may be used to cut strings, ropes or vines from distance.

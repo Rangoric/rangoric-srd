@@ -14,6 +14,8 @@ damage-type: "Piercing"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/thrown]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: dart
     base: breaks-as-light-hafted
@@ -40,7 +42,18 @@ cards:
 
 # Dart
 
-_Simple ranged weapon._ Cost 5 sp; Dmg 1d3 (S), 1d4 (M); Critical x2; Range Increment 20 ft.; Weight 1/2 lb.; Type Piercing. ^stats
+_Simple ranged weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4 (Small 1d3)
+- **Critical** x2
+- **Type** Piercing
+- **Range** 20 ft.
+- **Cost** 5 sp
+- **Weight** 1/2 lb.
+
+^stats
 
 This thrown weapon is larger than an arrow and shorter than a javelin, with a weighted tip and a shorter range than a javelin. Most darts are wooden shafts with a thick metal point.
 

@@ -15,6 +15,8 @@ special: ["nonlethal", "trip"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/thrown]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: bolas
     base: breaks-as-rope-weapon
@@ -40,6 +42,17 @@ cards:
 
 # Bolas
 
-_Exotic ranged weapon (nonlethal, trip)._ Cost 5 gp; Dmg 1d3 (S), 1d4 (M); Critical x2; Range Increment 10 ft.; Weight 2 lb.; Type Bludgeoning. ^stats
+_Exotic ranged weapon (nonlethal, trip)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4 (Small 1d3)
+- **Critical** x2
+- **Type** Bludgeoning
+- **Range** 10 ft.
+- **Cost** 5 gp
+- **Weight** 2 lb.
+
+^stats
 
 A bolas is a pair of weights, connected by a thin rope or cord. You can use this weapon to make a ranged [[rangoric-srd/combat/Combat Maneuvers#Trip|trip]] attack against an opponent. You can’t be tripped during your own trip attempt when using a set of bolas.

@@ -13,6 +13,8 @@ damage-type: "Slashing"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/heavy-blades]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: greatsword
     base: breaks-as-two-handed-blade
@@ -40,6 +42,16 @@ cards:
 
 # Greatsword
 
-_Martial two-handed melee weapon._ Cost 50 gp; Dmg 1d10 (S), 2d6 (M); Critical 19–20/x2; Weight 8 lb.; Type Slashing. ^stats
+_Martial two-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 2d6 (Small 1d10)
+- **Critical** 19–20/x2
+- **Type** Slashing
+- **Cost** 50 gp
+- **Weight** 8 lb.
+
+^stats
 
 This immense two-handed sword is about 5 feet in length.

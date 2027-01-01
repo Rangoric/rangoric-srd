@@ -14,6 +14,8 @@ special: ["monk", "trip"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/heavy-blades, weapon-group/monk]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: temple-sword
     base: breaks-as-one-handed-blade
@@ -39,7 +41,17 @@ cards:
 
 # Temple Sword
 
-_Exotic one-handed melee weapon (monk, trip)._ Cost 30 gp; Dmg 1d6 (S), 1d8 (M); Critical 19–20/x2; Weight 3 lb.; Type Slashing. ^stats
+_Exotic one-handed melee weapon (monk, trip)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** 19–20/x2
+- **Type** Slashing
+- **Cost** 30 gp
+- **Weight** 3 lb.
+
+^stats
 
 Heavy blades typically used by guardians of religious sites, temple swords have distinctive crescent-shaped blades, appearing as an amalgam of a sickle and sword. Many have holes drilled into the blade or places on the pommel where charms, bells, or other holy trinkets might be attached. Monks are proficient with the temple sword.
 

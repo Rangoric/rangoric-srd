@@ -7,7 +7,7 @@ category: "ranged"
 cost-gp: 1
 damage-small: "1d8"
 damage-medium: "1d10"
-critical: "19-20/x2"
+critical: "19–20/x2"
 range-ft: 30
 weight-lb: 2
 damage-type: "Slashing"
@@ -15,6 +15,8 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Razor Disks|Razor Disks]]"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/thrown]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: razor-disk-launcher
     base: breaks-as-projectile-weapon
@@ -42,6 +44,17 @@ cards:
 
 # Razor Disk Launcher
 
-_Exotic ranged weapon._ Cost 1 gp; Dmg 1d8 (S), 1d10 (M); Critical 19-20/x2; Range Increment 30 ft.; Weight 2 lb.; Type Slashing. ^stats
+_Exotic ranged weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d10 (Small 1d8)
+- **Critical** 19–20/x2
+- **Type** Slashing
+- **Range** 30 ft.
+- **Cost** 1 gp
+- **Weight** 2 lb.
+
+^stats
 
 A razor disk launcher is a simple length of wood divided into four prongs by two deep slits cut at a cross along its length. The power of the weapon comes from the missiles themselves: sharp, often toothed, disks with short central axles. String is wound tightly around one end of a disk’s axle, and when properly loaded, a proficient wielder pulls the string away quickly, causing the disk to spin rapidly within the launcher. The wielder then snaps the launcher in the direction of a target, causing the spinning disk to fly toward it. Loading a disk and unwinding the string is a move equivalent action that provokes an attack of opportunity. Winding a string onto a disk requires a full round, although disks can be wound and stored ahead of time. Launching a disk without spinning it reduces the range increment to 10 feet and damage to 1d6.

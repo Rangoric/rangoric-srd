@@ -14,6 +14,8 @@ special: ["reach", "nonlethal", "disarm", "trip"]
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/flails]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: whip
     base: breaks-as-leather-weapon
@@ -39,7 +41,17 @@ cards:
 
 # Whip
 
-_Exotic one-handed melee weapon (reach, nonlethal, disarm, trip)._ Cost 1 gp; Dmg 1d2 (S), 1d3 (M); Critical x2; Weight 2 lb.; Type Slashing. ^stats
+_Exotic one-handed melee weapon (reach, nonlethal, disarm, trip)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d3 (Small 1d2)
+- **Critical** x2
+- **Type** Slashing
+- **Cost** 1 gp
+- **Weight** 2 lb.
+
+^stats
 
 A whip deals nonlethal damage. It deals no damage to any creature with an armor bonus of +1 or higher or a natural armor bonus of +3 or higher. The whip is treated as a melee weapon with 15-foot reach, though you don’t threaten the area into which you can make an attack. In addition, unlike most other weapons with reach, you can use it against foes anywhere within your reach (including adjacent foes).
 

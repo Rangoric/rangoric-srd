@@ -15,6 +15,8 @@ special: ["performance"]
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/spears, weapon-group/thrown]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: amentum
     base: breaks-as-leather-weapon
@@ -41,7 +43,18 @@ cards:
 
 # Amentum
 
-_Martial ranged weapon (performance)._ Cost —; Dmg 1d4 (S), 1d6 (M); Critical x2; Range Increment 50 ft.; Weight 1 lb.; Type Piercing. ^stats
+_Martial ranged weapon (performance)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** x2
+- **Type** Piercing
+- **Range** 50 ft.
+- **Cost** —
+- **Weight** 1 lb.
+
+^stats
 
 An amentum is a long leather thong that attaches to a [[rangoric-srd/equipment/weapons/Javelin|javelin]]. Before throwing, the amentum is wound about the javelin's shaft. You then throw the javelin while gripping the amentum, imparting spin to the weapon and greatly improving its range. Attaching an amentum to a javelin is a move action, and winding it is a full action. Javelins can be stored with amenta already wound about them. A javelin wound with an amentum is considered a martial weapon.
 

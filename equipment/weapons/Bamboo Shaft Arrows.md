@@ -13,6 +13,8 @@ used-with: "tube arrow shooters"
 status: draft
 pi-review: 2026-11-23
 tags: [item, eastern]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: bamboo-shaft-arrows
     name: "Bamboo Shaft Arrows"
@@ -28,6 +30,13 @@ cards:
 
 # Bamboo Shaft Arrows
 
-_Ammunition (10) for tube arrow shooters._ Cost 1 gp; Weight 1/2 lb. ^stats
+_Ammunition (10) for tube arrow shooters_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Cost** 1 gp
+- **Weight** 1/2 lb.
+
+^stats
 
 These foot-long arrows are used as ammunition for [[rangoric-srd/equipment/weapons/Tube Arrow Shooter|arrow tubes]]. As an improvised melee weapon, they deal damage equivalent to a [[rangoric-srd/equipment/weapons/Spiked Gauntlet|spiked gauntlet]]. They come in a bamboo tube that holds 10 shafts.

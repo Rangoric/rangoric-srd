@@ -14,6 +14,8 @@ special: ["reach", "trip"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/pole-arms, eastern]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: hooked-lance
     base: breaks-as-two-handed-hafted
@@ -42,7 +44,17 @@ cards:
 
 # Hooked Lance
 
-_Martial two-handed melee weapon (reach, trip)._ Cost 3 gp; Dmg 1d6 (S), 1d8 (M); Critical x4; Weight 10 lb.; Type Piercing. ^stats
+_Martial two-handed melee weapon (reach, trip)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x4
+- **Type** Piercing
+- **Cost** 3 gp
+- **Weight** 10 lb.
+
+^stats
 
 This slender, 10-foot-long polearm has an added hook protruding from the head that is used to snag the clothing and armor of opponents.
 

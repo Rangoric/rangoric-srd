@@ -13,6 +13,8 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/heavy-blades]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: ring-blade
     base: breaks-as-one-handed-blade
@@ -37,6 +39,16 @@ cards:
 
 # Ring Blade
 
-_Exotic one-handed melee weapon._ Cost 25 gp; Dmg 1d4 (S), 1d6 (M); Critical x2; Weight 4 lb.; Type Slashing. ^stats
+_Exotic one-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** x2
+- **Type** Slashing
+- **Cost** 25 gp
+- **Weight** 4 lb.
+
+^stats
 
 This weapon consists of a circular blade with a crossbar running across its diameter. It can either be used as an exotic melee weapon or as a shield. Its wielder can switch between functions from round to round. If enchanted, its bonus applies offensively when used as a weapon, and defensively when used as a shield.

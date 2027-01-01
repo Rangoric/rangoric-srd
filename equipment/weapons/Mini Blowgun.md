@@ -12,6 +12,8 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Blowgun Darts|Blowgun Darts]]"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/thrown]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: mini-blowgun
     base: breaks-as-projectile-weapon
@@ -31,6 +33,15 @@ cards:
 
 # Mini Blowgun
 
-_Exotic ranged weapon._ Cost 5 sp; Range Increment 10 ft.; Weight 0.3 lb.; Type Piercing. ^stats
+_Exotic ranged weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Type** Piercing
+- **Range** 10 ft.
+- **Cost** 5 sp
+- **Weight** 0.3 lb.
+
+^stats
 
 The mini-blowgun is a thin tube approximately 12” to 16” in length. Although this weapon has a very limited range (increment 10ft.) it is highly concealable. The weapon is used one-handed but can be fired using only the mouth, but the attack roll suffers a –4 circumstance penalty to hit.

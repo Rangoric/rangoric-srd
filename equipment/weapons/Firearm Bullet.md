@@ -11,6 +11,8 @@ used-with: "firearms"
 status: draft
 pi-review: 2026-11-10
 tags: [item]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: firearm-bullet
     name: "Firearm Bullet"
@@ -28,6 +30,14 @@ cards:
 
 # Firearm Bullet
 
-_Ammunition for firearms._ Cost 1 gp; Weight —; Firearm bullet, 30: Cost 30 gp, Weight 1/2 lb. ^stats
+_Ammunition for firearms_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Cost** 1 gp
+- **Weight** —
+- **Firearm bullet, 30** 30 gp, 1/2 lb.
+
+^stats
 
 The ammunition of most one-handed and two-handed firearms, firearm bullets typically take the form of small balls of lead or some other metal.

@@ -7,12 +7,14 @@ category: "light"
 cost-gp: 75
 damage-small: "1d10"
 damage-medium: "1d10"
-critical: "19-20/x2"
+critical: "19–20/x2"
 weight-lb: 5
 damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/natural]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: serrated-horncaps
     base: breaks-as-light-metal-hafted
@@ -64,6 +66,16 @@ cards:
 
 # Serrated Horncaps
 
-_Exotic light melee weapon._ Cost 75 gp; Dmg 1d10 (S), 1d10 (M); Critical 19-20/x2; Weight 5 lb.; Type Slashing. ^stats
+_Exotic light melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d10
+- **Critical** 19–20/x2
+- **Type** Slashing
+- **Cost** 75 gp
+- **Weight** 5 lb.
+
+^stats
 
 These razor-lined metal horncaps must be specifically fitted to each individual minotaur. Existing horncaps can be retrofitted for a cost of 10 gp. When a minotaur is wearing serrated horncaps, his gore attack deals 1d10 points of damage and threatens a critical on a 19-20. In addition, he adds an additional 1d6 points of damage when using his powerful charge ability.

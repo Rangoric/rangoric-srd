@@ -12,6 +12,8 @@ special: ["nonlethal"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/close, weapon-group/monk, weapon-group/natural]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: unarmed-strike
     name: "Unarmed Strike"
@@ -31,7 +33,17 @@ cards:
 
 # Unarmed Strike
 
-_Simple light unarmed attack (nonlethal)._ Cost —; Dmg 1d2 (S), 1d3 (M); Critical x2; Weight —; Type Bludgeoning. ^stats
+_Simple light unarmed attack (nonlethal)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d3 (Small 1d2)
+- **Critical** x2
+- **Type** Bludgeoning
+- **Cost** —
+- **Weight** —
+
+^stats
 
 An unarmed strike is an attack such as a punch or a kick where the attacker is not using a weapon to make the attack. Everyone is proficient with their own unarmed strike, whatever their class. A Medium character deals 1d3 points of nonlethal damage with an unarmed strike. A Small character deals 1d2 points of nonlethal damage. A monk or any character with the Improved Unarmed Strike feat can deal lethal or nonlethal damage with unarmed strikes, at her option. The damage from an unarmed strike is considered weapon damage for the purposes of effects that give you a bonus on weapon damage rolls.
 

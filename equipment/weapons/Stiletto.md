@@ -7,12 +7,14 @@ category: "light"
 cost-gp: 4
 damage-small: "1d3"
 damage-medium: "1d4"
-critical: "19-20/x2"
+critical: "19–20/x2"
 weight-lb: 1
 damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: stiletto
     base: breaks-as-light-blade
@@ -39,6 +41,16 @@ cards:
 
 # Stiletto
 
-_Simple light melee weapon._ Cost 4 gp; Dmg 1d3 (S), 1d4 (M); Critical 19-20/x2; Weight 1 lb.; Type Piercing. ^stats
+_Simple light melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4 (Small 1d3)
+- **Critical** 19–20/x2
+- **Type** Piercing
+- **Cost** 4 gp
+- **Weight** 1 lb.
+
+^stats
 
 This is a dagger with an exceptionally long and thin blade designed to penetrate the joints and seams of armor. Stilettos gain a +2 bonus to attack rolls when used against Medium or Heavy armor. The stiletto is not balanced and cannot be thrown.

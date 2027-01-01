@@ -16,6 +16,8 @@ special: ["reach"]
 status: draft
 pi-review: 2026-11-22
 tags: [item, weapon-group/hammers]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: dwarven-longhammer
     base: breaks-as-two-handed-hafted
@@ -43,6 +45,16 @@ cards:
 
 # Dwarven Longhammer
 
-_Exotic two-handed melee weapon (reach)._ Cost 70 gp; Dmg 1d10 (S), 2d6 (M); Critical x3; Weight 20 lb.; Type Bludgeoning. ^stats
+_Exotic two-handed melee weapon (reach)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 2d6 (Small 1d10)
+- **Critical** x3
+- **Type** Bludgeoning
+- **Cost** 70 gp
+- **Weight** 20 lb.
+
+^stats
 
 These heavy-headed bludgeons are often carved or cast with monstrous faces or drilled with tiny holes to create a menacing whistling as they are swung through the air.

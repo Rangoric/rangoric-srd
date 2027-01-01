@@ -14,6 +14,8 @@ special: ["reach", "disarm"]
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/pole-arms]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: ranseur
     base: breaks-as-two-handed-hafted
@@ -42,7 +44,17 @@ cards:
 
 # Ranseur
 
-_Martial two-handed melee weapon (reach, disarm)._ Cost 10 gp; Dmg 1d6 (S), 2d4 (M); Critical x3; Weight 12 lb.; Type Piercing. ^stats
+_Martial two-handed melee weapon (reach, disarm)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 2d4 (Small 1d6)
+- **Critical** x3
+- **Type** Piercing
+- **Cost** 10 gp
+- **Weight** 12 lb.
+
+^stats
 
 Similar in appearance to a trident, a ranseur has a single spear at its tip, flanked by a pair of short, curving blades. A ranseur has reach. You can strike opponents 10 feet away with it, but you can’t use it against an adjacent foe.
 

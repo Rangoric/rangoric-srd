@@ -14,6 +14,8 @@ special: ["reach"]
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/pole-arms]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: tepoztopilli
     base: breaks-as-two-handed-hafted
@@ -57,7 +59,17 @@ cards:
 
 # Tepoztopilli
 
-_Martial two-handed melee weapon (reach)._ Cost 8 gp; Dmg 1d8 (S), 1d10 (M); Critical 19–20/x2; Weight 8 lb.; Type Piercing or slashing. ^stats
+_Martial two-handed melee weapon (reach)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d10 (Small 1d8)
+- **Critical** 19–20/x2
+- **Type** Piercing or slashing
+- **Cost** 8 gp
+- **Weight** 8 lb.
+
+^stats
 
 The head of this wooden polearm is edged with jagged bits obsidian, glass, teeth, or similar materials. The wide head serves well for both piercing and slashing attacks.
 

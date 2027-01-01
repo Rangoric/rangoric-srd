@@ -13,6 +13,8 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/hammers]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: earth-breaker
     base: breaks-as-two-handed-hafted
@@ -40,6 +42,16 @@ cards:
 
 # Earth Breaker
 
-_Martial two-handed melee weapon._ Cost 40 gp; Dmg 1d10 (S), 2d6 (M); Critical x3; Weight 14 lb.; Type Bludgeoning. ^stats
+_Martial two-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 2d6 (Small 1d10)
+- **Critical** x3
+- **Type** Bludgeoning
+- **Cost** 40 gp
+- **Weight** 14 lb.
+
+^stats
 
 The crude metal of this massive hammer's head ends in multiple blunt spikes that help concentrate the force of a powerful swing down into a smaller, more focused area, allowing it to smash through armor with greater ease. Due to the tremendous size and weight of its head, an earth breaker is poorly balanced, and requires two hands to properly lift and control.

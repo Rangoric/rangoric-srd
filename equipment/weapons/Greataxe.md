@@ -42,8 +42,16 @@ cards:
 
 # Greataxe
 
+_Martial two-handed melee weapon_
+
 ![[rangoric-art/pictures/greataxe.png|300]]
 
-_Martial two-handed melee weapon._ Cost 20 gp; Dmg 1d10 (S), 1d12 (M); Critical x3; Weight 12 lb.; Type Slashing. ^stats
+- **Damage** 1d12 (Small 1d10)
+- **Critical** x3
+- **Type** Slashing
+- **Cost** 20 gp
+- **Weight** 12 lb.
+
+^stats
 
 This two-handed battle axe is heavy enough that you can’t wield it with one hand. The head may have one blade or two, and may be "bearded" (meaning hooked or trailing at the bottom) to increase cleaving power and help pull down enemy shields. The haft is usually 3 to 4 feet long.

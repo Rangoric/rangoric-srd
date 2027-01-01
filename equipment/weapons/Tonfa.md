@@ -14,6 +14,8 @@ special: ["blocking", "monk"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/close, weapon-group/monk, eastern]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: tonfa
     base: breaks-as-light-hafted
@@ -39,7 +41,17 @@ cards:
 
 # Tonfa
 
-_Martial light melee weapon (blocking, monk)._ Cost 1 gp; Dmg 1d4 (S), 1d6 (M); Critical x2; Weight 1 lb.; Type Bludgeoning. ^stats
+_Martial light melee weapon (blocking, monk)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** x2
+- **Type** Bludgeoning
+- **Cost** 1 gp
+- **Weight** 1 lb.
+
+^stats
 
 These L-shaped fighting sticks are good for striking and blocking combinations. The wielder holds the handle and either spins the stick or strikes with the stick covering the forearm.
 

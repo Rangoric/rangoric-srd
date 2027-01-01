@@ -7,12 +7,14 @@ category: "two-handed"
 cost-gp: 60
 damage-small: "1d8"
 damage-medium: "1d10"
-critical: "19-20/x2"
+critical: "19–20/x2"
 weight-lb: 8
 damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/heavy-blades]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: double-bladed-sword
     base: breaks-as-two-handed-blade
@@ -57,6 +59,16 @@ cards:
 
 # Double-Bladed Sword
 
-_Exotic two-handed melee weapon._ Cost 60 gp; Dmg 1d8 (S), 1d10 (M); Critical 19-20/x2; Weight 8 lb.; Type Slashing. ^stats
+_Exotic two-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d10 (Small 1d8)
+- **Critical** 19–20/x2
+- **Type** Slashing
+- **Cost** 60 gp
+- **Weight** 8 lb.
+
+^stats
 
 The double-bladed sword resembles a longsword, save that it has two blades mounted parallel to each other, and a lengthened hilt. A double-bladed sword is too awkward to use in one hand without special training, making it an exotic weapon. A Medium sized character can use a double-bladed sword two-handed as a martial weapon, or a Large creature can use it one-handed in the same way.

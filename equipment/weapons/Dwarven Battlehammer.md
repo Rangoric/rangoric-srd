@@ -13,6 +13,8 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/hammers]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: dwarven-battlehammer
     base: breaks-as-two-handed-hafted
@@ -39,6 +41,16 @@ cards:
 
 # Dwarven Battlehammer
 
-_Exotic two-handed melee weapon._ Cost 40 gp; Dmg 1d8 (S), 1d10 (M); Critical x3; Weight 20 lb.; Type Bludgeoning. ^stats
+_Exotic two-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d10 (Small 1d8)
+- **Critical** x3
+- **Type** Bludgeoning
+- **Cost** 40 gp
+- **Weight** 20 lb.
+
+^stats
 
 A dwarven battlehammer is too large to use in one hand unless the wielder is Large size or greater.

@@ -15,6 +15,8 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Bamboo Shaft Arrows|Bamboo Shaft 
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/crossbows, eastern]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: tube-arrow-shooter
     base: breaks-as-projectile-weapon
@@ -42,6 +44,17 @@ cards:
 
 # Tube Arrow Shooter
 
-_Martial ranged weapon._ Cost 3 gp; Dmg 1d3 (S), 1d4 (M); Critical x2; Range Increment 40 ft.; Weight 1/2 lb.; Type Piercing. ^stats
+_Martial ranged weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4 (Small 1d3)
+- **Critical** x2
+- **Type** Piercing
+- **Range** 40 ft.
+- **Cost** 3 gp
+- **Weight** 1/2 lb.
+
+^stats
 
 This weapon consists of a small metal tube hidden within a sleeve; the tube holds a short, spring-loaded [[rangoric-srd/equipment/weapons/Bamboo Shaft Arrows|bamboo shaft]]. The wielder gains a +2 bonus on [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] checks made to conceal a tube arrow shooter on his body. Releasing the fastener allows the spring to force the arrow out. Once a shaft is fired, the tube must be reloaded before it can be used again. Reloading a tube is a full action, or a standard action if the wielder has the [[rangoric-srd/feats/Rapid Reload|Rapid Reload]] feat.

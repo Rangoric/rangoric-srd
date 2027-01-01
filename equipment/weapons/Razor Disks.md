@@ -9,6 +9,8 @@ quantity: 5
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: razor-disks
     name: "Razor Disks"
@@ -24,4 +26,11 @@ cards:
 
 # Razor Disks
 
-_Ammunition (5)._ Cost 5 gp; Weight 1 lb. ^stats
+_Ammunition (5)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Cost** 5 gp
+- **Weight** 1 lb.
+
+^stats

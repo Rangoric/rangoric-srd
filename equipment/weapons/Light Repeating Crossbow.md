@@ -15,6 +15,8 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Repeating Crossbow Bolts|Repeatin
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/crossbows]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: light-repeating-crossbow
     base: breaks-as-projectile-weapon
@@ -43,7 +45,18 @@ cards:
 
 # Light Repeating Crossbow
 
-_Exotic ranged weapon._ Cost 250 gp; Dmg 1d6 (S), 1d8 (M); Critical 19–20/x2; Range Increment 80 ft.; Weight 6 lb.; Type Piercing. ^stats
+_Exotic ranged weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** 19–20/x2
+- **Type** Piercing
+- **Range** 80 ft.
+- **Cost** 250 gp
+- **Weight** 6 lb.
+
+^stats
 
 The repeating crossbow (whether heavy or light) holds 5 crossbow bolts. As long as it holds bolts, you can reload it by pulling the reloading lever (a free action). Loading a new case of 5 bolts is a full action that provokes attacks of opportunity.
 

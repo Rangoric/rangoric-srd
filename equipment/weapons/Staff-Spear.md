@@ -14,6 +14,8 @@ special: ["double"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/double, weapon-group/spears]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: staff-spear
     base: breaks-as-two-handed-hafted
@@ -53,7 +55,17 @@ cards:
 
 # Staff-Spear
 
-_Simple two-handed melee weapon (double)._ Cost 45 gp; Dmg 1d4/1d4 (S), 1d6/1d6 (M); Critical x2; Weight 5 lb.; Type Bludgeoning or piercing. ^stats
+_Simple two-handed melee weapon (double)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6/1d6 (Small 1d4/1d4)
+- **Critical** x2
+- **Type** Bludgeoning or piercing
+- **Cost** 45 gp
+- **Weight** 5 lb.
+
+^stats
 
 This weapon resembles a normal quarterstaff and can be used as such. However, pressing two switches on the handle causes spear-heads to spring forth at each end of the staff, either simultaneously or one at time.
 

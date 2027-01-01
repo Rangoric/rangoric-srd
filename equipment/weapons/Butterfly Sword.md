@@ -14,6 +14,8 @@ special: ["monk"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/light-blades, weapon-group/monk, eastern]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: butterfly-sword
     base: breaks-as-light-blade
@@ -40,7 +42,17 @@ cards:
 
 # Butterfly Sword
 
-_Martial light melee weapon (monk)._ Cost 20 gp; Dmg 1d3 (S), 1d4 (M); Critical 19–20/x2; Weight 1 lb.; Type Slashing. ^stats
+_Martial light melee weapon (monk)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4 (Small 1d3)
+- **Critical** 19–20/x2
+- **Type** Slashing
+- **Cost** 20 gp
+- **Weight** 1 lb.
+
+^stats
 
 These short matching swords come in pairs, cleverly nested together to appear as a single blade. Both weapons can be drawn at the same time, and they can be separated as a free action and wielded in both hands to make wickedly effective chops and slashes. Their thin, broad blades extend just 1 foot in length. A butterfly sword has a hardwood grip covered with braided cord, and a metal D-shaped guard to protect the wielder's hand.
 

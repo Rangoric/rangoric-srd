@@ -14,6 +14,8 @@ special: ["brace", "reach"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/pole-arms]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: glaive-guisarme
     base: breaks-as-two-handed-hafted
@@ -42,7 +44,17 @@ cards:
 
 # Glaive-Guisarme
 
-_Martial two-handed melee weapon (brace, reach)._ Cost 12 gp; Dmg 1d8 (S), 1d10 (M); Critical x3; Weight 10 lb.; Type Slashing. ^stats
+_Martial two-handed melee weapon (brace, reach)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d10 (Small 1d8)
+- **Critical** x3
+- **Type** Slashing
+- **Cost** 12 gp
+- **Weight** 10 lb.
+
+^stats
 
 This polearm combines the blade of a [[rangoric-srd/equipment/weapons/Glaive|glaive]] with a wicked hook. A mounted opponent hit by a glaive-guisarme takes a –2 penalty on his [[rangoric-srd/skills/Animal Handling|Animal Handling]] check to stay mounted.
 

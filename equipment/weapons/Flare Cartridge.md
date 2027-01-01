@@ -8,6 +8,8 @@ used-with: "firearms"
 status: draft
 pi-review: 2026-11-10
 tags: [item]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: flare-cartridge
     name: "Flare Cartridge"
@@ -28,6 +30,13 @@ cards:
 
 # Flare Cartridge
 
-_Ammunition for firearms._ Cost 10 gp; Weight —. ^stats
+_Ammunition for firearms_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Cost** 10 gp
+- **Weight** —
+
+^stats
 
 When a flare cartridge hits its target, it only deals half damage, but the creature struck is [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]] for 1 round (+5 vs Fortitude; a miss reduces this to [[rangoric-srd/rules/Special Abilities and Conditions#^dazzled|dazzled]]), and creatures within a 20-foot burst are dazzled for 1 round (+5 vs Fortitude). Flare cartridges are also useful for sending up signal flares. Firing a flare cartridge increases the firearm's misfire value by 2 unless it is fired from a blunderbuss or a dragon pistol, in which case doing so only increases the firearm's misfire value by 1. Flares can only be used to attack single creatures; they do not work as a shot for a cone scatter attack.

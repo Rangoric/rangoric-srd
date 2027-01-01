@@ -14,6 +14,8 @@ special: ["deadly"]
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/light-blades, eastern]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: wakizashi
     base: breaks-as-light-blade
@@ -53,6 +55,16 @@ cards:
 
 # Wakizashi
 
-_Exotic light melee weapon (deadly)._ Cost 35 gp; Dmg 1d4 (S), 1d6 (M); Critical 18–20/x2; Weight 2 lb.; Type Piercing or slashing. ^stats
+_Exotic light melee weapon (deadly)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** 18–20/x2
+- **Type** Piercing or slashing
+- **Cost** 35 gp
+- **Weight** 2 lb.
+
+^stats
 
 These short, slender blades are between 1 to 2 feet long. They are primarily used as back-up weapons, or to decapitate defeated enemies. These blades are specifically worn by samurai and are intended to be paired with a katana. Together, this set of blades is referred to as a daisho. A wakizashi is [[rangoric-srd/equipment/Equipment Weapons#^weapon-deadly|deadly]].

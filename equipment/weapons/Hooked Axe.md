@@ -14,6 +14,8 @@ special: ["trip"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/axes]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: hooked-axe
     base: breaks-as-two-handed-hafted
@@ -40,7 +42,17 @@ cards:
 
 # Hooked Axe
 
-_Exotic two-handed melee weapon (trip)._ Cost 35 gp; Dmg 1d6 (S), 1d8 (M); Critical x3; Weight 15 lb.; Type Slashing. ^stats
+_Exotic two-handed melee weapon (trip)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x3
+- **Type** Slashing
+- **Cost** 35 gp
+- **Weight** 15 lb.
+
+^stats
 
 This single-bladed axe has a curved metal hook on the opposite side, allowing you to make trip attacks with the weapon. If you are tripped during your own trip attempt, you may drop the axe in order to avoid being tripped yourself.
 

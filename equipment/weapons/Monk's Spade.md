@@ -14,6 +14,8 @@ special: ["double", "monk", "trip", "disarm"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/double, weapon-group/monk, weapon-group/pole-arms]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: monks-spade
     base: breaks-as-two-handed-hafted
@@ -80,7 +82,17 @@ cards:
 
 # Monk's Spade
 
-_Exotic two-handed melee weapon (double, monk, trip, disarm)._ Cost 30 gp; Dmg 1d8/1d6 (S), 1d10/2d4 (M); Critical x2; Weight 11 lb.; Type Bludgeoning, piercing, or slashing. ^stats
+_Exotic two-handed melee weapon (double, monk, trip, disarm)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d10/2d4 (Small 1d8/1d6)
+- **Critical** x2
+- **Type** Bludgeoning, piercing, or slashing
+- **Cost** 30 gp
+- **Weight** 11 lb.
+
+^stats
 
 (_Yue Ya Chan_): The monk’s spade is a stout staff topped at one end with a flat, sharpened spade head, and at the other with a crescent-shaped blade. Frequently, steel rings hang from the shovel blade, jingling like bells as it strikes in battle. The monk spade makes a good weapon for taking on multiple opponents or going against those on horseback. Bracing the weapon against an immobile surface, the wielder gets a +4 circumstance bonus to Armor Class against charging or mounted attacks. The monk’s spade does many types of damage. What type of damage it deals depends on how it is wielded, with the spade side able to bludgeon or slash and the crescent side able to jab, slash, and pierce.
 

@@ -12,6 +12,8 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/close]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: wire-garrote
     base: breaks-as-light-metal-hafted
@@ -36,6 +38,15 @@ cards:
 
 # Wire Garrote
 
-_Simple light melee weapon._ Cost 2 sp; Dmg 1d2 (S), 1d2 (M); Weight 1/4 lb.; Type Slashing. ^stats
+_Simple light melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d2
+- **Type** Slashing
+- **Cost** 2 sp
+- **Weight** 1/4 lb.
+
+^stats
 
 Besides the use implied by its name, this sharp, skin piercing weapon is also useful for subduing opponents in combat. Upon making and maintaining a successful grapple attack with the weapon, follow the normal rules for suffocation. Creatures grappled with this weapon are not able to speak or shout.

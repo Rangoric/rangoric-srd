@@ -14,6 +14,8 @@ special: ["nonlethal"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/close]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: sap
     base: breaks-as-light-metal-hafted
@@ -39,6 +41,16 @@ cards:
 
 # Sap
 
-_Martial light melee weapon (nonlethal)._ Cost 1 gp; Dmg 1d4 (S), 1d6 (M); Critical x2; Weight 2 lb.; Type Bludgeoning. ^stats
+_Martial light melee weapon (nonlethal)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** x2
+- **Type** Bludgeoning
+- **Cost** 1 gp
+- **Weight** 2 lb.
+
+^stats
 
 This weapon consists of a soft wrapping around a hard, dense core, typically a leather sheath around a lead rod. The head is wider than the handle and designed to spread out the force of the blow, making it less likely to draw blood or break bones.

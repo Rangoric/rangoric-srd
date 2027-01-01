@@ -14,6 +14,8 @@ special: ["blocking", "distracting", "monk", "trip"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/flails, weapon-group/monk, eastern]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: nine-section-whip
     base: breaks-as-one-handed-metal-hafted
@@ -57,7 +59,17 @@ cards:
 
 # Nine-Section Whip
 
-_Exotic one-handed melee weapon (blocking, distracting, monk, trip)._ Cost 8 gp; Dmg 1d6 (S), 1d8 (M); Critical 19–20/x2; Weight 3 lb.; Type Bludgeoning. ^stats
+_Exotic one-handed melee weapon (blocking, distracting, monk, trip)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** 19–20/x2
+- **Type** Bludgeoning
+- **Cost** 8 gp
+- **Weight** 3 lb.
+
+^stats
 
 The nine-section whip consists of steel bars linked together. The final bar is a 6-inch weighted spike. This weapon can be wielded as a single-handed weapon, a two-handed weapon, or in pairs.
 

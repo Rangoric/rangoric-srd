@@ -18,6 +18,8 @@ damage-type: "Bludgeoning and piercing"
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/firearms]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: pepperbox-rifle
     name: "Pepperbox Rifle"
@@ -62,6 +64,19 @@ cards:
 
 # Pepperbox Rifle
 
-_Exotic two-handed advanced firearm._ Cost 7,000 gp; Dmg 1d8 (S), 1d10 (M); Critical x4; Range Increment 80 ft.; Misfire 1–2; Capacity 4; Weight 15 lb.; Type Bludgeoning and piercing. ^stats
+_Exotic two-handed advanced firearm_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d10 (Small 1d8)
+- **Critical** x4
+- **Type** Bludgeoning and piercing
+- **Range** 80 ft.
+- **Misfire** 1–2
+- **Capacity** 4
+- **Cost** 7,000 gp
+- **Weight** 15 lb.
+
+^stats
 
 The four barrels of this rifle are set into a turnable housing that can be quickly rotated by hand (a free action) between shots. A pepperbox rifle uses metal cartridges as ammunition.

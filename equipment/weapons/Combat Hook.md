@@ -14,6 +14,8 @@ special: ["trip"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/close]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: combat-hook
     base: breaks-as-one-handed-hafted
@@ -39,6 +41,16 @@ cards:
 
 # Combat Hook
 
-_Exotic one-handed melee weapon (trip)._ Cost 10 gp; Dmg 1d4 (S), 1d6 (M); Critical x3; Weight 3 lb.; Type Piercing. ^stats
+_Exotic one-handed melee weapon (trip)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** x3
+- **Type** Piercing
+- **Cost** 10 gp
+- **Weight** 3 lb.
+
+^stats
 
 An unusual and cruel weapon, the combat hook has a foot long, wickedly sharp, curved hook, much like an oversized meat hook, attached to a sturdy handle. Attacks with this weapon utilize a ripping action.

@@ -15,6 +15,8 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Hand Crossbow Bolts|Hand Crossbow
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/crossbows]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: hand-crossbow
     base: breaks-as-projectile-weapon
@@ -42,7 +44,18 @@ cards:
 
 # Hand Crossbow
 
-_Exotic ranged weapon._ Cost 100 gp; Dmg 1d3 (S), 1d4 (M); Critical 19–20/x2; Range Increment 30 ft.; Weight 2 lb.; Type Piercing. ^stats
+_Exotic ranged weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4 (Small 1d3)
+- **Critical** 19–20/x2
+- **Type** Piercing
+- **Range** 30 ft.
+- **Cost** 100 gp
+- **Weight** 2 lb.
+
+^stats
 
 You can draw a hand crossbow back by hand. Loading a hand crossbow is a move action that provokes attacks of opportunity. A hand crossbow fires standard crossbow bolts, like those used by light and heavy crossbows.
 

@@ -14,6 +14,8 @@ special: ["reach"]
 status: draft
 pi-review: 2026-11-24
 tags: [item, weapon-group/kobold-tail-attachments]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: kobold-tail-attachment-long-lash
     base: breaks-as-rope-weapon
@@ -50,7 +52,17 @@ cards:
 
 # Kobold Tail Attachment, Long Lash
 
-_Exotic light melee weapon (reach)._ Cost 15 gp; Dmg 1d4 (S), 1d6 (M); Critical x2; Weight 1 lb.; Type Slashing. ^stats
+_Exotic light melee weapon (reach)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** x2
+- **Type** Slashing
+- **Cost** 15 gp
+- **Weight** 1 lb.
+
+^stats
 
 A [[rangoric-srd/ancestries/Kobold|kobold]] with the [[rangoric-srd/feats/Tail Terror|Tail Terror]] feat can slip this device over the tip of his tail to augment his natural attack. Each tail attachment provides just enough weight, balance, and striking power to increase the damage of his tail slap. It takes a full action to slip on a kobold tail attachment, and the kobold gains a +4 bonus against [[rangoric-srd/combat/Combat Maneuvers#Disarm|disarm]] attempts made to remove his tail attachment.
 

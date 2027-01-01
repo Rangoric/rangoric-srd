@@ -15,6 +15,8 @@ special: ["trip"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/spears, weapon-group/thrown]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: hooked-spear
     base: breaks-as-two-handed-hafted
@@ -59,6 +61,17 @@ cards:
 
 # Hooked Spear
 
-_Martial two-handed melee weapon (trip)._ Cost 4 gp; Dmg 1d6 (S), 1d8 (M); Critical x3; Range Increment 20 ft.; Weight 5 lb.; Type Piercing. ^stats
+_Martial two-handed melee weapon (trip)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x3
+- **Type** Piercing
+- **Range** 20 ft.
+- **Cost** 4 gp
+- **Weight** 5 lb.
+
+^stats
 
 (_Lian Dao Qiang_): The hooked spear is nothing more than a longspear, with the addition of a small, backward facing hook at the base of the spearhead, used for making trip attacks. If the wielder is tripped during a trip attempt with a hooked spear, she can drop it to avoid being tripped herself.

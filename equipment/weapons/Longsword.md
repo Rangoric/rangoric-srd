@@ -41,8 +41,16 @@ cards:
 
 # Longsword
 
+_Martial one-handed melee weapon_
+
 ![[rangoric-art/pictures/longsword.png|300]]
 
-_Martial one-handed melee weapon._ Cost 15 gp; Dmg 1d6 (S), 1d8 (M); Critical 19–20/x2; Weight 4 lb.; Type Slashing. ^stats
+- **Damage** 1d8 (Small 1d6)
+- **Critical** 19–20/x2
+- **Type** Slashing
+- **Cost** 15 gp
+- **Weight** 4 lb.
+
+^stats
 
 This sword is about 3-1/2 feet in length.

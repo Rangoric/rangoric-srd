@@ -7,12 +7,14 @@ category: "two-handed"
 cost-gp: 12
 damage-small: "1d4"
 damage-medium: "1d6"
-critical: "19-20/x2"
+critical: "19–20/x2"
 weight-lb: 3
 damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/heavy-blades]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: water-parting-blade
     base: breaks-as-two-handed-blade
@@ -39,6 +41,16 @@ cards:
 
 # Water Parting Blade
 
-_Exotic two-handed melee weapon._ Cost 12 gp; Dmg 1d4 (S), 1d6 (M); Critical 19-20/x2; Weight 3 lb.; Type Slashing. ^stats
+_Exotic two-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** 19–20/x2
+- **Type** Slashing
+- **Cost** 12 gp
+- **Weight** 3 lb.
+
+^stats
 
 (_Fen Shui Dun_): This device is sometimes described as a shield, but is actually a weapon. The water parting blade is crescent-shaped, mounted at both ends on a short wooden rod.

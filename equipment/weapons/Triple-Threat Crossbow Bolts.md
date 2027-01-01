@@ -9,6 +9,8 @@ quantity: 12
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: triple-threat-crossbow-bolts
     name: "Triple-Threat Crossbow Bolts"
@@ -24,4 +26,11 @@ cards:
 
 # Triple-Threat Crossbow Bolts
 
-_Ammunition (12)._ Cost 3 gp; Weight 1 lb. ^stats
+_Ammunition (12)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Cost** 3 gp
+- **Weight** 1 lb.
+
+^stats

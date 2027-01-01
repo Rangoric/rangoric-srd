@@ -9,6 +9,8 @@ quantity: 3
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: 3-bolt-clip
     name: "3-Bolt Clip"
@@ -24,4 +26,11 @@ cards:
 
 # 3-Bolt Clip
 
-_Ammunition (3)._ Cost 5 sp; Weight 1 lb. ^stats
+_Ammunition (3)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Cost** 5 sp
+- **Weight** 1 lb.
+
+^stats

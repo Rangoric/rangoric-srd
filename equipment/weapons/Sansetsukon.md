@@ -14,6 +14,8 @@ special: ["blocking", "disarm", "monk"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/flails, weapon-group/monk, eastern]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: sansetsukon
     base: breaks-as-two-handed-hafted
@@ -41,7 +43,17 @@ cards:
 
 # Sansetsukon
 
-_Martial two-handed melee weapon (blocking, disarm, monk)._ Cost 8 gp; Dmg 1d8 (S), 1d10 (M); Critical 19–20/x2; Weight 3 lb.; Type Bludgeoning. ^stats
+_Martial two-handed melee weapon (blocking, disarm, monk)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d10 (Small 1d8)
+- **Critical** 19–20/x2
+- **Type** Bludgeoning
+- **Cost** 8 gp
+- **Weight** 3 lb.
+
+^stats
 
 This staff is broken into three 2-foot-long segments that have been chained back together, allowing the wielder greater flexibility, and allows the weapon to be swung rapidly to create a defensive block.
 

@@ -7,13 +7,15 @@ category: "light"
 cost-gp: 4
 damage-small: "1d4"
 damage-medium: "1d6"
-critical: "19-20/x2"
+critical: "19–20/x2"
 weight-lb: 2
 damage-type: "Piercing"
 special: ["disarm"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: deggar
     base: breaks-as-light-blade
@@ -39,7 +41,17 @@ cards:
 
 # Deggar
 
-_Exotic light melee weapon (disarm)._ Cost 4 gp; Dmg 1d4 (S), 1d6 (M); Critical 19-20/x2; Weight 2 lb.; Type Piercing. ^stats
+_Exotic light melee weapon (disarm)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** 19–20/x2
+- **Type** Piercing
+- **Cost** 4 gp
+- **Weight** 2 lb.
+
+^stats
 
 The deggar is a two-bladed knife that is useful for quickly cutting ropes, skinning fish, and disarming opponents. The two blades are slightly angled in the pommel and offset to create a small opening in which blades can be trapped momentarily. A proficient user that attempts to disarm an opponent with a deggar gains a +2 circumstance bonus to the attempt. In addition, because of its strange construction, a deggar’s wielder gains a +2 circumstance bonus on any attempts to avoid being disarmed.
 

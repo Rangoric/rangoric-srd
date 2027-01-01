@@ -13,6 +13,8 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/heavy-blades]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: rhoka-sword
     base: breaks-as-one-handed-blade
@@ -38,6 +40,16 @@ cards:
 
 # Rhoka Sword
 
-_Exotic one-handed melee weapon._ Cost 25 gp; Dmg 1d6 (S), 1d8 (M); Critical 18–20/x2; Weight 6 lb.; Type Slashing. ^stats
+_Exotic one-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** 18–20/x2
+- **Type** Slashing
+- **Cost** 25 gp
+- **Weight** 6 lb.
+
+^stats
 
 This sword is used almost exclusively by the life-hating urdefhans. The sword is the size of a longsword but consists of two serrated blades placed side by side.

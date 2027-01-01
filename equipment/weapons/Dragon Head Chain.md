@@ -14,6 +14,8 @@ special: ["trip", "disarm"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/flails]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: dragon-head-chain
     base: breaks-as-two-handed-metal-hafted
@@ -52,7 +54,17 @@ cards:
 
 # Dragon Head Chain
 
-_Exotic two-handed melee weapon (trip, disarm)._ Cost 10 gp; Dmg 1d4/1d4 (S), 1d4/1d4 (M); Critical x2; Weight 3 lb.; Type Bludgeoning or piercing. ^stats
+_Exotic two-handed melee weapon (trip, disarm)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4/1d4
+- **Critical** x2
+- **Type** Bludgeoning or piercing
+- **Cost** 10 gp
+- **Weight** 3 lb.
+
+^stats
 
 (_Long Tao Gun Ban_): A rare weapon, the dragon head stick is not a stick at all, but is a six-foot length of thin chain with a metal weight shaped like a dragon’s head at one end and a barbed metal dart at the other. A dragon head stick is a double weapon, and if used as such, it incurs all of the normal attack penalties associated with fighting with two weapons (although the off-hand weapon is considered light). A dragon head stick can also be used to make trip attacks. If the wielder is tripped during her trip attempt, she can drop the weapon to avoid being tripped herself. The Weapon Finesse feat can be applied to add Dexterity modifiers instead of Strength modifiers to attack rolls with a dragon head stick. A dragon head stick can also be used to disarm an opponent, adding a +2 bonus on [[rangoric-srd/combat/Combat Maneuvers#Disarm|combat maneuver checks]] made to disarm.
 

@@ -13,6 +13,8 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/hammers, weapon-group/thrown]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: club
     base: breaks-as-one-handed-hafted
@@ -54,6 +56,17 @@ cards:
 
 # Club
 
-_Simple one-handed melee weapon._ Cost —; Dmg 1d4 (S), 1d6 (M); Critical x2; Range Increment 10 ft.; Weight 3 lb.; Type Bludgeoning. ^stats
+_Simple one-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** x2
+- **Type** Bludgeoning
+- **Range** 10 ft.
+- **Cost** —
+- **Weight** 3 lb.
+
+^stats
 
 This weapon is usually just a shaped piece of wood, sometimes with a few nails or studs embedded in it.

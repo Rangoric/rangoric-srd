@@ -14,6 +14,8 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/thrown]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: halfling-slingstick
     base: breaks-as-projectile-weapon
@@ -40,7 +42,18 @@ cards:
 
 # Halfling Slingstick
 
-_Exotic ranged weapon._ Cost 10 gp; Dmg 1d4 (S), 1d4 (M); Critical x2; Range Increment 50 ft.; Weight 1 lb.; Type Bludgeoning. ^stats
+_Exotic ranged weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4
+- **Critical** x2
+- **Type** Bludgeoning
+- **Range** 50 ft.
+- **Cost** 10 gp
+- **Weight** 1 lb.
+
+^stats
 
 The halfling slingstick is a sturdy but very flexible switch of wood about two to three feet in length that splits into a Y shape at one end. The Y has a leather pocket stretched across it to hold any standard sling bullet. Attached to the opposite end is a one-foot cord that ends in a small loop, into which the barbed back edge of any standard broad headed bolt fits. There are usually leather-wrapped grips near both ends of the slingstick.
 

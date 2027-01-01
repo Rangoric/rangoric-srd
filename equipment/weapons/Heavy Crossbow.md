@@ -15,6 +15,8 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Crossbow Bolts|Crossbow Bolts]]"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/crossbows]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: heavy-crossbow
     base: breaks-as-projectile-weapon
@@ -44,7 +46,18 @@ cards:
 
 # Heavy Crossbow
 
-_Simple ranged weapon._ Cost 50 gp; Dmg 1d8 (S), 1d10 (M); Critical 19–20/x2; Range Increment 120 ft.; Weight 8 lb.; Type Piercing. ^stats
+_Simple ranged weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d10 (Small 1d8)
+- **Critical** 19–20/x2
+- **Type** Piercing
+- **Range** 120 ft.
+- **Cost** 50 gp
+- **Weight** 8 lb.
+
+^stats
 
 You draw a heavy crossbow back by turning a small winch. Loading a heavy crossbow is a full action that provokes attacks of opportunity.
 

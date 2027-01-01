@@ -7,12 +7,14 @@ category: "one-handed"
 cost-gp: 450
 damage-small: "1d6+1"
 damage-medium: "1d8+1"
-critical: "19-20/x2"
+critical: "19–20/x2"
 weight-lb: 3
 damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/heavy-blades]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: fanged-blade
     base: breaks-as-one-handed-hafted
@@ -44,7 +46,17 @@ cards:
 
 # Fanged Blade
 
-_Martial one-handed melee weapon._ Cost 450 gp; Dmg 1d6+1 (S), 1d8+1 (M); Critical 19-20/x2; Weight 3 lb.; Type Slashing. ^stats
+_Martial one-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8+1 (Small 1d6+1)
+- **Critical** 19–20/x2
+- **Type** Slashing
+- **Cost** 450 gp
+- **Weight** 3 lb.
+
+^stats
 
 This blade is similar in length to a longsword, but it is constructed from a rare wood called [[rangoric-srd/equipment/Special Materials#^steelwood|steelwood]] and lined with a series of razor sharp spikes. The hilt of the weapon is normally wrapped in leather, and is often decorated with hanging beadwork and feathers. Many barbarians and druids favor this weapon.
 

@@ -14,6 +14,8 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/thrown]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: jolting-dart
     base: breaks-as-light-hafted
@@ -57,7 +59,18 @@ cards:
 
 # Jolting Dart
 
-_Martial ranged weapon._ Cost 100 gp; Dmg 1d3 (S), 1d4 (M); Critical x2; Range Increment 20 ft.; Weight 1/2 lb.; Type Piercing. ^stats
+_Martial ranged weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4 (Small 1d3)
+- **Critical** x2
+- **Type** Piercing
+- **Range** 20 ft.
+- **Cost** 100 gp
+- **Weight** 1/2 lb.
+
+^stats
 
 This alchemically grown crystal dart builds up an electrical charge when thrown. A creature struck by the dart takes normal piercing damage and 1d6 points of electricity damage. Anyone proficient in [[rangoric-srd/equipment/weapons/Dart|darts]] can use a jolting dart. Once thrown, the dart is destroyed.
 

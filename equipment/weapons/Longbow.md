@@ -15,6 +15,8 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Arrows|Arrows]]"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/bows]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: longbow
     base: breaks-as-projectile-weapon
@@ -44,6 +46,17 @@ cards:
 
 # Longbow
 
-_Martial ranged weapon._ Cost 75 gp; Dmg 1d6 (S), 1d8 (M); Critical x3; Range Increment 100 ft.; Weight 3 lb.; Type Piercing. ^stats
+_Martial ranged weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x3
+- **Type** Piercing
+- **Range** 100 ft.
+- **Cost** 75 gp
+- **Weight** 3 lb.
+
+^stats
 
 At almost 5 feet in height, a longbow is made up of one solid piece of carefully curved wood. You need at least two hands to use a bow, regardless of its size. A longbow is too unwieldy to use while you are mounted. If you have a penalty for low Strength, apply it to damage rolls when you use a longbow. If you have a bonus for high Strength, you can apply it to damage rolls when you use a composite longbow (see below) but not a regular longbow.

@@ -13,6 +13,8 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/axes]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: double-headed-axe
     base: breaks-as-two-handed-hafted
@@ -57,6 +59,16 @@ cards:
 
 # Double-Headed Axe
 
-_Exotic two-handed melee weapon._ Cost 40 gp; Dmg 1d8 (S), 1d10 (M); Critical x3; Weight 15 lb.; Type Slashing. ^stats
+_Exotic two-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d10 (Small 1d8)
+- **Critical** x3
+- **Type** Slashing
+- **Cost** 40 gp
+- **Weight** 15 lb.
+
+^stats
 
 This unusual battleaxe has two axe-heads, both oriented in the same direction so that both heads hit with a single strike. A double-headed axe is too awkward to use in one hand without special training; thus it is an exotic weapon. A Medium-size character can use a double-headed axe two-handed as a martial weapon, and a Large creature can use it one-handed in the same way.

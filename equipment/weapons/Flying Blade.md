@@ -14,6 +14,8 @@ special: ["performance", "reach"]
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/flails]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: flying-blade
     base: breaks-as-two-handed-metal-hafted
@@ -41,7 +43,17 @@ cards:
 
 # Flying Blade
 
-_Exotic two-handed melee weapon (performance, reach)._ Cost 40 gp; Dmg 1d10 (S), 1d12 (M); Critical x3; Weight 12 lb.; Type Slashing. ^stats
+_Exotic two-handed melee weapon (performance, reach)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d12 (Small 1d10)
+- **Critical** x3
+- **Type** Slashing
+- **Cost** 40 gp
+- **Weight** 12 lb.
+
+^stats
 
 A flying blade is a large, crescent-shaped blade anchored to a 10-foot chain. You fight with a flying blade by spinning it about your head or by snapping it toward an opponent. The flying blade is a clumsy weapon and receives a –2 penalty on attack rolls, but when you make attacks of opportunity provoked by movement, you receive a +2 bonus on attack rolls instead of the penalty.
 

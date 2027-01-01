@@ -15,6 +15,8 @@ special: ["grapple"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/spears, weapon-group/thrown, eastern]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: sibat
     base: breaks-as-one-handed-hafted
@@ -77,6 +79,17 @@ cards:
 
 # Sibat
 
-_Martial one-handed melee weapon (grapple)._ Cost 2 gp; Dmg 1d4 (S), 1d6 (M); Critical x3; Range Increment 10 ft.; Weight 2 lb.; Type Piercing or slashing. ^stats
+_Martial one-handed melee weapon (grapple)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** x3
+- **Type** Piercing or slashing
+- **Range** 10 ft.
+- **Cost** 2 gp
+- **Weight** 2 lb.
+
+^stats
 
 This weapon is similar to a [[rangoric-srd/equipment/weapons/Shortspear|shortspear]] with a flexible rattan or bamboo shaft and an elaborately barbed head. On a critical hit, the spear grabs flesh or armor, and a sibat has the [[rangoric-srd/equipment/Equipment Weapons#^weapon-grapple|grapple]] feature. A sibat can be thrown.

@@ -12,6 +12,8 @@ damage-type: "Piercing and slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/axes]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: battering-axe
     base: breaks-as-two-handed-hafted
@@ -38,4 +40,14 @@ cards:
 
 # Battering Axe
 
-_Exotic two-handed melee weapon._ Cost 200 gp; Dmg — (S), 3d6 (M); Critical x3; Weight 40 lb.; Type Piercing and slashing. ^stats
+_Exotic two-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 3d6 (Small —)
+- **Critical** x3
+- **Type** Piercing and slashing
+- **Cost** 200 gp
+- **Weight** 40 lb.
+
+^stats

@@ -14,6 +14,8 @@ special: ["reach", "trip"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/pole-arms]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: guisarme
     base: breaks-as-two-handed-hafted
@@ -42,7 +44,17 @@ cards:
 
 # Guisarme
 
-_Martial two-handed melee weapon (reach, trip)._ Cost 9 gp; Dmg 1d6 (S), 2d4 (M); Critical x3; Weight 12 lb.; Type Slashing. ^stats
+_Martial two-handed melee weapon (reach, trip)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 2d4 (Small 1d6)
+- **Critical** x3
+- **Type** Slashing
+- **Cost** 9 gp
+- **Weight** 12 lb.
+
+^stats
 
 A guisarme is an 8-foot-long shaft with a blade and a hook mounted at the tip. A guisarme has reach. You can strike opponents 10 feet away with it, but you can’t use it against an adjacent foe.
 

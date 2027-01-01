@@ -40,8 +40,16 @@ cards:
 
 # Heavy Mace
 
+_Simple one-handed melee weapon_
+
 ![[rangoric-art/pictures/heavy-mace.png|300]]
 
-_Simple one-handed melee weapon._ Cost 12 gp; Dmg 1d6 (S), 1d8 (M); Critical x2; Weight 8 lb.; Type Bludgeoning. ^stats
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x2
+- **Type** Bludgeoning
+- **Cost** 12 gp
+- **Weight** 8 lb.
+
+^stats
 
 A heavy mace has a larger head and a longer handle than a normal mace.

@@ -13,6 +13,8 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/close, weapon-group/thrown, eastern]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: iron-brush
     base: breaks-as-light-metal-hafted
@@ -53,6 +55,17 @@ cards:
 
 # Iron Brush
 
-_Martial light melee weapon._ Cost 2 gp; Dmg 1d2 (S), 1d3 (M); Critical x2; Range Increment 10 ft.; Weight —; Type Piercing. ^stats
+_Martial light melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d3 (Small 1d2)
+- **Critical** x2
+- **Type** Piercing
+- **Range** 10 ft.
+- **Cost** 2 gp
+- **Weight** —
+
+^stats
 
 This is an iron-handled version of a scholar's brush with a sharpened handle. Though it does little damage, it is easily concealed (the wielder gets a +2 bonus on [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] checks made to conceal an iron brush on her body) and can be used as a jabbing weapon or thrown short distances.

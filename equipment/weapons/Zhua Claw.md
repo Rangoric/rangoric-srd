@@ -13,6 +13,8 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/pole-arms]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: zhua-claw
     base: breaks-as-two-handed-hafted
@@ -39,6 +41,16 @@ cards:
 
 # Zhua Claw
 
-_Martial two-handed melee weapon._ Cost 15 gp; Dmg 1d6 (S), 1d8 (M); Critical x2; Weight 7 lb.; Type Slashing. ^stats
+_Martial two-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x2
+- **Type** Slashing
+- **Cost** 15 gp
+- **Weight** 7 lb.
+
+^stats
 
 This ancient polearm is nothing more than a staff topped with a dragonlike hand with the fingers spread in a clawing posture. Each finger is tipped with a hooked metal talon. It is used to make raking slashes.

@@ -8,6 +8,8 @@ used-with: "firearms"
 status: draft
 pi-review: 2026-11-10
 tags: [item]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: adamantine-firearm-bullet
     name: "Adamantine Firearm Bullet"
@@ -24,6 +26,13 @@ cards:
 
 # Adamantine Firearm Bullet
 
-_Ammunition for firearms._ Cost 61 gp; Weight —. ^stats
+_Ammunition for firearms_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Cost** 61 gp
+- **Weight** —
+
+^stats
 
 These expensive bullets are crafted from adamantine. They ignore hardness 20 or less when attacking objects.
