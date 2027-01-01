@@ -233,6 +233,18 @@ cards:
       - multiply: 2
       - add-query: query-weapon-attack-for-fighter-levels
       - add-query: query-weapon-anticipate-dodge # feats/Anticipate Dodge
+      - add-query: query-weapon-range-penalty
+  - id: query-weapon-range-penalty # -2 for each full range increment between the attacker and his target (equipment/Equipment Weapons, Range Increment); 0 when the distance isn't known
+    name: "Range Penalty"
+    tags: [query]
+    steps:
+      - count-range-increments: past-first
+      - multiply: -2
+  - id: query-weapon-ranged-within-30 # 1 for a ranged attack, a thrown weapon's too, on a target known to be within 30 feet: Point Blank Shot, a ranged sneak attack
+    name: "Ranged Attack within 30 Feet"
+    tags: [query]
+    steps:
+      - count-within-feet: 30
   - id: query-weapon-attack-for-fighter-levels # the strix's Fighter bonus: 1/4 for each Fighter level, against the foes its card names
     name: "Attack from Fighter Levels"
     tags: [query]

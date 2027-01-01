@@ -52,6 +52,7 @@ cards:
     do:
       - id: hit
         attack: equipped
+        ranged-within: 30 # "a single opponent within 30 feet"
         threat-query: query-weapon-threat
         multiplier-query: query-weapon-multiplier
         confirm-query: query-weapon-automatic-confirmation
