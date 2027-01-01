@@ -134,7 +134,7 @@ cards:
         sum-of: [untyped]
       - multiply-query: query-weapon-can-misfire # nothing is added to an attack with no misfire value
       - at-least: 0
-  - id: query-load-quicker # how many steps quicker a Load is: Rapid Reload's step for the firearm picked and an alchemical cartridge's step, each counted once, so the two add
+  - id: query-load-quicker # how many steps quicker a Load is: Rapid Reload's step for the weapon picked and an alchemical cartridge's step, each counted once, so the two add
     name: "Load Quicker"
     tags: [query]
     steps:
