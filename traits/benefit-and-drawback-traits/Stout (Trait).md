@@ -6,7 +6,7 @@ tags: [trait-type/benefit-and-drawback]
 status: draft
 pi-review: 2026-11-24
 kind: "Benefit-and-drawback trait, an optional rule"
-summary: "You gain a +2 bonus to your CMD against bull rush and overrun."
+summary: "You gain a +2 bonus to your CMD against bull rush and overrun. Drawback: You take a -1 penalty on Escape Artist checks."
 cssclasses: [srd-card, srd-trait]
 ---
 

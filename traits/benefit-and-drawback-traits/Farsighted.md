@@ -6,7 +6,7 @@ tags: [trait-type/benefit-and-drawback]
 status: draft
 pi-review: 2026-11-24
 kind: "Benefit-and-drawback trait, an optional rule"
-summary: "You gain a +1 bonus on Perception checks."
+summary: "You gain a +1 bonus on Perception checks. Drawback: You have a -2 penalty on Investigation checks."
 cssclasses: [srd-card, srd-trait]
 ---
 

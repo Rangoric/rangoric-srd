@@ -5,7 +5,7 @@ status: draft
 pi-review: 2026-12-19
 used-as: [card tag]
 goes-on: [action cards]
-home: ["[[rangoric-srd/combat/Combat Initiative and Attacks of Opportunity#Performing a Distracting Act|Combat Initiative and Attacks of Opportunity]]"]
+home: ["[[rangoric-srd/combat/Combat Initiative and Attacks of Opportunity#Attacks of Opportunity|Combat Initiative and Attacks of Opportunity]]"]
 ---
 
 # provokes

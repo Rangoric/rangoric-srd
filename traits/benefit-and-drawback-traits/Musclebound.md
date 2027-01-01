@@ -6,7 +6,7 @@ tags: [trait-type/benefit-and-drawback]
 status: draft
 pi-review: 2026-11-24
 kind: "Benefit-and-drawback trait, an optional rule"
-summary: "You gain a +1 bonus on Strength-based skill checks and ability checks."
+summary: "You gain a +1 bonus on Strength-based skill checks and ability checks. Drawback: You take a -2 penalty on Dexterity-based skill checks and ability checks."
 cssclasses: [srd-card, srd-trait]
 ---
 

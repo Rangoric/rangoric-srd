@@ -525,9 +525,6 @@ cards:
 
 ## Special Abilities
 
-| |
-| |
-
 A special ability is either extraordinary, spell-like, or supernatural in nature.
 
 **Extraordinary Abilities (Ex)**: Extraordinary abilities are nonmagical. They are, however, not something that just anyone can do or even learn to do without extensive training. Effects or areas that negate or disrupt magic have no effect on extraordinary abilities. ^extraordinary-abilities
@@ -990,9 +987,6 @@ If no straight path exists through the ground from the creature to those that it
 As long as the other creatures are taking physical actions, including casting spells with somatic components, they’re considered moving; they don’t have to move from place to place for a creature with tremorsense to detect them.
 
 ## Conditions
-
-| |
-| |
 
 If more than one condition affects a character, apply them all. If certain effects can’t combine, apply the most severe effect.
 

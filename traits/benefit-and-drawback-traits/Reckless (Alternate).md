@@ -6,7 +6,7 @@ tags: [trait-type/benefit-and-drawback]
 status: draft
 pi-review: 2026-11-24
 kind: "Benefit-and-drawback trait, an optional rule"
-summary: "You gain a +1 bonus on damage rolls after successful melee attacks."
+summary: "You gain a +1 bonus on damage rolls after successful melee attacks. Drawback: You take a -1 penalty on melee attack rolls."
 cssclasses: [srd-card, srd-trait]
 ---
 

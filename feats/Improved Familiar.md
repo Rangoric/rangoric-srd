@@ -1,10 +1,11 @@
 ---
 srd-type: "feat"
 section: "Feats"
+prerequisites: "Ability to acquire a new familiar, compatible alignment, sufficiently high level (see below)."
 status: draft
 pi-review: 2026-11-23
 kind: "Feat"
-summary: "This feat allows spellcasters to acquire a new familiar from a nonstandard list, but only when they could normally acquire a new familiar."
+summary: "When choosing a familiar, the creatures listed below are also available to the spellcaster. Alternatively, the spellcaster may choose a familiar from the standard list that also has the fey-born template."
 cssclasses: [srd-card, srd-feat]
 ---
 
@@ -12,11 +13,11 @@ cssclasses: [srd-card, srd-feat]
 
 _Feat_
 
+- **Prerequisites** Ability to acquire a new familiar, compatible alignment, sufficiently high level (see below)
+
 This feat allows spellcasters to acquire a new familiar from a nonstandard list, but only when they could normally acquire a new familiar.
 
-Prerequisites: Ability to acquire a new familiar, compatible alignment, sufficiently high level (see below).
-
-Benefit: When choosing a familiar, the creatures listed below are also available to the spellcaster. Alternatively, the spellcaster may choose a familiar from the standard list that also has the [[rangoric-srd/monsters/Fey-born Creature|fey-born]] template. The spellcaster may choose a familiar with an alignment up to one step away on each of the alignment axes (lawful through chaotic, good through evil).
+**Benefit**: When choosing a familiar, the creatures listed below are also available to the spellcaster. Alternatively, the spellcaster may choose a familiar from the standard list that also has the [[rangoric-srd/monsters/Fey-born Creature|fey-born]] template. The spellcaster may choose a familiar with an alignment up to one step away on each of the alignment axes (lawful through chaotic, good through evil).
 
 | Familiar                                                            | Alignment       | Arcane Caster Level |
 | ------------------------------------------------------------------- | --------------- | ------------------- |

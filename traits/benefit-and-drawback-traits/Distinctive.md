@@ -6,7 +6,7 @@ tags: [trait-type/benefit-and-drawback]
 status: draft
 pi-review: 2026-11-24
 kind: "Benefit-and-drawback trait, an optional rule"
-summary: "You gain a +1 bonus on Reputation checks (see Reputation)."
+summary: "You gain a +1 bonus on Reputation checks (see Reputation). Drawback: You take a -1 penalty on Imitation checks."
 cssclasses: [srd-card, srd-trait]
 ---
 

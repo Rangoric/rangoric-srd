@@ -3,7 +3,7 @@ srd-type: "condition"
 section: "Conditions"
 status: draft
 pi-review: 2026-12-05
-effects: "Maximum hit points: lowered · Recovery: 1 per level every 5 days"
+effects: "Maximum hit points: lowered · Recovery: 1 per level every 5 days, on a miss"
 kind: "Condition"
 cssclasses: [srd-card, srd-condition]
 ---
@@ -13,7 +13,7 @@ cssclasses: [srd-card, srd-condition]
 _Condition_
 
 - **Maximum hit points** Lowered
-- **Recovery** 1 per level every 5 days
+- **Recovery** 1 per level every 5 days, on a miss
 
 A spent creature's maximum hit points are lowered by the listed amount, and its current hit points drop by the same amount. Healing doesn't restore them, spells such as _[[rangoric-srd/spells/Restoration|restoration]]_ don't remove the condition, and no creature is immune to it. Being spent never lowers a creature's maximum hit points below 1.
 

@@ -6,7 +6,7 @@ tags: [trait-type/combat]
 status: draft
 pi-review: 2026-11-24
 kind: "Combat trait"
-summary: "This additional damage is a trait bonus."
+summary: "When you hit a foe you are flanking, you deal an additional 1 point of damage (this damage is added to your base damage, and is multiplied on a critical hit). This additional damage is a trait bonus."
 cssclasses: [srd-card, srd-trait]
 cards:
   - id: trait-dirty-fighter

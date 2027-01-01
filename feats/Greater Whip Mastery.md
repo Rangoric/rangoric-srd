@@ -6,7 +6,7 @@ status: draft
 pi-review: 2026-11-06
 tags: [fighter-bonus]
 kind: "Fighter bonus feat"
-summary: "You never drop your whip because of a failed disarm or trip attempt. You can also grapple with your whip, using the normal grapple rules with these changes:"
+summary: "You never drop your whip because of a failed disarm or trip attempt."
 cssclasses: [srd-card, srd-feat]
 ---
 

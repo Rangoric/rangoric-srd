@@ -1,11 +1,12 @@
 ---
 srd-type: "feat"
 section: "Feats"
+prerequisites: "Wis 13."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [psionic]
 kind: "Psionic feat"
-summary: "You know when others lie."
+summary: "To use this feat, you must expend your psionic focus. You gain a +10 bonus on a Sense Motive check to oppose a Deception check."
 cssclasses: [srd-card, srd-feat]
 ---
 
@@ -13,11 +14,11 @@ cssclasses: [srd-card, srd-feat]
 
 _Psionic feat_
 
+- **Prerequisites** Wis 13
+
 You know when others lie.
 
-Prerequisite: Wis 13.
-
-Benefit: To use this feat, you must expend your psionic focus.
+**Benefit**: To use this feat, you must expend your psionic focus.
 
 You gain a +10 bonus on a [[rangoric-srd/skills/Sense Motive|Sense Motive]] check to oppose a [[rangoric-srd/skills/Deception|Deception]] check.
 
