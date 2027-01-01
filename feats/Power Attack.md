@@ -27,8 +27,8 @@ cards:
   - id: power-attack-form # an attack made with Power Attack at a chosen number: one form for each number, on a round's first attack
     name: "Power Attack"
     tags: [attack-form, abstract]
-    action-tags: starts-full-attack
-    on: Attack Barred # a melee attack only
+    action-tags: first-attack
+    on: Form Barred # a melee attack only, asked with the kind the action makes it as
     type: base
     magnitude: 1
     for: self

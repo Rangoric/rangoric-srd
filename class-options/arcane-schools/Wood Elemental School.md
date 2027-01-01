@@ -130,7 +130,7 @@ cards:
         conditional-minimum: 20
   - id: wood-splintered-spear
     name: "Splintered Spear"
-    tags: [arcane-school-power, action]
+    tags: [arcane-school-power, action, first-attack]
     action-type: standard
     scalars:
       - id: uses-spent
@@ -249,6 +249,7 @@ cards:
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
       - add-query: query-weapon-damage-against-opponent
+      - add-query: query-deadly-aim-damage # feats/Deadly Aim
   - id: wood-cooperative-defense
     name: "Cooperative Defense"
     tags: [arcane-school-power, arcane-school-power/cooperative-defense]

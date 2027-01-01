@@ -258,7 +258,7 @@ cards:
   - id: action-off-hand-attack # the one off-hand attack a full attack may start with ("you can strike with either weapon first")
     base: action-off-hand-attack-steps
     name: "Two-Weapon Fighting: Off-Hand Attack"
-    tags: [starts-full-attack]
+    tags: [starts-full-attack, first-attack]
   - id: query-weapon-off-hand # 1 for an attack made through an off-hand attack card
     name: "Off-Hand"
     tags: [query]
