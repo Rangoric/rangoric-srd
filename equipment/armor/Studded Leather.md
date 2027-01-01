@@ -14,6 +14,8 @@ weight-lb: 20
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item]
+image: "[[rangoric-art/pictures/studded-leather.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: studded-leather
     base: breaks-as-leather-armor
@@ -42,6 +44,18 @@ cards:
 
 # Studded Leather
 
-_Light armor._ Cost 25 gp; Armor Bonus +3; Maximum Dex Bonus +5; Armor Check Penalty –1; Arcane Spell Failure 15%; Speed 30 ft. (30 ft.), 20 ft. (20 ft.); Weight 20 lb. ^stats
+_Light armor_
+
+![[rangoric-art/pictures/studded-leather.png|300]]
+
+- **Armor Bonus** +3
+- **Max Dex Bonus** +5
+- **Check Penalty** –1
+- **Arcane Spell Failure** 15%
+- **Speed** Not reduced
+- **Cost** 25 gp
+- **Weight** 20 lb.
+
+^stats
 
 Similar to leather armor, this suit is reinforced with small metal studs.

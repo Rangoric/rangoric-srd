@@ -13,7 +13,7 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/close]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/locked-gauntlet.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: gauntlet
@@ -48,7 +48,7 @@ cards:
 
 _Simple light unarmed attack_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/locked-gauntlet.png|300]]
 
 - **Damage** 1d3 (Small 1d2)
 - **Critical** x2

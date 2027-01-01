@@ -14,6 +14,8 @@ weight-lb: 35
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: banded-mail
     base: breaks-as-metal-armor
@@ -42,6 +44,19 @@ cards:
 
 # Banded Mail
 
-_Heavy armor._ Cost 250 gp; Armor Bonus +6; Maximum Dex Bonus +1; Armor Check Penalty –6; Arcane Spell Failure 35%; Speed 20 ft. (2) (30 ft.), 15 ft. (2) (20 ft.); Weight 35 lb. ^stats
+_Heavy armor_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +6
+- **Max Dex Bonus** +1
+- **Check Penalty** –6
+- **Arcane Spell Failure** 35%
+- **Speed** 20 ft. (15 ft. if base is 20 ft.)
+- **Run** x3
+- **Cost** 250 gp
+- **Weight** 35 lb.
+
+^stats
 
 Banded mail is made up of overlapping strips of metal, fastened to a leather backing. The suit includes gauntlets.

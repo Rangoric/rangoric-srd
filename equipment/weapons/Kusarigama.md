@@ -14,7 +14,7 @@ special: ["reach", "double", "trip", "monk", "grapple"]
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/flails, weapon-group/monk, eastern]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/kusarigama.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: kusarigama
@@ -58,7 +58,7 @@ cards:
 
 _Exotic two-handed melee weapon (reach, double, trip, monk, grapple)_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/kusarigama.png|300]]
 
 - **Damage** 1d3/1d6 (Small 1d2/1d4)
 - **Critical** x2

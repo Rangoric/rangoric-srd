@@ -14,6 +14,8 @@ weight-lb: 45
 status: draft
 pi-review: 2026-11-23
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: tatami-do
     base: breaks-as-metal-armor
@@ -42,6 +44,19 @@ cards:
 
 # Tatami-Do
 
-_Heavy armor._ Cost 1,000 gp; Armor Bonus +7; Maximum Dex Bonus +3; Armor Check Penalty –6; Arcane Spell Failure 35%; Speed 20 ft. (2) (30 ft.), 15 ft. (2) (20 ft.); Weight 45 lb. ^stats
+_Heavy armor_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +7
+- **Max Dex Bonus** +3
+- **Check Penalty** –6
+- **Arcane Spell Failure** 35%
+- **Speed** 20 ft. (15 ft. if base is 20 ft.)
+- **Run** x3
+- **Cost** 1,000 gp
+- **Weight** 45 lb.
+
+^stats
 
 Worn by samurai as a lighter-weight alternative to o-yoroi, tatami-do is a full-body field armor that combines both metal lamellar and kikko components into a suit of mail with a cloth backing. It typically includes a collapsible kabuto helmet or an armored hood, a set of gauntlets, and arm, shoulder, and thigh guards.

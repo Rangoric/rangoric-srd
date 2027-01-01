@@ -14,7 +14,7 @@ special: ["monk"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/close, weapon-group/monk]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/brass-knuckles.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: brass-knuckles
@@ -80,7 +80,7 @@ cards:
 
 _Simple light unarmed attack (monk)_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/brass-knuckles.png|300]]
 
 - **Damage** 1d3 (Small 1d2)
 - **Critical** x2

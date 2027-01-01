@@ -16,7 +16,7 @@ special: ["monk"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/monk, weapon-group/thrown, eastern]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/shuriken.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: shuriken
@@ -49,7 +49,7 @@ cards:
 
 _Exotic ranged weapon (monk)_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/shuriken.png|300]]
 
 - **Damage** 1d2 (Small 1)
 - **Critical** x2

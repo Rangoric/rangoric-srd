@@ -14,7 +14,7 @@ special: ["disarm", "monk"]
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/flails, weapon-group/monk, eastern]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/nunchaku.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: nunchaku
@@ -42,7 +42,7 @@ cards:
 
 _Exotic light melee weapon (disarm, monk)_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/nunchaku.png|300]]
 
 - **Damage** 1d6 (Small 1d4)
 - **Critical** x2

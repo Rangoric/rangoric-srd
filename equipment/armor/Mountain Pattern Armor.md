@@ -16,6 +16,8 @@ weight-lb: 40
 status: draft
 pi-review: 2026-11-22
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: mountain-pattern-armor
     base: breaks-as-metal-armor
@@ -44,6 +46,18 @@ cards:
 
 # Mountain Pattern Armor
 
-_Medium armor._ Cost 250 gp; Armor Bonus +6; Maximum Dex Bonus +3; Armor Check Penalty –4; Arcane Spell Failure 30%; Speed 20 ft. (30 ft.), 15 ft. (20 ft.); Weight 40 lb. ^stats
+_Medium armor_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +6
+- **Max Dex Bonus** +3
+- **Check Penalty** –4
+- **Arcane Spell Failure** 30%
+- **Speed** 20 ft. (15 ft. if base is 20 ft.)
+- **Cost** 250 gp
+- **Weight** 40 lb.
+
+^stats
 
 This medium armor consists of hundreds of small, interlocking pieces of steel shaped to resemble an ancient symbol for the word "mountain." The mail is then riveted to a cloth or leather backing. It is worn like a mail coat and covers your torso, shoulders, and thighs.

@@ -16,6 +16,8 @@ damage-reduction: "none"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: reversible-bardic-doublet
     base: breaks-as-leather-armor
@@ -41,6 +43,18 @@ cards:
 
 # Reversible Bardic Doublet
 
-_Light armor._ Cost 20 gp; Armor Bonus +1; Maximum Dex Bonus +10; Armor Check Penalty 0; Arcane Spell Failure 7%; Speed 30 ft. (30 ft.), 20 ft. (20 ft.); Weight 10 lb. ^stats
+_Light armor_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +1
+- **Max Dex Bonus** +10
+- **Check Penalty** 0
+- **Arcane Spell Failure** 7%
+- **Speed** Not reduced
+- **Cost** 20 gp
+- **Weight** 10 lb.
+
+^stats
 
 This doublet is a close-fitting jacket, with or without sleeves, that appears to be an ordinary piece of clothing. It has several plates of hardened leather sewn between two separate layers of the fabric. These plates are sewn to the inside in such a way that the doublet still moves inconspicuously.

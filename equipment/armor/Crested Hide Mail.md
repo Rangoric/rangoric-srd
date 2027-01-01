@@ -16,6 +16,8 @@ damage-reduction: "1/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: crested-hide-mail
     base: breaks-as-leather-armor
@@ -44,6 +46,18 @@ cards:
 
 # Crested Hide Mail
 
-_Medium armor._ Cost 50 gp; Armor Bonus +3; Maximum Dex Bonus +5; Armor Check Penalty –3; Arcane Spell Failure 20%; Speed 20 ft. (30 ft.), 15 ft. (20 ft.); Weight 25 lb. ^stats
+_Medium armor_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +3
+- **Max Dex Bonus** +5
+- **Check Penalty** –3
+- **Arcane Spell Failure** 20%
+- **Speed** 20 ft. (15 ft. if base is 20 ft.)
+- **Cost** 50 gp
+- **Weight** 25 lb.
+
+^stats
 
 Crested hide is a unique blend of spiked armor and rawhide, ideal for both offensive and defensive use. On a successful [[rangoric-srd/combat/Combat Maneuvers#Grapple|combat maneuver check]] to grapple, the horn spikes on this armor deal 1d4 points of damage to the victim.

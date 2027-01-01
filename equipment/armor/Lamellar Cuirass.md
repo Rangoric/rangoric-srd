@@ -14,6 +14,8 @@ weight-lb: 8
 status: draft
 pi-review: 2026-11-23
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: lamellar-cuirass
     base: breaks-as-leather-armor
@@ -39,6 +41,18 @@ cards:
 
 # Lamellar Cuirass
 
-_Light armor._ Cost 15 gp; Armor Bonus +2; Maximum Dex Bonus +4; Armor Check Penalty 0; Arcane Spell Failure 5%; Speed 30 ft. (30 ft.), 20 ft. (20 ft.); Weight 8 lb. ^stats
+_Light armor_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +2
+- **Max Dex Bonus** +4
+- **Check Penalty** 0
+- **Arcane Spell Failure** 5%
+- **Speed** Not reduced
+- **Cost** 15 gp
+- **Weight** 8 lb.
+
+^stats
 
 This armor consists of a light breastplate and shoulder guards made from lacquered leather plates bound together and fitted over a silk shirt.

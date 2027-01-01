@@ -16,6 +16,8 @@ damage-reduction: "2/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: ringmail
     base: breaks-as-metal-armor
@@ -44,6 +46,18 @@ cards:
 
 # Ringmail
 
-_Medium armor._ Cost 100 gp; Armor Bonus +5; Maximum Dex Bonus +4; Armor Check Penalty –3; Arcane Spell Failure 25%; Speed 20 ft. (30 ft.), 15 ft. (20 ft.); Weight 30 lb. ^stats
+_Medium armor_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +5
+- **Max Dex Bonus** +4
+- **Check Penalty** –3
+- **Arcane Spell Failure** 25%
+- **Speed** 20 ft. (15 ft. if base is 20 ft.)
+- **Cost** 100 gp
+- **Weight** 30 lb.
+
+^stats
 
 Large metal rings cover a thick suit of leather armor, providing good flexibility and protection for those used to the armor’s strange fit.

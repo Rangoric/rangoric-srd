@@ -16,6 +16,8 @@ damage-reduction: "none"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: shadow-doublet
     base: breaks-as-leather-armor
@@ -44,6 +46,18 @@ cards:
 
 # Shadow Doublet
 
-_Light armor._ Cost 50 gp; Armor Bonus +1; Maximum Dex Bonus +8; Armor Check Penalty –1; Arcane Spell Failure 12%; Speed 30 ft. (30 ft.), 20 ft. (20 ft.); Weight 10 lb. ^stats
+_Light armor_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +1
+- **Max Dex Bonus** +8
+- **Check Penalty** –1
+- **Arcane Spell Failure** 12%
+- **Speed** Not reduced
+- **Cost** 50 gp
+- **Weight** 10 lb.
+
+^stats
 
 This type of armor is referred to as a “shadow doublet” due to its construction of black or dark blue velvet. A thin lining of hardened leather is sewn to the inner lining of the jacket, offering some protection against blows. The wearer’s [[rangoric-srd/skills/Stealth|Stealth]] checks receive a circumstance bonus of +2 in dark or shadowy areas.

@@ -16,6 +16,8 @@ damage-reduction: "none"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: quilled-aketon
     base: breaks-as-cloth-armor
@@ -41,7 +43,19 @@ cards:
 
 # Quilled Aketon
 
-_Light armor._ Cost 10 gp; Armor Bonus +1; Maximum Dex Bonus +8; Armor Check Penalty 0; Arcane Spell Failure 9%; Speed 30 ft. (30 ft.), 20 ft. (20 ft.); Weight 15 lb. ^stats
+_Light armor_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +1
+- **Max Dex Bonus** +8
+- **Check Penalty** 0
+- **Arcane Spell Failure** 9%
+- **Speed** Not reduced
+- **Cost** 10 gp
+- **Weight** 15 lb.
+
+^stats
 
 Sometimes called an arming doublet, this is a heavy, quilted garment is usually worn as protective cushioning beneath a full suit of plate armor. A standard aketon is really nothing more than unembellished padded armor, often with hooks and eyelets embedded in it for securing pieces of plate. Occasionally, one has strips of chain mail attached to the parts that typically remain exposed by overlaying armor and equipment.
 

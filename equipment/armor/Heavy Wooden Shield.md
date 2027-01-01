@@ -11,6 +11,8 @@ weight-lb: 10
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item]
+image: "[[rangoric-art/pictures/heavy-shield.png]]"
+cssclasses: [srd-card, srd-shield]
 cards:
   - id: heavy-wooden-shield
     base: breaks-as-heavy-wooden-shield
@@ -36,7 +38,17 @@ cards:
 
 # Heavy Wooden Shield
 
-_Shield._ Cost 7 gp; Shield Bonus +2; Armor Check Penalty –2; Arcane Spell Failure 15%; Weight 10 lb. ^stats
+_Shield_
+
+![[rangoric-art/pictures/heavy-shield.png|300]]
+
+- **Shield Bonus** +2
+- **Check Penalty** –2
+- **Arcane Spell Failure** 15%
+- **Cost** 7 gp
+- **Weight** 10 lb.
+
+^stats
 
 A heavy wooden shield is essentially the same as a heavy steel shield, except that it responds differently to some spells and effects (such as _[[rangoric-srd/spells/Rusting Grasp|rusting grasp]]_). You strap a shield to your forearm and grip it with your hand. A heavy shield is so heavy that you can’t use your shield hand for anything else.
 

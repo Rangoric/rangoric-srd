@@ -16,6 +16,8 @@ damage-reduction: "1/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: chainmail-corset
     base: breaks-as-metal-armor
@@ -44,6 +46,18 @@ cards:
 
 # Chainmail Corset
 
-_Light armor._ Cost 50 gp; Armor Bonus +1; Maximum Dex Bonus +6; Armor Check Penalty –1; Arcane Spell Failure 10%; Speed 30 ft. (30 ft.), 20 ft. (20 ft.); Weight 20 lb. ^stats
+_Light armor_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +1
+- **Max Dex Bonus** +6
+- **Check Penalty** –1
+- **Arcane Spell Failure** 10%
+- **Speed** Not reduced
+- **Cost** 50 gp
+- **Weight** 20 lb.
+
+^stats
 
 Often used by bards, this armor is made of closely linked metal rings and covers the chest and abdomen.

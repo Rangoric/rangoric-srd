@@ -12,7 +12,7 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/close]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/wire-garrote.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: wire-garrote
@@ -40,7 +40,7 @@ cards:
 
 _Simple light melee weapon_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/wire-garrote.png|300]]
 
 - **Damage** 1d2
 - **Type** Slashing

@@ -14,7 +14,7 @@ special: ["blocking", "double", "monk"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/double, weapon-group/monk, eastern]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/bo-staff.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: bo-staff
@@ -56,7 +56,7 @@ cards:
 
 _Exotic two-handed melee weapon (blocking, double, monk)_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/bo-staff.png|300]]
 
 - **Damage** 1d6/1d6 (Small 1d4/1d4)
 - **Critical** x2

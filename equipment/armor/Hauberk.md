@@ -16,6 +16,8 @@ damage-reduction: "1/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: hauberk
     base: breaks-as-metal-armor
@@ -44,6 +46,18 @@ cards:
 
 # Hauberk
 
-_Medium armor._ Cost 125 gp; Armor Bonus +3; Maximum Dex Bonus +4; Armor Check Penalty –2; Arcane Spell Failure 20%; Speed 20 ft. (30 ft.), 15 ft. (20 ft.); Weight 25 lb. ^stats
+_Medium armor_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +3
+- **Max Dex Bonus** +4
+- **Check Penalty** –2
+- **Arcane Spell Failure** 20%
+- **Speed** 20 ft. (15 ft. if base is 20 ft.)
+- **Cost** 125 gp
+- **Weight** 25 lb.
+
+^stats
 
 A hauberk is a one-piece set of chain armor. It is similar to a chain shirt, except that it hangs lower, to just below the knee. Most hauberks have a hood attached that protects the wearer’s head. A hauberk is cheaper and easier to manufacture than regular chainmail.

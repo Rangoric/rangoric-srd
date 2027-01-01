@@ -14,6 +14,8 @@ weight-lb: 40
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item]
+image: "[[rangoric-art/pictures/chainmail.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: chainmail
     base: breaks-as-metal-armor
@@ -42,6 +44,18 @@ cards:
 
 # Chainmail
 
-_Medium armor._ Cost 150 gp; Armor Bonus +5; Maximum Dex Bonus +2; Armor Check Penalty –5; Arcane Spell Failure 30%; Speed 20 ft. (30 ft.), 15 ft. (20 ft.); Weight 40 lb. ^stats
+_Medium armor_
+
+![[rangoric-art/pictures/chainmail.png|300]]
+
+- **Armor Bonus** +5
+- **Max Dex Bonus** +2
+- **Check Penalty** –5
+- **Arcane Spell Failure** 30%
+- **Speed** 20 ft. (15 ft. if base is 20 ft.)
+- **Cost** 150 gp
+- **Weight** 40 lb.
+
+^stats
 
 Unlike a chain shirt, chainmail covers the legs and arms of the wearer. The suit includes gauntlets.

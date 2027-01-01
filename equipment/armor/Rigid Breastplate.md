@@ -16,6 +16,8 @@ damage-reduction: "3/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: rigid-breastplate
     base: breaks-as-metal-armor
@@ -44,6 +46,18 @@ cards:
 
 # Rigid Breastplate
 
-_Medium armor._ Cost 350 gp; Armor Bonus +6; Maximum Dex Bonus +3; Armor Check Penalty –5; Arcane Spell Failure 25%; Speed 20 ft. (30 ft.), 15 ft. (20 ft.); Weight 35 lb. ^stats
+_Medium armor_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +6
+- **Max Dex Bonus** +3
+- **Check Penalty** –5
+- **Arcane Spell Failure** 25%
+- **Speed** 20 ft. (15 ft. if base is 20 ft.)
+- **Cost** 350 gp
+- **Weight** 35 lb.
+
+^stats
 
 This specially constructed breastplate offers more protection than a normal breastplate, but unless its wearer undergoes specific training, it is a great deal more confining. Even with the proper training, the armor is slightly more restrictive than a normal breastplate.

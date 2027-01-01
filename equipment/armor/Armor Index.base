@@ -4,6 +4,16 @@ filters:
     - or:
         - note["srd-type"] == "armor"
         - note["srd-type"] == "shield"
+formulas:
+  Armor: if(category == "extra", "Armor extra", if(category == "shield", "Shield", category.title() + " armor"))
+  Bonus: if(note["armor-bonus"], "+" + note["armor-bonus"], "—")
+  Cost: if(note["cost-gp"], if(note["cost-adds"], "+", "") + note["cost-gp"] + " gp", "—")
+  Weight: if(note["weight-lb"], if(note["weight-adds"], "+", "") + note["weight-lb"] + " lb.", "—")
+properties:
+  note.max-dex:
+    displayName: Max Dex
+  note.check-penalty:
+    displayName: Penalty
 views:
   - type: table
     name: "All armor"
@@ -37,3 +47,20 @@ views:
     sort:
       - property: note.armor-bonus
         direction: ASC
+  - type: cards
+    name: "Cards"
+    order:
+      - file.name
+      - formula.Armor
+      - formula.Bonus
+      - note.max-dex
+      - note.check-penalty
+      - formula.Cost
+      - formula.Weight
+    sort:
+      - property: file.name
+        direction: ASC
+    image: note.image
+    imageFit: contain
+    imageAspectRatio: 0.65
+    cardSize: 260

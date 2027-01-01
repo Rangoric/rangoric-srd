@@ -13,6 +13,8 @@ special: ["cover"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item]
+image: "[[rangoric-art/pictures/tower-shield.png]]"
+cssclasses: [srd-card, srd-shield]
 cards:
   - id: tower-shield
     base: breaks-as-tower-shield
@@ -38,7 +40,18 @@ cards:
 
 # Tower Shield
 
-_Shield._ Cost 30 gp; Shield Bonus +4 (3); Maximum Dex Bonus +2; Armor Check Penalty –10; Arcane Spell Failure 50%; Weight 45 lb. ^stats
+_Shield_
+
+![[rangoric-art/pictures/tower-shield.png|300]]
+
+- **Shield Bonus** +4, or cover
+- **Max Dex Bonus** +2
+- **Check Penalty** –10
+- **Arcane Spell Failure** 50%
+- **Cost** 30 gp
+- **Weight** 45 lb.
+
+^stats
 
 This massive wooden shield is nearly as tall as you are. In most situations, it provides the indicated shield bonus to your AC. However, you can instead use it as total cover, though you must give up your attacks to do so. The shield does not, however, provide cover against targeted spells; a spellcaster can cast a spell on you by targeting the shield you are holding. You cannot bash with a tower shield, nor can you use your shield hand for anything else.
 
