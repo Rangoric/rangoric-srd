@@ -13,6 +13,8 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/hammers]
+image: "[[rangoric-art/pictures/heavy-mace.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: heavy-mace
     base: breaks-as-one-handed-hafted
@@ -37,6 +39,8 @@ cards:
 ---
 
 # Heavy Mace
+
+![[rangoric-art/pictures/heavy-mace.png|300]]
 
 _Simple one-handed melee weapon._ Cost 12 gp; Dmg 1d6 (S), 1d8 (M); Critical x2; Weight 8 lb.; Type Bludgeoning. ^stats
 

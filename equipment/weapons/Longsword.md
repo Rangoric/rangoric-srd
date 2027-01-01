@@ -13,6 +13,8 @@ damage-type: "Slashing"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/heavy-blades]
+image: "[[rangoric-art/pictures/longsword.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: longsword
     base: breaks-as-one-handed-blade
@@ -38,6 +40,8 @@ cards:
 ---
 
 # Longsword
+
+![[rangoric-art/pictures/longsword.png|300]]
 
 _Martial one-handed melee weapon._ Cost 15 gp; Dmg 1d6 (S), 1d8 (M); Critical 19–20/x2; Weight 4 lb.; Type Slashing. ^stats
 

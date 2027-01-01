@@ -13,6 +13,8 @@ damage-type: "Slashing"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/axes]
+image: "[[rangoric-art/pictures/greataxe.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: greataxe
     base: breaks-as-two-handed-hafted
@@ -39,6 +41,8 @@ cards:
 ---
 
 # Greataxe
+
+![[rangoric-art/pictures/greataxe.png|300]]
 
 _Martial two-handed melee weapon._ Cost 20 gp; Dmg 1d10 (S), 1d12 (M); Critical x3; Weight 12 lb.; Type Slashing. ^stats
 

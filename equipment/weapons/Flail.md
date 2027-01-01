@@ -14,6 +14,8 @@ special: ["disarm", "trip"]
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/flails]
+image: "[[rangoric-art/pictures/flail.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: flail
     base: breaks-as-one-handed-hafted
@@ -38,6 +40,8 @@ cards:
 ---
 
 # Flail
+
+![[rangoric-art/pictures/flail.png|300]]
 
 _Martial one-handed melee weapon (disarm, trip)._ Cost 8 gp; Dmg 1d6 (S), 1d8 (M); Critical x2; Weight 5 lb.; Type Bludgeoning. ^stats
 

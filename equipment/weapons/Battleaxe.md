@@ -13,6 +13,8 @@ damage-type: "Slashing"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/axes]
+image: "[[rangoric-art/pictures/battleaxe.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: battleaxe
     base: breaks-as-one-handed-hafted
@@ -38,6 +40,8 @@ cards:
 ---
 
 # Battleaxe
+
+![[rangoric-art/pictures/battleaxe.png|300]]
 
 _Martial one-handed melee weapon._ Cost 10 gp; Dmg 1d6 (S), 1d8 (M); Critical x3; Weight 6 lb.; Type Slashing. ^stats
 

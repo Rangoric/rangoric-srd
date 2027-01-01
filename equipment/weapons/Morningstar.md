@@ -13,6 +13,8 @@ damage-type: "Bludgeoning and piercing"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/flails]
+image: "[[rangoric-art/pictures/morningstar.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: morningstar
     base: breaks-as-one-handed-hafted
@@ -37,6 +39,8 @@ cards:
 ---
 
 # Morningstar
+
+![[rangoric-art/pictures/morningstar.png|300]]
 
 _Simple one-handed melee weapon._ Cost 8 gp; Dmg 1d6 (S), 1d8 (M); Critical x2; Weight 6 lb.; Type Bludgeoning and piercing. ^stats
 

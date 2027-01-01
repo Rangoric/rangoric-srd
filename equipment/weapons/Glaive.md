@@ -14,6 +14,8 @@ special: ["reach"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/pole-arms]
+image: "[[rangoric-art/pictures/glaive.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: glaive
     base: breaks-as-two-handed-hafted
@@ -41,6 +43,8 @@ cards:
 ---
 
 # Glaive
+
+![[rangoric-art/pictures/glaive.png|300]]
 
 _Martial two-handed melee weapon (reach)._ Cost 8 gp; Dmg 1d8 (S), 1d10 (M); Critical x3; Weight 10 lb.; Type Slashing. ^stats
 
