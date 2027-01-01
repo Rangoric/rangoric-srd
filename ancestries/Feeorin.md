@@ -3,6 +3,12 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+kind: "Fey"
+ability-scores: "+2 Int, +2 Cha, –2 Str"
+size: "Medium"
+speed: "30 ft."
+image: "[[rangoric-art/pictures/ancestry-default.png]]"
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: feeorin
     name: "Feeorin"
@@ -161,36 +167,32 @@ cards:
         cards: [language-common, language-fae, language-sylvan]
 ---
 
-## Feeorin
+# Feeorin
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-Size: Medium
-Base Speed: 30ft
-Ability Scores: +2 Intelligence, +2 Charisma, -2 Strength
-Ancestry Traits:
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]_
 
-- Low-Light Vision: Feeorin have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
-- Fey Blood: Feeorin have a +2 ancestry bonus on defenses against illusion and enchantment spells and spell-like abilities, which increases by +1 for every two levels they attain (see [[rangoric-srd/ancestries/ancestry-traits/Fey Blood|fey blood]]).
-- Weapon Familiarity: Feeorin are proficient with either the longsword or the rapier. They are also proficient with the shortbow, longbow, composite shortbow, or composite longbow.
-- Spell-Like Abilities: 3/day—_[[rangoric-srd/spells/Good Luck|good luck]]_; 1/day—_[[rangoric-srd/spells/Charm Person|charm person]]_ (caster level equal to the feeorin’s character level).
-- Ageless: Feeorin do not age like mortals, and cannot die from old age. Upon reaching physical maturity (roughly 20 human years), feeorin can halt their physical aging at any point.
-- Faerie Traits: At 3rd level, a feeorin may pick one ECL point’s worth of [[rangoric-srd/ancestries/Faerie#Faerie Traits|faerie traits]] (including spell-like abilities). Every four levels after that, a feeorin can select another half ECL point’s worth of traits, or save them to buy more expensive traits later.
+![[rangoric-art/pictures/ancestry-default.png|300]]
 
-Languages:
+- **Ability Scores** +2 Int, +2 Cha, –2 Str
+- **Size** Medium
+- **Speed** 30 ft.
 
-- [[rangoric-srd/languages/Common|Common]]
-- Fae
-- Sylvan
+## Ancestry Traits
 
-Bonus Languages:
+- **Low-Light Vision**: Feeorin have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
+- **Fey Blood**: Feeorin have a +2 ancestry bonus on defenses against illusion and enchantment spells and spell-like abilities, which increases by +1 for every two levels they attain (see [[rangoric-srd/ancestries/ancestry-traits/Fey Blood|fey blood]]).
+- **Weapon Familiarity**: Feeorin are proficient with either the longsword or the rapier. They are also proficient with the shortbow, longbow, composite shortbow, or composite longbow.
+- **Spell-Like Abilities**: 3/day—_[[rangoric-srd/spells/Good Luck|good luck]]_; 1/day—_[[rangoric-srd/spells/Charm Person|charm person]]_ (caster level equal to the feeorin’s character level).
+- **Ageless**: Feeorin do not age like mortals, and cannot die from old age. Upon reaching physical maturity (roughly 20 human years), feeorin can halt their physical aging at any point.
+- **Faerie Traits**: At 3rd level, a feeorin may pick one ECL point’s worth of [[rangoric-srd/ancestries/Faerie#Faerie Traits|faerie traits]] (including spell-like abilities). Every four levels after that, a feeorin can select another half ECL point’s worth of traits, or save them to buy more expensive traits later.
 
-- Auran
-- Celestial
-- Elven
+**Languages**: [[rangoric-srd/languages/Common|Common]], Fae, Sylvan
+
+**Bonus Languages**: Auran, Celestial, Elven
 
 Level Adjustment: +2 (see [[rangoric-srd/monsters/Monsters as Ancestries#^level-adjustment|level adjustment]])
 
-### Description
+## Description
 
 Feeorin, sometimes called “noble fey,” are the native pureblooded residents and rulers of the fey realm. Individual feeorin sometimes feel the “wild calling” normally responsible for drawing faeries away from the fey realm, and spend much of their lives adventuring, exploring, and interacting with the mortal world. Those seen are often adventurers, but occasionally a large group will venture outside the borders of the fey realm. These feeorin are participating in what they refer to as a “Rade,” marching as though they were on parade for onlookers, reviewing the mortal lands they send fey to, or viewing a new or interesting world as if they were on a safari.
 

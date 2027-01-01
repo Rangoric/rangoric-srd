@@ -4,6 +4,9 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "You make attack rolls with the selected weapon normally."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: martial-weapon-proficiency
     name: "All Martial Weapons"
@@ -43,6 +46,8 @@ cards:
 ---
 
 # Martial Weapon Proficiency
+
+_Fighter bonus feat_
 
 Choose a type of martial weapon. You understand how to use that type of martial weapon in combat.
 

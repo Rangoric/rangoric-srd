@@ -22,5 +22,5 @@ A poison; how afflictions work, and what each line means, is in [[rangoric-srd/r
 - **Attack**: +12 vs Fortitude
 - **Onset**: 1 minute
 - **Frequency**: 1/minute for 6 minutes
-- **Effect**: 1d6 Con damage and [[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed|paralyzed]] for 1 minute
+- **Effect**: 1d6 Con damage and [[rangoric-srd/rules/conditions/Paralyzed (Condition)|paralyzed]] for 1 minute
 - **Price**: 6,500 gp

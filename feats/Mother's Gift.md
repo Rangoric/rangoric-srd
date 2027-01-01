@@ -5,13 +5,18 @@ prerequisites: "Changeling."
 status: draft
 pi-review: 2026-11-12
 tags: [ancestry-feat]
+kind: "Ancestry feat"
+summary: "Your dark legacy manifests in one of the following ways. You choose the manifestation when you choose the feat, and once selected it cannot be changed."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Mother's Gift
 
-You inherit a special boon from your hag parent.
+_Ancestry feat_
 
-**Prerequisites**: [[rangoric-srd/ancestries/Changeling|Changeling]].
+- **Prerequisites** [[rangoric-srd/ancestries/Changeling|Changeling]]
+
+You inherit a special boon from your hag parent.
 
 **Benefit**: Your dark legacy manifests in one of the following ways. You choose the manifestation when you choose the feat, and once selected it cannot be changed.
 

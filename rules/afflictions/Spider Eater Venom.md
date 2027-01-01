@@ -20,5 +20,5 @@ A poison; how afflictions work, and what each line means, is in [[rangoric-srd/r
 - **Type**: poison, injury
 - **Attack**: +7 vs Fortitude
 - **Frequency**: 1/minute for 6 minutes
-- **Effect**: [[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed|paralysis]] for 1 minute
+- **Effect**: [[rangoric-srd/rules/conditions/Paralyzed (Condition)|paralysis]] for 1 minute
 - **Cure**: 1 miss

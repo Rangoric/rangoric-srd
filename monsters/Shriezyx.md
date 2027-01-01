@@ -68,7 +68,7 @@ Shriezyxes speak Aklo.
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Fear of Fire|Fear of Fire]] (Ex)**: A shriezyx within 30 feet of a fire the size of a torch or larger becomes [[rangoric-srd/rules/Special Abilities and Conditions#^shaken|shaken]] as long as it remains within that range. If damaged by fire, the fire attacks a shriezyx's Will (attack bonus equal to the amount of fire damage dealt – 10), and on a hit it becomes [[rangoric-srd/rules/Special Abilities and Conditions#^frightened|frightened]] for 1 round.
+**[[rangoric-srd/monsters/abilities/Fear of Fire|Fear of Fire]] (Ex)**: A shriezyx within 30 feet of a fire the size of a torch or larger becomes [[rangoric-srd/rules/conditions/Shaken (Condition)|shaken]] as long as it remains within that range. If damaged by fire, the fire attacks a shriezyx's Will (attack bonus equal to the amount of fire damage dealt – 10), and on a hit it becomes [[rangoric-srd/rules/conditions/Frightened (Condition)|frightened]] for 1 round.
 
 **[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: Bite—injury; attack +4 vs Fortitude; frequency 1/round for 6 rounds; effect 1d2 Str; cure 1 miss.
 

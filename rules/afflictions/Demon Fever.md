@@ -22,5 +22,5 @@ A disease; how afflictions work, and what each line means, is in [[rangoric-srd/
 - **Attack**: +8 vs Fortitude
 - **Onset**: 1 day
 - **Frequency**: 1/day
-- **Effect**: 1d6 Con damage; it attacks the target’s Fortitude a second time, and on a hit 1 point of the damage is [[rangoric-srd/rules/Special Abilities and Conditions#^ability-drained|drain]] instead
+- **Effect**: 1d6 Con damage; it attacks the target’s Fortitude a second time, and on a hit 1 point of the damage is [[rangoric-srd/rules/conditions/Ability Drained (Condition)|drain]] instead
 - **Cure**: 2 consecutive misses

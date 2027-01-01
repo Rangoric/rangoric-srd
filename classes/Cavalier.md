@@ -10,6 +10,9 @@ will: poor
 skill-points: "4 + Int modifier"
 status: draft
 pi-review: 2026-11-08
+kind: "Class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: cavalier-features
     name: "Class Features"
@@ -422,27 +425,25 @@ cards:
     name: "Supreme Charge"
 ---
 
-## Character Classes
+# Cavalier
 
-### Cavalier
+_Class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d10
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** Full
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Fortitude
+- **Skill Points** 4 + Int
+- **Alignment** Any
 
 While many warriors strive to perfect their art, spending all of their time honing their skill at martial arms, others spend as much effort dedicating themselves to a cause. These warriors, known as cavaliers, swear themselves to a purpose, serving it above all else. Cavaliers are skilled at fighting from horseback, and are often found charging across a battlefield, with the symbol of their order trailing on a long, fluttering banner. The cavalier’s true power comes from the conviction of his ideals, the oaths that he swears, and the challenges he makes.
 
 **Role**: Cavaliers tend to marshal forces on the battlefield, using their mounted talents and challenges to control the flow of the fight. Outside of battle, cavaliers can be found advancing their cause through diplomacy and, if needed, subterfuge. The cavalier is no stranger to courtly intrigue and can hold his own in even the most delicate of social situations.
 
-**Alignment**: Any.
-
-**Hit Die**: d10.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Full (1 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Fortitude, poor Reflex and Will.
-
-###### Class Skills
+## Class Skills
 
 The cavalier’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Athletics|Athletics]] (Str), [[rangoric-srd/skills/Deception|Deception]] (Cha), [[rangoric-srd/skills/Intimidation|Intimidation]] (Cha), [[rangoric-srd/skills/Persuasion|Persuasion]] (Cha), and [[rangoric-srd/skills/Sense Motive|Sense Motive]] (Wis). His [[rangoric-srd/class-options/orders/Orders|order]] adds more.
-
-**Skill Points at Each Level**: 4 + Int modifier.
 
 **Table: The Cavalier** ^table-the-cavalier
 
@@ -469,7 +470,7 @@ The cavalier’s class skills (and the key ability for each skill) are [[rangori
 | 19th  | Challenge 7/day                          |
 | 20th  | Supreme charge                           |
 
-###### Class Features
+## Class Features
 
 All of the following are class features of the cavalier.
 
@@ -513,7 +514,7 @@ The teamwork feats are the feats with the _teamwork_ [[rangoric-srd/Tag Register
 
 **Master Tactician (Ex)**: At 17th level, the cavalier receives an additional [[rangoric-srd/feats/Feats Overview#^teamwork-feats|teamwork feat]] as a bonus feat. He must meet the prerequisites for this feat. The cavalier can grant this feat to his allies using the tactician ability. Whenever the cavalier uses the tactician ability, he grants any two teamwork feats that he knows. He can select from any of his teamwork feats, not just his bonus feats. ^cavalier-master-tactician
 
-**Supreme Charge (Ex)**: At 20th level, whenever the cavalier makes a charge attack while mounted, he deals double the normal amount of damage (or triple if using a lance). In addition, if the cavalier confirms a critical hit on a charge attack while mounted, the target is [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]] for 1d4 rounds. The charge also attacks the target's Will, its attack bonus the cavalier's base attack bonus, and on a miss the target is [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] for 1d4 rounds instead. ^cavalier-supreme-charge
+**Supreme Charge (Ex)**: At 20th level, whenever the cavalier makes a charge attack while mounted, he deals double the normal amount of damage (or triple if using a lance). In addition, if the cavalier confirms a critical hit on a charge attack while mounted, the target is [[rangoric-srd/rules/conditions/Stunned (Condition)|stunned]] for 1d4 rounds. The charge also attacks the target's Will, its attack bonus the cavalier's base attack bonus, and on a miss the target is [[rangoric-srd/rules/conditions/Staggered (Condition)|staggered]] for 1d4 rounds instead. ^cavalier-supreme-charge
 
 **Archetypes**: A cavalier can take one or more [[rangoric-srd/class-options/archetypes/Archetypes|archetypes]], which replace some of the class features above with others. The cavalier’s archetypes, with what each replaces: ^cavalier-archetypes
 

@@ -27,7 +27,7 @@ tags: [item, affliction-type/poison]
 
 - **Type**: poison, ingested
 - **Attack**: +4 vs Fortitude
-- **Effect**: [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]] for 1d4 hours
+- **Effect**: [[rangoric-srd/rules/conditions/Nauseated (Condition)|nauseated]] for 1d4 hours
 
 Larkspur grows up to three feet tall, with tiny oblong leaves and blue to purple blossoms through the summer that lead to the flattened black seeds by autumn. The flowers are pretty and abundant enough to lead to cuttings used as decoration, but most simply wait until after the autumnal equinox and harvest the black seeds for use as an emetic poison.
 

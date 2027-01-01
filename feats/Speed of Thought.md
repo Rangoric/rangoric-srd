@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [psionic]
+kind: "Psionic feat"
+summary: "The energy of your mind energizes the alacrity of your body."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Speed of Thought
+
+_Psionic feat_
 
 The energy of your mind energizes the alacrity of your body.
 

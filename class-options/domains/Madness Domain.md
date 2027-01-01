@@ -167,18 +167,18 @@ In place of the powers above, you can [[rangoric-srd/class-options/domains/Domai
 
 Where a level has two spells, the cleric prepares [[rangoric-srd/class-options/domains/Domains#^domains-two-spells|either one]] in the domain spell slot.
 
-| Level | Spell                                                                    | Brief Description                                                                                                                      |
-| ----- | ------------------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------- |
-| 1st   | Random Action                                                            |                                                                                                                                        |
-| 1st   | [[rangoric-srd/spells/Confusion, Lesser\|Lesser Confusion]]              |                                                                                                                                        |
-| 2nd   | [[rangoric-srd/spells/Touch Of Madness\|Touch of Madness]]               | [[rangoric-srd/rules/Special Abilities and Conditions#^dazed\|Dazes]] touched target for 1 round per caster level.                     |
-| 2nd   | [[rangoric-srd/spells/Touch of Idiocy\|Touch of Idiocy]]                 | Subject takes 1d6 points of Int, Wis, and Cha damage.                                                                                  |
-| 3rd   | [[rangoric-srd/spells/Rage\|Rage]]                                       | Blood frenzy grants target +4 Str, +4 Con and +2 to Will Defense.                                                                      |
-| 4th   | [[rangoric-srd/spells/Confusion\|Confusion]]                             | Subjects behave oddly for 1 round/level.                                                                                               |
-| 5th   | [[rangoric-srd/spells/Bolts Of Bedevilment\|Bolts of Bedevilment]]       | One ray attack per round. Affected creatures are [[rangoric-srd/rules/Special Abilities and Conditions#^dazed\|dazed]] for 1d3 rounds. |
-| 5th   | [[rangoric-srd/spells/Nightmare (Spell)\|Nightmare]]                     | Sends vision dealing 1d10 damage, fatigue.                                                                                             |
-| 6th   | [[rangoric-srd/spells/Phantasmal Killer\|Phantasmal Killer]]             | Fearsome illusion kills subject or deals 3d6 damage.                                                                                   |
-| 7th   | [[rangoric-srd/spells/Insanity (Spell)\|Insanity]]                       | Subject suffers continuous confusion.                                                                                                  |
-| 8th   | [[rangoric-srd/spells/Maddening Scream\|Maddening Scream]]               | Makes subject race about caterwauling.                                                                                                 |
-| 8th   | [[rangoric-srd/spells/Scintillating Pattern\|Scintillating Pattern]] (M) | Twisting colors confuse, stun, or render unconscious.                                                                                  |
-| 9th   | [[rangoric-srd/spells/Weird\|Weird]]                                     | As phantasmal killer, but affects all within 30 ft.                                                                                    |
+| Level | Spell                                                                    | Brief Description                                                                                                           |
+| ----- | ------------------------------------------------------------------------ | --------------------------------------------------------------------------------------------------------------------------- |
+| 1st   | Random Action                                                            |                                                                                                                             |
+| 1st   | [[rangoric-srd/spells/Confusion, Lesser\|Lesser Confusion]]              |                                                                                                                             |
+| 2nd   | [[rangoric-srd/spells/Touch Of Madness\|Touch of Madness]]               | [[rangoric-srd/rules/conditions/Dazed (Condition)\|Dazes]] touched target for 1 round per caster level.                     |
+| 2nd   | [[rangoric-srd/spells/Touch of Idiocy\|Touch of Idiocy]]                 | Subject takes 1d6 points of Int, Wis, and Cha damage.                                                                       |
+| 3rd   | [[rangoric-srd/spells/Rage\|Rage]]                                       | Blood frenzy grants target +4 Str, +4 Con and +2 to Will Defense.                                                           |
+| 4th   | [[rangoric-srd/spells/Confusion\|Confusion]]                             | Subjects behave oddly for 1 round/level.                                                                                    |
+| 5th   | [[rangoric-srd/spells/Bolts Of Bedevilment\|Bolts of Bedevilment]]       | One ray attack per round. Affected creatures are [[rangoric-srd/rules/conditions/Dazed (Condition)\|dazed]] for 1d3 rounds. |
+| 5th   | [[rangoric-srd/spells/Nightmare (Spell)\|Nightmare]]                     | Sends vision dealing 1d10 damage, fatigue.                                                                                  |
+| 6th   | [[rangoric-srd/spells/Phantasmal Killer\|Phantasmal Killer]]             | Fearsome illusion kills subject or deals 3d6 damage.                                                                        |
+| 7th   | [[rangoric-srd/spells/Insanity (Spell)\|Insanity]]                       | Subject suffers continuous confusion.                                                                                       |
+| 8th   | [[rangoric-srd/spells/Maddening Scream\|Maddening Scream]]               | Makes subject race about caterwauling.                                                                                      |
+| 8th   | [[rangoric-srd/spells/Scintillating Pattern\|Scintillating Pattern]] (M) | Twisting colors confuse, stun, or render unconscious.                                                                       |
+| 9th   | [[rangoric-srd/spells/Weird\|Weird]]                                     | As phantasmal killer, but affects all within 30 ft.                                                                         |

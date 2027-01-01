@@ -10,6 +10,9 @@ will: good
 skill-points: "2 + Int modifier"
 status: draft
 pi-review: 2026-11-07
+kind: "Class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: witch-spellcasting-level
     name: "Spellcasting"
@@ -1397,27 +1400,25 @@ cards:
         of-cast: cast
 ---
 
-## Character Classes
+# Witch
 
-### Witch
+_Class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d6
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 1/2
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Will
+- **Skill Points** 2 + Int
+- **Alignment** Any
 
 Some gain power through study, some through devotion, others through blood, but the witch gains power from her communion with the unknown. Generally feared and misunderstood, the witch draws her magic from a pact made with an otherworldly power. Communing with that source, using her familiar as a conduit, the witch gains not only a host of spells, but a number of strange abilities known as hexes. As a witch grows in power, she might learn about the source of her magic, but some remain blissfully unaware. Some are even afraid of that source, fearful of what it might be or where its true purposes lie.
 
 **Role**: While many witches are recluses, living on the edge of civilization, some live within society, openly or in hiding. The blend of witches' spells makes them adept at filling a number of different roles, from seer to healer, and their hexes grant them a number of abilities that are useful in a fight. Some witches travel about, seeking greater knowledge and better understanding of the mysterious powers that guide them.
 
-**Alignment**: Any.
-
-**Hit Die**: d6.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Weak (1/2 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Will, poor Fortitude and Reflex.
-
-###### Class Skills
+## Class Skills
 
 The witch’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Acrobatics|Acrobatics]] (Dex), [[rangoric-srd/skills/Alchemy|Alchemy]] (Int), [[rangoric-srd/skills/Arcana|Arcana]] (Int), [[rangoric-srd/skills/Emulation|Emulation]] (Cha), [[rangoric-srd/skills/Intimidation|Intimidation]] (Cha), [[rangoric-srd/skills/Medicine|Medicine]] (Int), [[rangoric-srd/skills/Mysticism|Mysticism]] (Int), [[rangoric-srd/skills/Nature|Nature]] (Int), [[rangoric-srd/skills/Society|Society]] (Int), and [[rangoric-srd/skills/Theology|Theology]] (Int).
-
-**Skill Points at Each Level**: 2 + Int modifier.
 
 **Table: The Witch** ^table-the-witch
 
@@ -1444,7 +1445,7 @@ The witch’s class skills (and the key ability for each skill) are [[rangoric-s
 | 19th  | —                               | 4                 | 4                   | 4                   | 4                   | 4                   | 4                   | 4                   | 4                   | 3                   | 3                   |
 | 20th  | Hex                             | 4                 | 4                   | 4                   | 4                   | 4                   | 4                   | 4                   | 4                   | 4                   | 4                   |
 
-###### Class Features
+## Class Features
 
 All of the following are class features of the witch.
 
@@ -1484,7 +1485,7 @@ A witch must commune with her familiar each day to prepare her spells. Familiars
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Witch]]
 
-##### Witch’s Familiar
+### Witch’s Familiar
 
 By forging strange bonds with unnameable beings, witches gain the service of a mystical advisor, a familiar to both serve her and reveal to her secrets unknown to most mortals. A familiar is an animal chosen by a witch to aid her in her spellcasting and grant her special powers. This uses Rangoric’s [[rangoric-srd/class-options/familiars/Familiars|familiar]] rules, except as noted below. A witch uses her level as her effective wizard level when determining the abilities of her familiar. A witch can choose any of the familiars available to a wizard including the centipede, crab, fox, octopus, scorpion, and spider.
 

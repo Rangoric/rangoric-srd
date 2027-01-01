@@ -6,13 +6,18 @@ status: draft
 pi-review: 2026-11-09
 tags: [fighter-bonus]
 shared_core_supported: false
+kind: "Fighter bonus feat"
+summary: "You gain a small amount of panache and the ability to perform a single 1st-level swashbuckler deed. Choose a 1st-level deed from the swashbuckler’s deeds class feature (you can’t select opportune parry and riposte)."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Amateur Swashbuckler
 
-Though not a swashbuckler, you have and can use panache.
+_Fighter bonus feat_
 
-**Prerequisites**: No levels in a class that has the [[rangoric-srd/classes/Swashbuckler#^swashbuckler-panache|panache]] class feature.
+- **Prerequisites** No levels in a class that has the [[rangoric-srd/classes/Swashbuckler#^swashbuckler-panache|panache]] class feature
+
+Though not a swashbuckler, you have and can use panache.
 
 **Benefit**: You gain a small amount of panache and the ability to perform a single 1st-level swashbuckler deed. Choose a 1st-level deed from the swashbuckler’s [[rangoric-srd/class-options/deeds/Deeds|deeds]] class feature (you can’t select [[rangoric-srd/class-options/deeds/Opportune Parry and Riposte (Deed)|opportune parry and riposte]]). Once chosen, this deed cannot be changed.
 

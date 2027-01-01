@@ -43,12 +43,12 @@ _Evocation \[Good, Sonic\]_
 
 Any nongood creature within the area of a holy word spell suffers the following ill effects.
 
-| HD                     | Effect                                                                                           |
-| ---------------------- | ------------------------------------------------------------------------------------------------ |
-| Equal to caster level  | [[rangoric-srd/rules/Special Abilities and Conditions#^deafened\|Deafened]]                      |
-| Up to caster level -1  | [[rangoric-srd/rules/Special Abilities and Conditions#^blinded\|Blinded]], deafened              |
-| Up to caster level -5  | [[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed\|Paralyzed]], blinded, deafened |
-| Up to caster level -10 | Killed, paralyzed, blinded, deafened                                                             |
+| HD                     | Effect                                                                                |
+| ---------------------- | ------------------------------------------------------------------------------------- |
+| Equal to caster level  | [[rangoric-srd/rules/conditions/Deafened (Condition)\|Deafened]]                      |
+| Up to caster level -1  | [[rangoric-srd/rules/conditions/Blinded (Condition)\|Blinded]], deafened              |
+| Up to caster level -5  | [[rangoric-srd/rules/conditions/Paralyzed (Condition)\|Paralyzed]], blinded, deafened |
+| Up to caster level -10 | Killed, paralyzed, blinded, deafened                                                  |
 
 The effects are cumulative and concurrent. The spell attacks the Will of each creature in the area, and a miss reduces or eliminates these effects, as given below. A creature subject to several effects is attacked once, and the result applies to all of them.
 
@@ -56,7 +56,7 @@ _Deafened_: The creature is deafened for 1d4 rounds. A miss negates this effect.
 
 _Blinded_: The creature is blinded for 2d4 rounds. A miss reduces this effect to 1d4 rounds.
 
-_Paralyzed_: The creature is paralyzed and [[rangoric-srd/rules/Special Abilities and Conditions#^helpless|helpless]] for 1d10 minutes. A miss reduces this effect to 1 round.
+_Paralyzed_: The creature is paralyzed and [[rangoric-srd/rules/conditions/Helpless (Condition)|helpless]] for 1d10 minutes. A miss reduces this effect to 1 round.
 
 _Killed_: Living creatures die. Undead creatures are destroyed. On a miss, the creature instead takes 3d6 points of damage + 1 point per caster level (maximum +25).
 

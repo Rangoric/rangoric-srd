@@ -260,7 +260,7 @@ but may otherwise act normally._
 
 3 _Includes any other surface that couldn’t support the character’s weight, such as a fragile branch._
 
-_Being Attacked while Balancing_: You are considered [[rangoric-srd/rules/Special Abilities and Conditions#^flat-footed|flat-footed]] while balancing, since you can’t move to avoid a blow, and thus you lose your Dexterity bonus to AC (if any). If you have 2 or more ranks in Acrobatics, you aren’t considered flat-footed while balancing. If you take damage while balancing, you must make another Acrobatics check against the same DC to remain standing.
+_Being Attacked while Balancing_: You are considered [[rangoric-srd/rules/conditions/Flat-Footed (Condition)|flat-footed]] while balancing, since you can’t move to avoid a blow, and thus you lose your Dexterity bonus to AC (if any). If you have 2 or more ranks in Acrobatics, you aren’t considered flat-footed while balancing. If you take damage while balancing, you must make another Acrobatics check against the same DC to remain standing.
 
 _Accelerated Movement_: You can try to walk across a precarious surface more quickly than normal. If you accept a –5 penalty, you can move your full speed as a move action. (Moving twice your speed in a round requires two Acrobatics checks, one for each move action used.) You may also accept this penalty in order to [[rangoric-srd/combat/Combat Special Attacks#Charge|charge]] across a precarious surface; charging requires one Acrobatics check for each multiple of your speed (or fraction thereof) that you charge.
 
@@ -298,7 +298,7 @@ Obstructed or otherwise treacherous surfaces, such as natural cavern floors or u
 
 _Accelerated Tumbling_: You try to tumble past or through enemies more quickly than normal. By increasing the DC of the check by 10, you can move at your full speed instead of one-half your speed.
 
-_Tumbling while Prone_: You can tumble past or through enemies while [[rangoric-srd/rules/Special Abilities and Conditions#^prone|prone]], but doing so takes a full action to move 5 feet, and the DC increases by 5.
+_Tumbling while Prone_: You can tumble past or through enemies while [[rangoric-srd/rules/conditions/Prone (Condition)|prone]], but doing so takes a full action to move 5 feet, and the DC increases by 5.
 
 **Action**: Not applicable. Tumbling is part of movement, so an Acrobatics check is part of a move action.
 

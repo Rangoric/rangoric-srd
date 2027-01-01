@@ -1,6 +1,15 @@
 filters:
   and:
     - file.inFolder("rangoric-srd/ancestries")
+formulas:
+  Ancestry: kind
+properties:
+  note.ability-scores:
+    displayName: Ability Scores
+  note.size:
+    displayName: Size
+  note.speed:
+    displayName: Speed
 views:
   - type: table
     name: Failing
@@ -13,3 +22,21 @@ views:
     sort:
       - property: file.name
         direction: ASC
+  - type: cards
+    name: "Cards"
+    filters:
+      and:
+        - note["srd-type"] == "ancestry"
+    order:
+      - file.name
+      - formula.Ancestry
+      - note.ability-scores
+      - note.size
+      - note.speed
+    sort:
+      - property: file.name
+        direction: ASC
+    image: note.image
+    imageFit: contain
+    imageAspectRatio: 0.65
+    cardSize: 260

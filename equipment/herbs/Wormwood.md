@@ -29,7 +29,7 @@ tags: [item, affliction-type/poison]
 - **Type**: poison, ingested
 - **Attack**: +1 vs Fortitude
 - **Frequency**: 1/minute for 2 minutes
-- **Effect**: [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]] for 1 minute/1d3 nonlethal damage
+- **Effect**: [[rangoric-srd/rules/conditions/Nauseated (Condition)|nauseated]] for 1 minute/1d3 nonlethal damage
 
 Wormwood is an ugly perennial with a tough, dyspeptic green stalk that grows three feet high and emits regular pale green three-bladed leaves and pale olive flowers come summer. Twigs, leaves, and flowers boiled in water create a common curative for digestive ills, though taken and chewed undiluted or fresh the plant is poisonous. Alchemists and brewers also boil and ferment (and sometimes further distill) wormwood to create and enhance stronger spiced wines.
 

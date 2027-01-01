@@ -5,13 +5,18 @@ prerequisites: "Sleight of Hand 5 ranks."
 status: draft
 pi-review: 2026-11-06
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "As a standard action, you can make a DC 20 Sleight of Hand check to plant a small object on a creature. The target makes a Perception check opposed by your Sleight of Hand check to notice."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Swipe and Stash
 
-Your fast fingers allow you to deftly deposit an item on someone else.
+_Fighter bonus feat_
 
-**Prerequisites**: [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] 5 ranks.
+- **Prerequisites** [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] 5 ranks
+
+Your fast fingers allow you to deftly deposit an item on someone else.
 
 **Benefit**: As a standard action, you can make a DC 20 Sleight of Hand check to plant a small object on a creature. The target makes a Perception check opposed by your Sleight of Hand check to notice. This doesn’t make it wear, wield or use the item; you just plant it on it. The DC is 30 if the target has no clothing, armor, harness or similar gear to hide the item in.
 

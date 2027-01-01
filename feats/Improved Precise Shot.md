@@ -5,11 +5,16 @@ prerequisites: "Dex 19, Point Blank Shot, Precise Shot, base attack bonus +11."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "Your ranged attacks ignore the AC bonus granted to targets by anything less than total cover, and the miss chance granted to targets by anything less than total concealment."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Improved Precise Shot
 
-**Prerequisites**: Dex 19, Point Blank Shot, Precise Shot, base attack bonus +11.
+_Fighter bonus feat_
+
+- **Prerequisites** Dex 19, Point Blank Shot, Precise Shot, base attack bonus +11
 
 **Benefit**: Your ranged attacks ignore the AC bonus granted to targets by anything less than total cover, and the miss chance granted to targets by anything less than total concealment. Total cover and total concealment provide their normal benefits against your ranged attacks.
 

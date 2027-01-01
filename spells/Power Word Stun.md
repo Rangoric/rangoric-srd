@@ -42,7 +42,7 @@ _Enchantment (Compulsion) \[Mind-Affecting\]_
 - **Defense**: None
 - **Spell Resistance**: Yes
 
-You utter a single word of power that instantly causes one creature of your choice to become [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]], whether the creature can hear the word or not. The duration of the spell depends on the target’s current hit point total. Any creature that currently has 151 or more hit points is unaffected by power word stun.
+You utter a single word of power that instantly causes one creature of your choice to become [[rangoric-srd/rules/conditions/Stunned (Condition)|stunned]], whether the creature can hear the word or not. The duration of the spell depends on the target’s current hit point total. Any creature that currently has 151 or more hit points is unaffected by power word stun.
 
 | Hit Points | Duration   |
 | ---------- | ---------- |

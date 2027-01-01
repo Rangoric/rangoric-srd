@@ -4,6 +4,9 @@ section: "Feats"
 prerequisites: "Wis 13, Int or Cha 13, able to cast 1st-level arcane spells, able to cast 1st-level divine spells."
 status: draft
 pi-review: 2026-11-06
+kind: "Feat"
+summary: "You can strengthen your divine spells with arcane energy, and your arcane spells with divine energy."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: theurgy
     name: "Theurgy"
@@ -33,9 +36,11 @@ cards:
 
 # Theurgy
 
-You can blend the power of arcane and divine magic.
+_Feat_
 
-**Prerequisites**: Wis 13, Int or Cha 13, able to cast 1st-level arcane spells, able to cast 1st-level divine spells.
+- **Prerequisites** Wis 13, Int or Cha 13, able to cast 1st-level arcane spells, able to cast 1st-level divine spells
+
+You can blend the power of arcane and divine magic.
 
 **Benefit**: You can strengthen your divine spells with arcane energy, and your arcane spells with divine energy.
 

@@ -5,13 +5,18 @@ prerequisites: "Major hex class feature."
 status: draft
 pi-review: 2026-11-08
 shared_core_supported: false
+kind: "Feat"
+summary: "Select one 1st-level spell in the class that grants you the major hex class feature. You can learn that spell as a hex, and can use that hex three times per day. This is a spell-like ability."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Spell Hex
 
-You can transform a 1st-level spell into a hex.
+_Feat_
 
-**Prerequisites**: [[rangoric-srd/classes/Witch#^witch-major-hex|Major hex]] class feature.
+- **Prerequisites** [[rangoric-srd/classes/Witch#^witch-major-hex|Major hex]] class feature
+
+You can transform a 1st-level spell into a hex.
 
 **Benefit**: Select one 1st-level spell in the class that grants you the major hex class feature. You can learn that spell as a hex, and can use that hex three times per day. This is a spell-like ability. You use your class level in the major-hex-granting class as your caster level for the spell hex. The spell hex uses your [[rangoric-srd/classes/Witch#^witch-hex|hex attack bonus]] instead of its original spell attack bonus.
 

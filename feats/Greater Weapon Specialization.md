@@ -5,6 +5,9 @@ prerequisites: "Proficiency with selected weapon, Greater Weapon Focus with sele
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "You gain a +2 bonus on all damage rolls you make using the selected weapon. This bonus stacks with other bonuses on damage rolls, including the one from Weapon Specialization (see below)."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: greater-weapon-specialization
     name: "Greater Weapon Specialization"
@@ -39,9 +42,11 @@ cards:
 
 # Greater Weapon Specialization
 
-Choose one type of weapon for which you have already selected Weapon Specialization. You can also choose unarmed strike or grapple as your weapon for purposes of this feat.
+_Fighter bonus feat_
 
-**Prerequisites**: Proficiency with selected weapon, Greater Weapon Focus with selected weapon, Weapon Focus with selected weapon, Weapon Specialization with selected weapon, fighter level 12th.
+- **Prerequisites** Proficiency with selected weapon, Greater Weapon Focus with selected weapon, Weapon Focus with selected weapon, Weapon Specialization with selected weapon, fighter level 12th
+
+Choose one type of weapon for which you have already selected Weapon Specialization. You can also choose unarmed strike or grapple as your weapon for purposes of this feat.
 
 **Benefit**: You gain a +2 bonus on all damage rolls you make using the selected weapon. This bonus stacks with other bonuses on damage rolls, including the one from Weapon Specialization (see below).
 

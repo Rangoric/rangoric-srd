@@ -3,6 +3,12 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+kind: "Outsider (native)"
+ability-scores: "+2 Dex, +2 Wis, –2 Str"
+size: "Medium"
+speed: "30 ft., swim 30 ft."
+image: "[[rangoric-art/pictures/ancestry-default.png]]"
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: undine
     name: "Undine"
@@ -112,36 +118,29 @@ cards:
         cards: [language-common, language-aquan]
 ---
 
-## Undines
+# Undine
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^native|native]])
-Size: Medium
-Base Speed: 30ft, swim 30ft
-Ability Scores: +2 Dexterity, +2 Wisdom, -2 Strength
-Ancestry Traits:
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^native|native]])_
 
-- Darkvision: Undines can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
-- Energy Resistance: Undines have cold resistance 5 (see [[rangoric-srd/rules/Special Abilities and Conditions#Resistance to Energy|resistance to energy]]).
-- Swim Speed: Undines have a swim speed of 30 feet, which works as described under [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|movement modes]], and [[rangoric-srd/skills/Athletics|Athletics]] is always a class skill for them.
-- Spell-Like Ability: _[[rangoric-srd/spells/Hydraulic Push|Hydraulic push]]_ 1/day (caster level equal to the undine's character level).
-- Water Affinity: Undine [[rangoric-srd/classes/Sorcerer|sorcerers]] with the [[rangoric-srd/class-options/bloodlines/Elemental Bloodline|elemental (water) bloodline]] treat their Charisma score as 2 points higher for all sorcerer spells and class abilities. Undine spellcasters with the [[rangoric-srd/class-options/domains/Water Domain|Water domain]] use their domain powers and spells at +1 caster level.
+![[rangoric-art/pictures/ancestry-default.png|300]]
 
-Languages:
+- **Ability Scores** +2 Dex, +2 Wis, –2 Str
+- **Size** Medium
+- **Speed** 30 ft., swim 30 ft.
 
-- [[rangoric-srd/languages/Common|Common]]
-- Aquan
+## Ancestry Traits
 
-Bonus Languages:
+- **Darkvision**: Undines can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
+- **Energy Resistance**: Undines have cold resistance 5 (see [[rangoric-srd/rules/Special Abilities and Conditions#Resistance to Energy|resistance to energy]]).
+- **Swim Speed**: Undines have a swim speed of 30 feet, which works as described under [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|movement modes]], and [[rangoric-srd/skills/Athletics|Athletics]] is always a class skill for them.
+- **Spell-Like Ability**: _[[rangoric-srd/spells/Hydraulic Push|Hydraulic push]]_ 1/day (caster level equal to the undine's character level).
+- **Water Affinity**: Undine [[rangoric-srd/classes/Sorcerer|sorcerers]] with the [[rangoric-srd/class-options/bloodlines/Elemental Bloodline|elemental (water) bloodline]] treat their Charisma score as 2 points higher for all sorcerer spells and class abilities. Undine spellcasters with the [[rangoric-srd/class-options/domains/Water Domain|Water domain]] use their domain powers and spells at +1 caster level.
 
-- Auran
-- [[rangoric-srd/languages/Dwarven|Dwarven]]
-- Elven
-- [[rangoric-srd/languages/Gnome|Gnome]]
-- Halfling
-- Ignan
-- [[rangoric-srd/languages/Terran|Terran]]
+**Languages**: [[rangoric-srd/languages/Common|Common]], Aquan
 
-### Age, Height and Weight
+**Bonus Languages**: Auran, [[rangoric-srd/languages/Dwarven|Dwarven]], Elven, [[rangoric-srd/languages/Gnome|Gnome]], Halfling, Ignan, [[rangoric-srd/languages/Terran|Terran]]
+
+## Age, Height and Weight
 
 How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#Vital Statistics|Vital Statistics]]. Starting age dice are by [[rangoric-srd/rules/Alignment and Description#^starting-age-groups|class group]]; each age category brings the [[rangoric-srd/rules/Alignment and Description#^aging-effects|aging effects]].
 
@@ -158,7 +157,7 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 | Male   | 4 ft. 10 in. | +2d10           | 120 lb.     | × 5 lb.         |
 | Female | 4 ft. 5 in.  | +2d10           | 85 lb.      | × 5 lb.         |
 
-### Description
+## Description
 
 Undines are humans who trace their ancestry to creatures from the Plane of Water. Even at first glance, one notices the potency of their ancestry, for an undine's very flesh mimics the color of lakes, seas, and oceans. Whether they have the blood of marids or water mephits as their kin, all undines define themselves through their ancestry. They perceive their individual differences as gifts and explore the supernatural aspects of their unique heritage to the fullest.
 
@@ -180,7 +179,7 @@ Undines get along quite well with elves and gnomes. Often these ancestries share
 
 **Adventurers**: On occasion, an undine leaves her people to seek out a life of adventure. Like water itself, some undines simply feel compelled to move, and adventuring gives them an ample excuse for living on the road. Others adventure for less wholesome reasons, and exile is a common punishment for crimes within undine society. With few other options, most exiles turn to adventuring hoping to find a new place in the world. Undines' affinity toward water makes them particularly good [[rangoric-srd/classes/Druid|druids]], while undine [[rangoric-srd/classes/Sorcerer|sorcerers]] usually have aquatic bloodlines.
 
-### Alternate Ancestry Traits
+## Alternate Ancestry Traits
 
 An undine can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
@@ -196,13 +195,13 @@ An undine can take any of these in place of the traits they replace (see [[rango
 | [[rangoric-srd/ancestries/ancestry-traits/Terrain Chameleon\|Terrain Chameleon]]   | Energy resistance  |
 | [[rangoric-srd/ancestries/ancestry-traits/Water Sense\|Water Sense]]               | Energy resistance  |
 
-### Class Bonuses
+## Class Bonuses
 
 An undine gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonuses]] for each level in the class each one names.
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Undine]]
 
-### Ancestry Archetypes
+## Ancestry Archetypes
 
 The [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetypes]] available to members of this ancestry.
 

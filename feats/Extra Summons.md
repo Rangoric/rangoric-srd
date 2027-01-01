@@ -4,6 +4,9 @@ section: "Feats"
 prerequisites: "Ability to cast summon monster as a spell-like ability, summoner 1st."
 status: draft
 pi-review: 2026-11-10
+kind: "Feat"
+summary: "You gain 1 additional use of your *summon monster* spell-like ability per day."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: extra-summons
     name: "Extra Summons"
@@ -39,9 +42,11 @@ cards:
 
 # Extra Summons
 
-You can summon monsters more often each day.
+_Feat_
 
-**Prerequisites**: Ability to cast [[rangoric-srd/classes/Summoner#^summoner-summon-monster|*summon monster* as a spell-like ability]], [[rangoric-srd/classes/Summoner|summoner]] 1st.
+- **Prerequisites** Ability to cast [[rangoric-srd/classes/Summoner#^summoner-summon-monster|*summon monster* as a spell-like ability]], [[rangoric-srd/classes/Summoner|summoner]] 1st
+
+You can summon monsters more often each day.
 
 **Benefit**: You gain 1 additional use of your [[rangoric-srd/classes/Summoner#^summoner-summon-monster|*summon monster* spell-like ability]] per day.
 

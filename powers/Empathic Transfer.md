@@ -31,6 +31,6 @@ You heal another creature’s wounds, transferring some of its damage to yoursel
 
 Alternatively, you can use this power to absorb one poison or one disease afflicting the target creature into yourself. When you absorb a poison or disease, you do not take any of the damage previously dealt to the target by the affliction, but the affliction’s secondary and/or continuing attacks against Fortitude are made against you.
 
-Finally, you can use this power to transfer up to 1 point of [[rangoric-srd/rules/Special Abilities and Conditions#^ability-damaged|ability damage]] per manifester level from the target to yourself.
+Finally, you can use this power to transfer up to 1 point of [[rangoric-srd/rules/conditions/Ability Damaged (Condition)|ability damage]] per manifester level from the target to yourself.
 
 Augment: For every additional power point you spend, you can heal an additional 2d10 points of damage (to a maximum of 10d10 points per manifestation).

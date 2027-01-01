@@ -111,6 +111,6 @@ Forest dragons speak Common and Draconic; adult and older forest dragons also sp
 
 **Sound Imitation (Ex)**: A very young or older forest dragon can mimic any voice or sound it has heard by making a successful Deception check against the listener's Sense Motive check.
 
-**Stony Death (Su)**: Any creature reduced to 0 or fewer hit points by a great wyrm forest dragon's breath weapon is also attacked against Fortitude (with the attack bonus of the forest dragon's breath weapon), and on a hit is [[rangoric-srd/rules/Special Abilities and Conditions#^petrified|petrified]] as the flesh to stone spell. This is a death effect.
+**Stony Death (Su)**: Any creature reduced to 0 or fewer hit points by a great wyrm forest dragon's breath weapon is also attacked against Fortitude (with the attack bonus of the forest dragon's breath weapon), and on a hit is [[rangoric-srd/rules/conditions/Petrified (Condition)|petrified]] as the flesh to stone spell. This is a death effect.
 
 **Woodland Stride (Ex)**: As the druid ability of the same name.

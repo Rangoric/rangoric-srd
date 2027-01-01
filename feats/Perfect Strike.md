@@ -5,13 +5,18 @@ prerequisites: "Dex 13, Wis 13, Improved Unarmed Strike, base attack bonus +8."
 status: draft
 pi-review: 2026-11-07
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "You must declare that you are using this feat before you make your attack roll (so a miss wastes the attempt). The attack must be made with a kama, nunchaku, quarterstaff, sai or siangham."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Perfect Strike
 
-When wielding a monk weapon, your attacks can be extremely precise.
+_Fighter bonus feat_
 
-**Prerequisites**: Dex 13, Wis 13, [[rangoric-srd/feats/Improved Unarmed Strike|Improved Unarmed Strike]], base attack bonus +8.
+- **Prerequisites** Dex 13, Wis 13, [[rangoric-srd/feats/Improved Unarmed Strike|Improved Unarmed Strike]], base attack bonus +8
+
+When wielding a monk weapon, your attacks can be extremely precise.
 
 **Benefit**: You must declare that you are using this feat before you make your attack roll (so a miss wastes the attempt). The attack must be made with a kama, nunchaku, quarterstaff, sai or siangham. [[rangoric-srd/rules/Basics#Fortune and Misfortune|Roll the attack roll twice and take the higher result]]. If one of the rolls is a critical threat, the other roll is your confirmation roll (your choice if both are threats). You can attempt a Perfect Strike once per day for every four character levels you have (but see Special), and no more than once per round.
 

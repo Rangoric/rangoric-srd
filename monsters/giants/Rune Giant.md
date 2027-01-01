@@ -72,6 +72,6 @@ Rune giants speak Common, Giant and Terran.
 
 **Command Giant (Su)**: A rune giant gains a +4 ancestry bonus on the attack bonus of charm or compulsion effects used against giants.
 
-**[[rangoric-srd/monsters/abilities/Runes|Runes]] (Ex)**: As a free action, whenever a rune giant uses its spark shower or spell-like abilities, it can cause the runes on its body to flash with light. All creatures within 10 feet of the giant is attacked at +14 vs Fortitude, and on a hit is [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]] for 1 round. The attack bonus is Charisma-based.
+**[[rangoric-srd/monsters/abilities/Runes|Runes]] (Ex)**: As a free action, whenever a rune giant uses its spark shower or spell-like abilities, it can cause the runes on its body to flash with light. All creatures within 10 feet of the giant is attacked at +14 vs Fortitude, and on a hit is [[rangoric-srd/rules/conditions/Blinded (Condition)|blinded]] for 1 round. The attack bonus is Charisma-based.
 
 **[[rangoric-srd/monsters/abilities/Spark Shower|Spark Shower]] (Su)**: As a standard action, a rune giant can cause a shower of sparks to erupt out of one of the runes on its body. These sparks function as a breath weapon (30-ft. cone; 10d6 fire and 10d6 electricity damage; +19 vs Reflex; a miss halves; usable once every 1d4 rounds). The attack bonus is Constitution-based.

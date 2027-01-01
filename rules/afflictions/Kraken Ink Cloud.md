@@ -20,5 +20,5 @@ A poison; how afflictions work, and what each line means, is in [[rangoric-srd/r
 - **Type**: poison, contact
 - **Attack**: +19 vs Fortitude
 - **Frequency**: 1/round for 10 rounds
-- **Effect**: 1 Str damage plus [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nausea]]
+- **Effect**: 1 Str damage plus [[rangoric-srd/rules/conditions/Nauseated (Condition)|nausea]]
 - **Cure**: 2 consecutive misses

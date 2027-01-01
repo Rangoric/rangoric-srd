@@ -51,6 +51,6 @@ _Necromancy \[Fear, Mind-Affecting\]_
 - **Defense**: Will partial
 - **Spell Resistance**: Yes
 
-This spell functions like [[rangoric-srd/spells/Cause Fear|cause fear]], except that it causes all targeted creatures of less than 6 HD to become [[rangoric-srd/rules/Special Abilities and Conditions#^frightened|frightened]].
+This spell functions like [[rangoric-srd/spells/Cause Fear|cause fear]], except that it causes all targeted creatures of less than 6 HD to become [[rangoric-srd/rules/conditions/Frightened (Condition)|frightened]].
 
 _Material Component_: A bit of bone from an undead skeleton, zombie, ghoul, ghast, or mummy.

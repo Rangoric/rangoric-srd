@@ -17,4 +17,4 @@ cards:
 
 _A [[rangoric-srd/class-options/rage-powers/Rage Powers|rage power]] (Ex) of the [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|barbarian]] and the [[rangoric-srd/classes/Skald#^skald-rage-powers|skald]]._
 
-Starting at 17th level, a barbarian no longer becomes [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]] at the end of her rage.
+Starting at 17th level, a barbarian no longer becomes [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigued]] at the end of her rage.

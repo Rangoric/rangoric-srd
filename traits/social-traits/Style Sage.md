@@ -5,6 +5,9 @@ trait-type: "social"
 tags: [trait-type/social]
 status: draft
 pi-review: 2026-11-24
+kind: "Social trait"
+summary: "You gain a +1 trait bonus on Society checks, and Society is always a class skill for you. In addition, you gain a +1 trait bonus on Persuasion checks made to gather information about any person with levels in monk."
+cssclasses: [srd-card, srd-trait]
 cards:
   - id: trait-style-sage
     name: "Style Sage"
@@ -20,6 +23,6 @@ cards:
 
 # Style Sage
 
-**Category**: [[rangoric-srd/traits/Character Traits#Social Traits|social trait]].
+_[[rangoric-srd/traits/Character Traits#Social Traits|Social trait]]_
 
 You have a passion for history and news concerning monastic disciplines. You gain a +1 [[rangoric-srd/traits/Character Traits#^trait-bonus|trait bonus]] on [[rangoric-srd/skills/Society|Society]] checks, and Society is always a class skill for you. In addition, you gain a +1 trait bonus on [[rangoric-srd/skills/Persuasion|Persuasion]] checks made to gather information about any person with levels in [[rangoric-srd/classes/Monk|monk]].

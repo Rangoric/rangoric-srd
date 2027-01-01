@@ -4,6 +4,9 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "You make attack rolls with simple weapons normally."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: simple-weapon-proficiency
     name: "All Simple Weapons"
@@ -28,6 +31,8 @@ cards:
 ---
 
 # Simple Weapon Proficiency
+
+_Fighter bonus feat_
 
 **Benefit**: You make attack rolls with simple weapons normally.
 

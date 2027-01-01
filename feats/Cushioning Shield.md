@@ -5,6 +5,9 @@ prerequisites: "Shield Focus, base attack bonus +6 or fighter level 4th."
 status: draft
 pi-review: 2026-12-07
 tags: [fighter-bonus, shield-mastery]
+kind: "Fighter bonus, shield mastery feat"
+summary: "When you fall 10 or more feet, you can direct half of the falling damage you would take to your shield. This damage ignores the shield’s hardness."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: cushioning-shield
     name: "Cushioning Shield"
@@ -70,8 +73,10 @@ cards:
 
 # Cushioning Shield
 
-You let your shield absorb some of the damage from a fall.
+_Fighter bonus, shield mastery feat_
 
-**Prerequisites**: [[rangoric-srd/feats/Shield Focus|Shield Focus]], base attack bonus +6 or fighter level 4th.
+- **Prerequisites** [[rangoric-srd/feats/Shield Focus|Shield Focus]], base attack bonus +6 or fighter level 4th
+
+You let your shield absorb some of the damage from a fall.
 
 **Benefit**: When you fall 10 or more feet, you can direct half of the falling damage you would take to your shield. This damage ignores the shield’s hardness.

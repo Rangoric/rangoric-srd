@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [psionic]
+kind: "Psionic feat"
+summary: "You can return incoming arrows, as well as crossbow bolts, spears, and other projectile or thrown weapons."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Return Shot
+
+_Psionic feat_
 
 You can return incoming arrows, as well as crossbow bolts, spears, and other projectile or thrown weapons.
 

@@ -59,7 +59,7 @@ pi-review: 2026-11-23
 - **Advancement**: —
 - **Level Adjustment**: —
 
-Bestial stalkers, shiras live to hunt and feed. Resembling anthropomorphic lionesses, these divs use their powerful builds, keen senses, and deadly instincts to track the proudest mortals and slay the most formidable foes. They embody the deadly nature of the wilds and the dispassion with which beast and land might turn against mortals, delighting in proving to civilized beings how small and [[rangoric-srd/rules/Special Abilities and Conditions#^helpless|helpless]] they are in the face of a savage world.
+Bestial stalkers, shiras live to hunt and feed. Resembling anthropomorphic lionesses, these divs use their powerful builds, keen senses, and deadly instincts to track the proudest mortals and slay the most formidable foes. They embody the deadly nature of the wilds and the dispassion with which beast and land might turn against mortals, delighting in proving to civilized beings how small and [[rangoric-srd/rules/conditions/Helpless (Condition)|helpless]] they are in the face of a savage world.
 
 Shiras prefer hunting alone, keeping company with even others of their own kind only long enough to form temporary hunting bands. With a hunger for intelligent prey, they savor the taste of mortal souls, savaging not just victims' bodies but also their vital essences. Despite being the most feral of all divs, shiras sometimes serve as scouts and assassins for div hordes. Such arrangements usually prove to be temporary, however, lasting only until the shiras' savage instincts or lust for the hunt again takes hold.
 

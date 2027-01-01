@@ -85,7 +85,7 @@ _A [[rangoric-srd/classes/Sorcerer#^sorcerer-bloodline|sorcerer bloodline]]._ Ps
 
 Your psychic powers make you a master mentalist, but your soul struggles with the urge to transcend into a pure thought-form.
 
-**Psychic Strike (Su)**: At 1st level, you can overwhelm the minds of those nearby. You can target one creature within 30 feet that you can see; you attack that creature’s Will at 1/2 your sorcerer level + your Charisma modifier, and on a hit it takes 1d6 points of damage + 1 point for every 2 sorcerer levels you possess and becomes [[rangoric-srd/rules/Special Abilities and Conditions#^shaken|shaken]] for 1 round. You can use this ability a number of times per day equal to 3 + your Charisma modifier. ^psychic-bloodline-psychic-strike
+**Psychic Strike (Su)**: At 1st level, you can overwhelm the minds of those nearby. You can target one creature within 30 feet that you can see; you attack that creature’s Will at 1/2 your sorcerer level + your Charisma modifier, and on a hit it takes 1d6 points of damage + 1 point for every 2 sorcerer levels you possess and becomes [[rangoric-srd/rules/conditions/Shaken (Condition)|shaken]] for 1 round. You can use this ability a number of times per day equal to 3 + your Charisma modifier. ^psychic-bloodline-psychic-strike
 
 **Mental Resistance (Ex)**: At 3rd level, your mind blocks attempts to assail it. You gain a +2 bonus on defenses against mind-affecting effects. At 9th level, this bonus increases to +4. ^psychic-bloodline-mental-resistance
 

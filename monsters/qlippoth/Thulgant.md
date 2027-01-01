@@ -61,7 +61,7 @@ pi-review: 2026-11-23
 
 The dreaded thulgant is among the most dangerous of the qlippoth, for it supports an array of deadly and painful physical attacks with a wide range of potent magical powers. Born from the cannibalistic orgies of augnagar qlippoth, each thulgant exists for one purpose only—the eradication of all demons from the [[rangoric-srd/rules/planes/The Abyss|Abyss]].
 
-Yet thulgants do not spend all of their lives hunting and destroying demons. They rule horrific hives deep in the [[rangoric-srd/rules/planes/The Abyss|Abyss]] populated by all manner of hideous minions, many of which are bound into servitude via _[[rangoric-srd/spells/Binding|binding]]_ spells. These qlippoth are fond of decorating their lairs with [[rangoric-srd/rules/Special Abilities and Conditions#^petrified|petrified]] or enstasised victims of great power—the more powerful the victims, the greater the prestige held by the thulgant.
+Yet thulgants do not spend all of their lives hunting and destroying demons. They rule horrific hives deep in the [[rangoric-srd/rules/planes/The Abyss|Abyss]] populated by all manner of hideous minions, many of which are bound into servitude via _[[rangoric-srd/spells/Binding|binding]]_ spells. These qlippoth are fond of decorating their lairs with [[rangoric-srd/rules/conditions/Petrified (Condition)|petrified]] or enstasised victims of great power—the more powerful the victims, the greater the prestige held by the thulgant.
 
 Thulgants speak Abyssal.
 
@@ -73,6 +73,6 @@ Thulgants speak Abyssal.
 
 **[[rangoric-srd/monsters/abilities/Demon Hunter (Thulgant)|Demon Hunter]] (Ex)**: A thulgant gains a +10 ancestry bonus on caster level checks to penetrate the spell resistance of any demon. Its attacks are treated as cold iron and good against demons.
 
-**[[rangoric-srd/monsters/abilities/Horrific Appearance|Horrific Appearance]] (Su)**: Creatures that succumb to a thulgant's horrific appearance are [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]] for 1d4 rounds and take 1d6 points of Wisdom damage.
+**[[rangoric-srd/monsters/abilities/Horrific Appearance|Horrific Appearance]] (Su)**: Creatures that succumb to a thulgant's horrific appearance are [[rangoric-srd/rules/conditions/Stunned (Condition)|stunned]] for 1d4 rounds and take 1d6 points of Wisdom damage.
 
 **[[rangoric-srd/monsters/abilities/Savage Stingers|Savage Stingers]] (Ex)**: If a thulgant hits a single target with all three stings in the same round, it tears through the victim's body, dealing an extra 3d6+12 points of damage and draining an additional 2 ability points from all six of the victim's ability scores. The drain attacks once at +19 vs Fortitude, and a miss negates all of it. The attack bonus is Constitution-based.

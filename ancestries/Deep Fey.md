@@ -3,6 +3,12 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+kind: "Fey"
+ability-scores: "+1 Dex, +2 Wis, –1 Con, –2 Cha"
+size: "Medium"
+speed: "30 ft."
+image: "[[rangoric-art/pictures/ancestry-default.png]]"
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: deep-fey
     name: "Deep Fey"
@@ -103,35 +109,31 @@ cards:
         cards: [language-fae, language-sylvan, language-undercommon]
 ---
 
-## Deep Fey
+# Deep Fey
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-Size: Medium
-Base Speed: 30ft
-Ability Scores: +1 Dexterity, +2 Wisdom, -1 Constitution, -2 Charisma
-Ancestry Traits:
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]_
 
-- Darkvision: Deep fey can see perfectly in darkness, even in magical darkness such as that created by _[[rangoric-srd/spells/Deeper Darkness|deeper darkness]]_ spells. They have [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] to a range of 120 feet.
-- Light Sensitivity: Deep fey gain sustenance from the darkness and have extreme aversions to light. They have [[rangoric-srd/ancestries/ancestry-traits/Light Sensitivity (Deep Fey Trait)|their own, harsher light sensitivity]]. Deep fey near the surface world sometimes manufacture special protective eyewear to counteract these penalties.
-- Spell Resistance: Deep fey have [[rangoric-srd/rules/Special Abilities and Conditions#Spell Resistance|spell resistance]] 11 + character level.
-- Fey Blood: Deep fey have a +2 ancestry bonus on defenses against illusion and enchantment spells and spell-like abilities, which increases by +1 for every four levels they attain (see [[rangoric-srd/ancestries/ancestry-traits/Fey Blood|fey blood]]).
-- Spell-Like Abilities: 1/day—_[[rangoric-srd/spells/Deeper Darkness|deeper darkness]]_, _[[rangoric-srd/spells/Dispel Magic|dispel magic]]_, _[[rangoric-srd/spells/Spider Climb|spider climb]]_ (caster level equal to the deep fey’s character level).
+![[rangoric-art/pictures/ancestry-default.png|300]]
 
-Languages:
+- **Ability Scores** +1 Dex, +2 Wis, –1 Con, –2 Cha
+- **Size** Medium
+- **Speed** 30 ft.
 
-- Fae
-- Sylvan
-- [[rangoric-srd/languages/Undercommon|Undercommon]]
+## Ancestry Traits
 
-Bonus Languages:
+- **Darkvision**: Deep fey can see perfectly in darkness, even in magical darkness such as that created by _[[rangoric-srd/spells/Deeper Darkness|deeper darkness]]_ spells. They have [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] to a range of 120 feet.
+- **Light Sensitivity**: Deep fey gain sustenance from the darkness and have extreme aversions to light. They have [[rangoric-srd/ancestries/ancestry-traits/Light Sensitivity (Deep Fey Trait)|their own, harsher light sensitivity]]. Deep fey near the surface world sometimes manufacture special protective eyewear to counteract these penalties.
+- **Spell Resistance**: Deep fey have [[rangoric-srd/rules/Special Abilities and Conditions#Spell Resistance|spell resistance]] 11 + character level.
+- **Fey Blood**: Deep fey have a +2 ancestry bonus on defenses against illusion and enchantment spells and spell-like abilities, which increases by +1 for every four levels they attain (see [[rangoric-srd/ancestries/ancestry-traits/Fey Blood|fey blood]]).
+- **Spell-Like Abilities**: 1/day—_[[rangoric-srd/spells/Deeper Darkness|deeper darkness]]_, _[[rangoric-srd/spells/Dispel Magic|dispel magic]]_, _[[rangoric-srd/spells/Spider Climb|spider climb]]_ (caster level equal to the deep fey’s character level).
 
-- Aquan
-- [[rangoric-srd/languages/Common|Common]]
-- [[rangoric-srd/languages/Terran|Terran]]
+**Languages**: Fae, Sylvan, [[rangoric-srd/languages/Undercommon|Undercommon]]
+
+**Bonus Languages**: Aquan, [[rangoric-srd/languages/Common|Common]], [[rangoric-srd/languages/Terran|Terran]]
 
 Level Adjustment: +2 (see [[rangoric-srd/monsters/Monsters as Ancestries#^level-adjustment|level adjustment]]), except when unprotected in surface campaigns, for which no number is given.
 
-### Description
+## Description
 
 Also known as the Faerdath, deep fey call the deepest and darkest caverns home, living near underground lakes and grottos, and nurturing the lightless plant and mineral growths below. Some say mortals drove them underground millennia ago during an attack on the fey realm, but other feel that Nature’s “wild calling” pulled their ancestry below ground. Also known as the Daoine Sidhe, they are the defenders of the underground world and caretakers of Nature’s limited reach below ground. The deep fey shield the good and innocent subterranean ancestries, and often come to the aid of surface folk in trouble with the more malevolent subterranean ancestries.
 

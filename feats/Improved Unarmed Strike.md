@@ -4,6 +4,9 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "You are considered to be armed even when unarmed —that is, you do not provoke attacks of opportunity from armed opponents when you attack them while unarmed."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: improved-unarmed-strike
     name: "Improved Unarmed Strike"
@@ -20,6 +23,8 @@ cards:
 ---
 
 # Improved Unarmed Strike
+
+_Fighter bonus feat_
 
 **Benefit**: You are considered to be armed even when unarmed —that is, you do not provoke attacks of opportunity from armed opponents when you attack them while unarmed. However, you still get an attack of opportunity against any opponent who makes an unarmed attack on you.
 

@@ -4,6 +4,9 @@ section: "Feats"
 status: draft
 pi-review: 2026-11-06
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "While prone, you can make ranged attacks with a sling."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: prone-slinger
     name: "Prone Slinger"
@@ -16,8 +19,10 @@ cards:
 
 # Prone Slinger
 
+_Fighter bonus feat_
+
 Your sideways sling release allows you to launch bullets and stones even while prone.
 
 **Benefit**: While prone, you can make ranged attacks with a sling.
 
-**Normal**: A crossbow is the only ranged weapon you can use while [[rangoric-srd/rules/Special Abilities and Conditions#^prone|prone]].
+**Normal**: A crossbow is the only ranged weapon you can use while [[rangoric-srd/rules/conditions/Prone (Condition)|prone]].

@@ -8,7 +8,7 @@ pi-review: 2026-11-23
 
 # Addle-Minded
 
-A creature that remains dominated by vampires for long stretches begins to lose touch with his sense of identity. The creature no longer knows exactly what his own desires are anymore and he becomes easily [[rangoric-srd/rules/Special Abilities and Conditions#^confused|confused]]. Should that mortal ever be the target of a mind-affecting spell, that mortal is just as likely to babble madly to himself as he is to lash out and strike anyone nearby.
+A creature that remains dominated by vampires for long stretches begins to lose touch with his sense of identity. The creature no longer knows exactly what his own desires are anymore and he becomes easily [[rangoric-srd/rules/conditions/Confused (Condition)|confused]]. Should that mortal ever be the target of a mind-affecting spell, that mortal is just as likely to babble madly to himself as he is to lash out and strike anyone nearby.
 
 “Addle-Minded” is a simple template, for creatures associated with or victims of vampires.
 

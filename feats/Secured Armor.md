@@ -5,6 +5,9 @@ prerequisites: "Base attack bonus +11 or fighter level 8th, armor training class
 status: draft
 pi-review: 2026-12-07
 tags: [fighter-bonus, armor-mastery]
+kind: "Fighter bonus, armor mastery feat"
+summary: "When you are hit by a confirmed critical hit or a sneak attack, there is a 25% chance that the critical hit or sneak attack is negated and damage is instead rolled normally."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: secured-armor
     name: "Secured Armor"
@@ -29,9 +32,11 @@ cards:
 
 # Secured Armor
 
-You are adept at using your armor to cover your most vulnerable areas.
+_Fighter bonus, armor mastery feat_
 
-**Prerequisites**: Base attack bonus +11 or fighter level 8th, [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] class feature, proficiency with medium or heavy armor.
+- **Prerequisites** Base attack bonus +11 or fighter level 8th, [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] class feature, proficiency with medium or heavy armor
+
+You are adept at using your armor to cover your most vulnerable areas.
 
 **Benefit**: When you are hit by a confirmed critical hit or a sneak attack, there is a 25% chance that the critical hit or sneak attack is negated and damage is instead rolled normally.
 

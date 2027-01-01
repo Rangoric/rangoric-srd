@@ -149,7 +149,7 @@ A melee attack trap can be constructed with a built-in bonus on damage rolls, ju
 
 **Magic Device Traps**: These traps produce the effects of any spells included in their construction, as described in the appropriate entries. If the spell in a magic device trap attacks a defense, its attack bonus is spell level x 1.5. Some spells make attack rolls against Armor Class instead.
 
-**Special**: Some traps have miscellaneous features that produce special effects, such as drowning for a water trap or [[rangoric-srd/rules/Special Abilities and Conditions#^ability-damaged|ability damage]] for poison. Attacks and damage depend on the poison or are set by the builder, as appropriate.
+**Special**: Some traps have miscellaneous features that produce special effects, such as drowning for a water trap or [[rangoric-srd/rules/conditions/Ability Damaged (Condition)|ability damage]] for poison. Attacks and damage depend on the poison or are set by the builder, as appropriate.
 
 ##### Miscellaneous Trap Features
 

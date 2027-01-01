@@ -72,7 +72,7 @@ Nightlings normally initiate combat by using their _darkness_ spells to extingui
 
 **Spell-Like Abilities**: 2/day—_[[rangoric-srd/spells/Cause Fear|cause fear]]_ (+2 vs Will), _[[rangoric-srd/spells/Darkness|darkness]]_. Caster level 3rd (or equal to character level). The attack bonus is Charisma-based.
 
-**Light Sensitivity (Ex)**: Nightlings are [[rangoric-srd/rules/Special Abilities and Conditions#^dazzled|dazzled]] in bright sunlight or within the radius of a _[[rangoric-srd/spells/Daylight|daylight]]_ spell.
+**Light Sensitivity (Ex)**: Nightlings are [[rangoric-srd/rules/conditions/Dazzled (Condition)|dazzled]] in bright sunlight or within the radius of a _[[rangoric-srd/spells/Daylight|daylight]]_ spell.
 
 ### Nightling Society
 

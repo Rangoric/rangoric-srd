@@ -72,7 +72,7 @@ Dark creepers speak Dark Folk.
 
 **[[rangoric-srd/monsters/abilities/Spell-Like Abilities|Spell-Like Abilities]]** (CL 3rd): At will—_[[rangoric-srd/spells/Darkness|darkness]], [[rangoric-srd/spells/Detect Magic|detect magic]]_.
 
-**Death Throes (Su)**: When a dark creeper is slain, its body combusts in a flash of bright white light, leaving its gear in a heap on the ground. All creatures within a 10-foot burst are attacked at +3 vs Fortitude, and on a hit are [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]] for 1d6 rounds. Other dark creepers within 10 feet are automatically blinded for at least 1 round, due to their light blindness. The attack bonus is Constitution-based.
+**Death Throes (Su)**: When a dark creeper is slain, its body combusts in a flash of bright white light, leaving its gear in a heap on the ground. All creatures within a 10-foot burst are attacked at +3 vs Fortitude, and on a hit are [[rangoric-srd/rules/conditions/Blinded (Condition)|blinded]] for 1d6 rounds. Other dark creepers within 10 feet are automatically blinded for at least 1 round, due to their light blindness. The attack bonus is Constitution-based.
 
 **[[rangoric-srd/ancestries/ancestry-traits/Poison Use|Poison Use]] (Ex)**: Dark creepers are skilled in the use of poison and never risk accidentally poisoning themselves. Dark creepers favor a foul-smelling black paste distilled from certain deep-underground fungi known as black smear. [[rangoric-srd/rules/afflictions/Black Smear|Black Smear]]: Weapon—injury; _attack_ +5 vs Fortitude; _frequency_ 1/round for 6 rounds; _effect_ 1d2 Str; _cure_ 1 miss.
 

@@ -5,6 +5,9 @@ prerequisites: "Dex 13, base attack bonus +11 or fighter level 8th, armor traini
 status: draft
 pi-review: 2026-12-07
 tags: [fighter-bonus, armor-mastery]
+kind: "Fighter bonus, armor mastery feat"
+summary: "You add your armor’s enhancement bonus as a bonus on your initiative checks."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: sprightly-armor
     name: "Sprightly Armor"
@@ -42,8 +45,10 @@ cards:
 
 # Sprightly Armor
 
-You make the most of your armor’s magical capabilities.
+_Fighter bonus, armor mastery feat_
 
-**Prerequisites**: Dex 13, base attack bonus +11 or fighter level 8th, [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] class feature, [[rangoric-srd/feats/Armor Proficiency (Light)|proficiency with light armor]].
+- **Prerequisites** Dex 13, base attack bonus +11 or fighter level 8th, [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] class feature, [[rangoric-srd/feats/Armor Proficiency (Light)|proficiency with light armor]]
+
+You make the most of your armor’s magical capabilities.
 
 **Benefit**: You add your armor’s enhancement bonus as a bonus on your initiative checks.

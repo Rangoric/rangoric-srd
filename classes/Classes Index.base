@@ -1,6 +1,20 @@
 filters:
   and:
     - file.inFolder("rangoric-srd/classes")
+formulas:
+  Class: kind
+  Attack: if(bab == "full", "Full", if(bab == "medium", "3/4", "1/2"))
+  Skills: if(note["skill-points"], note["skill-points"].toString().replace(" modifier", ""), "—")
+  Saves: if(fort == "good", "Fort ", "") + if(ref == "good", "Ref ", "") + if(will == "good", "Will", "")
+properties:
+  note.hit-die:
+    displayName: Hit Die
+  formula.Attack:
+    displayName: Attack Bonus
+  formula.Saves:
+    displayName: Good Saves
+  formula.Skills:
+    displayName: Skill Points
 views:
   - type: table
     name: All notes
@@ -29,3 +43,22 @@ views:
     sort:
       - property: file.name
         direction: ASC
+  - type: cards
+    name: "Cards"
+    filters:
+      and:
+        - note["srd-type"] == "class"
+    order:
+      - file.name
+      - formula.Class
+      - note.hit-die
+      - formula.Attack
+      - formula.Saves
+      - formula.Skills
+    sort:
+      - property: file.name
+        direction: ASC
+    image: note.image
+    imageFit: contain
+    imageAspectRatio: 0.65
+    cardSize: 260

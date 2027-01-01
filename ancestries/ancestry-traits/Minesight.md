@@ -22,4 +22,4 @@ cards:
 
 **Ancestry**: [[rangoric-srd/ancestries/Dwarf|Dwarf]]. **Replaces**: darkvision.
 
-Dwarves with this ancestry trait increase the range of their [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] to 90 feet; however, they are automatically [[rangoric-srd/rules/Special Abilities and Conditions#^dazzled|dazzled]] in bright light and take a –2 penalty on defenses against effects with the light descriptor.
+Dwarves with this ancestry trait increase the range of their [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] to 90 feet; however, they are automatically [[rangoric-srd/rules/conditions/Dazzled (Condition)|dazzled]] in bright light and take a –2 penalty on defenses against effects with the light descriptor.

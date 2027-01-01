@@ -3,6 +3,12 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+kind: "Fey"
+ability-scores: "+2 Str, +1 Int, –2 Dex, –1 Cha"
+size: "Small"
+speed: "20 ft."
+image: "[[rangoric-art/pictures/ancestry-default.png]]"
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: bogie
     name: "Bogie"
@@ -116,34 +122,31 @@ cards:
         cards: [language-fae, language-shadow]
 ---
 
-## Bogies
+# Bogie
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]
-Size: [[rangoric-srd/ancestries/PC Ancestries#Small Characters|Small]]
-Base Speed: 20ft
-Ability Scores: +2 Strength, +1 Intelligence, -2 Dexterity, -1 Charisma
-Ancestry Traits:
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]_
 
-- Darkvision: Bogies are creatures of late night darkness and can see in the dark up to 90 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
-- Fey Blood: Bogies have a +1 ancestry bonus on defenses against illusion and enchantment spells and spell-like abilities, which increases by +1 for every three levels they attain (see [[rangoric-srd/ancestries/ancestry-traits/Fey Blood|fey blood]]).
-- Spell-Like Abilities: 3/day—_[[rangoric-srd/spells/Good Luck|good luck]]_ or _[[rangoric-srd/spells/Bad Luck|bad luck]]_ (its choice each time), _[[rangoric-srd/spells/Invisibility|invisibility]]_; 1/day—_[[rangoric-srd/spells/Charm Person|charm person]]_ (caster level equal to the bogie’s character level).
-- Ageless: Bogies do not age like mortals, and cannot die from old age. They look grizzled and wrinkled at birth, and while growing slowly larger, they never really seem to grow older.
-- Faerie Traits: At 3rd level, a bogie may pick one ECL point’s worth of [[rangoric-srd/ancestries/Faerie#Faerie Traits|faerie traits]] (including spell-like abilities). Every four levels after that, a bogie can select another half ECL point’s worth of traits, or save them to buy more expensive traits later.
+![[rangoric-art/pictures/ancestry-default.png|300]]
 
-Languages:
+- **Ability Scores** +2 Str, +1 Int, –2 Dex, –1 Cha
+- **Size** [[rangoric-srd/ancestries/PC Ancestries#Small Characters|Small]]
+- **Speed** 20 ft.
 
-- Fae
-- Shadow
+## Ancestry Traits
 
-Bonus Languages:
+- **Darkvision**: Bogies are creatures of late night darkness and can see in the dark up to 90 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
+- **Fey Blood**: Bogies have a +1 ancestry bonus on defenses against illusion and enchantment spells and spell-like abilities, which increases by +1 for every three levels they attain (see [[rangoric-srd/ancestries/ancestry-traits/Fey Blood|fey blood]]).
+- **Spell-Like Abilities**: 3/day—_[[rangoric-srd/spells/Good Luck|good luck]]_ or _[[rangoric-srd/spells/Bad Luck|bad luck]]_ (its choice each time), _[[rangoric-srd/spells/Invisibility|invisibility]]_; 1/day—_[[rangoric-srd/spells/Charm Person|charm person]]_ (caster level equal to the bogie’s character level).
+- **Ageless**: Bogies do not age like mortals, and cannot die from old age. They look grizzled and wrinkled at birth, and while growing slowly larger, they never really seem to grow older.
+- **Faerie Traits**: At 3rd level, a bogie may pick one ECL point’s worth of [[rangoric-srd/ancestries/Faerie#Faerie Traits|faerie traits]] (including spell-like abilities). Every four levels after that, a bogie can select another half ECL point’s worth of traits, or save them to buy more expensive traits later.
 
-- [[rangoric-srd/languages/Common|Common]]
-- [[rangoric-srd/languages/Goblin|Goblin]]
-- [[rangoric-srd/languages/Orc|Orc]]
+**Languages**: Fae, Shadow
+
+**Bonus Languages**: [[rangoric-srd/languages/Common|Common]], [[rangoric-srd/languages/Goblin|Goblin]], [[rangoric-srd/languages/Orc|Orc]]
 
 Level Adjustment: +1 (see [[rangoric-srd/monsters/Monsters as Ancestries#^level-adjustment|level adjustment]])
 
-### Description
+## Description
 
 Bogies are the tricksters of the fey, seeing everyone as a fair target of a mischievous ploy. They serve as the lackeys of the Unseelie Court, cringing in the hopes that their work is worthy of their queen. Beyond the confines of the Unseelie, they haunt the dark cellars, empty homes, and abandoned places of the fey realm and the mortal world. Bogie tricks include leading people on seemingly endless chases, celebrating their victory when they have escaped or the pursuer has given up.
 

@@ -5,6 +5,9 @@ prerequisites: "Int 13, Combat Expertise."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "You can make a Deception check to feint in combat as a move action."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: improved-feint
     name: "Improved Feint"
@@ -39,7 +42,9 @@ cards:
 
 # Improved Feint
 
-**Prerequisites**: Int 13, Combat Expertise.
+_Fighter bonus feat_
+
+- **Prerequisites** Int 13, Combat Expertise
 
 **Benefit**: You can make a Deception check to feint in combat as a move action.
 

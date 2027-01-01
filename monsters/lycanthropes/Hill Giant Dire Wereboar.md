@@ -76,4 +76,4 @@ Dire wereboars anger quickly. They usually begin a battle in giant form, then sw
 
 **Curse of Lycanthropy (Su)**: Any humanoid or giant hit by a dire wereboar’s bite attack in animal or hybrid form is attacked at +5 vs Fortitude, and on a hit contracts [[rangoric-srd/rules/afflictions/Lycanthropy|lycanthropy]].
 
-**Ferocity (Ex)**: A dire wereboar is such a tenacious combatant that it continues to fight without penalty even while [[rangoric-srd/rules/Special Abilities and Conditions#^disabled|disabled]] or [[rangoric-srd/rules/Special Abilities and Conditions#^dying|dying]].
+**Ferocity (Ex)**: A dire wereboar is such a tenacious combatant that it continues to fight without penalty even while [[rangoric-srd/rules/conditions/Disabled (Condition)|disabled]] or [[rangoric-srd/rules/conditions/Dying (Condition)|dying]].

@@ -4,6 +4,9 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "In melee, every time you miss because of concealment, you can reroll your miss chance percentile roll one time to see if you actually hit."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: blind-fight
     name: "Blind-Fight"
@@ -11,6 +14,8 @@ cards:
 ---
 
 # Blind-Fight
+
+_Fighter bonus feat_
 
 **Benefit**: In melee, every time you miss because of concealment, you can reroll your miss chance percentile roll one time to see if you actually hit.
 

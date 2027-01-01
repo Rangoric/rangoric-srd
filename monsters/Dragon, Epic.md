@@ -254,7 +254,7 @@ Breath Weapon (Su): A prismatic dragon has one type of [[rangoric-srd/monsters/a
 
 Deflecting Force (Su): A prismatic dragon is protected by a shield of shimmering light similar to a cloak of chaos that provides a deflection bonus to its AC. The deflection bonus is equal to the dragon’s Charisma bonus.
 
-Immune to Light and Blindness (Ex): Prismatic dragons cannot be harmed by any light, including Evocation \[Light\] spells, [[rangoric-srd/spells/Searing Light|searing light]], and the various prismatic ([[rangoric-srd/spells/Prismatic Sphere|sphere]], [[rangoric-srd/spells/Prismatic Spray|spray]], [[rangoric-srd/spells/Prismatic Wall|wall]]) spells. In addition, they are immune to any spell or effect that causes [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blindness]].
+Immune to Light and Blindness (Ex): Prismatic dragons cannot be harmed by any light, including Evocation \[Light\] spells, [[rangoric-srd/spells/Searing Light|searing light]], and the various prismatic ([[rangoric-srd/spells/Prismatic Sphere|sphere]], [[rangoric-srd/spells/Prismatic Spray|spray]], [[rangoric-srd/spells/Prismatic Wall|wall]]) spells. In addition, they are immune to any spell or effect that causes [[rangoric-srd/rules/conditions/Blinded (Condition)|blindness]].
 
 Spell-Like Abilities: The attack bonus is Charisma-based.
 

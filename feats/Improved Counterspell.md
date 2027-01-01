@@ -3,6 +3,9 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "When counterspelling, you may use a spell of the same school that is one or more spell levels higher than the target spell."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: improved-counterspell
     name: "Improved Counterspell"
@@ -10,6 +13,8 @@ cards:
 ---
 
 # Improved Counterspell
+
+_Feat_
 
 **Benefit**: When counterspelling, you may use a spell of the same school that is one or more spell levels higher than the target spell.
 

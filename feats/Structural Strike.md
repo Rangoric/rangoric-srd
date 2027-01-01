@@ -5,13 +5,18 @@ prerequisites: "Engineering 5 ranks, precise strike class feature or precise str
 status: draft
 pi-review: 2026-11-09
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "When using the duelist’s or swashbuckler’s precise strike, you can make a single strike as a standard action against an opponent that would be otherwise immune to your precise strike damage."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Structural Strike
 
-You use your knowledge of how things fit together to find ways to punch through the defenses of any foe.
+_Fighter bonus feat_
 
-**Prerequisites**: [[rangoric-srd/skills/Engineering|Engineering]] 5 ranks, [[rangoric-srd/prestige-classes/Duelist|precise strike]] class feature or [[rangoric-srd/class-options/deeds/Precise Strike (Deed)|precise strike]] deed.
+- **Prerequisites** [[rangoric-srd/skills/Engineering|Engineering]] 5 ranks, [[rangoric-srd/prestige-classes/Duelist|precise strike]] class feature or [[rangoric-srd/class-options/deeds/Precise Strike (Deed)|precise strike]] deed
+
+You use your knowledge of how things fit together to find ways to punch through the defenses of any foe.
 
 **Benefit**: When using the duelist’s or swashbuckler’s precise strike, you can make a single strike as a standard action against an opponent that would be otherwise immune to your precise strike damage. If you hit, you deal your precise strike damage as normal against this enemy. When using the swashbuckler’s precise strike deed, you can spend 1 panache point as a swift action to deal your regular precise strike damage on a single attack against an opponent that would typically be immune. If you have both class features, you can use either option in order to apply the full damage from both versions of precise strike.
 

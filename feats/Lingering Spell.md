@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: 2026-11-02
 tags: [metamagic]
+kind: "Metamagic feat"
+summary: "An instantaneous spell that affects an area persists until the start of your next turn. Creatures already in the area take no further harm, but other creatures or objects entering it are subject to its effects."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Lingering Spell
+
+_Metamagic feat_
 
 Your spell clings to existence, slowly fading from the world.
 

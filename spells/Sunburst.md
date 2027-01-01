@@ -43,7 +43,7 @@ _Evocation \[Light\]_
 - **Defense**: Reflex partial; see text
 - **Spell Resistance**: Yes
 
-Sunburst causes a globe of searing radiance to explode silently from a point you select. All creatures in the globe are [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]] and take 6d6 points of damage. A creature to which sunlight is harmful or unnatural takes double damage. The spell attacks Reflex, and a miss negates the blindness and reduces the damage by half.
+Sunburst causes a globe of searing radiance to explode silently from a point you select. All creatures in the globe are [[rangoric-srd/rules/conditions/Blinded (Condition)|blinded]] and take 6d6 points of damage. A creature to which sunlight is harmful or unnatural takes double damage. The spell attacks Reflex, and a miss negates the blindness and reduces the damage by half.
 
 An undead creature caught within the globe takes 1d6 points of damage per caster level (maximum 25d6), or half damage on a miss. In addition, the burst results in the destruction of any undead creature specifically harmed by bright light if the spell hits it.
 

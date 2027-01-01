@@ -4,6 +4,9 @@ section: "Feats"
 prerequisites: "Dex 13, Weapon Finesse, shifter claws class feature."
 status: draft
 pi-review: 2026-11-10
+kind: "Feat"
+summary: "Whenever you use Weapon Finesse to make a melee attack with your claws or a natural attack augmented by your claws, and you use your Dexterity bonus on attack rolls and your Strength modifier on damage rolls, you also add half your shifter level to the damage."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: shifters-edge
     name: "Shifter's Edge"
@@ -53,8 +56,10 @@ cards:
 
 # Shifter's Edge
 
-You use your shapechanging powers to make your natural attacks especially lethal.
+_Feat_
 
-**Prerequisites**: Dex 13, [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]], [[rangoric-srd/classes/Shifter#^shifter-claws|shifter claws]] class feature.
+- **Prerequisites** Dex 13, [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]], [[rangoric-srd/classes/Shifter#^shifter-claws|shifter claws]] class feature
+
+You use your shapechanging powers to make your natural attacks especially lethal.
 
 **Benefit**: Whenever you use [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]] to make a melee attack with your [[rangoric-srd/classes/Shifter#^shifter-claws|claws]] or a natural attack augmented by your claws, and you use your Dexterity bonus on attack rolls and your Strength modifier on damage rolls, you also add half your shifter level to the damage.

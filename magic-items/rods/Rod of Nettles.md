@@ -13,7 +13,7 @@ tags: [item, rod]
 
 # Rod of Nettles
 
-This wooden rod is engraved with serrated-edged leaves of stinging nettles. This rod acts as a _+1 light mace_ that deals no damage. Instead, the rod's venomous touch (melee touch attack) deals 1d3 points of Dexterity damage and causes the target to become [[rangoric-srd/rules/Special Abilities and Conditions#^sickened|sickened]] for 1d6 rounds (+4 vs Fortitude; a miss negates the sickened effect and halves the Dexterity damage); on a critical hit, it hits automatically.
+This wooden rod is engraved with serrated-edged leaves of stinging nettles. This rod acts as a _+1 light mace_ that deals no damage. Instead, the rod's venomous touch (melee touch attack) deals 1d3 points of Dexterity damage and causes the target to become [[rangoric-srd/rules/conditions/Sickened (Condition)|sickened]] for 1d6 rounds (+4 vs Fortitude; a miss negates the sickened effect and halves the Dexterity damage); on a critical hit, it hits automatically.
 
 Once per day on command, the wielder may touch the _rod of nettles_ to ordinary vegetation, causing a 20-foot cube to become tangled with nettle-choked overgrowth as the overgrowth ability of the _[[rangoric-srd/spells/Plant Growth|plant growth]]_ spell. Furthermore, creatures entering or within this area are affected as if touched by the rod, though creatures with a natural armor bonus of +3 or greater are immune to this effect. A creature it misses is unaffected by the area's poison for 24 hours.
 

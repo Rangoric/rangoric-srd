@@ -4,6 +4,9 @@ section: "Feats"
 status: draft
 pi-review: 2026-11-09
 tags: [fighter-bonus, teamwork]
+kind: "Fighter bonus, teamwork feat"
+summary: "Whenever you are adjacent to an ally who also has this feat, you may act in the surprise round as long as your ally would normally be able to act in the surprise round."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: lookout
     name: "Lookout"
@@ -11,6 +14,8 @@ cards:
 ---
 
 # Lookout
+
+_Fighter bonus, teamwork feat_
 
 Your allies help you avoid being surprised.
 

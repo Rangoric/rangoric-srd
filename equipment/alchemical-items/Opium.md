@@ -24,5 +24,5 @@ A drug: a dose gives its effect and its ability damage at once, and risks [[rang
 - **Type**: inhaled, ingested, or injury
 - **Addiction**: [[rangoric-srd/rules/afflictions/Severe Addiction|severe]], +10 vs Fortitude
 - **Price**: 25 gp
-- **Effect**: 1 hour; +1d8 [[rangoric-srd/combat/Injury and Death#Temporary Hit Points|temporary hit points]], +2 alchemical bonus on Fortitude Defense, [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]]
+- **Effect**: 1 hour; +1d8 [[rangoric-srd/combat/Injury and Death#Temporary Hit Points|temporary hit points]], +2 alchemical bonus on Fortitude Defense, [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigued]]
 - **Damage**: 1d4 Con and 1d4 Wis damage

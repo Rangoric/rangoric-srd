@@ -64,7 +64,7 @@ Skinwraiths are the remains of torture victims flayed alive on the rack, animate
 
 The skinwraith attacks by smothering and enveloping its target, keeping other opponents at bay by lashing at them viciously with long strips of flayed skin.
 
-**Envelop (Ex)**: A skinwraith can wrap around its foe completely. With a successful [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]] check, the skinwraith [[rangoric-srd/rules/Special Abilities and Conditions#^pinned|pins]] its opponent and deals 1d6+1 points of bludgeoning damage. While its opponent is pinned, any attacks striking the skinwraith deal damage to both the skinwraith and its victim; each receives half the damage before damage reduction, rounded down.
+**Envelop (Ex)**: A skinwraith can wrap around its foe completely. With a successful [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]] check, the skinwraith [[rangoric-srd/rules/conditions/Pinned (Condition)|pins]] its opponent and deals 1d6+1 points of bludgeoning damage. While its opponent is pinned, any attacks striking the skinwraith deal damage to both the skinwraith and its victim; each receives half the damage before damage reduction, rounded down.
 
 **Improved Grab (Ex)**: To use this ability, a skinwraith must hit a Large or smaller opponent with its lash attack. It can then attempt to start a [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]] as a free action without provoking an attack of opportunity. If it gets a hold, it can envelop its foe. A skinwraith has a +4 ancestry bonus on grapple checks.
 

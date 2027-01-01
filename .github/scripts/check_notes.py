@@ -772,7 +772,7 @@ def ki_pool(rel, body):
     out = [f'repeats the Ki Pool rules (point to Ki Pool): {" ".join(m.group(0).split())}' for m in KI_POOL_REPEAT.finditer(plain)]
     if rel.startswith(KI_POOL_ANY):   # requirement lines: a feat's Prerequisites, an item's construction line
         for line in body.split('\n'):
-            if line.startswith('**Prerequisites**') or 'creator must have' in line:
+            if line.startswith('- **Prerequisites**') or 'creator must have' in line:
                 out += [f"links a class's ki pool where any ki pool is meant (link Ki Pool): {m.group(0)}"
                         for m in KI_POOL_CLASS_LINK.finditer(line)
                         if not any(w in (m.group(1) or '').lower() for w in ('monk', 'ninja'))]

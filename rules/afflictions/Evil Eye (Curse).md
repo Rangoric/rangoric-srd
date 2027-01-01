@@ -19,4 +19,4 @@ A curse; how afflictions work, and what each line means, is in [[rangoric-srd/ru
 - **Type**: curse, gaze
 - **Attack**: +4 vs Will
 - **Frequency**: 1/day
-- **Effect**: [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] (or comatose if already under the evil eye)
+- **Effect**: [[rangoric-srd/rules/conditions/Staggered (Condition)|staggered]] (or comatose if already under the evil eye)

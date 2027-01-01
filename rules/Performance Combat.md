@@ -161,7 +161,7 @@ The following triggers allow a character participating in a performance combat t
 
 **Feint**: If a combatant successfully [[rangoric-srd/combat/Combat Special Attacks#Feint|feints]] against an enemy, she can make a performance combat check as a swift action.
 
-**Knocking Opponent Prone**: When a combatant knocks another combatant [[rangoric-srd/rules/Special Abilities and Conditions#^prone|prone]], she can make a performance combat check as a swift action.
+**Knocking Opponent Prone**: When a combatant knocks another combatant [[rangoric-srd/rules/conditions/Prone (Condition)|prone]], she can make a performance combat check as a swift action.
 
 **Multiple Hits**: If a combatant has more than one attack on her turn and hits an opponent with at least two of those attacks, she can make a performance combat check as a swift action. She gains a +2 bonus on this performance combat check for every attack she hits with beyond the second.
 

@@ -17,4 +17,4 @@ cards:
 
 _A [[rangoric-srd/classes/Paladin#^paladin-mercy|mercy]], available from 12th level._
 
-The target is no longer [[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed|paralyzed]].
+The target is no longer [[rangoric-srd/rules/conditions/Paralyzed (Condition)|paralyzed]].

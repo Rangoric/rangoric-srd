@@ -3,6 +3,12 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+kind: "Humanoid (tengu)"
+ability-scores: "+2 Dex, +2 Wis, –2 Con"
+size: "Medium"
+speed: "30 ft."
+image: "[[rangoric-art/pictures/ancestry-default.png]]"
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: tengu
     name: "Tengu"
@@ -155,30 +161,29 @@ cards:
         cards: [language-common, language-tengu]
 ---
 
-## Tengus
+# Tengu
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^tengu|tengu]])
-Size: Medium
-Base Speed: 30ft
-Ability Scores: +2 Dexterity, +2 Wisdom, -2 Constitution
-Ancestry Traits:
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^tengu|tengu]])_
 
-- Low-Light Vision: Tengus have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
-- Swordtrained: Tengus are trained from birth in swordplay, and as a result are automatically proficient with swordlike weapons (including bastard swords, daggers, [[rangoric-srd/equipment/weapons/Elven Curve Blade|elven curve blades]], falchions, greatswords, kukris, longswords, punching daggers, rapiers, scimitars, short swords, and two-bladed swords).
-- Natural Weapon: A tengu has a bite attack that deals 1d3 points of damage (see [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^natural-weapons|natural weapons]]).
-- Sneaky: +2 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Stealth|Stealth]] checks.
-- Gifted Linguist: +4 ancestry bonus on [[rangoric-srd/skills/Linguistics|Linguistics]] checks, and tengus learn one language every time they put a rank in the Linguistics skill (instead of one per 2 ranks).
+![[rangoric-art/pictures/ancestry-default.png|300]]
 
-Languages:
+- **Ability Scores** +2 Dex, +2 Wis, –2 Con
+- **Size** Medium
+- **Speed** 30 ft.
 
-- [[rangoric-srd/languages/Common|Common]]
-- Tengu
+## Ancestry Traits
 
-Bonus Languages:
+- **Low-Light Vision**: Tengus have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
+- **Swordtrained**: Tengus are trained from birth in swordplay, and as a result are automatically proficient with swordlike weapons (including bastard swords, daggers, [[rangoric-srd/equipment/weapons/Elven Curve Blade|elven curve blades]], falchions, greatswords, kukris, longswords, punching daggers, rapiers, scimitars, short swords, and two-bladed swords).
+- **Natural Weapon**: A tengu has a bite attack that deals 1d3 points of damage (see [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^natural-weapons|natural weapons]]).
+- **Sneaky**: +2 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Stealth|Stealth]] checks.
+- **Gifted Linguist**: +4 ancestry bonus on [[rangoric-srd/skills/Linguistics|Linguistics]] checks, and tengus learn one language every time they put a rank in the Linguistics skill (instead of one per 2 ranks).
 
-- Any (other than secret languages, such as Druidic)
+**Languages**: [[rangoric-srd/languages/Common|Common]], Tengu
 
-### Age, Height and Weight
+**Bonus Languages**: Any (other than secret languages, such as Druidic)
+
+## Age, Height and Weight
 
 How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#Vital Statistics|Vital Statistics]]. Starting age dice are by [[rangoric-srd/rules/Alignment and Description#^starting-age-groups|class group]]; each age category brings the [[rangoric-srd/rules/Alignment and Description#^aging-effects|aging effects]].
 
@@ -195,7 +200,7 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 | Male   | 4 ft. 0 in.  | +2d6            | 65 lb.      | × 3 lb.         |
 | Female | 3 ft. 10 in. | +2d6            | 55 lb.      | × 3 lb.         |
 
-### Description
+## Description
 
 The crowlike tengus are known as a race of scavengers and irrepressible thieves. Covetous creatures predominantly motivated by greed, they are vain and easily won over with flattery. Deceptive, duplicitous, and cunning, tengus seek circumstances in which they can take advantage of the situation, often at the expense of others, including their own kind. They can be highly competitive, but impulsive and rash. Some claim their behavior is innate, while others believe their selfish mannerisms are cultural and developed as a learned adaptation that has enabled their people to endure through centuries of oppression.
 
@@ -213,7 +218,7 @@ Most tengu communities tend to follow a tribal structure. Tribal rules remain lo
 
 **Adventurers**: With little at home to leave behind, many tengus turn to a life of adventure seeking fame, fortune, and glory. A common tengu belief portrays a life on the road as a series of experiences and trials that form a path to enlightenment. Some take this to mean a path of spiritual empowerment; others view it as a way to perfect their arts or swordsmanship. Perhaps in spite of the prejudices upheld by outsiders, many tengu adventurers embrace their stereotypes. These individuals seek to succeed by epitomizing tengu ancestry qualities, and proudly flaunt their heritage. Despite their avian frailty, with their quick reflexes and quicker wits, tengus make excellent [[rangoric-srd/classes/Rogue|rogues]] and [[rangoric-srd/classes/Ranger|rangers]], while those with a strong connection to the spirit world often become [[rangoric-srd/classes/Oracle|oracles]]. Those disciplined in the practice of martial arts take jobs as mercenaries and bodyguards in order to profit from their talents.
 
-### Alternate Ancestry Traits
+## Alternate Ancestry Traits
 
 A tengu can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
@@ -224,13 +229,13 @@ A tengu can take any of these in place of the traits they replace (see [[rangori
 | [[rangoric-srd/ancestries/ancestry-traits/Exotic Weapon Training\|Exotic Weapon Training]] | Swordtrained    |
 | [[rangoric-srd/ancestries/ancestry-traits/Gliding Wings\|Glide]]                           | Gifted linguist |
 
-### Class Bonuses
+## Class Bonuses
 
 A tengu gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonuses]] for each level in the class each one names.
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Tengu]]
 
-### Ancestry Archetypes
+## Ancestry Archetypes
 
 The [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetypes]] available to members of this ancestry.
 

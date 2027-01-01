@@ -4,11 +4,16 @@ section: "Feats"
 prerequisites: "Natural weapon, base attack bonus +4."
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "Choose one of the creature’s natural attack forms. The damage for this natural weapon increases by one step, as if the creature’s size had increased by one category: 1d2, 1d3, 1d4, 1d6, 1d8, 2d6, 3d6, 4d6, 6d6, 8d6, 12d6."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Improved Natural Attack
 
-**Prerequisite**: Natural weapon, base attack bonus +4.
+_Feat_
+
+- **Prerequisites** Natural weapon, base attack bonus +4
 
 **Benefit**: Choose one of the creature’s natural attack forms. The damage for this natural weapon increases by one step, as if the creature’s size had increased by one category: 1d2, 1d3, 1d4, 1d6, 1d8, 2d6, 3d6, 4d6, 6d6, 8d6, 12d6.
 

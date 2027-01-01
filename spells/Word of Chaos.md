@@ -43,12 +43,12 @@ _Evocation \[Chaotic, Sonic\]_
 
 Any nonchaotic creature within the area of a word of chaos spell suffers the following ill effects, depending on their HD.
 
-| HD                     | Effect                                                                                         |
-| ---------------------- | ---------------------------------------------------------------------------------------------- |
-| Equal to caster level  | [[rangoric-srd/rules/Special Abilities and Conditions#^deafened\|Deafened]]                    |
-| Up to caster level –1  | [[rangoric-srd/rules/Special Abilities and Conditions#^stunned\|Stunned]], deafened            |
-| Up to caster level –5  | [[rangoric-srd/rules/Special Abilities and Conditions#^confused\|Confused]], stunned, deafened |
-| Up to caster level –10 | Killed, confused, stunned, deafened                                                            |
+| HD                     | Effect                                                                              |
+| ---------------------- | ----------------------------------------------------------------------------------- |
+| Equal to caster level  | [[rangoric-srd/rules/conditions/Deafened (Condition)\|Deafened]]                    |
+| Up to caster level –1  | [[rangoric-srd/rules/conditions/Stunned (Condition)\|Stunned]], deafened            |
+| Up to caster level –5  | [[rangoric-srd/rules/conditions/Confused (Condition)\|Confused]], stunned, deafened |
+| Up to caster level –10 | Killed, confused, stunned, deafened                                                 |
 
 The effects are cumulative and concurrent. The spell attacks the Will of each creature in the area, and a miss reduces or eliminates these effects, as given below. A creature subject to several effects is attacked once, and the result applies to all of them.
 

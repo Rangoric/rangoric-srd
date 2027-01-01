@@ -10,6 +10,9 @@ will: good
 skill-points: "4 + Int modifier"
 status: draft
 pi-review: 2026-11-08
+kind: "Class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: shaman-spellcasting-level
     name: "Spellcasting"
@@ -1242,27 +1245,25 @@ cards:
         of-cast: cast
 ---
 
-## Character Classes
+# Shaman
 
-### Shaman
+_Class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d8
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 3/4
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Will
+- **Skill Points** 4 + Int
+- **Alignment** Any
 
 While some heroes speak to gods or consort with otherworldly muses, shamans commune with the spirits of the world and the energies that exist in every living thing. These divine adventurers draw upon their power to shape the world and expand the influence of their spiritual patrons. Shamans have strong ties to natural spirits. They form powerful bonds with particular spirits, and as their power grows they learn to call upon other spirits in times of need.
 
 **Role**: Shamans make for potent divine spellcasters, capable of using divine spells and the power of their spirits to aid their allies and destroy their foes. While they aren’t the healers that clerics are, they can still fill that role when needed.
 
-**Alignment**: Any.
-
-**Hit Die**: d8.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Medium (3/4 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Will, poor Fortitude and Reflex.
-
-###### Class Skills
+## Class Skills
 
 The shaman’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Acrobatics|Acrobatics]] (Dex), [[rangoric-srd/skills/Arcana|Arcana]] (Int), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] (Wis), [[rangoric-srd/skills/Medicine|Medicine]] (Int), [[rangoric-srd/skills/Mysticism|Mysticism]] (Int), [[rangoric-srd/skills/Nature|Nature]] (Int), [[rangoric-srd/skills/Persuasion|Persuasion]] (Cha), and [[rangoric-srd/skills/Theology|Theology]] (Int).
-
-**Skill Points at Each Level**: 4 + Int modifier.
 
 **Table: The Shaman** ^table-the-shaman
 
@@ -1289,7 +1290,7 @@ The shaman’s class skills (and the key ability for each skill) are [[rangoric-
 | 19th  | —                                            | 4                 | 4                   | 4                   | 4                   | 4                   | 4                   | 4                   | 4                   | 3                   | 3                   |
 | 20th  | Hex, manifestation, wandering spirit (true)  | 4                 | 4                   | 4                   | 4                   | 4                   | 4                   | 4                   | 4                   | 4                   | 4                   |
 
-###### Class Features
+## Class Features
 
 All of the following are class features of the shaman.
 
@@ -1337,7 +1338,7 @@ Using a hex is a standard action that doesn’t provoke an attack of opportunity
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Shaman]]
 
-##### Spirit Animal
+### Spirit Animal
 
 By communing with the incredible powers of her spirit, the shaman forges a cherished bond with one specific servant of that spirit—known as a spirit animal. A spirit animal is a creature chosen by a shaman to serve as a conduit, allowing her to more fully access the magic of her spirit on a daily basis. The shaman’s spirit animal also grants her special powers. This uses Rangoric’s [[rangoric-srd/class-options/familiars/Familiars|familiar]] rules, and the spirit animal is treated as a familiar, except as noted below.
 

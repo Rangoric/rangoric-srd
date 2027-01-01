@@ -5,9 +5,14 @@ status: draft
 pi-review: scanned 2026-10-15
 tags: [divine]
 shared_core_supported: false
+kind: "Divine feat"
+summary: "Prerequisites: Channel positive energy class feature, Extra Channel."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Divine Vengeance
+
+_Divine feat_
 
 Prerequisites: [[rangoric-srd/combat/Combat Special Attacks#Channel Energy|Channel positive energy]] class feature, [[rangoric-srd/feats/Extra Channel|Extra Channel]].
 

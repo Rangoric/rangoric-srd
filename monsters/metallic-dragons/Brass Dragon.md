@@ -109,7 +109,7 @@ Brass dragons would rather talk than fight. If an intelligent creature tries to 
 
 **Breath Weapon (Su)**: A brass dragon has two types of breath weapon: a line of fire, dealing 2d4 points of fire damage per age category, and the cone of gas described below.
 
-**Desert Wind (Su)**: A juvenile or older brass dragon can call up the desert wind to serve him. This functions as gust of wind, but any creature in its path is attacked against Fortitude, and on a hit is [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]] for 1d4 rounds by the sand. The attack bonus for this effect is equal to the dragon's breath weapon DC.
+**Desert Wind (Su)**: A juvenile or older brass dragon can call up the desert wind to serve him. This functions as gust of wind, but any creature in its path is attacked against Fortitude, and on a hit is [[rangoric-srd/rules/conditions/Blinded (Condition)|blinded]] for 1d4 rounds by the sand. The attack bonus for this effect is equal to the dragon's breath weapon DC.
 
 **Fire Aura (Su)**: An old or older brass dragon is surrounded by an aura of intense heat. All creatures within 5 feet of the dragon take 1d6 points of fire damage at the beginning of the dragon's turn. An ancient brass dragon's aura extends to 10 feet. A great wyrm's damage increases to 2d6. A brass dragon can suppress or activate this aura at will as a free action.
 

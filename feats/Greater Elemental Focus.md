@@ -4,13 +4,18 @@ section: "Feats"
 prerequisites: "Elemental Focus."
 status: draft
 pi-review: 2026-11-06
+kind: "Feat"
+summary: "Add +1 to the attack bonus of your spells that deal damage of the energy type you chose. This stacks with Elemental Focus."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Greater Elemental Focus
 
-Choose an energy type to which you have already applied the Elemental Focus feat. Any spells you cast of this energy type are very hard to resist.
+_Feat_
 
-**Prerequisites**: [[rangoric-srd/feats/Elemental Focus|Elemental Focus]].
+- **Prerequisites** [[rangoric-srd/feats/Elemental Focus|Elemental Focus]]
+
+Choose an energy type to which you have already applied the Elemental Focus feat. Any spells you cast of this energy type are very hard to resist.
 
 **Benefit**: Add +1 to the attack bonus of your spells that deal damage of the energy type you chose. This stacks with Elemental Focus.
 

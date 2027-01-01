@@ -71,4 +71,4 @@ Yetis speak Aklo.
 
 **Cold (Su)**: A yeti's body generates intense cold, dealing 1d6 points of cold damage to any creature that contacts it with a natural attack or unarmed strike, or whenever it hits a foe with its claws or rend attack.
 
-**Frightful Gaze (Su)**: Creatures within 30 feet that meet a yeti's gaze are attacked at +3 vs Will, and on a hit stand [[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed|paralyzed]] in fear for 1 round. This is a mind-affecting fear paralysis effect. A creature the gaze misses cannot be affected again by the frightful gaze of that yeti for 1 day. The attack bonus is Charisma-based.
+**Frightful Gaze (Su)**: Creatures within 30 feet that meet a yeti's gaze are attacked at +3 vs Will, and on a hit stand [[rangoric-srd/rules/conditions/Paralyzed (Condition)|paralyzed]] in fear for 1 round. This is a mind-affecting fear paralysis effect. A creature the gaze misses cannot be affected again by the frightful gaze of that yeti for 1 day. The attack bonus is Charisma-based.

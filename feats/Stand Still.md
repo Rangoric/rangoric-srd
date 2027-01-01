@@ -3,6 +3,9 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "You can prevent foes from fleeing or closing."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: stand-still
     name: "Stand Still"
@@ -14,6 +17,8 @@ cards:
 ---
 
 # Stand Still
+
+_Feat_
 
 You can prevent foes from fleeing or closing.
 

@@ -32,7 +32,7 @@ The sohei are masters of the horse and the hunt. A monastic soldier, the sohei i
 
 **Bonus Feats**: A sohei may select mounted combat feats (such as [[rangoric-srd/feats/Mounted Combat|Mounted Combat]]) as [[rangoric-srd/classes/Monk#^monk-bonus-feat|bonus feats]].
 
-**Devoted Guardian (Ex)**: At 1st level, a sohei can always act in a surprise round even if he does not notice his enemies, though he remains [[rangoric-srd/rules/Special Abilities and Conditions#^flat-footed|flat-footed]] until he acts. In addition, a sohei gains a bonus on initiative rolls equal to 1/2 his monk level. At 20th level, a sohei's initiative roll is automatically a natural 20. This ability replaces [[rangoric-srd/classes/Monk#^monk-stunning-fist|stunning fist]].
+**Devoted Guardian (Ex)**: At 1st level, a sohei can always act in a surprise round even if he does not notice his enemies, though he remains [[rangoric-srd/rules/conditions/Flat-Footed (Condition)|flat-footed]] until he acts. In addition, a sohei gains a bonus on initiative rolls equal to 1/2 his monk level. At 20th level, a sohei's initiative roll is automatically a natural 20. This ability replaces [[rangoric-srd/classes/Monk#^monk-stunning-fist|stunning fist]].
 
 **Unarmed Strike**: A sohei's [[rangoric-srd/classes/Monk#^monk-unarmed-strike|unarmed strike]] damage does not increase at 4th level and above.
 

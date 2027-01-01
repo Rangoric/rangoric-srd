@@ -62,14 +62,14 @@ The spells every [[rangoric-srd/prestige-classes/Totem Mage#^totem-mage-spells-p
 
 ##### 4th-Level Totem Mage Spells
 
-| Spell Name                                                                | Brief Description                                                                                         |
-| ------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------- |
-| [[rangoric-srd/spells/Cure Serious Wounds\|Cure Serious Wounds]]:         | Cures 3d8 damage +1/level (max +15).                                                                      |
-| [[rangoric-srd/spells/Dispel Magic\|Dispel Magic]]:                       | Cancels spells and magical effects.                                                                       |
-| [[rangoric-srd/spells/Giant Vermin\|Giant Vermin]]:                       | Turns centipedes, scorpions, or spiders into giant vermin.                                                |
-| [[rangoric-srd/spells/Reincarnate\|Reincarnate]]:                         | Brings [[rangoric-srd/rules/Special Abilities and Conditions#^dead\|dead]] subject back in a random body. |
-| [[rangoric-srd/spells/Repel Vermin\|Repel Vermin]]:                       | Insects, spiders, and other vermin stay 10 ft. away.                                                      |
-| [[rangoric-srd/spells/Summon Nature’s Ally IV\|Summon Nature’s Ally IV]]: | Calls creature to fight.                                                                                  |
+| Spell Name                                                                | Brief Description                                                                              |
+| ------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------- |
+| [[rangoric-srd/spells/Cure Serious Wounds\|Cure Serious Wounds]]:         | Cures 3d8 damage +1/level (max +15).                                                           |
+| [[rangoric-srd/spells/Dispel Magic\|Dispel Magic]]:                       | Cancels spells and magical effects.                                                            |
+| [[rangoric-srd/spells/Giant Vermin\|Giant Vermin]]:                       | Turns centipedes, scorpions, or spiders into giant vermin.                                     |
+| [[rangoric-srd/spells/Reincarnate\|Reincarnate]]:                         | Brings [[rangoric-srd/rules/conditions/Dead (Condition)\|dead]] subject back in a random body. |
+| [[rangoric-srd/spells/Repel Vermin\|Repel Vermin]]:                       | Insects, spiders, and other vermin stay 10 ft. away.                                           |
+| [[rangoric-srd/spells/Summon Nature’s Ally IV\|Summon Nature’s Ally IV]]: | Calls creature to fight.                                                                       |
 
 ##### 5th-Level Totem Mage Spells
 

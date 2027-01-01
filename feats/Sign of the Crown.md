@@ -5,9 +5,14 @@ feat-type: "General"
 status: draft
 pi-review: 2026-11-10
 tags: [sign]
+kind: "Sign feat"
+summary: "Once per day, you can make a Persuasion check as a free action to overawe a creature."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Sign of the Crown
+
+_Sign feat_
 
 The Crown stood over your birth, and you carry yourself like a ruler.
 

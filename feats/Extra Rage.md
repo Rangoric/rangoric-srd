@@ -4,6 +4,9 @@ section: "Feats"
 prerequisites: "Rage class feature."
 status: draft
 pi-review: 2026-11-07
+kind: "Feat"
+summary: "You can rage for 6 additional rounds per day."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: extra-rage
     name: "Extra Rage"
@@ -21,9 +24,11 @@ cards:
 
 # Extra Rage
 
-You can use your rage ability more than normal.
+_Feat_
 
-**Prerequisites**: [[rangoric-srd/classes/Barbarian#^barbarian-rage|Rage]] class feature.
+- **Prerequisites** [[rangoric-srd/classes/Barbarian#^barbarian-rage|Rage]] class feature
+
+You can use your rage ability more than normal.
 
 **Benefit**: You can [[rangoric-srd/classes/Barbarian#^barbarian-rage|rage]] for 6 additional rounds per day.
 

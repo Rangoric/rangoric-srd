@@ -65,9 +65,9 @@ A typical cephalophore stands 10 to 15 feet tall and weighs 4,000 pounds. Cephal
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Dazing Gaze|Dazing Gaze]] (Su)**: A cephalophore can make a gaze attack that affects all seeing creatures within a 60-foot radius. These creatures are attacked at +6 vs Will, and on a hit are [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]] for 1 round. Creatures it misses are instead [[rangoric-srd/rules/Special Abilities and Conditions#^sickened|sickened]] for 1 round. This is a mind-affecting fear effect, and the attack bonus is Wisdom-based.
+**[[rangoric-srd/monsters/abilities/Dazing Gaze|Dazing Gaze]] (Su)**: A cephalophore can make a gaze attack that affects all seeing creatures within a 60-foot radius. These creatures are attacked at +6 vs Will, and on a hit are [[rangoric-srd/rules/conditions/Stunned (Condition)|stunned]] for 1 round. Creatures it misses are instead [[rangoric-srd/rules/conditions/Sickened (Condition)|sickened]] for 1 round. This is a mind-affecting fear effect, and the attack bonus is Wisdom-based.
 
-**Dazing Strike (Su)**: A creature struck by the cephalophore's slam attack is attacked at +6 vs Will, and on a hit is [[rangoric-srd/rules/Special Abilities and Conditions#^dazed|dazed]] for 1 round. Those it misses are instead [[rangoric-srd/rules/Special Abilities and Conditions#^sickened|sickened]] for 1 round. This is a mind-affecting fear effect, and the attack bonus is Wisdom-based.
+**Dazing Strike (Su)**: A creature struck by the cephalophore's slam attack is attacked at +6 vs Will, and on a hit is [[rangoric-srd/rules/conditions/Dazed (Condition)|dazed]] for 1 round. Those it misses are instead [[rangoric-srd/rules/conditions/Sickened (Condition)|sickened]] for 1 round. This is a mind-affecting fear effect, and the attack bonus is Wisdom-based.
 
 **[[rangoric-srd/monsters/abilities/Shatter Weapon|Shatter Weapon]] (Ex)**: When a character strikes a cephalophore with a weapon, the weapon takes 3d6 points of damage (apply its hardness normally). A weapon that takes damage in excess of its hardness gains the broken condition.
 

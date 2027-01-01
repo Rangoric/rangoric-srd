@@ -4,11 +4,16 @@ section: "Feats"
 prerequisites: "Wis 13, wild shape ability."
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "You can complete the verbal and somatic components of spells while in a wild shape. You substitute various noises and gestures for the normal verbal and somatic components of a spell."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Natural Spell
 
-**Prerequisites**: Wis 13, wild shape ability.
+_Feat_
+
+- **Prerequisites** Wis 13, wild shape ability
 
 **Benefit**: You can complete the verbal and somatic components of spells while in a wild shape. You substitute various noises and gestures for the normal verbal and somatic components of a spell.
 

@@ -74,7 +74,7 @@ If an owdi knows combat is inevitable, it prepares itself ahead of time by casti
 
 An owdi's natural weapons are treated as magic weapons for the purpose of overcoming damage reduction.
 
-**Howl (Su)**: Once per hour as a full action, an owdi can rear up and howl. This howl has two effects: first, the owdi attacks the Will of any creature within 120 feet that hears the howl at +13; on a hit, the creature is [[rangoric-srd/rules/Special Abilities and Conditions#^panicked|panicked]] for 2d4 rounds. Even creatures the howl misses are [[rangoric-srd/rules/Special Abilities and Conditions#^shaken|shaken]] for 1 round. The attack bonus is Charisma-based.
+**Howl (Su)**: Once per hour as a full action, an owdi can rear up and howl. This howl has two effects: first, the owdi attacks the Will of any creature within 120 feet that hears the howl at +13; on a hit, the creature is [[rangoric-srd/rules/conditions/Panicked (Condition)|panicked]] for 2d4 rounds. Even creatures the howl misses are [[rangoric-srd/rules/conditions/Shaken (Condition)|shaken]] for 1 round. The attack bonus is Charisma-based.
 
 Second, the howl acts as a _[[rangoric-srd/spells/Summon Nature’s Ally IX|summon nature's ally IX]]_ spell (caster level 20th).
 

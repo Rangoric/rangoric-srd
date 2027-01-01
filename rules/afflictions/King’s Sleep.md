@@ -25,6 +25,6 @@ A poison; how afflictions work, and what each line means, is in [[rangoric-srd/r
 - **Attack**: +9 vs Fortitude
 - **Onset**: 1 day
 - **Frequency**: 1/day
-- **Effect**: 1 Con [[rangoric-srd/rules/Special Abilities and Conditions#^ability-drained|drain]]
+- **Effect**: 1 Con [[rangoric-srd/rules/conditions/Ability Drained (Condition)|drain]]
 - **Cure**: 2 consecutive misses
 - **Price**: 5,000 gp

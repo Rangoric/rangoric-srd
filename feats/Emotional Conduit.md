@@ -5,13 +5,18 @@ prerequisites: "Shared consciousness class feature."
 status: draft
 pi-review: 2026-11-17
 shared_core_supported: false
+kind: "Feat"
+summary: "You gain familiarity with a number of additional spells based on the emotional focus of your phantom."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Emotional Conduit
 
-The deep emotional resonance you share with your phantom enables you to master the emotions of others.
+_Feat_
 
-**Prerequisites**: [[rangoric-srd/classes/Spiritualist (Class)#^spiritualist-shared-consciousness|shared consciousness]] class feature.
+- **Prerequisites** [[rangoric-srd/classes/Spiritualist (Class)#^spiritualist-shared-consciousness|shared consciousness]] class feature
+
+The deep emotional resonance you share with your phantom enables you to master the emotions of others.
 
 **Benefit**: You gain familiarity with a number of additional spells based on the emotional focus of your phantom. These spells are added to both your class spell list (if not already on that list) and your list of spells known; they are in addition to the normal number of spells known for your level. The spells you gain are as follows:
 

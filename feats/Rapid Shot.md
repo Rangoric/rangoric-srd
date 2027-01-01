@@ -5,6 +5,9 @@ prerequisites: "Dex 13, Point Blank Shot."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "You can get one extra attack per round with a ranged weapon. The attack is at your highest base attack bonus, but each attack you make in that round (the extra one and the normal ones) takes a –2 penalty."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: rapid-shot
     name: "Rapid Shot"
@@ -79,7 +82,9 @@ cards:
 
 # Rapid Shot
 
-**Prerequisites**: Dex 13, Point Blank Shot.
+_Fighter bonus feat_
+
+- **Prerequisites** Dex 13, Point Blank Shot
 
 **Benefit**: You can get one extra attack per round with a ranged weapon. The attack is at your highest base attack bonus, but each attack you make in that round (the extra one and the normal ones) takes a –2 penalty. You must use the full attack action to use this feat.
 

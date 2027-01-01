@@ -5,6 +5,9 @@ prerequisites: "Armor Focus, base attack bonus +6, proficiency with selected arm
 status: draft
 pi-review: 2026-12-07
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "The armor check penalty of the selected armor decreases by 1 (to a minimum of 0). You also use your character level in place of your base attack bonus for the purpose of armor mastery feat prerequisites."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: improved-armor-focus
     name: "Improved Armor Focus"
@@ -31,9 +34,11 @@ cards:
 
 # Improved Armor Focus
 
-Your mastery makes the most of your armor.
+_Fighter bonus feat_
 
-**Prerequisites**: [[rangoric-srd/feats/Armor Focus|Armor Focus]], base attack bonus +6, proficiency with selected armor.
+- **Prerequisites** [[rangoric-srd/feats/Armor Focus|Armor Focus]], base attack bonus +6, proficiency with selected armor
+
+Your mastery makes the most of your armor.
 
 **Benefit**: The armor check penalty of the selected armor decreases by 1 (to a minimum of 0). You also use your character level in place of your base attack bonus for the purpose of [[rangoric-srd/feats/Feats Overview#^armor-mastery-feats|armor mastery feat]] prerequisites.
 

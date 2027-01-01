@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [metapsionic]
+kind: "Metapsionic feat"
+summary: "Your powers sometimes bypass barriers."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Burrowing Power
+
+_Metapsionic feat_
 
 Your powers sometimes bypass barriers.
 

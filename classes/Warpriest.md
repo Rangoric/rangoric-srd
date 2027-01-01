@@ -10,6 +10,9 @@ will: good
 skill-points: "2 + Int modifier"
 status: draft
 pi-review: 2026-11-10
+kind: "Class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: warpriest-spellcasting-level
     name: "Spellcasting"
@@ -1438,9 +1441,17 @@ cards:
         of-cast: cast
 ---
 
-## Character Classes
+# Warpriest
 
-### Warpriest
+_Class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d8
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 3/4
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Fortitude, Will
+- **Skill Points** 2 + Int
+- **Alignment** Within one step of his deity’s
 
 Capable of calling upon the power of the gods in the form of blessings and spells, warpriests blend divine magic with martial skill. They are unflinching bastions of their faith, shouting gospel as they pummel foes into submission, and never shy away from a challenge to their beliefs. While clerics might be subtle and use diplomacy to accomplish their aims, warpriests aren’t above using violence whenever the situation warrants it. In many faiths, warpriests form the core of the church’s martial forces—reclaiming lost relics, rescuing captured clergy, and defending the church’s tenets from all challenges.
 
@@ -1450,17 +1461,9 @@ Capable of calling upon the power of the gods in the form of blessings and spell
 
 **Alignment**: A warpriest’s alignment must be within one step of his deity’s, along either the law/chaos axis or the good/evil axis.
 
-**Hit Die**: d8.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Medium (3/4 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Fortitude and Will, poor Reflex.
-
-###### Class Skills
+## Class Skills
 
 The warpriest’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Arcana|Arcana]] (Int), [[rangoric-srd/skills/Athletics|Athletics]] (Str), [[rangoric-srd/skills/Engineering|Engineering]] (Int), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] (Wis), [[rangoric-srd/skills/Intimidation|Intimidation]] (Cha), [[rangoric-srd/skills/Medicine|Medicine]] (Int), [[rangoric-srd/skills/Mysticism|Mysticism]] (Int), [[rangoric-srd/skills/Persuasion|Persuasion]] (Cha), [[rangoric-srd/skills/Sense Motive|Sense Motive]] (Wis), and [[rangoric-srd/skills/Theology|Theology]] (Int).
-
-**Skill Points at Each Level**: 2 + Int modifier.
 
 **Table: The Warpriest** ^table-the-warpriest
 
@@ -1499,7 +1502,7 @@ _\*The values shown are for Medium warpriests. See the [[rangoric-srd/classes/Wa
 | 15th–19th | 1d10           | 3d6            |
 | 20th      | 2d6            | 3d8            |
 
-###### Class Features
+## Class Features
 
 All of the following are class features of the warpriest.
 

@@ -3,6 +3,12 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+kind: "Humanoid (vishkanya)"
+ability-scores: "+2 Dex, +2 Cha, –2 Wis"
+size: "Medium"
+speed: "30 ft."
+image: "[[rangoric-art/pictures/ancestry-default.png]]"
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: vishkanya
     name: "Vishkanya"
@@ -135,37 +141,31 @@ cards:
         cards: [language-common, language-vishkanya]
 ---
 
-## Vishkanyas
+# Vishkanya
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vishkanya|vishkanya]])
-Size: Medium
-Base Speed: 30ft
-Ability Scores: +2 Dexterity, +2 Charisma, -2 Wisdom
-Ancestry Traits:
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vishkanya|vishkanya]])_
 
-- Low-Light Vision: Vishkanyas have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
-- Poison Resistance: A vishkanya has an ancestry bonus on defenses against poison equal to its character level.
-- Poison Use: Vishkanyas have [[rangoric-srd/ancestries/ancestry-traits/Poison Use|poison use]].
-- Toxic: A number of times per day equal to his Constitution modifier (minimum 1/day), a vishkanya can envenom a weapon that he wields with his toxic saliva or blood (using blood requires the vishkanya to be injured when he uses this ability). Applying venom in this way is a swift action. _Vishkanya Venom_: Injury; _attack_ +1/2 the vishkanya's Hit Dice + the vishkanya's Constitution modifier vs Fortitude; _frequency_ 1/round for 6 rounds; _effect_ 1d2 Dex; _cure_ 1 miss. How poisons work is under [[rangoric-srd/rules/Afflictions#Poison|poison]].
-- Weapon Familiarity: Vishkanyas are always proficient with [[rangoric-srd/equipment/weapons/Blowgun|blowguns]], [[rangoric-srd/equipment/weapons/Kukri|kukri]], and [[rangoric-srd/equipment/weapons/Shuriken|shuriken]].
-- Keen Senses: +2 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] checks.
-- Limber: +2 ancestry bonus on [[rangoric-srd/skills/Escape Artist|Escape Artist]] and [[rangoric-srd/skills/Stealth|Stealth]] checks.
+![[rangoric-art/pictures/ancestry-default.png|300]]
 
-Languages:
+- **Ability Scores** +2 Dex, +2 Cha, –2 Wis
+- **Size** Medium
+- **Speed** 30 ft.
 
-- [[rangoric-srd/languages/Common|Common]]
-- Vishkanya
+## Ancestry Traits
 
-Bonus Languages:
+- **Low-Light Vision**: Vishkanyas have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
+- **Poison Resistance**: A vishkanya has an ancestry bonus on defenses against poison equal to its character level.
+- **Poison Use**: Vishkanyas have [[rangoric-srd/ancestries/ancestry-traits/Poison Use|poison use]].
+- **Toxic**: A number of times per day equal to his Constitution modifier (minimum 1/day), a vishkanya can envenom a weapon that he wields with his toxic saliva or blood (using blood requires the vishkanya to be injured when he uses this ability). Applying venom in this way is a swift action. _Vishkanya Venom_: Injury; _attack_ +1/2 the vishkanya's Hit Dice + the vishkanya's Constitution modifier vs Fortitude; _frequency_ 1/round for 6 rounds; _effect_ 1d2 Dex; _cure_ 1 miss. How poisons work is under [[rangoric-srd/rules/Afflictions#Poison|poison]].
+- **Weapon Familiarity**: Vishkanyas are always proficient with [[rangoric-srd/equipment/weapons/Blowgun|blowguns]], [[rangoric-srd/equipment/weapons/Kukri|kukri]], and [[rangoric-srd/equipment/weapons/Shuriken|shuriken]].
+- **Keen Senses**: +2 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] checks.
+- **Limber**: +2 ancestry bonus on [[rangoric-srd/skills/Escape Artist|Escape Artist]] and [[rangoric-srd/skills/Stealth|Stealth]] checks.
 
-- Aklo
-- Draconic
-- Elven
-- [[rangoric-srd/languages/Goblin|Goblin]]
-- Sylvan
-- [[rangoric-srd/languages/Undercommon|Undercommon]]
+**Languages**: [[rangoric-srd/languages/Common|Common]], Vishkanya
 
-### Age, Height and Weight
+**Bonus Languages**: Aklo, Draconic, Elven, [[rangoric-srd/languages/Goblin|Goblin]], Sylvan, [[rangoric-srd/languages/Undercommon|Undercommon]]
+
+## Age, Height and Weight
 
 How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#Vital Statistics|Vital Statistics]]. Starting age dice are by [[rangoric-srd/rules/Alignment and Description#^starting-age-groups|class group]]; each age category brings the [[rangoric-srd/rules/Alignment and Description#^aging-effects|aging effects]].
 
@@ -182,11 +182,11 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 | Male   | 5 ft. 3 in. | +2d8            | 85 lb.      | × 5 lb.         |
 | Female | 5 ft. 1 in. | +2d8            | 75 lb.      | × 5 lb.         |
 
-### Description
+## Description
 
 Vishkanyas are a race of exotic humanoids with poisonous blood. Possessed of an alien beauty, these graceful humanoids see the world through serpentine eyes of burnished gold. Their supple skin is covered with tiny scales, often of a light green, which are sometimes arrayed in patterns not unlike those of a serpent. They cannot be generalized as good or evil, but since they truly speak with forked tongues, they are content to accept the gold they're offered and leave questions of morality to others.
 
-### Alternate Ancestry Traits
+## Alternate Ancestry Traits
 
 A vishkanya can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
@@ -195,13 +195,13 @@ A vishkanya can take any of these in place of the traits they replace (see [[ran
 | [[rangoric-srd/ancestries/ancestry-traits/Sensual\|Sensual]]                     | Keen senses      |
 | [[rangoric-srd/ancestries/ancestry-traits/Subtle Appearance\|Subtle Appearance]] | Low-light vision |
 
-### Class Bonuses
+## Class Bonuses
 
 A vishkanya gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonuses]] for each level in the class each one names.
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Vishkanya]]
 
-### Ancestry Archetypes
+## Ancestry Archetypes
 
 The [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetypes]] available to members of this ancestry.
 

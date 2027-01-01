@@ -3,6 +3,12 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+kind: "Humanoid (changeling)"
+ability-scores: "+2 Wis, +2 Cha, –2 Con"
+size: "Medium"
+speed: "30 ft."
+image: "[[rangoric-art/pictures/ancestry-default.png]]"
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: changeling
     name: "Changeling"
@@ -140,36 +146,28 @@ cards:
     for: pick
 ---
 
-## Changelings
+# Changeling
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^changeling|changeling]])
-Size: Medium
-Base Speed: 30ft
-Ability Scores: +2 Wisdom, +2 Charisma, -2 Constitution
-Ancestry Traits:
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^changeling|changeling]])_
 
-- Darkvision: Changelings can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
-- Natural Armor: Changelings have a +1 natural armor bonus.
-- Claws: Changelings' fingernails are hard and sharp, granting them two claw attacks (1d4 points of damage each; see [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^natural-weapons|natural weapons]]).
-- Hag Ancestry Trait: A changeling inherits one of the following ancestry traits, depending on her mother's hag type: [[rangoric-srd/ancestries/ancestry-traits/Hulking Changeling|Hulking Changeling]] ([[rangoric-srd/monsters/hags/Annis|annis]]), [[rangoric-srd/ancestries/ancestry-traits/Green Widow|Green Widow]] ([[rangoric-srd/monsters/hags/Green Hag|green hag]]), or [[rangoric-srd/ancestries/ancestry-traits/Sea Lungs|Sea Lungs]] ([[rangoric-srd/monsters/hags/Sea Hag|sea hag]]).
+![[rangoric-art/pictures/ancestry-default.png|300]]
 
-Languages:
+- **Ability Scores** +2 Wis, +2 Cha, –2 Con
+- **Size** Medium
+- **Speed** 30 ft.
 
-- [[rangoric-srd/languages/Common|Common]]
-- One other language of her choice (not a secret language, such as Druidic)
+## Ancestry Traits
 
-Bonus Languages:
+- **Darkvision**: Changelings can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
+- **Natural Armor**: Changelings have a +1 natural armor bonus.
+- **Claws**: Changelings' fingernails are hard and sharp, granting them two claw attacks (1d4 points of damage each; see [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^natural-weapons|natural weapons]]).
+- **Hag Ancestry Trait**: A changeling inherits one of the following ancestry traits, depending on her mother's hag type: [[rangoric-srd/ancestries/ancestry-traits/Hulking Changeling|Hulking Changeling]] ([[rangoric-srd/monsters/hags/Annis|annis]]), [[rangoric-srd/ancestries/ancestry-traits/Green Widow|Green Widow]] ([[rangoric-srd/monsters/hags/Green Hag|green hag]]), or [[rangoric-srd/ancestries/ancestry-traits/Sea Lungs|Sea Lungs]] ([[rangoric-srd/monsters/hags/Sea Hag|sea hag]]).
 
-- Aklo
-- Draconic
-- [[rangoric-srd/languages/Dwarven|Dwarven]]
-- Elven
-- [[rangoric-srd/languages/Giant|Giant]]
-- Gnoll
-- [[rangoric-srd/languages/Goblin|Goblin]]
-- [[rangoric-srd/languages/Orc|Orc]]
+**Languages**: [[rangoric-srd/languages/Common|Common]], One other language of her choice (not a secret language, such as Druidic)
 
-### Age, Height and Weight
+**Bonus Languages**: Aklo, Draconic, [[rangoric-srd/languages/Dwarven|Dwarven]], Elven, [[rangoric-srd/languages/Giant|Giant]], Gnoll, [[rangoric-srd/languages/Goblin|Goblin]], [[rangoric-srd/languages/Orc|Orc]]
+
+## Age, Height and Weight
 
 How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#Vital Statistics|Vital Statistics]]. Starting age dice are by [[rangoric-srd/rules/Alignment and Description#^starting-age-groups|class group]]; each age category brings the [[rangoric-srd/rules/Alignment and Description#^aging-effects|aging effects]].
 
@@ -185,11 +183,11 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 | ------ | ----------- | --------------- | ----------- | --------------- |
 | Female | 4 ft. 2 in. | +2d4            | 85 lb.      | × 5 lb.         |
 
-### Description
+## Description
 
 Changelings are the offspring of hags and their lovers taken through magic or madness. Dropped off on doorsteps of prospective foster parents, changelings are raised by strangers. Typically tall, slender, dark haired, and attractive, changelings otherwise resemble their fathers' ancestry. They are always female, and their mismatched colored eyes and abnormally pale skin hint at their true heritage. At puberty, changelings receive "the call," a hypnotic spiritual voice that beckons them to travel and discover their true origins. Changelings who ignore this call choose their own destiny; those who heed it discover their "mother" and may come into great power by transforming into hags themselves.
 
-### Alternate Ancestry Traits
+## Alternate Ancestry Traits
 
 A changeling can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
@@ -199,13 +197,13 @@ A changeling can take any of these in place of the traits they replace (see [[ra
 | [[rangoric-srd/ancestries/ancestry-traits/Object of Desire\|Object of Desire]] | Green widow        |
 | [[rangoric-srd/ancestries/ancestry-traits/Ocean's Daughter\|Ocean's Daughter]] | Sea lungs          |
 
-### Class Bonuses
+## Class Bonuses
 
 A changeling gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonuses]] for each level in the class each one names.
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Changeling]]
 
-### Ancestry Archetypes
+## Ancestry Archetypes
 
 The [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetypes]] available to members of this ancestry.
 

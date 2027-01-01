@@ -64,11 +64,11 @@ Xoleroth plane shift into the Material Plane, so they often appear in random pla
 
 A xoleroth's natural weapons, as well as any weapons it wields, are treated as evil-aligned for the purpose of overcoming [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]].
 
-**Constrict (Ex)**: If a xoleroth gets a hold on someone with its tail, it can deal 2d6+8 points of damage with a successful [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]] check. In addition, the xoleroth attacks a constricted creature's Fortitude at +13; on a hit, the creature passes out, [[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]], for 2d6 rounds. The attack bonus is Strength-based.
+**Constrict (Ex)**: If a xoleroth gets a hold on someone with its tail, it can deal 2d6+8 points of damage with a successful [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]] check. In addition, the xoleroth attacks a constricted creature's Fortitude at +13; on a hit, the creature passes out, [[rangoric-srd/rules/conditions/Unconscious (Condition)|unconscious]], for 2d6 rounds. The attack bonus is Strength-based.
 
 **Improved Grab (Ex)**: To use this ability, a xoleroth must hit a smaller opponent with its tail attack or with both pincers. It can then attempt to start a [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]] as a free action without provoking an attack of opportunity. If it gets a hold with its tail, it can constrict; if it gets a hold with its pincers, it attempts to kiss its victim.
 
-**Paralyzing Kiss (Su)**: A xoleroth that has obtained a successful hold on a creature with its pincers can make a grapple check to try and kiss its victim. If the xoleroth succeeds, it attacks its target's Will at +7; on a hit, the target becomes [[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed|paralyzed]] for 1d6 minutes. The attack bonus is Charisma-based.
+**Paralyzing Kiss (Su)**: A xoleroth that has obtained a successful hold on a creature with its pincers can make a grapple check to try and kiss its victim. If the xoleroth succeeds, it attacks its target's Will at +7; on a hit, the target becomes [[rangoric-srd/rules/conditions/Paralyzed (Condition)|paralyzed]] for 1d6 minutes. The attack bonus is Charisma-based.
 
 **Spell-Like Abilities**: At will—_[[rangoric-srd/spells/Teleport, Greater|greater teleport]]_ (on Material Plane only), _[[rangoric-srd/spells/Hold Person|hold person]]_ (+5 vs Will), _[[rangoric-srd/spells/Invisibility|invisibility]]_, _[[rangoric-srd/spells/Web|web]]_ (+4 vs Reflex); 2/day—_[[rangoric-srd/spells/Plane Shift|plane shift]]_ (+9 vs Will); 1/day—_[[rangoric-srd/spells/Gate|gate]]_ (to hive only). Caster level 13th. The attack bonuses are Charisma-based.
 

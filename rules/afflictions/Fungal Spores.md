@@ -19,5 +19,5 @@ A poison; how afflictions work, and what each line means, is in [[rangoric-srd/r
 - **Type**: poison, inhaled
 - **Attack**: +1/2 the fungal creature’s ancestry Hit Dice + its Constitution modifier vs Fortitude
 - **Frequency**: 1/round for 6 rounds
-- **Effect**: 1d2 Constitution damage and [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]] for 1 minute
+- **Effect**: 1d2 Constitution damage and [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigued]] for 1 minute
 - **Cure**: 2 misses

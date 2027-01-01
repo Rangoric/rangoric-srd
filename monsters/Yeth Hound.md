@@ -71,8 +71,8 @@ Yeth hounds understand Abyssal or Infernal but can't speak.
 
 ### Combat
 
-**Bay (Su)**: When a yeth hound howls or barks, all creatures except other evil outsiders within a 300-foot spread are attacked at +2 vs Will, and on a hit become [[rangoric-srd/rules/Special Abilities and Conditions#^panicked|panicked]] for 2d4 rounds. This is a sonic mind-affecting fear effect. Whether the attack hits or misses, an affected creature is immune to the same hound's bay for 24 hours. The attack bonus is Charisma-based.
+**Bay (Su)**: When a yeth hound howls or barks, all creatures except other evil outsiders within a 300-foot spread are attacked at +2 vs Will, and on a hit become [[rangoric-srd/rules/conditions/Panicked (Condition)|panicked]] for 2d4 rounds. This is a sonic mind-affecting fear effect. Whether the attack hits or misses, an affected creature is immune to the same hound's bay for 24 hours. The attack bonus is Charisma-based.
 
 **Flight (Su)**: A yeth hound can cease or resume its flight as a free action.
 
-**Sinister Bite (Su)**: A yeth hound's bite is treated as evil-aligned for the purpose of overcoming damage reduction. In addition, a good-aligned creature bitten by a yeth hound is attacked at +4 vs Will, and on a hit is [[rangoric-srd/rules/Special Abilities and Conditions#^shaken|shaken]] for 1 round. If the victim is already suffering from a fear effect (such as the hound's bay attack), the victim is instead completely overcome with fear and can do nothing but cower for 1 round. This is a mind-affecting fear effect. The attack bonus is Constitution-based.
+**Sinister Bite (Su)**: A yeth hound's bite is treated as evil-aligned for the purpose of overcoming damage reduction. In addition, a good-aligned creature bitten by a yeth hound is attacked at +4 vs Will, and on a hit is [[rangoric-srd/rules/conditions/Shaken (Condition)|shaken]] for 1 round. If the victim is already suffering from a fear effect (such as the hound's bay attack), the victim is instead completely overcome with fear and can do nothing but cower for 1 round. This is a mind-affecting fear effect. The attack bonus is Constitution-based.

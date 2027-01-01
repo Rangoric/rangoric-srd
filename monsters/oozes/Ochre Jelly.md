@@ -66,7 +66,7 @@ Notes in a long-forgotten tome mention a burial practice used in faraway places 
 
 Ochre jellies stand about 6 inches tall, spread out to a little over 10 feet in diameter, and weigh upward of 2,600 pounds. When in combat, they tend to pile up upon themselves and exude long, dripping pseudopods to slam and grapple anything that moves.
 
-Although the typical ochre jelly has stats as presented here, in the deepest reaches of the underground world these mindless predators can grow to enormous sizes. Perhaps more disturbing, though, are rumors of ochre jellies that have developed additional methods of capturing prey. Adventurers speak of jellies capable of poisoning foes with a touch or exuding clouds of noxious gas that burns the eyes and throat, leaving those who draw too near [[rangoric-srd/rules/Special Abilities and Conditions#^helpless|helpless]] as the immense protoplasmic beast slithers over their bodies and begins to feed.
+Although the typical ochre jelly has stats as presented here, in the deepest reaches of the underground world these mindless predators can grow to enormous sizes. Perhaps more disturbing, though, are rumors of ochre jellies that have developed additional methods of capturing prey. Adventurers speak of jellies capable of poisoning foes with a touch or exuding clouds of noxious gas that burns the eyes and throat, leaving those who draw too near [[rangoric-srd/rules/conditions/Helpless (Condition)|helpless]] as the immense protoplasmic beast slithers over their bodies and begins to feed.
 
 ### Combat
 

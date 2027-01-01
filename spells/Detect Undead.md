@@ -51,7 +51,7 @@ You can detect the aura that surrounds undead creatures. The amount of informati
 
 _1st Round_: Presence or absence of undead auras.
 
-_2nd Round_: Number of undead auras in the area and the strength of the strongest undead aura present. If you are of good alignment, and the strongest undead aura’s strength is overwhelming (see below), and the creature has HD of at least twice your character level, you are [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]] for 1 round and the spell ends.
+_2nd Round_: Number of undead auras in the area and the strength of the strongest undead aura present. If you are of good alignment, and the strongest undead aura’s strength is overwhelming (see below), and the creature has HD of at least twice your character level, you are [[rangoric-srd/rules/conditions/Stunned (Condition)|stunned]] for 1 round and the spell ends.
 
 _3rd Round_: The strength and location of each undead aura. If an aura is outside your line of sight, then you discern its direction but not its exact location.
 

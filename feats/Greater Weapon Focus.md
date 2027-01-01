@@ -5,6 +5,9 @@ prerequisites: "Proficiency with selected weapon, Weapon Focus with selected wea
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "You gain a +1 bonus on all attack rolls you make using the selected weapon. This bonus stacks with other bonuses on attack rolls, including the one from Weapon Focus (see below)."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: greater-weapon-focus
     name: "Greater Weapon Focus"
@@ -42,9 +45,11 @@ cards:
 
 # Greater Weapon Focus
 
-Choose one type of weapon for which you have already selected Weapon Focus. You can also choose unarmed strike or grapple as your weapon for purposes of this feat.
+_Fighter bonus feat_
 
-**Prerequisites**: Proficiency with selected weapon, Weapon Focus with selected weapon, fighter level 8th.
+- **Prerequisites** Proficiency with selected weapon, Weapon Focus with selected weapon, fighter level 8th
+
+Choose one type of weapon for which you have already selected Weapon Focus. You can also choose unarmed strike or grapple as your weapon for purposes of this feat.
 
 **Benefit**: You gain a +1 bonus on all attack rolls you make using the selected weapon. This bonus stacks with other bonuses on attack rolls, including the one from Weapon Focus (see below).
 

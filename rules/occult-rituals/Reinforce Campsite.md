@@ -20,7 +20,7 @@ _Abjuration; [[rangoric-srd/rules/occult-rituals/Occult Rituals|occult ritual]] 
 - **Range**: close (25 ft. + 5 ft./character level of the primary caster)
 - **Effect**: a 30-foot-radius area
 - **Duration**: 1 hour/character level of the primary caster
-- **Backlash**: The primary caster is [[rangoric-srd/rules/Special Abilities and Conditions#^exhausted|exhausted]].
+- **Backlash**: The primary caster is [[rangoric-srd/rules/conditions/Exhausted (Condition)|exhausted]].
 - **Failure**: The campfire flares 200 feet into the air for 1 round, followed by a near-deafening boom. Besides alerting any nearby creatures, this gives an 80% chance of attracting a random encounter if the ritual was performed outdoors.
 
 This ritual is cast while building a campsite: the casters secure a 30-foot perimeter around a central campfire, which is ringed with the warding stones (the ritual’s focus). A set of stones can be used only once every 7 days, though the primary caster can buy more sets to make several campsites in that time. If the ritual succeeds, these effects last for its duration or until the primary caster ends the ritual (a full action):

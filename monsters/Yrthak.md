@@ -70,7 +70,7 @@ Yrthaks speak Draconic.
 
 A yrthak prefers to attack from the air, strafing the ground with sonic attacks or snatching up and dropping prey.
 
-**Blind (Ex)**: A yrthak sees and senses exclusively through its blindsight ability, which is based on sound and movement—beyond 120 feet, it is considered blind. A deaf yrthak is effectively [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]] as well except against adjacent foes—its weak eyesight functions enough for it to attack targets this close, although in such cases these creatures still gain the benefit of concealment (20% miss chance) because of the creature's poor vision. It is invulnerable to all sight-based effects and attacks, including gaze attacks.
+**Blind (Ex)**: A yrthak sees and senses exclusively through its blindsight ability, which is based on sound and movement—beyond 120 feet, it is considered blind. A deaf yrthak is effectively [[rangoric-srd/rules/conditions/Blinded (Condition)|blinded]] as well except against adjacent foes—its weak eyesight functions enough for it to attack targets this close, although in such cases these creatures still gain the benefit of concealment (20% miss chance) because of the creature's poor vision. It is invulnerable to all sight-based effects and attacks, including gaze attacks.
 
 **Explosion (Ex)**: As a standard action, a yrthak can fire its sonic lance at the ground, a large rock, a stone wall, or a similar nonmagical object within 60 feet to create an explosion. This attack deals 2d6 points of piercing damage to all within 10 feet of the effect's center.
 

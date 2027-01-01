@@ -66,7 +66,7 @@ Kapres speak Common.
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Blow Smoke|Blow Smoke]] (Su)**: Smoke constantly drifts from a kapre's mouth, and as a standard action it can exhale a 30-foot cone of smoke. Any creature in the area is attacked at +10 vs Fortitude, and on a hit is [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]] for 1 round. This is a poison effect, and the attack bonus is Constitution-based.
+**[[rangoric-srd/monsters/abilities/Blow Smoke|Blow Smoke]] (Su)**: Smoke constantly drifts from a kapre's mouth, and as a standard action it can exhale a 30-foot cone of smoke. Any creature in the area is attacked at +10 vs Fortitude, and on a hit is [[rangoric-srd/rules/conditions/Nauseated (Condition)|nauseated]] for 1 round. This is a poison effect, and the attack bonus is Constitution-based.
 
 **Confounding Aura (Su)**: A magical aura surrounds a kapre, confusing and distracting its foes. Within a kapre's aura, the DC of all Fieldcraft checks is increased by 15, and creatures trained in Fieldcraft are no longer able to automatically determine true north. On top of this, any creature within a kapre's aura is attacked at +11 vs Will when it enters the area, and on a hit takes a -4 penalty on concentration checks, initiative checks, and skill checks. A kapre can suppress this aura at will.
 

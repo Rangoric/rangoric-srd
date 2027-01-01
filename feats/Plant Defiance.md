@@ -3,9 +3,14 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "Prerequisite: Ability to cast detect animals or plants."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Plant Defiance
+
+_Feat_
 
 Prerequisite: Ability to cast [[rangoric-srd/spells/Detect Animals or Plants|detect animals or plants]].
 

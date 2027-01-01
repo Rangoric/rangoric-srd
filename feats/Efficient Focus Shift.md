@@ -5,13 +5,18 @@ prerequisites: "Occultist level 7th."
 status: draft
 pi-review: 2026-11-17
 shared_core_supported: false
+kind: "Feat"
+summary: "Twice per day when you shift mental focus from one implement to another, you can add the same number of points to the latter implement that you removed from the former."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Efficient Focus Shift
 
-You are more adept than most at shifting mental focus between your implements.
+_Feat_
 
-**Prerequisites**: [[rangoric-srd/classes/Occultist|Occultist]] level 7th.
+- **Prerequisites** [[rangoric-srd/classes/Occultist|Occultist]] level 7th
+
+You are more adept than most at shifting mental focus between your implements.
 
 **Benefit**: Twice per day when you [[rangoric-srd/classes/Occultist#^occultist-shift-focus|shift mental focus]] from one implement to another, you can add the same number of points to the latter implement that you removed from the former.
 

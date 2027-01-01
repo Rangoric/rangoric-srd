@@ -71,4 +71,4 @@ Draugrs understand Common but can't speak.
 
 ### Combat
 
-**Nausea (Su)**: A creature that is damaged by a draugr is attacked at +2 vs Fortitude, and on a hit is [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]] for 1 round. The attack bonus is Charisma-based.
+**Nausea (Su)**: A creature that is damaged by a draugr is attacked at +2 vs Fortitude, and on a hit is [[rangoric-srd/rules/conditions/Nauseated (Condition)|nauseated]] for 1 round. The attack bonus is Charisma-based.

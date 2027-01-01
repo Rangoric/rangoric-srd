@@ -57,7 +57,7 @@ While blinking, you can step through (but not see through) solid objects. For ea
 
 Since you spend about half your time on the Ethereal Plane, you can see and even attack ethereal creatures. You interact with ethereal creatures roughly the same way you interact with material ones.
 
-An ethereal creature is invisible, [[rangoric-srd/rules/Special Abilities and Conditions#^incorporeal|incorporeal]], and capable of moving in any direction, even up or down. As an incorporeal creature, you can move through solid objects, including living creatures.
+An ethereal creature is invisible, [[rangoric-srd/rules/conditions/Incorporeal (Condition)|incorporeal]], and capable of moving in any direction, even up or down. As an incorporeal creature, you can move through solid objects, including living creatures.
 
 An ethereal creature can see and hear the Material Plane, but everything looks gray and insubstantial. Sight and hearing on the Material Plane are limited to 60 feet.
 

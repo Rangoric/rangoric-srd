@@ -5,13 +5,18 @@ prerequisites: "Augment Summoning, Spell Focus (conjuration), ability to cast su
 status: draft
 pi-review: 2026-11-10
 shared_core_supported: false
+kind: "Feat"
+summary: "Each time you cast a summon monster spell, you can select a 1-point evolution from those available to a summoner’s eidolon. Your summoned creature gains this evolution."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Evolved Summoned Monster
 
-The creatures you summon have evolved to have even greater abilities.
+_Feat_
 
-**Prerequisites**: [[rangoric-srd/feats/Augment Summoning|Augment Summoning]], [[rangoric-srd/feats/Spell Focus|Spell Focus]] (conjuration), ability to cast _[[rangoric-srd/spells/Summon Monster I|summon monster I]]_.
+- **Prerequisites** [[rangoric-srd/feats/Augment Summoning|Augment Summoning]], [[rangoric-srd/feats/Spell Focus|Spell Focus]] (conjuration), ability to cast _[[rangoric-srd/spells/Summon Monster I|summon monster I]]_
+
+The creatures you summon have evolved to have even greater abilities.
 
 **Benefit**: Each time you cast a _summon monster_ spell, you can select a [[rangoric-srd/class-options/evolutions/Evolutions#Summoner Evolutions|1-point evolution]] from those available to a summoner’s eidolon. Your summoned creature gains this evolution. The summoned creature must conform to any limitations of the evolution. (For instance, only a creature with a reach of 10 feet or more can have the [[rangoric-srd/class-options/evolutions/Pull (Evolution)|pull]] evolution.) Evolutions that grant additional attacks or enhance existing attacks can be applied only to Medium or larger summoned creatures.
 

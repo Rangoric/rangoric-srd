@@ -38,7 +38,7 @@ Repair Psychic Damage: You can remove any compulsions and charms affecting the s
 
 You can remove all [[rangoric-srd/rules/Special Abilities and Conditions#^negative-levels|negative levels]] affecting the subject, temporary and permanent, regardless of how it gained them.
 
-You can also remove all psionic effects penalizing the subject’s ability scores, heal all [[rangoric-srd/rules/Special Abilities and Conditions#^ability-damaged|ability damage]], and remove any [[rangoric-srd/rules/Special Abilities and Conditions#^ability-drained|ability drain]] affecting the subject. Psychic chirurgery negates all forms of insanity, confusion, the effect of such powers as [[rangoric-srd/powers/Microcosm (Power)|microcosm]], and so on.
+You can also remove all psionic effects penalizing the subject’s ability scores, heal all [[rangoric-srd/rules/conditions/Ability Damaged (Condition)|ability damage]], and remove any [[rangoric-srd/rules/conditions/Ability Drained (Condition)|ability drain]] affecting the subject. Psychic chirurgery negates all forms of insanity, confusion, the effect of such powers as [[rangoric-srd/powers/Microcosm (Power)|microcosm]], and so on.
 
 Transfer Knowledge: If desired, you can use this power to directly transfer knowledge of a power you know to another psionic character. You can give a character knowledge of a power of any level that she can manifest, even if the power is not normally on the character’s power list. Knowledge of powers gained through psychic chirurgery does not count toward the maximum number of powers a character can know per level.
 

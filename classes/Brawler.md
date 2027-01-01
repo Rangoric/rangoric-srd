@@ -10,6 +10,9 @@ will: poor
 skill-points: "4 + Int modifier"
 status: draft
 pi-review: 2026-11-09
+kind: "Class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: brawler-features
     name: "Class Features"
@@ -536,9 +539,17 @@ cards:
         for: unarmed-strike
 ---
 
-## Character Classes
+# Brawler
 
-### Brawler
+_Class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d10
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** Full
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Fortitude, Reflex
+- **Skill Points** 4 + Int
+- **Alignment** Any
 
 Deadly even with nothing in her hands, a brawler eschews using the [[rangoric-srd/classes/Fighter|fighter]]'s heavy armor and the [[rangoric-srd/classes/Monk|monk]]'s mysticism, focusing instead on perfecting many styles of brutal unarmed combat. Versatile, agile, and able to adapt to most enemy attacks, a brawler's body is a powerful weapon.
 
@@ -546,19 +557,9 @@ Deadly even with nothing in her hands, a brawler eschews using the [[rangoric-sr
 
 **Parent Classes**: [[rangoric-srd/classes/Fighter|Fighter]] and [[rangoric-srd/classes/Monk|monk]].
 
-**Alignment**: Any.
-
-**Hit Die**: d10.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Full (1 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Fortitude and Reflex, poor Will.
-
-###### Class Skills
+## Class Skills
 
 The brawler’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Acrobatics|Acrobatics]] (Dex), [[rangoric-srd/skills/Athletics|Athletics]] (Str), [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] (Int), [[rangoric-srd/skills/Escape Artist|Escape Artist]] (Dex), [[rangoric-srd/skills/Intimidation|Intimidation]] (Cha), [[rangoric-srd/skills/Investigation|Investigation]] (Int), [[rangoric-srd/skills/Perception|Perception]] (Wis), [[rangoric-srd/skills/Sense Motive|Sense Motive]] (Wis), and [[rangoric-srd/skills/Society|Society]] (Int).
-
-**Skill Points at Each Level**: 4 + Int modifier.
 
 **Table: The Brawler** ^table-the-brawler
 
@@ -585,7 +586,7 @@ The brawler’s class skills (and the key ability for each skill) are [[rangoric
 | 19th  | 2d8            | Maneuver training 5                                                        |
 | 20th  | 2d10           | Bonus combat feat, improved awesome blow, martial flexibility (any number) |
 
-###### Class Features
+## Class Features
 
 All of the following are class features of the brawler.
 
@@ -644,15 +645,15 @@ At 7th level and every 4 levels thereafter, the brawler becomes further trained 
 
 **AC Bonus (Ex)**: At 4th level, when a brawler wears light or no armor, she gains a +1 dodge bonus to AC and CMD. This bonus increases by 1 at 9th, 13th, and 18th levels. ^brawler-ac-bonus
 
-These bonuses to AC apply against touch attacks. She loses these bonuses while immobilized or [[rangoric-srd/rules/Special Abilities and Conditions#^helpless|helpless]], wearing medium or heavy armor, using a shield, or carrying a medium or heavy load.
+These bonuses to AC apply against touch attacks. She loses these bonuses while immobilized or [[rangoric-srd/rules/conditions/Helpless (Condition)|helpless]], wearing medium or heavy armor, using a shield, or carrying a medium or heavy load.
 
-**Knockout (Ex)**: At 4th level, once per day a brawler can unleash a devastating attack that can instantly knock a target unconscious. She must announce this intent before making her attack roll. If the brawler hits and the target takes damage from the blow, the knockout attacks the target's Fortitude, its attack bonus 1/2 the brawler's level + the higher of the brawler's Strength or Dexterity modifier, and on a hit the target falls [[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]] for 1d6 rounds. Each round on its turn, the unconscious target may spend a full action that does not provoke attacks of opportunity to have the knockout attack its Fortitude again, ending the effect on a miss. Creatures immune to critical hits or nonlethal damage are immune to this ability. At 10th level, the brawler may use this ability twice per day; at 16th level, she may use it three times per day. ^brawler-knockout
+**Knockout (Ex)**: At 4th level, once per day a brawler can unleash a devastating attack that can instantly knock a target unconscious. She must announce this intent before making her attack roll. If the brawler hits and the target takes damage from the blow, the knockout attacks the target's Fortitude, its attack bonus 1/2 the brawler's level + the higher of the brawler's Strength or Dexterity modifier, and on a hit the target falls [[rangoric-srd/rules/conditions/Unconscious (Condition)|unconscious]] for 1d6 rounds. Each round on its turn, the unconscious target may spend a full action that does not provoke attacks of opportunity to have the knockout attack its Fortitude again, ending the effect on a miss. Creatures immune to critical hits or nonlethal damage are immune to this ability. At 10th level, the brawler may use this ability twice per day; at 16th level, she may use it three times per day. ^brawler-knockout
 
 **Brawler's Strike (Ex)**: At 5th level, a brawler's unarmed strikes are treated as magic weapons for the purpose of overcoming [[rangoric-srd/rules/Special Abilities and Conditions#Damage Reduction|damage reduction]]. At 9th level, her unarmed attacks are also treated as cold iron and silver for the purpose of overcoming damage reduction. At 12th level, she chooses one alignment component: chaotic, evil, good, or lawful; her unarmed strikes also count as this alignment for the purpose of overcoming damage reduction. (This alignment component cannot be the opposite of the brawler's actual alignment, such as a good brawler choosing evil strikes.) At 17th level, her unarmed attacks are also treated as adamantine weapons for the purpose of overcoming damage reduction and bypassing hardness. ^brawler-strike
 
 **Close Weapon Mastery (Ex)**: At 5th level, a brawler's damage with [[rangoric-srd/equipment/Equipment Weapons#^weapon-groups|close weapons]] increases. When wielding a close weapon, she uses the unarmed strike damage of a brawler 4 levels lower instead of the base damage for that weapon (for example, a 5th-level Medium brawler wielding a punching dagger deals 1d6 points of damage instead of the weapon's normal 1d4). If the weapon normally deals more damage than this, its damage is unchanged. This ability does not affect any other aspect of the weapon. The brawler can decide to use the weapon's base damage instead of her adjusted unarmed strike damage—this must be declared before the attack roll is made. ^brawler-close-weapon-mastery
 
-**Awesome Blow (Ex)**: At 16th level, the brawler can as a standard action perform an awesome blow [[rangoric-srd/combat/Combat Maneuvers|combat maneuver]] against a corporeal creature of her size or smaller. If the combat maneuver check succeeds, the opponent takes damage as if the brawler hit it with the close weapon she is wielding or an unarmed strike, it is knocked flying 10 feet in a direction of the brawler's choice, and it falls [[rangoric-srd/rules/Special Abilities and Conditions#^prone|prone]]. The brawler can only push the opponent in a straight line, and the opponent can't move closer to the brawler than the square it started in. If an obstacle prevents the completion of the opponent's move, the opponent and the obstacle each take 1d6 points of damage, and the opponent is knocked prone in the space adjacent to the obstacle. (Unlike the [[rangoric-srd/feats/Awesome Blow|Awesome Blow]] monster feat, the brawler can be of any size to use this ability.) ^brawler-awesome-blow
+**Awesome Blow (Ex)**: At 16th level, the brawler can as a standard action perform an awesome blow [[rangoric-srd/combat/Combat Maneuvers|combat maneuver]] against a corporeal creature of her size or smaller. If the combat maneuver check succeeds, the opponent takes damage as if the brawler hit it with the close weapon she is wielding or an unarmed strike, it is knocked flying 10 feet in a direction of the brawler's choice, and it falls [[rangoric-srd/rules/conditions/Prone (Condition)|prone]]. The brawler can only push the opponent in a straight line, and the opponent can't move closer to the brawler than the square it started in. If an obstacle prevents the completion of the opponent's move, the opponent and the obstacle each take 1d6 points of damage, and the opponent is knocked prone in the space adjacent to the obstacle. (Unlike the [[rangoric-srd/feats/Awesome Blow|Awesome Blow]] monster feat, the brawler can be of any size to use this ability.) ^brawler-awesome-blow
 
 **Improved Awesome Blow (Ex)**: At 20th level, the brawler can use her [[rangoric-srd/classes/Brawler#^brawler-awesome-blow|awesome blow]] ability as an attack rather than as a standard action. She may use it on creatures of any size. If the maneuver roll is a natural 20, the brawler can immediately attempt to confirm the critical by rolling another combat maneuver check with all the same modifiers as the one just rolled; if the confirmation roll is successful, the attack deals double damage, and the damage from hitting an obstacle (if any) is also doubled. ^brawler-improved-awesome-blow
 

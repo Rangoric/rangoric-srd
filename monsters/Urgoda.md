@@ -72,7 +72,7 @@ Urgoda charge into combat while using their reach to keep a distance from their 
 
 **Rake (Ex)**: Attack bonus +8 melee, damage 1d6+3.
 
-**Uncanny Dodge (Ex)**: An urgoda retains its Dexterity bonus to AC when [[rangoric-srd/rules/Special Abilities and Conditions#^flat-footed|flat-footed]].
+**Uncanny Dodge (Ex)**: An urgoda retains its Dexterity bonus to AC when [[rangoric-srd/rules/conditions/Flat-Footed (Condition)|flat-footed]].
 
 **Skills**: Urgoda have a +8 ancestry bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to jump (included in the stat block, marked \*). They have a +8 ancestry bonus on [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] checks to track creatures or avoid becoming lost while underground (marked \*).
 

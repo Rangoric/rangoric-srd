@@ -5,6 +5,9 @@ prerequisites: "Caster level 5th."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item-creation]
+kind: "Item creation feat"
+summary: "You can create a wand of any spell that you know. The base price of a wand is its caster level x the spell level x 750 gp."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: craft-wand
     name: "Craft Wand"
@@ -17,7 +20,9 @@ cards:
 
 # Craft Wand
 
-**Prerequisite**: Caster level 5th.
+_Item creation feat_
+
+- **Prerequisites** Caster level 5th
 
 **Benefit**: You can create a wand of any spell that you know. The base price of a wand is its caster level x the spell level x 750 gp. To craft a wand, you must spend 1/25 of this base price in XP and use up raw materials costing one-half of this base price. A newly created wand has 50 charges.
 

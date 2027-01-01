@@ -73,4 +73,4 @@ When hungry, the only things freezing flows avoid are fire and high temperatures
 
 **[[rangoric-srd/monsters/abilities/Jagged Slam|Jagged Slam]] (Ex)**: A freezing flow's slam attack is a slashing tendril of crystalline ice. It deals slashing damage instead of bludgeoning damage and has a critical range of 19-20.
 
-**[[rangoric-srd/monsters/abilities/Numbing Touch|Numbing Touch]] (Ex)**: Each time a freezing flow deals cold damage with its slam attack or constrict ability, the cold attacks the target at +7 vs Fortitude, and on a hit the target is [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] with numbing cold for 1 round. The attack bonus is Constitution-based.
+**[[rangoric-srd/monsters/abilities/Numbing Touch|Numbing Touch]] (Ex)**: Each time a freezing flow deals cold damage with its slam attack or constrict ability, the cold attacks the target at +7 vs Fortitude, and on a hit the target is [[rangoric-srd/rules/conditions/Staggered (Condition)|staggered]] with numbing cold for 1 round. The attack bonus is Constitution-based.

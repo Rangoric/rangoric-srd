@@ -6,13 +6,18 @@ status: draft
 pi-review: 2026-11-12
 tags: [ancestry-feat]
 shared_core_supported: false
+kind: "Ancestry feat"
+summary: "You gain one additional use per day of daylight. Choose one spell from the table below; by expending a use of daylight, you may use this spell as a spell-like ability."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Heavenly Radiance
 
-Your heavenly light can be used in a variety of ways.
+_Ancestry feat_
 
-**Prerequisites**: [[rangoric-srd/ancestries/Aasimar|Aasimar]], _[[rangoric-srd/spells/Daylight|daylight]]_ spell-like ability, sufficiently high level (see below).
+- **Prerequisites** [[rangoric-srd/ancestries/Aasimar|Aasimar]], _[[rangoric-srd/spells/Daylight|daylight]]_ spell-like ability, sufficiently high level (see below)
+
+Your heavenly light can be used in a variety of ways.
 
 **Benefit**: You gain one additional use per day of _[[rangoric-srd/spells/Daylight|daylight]]_. Choose one spell from the table below; by expending a use of _[[rangoric-srd/spells/Daylight|daylight]]_, you may use this spell as a spell-like ability. To select a spell, you must meet the minimum character level for its listing in the table. The attack bonus of this spell is Charisma-based.
 

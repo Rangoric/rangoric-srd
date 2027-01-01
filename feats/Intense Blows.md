@@ -5,6 +5,9 @@ prerequisites: "Str 13, Power Attack, base attack bonus +6 or fighter level 4th,
 status: draft
 pi-review: 2026-12-07
 tags: [fighter-bonus, armor-mastery]
+kind: "Fighter bonus, armor mastery feat"
+summary: "When you are using Power Attack, you gain a +1 bonus to your CMD until the beginning of your next turn. When your base attack bonus reaches +4, and every 4 points thereafter, this bonus increases by another 1."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: intense-blows
     name: "Intense Blows"
@@ -77,8 +80,10 @@ cards:
 
 # Intense Blows
 
-Your forceful blows and your armor’s weight make you more difficult to hinder in combat.
+_Fighter bonus, armor mastery feat_
 
-**Prerequisites**: Str 13, [[rangoric-srd/feats/Power Attack|Power Attack]], base attack bonus +6 or fighter level 4th, [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] class feature, [[rangoric-srd/feats/Armor Proficiency (Heavy)|proficiency with heavy armor]].
+- **Prerequisites** Str 13, [[rangoric-srd/feats/Power Attack|Power Attack]], base attack bonus +6 or fighter level 4th, [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] class feature, [[rangoric-srd/feats/Armor Proficiency (Heavy)|proficiency with heavy armor]]
+
+Your forceful blows and your armor’s weight make you more difficult to hinder in combat.
 
 **Benefit**: When you are using Power Attack, you gain a +1 bonus to your [[rangoric-srd/combat/Combat Maneuvers#Combat Maneuver Defense|CMD]] until the beginning of your next turn. When your base attack bonus reaches +4, and every 4 points thereafter, this bonus increases by another 1.

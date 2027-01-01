@@ -4,6 +4,9 @@ section: "Feats"
 prerequisites: "Ability to cast divine spells, domain or mystery class feature."
 status: draft
 pi-review: 2026-11-08
+kind: "Feat"
+summary: "You gain a +1 bonus on initiative checks and a +2 bonus on concentration checks made to cast a spell or use a spell-like ability when casting defensively or while grappled."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: warrior-priest
     name: "Warrior Priest"
@@ -37,8 +40,10 @@ cards:
 
 # Warrior Priest
 
-Your religion is both a shield and a weapon in battle.
+_Feat_
 
-**Prerequisites**: Ability to cast divine spells, [[rangoric-srd/class-options/domains/Domains|domain]] or mystery class feature.
+- **Prerequisites** Ability to cast divine spells, [[rangoric-srd/class-options/domains/Domains|domain]] or mystery class feature
+
+Your religion is both a shield and a weapon in battle.
 
 **Benefit**: You gain a +1 bonus on initiative checks and a +2 bonus on [[rangoric-srd/rules/Concentration (Check)|concentration checks]] made to cast a spell or use a spell-like ability when casting defensively or while grappled.

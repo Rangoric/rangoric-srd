@@ -65,7 +65,7 @@ Resembling an arachnid in appearance, the udamentaz has a large, spidery torso w
 
 Udamentaz rely on stealth and deception to survive. They avoid melee at all costs, using their spell-like abilities and gaze power to frighten and confuse opponents. If forced into melee, an udamentaz reverts to its natural form, attacking with its disease spores and poisonous bite.
 
-**Confusing Gaze (Su)**: [[rangoric-srd/rules/Special Abilities and Conditions#^confused|Confused]] for 1d6 rounds, 30 feet, +10 vs Will. The attack bonus is Charisma-based.
+**Confusing Gaze (Su)**: [[rangoric-srd/rules/conditions/Confused (Condition)|Confused]] for 1d6 rounds, 30 feet, +10 vs Will. The attack bonus is Charisma-based.
 
 **Disease Spores (Ex)**: Once every 4 rounds as a standard action, an udamentaz can release an explosion of disease-ridden spores into a 20-foot radius around it. The udamentaz attacks the Fortitude of anyone inhaling the spores at +7; on a hit, the creature is subject to the effects of a _[[rangoric-srd/spells/Contagion|contagion]]_ spell (caster level 10th). All spores released at once carry the same disease. The attack bonus is Constitution-based.
 

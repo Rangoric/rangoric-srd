@@ -3,6 +3,9 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "To find tracks or to follow them for 1 mile requires a successful Fieldcraft check. You must make another Fieldcraft check every time the tracks become difficult to follow."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: track
     name: "Track"
@@ -16,6 +19,8 @@ cards:
 ---
 
 # Track
+
+_Feat_
 
 **Benefit**: To find tracks or to follow them for 1 mile requires a successful Fieldcraft check. You must make another Fieldcraft check every time the tracks become difficult to follow.
 

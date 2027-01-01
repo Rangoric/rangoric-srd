@@ -79,8 +79,8 @@ In battle, an androsphinx rips apart enemies with its razor-sharp claws. It reli
 
 **Roar (Su)**: An androsphinx can roar up to three times per day as a standard action. Each progressive roar has a different effect, depending upon whether it is the first, second, or third of the androsphinx's roars for that day. All of these roars are sonic effects that fill a 60-foot-radius burst, centered on the androsphinx; the attack bonuses are Charisma-based. Sphinxes are immune to all of the effects of an androsphinx's roars.
 
-_First Roar_: Affected creatures become [[rangoric-srd/rules/Special Abilities and Conditions#^frightened|frightened]] for 2d6 rounds (+9 vs Will). This is a mind-affecting fear effect in addition to being a sonic effect.
+_First Roar_: Affected creatures become [[rangoric-srd/rules/conditions/Frightened (Condition)|frightened]] for 2d6 rounds (+9 vs Will). This is a mind-affecting fear effect in addition to being a sonic effect.
 
-_Second Roar_: Affected creatures are [[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed|paralyzed]] with fear and [[rangoric-srd/rules/Special Abilities and Conditions#^deafened|deafened]] for 1d4 rounds (+9 vs Will). This is a mind-affecting fear effect in addition to being a sonic effect.
+_Second Roar_: Affected creatures are [[rangoric-srd/rules/conditions/Paralyzed (Condition)|paralyzed]] with fear and [[rangoric-srd/rules/conditions/Deafened (Condition)|deafened]] for 1d4 rounds (+9 vs Will). This is a mind-affecting fear effect in addition to being a sonic effect.
 
-_Third Roar_: Affected creatures take a 2d4 penalty to Strength for 2d4 rounds and take 2d8 points of sonic damage. Creatures smaller than the androsphinx are knocked [[rangoric-srd/rules/Special Abilities and Conditions#^prone|prone]]. The roar attacks at +9 vs Fortitude, and a miss negates the Strength penalty and being knocked prone.
+_Third Roar_: Affected creatures take a 2d4 penalty to Strength for 2d4 rounds and take 2d8 points of sonic damage. Creatures smaller than the androsphinx are knocked [[rangoric-srd/rules/conditions/Prone (Condition)|prone]]. The roar attacks at +9 vs Fortitude, and a miss negates the Strength penalty and being knocked prone.

@@ -21,7 +21,7 @@ The alien taint in your blood causes malformations and mutations in others.
 
 **Bloodline Powers**: Your strange blood brings out the worst in people.
 
-**Warp Touch (Sp)**: Starting at 1st level, you create brief, disorienting changes in a creature's physical form. This ability affects one creature within 30 feet, which is [[rangoric-srd/rules/Special Abilities and Conditions#^dazed|dazed]] for 1 round (vs Fortitude, attack bonus 1/2 your sorcerer level + your Charisma modifier). You can use this ability a number of times per day equal to 3 + your Charisma modifier. This bloodline power replaces [[rangoric-srd/class-options/bloodlines/Aberrant Bloodline|acidic ray]].
+**Warp Touch (Sp)**: Starting at 1st level, you create brief, disorienting changes in a creature's physical form. This ability affects one creature within 30 feet, which is [[rangoric-srd/rules/conditions/Dazed (Condition)|dazed]] for 1 round (vs Fortitude, attack bonus 1/2 your sorcerer level + your Charisma modifier). You can use this ability a number of times per day equal to 3 + your Charisma modifier. This bloodline power replaces [[rangoric-srd/class-options/bloodlines/Aberrant Bloodline|acidic ray]].
 
 | d12 | Effect                                                                                                                                                                                                                                |
 | --- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |

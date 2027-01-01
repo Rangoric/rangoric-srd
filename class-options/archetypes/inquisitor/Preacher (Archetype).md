@@ -22,6 +22,6 @@ Some inquisitors wander the land to spread the true word of their faith. Often t
 
 **Defense**: When the inquisitor would be hit by a melee or ranged attack, as an immediate action she may add a +4 insight bonus to her Armor Class against that attack, and if this makes the inquisitor's AC higher than the opponent's attack roll, the attack misses.
 
-**Warning**: When a preacher's ally within line of sight would be hit by a melee or ranged attack, she may call out a warning to that ally, and the attacker must reroll the attack and use the results of the second roll. The ally must be able to hear the preacher and must not be [[rangoric-srd/rules/Special Abilities and Conditions#^helpless|helpless]] for this ability to have any effect.
+**Warning**: When a preacher's ally within line of sight would be hit by a melee or ranged attack, she may call out a warning to that ally, and the attacker must reroll the attack and use the results of the second roll. The ally must be able to hear the preacher and must not be [[rangoric-srd/rules/conditions/Helpless (Condition)|helpless]] for this ability to have any effect.
 
 Whenever the preacher could select a bonus [[rangoric-srd/classes/Inquisitor (Class)#^inquisitor-teamwork-feat|teamwork feat]] (at 3rd, 6th, 9th, 12th, 15th, and 18th level), she can instead choose to increase her number of uses per day of this ability by one. This ability replaces [[rangoric-srd/classes/Inquisitor (Class)#^inquisitor-solo-tactics|solo tactics]].

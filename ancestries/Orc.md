@@ -4,6 +4,12 @@ section: "Ancestries"
 ancestry-points: 8
 status: draft
 pi-review: 2026-11-14
+kind: "Humanoid (orc)"
+ability-scores: "+4 Str, –2 Int, –2 Wis, –2 Cha"
+size: "Medium"
+speed: "30 ft."
+image: "[[rangoric-art/pictures/ancestry-default.png]]"
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: orc
     name: "Orc"
@@ -204,35 +210,30 @@ cards:
       - cards-by-tags: counts-as-ancestry/orc
 ---
 
-## Orcs
+# Orc
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^orc|orc]])
-Size: Medium
-Base Speed: 30ft
-Ability Scores: +4 Strength, -2 Intelligence, -2 Wisdom, -2 Charisma
-Ancestry Traits:
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^orc|orc]])_
 
-- Darkvision: Orcs can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
-- Light Sensitivity: Orcs have [[rangoric-srd/rules/Special Abilities and Conditions#Light Sensitivity|light sensitivity]].
-- Ferocity: Orcs have [[rangoric-srd/monsters/abilities/Ferocity|ferocity]], so they stay conscious and keep fighting when their hit points fall below 0. ^orc-ferocity
-- Weapon Familiarity: Orcs are always proficient with greataxes and falchions, and treat any weapon with the word “orc” in its name as a martial weapon.
+![[rangoric-art/pictures/ancestry-default.png|300]]
 
-Languages:
+- **Ability Scores** +4 Str, –2 Int, –2 Wis, –2 Cha
+- **Size** Medium
+- **Speed** 30 ft.
 
-- [[rangoric-srd/languages/Common|Common]]
-- [[rangoric-srd/languages/Orc|Orc]]
+## Ancestry Traits
 
-Bonus Languages:
+- **Darkvision**: Orcs can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
+- **Light Sensitivity**: Orcs have [[rangoric-srd/rules/Special Abilities and Conditions#Light Sensitivity|light sensitivity]].
+- **Ferocity**: Orcs have [[rangoric-srd/monsters/abilities/Ferocity|ferocity]], so they stay conscious and keep fighting when their hit points fall below 0. ^orc-ferocity
+- **Weapon Familiarity**: Orcs are always proficient with greataxes and falchions, and treat any weapon with the word “orc” in its name as a martial weapon.
 
-- [[rangoric-srd/languages/Dwarven|Dwarven]]
-- [[rangoric-srd/languages/Giant|Giant]]
-- Gnoll
-- [[rangoric-srd/languages/Goblin|Goblin]]
-- [[rangoric-srd/languages/Undercommon|Undercommon]]
+**Languages**: [[rangoric-srd/languages/Common|Common]], [[rangoric-srd/languages/Orc|Orc]]
 
-Paragon Class: [[rangoric-srd/classes/Orc Paragon|Orc Paragon]]
+**Bonus Languages**: [[rangoric-srd/languages/Dwarven|Dwarven]], [[rangoric-srd/languages/Giant|Giant]], Gnoll, [[rangoric-srd/languages/Goblin|Goblin]], [[rangoric-srd/languages/Undercommon|Undercommon]]
 
-### Age, Height and Weight
+**Paragon Class**: [[rangoric-srd/classes/Orc Paragon|Orc Paragon]]
+
+## Age, Height and Weight
 
 How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#Vital Statistics|Vital Statistics]]. Starting age dice are by [[rangoric-srd/rules/Alignment and Description#^starting-age-groups|class group]]; each age category brings the [[rangoric-srd/rules/Alignment and Description#^aging-effects|aging effects]].
 
@@ -249,7 +250,7 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 | Male   | 5 ft. 1 in. | +2d12           | 160 lb.     | × 7 lb.         |
 | Female | 4 ft. 9 in. | +2d12           | 120 lb.     | × 7 lb.         |
 
-### Description
+## Description
 
 Orcs are aggressive, callous, and domineering. Bullies by nature, they respect strength and power as the highest virtues. On an almost instinctive level, orcs believe they are entitled to anything they want unless someone stronger can stop them from seizing it. They rarely exert themselves off the battlefield except when forced to do so; this attitude stems not just from laziness but also from an ingrained belief that work should trickle down through the pecking order until it falls upon the shoulders of the weak. They take slaves from other ancestries, orc men brutalize orc women, and both abuse children and elders, on the grounds that anyone too feeble to fight back deserves little more than a life of suffering. Surrounded at all times by bitter enemies, orcs cultivate an attitude of indifference to pain, vicious tempers, and a fierce willingness to commit unspeakable acts of vengeance against anyone who dares to defy them.
 
@@ -267,7 +268,7 @@ Orcs look upon half-orcs with a strange mixture of contempt, envy, and pride. Th
 
 **Adventurers**: Orcs usually leave their tribes only after losing out in a power struggle. Facing humiliation, slavery, or even death at the hands of their own kind, they opt instead to live and work with members of other ancestries. Orcs who fail to rein in their tempers and the instinctive drive to dominate rarely last long once they strike out on their own. Though orcs who do manage to get by in other societies often enjoy the luxuries and comforts these societies can deliver, they still tend to dream of returning home, seizing power, and taking revenge.
 
-### Alternate Ancestry Traits
+## Alternate Ancestry Traits
 
 An orc can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
@@ -278,7 +279,7 @@ An orc can take any of these in place of the traits they replace (see [[rangoric
 | [[rangoric-srd/ancestries/ancestry-traits/Smeller\|Smeller]]     | Ferocity and weapon familiarity            |
 | [[rangoric-srd/ancestries/ancestry-traits/Squalid\|Squalid]]     | Ferocity                                   |
 
-### Subtypes
+## Subtypes
 
 **Ancestry variants.** A variant's ability scores take the place of the orc's.
 
@@ -288,13 +289,13 @@ An orc can take any of these in place of the traits they replace (see [[rangoric
 - **Desert Orc**: Martial orcs who live for battle, held back only by the burning sun. [[rangoric-srd/ancestries/ancestry-traits/Heat Endurance|Heat Endurance]]. [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|Low-light vision]] in place of darkvision. [[rangoric-srd/feats/Endurance|Endurance]] as an ancestry bonus feat.
 - **Jungle Orc**: Clans of hunters and gatherers who attack, take what they fancy and move on. [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|Low-light vision]] in place of darkvision. +2 ancestry bonus on [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] checks: jungle orcs must be self-sufficient to survive.
 
-### Class Bonuses
+## Class Bonuses
 
 An orc gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonuses]] for each level in the class each one names.
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Orc]]
 
-### Ancestry Archetypes
+## Ancestry Archetypes
 
 The [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetypes]] available to members of this ancestry.
 

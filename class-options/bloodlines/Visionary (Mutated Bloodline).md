@@ -17,7 +17,7 @@ Your dream-magic strongly influences the waking world.
 
 **Associated Bloodline**: [[rangoric-srd/class-options/bloodlines/Dreamspun Bloodline|Dreamspun]].
 
-**Bloodline Arcana**: Though you can still only regain spells once per day, you need only a single hour of sleep prior to doing so. (You still risk [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigue]] as normal if you don't receive enough rest.)
+**Bloodline Arcana**: Though you can still only regain spells once per day, you need only a single hour of sleep prior to doing so. (You still risk [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigue]] as normal if you don't receive enough rest.)
 
 **Bloodline Powers**: Your dreams hint at the future.
 

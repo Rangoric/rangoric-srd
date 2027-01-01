@@ -53,6 +53,6 @@ _Necromancy \[Fear, Mind-Affecting\]_
 - **Defense**: Will partial
 - **Spell Resistance**: Yes
 
-An [[rangoric-srd/rules/conditions/Invisibility (Condition)|invisible]] cone of terror causes each living creature in the area to become [[rangoric-srd/rules/Special Abilities and Conditions#^panicked|panicked]] if the spell hits its Will. If cornered, a panicked creature begins [[rangoric-srd/rules/Special Abilities and Conditions#^cowering|cowering]]. On a miss, the creature is [[rangoric-srd/rules/Special Abilities and Conditions#^shaken|shaken]] for 1 round.
+An [[rangoric-srd/rules/conditions/Invisibility (Condition)|invisible]] cone of terror causes each living creature in the area to become [[rangoric-srd/rules/conditions/Panicked (Condition)|panicked]] if the spell hits its Will. If cornered, a panicked creature begins [[rangoric-srd/rules/conditions/Cowering (Condition)|cowering]]. On a miss, the creature is [[rangoric-srd/rules/conditions/Shaken (Condition)|shaken]] for 1 round.
 
 _Material Component_: Either the heart of a hen or a white feather.

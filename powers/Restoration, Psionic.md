@@ -31,6 +31,6 @@ Psychometabolism (Healing)
 **Power Resistance:** Yes (harmless)  
 **Power Points:** 11
 
-This power cures all [[rangoric-srd/rules/Special Abilities and Conditions#^ability-damaged|ability damage]], and it restores all points [[rangoric-srd/rules/Special Abilities and Conditions#^ability-drained|drained]] from a single ability score (your choice if more than one score is drained). It also eliminates any [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigue]] or [[rangoric-srd/rules/Special Abilities and Conditions#^exhausted|exhaustion]] suffered by the target.
+This power cures all [[rangoric-srd/rules/conditions/Ability Damaged (Condition)|ability damage]], and it restores all points [[rangoric-srd/rules/conditions/Ability Drained (Condition)|drained]] from a single ability score (your choice if more than one score is drained). It also eliminates any [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigue]] or [[rangoric-srd/rules/conditions/Exhausted (Condition)|exhaustion]] suffered by the target.
 
 Restoration can remove temporary [[rangoric-srd/rules/Special Abilities and Conditions#^negative-levels|negative levels]] or one [[rangoric-srd/rules/Special Abilities and Conditions#^permanent-negative-levels|permanent negative level]]. It cannot remove more than one permanent negative level from a creature in a 1-week period.

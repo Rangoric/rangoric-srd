@@ -59,8 +59,8 @@ pi-review: 2026-11-21
 - **Advancement**: —
 - **Level Adjustment**: —
 
-The ankylosaurus is a powerful, squat dinosaur more than capable of defending itself against enemies. Its back is heavily armored with thick bony plates and spikes. A solid blow from an ankylosaurus's tail can leave most creatures [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]] long enough for the armored dinosaur to make good an escape, although once confronted, most ankylosauruses are too ill-tempered and stubborn to flee. Instead, they stand their ground and use their tails to great effect in battle. An ankylosaurus is 30 feet long and weighs 6,000 pounds.
+The ankylosaurus is a powerful, squat dinosaur more than capable of defending itself against enemies. Its back is heavily armored with thick bony plates and spikes. A solid blow from an ankylosaurus's tail can leave most creatures [[rangoric-srd/rules/conditions/Stunned (Condition)|stunned]] long enough for the armored dinosaur to make good an escape, although once confronted, most ankylosauruses are too ill-tempered and stubborn to flee. Instead, they stand their ground and use their tails to great effect in battle. An ankylosaurus is 30 feet long and weighs 6,000 pounds.
 
 ### Combat
 
-**Stun (Ex)**: The ankylosaurus's tail can deliver a powerful, stunning blow. A creature struck by this attack is attacked at +13 vs Fortitude, and on a hit is [[rangoric-srd/rules/Special Abilities and Conditions#^dazed|dazed]] for 1 round. If the strike is a critical hit and the attack hits, the target is instead [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]] for 1d4 rounds. The attack bonus is Strength-based.
+**Stun (Ex)**: The ankylosaurus's tail can deliver a powerful, stunning blow. A creature struck by this attack is attacked at +13 vs Fortitude, and on a hit is [[rangoric-srd/rules/conditions/Dazed (Condition)|dazed]] for 1 round. If the strike is a critical hit and the attack hits, the target is instead [[rangoric-srd/rules/conditions/Stunned (Condition)|stunned]] for 1d4 rounds. The attack bonus is Strength-based.

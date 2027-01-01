@@ -5,9 +5,14 @@ status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
 shared_core_supported: false
+kind: "Fighter bonus feat"
+summary: "You are skilled at firing many arrows at once, even at different opponents."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Greater Manyshot
+
+_Fighter bonus feat_
 
 You are skilled at firing many arrows at once, even at different opponents.
 

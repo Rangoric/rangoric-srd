@@ -64,12 +64,12 @@ For this subcategory of complex modification, parts of the golem are made with h
 
 The following are some of the more common shatter stashes, though others exist.
 
-**Corrosive Jet Stash**: A 15-foot burst of corrosive liquid sprays out of the modified construct's stash. The liquid attacks the Fortitude of creatures within the burst at +5; those it hits take 2d6 points of acid damage and are [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]] for 1d4 rounds. On a miss, the afflicted creature takes no damage but is [[rangoric-srd/rules/Special Abilities and Conditions#^sickened|sickened]] for 1 round.
+**Corrosive Jet Stash**: A 15-foot burst of corrosive liquid sprays out of the modified construct's stash. The liquid attacks the Fortitude of creatures within the burst at +5; those it hits take 2d6 points of acid damage and are [[rangoric-srd/rules/conditions/Nauseated (Condition)|nauseated]] for 1d4 rounds. On a miss, the afflicted creature takes no damage but is [[rangoric-srd/rules/conditions/Sickened (Condition)|sickened]] for 1 round.
 
 **Firebomb Stash**: A 15-foot burst of fire explodes out of the modified construct's stash. The fire attacks the Reflex of creatures within the burst at +2, dealing 2d6 points of fire damage; a miss halves the damage.
 
-**Frost Mist Stash**: A 15-foot burst of frosty mist erupts out of the modified construct's stash. The mist attacks the Fortitude of any creatures within the burst at +4; those it hits take 1d6 points of damage and become [[rangoric-srd/rules/Special Abilities and Conditions#^entangled|entangled]] for 1 round. A miss halves the damage and the target does not become entangled.
+**Frost Mist Stash**: A 15-foot burst of frosty mist erupts out of the modified construct's stash. The mist attacks the Fortitude of any creatures within the burst at +4; those it hits take 1d6 points of damage and become [[rangoric-srd/rules/conditions/Entangled (Condition)|entangled]] for 1 round. A miss halves the damage and the target does not become entangled.
 
 **Lightning Lash Stash**: A 30-foot burst of electricity cracks out of the modified construct's stash. The electricity attacks the Reflex of those within the burst at +5, dealing 3d8 points of electrical damage; a miss halves the damage.
 
-**Willsap Gas Stash**: A 15-foot burst of toxic gas hisses out of this stash. The gas attacks the Will of living creatures within this burst at +3, and those it hits become [[rangoric-srd/rules/Special Abilities and Conditions#^confused|confused]] for 1 round. This is a [[rangoric-srd/rules/Special Abilities and Conditions#Poison|poison]] effect.
+**Willsap Gas Stash**: A 15-foot burst of toxic gas hisses out of this stash. The gas attacks the Will of living creatures within this burst at +3, and those it hits become [[rangoric-srd/rules/conditions/Confused (Condition)|confused]] for 1 round. This is a [[rangoric-srd/rules/Special Abilities and Conditions#Poison|poison]] effect.

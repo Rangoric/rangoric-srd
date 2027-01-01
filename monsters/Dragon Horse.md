@@ -65,7 +65,7 @@ Dragon horses are solitary creatures, spending most of their time up among the c
 
 Dragon horse foals are highly prized as potential steeds, but as dragon horses are highly intelligent creatures, they cannot be trained as if they were animals. Instead, one who seeks a dragon horse mount must use diplomacy to secure the creature's aid.
 
-Peaceful creatures by nature, dragon horses prefer to avoid combat by flying away. When they are forced to fight (often in response to an evil creature's mayhem), they attempt to deal nonlethal damage to all but evil-aligned foes, leaving any [[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]] opponents unharmed. Those who have chosen evil ways may sometimes receive the same mercy, in the hope that it helps them see the light, but innately evil foes are dispatched as quickly and cleanly as possible.
+Peaceful creatures by nature, dragon horses prefer to avoid combat by flying away. When they are forced to fight (often in response to an evil creature's mayhem), they attempt to deal nonlethal damage to all but evil-aligned foes, leaving any [[rangoric-srd/rules/conditions/Unconscious (Condition)|unconscious]] opponents unharmed. Those who have chosen evil ways may sometimes receive the same mercy, in the hope that it helps them see the light, but innately evil foes are dispatched as quickly and cleanly as possible.
 
 Dragon horses speak Auran, Common and Draconic.
 

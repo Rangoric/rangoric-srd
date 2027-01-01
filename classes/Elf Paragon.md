@@ -11,6 +11,9 @@ skill-points: "2 + Int modifier"
 ancestry: "[[rangoric-srd/ancestries/Elf|elves]]"
 status: draft
 pi-review: 2026-11-09
+kind: "Ancestry class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: elf-paragon-features
     name: "Class Features"
@@ -144,9 +147,17 @@ cards:
     magnitude: 2
 ---
 
-## Character Classes
+# Elf Paragon
 
-### Elf Paragon
+_Ancestry class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d8
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 3/4
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Reflex
+- **Skill Points** 2 + Int
+- **Alignment** Any
 
 **Ancestry**: only [[rangoric-srd/ancestries/Elf|elves]] can take levels in this class. It is a [[rangoric-srd/unearthed-arcana/Ancestry Paragon|ancestry paragon]] class; the rules all paragon classes share are there.
 
@@ -166,7 +177,7 @@ Accomplished with both spell and blade, elves move through the world at a pace r
 
 **Other Classes:** Like most ancestry paragons, elf paragons tend to think more in terms of relations with other ancestries than they do about interactions with other classes. Elf paragons relate best to characters who revere nature or seek to live in harmony with the world around them. They find common philosophical ground with [[rangoric-srd/classes/Monk|monks]] and common cause with many [[rangoric-srd/classes/Paladin|paladins]], but they are most comfortable around [[rangoric-srd/classes/Wizard|wizards]], [[rangoric-srd/classes/Ranger|rangers]], and [[rangoric-srd/classes/Druid|druids]]. Although elves are as religious as any other ancestry, elf paragons often mistrust [[rangoric-srd/classes/Cleric|clerics']] reliance on divine guidance, and heavily armored warriors have an approach to combat that elf paragons sometimes have a hard time appreciating. ^elf-paragon-other-classes
 
-##### Game Rule Information
+## Game Rule Information
 
 **Table: The Elf Paragon**
 
@@ -182,19 +193,11 @@ Elf paragons have the following game statistics.
 
 **Alignment:** Any.
 
-**Hit Die:** d8.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Medium (3/4 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Reflex, poor Fortitude and Will.
-
-###### Class Skills
+## Class Skills
 
 The elf paragon's class skills (and the key ability for each skill) are [[rangoric-srd/skills/Athletics|Athletics]] (Str), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] (Wis), all [[rangoric-srd/skills/Knowledge|Knowledge skills]] (Int), [[rangoric-srd/skills/Mysticism|Mysticism]] (Int), [[rangoric-srd/skills/Perception|Perception]] (Wis), [[rangoric-srd/skills/Persuasion|Persuasion]] (Cha), and [[rangoric-srd/skills/Stealth|Stealth]] (Dex).
 
-**Skill Points at Each Level:** 2 + Int modifier.
-
-###### Class Features
+## Class Features
 
 All of the following are class features of the elf paragon class.
 

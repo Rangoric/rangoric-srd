@@ -19,4 +19,4 @@ cards:
 
 _A mesmerist’s [[rangoric-srd/classes/Mesmerist#^mesmerist-masterful-tricks|masterful trick]] (Su)._
 
-When an enemy is struck by the subject, it believes its wound is far more severe, and the shock overwhelms it. The mesmerist can trigger this trick when the subject hits with an attack using a weapon, a natural weapon, or an unarmed strike. It attacks the Will of the attack’s target, and on a hit the target is [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]] for 1 round. If the triggering attack was a critical hit, it hits the target automatically.
+When an enemy is struck by the subject, it believes its wound is far more severe, and the shock overwhelms it. The mesmerist can trigger this trick when the subject hits with an attack using a weapon, a natural weapon, or an unarmed strike. It attacks the Will of the attack’s target, and on a hit the target is [[rangoric-srd/rules/conditions/Stunned (Condition)|stunned]] for 1 round. If the triggering attack was a critical hit, it hits the target automatically.

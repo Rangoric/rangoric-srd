@@ -5,13 +5,18 @@ prerequisites: "Fighter level 5th, weapon training class feature."
 status: draft
 pi-review: 2026-12-07
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "Select one advanced weapon training option, applying it to one weapon group you have already selected with the weapon training class feature."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Advanced Weapon Training (Feat)
 
-You are specially trained to use your weapon skills in new ways.
+_Fighter bonus feat_
 
-**Prerequisites**: [[rangoric-srd/classes/Fighter|Fighter]] level 5th, [[rangoric-srd/classes/Fighter#^fighter-weapon-training|weapon training]] class feature.
+- **Prerequisites** [[rangoric-srd/classes/Fighter|Fighter]] level 5th, [[rangoric-srd/classes/Fighter#^fighter-weapon-training|weapon training]] class feature
+
+You are specially trained to use your weapon skills in new ways.
 
 **Benefit**: Select one [[rangoric-srd/class-options/advanced-weapon-training/Advanced Weapon Training|advanced weapon training]] option, applying it to one weapon group you have already selected with the weapon training class feature.
 

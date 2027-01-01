@@ -35,7 +35,7 @@ When you manifest this power, a number of power points you designate flows from 
 
 All the powers of each participant are known to the mental entity created with metaconcert (which is under the conductor’s command). This entity can’t take any more actions than a normal individual, but it manifests all its powers more effectively. Each participant contributing to the entity provides a cumulative +1 to the attack bonus when manifesting a power or using a psi-like ability. Likewise, each individual provides a cumulative +1 bonus to the entity’s own defenses against powers or psi-like abilities.
 
-If the psionic entity takes [[rangoric-srd/rules/Special Abilities and Conditions#^ability-damaged|ability damage]] from a psionic attack the total is divided among all the members as determined by the conductor.
+If the psionic entity takes [[rangoric-srd/rules/conditions/Ability Damaged (Condition)|ability damage]] from a psionic attack the total is divided among all the members as determined by the conductor.
 
 If the entity manifests a power that has an XP cost, all the participants pay an equal share (the conductor pays the remainder if the cost can’t be divided evenly).
 

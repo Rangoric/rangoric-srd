@@ -70,7 +70,7 @@ Mummies can speak Common, but seldom bother to do so.
 
 ### Combat
 
-**Despair (Su)**: All creatures within a 30-foot radius that see a mummy are attacked at +6 vs Will, and on a hit are [[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed|paralyzed]] by fear for 1d4 rounds. Whether the attack hits or misses, that creature cannot be affected again by the same mummy's despair ability for 24 hours. This is a paralysis and a mind-affecting fear affect. The attack bonus is Charisma-based.
+**Despair (Su)**: All creatures within a 30-foot radius that see a mummy are attacked at +6 vs Will, and on a hit are [[rangoric-srd/rules/conditions/Paralyzed (Condition)|paralyzed]] by fear for 1d4 rounds. Whether the attack hits or misses, that creature cannot be affected again by the same mummy's despair ability for 24 hours. This is a paralysis and a mind-affecting fear affect. The attack bonus is Charisma-based.
 
 **Mummy Rot (Su)**: [[rangoric-srd/rules/afflictions/Mummy Rot|Mummy Rot]]: Curse and disease—slam—injury; _attack_ +6 vs Fortitude; _onset_ 1 minute; _frequency_ 1/day; _effect_ 1d6 Con damage and 1d6 Cha damage; _cure_ —. The attack bonus is Charisma-based.
 

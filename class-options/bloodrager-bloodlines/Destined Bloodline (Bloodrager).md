@@ -215,4 +215,4 @@ Your future greatness grants you the might to strike your enemies with awe.
 
 **Unstoppable (Su)**: At 16th level, any critical threats you score are automatically confirmed. Any critical threats made against you confirm only if the second roll results in a natural 20 (or is automatically confirmed).
 
-**Victory or Death (Su)**: At 20th level, you are immune to paralysis and petrification, as well as to the [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]], [[rangoric-srd/rules/Special Abilities and Conditions#^dazed|dazed]], and [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] conditions. You have these benefits constantly, even while not bloodraging.
+**Victory or Death (Su)**: At 20th level, you are immune to paralysis and petrification, as well as to the [[rangoric-srd/rules/conditions/Stunned (Condition)|stunned]], [[rangoric-srd/rules/conditions/Dazed (Condition)|dazed]], and [[rangoric-srd/rules/conditions/Staggered (Condition)|staggered]] conditions. You have these benefits constantly, even while not bloodraging.

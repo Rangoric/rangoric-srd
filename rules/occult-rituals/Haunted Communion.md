@@ -22,7 +22,7 @@ _Necromancy; [[rangoric-srd/rules/occult-rituals/Occult Rituals|occult ritual]] 
 - **Duration**: 1 hour and 10 rounds (D); see text
 - **Defense**: Will
 - **Spell Resistance**: yes
-- **Backlash**: The primary caster is [[rangoric-srd/rules/Special Abilities and Conditions#^exhausted|exhausted]].
+- **Backlash**: The primary caster is [[rangoric-srd/rules/conditions/Exhausted (Condition)|exhausted]].
 - **Failure**: The casters gain 1 permanent [[rangoric-srd/rules/Special Abilities and Conditions#^negative-levels|negative level]] and a –4 penalty on all skill and ability checks for as long as the negative level lasts.
 
 This ritual must be performed within 60 feet of a haunt. The primary caster rings the silver bell with an object associated with the haunt’s origin or source of power, then draws an intricate circle of occult symbols around a plate bearing the salted pastry.

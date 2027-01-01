@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [psionic]
+kind: "Psionic feat"
+summary: "Your deadly strikes against incorporeal foes always find their mark."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Ghost Attack
+
+_Psionic feat_
 
 Your deadly strikes against incorporeal foes always find their mark.
 

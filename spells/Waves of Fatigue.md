@@ -41,4 +41,4 @@ _Necromancy_
 - **Defense**: No
 - **Spell Resistance**: Yes
 
-Waves of negative energy render all living creatures in the spell’s area [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]]. This spell has no effect on a creature that is already fatigued.
+Waves of negative energy render all living creatures in the spell’s area [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigued]]. This spell has no effect on a creature that is already fatigued.

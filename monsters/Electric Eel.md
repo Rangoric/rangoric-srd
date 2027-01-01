@@ -62,4 +62,4 @@ The electric eel is a curious fish that breathes air instead of water, yet certa
 
 ### Combat
 
-**Electricity (Ex)**: An electric eel can produce a powerful jolt of electricity from its tail, delivering the jolt with a successful touch attack. On a critical hit, the eel attacks the creature struck at +5 vs Fortitude, and on a hit it is [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]] for 1d4 rounds. The attack bonus is Constitution-based.
+**Electricity (Ex)**: An electric eel can produce a powerful jolt of electricity from its tail, delivering the jolt with a successful touch attack. On a critical hit, the eel attacks the creature struck at +5 vs Fortitude, and on a hit it is [[rangoric-srd/rules/conditions/Stunned (Condition)|stunned]] for 1d4 rounds. The attack bonus is Constitution-based.

@@ -4,6 +4,12 @@ section: "Ancestries"
 ancestry-points: 8
 status: draft
 pi-review: 2026-11-10
+kind: "Humanoid (dwarf)"
+ability-scores: "+2 Con, +2 Wis, –4 Cha"
+size: "Medium"
+speed: "20 ft."
+image: "[[rangoric-art/pictures/ancestry-default.png]]"
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: duergar
     name: "Duergar"
@@ -124,40 +130,33 @@ cards:
         cards: [language-common, language-dwarven, language-undercommon]
 ---
 
-## Duergar
+# Duergar
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dwarf|dwarf]])
-Size: Medium
-Base Speed: 20ft
-Ability Scores: +2 Constitution, +2 Wisdom, -4 Charisma
-Ancestry Traits:
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dwarf|dwarf]])_
 
-- Superior Darkvision: Duergar can see in the dark up to 120 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
-- Light Sensitivity: Duergar have [[rangoric-srd/rules/Special Abilities and Conditions#Light Sensitivity|light sensitivity]].
-- Duergar Immunities: Duergar are immune to paralysis, phantasms, and poison. They gain a +2 ancestry bonus on defenses against spells and spell-like abilities.
-- Stability: Duergar have the [[rangoric-srd/ancestries/Dwarf|dwarf]]'s [[rangoric-srd/ancestries/Dwarf#^stability|stability]].
-- Slow and Steady: A duergar's speed is never modified by armor or encumbrance.
-- Stealthy: +4 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks.
-- Spell-Like Abilities: Duergar can use _[[rangoric-srd/spells/Enlarge Person|enlarge person]]_ and _[[rangoric-srd/spells/Invisibility|invisibility]]_ once each per day as spell-like abilities, affecting only themselves (caster level equal to the duergar's character level).
+![[rangoric-art/pictures/ancestry-default.png|300]]
 
-Languages:
+- **Ability Scores** +2 Con, +2 Wis, –4 Cha
+- **Size** Medium
+- **Speed** 20 ft.
 
-- [[rangoric-srd/languages/Common|Common]]
-- [[rangoric-srd/languages/Dwarven|Dwarven]]
-- [[rangoric-srd/languages/Undercommon|Undercommon]]
+## Ancestry Traits
 
-Bonus Languages:
+- **Superior Darkvision**: Duergar can see in the dark up to 120 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
+- **Light Sensitivity**: Duergar have [[rangoric-srd/rules/Special Abilities and Conditions#Light Sensitivity|light sensitivity]].
+- **Duergar Immunities**: Duergar are immune to paralysis, phantasms, and poison. They gain a +2 ancestry bonus on defenses against spells and spell-like abilities.
+- **Stability**: Duergar have the [[rangoric-srd/ancestries/Dwarf|dwarf]]'s [[rangoric-srd/ancestries/Dwarf#^stability|stability]].
+- **Slow and Steady**: A duergar's speed is never modified by armor or encumbrance.
+- **Stealthy**: +4 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks.
+- **Spell-Like Abilities**: Duergar can use _[[rangoric-srd/spells/Enlarge Person|enlarge person]]_ and _[[rangoric-srd/spells/Invisibility|invisibility]]_ once each per day as spell-like abilities, affecting only themselves (caster level equal to the duergar's character level).
 
-- Aklo
-- Draconic
-- [[rangoric-srd/languages/Giant|Giant]]
-- [[rangoric-srd/languages/Goblin|Goblin]]
-- [[rangoric-srd/languages/Orc|Orc]]
-- [[rangoric-srd/languages/Terran|Terran]]
+**Languages**: [[rangoric-srd/languages/Common|Common]], [[rangoric-srd/languages/Dwarven|Dwarven]], [[rangoric-srd/languages/Undercommon|Undercommon]]
+
+**Bonus Languages**: Aklo, Draconic, [[rangoric-srd/languages/Giant|Giant]], [[rangoric-srd/languages/Goblin|Goblin]], [[rangoric-srd/languages/Orc|Orc]], [[rangoric-srd/languages/Terran|Terran]]
 
 Level Adjustment: +1 (see [[rangoric-srd/monsters/Monsters as Ancestries#^level-adjustment|level adjustment]])
 
-### Age, Height and Weight
+## Age, Height and Weight
 
 How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#Vital Statistics|Vital Statistics]]. Starting age dice are by [[rangoric-srd/rules/Alignment and Description#^starting-age-groups|class group]]; each age category brings the [[rangoric-srd/rules/Alignment and Description#^aging-effects|aging effects]].
 
@@ -174,11 +173,11 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 | Male   | 3 ft. 9 in. | +2d4            | 150 lb.     | × 7 lb.         |
 | Female | 3 ft. 7 in. | +2d4            | 120 lb.     | × 7 lb.         |
 
-### Description
+## Description
 
 Duergar dwell in subterranean caverns far from the touch of light. They detest all ancestries living beneath the sun, but that hatred pales beside their loathing of their surface-dwarf cousins. Dwarves and duergar once were one ancestry, but the dwarves left the deeps for their mountain strongholds. Duergar still consider themselves the only true dwarves, and the rightful heirs of all beneath the world's surface. In appearance, duergar resemble gray-skinned dwarves, bearded but bald, with cold, lightless eyes. They favor taking captives in battle over wanton slaughter, save for surface dwarves, who are slain without hesitation. Duergar view life as ceaseless toil ended only by death. Though few can be described as anything other than vile and cruel, duergar still value honor and rarely break their word.
 
-### Alternate Ancestry Traits
+## Alternate Ancestry Traits
 
 A duergar can take any of these in place of the traits they replace. The four marked "through Dwarf Traits" are the dwarf traits a duergar can take through its **Dwarf Traits** alternate trait: any that replaces stability, and any that replaces hardy, which a duergar takes by giving up duergar immunities instead (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
@@ -194,13 +193,13 @@ A duergar can take any of these in place of the traits they replace. The four ma
 | [[rangoric-srd/ancestries/ancestry-traits/Stubborn\|Stubborn]]                        | Duergar immunities (through Dwarf Traits)                |
 | [[rangoric-srd/ancestries/ancestry-traits/Twilight-Touched\|Twilight-Touched]]        | The invisibility spell-like ability                      |
 
-### Class Bonuses
+## Class Bonuses
 
 A duergar gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonuses]] for each level in the class each one names.
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Duergar]]
 
-### Ancestry Archetypes
+## Ancestry Archetypes
 
 The [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetypes]] available to members of this ancestry.
 

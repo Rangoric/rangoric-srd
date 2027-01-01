@@ -9,6 +9,9 @@ will: good
 skill-points: "6 + Int modifier"
 status: draft
 pi-review: 2026-11-01
+kind: "NPC class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: expert-features
     name: "Class Features"
@@ -308,17 +311,18 @@ cards:
 
 # Expert
 
-**Hit Die**: d8.
+_NPC class_
 
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Medium (3/4 per level).
+![[rangoric-art/pictures/class-default.png|300]]
 
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Will, poor Fortitude and Reflex.
+- **Hit Die** d8
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 3/4
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Will
+- **Skill Points** 6 + Int
 
 ## Class Skills
 
 The expert can choose any ten skills to be class skills.
-
-**Skill Points at Each Level**: 6 + Int modifier.
 
 **Table: The Expert**
 

@@ -99,13 +99,13 @@ A fungal spawn gains the fungal creature template, but it loses all class levels
 
 **Poison Spore Cloud (Ex)**: Once per day, a fungal creature can release a choking cloud of spores in a 15-foot-radius spread that lingers in the air for 10 rounds. This cloud functions as an inhaled poison. The cloud attacks the Fortitude of any breathing creature in it, and on a hit it inhales the spores. The cloud keeps attacking a creature that remains in its area. Multiple spore clouds from multiple fungal creatures each attack any creature in an area where the clouds overlap. ^poison-spore-cloud
 
-[[rangoric-srd/rules/afflictions/Fungal Spores|Fungal Spores]]: Poison—inhaled; _attack_ +0 vs Fortitude + 1/2 the fungal creature's ancestry Hit Dice + the fungal creature's Con modifier; _frequency_ 1/round for 6 rounds; _effect_ 1d2 Con damage and [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]] for 1 minute; _cure_ 2 misses.
+[[rangoric-srd/rules/afflictions/Fungal Spores|Fungal Spores]]: Poison—inhaled; _attack_ +0 vs Fortitude + 1/2 the fungal creature's ancestry Hit Dice + the fungal creature's Con modifier; _frequency_ 1/round for 6 rounds; _effect_ 1d2 Con damage and [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigued]] for 1 minute; _cure_ 2 misses.
 
 **Poisonous Blood (Ex)**: A fungal creature's blood and flesh are ingested poisons. Any creature that makes a bite attack against a fungal creature, swallows one whole, or otherwise ingests part of one is attacked against Fortitude, and on a hit is afflicted by the poison. ^poisonous-blood
 
 A fungal creature can drain its own blood to procure an ingested poison that functions as described above. However, its blood has a distinctive and largely unwelcome smell and taste, so most intelligent creatures would refuse to eat food tainted with it unless the taste was thoroughly disguised (which requires a successful DC 15 Background (cook) check). The fungal creature must deal at least 1 point of damage to itself to get a full dose of poison, and the drawn blood (or amputated flesh) retains its poisonous nature for only 24 hours unless additional living fungal blood is mixed into it.
 
-[[rangoric-srd/rules/afflictions/Fungal Blood or Flesh|Fungal Blood or Flesh]]: Poison—ingested; _attack_ +0 vs Fortitude + 1/2 the fungal creature's ancestry Hit Dice + the fungal creature's Con modifier; _frequency_ 1/minute for 6 minutes; _effect_ 1 Str damage, 1 Dex damage, and [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]] for 1 minute; _cure_ 2 misses.
+[[rangoric-srd/rules/afflictions/Fungal Blood or Flesh|Fungal Blood or Flesh]]: Poison—ingested; _attack_ +0 vs Fortitude + 1/2 the fungal creature's ancestry Hit Dice + the fungal creature's Con modifier; _frequency_ 1/minute for 6 minutes; _effect_ 1 Str damage, 1 Dex damage, and [[rangoric-srd/rules/conditions/Nauseated (Condition)|nauseated]] for 1 minute; _cure_ 2 misses.
 
 **Special Qualities (Ex)**: _Fungal Metabolism_ Fungal creatures breathe, but they do not eat or sleep in the typical manner.
 

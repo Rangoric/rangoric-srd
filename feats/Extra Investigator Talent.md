@@ -4,6 +4,9 @@ section: "Feats"
 prerequisites: "Investigator talent class feature."
 status: draft
 pi-review: 2026-11-10
+kind: "Feat"
+summary: "You gain one additional investigator talent. You must meet the prerequisites for this investigator talent."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: extra-investigator-talent
     name: "Extra Investigator Talent"
@@ -38,9 +41,11 @@ cards:
 
 # Extra Investigator Talent
 
-You learn a new way to use your training and inspiration.
+_Feat_
 
-**Prerequisites**: [[rangoric-srd/classes/Investigator#^investigator-investigator-talent|Investigator talent]] class feature.
+- **Prerequisites** [[rangoric-srd/classes/Investigator#^investigator-investigator-talent|Investigator talent]] class feature
+
+You learn a new way to use your training and inspiration.
 
 **Benefit**: You gain one additional [[rangoric-srd/classes/Investigator#^investigator-investigator-talent|investigator talent]]. You must meet the prerequisites for this investigator talent.
 

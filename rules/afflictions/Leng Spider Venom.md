@@ -20,7 +20,7 @@ A poison; how afflictions work, and what each line means, is in [[rangoric-srd/r
 - **Type**: poison, injury
 - **Attack**: +15 vs Fortitude
 - **Frequency**: 1/round for 6 rounds
-- **Effect**: 1d4 Constitution damage plus [[rangoric-srd/rules/Special Abilities and Conditions#^confused|confusion]] for 1 round
+- **Effect**: 1d4 Constitution damage plus [[rangoric-srd/rules/conditions/Confused (Condition)|confusion]] for 1 round
 - **Cure**: 2 consecutive misses
 
 A Leng spider's venom causes flesh to blister and rot away and the mind to experience vivid and horrific hallucinations—these visions cause the poisoned creature to react in an unpredictable manner, as if confused. The hallucination element of this poison is mind-affecting.

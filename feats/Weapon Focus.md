@@ -5,6 +5,9 @@ prerequisites: "Proficiency with selected weapon, base attack bonus +1."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "You gain a +1 bonus on all attack rolls you make using the selected weapon."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: weapon-focus
     name: "Weapon Focus"
@@ -38,9 +41,11 @@ cards:
 
 # Weapon Focus
 
-Choose one type of weapon. You can also choose unarmed strike or grapple (or ray, if you are a spellcaster) as your weapon for purposes of this feat.
+_Fighter bonus feat_
 
-**Prerequisites**: Proficiency with selected weapon, base attack bonus +1.
+- **Prerequisites** Proficiency with selected weapon, base attack bonus +1
+
+Choose one type of weapon. You can also choose unarmed strike or grapple (or ray, if you are a spellcaster) as your weapon for purposes of this feat.
 
 **Benefit**: You gain a +1 bonus on all attack rolls you make using the selected weapon.
 

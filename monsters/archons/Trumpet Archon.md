@@ -76,4 +76,4 @@ A trumpet archon usually disdains physical combat, preferring to obliterate foes
 
 **Spells**: Trumpet archons can cast divine spells as 14th-level clerics. They do not gain access to domains or other cleric abilities.
 
-**Trumpet (Su)**: All creatures except archons within 100 feet of the trumpet's blast are attacked at +9 vs Fortitude, and on a hit are [[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed|paralyzed]] for 1d4 rounds. The attack bonus is Charisma-based. The archon can also command its trumpet to become a +4 greatsword as a free action. Out of the archon's hands, it is a chunk of useless metal.
+**Trumpet (Su)**: All creatures except archons within 100 feet of the trumpet's blast are attacked at +9 vs Fortitude, and on a hit are [[rangoric-srd/rules/conditions/Paralyzed (Condition)|paralyzed]] for 1d4 rounds. The attack bonus is Charisma-based. The archon can also command its trumpet to become a +4 greatsword as a free action. Out of the archon's hands, it is a chunk of useless metal.

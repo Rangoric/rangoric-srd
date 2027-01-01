@@ -5,6 +5,9 @@ prerequisites: "Shield Focus, base attack bonus +6 or fighter level 4th."
 status: draft
 pi-review: 2026-12-07
 tags: [fighter-bonus, shield-mastery]
+kind: "Fighter bonus, shield mastery feat"
+summary: "You gain a +2 bonus to your AC against attacks of opportunity."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: defended-movement
     name: "Defended Movement"
@@ -28,9 +31,11 @@ cards:
 
 # Defended Movement
 
-You deftly block attacks with your shield while moving through battle.
+_Fighter bonus, shield mastery feat_
 
-**Prerequisites**: [[rangoric-srd/feats/Shield Focus|Shield Focus]], base attack bonus +6 or fighter level 4th.
+- **Prerequisites** [[rangoric-srd/feats/Shield Focus|Shield Focus]], base attack bonus +6 or fighter level 4th
+
+You deftly block attacks with your shield while moving through battle.
 
 **Benefit**: You gain a +2 bonus to your AC against attacks of opportunity.
 

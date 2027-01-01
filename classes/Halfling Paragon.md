@@ -11,6 +11,9 @@ skill-points: "4 + Int modifier"
 ancestry: "[[rangoric-srd/ancestries/Halfling|halflings]]"
 status: draft
 pi-review: 2026-11-09
+kind: "Ancestry class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: halfling-paragon-features
     name: "Class Features"
@@ -145,9 +148,17 @@ cards:
     magnitude: 2
 ---
 
-## Character Classes
+# Halfling Paragon
 
-### Halfling Paragon
+_Ancestry class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d6
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 3/4
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Reflex
+- **Skill Points** 4 + Int
+- **Alignment** Any, although most favor neutrality
 
 **Ancestry**: only [[rangoric-srd/ancestries/Halfling|halflings]] can take levels in this class. It is a [[rangoric-srd/unearthed-arcana/Ancestry Paragon|ancestry paragon]] class; the rules all paragon classes share are there.
 
@@ -171,7 +182,7 @@ Halfling paragons enjoy a mixed lot of traveling companions — too many members
 
 **Other Classes:** Halfling paragons regard other classes with a mixture of relief and frustration. They are happy to stand behind [[rangoric-srd/classes/Fighter|fighters]] and members of other physically powerful classes when monsters charge up to do battle, and they are grateful when a spellcaster's abilities help them sneak past an opponent or heal their wounds. But few classes can match the halfling paragon's capability for stealth, and more often than not it is members of those other classes that get the halfling paragon into a fight in the first place. Halfling paragons get along best with other stealthy characters, particularly [[rangoric-srd/classes/Rogue|rogues]] and [[rangoric-srd/classes/Ranger|rangers]], and many multiclass between the two classes. ^halfling-paragon-other-classes
 
-##### Game Rule Information
+## Game Rule Information
 
 **Table: The Halfling Paragon**
 
@@ -187,19 +198,11 @@ Halfling paragons have the following game statistics.
 
 **Alignment:** Any, although most favor neutrality.
 
-**Hit Die:** d6.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Medium (3/4 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Reflex, poor Fortitude and Will.
-
-###### Class Skills
+## Class Skills
 
 The halfling paragon's class skills (and the key ability for each skill) are [[rangoric-srd/skills/Athletics|Athletics]] (Str), [[rangoric-srd/skills/Deception|Deception]] (Cha), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] (Wis), [[rangoric-srd/skills/Perception|Perception]] (Wis), [[rangoric-srd/skills/Persuasion|Persuasion]] (Cha), and [[rangoric-srd/skills/Stealth|Stealth]] (Dex).
 
-**Skill Points at Each Level:** 4 + Int modifier.
-
-###### Class Features
+## Class Features
 
 All of the following are class features of the halfling paragon class.
 

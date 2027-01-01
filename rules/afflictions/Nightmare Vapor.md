@@ -21,6 +21,6 @@ A poison; how afflictions work, and what each line means, is in [[rangoric-srd/r
 - **Type**: poison, inhaled
 - **Attack**: +10 vs Fortitude
 - **Frequency**: 1/round for 6 rounds
-- **Effect**: 1 Wis damage and [[rangoric-srd/rules/Special Abilities and Conditions#^confused|confused]] for 1 round
+- **Effect**: 1 Wis damage and [[rangoric-srd/rules/conditions/Confused (Condition)|confused]] for 1 round
 - **Cure**: 2 consecutive misses
 - **Price**: 1,800 gp

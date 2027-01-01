@@ -5,6 +5,9 @@ prerequisites: "Background (herbalist) 9 ranks, ability to cast 3rd-level spells
 status: draft
 pi-review: 2026-11-10
 tags: [metamagic]
+kind: "Metamagic feat"
+summary: "Just as clerics and paladins can redirect spell slots into healing spells, you can change the effects of any abjuration, conjuration, enchantment, evocation, or transmutation spells and force the energy into a plant to speed it through seasonal growth and changes."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: flourish-spell
     name: "Flourish Spell"
@@ -25,9 +28,11 @@ cards:
 
 # Flourish Spell
 
-Your understanding of plants and herbs allows you to redirect spell energies into the healing and restoration of any plant.
+_Metamagic feat_
 
-**Prerequisites**: [[rangoric-srd/skills/Background|Background]] (herbalist) 9 ranks, ability to cast 3rd-level spells.
+- **Prerequisites** [[rangoric-srd/skills/Background|Background]] (herbalist) 9 ranks, ability to cast 3rd-level spells
+
+Your understanding of plants and herbs allows you to redirect spell energies into the healing and restoration of any plant.
 
 **Benefit**: Just as clerics and paladins can redirect spell slots into healing spells, you can change the effects of any abjuration, conjuration, enchantment, evocation, or transmutation spells and force the energy into a plant to speed it through seasonal growth and changes. Any original effects of the spell are negated in favor of the energy’s use in reviving and affecting plant tissues.
 

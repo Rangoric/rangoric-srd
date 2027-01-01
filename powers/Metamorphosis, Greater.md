@@ -26,7 +26,7 @@ Psychometabolism
 **Duration:** 1 min./level (D) for a creature; 1 hour/level (D) for an object  
 **Power Points:** 17, XP
 
-As [[rangoric-srd/powers/Metamorphosis|metamorphosis]], except that this power enables you to assume the form of any single nonunique object or creature (of any type) from Fine to Colossal size. The assumed form cannot have more Hit Dice than your manifester level (to a maximum of 25 HD). Unlike metamorphosis, this power allows [[rangoric-srd/rules/Special Abilities and Conditions#^incorporeal|incorporeal]], ectoplasmic, or gaseous forms to be assumed.
+As [[rangoric-srd/powers/Metamorphosis|metamorphosis]], except that this power enables you to assume the form of any single nonunique object or creature (of any type) from Fine to Colossal size. The assumed form cannot have more Hit Dice than your manifester level (to a maximum of 25 HD). Unlike metamorphosis, this power allows [[rangoric-srd/rules/conditions/Incorporeal (Condition)|incorporeal]], ectoplasmic, or gaseous forms to be assumed.
 
 You gain all extraordinary and supernatural abilities (both special attacks and special qualities) of the assumed form, but you lose your own supernatural abilities. You also gain the type of the new form (for example, dragon or magical beast) in place of your own. The new form does not disorient you. Parts of your body or pieces of equipment that are separated from you do not revert to their original form.
 

@@ -5,6 +5,9 @@ trait-type: "magic"
 tags: [trait-type/magic]
 status: draft
 pi-review: 2026-11-24
+kind: "Magic trait"
+summary: "It is like a normal mutagen in most ways, but also gains a single benefit or hindrance due to its instability. Roll 1d6 to determine the result of the instability."
+cssclasses: [srd-card, srd-trait]
 cards:
   - id: trait-unstable-mutagen
     name: "Unstable Mutagen"
@@ -13,7 +16,7 @@ cards:
 
 # Unstable Mutagen
 
-**Category**: [[rangoric-srd/traits/Character Traits#Magic Traits|magic trait]].
+_[[rangoric-srd/traits/Character Traits#Magic Traits|Magic trait]]_
 
 You discovered or were given a secret to make your mutagens more unstable—but also more potent. Once per day, you can create an unstable [[rangoric-srd/classes/Alchemist#^alchemist-mutagen|mutagen]]. It is like a normal mutagen in most ways, but also gains a single benefit or hindrance due to its instability. Roll 1d6 to determine the result of the instability.
 

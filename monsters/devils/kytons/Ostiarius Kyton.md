@@ -72,4 +72,4 @@ Ostiarius kytons speak Common and Infernal.
 
 **[[rangoric-srd/monsters/abilities/Shadow Traveler|Shadow Traveler]] (Ex)**: When an ostiarius uses plane shift to travel to the Plane of Shadows, it arrives at its intended destination with complete accuracy. When an ostiarius uses shadow walk, it moves at 100 miles per hour.
 
-**[[rangoric-srd/monsters/abilities/Unnerving Gaze (Ostiarius Kyton)|Unnerving Gaze]] (Ex)**: A creature that succumbs to an ostiarius's unnerving gaze becomes [[rangoric-srd/rules/Special Abilities and Conditions#^sickened|sickened]] for 1d4 rounds. This is a mind-affecting fear effect. The attack bonus is Charisma-based.
+**[[rangoric-srd/monsters/abilities/Unnerving Gaze (Ostiarius Kyton)|Unnerving Gaze]] (Ex)**: A creature that succumbs to an ostiarius's unnerving gaze becomes [[rangoric-srd/rules/conditions/Sickened (Condition)|sickened]] for 1d4 rounds. This is a mind-affecting fear effect. The attack bonus is Charisma-based.

@@ -4,6 +4,9 @@ section: "Feats"
 prerequisites: "Aura of courage class feature, caster level 8th."
 status: draft
 pi-review: 2026-11-08
+kind: "Feat"
+summary: "Your aura of courage expands to a 20-foot-radius emanation. Allies within the aura are immune to fear effects."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: fearless-aura
     name: "Fearless Aura"
@@ -21,9 +24,11 @@ cards:
 
 # Fearless Aura
 
-Your aura of courage becomes more potent, as your steadfast resolve is also manifested by your allies.
+_Feat_
 
-**Prerequisites**: [[rangoric-srd/classes/Paladin#^paladin-aura-of-courage|Aura of courage]] class feature, caster level 8th.
+- **Prerequisites** [[rangoric-srd/classes/Paladin#^paladin-aura-of-courage|Aura of courage]] class feature, caster level 8th
+
+Your aura of courage becomes more potent, as your steadfast resolve is also manifested by your allies.
 
 **Benefit**: Your aura of courage expands to a 20-foot-radius emanation. Allies within the aura are immune to [[rangoric-srd/rules/Special Abilities and Conditions#Fear|fear]] effects.
 

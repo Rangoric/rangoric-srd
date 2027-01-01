@@ -3,9 +3,14 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: 2026-11-10
+kind: "Feat"
+summary: "You receive a +2 bonus on all skill checks involving your totem animal, and your caster level is treated as two levels higher when determining your familiar’s abilities if your familiar is of the appropriate type."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Totem Link
+
+_Feat_
 
 You have a special connection to a certain type of animal, increasing the power of your familiar if it is of the appropriate type and increasing your ability to interact with animals of your totem.
 

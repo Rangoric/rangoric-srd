@@ -5,6 +5,9 @@ prerequisites: "Armor training class feature, proficiency with medium or heavy a
 status: draft
 pi-review: 2026-12-07
 tags: [fighter-bonus, armor-mastery]
+kind: "Fighter bonus, armor mastery feat"
+summary: "When you take falling damage, you can direct half of the damage to your armor. This damage ignores the armor’s hardness."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: cushioning-armor
     name: "Cushioning Armor"
@@ -51,8 +54,10 @@ cards:
 
 # Cushioning Armor
 
-You twist in your armor, allowing it to mitigate your fall.
+_Fighter bonus, armor mastery feat_
 
-**Prerequisites**: [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] class feature, proficiency with medium or heavy armor.
+- **Prerequisites** [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] class feature, proficiency with medium or heavy armor
+
+You twist in your armor, allowing it to mitigate your fall.
 
 **Benefit**: When you take falling damage, you can direct half of the damage to your armor. This damage ignores the armor’s hardness.

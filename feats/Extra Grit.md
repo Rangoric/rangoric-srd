@@ -4,13 +4,18 @@ section: "Feats"
 prerequisites: "Grit class feature or the Amateur Gunslinger feat."
 status: draft
 pi-review: 2026-11-10
+kind: "Feat"
+summary: "You gain 2 extra grit points at the start of each day, and your maximum grit increases by 2."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Extra Grit
 
-You have more grit than the ordinary gunslinger.
+_Feat_
 
-**Prerequisites**: [[rangoric-srd/classes/Gunslinger#^gunslinger-grit|Grit]] class feature or the [[rangoric-srd/feats/Amateur Gunslinger|Amateur Gunslinger]] feat.
+- **Prerequisites** [[rangoric-srd/classes/Gunslinger#^gunslinger-grit|Grit]] class feature or the [[rangoric-srd/feats/Amateur Gunslinger|Amateur Gunslinger]] feat
+
+You have more grit than the ordinary gunslinger.
 
 **Benefit**: You gain 2 extra grit points at the start of each day, and your maximum grit increases by 2.
 

@@ -61,4 +61,4 @@ The slicer beetle sports specialized mouthparts that scissor apart flesh for eas
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Crippling Bite|Crippling Bite]] (Ex)**: A slicer beetle's bite attack threatens a critical hit on a roll of 19–20. If a slicer beetle scores a critical hit on a target, its mandibles cut deep, resulting in a wound that causes 1d6 bleed and leaving its foe [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] for 1d3 rounds from the tremendous pain dealt.
+**[[rangoric-srd/monsters/abilities/Crippling Bite|Crippling Bite]] (Ex)**: A slicer beetle's bite attack threatens a critical hit on a roll of 19–20. If a slicer beetle scores a critical hit on a target, its mandibles cut deep, resulting in a wound that causes 1d6 bleed and leaving its foe [[rangoric-srd/rules/conditions/Staggered (Condition)|staggered]] for 1d3 rounds from the tremendous pain dealt.

@@ -3,6 +3,12 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+kind: "Humanoid (vanara)"
+ability-scores: "+2 Dex, +2 Wis, –2 Cha"
+size: "Medium"
+speed: "30 ft., climb 30 ft."
+image: "[[rangoric-art/pictures/ancestry-default.png]]"
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: vanara
     name: "Vanara"
@@ -107,34 +113,28 @@ cards:
         cards: [language-common, language-vanaran]
 ---
 
-## Vanaras
+# Vanara
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vanara|vanara]])
-Size: Medium
-Base Speed: 30ft, climb 30ft
-Ability Scores: +2 Dexterity, +2 Wisdom, -2 Charisma
-Ancestry Traits:
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vanara|vanara]])_
 
-- Low-Light Vision: Vanaras have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
-- Climb Speed: Vanaras have a climb speed of 30 feet (along with the +8 ancestry bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to climb a climb speed affords; see [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|movement modes]]).
-- Nimble: +2 ancestry bonus on [[rangoric-srd/skills/Acrobatics|Acrobatics]] and [[rangoric-srd/skills/Stealth|Stealth]] checks.
-- Prehensile Tail: Vanaras have a [[rangoric-srd/ancestries/ancestry-traits/Prehensile Tail|prehensile tail]].
+![[rangoric-art/pictures/ancestry-default.png|300]]
 
-Languages:
+- **Ability Scores** +2 Dex, +2 Wis, –2 Cha
+- **Size** Medium
+- **Speed** 30 ft., climb 30 ft.
 
-- [[rangoric-srd/languages/Common|Common]]
-- Vanaran
+## Ancestry Traits
 
-Bonus Languages:
+- **Low-Light Vision**: Vanaras have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
+- **Climb Speed**: Vanaras have a climb speed of 30 feet (along with the +8 ancestry bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to climb a climb speed affords; see [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|movement modes]]).
+- **Nimble**: +2 ancestry bonus on [[rangoric-srd/skills/Acrobatics|Acrobatics]] and [[rangoric-srd/skills/Stealth|Stealth]] checks.
+- **Prehensile Tail**: Vanaras have a [[rangoric-srd/ancestries/ancestry-traits/Prehensile Tail|prehensile tail]].
 
-- Aklo
-- Celestial
-- Elven
-- [[rangoric-srd/languages/Gnome|Gnome]]
-- [[rangoric-srd/languages/Goblin|Goblin]]
-- Sylvan
+**Languages**: [[rangoric-srd/languages/Common|Common]], Vanaran
 
-### Age, Height and Weight
+**Bonus Languages**: Aklo, Celestial, Elven, [[rangoric-srd/languages/Gnome|Gnome]], [[rangoric-srd/languages/Goblin|Goblin]], Sylvan
+
+## Age, Height and Weight
 
 How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#Vital Statistics|Vital Statistics]]. Starting age dice are by [[rangoric-srd/rules/Alignment and Description#^starting-age-groups|class group]]; each age category brings the [[rangoric-srd/rules/Alignment and Description#^aging-effects|aging effects]].
 
@@ -151,11 +151,11 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 | Male   | 4 ft. 8 in. | +2d8            | 105 lb.     | × 5 lb.         |
 | Female | 4 ft. 2 in. | +2d8            | 90 lb.      | × 5 lb.         |
 
-### Description
+## Description
 
 Vanaras are intelligent, monkeylike humanoids that live in deep, warm forests and lush jungles. A vanara's body is covered in a thin coat of soft fur, and individuals with chestnut, ivory, and even golden coats are common. Despite their fur, vanaras can grow lengthy hair on their head just as humans can, and both male and female vanaras take pains to wear elaborate hairstyles for important social functions. The hair on a vanara's head matches the color of its fur. All vanaras have long, prehensile tails and handlike feet capable of well-articulated movements. A vanara stands slightly shorter and weighs slightly less than a typical human.
 
-### Alternate Ancestry Traits
+## Alternate Ancestry Traits
 
 A vanara can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
@@ -164,13 +164,13 @@ A vanara can take any of these in place of the traits they replace (see [[rangor
 | [[rangoric-srd/ancestries/ancestry-traits/Tree Stranger\|Tree Stranger]] | The climb speed |
 | [[rangoric-srd/ancestries/ancestry-traits/Whitecape\|Whitecape]]         | Prehensile tail |
 
-### Class Bonuses
+## Class Bonuses
 
 A vanara gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonuses]] for each level in the class each one names.
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Vanara]]
 
-### Ancestry Archetypes
+## Ancestry Archetypes
 
 The [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetypes]] available to members of this ancestry.
 

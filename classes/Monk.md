@@ -10,6 +10,9 @@ will: poor
 skill-points: "4 + Int modifier"
 status: draft
 pi-review: 2026-11-02
+kind: "Class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: monk-features
     name: "Class Features"
@@ -744,23 +747,23 @@ cards:
     for-tags: [monk]
 ---
 
-## Character Classes
+# Monk
 
-### Monk
+_Class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d10
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** Full
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Fortitude, Reflex
+- **Skill Points** 4 + Int
+- **Alignment** Any lawful
 
 Physical and mental perfection—that is the life goal of every monk. For these skilled warriors, martial prowess and mental clarity are one and the same. Capable of pummeling foes with both fist and weapon, monks are among the more versatile combatants on the battlefield. Monks are also able to harness their ki, a spiritual life force that resides within, allowing them to perform amazing acts of acrobatics and mystical skill. All of this depends on incredible discipline and focus, and monks spend their entire lives perfecting these arts.
 
 **Role**: Monks excel at overcoming even the most daunting perils, striking where it's least expected, and taking advantage of enemy vulnerabilities. Fleet of foot and skilled in combat, monks can navigate any battlefield with ease, aiding allies wherever they are needed most.
 
-**Alignment**: Any lawful.
-
-**Hit Die**: d10.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Full (1 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Fortitude and Reflex, poor Will.
-
-###### Class Skills
+## Class Skills
 
 The monk’s class skills (and the key ability for each skill) are
 
@@ -775,8 +778,6 @@ The monk’s class skills (and the key ability for each skill) are
 - [[rangoric-srd/skills/Stealth|Stealth]] (Dex)
 - [[rangoric-srd/skills/Meditation|Meditation]] (Wis)
 - [[rangoric-srd/skills/Theology|Theology]] (Int).
-
-**Skill Points at Each Level**: 4 + Int modifier.
 
 **Table: The Monk** ^table-the-monk
 
@@ -803,7 +804,7 @@ The monk’s class skills (and the key ability for each skill) are
 | 19th  | Flawless mind                                                             | 2d8            | +4       | +60 ft.       |
 | 20th  | Ki power, perfect self                                                    | 2d10           | +5       | +60 ft.       |
 
-###### Class Features
+## Class Features
 
 All of the following are class features of the monk.
 
@@ -815,7 +816,7 @@ When wearing armor, using a shield, or carrying a medium or heavy load, a monk l
 
 **AC Bonus (Ex)**: When unarmored and unencumbered, the monk adds his Wisdom bonus (if any) to his AC and CMD. In addition, a monk gains a +1 bonus to AC and CMD at 4th level. This bonus increases by 1 for every four monk levels thereafter, up to a maximum of +5 at 20th level. ^monk-ac-bonus
 
-These bonuses to AC apply even against touch attacks or when the monk is [[rangoric-srd/rules/Special Abilities and Conditions#^flat-footed|flat-footed]]. He loses these bonuses when he is immobilized or [[rangoric-srd/rules/Special Abilities and Conditions#^helpless|helpless]], when he wears any armor, when he carries a shield, or when he carries a medium or heavy load.
+These bonuses to AC apply even against touch attacks or when the monk is [[rangoric-srd/rules/conditions/Flat-Footed (Condition)|flat-footed]]. He loses these bonuses when he is immobilized or [[rangoric-srd/rules/conditions/Helpless (Condition)|helpless]], when he wears any armor, when he carries a shield, or when he carries a medium or heavy load.
 
 **Bonus Feat**: At 1st level, 2nd level, and every 4 levels thereafter, a monk can select a bonus feat. These feats must be taken from the following list: Catch Off-Guard, [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Deflect Arrows|Deflect Arrows]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Improved Grapple|Improved Grapple]], Scorpion Style, and Throw Anything. At 6th level, the following feats are added to the list: Gorgon's Fist, [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Improved Disarm|Improved Disarm]], [[rangoric-srd/feats/Improved Feint|Improved Feint]], [[rangoric-srd/feats/Improved Trip|Improved Trip]], and [[rangoric-srd/feats/Mobility|Mobility]]. At 10th level, the following feats are added to the list: [[rangoric-srd/feats/Improved Critical|Improved Critical]], Medusa's Wrath, [[rangoric-srd/feats/Snatch Arrows|Snatch Arrows]], and [[rangoric-srd/feats/Spring Attack|Spring Attack]]. A monk need not have any of the prerequisites normally required for these feats to select them. ^monk-bonus-feat
 
@@ -825,7 +826,7 @@ At 11th level, a monk can make an additional attack at his highest base attack b
 
 A monk applies his full Strength bonus to his damage rolls for all successful attacks made with flurry of blows, whether the attacks are made with an off-hand or with a weapon wielded in both hands. A monk may substitute disarm, sunder, and trip [[rangoric-srd/combat/Combat Maneuvers|combat maneuvers]] for unarmed attacks as part of a flurry of blows. A monk cannot use any weapon other than an unarmed strike or a special monk weapon as part of a flurry of blows. A monk with natural weapons cannot use such weapons as part of a flurry of blows, nor can he make natural attacks in addition to his flurry of blows attacks.
 
-**Stunning Fist (Ex)**: At 1st level, the monk gains [[rangoric-srd/feats/Stunning Fist|Stunning Fist]] as a bonus feat, even if he does not meet the prerequisites. At 4th level, and every 4 levels thereafter, the monk gains the ability to apply a new condition to the target of his Stunning Fist. This condition replaces stunning the target for 1 round, and a miss against the target’s Fortitude still negates the effect. At 4th level, the monk can choose to make the target [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]]. At 8th level, he can make the target [[rangoric-srd/rules/Special Abilities and Conditions#^sickened|sickened]] for 1 minute. At 12th level, he can make the target [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] for 1d6+1 rounds. At 16th level, he can permanently blind or deafen the target. At 20th level, he can paralyze the target for 1d6+1 rounds. The monk must choose which condition will apply before the attack roll is made. These effects do not stack with themselves (a creature fatigued by Stunning Fist cannot become exhausted if hit by Stunning Fist again), but additional hits do increase the duration. ^monk-stunning-fist
+**Stunning Fist (Ex)**: At 1st level, the monk gains [[rangoric-srd/feats/Stunning Fist|Stunning Fist]] as a bonus feat, even if he does not meet the prerequisites. At 4th level, and every 4 levels thereafter, the monk gains the ability to apply a new condition to the target of his Stunning Fist. This condition replaces stunning the target for 1 round, and a miss against the target’s Fortitude still negates the effect. At 4th level, the monk can choose to make the target [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigued]]. At 8th level, he can make the target [[rangoric-srd/rules/conditions/Sickened (Condition)|sickened]] for 1 minute. At 12th level, he can make the target [[rangoric-srd/rules/conditions/Staggered (Condition)|staggered]] for 1d6+1 rounds. At 16th level, he can permanently blind or deafen the target. At 20th level, he can paralyze the target for 1d6+1 rounds. The monk must choose which condition will apply before the attack roll is made. These effects do not stack with themselves (a creature fatigued by Stunning Fist cannot become exhausted if hit by Stunning Fist again), but additional hits do increase the duration. ^monk-stunning-fist
 
 **Unarmed Strike (Ex)**: At 1st level, a monk gains [[rangoric-srd/feats/Improved Unarmed Strike|Improved Unarmed Strike]] as a bonus feat. A monk's attacks can be with fists, elbows, knees, and feet. This means that a monk can make unarmed strikes with his hands full. There is no such thing as an off-hand attack for a monk striking unarmed. A monk can apply his full Strength bonus on damage rolls for all his unarmed strikes. A monk's unarmed strikes deal lethal damage, although he can choose to deal nonlethal damage with no penalty on his attack roll. He can make this choice while grappling as well. ^monk-unarmed-strike
 
@@ -844,7 +845,7 @@ The damage dealt by a monk's unarmed strike is determined by the unarmed damage 
 | 16th–19th | 2d6                 | 3d8                 |
 | 20th      | 2d8                 | 4d8                 |
 
-**Evasion (Ex)**: At 2nd level, a monk can avoid damage from many area-effect attacks. If an attack against a monk’s Reflex Defense that normally deals half damage on a miss misses him, he instead takes no damage. Evasion can be used only if a monk is wearing light armor or no armor. A [[rangoric-srd/rules/Special Abilities and Conditions#^helpless|helpless]] monk does not gain the benefit of evasion. ^monk-evasion
+**Evasion (Ex)**: At 2nd level, a monk can avoid damage from many area-effect attacks. If an attack against a monk’s Reflex Defense that normally deals half damage on a miss misses him, he instead takes no damage. Evasion can be used only if a monk is wearing light armor or no armor. A [[rangoric-srd/rules/conditions/Helpless (Condition)|helpless]] monk does not gain the benefit of evasion. ^monk-evasion
 
 **Fast Movement (Ex)**: At 3rd level, a monk gains an enhancement bonus to his land speed, as shown on Table: The Monk. A monk in armor or carrying a medium or heavy load loses this extra speed. ^monk-fast-movement
 
@@ -860,7 +861,7 @@ By spending 1 point from his ki pool as a swift action, a monk can make one addi
 
 **Style Strike (Ex)**: At 5th level, a monk can learn one type of style strike. Whenever he makes a flurry of blows, he can designate one of his unarmed strikes as a style strike. This attack is resolved as normal, but it has an additional effect depending on the type of strike chosen. At 9th level, and every 4 levels thereafter, a monk learns an additional style strike. He must choose which style strike to apply before the attack roll is made. At 15th level, he can designate up to two of his unarmed strikes each round as a style strike, and each one can be a different type. The monk can choose from any of the following strikes. The style strikes: [[rangoric-srd/class-options/style-strikes/Defensive Spin (Style Strike)|defensive spin]], [[rangoric-srd/class-options/style-strikes/Elbow Smash (Style Strike)|elbow smash]], [[rangoric-srd/class-options/style-strikes/Flying Kick (Style Strike)|flying kick]], [[rangoric-srd/class-options/style-strikes/Foot Stomp (Style Strike)|foot stomp]], [[rangoric-srd/class-options/style-strikes/Hammerblow (Style Strike)|hammerblow]], [[rangoric-srd/class-options/style-strikes/Head-Butt (Style Strike)|head-butt]], [[rangoric-srd/class-options/style-strikes/Knockback Kick (Style Strike)|knockback kick]], [[rangoric-srd/class-options/style-strikes/Leg Sweep (Style Strike)|leg sweep]], [[rangoric-srd/class-options/style-strikes/Shattering Punch (Style Strike)|shattering punch]], [[rangoric-srd/class-options/style-strikes/Spin Kick (Style Strike)|spin kick]] (see [[rangoric-srd/class-options/style-strikes/Style Strikes|Style Strikes]]). ^monk-style-strike
 
-**Improved Evasion (Ex)**: At 9th level, a monk's evasion ability improves. He still takes no damage when an attack misses his Reflex Defense, but henceforth he takes only half damage when it hits. A [[rangoric-srd/rules/Special Abilities and Conditions#^helpless|helpless]] monk does not gain the benefit of improved evasion. ^monk-improved-evasion
+**Improved Evasion (Ex)**: At 9th level, a monk's evasion ability improves. He still takes no damage when an attack misses his Reflex Defense, but henceforth he takes only half damage when it hits. A [[rangoric-srd/rules/conditions/Helpless (Condition)|helpless]] monk does not gain the benefit of improved evasion. ^monk-improved-evasion
 
 **Tongue of the Sun and Moon (Ex)**: At 13th level, a monk can understand and speak with any living creature, as if under a permanent _[[rangoric-srd/spells/Tongues|tongues]]_ effect. ^monk-tongue-of-the-sun-and-moon
 
@@ -880,6 +881,6 @@ Where an archetype replaces maneuver training or a feature the monk gains as a k
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Monk]]
 
-###### Ex-Monks
+### Ex-Monks
 
 A monk who becomes nonlawful cannot gain new levels as a monk but retains all monk abilities.

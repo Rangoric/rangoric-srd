@@ -3,9 +3,14 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "Prerequisites: Point Blank Shot, Precise Shot, base attack bonus +3."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Sharp-Shooting
+
+_Feat_
 
 Prerequisites: [[rangoric-srd/feats/Point Blank Shot|Point Blank Shot]], [[rangoric-srd/feats/Precise Shot|Precise Shot]], base attack bonus +3.
 

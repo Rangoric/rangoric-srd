@@ -35,7 +35,7 @@ Alchemists created this toxin centuries ago to help commoners strike back at an 
 
 - **Type**: poison, contact
 - **Attack**: +7 vs Fortitude
-- **Effect**: [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]] and [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]] for 1d4 rounds; divine magic turns the paste into its vapor (see above)
+- **Effect**: [[rangoric-srd/rules/conditions/Blinded (Condition)|blinded]] and [[rangoric-srd/rules/conditions/Nauseated (Condition)|nauseated]] for 1d4 rounds; divine magic turns the paste into its vapor (see above)
 
 **Construction**: Faint magic; CL 4th; [[rangoric-srd/feats/Craft Toxins|Craft Toxins]], _detect magic_; DC: 17; Price: 5,000 gp
 

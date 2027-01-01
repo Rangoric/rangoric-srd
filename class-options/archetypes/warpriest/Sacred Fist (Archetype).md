@@ -27,7 +27,7 @@ Unlike many warpriests, sacred fists leave behind armor and shield and instead r
 
 **AC Bonus (Su)**: A deity protects her sacred fist as long as he is unarmored and unencumbered. A sacred fist adds his Wisdom modifier (minimum 0) to his AC and his [[rangoric-srd/combat/Combat Maneuvers#Combat Maneuver Defense|CMD]]. In addition, a sacred fist gains a +1 deflection bonus to AC and CMD at 4th level. This bonus increases by 1 for every 4 levels thereafter (to a maximum of +5 at 20th level).
 
-These bonuses to AC apply even against touch attacks or when the sacred fist is flat-footed. He loses these bonuses when he is immobilized or [[rangoric-srd/rules/Special Abilities and Conditions#^helpless|helpless]], when he wears any armor, when he carries a shield, or when he carries a medium or heavy load.
+These bonuses to AC apply even against touch attacks or when the sacred fist is flat-footed. He loses these bonuses when he is immobilized or [[rangoric-srd/rules/conditions/Helpless (Condition)|helpless]], when he wears any armor, when he carries a shield, or when he carries a medium or heavy load.
 
 **Flurry of Blows (Ex)**: At 1st level, a sacred fist can make a flurry of blows attack as a full-attack action. This ability works like the [[rangoric-srd/classes/Monk#^monk-flurry-of-blows|monk ability of the same name]], using his warpriest level as his monk level. This ability replaces [[rangoric-srd/classes/Warpriest#^warpriest-sacred-weapon|sacred weapon]].
 

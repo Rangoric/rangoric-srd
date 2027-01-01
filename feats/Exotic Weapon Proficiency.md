@@ -5,6 +5,9 @@ prerequisites: "Base attack bonus +1 (plus Str 13 for bastard sword or dwarven w
 status: draft
 pi-review: 2026-11-10
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "You make attack rolls with the weapon normally."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: exotic-weapon-proficiency
     name: "Exotic Weapon Proficiency"
@@ -57,9 +60,11 @@ cards:
 
 # Exotic Weapon Proficiency
 
-Choose a type of exotic weapon. You understand how to use that type of exotic weapon in combat.
+_Fighter bonus feat_
 
-**Prerequisite**: Base attack bonus +1 (plus Str 13 for bastard sword or dwarven waraxe).
+- **Prerequisites** Base attack bonus +1 (plus Str 13 for bastard sword or dwarven waraxe)
+
+Choose a type of exotic weapon. You understand how to use that type of exotic weapon in combat.
 
 **Benefit**: You make attack rolls with the weapon normally.
 

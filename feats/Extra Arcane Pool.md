@@ -4,6 +4,9 @@ section: "Feats"
 prerequisites: "Arcane pool class feature."
 status: draft
 pi-review: 2026-11-10
+kind: "Feat"
+summary: "Your arcane pool increases by 2."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: extra-arcane-pool
     name: "Extra Arcane Pool"
@@ -21,9 +24,11 @@ cards:
 
 # Extra Arcane Pool
 
-You have learned how to draw more power from your arcane pool.
+_Feat_
 
-**Prerequisites**: [[rangoric-srd/classes/Magus#^magus-arcane-pool|Arcane pool]] class feature.
+- **Prerequisites** [[rangoric-srd/classes/Magus#^magus-arcane-pool|Arcane pool]] class feature
+
+You have learned how to draw more power from your arcane pool.
 
 **Benefit**: Your [[rangoric-srd/classes/Magus#^magus-arcane-pool|arcane pool]] increases by 2.
 

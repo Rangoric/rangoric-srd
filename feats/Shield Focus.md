@@ -5,6 +5,9 @@ prerequisites: "Shield Proficiency, base attack bonus +1."
 status: draft
 pi-review: 2026-11-02
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "The AC bonus from any shield you are using increases by 1."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: shield-focus
     name: "Shield Focus"
@@ -26,8 +29,10 @@ cards:
 
 # Shield Focus
 
-You are skilled at deflecting blows with your shield.
+_Fighter bonus feat_
 
-**Prerequisites**: [[rangoric-srd/feats/Shield Proficiency|Shield Proficiency]], base attack bonus +1.
+- **Prerequisites** [[rangoric-srd/feats/Shield Proficiency|Shield Proficiency]], base attack bonus +1
+
+You are skilled at deflecting blows with your shield.
 
 **Benefit**: The AC bonus from any shield you are using increases by 1.

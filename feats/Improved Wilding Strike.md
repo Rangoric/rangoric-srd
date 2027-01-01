@@ -5,12 +5,17 @@ prerequisites: "Str 16, Improved Unarmed Strike, Wilding, Wilding Strike, base a
 status: draft
 pi-review: 2026-11-07
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "The damage die of your unarmed strikes increases to 1d8 (or 1d6 if you are Small). This doesn’t stack with other effects that increase the damage die of your unarmed strikes, including class levels such as the monk’s."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Improved Wilding Strike
 
-You gain greater skill with the natural power of your blows.
+_Fighter bonus feat_
 
-**Prerequisites**: Str 16, [[rangoric-srd/feats/Improved Unarmed Strike|Improved Unarmed Strike]], [[rangoric-srd/feats/Wilding|Wilding]], [[rangoric-srd/feats/Wilding Strike|Wilding Strike]], base attack bonus +11.
+- **Prerequisites** Str 16, [[rangoric-srd/feats/Improved Unarmed Strike|Improved Unarmed Strike]], [[rangoric-srd/feats/Wilding|Wilding]], [[rangoric-srd/feats/Wilding Strike|Wilding Strike]], base attack bonus +11
+
+You gain greater skill with the natural power of your blows.
 
 **Benefit**: The damage die of your unarmed strikes increases to 1d8 (or 1d6 if you are Small). This doesn’t stack with other effects that increase the damage die of your unarmed strikes, including class levels such as the [[rangoric-srd/classes/Monk#^monk-unarmed-strike|monk]]’s. Increases to your actual size category (such as from _[[rangoric-srd/spells/Enlarge Person|enlarge person]]_) still increase the damage die as normal.

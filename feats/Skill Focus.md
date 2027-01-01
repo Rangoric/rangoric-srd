@@ -3,6 +3,9 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "You get a +3 bonus on all checks involving that skill. If you have 10 or more ranks in that skill, the bonus increases to +6."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: skill-focus
     name: "Skill Focus"
@@ -30,6 +33,8 @@ cards:
 ---
 
 # Skill Focus
+
+_Feat_
 
 Choose a skill.
 

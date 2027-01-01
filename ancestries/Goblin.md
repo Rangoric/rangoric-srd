@@ -4,6 +4,12 @@ section: "Ancestries"
 ancestry-points: 10
 status: draft
 pi-review: 2026-11-10
+kind: "Humanoid (goblinoid)"
+ability-scores: "+4 Dex, –2 Str, –2 Cha"
+size: "Small"
+speed: "30 ft."
+image: "[[rangoric-art/pictures/ancestry-default.png]]"
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: goblin
     name: "Goblin"
@@ -268,39 +274,31 @@ cards:
       - cards-by-tags: counts-as-ancestry/goblin
 ---
 
-## Goblins
+# Goblin
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^goblinoid|goblinoid]])
-Size: [[rangoric-srd/ancestries/PC Ancestries#Small Characters|Small]]
-Base Speed: 30ft
-Ability Scores: +4 Dexterity, -2 Strength, -2 Charisma
-Ancestry Traits:
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^goblinoid|goblinoid]])_
 
-- Darkvision: Goblins can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
-- Fast: Goblins are fast for their size, and have a base speed of 30 feet.
-- Skilled: +4 ancestry bonus on [[rangoric-srd/skills/Animal Handling|Animal Handling]] and [[rangoric-srd/skills/Stealth|Stealth]] checks.
+![[rangoric-art/pictures/ancestry-default.png|300]]
 
-Languages:
+- **Ability Scores** +4 Dex, –2 Str, –2 Cha
+- **Size** [[rangoric-srd/ancestries/PC Ancestries#Small Characters|Small]]
+- **Speed** 30 ft.
 
-- [[rangoric-srd/languages/Goblin|Goblin]]
+## Ancestry Traits
 
-Bonus Languages:
+- **Darkvision**: Goblins can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
+- **Fast**: Goblins are fast for their size, and have a base speed of 30 feet.
+- **Skilled**: +4 ancestry bonus on [[rangoric-srd/skills/Animal Handling|Animal Handling]] and [[rangoric-srd/skills/Stealth|Stealth]] checks.
 
-- [[rangoric-srd/languages/Common|Common]]
-- Draconic
-- [[rangoric-srd/languages/Dwarven|Dwarven]]
-- Elven
-- [[rangoric-srd/languages/Giant|Giant]]
-- Gnoll
-- [[rangoric-srd/languages/Gnome|Gnome]]
-- Halfling
-- [[rangoric-srd/languages/Orc|Orc]]
+**Languages**: [[rangoric-srd/languages/Goblin|Goblin]]
+
+**Bonus Languages**: [[rangoric-srd/languages/Common|Common]], Draconic, [[rangoric-srd/languages/Dwarven|Dwarven]], Elven, [[rangoric-srd/languages/Giant|Giant]], Gnoll, [[rangoric-srd/languages/Gnome|Gnome]], Halfling, [[rangoric-srd/languages/Orc|Orc]]
 
 Witch Hex: goblin [[rangoric-srd/classes/Witch|witches]] can take the [[rangoric-srd/class-options/hexes/Mud Witch (Hex)|mud witch]] hex.
 
 Oracle Curse: goblin [[rangoric-srd/classes/Oracle|oracles]] can take the [[rangoric-srd/class-options/curses/Infested Curse|infested]] curse.
 
-### Age, Height and Weight
+## Age, Height and Weight
 
 How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#Vital Statistics|Vital Statistics]]. Starting age dice are by [[rangoric-srd/rules/Alignment and Description#^starting-age-groups|class group]]; each age category brings the [[rangoric-srd/rules/Alignment and Description#^aging-effects|aging effects]].
 
@@ -317,7 +315,7 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 | Male   | 2 ft. 8 in. | +2d4            | 30 lb.      | × 1 lb.         |
 | Female | 2 ft. 6 in. | +2d4            | 25 lb.      | × 1 lb.         |
 
-### Description
+## Description
 
 Goblins are a race of childlike creatures with a destructive and voracious nature that makes them almost universally despised. Weak and cowardly, goblins are frequently manipulated or enslaved by stronger creatures that need destructive, disposable foot soldiers. Those goblins that rely on their own wits to survive live on the fringes of society and feed on refuse and the weaker members of more civilized ancestries. Most other ancestries view them as virulent parasites that have proved impossible to exterminate.
 
@@ -337,7 +335,7 @@ Goblin babies are almost completely self-sufficient not long after birth, and su
 
 **Adventurers**: Goblin adventurers are usually curious and inclined to explore the world, though they are often killed off by their own foolish misdeeds or hunted down for their random acts of destruction. Their pernicious nature makes interacting with civilized ancestries almost impossible, so goblins tend to adventure on the fringes of civilization or in the wilds. Adventurous individuals who survive long enough often ride goblin dogs or other exotic mounts, and focus on archery to avoid close confrontation with larger enemies. Goblin spellcasters prefer fire magic and bombs over almost all other methods of spreading mayhem.
 
-### Alternate Ancestry Traits
+## Alternate Ancestry Traits
 
 A goblin can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
@@ -351,7 +349,7 @@ A goblin can take any of these in place of the traits they replace (see [[rangor
 | [[rangoric-srd/ancestries/ancestry-traits/Tree Runner\|Tree Runner]]                              | Skilled  |
 | [[rangoric-srd/ancestries/ancestry-traits/Weapon Familiarity (Goblin Trait)\|Weapon Familiarity]] | Skilled  |
 
-### Subtypes
+## Subtypes
 
 **Ancestry variants.** A variant's ability scores take the place of the goblin's, but keep the goblin's extra +2 Dexterity.
 
@@ -363,13 +361,13 @@ A goblin can take any of these in place of the traits they replace (see [[rangor
 
 **Oversized goblins.** A few goblins attain a much larger size than their kin. No one is exactly sure why they grow to be giants among their kind, but it's probably due to a combination of luck, diet, and constant access to food. These goblins are monsters among their own kind, not just in height, but also in girth and in strength. If not cast out for eating all of the tribe's food, oversized goblins often become the bosses of their tribes, and the most powerful of them become chiefs. Oversized goblins are Medium size, and grow to 4 to 5 feet tall. They tend to be particularly obese, weighing between 225 and 275 pounds. Instead of the normal ancestry ability score modifiers for goblins, oversized goblins gain a +2 bonus to Strength, a +2 bonus to Dexterity, and a –2 penalty to Charisma. The [[rangoric-srd/monsters/goblins/Goblin Chief|goblin chief]] is one. ^oversized-goblin
 
-### Class Bonuses
+## Class Bonuses
 
 A goblin gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonuses]] for each level in the class each one names.
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Goblin]]
 
-### Ancestry Archetypes
+## Ancestry Archetypes
 
 The [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetypes]] available to members of this ancestry.
 

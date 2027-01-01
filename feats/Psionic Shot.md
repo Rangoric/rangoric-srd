@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [psionic]
+kind: "Psionic feat"
+summary: "You can charge your ranged attacks with additional damage potential."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Psionic Shot
+
+_Psionic feat_
 
 You can charge your ranged attacks with additional damage potential.
 

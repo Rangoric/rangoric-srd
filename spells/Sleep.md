@@ -55,8 +55,8 @@ A sleep spell causes a magical slumber to come upon 4 Hit Dice of creatures. Cre
 
 Among creatures with equal HD, those who are closest to the spell’s point of origin are affected first. Hit Dice that are not sufficient to affect a creature are wasted.
 
-Sleeping creatures are [[rangoric-srd/rules/Special Abilities and Conditions#^helpless|helpless]]. Slapping or wounding awakens an affected creature, but normal noise does not. Awakening a creature is a standard action (an application of the [[rangoric-srd/combat/Combat Special Attacks#Aid Another|aid another]] action).
+Sleeping creatures are [[rangoric-srd/rules/conditions/Helpless (Condition)|helpless]]. Slapping or wounding awakens an affected creature, but normal noise does not. Awakening a creature is a standard action (an application of the [[rangoric-srd/combat/Combat Special Attacks#Aid Another|aid another]] action).
 
-Sleep does not target [[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]] creatures, constructs, or undead creatures.
+Sleep does not target [[rangoric-srd/rules/conditions/Unconscious (Condition)|unconscious]] creatures, constructs, or undead creatures.
 
 _Material Component_: A pinch of fine sand, rose petals, or a live cricket.

@@ -64,4 +64,4 @@ A greensting scorpion familiar grants a +4 bonus on Initiative checks so long as
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: Sting—injury; _attack_ +0 vs Fortitude; _frequency_ 1/round for 6 rounds; _effect_ [[rangoric-srd/rules/Special Abilities and Conditions#^sickened|sickened]] for 1 round; _cure_ 1 miss. The attack bonus is Constitution-based.
+**[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: Sting—injury; _attack_ +0 vs Fortitude; _frequency_ 1/round for 6 rounds; _effect_ [[rangoric-srd/rules/conditions/Sickened (Condition)|sickened]] for 1 round; _cure_ 1 miss. The attack bonus is Constitution-based.

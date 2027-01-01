@@ -4,13 +4,18 @@ section: "Feats"
 prerequisites: "Implements class feature."
 status: draft
 pi-review: 2026-11-17
+kind: "Feat"
+summary: "When you are within 30 feet of your implement, you don’t need to attempt a concentration check to cast spells associated with that implement."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Strong Implement Link
 
-Your connection to a particular implement allows you to draw on its power more efficiently even when it’s not in your possession.
+_Feat_
 
-**Prerequisites**: [[rangoric-srd/classes/Occultist#^occultist-implements|implements]] class feature.
+- **Prerequisites** [[rangoric-srd/classes/Occultist#^occultist-implements|implements]] class feature
+
+Your connection to a particular implement allows you to draw on its power more efficiently even when it’s not in your possession.
 
 **Benefit**: When you are within 30 feet of your implement, you don’t need to attempt a [[rangoric-srd/rules/Concentration (Check)|concentration check]] to cast spells associated with that implement. When you are at a greater distance, the DC for the concentration check is equal to 15 + the spell’s level.
 

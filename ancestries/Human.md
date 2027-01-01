@@ -4,6 +4,12 @@ section: "Ancestries"
 ancestry-points: 9
 status: draft
 pi-review: 2026-11-15
+image: "[[rangoric-art/pictures/fighter-human-short-hair.png]]"
+kind: "Humanoid (human)"
+ability-scores: "+2 to one, chosen at creation"
+size: "Medium"
+speed: "30 ft."
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: human
     name: "Human"
@@ -133,30 +139,30 @@ decks:
         value: 1
 ---
 
-## Humans
+# Human
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^human|human]])
-Size: Medium
-Base Speed: 30ft
-Ability Scores: +2 to one ability score of the player's choice, chosen at character creation.
-Ancestry Traits:
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^human|human]])_
 
-- Bonus Feat: Humans select one extra feat at 1st level.
-- Skilled: Humans gain one extra [[rangoric-srd/skills/Skills Overview#^skill-points|skill point]] at 1st level and one more whenever they gain a level.
+![[rangoric-art/pictures/fighter-human-short-hair.png|300]]
 
-Languages:
+- **Ability Scores** +2 to one, chosen at creation
+- **Size** Medium
+- **Speed** 30 ft.
 
-- [[rangoric-srd/languages/Common|Common]]
+## Ancestry Traits
 
-Bonus Languages:
+- **Bonus Feat**: Humans select one extra feat at 1st level.
+- **Skilled**: Humans gain one extra [[rangoric-srd/skills/Skills Overview#^skill-points|skill point]] at 1st level and one more whenever they gain a level.
 
-- Any (other than secret languages, such as Druidic)
+**Languages**: [[rangoric-srd/languages/Common|Common]]
+
+**Bonus Languages**: Any (other than secret languages, such as Druidic)
 
 Sorcerer Bloodline: human [[rangoric-srd/classes/Sorcerer|sorcerers]] can take the [[rangoric-srd/class-options/bloodlines/Imperious Bloodline|imperious bloodline]].
 
-Paragon Class: [[rangoric-srd/classes/Human Paragon|Human Paragon]]
+**Paragon Class**: [[rangoric-srd/classes/Human Paragon|Human Paragon]]
 
-### Age, Height and Weight
+## Age, Height and Weight
 
 How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#Vital Statistics|Vital Statistics]]. Starting age dice are by [[rangoric-srd/rules/Alignment and Description#^starting-age-groups|class group]]; each age category brings the [[rangoric-srd/rules/Alignment and Description#^aging-effects|aging effects]].
 
@@ -173,7 +179,7 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 | Male   | 4 ft. 10 in. | +2d10           | 120 lb.     | × 5 lb.         |
 | Female | 4 ft. 5 in.  | +2d10           | 85 lb.      | × 5 lb.         |
 
-### Description
+## Description
 
 Humans possess exceptional drive and a great capacity to endure and expand, and as such are currently the dominant ancestry in the world. Their empires and nations are vast, sprawling things, and the citizens of these societies carve names for themselves with the strength of their sword arms and the power of their spells. Humanity is best characterized by its tumultuousness and diversity, and human cultures run the gamut from savage but honorable tribes to decadent, devil-worshiping noble families in the most cosmopolitan cities. Humans' curiosity and ambition often triumph over their predilection for a sedentary lifestyle, and many leave their homes to explore the innumerable forgotten corners of the world or lead mighty armies to conquer their neighbors, simply because they can.
 
@@ -215,7 +221,7 @@ Of course, well-meaning, blundering ignorance and numerical superiority are not 
 - [[rangoric-srd/classes/Witch|Witch]]: The human lust for mastery over the world sometimes leads down mysterious and dangerous roads, such as that of the reclusive witch.
 - [[rangoric-srd/classes/Wizard|Wizard]]: Many humans seek power, knowledge and insight into the secrets of creation, leading human wizards to seek out ancient mysteries of arcane lore and new magical innovations. Humans excel both at mastering particular schools of magic and at broader study.
 
-### Alternate Ancestry Traits
+## Alternate Ancestry Traits
 
 A human can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
@@ -237,11 +243,11 @@ A human can take any of these in place of the traits they replace (see [[rangori
 | [[rangoric-srd/ancestries/ancestry-traits/Mixed Heritage\|Mixed Heritage]]                   | Bonus feat                                       |
 | [[rangoric-srd/ancestries/ancestry-traits/Silver Tongued\|Silver Tongued]]                   | Skilled                                          |
 
-### Ancestral Traits
+## Ancestral Traits
 
 Only humans can select these [[rangoric-srd/traits/Character Traits#Ancestral Traits|ancestral traits]]: [[rangoric-srd/traits/ancestral-traits/Scholar of Ruins|Scholar of Ruins]] and [[rangoric-srd/traits/ancestral-traits/World Traveler|World Traveler]]. Any ancestry can select a [[rangoric-srd/traits/Character Traits#Bloodline Ancestral Traits|bloodline ancestral trait]].
 
-### Subtypes
+## Subtypes
 
 Bundles of alternate traits for humans of a particular background.
 
@@ -256,13 +262,13 @@ Bundles of alternate traits for humans of a particular background.
 
 - **Aquatic Human**: Perhaps descendants of island cities that sank beneath the sea; they may replace or live alongside merfolk. [[rangoric-srd/ancestries/ancestry-traits/Aquatic Ancestry Traits|Aquatic Ancestry Traits]], with a swim speed of 30 feet. [[rangoric-srd/ancestries/ancestry-traits/Superior Low-Light Vision|Superior Low-Light Vision]].
 
-### Class Bonuses
+## Class Bonuses
 
 A human gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonuses]] for each level in the class each one names.
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Human]]
 
-### Ancestry Archetypes
+## Ancestry Archetypes
 
 The [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetypes]] available to members of this ancestry.
 

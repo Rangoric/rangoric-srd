@@ -3,6 +3,9 @@ srd-type: "condition"
 section: "Conditions"
 status: draft
 pi-review: 2026-11-10
+effects: "Weapon attacks and damage: –2 · Armor bonus to AC: halved · Value: 75%"
+kind: "Condition"
+cssclasses: [srd-card, srd-condition]
 cards:
   - id: broken # the broken condition of one item: it sits in that item's own Conditions deck, and a weapon's effects below count for every attack made with it
     name: "Broken"
@@ -46,6 +49,12 @@ decks:
 ---
 
 # Broken
+
+_Condition_
+
+- **Weapon attacks and damage** –2
+- **Armor bonus to AC** Halved
+- **Value** 75%
 
 An item with the broken condition is less effective at its designated task. An item gains it when it has taken damage equal to or greater than half its total hit points, or when an effect says so, such as a firearm [[rangoric-srd/equipment/Firearms#Misfires|misfire]]. The broken condition has the following effects, depending upon the item.
 

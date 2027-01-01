@@ -93,6 +93,6 @@ Zombie lords are the fleshy counterparts of skeletal champions—intelligent, cu
 
 **Feats**: A zombie lord gains Toughness as a bonus feat.
 
-**Special Qualities**: Unlike a common zombie, a zombie lord does not gain the [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] special quality.
+**Special Qualities**: Unlike a common zombie, a zombie lord does not gain the [[rangoric-srd/rules/conditions/Staggered (Condition)|staggered]] special quality.
 
 Zombie lords speak Abyssal and Common.

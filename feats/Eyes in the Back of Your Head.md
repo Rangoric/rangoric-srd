@@ -3,9 +3,14 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "Prerequisites: Base attack bonus +3, Wis 19."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Eyes in the Back of Your Head
+
+_Feat_
 
 Prerequisites: Base attack bonus +3, Wis 19.
 

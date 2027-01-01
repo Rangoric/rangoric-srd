@@ -5,6 +5,9 @@ prerequisites: "Shield Focus, Tower Shield Proficiency, base attack bonus +11 or
 status: draft
 pi-review: 2026-11-02
 tags: [fighter-bonus, shield-mastery]
+kind: "Fighter bonus, shield mastery feat"
+summary: "The armor check penalty of a tower shield is 3 lower for you, and if you have the armor training class feature, you modify the armor check penalty and maximum Dexterity bonus of tower shields as if they were armor."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: tower-shield-specialist
     name: "Tower Shield Specialist"
@@ -81,8 +84,10 @@ cards:
 
 # Tower Shield Specialist
 
-You wield tower shields with ease.
+_Fighter bonus, shield mastery feat_
 
-**Prerequisites**: [[rangoric-srd/feats/Shield Focus|Shield Focus]], [[rangoric-srd/feats/Tower Shield Proficiency|Tower Shield Proficiency]], base attack bonus +11 or fighter level 8th.
+- **Prerequisites** [[rangoric-srd/feats/Shield Focus|Shield Focus]], [[rangoric-srd/feats/Tower Shield Proficiency|Tower Shield Proficiency]], base attack bonus +11 or fighter level 8th
+
+You wield tower shields with ease.
 
 **Benefit**: The armor check penalty of a tower shield is 3 lower for you, and if you have the [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] class feature, you modify the armor check penalty and maximum Dexterity bonus of tower shields as if they were armor.

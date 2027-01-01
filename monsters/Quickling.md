@@ -70,4 +70,4 @@ Quicklings speak Aklo, Common and Sylvan.
 
 **[[rangoric-srd/monsters/abilities/Supernatural Speed|Supernatural Speed]] (Su)**: A quickling moves with incredible speed. Save for when it remains motionless (at which point it is invisible), the quickling's shape blurs and shimmers with this speed, granting it concealment (20% miss chance). In addition, this ability grants the quickling evasion and uncanny dodge (as the rogue abilities of the same names).
 
-**[[rangoric-srd/monsters/abilities/Slow Susceptibility|Slow Susceptibility]] (Ex)**: A quickling that succumbs to a slow effect loses its supernatural speed ability and is [[rangoric-srd/rules/Special Abilities and Conditions#^sickened|sickened]] as long as the effect persists. This sickened condition persists for 1 round after the slow effect ends.
+**[[rangoric-srd/monsters/abilities/Slow Susceptibility|Slow Susceptibility]] (Ex)**: A quickling that succumbs to a slow effect loses its supernatural speed ability and is [[rangoric-srd/rules/conditions/Sickened (Condition)|sickened]] as long as the effect persists. This sickened condition persists for 1 round after the slow effect ends.

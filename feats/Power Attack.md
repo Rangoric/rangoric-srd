@@ -5,6 +5,9 @@ prerequisites: "Str 13, base attack bonus +1."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "When you make an attack or a full attack with a melee weapon, you can take a penalty on melee attack rolls and combat maneuver checks and gain twice that number as a bonus on melee damage rolls."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: power-attack
     name: "Power Attack"
@@ -206,7 +209,9 @@ cards:
 
 # Power Attack
 
-**Prerequisites**: Str 13, base attack bonus +1.
+_Fighter bonus feat_
+
+- **Prerequisites** Str 13, base attack bonus +1
 
 **Benefit**: When you make an attack or a full attack with a melee weapon, you can take a penalty on melee attack rolls and combat maneuver checks and gain twice that number as a bonus on melee damage rolls. The most you can choose is 1, plus 1 more for every 4 points of base attack bonus (2 at +4, 3 at +8, and so on). You choose the number when you declare the attack, and the effects last until your next turn.
 

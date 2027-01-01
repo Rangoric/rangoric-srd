@@ -5,6 +5,9 @@ prerequisites: "Dex 15, Two-Weapon Fighting."
 status: draft
 pi-review: 2026-11-06
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "Add your full Strength bonus to damage rolls made with your off-hand weapon."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: double-slice
     name: "Double Slice"
@@ -25,9 +28,11 @@ cards:
 
 # Double Slice
 
-Your off-hand weapon while dual-wielding strikes with greater power.
+_Fighter bonus feat_
 
-**Prerequisites**: Dex 15, [[rangoric-srd/feats/Two-Weapon Fighting|Two-Weapon Fighting]].
+- **Prerequisites** Dex 15, [[rangoric-srd/feats/Two-Weapon Fighting|Two-Weapon Fighting]]
+
+Your off-hand weapon while dual-wielding strikes with greater power.
 
 **Benefit**: Add your full Strength bonus to damage rolls made with your off-hand weapon.
 

@@ -73,6 +73,6 @@ Siyokoys speak Aquan.
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Stunning Shock|Stunning Shock]] (Su)**: A siyokoy can emit a strong electrical charge from its tail. When it hits a creature with its tail slap, the attack deals 3d6 points of electrical damage and attacks the target at +12 vs Fortitude, and on a hit it is [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]] for 1d4 rounds. The attack bonus is Constitution-based.
+**[[rangoric-srd/monsters/abilities/Stunning Shock|Stunning Shock]] (Su)**: A siyokoy can emit a strong electrical charge from its tail. When it hits a creature with its tail slap, the attack deals 3d6 points of electrical damage and attacks the target at +12 vs Fortitude, and on a hit it is [[rangoric-srd/rules/conditions/Stunned (Condition)|stunned]] for 1d4 rounds. The attack bonus is Constitution-based.
 
 **[[rangoric-srd/monsters/abilities/Swim-By Attack|Swim-By Attack]] (Ex)**: Extremely quick in the water, a siyokoy gains Spring Attack as a bonus feat when swimming.

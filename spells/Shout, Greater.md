@@ -35,6 +35,6 @@ _Evocation \[Sonic\]_
 - **Range**: 60 ft.
 - **Defense**: Fortitude partial or Reflex (object); see text
 
-This spell functions like [[rangoric-srd/spells/Shout|shout]], except that the cone deals 10d6 points of sonic damage (or 1d6 points of sonic damage per caster level, maximum 20d6, against exposed brittle or crystalline objects or crystalline creatures). It also causes creatures to be [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]] for 1 round and [[rangoric-srd/rules/Special Abilities and Conditions#^deafened|deafened]] for 4d6 rounds. A miss against the Fortitude of a creature in the area of the cone negates the stunning and halves both the damage and the duration of the deafness. A miss against the Reflex of a creature holding vulnerable objects negates the damage to those objects.
+This spell functions like [[rangoric-srd/spells/Shout|shout]], except that the cone deals 10d6 points of sonic damage (or 1d6 points of sonic damage per caster level, maximum 20d6, against exposed brittle or crystalline objects or crystalline creatures). It also causes creatures to be [[rangoric-srd/rules/conditions/Stunned (Condition)|stunned]] for 1 round and [[rangoric-srd/rules/conditions/Deafened (Condition)|deafened]] for 4d6 rounds. A miss against the Fortitude of a creature in the area of the cone negates the stunning and halves both the damage and the duration of the deafness. A miss against the Reflex of a creature holding vulnerable objects negates the damage to those objects.
 
 _Arcane Focus_: A small metal or ivory horn.

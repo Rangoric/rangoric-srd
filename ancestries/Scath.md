@@ -3,6 +3,12 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+kind: "As the mortal parent’s ancestry (counts as Fey for all special abilities and effects)"
+ability-scores: "+1 Dex, +2 Wis, –1 Con, –2 Cha"
+size: "Medium"
+speed: "30 ft."
+image: "[[rangoric-art/pictures/ancestry-default.png]]"
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: scath
     name: "Scath"
@@ -102,35 +108,31 @@ cards:
         cards: [language-fae, language-sylvan, language-undercommon]
 ---
 
-## Scath
+# Scath
 
-Type: As the mortal parent’s ancestry (counts as [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]] for all special abilities and effects)
-Size: Medium
-Base Speed: 30ft
-Ability Scores: +1 Dexterity, +2 Wisdom, -1 Constitution, -2 Charisma
-Ancestry Traits:
+_As the mortal parent’s ancestry (counts as [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]] for all special abilities and effects)_
 
-- Darkvision: Scath can see perfectly in darkness, even in magical darkness such as that created by _[[rangoric-srd/spells/Deeper Darkness|deeper darkness]]_ spells. They have [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] to a range of 60 feet.
-- Light Sensitivity: Scath gain most of their sustenance from the darkness and are adversely affected by light. They have [[rangoric-srd/ancestries/ancestry-traits/Light Sensitivity (Deep Fey Trait)|their own, harsher light sensitivity]]. Scath living near the surface world sometimes manufacture special protective eyewear and skin salves to counteract these penalties.
-- Spell Resistance: Scath have [[rangoric-srd/rules/Special Abilities and Conditions#Spell Resistance|spell resistance]] 5 + character level.
-- Fey Blood: Scath have a +1 ancestry bonus on defenses against illusion and enchantment spells and spell-like abilities, which increases by +1 for every four levels they attain (see [[rangoric-srd/ancestries/ancestry-traits/Fey Blood|fey blood]]). For all special abilities and effects, scath are considered fey: for example, they can use special fey weapons and magic items with racially specific powers as if they were fey.
-- Spell-Like Abilities: 1/day—_[[rangoric-srd/spells/Deeper Darkness|deeper darkness]]_, _[[rangoric-srd/spells/Dispel Magic|dispel magic]]_ (caster level equal to the scath’s character level).
+![[rangoric-art/pictures/ancestry-default.png|300]]
 
-Languages:
+- **Ability Scores** +1 Dex, +2 Wis, –1 Con, –2 Cha
+- **Size** Medium
+- **Speed** 30 ft.
 
-- Fae
-- Sylvan
-- [[rangoric-srd/languages/Undercommon|Undercommon]]
+## Ancestry Traits
 
-Bonus Languages:
+- **Darkvision**: Scath can see perfectly in darkness, even in magical darkness such as that created by _[[rangoric-srd/spells/Deeper Darkness|deeper darkness]]_ spells. They have [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] to a range of 60 feet.
+- **Light Sensitivity**: Scath gain most of their sustenance from the darkness and are adversely affected by light. They have [[rangoric-srd/ancestries/ancestry-traits/Light Sensitivity (Deep Fey Trait)|their own, harsher light sensitivity]]. Scath living near the surface world sometimes manufacture special protective eyewear and skin salves to counteract these penalties.
+- **Spell Resistance**: Scath have [[rangoric-srd/rules/Special Abilities and Conditions#Spell Resistance|spell resistance]] 5 + character level.
+- **Fey Blood**: Scath have a +1 ancestry bonus on defenses against illusion and enchantment spells and spell-like abilities, which increases by +1 for every four levels they attain (see [[rangoric-srd/ancestries/ancestry-traits/Fey Blood|fey blood]]). For all special abilities and effects, scath are considered fey: for example, they can use special fey weapons and magic items with racially specific powers as if they were fey.
+- **Spell-Like Abilities**: 1/day—_[[rangoric-srd/spells/Deeper Darkness|deeper darkness]]_, _[[rangoric-srd/spells/Dispel Magic|dispel magic]]_ (caster level equal to the scath’s character level).
 
-- Aquan
-- [[rangoric-srd/languages/Common|Common]]
-- [[rangoric-srd/languages/Terran|Terran]]
+**Languages**: Fae, Sylvan, [[rangoric-srd/languages/Undercommon|Undercommon]]
+
+**Bonus Languages**: Aquan, [[rangoric-srd/languages/Common|Common]], [[rangoric-srd/languages/Terran|Terran]]
 
 Level Adjustment: +1 (see [[rangoric-srd/monsters/Monsters as Ancestries#^level-adjustment|level adjustment]]), except when unprotected in surface campaigns, for which no number is given.
 
-### Description
+## Description
 
 Rarer than the deep fey, the Scath are children born to mortal and deep fey parents. Deep fey seldom take mortals as partners, but when they do, they bond for life. Given the trust and life-long commitment involved in a relationship with a deep fey spouse, a scath is typically raised in the deep fey society.
 

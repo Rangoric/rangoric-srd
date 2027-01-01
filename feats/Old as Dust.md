@@ -5,12 +5,17 @@ prerequisites: "Sleeper, Warren Digger, creature has been a ghoul for at least 5
 status: draft
 pi-review: 2026-11-21
 tags: [ancestry-feat]
+kind: "Ancestry feat"
+summary: "When you are reduced to 0 hit points, you are not destroyed—you cannot be killed unless your body is completely destroyed with fire or doused in holy water, or you take damage from a cure spell or channeled positive energy after you've been reduced to 0 hit points."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Old as Dust
 
-You have been dead for so long you have become quite difficult to kill.
+_Ancestry feat_
 
-**Prerequisites**: [[rangoric-srd/feats/Sleeper|Sleeper]], [[rangoric-srd/feats/Warren Digger|Warren Digger]], creature has been a [[rangoric-srd/monsters/ghouls/Ghoul|ghoul]] for at least 500 years.
+- **Prerequisites** [[rangoric-srd/feats/Sleeper|Sleeper]], [[rangoric-srd/feats/Warren Digger|Warren Digger]], creature has been a [[rangoric-srd/monsters/ghouls/Ghoul|ghoul]] for at least 500 years
+
+You have been dead for so long you have become quite difficult to kill.
 
 **Benefit**: When you are reduced to 0 hit points, you are not destroyed—you cannot be killed unless your body is completely destroyed with fire or doused in holy water, or you take damage from a cure spell or channeled positive energy after you've been reduced to 0 hit points. Anytime you are reduced to 0 hit points, you remain unconscious until you are healed or until the following midnight, at which time you regain 1 hit point per Hit Die and awaken.

@@ -47,7 +47,7 @@ _Enchantment (Compulsion) \[Mind-Affecting\]_
 - **Defense**: Will
 - **Spell Resistance**: Yes
 
-This spell afflicts the subject with uncontrollable laughter. It collapses into gales of manic laughter, falling [[rangoric-srd/rules/Special Abilities and Conditions#^prone|prone]]. The subject can take no actions while laughing, but is not considered [[rangoric-srd/rules/Special Abilities and Conditions#^helpless|helpless]]. After the spell ends, it can act normally. On the creature’s next turn, it can make the spell attack its Will again. This is a full action that does not provoke attacks of opportunity. If the attack misses, the effect ends. If not, the creature continues laughing for the entire duration.
+This spell afflicts the subject with uncontrollable laughter. It collapses into gales of manic laughter, falling [[rangoric-srd/rules/conditions/Prone (Condition)|prone]]. The subject can take no actions while laughing, but is not considered [[rangoric-srd/rules/conditions/Helpless (Condition)|helpless]]. After the spell ends, it can act normally. On the creature’s next turn, it can make the spell attack its Will again. This is a full action that does not provoke attacks of opportunity. If the attack misses, the effect ends. If not, the creature continues laughing for the entire duration.
 
 A creature with an Intelligence score of 2 or lower is not affected. A creature whose type is different from the caster’s gets a +4 bonus to its Will Defense against the spell, because humor doesn’t “translate” well.
 

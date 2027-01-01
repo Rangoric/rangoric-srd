@@ -31,11 +31,11 @@ The unbreakable is a warrior of indomitable will, unstoppable and implacable onc
 
 **Heroic Defiance (Ex)**: At 9th level, an unbreakable gains the [[rangoric-srd/feats/Heroic Defiance|Heroic Defiance]] feat as a bonus feat, if he does not have it already. If he already has this feat, the unbreakable can choose any combat feat instead. In addition, he may use this feat one additional time per day for every four levels after 9th (to a maximum of 3 times per day at 19th level). This ability replaces [[rangoric-srd/classes/Fighter#^fighter-weapon-training|weapon training]] 2.
 
-**Quick Recovery (Ex)**: At 11th level, an unbreakable needs only 15 minutes of rest or to be subject to a healing spell or effect to recover from the [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]] condition. This ability replaces [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] 3.
+**Quick Recovery (Ex)**: At 11th level, an unbreakable needs only 15 minutes of rest or to be subject to a healing spell or effect to recover from the [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigued]] condition. This ability replaces [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] 3.
 
 **Stalwart (Ex)**: At 13th level, when a spell or spell-like ability that has a partial effect even on a miss misses an unbreakable’s Fortitude or Will, he is completely unaffected by it. This ability replaces [[rangoric-srd/classes/Fighter#^fighter-weapon-training|weapon training]] 3.
 
-**Unlimited Endurance (Ex)**: At 15th level, when an unbreakable is [[rangoric-srd/rules/Special Abilities and Conditions#^exhausted|exhausted]], he only suffers the effects of the fatigued condition instead, but does require 1 hour of rest to reduce this condition to the actual fatigued condition. This ability replaces [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] 4.
+**Unlimited Endurance (Ex)**: At 15th level, when an unbreakable is [[rangoric-srd/rules/conditions/Exhausted (Condition)|exhausted]], he only suffers the effects of the fatigued condition instead, but does require 1 hour of rest to reduce this condition to the actual fatigued condition. This ability replaces [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] 4.
 
 **Miraculous Recovery (Ex)**: At 17th level, when an ongoing effect attacks an unbreakable again, it [[rangoric-srd/rules/Basics#Fortune and Misfortune|rolls twice and takes the worse roll]]. This ability replaces [[rangoric-srd/classes/Fighter#^fighter-weapon-training|weapon training]] 4.
 

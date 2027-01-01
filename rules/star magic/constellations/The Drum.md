@@ -36,6 +36,6 @@ _[[rangoric-srd/rules/star magic/Star Magic|Constellation]]_
 - **Defense**: Fortitude half (see text)
 - **Spell Resistance**: Yes
 
-A pulse of sound shakes the area. Corporeal creatures feel it in their bones but take no harm. Each [[rangoric-srd/rules/Special Abilities and Conditions#^incorporeal|incorporeal]] creature in the area takes 1d8 points of damage per caster level (maximum 20d8) and is [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]] for 1d4 rounds; on a miss against its Fortitude, the damage is halved and the stun lasts only 1 round.
+A pulse of sound shakes the area. Corporeal creatures feel it in their bones but take no harm. Each [[rangoric-srd/rules/conditions/Incorporeal (Condition)|incorporeal]] creature in the area takes 1d8 points of damage per caster level (maximum 20d8) and is [[rangoric-srd/rules/conditions/Stunned (Condition)|stunned]] for 1d4 rounds; on a miss against its Fortitude, the damage is halved and the stun lasts only 1 round.
 
 **Higher call levels**: At the 8th call level, the stun lasts 2d4 rounds. At the 9th, it lasts 2d8 rounds, and corporeal creatures in the area whose Fortitude it hits are stunned for 1d8 rounds.

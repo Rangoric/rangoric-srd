@@ -3,9 +3,14 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: 2026-11-17
+kind: "Feat"
+summary: "If you take this feat after 1st level, you must undergo a painful 6-month regimen of head binding, during which you take a –1 penalty on Intelligence, Wisdom, and Charisma checks and on Intelligence-, Wisdom-, and Charisma-based skill checks."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Elongated Cranium
+
+_Feat_
 
 You have undergone the painful and ancient art of cranial binding to unlock the potential of your psychic self.
 

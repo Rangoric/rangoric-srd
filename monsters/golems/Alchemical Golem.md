@@ -62,7 +62,7 @@ This golem is a walking alchemical nightmare, capable of inflicting all manner o
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Alchemy (Alchemical Golem)|Alchemy]] (Ex)**: When an alchemical golem strikes a foe, the attack has an additional random effect, chosen from the options below. The attack can either deal 1d6 points of acid, cold, electricity, or fire damage, or cause the target to become [[rangoric-srd/rules/Special Abilities and Conditions#^sickened|sickened]] (+6 vs Fortitude) or [[rangoric-srd/rules/Special Abilities and Conditions#^entangled|entangled]] (+6 vs Reflex) for 1d4 rounds. These attack bonuses are Constitution-based.
+**[[rangoric-srd/monsters/abilities/Alchemy (Alchemical Golem)|Alchemy]] (Ex)**: When an alchemical golem strikes a foe, the attack has an additional random effect, chosen from the options below. The attack can either deal 1d6 points of acid, cold, electricity, or fire damage, or cause the target to become [[rangoric-srd/rules/conditions/Sickened (Condition)|sickened]] (+6 vs Fortitude) or [[rangoric-srd/rules/conditions/Entangled (Condition)|entangled]] (+6 vs Reflex) for 1d4 rounds. These attack bonuses are Constitution-based.
 
 **[[rangoric-srd/monsters/abilities/Bombs|Bombs]] (Ex)**: As a standard action, an alchemical golem can throw a bomb as a ranged touch attack to a distance of 60 feet (no range increment). If the attack misses, treat it as a thrown splash weapon to determine where it lands. Anyone struck by an alchemical golem's bomb takes 8d6 points of acid, cold, electricity, or fire damage (determine type randomly). All creatures adjacent to the location where the bomb hits take 1d6 points of energy damage of the same type.
 

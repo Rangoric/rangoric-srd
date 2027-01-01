@@ -7,13 +7,18 @@ status: draft
 pi-review: 2026-11-10
 tags: [metamagic]
 shared_core_supported: false
+kind: "Metamagic feat"
+summary: "When you call a star or constellation spontaneously, you can apply one other metamagic feat to it and still call it as a standard action. With two other metamagic feats, it takes a full action."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Secret Star of Time
 
-You know the Secret Star of Time, which stretches a moment long enough to shape a calling.
+_Metamagic feat_
 
-**Prerequisites**: Ability to cast 3rd-level arcane spells spontaneously.
+- **Prerequisites** Ability to cast 3rd-level arcane spells spontaneously
+
+You know the Secret Star of Time, which stretches a moment long enough to shape a calling.
 
 **Benefit**: When you call a star or constellation spontaneously, you can apply one other metamagic feat to it and still call it as a standard action. With two other metamagic feats, it takes a full action.
 

@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [psionic]
+kind: "Psionic feat"
+summary: "You deal more damage with your powers."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Greater Power Specialization
+
+_Psionic feat_
 
 You deal more damage with your powers.
 

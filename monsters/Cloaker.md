@@ -74,13 +74,13 @@ Cloakers usually lie still, watching and listening for prey. If facing a single 
 
 **Moan (Ex)**: A cloaker can emit an infrasonic moan as a standard action, with one of four effects.
 
-_Fear_: All creatures in a 30-foot spread are attacked against Will, and on a hit become [[rangoric-srd/rules/Special Abilities and Conditions#^panicked|panicked]] for 2 rounds.
+_Fear_: All creatures in a 30-foot spread are attacked against Will, and on a hit become [[rangoric-srd/rules/conditions/Panicked (Condition)|panicked]] for 2 rounds.
 
-_Nausea_: All creatures in a 30-foot cone are attacked against Fortitude, and on a hit fall [[rangoric-srd/rules/Special Abilities and Conditions#^prone|prone]] and be [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]] for 1d4+1 rounds.
+_Nausea_: All creatures in a 30-foot cone are attacked against Fortitude, and on a hit fall [[rangoric-srd/rules/conditions/Prone (Condition)|prone]] and be [[rangoric-srd/rules/conditions/Nauseated (Condition)|nauseated]] for 1d4+1 rounds.
 
 _Stupor_: A single creature within 30 feet is affected by _[[rangoric-srd/spells/Hold Monster|hold monster]]_ for 5 rounds (Will negates).
 
-_Unnerve_: Anyone within a 60-foot spread automatically takes a –2 penalty on attack and damage rolls. Those in the area for more than 6 consecutive rounds are attacked against Will, and on a hit enter a trance, [[rangoric-srd/rules/Special Abilities and Conditions#^helpless|helpless]] until the moaning stops.
+_Unnerve_: Anyone within a 60-foot spread automatically takes a –2 penalty on attack and damage rolls. Those in the area for more than 6 consecutive rounds are attacked against Will, and on a hit enter a trance, [[rangoric-srd/rules/conditions/Helpless (Condition)|helpless]] until the moaning stops.
 
 Cloakers are immune to these sonic, mind-affecting attacks. A creature the cloaker's fear, nausea, or unnerve moan misses cannot be affected by that same moan effect from that cloaker for 24 hours. Every attack bonus of a cloaker's moan is +5. Attack bonuses are Charisma-based.
 

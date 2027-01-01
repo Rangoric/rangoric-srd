@@ -4,6 +4,9 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "You may make a number of additional attacks of opportunity equal to your Dexterity bonus."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: combat-reflexes
     name: "Combat Reflexes"
@@ -23,6 +26,8 @@ cards:
 ---
 
 # Combat Reflexes
+
+_Fighter bonus feat_
 
 **Benefit**: You may make a number of additional attacks of opportunity equal to your Dexterity bonus.
 

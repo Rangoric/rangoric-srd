@@ -66,4 +66,4 @@ Mobats understand Undercommon but can't speak.
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Screech|Screech]] (Su)**: Once per day as a standard action, a mobat can produce an ear-splitting screech that stuns non-mobats in a 20-foot-radius burst. All creatures within the area are attacked at +5 vs Fortitude, and on a hit are [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] for 1d3 rounds. Other mobats and urdefhans are immune to this effect. This is a sonic mind-affecting effect. The attack bonus is Constitution-based.
+**[[rangoric-srd/monsters/abilities/Screech|Screech]] (Su)**: Once per day as a standard action, a mobat can produce an ear-splitting screech that stuns non-mobats in a 20-foot-radius burst. All creatures within the area are attacked at +5 vs Fortitude, and on a hit are [[rangoric-srd/rules/conditions/Staggered (Condition)|staggered]] for 1d3 rounds. Other mobats and urdefhans are immune to this effect. This is a sonic mind-affecting effect. The attack bonus is Constitution-based.

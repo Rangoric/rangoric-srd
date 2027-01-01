@@ -4,6 +4,9 @@ section: "Feats"
 prerequisites: "Cha 13, bardic performance class feature, able to cast 1st-level spells."
 status: draft
 pi-review: 2026-11-08
+kind: "Feat"
+summary: "You can combine your bardic performance and your spellcasting in two ways."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: spellsong
     name: "Spellsong"
@@ -25,9 +28,11 @@ cards:
 
 # Spellsong
 
-You can blend the power of your performance and spellcasting.
+_Feat_
 
-**Prerequisites**: Cha 13, [[rangoric-srd/classes/Bard#^bardic-music|bardic performance]] class feature, able to cast 1st-level spells.
+- **Prerequisites** Cha 13, [[rangoric-srd/classes/Bard#^bardic-music|bardic performance]] class feature, able to cast 1st-level spells
+
+You can blend the power of your performance and spellcasting.
 
 **Benefit**: You can combine your bardic performance and your spellcasting in two ways.
 

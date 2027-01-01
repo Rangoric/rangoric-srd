@@ -3,9 +3,14 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "Your wounds heal rapidly."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Rapid Metabolism
+
+_Feat_
 
 Your wounds heal rapidly.
 

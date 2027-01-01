@@ -5,6 +5,9 @@ prerequisites: "Broken Wing Gambit, Deception 5 ranks."
 status: draft
 pi-review: 2026-11-09
 tags: [fighter-bonus, teamwork]
+kind: "Fighter bonus, teamwork feat"
+summary: "Whenever you use Broken Wing Gambit and an opponent attacks you as a result, each ally who has this feat and is within 30 feet of that opponent can attempt a ranged attack against it as an immediate action."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: wounded-paw-gambit
     name: "Wounded Paw Gambit"
@@ -24,9 +27,11 @@ cards:
 
 # Wounded Paw Gambit
 
-Your enemy sees you as an easy mark, but doesn’t notice your allies poised to shoot.
+_Fighter bonus, teamwork feat_
 
-**Prerequisites**: [[rangoric-srd/feats/Broken Wing Gambit|Broken Wing Gambit]], [[rangoric-srd/skills/Deception|Deception]] 5 ranks.
+- **Prerequisites** [[rangoric-srd/feats/Broken Wing Gambit|Broken Wing Gambit]], [[rangoric-srd/skills/Deception|Deception]] 5 ranks
+
+Your enemy sees you as an easy mark, but doesn’t notice your allies poised to shoot.
 
 **Benefit**: Whenever you use Broken Wing Gambit and an opponent attacks you as a result, each ally who has this feat and is within 30 feet of that opponent can attempt a ranged attack against it as an immediate action. The ally’s ranged weapon must be in hand, loaded, and ready to be fired or thrown in order to make this attack possible.
 

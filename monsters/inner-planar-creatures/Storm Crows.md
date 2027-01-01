@@ -66,7 +66,7 @@ A male storm crow protects its mate and nest by using lightning bolts against pr
 
 **Lightning Bolt (Su)**: Three times per day, a male storm crow can fire a powerful bolt of electricity at a creature within 60 feet, dealing 2d6 points of electricity damage (+1 vs Reflex; half damage on a miss). The attack bonus is Constitution-based.
 
-**Thunder (Su)**: Once per hour, a female storm crow can emit a thunderous sound. The storm crow attacks the Fortitude of every creature hearing the noise within a 30-foot radius at +1; on a hit, the creature is [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]] for 1 round. The attack bonus is Constitution-based. The sound does not affect storm crows of either gender.
+**Thunder (Su)**: Once per hour, a female storm crow can emit a thunderous sound. The storm crow attacks the Fortitude of every creature hearing the noise within a 30-foot radius at +1; on a hit, the creature is [[rangoric-srd/rules/conditions/Stunned (Condition)|stunned]] for 1 round. The attack bonus is Constitution-based. The sound does not affect storm crows of either gender.
 
 ### As a Familiar
 

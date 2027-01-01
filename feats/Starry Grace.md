@@ -5,6 +5,9 @@ prerequisites: "Dex 13, Weapon Finesse, Weapon Focus (starknife)."
 status: draft
 pi-review: 2026-11-06
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "When wielding a starknife, you can add your Dexterity modifier instead of your Strength modifier to its damage. The starknife must be one made for your size."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: starry-grace
     name: "Starry Grace"
@@ -28,9 +31,11 @@ cards:
 
 # Starry Grace
 
-Your quick and free starknife motions allow you to make deadly dexterous attacks.
+_Fighter bonus feat_
 
-**Prerequisites**: Dex 13, [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (starknife).
+- **Prerequisites** Dex 13, [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (starknife)
+
+Your quick and free starknife motions allow you to make deadly dexterous attacks.
 
 **Benefit**: When wielding a [[rangoric-srd/equipment/weapons/Starknife|starknife]], you can add your Dexterity modifier instead of your Strength modifier to its damage. The starknife must be one made for your size. You don’t gain this benefit while fighting with two weapons or using flurry of blows, or any time your other hand is otherwise occupied.
 

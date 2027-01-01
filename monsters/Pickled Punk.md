@@ -68,7 +68,7 @@ Pickled punks speak Common.
 
 **[[rangoric-srd/monsters/abilities/Attach|Attach]] (Ex)**: When a pickled punk hits with a bite attack, it automatically grapples its foe, though the target is not considered to be grappling the punk. Each round the pickled punk is grappling its foe, it automatically deals bite damage each round.
 
-**Death Throes (Ex)**: When a pickled punk is destroyed, it discorporates into a fleshy sludge. Any creatures adjacent to a pickled punk when it is destroyed are attacked at +2 vs Fortitude, and on a hit are [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]] for 1 round.
+**Death Throes (Ex)**: When a pickled punk is destroyed, it discorporates into a fleshy sludge. Any creatures adjacent to a pickled punk when it is destroyed are attacked at +2 vs Fortitude, and on a hit are [[rangoric-srd/rules/conditions/Nauseated (Condition)|nauseated]] for 1 round.
 
 **[[rangoric-srd/monsters/abilities/Irritant|Irritant]] (Ex)**: The water in a pickled punk's jar is highly irritating to all living creatures. A creature damaged by a pickled punk's bite that deals damage to pickled punk with a natural weapon or unarmed attack, or that otherwise comes into contact with a pickled punk or the water in its jar, is attacked at +2 vs Fortitude, and on a hit breaks out in an itching rash. A creature affected by this rash takes a -2 penalty to Dexterity and Charisma for 24 hours (multiple allergic reactions do not stack). Remove disease or any magical healing removes the rash instantly. This is a disease effect. The attack bonus is Charisma-based.
 

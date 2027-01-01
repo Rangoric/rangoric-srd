@@ -3,6 +3,9 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: 2026-11-02
+kind: "Feat"
+summary: "Add your Strength modifier to Intimidation checks, as well as your Charisma modifier."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: intimidating-prowess
     name: "Intimidating Prowess"
@@ -18,6 +21,8 @@ cards:
 ---
 
 # Intimidating Prowess
+
+_Feat_
 
 Your physical might is intimidating to others.
 

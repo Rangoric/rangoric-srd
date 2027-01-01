@@ -6,13 +6,18 @@ status: draft
 pi-review: 2026-11-11
 tags: [item-creation]
 shared_core_supported: false
+kind: "Item creation feat"
+summary: "You can create fey dusts of any spell of 5th level or lower that you know and that targets a creature or creatures. When you create a dust, you set the caster level."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Craft Fey Dusts
 
-You have the ability to use [[rangoric-srd/rules/Faercana#^magic-sand|magic sand]] harvested in the fey realm to create magical dusts.
+_Item creation feat_
 
-**Prerequisites**: [[rangoric-srd/feats/Fey Magic|Fey Magic]], caster level 4th.
+- **Prerequisites** [[rangoric-srd/feats/Fey Magic|Fey Magic]], caster level 4th
+
+You have the ability to use [[rangoric-srd/rules/Faercana#^magic-sand|magic sand]] harvested in the fey realm to create magical dusts.
 
 **Benefit**: You can create [[rangoric-srd/magic-items/dusts/Fey Dusts|fey dusts]] of any spell of 5th level or lower that you know and that targets a creature or creatures. When you create a dust, you set the caster level. The caster level must be sufficient to cast the spell in question and no higher than your own level. The price, cost and crafting time of a _fey dust_ (a container of 50 pinches) are under [[rangoric-srd/magic-items/dusts/Fey Dusts#Creating Dusts|Creating Dusts]].
 

@@ -11,6 +11,9 @@ skill-points: "4 + Int modifier"
 ancestry: "[[rangoric-srd/ancestries/Gnome|gnomes]]"
 status: draft
 pi-review: 2026-11-09
+kind: "Ancestry class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: gnome-paragon-features
     name: "Class Features"
@@ -125,9 +128,17 @@ cards:
     magnitude: 2
 ---
 
-## Character Classes
+# Gnome Paragon
 
-### Gnome Paragon
+_Ancestry class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d6
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 3/4
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Fortitude, Will
+- **Skill Points** 4 + Int
+- **Alignment** Any
 
 **Ancestry**: only [[rangoric-srd/ancestries/Gnome|gnomes]] can take levels in this class. It is a [[rangoric-srd/unearthed-arcana/Ancestry Paragon|ancestry paragon]] class; the rules all paragon classes share are there.
 
@@ -147,7 +158,7 @@ Curious, intelligent, and likable, gnomes move easily through the societies and 
 
 **Other Classes:** Gnome paragons enjoy adventuring with members of any class. They benefit greatly from fighting beside or behind a larger, stronger melee combatant. They are adept in social situations that many classes find taxing. And they provide minor spellcasting support that benefits many combinations of allies. Gnome paragons even get along well with the paragons of other ancestries, finding the magnified characteristics of ancestry paragons both entertaining and instructive. ^gnome-paragon-other-classes
 
-##### Game Rule Information
+## Game Rule Information
 
 **Table: The Gnome Paragon**
 
@@ -163,19 +174,11 @@ Gnome paragons have the following game statistics.
 
 **Alignment:** Any.
 
-**Hit Die:** d6.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Medium (3/4 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Fortitude and Will, poor Reflex.
-
-###### Class Skills
+## Class Skills
 
 The gnome paragon's class skills (and the key ability for each skill) are [[rangoric-srd/skills/Athletics|Athletics]] (Str), [[rangoric-srd/skills/Deception|Deception]] (Cha), all [[rangoric-srd/skills/Knowledge|Knowledge skills]] (Int), [[rangoric-srd/skills/Mysticism|Mysticism]] (Int), [[rangoric-srd/skills/Perception|Perception]] (Wis), [[rangoric-srd/skills/Persuasion|Persuasion]] (Cha), and [[rangoric-srd/skills/Stealth|Stealth]] (Dex).
 
-**Skill Points at Each Level:** 4 + Int modifier.
-
-###### Class Features
+## Class Features
 
 All of the following are class features of the gnome paragon class.
 

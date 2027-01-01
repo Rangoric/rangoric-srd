@@ -23,6 +23,6 @@ A poison named for the [[rangoric-srd/monsters/boggards/Boggard Swampseer|boggar
 - **Attack**: +8 vs Fortitude
 - **Onset**: 10 minutes
 - **Frequency**: 1/minute for 3 minutes
-- **Effect**: 1d4 Wis damage/1d2 Wis damage and [[rangoric-srd/rules/Special Abilities and Conditions#^confused|confused]] for 1 minute
+- **Effect**: 1d4 Wis damage/1d2 Wis damage and [[rangoric-srd/rules/conditions/Confused (Condition)|confused]] for 1 minute
 - **Cure**: 2 consecutive misses
 - **Price**: 400 gp

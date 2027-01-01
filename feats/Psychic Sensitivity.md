@@ -3,6 +3,9 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: 2026-11-16
+kind: "Feat"
+summary: "You gain access to occult skill unlocks for any skills in which you have ranks. If you have no ranks in the appropriate skill, you can’t use the occult skill unlock, even if that skill can be used untrained."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: psychic-sensitivity
     name: "Psychic Sensitivity"
@@ -19,6 +22,8 @@ cards:
 ---
 
 # Psychic Sensitivity
+
+_Feat_
 
 You unlock the secrets of the occult world.
 

@@ -5,13 +5,18 @@ prerequisites: "Ghoul."
 status: draft
 pi-review: 2026-11-21
 tags: [ancestry-feat]
+kind: "Ancestry feat"
+summary: "You gain a burrow speed of 10 feet through earth, sand, or soil."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Warren Digger
 
-After years spent digging up graves, you are able to move through dirt almost as easily as a fish through water.
+_Ancestry feat_
 
-**Prerequisites**: [[rangoric-srd/monsters/ghouls/Ghoul|Ghoul]].
+- **Prerequisites** [[rangoric-srd/monsters/ghouls/Ghoul|Ghoul]]
+
+After years spent digging up graves, you are able to move through dirt almost as easily as a fish through water.
 
 **Benefit**: You gain a burrow speed of 10 feet through earth, sand, or soil.
 

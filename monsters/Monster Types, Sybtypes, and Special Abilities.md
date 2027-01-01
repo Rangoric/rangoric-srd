@@ -718,11 +718,11 @@ _Traits_: A construct possesses the following traits (unless otherwise noted in 
 
 - Immunity to all mind-affecting effects (charms, compulsions, phantasms, patterns, and morale effects).
 
-- Immunity to [[rangoric-srd/rules/conditions/Bleed (Condition)|bleed]], [[rangoric-srd/rules/Afflictions#Disease|disease]], death effects, necromancy effects, [[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed|paralysis]], [[rangoric-srd/rules/Afflictions#Poison|poison]], sleep effects, and [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunning]].
+- Immunity to [[rangoric-srd/rules/conditions/Bleed (Condition)|bleed]], [[rangoric-srd/rules/Afflictions#Disease|disease]], death effects, necromancy effects, [[rangoric-srd/rules/conditions/Paralyzed (Condition)|paralysis]], [[rangoric-srd/rules/Afflictions#Poison|poison]], sleep effects, and [[rangoric-srd/rules/conditions/Stunned (Condition)|stunning]].
 
 - Cannot heal damage on its own, but often can be repaired by exposing it to a certain kind of effect (see the creature’s description for details) or through the use of the [[rangoric-srd/feats/Craft Construct|Craft Construct]] feat. Constructs can also be healed through spells such as [[rangoric-srd/spells/Make Whole|make whole]]. A construct with the [[rangoric-srd/monsters/abilities/Fast Healing|fast healing]] special quality still benefits from that quality.
 
-- Not subject to [[rangoric-srd/rules/Special Abilities and Conditions#^ability-damaged|ability damage]], ability drain, fatigue, exhaustion, [[rangoric-srd/rules/Special Abilities and Conditions#^energy-drained|energy drain]], or nonlethal damage.
+- Not subject to [[rangoric-srd/rules/conditions/Ability Damaged (Condition)|ability damage]], ability drain, fatigue, exhaustion, [[rangoric-srd/rules/conditions/Energy Drained (Condition)|energy drain]], or nonlethal damage.
 
 - Immunity to any effect that attacks Fortitude (unless the effect also works on objects, or is harmless).
 
@@ -1232,7 +1232,7 @@ _Traits_: A nightshade has the following traits.
 
 - _Darksense (Ex)_: Nightshades gain _[[rangoric-srd/spells/True Seeing|true seeing]]_ in dim light and darkness. Regardless of light conditions, they can detect living creatures and their health within 60 feet, as [[rangoric-srd/monsters/abilities/Blindsense|blindsense]] with _[[rangoric-srd/spells/Deathwatch|deathwatch]]_ continuously active. _[[rangoric-srd/spells/Mind Blank|Mind blank]]_ and _[[rangoric-srd/spells/Nondetection|nondetection]]_ prevent the latter effect but not the nightshade's _[[rangoric-srd/spells/True Seeing|true seeing]]_.
 
-- _Light Aversion (Ex)_: A nightshade in bright light becomes [[rangoric-srd/rules/Special Abilities and Conditions#^sickened|sickened]]; the penalties from this condition are doubled when the nightshade is in natural sunlight.
+- _Light Aversion (Ex)_: A nightshade in bright light becomes [[rangoric-srd/rules/conditions/Sickened (Condition)|sickened]]; the penalties from this condition are doubled when the nightshade is in natural sunlight.
 
 - _Summon (Sp)_: Nightshades can [[rangoric-srd/monsters/abilities/Summon|summon]] undead creatures. They can be summoned only within areas of darkness, and summoned undead cannot create spawn. The exact type and number of undead they can summon vary according to the nightshade in question, as detailed in each nightshade's entry.
 

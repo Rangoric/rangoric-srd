@@ -29,7 +29,7 @@ tags: [item, affliction-type/poison]
 - **Type**: poison, ingested
 - **Attack**: +7 vs Fortitude
 - **Frequency**: 1/minute for 2 minutes
-- **Effect**: asleep ([[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]]) for 1d8 hours/1d2 Con drain
+- **Effect**: asleep ([[rangoric-srd/rules/conditions/Unconscious (Condition)|unconscious]]) for 1d8 hours/1d2 Con drain
 
 Mandrake appears with light brown erect stalks up to a foot high, with ovate dark green leaves that flatten upon the ground over time, the greenish-white cup-shaped flowers eventually producing a round green fruit by early summer. Mandrake gets its name and notoriety from its brown turnip-like root that often splits in two or four parts and sometimes resembles a man (leading to its use as a poppet by some witches and adepts). Popular folklore gives this plant many uses, from the whole root as a fertility amulet to its fresh fruits capable of ridding anyone of spiritual possession. The root, decocted in teas or a tiny bit chewed directly, acts as an anesthetic and removes pain by seriously sedating the imbiber (+7 vs Fortitude, sleep for 1d4 hours on a hit), but this is best done only by an apothecary or the treatment acts as a poison (as above).
 

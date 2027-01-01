@@ -4,6 +4,9 @@ section: "Feats"
 status: draft
 pi-review: 2026-11-09
 tags: [fighter-bonus, teamwork]
+kind: "Fighter bonus, teamwork feat"
+summary: "Whenever you are adjacent to an ally who also has this feat, you can move into your ally’s square as part of normal movement. At the same time, your ally moves into your previous space as an immediate action."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: swap-places
     name: "Swap Places"
@@ -11,6 +14,8 @@ cards:
 ---
 
 # Swap Places
+
+_Fighter bonus, teamwork feat_
 
 You are skilled at changing places with your ally during a chaotic melee.
 

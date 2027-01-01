@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: 2026-11-02
 tags: [metamagic]
+kind: "Metamagic feat"
+summary: "Whenever a bouncing spell that targets a single creature has no effect on its intended target (whether because of spell resistance or a miss against its defense), you can redirect it as a swift action to target another eligible creature within range."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Bouncing Spell
+
+_Metamagic feat_
 
 You can direct a failed spell against a different target.
 

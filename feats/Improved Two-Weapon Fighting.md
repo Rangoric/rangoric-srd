@@ -5,6 +5,9 @@ prerequisites: "Dex 17, Two-Weapon Fighting, base attack bonus +6."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "In addition to the standard single extra attack you get with an off-hand weapon, you get a second attack with it, albeit at a –5 penalty."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: improved-two-weapon-fighting
     name: "Improved Two-Weapon Fighting"
@@ -37,7 +40,9 @@ cards:
 
 # Improved Two-Weapon Fighting
 
-**Prerequisites**: Dex 17, Two-Weapon Fighting, base attack bonus +6.
+_Fighter bonus feat_
+
+- **Prerequisites** Dex 17, Two-Weapon Fighting, base attack bonus +6
 
 **Benefit**: In addition to the standard single extra attack you get with an off-hand weapon, you get a second attack with it, albeit at a –5 penalty.
 

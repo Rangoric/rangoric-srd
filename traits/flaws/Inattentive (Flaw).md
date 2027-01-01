@@ -5,11 +5,14 @@ trait-type: "flaw"
 tags: [trait-type/flaw]
 status: draft
 pi-review: 2026-12-03
+kind: "Flaw, an optional rule"
+summary: "Effect: You take a -4 penalty on Perception checks."
+cssclasses: [srd-card, srd-trait]
 ---
 
 # Inattentive
 
-**Category**: [[rangoric-srd/unearthed-arcana/Flaws|flaw]], an optional rule.
+_[[rangoric-srd/unearthed-arcana/Flaws|Flaw]], an optional rule_
 
 You are particularly unaware of your surroundings.
 

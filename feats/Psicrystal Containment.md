@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [psionic]
+kind: "Psionic feat"
+summary: "Your psicrystal has advanced enough that it can hold a psionic focus that you store within it."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Psicrystal Containment
+
+_Psionic feat_
 
 Your psicrystal has advanced enough that it can hold a psionic focus that you store within it.
 

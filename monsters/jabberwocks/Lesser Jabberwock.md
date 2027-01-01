@@ -64,7 +64,7 @@ The lesser jabberwock is a brutal monster but more cunning than its larger cousi
 
 **Acidic Spray (Ex)**: The saliva of a lesser jabberwock is acidic, and it can spray this in a cone dealing 4d8 points of damage. A lesser jabberwock that uses this ability cannot use it again for 1d4 rounds. It attacks at +7 vs Fortitude, and a miss reduces this damage by half.
 
-**Frightful Presence (Ex)**: Any creature that encounters a lesser jabberwock is attacked at +5 vs Will, and becomes [[rangoric-srd/rules/Special Abilities and Conditions#^panicked|panicked]] on a hit.
+**Frightful Presence (Ex)**: Any creature that encounters a lesser jabberwock is attacked at +5 vs Will, and becomes [[rangoric-srd/rules/conditions/Panicked (Condition)|panicked]] on a hit.
 
 **Improved Grab (Ex)**: To use this ability, the lesser jabberwock must hit with one of its claw attacks.
 

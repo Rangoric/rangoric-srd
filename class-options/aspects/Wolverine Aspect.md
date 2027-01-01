@@ -30,6 +30,6 @@ At 15th level, you treat your Constitution as being 8 points higher for the purp
 
 At 8th level, you can choose two barbarian [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|rage powers]], treating your shifter level as your effective barbarian level for the purposes of meeting prerequisites.
 
-At 15th level, you are no longer [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]] at the end of your rage.
+At 15th level, you are no longer [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigued]] at the end of your rage.
 
 **Alternate Natural Attacks**: Bite (B, P, S)

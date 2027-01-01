@@ -34,7 +34,7 @@ Telepathy \[Mind-Affecting\]
 **Power Resistance:** Yes  
 **Power Points:** 7
 
-You partially wipe your victim’s mind of past experiences, bestowing two [[rangoric-srd/rules/Special Abilities and Conditions#^energy-drained|negative levels]] upon it. If the subject has at least as many negative levels as Hit Dice, it dies. For each negative level it gains, a psionic creature loses knowledge of one power from its highest available level, and a number of power points from its maximum power point total sufficient to manifest that power. The effects of multiple negative levels stack.
+You partially wipe your victim’s mind of past experiences, bestowing two [[rangoric-srd/rules/conditions/Energy Drained (Condition)|negative levels]] upon it. If the subject has at least as many negative levels as Hit Dice, it dies. For each negative level it gains, a psionic creature loses knowledge of one power from its highest available level, and a number of power points from its maximum power point total sufficient to manifest that power. The effects of multiple negative levels stack.
 
 If the subject survives, it loses these two negative levels after 1 hour. (The negative levels never attack its Fortitude to become permanent.)
 

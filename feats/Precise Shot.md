@@ -5,6 +5,9 @@ prerequisites: "Point Blank Shot."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "You can shoot or throw ranged weapons at an opponent engaged in melee without taking the standard –4 penalty on your attack roll."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: precise-shot
     name: "Precise Shot"
@@ -19,6 +22,8 @@ cards:
 
 # Precise Shot
 
-**Prerequisite**: Point Blank Shot.
+_Fighter bonus feat_
+
+- **Prerequisites** Point Blank Shot
 
 **Benefit**: You can shoot or throw ranged weapons at an opponent engaged in melee without taking the standard –4 penalty on your attack roll.

@@ -4,13 +4,18 @@ section: "Feats"
 prerequisites: "Int 13, character level 5th."
 status: draft
 pi-review: 2026-11-06
+kind: "Feat"
+summary: "You can prepare for things to come without saying what the preparations are until they matter. While in a settlement for at least 24 hours, you can take 8 hours and set aside up to 50 gp per character level as your brilliant plan fund."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Brilliant Planner
 
-Your experience and intellect enable you to create prescient plans and contingencies.
+_Feat_
 
-**Prerequisites**: Int 13, character level 5th.
+- **Prerequisites** Int 13, character level 5th
+
+Your experience and intellect enable you to create prescient plans and contingencies.
 
 **Benefit**: You can prepare for things to come without saying what the preparations are until they matter. While in a settlement for at least 24 hours, you can take 8 hours and set aside up to 50 gp per character level as your brilliant plan fund. While you have a brilliant plan pending, you always count as carrying 20 more pounds, even before you say what the plan is.
 

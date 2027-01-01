@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [psionic]
+kind: "Psionic feat"
+summary: "You can expand your power point total at the expense of your health."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Body Fuel
+
+_Psionic feat_
 
 You can expand your power point total at the expense of your health.
 

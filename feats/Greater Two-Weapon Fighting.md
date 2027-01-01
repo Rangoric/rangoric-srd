@@ -5,6 +5,9 @@ prerequisites: "Dex 19, Improved Two-Weapon Fighting, Two-Weapon Fighting, base 
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "You get a third attack with your off-hand weapon, albeit at a –10 penalty."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: greater-two-weapon-fighting
     name: "Greater Two-Weapon Fighting"
@@ -42,7 +45,9 @@ cards:
 
 # Greater Two-Weapon Fighting
 
-**Prerequisites**: Dex 19, Improved Two-Weapon Fighting, Two-Weapon Fighting, base attack bonus +11.
+_Fighter bonus feat_
+
+- **Prerequisites** Dex 19, Improved Two-Weapon Fighting, Two-Weapon Fighting, base attack bonus +11
 
 **Benefit**: You get a third attack with your off-hand weapon, albeit at a –10 penalty.
 

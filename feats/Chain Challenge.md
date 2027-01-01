@@ -4,12 +4,17 @@ section: "Feats"
 prerequisites: "Challenge class feature, character level 7th."
 status: draft
 pi-review: 2026-11-16
+kind: "Feat"
+summary: "When the target of your challenge ability is killed or knocked unconscious, you can declare a new challenge target within 30 feet as an immediate action."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Chain Challenge
 
-You feed off the rush of victory over your enemies, and channel that fervor into battle.
+_Feat_
 
-**Prerequisites**: [[rangoric-srd/classes/Cavalier#^cavalier-challenge|Challenge]] class feature, character level 7th.
+- **Prerequisites** [[rangoric-srd/classes/Cavalier#^cavalier-challenge|Challenge]] class feature, character level 7th
+
+You feed off the rush of victory over your enemies, and channel that fervor into battle.
 
 **Benefit**: When the target of your challenge ability is killed or knocked unconscious, you can declare a new challenge target within 30 feet as an immediate action. This action must be taken immediately upon your initial challenge target's defeat, and you can't take it later if you are unable to act at the time. If you declare a new challenge using this feat, it doesn't count against your total daily uses of challenge. You can chain together a number of challenges beyond the first equal to your Charisma bonus (minimum 1).

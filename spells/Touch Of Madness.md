@@ -38,4 +38,4 @@ Duration: 1 round/level
 Defense: Will  
 Spell Resistance: Yes
 
-The caster may [[rangoric-srd/rules/Special Abilities and Conditions#^dazed|daze]] one living creature by making a successful touch attack. If the spell hits the target creature’s Will, its mind is clouded and it takes no action for 1 round per caster level. The dazed subject is not [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]] (so attackers get no special advantage against it), but it can’t move, cast spells, use mental abilities, and so on.
+The caster may [[rangoric-srd/rules/conditions/Dazed (Condition)|daze]] one living creature by making a successful touch attack. If the spell hits the target creature’s Will, its mind is clouded and it takes no action for 1 round per caster level. The dazed subject is not [[rangoric-srd/rules/conditions/Stunned (Condition)|stunned]] (so attackers get no special advantage against it), but it can’t move, cast spells, use mental abilities, and so on.

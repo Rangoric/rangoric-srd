@@ -3,6 +3,9 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "Prerequisites: Dex 15, Run."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: fleet-of-foot
     name: "Fleet of Foot"
@@ -26,6 +29,8 @@ cards:
 ---
 
 # Fleet of Foot
+
+_Feat_
 
 Prerequisites: Dex 15, Run.
 

@@ -53,6 +53,6 @@ _Exotic light melee weapon (performance)_
 
 ^stats
 
-A quadrens looks like a dagger, but with four spikes mounted in a square pattern in place of a blade. When you score a critical hit with a quadrens, the resulting gaping wound causes 1 point of [[rangoric-srd/rules/Special Abilities and Conditions#^bleed|bleed]] damage.
+A quadrens looks like a dagger, but with four spikes mounted in a square pattern in place of a blade. When you score a critical hit with a quadrens, the resulting gaping wound causes 1 point of [[rangoric-srd/rules/conditions/Bleed (Condition)|bleed]] damage.
 
 A quadrens is a [[rangoric-srd/equipment/Performance (Quality)|performance weapon]].

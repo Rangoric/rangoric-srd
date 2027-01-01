@@ -41,7 +41,7 @@ _Abjuration \[Chaotic\]_
 - **Defense**: See text
 - **Spell Resistance**: Yes (harmless)
 
-A random pattern of color surrounds the subjects, protecting them from attacks, granting them resistance to spells cast by lawful creatures, and causing lawful creatures that strike the subjects to become [[rangoric-srd/rules/Special Abilities and Conditions#^confused|confused]]. This abjuration has four effects.
+A random pattern of color surrounds the subjects, protecting them from attacks, granting them resistance to spells cast by lawful creatures, and causing lawful creatures that strike the subjects to become [[rangoric-srd/rules/conditions/Confused (Condition)|confused]]. This abjuration has four effects.
 
 First, each warded creature gains a +4 deflection bonus to AC and a +4 resistance bonus on defenses. Unlike protection from law, the benefit of this spell applies against all attacks, not just against attacks by lawful creatures.
 
@@ -49,6 +49,6 @@ Second, each warded creature gains spell resistance 25 against lawful spells and
 
 Third, the abjuration protects from possession and mental influence, just as protection from law does.
 
-Finally, if a lawful creature succeeds on a melee attack against a warded creature, the offending attacker is [[rangoric-srd/rules/Special Abilities and Conditions#^confused|confused]] for 1 round (vs Will, as with the confusion spell, but with the attack bonus of cloak of chaos).
+Finally, if a lawful creature succeeds on a melee attack against a warded creature, the offending attacker is [[rangoric-srd/rules/conditions/Confused (Condition)|confused]] for 1 round (vs Will, as with the confusion spell, but with the attack bonus of cloak of chaos).
 
 _Focus_: A tiny reliquary containing some sacred relic, such as a scrap of parchment from a chaotic text. The reliquary costs at least 500 gp.

@@ -31,10 +31,10 @@ You receive one kind of sensory input when a different sense is stimulated. In p
 
 Your face must be uncovered to use this power, because it is the skin of your face that acts as the sensory receiver.
 
-If you are feeling light by absorbing ambient light onto your skin, you have your normal visual abilities (except for darkvision), even if your eyes are closed or you are [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]]. If your eyes are working normally, you gain a +4 circumstance bonus on all [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Investigation|Investigation]] checks. While feeling light, you are immune to gaze attacks.
+If you are feeling light by absorbing ambient light onto your skin, you have your normal visual abilities (except for darkvision), even if your eyes are closed or you are [[rangoric-srd/rules/conditions/Blinded (Condition)|blinded]]. If your eyes are working normally, you gain a +4 circumstance bonus on all [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Investigation|Investigation]] checks. While feeling light, you are immune to gaze attacks.
 
 If you are feeling sound by absorbing sound onto your skin and your ears are working normally, the expanded audio input provides you with a +4 circumstance bonus on [[rangoric-srd/skills/Perception|Perception]] checks.
 
 Psionic or magical displacement effects, invisibility effects, illusions, and other similar effects confuse your synesthete senses just as they would your normal senses.
 
-You can also use this power to see sound if you are [[rangoric-srd/rules/Special Abilities and Conditions#^deafened|deafened]], or hear light if you are blinded, thus removing all penalties associated with either condition (though you gain no bonuses for using the power in this way if you are not deafened or blinded).
+You can also use this power to see sound if you are [[rangoric-srd/rules/conditions/Deafened (Condition)|deafened]], or hear light if you are blinded, thus removing all penalties associated with either condition (though you gain no bonuses for using the power in this way if you are not deafened or blinded).

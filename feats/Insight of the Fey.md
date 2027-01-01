@@ -4,13 +4,18 @@ section: "Feats"
 prerequisites: "Base Will save +2."
 status: draft
 pi-review: 2026-11-06
+kind: "Feat"
+summary: "You gain a +3 bonus on defenses against illusion spells and spell-like abilities. Add +2 to the attack bonuses of illusion spells you cast."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Insight of the Fey
 
-You are the distant relative of a fey, and have tapped into the mental insight that allows fey creatures to resist illusion and make their own illusion spells more believable.
+_Feat_
 
-**Prerequisites**: Base Will save +2.
+- **Prerequisites** Base Will save +2
+
+You are the distant relative of a fey, and have tapped into the mental insight that allows fey creatures to resist illusion and make their own illusion spells more believable.
 
 **Benefit**: You gain a +3 bonus on defenses against illusion spells and spell-like abilities. Add +2 to the attack bonuses of illusion spells you cast.
 

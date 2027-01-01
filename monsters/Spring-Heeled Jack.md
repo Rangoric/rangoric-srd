@@ -72,6 +72,6 @@ Spring-heeled jacks speak Common and Sylvan.
 
 **[[rangoric-srd/monsters/abilities/Spell-Like Abilities|Spell-Like Abilities]]** (CL 4th; concentration +5): Constant—_[[rangoric-srd/spells/Feather Fall|feather fall]], [[rangoric-srd/spells/Pass without Trace|pass without trace]]_; 1/day—_[[rangoric-srd/spells/Passwall|passwall]]_.
 
-**[[rangoric-srd/monsters/abilities/Frightening Gaze|Frightening Gaze]] (Su)**: Any creature within a 10-ft. radius upon whom Spring-Heeled Jack's gaze falls is [[rangoric-srd/rules/Special Abilities and Conditions#^panicked|panicked]] for 1d6 rounds. It attacks at +3 vs Will, and a miss negates. The attack bonus is Charisma-based.
+**[[rangoric-srd/monsters/abilities/Frightening Gaze|Frightening Gaze]] (Su)**: Any creature within a 10-ft. radius upon whom Spring-Heeled Jack's gaze falls is [[rangoric-srd/rules/conditions/Panicked (Condition)|panicked]] for 1d6 rounds. It attacks at +3 vs Will, and a miss negates. The attack bonus is Charisma-based.
 
 **[[rangoric-srd/monsters/abilities/Vault|Vault]] (Su)**: Spring-Heeled Jack can jump up to 20 feet (vertically or horizontally in any combination) as a move action without provoking attacks of opportunity.

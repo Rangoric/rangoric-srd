@@ -17,6 +17,11 @@ What the notes in `feats` look like. The whole-SRD rules are in the [README](../
 | `section`       | yes      | `Feats`                                 |
 | `prerequisites` | no       | `text`                                  |
 | `feat-type`     | no       | `General`, `Metamagic`, `Item Creation` |
+| `kind`          | yes      | `text`                                  |
+| `summary`       | yes      | `text`                                  |
+| `cssclasses`    | yes      | list of `srd-card`, `srd-feat`          |
+
+The note is laid out as a card: its kind in italics under its name, its prerequisites as a list (`- **Prerequisites** Str 13`) when it has any, then the text. The vault's card style shows it that way in Obsidian and on the website, for the `cssclasses` named here. `kind` (from its tags) and `summary` (from its Benefit) are written by a script, for the Cards view of the index.
 
 Headings, in order:
 

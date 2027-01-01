@@ -5,13 +5,18 @@ prerequisites: "Fey Spell Mastery."
 status: draft
 pi-review: 2026-11-10
 shared_core_supported: false
+kind: "Feat"
+summary: "You can use magic sand as a component for your spells to bolster them. This also adds one to each die rolled for the spell’s effect."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Fey Magic
 
-The magic sand of the fey realm has intriguing properties when used in conjunction with traditional spellcasting.
+_Feat_
 
-**Prerequisites**: [[rangoric-srd/feats/Fey Spell Mastery|Fey Spell Mastery]].
+- **Prerequisites** [[rangoric-srd/feats/Fey Spell Mastery|Fey Spell Mastery]]
+
+The magic sand of the fey realm has intriguing properties when used in conjunction with traditional spellcasting.
 
 **Benefit**: You can use [[rangoric-srd/rules/Faercana#^magic-sand|magic sand]] as a component for your spells to bolster them. This also adds one to each die rolled for the spell’s effect.
 

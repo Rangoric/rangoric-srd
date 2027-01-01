@@ -19,4 +19,4 @@ cards:
 
 _A [[rangoric-srd/classes/Rogue#^rogue-talents|rogue talent]] (Ex)._
 
-During the surprise round, opponents are always considered [[rangoric-srd/rules/Special Abilities and Conditions#^flat-footed|flat-footed]] to a rogue with this ability, even if they have already acted.
+During the surprise round, opponents are always considered [[rangoric-srd/rules/conditions/Flat-Footed (Condition)|flat-footed]] to a rogue with this ability, even if they have already acted.

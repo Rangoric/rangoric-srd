@@ -42,6 +42,6 @@ _Evocation \[Lawful\]_
 
 You channel lawful power to smite enemies. The power takes the form of a three-dimensional grid of energy. Only chaotic and neutral (not lawful) creatures are harmed by the spell.
 
-The spell deals 1d8 points of damage per two caster levels (maximum 5d8) to chaotic creatures (or 1d6 points of damage per caster level, maximum 10d6, to chaotic outsiders) and causes them to be [[rangoric-srd/rules/Special Abilities and Conditions#^dazed|dazed]] for 1 round. The spell attacks Will, and a miss reduces the damage to half and negates the daze effect.
+The spell deals 1d8 points of damage per two caster levels (maximum 5d8) to chaotic creatures (or 1d6 points of damage per caster level, maximum 10d6, to chaotic outsiders) and causes them to be [[rangoric-srd/rules/conditions/Dazed (Condition)|dazed]] for 1 round. The spell attacks Will, and a miss reduces the damage to half and negates the daze effect.
 
 The spell deals only half damage to creatures who are neither chaotic nor lawful, and they are not dazed. A miss against their Will reduces the damage in half again (down to one-quarter of the roll).

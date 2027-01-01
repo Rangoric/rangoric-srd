@@ -17,4 +17,4 @@ cards:
 
 _A [[rangoric-srd/classes/Antipaladin#^antipaladin-cruelty|cruelty]], available from 3rd level._
 
-The target is [[rangoric-srd/rules/Special Abilities and Conditions#^shaken|shaken]] for 1 round per level of the antipaladin.
+The target is [[rangoric-srd/rules/conditions/Shaken (Condition)|shaken]] for 1 round per level of the antipaladin.

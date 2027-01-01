@@ -68,6 +68,6 @@ In the wild, ypotrylls spend their time roaming their territory looking for enou
 
 **[[rangoric-srd/monsters/abilities/Destructive Charge|Destructive Charge]] (Ex)**: A ypotryll's charge attack ignores up to 1 point of a target object's hardness for each 5 feet charged.
 
-**[[rangoric-srd/monsters/abilities/Thundering Path|Thundering Path]] (Ex)**: A ypotryll's charge shakes the ground it crosses. The path of its charge is considered difficult terrain until the start of the ypotryll's next turn, and creatures with tremorsense that are within 100 feet of the end of the ypotryll's charge are [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]] for that same amount of time.
+**[[rangoric-srd/monsters/abilities/Thundering Path|Thundering Path]] (Ex)**: A ypotryll's charge shakes the ground it crosses. The path of its charge is considered difficult terrain until the start of the ypotryll's next turn, and creatures with tremorsense that are within 100 feet of the end of the ypotryll's charge are [[rangoric-srd/rules/conditions/Blinded (Condition)|blinded]] for that same amount of time.
 
 **[[rangoric-srd/monsters/abilities/Unstoppable Force|Unstoppable Force]] (Ex)**: A ypotryll's bonus on a charge attack is +4, and it may add this bonus on overrun combat maneuver checks attempted using Charge Through. A ypotryll may charge over difficult terrain, provided the terrain does not cost more than 2 squares to enter.

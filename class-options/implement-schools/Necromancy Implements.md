@@ -36,7 +36,7 @@ Implements that draw power from necromancy can control undead and harm the livin
 
 **Base Focus Power**: All occultists who learn to use necromancy implements gain the following [[rangoric-srd/classes/Occultist#^occultist-focus-powers|focus power]].
 
-**Mind Fear (Sp)**: As a standard action, you can expend 1 point of mental focus to cause a living creature to succumb to fear. The target must be within 30 feet of you, and the power attacks its Will, a miss negating the effect. If it hits and the target has a number of Hit Dice less than or equal to yours, it is [[rangoric-srd/rules/Special Abilities and Conditions#^frightened|frightened]] for 1d4 rounds. If it hits and the target has a number of Hit Dice greater than yours, it is instead [[rangoric-srd/rules/Special Abilities and Conditions#^shaken|shaken]] for 1d4 rounds. This is a mind-affecting fear effect. ^necromancy-base-focus-power
+**Mind Fear (Sp)**: As a standard action, you can expend 1 point of mental focus to cause a living creature to succumb to fear. The target must be within 30 feet of you, and the power attacks its Will, a miss negating the effect. If it hits and the target has a number of Hit Dice less than or equal to yours, it is [[rangoric-srd/rules/conditions/Frightened (Condition)|frightened]] for 1d4 rounds. If it hits and the target has a number of Hit Dice greater than yours, it is instead [[rangoric-srd/rules/conditions/Shaken (Condition)|shaken]] for 1d4 rounds. This is a mind-affecting fear effect. ^necromancy-base-focus-power
 
 ## Focus Powers
 

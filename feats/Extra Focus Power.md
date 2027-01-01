@@ -5,13 +5,18 @@ prerequisites: "Focus power class feature."
 status: draft
 pi-review: 2026-11-17
 shared_core_supported: false
+kind: "Feat"
+summary: "You gain one additional focus power from among those available from your chosen implement schools. You must select a power for which you normally qualify."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Extra Focus Power
 
-You gain an additional focus power from your implements.
+_Feat_
 
-**Prerequisites**: [[rangoric-srd/classes/Occultist#^occultist-focus-powers|focus power]] class feature.
+- **Prerequisites** [[rangoric-srd/classes/Occultist#^occultist-focus-powers|focus power]] class feature
+
+You gain an additional focus power from your implements.
 
 **Benefit**: You gain one additional [[rangoric-srd/class-options/focus-powers/Focus Powers|focus power]] from among those available from your chosen implement schools. You must select a power for which you normally qualify.
 

@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [psionic]
+kind: "Psionic feat"
+summary: "Your melee or ranged attack overcomes your opponent’s alignment-based damage reduction and deals additional damage."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Aligned Attack
+
+_Psionic feat_
 
 Your melee or ranged attack overcomes your opponent’s alignment-based [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] and deals additional damage.
 

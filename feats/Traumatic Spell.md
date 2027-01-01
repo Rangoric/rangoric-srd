@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: 2026-11-17
 tags: [metamagic]
+kind: "Metamagic feat"
+summary: "A traumatic spell causes lingering memories of pain and suffering in creatures harmed by it."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Traumatic Spell
+
+_Metamagic feat_
 
 Creatures harmed by your spells relive their torments in nightly terrors.
 

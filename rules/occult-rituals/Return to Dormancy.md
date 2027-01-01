@@ -25,7 +25,7 @@ _Enchantment (Compulsion) \[Mind-Affecting\]; [[rangoric-srd/rules/occult-ritual
 - **Duration**: instantaneous; see text
 - **Defense**: Will
 - **Spell Resistance**: no
-- **Backlash**: All casters are [[rangoric-srd/rules/Special Abilities and Conditions#^exhausted|exhausted]].
+- **Backlash**: All casters are [[rangoric-srd/rules/conditions/Exhausted (Condition)|exhausted]].
 - **Failure**: The primary caster becomes the sole focus of the target, which attacks the primary caster to the best of its ability for the next hour.
 
 Many versions of this ritual exist, all meant to lull the rage of a gigantic, rampaging creature. The target is usually a unique creature that only a specific kind of Performance check affects (the GM decides which).

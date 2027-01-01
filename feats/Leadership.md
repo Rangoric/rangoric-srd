@@ -5,11 +5,16 @@ prerequisites: "Character level 6th."
 status: draft
 pi-review: scanned 2026-10-15
 shared_core_supported: false
+kind: "Feat"
+summary: "Having this feat enables the character to attract loyal companions and devoted followers, subordinates who assist her. See the table below for what sort of cohort and how many followers the character can recruit."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Leadership
 
-**Prerequisite**: Character level 6th.
+_Feat_
+
+- **Prerequisites** Character level 6th
 
 **Benefits**: Having this feat enables the character to attract loyal companions and devoted followers, subordinates who assist her. See the table below for what sort of cohort and how many followers the character can recruit.
 

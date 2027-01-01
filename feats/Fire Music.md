@@ -5,13 +5,18 @@ prerequisites: "Mysticism 5 ranks, ability to cast bard spells, ability to cast 
 status: draft
 pi-review: 2026-11-06
 shared_core_supported: false
+kind: "Feat"
+summary: "When you cast a bard spell that deals damage, you can change its damage to fire damage, or make half of it fire damage and half its normal type."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Fire Music
 
-Your ability to command fire and bardic music has created a strange blend of both magics.
+_Feat_
 
-**Prerequisites**: [[rangoric-srd/skills/Mysticism|Mysticism]] 5 ranks, ability to cast [[rangoric-srd/classes/Bard|bard]] spells, ability to cast an arcane fire spell from another spellcasting class.
+- **Prerequisites** [[rangoric-srd/skills/Mysticism|Mysticism]] 5 ranks, ability to cast [[rangoric-srd/classes/Bard|bard]] spells, ability to cast an arcane fire spell from another spellcasting class
+
+Your ability to command fire and bardic music has created a strange blend of both magics.
 
 **Benefit**: When you cast a bard spell that deals damage, you can change its damage to fire damage, or make half of it fire damage and half its normal type.
 

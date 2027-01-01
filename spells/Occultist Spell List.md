@@ -223,16 +223,16 @@ The spells an [[rangoric-srd/classes/Occultist#^occultist-spells|occultist]] can
 
 **Conjuration** ^occ2-conjuration
 
-| Spell Name                                                                      | Brief Description                                                                                                                                                             |
-| ------------------------------------------------------------------------------- | ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| [[rangoric-srd/spells/Ablative Barrier\|Ablative Barrier]] (M):                 | Surrounds the target with layers of force.                                                                                                                                    |
-| [[rangoric-srd/spells/Apport Object\|Apport Object]]:                           | Send or receive a small object via teleportation.                                                                                                                             |
-| [[rangoric-srd/spells/Cure Moderate Wounds\|Cure Moderate Wounds]]:             | Cures 2d8 damage +1/level (max +10).                                                                                                                                          |
-| [[rangoric-srd/spells/Delay Poison\|Delay Poison]]:                             | Stops poison from harming subject for 1 hour/ level.                                                                                                                          |
-| [[rangoric-srd/spells/Glitterdust\|Glitterdust]]:                               | [[rangoric-srd/rules/Special Abilities and Conditions#^blinded\|Blinds]] creatures, outlines [[rangoric-srd/rules/conditions/Invisibility (Condition)\|invisible]] creatures. |
-| [[rangoric-srd/spells/Mount, Communal\|Mount, Communal]] (M):                   | As mount, but you may divide the duration among creatures touched.                                                                                                            |
-| [[rangoric-srd/spells/Returning Weapon, Communal\|Returning Weapon, Communal]]: | As returning weapon, but you may divide the duration among weapons touched.                                                                                                   |
-| [[rangoric-srd/spells/Wicker Horse\|Wicker Horse]] (M):                         | Create a mount out of the surrounding flora.                                                                                                                                  |
+| Spell Name                                                                      | Brief Description                                                                                                                                                  |
+| ------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| [[rangoric-srd/spells/Ablative Barrier\|Ablative Barrier]] (M):                 | Surrounds the target with layers of force.                                                                                                                         |
+| [[rangoric-srd/spells/Apport Object\|Apport Object]]:                           | Send or receive a small object via teleportation.                                                                                                                  |
+| [[rangoric-srd/spells/Cure Moderate Wounds\|Cure Moderate Wounds]]:             | Cures 2d8 damage +1/level (max +10).                                                                                                                               |
+| [[rangoric-srd/spells/Delay Poison\|Delay Poison]]:                             | Stops poison from harming subject for 1 hour/ level.                                                                                                               |
+| [[rangoric-srd/spells/Glitterdust\|Glitterdust]]:                               | [[rangoric-srd/rules/conditions/Blinded (Condition)\|Blinds]] creatures, outlines [[rangoric-srd/rules/conditions/Invisibility (Condition)\|invisible]] creatures. |
+| [[rangoric-srd/spells/Mount, Communal\|Mount, Communal]] (M):                   | As mount, but you may divide the duration among creatures touched.                                                                                                 |
+| [[rangoric-srd/spells/Returning Weapon, Communal\|Returning Weapon, Communal]]: | As returning weapon, but you may divide the duration among weapons touched.                                                                                        |
+| [[rangoric-srd/spells/Wicker Horse\|Wicker Horse]] (M):                         | Create a mount out of the surrounding flora.                                                                                                                       |
 
 **Divination** ^occ2-divination
 
