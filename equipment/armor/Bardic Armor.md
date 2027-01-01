@@ -16,6 +16,8 @@ damage-reduction: "1/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: bardic-armor
     base: breaks-as-leather-armor
@@ -41,6 +43,18 @@ cards:
 
 # Bardic Armor
 
-_Light armor._ Cost 25 gp; Armor Bonus +2; Maximum Dex Bonus +8; Armor Check Penalty 0; Arcane Spell Failure 10%; Speed 30 ft. (30 ft.), 20 ft. (20 ft.); Weight 15 lb. ^stats
+_Light armor_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +2
+- **Max Dex Bonus** +8
+- **Check Penalty** 0
+- **Arcane Spell Failure** 10%
+- **Speed** Not reduced
+- **Cost** 25 gp
+- **Weight** 15 lb.
+
+^stats
 
 Bards everywhere prize this finely crafted suit of armor and is typically seen during high profile events. The composition is primarily hardened leather, outfitted with fine, tooled etchings and adorned with several gems.

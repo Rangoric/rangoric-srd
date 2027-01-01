@@ -13,12 +13,25 @@ weight-lb: 25
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 shared_core_supported: false
 ---
 
 # Breakaway Carapace
 
-_Armor extra._ Cost 150 gp; Armor Bonus +4; Armor Check Penalty –9; Arcane Spell Failure 85%; Speed 15 ft. (30 ft.), 10 ft. (20 ft.); Weight 25 lb. ^stats
+_Armor extra_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +4
+- **Check Penalty** –9
+- **Arcane Spell Failure** 85%
+- **Speed** 15 ft. (10 ft. if base is 20 ft.)
+- **Cost** 150 gp
+- **Weight** 25 lb.
+
+^stats
 
 A strange invention of elven snipers, a breakaway carapace consists of thick plates of specially prepared bark. Elves who favor breakaway carapaces typically climb into hidden vantages in the tops of trees, waiting for their foes to come within sight. The carapace helps protect wearers from tree-dwelling predators that might find and surprise them.
 

@@ -16,6 +16,8 @@ damage-reduction: "1/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: fine-leather
     base: breaks-as-leather-armor
@@ -41,6 +43,18 @@ cards:
 
 # Fine Leather
 
-_Light armor._ Cost 100 gp; Armor Bonus +2; Maximum Dex Bonus +8; Armor Check Penalty 0; Arcane Spell Failure 10%; Speed 30 ft. (30 ft.), 20 ft. (20 ft.); Weight 5 lb. ^stats
+_Light armor_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +2
+- **Max Dex Bonus** +8
+- **Check Penalty** 0
+- **Arcane Spell Failure** 10%
+- **Speed** Not reduced
+- **Cost** 100 gp
+- **Weight** 5 lb.
+
+^stats
 
 This armor is very flexible, even compared with regular leather armor. Proficiency with fine leather doesn’t involve learning how to move in it so much as how to use such thin armor as effective protection.

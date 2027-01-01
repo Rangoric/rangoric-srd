@@ -16,6 +16,8 @@ damage-reduction: "3/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: plant-fiber-plate
     base: breaks-as-wooden-armor
@@ -44,6 +46,19 @@ cards:
 
 # Plant Fiber Plate
 
-_Heavy armor._ Cost 500 gp; Armor Bonus +7; Maximum Dex Bonus +1; Armor Check Penalty –7; Arcane Spell Failure 40%; Speed 20 ft. (2) (30 ft.), 15 ft. (2) (20 ft.); Weight 40 lb. ^stats
+_Heavy armor_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +7
+- **Max Dex Bonus** +1
+- **Check Penalty** –7
+- **Arcane Spell Failure** 40%
+- **Speed** 20 ft. (15 ft. if base is 20 ft.)
+- **Run** x3
+- **Cost** 500 gp
+- **Weight** 40 lb.
+
+^stats
 
 This heavy armor is made from densely compressed plates of extremely tough and resistant plant fibers. This armor can be enchanted through standard means.

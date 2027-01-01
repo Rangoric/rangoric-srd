@@ -16,6 +16,8 @@ damage-reduction: "2/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: silver-spiderweave
     base: breaks-as-metal-armor
@@ -44,6 +46,18 @@ cards:
 
 # Silver Spiderweave
 
-_Light armor._ Cost 1,500 gp; Armor Bonus +4; Maximum Dex Bonus +4; Armor Check Penalty –2; Arcane Spell Failure 25%; Speed 30 ft. (30 ft.), 20 ft. (20 ft.); Weight 15 lb. ^stats
+_Light armor_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +4
+- **Max Dex Bonus** +4
+- **Check Penalty** –2
+- **Arcane Spell Failure** 25%
+- **Speed** Not reduced
+- **Cost** 1,500 gp
+- **Weight** 15 lb.
+
+^stats
 
 Despite its appearance, spiderweave is a very light and effective armor style created by elven artisans. Intricate patterns of silver and leather are joined in a spider web pattern. The combination of metal and leather makes this style of spiderweave unsuitable for magic-using adventurers.

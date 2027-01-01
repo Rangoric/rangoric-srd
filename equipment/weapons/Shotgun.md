@@ -19,7 +19,7 @@ special: ["scatter"]
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/firearms]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/shotgun.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: shotgun
@@ -65,7 +65,7 @@ cards:
 
 _Exotic two-handed advanced firearm (scatter)_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/shotgun.png|300]]
 
 - **Damage** 1d8 (Small 1d6)
 - **Critical** x2

@@ -17,6 +17,8 @@ damage-reduction: "3/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/half-plate.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: articulated-half-plate
     base: breaks-as-metal-armor
@@ -48,6 +50,18 @@ cards:
 
 # Articulated Half-Plate
 
-_Heavy armor._ Cost 800 gp; Armor Bonus +7; Maximum Dex Bonus +1; Armor Check Penalty –6; Arcane Spell Failure 40%; Speed 20 ft. (30 ft.), 15 ft. (20 ft.); Weight 45 lb. ^stats
+_Heavy armor_
+
+![[rangoric-art/pictures/half-plate.png|300]]
+
+- **Armor Bonus** +7
+- **Max Dex Bonus** +1
+- **Check Penalty** –6
+- **Arcane Spell Failure** 40%
+- **Speed** 20 ft. (15 ft. if base is 20 ft.)
+- **Cost** 800 gp
+- **Weight** 45 lb.
+
+^stats
 
 Although as restrictive as normal half-plate for most types of movement, articulated half-plate allows a greater freedom to run than other heavy armor. Half-plate does not restrict you to running at only triple your normal speed. Wearing articulate plate requires special training because it allows much freer movement when taking simple steps forward than it does when attempting other kinds of movement, such as jumping or climbing.

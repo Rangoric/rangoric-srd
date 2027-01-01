@@ -16,6 +16,8 @@ weight-lb: 45
 status: draft
 pi-review: 2026-11-22
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: four-mirror-armor
     base: breaks-as-metal-armor
@@ -44,6 +46,18 @@ cards:
 
 # Four-Mirror Armor
 
-_Medium armor._ Cost 125 gp; Armor Bonus +6; Maximum Dex Bonus +2; Armor Check Penalty –5; Arcane Spell Failure 30%; Speed 20 ft. (30 ft.), 15 ft. (20 ft.); Weight 45 lb. ^stats
+_Medium armor_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +6
+- **Max Dex Bonus** +2
+- **Check Penalty** –5
+- **Arcane Spell Failure** 30%
+- **Speed** 20 ft. (15 ft. if base is 20 ft.)
+- **Cost** 125 gp
+- **Weight** 45 lb.
+
+^stats
 
 This armor consists of four plates harnessed together with leather shoulder straps. Two round plates protect your front and back, while two smaller rectangular plates cover the sides of the torso. Four-mirror armor is worn over chainmail to provide added protection, and comes with a spiked helmet with a chainmail hood.

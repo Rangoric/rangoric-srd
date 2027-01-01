@@ -14,7 +14,7 @@ special: ["deadly"]
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/heavy-blades, eastern]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/katana.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: katana
@@ -61,7 +61,7 @@ cards:
 
 _Exotic one-handed melee weapon (deadly)_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/katana.png|300]]
 
 - **Damage** 1d10 (Small 1d8)
 - **Critical** 19–20/x2

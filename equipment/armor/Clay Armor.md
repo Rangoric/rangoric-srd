@@ -16,6 +16,8 @@ damage-reduction: "1/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: clay-armor
     base: breaks-as-leather-armor
@@ -44,6 +46,18 @@ cards:
 
 # Clay Armor
 
-_Medium armor._ Cost 25 gp; Armor Bonus +3; Maximum Dex Bonus +4; Armor Check Penalty –3; Arcane Spell Failure 22%; Speed 20 ft. (30 ft.), 15 ft. (20 ft.); Weight 30 lb. ^stats
+_Medium armor_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +3
+- **Max Dex Bonus** +4
+- **Check Penalty** –3
+- **Arcane Spell Failure** 22%
+- **Speed** 20 ft. (15 ft. if base is 20 ft.)
+- **Cost** 25 gp
+- **Weight** 30 lb.
+
+^stats
 
 More of a breastplate than an actual suit of armor, many barbarians use dried clay and strips of weathered leather to create a unique looking armor. The clay armor is usually tooled with symbols that represent the tribe.

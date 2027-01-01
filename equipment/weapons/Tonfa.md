@@ -14,7 +14,7 @@ special: ["blocking", "monk"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/close, weapon-group/monk, eastern]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/tonfa.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: tonfa
@@ -43,7 +43,7 @@ cards:
 
 _Martial light melee weapon (blocking, monk)_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/tonfa.png|300]]
 
 - **Damage** 1d6 (Small 1d4)
 - **Critical** x2

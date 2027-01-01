@@ -11,12 +11,24 @@ weight-lb: 60
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 shared_core_supported: false
 ---
 
 # Medium Exoskeleton
 
-_Armor extra._ Cost 12,000 gp; Maximum Dex Bonus –1; Armor Check Penalty –2; Arcane Spell Failure 10%; Weight 60 lb. ^stats
+_Armor extra_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Max Dex Bonus** –1
+- **Check Penalty** –2
+- **Arcane Spell Failure** 10%
+- **Cost** 12,000 gp
+- **Weight** 60 lb.
+
+^stats
 
 This is a metal framework that fits over any existing armor. It consists of articulated rods running along the wearer’s torso, arms and legs. Tubing for steam to power the exoskeleton also snakes over the user, and a steam furnace is attached to the back. The exoskeleton adds an enhancement bonus to the wearer’s Strength while it is powered. It also reduces the armor’s maximum Dexterity bonus to AC by –1, although not to below zero. If the exoskeleton is worn without other armor, the maximum Dexterity bonus allowed is +8. The exoskeleton also adds an additional –2 to the wearer’s armor check penalty.
 

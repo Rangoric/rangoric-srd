@@ -16,6 +16,8 @@ damage-reduction: "2/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: shock-shell
     base: breaks-as-bone-armor
@@ -44,6 +46,18 @@ cards:
 
 # Shock Shell
 
-_Medium armor._ Cost 200 gp; Armor Bonus +5; Maximum Dex Bonus +3; Armor Check Penalty –4; Arcane Spell Failure 35%; Speed 20 ft. (30 ft.), 15 ft. (20 ft.); Weight 25 lb. ^stats
+_Medium armor_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +5
+- **Max Dex Bonus** +3
+- **Check Penalty** –4
+- **Arcane Spell Failure** 35%
+- **Speed** 20 ft. (15 ft. if base is 20 ft.)
+- **Cost** 200 gp
+- **Weight** 25 lb.
+
+^stats
 
 This slightly grotesque approximation of plate mail is made from the carapace and exoskeleton of the deadly [[rangoric-srd/monsters/Shock Beetle|shock beetle]]. Although not as sturdy as metal, shock shell is fairly light, and proves to be quite effective in a fight.

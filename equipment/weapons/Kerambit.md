@@ -12,7 +12,7 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/light-blades, eastern]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/kerambit.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: kerambit
@@ -41,7 +41,7 @@ cards:
 
 _Martial light melee weapon_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/kerambit.png|300]]
 
 - **Damage** 1d3 (Small 1d2)
 - **Critical** x3

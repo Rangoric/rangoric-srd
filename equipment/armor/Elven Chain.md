@@ -16,6 +16,8 @@ damage-reduction: "2/–"
 status: draft
 pi-review: 2026-12-01
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: elven-chain
     base: breaks-as-metal-armor
@@ -44,4 +46,16 @@ cards:
 
 # Elven Chain
 
-_Light armor._ Cost 4,150 gp; Armor Bonus +3; Maximum Dex Bonus +4; Armor Check Penalty –2; Arcane Spell Failure 20%; Speed 30 ft. (30 ft.), 20 ft. (20 ft.); Weight 20 lb. ^stats
+_Light armor_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +3
+- **Max Dex Bonus** +4
+- **Check Penalty** –2
+- **Arcane Spell Failure** 20%
+- **Speed** Not reduced
+- **Cost** 4,150 gp
+- **Weight** 20 lb.
+
+^stats

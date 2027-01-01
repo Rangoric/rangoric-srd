@@ -11,6 +11,8 @@ weight-lb: 5
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item]
+image: "[[rangoric-art/pictures/buckler.png]]"
+cssclasses: [srd-card, srd-shield]
 cards:
   - id: buckler
     base: breaks-as-buckler
@@ -192,7 +194,17 @@ cards:
 
 # Buckler
 
-_Shield._ Cost 5 gp; Shield Bonus +1; Armor Check Penalty –1; Arcane Spell Failure 5%; Weight 5 lb. ^stats
+_Shield_
+
+![[rangoric-art/pictures/buckler.png|300]]
+
+- **Shield Bonus** +1
+- **Check Penalty** –1
+- **Arcane Spell Failure** 5%
+- **Cost** 5 gp
+- **Weight** 5 lb.
+
+^stats
 
 This small metal shield is worn strapped to your forearm. You can use a bow or crossbow without penalty while carrying it. You can also use your shield arm to wield a weapon (whether you are using an off-hand weapon or using your off hand to help wield a two-handed weapon), but you take a –1 penalty on attack rolls while doing so. This penalty stacks with those that may apply for fighting with your off hand and for fighting with two weapons. In any case, if you use a weapon in your off hand, you don’t get the buckler’s AC bonus for the rest of the round.
 

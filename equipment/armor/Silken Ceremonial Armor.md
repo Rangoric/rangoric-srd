@@ -15,6 +15,8 @@ weight-lb: 4
 status: draft
 pi-review: 2026-11-22
 tags: [item]
+image: "[[rangoric-art/pictures/silken-ceremonial-armor.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: silken-ceremonial-armor
     base: breaks-as-cloth-armor
@@ -36,6 +38,17 @@ cards:
 
 # Silken Ceremonial Armor
 
-_Light armor._ Cost 30 gp; Armor Bonus +1; Armor Check Penalty 0; Arcane Spell Failure 0%; Speed 30 ft. (30 ft.), 20 ft. (20 ft.); Weight 4 lb. ^stats
+_Light armor_
+
+![[rangoric-art/pictures/silken-ceremonial-armor.png|300]]
+
+- **Armor Bonus** +1
+- **Check Penalty** 0
+- **Arcane Spell Failure** 0%
+- **Speed** Not reduced
+- **Cost** 30 gp
+- **Weight** 4 lb.
+
+^stats
 
 Used for ceremonial displays or occasionally worn (albeit with no additional benefit) over heavier armor, these robes consist of several layers of cloth and an outer layer of silk intricately woven with gold brocade designs and covered with metal studs.

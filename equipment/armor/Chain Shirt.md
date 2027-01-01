@@ -14,6 +14,8 @@ weight-lb: 25
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: chain-shirt
     base: breaks-as-metal-armor
@@ -42,6 +44,18 @@ cards:
 
 # Chain Shirt
 
-_Light armor._ Cost 100 gp; Armor Bonus +4; Maximum Dex Bonus +4; Armor Check Penalty –2; Arcane Spell Failure 20%; Speed 30 ft. (30 ft.), 20 ft. (20 ft.); Weight 25 lb. ^stats
+_Light armor_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +4
+- **Max Dex Bonus** +4
+- **Check Penalty** –2
+- **Arcane Spell Failure** 20%
+- **Speed** Not reduced
+- **Cost** 100 gp
+- **Weight** 25 lb.
+
+^stats
 
 Covering the torso, this shirt is made up of thousands of interlocking metal rings. A chain shirt comes with a steel cap.

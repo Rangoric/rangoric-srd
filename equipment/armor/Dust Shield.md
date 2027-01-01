@@ -11,6 +11,8 @@ weight-lb: 15
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/shield-default.png]]"
+cssclasses: [srd-card, srd-shield]
 cards:
   - id: dust-shield
     base: breaks-as-heavy-steel-shield
@@ -36,7 +38,17 @@ cards:
 
 # Dust Shield
 
-_Shield._ Cost 25 gp; Shield Bonus +2; Armor Check Penalty –2; Arcane Spell Failure 15%; Weight 15 lb. ^stats
+_Shield_
+
+![[rangoric-art/pictures/shield-default.png|300]]
+
+- **Shield Bonus** +2
+- **Check Penalty** –2
+- **Arcane Spell Failure** 15%
+- **Cost** 25 gp
+- **Weight** 15 lb.
+
+^stats
 
 This shield appears to be nothing but a heavy spiked steel shield. However, it consists of two flat layers enclosing a hollow space that can be filled with dust. When the shield is struck, the force of the blow presses the two layers together, pushing the dust out through the hollow spikes.
 
