@@ -11,12 +11,24 @@ weight-lb: 5
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 shared_core_supported: false
 ---
 
 # Coward's Shield
 
-_Armor extra._ Cost 25 gp; Armor Bonus +1; Maximum Dex Bonus +5; Arcane Spell Failure 20%; Weight 5 lb. ^stats
+_Armor extra_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +1
+- **Max Dex Bonus** +5
+- **Arcane Spell Failure** 20%
+- **Cost** 25 gp
+- **Weight** 5 lb.
+
+^stats
 
 A coward’s shield is a piece of simple metal plate secured by straps and worn against the back over one shirt and beneath a second piece of concealing clothing. This armor is found now and then on rogues who think they may have to beat a hasty retreat from a field of combat. Some reluctant conscripts and lightly armored fighters have taken a page from this book and occasionally use this gear, but it originated with the rogue class. No one boasts of owning or using a coward’s shield, but many armorers are happy to quietly provide one with a “light backplate” even if the person owns no other armor.
 

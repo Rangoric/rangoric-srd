@@ -16,6 +16,8 @@ damage-reduction: "1/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: slat-armor
     base: breaks-as-wooden-armor
@@ -44,6 +46,18 @@ cards:
 
 # Slat Armor
 
-_Medium armor._ Cost 30 gp; Armor Bonus +3; Maximum Dex Bonus +4; Armor Check Penalty –3; Arcane Spell Failure 25%; Speed 20 ft. (30 ft.), 15 ft. (20 ft.); Weight 25 lb. ^stats
+_Medium armor_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +3
+- **Max Dex Bonus** +4
+- **Check Penalty** –3
+- **Arcane Spell Failure** 25%
+- **Speed** 20 ft. (15 ft. if base is 20 ft.)
+- **Cost** 30 gp
+- **Weight** 25 lb.
+
+^stats
 
 Slat armor is very bulky, and not very maneuverable armor made from rods and slats of wood, braided with sinew and covered by thick hide. It is most useful against slashing and bludgeoning weapons, although piercing weapons may be completely blocked if they happen to strike a slat directly.

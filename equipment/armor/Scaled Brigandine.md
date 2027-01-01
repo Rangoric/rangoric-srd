@@ -16,6 +16,8 @@ damage-reduction: "2/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/scaled-brigandine.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: scaled-brigandine
     base: breaks-as-bone-armor
@@ -44,6 +46,18 @@ cards:
 
 # Scaled Brigandine
 
-_Medium armor._ Cost 100 gp; Armor Bonus +4; Maximum Dex Bonus +3; Armor Check Penalty –4; Arcane Spell Failure 27%; Speed 20 ft. (30 ft.), 15 ft. (20 ft.); Weight 30 lb. ^stats
+_Medium armor_
+
+![[rangoric-art/pictures/scaled-brigandine.png|300]]
+
+- **Armor Bonus** +4
+- **Max Dex Bonus** +3
+- **Check Penalty** –4
+- **Arcane Spell Failure** 27%
+- **Speed** 20 ft. (15 ft. if base is 20 ft.)
+- **Cost** 100 gp
+- **Weight** 30 lb.
+
+^stats
 
 This intricate set of brigandine armor is made from the scales of the infamous [[rangoric-srd/monsters/Swamp Hellion|swamp hellion]]. Some of the more obscure types of this armor are patterned in mysterious and often eye-catching designs.

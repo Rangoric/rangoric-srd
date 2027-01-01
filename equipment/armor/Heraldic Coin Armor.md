@@ -16,6 +16,8 @@ damage-reduction: "2/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: heraldic-coin-armor
     base: breaks-as-metal-armor
@@ -44,6 +46,18 @@ cards:
 
 # Heraldic Coin Armor
 
-_Medium armor._ Cost 1,500 gp; Armor Bonus +5; Maximum Dex Bonus +3; Armor Check Penalty –4; Arcane Spell Failure 30%; Speed 20 ft. (30 ft.), 15 ft. (20 ft.); Weight 30 lb. ^stats
+_Medium armor_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +5
+- **Max Dex Bonus** +3
+- **Check Penalty** –4
+- **Arcane Spell Failure** 30%
+- **Speed** 20 ft. (15 ft. if base is 20 ft.)
+- **Cost** 1,500 gp
+- **Weight** 30 lb.
+
+^stats
 
 This unique set of armor is crafted from the various types of coins found in the realms. Everything from copper to the platinum has been used to create intricate patterns, including family crests in some instances. This armor is highly prized by war captains and nobles as a symbol of their status.

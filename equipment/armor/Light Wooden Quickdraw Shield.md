@@ -11,6 +11,8 @@ weight-lb: 6
 status: draft
 pi-review: 2026-11-22
 tags: [item]
+image: "[[rangoric-art/pictures/light-wooden-shield.png]]"
+cssclasses: [srd-card, srd-shield]
 cards:
   - id: light-wooden-quickdraw-shield
     base: breaks-as-light-wooden-shield
@@ -36,6 +38,16 @@ cards:
 
 # Light Wooden Quickdraw Shield
 
-_Shield._ Cost 53 gp; Shield Bonus +1; Armor Check Penalty –2; Arcane Spell Failure 5%; Weight 6 lb. ^stats
+_Shield_
+
+![[rangoric-art/pictures/light-wooden-shield.png|300]]
+
+- **Shield Bonus** +1
+- **Check Penalty** –2
+- **Arcane Spell Failure** 5%
+- **Cost** 53 gp
+- **Weight** 6 lb.
+
+^stats
 
 A wooden quickdraw shield is essentially the same as a steel quickdraw shield, except it responds differently to some spells and effects (such as _[[rangoric-srd/spells/Rusting Grasp|rusting grasp]]_). A druid can use a light wooden quickdraw shield, but not a steel quickdraw shield.

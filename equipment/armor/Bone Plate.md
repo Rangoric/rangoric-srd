@@ -16,6 +16,8 @@ damage-reduction: "1/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: bone-plate
     base: breaks-as-bone-armor
@@ -44,6 +46,18 @@ cards:
 
 # Bone Plate
 
-_Medium armor._ Cost 15 gp; Armor Bonus +3; Maximum Dex Bonus +4; Armor Check Penalty –4; Arcane Spell Failure 25%; Speed 20 ft. (30 ft.), 15 ft. (20 ft.); Weight 22 lb. ^stats
+_Medium armor_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +3
+- **Max Dex Bonus** +4
+- **Check Penalty** –4
+- **Arcane Spell Failure** 25%
+- **Speed** 20 ft. (15 ft. if base is 20 ft.)
+- **Cost** 15 gp
+- **Weight** 22 lb.
+
+^stats
 
 This armor is fashioned from whale rib bones (usually in lengths from 6 inches to 3 feet), and strung together with sealskin. These long bones prove good deflection from enemy weapons.

@@ -16,6 +16,8 @@ damage-reduction: "1/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: bone-exoskeleton
     base: breaks-as-bone-armor
@@ -44,6 +46,18 @@ cards:
 
 # Bone Exoskeleton
 
-_Light armor._ Cost 1,300 gp; Armor Bonus +3; Maximum Dex Bonus +6; Armor Check Penalty –2; Arcane Spell Failure 15%; Speed 30 ft. (30 ft.), 20 ft. (20 ft.); Weight 15 lb. ^stats
+_Light armor_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +3
+- **Max Dex Bonus** +6
+- **Check Penalty** –2
+- **Arcane Spell Failure** 15%
+- **Speed** Not reduced
+- **Cost** 1,300 gp
+- **Weight** 15 lb.
+
+^stats
 
 Thin strips of bone line the outside of a hide shirt, making this armor both light and durable. Although it offers excellent protection compared to most light armor, it does not have the durability of comparable metal armor. This armor may be worn by druids without penalty.

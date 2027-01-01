@@ -12,12 +12,25 @@ weight-lb: 7
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 shared_core_supported: false
 ---
 
 # Short Tonlet
 
-_Armor extra._ Cost 75 gp; Armor Bonus +1; Maximum Dex Bonus –2; Armor Check Penalty –1; Arcane Spell Failure 5%; Weight 7 lb. ^stats
+_Armor extra_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +1
+- **Max Dex Bonus** –2
+- **Check Penalty** –1
+- **Arcane Spell Failure** 5%
+- **Cost** 75 gp
+- **Weight** 7 lb.
+
+^stats
 
 Mounted soldiers sometimes wear lighter, shorter versions of the tonlet, but these pieces are rare, as the protection they offer becomes nearly negligible with the modifications made to them.
 

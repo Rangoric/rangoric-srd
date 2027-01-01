@@ -16,6 +16,8 @@ weight-lb: 25
 status: draft
 pi-review: 2026-11-22
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: wooden-armor
     base: breaks-as-leather-armor
@@ -47,6 +49,18 @@ cards:
 
 # Wooden Armor
 
-_Light armor._ Cost 20 gp; Armor Bonus +3; Maximum Dex Bonus +3; Armor Check Penalty –1; Arcane Spell Failure 15%; Speed 30 ft. (30 ft.), 20 ft. (20 ft.); Weight 25 lb. ^stats
+_Light armor_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +3
+- **Max Dex Bonus** +3
+- **Check Penalty** –1
+- **Arcane Spell Failure** 15%
+- **Speed** Not reduced
+- **Cost** 20 gp
+- **Weight** 25 lb.
+
+^stats
 
 This suit of leather armor has plates of fire-treated wood sewn over vital areas. Though not as effective as metal armor, it offers better protection than leather alone. Unlike metal armor, the wood is slightly buoyant, and the armor check penalty for [[rangoric-srd/skills/Athletics|Athletics]] checks made to swim is 0.

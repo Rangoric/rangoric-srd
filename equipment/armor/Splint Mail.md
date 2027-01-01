@@ -14,6 +14,8 @@ weight-lb: 45
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item]
+image: "[[rangoric-art/pictures/armor-default.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: splint-mail
     base: breaks-as-metal-armor
@@ -42,6 +44,19 @@ cards:
 
 # Splint Mail
 
-_Heavy armor._ Cost 200 gp; Armor Bonus +6; Maximum Dex Bonus 0; Armor Check Penalty –7; Arcane Spell Failure 40%; Speed 20 ft. (2) (30 ft.), 15 ft. (2) (20 ft.); Weight 45 lb. ^stats
+_Heavy armor_
+
+![[rangoric-art/pictures/armor-default.png|300]]
+
+- **Armor Bonus** +6
+- **Max Dex Bonus** 0
+- **Check Penalty** –7
+- **Arcane Spell Failure** 40%
+- **Speed** 20 ft. (15 ft. if base is 20 ft.)
+- **Run** x3
+- **Cost** 200 gp
+- **Weight** 45 lb.
+
+^stats
 
 Splint mail is made up of metal strips, like banded mail. The suit includes gauntlets.

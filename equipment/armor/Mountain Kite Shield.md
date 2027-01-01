@@ -11,6 +11,8 @@ weight-lb: 20
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/mountain-kite-shield.png]]"
+cssclasses: [srd-card, srd-shield]
 cards:
   - id: mountain-kite-shield
     base: breaks-as-heavy-steel-shield
@@ -36,6 +38,16 @@ cards:
 
 # Mountain Kite Shield
 
-_Shield._ Cost 100 gp; Shield Bonus +3; Armor Check Penalty –3; Arcane Spell Failure 25%; Weight 20 lb. ^stats
+_Shield_
+
+![[rangoric-art/pictures/mountain-kite-shield.png|300]]
+
+- **Shield Bonus** +3
+- **Check Penalty** –3
+- **Arcane Spell Failure** 25%
+- **Cost** 100 gp
+- **Weight** 20 lb.
+
+^stats
 
 Bigger than any shield other than a tower shield, this slab of metal offers great protection but is simply too heavy to wield properly without special training.

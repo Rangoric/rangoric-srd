@@ -11,6 +11,8 @@ weight-lb: 5
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/shield-default.png]]"
+cssclasses: [srd-card, srd-shield]
 cards:
   - id: targe
     base: breaks-as-light-wooden-shield
@@ -36,7 +38,17 @@ cards:
 
 # Targe
 
-_Shield._ Cost 20 gp; Shield Bonus +1; Armor Check Penalty –1; Arcane Spell Failure 5%; Weight 5 lb. ^stats
+_Shield_
+
+![[rangoric-art/pictures/shield-default.png|300]]
+
+- **Shield Bonus** +1
+- **Check Penalty** –1
+- **Arcane Spell Failure** 5%
+- **Cost** 20 gp
+- **Weight** 5 lb.
+
+^stats
 
 The targe (tärj) is a leather-covered wooden shield, often rimmed, bound or studded with metal and including a steel spike that protrudes from the center. The shield is small enough to be worn on the back of the off-hand forearm with a weapon held in that hand (usually a dirk). It functions as a light shield with shield spikes.
 

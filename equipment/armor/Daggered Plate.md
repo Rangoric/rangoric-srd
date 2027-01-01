@@ -16,6 +16,8 @@ damage-reduction: "3/–"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/daggered-plate.png]]"
+cssclasses: [srd-card, srd-armor]
 cards:
   - id: daggered-plate
     base: breaks-as-metal-armor
@@ -45,7 +47,20 @@ cards:
 
 # Daggered Plate
 
-_Heavy armor._ Cost 800 gp; Armor Bonus +7; Maximum Dex Bonus 0; Armor Check Penalty –7; Arcane Spell Failure 45%; Speed 20 ft. (2) (30 ft.), 15 ft. (2) (20 ft.); Weight 50 lb. ^stats
+_Heavy armor_
+
+![[rangoric-art/pictures/daggered-plate.png|300]]
+
+- **Armor Bonus** +7
+- **Max Dex Bonus** 0
+- **Check Penalty** –7
+- **Arcane Spell Failure** 45%
+- **Speed** 20 ft. (15 ft. if base is 20 ft.)
+- **Run** x3
+- **Cost** 800 gp
+- **Weight** 50 lb.
+
+^stats
 
 This impressive suit of masterwork half-plate armor looks quite ornate, with exquisitely designed interlocking plates. At the shoulders, two blades are attached that, unless carefully examined, appear to be nothing more than part of the decoration. In order to discover the true nature of this type of armor, anyone examining it must succeed at an [[rangoric-srd/skills/Investigation|Investigation]] check (DC 20).
 
