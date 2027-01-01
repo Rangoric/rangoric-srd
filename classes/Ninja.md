@@ -11,7 +11,7 @@ skill-points: "8 + Int modifier"
 status: draft
 pi-review: 2026-11-15
 kind: "Class"
-image: "[[rangoric-art/pictures/class-default.png]]"
+image: "[[rangoric-art/pictures/class-ninja.png]]"
 cssclasses: [srd-card, srd-class]
 decks:
   - id: ninja-features
@@ -538,7 +538,7 @@ cards:
 
 _Class_
 
-![[rangoric-art/pictures/class-default.png|300]]
+![[rangoric-art/pictures/class-ninja.png|300]]
 
 - **Hit Die** d8
 - **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 3/4

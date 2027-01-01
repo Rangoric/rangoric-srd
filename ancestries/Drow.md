@@ -8,7 +8,7 @@ kind: "Humanoid (elf)"
 ability-scores: "+2 Dex, +2 Cha, –2 Con"
 size: "Medium"
 speed: "30 ft."
-image: "[[rangoric-art/pictures/ancestry-default.png]]"
+image: "[[rangoric-art/pictures/ancestry-drow.png]]"
 cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: drow
@@ -158,7 +158,7 @@ cards:
 
 _[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^elf|elf]])_
 
-![[rangoric-art/pictures/ancestry-default.png|300]]
+![[rangoric-art/pictures/ancestry-drow.png|300]]
 
 - **Ability Scores** +2 Dex, +2 Cha, –2 Con
 - **Size** Medium

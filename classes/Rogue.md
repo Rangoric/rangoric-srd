@@ -11,7 +11,7 @@ skill-points: "8 + Int modifier"
 status: draft
 pi-review: 2026-11-06
 kind: "Class"
-image: "[[rangoric-art/pictures/class-default.png]]"
+image: "[[rangoric-art/pictures/class-rogue.png]]"
 cssclasses: [srd-card, srd-class]
 decks:
   - id: rogue-features
@@ -578,7 +578,7 @@ cards:
 
 _Class_
 
-![[rangoric-art/pictures/class-default.png|300]]
+![[rangoric-art/pictures/class-rogue.png|300]]
 
 - **Hit Die** d8
 - **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 3/4

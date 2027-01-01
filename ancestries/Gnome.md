@@ -8,7 +8,7 @@ kind: "Humanoid (gnome)"
 ability-scores: "+2 Con, +2 Cha, –2 Str"
 size: "Small"
 speed: "20 ft."
-image: "[[rangoric-art/pictures/ancestry-default.png]]"
+image: "[[rangoric-art/pictures/ancestry-gnome.png]]"
 cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: gnome
@@ -264,7 +264,7 @@ cards:
 
 _[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^gnome|gnome]])_
 
-![[rangoric-art/pictures/ancestry-default.png|300]]
+![[rangoric-art/pictures/ancestry-gnome.png|300]]
 
 - **Ability Scores** +2 Con, +2 Cha, –2 Str
 - **Size** [[rangoric-srd/ancestries/PC Ancestries#Small Characters|Small]]

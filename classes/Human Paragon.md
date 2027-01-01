@@ -12,7 +12,7 @@ ancestry: "[[rangoric-srd/ancestries/Human|humans]]"
 status: draft
 pi-review: 2026-11-09
 kind: "Ancestry class"
-image: "[[rangoric-art/pictures/class-default.png]]"
+image: "[[rangoric-art/pictures/fighter-human-short-hair.png]]"
 cssclasses: [srd-card, srd-class]
 decks:
   - id: human-paragon-features
@@ -141,7 +141,7 @@ cards:
 
 _Ancestry class_
 
-![[rangoric-art/pictures/class-default.png|300]]
+![[rangoric-art/pictures/fighter-human-short-hair.png|300]]
 
 - **Hit Die** d8
 - **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 3/4

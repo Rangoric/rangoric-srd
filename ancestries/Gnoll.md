@@ -7,7 +7,7 @@ kind: "Humanoid (gnoll)"
 ability-scores: "+2 Str, +2 Con"
 size: "Medium"
 speed: "30 ft."
-image: "[[rangoric-art/pictures/ancestry-default.png]]"
+image: "[[rangoric-art/pictures/ancestry-gnoll.png]]"
 cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: gnoll
@@ -94,7 +94,7 @@ cards:
 
 _[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^gnoll|gnoll]])_
 
-![[rangoric-art/pictures/ancestry-default.png|300]]
+![[rangoric-art/pictures/ancestry-gnoll.png|300]]
 
 - **Ability Scores** +2 Str, +2 Con
 - **Size** Medium

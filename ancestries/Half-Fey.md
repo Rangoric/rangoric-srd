@@ -7,7 +7,7 @@ kind: "As the mortal parent’s ancestry (counts as Fey for all special abilitie
 ability-scores: "As the mortal parent's"
 size: "Medium"
 speed: "30 ft."
-image: "[[rangoric-art/pictures/ancestry-default.png]]"
+image: "[[rangoric-art/pictures/ancestry-half-fey.png]]"
 cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: half-fey
@@ -62,7 +62,7 @@ cards:
 
 _As the mortal parent’s ancestry (counts as [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]] for all special abilities and effects)_
 
-![[rangoric-art/pictures/ancestry-default.png|300]]
+![[rangoric-art/pictures/ancestry-half-fey.png|300]]
 
 - **Ability Scores** As the mortal parent's
 - **Size** Medium

@@ -8,7 +8,7 @@ kind: "Outsider (native)"
 ability-scores: "+2 Dex, +2 Int, –2 Cha"
 size: "Medium"
 speed: "30 ft."
-image: "[[rangoric-art/pictures/ancestry-default.png]]"
+image: "[[rangoric-art/pictures/ancestry-tiefling.png]]"
 cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: tiefling
@@ -153,7 +153,7 @@ cards:
 
 _[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^native|native]])_
 
-![[rangoric-art/pictures/ancestry-default.png|300]]
+![[rangoric-art/pictures/ancestry-tiefling.png|300]]
 
 - **Ability Scores** +2 Dex, +2 Int, –2 Cha
 - **Size** Medium
