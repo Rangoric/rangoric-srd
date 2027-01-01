@@ -149,7 +149,7 @@ cards:
   - id: action-natural-attack
     base: action-attack-steps
     name: "Natural Attack"
-    tags: [starts-full-attack, full-attack, natural-attack]
+    tags: [starts-full-attack, first-attack, full-attack, natural-attack]
     action-type: standard
     on: Natural Attack On Turn
     type: base

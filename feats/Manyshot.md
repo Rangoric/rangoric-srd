@@ -37,6 +37,7 @@ cards:
     base: action-attack-steps
     action-type: standard
     name: "Manyshot: 2 Arrows"
+    tags: [first-attack]
     effects:
       - on: Attack
         type: penalty

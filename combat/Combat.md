@@ -203,6 +203,7 @@ cards:
       - add-value: Ranged
         best-of: [enhancement, luck, morale, entangled, dazzled]
         sum-of: [untyped, penalty]
+      - subtract-query: query-deadly-aim-number # feats/Deadly Aim
       - add-query: query-nonproficiency-penalty
       - add-query: query-negative-level-penalty
       - add-query: query-condition-penalty
@@ -377,6 +378,7 @@ cards:
       - add-query: query-weapon-training
       - add-query: query-weapon-damage-against-opponent
       - add-query: query-power-attack-damage # feats/Power Attack
+      - add-query: query-deadly-aim-damage # feats/Deadly Aim
   - id: query-weapon-off-hand-half-strength # 1 for an off-hand attack that adds half its Strength bonus, 0 with Double Slice (all of it) or for any other attack
     name: "Off-Hand Adds Half Strength"
     tags: [query]
@@ -407,6 +409,7 @@ cards:
       - add-query: query-weapon-training
       - add-query: query-weapon-damage-against-opponent
       - add-query: query-power-attack-damage # feats/Power Attack
+      - add-query: query-deadly-aim-damage # feats/Deadly Aim
   - id: query-weapon-dexterity-damage-hand-free
     name: "Damage (Dexterity, other hand free)"
     tags: [query]
@@ -469,6 +472,7 @@ cards:
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
       - add-query: query-weapon-damage-against-opponent
+      - add-query: query-deadly-aim-damage # feats/Deadly Aim
   - id: query-weapon-bow-damage
     name: "Bow Damage"
     tags: [query]
@@ -479,6 +483,7 @@ cards:
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
       - add-query: query-weapon-damage-against-opponent
+      - add-query: query-deadly-aim-damage # feats/Deadly Aim
   - id: query-weapon-no-strength-damage
     name: "Damage (no Strength)"
     tags: [query]
@@ -488,6 +493,7 @@ cards:
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
       - add-query: query-weapon-damage-against-opponent
+      - add-query: query-deadly-aim-damage # feats/Deadly Aim
   - id: query-weapon-no-strength-dexterity-damage
     name: "Damage (no Strength, plus Dexterity)"
     tags: [query]
@@ -499,6 +505,7 @@ cards:
         sum-of: [untyped, penalty]
       - add-query: query-weapon-training
       - add-query: query-weapon-damage-against-opponent
+      - add-query: query-deadly-aim-damage # feats/Deadly Aim
   - id: query-weapon-threat
     name: "Threat"
     tags: [query]
