@@ -7,7 +7,7 @@ category: "ranged"
 cost-gp: 350
 damage-small: "1d3"
 damage-medium: "1d4"
-critical: "19-20/x2"
+critical: "19–20/x2"
 range-ft: 30
 weight-lb: 4
 damage-type: "Piercing"
@@ -15,6 +15,8 @@ ammunition: ["[[rangoric-srd/equipment/weapons/3-Bolt Clip|3-Bolt Clip]]", "[[ra
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/crossbows]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: repeating-hand-crossbow
     base: breaks-as-projectile-weapon
@@ -42,6 +44,17 @@ cards:
 
 # Repeating Hand Crossbow
 
-_Exotic ranged weapon._ Cost 350 gp; Dmg 1d3 (S), 1d4 (M); Critical 19-20/x2; Range Increment 30 ft.; Weight 4 lb.; Type Piercing. ^stats
+_Exotic ranged weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4 (Small 1d3)
+- **Critical** 19–20/x2
+- **Type** Piercing
+- **Range** 30 ft.
+- **Cost** 350 gp
+- **Weight** 4 lb.
+
+^stats
 
 A repeating hand crossbow looks like a miniature version of its repeating cousin. As long as it holds bolts, the wielder can fire a repeating hand crossbow up to his normal number of attacks without reloading. Loading a repeating hand crossbow with a new clip is a full action that provokes an attack of opportunity.

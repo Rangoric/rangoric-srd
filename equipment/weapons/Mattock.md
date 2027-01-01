@@ -13,6 +13,8 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/axes]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: mattock
     base: breaks-as-two-handed-hafted
@@ -40,7 +42,17 @@ cards:
 
 # Mattock
 
-_Martial two-handed melee weapon._ Cost 12 gp; Dmg 1d6 (S), 2d4 (M); Critical x4; Weight 12 lb.; Type Piercing. ^stats
+_Martial two-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 2d4 (Small 1d6)
+- **Critical** x4
+- **Type** Piercing
+- **Cost** 12 gp
+- **Weight** 12 lb.
+
+^stats
 
 Derived from the digging tool of the same name, a mattock resembles a two-handed pick, but with a chisel-like blade instead of a point.
 

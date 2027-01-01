@@ -11,6 +11,8 @@ used-with: "firearms"
 status: draft
 pi-review: 2026-11-10
 tags: [item]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: pellets
     name: "Pellets"
@@ -26,6 +28,14 @@ cards:
 
 # Pellets
 
-_Ammunition for firearms._ Cost 1 gp; Weight —; Pellets, 30 handfuls: Cost 30 gp, Weight 1/2 lb. ^stats
+_Ammunition for firearms_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Cost** 1 gp
+- **Weight** —
+- **Pellets, 30 handfuls** 30 gp, 1/2 lb.
+
+^stats
 
 A handful of pellets, along with a dose of black powder, is commonly used as ammunition for one-handed and two-handed firearms with the scatter weapon quality, though rocks or other small bits of hard material can be used in the pellets' place. Using anything other than pellets or alchemical cartridges when firing off a cone attack with a scatter weapon increases the weapon's misfire range by 1 (though this increase can be removed by switching back to standard ammunition).

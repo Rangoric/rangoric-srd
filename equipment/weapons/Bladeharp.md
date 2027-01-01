@@ -7,13 +7,15 @@ category: "two-handed"
 cost-gp: 150
 damage-small: "1d6/1d6"
 damage-medium: "1d8/1d8"
-critical: "19-20/x2"
+critical: "19–20/x2"
 weight-lb: 20
 damage-type: "Slashing"
 special: ["double"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/heavy-blades, weapon-group/double]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: bladeharp
     base: breaks-as-two-handed-hafted
@@ -54,7 +56,17 @@ cards:
 
 # Bladeharp
 
-_Exotic two-handed melee weapon (double)._ Cost 150 gp; Dmg 1d6/1d6 (S), 1d8/1d8 (M); Critical 19-20/x2; Weight 20 lb.; Type Slashing. ^stats
+_Exotic two-handed melee weapon (double)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8/1d8 (Small 1d6/1d6)
+- **Critical** 19–20/x2
+- **Type** Slashing
+- **Cost** 150 gp
+- **Weight** 20 lb.
+
+^stats
 
 A bladeharp is a sturdily crafted harp, fit with blades around the outside edges. It can either be played as a harp or wielded as a weapon. The harp is constructed from steel-reinforced wood so as not to break when it is employed in combat.
 

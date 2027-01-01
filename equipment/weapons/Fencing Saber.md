@@ -7,12 +7,14 @@ category: "light"
 cost-gp: 20
 damage-small: "1d4"
 damage-medium: "1d6"
-critical: "18-20/x2"
+critical: "18–20/x2"
 weight-lb: 3
 damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: fencing-saber
     base: breaks-as-light-blade
@@ -39,6 +41,16 @@ cards:
 
 # Fencing Saber
 
-_Martial light melee weapon._ Cost 20 gp; Dmg 1d4 (S), 1d6 (M); Critical 18-20/x2; Weight 3 lb.; Type Piercing. ^stats
+_Martial light melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** 18–20/x2
+- **Type** Piercing
+- **Cost** 20 gp
+- **Weight** 3 lb.
+
+^stats
 
 A light slashing sword, the fencing saber is a courtly weapon, used by many duelists and fencers. It is a very sharp and very fast weapon and compares favorably with the rapier. Saber fencers may use the Weapon Finesse feat to apply their Dexterity modifier instead of their Strength modifier to attack rolls with a fencing saber.

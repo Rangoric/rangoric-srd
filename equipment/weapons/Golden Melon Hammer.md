@@ -13,6 +13,8 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/hammers]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: golden-melon-hammer
     base: breaks-as-two-handed-hafted
@@ -40,6 +42,16 @@ cards:
 
 # Golden Melon Hammer
 
-_Simple two-handed melee weapon._ Cost 15 gp; Dmg 1d6 (S), 1d8 (M); Critical x3; Weight 14 lb.; Type Bludgeoning. ^stats
+_Simple two-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x3
+- **Type** Bludgeoning
+- **Cost** 15 gp
+- **Weight** 14 lb.
+
+^stats
 
 This short rod bears a large faceted iron head. It is slightly heavier than a mace and deals tremendous, crushing blows to its targets.

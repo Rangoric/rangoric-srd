@@ -15,6 +15,8 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Arrows|Arrows]]"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/bows]
+image: "[[rangoric-art/pictures/composite-shortbow.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: composite-shortbow
     base: breaks-as-projectile-weapon
@@ -38,7 +40,18 @@ cards:
 
 # Composite Shortbow
 
-_Martial ranged weapon._ Cost 75 gp; Dmg 1d4 (S), 1d6 (M); Critical x3; Range Increment 70 ft.; Weight 2 lb.; Type Piercing. ^stats
+_Martial ranged weapon_
+
+![[rangoric-art/pictures/composite-shortbow.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** x3
+- **Type** Piercing
+- **Range** 70 ft.
+- **Cost** 75 gp
+- **Weight** 2 lb.
+
+^stats
 
 You need at least two hands to use a bow, regardless of its size. You can use a composite shortbow while mounted. All composite bows are made with a particular strength rating (that is, each requires a minimum Strength modifier to use with proficiency). If your Strength bonus is lower than the strength rating of the composite bow, you can’t effectively use it, so you take a –2 penalty on attacks with it. The default composite shortbow requires a Strength modifier of +0 or higher to use with proficiency. A composite shortbow can be made with a high strength rating to take advantage of an above-average Strength score; this feature allows you to add your Strength bonus to damage, up to the maximum bonus indicated for the bow. Each point of Strength bonus granted by the bow adds 75 gp to its cost.
 

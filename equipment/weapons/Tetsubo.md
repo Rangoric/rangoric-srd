@@ -13,6 +13,8 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/hammers, eastern]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: tetsubo
     base: breaks-as-two-handed-hafted
@@ -39,6 +41,16 @@ cards:
 
 # Tetsubo
 
-_Exotic two-handed melee weapon._ Cost 20 gp; Dmg 1d8 (S), 1d10 (M); Critical x4; Weight 10 lb.; Type Bludgeoning. ^stats
+_Exotic two-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d10 (Small 1d8)
+- **Critical** x4
+- **Type** Bludgeoning
+- **Cost** 20 gp
+- **Weight** 10 lb.
+
+^stats
 
 A slight improvement over the [[rangoric-srd/equipment/weapons/Greatclub|greatclub]], this weapon consists of a long, slender length whose upper half is shod with a thick sheet of studded iron. The iron gives added weight and strength to the club, while the studs are designed to crack helmets and armor.

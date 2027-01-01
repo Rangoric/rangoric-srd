@@ -14,6 +14,8 @@ special: ["trip", "brace"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/pole-arms]
+image: "[[rangoric-art/pictures/halberd.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: halberd
     base: breaks-as-two-handed-hafted
@@ -55,7 +57,17 @@ cards:
 
 # Halberd
 
-_Martial two-handed melee weapon (trip, brace)._ Cost 10 gp; Dmg 1d8 (S), 1d10 (M); Critical x3; Weight 12 lb.; Type Piercing or slashing. ^stats
+_Martial two-handed melee weapon (trip, brace)_
+
+![[rangoric-art/pictures/halberd.png|300]]
+
+- **Damage** 1d10 (Small 1d8)
+- **Critical** x3
+- **Type** Piercing or slashing
+- **Cost** 10 gp
+- **Weight** 12 lb.
+
+^stats
 
 A halberd is similar to a 5-foot-long spear, but it also has a small, axe-like head mounted near the tip. If you use a ready action to set a halberd against a charge, you deal double damage on a successful hit against a charging character.
 

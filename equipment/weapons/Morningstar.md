@@ -40,8 +40,16 @@ cards:
 
 # Morningstar
 
+_Simple one-handed melee weapon_
+
 ![[rangoric-art/pictures/morningstar.png|300]]
 
-_Simple one-handed melee weapon._ Cost 8 gp; Dmg 1d6 (S), 1d8 (M); Critical x2; Weight 6 lb.; Type Bludgeoning and piercing. ^stats
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x2
+- **Type** Bludgeoning and piercing
+- **Cost** 8 gp
+- **Weight** 6 lb.
+
+^stats
 
 A morningstar is a spiked metal ball, affixed to the top of a long handle.

@@ -14,6 +14,8 @@ special: ["brace"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/spears]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: boar-spear
     base: breaks-as-two-handed-hafted
@@ -40,7 +42,17 @@ cards:
 
 # Boar Spear
 
-_Simple two-handed melee weapon (brace)._ Cost 5 gp; Dmg 1d6 (S), 1d8 (M); Critical x2; Weight 8 lb.; Type Piercing. ^stats
+_Simple two-handed melee weapon (brace)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x2
+- **Type** Piercing
+- **Cost** 5 gp
+- **Weight** 8 lb.
+
+^stats
 
 This spear with a spiraling blade has a metal crossbar approximately halfway down its length. If you ready a boar spear against a charge and your attack hits, you get a +2 shield bonus to your AC against that creature until your next turn.
 

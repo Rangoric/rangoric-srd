@@ -15,6 +15,8 @@ special: ["performance", "trip"]
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/hammers, weapon-group/thrown]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: aklys
     base: breaks-as-light-hafted
@@ -55,7 +57,18 @@ cards:
 
 # Aklys
 
-_Exotic light melee weapon (performance, trip)._ Cost 5 gp; Dmg 1d6 (S), 1d8 (M); Critical x2; Range Increment 20 ft.; Weight 2 lb.; Type Bludgeoning. ^stats
+_Exotic light melee weapon (performance, trip)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x2
+- **Type** Bludgeoning
+- **Range** 20 ft.
+- **Cost** 5 gp
+- **Weight** 2 lb.
+
+^stats
 
 The aklys is a hooked throwing club with a 20-foot cord; you can retrieve the aklys after throwing it as a move action. The hook allows you to make trip attacks at range. Some aklyses have holes drilled through them and whistle when flung.
 

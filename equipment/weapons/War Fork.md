@@ -7,12 +7,14 @@ category: "two-handed"
 cost-gp: 20
 damage-small: "1d10"
 damage-medium: "1d12"
-critical: "19-20/x2"
+critical: "19–20/x2"
 weight-lb: 15
 damage-type: "Piercing and slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/pole-arms]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: war-fork
     base: breaks-as-two-handed-hafted
@@ -40,6 +42,16 @@ cards:
 
 # War Fork
 
-_Martial two-handed melee weapon._ Cost 20 gp; Dmg 1d10 (S), 1d12 (M); Critical 19-20/x2; Weight 15 lb.; Type Piercing and slashing. ^stats
+_Martial two-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d12 (Small 1d10)
+- **Critical** 19–20/x2
+- **Type** Piercing and slashing
+- **Cost** 20 gp
+- **Weight** 15 lb.
+
+^stats
 
 The war fork is a short polearm with two broad parallel sword blades affixed to the end. These blades can be used for stabbing, or they can be swung like an axe. The war fork has a five-foot reach. If readied against charging opponents, it deals double damage.

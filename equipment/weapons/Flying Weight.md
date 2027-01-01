@@ -7,7 +7,7 @@ category: "two-handed"
 cost-gp: 5
 damage-small: "1d4"
 damage-medium: "1d6"
-critical: "19-20/x2"
+critical: "19–20/x2"
 range-ft: 10
 weight-lb: 1.5
 damage-type: "Bludgeoning"
@@ -15,6 +15,8 @@ special: ["reach", "trip", "disarm"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/flails, weapon-group/thrown]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: flying-weight
     base: breaks-as-rope-weapon
@@ -59,7 +61,18 @@ cards:
 
 # Flying Weight
 
-_Exotic two-handed melee weapon (reach, trip, disarm)._ Cost 5 gp; Dmg 1d4 (S), 1d6 (M); Critical 19-20/x2; Range Increment 10 ft.; Weight 1-1/2 lb.; Type Bludgeoning. ^stats
+_Exotic two-handed melee weapon (reach, trip, disarm)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** 19–20/x2
+- **Type** Bludgeoning
+- **Range** 10 ft.
+- **Cost** 5 gp
+- **Weight** 1-1/2 lb.
+
+^stats
 
 (_Shuang Tao Fei Chui_): The flying weight is an oval or conical, egg-sized metal weight attached at the end of a cord of up to 15 feet in length. The flying weight is spun in the air and twirled around various parts of the body to gain tremendous momentum. The flying weight is a reach weapon that can strike opponents up to 15 feet away. Unlike other reach weapons, the weight can also strike at adjacent foes. The wielder makes trip and disarm attacks at a +1 bonus with a flying weight, and if tripped during a trip attempt, he can drop it to avoid being tripped. Characters may use the Weapon Finesse feat to add Dexterity instead of Strength modifiers to attack rolls with a flying weight.
 

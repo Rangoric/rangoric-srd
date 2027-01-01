@@ -9,6 +9,8 @@ weight-lb: 2
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/thrown]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: javelin-thrower
     base: breaks-as-projectile-weapon
@@ -29,7 +31,14 @@ cards:
 
 # Javelin Thrower
 
-_Simple ranged weapon._ Cost 2 gp; Weight 2 lb. ^stats
+_Simple ranged weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Cost** 2 gp
+- **Weight** 2 lb.
+
+^stats
 
 Also known as an _atl-atl_, this ancient weapon provides greater leverage to thrown javelins, increasing their range and power. The javelin thrower is a grooved stick with a notch at one end used for propelling javelins. To use the thrower, a javelin is loaded into the groove, and the user swings the stick with an overhand throw motion, flinging the javelin forward with much more force than is possible with an unassisted throw.
 

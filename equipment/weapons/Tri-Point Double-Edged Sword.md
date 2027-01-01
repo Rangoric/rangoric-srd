@@ -14,6 +14,8 @@ special: ["monk", "reach"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/monk, eastern]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: tri-point-double-edged-sword
     base: breaks-as-two-handed-hafted
@@ -42,7 +44,17 @@ cards:
 
 # Tri-Point Double-Edged Sword
 
-_Martial two-handed melee weapon (monk, reach)._ Cost 12 gp; Dmg 1d8 (S), 1d10 (M); Critical x3; Weight 14 lb.; Type Piercing. ^stats
+_Martial two-handed melee weapon (monk, reach)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d10 (Small 1d8)
+- **Critical** x3
+- **Type** Piercing
+- **Cost** 12 gp
+- **Weight** 14 lb.
+
+^stats
 
 Topping the head of this 5-foot-long shaft are three long, backward-curved blades fashioned in the appearance of a blossoming lotus. The unusually large head is designed to land heavy blows and multiple wounds that open away from each other.
 

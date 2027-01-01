@@ -13,6 +13,8 @@ used-with: "bows"
 status: draft
 pi-review: 2026-11-23
 tags: [item]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: flight-arrows
     name: "Flight Arrows"
@@ -28,6 +30,13 @@ cards:
 
 # Flight Arrows
 
-_Ammunition (20) for bows._ Cost 2 gp; Weight 3 lb. ^stats
+_Ammunition (20) for bows_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Cost** 2 gp
+- **Weight** 3 lb.
+
+^stats
 
 These arrows have light shafts and special fletching to give them greater range. A flight arrow's range increment is 20 feet greater with longbows and 10 feet greater with shortbows. They deal damage as if one size category smaller.

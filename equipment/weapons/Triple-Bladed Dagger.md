@@ -7,13 +7,15 @@ category: "light"
 cost-gp: 45
 damage-small: "1d4"
 damage-medium: "1d6"
-critical: "18-20/x2"
+critical: "18–20/x2"
 weight-lb: 3
 damage-type: "Piercing or slashing"
 special: ["disarm"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: triple-bladed-dagger
     base: breaks-as-light-blade
@@ -53,6 +55,16 @@ cards:
 
 # Triple-Bladed Dagger
 
-_Exotic light melee weapon (disarm)._ Cost 45 gp; Dmg 1d4 (S), 1d6 (M); Critical 18-20/x2; Weight 3 lb.; Type Piercing or slashing. ^stats
+_Exotic light melee weapon (disarm)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** 18–20/x2
+- **Type** Piercing or slashing
+- **Cost** 45 gp
+- **Weight** 3 lb.
+
+^stats
 
 This weapon is favored by duelists as an off-hand parrying weapon. To all appearances, this is a normal main gauche with a broad quillion for parrying. A release catch in the hilt allows the blade to separate into three parts, forming a tridentlike weapon that can be more efficiently used for trapping an opponent’s weapon. If the opened dagger is used to disarm an opponent, the wielder receives a +3 bonus on the [[rangoric-srd/combat/Combat Maneuvers#Disarm|combat maneuver check]].

@@ -7,12 +7,14 @@ category: "one-handed"
 cost-gp: 25
 damage-small: "1d4"
 damage-medium: "1d6"
-critical: "19-20/x3"
+critical: "19–20/x3"
 weight-lb: 5
 damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/heavy-blades]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: dadao
     base: breaks-as-one-handed-blade
@@ -40,6 +42,16 @@ cards:
 
 # Dadao
 
-_Martial one-handed melee weapon._ Cost 25 gp; Dmg 1d4 (S), 1d6 (M); Critical 19-20/x3; Weight 5 lb.; Type Slashing. ^stats
+_Martial one-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** 19–20/x3
+- **Type** Slashing
+- **Cost** 25 gp
+- **Weight** 5 lb.
+
+^stats
 
 This heavy single-bladed sword bears a long handle and a curved, tapered blade. It can be wielded either one or two handed to deal powerful blows in melee.

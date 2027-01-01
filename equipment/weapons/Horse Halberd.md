@@ -13,6 +13,8 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/pole-arms]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: horse-halberd
     base: breaks-as-one-handed-hafted
@@ -37,6 +39,16 @@ cards:
 
 # Horse Halberd
 
-_Exotic one-handed melee weapon._ Cost 5 gp; Dmg 1d4 (S), 1d6 (M); Critical x2; Weight 2 lb.; Type Piercing. ^stats
+_Exotic one-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** x2
+- **Type** Piercing
+- **Cost** 5 gp
+- **Weight** 2 lb.
+
+^stats
 
 (_Ma Ji_): The horse halberd is a strange framework of sharpened wooden rods that form a tonfa-like device that is strapped to the user’s arm, and therefore cannot be disarmed. Horse halberds are always used in pairs.

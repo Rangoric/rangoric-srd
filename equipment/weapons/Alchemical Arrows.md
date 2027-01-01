@@ -16,6 +16,8 @@ used-with: "bows"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: alchemical-arrows
     name: "Alchemical Arrows"
@@ -31,7 +33,18 @@ cards:
 
 # Alchemical Arrows
 
-_Ammunition (5) for bows._ Cost 50 gp; Dmg 1 (S), 1 (M); Critical x2; Range Increment ½ distance; Weight 1 lb.; Type Bludgeoning or piercing. ^stats
+_Ammunition (5) for bows_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1
+- **Critical** x2
+- **Type** Bludgeoning or piercing
+- **Range** ½ distance
+- **Cost** 50 gp
+- **Weight** 1 lb.
+
+^stats
 
 The heads of these arrows are made from a pointed glass vial. The vial is made from a thin glass designed to break upon impact. A successful ranged touch attack accomplishes this goal, as well as dealing 1 point of damage. The vial may be filled with one of a wide variety of alchemical substances. An [[rangoric-srd/skills/Alchemy|Alchemy]] check must be made with a DC of 18 to properly create an alchemical arrow. It has half the normal range increment. There is no chance to recover a missed arrow, as it breaks upon impacting anything.
 

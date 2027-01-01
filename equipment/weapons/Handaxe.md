@@ -13,6 +13,8 @@ damage-type: "Slashing"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/axes]
+image: "[[rangoric-art/pictures/handaxe.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: handaxe
     base: breaks-as-light-hafted
@@ -39,6 +41,16 @@ cards:
 
 # Handaxe
 
-_Martial light melee weapon._ Cost 6 gp; Dmg 1d4 (S), 1d6 (M); Critical x3; Weight 3 lb.; Type Slashing. ^stats
+_Martial light melee weapon_
+
+![[rangoric-art/pictures/handaxe.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** x3
+- **Type** Slashing
+- **Cost** 6 gp
+- **Weight** 3 lb.
+
+^stats
 
 This one-handed axe is short (roughly 1 foot long) and designed for use with one hand. Unlike throwing axes, it is not well balanced for a graceful tumbling motion, and is instead heavier at its head. Tomahawks, war hatchets, and other such names usually refer to hand axes.

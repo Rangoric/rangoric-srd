@@ -7,6 +7,8 @@ cost-gp: 500
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: adamantine-strip
     name: "Adamantine Strip"
@@ -16,4 +18,11 @@ cards:
 
 # Adamantine Strip
 
-_Accessory._ Cost 500 gp; Weight —. ^stats
+_Accessory_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Cost** 500 gp
+- **Weight** —
+
+^stats

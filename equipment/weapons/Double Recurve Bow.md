@@ -15,6 +15,8 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Arrows|Arrows]]"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/bows]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: double-recurve-bow
     base: breaks-as-projectile-weapon
@@ -44,6 +46,17 @@ cards:
 
 # Double Recurve Bow
 
-_Martial ranged weapon._ Cost 120 gp; Dmg 1d6 (S), 1d8 (M); Critical x3; Range Increment 100 ft.; Weight 3 lb.; Type Piercing. ^stats
+_Martial ranged weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x3
+- **Type** Piercing
+- **Range** 100 ft.
+- **Cost** 120 gp
+- **Weight** 3 lb.
+
+^stats
 
 The double recurve bow must be wielded with two hands. It is an incredibly powerful bow and should be considered the equivalent of a masterwork mighty _composite longbow +2_.

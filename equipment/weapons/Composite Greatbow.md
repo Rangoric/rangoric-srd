@@ -15,6 +15,8 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Arrows|Arrows]]"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/bows]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: composite-greatbow
     base: breaks-as-projectile-weapon
@@ -38,6 +40,17 @@ cards:
 
 # Composite Greatbow
 
-_Exotic ranged weapon._ Cost 325 gp; Dmg 1d8 (S), 1d10 (M); Critical x3; Range Increment 100 ft.; Weight 5 lb.; Type Piercing. ^stats
+_Exotic ranged weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d10 (Small 1d8)
+- **Critical** x3
+- **Type** Piercing
+- **Range** 100 ft.
+- **Cost** 325 gp
+- **Weight** 5 lb.
+
+^stats
 
 Composite greatbows follow all of the normal rules for composite bows, including strength ratings. For purposes of weapon proficiency and similar feats, a composite greatbow is treated as a greatbow. For example, if a character has Weapon Focus (Greatbow), that feat applies to both greatbow and composite greatbow.

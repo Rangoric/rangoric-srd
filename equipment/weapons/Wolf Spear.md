@@ -14,6 +14,8 @@ special: ["reach"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/spears]
+image: "[[rangoric-art/pictures/wolf-spear.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: wolf-spear
     base: breaks-as-two-handed-hafted
@@ -42,6 +44,16 @@ cards:
 
 # Wolf Spear
 
-_Martial two-handed melee weapon (reach)._ Cost 20 gp; Dmg 1d6 (S), 1d8 (M); Critical x3; Weight 20 lb.; Type Piercing. ^stats
+_Martial two-handed melee weapon (reach)_
+
+![[rangoric-art/pictures/wolf-spear.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x3
+- **Type** Piercing
+- **Cost** 20 gp
+- **Weight** 20 lb.
+
+^stats
 
 (_Lan Qiang_): An exceedingly rare weapon, the wolf spear is a polearm of up to 15 feet in length. The spear’s head is surrounded by barbed, metal, treelike branches. A wolf spear is a Reach weapon. It can be used to strike opponents up to 10 feet away, but cannot be used against an adjacent foe.

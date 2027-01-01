@@ -7,13 +7,15 @@ category: "ranged"
 cost-gp: 310
 damage-small: "2d4"
 damage-medium: "2d6"
-critical: "19-20/x3"
+critical: "19–20/x3"
 range-ft: 20
 weight-lb: 3
 damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/spears]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: star-bite-javelin
     base: breaks-as-one-handed-hafted
@@ -43,7 +45,18 @@ cards:
 
 # Star-Bite Javelin
 
-_Simple ranged weapon._ Cost 310 gp; Dmg 2d4 (S), 2d6 (M); Critical 19-20/x3; Range Increment 20 ft.; Weight 3 lb.; Type Piercing. ^stats
+_Simple ranged weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 2d6 (Small 2d4)
+- **Critical** 19–20/x3
+- **Type** Piercing
+- **Range** 20 ft.
+- **Cost** 310 gp
+- **Weight** 3 lb.
+
+^stats
 
 This is a masterwork javelin whose head hides a tension-cocked mechanism that drives barbs or blades out of the head of the weapon when it strikes a target. It also contains a poison reservoir that is revealed when the haft is twisted, allowing poison to be added. The shaft is screwed back onto the head.
 

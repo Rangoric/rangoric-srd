@@ -13,6 +13,8 @@ damage-type: "Bludgeoning, piercing, or slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/pole-arms]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: poleaxe
     base: breaks-as-two-handed-hafted
@@ -59,6 +61,16 @@ cards:
 
 # Poleaxe
 
-_Martial two-handed melee weapon._ Cost 20 gp; Dmg 1d6 (S), 1d8 (M); Critical x2; Weight 12 lb.; Type Bludgeoning, piercing, or slashing. ^stats
+_Martial two-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x2
+- **Type** Bludgeoning, piercing, or slashing
+- **Cost** 20 gp
+- **Weight** 12 lb.
+
+^stats
 
 This is a 5 ft. long polearm with a circular crosspiece near one end and a combination hammer, axe and spear weapon head at the other. This special weapon head allows for bludgeoning, slashing and piercing attacks. The kind of damage intended must be declared prior to each attack.

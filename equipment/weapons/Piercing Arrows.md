@@ -16,6 +16,8 @@ used-with: "bows"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: piercing-arrows
     name: "Piercing Arrows"
@@ -31,6 +33,17 @@ cards:
 
 # Piercing Arrows
 
-_Ammunition (20) for bows._ Cost 2 gp; Dmg 1d6 (S), 1d8 (M); Critical x3; Range Increment Per bow; Weight 3 lb.; Type Piercing. ^stats
+_Ammunition (20) for bows_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x3
+- **Type** Piercing
+- **Range** Per bow
+- **Cost** 2 gp
+- **Weight** 3 lb.
+
+^stats
 
 The piercing arrowhead is a four-inch long, stiletto-like design, which allows the blade to pass through some types of armor far more easily than conventional broad heads. When used against padded, leather, studded leather, scale, or chainmail armor, these arrows gain a +2 circumstance bonus to hit. This bonus does not apply to damage.

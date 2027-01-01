@@ -8,6 +8,8 @@ weight-lb: 5
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: harpoon-spear
     name: "Harpoon Spear"
@@ -23,4 +25,11 @@ cards:
 
 # Harpoon Spear
 
-_Ammunition._ Cost 5 gp; Weight 5 lb. ^stats
+_Ammunition_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Cost** 5 gp
+- **Weight** 5 lb.
+
+^stats

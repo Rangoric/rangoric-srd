@@ -13,6 +13,8 @@ damage-type: "Slashing"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/heavy-blades]
+image: "[[rangoric-art/pictures/scimitar.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: scimitar
     base: breaks-as-one-handed-blade
@@ -39,6 +41,16 @@ cards:
 
 # Scimitar
 
-_Martial one-handed melee weapon._ Cost 15 gp; Dmg 1d4 (S), 1d6 (M); Critical 18–20/x2; Weight 4 lb.; Type Slashing. ^stats
+_Martial one-handed melee weapon_
+
+![[rangoric-art/pictures/scimitar.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** 18–20/x2
+- **Type** Slashing
+- **Cost** 15 gp
+- **Weight** 4 lb.
+
+^stats
 
 This curved sword is shorter than a longsword and longer than a shortsword. Only the outer edge is sharp, and the back is flat, giving the blade a triangular cross-section.

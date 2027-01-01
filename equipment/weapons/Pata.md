@@ -14,6 +14,8 @@ special: ["performance"]
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/axes, weapon-group/light-blades]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: pata
     base: breaks-as-light-blade
@@ -39,7 +41,17 @@ cards:
 
 # Pata
 
-_Exotic light melee weapon (performance)._ Cost 14 gp; Dmg 1d4 (S), 1d6 (M); Critical x3; Weight 3 lb.; Type Piercing. ^stats
+_Exotic light melee weapon (performance)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** x3
+- **Type** Piercing
+- **Cost** 14 gp
+- **Weight** 3 lb.
+
+^stats
 
 An evolution of the punching dagger, the pata is a short sword that ends in a full, fingerless gauntlet hilt. You punch rather than stab with the weapon, allowing you to put more force behind each strike. While wearing a pata, you cannot use that hand for anything else. A pata provides a +10 bonus to your CMD against being [[rangoric-srd/combat/Combat Maneuvers#Disarm|disarmed]].
 

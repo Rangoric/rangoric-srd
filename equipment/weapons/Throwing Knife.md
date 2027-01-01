@@ -14,6 +14,8 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: throwing-knife
     base: breaks-as-light-blade
@@ -40,7 +42,18 @@ cards:
 
 # Throwing Knife
 
-_Simple ranged weapon._ Cost 1 gp; Dmg 1d2 (S), 1d3 (M); Critical x2; Range Increment 10 ft.; Weight 1/2 lb.; Type Piercing. ^stats
+_Simple ranged weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d3 (Small 1d2)
+- **Critical** x2
+- **Type** Piercing
+- **Range** 10 ft.
+- **Cost** 1 gp
+- **Weight** 1/2 lb.
+
+^stats
 
 Easily concealed, this needle-like blade is approximately four inches in length. The lightweight, fluid nature of these weapons allows the wielder to throw two at a time from his primary weapon hand.
 

@@ -7,12 +7,14 @@ category: "one-handed"
 cost-gp: 14
 damage-small: "1d4"
 damage-medium: "1d4"
-critical: "19-20/x2"
+critical: "19–20/x2"
 weight-lb: 2
 damage-type: "Piercing or slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/light-blades]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: snake-ring
     base: breaks-as-one-handed-blade
@@ -52,6 +54,16 @@ cards:
 
 # Snake Ring
 
-_Exotic one-handed melee weapon._ Cost 14 gp; Dmg 1d4 (S), 1d4 (M); Critical 19-20/x2; Weight 2 lb.; Type Piercing or slashing. ^stats
+_Exotic one-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4
+- **Critical** 19–20/x2
+- **Type** Piercing or slashing
+- **Cost** 14 gp
+- **Weight** 2 lb.
+
+^stats
 
 (_She Huan_): A one-foot diameter sharpened ring used in melee, the snake ring is much like the wind and fire wheel, but has a wavy-shaped stabbing blade projecting horizontally from each side of the ring’s base. Snake rings are normally used in pairs.

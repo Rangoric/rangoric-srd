@@ -14,6 +14,8 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/spears, weapon-group/thrown]
+image: "[[rangoric-art/pictures/gae-bolga.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: gae-bolga
     base: breaks-as-two-handed-hafted
@@ -58,7 +60,18 @@ cards:
 
 # Gae Bolga
 
-_Martial two-handed melee weapon._ Cost 20 gp; Dmg 1d6 (S), 1d8 (M); Critical x3; Range Increment 15 ft.; Weight 10 lb.; Type Piercing. ^stats
+_Martial two-handed melee weapon_
+
+![[rangoric-art/pictures/gae-bolga.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x3
+- **Type** Piercing
+- **Range** 15 ft.
+- **Cost** 20 gp
+- **Weight** 10 lb.
+
+^stats
 
 A heavy shortspear with a wickedly barbed head, the gae bolga is a feared weapon wielded by the mightiest warriors of certain barbarian tribes. When thrust into a wound, the barbs catch on the flesh and organs. When the spear is with-drawn, it tears the victim’s entrails out in a rather messy fashion.
 

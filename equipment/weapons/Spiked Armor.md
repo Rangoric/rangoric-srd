@@ -13,6 +13,8 @@ damage-type: "Piercing"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/close]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: spiked-armor-bash
     name: "Spiked Armor"
@@ -33,6 +35,16 @@ cards:
 
 # Spiked Armor
 
-_Martial light melee weapon._ Cost special; Dmg 1d4 (S), 1d6 (M); Critical x2; Weight special; Type Piercing. ^stats
+_Martial light melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** x2
+- **Type** Piercing
+- **Cost** special
+- **Weight** special
+
+^stats
 
 You can outfit your armor with spikes, which can deal damage in a grapple or as a separate attack. See Armor for details.

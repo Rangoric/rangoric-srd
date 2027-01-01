@@ -13,6 +13,8 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/close]
+image: "[[rangoric-art/pictures/light-shield.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: light-shield-bash
     name: "Light Shield"
@@ -33,6 +35,16 @@ cards:
 
 # Light Shield
 
-_Martial light melee weapon._ Cost special; Dmg 1d2 (S), 1d3 (M); Critical x2; Weight special; Type Bludgeoning. ^stats
+_Martial light melee weapon_
+
+![[rangoric-art/pictures/light-shield.png|300]]
+
+- **Damage** 1d3 (Small 1d2)
+- **Critical** x2
+- **Type** Bludgeoning
+- **Cost** special
+- **Weight** special
+
+^stats
 
 You can bash with a shield instead of using it for defense. See Armor for details.

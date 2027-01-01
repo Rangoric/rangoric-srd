@@ -14,6 +14,8 @@ special: ["disarm", "trip"]
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/flails]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: heavy-flail
     base: breaks-as-two-handed-hafted
@@ -41,7 +43,17 @@ cards:
 
 # Heavy Flail
 
-_Martial two-handed melee weapon (disarm, trip)._ Cost 15 gp; Dmg 1d8 (S), 1d10 (M); Critical 19–20/x2; Weight 10 lb.; Type Bludgeoning. ^stats
+_Martial two-handed melee weapon (disarm, trip)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d10 (Small 1d8)
+- **Critical** 19–20/x2
+- **Type** Bludgeoning
+- **Cost** 15 gp
+- **Weight** 10 lb.
+
+^stats
 
 Similar to a light flail, a heavy flail has a larger metal ball and a longer handle. With a flail, you get a +2 bonus on [[rangoric-srd/combat/Combat Maneuvers#Disarm|combat maneuver checks]] made to disarm an enemy.
 

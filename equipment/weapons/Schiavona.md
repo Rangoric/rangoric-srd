@@ -7,12 +7,14 @@ category: "one-handed"
 cost-gp: 25
 damage-small: "1d6"
 damage-medium: "1d8"
-critical: "18-20/x2"
+critical: "18–20/x2"
 weight-lb: 3
 damage-type: "Piercing or slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/heavy-blades]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: schiavona
     base: breaks-as-one-handed-blade
@@ -53,7 +55,17 @@ cards:
 
 # Schiavona
 
-_Martial one-handed melee weapon._ Cost 25 gp; Dmg 1d6 (S), 1d8 (M); Critical 18-20/x2; Weight 3 lb.; Type Piercing or slashing. ^stats
+_Martial one-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** 18–20/x2
+- **Type** Piercing or slashing
+- **Cost** 25 gp
+- **Weight** 3 lb.
+
+^stats
 
 The schiavona soldier’s sword is suitable for both cutting and thrusting. Its extreme ease of use and excellent balance makes it equally suitable for both foot soldiers and cavalry. The hilt is a complex assembly of iron bars, which forms a basket that provides very good protection for the wielder’s hand without the bulk associated with most basket hilts. On the inner side of the cross guard is an iron thumb loop. A type of schiavona with a more elaborate guard in the form of interlocking leaves and stems is a favored sword among elves.
 

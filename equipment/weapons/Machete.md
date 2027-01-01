@@ -14,6 +14,8 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades, weapon-group/thrown]
+image: "[[rangoric-art/pictures/machete.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: machete
     base: breaks-as-one-handed-blade
@@ -55,6 +57,17 @@ cards:
 
 # Machete
 
-_Simple one-handed melee weapon._ Cost 5 gp; Dmg 1d4 (S), 1d6 (M); Critical x2; Range Increment 10 ft.; Weight 2 lb.; Type Slashing. ^stats
+_Simple one-handed melee weapon_
+
+![[rangoric-art/pictures/machete.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** x2
+- **Type** Slashing
+- **Range** 10 ft.
+- **Cost** 5 gp
+- **Weight** 2 lb.
+
+^stats
 
 Although smaller than a short sword, the machete is still an effective primary weapon for Small creatures, made all the more deadly because of its use as a ranged weapon.

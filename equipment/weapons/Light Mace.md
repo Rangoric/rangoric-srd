@@ -13,6 +13,8 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/hammers]
+image: "[[rangoric-art/pictures/light-mace.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: light-mace
     base: breaks-as-light-hafted
@@ -38,6 +40,16 @@ cards:
 
 # Light Mace
 
-_Simple light melee weapon._ Cost 5 gp; Dmg 1d4 (S), 1d6 (M); Critical x2; Weight 4 lb.; Type Bludgeoning. ^stats
+_Simple light melee weapon_
+
+![[rangoric-art/pictures/light-mace.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** x2
+- **Type** Bludgeoning
+- **Cost** 5 gp
+- **Weight** 4 lb.
+
+^stats
 
 A mace is made up of an ornate metal head attached to a simple wooden or metal shaft. The mace’s head is usually flanged to cause more pain or damage. Some more primitive maces are made with stone bound to a wooden haft with leather straps.

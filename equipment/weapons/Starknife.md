@@ -14,6 +14,8 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/light-blades, weapon-group/thrown]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: starknife
     base: breaks-as-light-blade
@@ -57,6 +59,17 @@ cards:
 
 # Starknife
 
-_Martial light melee weapon._ Cost 24 gp; Dmg 1d3 (S), 1d4 (M); Critical x3; Range Increment 20 ft.; Weight 3 lb.; Type Piercing. ^stats
+_Martial light melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4 (Small 1d3)
+- **Critical** x3
+- **Type** Piercing
+- **Range** 20 ft.
+- **Cost** 24 gp
+- **Weight** 3 lb.
+
+^stats
 
 From a central metal ring, four tapering metal blades extend like points on a compass rose. You can stab with a starknife or throw it.

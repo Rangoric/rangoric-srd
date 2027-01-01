@@ -13,6 +13,8 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/spears]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: jump-spear
     base: breaks-as-two-handed-hafted
@@ -57,7 +59,17 @@ cards:
 
 # Jump Spear
 
-_Exotic two-handed melee weapon._ Cost 8 gp; Dmg 1d6 (S), 1d8 (M); Critical x3; Weight 7 lb.; Type Piercing. ^stats
+_Exotic two-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x3
+- **Type** Piercing
+- **Cost** 8 gp
+- **Weight** 7 lb.
+
+^stats
 
 This weapon is a normal shortspear with a crossbar set near the tip. The wielder can set his feet on the crossbar and fall for a distance, landing on the point with the full weight of his body. This is considered a standard melee attack. If this attack hits its target, an additional 1d10 points of damage per 10 feet of falling is dealt (1d6 for small creatures, 1d12 for large). This damage is multiplied on a critical hit. Anyone who makes this type of attack takes full falling damage for the distance of the fall minus 10 feet. If the attack hits an opponent, the GM rolls an attack against the wielder's Reflex Defense with an attack bonus of the distance fallen in feet − 10, and on a miss the wielder takes half this damage. (Jumping out of a tree and missing is a painful lesson, but it must be learned.)
 

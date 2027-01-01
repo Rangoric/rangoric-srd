@@ -14,6 +14,8 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Sling Bullets|Sling Bullets]]", "
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/thrown]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: sling
     base: breaks-as-leather-weapon
@@ -59,7 +61,18 @@ cards:
 
 # Sling
 
-_Simple ranged weapon._ Cost —; Dmg 1d3 (S), 1d4 (M); Critical x2; Range Increment 50 ft.; Weight 0 lb.; Type Bludgeoning. ^stats
+_Simple ranged weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4 (Small 1d3)
+- **Critical** x2
+- **Type** Bludgeoning
+- **Range** 50 ft.
+- **Cost** —
+- **Weight** 0 lb.
+
+^stats
 
 A sling is little more than a leather cup attached to a pair of strings. Your Strength modifier applies to damage rolls when you use a sling, just as it does for thrown weapons. You can fire, but not load, a sling with one hand. Loading a sling is a move action that requires two hands and provokes attacks of opportunity.
 

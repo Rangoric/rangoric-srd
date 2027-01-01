@@ -14,6 +14,8 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/hammers, weapon-group/thrown]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: light-hammer
     base: breaks-as-light-hafted
@@ -55,6 +57,17 @@ cards:
 
 # Light Hammer
 
-_Martial light melee weapon._ Cost 1 gp; Dmg 1d3 (S), 1d4 (M); Critical x2; Range Increment 20 ft.; Weight 2 lb.; Type Bludgeoning. ^stats
+_Martial light melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4 (Small 1d3)
+- **Critical** x2
+- **Type** Bludgeoning
+- **Range** 20 ft.
+- **Cost** 1 gp
+- **Weight** 2 lb.
+
+^stats
 
 A lighter version of a warhammer, this weapon usually has a sleek metal head with one striking surface.

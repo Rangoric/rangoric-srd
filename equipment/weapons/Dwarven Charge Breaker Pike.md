@@ -14,6 +14,8 @@ special: ["reach"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/spears]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: dwarven-charge-breaker-pike
     base: breaks-as-two-handed-hafted
@@ -41,6 +43,16 @@ cards:
 
 # Dwarven Charge Breaker Pike
 
-_Exotic two-handed melee weapon (reach)._ Cost 70 gp; Dmg 2d4 (S), 2d4 (M); Critical x3; Weight 1 lb.; Type Piercing. ^stats
+_Exotic two-handed melee weapon (reach)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 2d4
+- **Critical** x3
+- **Type** Piercing
+- **Cost** 70 gp
+- **Weight** 1 lb.
+
+^stats
 
 This long-hafted pike features a stout but unwieldy crosspiece 3 ft. below the weapon’s tip. If you use a ready action to set this weapon against a charge, you deal double damage provided you score a hit against a charging opponent. In addition, you can prevent that opponent from reaching you by succeeding on a [[rangoric-srd/combat/Combat Maneuvers|combat maneuver check]] against his CMD.

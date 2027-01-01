@@ -8,6 +8,8 @@ used-with: "firearms"
 status: draft
 pi-review: 2026-11-10
 tags: [item]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: metal-cartridge
     name: "Metal Cartridge"
@@ -23,6 +25,13 @@ cards:
 
 # Metal Cartridge
 
-_Ammunition for firearms._ Cost 15 gp; Weight —. ^stats
+_Ammunition for firearms_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Cost** 15 gp
+- **Weight** —
+
+^stats
 
 These sturdier versions of alchemical cartridges serve as the ammunition for advanced firearms. They can hold either bullets or pellets.

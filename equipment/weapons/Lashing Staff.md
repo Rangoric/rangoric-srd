@@ -13,6 +13,8 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/hammers]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: lashing-staff
     base: breaks-as-two-handed-hafted
@@ -39,6 +41,16 @@ cards:
 
 # Lashing Staff
 
-_Simple two-handed melee weapon._ Cost 3 gp; Dmg 1d6 (S), 1d8 (M); Critical x2; Weight 5 lb.; Type Bludgeoning. ^stats
+_Simple two-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x2
+- **Type** Bludgeoning
+- **Cost** 3 gp
+- **Weight** 5 lb.
+
+^stats
 
 (_Chang Xiao Bang_): A staff with a single nunchaku-like flail head, the lashing staff resembles an agricultural flail.

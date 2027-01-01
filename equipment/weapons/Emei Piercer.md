@@ -14,6 +14,8 @@ special: ["monk"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/light-blades, weapon-group/monk]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: emei-piercer
     base: breaks-as-light-blade
@@ -39,7 +41,17 @@ cards:
 
 # Emei Piercer
 
-_Exotic light melee weapon (monk)._ Cost 2 gp; Dmg 1d2 (S), 1d3 (M); Critical x3; Weight 1/2 lb.; Type Piercing. ^stats
+_Exotic light melee weapon (monk)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d3 (Small 1d2)
+- **Critical** x3
+- **Type** Piercing
+- **Cost** 2 gp
+- **Weight** 1/2 lb.
+
+^stats
 
 (_Emei Ci_): The emei piercer is a foot-long slender metal rod, sharpened at both ends with an adjustable ring affixed to its midpoint. The ring is worn on the index finger, allowing the rod to be gripped comfortably for stabbing attacks, with no chance of the weapon being dropped or disarmed. Emei piercers are nearly always used in pairs. The Weapon Finesse feat can be applied to add one’s Dexterity modifier instead of one’s Strength modifier to attack rolls.
 

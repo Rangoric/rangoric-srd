@@ -7,13 +7,15 @@ category: "light"
 cost-gp: 40
 damage-small: "1d3"
 damage-medium: "1d4"
-critical: "18-20/x2"
+critical: "18–20/x2"
 range-ft: 10
 weight-lb: 2
 damage-type: "Piercing or slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades, weapon-group/thrown]
+image: "[[rangoric-art/pictures/elven-long-knife.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: elven-long-knife
     base: breaks-as-light-blade
@@ -75,6 +77,17 @@ cards:
 
 # Elven Long Knife
 
-_Exotic light melee weapon._ Cost 40 gp; Dmg 1d3 (S), 1d4 (M); Critical 18-20/x2; Range Increment 10 ft.; Weight 2 lb.; Type Piercing or slashing. ^stats
+_Exotic light melee weapon_
+
+![[rangoric-art/pictures/elven-long-knife.png|300]]
+
+- **Damage** 1d4 (Small 1d3)
+- **Critical** 18–20/x2
+- **Type** Piercing or slashing
+- **Range** 10 ft.
+- **Cost** 40 gp
+- **Weight** 2 lb.
+
+^stats
 
 This long, thin knife is balanced for throwing despite the slight curve in its blade. Elven hunters and assassins favor it because of the versatility and small size it offers.

@@ -15,6 +15,8 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Arrows|Arrows]]"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/bows]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: horse-archers-composite-longbow
     base: breaks-as-projectile-weapon
@@ -38,6 +40,17 @@ cards:
 
 # Horse Archer's Composite Longbow
 
-_Exotic ranged weapon._ Cost 160 gp; Dmg 1d6 (S), 1d8 (M); Critical x3; Range Increment 130 ft.; Weight 3 lb.; Type Piercing. ^stats
+_Exotic ranged weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x3
+- **Type** Piercing
+- **Range** 130 ft.
+- **Cost** 160 gp
+- **Weight** 3 lb.
+
+^stats
 
 The composite horse archer’s bows follow all of the normal rules for composite bows, including strength ratings. It otherwise conforms to the rules detailed for the horse archer’s longbow.

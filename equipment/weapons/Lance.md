@@ -14,6 +14,8 @@ special: ["reach"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/spears]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: lance
     base: breaks-as-two-handed-hafted
@@ -42,7 +44,17 @@ cards:
 
 # Lance
 
-_Martial two-handed melee weapon (reach)._ Cost 10 gp; Dmg 1d6 (S), 1d8 (M); Critical x3; Weight 10 lb.; Type Piercing. ^stats
+_Martial two-handed melee weapon (reach)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x3
+- **Type** Piercing
+- **Cost** 10 gp
+- **Weight** 10 lb.
+
+^stats
 
 A lance deals double damage when used from the back of a charging mount. It has reach, so you can strike opponents 10 feet away with it, but you can’t use it against an adjacent foe.
 

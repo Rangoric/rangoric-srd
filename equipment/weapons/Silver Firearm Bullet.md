@@ -8,6 +8,8 @@ used-with: "firearms"
 status: draft
 pi-review: 2026-11-10
 tags: [item]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: silver-firearm-bullet
     name: "Silver Firearm Bullet"
@@ -24,6 +26,13 @@ cards:
 
 # Silver Firearm Bullet
 
-_Ammunition for firearms._ Cost 25 gp; Weight —. ^stats
+_Ammunition for firearms_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Cost** 25 gp
+- **Weight** —
+
+^stats
 
 This ammunition is specifically crafted from silver, and though nonmagical, it is particularly detrimental to lycanthropes, automatically confirming any critical threats against such creatures. A firearm that is shooting a silver bullet takes a –1 penalty on damage rolls (with a minimum of 1 point of damage).

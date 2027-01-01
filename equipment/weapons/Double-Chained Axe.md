@@ -14,6 +14,8 @@ special: ["trip", "disarm"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/axes, weapon-group/flails]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: double-chained-axe
     base: breaks-as-two-handed-hafted
@@ -54,7 +56,17 @@ cards:
 
 # Double-Chained Axe
 
-_Exotic two-handed melee weapon (trip, disarm)._ Cost 30 gp; Dmg 1d6/1d6 (S), 1d8/1d8 (M); Critical x3; Weight 20 lb.; Type Slashing. ^stats
+_Exotic two-handed melee weapon (trip, disarm)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8/1d8 (Small 1d6/1d6)
+- **Critical** x3
+- **Type** Slashing
+- **Cost** 30 gp
+- **Weight** 20 lb.
+
+^stats
 
 The double-chained axe is a long haft with a chain axe attached to either end. It may be used as a double weapon, but the user incurs all the normal attack penalties for fighting with two weapons, as if he were using a one-handed weapon and a light weapon. The double-chained axe may not be used as a double weapon if wielded in one hand.
 

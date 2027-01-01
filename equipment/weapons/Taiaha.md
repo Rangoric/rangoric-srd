@@ -14,6 +14,8 @@ special: ["double"]
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/double, weapon-group/hammers]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: taiaha
     base: breaks-as-one-handed-hafted
@@ -62,6 +64,16 @@ cards:
 
 # Taiaha
 
-_Exotic one-handed melee weapon (double)._ Cost 10 gp; Dmg 1d8/1d4 (S), 1d10/1d6 (M); Critical x2/x3; Weight 8 lb.; Type Bludgeoning or piercing. ^stats
+_Exotic one-handed melee weapon (double)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d10/1d6 (Small 1d8/1d4)
+- **Critical** x2/x3
+- **Type** Bludgeoning or piercing
+- **Cost** 10 gp
+- **Weight** 8 lb.
+
+^stats
 
 A taiaha is a long, heavy stick, club-shaped at one end and tipped with a wooden or metal spear point at the other. You wield it with a combination of solid strikes with the club and fending motions with the spear. A taiaha can be wielded as a martial weapon that deals 1d8/×2 bludgeoning damage.

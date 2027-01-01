@@ -13,6 +13,8 @@ damage-type: "Piercing"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/light-blades]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: rapier
     base: breaks-as-one-handed-blade
@@ -39,6 +41,16 @@ cards:
 
 # Rapier
 
-_Martial one-handed melee weapon._ Cost 20 gp; Dmg 1d4 (S), 1d6 (M); Critical 18–20/x2; Weight 2 lb.; Type Piercing. ^stats
+_Martial one-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** 18–20/x2
+- **Type** Piercing
+- **Cost** 20 gp
+- **Weight** 2 lb.
+
+^stats
 
 You can use the Weapon Finesse feat to apply your Dexterity modifier instead of your Strength modifier to attack rolls with a rapier sized for you, even though it isn’t a light weapon for you. You can’t wield a rapier in two hands in order to apply 1-1/2 times your Strength bonus to damage.

@@ -14,6 +14,8 @@ special: ["disarm", "trip"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/flails]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: double-flying-claw
     base: breaks-as-rope-weapon
@@ -38,7 +40,17 @@ cards:
 
 # Double Flying Claw
 
-_Exotic one-handed melee weapon (disarm, trip)._ Cost 18 gp; Dmg 1d8 (S), 1d10 (M); Critical x2; Weight 4 lb.; Type Slashing. ^stats
+_Exotic one-handed melee weapon (disarm, trip)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d10 (Small 1d8)
+- **Critical** x2
+- **Type** Slashing
+- **Cost** 18 gp
+- **Weight** 4 lb.
+
+^stats
 
 (_Shuang Fei Zhua_): The double flying claw consists of two metal claws—the five hooks on each spread like a clawing hand—connected by a doubled cord six feet or more in length. A double flying claw is a double weapon. When used as a double weapon, it incurs all of the normal attack penalties associated with fighting with two weapons (although the off-hand weapon is considered light). The wielder can make trip attacks with a double flying claw, and if he is tripped during the trip attempt, he can drop the weapon to avoid being tripped himself. A double flying claw can also be used to disarm an opponent, adding a +2 bonus on [[rangoric-srd/combat/Combat Maneuvers#Disarm|combat maneuver checks]] made to disarm.
 

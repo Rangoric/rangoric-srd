@@ -14,6 +14,8 @@ special: ["reach", "trip"]
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/pole-arms]
+image: "[[rangoric-art/pictures/horsechopper.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: horsechopper
     base: breaks-as-two-handed-hafted
@@ -57,6 +59,16 @@ cards:
 
 # Horsechopper
 
-_Martial two-handed melee weapon (reach, trip)._ Cost 10 gp; Dmg 1d8 (S), 1d10 (M); Critical x3; Weight 12 lb.; Type Piercing or slashing. ^stats
+_Martial two-handed melee weapon (reach, trip)_
+
+![[rangoric-art/pictures/horsechopper.png|300]]
+
+- **Damage** 1d10 (Small 1d8)
+- **Critical** x3
+- **Type** Piercing or slashing
+- **Cost** 10 gp
+- **Weight** 12 lb.
+
+^stats
 
 Crafted by goblins to give themselves an advantage against horses, this weapon is essentially a halberd with an enlarged hook opposite the blade. A horsechopper has reach: you can strike opponents 10 feet away with it, but you can’t use it against an adjacent foe. You can use a horsechopper to make [[rangoric-srd/combat/Combat Maneuvers#Trip|trip]] attacks; if you are tripped during your own trip attempt, you can drop it to avoid being tripped.

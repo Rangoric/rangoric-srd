@@ -15,6 +15,8 @@ quantity: 5
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/close, weapon-group/monk, weapon-group/thrown, eastern]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: wushu-dart
     base: breaks-as-light-hafted
@@ -58,7 +60,18 @@ cards:
 
 # Wushu Dart
 
-_Martial light melee weapon (monk)._ Cost 1 gp; Dmg 1d2 (S), 1d3 (M); Critical x2; Range Increment 10 ft.; Weight —; Type Piercing. ^stats
+_Martial light melee weapon (monk)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d3 (Small 1d2)
+- **Critical** x2
+- **Type** Piercing
+- **Range** 10 ft.
+- **Cost** 1 gp
+- **Weight** —
+
+^stats
 
 This sharpened wooden spike can be used as a punching weapon but it is perfectly balanced for throwing.
 

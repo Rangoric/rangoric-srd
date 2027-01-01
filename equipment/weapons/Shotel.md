@@ -14,6 +14,8 @@ special: ["performance"]
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/heavy-blades]
+image: "[[rangoric-art/pictures/shotel.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: shotel
     base: breaks-as-one-handed-blade
@@ -39,7 +41,17 @@ cards:
 
 # Shotel
 
-_Exotic one-handed melee weapon (performance)._ Cost 30 gp; Dmg 1d6 (S), 1d8 (M); Critical x3; Weight 3 lb.; Type Piercing. ^stats
+_Exotic one-handed melee weapon (performance)_
+
+![[rangoric-art/pictures/shotel.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x3
+- **Type** Piercing
+- **Cost** 30 gp
+- **Weight** 3 lb.
+
+^stats
 
 The shotel is a downward-curving sword designed to reach over or around an opponent's shield. You gain a +1 bonus on attack rolls with a shotel against opponents using bucklers, light shields, or heavy shields.
 

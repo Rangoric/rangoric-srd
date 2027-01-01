@@ -13,6 +13,8 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/axes]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: rafters-pick
     base: breaks-as-one-handed-hafted
@@ -39,7 +41,17 @@ cards:
 
 # Rafter's Pick
 
-_Martial one-handed melee weapon._ Cost 250 gp; Dmg 1d3 (S), 1d4 (M); Critical x4; Weight 8 lb.; Type Piercing. ^stats
+_Martial one-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4 (Small 1d3)
+- **Critical** x4
+- **Type** Piercing
+- **Cost** 250 gp
+- **Weight** 8 lb.
+
+^stats
 
 This weapon’s primary function is as a tool useful for climbing and exploring. In its normal form, it resembles a small pick or ice axe and can be used either for climbing or for digging through soft earth and rockfalls.
 

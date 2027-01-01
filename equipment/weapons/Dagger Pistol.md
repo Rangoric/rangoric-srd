@@ -18,6 +18,8 @@ damage-type: "Bludgeoning and piercing"
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/firearms]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: dagger-pistol
     name: "Dagger Pistol"
@@ -61,6 +63,19 @@ cards:
 
 # Dagger Pistol
 
-_Exotic one-handed early firearm._ Cost 740 gp; Dmg 1d3 (S), 1d4 (M); Critical x3; Range Increment 10 ft.; Misfire 1 (5 ft.); Capacity 1; Weight 1 lb.; Type Bludgeoning and piercing. ^stats
+_Exotic one-handed early firearm_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4 (Small 1d3)
+- **Critical** x3
+- **Type** Bludgeoning and piercing
+- **Range** 10 ft.
+- **Misfire** 1 (5 ft.)
+- **Capacity** 1
+- **Cost** 740 gp
+- **Weight** 1 lb.
+
+^stats
 
 A combination of a coat pistol and a blade, the dagger pistol can be used as both weapons. The awkwardness of the configuration means you do not gain the bonus on Sleight of Hand checks that either of those stand-alone weapons grants. The dagger pistol is considered a double weapon for the purpose of creating masterwork or magical versions of this weapon. If this firearm gains the broken condition, both the firearm component and the dagger component are considered [[rangoric-srd/rules/conditions/Broken (Condition)|broken]]. A dagger pistol uses either a bullet and a single dose of black powder or an alchemical cartridge as ammunition.

@@ -7,12 +7,14 @@ category: "light"
 cost-gp: 5
 damage-small: "1d3"
 damage-medium: "1d4"
-critical: "18-20/x2"
+critical: "18–20/x2"
 weight-lb: 1
 damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades]
+image: "[[rangoric-art/pictures/gutblade.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: gutblade
     base: breaks-as-light-blade
@@ -39,6 +41,16 @@ cards:
 
 # Gutblade
 
-_Simple light melee weapon._ Cost 5 gp; Dmg 1d3 (S), 1d4 (M); Critical 18-20/x2; Weight 1 lb.; Type Piercing. ^stats
+_Simple light melee weapon_
+
+![[rangoric-art/pictures/gutblade.png|300]]
+
+- **Damage** 1d4 (Small 1d3)
+- **Critical** 18–20/x2
+- **Type** Piercing
+- **Cost** 5 gp
+- **Weight** 1 lb.
+
+^stats
 
 A tiny weapon, the gutblade is a single-edged dagger with an arrow shaped tip and a sharp backward sweeping hook on the front of the blade. Designed by barbarian tribes for skinning and gutting, this blade often sees use as a secondary weapon in battle.

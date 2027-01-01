@@ -14,6 +14,8 @@ special: ["trip"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/heavy-blades]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: khopesh
     base: breaks-as-one-handed-blade
@@ -39,7 +41,17 @@ cards:
 
 # Khopesh
 
-_Exotic one-handed melee weapon (trip)._ Cost 20 gp; Dmg 1d6 (S), 1d8 (M); Critical 19–20/x2; Weight 8 lb.; Type Slashing. ^stats
+_Exotic one-handed melee weapon (trip)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** 19–20/x2
+- **Type** Slashing
+- **Cost** 20 gp
+- **Weight** 8 lb.
+
+^stats
 
 This heavy blade has a convex curve near the end, making its overall shape similar to a [[rangoric-srd/equipment/weapons/Battleaxe|battleaxe]].
 

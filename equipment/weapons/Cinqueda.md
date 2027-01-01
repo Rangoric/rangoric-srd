@@ -13,6 +13,8 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: cinqueda
     base: breaks-as-light-blade
@@ -39,6 +41,16 @@ cards:
 
 # Cinqueda
 
-_Martial light melee weapon._ Cost 15 gp; Dmg 1d4 (S), 2d3 (M); Critical x3; Weight 3 lb.; Type Piercing. ^stats
+_Martial light melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 2d3 (Small 1d4)
+- **Critical** x3
+- **Type** Piercing
+- **Cost** 15 gp
+- **Weight** 3 lb.
+
+^stats
 
 This is the classic “five-finger” Italian shortsword. The base of its blade is as broad as a hand, tapering quickly up to a narrow point.

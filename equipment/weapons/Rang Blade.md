@@ -7,13 +7,15 @@ category: "one-handed"
 cost-gp: 120
 damage-small: "1d6"
 damage-medium: "1d8"
-critical: "19-20/x2"
+critical: "19–20/x2"
 range-ft: 30
 weight-lb: 2
 damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/heavy-blades, weapon-group/thrown]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: rang-blade
     base: breaks-as-one-handed-blade
@@ -56,7 +58,18 @@ cards:
 
 # Rang Blade
 
-_Exotic one-handed melee weapon._ Cost 120 gp; Dmg 1d6 (S), 1d8 (M); Critical 19-20/x2; Range Increment 30 ft.; Weight 2 lb.; Type Slashing. ^stats
+_Exotic one-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** 19–20/x2
+- **Type** Slashing
+- **Range** 30 ft.
+- **Cost** 120 gp
+- **Weight** 2 lb.
+
+^stats
 
 This delicately balanced, single-edged sword is designed both for use as a melee weapon and for ranged attacks. A rang blade has a long handle and two air fins, one on the tang and one at the base of the blade, just above the hilt. When thrown at an opponent, a rang blade flies like a [[rangoric-srd/equipment/weapons/Boomerang|boomerang]] and returns to the wielder’s hand. A rang blade can do damage to an opponent without alter-ing its flight path, although if it scores a critical hit on a foe, it sticks in his body and does not return.
 

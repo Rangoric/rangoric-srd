@@ -14,6 +14,8 @@ special: ["reach"]
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/pole-arms, eastern]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: naginata
     base: breaks-as-two-handed-hafted
@@ -42,6 +44,16 @@ cards:
 
 # Naginata
 
-_Martial two-handed melee weapon (reach)._ Cost 35 gp; Dmg 1d6 (S), 1d8 (M); Critical x4; Weight 9 lb.; Type Slashing. ^stats
+_Martial two-handed melee weapon (reach)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x4
+- **Type** Slashing
+- **Cost** 35 gp
+- **Weight** 9 lb.
+
+^stats
 
 The naginata consists of a 6-foot staff affixed to a 2-foot-long, swordlike slightly curved blade. The shaft is designed to keep the wielder out of reach from swords and shorter weapons. A naginata has reach. You can strike opponents 10 feet away with it, but you can’t use it against an adjacent foe.

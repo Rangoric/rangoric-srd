@@ -13,6 +13,8 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/spears]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: pike
     base: breaks-as-two-handed-hafted
@@ -144,7 +146,17 @@ cards:
 
 # Pike
 
-_Martial two-handed melee weapon._ Cost 7 gp; Dmg 1d6 (S), 1d8 (M); Critical x3; Weight 13 lb.; Type Piercing. ^stats
+_Martial two-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x3
+- **Type** Piercing
+- **Cost** 7 gp
+- **Weight** 13 lb.
+
+^stats
 
 The pike has the longest reach of any weapon available to Medium sized creatures, but its unwieldy nature makes it a weapon more suited to armies than adventurers. Pikes are typically used in a battle formation where the first rank has tower shields, the second has a polearm of some type, and the third is equipped with pikes. Missile troops are usually placed behind the pikemen.
 

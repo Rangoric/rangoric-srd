@@ -14,6 +14,8 @@ special: ["trip", "disarm"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/pole-arms]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: nine-teeth-hook
     base: breaks-as-two-handed-metal-hafted
@@ -54,7 +56,17 @@ cards:
 
 # Nine Teeth Hook
 
-_Exotic two-handed melee weapon (trip, disarm)._ Cost 18 gp; Dmg 1d4 (S), 1d6 (M); Critical x3; Weight 3 lb.; Type Piercing or slashing. ^stats
+_Exotic two-handed melee weapon (trip, disarm)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** x3
+- **Type** Piercing or slashing
+- **Cost** 18 gp
+- **Weight** 3 lb.
+
+^stats
 
 (_Jiu Zi Gou_): Vaguely similar to the more common tiger hook, the nine teeth hook is a long metal rod with a sharpened end and features a backward-pointing hook. A large metal guard, edged with nine large teeth-like serrations, protects the weapon’s handle. One can also make trip and disarm attacks with a nine teeth hook, and if tripped during the trip attempt, one can drop it to avoid being tripped. Nine teeth hooks are typically used in pairs.
 

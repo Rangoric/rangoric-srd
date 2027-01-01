@@ -14,6 +14,8 @@ special: ["disarm", "monk"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/heavy-blades, weapon-group/monk, eastern]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: double-chicken-saber
     base: breaks-as-one-handed-blade
@@ -40,7 +42,17 @@ cards:
 
 # Double Chicken Saber
 
-_Martial one-handed melee weapon (disarm, monk)._ Cost 12 gp; Dmg 1d4 (S), 1d6 (M); Critical 19–20/x2; Weight 3 lb.; Type Slashing. ^stats
+_Martial one-handed melee weapon (disarm, monk)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** 19–20/x2
+- **Type** Slashing
+- **Cost** 12 gp
+- **Weight** 3 lb.
+
+^stats
 
 The tip of this 3-foot-long, straight-bladed sword is bent into two staggered, opposing sharpened spurs that can be used to pull weapons from an opponent's hands.
 

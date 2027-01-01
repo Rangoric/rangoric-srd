@@ -12,6 +12,8 @@ special: ["trip"]
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/thrown]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: snag-net
     base: breaks-as-rope-weapon
@@ -44,6 +46,15 @@ cards:
 
 # Snag Net
 
-_Exotic ranged weapon (trip)._ Cost 30 gp; Range Increment 10 ft.; Weight 10 lb.; Type Piercing. ^stats
+_Exotic ranged weapon (trip)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Type** Piercing
+- **Range** 10 ft.
+- **Cost** 30 gp
+- **Weight** 10 lb.
+
+^stats
 
 This short, wide net is covered in barbed loops and slipknots. It works like a typical [[rangoric-srd/equipment/weapons/Net|net]] exotic weapon, except it has the trip weapon special feature. If you [[rangoric-srd/rules/Special Abilities and Conditions#^entangled|entangle]] an opponent and hold the trailing rope, on your turn in place of a melee attack you may make a [[rangoric-srd/combat/Combat Maneuvers#Trip|trip]] combat maneuver check against that opponent; if you succeed, you may trip the opponent or deal 1 point of piercing damage to the opponent. The [[rangoric-srd/rules/Concentration (Check)|concentration]] DC to cast while entangled in a snag net is 17 + the spell's level. The [[rangoric-srd/skills/Escape Artist|Escape Artist]] DC to escape a snag net is 22.

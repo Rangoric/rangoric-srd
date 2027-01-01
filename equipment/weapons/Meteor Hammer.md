@@ -14,6 +14,8 @@ special: ["double", "reach", "trip"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/double, weapon-group/flails]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: meteor-hammer
     base: breaks-as-rope-weapon
@@ -40,7 +42,17 @@ cards:
 
 # Meteor Hammer
 
-_Exotic two-handed melee weapon (double, reach, trip)._ Cost 10 gp; Dmg 1d6 (S), 1d8 (M); Critical x2; Weight 10 lb.; Type Bludgeoning. ^stats
+_Exotic two-handed melee weapon (double, reach, trip)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x2
+- **Type** Bludgeoning
+- **Cost** 10 gp
+- **Weight** 10 lb.
+
+^stats
 
 (_Liu Xing Chui_): A meteor hammer is similar to a flying weight. The weapon consists of 15 feet of finely woven rope that branches at the end into two shorter lengths. Attached to each end of the branch is a heavy, ovoid weight made of steel. The wielder can spin the weighted branches alone, using them as an impromptu flail, spin the entire length of rope similar to a flying weight, or use some combination of the two techniques. In battle, the wielder resembles nothing short of a deadly, flashing-metal whirlwind.
 

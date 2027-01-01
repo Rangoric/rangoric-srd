@@ -14,6 +14,8 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/spears, weapon-group/thrown]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: elven-light-spear
     base: breaks-as-one-handed-hafted
@@ -54,7 +56,18 @@ cards:
 
 # Elven Light Spear
 
-_Exotic one-handed melee weapon._ Cost 15 gp; Dmg 1d6 (S), 1d8 (M); Critical x2; Range Increment 20 ft.; Weight 4 lb.; Type Piercing. ^stats
+_Exotic one-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x2
+- **Type** Piercing
+- **Range** 20 ft.
+- **Cost** 15 gp
+- **Weight** 4 lb.
+
+^stats
 
 Essentially a shortspear with a longer, thinner blade, the elven light spear is quick and deadly in the hands of a skilled wielder. Those not trained in its use find it unbalanced and encumbering. Experts favor this weapon because they can wield it effectively and yet carry a shield in their off-hand. Martial artists and monks can wield light elven spears in their off-hands as if they were light weapons.
 

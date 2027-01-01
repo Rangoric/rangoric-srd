@@ -13,6 +13,8 @@ special: ["reach"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/axes]
+image: "[[rangoric-art/pictures/elephant-axe.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: elephant-axe
     base: breaks-as-two-handed-hafted
@@ -51,7 +53,17 @@ cards:
 
 # Elephant Axe
 
-_Exotic two-handed melee weapon (reach)._ Cost 40 gp; Dmg — (S), 1d12 (M); Critical x4; Weight 25 lb.; Type Slashing. ^stats
+_Exotic two-handed melee weapon (reach)_
+
+![[rangoric-art/pictures/elephant-axe.png|300]]
+
+- **Damage** 1d12 (Small —)
+- **Critical** x4
+- **Type** Slashing
+- **Cost** 40 gp
+- **Weight** 25 lb.
+
+^stats
 
 This is a huge axe with a crescent-moon shaped blade, and is specifically designed for hamstringing elephants, though it is capable of delivering devastating wounds against any sort of foe. The weapon is quite intimidating, and is often decorated to make it look even more menacing. It is not uncommon to find elephant axes adorned with tassels, the skulls of small animals, and horrific engravings.
 

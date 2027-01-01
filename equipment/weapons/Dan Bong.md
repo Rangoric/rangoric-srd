@@ -14,6 +14,8 @@ special: ["blocking", "monk"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/close, weapon-group/monk, weapon-group/thrown, eastern]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: dan-bong
     base: breaks-as-light-hafted
@@ -55,7 +57,18 @@ cards:
 
 # Dan Bong
 
-_Exotic light melee weapon (blocking, monk)._ Cost 1 sp; Dmg 1d2 (S), 1d3 (M); Critical 19–20/x2; Range Increment 10 ft.; Weight —; Type Bludgeoning. ^stats
+_Exotic light melee weapon (blocking, monk)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d3 (Small 1d2)
+- **Critical** 19–20/x2
+- **Type** Bludgeoning
+- **Range** 10 ft.
+- **Cost** 1 sp
+- **Weight** —
+
+^stats
 
 These short, blunt sticks are held in the hands to enhance unarmed martial techniques. They provide the wielder with the ability to lock an opponent and target pressure points that grant her a +2 bonus on her combat maneuver checks to [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]].
 

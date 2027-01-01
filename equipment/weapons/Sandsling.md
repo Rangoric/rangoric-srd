@@ -10,6 +10,8 @@ weight-lb: 1
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/thrown]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: sandsling
     base: breaks-as-projectile-weapon
@@ -30,7 +32,15 @@ cards:
 
 # Sandsling
 
-_Simple ranged weapon._ Cost 2 gp; Range Increment 15 ft.; Weight 1 lb. ^stats
+_Simple ranged weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Range** 15 ft.
+- **Cost** 2 gp
+- **Weight** 1 lb.
+
+^stats
 
 The sandsling is a primitive device used to fling sand into an opponent’s face, causing a temporary loss of sight. It consists of two long straps of leather attached to a cylindrical tube filled with sand. One side of the tube has a hinged lid, while the other is sealed shut. When the sling is swung around, one of the leather straps holds the lid closed, keeping the sand in the tube. As soon as this strap is released, the lid opens and the sand shoots out, flying toward the intended target.
 

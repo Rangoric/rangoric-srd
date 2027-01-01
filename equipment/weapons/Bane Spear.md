@@ -15,6 +15,8 @@ special: ["double"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/double, weapon-group/spears, weapon-group/thrown]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: bane-spear
     base: breaks-as-two-handed-hafted
@@ -66,6 +68,17 @@ cards:
 
 # Bane Spear
 
-_Exotic two-handed melee weapon (double)._ Cost 50 gp; Dmg 1d6/1d6 (S), 1d8/1d8 (M); Critical x3/x2; Range Increment 20 ft.; Weight 7 lb.; Type Bludgeoning and piercing. ^stats
+_Exotic two-handed melee weapon (double)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8/1d8 (Small 1d6/1d6)
+- **Critical** x3/x2
+- **Type** Bludgeoning and piercing
+- **Range** 20 ft.
+- **Cost** 50 gp
+- **Weight** 7 lb.
+
+^stats
 
 The bane spear is a durable shortspear, the butt end of which is set with long, solid, mace flanges that resemble an arrow’s fletching, giving the bane spear an appearance remarkably like that of a huge arrow. A bane spear is a double weapon, and can be used both to stab like a spear, and to bludgeon with the mace flanges. Fighting with a bane spear as double weapon incurs all of the normal attack penalties associated with fighting with two weapons; a one-handed weapon and a light weapon. A creature using a double weapon in one hand cannot use it as a double weapon. A bane spear may also be thrown effectively, the mace flanges/ fletching acting to stabilize and spin the spear.

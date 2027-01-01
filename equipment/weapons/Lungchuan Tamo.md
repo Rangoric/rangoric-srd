@@ -15,6 +15,8 @@ special: ["monk"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/monk, weapon-group/thrown, eastern]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: lungchuan-tamo
     base: breaks-as-light-blade
@@ -73,7 +75,18 @@ cards:
 
 # Lungchuan Tamo
 
-_Martial light melee weapon (monk)._ Cost 5 gp; Dmg 1d3 (S), 1d4 (M); Critical x2; Range Increment 10 ft.; Weight 1 lb.; Type Piercing or slashing. ^stats
+_Martial light melee weapon (monk)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4 (Small 1d3)
+- **Critical** x2
+- **Type** Piercing or slashing
+- **Range** 10 ft.
+- **Cost** 5 gp
+- **Weight** 1 lb.
+
+^stats
 
 What appears to be an ordinary baton sheaths a pair of matching slender-bladed daggers, perfectly balanced throwing blades.
 

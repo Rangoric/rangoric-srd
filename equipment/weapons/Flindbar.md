@@ -14,6 +14,8 @@ special: ["trip", "disarm"]
 status: draft
 pi-review: 2026-11-16
 tags: [item, weapon-group/flails]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: flindbar
     base: breaks-as-one-handed-metal-hafted
@@ -38,7 +40,17 @@ cards:
 
 # Flindbar
 
-_Exotic one-handed melee weapon (trip, disarm)._ Cost 9 gp; Dmg 1d6 (S), 1d8 (M); Critical x2; Weight 6 lb.; Type Bludgeoning and piercing. ^stats
+_Exotic one-handed melee weapon (trip, disarm)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x2
+- **Type** Bludgeoning and piercing
+- **Cost** 9 gp
+- **Weight** 6 lb.
+
+^stats
 
 This one-handed weapon is similar to a [[rangoric-srd/equipment/weapons/Nunchaku|nunchaku]] in that it consists of a pair of bars linked with heavy chain. However, a flindbar's bars are made of iron and are capped with a ring of spikes or studs. Since it's much heavier than a nunchaku, it is not a light weapon.
 

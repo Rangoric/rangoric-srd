@@ -16,6 +16,8 @@ special: ["reach"]
 status: draft
 pi-review: 2026-11-22
 tags: [item, weapon-group/axes]
+image: "[[rangoric-art/pictures/dwarven-longaxe.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: dwarven-longaxe
     base: breaks-as-two-handed-hafted
@@ -43,6 +45,16 @@ cards:
 
 # Dwarven Longaxe
 
-_Exotic two-handed melee weapon (reach)._ Cost 50 gp; Dmg 1d10 (S), 1d12 (M); Critical x3; Weight 14 lb.; Type Slashing. ^stats
+_Exotic two-handed melee weapon (reach)_
+
+![[rangoric-art/pictures/dwarven-longaxe.png|300]]
+
+- **Damage** 1d12 (Small 1d10)
+- **Critical** x3
+- **Type** Slashing
+- **Cost** 50 gp
+- **Weight** 14 lb.
+
+^stats
 
 These ornate and heavy blades are mounted atop a long, steel-shod haft for greater reach. They are rare among cave-dwelling dwarves but common in mountain dwarf clans that commonly feud with giants.

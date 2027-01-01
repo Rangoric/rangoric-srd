@@ -13,6 +13,8 @@ damage-type: "Bludgeoning or slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/heavy-blades]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: bladestaff
     base: breaks-as-two-handed-hafted
@@ -51,7 +53,17 @@ cards:
 
 # Bladestaff
 
-_Exotic two-handed melee weapon._ Cost 20 gp; Dmg 1d4/1d6 (S), 1d6/2d4 (M); Critical x2; Weight 8 lb.; Type Bludgeoning or slashing. ^stats
+_Exotic two-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6/2d4 (Small 1d4/1d6)
+- **Critical** x2
+- **Type** Bludgeoning or slashing
+- **Cost** 20 gp
+- **Weight** 8 lb.
+
+^stats
 
 The bladestaff looks just like a normal walking staff or quarterstaff, but a blade can be made to swing out of the wood when the weapon is activated by its user. It can then be wielded like a scythe inflicting slashing damage or simply used as a bludgeoning weapon. Activation of the blade is a free action and the type of damage must be declared prior to the attack.
 

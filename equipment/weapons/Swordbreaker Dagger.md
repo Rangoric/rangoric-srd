@@ -14,6 +14,8 @@ special: ["disarm"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/light-blades]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: swordbreaker-dagger
     base: breaks-as-light-blade
@@ -38,6 +40,16 @@ cards:
 
 # Swordbreaker Dagger
 
-_Exotic light melee weapon (disarm)._ Cost 10 gp; Dmg 1d3 (S), 1d4 (M); Critical x2; Weight 3 lb.; Type Slashing. ^stats
+_Exotic light melee weapon (disarm)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4 (Small 1d3)
+- **Critical** x2
+- **Type** Slashing
+- **Cost** 10 gp
+- **Weight** 3 lb.
+
+^stats
 
 You can use this dagger to [[rangoric-srd/combat/Combat Maneuvers#Disarm|disarm]] or [[rangoric-srd/combat/Combat Maneuvers#Sunder|sunder]] enemy blades by catching them in the grooves on the back of the blade and using your weapon as a lever. If you are proficient with this weapon, add +4 on your [[rangoric-srd/combat/Combat Maneuvers#Disarm|disarm]] or [[rangoric-srd/combat/Combat Maneuvers#Sunder|sunder]] attempts against bladed weapons.

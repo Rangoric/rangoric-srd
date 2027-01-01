@@ -7,12 +7,14 @@ category: "two-handed"
 cost-gp: 20
 damage-small: "1d8"
 damage-medium: "1d10"
-critical: "19-20/x2"
+critical: "19–20/x2"
 weight-lb: 15
 damage-type: "Bludgeoning"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/hammers]
+image: "[[rangoric-art/pictures/two-handed-mace.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: two-handed-mace
     base: breaks-as-two-handed-hafted
@@ -40,6 +42,16 @@ cards:
 
 # Two-Handed Mace
 
-_Simple two-handed melee weapon._ Cost 20 gp; Dmg 1d8 (S), 1d10 (M); Critical 19-20/x2; Weight 15 lb.; Type Bludgeoning. ^stats
+_Simple two-handed melee weapon_
+
+![[rangoric-art/pictures/two-handed-mace.png|300]]
+
+- **Damage** 1d10 (Small 1d8)
+- **Critical** 19–20/x2
+- **Type** Bludgeoning
+- **Cost** 20 gp
+- **Weight** 15 lb.
+
+^stats
 
 This heavy weapon is designed to do two things well, destroy plate armor and break bones. On a critical hit, it does normal damage to any plate armor (or similar armor like a breastplate) in the area it strikes as well as the usual extra damage to the wearer.

@@ -14,6 +14,8 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/crossbows]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: underwater-light-crossbow
     base: breaks-as-projectile-weapon
@@ -36,6 +38,17 @@ cards:
 
 # Underwater Light Crossbow
 
-_Simple ranged weapon._ Cost 70 gp; Dmg 1d6 (S), 1d8 (M); Critical 19–20/x2; Range Increment 80 ft.; Weight 4 lb.; Type Piercing. ^stats
+_Simple ranged weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** 19–20/x2
+- **Type** Piercing
+- **Range** 80 ft.
+- **Cost** 70 gp
+- **Weight** 4 lb.
+
+^stats
 
 An underwater light crossbow functions like its normal counterpart above water (the [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]]), and can be used underwater. When fired underwater, the crossbow has a range increment of 20 feet. Anyone proficient with a normal [[rangoric-srd/equipment/weapons/Light Crossbow|light crossbow]] can use an underwater light crossbow.

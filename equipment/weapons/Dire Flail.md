@@ -14,6 +14,8 @@ special: ["double", "disarm", "trip"]
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/double, weapon-group/flails]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: dire-flail
     base: breaks-as-two-handed-hafted
@@ -52,7 +54,17 @@ cards:
 
 # Dire Flail
 
-_Exotic two-handed melee weapon (double, disarm, trip)._ Cost 90 gp; Dmg 1d6/1d6 (S), 1d8/1d8 (M); Critical x2; Weight 10 lb.; Type Bludgeoning. ^stats
+_Exotic two-handed melee weapon (double, disarm, trip)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8/1d8 (Small 1d6/1d6)
+- **Critical** x2
+- **Type** Bludgeoning
+- **Cost** 90 gp
+- **Weight** 10 lb.
+
+^stats
 
 A dire flail consists of two spheres of spiked iron dangling from chains at opposite ends of a long haft. This weapon excels at short but powerful strikes, and is typically swung in a constant churning motion. The wielder of a dire flail must have great strength, both to use the weapon effectively and to keep from tiring out. A dire flail is a double weapon. You can fight with it as if fighting with two weapons, but if you do, you incur all the normal attack penalties associated with fighting with two weapons, just as if you were using a one-handed weapon and a light weapon. A creature wielding a dire flail in one hand can’t use it as a double weapon— only one end of the weapon can be used in any given round.
 

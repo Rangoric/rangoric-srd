@@ -16,6 +16,8 @@ special: ["double", "monk", "reach", "trip", "disarm"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/double, weapon-group/flails, weapon-group/monk, eastern]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: double-chained-kama
     base: breaks-as-two-handed-hafted
@@ -56,7 +58,17 @@ cards:
 
 # Double-Chained Kama
 
-_Exotic two-handed melee weapon (double, monk, reach, trip, disarm)._ Cost 8 gp; Dmg 1d4/1d4 (S), 1d6/1d6 (M); Critical x2; Weight 4 lb.; Type Slashing. ^stats
+_Exotic two-handed melee weapon (double, monk, reach, trip, disarm)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6/1d6 (Small 1d4/1d4)
+- **Critical** x2
+- **Type** Slashing
+- **Cost** 8 gp
+- **Weight** 4 lb.
+
+^stats
 
 This weapon comprises a pair of [[rangoric-srd/equipment/weapons/Kama|kama]] connected with an 8-foot length of chain. The wielder can attack as if armed with a single kama in each hand or extend the chain to make a single reach attack. By swinging the chain, the wielder can whip the kama about to [[rangoric-srd/combat/Combat Maneuvers#Disarm|disarm]] or [[rangoric-srd/combat/Combat Maneuvers#Trip|trip]] opponents. Furthermore, if one of the weapons is dropped, the wielder can retrieve it as a free action by pulling on the chain.
 

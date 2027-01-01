@@ -22,6 +22,8 @@ armor-row:
 status: draft
 pi-review: 2026-11-22
 tags: [item, weapon-group/close]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: dwarven-boulder-helmet
     base: breaks-as-light-metal-hafted
@@ -46,7 +48,17 @@ cards:
 
 # Dwarven Boulder Helmet
 
-_Exotic light melee weapon._ Cost 20 gp; Dmg 1d3 (S), 1d4 (M); Critical x2; Weight 10 lb.; Type Bludgeoning. ^stats
+_Exotic light melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4 (Small 1d3)
+- **Critical** x2
+- **Type** Bludgeoning
+- **Cost** 20 gp
+- **Weight** 10 lb.
+
+^stats
 
 This heavy, reinforced helmet can be used to make melee attacks. The wearer may also use the helmet when attempting [[rangoric-srd/combat/Combat Maneuvers#Bull Rush|bull rush]] maneuvers, granting a +2 circumstance bonus on the check, but after completing the maneuver (whether successful or not), the wearer is [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] until the end of his next turn. In addition, the helmet grants a +2 circumstance bonus to the wearer's AC against critical hit confirmation rolls. A dwarven boulder helmet adds 20% to the wearer's [[rangoric-srd/equipment/Equipment Armor#^arcane-spell-failure|arcane spell failure]] chance. It occupies the head slot and is made of metal, not stone, meaning that it can be crafted from unusual materials as a metal weapon. A dwarven boulder helmet can be enchanted as a weapon (not as armor, despite providing some protection).
 

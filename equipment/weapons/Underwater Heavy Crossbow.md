@@ -14,6 +14,8 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/crossbows]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: underwater-heavy-crossbow
     base: breaks-as-projectile-weapon
@@ -36,6 +38,17 @@ cards:
 
 # Underwater Heavy Crossbow
 
-_Simple ranged weapon._ Cost 100 gp; Dmg 1d8 (S), 1d10 (M); Critical 19–20/x2; Range Increment 120 ft.; Weight 8 lb.; Type Piercing. ^stats
+_Simple ranged weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d10 (Small 1d8)
+- **Critical** 19–20/x2
+- **Type** Piercing
+- **Range** 120 ft.
+- **Cost** 100 gp
+- **Weight** 8 lb.
+
+^stats
 
 Above water, this weapon is identical to a [[rangoric-srd/equipment/weapons/Heavy Crossbow|heavy crossbow]]. You may use it underwater, where it has a range increment of 20 feet. It counts as a [[rangoric-srd/equipment/weapons/Heavy Crossbow|heavy crossbow]] for the purposes of proficiencies and special abilities.

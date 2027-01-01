@@ -14,6 +14,8 @@ special: ["monk"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/close, weapon-group/monk]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: brass-knuckles
     base: breaks-as-light-metal-hafted
@@ -76,7 +78,17 @@ cards:
 
 # Brass Knuckles
 
-_Simple light unarmed attack (monk)._ Cost 1 gp; Dmg 1d2 (S), 1d3 (M); Critical x2; Weight 1 lb.; Type Bludgeoning. ^stats
+_Simple light unarmed attack (monk)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d3 (Small 1d2)
+- **Critical** x2
+- **Type** Bludgeoning
+- **Cost** 1 gp
+- **Weight** 1 lb.
+
+^stats
 
 Crude but effective weapons of the street, brass knuckles are designed to fit comfortably around the knuckles, narrowing the contact area and therefore magnifying the amount of force delivered by a punch. They allow you to deal lethal damage with unarmed attacks. You may hold, but not wield, a weapon or other object in a hand wearing brass knuckles. You may cast a spell with a somatic component while wearing brass knuckles if you make a [[rangoric-srd/rules/Concentration (Check)|concentration check]] (DC 10 + the level of the spell you’re casting). Monks are proficient with brass knuckles and can use their monk unarmed damage when fighting with them. The Weapon Finesse feat allows users to apply their Dexterity modifiers instead of Strength modifiers to attack rolls with brass knuckles. Available in three sizes: slender for elves, halflings, and [[rangoric-srd/ancestries/Picker|pickers]]; medium for humans and [[rangoric-srd/ancestries/Dover|dover]]; and extra-thick for half-orcs.
 

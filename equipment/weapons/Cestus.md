@@ -14,6 +14,8 @@ special: ["monk"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/close, weapon-group/monk]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: cestus
     base: breaks-as-leather-weapon
@@ -64,7 +66,17 @@ cards:
 
 # Cestus
 
-_Simple light melee weapon (monk)._ Cost 5 gp; Dmg 1d3 (S), 1d4 (M); Critical 19–20/x2; Weight 1 lb.; Type Bludgeoning or piercing. ^stats
+_Simple light melee weapon (monk)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4 (Small 1d3)
+- **Critical** 19–20/x2
+- **Type** Bludgeoning or piercing
+- **Cost** 5 gp
+- **Weight** 1 lb.
+
+^stats
 
 The cestus is a glove of leather or thick cloth that covers the wielder from mid-finger to mid-forearm. The close combat weapon is reinforced with metal plates over the fingers and often lined with wicked spikes along the backs of the hands and wrists. While wearing a cestus, you are considered armed and your unarmed attacks deal normal damage. If you are proficient with a cestus, your unarmed strikes may deal bludgeoning or piercing damage. Monks are proficient with the cestus. When using a cestus, your fingers are mostly exposed, allowing you to wield or carry items in that hand, but the constriction of the weapon at your knuckles gives you a –2 penalty on all precision-based tasks involving that hand (such as opening locks).
 

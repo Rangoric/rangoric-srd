@@ -13,6 +13,8 @@ damage-type: "Bludgeoning or piercing"
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/close, weapon-group/hammers]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: mere-club
     base: breaks-as-one-handed-hafted
@@ -51,7 +53,17 @@ cards:
 
 # Mere Club
 
-_Simple one-handed melee weapon._ Cost 2 gp; Dmg 1d3 (S), 1d4 (M); Critical x2; Weight 2 lb.; Type Bludgeoning or piercing. ^stats
+_Simple one-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4 (Small 1d3)
+- **Critical** x2
+- **Type** Bludgeoning or piercing
+- **Cost** 2 gp
+- **Weight** 2 lb.
+
+^stats
 
 Traditionally made of sturdy carved stone, a mere (MEH-reh) is a short, flat-sided, sharp-pointed club.
 

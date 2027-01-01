@@ -13,6 +13,8 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/close]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: bladed-buckler # a buckler a proficient wielder bashes with
     base: breaks-as-buckler
@@ -61,7 +63,17 @@ cards:
 
 # Bladed Buckler
 
-_Exotic one-handed melee weapon._ Cost 20 gp; Dmg 1d4 (S), 1d6 (M); Critical x2; Weight 6 lb.; Type Slashing. ^stats
+_Exotic one-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** x2
+- **Type** Slashing
+- **Cost** 20 gp
+- **Weight** 6 lb.
+
+^stats
 
 A bladed buckler looks like a streamlined steel buckler with sharp blades on the top and bottom. Nonproficient wielders may use a bladed buckler only as a normal buckler. Proficient wielders may make shield bash attacks with the bladed buckler, dealing 1d6 points of damage with each successful hit. A shield bash attack with this weapon does not suffer the usual -1 penalty for wielding a weapon with the buckler arm. However, if you make a shield bash attack with a bladed buckler, you do not gain its armor bonus to AC for that action. It takes a full action that provokes an attack of opportunity to attach a bladed buckler so it can be used as a weapon. This also applies to removing the buckler.
 

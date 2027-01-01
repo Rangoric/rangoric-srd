@@ -13,6 +13,8 @@ special: ["distracting", "monk"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/close, weapon-group/monk, eastern]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: fighting-fan
     base: breaks-as-light-metal-hafted
@@ -51,7 +53,17 @@ cards:
 
 # Fighting Fan
 
-_Exotic light melee weapon (distracting, monk)._ Cost 5 gp; Dmg 1d3 (S), 1d4 (M); Critical x3; Weight —; Type Slashing or piercing. ^stats
+_Exotic light melee weapon (distracting, monk)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4 (Small 1d3)
+- **Critical** x3
+- **Type** Slashing or piercing
+- **Cost** 5 gp
+- **Weight** —
+
+^stats
 
 Made to resemble a courtier's fan, this device consists of silk paper stretched and folded over a folding frame of hardened steel. Folding fans are typically wielded in pairs using a technique that distracts the opponent. The fans sport sharp tips, which can be [[rangoric-srd/rules/Afflictions#Poison|poisoned]].
 

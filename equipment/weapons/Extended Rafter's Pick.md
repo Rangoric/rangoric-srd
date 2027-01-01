@@ -14,6 +14,8 @@ special: ["reach"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/axes, weapon-group/pole-arms]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: extended-rafters-pick
     base: breaks-as-two-handed-hafted
@@ -42,7 +44,17 @@ cards:
 
 # Extended Rafter's Pick
 
-_Martial two-handed melee weapon (reach)._ Cost 250 gp; Dmg 1d6 (S), 1d8 (M); Critical x3; Weight 8 lb.; Type Piercing. ^stats
+_Martial two-handed melee weapon (reach)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x3
+- **Type** Piercing
+- **Cost** 250 gp
+- **Weight** 8 lb.
+
+^stats
 
 This weapon’s primary function is as a tool useful for climbing and exploring. In its normal form, it resembles a small pick or ice axe and can be used either for climbing or for digging through soft earth and rockfalls.
 

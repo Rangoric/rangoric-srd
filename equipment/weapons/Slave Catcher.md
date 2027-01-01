@@ -15,6 +15,8 @@ special: ["double", "trip", "disarm"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/double, weapon-group/flails, weapon-group/thrown]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: slave-catcher
     base: breaks-as-two-handed-hafted
@@ -76,7 +78,18 @@ cards:
 
 # Slave Catcher
 
-_Exotic two-handed melee weapon (double, trip, disarm)._ Cost 25 gp; Dmg 1d3/1d3 (S), 1d4/1d4 (M); Critical x2; Range Increment 15 ft.; Weight 8 lb.; Type Bludgeoning. ^stats
+_Exotic two-handed melee weapon (double, trip, disarm)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4/1d4 (Small 1d3/1d3)
+- **Critical** x2
+- **Type** Bludgeoning
+- **Range** 15 ft.
+- **Cost** 25 gp
+- **Weight** 8 lb.
+
+^stats
 
 A slave catcher is composed of a staff with lengths of long, whiplike cord attached to both ends. The ends of these cords are split into lashes of many smaller strands tipped with small, spiked balls of iron.
 

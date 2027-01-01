@@ -14,6 +14,8 @@ special: ["blocking", "double", "monk"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/double, weapon-group/monk, eastern]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: bo-staff
     base: breaks-as-two-handed-hafted
@@ -52,7 +54,17 @@ cards:
 
 # Bo Staff
 
-_Exotic two-handed melee weapon (blocking, double, monk)._ Cost 1 gp; Dmg 1d4/1d4 (S), 1d6/1d6 (M); Critical x2; Weight 3 lb.; Type Bludgeoning. ^stats
+_Exotic two-handed melee weapon (blocking, double, monk)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6/1d6 (Small 1d4/1d4)
+- **Critical** x2
+- **Type** Bludgeoning
+- **Cost** 1 gp
+- **Weight** 3 lb.
+
+^stats
 
 Similar to a [[rangoric-srd/equipment/weapons/Quarterstaff|quarterstaff]], only slightly more slender and tapered at one end, the bo staff is both a defensive device and a weapon.
 
