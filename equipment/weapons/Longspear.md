@@ -14,7 +14,7 @@ special: ["reach", "brace"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/spears]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/longspear.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: longspear
@@ -46,7 +46,7 @@ cards:
 
 _Simple two-handed melee weapon (reach, brace)_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/longspear.png|300]]
 
 - **Damage** 1d8 (Small 1d6)
 - **Critical** x3

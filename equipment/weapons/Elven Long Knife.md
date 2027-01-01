@@ -14,7 +14,7 @@ damage-type: "Piercing or slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades, weapon-group/thrown]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/elven-long-knife.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: elven-long-knife
@@ -79,7 +79,7 @@ cards:
 
 _Exotic light melee weapon_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/elven-long-knife.png|300]]
 
 - **Damage** 1d4 (Small 1d3)
 - **Critical** 18–20/x2

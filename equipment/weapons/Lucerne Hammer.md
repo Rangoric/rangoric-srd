@@ -14,7 +14,7 @@ special: ["brace", "reach"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/pole-arms]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/lucerne-hammer.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: lucerne-hammer
@@ -59,7 +59,7 @@ cards:
 
 _Martial two-handed melee weapon (brace, reach)_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/lucerne-hammer.png|300]]
 
 - **Damage** 1d12 (Small 1d10)
 - **Critical** x2

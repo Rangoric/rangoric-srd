@@ -13,7 +13,7 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/heavy-blades]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/elven-curve-blade.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: elven-curve-blade
@@ -43,7 +43,7 @@ cards:
 
 _Exotic two-handed melee weapon_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/elven-curve-blade.png|300]]
 
 - **Damage** 1d10 (Small 1d8)
 - **Critical** 18–20/x2

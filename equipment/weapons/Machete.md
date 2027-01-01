@@ -14,7 +14,7 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades, weapon-group/thrown]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/machete.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: machete
@@ -59,7 +59,7 @@ cards:
 
 _Simple one-handed melee weapon_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/machete.png|300]]
 
 - **Damage** 1d6 (Small 1d4)
 - **Critical** x2

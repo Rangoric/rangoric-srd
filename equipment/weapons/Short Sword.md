@@ -13,7 +13,7 @@ damage-type: "Piercing"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/light-blades]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/short-sword.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: short-sword
@@ -43,7 +43,7 @@ cards:
 
 _Martial light melee weapon_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/short-sword.png|300]]
 
 - **Damage** 1d6 (Small 1d4)
 - **Critical** 19–20/x2

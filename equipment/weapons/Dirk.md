@@ -13,7 +13,7 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/dirk.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: dirk
@@ -36,7 +36,7 @@ cards:
 
 _Simple light melee weapon_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/dirk.png|300]]
 
 - **Damage** 1d4 (Small 1d3)
 - **Critical** 19–20/x2

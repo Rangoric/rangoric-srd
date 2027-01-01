@@ -13,7 +13,7 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/heavy-blades]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/fanged-blade.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: fanged-blade
@@ -48,7 +48,7 @@ cards:
 
 _Martial one-handed melee weapon_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/fanged-blade.png|300]]
 
 - **Damage** 1d8+1 (Small 1d6+1)
 - **Critical** 19–20/x2

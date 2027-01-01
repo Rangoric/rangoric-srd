@@ -13,7 +13,7 @@ damage-type: "Slashing"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/heavy-blades]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/greatsword.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: greatsword
@@ -44,7 +44,7 @@ cards:
 
 _Martial two-handed melee weapon_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/greatsword.png|300]]
 
 - **Damage** 2d6 (Small 1d10)
 - **Critical** 19–20/x2

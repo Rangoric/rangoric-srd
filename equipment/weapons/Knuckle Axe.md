@@ -14,7 +14,7 @@ special: ["monk", "performance"]
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/axes]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/knuckle-axe.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: knuckle-axe
@@ -54,7 +54,7 @@ cards:
 
 _Exotic light melee weapon (monk, performance)_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/knuckle-axe.png|300]]
 
 - **Damage** 1d6 (Small 1d4)
 - **Critical** x3

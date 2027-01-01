@@ -13,7 +13,7 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/heavy-blades]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/falcata.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: falcata
@@ -43,7 +43,7 @@ cards:
 
 _Exotic one-handed melee weapon_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/falcata.png|300]]
 
 - **Damage** 1d8 (Small 1d6)
 - **Critical** 19–20/x3

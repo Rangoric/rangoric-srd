@@ -15,7 +15,7 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Arrows|Arrows]]"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/bows]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/greatbow.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: greatbow
@@ -47,7 +47,7 @@ cards:
 
 _Exotic ranged weapon_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/greatbow.png|300]]
 
 - **Damage** 1d10 (Small 1d8)
 - **Critical** x3

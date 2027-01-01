@@ -13,7 +13,7 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/hammers]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/two-handed-mace.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: two-handed-mace
@@ -44,7 +44,7 @@ cards:
 
 _Simple two-handed melee weapon_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/two-handed-mace.png|300]]
 
 - **Damage** 1d10 (Small 1d8)
 - **Critical** 19–20/x2

@@ -14,7 +14,7 @@ special: ["brace", "reach"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/pole-arms]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/glaive-guisarme.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: glaive-guisarme
@@ -46,7 +46,7 @@ cards:
 
 _Martial two-handed melee weapon (brace, reach)_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/glaive-guisarme.png|300]]
 
 - **Damage** 1d10 (Small 1d8)
 - **Critical** x3

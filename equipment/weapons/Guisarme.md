@@ -14,7 +14,7 @@ special: ["reach", "trip"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/pole-arms]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/guisarme.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: guisarme
@@ -46,7 +46,7 @@ cards:
 
 _Martial two-handed melee weapon (reach, trip)_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/guisarme.png|300]]
 
 - **Damage** 2d4 (Small 1d6)
 - **Critical** x3

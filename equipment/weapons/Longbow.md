@@ -15,7 +15,7 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Arrows|Arrows]]"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/bows]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/longbow.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: longbow
@@ -48,7 +48,7 @@ cards:
 
 _Martial ranged weapon_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/longbow.png|300]]
 
 - **Damage** 1d8 (Small 1d6)
 - **Critical** x3

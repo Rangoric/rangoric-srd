@@ -14,7 +14,7 @@ special: ["trip", "brace"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/pole-arms]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/halberd.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: halberd
@@ -59,7 +59,7 @@ cards:
 
 _Martial two-handed melee weapon (trip, brace)_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/halberd.png|300]]
 
 - **Damage** 1d10 (Small 1d8)
 - **Critical** x3

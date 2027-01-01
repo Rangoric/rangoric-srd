@@ -16,7 +16,7 @@ special: ["reach"]
 status: draft
 pi-review: 2026-11-22
 tags: [item, weapon-group/axes]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/dwarven-longaxe.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: dwarven-longaxe
@@ -47,7 +47,7 @@ cards:
 
 _Exotic two-handed melee weapon (reach)_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/dwarven-longaxe.png|300]]
 
 - **Damage** 1d12 (Small 1d10)
 - **Critical** x3
