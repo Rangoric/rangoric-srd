@@ -103,6 +103,9 @@ cards:
         query-params:
           id: abyssal-bloodline
         count: 1
+    on: Poison Immunity
+    type: base
+    magnitude: 1
 ---
 
 # Abyssal Bloodline

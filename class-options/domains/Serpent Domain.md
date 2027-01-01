@@ -53,6 +53,11 @@ cards:
   - id: serpent-domain-venom-immunity
     name: "Venom Immunity"
     tags: [domain-power, domain-power/venom-immunity]
+    on: Poison Immunity
+    type: base
+    magnitude: 1
+    conditional-when-query: query-domain-level # all poisons; from 6th level, only those of snakes, reptiles and the reptilian
+    conditional-minimum: 12
 ---
 
 # Serpent Domain

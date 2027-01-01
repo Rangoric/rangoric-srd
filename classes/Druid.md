@@ -969,6 +969,9 @@ cards:
     applies-when-query: query-no-forbidden-armor
   - id: druid-venom-immunity
     name: "Venom Immunity"
+    on: Poison Immunity
+    type: base
+    magnitude: 1
   - id: druid-a-thousand-faces
     name: "A Thousand Faces"
     applies-when-query: query-no-forbidden-armor
