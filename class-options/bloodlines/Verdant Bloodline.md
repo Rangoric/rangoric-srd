@@ -59,6 +59,9 @@ cards:
         query-params:
           id: verdant-bloodline
         count: 1
+    on: Poison Immunity
+    type: base
+    magnitude: 1
 ---
 
 # Verdant Bloodline

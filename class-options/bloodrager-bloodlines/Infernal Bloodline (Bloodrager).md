@@ -120,6 +120,9 @@ cards:
       - on: cold
         type: resistance
         magnitude: 10
+      - on: Poison Immunity
+        type: base
+        magnitude: 1
 ---
 
 # Infernal Bloodline (Bloodrager)

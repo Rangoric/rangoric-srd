@@ -286,7 +286,196 @@ cards:
     decks:
       - id: natural-weapons
         name: "Natural Weapons"
-        cards: [faerie-bite]
+        cards: [faerie-bite-poisoned]
+  - id: faerie-bite-poisoned # `faerie-bite` with actions of its own, which hand the poison on
+    base: natural-weapon-with-own-actions
+    name: "Bite"
+    tags: [natural-weapon/bite]
+    counts-as: bite
+    die-count: 1
+    die-sides: 4
+    damage-types: [bludgeoning, piercing, slashing]
+    effects:
+      - on: Proficient
+        type: base
+        magnitude: 1
+        for-tags: natural-weapon/bite
+    applies-when-query: query-own-bite-kept
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [faerie-bite-poisoned-attack, faerie-bite-poisoned-attack-of-opportunity]
+  - id: faerie-bite-poisoned-attack
+    base: action-natural-attack
+    do:
+      - id: hit
+        attack: holder
+        threat-query: query-weapon-threat
+        multiplier-query: query-weapon-multiplier
+        confirm-query: query-weapon-automatic-confirmation
+        hands-query: query-weapon-hands
+        nonlethal-query: query-weapon-nonlethal
+      - id: poison # an injury poison: only once the bite has dealt damage, which adds nothing to it
+        attack-defense: query-fortitude
+        damage-of: hit
+        adds-damage: false
+        attack-query: query-faerie-fangs-poison-attack
+    apply:
+      - damage: hit
+      - add-card: faerie-fangs-poison-dose # one more dose, in the poison he has already; without it, nothing
+        of: faerie-fangs-poison
+        deck: doses
+        on-hit: poison
+        prerequisites:
+          - query: query-immune-to-poison
+            maximum: 0
+          - query: query-card-by-id # immune to her own poison
+            query-params:
+              id: faerie-fangs-poisoned
+            maximum: 0
+      - add-card: faerie-fangs-poison # unique: nothing to one who has it
+        deck: penalties
+        on-hit: poison
+        prerequisites:
+          - query: query-immune-to-poison
+            maximum: 0
+          - query: query-card-by-id
+            query-params:
+              id: faerie-fangs-poisoned
+            maximum: 0
+  - id: faerie-bite-poisoned-attack-of-opportunity
+    base: action-natural-attack-of-opportunity
+    do:
+      - id: hit
+        attack: holder
+        threat-query: query-weapon-threat
+        multiplier-query: query-weapon-multiplier
+        confirm-query: query-weapon-automatic-confirmation
+        hands-query: query-weapon-hands
+        nonlethal-query: query-weapon-nonlethal
+      - id: poison # an injury poison: only once the bite has dealt damage, which adds nothing to it
+        attack-defense: query-fortitude
+        damage-of: hit
+        adds-damage: false
+        attack-query: query-faerie-fangs-poison-attack
+    apply:
+      - damage: hit
+      - add-card: pilam-in-shield # never a bite's: the Recoil it shares with every attack of opportunity names it, so the Apply must
+        deck: penalties
+        on-hit: hit
+        when: critical
+        prerequisites:
+          - query: query-weapon-lodges-in-shield-on-critical
+            about: hit
+            minimum: 1
+          - query: query-shield
+            minimum: 1
+      - add-card: faerie-fangs-poison-dose # one more dose, in the poison he has already; without it, nothing
+        of: faerie-fangs-poison
+        deck: doses
+        on-hit: poison
+        prerequisites:
+          - query: query-immune-to-poison
+            maximum: 0
+          - query: query-card-by-id # immune to her own poison
+            query-params:
+              id: faerie-fangs-poisoned
+            maximum: 0
+      - add-card: faerie-fangs-poison # unique: nothing to one who has it
+        deck: penalties
+        on-hit: poison
+        prerequisites:
+          - query: query-immune-to-poison
+            maximum: 0
+          - query: query-card-by-id
+            query-params:
+              id: faerie-fangs-poisoned
+            maximum: 0
+  - id: faerie-fangs-poison # on the one it poisoned: frequency 1/minute for 2 minutes, 1d4 Str and 1d3 Wis damage, cure 1 miss; the game takes its attack for him at the start of his turn
+    name: "Faerie Fang Poison"
+    tags: [action, taken-at-turn-start, penalty, affliction-type/poison, unique]
+    target: self
+    scalars:
+      - id: attacks-left
+        start: 2
+    actor-prerequisites:
+      - query: query-card-by-id # not until the minute is over
+        query-params:
+          id: faerie-fangs-poison-wait
+        maximum: 0
+    do:
+      - id: attack
+        attack-defense: query-fortitude
+        attack-query: query-faerie-fangs-poison-attack
+      - id: strength
+        roll: 1
+        die-sides: 4
+      - id: wisdom
+        roll: 1
+        die-sides: 3
+    apply: # the attack doesn't ask again whether he is immune to poison, only the damage does: immunity that lasts a while (a bloodrage's) keeps it off him and doesn't cure him
+      - add-card: ability-damage-strength
+        deck: penalties
+        on-hit: attack
+        scalars:
+          points: strength
+        prerequisites:
+          - query: query-immune-to-poison
+            maximum: 0
+      - add-card: ability-damage-wisdom
+        deck: penalties
+        on-hit: attack
+        scalars:
+          points: wisdom
+        prerequisites:
+          - query: query-immune-to-poison
+            maximum: 0
+    recoil:
+      - remove-card: faerie-fangs-poison # cured, every dose with it
+        on-miss: attack
+      - add-card: faerie-fangs-poison-wait # before the count, which may take the poison and all in it away
+        of: faerie-fangs-poison
+        deck: wait
+        on-hit: attack
+      - count-down: attacks-left
+        on-hit: attack
+        prerequisites:
+          - query: query-card-by-id
+            query-params:
+              id: faerie-fangs-poison-longer
+            maximum: 0
+      - remove-card: faerie-fangs-poison-longer # the attacks later doses add are used up before the first dose's
+        on-hit: attack
+    decks:
+      - id: wait
+        name: "Until It Attacks"
+        capacity: 1
+        cards: [faerie-fangs-poison-wait]
+      - id: doses
+        name: "More Doses"
+        capacity: unlimited
+  - id: faerie-fangs-poison-wait # 1 minute
+    name: "Faerie Fang Poison (waiting)"
+    scalars:
+      - id: duration-remaining
+        start: 10
+    each-round:
+      - count-down: duration-remaining
+  - id: faerie-fangs-poison-dose # each one after the first: +2 on its attacks, and half as long again
+    name: "Faerie Fang Poison (dose)"
+    decks:
+      - id: longer
+        name: "Longer"
+        cards: [faerie-fangs-poison-longer]
+  - id: faerie-fangs-poison-longer # half of 2 minutes is one more attack
+    name: "Faerie Fang Poison (one more attack)"
+  - id: query-faerie-fangs-poison-attack # +4, and +2 for each dose after the first on the character asked: on the bite the faerie, who can't be poisoned by it
+    name: "Faerie Fang Poison Attack"
+    tags: [query]
+    steps:
+      - count-cards-by-template: faerie-fangs-poison-dose
+      - multiply: 2
+      - add: 4
   - id: faerie-horns-blunt
     name: "Horns, Blunt"
     tags: [faerie-trait, faerie-part/horns, unique]

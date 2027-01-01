@@ -22,6 +22,9 @@ cards:
   - id: wood-final-revelation
     name: "Final Revelation (Wood)"
     tags: [oracle-final-revelation/wood]
+    on: Poison Immunity
+    type: base
+    magnitude: 1
 ---
 
 # Wood Mystery

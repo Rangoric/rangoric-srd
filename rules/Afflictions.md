@@ -9,6 +9,19 @@ cards:
     tags: [query]
     steps:
       - count-cards-by-tags: poison-use/class
+  - id: query-immune-to-poison # 1 for a creature no poison affects (^poison-immunities): by what it is, or by a card that gives `Poison Immunity`
+    name: "Immune to Poison"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: creature-type/construct
+      - count-cards-by-tags: creature-type/undead
+      - count-cards-by-tags: creature-type/ooze
+      - count-cards-by-tags: creature-type/plant
+      - count-cards-by-tags: creature-subtype/elemental
+      - add-value: Poison Immunity
+        best-of: [base]
+      - at-least: 0
+      - at-most: 1
 ---
 
 # Afflictions

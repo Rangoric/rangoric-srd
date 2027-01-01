@@ -100,6 +100,9 @@ cards:
   - id: duergar-duergar-immunities
     name: "Duergar Immunities"
     tags: [ancestry-slot/duergar-duergar-immunities]
+    on: Poison Immunity
+    type: base
+    magnitude: 1
   - id: duergar-stealthy
     name: "Stealthy"
     tags: [ancestry-slot/duergar-stealthy]

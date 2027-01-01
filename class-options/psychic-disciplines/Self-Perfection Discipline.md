@@ -37,6 +37,9 @@ cards:
   - id: self-perfection-discipline-pure-body
     name: "Pure Body"
     tags: [psychic-discipline-power, psychic-discipline-power/pure-body]
+    on: Poison Immunity
+    type: base
+    magnitude: 1
 ---
 
 # Self-Perfection Discipline

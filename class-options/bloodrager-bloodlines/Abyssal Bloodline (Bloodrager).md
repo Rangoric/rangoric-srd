@@ -137,9 +137,13 @@ cards:
         query-params:
           id: bloodrager-abyssal-bloodline
         count: 1
-    on: electricity
-    type: immunity
-    magnitude: 1
+    effects:
+      - on: electricity
+        type: immunity
+        magnitude: 1
+      - on: Poison Immunity
+        type: base
+        magnitude: 1
 ---
 
 # Abyssal Bloodline (Bloodrager)
