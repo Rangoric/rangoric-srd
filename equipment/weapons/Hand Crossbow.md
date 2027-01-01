@@ -19,7 +19,7 @@ cards:
   - id: hand-crossbow
     base: breaks-as-projectile-weapon
     name: "Hand Crossbow"
-    tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/crossbows]
+    tags: [item, weapon, held, exotic, ranged, projectile, weapon-group/crossbows, rapid-reload-type]
     settable-values: [size]
     takes-ammunition: ammunition-kind/crossbow-bolts
     weight: 20
@@ -31,6 +31,25 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-ranged-attack
     damage-query: query-weapon-no-strength-damage
+    decks:
+      - id: loaded
+        name: "Loaded"
+        capacity:
+          - tag: ammunition
+            value: 1
+      - id: actions
+        name: "Actions"
+        cards: [action-load-hand-crossbow]
+  - id: action-load-hand-crossbow # a move action, free with Rapid Reload, and it provokes
+    name: "Load"
+    tags: [action, provokes]
+    action-type: move
+    quicker-query: query-load-quicker
+    recoil:
+      - load-rounds: 1
+        prerequisites:
+          - query: query-hands-full # the weapon's own hands, nothing else in the other
+            maximum: 1
   - id: weapon-proficiency-hand-crossbow
     name: "Weapon Proficiency (Hand Crossbow)"
     tags: [proficiency, weapon-proficiency/exotic]

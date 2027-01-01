@@ -19,7 +19,7 @@ cards:
   - id: light-crossbow
     base: breaks-as-projectile-weapon
     name: "Light Crossbow"
-    tags: [item, weapon, held, simple, ranged, projectile, weapon-group/crossbows]
+    tags: [item, weapon, held, simple, ranged, projectile, weapon-group/crossbows, rapid-reload-type]
     uses: 2
     settable-values: [size]
     takes-ammunition: ammunition-kind/crossbow-bolts
@@ -32,6 +32,25 @@ cards:
     damage-types: [piercing]
     attack-query: query-weapon-ranged-attack
     damage-query: query-weapon-no-strength-damage
+    decks:
+      - id: loaded
+        name: "Loaded"
+        capacity:
+          - tag: ammunition
+            value: 1
+      - id: actions
+        name: "Actions"
+        cards: [action-load-light-crossbow]
+  - id: action-load-light-crossbow # a move action, free with Rapid Reload, and it provokes
+    name: "Load"
+    tags: [action, provokes]
+    action-type: move
+    quicker-query: query-load-quicker
+    recoil:
+      - load-rounds: 1
+        prerequisites:
+          - query: query-hands-full # the weapon's own hands, nothing else in the other
+            maximum: 2
   - id: weapon-proficiency-light-crossbow
     name: "Weapon Proficiency (Light Crossbow)"
     short-name: "Light Crossbow"

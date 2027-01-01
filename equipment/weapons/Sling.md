@@ -29,6 +29,24 @@ cards:
     damage-types: [bludgeoning]
     attack-query: query-weapon-ranged-attack
     damage-query: query-weapon-strength-damage
+    decks:
+      - id: loaded
+        name: "Loaded"
+        capacity:
+          - tag: ammunition
+            value: 1
+      - id: actions
+        name: "Actions"
+        cards: [action-load-sling]
+  - id: action-load-sling # a move action, and it provokes
+    name: "Load"
+    tags: [action, provokes]
+    action-type: move
+    recoil:
+      - load-rounds: 1
+        prerequisites:
+          - query: query-hands-full # the weapon's own hands, nothing else in the other
+            maximum: 1
   - id: weapon-proficiency-sling
     name: "Weapon Proficiency (Sling)"
     short-name: "Sling"
