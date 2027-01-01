@@ -14,6 +14,8 @@ special: ["deadly"]
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/heavy-blades, eastern]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: katana
     base: breaks-as-one-handed-blade
@@ -57,6 +59,16 @@ cards:
 
 # Katana
 
-_Exotic one-handed melee weapon (deadly)._ Cost 50 gp; Dmg 1d8 (S), 1d10 (M); Critical 19–20/x2; Weight 6 lb.; Type Slashing. ^stats
+_Exotic one-handed melee weapon (deadly)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d10 (Small 1d8)
+- **Critical** 19–20/x2
+- **Type** Slashing
+- **Cost** 50 gp
+- **Weight** 6 lb.
+
+^stats
 
 Specifically constructed for samurai, katanas employ multiple types of steel combined in a distinctive forging process. The results are swords noted for their wickedly sharp yet slender, gently curved blades, designed to make graceful hacking strokes capable of severing opponents’ heads and limbs. Though finely balanced, these blades are difficult to master. A character can use a katana two-handed as a martial weapon, but must take the Exotic Weapon Proficiency (katana) feat to use it one-handed. A katana is [[rangoric-srd/equipment/Equipment Weapons#^weapon-deadly|deadly]].

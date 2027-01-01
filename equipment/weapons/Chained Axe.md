@@ -14,6 +14,8 @@ special: ["trip", "disarm"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/axes, weapon-group/flails]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: chained-axe
     base: breaks-as-two-handed-hafted
@@ -40,7 +42,17 @@ cards:
 
 # Chained Axe
 
-_Exotic two-handed melee weapon (trip, disarm)._ Cost 15 gp; Dmg 1d6 (S), 1d8 (M); Critical x3; Weight 15 lb.; Type Slashing. ^stats
+_Exotic two-handed melee weapon (trip, disarm)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x3
+- **Type** Slashing
+- **Cost** 15 gp
+- **Weight** 15 lb.
+
+^stats
 
 The chained axe is a double-bladed axe-head attached to a haft by a length of chain. Similar to the flail, this weapon requires more precision to strike with the edges of the axe. Wielders get a +2 bonus on [[rangoric-srd/combat/Combat Maneuvers#Disarm|combat maneuver checks]] made to disarm an enemy.
 

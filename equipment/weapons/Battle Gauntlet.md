@@ -13,6 +13,8 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/close]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: battle-gauntlet # a buckler worn on the hand, which strikes with it
     base: breaks-as-buckler
@@ -61,7 +63,17 @@ cards:
 
 # Battle Gauntlet
 
-_Exotic one-handed melee weapon._ Cost 25 gp; Dmg 1d4 (S), 1d6 (M); Critical x2; Weight 5 lb.; Type Bludgeoning. ^stats
+_Exotic one-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** x2
+- **Type** Bludgeoning
+- **Cost** 25 gp
+- **Weight** 5 lb.
+
+^stats
 
 The battle gauntlet is a thick, heavy, oversized metal glove, heavily padded inside, and reinforced with large studs on the knuckles. In addition to providing a handy striking implement, adding weight and protection to the user’s blow, it is also large and sturdy enough to effectively function as a buckler (+1 Armor Bonus, –1 Armor Check Penalty, 5% Arcane Spell Failure). Someone wearing a battle gauntlet can still hold and use a weapon, but the extra weight on the arm inflicts a –1 penalty on attack rolls and negates the battle gauntlet’s use as a buckler for the rest of the round. This penalty stacks with those for fighting with an off hand weapon or two weapons, if appropriate. Opponents cannot use disarm actions to disarm wearers of a battle gauntlet. An attack with a battle gauntlet is considered an armed attack. The cost and weight given are for a single gauntlet.
 

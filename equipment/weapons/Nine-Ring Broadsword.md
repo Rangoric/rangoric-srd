@@ -16,6 +16,8 @@ special: ["monk"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/heavy-blades, weapon-group/monk, eastern]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: nine-ring-broadsword
     base: breaks-as-one-handed-blade
@@ -42,7 +44,17 @@ cards:
 
 # Nine-Ring Broadsword
 
-_Martial one-handed melee weapon (monk)._ Cost 15 gp; Dmg 1d6 (S), 1d8 (M); Critical x3; Weight 4 lb.; Type Slashing. ^stats
+_Martial one-handed melee weapon (monk)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x3
+- **Type** Slashing
+- **Cost** 15 gp
+- **Weight** 4 lb.
+
+^stats
 
 This broad-bladed weapon has nine heavy rings threaded through its spine, providing additional weight to add to the force of its impressive chopping power.
 

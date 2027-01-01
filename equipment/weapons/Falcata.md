@@ -13,6 +13,8 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/heavy-blades]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: falcata
     base: breaks-as-one-handed-blade
@@ -39,6 +41,16 @@ cards:
 
 # Falcata
 
-_Exotic one-handed melee weapon._ Cost 18 gp; Dmg 1d6 (S), 1d8 (M); Critical 19–20/x3; Weight 4 lb.; Type Slashing. ^stats
+_Exotic one-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** 19–20/x3
+- **Type** Slashing
+- **Cost** 18 gp
+- **Weight** 4 lb.
+
+^stats
 
 This heavy blade has a single sharp, concave edge and a hook-shaped hilt. Its shape distributes the weight to give it the momentum of an axe with the cutting edge of a sword.

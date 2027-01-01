@@ -11,6 +11,8 @@ used-with: "bows"
 status: draft
 pi-review: 2026-11-23
 tags: [item]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: smoke-arrow
     name: "Smoke Arrow"
@@ -24,6 +26,13 @@ cards:
 
 # Smoke Arrow
 
-_Ammunition for bows._ Cost 10 gp; Weight —. ^stats
+_Ammunition for bows_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Cost** 10 gp
+- **Weight** —
+
+^stats
 
 This arrow is actually a specially-shaped [[rangoric-srd/equipment/gear/Smokestick|smokestick]] that can be fired from a bow. It trails smoke as it flies, and creates a 5-foot cube of smoke where it strikes. It otherwise functions like a normal arrow in terms of damage, range, and so on.

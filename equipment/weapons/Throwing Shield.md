@@ -14,6 +14,8 @@ special: ["performance", "trip"]
 status: draft
 pi-review: 2026-11-21
 tags: [item]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: throwing-shield
     name: "Throwing Shield"
@@ -36,7 +38,18 @@ cards:
 
 # Throwing Shield
 
-_Exotic ranged weapon (performance, trip)._ Cost +50 gp; Dmg 1d4 (S), 1d6 (M); Critical x2; Range Increment 20 ft.; Weight —; Type Bludgeoning. ^stats
+_Exotic ranged weapon (performance, trip)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** x2
+- **Type** Bludgeoning
+- **Range** 20 ft.
+- **Cost** +50 gp
+- **Weight** —
+
+^stats
 
 This shield is designed for throwing and has specially designed straps allowing you to unclasp and throw it as a free action. Tower shields cannot be throwing shields. Neither a shield's enhancement bonus to AC nor its shield spikes apply on your attack or damage rolls.
 

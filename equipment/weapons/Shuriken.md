@@ -16,6 +16,8 @@ special: ["monk"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/monk, weapon-group/thrown, eastern]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: shuriken
     base: breaks-as-light-metal-hafted
@@ -45,7 +47,18 @@ cards:
 
 # Shuriken
 
-_Exotic ranged weapon (monk)._ Cost 1 gp; Dmg 1 (S), 1d2 (M); Critical x2; Range Increment 10 ft.; Weight 1/2 lb.; Type Piercing. ^stats
+_Exotic ranged weapon (monk)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d2 (Small 1)
+- **Critical** x2
+- **Type** Piercing
+- **Range** 10 ft.
+- **Cost** 1 gp
+- **Weight** 1/2 lb.
+
+^stats
 
 A shuriken is a small piece of metal with sharpened edges, designed for throwing. A shuriken is a special monk weapon. This designation gives a monk wielding shuriken special options. A shuriken can’t be used as a melee weapon.
 

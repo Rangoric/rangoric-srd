@@ -15,6 +15,8 @@ special: ["disarm", "grapple", "monk", "reach"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/flails, weapon-group/monk, eastern]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: kyoketsu-shoge
     base: breaks-as-rope-weapon
@@ -93,7 +95,18 @@ cards:
 
 # Kyoketsu Shoge
 
-_Exotic two-handed melee weapon (disarm, grapple, monk, reach)._ Cost 6 gp; Dmg 1d3 (S), 1d4 (M); Critical x2; Range Increment 20 ft.; Weight 1 lb.; Type Bludgeoning, slashing, or piercing. ^stats
+_Exotic two-handed melee weapon (disarm, grapple, monk, reach)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4 (Small 1d3)
+- **Critical** x2
+- **Type** Bludgeoning, slashing, or piercing
+- **Range** 20 ft.
+- **Cost** 6 gp
+- **Weight** 1 lb.
+
+^stats
 
 This weapon consists of a foot-long double-edged blade, with another smaller, curved hook-blade sticking out the side like a rooster's spur. The blade is strung to a large iron hoop with a 10-foot length of rope. The blade can be used as an off-hand melee weapon or thrown like a dagger, while the rope and circlet can be whipped around and swung at opponents as a bludgeoning reach weapon.
 

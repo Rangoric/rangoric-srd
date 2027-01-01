@@ -7,13 +7,15 @@ category: "light"
 cost-gp: 6
 damage-small: "1d3"
 damage-medium: "1d4"
-critical: "19-20/x2"
+critical: "19–20/x2"
 range-ft: 10
 weight-lb: 2
 damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/light-blades, weapon-group/thrown]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: ta-mo-dagger
     base: breaks-as-light-blade
@@ -57,6 +59,17 @@ cards:
 
 # Ta Mo Dagger
 
-_Simple light melee weapon._ Cost 6 gp; Dmg 1d3 (S), 1d4 (M); Critical 19-20/x2; Range Increment 10 ft.; Weight 2 lb.; Type Piercing. ^stats
+_Simple light melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4 (Small 1d3)
+- **Critical** 19–20/x2
+- **Type** Piercing
+- **Range** 10 ft.
+- **Cost** 6 gp
+- **Weight** 2 lb.
+
+^stats
 
 Ta mo hidden daggers are two identical daggers that slot together to form an innocent-looking small baton, not more than one foot in length. The Weapon Finesse feat can be used to apply Dexterity modifiers instead of Strength to attack rolls.

@@ -14,6 +14,8 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/spears, weapon-group/thrown]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: double-headed-spear
     base: breaks-as-two-handed-hafted
@@ -66,6 +68,17 @@ cards:
 
 # Double-Headed Spear
 
-_Exotic two-handed melee weapon._ Cost 5 gp; Dmg 1d6/1d6 (S), 1d8/1d8 (M); Critical x3; Range Increment 20 ft.; Weight 6 lb.; Type Piercing. ^stats
+_Exotic two-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8/1d8 (Small 1d6/1d6)
+- **Critical** x3
+- **Type** Piercing
+- **Range** 20 ft.
+- **Cost** 5 gp
+- **Weight** 6 lb.
+
+^stats
 
 (_Shuang Tou Qiang_): A common martial artist’s weapon, the double-headed spear has a spearhead at each end of the shaft. A double-headed spear is a double weapon, and when used as such, incurs all the normal attack penalties associated with fighting with two weapons (although the off-hand weapon is considered light). A creature using a double-headed spear in one hand cannot use it as a double weapon. A double-headed spear may also be thrown effectively.

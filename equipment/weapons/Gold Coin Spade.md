@@ -13,6 +13,8 @@ damage-type: "Bludgeoning or slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/pole-arms]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: gold-coin-spade
     base: breaks-as-two-handed-hafted
@@ -52,6 +54,16 @@ cards:
 
 # Gold Coin Spade
 
-_Martial two-handed melee weapon._ Cost 20 gp; Dmg 1d6 (S), 1d8 (M); Critical x2; Weight 7 lb.; Type Bludgeoning or slashing. ^stats
+_Martial two-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x2
+- **Type** Bludgeoning or slashing
+- **Cost** 20 gp
+- **Weight** 7 lb.
+
+^stats
 
 (_Jin Qian Chan_): This polearm features a large, round, flat striking head in the shape of a large coin.

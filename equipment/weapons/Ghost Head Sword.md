@@ -7,12 +7,14 @@ category: "two-handed"
 cost-gp: 80
 damage-small: "1d8"
 damage-medium: "1d10"
-critical: "18-20/x2"
+critical: "18–20/x2"
 weight-lb: 17
 damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/heavy-blades]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: ghost-head-sword
     base: breaks-as-two-handed-blade
@@ -40,6 +42,16 @@ cards:
 
 # Ghost Head Sword
 
-_Martial two-handed melee weapon._ Cost 80 gp; Dmg 1d8 (S), 1d10 (M); Critical 18-20/x2; Weight 17 lb.; Type Slashing. ^stats
+_Martial two-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d10 (Small 1d8)
+- **Critical** 18–20/x2
+- **Type** Slashing
+- **Cost** 80 gp
+- **Weight** 17 lb.
+
+^stats
 
 (_Gui Tao Dao_): This heavy broadsword has a curved, tapered, single-edged blade with saw teeth on its back edge. It is typically wielded two handed and used to deal powerful, gaping wounds to its targets.

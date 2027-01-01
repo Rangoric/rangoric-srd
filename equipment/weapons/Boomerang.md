@@ -14,6 +14,8 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/thrown]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: boomerang
     base: breaks-as-light-hafted
@@ -39,7 +41,18 @@ cards:
 
 # Boomerang
 
-_Exotic ranged weapon._ Cost 3 gp; Dmg 1d4 (S), 1d6 (M); Critical x2; Range Increment 30 ft.; Weight 3 lb.; Type Bludgeoning. ^stats
+_Exotic ranged weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** x2
+- **Type** Bludgeoning
+- **Range** 30 ft.
+- **Cost** 3 gp
+- **Weight** 3 lb.
+
+^stats
 
 The boomerang is primarily a hunting tool, but it is not uncommon for these versatile thrown weapons to be carried into battle. A boomerang is made of wood and is flat, with a long haft, a pronounced forward curve, and a sharp backward bend at the head. A thrown boomerang does not fly in a returning path; returning boomerangs are solely recreational.
 

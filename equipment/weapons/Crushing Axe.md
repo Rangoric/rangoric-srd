@@ -14,6 +14,8 @@ special: ["double"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/axes, weapon-group/double, weapon-group/hammers]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: crushing-axe
     base: breaks-as-two-handed-hafted
@@ -53,6 +55,16 @@ cards:
 
 # Crushing Axe
 
-_Exotic two-handed melee weapon (double)._ Cost 75 gp; Dmg 1d6/1d6 (S), 1d8/1d8 (M); Critical x3/x2; Weight 25 lb.; Type Bludgeoning and slashing. ^stats
+_Exotic two-handed melee weapon (double)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8/1d8 (Small 1d6/1d6)
+- **Critical** x3/x2
+- **Type** Bludgeoning and slashing
+- **Cost** 75 gp
+- **Weight** 25 lb.
+
+^stats
 
 A crushing axe is a double weapon, consisting of strong shaft with a heavy battleaxe blade at one end and a heavy mace head at the other. A crushing axe can be used as a double weapon, incurring all the penalties of fighting with a one-handed weapon and light weapon. A creature using a double weapon in one hand, such as an ogre using a crushing axe ,cannot use it as a double weapon.

@@ -13,6 +13,8 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/close]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: heavy-shield-bash
     name: "Heavy Shield"
@@ -33,6 +35,16 @@ cards:
 
 # Heavy Shield
 
-_Martial one-handed melee weapon._ Cost special; Dmg 1d3 (S), 1d4 (M); Critical x2; Weight special; Type Bludgeoning. ^stats
+_Martial one-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4 (Small 1d3)
+- **Critical** x2
+- **Type** Bludgeoning
+- **Cost** special
+- **Weight** special
+
+^stats
 
 You can bash with a shield instead of using it for defense. See Armor for details.

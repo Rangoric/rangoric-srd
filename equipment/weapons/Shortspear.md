@@ -14,6 +14,8 @@ damage-type: "Piercing"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/spears, weapon-group/thrown]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: shortspear
     base: breaks-as-one-handed-hafted
@@ -55,6 +57,17 @@ cards:
 
 # Shortspear
 
-_Simple one-handed melee weapon._ Cost 1 gp; Dmg 1d4 (S), 1d6 (M); Critical x2; Range Increment 20 ft.; Weight 3 lb.; Type Piercing. ^stats
+_Simple one-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** x2
+- **Type** Piercing
+- **Range** 20 ft.
+- **Cost** 1 gp
+- **Weight** 3 lb.
+
+^stats
 
 A shortspear is about 3 feet in length, making it a suitable thrown weapon. A shortspear is small enough to wield one-handed. It may also be thrown.

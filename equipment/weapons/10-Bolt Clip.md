@@ -9,6 +9,8 @@ quantity: 10
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: 10-bolt-clip
     name: "10-Bolt Clip"
@@ -24,4 +26,11 @@ cards:
 
 # 10-Bolt Clip
 
-_Ammunition (10)._ Cost 2 gp; Weight 1 lb. ^stats
+_Ammunition (10)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Cost** 2 gp
+- **Weight** 1 lb.
+
+^stats

@@ -14,6 +14,8 @@ special: ["disarm", "performance", "trip"]
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/axes]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: hooked-axe-gladiator
     base: breaks-as-one-handed-hafted
@@ -56,7 +58,17 @@ cards:
 
 # Hooked Axe (Gladiator)
 
-_Exotic one-handed melee weapon (disarm, performance, trip)._ Cost 20 gp; Dmg 1d6 (S), 1d8 (M); Critical x3; Weight 7 lb.; Type Slashing. ^stats
+_Exotic one-handed melee weapon (disarm, performance, trip)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x3
+- **Type** Slashing
+- **Cost** 20 gp
+- **Weight** 7 lb.
+
+^stats
 
 The hooked end of this axe's blade can be used to [[rangoric-srd/combat/Combat Maneuvers#Disarm|disarm]] foes or pull them off balance. A hooked axe can be used as a martial weapon (in which case it functions like a [[rangoric-srd/equipment/weapons/Battleaxe|battleaxe]]).
 

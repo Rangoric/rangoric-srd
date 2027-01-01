@@ -13,6 +13,8 @@ damage-type: "Bludgeoning and slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/axes, weapon-group/hammers]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: axe-hammer
     base: breaks-as-two-handed-hafted
@@ -53,6 +55,16 @@ cards:
 
 # Axe-Hammer
 
-_Exotic two-handed melee weapon._ Cost 55 gp; Dmg 1d6/1d6 (S), 1d8/1d8 (M); Critical x3; Weight 8 lb.; Type Bludgeoning and slashing. ^stats
+_Exotic two-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8/1d8 (Small 1d6/1d6)
+- **Critical** x3
+- **Type** Bludgeoning and slashing
+- **Cost** 55 gp
+- **Weight** 8 lb.
+
+^stats
 
 An exotic weapon, the axe-hammer is long hafted with an axe blade on one side of the head and a blunt hammer surface on the other. Due to the strange balance of the weapon, axe or hammer wielders cannot use it proficiently; special training is required.

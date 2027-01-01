@@ -7,12 +7,14 @@ category: "two-handed"
 cost-gp: 70
 damage-small: "1d10"
 damage-medium: "2d8"
-critical: "19-20/x3"
+critical: "19–20/x3"
 weight-lb: 50
 damage-type: "Bludgeoning or piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/hammers]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: ogre-maul
     base: breaks-as-two-handed-metal-hafted
@@ -56,7 +58,17 @@ cards:
 
 # Ogre Maul
 
-_Martial two-handed melee weapon._ Cost 70 gp; Dmg 1d10 (S), 2d8 (M); Critical 19-20/x3; Weight 50 lb.; Type Bludgeoning or piercing. ^stats
+_Martial two-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 2d8 (Small 1d10)
+- **Critical** 19–20/x3
+- **Type** Bludgeoning or piercing
+- **Cost** 70 gp
+- **Weight** 50 lb.
+
+^stats
 
 A standard ogre maul is a Large exotic weapon, used for devastating double-handed attacks by Large-sized barbaric creatures of all types. Part hammer and part pickaxe, these weapons are massive clubs of raw iron, 7 ft. of crudely fashioned black metal topped with a blunt and pointed double-sided head.
 

@@ -13,6 +13,8 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/hammers]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: battle-staff
     base: breaks-as-two-handed-hafted
@@ -52,6 +54,16 @@ cards:
 
 # Battle Staff
 
-_Martial two-handed melee weapon._ Cost 10 gp; Dmg 1d6/1d6 (S), 1d8/1d8 (M); Critical x2; Weight 15 lb.; Type Bludgeoning. ^stats
+_Martial two-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8/1d8 (Small 1d6/1d6)
+- **Critical** x2
+- **Type** Bludgeoning
+- **Cost** 10 gp
+- **Weight** 15 lb.
+
+^stats
 
 Often wielded by fighter/wizards and sorcerers, the battle staff is a heavily constructed staff reinforced along its length with steel. Battle staff heads are often studded to increase damage.

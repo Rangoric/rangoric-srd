@@ -15,6 +15,8 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Arrows|Arrows]]"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/bows]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: shortbow
     base: breaks-as-projectile-weapon
@@ -44,6 +46,17 @@ cards:
 
 # Shortbow
 
-_Martial ranged weapon._ Cost 30 gp; Dmg 1d4 (S), 1d6 (M); Critical x3; Range Increment 60 ft.; Weight 2 lb.; Type Piercing. ^stats
+_Martial ranged weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** x3
+- **Type** Piercing
+- **Range** 60 ft.
+- **Cost** 30 gp
+- **Weight** 2 lb.
+
+^stats
 
 A shortbow is made up of one piece of wood, about 3 feet in length. You need at least two hands to use a bow, regardless of its size. You can use a shortbow while mounted. If you have a penalty for low Strength, apply it to damage rolls when you use a shortbow. If you have a bonus for high Strength, you can apply it to damage rolls when you use a composite shortbow (see below) but not a regular shortbow.

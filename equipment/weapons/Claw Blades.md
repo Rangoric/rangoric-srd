@@ -13,6 +13,8 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-24
 tags: [item, weapon-group/light-blades]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: claw-blades
     base: breaks-as-light-blade
@@ -105,6 +107,16 @@ cards:
 
 # Claw Blades
 
-_Exotic light melee weapon._ Cost 305 gp; Dmg 1d3 (S), 1d4 (M); Critical x2; Weight 2 lb.; Type Slashing. ^stats
+_Exotic light melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4 (Small 1d3)
+- **Critical** x2
+- **Type** Slashing
+- **Cost** 305 gp
+- **Weight** 2 lb.
+
+^stats
 
 These subtle blades can only be used by [[rangoric-srd/ancestries/Catfolk|catfolk]] with the [[rangoric-srd/ancestries/ancestry-traits/Cat's Claws|cat's claws]] ancestry trait. Bought in a set of five, they fit over the wearer's claws on one hand. The blades grant the wearer a +1 enhancement bonus on claw attack rolls with that hand and change the weapon type from a natural weapon to a light slashing weapon. Catfolk with the cat's claws ancestry trait are proficient with this weapon. The claw blades can be enhanced like a masterwork weapon for the normal costs. The listed cost of the item is for one set of five claws for one hand.

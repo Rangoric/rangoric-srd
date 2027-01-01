@@ -15,6 +15,8 @@ special: ["disarm", "monk"]
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/monk, eastern]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: sai
     base: breaks-as-light-metal-hafted
@@ -55,7 +57,18 @@ cards:
 
 # Sai
 
-_Exotic light melee weapon (disarm, monk)._ Cost 1 gp; Dmg 1d3 (S), 1d4 (M); Critical x2; Range Increment 10 ft.; Weight 1 lb.; Type Bludgeoning. ^stats
+_Exotic light melee weapon (disarm, monk)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4 (Small 1d3)
+- **Critical** x2
+- **Type** Bludgeoning
+- **Range** 10 ft.
+- **Cost** 1 gp
+- **Weight** 1 lb.
+
+^stats
 
 A sai is a metal spike flanked by a pair of prongs used to trap an enemy’s weapon. With a sai, you get a +4 bonus on [[rangoric-srd/combat/Combat Maneuvers#Disarm|combat maneuver checks]] made to disarm an enemy.
 

@@ -13,6 +13,8 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-24
 tags: [item, weapon-group/kobold-tail-attachments]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: kobold-tail-attachment-spiked
     base: breaks-as-light-metal-hafted
@@ -49,7 +51,17 @@ cards:
 
 # Kobold Tail Attachment, Spiked
 
-_Exotic light melee weapon._ Cost 3 gp; Dmg 1d6 (S), 1d8 (M); Critical x3; Weight 2 lb.; Type Piercing. ^stats
+_Exotic light melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x3
+- **Type** Piercing
+- **Cost** 3 gp
+- **Weight** 2 lb.
+
+^stats
 
 A [[rangoric-srd/ancestries/Kobold|kobold]] with the [[rangoric-srd/feats/Tail Terror|Tail Terror]] feat can slip this device over the tip of his tail to augment his natural attack. Each tail attachment provides just enough weight, balance, and striking power to increase the damage of his tail slap. It takes a full action to slip on a kobold tail attachment, and the kobold gains a +4 bonus against [[rangoric-srd/combat/Combat Maneuvers#Disarm|disarm]] attempts made to remove his tail attachment.
 

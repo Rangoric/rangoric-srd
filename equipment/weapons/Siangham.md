@@ -14,6 +14,8 @@ special: ["monk"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/monk, eastern]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: siangham
     base: breaks-as-light-hafted
@@ -38,6 +40,16 @@ cards:
 
 # Siangham
 
-_Exotic light melee weapon (monk)._ Cost 3 gp; Dmg 1d4 (S), 1d6 (M); Critical x2; Weight 1 lb.; Type Piercing. ^stats
+_Exotic light melee weapon (monk)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** x2
+- **Type** Piercing
+- **Cost** 3 gp
+- **Weight** 1 lb.
+
+^stats
 
 This weapon is a handheld shaft fitted with a pointed tip for stabbing foes. The siangham is a special monk weapon. This designation gives a monk wielding a siangham special options.

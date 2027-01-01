@@ -18,6 +18,8 @@ damage-type: "Bludgeoning and piercing"
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/firearms]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: sword-cane-pistol
     name: "Sword Cane Pistol"
@@ -61,7 +63,20 @@ cards:
 
 # Sword Cane Pistol
 
-_Exotic one-handed early firearm._ Cost 775 gp; Dmg 1d3 (S), 1d4 (M); Critical x3; Range Increment 10 ft.; Misfire 1 (5 ft.); Capacity 1; Weight 1 lb.; Type Bludgeoning and piercing. ^stats
+_Exotic one-handed early firearm_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4 (Small 1d3)
+- **Critical** x3
+- **Type** Bludgeoning and piercing
+- **Range** 10 ft.
+- **Misfire** 1 (5 ft.)
+- **Capacity** 1
+- **Cost** 775 gp
+- **Weight** 1 lb.
+
+^stats
 
 A combination weapon, this gun mixes a coat pistol with a sword cane. The sword cane pistol is considered a double weapon for the purpose of creating masterwork or magical versions of this weapon. The pistol attachment makes the nature of the weapon a little more difficult to hide. An observer must make a DC 15 [[rangoric-srd/skills/Perception|Perception]] check to realize that an undrawn sword cane pistol is a weapon rather than a walking stick; the DC decreases to 5 if the observer is able to handle the weapon. A sword cane pistol uses either a bullet and a single dose of black powder or an alchemical cartridge as ammunition. The sword part of the weapon must be drawn in order to load the pistol part of the weapon.
 

@@ -9,6 +9,8 @@ quantity: 20
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: arrows
     name: "Arrows"
@@ -24,6 +26,13 @@ cards:
 
 # Arrows
 
-_Ammunition (20)._ Cost 1 gp; Weight 3 lb. ^stats
+_Ammunition (20)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Cost** 1 gp
+- **Weight** 3 lb.
+
+^stats
 
 An arrow used as a melee weapon is treated as a light improvised weapon (–4 penalty on attack rolls) and deals damage as a dagger of its size (critical multiplier x2). Arrows come in a leather quiver that holds 20 arrows. An arrow that hits its target is destroyed; one that misses has a 50% chance of being destroyed or lost.

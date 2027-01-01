@@ -13,6 +13,8 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/heavy-blades]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: elven-curve-blade
     base: breaks-as-two-handed-blade
@@ -39,7 +41,17 @@ cards:
 
 # Elven Curve Blade
 
-_Exotic two-handed melee weapon._ Cost 80 gp; Dmg 1d8 (S), 1d10 (M); Critical 18–20/x2; Weight 7 lb.; Type Slashing. ^stats
+_Exotic two-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d10 (Small 1d8)
+- **Critical** 18–20/x2
+- **Type** Slashing
+- **Cost** 80 gp
+- **Weight** 7 lb.
+
+^stats
 
 Essentially a longer version of a scimitar, but with a thinner blade, the elven curve blade is exceptionally rare. You receive a +2 circumstance bonus to your CMD whenever a foe attempts to [[rangoric-srd/combat/Combat Maneuvers#Sunder|sunder]] your elven curve blade because of its flexible metal.
 

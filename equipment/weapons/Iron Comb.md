@@ -13,6 +13,8 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/close]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: iron-comb
     base: breaks-as-light-metal-hafted
@@ -39,6 +41,16 @@ cards:
 
 # Iron Comb
 
-_Simple light melee weapon._ Cost 2 gp; Dmg 1d3 (S), 1d4 (M); Critical x3; Weight 1 lb.; Type Piercing. ^stats
+_Simple light melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4 (Small 1d3)
+- **Critical** x3
+- **Type** Piercing
+- **Cost** 2 gp
+- **Weight** 1 lb.
+
+^stats
 
 (_Tie Su Zi_): This large iron comb features sharp teeth, and although it can be worn in the hair, it is normally gripped and used to punch with, inflicting puncture wounds.

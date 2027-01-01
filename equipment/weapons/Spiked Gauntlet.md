@@ -13,6 +13,8 @@ damage-type: "Piercing"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/close]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: spiked-gauntlet
     base: breaks-as-light-metal-hafted
@@ -44,7 +46,17 @@ cards:
 
 # Spiked Gauntlet
 
-_Simple light melee weapon._ Cost 5 gp; Dmg 1d3 (S), 1d4 (M); Critical x2; Weight 1 lb.; Type Piercing. ^stats
+_Simple light melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4 (Small 1d3)
+- **Critical** x2
+- **Type** Piercing
+- **Cost** 5 gp
+- **Weight** 1 lb.
+
+^stats
 
 This is a gauntlet of thick leather or metal with blades or spikes protruding from above the knuckles, allowing the wearer to stab with the force of a punch. Your opponent cannot use a disarm action to disarm you of spiked gauntlets. The cost and weight given are for a single gauntlet. An attack with a spiked gauntlet is considered an armed attack.
 

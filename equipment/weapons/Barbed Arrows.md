@@ -7,7 +7,7 @@ category: "ammunition"
 cost-gp: 2
 damage-small: "1d6"
 damage-medium: "1d8"
-critical: "19-20/x2"
+critical: "19–20/x2"
 range-note: "Per bow"
 weight-lb: 3
 damage-type: "Piercing"
@@ -16,6 +16,8 @@ used-with: "bows"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: barbed-arrows
     name: "Barbed Arrows"
@@ -31,6 +33,17 @@ cards:
 
 # Barbed Arrows
 
-_Ammunition (20) for bows._ Cost 2 gp; Dmg 1d6 (S), 1d8 (M); Critical 19-20/x2; Range Increment Per bow; Weight 3 lb.; Type Piercing. ^stats
+_Ammunition (20) for bows_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** 19–20/x2
+- **Type** Piercing
+- **Range** Per bow
+- **Cost** 2 gp
+- **Weight** 3 lb.
+
+^stats
 
 While similar in size and weight to the traditional arrows used in warfare, these arrows are more likely to inflict a critical hit on the target.

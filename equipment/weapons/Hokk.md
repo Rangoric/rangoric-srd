@@ -14,6 +14,8 @@ special: ["trip", "disarm"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/axes]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: hokk
     base: breaks-as-one-handed-hafted
@@ -39,6 +41,16 @@ cards:
 
 # Hokk
 
-_Exotic one-handed melee weapon (trip, disarm)._ Cost 10 gp; Dmg 1d4 (S), 1d6 (M); Critical x3; Weight 3 lb.; Type Slashing. ^stats
+_Exotic one-handed melee weapon (trip, disarm)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** x3
+- **Type** Slashing
+- **Cost** 10 gp
+- **Weight** 3 lb.
+
+^stats
 
 The hokk is a small exotic melee weapon, consisting of a semicircular blade affixed with a crossbar hilt. Small hooks extend from the blade where it meets the handle. The hokk can be used to disarm an opponent in melee.

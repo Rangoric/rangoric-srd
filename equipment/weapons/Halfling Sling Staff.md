@@ -16,6 +16,8 @@ damage-type: "Bludgeoning"
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/thrown]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: halfling-sling-staff
     base: breaks-as-projectile-weapon
@@ -59,7 +61,18 @@ cards:
 
 # Halfling Sling Staff
 
-_Exotic ranged weapon._ Cost 20 gp; Dmg 1d6 (S), 1d8 (M); Critical x3; Range Increment 80 ft.; Weight 3 lb.; Type Bludgeoning. ^stats
+_Exotic ranged weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x3
+- **Type** Bludgeoning
+- **Range** 80 ft.
+- **Cost** 20 gp
+- **Weight** 3 lb.
+
+^stats
 
 Made from a specially designed sling attached to a short [[rangoric-srd/equipment/weapons/Club|club]], a halfling sling staff can be used by a proficient wielder to devastating effect. Your Strength modifier applies to damage rolls when you use a halfling sling staff, just as it does for thrown weapons. You can fire, but not load, a halfling sling staff with one hand. Loading a halfling sling staff is a move action that requires two hands and provokes attacks of opportunity.
 

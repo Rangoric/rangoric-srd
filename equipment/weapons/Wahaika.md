@@ -15,6 +15,8 @@ special: ["disarm"]
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/hammers, weapon-group/thrown]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: wahaika
     base: breaks-as-one-handed-hafted
@@ -55,6 +57,17 @@ cards:
 
 # Wahaika
 
-_Exotic one-handed melee weapon (disarm)._ Cost 3 gp; Dmg 1d4 (S), 1d6 (M); Critical x2; Range Increment 10 ft.; Weight 3 lb.; Type Bludgeoning. ^stats
+_Exotic one-handed melee weapon (disarm)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** x2
+- **Type** Bludgeoning
+- **Range** 10 ft.
+- **Cost** 3 gp
+- **Weight** 3 lb.
+
+^stats
 
 This short and broad club is made of hardened wood or bone. It has a notch on one side that is used for catching weapons. If you are proficient, you use the notch in the wahaika to [[rangoric-srd/combat/Combat Maneuvers#Disarm|disarm]] your foes. Otherwise, treat this weapon as a [[rangoric-srd/equipment/weapons/Club|club]]. Feats and abilities that affect clubs apply to the wahaika.

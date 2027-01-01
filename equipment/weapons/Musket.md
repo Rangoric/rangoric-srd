@@ -18,6 +18,8 @@ damage-type: "Bludgeoning and piercing"
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/firearms]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: musket
     name: "Musket"
@@ -62,6 +64,19 @@ cards:
 
 # Musket
 
-_Exotic two-handed early firearm._ Cost 1,500 gp; Dmg 1d10 (S), 1d12 (M); Critical x4; Range Increment 40 ft.; Misfire 1–2 (5 ft.); Capacity 1; Weight 9 lb.; Type Bludgeoning and piercing. ^stats
+_Exotic two-handed early firearm_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d12 (Small 1d10)
+- **Critical** x4
+- **Type** Bludgeoning and piercing
+- **Range** 40 ft.
+- **Misfire** 1–2 (5 ft.)
+- **Capacity** 1
+- **Cost** 1,500 gp
+- **Weight** 9 lb.
+
+^stats
 
 This long-barreled firearm has a much greater range than a pistol. A musket uses either a bullet and a single dose of black powder or an alchemical cartridge as its ammunition.

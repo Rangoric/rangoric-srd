@@ -19,6 +19,8 @@ special: ["scatter"]
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/firearms]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: shotgun
     name: "Shotgun"
@@ -61,6 +63,19 @@ cards:
 
 # Shotgun
 
-_Exotic two-handed advanced firearm (scatter)._ Cost 5,000 gp; Dmg 1d6 (S), 1d8 (M); Critical x2; Range Increment 20 ft.; Misfire 1–2; Capacity 1; Weight 12 lb.; Type Bludgeoning and piercing. ^stats
+_Exotic two-handed advanced firearm (scatter)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x2
+- **Type** Bludgeoning and piercing
+- **Range** 20 ft.
+- **Misfire** 1–2
+- **Capacity** 1
+- **Cost** 5,000 gp
+- **Weight** 12 lb.
+
+^stats
 
 This advanced version of the blunderbuss shoots in a 30-foot cone when firing pellets, and has a 20-foot range increment when firing a bullet (often called a slug). A shotgun uses metal cartridges (loaded with either a bullet or pellets) as ammunition.

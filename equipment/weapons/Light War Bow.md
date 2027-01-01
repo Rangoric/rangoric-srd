@@ -15,6 +15,8 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Arrows|Arrows]]"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/bows]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: light-war-bow
     base: breaks-as-projectile-weapon
@@ -44,6 +46,17 @@ cards:
 
 # Light War Bow
 
-_Martial ranged weapon._ Cost 45 gp; Dmg 1d4 (S), 1d6 (M); Critical x3; Range Increment 60 ft.; Weight 2 lb.; Type Piercing. ^stats
+_Martial ranged weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** x3
+- **Type** Piercing
+- **Range** 60 ft.
+- **Cost** 45 gp
+- **Weight** 2 lb.
+
+^stats
 
 Well made, the light war bow is a stout weapon—a strong draw but a short body. The advantage of this bow is that it does not make the archer as prominent a target as a larger bow would, since the draw is accomplished much sooner and the required stance less dramatic. As with all bows, both hands are required to use this weapon. Optionally, those already proficient with bows may fire this bow as if they had the Rapid Shot feat (although they do not gain the bonus of the prerequisite Point Blank Shot feat as well). This bonus does not stack with Rapid Shot if the user already has this feat.

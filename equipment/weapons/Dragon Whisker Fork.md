@@ -15,6 +15,8 @@ special: ["trip"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/pole-arms, weapon-group/spears, weapon-group/thrown]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: dragon-whisker-fork
     base: breaks-as-two-handed-hafted
@@ -57,6 +59,17 @@ cards:
 
 # Dragon Whisker Fork
 
-_Martial two-handed melee weapon (trip)._ Cost 20 gp; Dmg 2d3 (S), 2d4 (M); Critical x2; Range Increment 20 ft.; Weight 7 lb.; Type Piercing. ^stats
+_Martial two-handed melee weapon (trip)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 2d4 (Small 2d3)
+- **Critical** x2
+- **Type** Piercing
+- **Range** 20 ft.
+- **Cost** 20 gp
+- **Weight** 7 lb.
+
+^stats
 
 (_Long Xu Cho_): A slender, two-handed trident, the dragon whisker fork’s two side tines are wavy and extend horizontally from the weapon, while the central tine is typically wide and flat.

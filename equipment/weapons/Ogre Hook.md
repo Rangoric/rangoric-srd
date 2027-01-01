@@ -14,6 +14,8 @@ special: ["trip"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/pole-arms]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: ogre-hook
     base: breaks-as-two-handed-hafted
@@ -41,7 +43,17 @@ cards:
 
 # Ogre Hook
 
-_Martial two-handed melee weapon (trip)._ Cost 24 gp; Dmg 1d8 (S), 1d10 (M); Critical x3; Weight 10 lb.; Type Piercing. ^stats
+_Martial two-handed melee weapon (trip)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d10 (Small 1d8)
+- **Critical** x3
+- **Type** Piercing
+- **Cost** 24 gp
+- **Weight** 10 lb.
+
+^stats
 
 This large crook of sharpened metal makes it easy to trip and catch fleeing opponents. Invented by ogres, most ogre hooks are Large and crudely fashioned—often from metal torn from previous victims' weapons and armor. Despite their poor workmanship, the rarity and peril involved in getting ogre hooks make such items quite valuable.
 

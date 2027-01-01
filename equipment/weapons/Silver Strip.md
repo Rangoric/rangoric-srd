@@ -7,6 +7,8 @@ cost-gp: 200
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: silver-strip
     name: "Silver Strip"
@@ -16,4 +18,11 @@ cards:
 
 # Silver Strip
 
-_Accessory._ Cost 200 gp; Weight —. ^stats
+_Accessory_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Cost** 200 gp
+- **Weight** —
+
+^stats

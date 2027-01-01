@@ -13,6 +13,8 @@ damage-type: "Piercing"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/axes]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: heavy-pick
     base: breaks-as-one-handed-hafted
@@ -57,6 +59,16 @@ cards:
 
 # Heavy Pick
 
-_Martial one-handed melee weapon._ Cost 8 gp; Dmg 1d4 (S), 1d6 (M); Critical x4; Weight 6 lb.; Type Piercing. ^stats
+_Martial one-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** x4
+- **Type** Piercing
+- **Cost** 8 gp
+- **Weight** 6 lb.
+
+^stats
 
 This variant of the light pick has a longer handle and can be used with one or two hands. It is a common, inexpensive weapon for mounted soldiers since it can be used effectively from horseback.

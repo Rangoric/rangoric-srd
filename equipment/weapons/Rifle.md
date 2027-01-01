@@ -18,6 +18,8 @@ damage-type: "Bludgeoning and piercing"
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/firearms]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: rifle
     name: "Rifle"
@@ -62,6 +64,19 @@ cards:
 
 # Rifle
 
-_Exotic two-handed advanced firearm._ Cost 5,000 gp; Dmg 1d8 (S), 1d10 (M); Critical x4; Range Increment 80 ft.; Misfire 1; Capacity 1; Weight 12 lb.; Type Bludgeoning and piercing. ^stats
+_Exotic two-handed advanced firearm_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d10 (Small 1d8)
+- **Critical** x4
+- **Type** Bludgeoning and piercing
+- **Range** 80 ft.
+- **Misfire** 1
+- **Capacity** 1
+- **Cost** 5,000 gp
+- **Weight** 12 lb.
+
+^stats
 
 This improvement on the musket, featuring grooved barrels, can fire farther and with more accuracy than early long-bore firearms. A rifle uses metal cartridges as ammunition.

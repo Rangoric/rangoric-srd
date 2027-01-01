@@ -18,6 +18,8 @@ damage-type: "Bludgeoning and piercing"
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/firearms]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: revolver
     name: "Revolver"
@@ -61,6 +63,19 @@ cards:
 
 # Revolver
 
-_Exotic one-handed advanced firearm._ Cost 4,000 gp; Dmg 1d6 (S), 1d8 (M); Critical x4; Range Increment 20 ft.; Misfire 1; Capacity 6; Weight 4 lb.; Type Bludgeoning and piercing. ^stats
+_Exotic one-handed advanced firearm_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x4
+- **Type** Bludgeoning and piercing
+- **Range** 20 ft.
+- **Misfire** 1
+- **Capacity** 6
+- **Cost** 4,000 gp
+- **Weight** 4 lb.
+
+^stats
 
 A revolver is a pistol with a revolving cylinder containing six chambers. Each chamber can hold a metal cartridge, and when one cartridge is shot, the cylinder automatically rotates (no extra hand or action required), readying the next chamber for firing. A revolver uses metal cartridges as ammunition.

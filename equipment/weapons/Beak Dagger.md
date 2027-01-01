@@ -7,13 +7,15 @@ category: "light"
 cost-gp: 40
 damage-small: "1d3+1"
 damage-medium: "1d4+1"
-critical: "19-20/x2"
+critical: "19–20/x2"
 range-ft: 10
 weight-lb: 1
 damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades, weapon-group/thrown]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: beak-dagger
     base: breaks-as-light-blade
@@ -62,6 +64,17 @@ cards:
 
 # Beak Dagger
 
-_Simple light melee weapon._ Cost 40 gp; Dmg 1d3+1 (S), 1d4+1 (M); Critical 19-20/x2; Range Increment 10 ft.; Weight 1 lb.; Type Piercing. ^stats
+_Simple light melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4+1 (Small 1d3+1)
+- **Critical** 19–20/x2
+- **Type** Piercing
+- **Range** 10 ft.
+- **Cost** 40 gp
+- **Weight** 1 lb.
+
+^stats
 
 This small knife is made from the beak of a [[rangoric-srd/monsters/Carvet|carvet]]. Strong as normal iron, this blade is razor sharp. Primitive cultures and barbarians often employ this type of weapon.

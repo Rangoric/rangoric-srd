@@ -13,6 +13,8 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/heavy-blades]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: terbutje
     base: breaks-as-one-handed-hafted
@@ -39,7 +41,17 @@ cards:
 
 # Terbutje
 
-_Martial one-handed melee weapon._ Cost 5 gp; Dmg 1d6 (S), 1d8 (M); Critical 19–20/x2; Weight 2 lb.; Type Slashing. ^stats
+_Martial one-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** 19–20/x2
+- **Type** Slashing
+- **Cost** 5 gp
+- **Weight** 2 lb.
+
+^stats
 
 This length of tempered wood, also called a macuahuitl, has bits of shark teeth, obsidian, glass, or similar materials studded all along its length.
 

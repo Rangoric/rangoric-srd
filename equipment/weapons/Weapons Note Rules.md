@@ -26,10 +26,16 @@ What the notes in `equipment/weapons` look like. Expands on [[rangoric-srd/equip
 | `damage-small`  | no       | `text`                                                                              |
 | `special`       | no       | list of `text`                                                                      |
 | `range-ft`      | no       | `number`                                                                            |
+| `image`         | yes      | `text`                                                                              |
+| `cssclasses`    | yes      | list including `srd-card` and `srd-weapon`                                          |
 
 Headings, in order:
 
 1. `# (name)`
+
+Under the name comes the weapon's card, which a script writes from the properties: the kind in italics, the picture, the facts as a list and a `^stats` line. Change the properties, not the card. The weapon's text follows it.
+
+`image` links the weapon's picture (`"[[rangoric-art/pictures/longsword.png]]"`). A weapon with no picture of its own has `weapon-default.png` there, so a search for that name finds the weapons that still need one. `critical` writes its range with an en dash (`19–20/x2`).
 
 ## Failing notes
 

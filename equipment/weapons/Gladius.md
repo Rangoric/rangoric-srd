@@ -14,6 +14,8 @@ special: ["performance"]
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/light-blades]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: gladius
     base: breaks-as-light-blade
@@ -54,7 +56,17 @@ cards:
 
 # Gladius
 
-_Martial light melee weapon (performance)._ Cost 15 gp; Dmg 1d4 (S), 1d6 (M); Critical 19–20/x2; Weight 3 lb.; Type Piercing or slashing. ^stats
+_Martial light melee weapon (performance)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** 19–20/x2
+- **Type** Piercing or slashing
+- **Cost** 15 gp
+- **Weight** 3 lb.
+
+^stats
 
 The gladius is the favorite short sword of gladiators, with a heavier blade than the standard short sword. It serves well as a slashing weapon. Feats and abilities that affect [[rangoric-srd/equipment/weapons/Short Sword|short swords]] apply to the gladius.
 

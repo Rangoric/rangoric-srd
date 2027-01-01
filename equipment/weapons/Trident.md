@@ -15,6 +15,8 @@ special: ["brace"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/spears, weapon-group/thrown]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: trident
     base: breaks-as-one-handed-hafted
@@ -56,6 +58,17 @@ cards:
 
 # Trident
 
-_Martial one-handed melee weapon (brace)._ Cost 15 gp; Dmg 1d6 (S), 1d8 (M); Critical x2; Range Increment 10 ft.; Weight 4 lb.; Type Piercing. ^stats
+_Martial one-handed melee weapon (brace)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x2
+- **Type** Piercing
+- **Range** 10 ft.
+- **Cost** 15 gp
+- **Weight** 4 lb.
+
+^stats
 
 A trident has three metal prongs at end of a 4-foot-long shaft. This weapon can be thrown. If you use a ready action to set a trident against a charge, you deal double damage on a successful hit against a charging character.

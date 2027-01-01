@@ -7,7 +7,7 @@ category: "ranged"
 cost-gp: 80
 damage-small: "1d8"
 damage-medium: "1d10"
-critical: "19-20/x2"
+critical: "19–20/x2"
 range-ft: 100
 weight-lb: 15
 damage-type: "Piercing"
@@ -15,6 +15,8 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Triple-Threat Crossbow Bolts|Trip
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/crossbows]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: triple-threat-crossbow
     base: breaks-as-projectile-weapon
@@ -43,7 +45,18 @@ cards:
 
 # Triple-Threat Crossbow
 
-_Exotic ranged weapon._ Cost 80 gp; Dmg 1d8 (S), 1d10 (M); Critical 19-20/x2; Range Increment 100 ft.; Weight 15 lb.; Type Piercing. ^stats
+_Exotic ranged weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d10 (Small 1d8)
+- **Critical** 19–20/x2
+- **Type** Piercing
+- **Range** 100 ft.
+- **Cost** 80 gp
+- **Weight** 15 lb.
+
+^stats
 
 This is a rare heavy crossbow with an extra wide stock. Three heavy bolt grooves run down the length of the stock with an especially wide string release at its base. This allows for up to three bolts to be fired at once. The wielder must make three separate attack rolls—one for each bolt—and all bolts must be fired simultaneously at the same target.
 

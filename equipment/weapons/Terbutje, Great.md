@@ -13,6 +13,8 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/heavy-blades]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: terbutje-great
     base: breaks-as-one-handed-hafted
@@ -56,7 +58,17 @@ cards:
 
 # Terbutje, Great
 
-_Exotic one-handed melee weapon._ Cost 12 gp; Dmg 1d8 (S), 1d10 (M); Critical 19–20/x2; Weight 4 lb.; Type Slashing. ^stats
+_Exotic one-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d10 (Small 1d8)
+- **Critical** 19–20/x2
+- **Type** Slashing
+- **Cost** 12 gp
+- **Weight** 4 lb.
+
+^stats
 
 This 4-foot-long version of the [[rangoric-srd/equipment/weapons/Terbutje|terbutje]] is too large to use in one hand without special training; thus it is an exotic weapon. A character can use a great terbutje two-handed as a martial weapon.
 

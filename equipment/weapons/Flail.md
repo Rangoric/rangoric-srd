@@ -41,9 +41,17 @@ cards:
 
 # Flail
 
+_Martial one-handed melee weapon (disarm, trip)_
+
 ![[rangoric-art/pictures/flail.png|300]]
 
-_Martial one-handed melee weapon (disarm, trip)._ Cost 8 gp; Dmg 1d6 (S), 1d8 (M); Critical x2; Weight 5 lb.; Type Bludgeoning. ^stats
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x2
+- **Type** Bludgeoning
+- **Cost** 8 gp
+- **Weight** 5 lb.
+
+^stats
 
 A flail consists of a spiked metal ball, connected to a handle by a sturdy chain. With a flail, you get a +2 bonus on [[rangoric-srd/combat/Combat Maneuvers#Disarm|combat maneuver checks]] made to disarm an enemy.
 

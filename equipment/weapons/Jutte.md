@@ -14,6 +14,8 @@ special: ["disarm", "monk"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/monk, eastern]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: jutte
     base: breaks-as-light-hafted
@@ -39,7 +41,17 @@ cards:
 
 # Jutte
 
-_Martial light melee weapon (disarm, monk)._ Cost 8 gp; Dmg 1d4 (S), 1d6 (M); Critical x2; Weight 1 lb.; Type Bludgeoning. ^stats
+_Martial light melee weapon (disarm, monk)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** x2
+- **Type** Bludgeoning
+- **Cost** 8 gp
+- **Weight** 1 lb.
+
+^stats
 
 This batonlike weapon is fitted with a metal hook that can be used to block and pin an opponent's weapon. Some variations are tipped with a sharpened metal spike or blade.
 

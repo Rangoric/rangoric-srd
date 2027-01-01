@@ -10,6 +10,8 @@ used-with: "slaver's crossbows"
 status: draft
 pi-review: 2026-11-16
 tags: [item]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: bolas-bolts
     name: "Bolas Bolts"
@@ -25,7 +27,14 @@ cards:
 
 # Bolas Bolts
 
-_Ammunition for slaver's crossbows._ Cost 20 gp; Weight 4 lb. ^stats
+_Ammunition for slaver's crossbows_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Cost** 20 gp
+- **Weight** 4 lb.
+
+^stats
 
 Bolas bolts are bolas-like projectiles used as ammunition for slaver's crossbows. If you hit a target with a bolas bolt fired from a slaver's crossbow, attempt a [[rangoric-srd/combat/Combat Maneuvers#Trip|trip combat maneuver]] against your target (don't add your Strength bonus when attempting the combat maneuver check). You can't be tripped during your own trip attempt when using a bolas bolt.
 

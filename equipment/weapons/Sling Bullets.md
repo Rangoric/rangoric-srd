@@ -9,6 +9,8 @@ quantity: 10
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: sling-bullets
     name: "Sling Bullets"
@@ -24,6 +26,13 @@ cards:
 
 # Sling Bullets
 
-_Ammunition (10)._ Cost 1 sp; Weight 5 lb. ^stats
+_Ammunition (10)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Cost** 1 sp
+- **Weight** 5 lb.
+
+^stats
 
 Sling bullets are shaped metal balls, designed to be used by a sling or halfling sling staff. Bullets come in a leather pouch that holds 10 bullets. A bullet that hits its target is destroyed; one that misses has a 50% chance of being destroyed or lost.

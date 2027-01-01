@@ -14,6 +14,8 @@ special: ["double", "trip", "disarm"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/double, weapon-group/flails]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: balled-chain
     base: breaks-as-two-handed-metal-hafted
@@ -54,7 +56,17 @@ cards:
 
 # Balled Chain
 
-_Exotic two-handed melee weapon (double, trip, disarm)._ Cost 20 gp; Dmg 1d6/1d6 (S), 1d8/1d8 (M); Critical x2; Weight 18 lb.; Type Bludgeoning and piercing. ^stats
+_Exotic two-handed melee weapon (double, trip, disarm)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8/1d8 (Small 1d6/1d6)
+- **Critical** x2
+- **Type** Bludgeoning and piercing
+- **Cost** 20 gp
+- **Weight** 18 lb.
+
+^stats
 
 Similar to a spiked chain, a balled chain has a large morning star head attached to each end. A balled chain has reach and can strike at opponents 10 feet away. In addition, unlike many other weapons with reach, the balled chain can be used against adjacent foes.
 

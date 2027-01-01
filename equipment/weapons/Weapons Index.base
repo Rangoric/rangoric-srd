@@ -2,6 +2,17 @@ filters:
   and:
     - file.inFolder("rangoric-srd/equipment/weapons")
     - note["srd-type"] == "weapon"
+formulas:
+  Kind: if(proficiency, proficiency.title() + " " + category, category.title())
+  Cost: if(note["cost-gp"], note["cost-gp"] + " gp", "—")
+  Weight: if(note["weight-lb"], note["weight-lb"] + " lb.", "—")
+properties:
+  note.damage-medium:
+    displayName: Damage
+  note.critical:
+    displayName: Critical
+  note.damage-type:
+    displayName: Type
 views:
   - type: table
     name: "All weapons"
@@ -59,3 +70,20 @@ views:
     sort:
       - property: file.name
         direction: ASC
+  - type: cards
+    name: "Cards"
+    order:
+      - file.name
+      - formula.Kind
+      - note.damage-medium
+      - note.critical
+      - note.damage-type
+      - formula.Cost
+      - formula.Weight
+    sort:
+      - property: file.name
+        direction: ASC
+    image: note.image
+    imageFit: contain
+    imageAspectRatio: 0.65
+    cardSize: 260

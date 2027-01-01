@@ -18,6 +18,8 @@ damage-type: "Bludgeoning and piercing"
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/firearms]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: pistol
     name: "Pistol"
@@ -61,6 +63,19 @@ cards:
 
 # Pistol
 
-_Exotic one-handed early firearm._ Cost 1,000 gp; Dmg 1d6 (S), 1d8 (M); Critical x4; Range Increment 20 ft.; Misfire 1 (5 ft.); Capacity 1; Weight 4 lb.; Type Bludgeoning and piercing. ^stats
+_Exotic one-handed early firearm_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x4
+- **Type** Bludgeoning and piercing
+- **Range** 20 ft.
+- **Misfire** 1 (5 ft.)
+- **Capacity** 1
+- **Cost** 1,000 gp
+- **Weight** 4 lb.
+
+^stats
 
 The single-shot pistol is one of the most common firearms, although in most campaigns it is still rare enough to be an object of envy or curiosity to most. A pistol uses either a bullet and a single dose of black powder or an alchemical cartridge as ammunition.

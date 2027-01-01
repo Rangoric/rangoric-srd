@@ -13,6 +13,8 @@ damage-type: "Bludgeoning and piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/hammers]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: wolf-teeth-club
     base: breaks-as-two-handed-hafted
@@ -40,6 +42,16 @@ cards:
 
 # Wolf Teeth Club
 
-_Martial two-handed melee weapon._ Cost 8 gp; Dmg 1d6 (S), 1d8 (M); Critical x3; Weight 5 lb.; Type Bludgeoning and piercing. ^stats
+_Martial two-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x3
+- **Type** Bludgeoning and piercing
+- **Cost** 8 gp
+- **Weight** 5 lb.
+
+^stats
 
 (_Lan Ya Ban_): A large bludgeoning tool, the wolf teeth club is essentially a large, spiked head affixed to a slender five-foot pole.

@@ -8,6 +8,8 @@ used-with: "firearms"
 status: draft
 pi-review: 2026-11-10
 tags: [item]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: paper-cartridge
     name: "Paper Cartridge"
@@ -32,6 +34,13 @@ cards:
 
 # Paper Cartridge
 
-_Ammunition for firearms._ Cost 12 gp; Weight —. ^stats
+_Ammunition for firearms_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Cost** 12 gp
+- **Weight** —
+
+^stats
 
 This simple mix of black powder and either pellets or a bullet increases the misfire value by 1.

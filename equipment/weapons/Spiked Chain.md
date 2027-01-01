@@ -14,6 +14,8 @@ special: ["reach", "disarm", "trip"]
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/flails]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: spiked-chain
     base: breaks-as-two-handed-metal-hafted
@@ -40,7 +42,17 @@ cards:
 
 # Spiked Chain
 
-_Exotic two-handed melee weapon (reach, disarm, trip)._ Cost 25 gp; Dmg 1d6 (S), 2d4 (M); Critical x2; Weight 10 lb.; Type Piercing. ^stats
+_Exotic two-handed melee weapon (reach, disarm, trip)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 2d4 (Small 1d6)
+- **Critical** x2
+- **Type** Piercing
+- **Cost** 25 gp
+- **Weight** 10 lb.
+
+^stats
 
 A spiked chain is about 4 feet in length and covered in wicked barbs. Some have metal hoops to use as handgrips. A spiked chain has reach, so you can strike opponents 10 feet away with it. In addition, unlike most other weapons with reach, it can be used against an adjacent foe.
 

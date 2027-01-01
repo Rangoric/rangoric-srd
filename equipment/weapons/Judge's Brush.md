@@ -14,6 +14,8 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/light-blades, weapon-group/thrown]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: judges-brush
     base: breaks-as-light-blade
@@ -54,6 +56,17 @@ cards:
 
 # Judge's Brush
 
-_Exotic light melee weapon._ Cost 2 gp; Dmg 1d3 (S), 1d3 (M); Critical x2; Range Increment 10 ft.; Weight 1/2 lb.; Type Piercing. ^stats
+_Exotic light melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d3
+- **Critical** x2
+- **Type** Piercing
+- **Range** 10 ft.
+- **Cost** 2 gp
+- **Weight** 1/2 lb.
+
+^stats
 
 (_Pan Guan Bi_): The judge’s brush is an all-metal, brush-shaped thrusting weapon that is normally used in pairs. The Weapon Finesse feat can be used to apply Dexterity modifiers instead of Strength to attack rolls.

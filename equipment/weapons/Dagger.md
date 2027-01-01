@@ -78,8 +78,17 @@ cards:
 
 # Dagger
 
+_Simple light melee weapon_
+
 ![[rangoric-art/pictures/dagger.png|300]]
 
-_Simple light melee weapon._ Cost 2 gp; Dmg 1d3 (S), 1d4 (M); Critical 19–20/x2; Range Increment 10 ft.; Weight 1 lb.; Type Piercing or slashing. ^stats
+- **Damage** 1d4 (Small 1d3)
+- **Critical** 19–20/x2
+- **Type** Piercing or slashing
+- **Range** 10 ft.
+- **Cost** 2 gp
+- **Weight** 1 lb.
+
+^stats
 
 A dagger has a blade that is about 1 foot in length. You get a +2 bonus on Sleight of Hand checks made to conceal a dagger on your body (see the Sleight of Hand skill).

@@ -14,6 +14,8 @@ special: ["blocking", "brace", "disarm", "reach"]
 status: draft
 pi-review: 2026-11-23
 tags: [item, weapon-group/pole-arms]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: bill
     base: breaks-as-two-handed-hafted
@@ -42,7 +44,17 @@ cards:
 
 # Bill
 
-_Martial two-handed melee weapon (blocking, brace, disarm, reach)._ Cost 11 gp; Dmg 1d6 (S), 1d8 (M); Critical x3; Weight 11 lb.; Type Slashing. ^stats
+_Martial two-handed melee weapon (blocking, brace, disarm, reach)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x3
+- **Type** Slashing
+- **Cost** 11 gp
+- **Weight** 11 lb.
+
+^stats
 
 The blade of this polearm is a curved or hooked chopping blade with a spiked projection on the back of the blade. The spike is commonly used to block and parry. A mounted opponent hit by a bill takes a –1 penalty on his [[rangoric-srd/skills/Animal Handling|Animal Handling]] check to stay mounted.
 

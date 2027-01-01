@@ -14,6 +14,8 @@ special: ["reach", "brace"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/spears]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: longspear
     base: breaks-as-two-handed-hafted
@@ -42,6 +44,16 @@ cards:
 
 # Longspear
 
-_Simple two-handed melee weapon (reach, brace)._ Cost 5 gp; Dmg 1d6 (S), 1d8 (M); Critical x3; Weight 9 lb.; Type Piercing. ^stats
+_Simple two-handed melee weapon (reach, brace)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x3
+- **Type** Piercing
+- **Cost** 5 gp
+- **Weight** 9 lb.
+
+^stats
 
 A longspear is about 8 feet in length. A longspear has reach. You can strike opponents 10 feet away with it, but you can’t use it against an adjacent foe. If you use a ready action to set a longspear against a charge, you deal double damage on a successful hit against a charging character.

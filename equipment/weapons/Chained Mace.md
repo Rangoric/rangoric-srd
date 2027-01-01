@@ -14,6 +14,8 @@ special: ["trip", "disarm"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/flails]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: chained-mace
     base: breaks-as-one-handed-hafted
@@ -39,6 +41,16 @@ cards:
 
 # Chained Mace
 
-_Simple one-handed melee weapon (trip, disarm)._ Cost 75 gp; Dmg 1d6 (S), 1d8 (M); Critical x2; Weight 12 lb.; Type Bludgeoning. ^stats
+_Simple one-handed melee weapon (trip, disarm)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x2
+- **Type** Bludgeoning
+- **Cost** 75 gp
+- **Weight** 12 lb.
+
+^stats
 
 A chained mace functions exactly like a heavy mace until its head is removed. When twisted, the mace head detaches from the haft and a length of chain slides from the hollow handle. This effectively converts the weapon into a light flail. As a flail, the weapon takes on all the properties for disarming or tripping as a regular flail. Changing from one weapon to the other is a move action unless the wielder has the Quick Draw feat (where such a transformation is considered a free action).

@@ -41,8 +41,16 @@ cards:
 
 # Battleaxe
 
+_Martial one-handed melee weapon_
+
 ![[rangoric-art/pictures/battleaxe.png|300]]
 
-_Martial one-handed melee weapon._ Cost 10 gp; Dmg 1d6 (S), 1d8 (M); Critical x3; Weight 6 lb.; Type Slashing. ^stats
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x3
+- **Type** Slashing
+- **Cost** 10 gp
+- **Weight** 6 lb.
+
+^stats
 
 The handle of this axe is long enough that you can wield it one-handed or two-handed. The head may have one blade or two, with blade shapes ranging from half-moons to squared edges like narrower versions of woodcutting axes. The wooden haft may be protected and strengthened with metal bands called langets.

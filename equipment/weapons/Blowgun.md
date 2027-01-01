@@ -15,6 +15,8 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Blowgun Darts|Blowgun Darts]]"]
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/thrown]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: blowgun
     base: breaks-as-projectile-weapon
@@ -42,7 +44,18 @@ cards:
 
 # Blowgun
 
-_Simple ranged weapon._ Cost 2 gp; Dmg 1 (S), 1d2 (M); Critical x2; Range Increment 20 ft.; Weight 1 lb.; Type Piercing. ^stats
+_Simple ranged weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d2 (Small 1)
+- **Critical** x2
+- **Type** Piercing
+- **Range** 20 ft.
+- **Cost** 2 gp
+- **Weight** 1 lb.
+
+^stats
 
 Blowguns are generally used to deliver debilitating (but rarely fatal) [[rangoric-srd/rules/Afflictions#Poison|poisons]] from a distance. They are nearly silent when fired.
 

@@ -15,6 +15,8 @@ used-with: "bows"
 status: draft
 pi-review: 2026-11-11
 tags: [item]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: hollow-arrows
     name: "Hollow Arrows"
@@ -30,6 +32,16 @@ cards:
 
 # Hollow Arrows
 
-_Ammunition (20) for bows._ Cost 25 gp; Dmg 1d4 (S), 1d4 (M); Critical x2; Weight 3 lb.; Type Piercing. ^stats
+_Ammunition (20) for bows_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4
+- **Critical** x2
+- **Type** Piercing
+- **Cost** 25 gp
+- **Weight** 3 lb.
+
+^stats
 
 These appear to be normal arrows or crossbow bolts, but the shaft has been hollowed and waxed, allowing it to contain two doses of poison. When it hits its target, the shaft shatters and delivers the poison. Damage is reduced by the lighter weight and construction.

@@ -14,6 +14,8 @@ special: ["performance"]
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/close]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: scizore
     base: breaks-as-one-handed-blade
@@ -39,7 +41,17 @@ cards:
 
 # Scizore
 
-_Martial one-handed melee weapon (performance)._ Cost 20 gp; Dmg 1d8 (S), 1d10 (M); Critical x2; Weight 3 lb.; Type Piercing. ^stats
+_Martial one-handed melee weapon (performance)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d10 (Small 1d8)
+- **Critical** x2
+- **Type** Piercing
+- **Cost** 20 gp
+- **Weight** 3 lb.
+
+^stats
 
 The scizore is a hardened tube that fits your forearm, ending in a semicircular blade used for devastating bladed punch attacks. The scizore grants a +1 shield bonus to AC, but if you attack with the blade, you lose the AC bonus that round and take a –1 penalty on attack rolls with the scizore. While wearing a scizore, you cannot use that hand for anything else. A scizore provides a +10 bonus to your CMD against being [[rangoric-srd/combat/Combat Maneuvers#Disarm|disarmed]] of your scizore. Donning a scizore is a full action.
 

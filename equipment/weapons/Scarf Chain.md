@@ -14,6 +14,8 @@ special: ["trip", "disarm"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/flails]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: scarf-chain
     base: breaks-as-one-handed-metal-hafted
@@ -39,7 +41,17 @@ cards:
 
 # Scarf Chain
 
-_Exotic one-handed melee weapon (trip, disarm)._ Cost 10 gp; Dmg 1d4/1d4 (S), 1d4/1d4 (M); Critical x3; Weight 1 lb.; Type Slashing. ^stats
+_Exotic one-handed melee weapon (trip, disarm)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4/1d4
+- **Critical** x3
+- **Type** Slashing
+- **Cost** 10 gp
+- **Weight** 1 lb.
+
+^stats
 
 A scarf chain is a thin weighted chain sewn into a silk scarf (included in the price). It can be used like a spiked chain, and can be used as a garrote by wrapping it about an opponent’s neck. The scarf chain is an easily concealable weapon, as it simply appears to be an ordinary silk scarf.
 

@@ -18,6 +18,8 @@ damage-type: "Bludgeoning and piercing"
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/firearms]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: buckler-gun # a buckler with a double-barreled gun its hand shoots
     name: "Buckler Gun"
@@ -88,7 +90,20 @@ cards:
 
 # Buckler Gun
 
-_Exotic one-handed early firearm._ Cost 750 gp; Dmg 1d4 (S), 1d6 (M); Critical x4; Range Increment 10 ft.; Misfire 1 (5 ft.); Capacity 2; Weight 6 lb.; Type Bludgeoning and piercing. ^stats
+_Exotic one-handed early firearm_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** x4
+- **Type** Bludgeoning and piercing
+- **Range** 10 ft.
+- **Misfire** 1 (5 ft.)
+- **Capacity** 2
+- **Cost** 750 gp
+- **Weight** 6 lb.
+
+^stats
 
 The front of this buckler is fitted with a small, double-barreled gun that can be shot while wearing the buckler. Unlike with a double-barreled pistol, you can only shoot one barrel at a time. You must remove the buckler to reload the gun. Each barrel of a buckler gun uses a bullet and 1 dose of black powder or single alchemical cartridge as ammunition. Because of its awkward construction, a buckler gun is always considered an off-handed weapon.
 

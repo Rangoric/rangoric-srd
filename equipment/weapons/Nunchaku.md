@@ -14,6 +14,8 @@ special: ["disarm", "monk"]
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/flails, weapon-group/monk, eastern]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: nunchaku
     base: breaks-as-light-hafted
@@ -38,6 +40,16 @@ cards:
 
 # Nunchaku
 
-_Exotic light melee weapon (disarm, monk)._ Cost 2 gp; Dmg 1d4 (S), 1d6 (M); Critical x2; Weight 2 lb.; Type Bludgeoning. ^stats
+_Exotic light melee weapon (disarm, monk)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** x2
+- **Type** Bludgeoning
+- **Cost** 2 gp
+- **Weight** 2 lb.
+
+^stats
 
 A nunchaku is made up of two wooden or metal bars connected by a small length of rope or chain. The nunchaku is a special monk weapon. This designation gives a monk wielding a nunchaku special options. With a nunchaku, you get a +2 bonus on [[rangoric-srd/combat/Combat Maneuvers#Disarm|combat maneuver checks]] made to disarm an enemy.

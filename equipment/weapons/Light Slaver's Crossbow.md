@@ -15,6 +15,8 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Bolas Bolts|Bolas Bolts]]"]
 status: draft
 pi-review: 2026-11-16
 tags: [item, weapon-group/crossbows]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: light-slavers-crossbow
     base: breaks-as-projectile-weapon
@@ -43,6 +45,17 @@ cards:
 
 # Light Slaver's Crossbow
 
-_Exotic ranged weapon._ Cost 250 gp; Dmg 1d3 (S), 1d4 (M); Critical 19–20/x2; Range Increment 40 ft.; Weight 6 lb.; Type Bludgeoning. ^stats
+_Exotic ranged weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4 (Small 1d3)
+- **Critical** 19–20/x2
+- **Type** Bludgeoning
+- **Range** 40 ft.
+- **Cost** 250 gp
+- **Weight** 6 lb.
+
+^stats
 
 This crossbow shoots ammunition called [[rangoric-srd/equipment/weapons/Bolas Bolts|bolas bolts]] instead of [[rangoric-srd/equipment/weapons/Crossbow Bolts|crossbow bolts]]. It comes in both light and heavy varieties (but not double, hand, or repeating crossbow varieties) with the same reload action as a conventional crossbow of its type.

@@ -14,6 +14,8 @@ special: ["reach"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/axes, weapon-group/pole-arms]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: great-poleaxe
     base: breaks-as-two-handed-hafted
@@ -57,7 +59,17 @@ cards:
 
 # Great Poleaxe
 
-_Martial two-handed melee weapon (reach)._ Cost 50 gp; Dmg 1d6 (S), 1d8 (M); Critical x3; Weight 25 lb.; Type Piercing or slashing. ^stats
+_Martial two-handed melee weapon (reach)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** x3
+- **Type** Piercing or slashing
+- **Cost** 50 gp
+- **Weight** 25 lb.
+
+^stats
 
 This mighty barbarian weapon is essentially a dual-bladed bardiche, with a 30-inch long blade on either end of a 5 ft. long shaft. It can be used as either a large axe to make slashing attacks, or with thrusting attacks as with a polearm. As a double weapon, one can still fight with it as if fighting with two weapons, but suffers all penalties associated with two-weapon fighting. Because of the weight of this weapon, any creature medium-sized or smaller must use two hands to wield it.
 

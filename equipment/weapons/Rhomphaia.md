@@ -14,6 +14,8 @@ special: ["reach"]
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/pole-arms]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: rhomphaia
     base: breaks-as-two-handed-hafted
@@ -57,7 +59,17 @@ cards:
 
 # Rhomphaia
 
-_Martial two-handed melee weapon (reach)._ Cost 15 gp; Dmg 1d6 (S), 2d4 (M); Critical x3; Weight 10 lb.; Type Piercing or slashing. ^stats
+_Martial two-handed melee weapon (reach)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 2d4 (Small 1d6)
+- **Critical** x3
+- **Type** Piercing or slashing
+- **Cost** 15 gp
+- **Weight** 10 lb.
+
+^stats
 
 This weapon is an early polearm consisting of a long, single-edged blade attached to a sturdy staff, sometimes slightly curved. It serves as both a cutting and a thrusting weapon.
 

@@ -14,6 +14,8 @@ special: ["performance"]
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/light-blades]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: quadrens
     base: breaks-as-light-blade
@@ -39,7 +41,17 @@ cards:
 
 # Quadrens
 
-_Exotic light melee weapon (performance)._ Cost 8 gp; Dmg 1d4 (S), 1d6 (M); Critical 19–20/x2; Weight 2 lb.; Type Piercing. ^stats
+_Exotic light melee weapon (performance)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** 19–20/x2
+- **Type** Piercing
+- **Cost** 8 gp
+- **Weight** 2 lb.
+
+^stats
 
 A quadrens looks like a dagger, but with four spikes mounted in a square pattern in place of a blade. When you score a critical hit with a quadrens, the resulting gaping wound causes 1 point of [[rangoric-srd/rules/Special Abilities and Conditions#^bleed|bleed]] damage.
 

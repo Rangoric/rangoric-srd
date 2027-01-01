@@ -13,6 +13,8 @@ damage-type: "Piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/spears]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: sky-lance
     base: breaks-as-two-handed-hafted
@@ -39,6 +41,16 @@ cards:
 
 # Sky Lance
 
-_Exotic two-handed melee weapon._ Cost 1,060 gp; Dmg 1d10 (S), 1d12 (M); Critical x3; Weight 10 lb.; Type Piercing. ^stats
+_Exotic two-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d12 (Small 1d10)
+- **Critical** x3
+- **Type** Piercing
+- **Cost** 1,060 gp
+- **Weight** 10 lb.
+
+^stats
 
 A sky lance is meant for use from the back of an aerial mount. Due to the size of such mounts, especially their wingspan, the lance is exceptionally long, typically about 30 feet. A lance made of normal material would be impossibly difficult to wield, so it is usually created from [[rangoric-srd/equipment/Special Materials#^aeroglass|aeroglass]]. This type of lance inflicts double damage if charging, and triple damage if diving from a great height.

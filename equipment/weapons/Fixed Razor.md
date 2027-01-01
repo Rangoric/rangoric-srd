@@ -13,6 +13,8 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: fixed-razor
     base: breaks-as-light-blade
@@ -38,6 +40,16 @@ cards:
 
 # Fixed Razor
 
-_Simple light unarmed attack._ Cost 3 sp; Dmg 1d2 (S), 1d3 (M); Critical x2; Weight 1/2 lb.; Type Slashing. ^stats
+_Simple light unarmed attack_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d3 (Small 1d2)
+- **Critical** x2
+- **Type** Slashing
+- **Cost** 3 sp
+- **Weight** 1/2 lb.
+
+^stats
 
 This highly concealable weapon fits (carefully) in the palm of the hand. The razor blade affixes to a plain brass ring worn on the middle or forefinger. Though it prevents the wearer from making a fist, when pressed, the wearer can make a slashing attack with the slap of an open palm against an opponent. Attacks with fixed razors are considered unarmed.

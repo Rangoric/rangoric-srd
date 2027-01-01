@@ -13,6 +13,8 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades, weapon-group/close]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: bracerblade
     base: breaks-as-one-handed-blade
@@ -37,6 +39,16 @@ cards:
 
 # Bracerblade
 
-_Exotic one-handed melee weapon._ Cost 20 gp; Dmg 1d3 (S), 1d4 (M); Critical x2; Weight 4 lb.; Type Slashing. ^stats
+_Exotic one-handed melee weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d4 (Small 1d3)
+- **Critical** x2
+- **Type** Slashing
+- **Cost** 20 gp
+- **Weight** 4 lb.
+
+^stats
 
 This appears to be a standard leather or metal brace with a scythe-like or axe-like blade fixed along the length of the bracer. A bracerblade can be used either as a weapon or defensively as a light shield. If two are used as weapons in the same round, you suffer all penalties for using a two-weapon fighting style.

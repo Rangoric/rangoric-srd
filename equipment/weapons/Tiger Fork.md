@@ -15,6 +15,8 @@ special: ["brace", "monk"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/monk, weapon-group/pole-arms, weapon-group/spears, weapon-group/thrown]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: tiger-fork
     base: breaks-as-two-handed-hafted
@@ -57,7 +59,18 @@ cards:
 
 # Tiger Fork
 
-_Martial two-handed melee weapon (brace, monk)._ Cost 15 gp; Dmg 1d8 (S), 1d10 (M); Critical x2; Range Increment 20 ft.; Weight 15 lb.; Type Piercing. ^stats
+_Martial two-handed melee weapon (brace, monk)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d10 (Small 1d8)
+- **Critical** x2
+- **Type** Piercing
+- **Range** 20 ft.
+- **Cost** 15 gp
+- **Weight** 15 lb.
+
+^stats
 
 (_Hu Cha_): Named because it was historically used to hunt tigers, the tiger fork is a large trident with heavy tines.
 

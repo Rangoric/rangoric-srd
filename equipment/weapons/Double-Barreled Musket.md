@@ -18,6 +18,8 @@ damage-type: "Bludgeoning and piercing"
 status: draft
 pi-review: 2026-11-10
 tags: [item, weapon-group/firearms]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: double-barreled-musket
     name: "Double-Barreled Musket"
@@ -62,6 +64,19 @@ cards:
 
 # Double-Barreled Musket
 
-_Exotic two-handed early firearm._ Cost 2,500 gp; Dmg 1d10 (S), 1d12 (M); Critical x4; Range Increment 40 ft.; Misfire 1–3 (5 ft.); Capacity 2; Weight 11 lb.; Type Bludgeoning and piercing. ^stats
+_Exotic two-handed early firearm_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d12 (Small 1d10)
+- **Critical** x4
+- **Type** Bludgeoning and piercing
+- **Range** 40 ft.
+- **Misfire** 1–3 (5 ft.)
+- **Capacity** 2
+- **Cost** 2,500 gp
+- **Weight** 11 lb.
+
+^stats
 
 This musket has two parallel barrels; each barrel can be shot independently as a separate action, or both can be fired at once as the same attack. If both barrels are fired at once, they must both target the same creature or object, and the gun becomes wildly inaccurate, taking a –4 penalty on each shot. Each barrel of a double-barreled musket uses either a bullet and a single dose of black powder or an alchemical cartridge as ammunition.

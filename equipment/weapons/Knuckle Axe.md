@@ -14,6 +14,8 @@ special: ["monk", "performance"]
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/axes]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: knuckle-axe
     base: breaks-as-light-metal-hafted
@@ -50,7 +52,17 @@ cards:
 
 # Knuckle Axe
 
-_Exotic light melee weapon (monk, performance)._ Cost 9 gp; Dmg 1d4 (S), 1d6 (M); Critical x3; Weight 2 lb.; Type Slashing. ^stats
+_Exotic light melee weapon (monk, performance)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** x3
+- **Type** Slashing
+- **Cost** 9 gp
+- **Weight** 2 lb.
+
+^stats
 
 Knuckle axes, usually used in pairs, resemble axe blades mounted on brass knuckles. You may hold, but not wield, a weapon or other object in a hand wearing a knuckle axe. Unlike when wearing brass knuckles, you cannot use a hand wearing a knuckle axe for spellcasting.
 

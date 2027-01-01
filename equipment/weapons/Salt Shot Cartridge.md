@@ -8,6 +8,8 @@ used-with: "firearms"
 status: draft
 pi-review: 2026-11-10
 tags: [item]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: salt-shot-cartridge
     name: "Salt Shot Cartridge"
@@ -34,6 +36,13 @@ cards:
 
 # Salt Shot Cartridge
 
-_Ammunition for firearms._ Cost 12 gp; Weight —. ^stats
+_Ammunition for firearms_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Cost** 12 gp
+- **Weight** —
+
+^stats
 
 This mix of black powder and rock salt can only be loaded into a blunderbuss, a dragon pistol, or other scatter weapon. It deals nonlethal instead of lethal damage, and increases the misfire value by 1. You can only use it with a scatter weapon's cone attack.

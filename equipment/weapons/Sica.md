@@ -14,6 +14,8 @@ special: ["performance"]
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/light-blades]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: sica
     base: breaks-as-light-blade
@@ -38,7 +40,17 @@ cards:
 
 # Sica
 
-_Exotic light melee weapon (performance)._ Cost 10 gp; Dmg 1d4 (S), 1d6 (M); Critical x2; Weight 2 lb.; Type Slashing. ^stats
+_Exotic light melee weapon (performance)_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d6 (Small 1d4)
+- **Critical** x2
+- **Type** Slashing
+- **Cost** 10 gp
+- **Weight** 2 lb.
+
+^stats
 
 This blade is a smaller, lighter version of the [[rangoric-srd/equipment/weapons/Shotel|shotel]]. You gain a +1 bonus on attack rolls with a sica against opponents using bucklers, light shields, or heavy shields.
 

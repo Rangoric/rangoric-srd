@@ -15,6 +15,8 @@ ammunition: ["[[rangoric-srd/equipment/weapons/Crossbow Bolts|Crossbow Bolts]]"]
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/crossbows]
+image: "[[rangoric-art/pictures/weapon-default.png]]"
+cssclasses: [srd-card, srd-weapon]
 cards:
   - id: light-crossbow
     base: breaks-as-projectile-weapon
@@ -63,7 +65,18 @@ cards:
 
 # Light Crossbow
 
-_Simple ranged weapon._ Cost 35 gp; Dmg 1d6 (S), 1d8 (M); Critical 19–20/x2; Range Increment 80 ft.; Weight 4 lb.; Type Piercing. ^stats
+_Simple ranged weapon_
+
+![[rangoric-art/pictures/weapon-default.png|300]]
+
+- **Damage** 1d8 (Small 1d6)
+- **Critical** 19–20/x2
+- **Type** Piercing
+- **Range** 80 ft.
+- **Cost** 35 gp
+- **Weight** 4 lb.
+
+^stats
 
 You draw a light crossbow back by pulling a lever. Loading a light crossbow is a move action that provokes attacks of opportunity.
 
