@@ -13,6 +13,14 @@ cards:
       - query: query-base-attack-bonus
         minimum: 1
         as-of: levels
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [action-quick-draw] # between the attacks of a full attack too, so each can throw a weapon
+  - id: action-quick-draw
+    base: action-draw-weapon
+    name: "Quick Draw"
+    action-type: free
 ---
 
 # Quick Draw

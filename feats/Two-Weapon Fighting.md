@@ -22,6 +22,35 @@ cards:
         type: untyped
         magnitude: 6
         for-query: query-weapon-off-hand
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [action-draw-two-weapons, action-draw-two-weapons-moving]
+  - id: action-draw-two-weapons # "you can draw two light or one-handed weapons in the time it would normally take you to draw one" (combat/Combat Actions, Draw or Sheathe a Weapon)
+    base: action-draw-weapon
+    name: "Draw Two Weapons"
+    recoil:
+      - move-item: query-item-held-light-or-one-handed
+        count: 2
+        from-deck: carried
+        deck: equipped
+  - id: action-draw-two-weapons-moving
+    base: action-draw-weapon-moving
+    name: "Draw Two Weapons (While Moving)"
+    recoil:
+      - move-item: query-item-held-light-or-one-handed
+        count: 2
+        from-deck: carried
+        deck: equipped
+  - id: query-item-held-light-or-one-handed # 1 for a held weapon light or one-handed for its wielder; asked about an item, held or not
+    name: "Held Light or One-Handed Weapon"
+    tags: [query]
+    steps:
+      - add: 2
+      - subtract-query: query-weapon-effort
+      - at-least: 0
+      - at-most: 1
+      - multiply-query: query-item-held-weapon
 ---
 
 # Two-Weapon Fighting

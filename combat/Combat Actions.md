@@ -567,7 +567,65 @@ cards:
     recoil:
       - add-card: prone
         deck: penalties
-  - id: dropped-items # where the character's own items go once let go of (a thrown weapon): no longer carried, still theirs to pick up
+  - id: query-item-held-weapon # 1 for a weapon held in the hand, a shield never; asked about an item, held or not. What the actions below may move
+    name: "Held Weapon"
+    tags: [query]
+    steps:
+      - count-subject-tags: [weapon, held]
+      - at-most: 1
+      - subtract-query: query-weapon-has-tag
+        query-params:
+          tag: shield
+      - at-least: 0
+  - id: action-draw-weapon # a weapon in easy reach (directly in Carried) into a free hand; "Draw a weapon: No"
+    name: "Draw a Weapon"
+    tags: [action]
+    action-type: move
+    recoil:
+      - move-item: query-item-held-weapon
+        from-deck: carried
+        deck: equipped
+  - id: action-draw-weapon-moving # "If you have a base attack bonus of +1 or higher, you may draw a weapon as a free action combined with a regular move"
+    base: action-draw-weapon
+    name: "Draw a Weapon (While Moving)"
+    tags: [with-regular-move]
+    action-type: free
+    actor-prerequisites:
+      - query: query-base-attack-bonus
+        minimum: 1
+  - id: action-retrieve-weapon # one "stored in a pack or otherwise out of easy reach"; "Retrieve a stored item: Yes"
+    name: "Retrieve a Stored Weapon"
+    tags: [action, provokes]
+    action-type: move
+    recoil:
+      - move-item: query-item-held-weapon
+        from-deck: inventory
+        deck: equipped
+  - id: action-sheathe-weapon # "Sheathe a weapon: Yes"; the free draw with a move doesn't cover it
+    name: "Put Away a Weapon"
+    tags: [action, provokes]
+    action-type: move
+    recoil:
+      - move-item: query-item-held-weapon
+        from-deck: equipped
+        deck: carried
+  - id: action-pick-up-weapon # one of his own that lies in Dropped; whether it is within reach is the game's. "Pick up an item: Yes"
+    name: "Pick Up a Weapon"
+    tags: [action, provokes]
+    action-type: move
+    recoil:
+      - move-item: query-item-held-weapon
+        from-deck: dropped
+        deck: equipped
+  - id: action-drop-weapon # "Drop an item: No"
+    name: "Drop a Weapon"
+    tags: [action]
+    action-type: free
+    recoil:
+      - move-item: query-item-held-weapon
+        from-deck: equipped
+        deck: dropped
+  - id: dropped-items # where the character's own items go once let go of (a weapon thrown or dropped): no longer carried, still theirs to pick up
     name: "Dropped Items"
     tags: [container]
     applies-to-parent: false
