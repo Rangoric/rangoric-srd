@@ -17,7 +17,7 @@ cards:
   - id: double-headed-axe
     base: breaks-as-two-handed-hafted
     name: "Double-Headed Axe"
-    tags: [item, weapon, held, melee, weapon-group/axes]
+    tags: [item, weapon, held, melee, weapon-group/axes, weapon-category/two-handed]
     uses: 2
     settable-values: [size, uses]
     weight: 150

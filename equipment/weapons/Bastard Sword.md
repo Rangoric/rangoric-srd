@@ -17,7 +17,7 @@ cards:
   - id: bastard-sword
     base: breaks-as-one-handed-blade
     name: "Bastard Sword"
-    tags: [item, weapon, held, melee, exotic-strength-13, weapon-group/heavy-blades]
+    tags: [item, weapon, held, melee, exotic-strength-13, weapon-group/heavy-blades, weapon-category/one-handed]
     settable-values: [size, uses]
     weight: 60
     cost: 3500

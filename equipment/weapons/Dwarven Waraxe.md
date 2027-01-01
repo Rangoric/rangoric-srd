@@ -17,7 +17,7 @@ cards:
   - id: dwarven-waraxe
     base: breaks-as-one-handed-hafted
     name: "Dwarven Waraxe"
-    tags: [item, weapon, held, melee, exotic-strength-13, weapon-familiarity/dwarven, weapon-group/axes]
+    tags: [item, weapon, held, melee, exotic-strength-13, weapon-familiarity/dwarven, weapon-group/axes, weapon-category/one-handed]
     settable-values: [size, uses]
     weight: 80
     cost: 3000

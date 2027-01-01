@@ -17,7 +17,7 @@ cards:
   - id: war-cleaver
     base: breaks-as-two-handed-blade
     name: "War Cleaver"
-    tags: [item, weapon, held, melee, weapon-group/heavy-blades]
+    tags: [item, weapon, held, melee, weapon-group/heavy-blades, weapon-category/two-handed]
     uses: 2
     settable-values: [size, uses]
     weight: 100

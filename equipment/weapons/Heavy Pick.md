@@ -17,7 +17,7 @@ cards:
   - id: heavy-pick
     base: breaks-as-one-handed-hafted
     name: "Heavy Pick"
-    tags: [item, weapon, held, martial, melee, weapon-group/axes]
+    tags: [item, weapon, held, martial, melee, weapon-group/axes, weapon-category/one-handed]
     settable-values: [size, uses]
     weight: 60
     cost: 800
