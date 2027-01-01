@@ -7,7 +7,7 @@ kind: "Fey"
 ability-scores: "+1 Dex, +2 Wis, –1 Con, –2 Cha"
 size: "Medium"
 speed: "30 ft."
-image: "[[rangoric-art/pictures/ancestry-default.png]]"
+image: "[[rangoric-art/pictures/ancestry-deep-fey.png]]"
 cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: deep-fey
@@ -113,7 +113,7 @@ cards:
 
 _[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]_
 
-![[rangoric-art/pictures/ancestry-default.png|300]]
+![[rangoric-art/pictures/ancestry-deep-fey.png|300]]
 
 - **Ability Scores** +1 Dex, +2 Wis, –1 Con, –2 Cha
 - **Size** Medium

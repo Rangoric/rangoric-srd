@@ -10,7 +10,7 @@ skill-points: "2 + Int modifier"
 status: draft
 pi-review: 2026-11-01
 kind: "NPC class"
-image: "[[rangoric-art/pictures/class-default.png]]"
+image: "[[rangoric-art/pictures/class-warrior.png]]"
 cssclasses: [srd-card, srd-class]
 decks:
   - id: warrior-features
@@ -311,7 +311,7 @@ cards:
 
 _NPC class_
 
-![[rangoric-art/pictures/class-default.png|300]]
+![[rangoric-art/pictures/class-warrior.png|300]]
 
 - **Hit Die** d10
 - **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** Full

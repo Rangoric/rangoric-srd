@@ -12,7 +12,7 @@ status: draft
 pi-review: 2026-11-08
 shared_core_supported: false
 kind: "Class"
-image: "[[rangoric-art/pictures/class-default.png]]"
+image: "[[rangoric-art/pictures/class-samurai.png]]"
 cssclasses: [srd-card, srd-class]
 ---
 
@@ -20,7 +20,7 @@ cssclasses: [srd-card, srd-class]
 
 _Class_
 
-![[rangoric-art/pictures/class-default.png|300]]
+![[rangoric-art/pictures/class-samurai.png|300]]
 
 - **Hit Die** d10
 - **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** Full

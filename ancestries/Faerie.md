@@ -7,7 +7,7 @@ kind: "Fey"
 ability-scores: "+2 Dex, +2 Cha, –2 Wis, –2 Str"
 size: "By its traits"
 speed: "By its size"
-image: "[[rangoric-art/pictures/ancestry-default.png]]"
+image: "[[rangoric-art/pictures/ancestry-faerie.png]]"
 cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: faerie
@@ -845,7 +845,7 @@ cards:
 
 _[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|Fey]]_
 
-![[rangoric-art/pictures/ancestry-default.png|300]]
+![[rangoric-art/pictures/ancestry-faerie.png|300]]
 
 - **Ability Scores** +2 Dex, +2 Cha, –2 Wis, –2 Str
 - **Size** By its traits

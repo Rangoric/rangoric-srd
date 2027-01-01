@@ -7,7 +7,7 @@ kind: "Humanoid (human, deep one)"
 ability-scores: "+2 Con, +2 Wis, –2 Dex"
 size: "Medium"
 speed: "20 ft., swim 30 ft."
-image: "[[rangoric-art/pictures/ancestry-default.png]]"
+image: "[[rangoric-art/pictures/ancestry-deep-one-hybrid.png]]"
 cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: deep-one-hybrid
@@ -139,7 +139,7 @@ cards:
 
 _[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^human|human]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^deep-one|deep one]])_
 
-![[rangoric-art/pictures/ancestry-default.png|300]]
+![[rangoric-art/pictures/ancestry-deep-one-hybrid.png|300]]
 
 - **Ability Scores** +2 Con, +2 Wis, –2 Dex
 - **Size** Medium

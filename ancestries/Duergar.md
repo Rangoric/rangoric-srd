@@ -8,7 +8,7 @@ kind: "Humanoid (dwarf)"
 ability-scores: "+2 Con, +2 Wis, –4 Cha"
 size: "Medium"
 speed: "20 ft."
-image: "[[rangoric-art/pictures/ancestry-default.png]]"
+image: "[[rangoric-art/pictures/ancestry-duergar.png]]"
 cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: duergar
@@ -134,7 +134,7 @@ cards:
 
 _[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dwarf|dwarf]])_
 
-![[rangoric-art/pictures/ancestry-default.png|300]]
+![[rangoric-art/pictures/ancestry-duergar.png|300]]
 
 - **Ability Scores** +2 Con, +2 Wis, –4 Cha
 - **Size** Medium

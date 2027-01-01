@@ -6,7 +6,7 @@ pi-review: 2026-11-10
 kind: "Humanoid (giant)"
 size: "Medium until Ogre 2"
 speed: "40 ft."
-image: "[[rangoric-art/pictures/ancestry-default.png]]"
+image: "[[rangoric-art/pictures/ancestry-ogre.png]]"
 cssclasses: [srd-card, srd-ancestry]
 decks:
   - id: ogre-features
@@ -157,7 +157,7 @@ cards:
 
 _[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^giant|giant]])_
 
-![[rangoric-art/pictures/ancestry-default.png|300]]
+![[rangoric-art/pictures/ancestry-ogre.png|300]]
 
 - **Size** Medium until Ogre 2
 - **Speed** 40 ft.
