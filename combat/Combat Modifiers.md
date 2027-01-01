@@ -164,6 +164,8 @@ cards:
     steps:
       - add-value: Immune To Sneak Attacks
         best-of: [base]
+      - add-value: Critical Hit Immunity # "Any creature that is immune to critical hits ... is not vulnerable to sneak attacks" (classes/Rogue)
+        best-of: [base]
       - at-least: 0
       - at-most: 1
 ---
