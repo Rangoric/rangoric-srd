@@ -34,11 +34,18 @@ cards:
       - multiply: -1
       - add-query: query-flat-footed
       - at-least: 0
-  - id: query-no-attacks-of-opportunity # 1 while something bars attacks of opportunity: total defense
+  - id: query-no-attacks-of-opportunity # 1 while something bars attacks of opportunity: total defense, Litany of Sloth
     name: "No Attacks of Opportunity"
     tags: [query]
     steps:
       - add-value: No Attacks Of Opportunity
+        best-of: [base]
+      - at-most: 1
+  - id: query-no-defensive-casting # 1 while something bars casting on the defensive: Litany of Sloth; asked of the caster
+    name: "No Defensive Casting"
+    tags: [query]
+    steps:
+      - add-value: No Defensive Casting
         best-of: [base]
       - at-most: 1
   - id: action-attack-of-opportunity # made by the game once it has decided one is provoked; never offered on a turn
