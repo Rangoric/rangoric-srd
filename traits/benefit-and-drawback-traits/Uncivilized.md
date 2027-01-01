@@ -6,7 +6,7 @@ tags: [trait-type/benefit-and-drawback]
 status: draft
 pi-review: 2026-11-24
 kind: "Benefit-and-drawback trait, an optional rule"
-summary: "You gain a +1 bonus on Animal Handling checks and wild empathy checks."
+summary: "You gain a +1 bonus on Animal Handling checks and wild empathy checks. Drawback: You take a -1 penalty on Deception and Persuasion checks."
 cssclasses: [srd-card, srd-trait]
 ---
 

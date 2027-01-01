@@ -6,7 +6,7 @@ tags: [trait-type/faith]
 status: draft
 pi-review: 2026-11-24
 kind: "Faith trait"
-summary: "In addition, your eidolon gains a +1 trait bonus on Will Defense against enchantment spells and effects."
+summary: "Your eidolon treats its Constitution score as if it were 2 points higher for the purposes of determining when its negative hit point total sends it back to its home plane."
 cssclasses: [srd-card, srd-trait]
 cards:
   - id: trait-loyalty-across-lifetimes

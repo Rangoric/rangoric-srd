@@ -6,7 +6,7 @@ tags: [trait-type/combat]
 status: draft
 pi-review: 2026-11-24
 kind: "Combat trait"
-summary: "In addition, when wielding a firearm that has the broken condition or is treated as if it had the broken condition, you take a –1 penalty on attack rolls made with it instead of the normal –2."
+summary: "Your first attempt to remove the broken condition from your starting firearm and to upgrade it to a masterwork weapon costs 150 gp instead of 300 gp."
 cssclasses: [srd-card, srd-trait]
 cards:
   - id: trait-just-like-new

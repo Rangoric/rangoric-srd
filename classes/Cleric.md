@@ -1,7 +1,7 @@
 ---
 srd-type: "class"
 section: "Classes"
-alignment: "A cleric’s alignment must be within one step of his deity’s (that is, it may be one step away on either the lawful–chaotic axis or the good–evil axis, but not both). A cleric may not be neutral unless his deity’s alignment is also neutral"
+alignment: "Within one step of his deity’s"
 hit-die: "d8"
 bab: medium
 fort: good
@@ -1426,7 +1426,7 @@ _Class_
 - **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 3/4
 - **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Fortitude, Will
 - **Skill Points** 2 + Int
-- **Alignment** A cleric’s alignment must be within one step of his deity’s (that is, it may be one step away on either the lawful–chaotic axis or the good–evil axis, but not both). A cleric may not be neutral unless his deity’s alignment is also neutral
+- **Alignment** Within one step of his deity’s
 
 In faith and the miracles of the divine, many find a greater purpose. Called to serve powers beyond most mortal understanding, all priests preach wonders and provide for the spiritual needs of their people. Clerics are more than mere priests, though; these emissaries of the divine work the will of their deities through strength of arms and the magic of their gods. Devoted to the tenets of the religions and philosophies that inspire them, these ecclesiastics quest to spread the knowledge and influence of their faith. Yet while they might share similar abilities, clerics prove as different from one another as the divinities they serve, with some offering healing and redemption, others judging law and truth, and still others spreading conflict and corruption. The ways of the cleric are varied, yet all who tread these paths walk with the mightiest of allies and bear the arms of the gods themselves.
 

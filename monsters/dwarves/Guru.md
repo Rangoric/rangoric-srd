@@ -46,7 +46,7 @@ pi-review: 2026-11-24
 - **Full Attack**: [[rangoric-srd/equipment/weapons/Quarterstaff|Quarterstaff]] +2 melee (1d6–1)
 - **Space/Reach**: 5 ft./5 ft.
 - **Special Attacks**: [[rangoric-srd/ancestries/Dwarf|+1 on attack rolls against goblinoid and orc humanoids]]
-- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/ancestries/Dwarf#^defensive-training|defensive training]] (+4 dodge bonus to AC vs. giants), [[rangoric-srd/classes/Adept|summon familiar]] (rat)
+- **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/ancestries/PC Ancestries#^defensive-training|defensive training]] (+4 dodge bonus to AC vs. giants), [[rangoric-srd/classes/Adept|summon familiar]] (rat)
 - **Defenses**: Fort 17, Ref 12, Will 18 (+2 vs. poison, spells, and spell-like abilities)
 - **Abilities**: Str 8, Dex 10, Con 12, Int 9, Wis 16, Cha 10
 - **Skills**: [[rangoric-srd/skills/Persuasion|Persuasion]] +6, [[rangoric-srd/skills/Theology|Theology]] +11

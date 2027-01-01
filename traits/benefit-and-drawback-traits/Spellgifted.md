@@ -7,7 +7,7 @@ status: draft
 pi-review: 2026-11-24
 shared_core_supported: false
 kind: "Benefit-and-drawback trait, an optional rule"
-summary: "Choose a school of magic. Add 1 to your caster level when casting spells from that school."
+summary: "Choose a school of magic. Add 1 to your caster level when casting spells from that school. Drawback: Reduce your caster level by 1 whenever you cast a spell that is not from your chosen school."
 cssclasses: [srd-card, srd-trait]
 ---
 

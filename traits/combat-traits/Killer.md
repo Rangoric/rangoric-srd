@@ -6,7 +6,7 @@ tags: [trait-type/combat]
 status: draft
 pi-review: 2026-11-24
 kind: "Combat trait"
-summary: "This extra damage is a trait bonus."
+summary: "You deal additional damage equal to your weapon's critical hit modifier when you score a successful critical hit with a weapon; this additional damage is added to the final total, and is not multiplied by the critical hit multiple itself."
 cssclasses: [srd-card, srd-trait]
 cards:
   - id: trait-killer

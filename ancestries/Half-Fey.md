@@ -77,7 +77,7 @@ Half-fey have the ability score modifiers of their mortal parent’s ancestry, n
 - **Spell-Like Ability**: 3/day—_[[rangoric-srd/spells/Good Luck|good luck]]_ or _[[rangoric-srd/spells/Bad Luck|bad luck]]_ (its choice each time) (caster level equal to the half-fey’s character level).
 - **Ageless**: Half-fey, despite their mixed heritage, do not age like mortals and cannot die from old age. When they reach young adulthood, half-fey age normally for 3d20 years, and then their appearance doesn’t change. Thus, some stop aging in their twenties or thirties while others gain an aged and wizened appearance. No matter what age a half-fey appears to be, it suffers no aging-related benefits or penalties to ability scores.
 
-**Languages**: [[rangoric-srd/languages/Common|Common]], Fae and Sylvan, if raised by the fey parent
+**Languages**: [[rangoric-srd/languages/Common|Common]]; Fae and Sylvan, if raised by the fey parent
 
 **Bonus Languages**: Any language spoken by either parent
 

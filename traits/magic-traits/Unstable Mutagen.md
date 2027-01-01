@@ -6,7 +6,7 @@ tags: [trait-type/magic]
 status: draft
 pi-review: 2026-11-24
 kind: "Magic trait"
-summary: "It is like a normal mutagen in most ways, but also gains a single benefit or hindrance due to its instability. Roll 1d6 to determine the result of the instability."
+summary: "Once per day, you can create an unstable mutagen. It is like a normal mutagen in most ways, but also gains a single benefit or hindrance due to its instability. Roll 1d6 to determine the result of the instability."
 cssclasses: [srd-card, srd-trait]
 cards:
   - id: trait-unstable-mutagen

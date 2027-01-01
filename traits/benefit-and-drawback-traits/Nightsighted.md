@@ -6,7 +6,7 @@ tags: [trait-type/benefit-and-drawback]
 status: draft
 pi-review: 2026-11-24
 kind: "Benefit-and-drawback trait, an optional rule"
-summary: "Add 10 feet to the range of your darkvision."
+summary: "Add 10 feet to the range of your darkvision. Drawback: You take a -1 penalty on Perception checks when in areas of bright light."
 cssclasses: [srd-card, srd-trait]
 ---
 

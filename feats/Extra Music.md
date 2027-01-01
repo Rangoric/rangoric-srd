@@ -1,10 +1,11 @@
 ---
 srd-type: "feat"
 section: "Feats"
+prerequisites: "Bardic music."
 status: draft
 pi-review: scanned 2026-10-15
 kind: "Feat"
-summary: "Prerequisite: Bardic music."
+summary: "You can use your bardic music four extra times per day."
 cssclasses: [srd-card, srd-feat]
 cards:
   - id: extra-music
@@ -25,10 +26,10 @@ cards:
 
 _Feat_
 
-Prerequisite: Bardic music.
+- **Prerequisites** Bardic music
 
-Benefit: You can use your bardic music four extra times per day.
+**Benefit**: You can use your bardic music four extra times per day.
 
-Normal: Bards without the Extra Music feat can use bardic music once per day per level.
+**Normal**: Bards without the Extra Music feat can use bardic music once per day per level.
 
-Special: You can gain this feat multiple times, adding another four uses of bardic music each time.
+**Special**: You can gain this feat multiple times, adding another four uses of bardic music each time.
