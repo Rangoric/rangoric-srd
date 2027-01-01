@@ -118,6 +118,56 @@ cards:
         best-of: [base]
       - at-least: 0
       - at-most: 1
+  - id: sneak-attack # everyone starts with it (rules/Basics): the dice are one pool, whichever classes they come from, and with no dice it does nothing
+    name: "Sneak Attack"
+    effects:
+      - on: Damage
+        type: untyped
+        die-count-query: query-sneak-attack-dice
+        die-sides: 6
+        for-query: query-weapon-sneak-attack
+        conditional-when-query: query-not-stalker
+      - on: Damage
+        type: untyped
+        die-count-query: query-sneak-attack-dice
+        die-sides: 4 # "the damage dice are reduced to d4s" (classes/Vigilante, Hidden Strike)
+        for-query: query-weapon-sneak-attack
+        conditional-when-tags: vigilante-specialization/stalker
+  - id: query-weapon-sneak-attack # 1 for a sneak attack: on a flanked foe or one denied his Dexterity bonus, who can be sneak attacked
+    name: "Sneak Attack"
+    tags: [query]
+    steps:
+      - add-query: query-weapon-flanking
+      - add-query: query-weapon-foe-loses-dexterity
+      - at-most: 1
+      - multiply-query: query-weapon-can-sneak-attack
+      - subtract-opponent-query: query-immune-to-sneak-attacks
+      - at-least: 0
+  - id: query-weapon-foe-loses-dexterity # 1 against a foe without his Dexterity bonus to AC, whether or not he has one to lose
+    name: "Foe Denied His Dexterity Bonus"
+    tags: [query]
+    steps:
+      - add-opponent-query: query-loses-dexterity-bonus
+  - id: query-weapon-can-sneak-attack # 1 for a melee attack with dice of its own, not turned nonlethal, by one who can see. Ranged attacks wait for distance (within 30 feet)
+    name: "Can Sneak Attack With It"
+    tags: [query]
+    steps:
+      - count-subject-tags: melee
+      - multiply-query: query-weapon-has-damage-dice # a touch that deals no damage has nothing to add to
+      - subtract-value: Nonlethal By Choice # a lethal weapon turned nonlethal
+        best-of: [base]
+      - subtract-query: query-blinded
+      - at-least: 0
+  - id: query-immune-to-sneak-attacks # 1 for a character who can't be sneak attacked
+    name: "Immune To Sneak Attacks"
+    tags: [query]
+    steps:
+      - add-value: Immune To Sneak Attacks
+        best-of: [base]
+      - add-value: Critical Hit Immunity # "Any creature that is immune to critical hits ... is not vulnerable to sneak attacks" (classes/Rogue)
+        best-of: [base]
+      - at-least: 0
+      - at-most: 1
 ---
 
 ## Combat

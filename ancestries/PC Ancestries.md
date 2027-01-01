@@ -197,7 +197,7 @@ cards:
     tags: [query]
     steps:
       - add-query: query-weapon-flanking
-      - add-opponent-query: query-loses-dexterity-bonus
+      - add-query: query-weapon-foe-loses-dexterity
       - at-most: 1
   - id: query-fighter-bonus-maneuvers # the human's and gillman's Fighter bonus: two maneuvers for each Fighter level
     name: "Fighter Class Bonus Maneuvers"

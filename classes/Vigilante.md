@@ -535,6 +535,14 @@ cards:
     steps:
       - add-value: Vigilante Level
         sum-of: [levels]
+  - id: query-not-stalker # 1 unless the character is a stalker
+    name: "Not a Stalker"
+    tags: [query]
+    steps:
+      - count-cards-by-tags: vigilante-specialization/stalker
+      - multiply: -1
+      - add: 1
+      - at-least: 0
   - id: vigilante-avenger-base-attack
     name: "Base Attack (avenger)"
     on: Base Attack
