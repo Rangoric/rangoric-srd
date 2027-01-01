@@ -5,11 +5,14 @@ trait-type: "benefit and drawback"
 tags: [trait-type/benefit-and-drawback]
 status: draft
 pi-review: 2026-11-24
+kind: "Benefit-and-drawback trait, an optional rule"
+summary: "You gain a +2 bonus on initiative checks."
+cssclasses: [srd-card, srd-trait]
 ---
 
 # Aggressive
 
-**Category**: [[rangoric-srd/unearthed-arcana/Traits|benefit-and-drawback trait]], an optional rule.
+_[[rangoric-srd/unearthed-arcana/Traits|Benefit-and-drawback trait]], an optional rule_
 
 You are quick to initiate combat, and you tend to press the attack once battle is joined. Your enthusiasm makes you a dangerous foe, but you sometimes leave yourself open to blows that a more cautious warrior would avoid.
 

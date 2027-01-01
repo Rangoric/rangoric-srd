@@ -3,6 +3,12 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+kind: "Humanoid (gnoll)"
+ability-scores: "+2 Str, +2 Con"
+size: "Medium"
+speed: "30 ft."
+image: "[[rangoric-art/pictures/ancestry-default.png]]"
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: gnoll
     name: "Gnoll"
@@ -84,31 +90,27 @@ cards:
         cards: [language-gnoll]
 ---
 
-## Gnolls
+# Gnoll
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^gnoll|gnoll]])
-Size: Medium
-Base Speed: 30ft
-Ability Scores: +2 Strength, +2 Constitution
-Ancestry Traits:
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^gnoll|gnoll]])_
 
-- Darkvision: Gnolls can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
-- Natural Armor: Gnolls have a +1 natural armor bonus.
+![[rangoric-art/pictures/ancestry-default.png|300]]
 
-Languages:
+- **Ability Scores** +2 Str, +2 Con
+- **Size** Medium
+- **Speed** 30 ft.
 
-- Gnoll
+## Ancestry Traits
 
-Bonus Languages:
+- **Darkvision**: Gnolls can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
+- **Natural Armor**: Gnolls have a +1 natural armor bonus.
 
-- [[rangoric-srd/languages/Common|Common]]
-- Draconic
-- Elven
-- [[rangoric-srd/languages/Goblin|Goblin]]
-- [[rangoric-srd/languages/Orc|Orc]]
+**Languages**: Gnoll
+
+**Bonus Languages**: [[rangoric-srd/languages/Common|Common]], Draconic, Elven, [[rangoric-srd/languages/Goblin|Goblin]], [[rangoric-srd/languages/Orc|Orc]]
 
 Level Adjustment: +1 (see [[rangoric-srd/monsters/Monsters as Ancestries#^level-adjustment|level adjustment]])
 
-### Description
+## Description
 
 The gnoll is built as an example ancestry and described no further; what gnolls are like, and their size, is in the monster [[rangoric-srd/monsters/gnolls/Gnoll|Gnoll]] entry.

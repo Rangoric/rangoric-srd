@@ -5,11 +5,14 @@ trait-type: "benefit and drawback"
 tags: [trait-type/benefit-and-drawback]
 status: draft
 pi-review: 2026-11-24
+kind: "Benefit-and-drawback trait, an optional rule"
+summary: "Your base land speed increases by 10 feet (if you don't have a land speed, apply the benefit to whichever of your speeds is highest)."
+cssclasses: [srd-card, srd-trait]
 ---
 
 # Quick
 
-**Category**: [[rangoric-srd/unearthed-arcana/Traits|benefit-and-drawback trait]], an optional rule.
+_[[rangoric-srd/unearthed-arcana/Traits|Benefit-and-drawback trait]], an optional rule_
 
 You are fast, but less sturdy than average members of your ancestry.
 

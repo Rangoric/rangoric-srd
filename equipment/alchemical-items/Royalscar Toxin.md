@@ -35,7 +35,7 @@ This poison is often used on arrows. The assassins’ guild uses it, not so much
 - **Type**: poison, injury
 - **Attack**: +12 vs Fortitude
 - **Frequency**: 1/minute for 2 minutes
-- **Effect**: [[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed|paralyzed]] for 1d4 hours/1d2 Con drain
+- **Effect**: [[rangoric-srd/rules/conditions/Paralyzed (Condition)|paralyzed]] for 1d4 hours/1d2 Con drain
 
 **Construction**: No aura; CL 5th; At least one rank in [[rangoric-srd/skills/Alchemy|Alchemy]] or [[rangoric-srd/skills/Background|Background]] (herbalist); DC: 22; Price: 120 gp/0.25 oz.
 

@@ -34,7 +34,7 @@ Invented by accident during research into [[rangoric-srd/equipment/alchemical-it
 - **Type**: poison, contact
 - **Attack**: +5 vs Fortitude
 - **Frequency**: 1/minute for 2 minutes
-- **Effect**: [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]] for 1d6 rounds/2d12 nonlethal damage
+- **Effect**: [[rangoric-srd/rules/conditions/Nauseated (Condition)|nauseated]] for 1d6 rounds/2d12 nonlethal damage
 
 **Construction**: No aura; CL 2nd; [[rangoric-srd/feats/Craft Toxins|Craft Toxins]]; DC: 15; Price: 220 gp/ ounce
 

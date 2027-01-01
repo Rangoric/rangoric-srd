@@ -5,11 +5,16 @@ prerequisites: "Int 13, Spell Focus."
 status: draft
 pi-review: 2026-11-06
 shared_core_supported: false
+kind: "Feat"
+summary: "Choose one spell of a school for which you have Spell Focus. Treat your caster level as two higher for all level-dependent effects of that spell."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Spell Specialization
 
-**Prerequisites**: Int 13, [[rangoric-srd/feats/Spell Focus|Spell Focus]].
+_Feat_
+
+- **Prerequisites** Int 13, [[rangoric-srd/feats/Spell Focus|Spell Focus]]
 
 **Benefit**: Choose one spell of a school for which you have Spell Focus. Treat your caster level as two higher for all level-dependent effects of that spell.
 

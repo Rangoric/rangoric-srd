@@ -69,4 +69,4 @@ Giant bees are usually not aggressive except when defending themselves or their 
 
 **[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: [[rangoric-srd/rules/afflictions/Giant Bee Venom|Giant Bee Venom]]: Sting—injury; _attack_ +2 vs Fortitude; _frequency_ 1/round for 4 rounds; _effect_ 1d2 Str; _cure_ 1 miss.
 
-**Vulnerable to Smoke (Ex)**: Smoke from particularly smoky fires or effects (such as that created by a pyrotechnics spell) causes a giant bee to become [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]] if the smoke hits it at +4 vs Fortitude. This condition persists as long as the giant bee remains in the smoke, plus 1d4 rounds.
+**Vulnerable to Smoke (Ex)**: Smoke from particularly smoky fires or effects (such as that created by a pyrotechnics spell) causes a giant bee to become [[rangoric-srd/rules/conditions/Nauseated (Condition)|nauseated]] if the smoke hits it at +4 vs Fortitude. This condition persists as long as the giant bee remains in the smoke, plus 1d4 rounds.

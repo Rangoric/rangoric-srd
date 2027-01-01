@@ -10,6 +10,9 @@ will: good
 skill-points: "4 + Int modifier"
 status: draft
 pi-review: 2026-11-23
+kind: "Class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: druid-spellcasting-level
     name: "Spellcasting"
@@ -1396,9 +1399,17 @@ cards:
         of-cast: cast
 ---
 
-## Character Classes
+# Druid
 
-### Druid
+_Class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d8
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 3/4
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Fortitude, Will
+- **Skill Points** 4 + Int
+- **Alignment** Neutral good, lawful neutral, neutral, chaotic neutral, or neutral evil
 
 Within the purity of the elements and the order of the wilds lingers a power beyond the marvels of civilization. Furtive yet undeniable, these primal magics are guarded over by servants of philosophical balance known as druids. Allies to beasts and manipulators of nature, these often misunderstood protectors of the wild strive to shield their lands from all who would threaten them and prove the might of the wilds to those who lock themselves behind city walls. Rewarded for their devotion with incredible powers, druids gain unparalleled shape-shifting abilities, the companionship of mighty beasts, and the power to call upon nature's wrath. The mightiest temper powers akin to storms, earthquakes, and volcanoes with primeval wisdom long abandoned and forgotten by civilization.
 
@@ -1406,17 +1417,9 @@ Within the purity of the elements and the order of the wilds lingers a power bey
 
 **Alignment**: Neutral good, lawful neutral, neutral, chaotic neutral, or neutral evil.
 
-**Hit Die**: d8.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Medium (3/4 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Fortitude and Will, poor Reflex.
-
-###### Class Skills
+## Class Skills
 
 The druid’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Acrobatics|Acrobatics]] (Dex), [[rangoric-srd/skills/Alchemy|Alchemy]] (Int), [[rangoric-srd/skills/Arcana|Arcana]] (Int), [[rangoric-srd/skills/Athletics|Athletics]] (Str), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] (Wis), [[rangoric-srd/skills/Investigation|Investigation]] (Int), [[rangoric-srd/skills/Medicine|Medicine]] (Int), [[rangoric-srd/skills/Mysticism|Mysticism]] (Int), [[rangoric-srd/skills/Nature|Nature]] (Int), [[rangoric-srd/skills/Perception|Perception]] (Wis), [[rangoric-srd/skills/Persuasion|Persuasion]] (Cha), and [[rangoric-srd/skills/Society|Society]] (Int).
-
-**Skill Points at Each Level**: 4 + Int modifier.
 
 **Table: The Druid** ^table-the-druid
 
@@ -1443,7 +1446,7 @@ The druid’s class skills (and the key ability for each skill) are [[rangoric-s
 | 19th  | —                                                | 6                 | 5                   | 5                   | 5                   | 5                   | 5                   | 4                   | 4                   | 3                   | 3                   |
 | 20th  | Wild shape (at will)                             | 6                 | 5                   | 5                   | 5                   | 5                   | 5                   | 4                   | 4                   | 4                   | 4                   |
 
-###### Class Features
+## Class Features
 
 All of the following are class features of the druid.
 
@@ -1525,11 +1528,11 @@ At 12th level, a druid can also use wild shape to change into a Huge elemental o
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Druid]]
 
-###### Ex-Druids
+### Ex-Druids
 
 A druid who ceases to revere nature, changes to a prohibited alignment, or teaches the Druidic language to a nondruid loses all spells and druid abilities (including her animal companion, but not including weapon, armor, and shield proficiencies). She cannot thereafter gain levels as a druid until she atones (see the _[[rangoric-srd/spells/Atonement|atonement]]_ spell description).
 
-##### The Druid’s Animal Companion
+### The Druid’s Animal Companion
 
 A druid’s animal companion is superior to a normal animal of its kind and has special powers, as described below. It remains an animal for the purpose of which spells can affect it. ^animal-companion-intro
 

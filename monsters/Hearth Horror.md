@@ -72,7 +72,7 @@ A hearth horror does not attack physically, nor can it physically defend itself.
 
 The horror is clever, and tries to be subtle with this compulsion so that it is not discovered by others. Compelled characters may lead nearly normal lives, constructing in their spare time, while earning money to buy materials for rebuilding the structure.
 
-**Blindsight (Su)**: A hearth horror can see and hear its entire territory and everything within 120 feet by supernatural means. Beyond that range, it is considered [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]]. A hearth horror is invulnerable to gaze attacks, visual effects of spells such as illusions, and other attack forms that rely on sight.
+**Blindsight (Su)**: A hearth horror can see and hear its entire territory and everything within 120 feet by supernatural means. Beyond that range, it is considered [[rangoric-srd/rules/conditions/Blinded (Condition)|blinded]]. A hearth horror is invulnerable to gaze attacks, visual effects of spells such as illusions, and other attack forms that rely on sight.
 
 **Hardness (Ex)**: If attacked on the [[rangoric-srd/rules/planes/Ethereal Plane|Ethereal Plane]], a hearth horror has hardness 8.
 

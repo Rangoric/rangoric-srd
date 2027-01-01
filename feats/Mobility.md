@@ -5,6 +5,9 @@ prerequisites: "Dex 13, Dodge."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "You get a +4 dodge bonus to Armor Class against attacks of opportunity caused when you move out of or within a threatened area. A condition that makes you lose your Dexterity bonus to Armor Class (if any) also makes you lose dodge bonuses."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: mobility
     name: "Mobility"
@@ -36,7 +39,9 @@ cards:
 
 # Mobility
 
-**Prerequisites**: Dex 13, Dodge.
+_Fighter bonus feat_
+
+- **Prerequisites** Dex 13, Dodge
 
 **Benefit**: You get a +4 dodge bonus to Armor Class against attacks of opportunity caused when you move out of or within a threatened area. A condition that makes you lose your Dexterity bonus to Armor Class (if any) also makes you lose dodge bonuses.
 

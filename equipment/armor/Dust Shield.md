@@ -42,4 +42,4 @@ This shield appears to be nothing but a heavy spiked steel shield. However, it c
 
 A dust shield is quite rare. It gives its wielder the advantage of a surprise attack while defending. The dust usually dazzles the attacker, giving the defender time to strike back. Pepper or other creative ammunition can be used instead of dust.
 
-When an attacker misses an attack roll by an amount equal to the AC bonus of the shield or less, consider the shield hit. The cloud of dust [[rangoric-srd/rules/Special Abilities and Conditions#^dazzled|dazzles]] the attacker for 1d4 rounds, causing him a –1 circumstance penalty to all attack rolls.
+When an attacker misses an attack roll by an amount equal to the AC bonus of the shield or less, consider the shield hit. The cloud of dust [[rangoric-srd/rules/conditions/Dazzled (Condition)|dazzles]] the attacker for 1d4 rounds, causing him a –1 circumstance penalty to all attack rolls.

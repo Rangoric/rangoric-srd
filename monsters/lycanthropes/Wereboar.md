@@ -77,6 +77,6 @@ In any form, wereboars are as ferocious as normal boars. When in hybrid form, th
 
 **Curse of Lycanthropy (Su)**: Any humanoid or giant hit by the wereboar’s gore attack in animal or hybrid form is attacked at +5 vs Fortitude, and on a hit contracts [[rangoric-srd/rules/afflictions/Lycanthropy|lycanthropy]].
 
-**Ferocity (Ex)**: A wereboar is such a tenacious combatant that it continues to fight without penalty even while [[rangoric-srd/rules/Special Abilities and Conditions#^disabled|disabled]] or [[rangoric-srd/rules/Special Abilities and Conditions#^dying|dying]].
+**Ferocity (Ex)**: A wereboar is such a tenacious combatant that it continues to fight without penalty even while [[rangoric-srd/rules/conditions/Disabled (Condition)|disabled]] or [[rangoric-srd/rules/conditions/Dying (Condition)|dying]].
 
 The wereboar presented here is a 1st-level human warrior and natural lycanthrope, using the following base ability scores: Str 13, Dex 11, Con 12, Int 10, Wis 9, Cha 8.

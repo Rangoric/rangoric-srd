@@ -5,6 +5,9 @@ prerequisites: "Base attack bonus +1, kobold."
 status: draft
 pi-review: 2026-11-12
 tags: [fighter-bonus, ancestry-feat]
+kind: "Fighter bonus, ancestry feat"
+summary: "You can make a tail slap attack with your tail. This is a secondary natural attack that deals 1d4 points of bludgeoning damage. Furthermore, you can augment your tail slap attack with a kobold tail attachment."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: tail-terror
     name: "Tail Terror"
@@ -51,8 +54,10 @@ cards:
 
 # Tail Terror
 
-You have strengthened your tail enough to make slap attacks with it.
+_Fighter bonus, ancestry feat_
 
-**Prerequisites**: Base attack bonus +1, [[rangoric-srd/ancestries/Kobold|kobold]].
+- **Prerequisites** Base attack bonus +1, [[rangoric-srd/ancestries/Kobold|kobold]]
+
+You have strengthened your tail enough to make slap attacks with it.
 
 **Benefit**: You can make a tail slap attack with your tail. This is a secondary [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^natural-weapons|natural attack]] that deals 1d4 points of bludgeoning damage. Furthermore, you can augment your tail slap attack with a [[rangoric-srd/equipment/weapons/Kobold Tail Attachment, Sweeper|kobold tail attachment]]. For the purpose of weapon feats, you are considered proficient with all kobold tail attachments.

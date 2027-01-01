@@ -3,6 +3,9 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: 2026-11-10
+kind: "Feat"
+summary: "If you have access to a gunsmith’s kit, you can create and restore firearms, craft bullets, and mix black powder for all types of firearms."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: gunsmithing
     name: "Gunsmithing"
@@ -10,6 +13,8 @@ cards:
 ---
 
 # Gunsmithing
+
+_Feat_
 
 You know the secrets of repairing and restoring firearms.
 

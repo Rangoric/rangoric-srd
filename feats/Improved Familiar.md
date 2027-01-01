@@ -3,9 +3,14 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: 2026-11-23
+kind: "Feat"
+summary: "This feat allows spellcasters to acquire a new familiar from a nonstandard list, but only when they could normally acquire a new familiar."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Improved Familiar
+
+_Feat_
 
 This feat allows spellcasters to acquire a new familiar from a nonstandard list, but only when they could normally acquire a new familiar.
 

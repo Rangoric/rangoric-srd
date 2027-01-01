@@ -56,7 +56,7 @@ A barbarian dedicated to the boar totem does not gain the standard fast movement
 A barbarian dedicated to the dragon totem does not gain the standard fast movement, uncanny dodge, trap sense, and improved uncanny dodge barbarian class features, and instead gains the following abilities.
 
 - A 1st-level dragon-totem barbarian gains [[rangoric-srd/feats/Blind-Fight|Blind-Fight]] as a bonus feat.
-- At 2nd level, a dragon-totem barbarian gains a +2 bonus on defenses against [[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed|paralysis]] and sleep effects.
+- At 2nd level, a dragon-totem barbarian gains a +2 bonus on defenses against [[rangoric-srd/rules/conditions/Paralyzed (Condition)|paralysis]] and sleep effects.
 - At 5th level, a dragon-totem barbarian gains the [[rangoric-srd/monsters/abilities/Frightful Presence|frightful presence]] ability. Its attack bonus is equal to 1/2 barbarian level + barbarian's Cha modifier.
 
 ### Eagle Totem Class Features

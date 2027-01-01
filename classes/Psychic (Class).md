@@ -12,6 +12,9 @@ will: good
 skill-points: "2 + Int modifier"
 status: draft
 pi-review: 2026-11-17
+kind: "Class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: psychic-spellcasting-level
     name: "Spellcasting"
@@ -1343,27 +1346,25 @@ cards:
       - spend: spent
 ---
 
-## Character Classes
+# Psychic
 
-### Psychic
+_Class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d6
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 1/2
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Will
+- **Skill Points** 2 + Int
+- **Alignment** Any
 
 Within the mind of any sentient being lies power to rival that of the greatest magical artifact or holy site. By accessing these staggering vaults of mental energy, the psychic can shape the world around her, the minds of others, and pathways across the planes. No place or idea is too secret or remote for a psychic to access, and she can pull from every type of [[rangoric-srd/spells/Magic Overview#Psychic Magic|psychic magic]]. Many methods allow psychics to tap into their mental abilities, and the disciplines they follow affect their abilities.
 
 **Role**: With a large suite of spells, psychics can handle many situations, but they excel at moving and manipulating objects, as well as reading and influencing thoughts.
 
-**Alignment**: Any.
-
-**Hit Die**: d6.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Weak (1/2 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Will, poor Fortitude and Reflex.
-
-###### Class Skills
+## Class Skills
 
 The psychic’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Acrobatics|Acrobatics]] (Dex), [[rangoric-srd/skills/Deception|Deception]] (Cha), [[rangoric-srd/skills/Engineering|Engineering]] (Int), [[rangoric-srd/skills/Intimidation|Intimidation]] (Cha), [[rangoric-srd/skills/Investigation|Investigation]] (Int), all [[rangoric-srd/skills/Knowledge|Knowledge skills]] (Int), [[rangoric-srd/skills/Mysticism|Mysticism]] (Int), [[rangoric-srd/skills/Perception|Perception]] (Wis), [[rangoric-srd/skills/Persuasion|Persuasion]] (Cha), and [[rangoric-srd/skills/Sense Motive|Sense Motive]] (Wis).
-
-**Skill Points at Each Level**: 2 + Int modifier.
 
 **Table: The Psychic** ^table-the-psychic
 
@@ -1415,7 +1416,7 @@ The psychic’s class skills (and the key ability for each skill) are [[rangoric
 | 19th  | 9               | 5                 | 5                 | 4                 | 4                 | 4                 | 3                 | 3                 | 3                 | 2                 |
 | 20th  | 9               | 5                 | 5                 | 4                 | 4                 | 4                 | 3                 | 3                 | 3                 | 3                 |
 
-###### Class Features
+## Class Features
 
 All of the following are class features of the psychic.
 

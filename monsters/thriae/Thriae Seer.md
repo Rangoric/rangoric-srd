@@ -73,4 +73,4 @@ Thriae seers are 6 feet from head to toe and weigh 150 pounds. The thriae seer p
 
 **[[rangoric-srd/monsters/abilities/Merope Consumption (Thriae Seer)|Merope Consumption]] (Su)**: Three times per day as a standard action, a thriae seer can consume a dose of merope in order to further tap into her spiritual powers for 1d6+3 rounds. Starting on the round after she consumes the merope, the thriae seer gains an insight bonus to her AC and on damage done with melee attacks equal to her Wisdom modifier (+6 for most thriae seers).
 
-**Mind Sting (Su)**: A target stung by a thriae seer becomes [[rangoric-srd/rules/Special Abilities and Conditions#^confused|confused]] for 1d4 rounds if the sting hits it at +11 vs Will. This is a mind-affecting effect. The attack bonus is Constitution-based.
+**Mind Sting (Su)**: A target stung by a thriae seer becomes [[rangoric-srd/rules/conditions/Confused (Condition)|confused]] for 1d4 rounds if the sting hits it at +11 vs Will. This is a mind-affecting effect. The attack bonus is Constitution-based.

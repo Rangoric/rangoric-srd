@@ -10,6 +10,9 @@ will: good
 skill-points: "6 + Int modifier"
 status: draft
 pi-review: 2026-11-06
+kind: "Class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: bard-spellcasting-level
     name: "Spellcasting"
@@ -1953,27 +1956,25 @@ cards:
       - spend: spent
 ---
 
-## Character Classes
+# Bard
 
-### Bard
+_Class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d8
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 3/4
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Reflex, Will
+- **Skill Points** 6 + Int
+- **Alignment** Any nonlawful
 
 Untold wonders and secrets exist for those skillful enough to discover them. Through cleverness, talent, and magic, these cunning few unravel the wiles of the world, becoming adept in the arts of persuasion, manipulation, and inspiration. Typically masters of one or many forms of artistry, bards possess an uncanny ability to know more than they should and use what they learn to keep themselves and their allies ever one step ahead of danger. Bards are quick-witted and captivating, and their skills might lead them down many paths, be they gamblers or jacks-of-all-trades, scholars or performers, leaders or scoundrels, or even all of the above. For bards, every day brings its own opportunities, adventures, and challenges, and only by bucking the odds, knowing the most, and being the best might they claim the treasures of each.
 
 **Role**: Bards capably confuse and confound their foes while inspiring their allies to ever-greater daring. While accomplished with both weapons and magic, the true strength of bards lies outside melee, where they can support their companions and undermine their foes without fear of interruptions to their performances.
 
-**Alignment**: Any nonlawful.
-
-**Hit Die**: d8.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Medium (3/4 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Reflex and Will, poor Fortitude.
-
-###### Class Skills
+## Class Skills
 
 The bard’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Acrobatics|Acrobatics]] (Dex), [[rangoric-srd/skills/Athletics|Athletics]] (Str), [[rangoric-srd/skills/Deception|Deception]] (Cha), [[rangoric-srd/skills/Emulation|Emulation]] (Cha), [[rangoric-srd/skills/Escape Artist|Escape Artist]] (Dex), [[rangoric-srd/skills/Imitation|Imitation]] (Int), [[rangoric-srd/skills/Intimidation|Intimidation]] (Cha), [[rangoric-srd/skills/Investigation|Investigation]] (Int), all [[rangoric-srd/skills/Knowledge|Knowledge skills]] (Int), [[rangoric-srd/skills/Mysticism|Mysticism]] (Int), [[rangoric-srd/skills/Perception|Perception]] (Wis), [[rangoric-srd/skills/Persuasion|Persuasion]] (Cha), [[rangoric-srd/skills/Sense Motive|Sense Motive]] (Wis), [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] (Dex), and [[rangoric-srd/skills/Stealth|Stealth]] (Dex).
-
-**Skill Points at Each Level**: 6 + Int modifier.
 
 **Table: The Bard** ^table-the-bard
 
@@ -2025,7 +2026,7 @@ The bard’s class skills (and the key ability for each skill) are [[rangoric-sr
 | 19th  | 6               | 6                 | 6                 | 6                 | 5                 | 5                 | 4                 |
 | 20th  | 6               | 6                 | 6                 | 6                 | 6                 | 5                 | 5                 |
 
-###### Class Features
+## Class Features
 
 All of the following are class features of the bard.
 
@@ -2078,7 +2079,7 @@ _Countersong (Su)_: At 1st level, a bard learns to counter magic effects that de
 
 _Distraction (Su)_: At 1st level, a bard can use his performance to counter magic effects that depend on sight. Each round of the distraction, he makes a Performance (act, comedy, dance, or oratory) check. Any creature within 30 feet of the bard (including the bard himself) that is affected by an illusion (pattern) or illusion (figment) magical attack may use 10 + the bard’s Performance bonus in place of its defense if that is higher. If a creature within range of the distraction is already under the effect of a noninstantaneous illusion (pattern) or illusion (figment) magical attack, the effect attacks it again each round it sees the distraction, against 10 + the bard’s Performance bonus in place of its defense, and ends on a miss. Distraction does not work on effects that don't attack a defense. Distraction relies on visual components. ^bard-distraction
 
-_Fascinate (Su)_: At 1st level, a bard can use his performance to cause one or more creatures to become [[rangoric-srd/rules/Special Abilities and Conditions#^fascinated|fascinated]] with him. Each creature to be fascinated must be within 90 feet, able to see and hear the bard, and capable of paying attention to him. The bard must also be able to see the creatures affected. The distraction of a nearby combat or other dangers prevents this ability from working. For every three levels the bard has attained beyond 1st, he can target one additional creature with this ability. ^bard-fascinate
+_Fascinate (Su)_: At 1st level, a bard can use his performance to cause one or more creatures to become [[rangoric-srd/rules/conditions/Fascinated (Condition)|fascinated]] with him. Each creature to be fascinated must be within 90 feet, able to see and hear the bard, and capable of paying attention to him. The bard must also be able to see the creatures affected. The distraction of a nearby combat or other dangers prevents this ability from working. For every three levels the bard has attained beyond 1st, he can target one additional creature with this ability. ^bard-fascinate
 
 The performance attacks the Will of each creature within range, its attack bonus 1/2 the bard's level + the bard's Cha modifier. If the attack misses a creature, the bard cannot attempt to fascinate that creature again for 24 hours. If it hits, the creature sits quietly and observes the performance for as long as the bard continues to maintain it. While fascinated, a target takes a –4 penalty on all skill checks made as reactions, such as Perception checks. Any potential threat to the target makes the effect attack the target again, ending on a miss. Any obvious threat, such as someone drawing a weapon, casting a spell, or aiming a weapon at the target, automatically breaks the effect.
 
@@ -2092,21 +2093,21 @@ _Suggestion (Sp)_: A bard of 6th level or higher can use his performance to make
 
 Making a _[[rangoric-srd/spells/Suggestion|suggestion]]_ does not count against a bard's daily use of bardic performance. The suggestion attacks the target's Will, its attack bonus 1/2 the bard's level + the bard's Cha modifier. This ability affects only a single creature. _[[rangoric-srd/spells/Suggestion|Suggestion]]_ is an enchantment (compulsion), mind-affecting, language-dependent ability and relies on audible components.
 
-_Dirge of Doom (Su)_: A bard of 8th level or higher can use his performance to foster a sense of growing dread in his enemies, causing them to become [[rangoric-srd/rules/Special Abilities and Conditions#^shaken|shaken]]. To be affected, an enemy must be within 30 feet and able to see and hear the bard's performance. The effect persists for as long as the enemy is within 30 feet and the bard continues his performance. This performance cannot cause a creature to become [[rangoric-srd/rules/Special Abilities and Conditions#^frightened|frightened]] or [[rangoric-srd/rules/Special Abilities and Conditions#^panicked|panicked]], even if the targets are already shaken from another effect. Dirge of doom is a mind-affecting fear effect, and it relies on audible and visual components. ^bard-dirge-of-doom
+_Dirge of Doom (Su)_: A bard of 8th level or higher can use his performance to foster a sense of growing dread in his enemies, causing them to become [[rangoric-srd/rules/conditions/Shaken (Condition)|shaken]]. To be affected, an enemy must be within 30 feet and able to see and hear the bard's performance. The effect persists for as long as the enemy is within 30 feet and the bard continues his performance. This performance cannot cause a creature to become [[rangoric-srd/rules/conditions/Frightened (Condition)|frightened]] or [[rangoric-srd/rules/conditions/Panicked (Condition)|panicked]], even if the targets are already shaken from another effect. Dirge of doom is a mind-affecting fear effect, and it relies on audible and visual components. ^bard-dirge-of-doom
 
 _Inspire Greatness (Su)_: A bard of 9th level or higher can use his performance to inspire greatness in himself or a single willing ally within 30 feet, granting extra fighting capability. For every three levels the bard attains beyond 9th, he can target an additional ally while using this performance (up to a maximum of four targets at 18th level). To inspire greatness, all of the targets must be able to see and hear the bard. A creature inspired with greatness gains 2 bonus Hit Dice (d10s), the commensurate number of temporary hit points (apply the target's Constitution modifier, if any, to these bonus Hit Dice), a +2 competence bonus on attack rolls, and a +1 competence bonus on Fortitude Defense. The bonus Hit Dice count as regular Hit Dice for determining the effect of spells that are Hit Dice dependent. Inspire greatness is a mind-affecting ability and it relies on audible and visual components. ^inspire-greatness
 
-_Soothing Performance (Su)_: A bard of 12th level or higher can use his performance to create an effect equivalent to a _[[rangoric-srd/spells/Cure Serious Wounds, Mass|mass cure serious wounds]]_, using the bard's level as the caster level. In addition, this performance removes the [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]], [[rangoric-srd/rules/Special Abilities and Conditions#^sickened|sickened]], and [[rangoric-srd/rules/Special Abilities and Conditions#^shaken|shaken]] conditions from all those affected. Using this ability requires 4 rounds of continuous performance, and the targets must be able to see and hear the bard throughout the performance. Soothing performance affects all targets that remain within 30 feet throughout the performance. Soothing performance relies on audible and visual components. ^bard-soothing-performance
+_Soothing Performance (Su)_: A bard of 12th level or higher can use his performance to create an effect equivalent to a _[[rangoric-srd/spells/Cure Serious Wounds, Mass|mass cure serious wounds]]_, using the bard's level as the caster level. In addition, this performance removes the [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigued]], [[rangoric-srd/rules/conditions/Sickened (Condition)|sickened]], and [[rangoric-srd/rules/conditions/Shaken (Condition)|shaken]] conditions from all those affected. Using this ability requires 4 rounds of continuous performance, and the targets must be able to see and hear the bard throughout the performance. Soothing performance affects all targets that remain within 30 feet throughout the performance. Soothing performance relies on audible and visual components. ^bard-soothing-performance
 
 _Song of Freedom (Sp)_: A bard of 12th level or higher can use his performance to create an effect equivalent to the _[[rangoric-srd/spells/Break Enchantment|break enchantment]]_ spell (caster level equals the bard’s level). Using this ability requires 1 minute (10 rounds) of uninterrupted performance, and it functions on a single target within 30 feet. A bard can’t use song of freedom on himself. ^song-of-freedom
 
-_Frightening Tune (Sp)_: A bard of 14th level or higher can use his performance to cause fear in his enemies. To be affected, an enemy must be able to hear the bard perform and be within 30 feet. The tune attacks the Will of each enemy within range, its attack bonus 1/2 the bard's level + the bard's Cha modifier. If the attack misses, the creature is immune to this ability for 24 hours. If it hits, the target becomes [[rangoric-srd/rules/Special Abilities and Conditions#^frightened|frightened]] and flees for as long as the target can hear the bard's performance. Frightening tune relies on audible components. ^bard-frightening-tune
+_Frightening Tune (Sp)_: A bard of 14th level or higher can use his performance to cause fear in his enemies. To be affected, an enemy must be able to hear the bard perform and be within 30 feet. The tune attacks the Will of each enemy within range, its attack bonus 1/2 the bard's level + the bard's Cha modifier. If the attack misses, the creature is immune to this ability for 24 hours. If it hits, the target becomes [[rangoric-srd/rules/conditions/Frightened (Condition)|frightened]] and flees for as long as the target can hear the bard's performance. Frightening tune relies on audible components. ^bard-frightening-tune
 
 _Inspire Heroics (Su)_: A bard of 15th level or higher can inspire tremendous heroism in himself or a single ally within 30 feet. For every three bard levels the character attains beyond 15th, he can inspire heroics in an additional creature. To inspire heroics, all of the targets must be able to see and hear the bard. Inspired creatures gain a +4 morale bonus on defenses and a +4 dodge bonus to AC. This effect lasts for as long as the targets are able to witness the performance. Inspire heroics is a mind-affecting ability that relies on audible and visual components. ^inspire-heroics
 
 _Mass Suggestion (Sp)_: This ability functions just like _[[rangoric-srd/spells/Suggestion|suggestion]]_, but allows a bard of 18th level or higher to make a _[[rangoric-srd/spells/Suggestion|suggestion]]_ simultaneously to any number of creatures that he has already fascinated. _Mass suggestion_ is an enchantment (compulsion), mind-affecting, language-dependent ability that relies on audible components. ^bard-mass-suggestion
 
-_Deadly Performance (Su)_: A bard of 20th level or higher can use his performance to cause one enemy to die from joy or sorrow. To be affected, the target must be able to see and hear the bard perform for 1 full round and be within 30 feet. The performance attacks the target's Will, its attack bonus 1/2 the bard's level + the bard's Cha modifier. If the attack misses, the target is [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] for 1d4 rounds, and the bard cannot use deadly performance on that creature again for 24 hours. If it hits, the target dies. Deadly performance is a mind-affecting death effect that relies on audible and visual components. ^bard-deadly-performance
+_Deadly Performance (Su)_: A bard of 20th level or higher can use his performance to cause one enemy to die from joy or sorrow. To be affected, the target must be able to see and hear the bard perform for 1 full round and be within 30 feet. The performance attacks the target's Will, its attack bonus 1/2 the bard's level + the bard's Cha modifier. If the attack misses, the target is [[rangoric-srd/rules/conditions/Staggered (Condition)|staggered]] for 1d4 rounds, and the bard cannot use deadly performance on that creature again for 24 hours. If it hits, the target dies. Deadly performance is a mind-affecting death effect that relies on audible and visual components. ^bard-deadly-performance
 
 **Masterpieces**: A bard can learn [[rangoric-srd/class-options/masterpieces/Masterpieces|masterpieces]], unusual uses of bardic performance that take special training. Like feats, masterpieces have prerequisites, usually ranks in one or more categories of [[rangoric-srd/skills/Performance|Performance]]. To learn one, the bard spends a feat or one of his bard spells known of the level the masterpiece lists, or of any higher level. A masterpiece’s effects are supernatural unless it says otherwise. A masterpiece attacks the Will of an unwilling creature unless it names another defense, and its attack bonus is 1/2 the bard’s level + the bard’s Cha modifier unless it gives its own. A masterpiece that duplicates a spell uses the bard’s caster level as the spell’s caster level. ^bard-masterpieces
 
@@ -2130,6 +2131,6 @@ The types of Performance and their associated skills are: Act (Deception, Imitat
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Bard]]
 
-###### Ex-Bards
+### Ex-Bards
 
 A bard who becomes lawful in alignment cannot progress in levels as a bard, though he retains all his bard abilities.

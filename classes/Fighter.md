@@ -10,6 +10,9 @@ will: poor
 skill-points: "2 + Int modifier"
 status: draft
 pi-review: 2026-11-02
+image: "[[rangoric-art/pictures/fighter-human-helmet.png]]"
+kind: "Class"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: fighter-features
     name: "Class Features"
@@ -1513,27 +1516,25 @@ cards:
     tags: [fighter-weapon-training/4]
 ---
 
-## Character Classes
+# Fighter
 
-### Fighter
+_Class_
+
+![[rangoric-art/pictures/fighter-human-helmet.png|300]]
+
+- **Hit Die** d10
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** Full
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Fortitude
+- **Skill Points** 2 + Int
+- **Alignment** Any
 
 Some take up arms for glory, wealth, or revenge. Others do battle to prove themselves, to protect others, or because they know nothing else. Still others learn the ways of weaponcraft to hone their bodies in battle and prove their mettle in the forge of war. Lords of the battlefield, fighters are a disparate lot, training with many weapons or just one, perfecting the uses of armor, learning the fighting techniques of exotic masters, and studying the art of combat, all to shape themselves into living weapons. Far more than mere thugs, these skilled warriors reveal the true deadliness of their weapons, turning hunks of metal into arms capable of taming kingdoms, slaughtering monsters, and rousing the hearts of armies. Soldiers, knights, hunters, and artists of war, fighters are unparalleled champions, and woe to those who dare stand against them.
 
 **Role**: Fighters excel at combat—defeating their enemies, controlling the flow of battle, and surviving such sorties themselves. While their specific weapons and methods grant them a wide variety of tactics, few can match fighters for sheer battle prowess.
 
-**Alignment**: Any.
-
-**Hit Die**: d10.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Full (1 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Fortitude, poor Reflex and Will.
-
-###### Class Skills
+## Class Skills
 
 The fighter’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Athletics|Athletics]] (Str), [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] (Int), [[rangoric-srd/skills/Engineering|Engineering]] (Int), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] (Wis), [[rangoric-srd/skills/Intimidation|Intimidation]] (Cha), and [[rangoric-srd/skills/Tactics|Tactics]] (Int).
-
-**Skill Points at Each Level**: 2 + Int modifier.
 
 **Table: The Fighter** ^table-the-fighter
 
@@ -1560,7 +1561,7 @@ The fighter’s class skills (and the key ability for each skill) are [[rangoric
 | 19th  | Armor mastery              |
 | 20th  | Bonus feat, weapon mastery |
 
-###### Class Features
+## Class Features
 
 All of the following are class features of the fighter.
 

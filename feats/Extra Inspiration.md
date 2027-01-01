@@ -4,6 +4,9 @@ section: "Feats"
 prerequisites: "Amateur Investigator or inspiration class feature."
 status: draft
 pi-review: 2026-11-08
+kind: "Feat"
+summary: "You gain three extra uses per day of inspiration in your inspiration pool."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: extra-inspiration
     name: "Extra Inspiration"
@@ -36,9 +39,11 @@ cards:
 
 # Extra Inspiration
 
-You are more able to draw upon inspiration than most.
+_Feat_
 
-**Prerequisites**: [[rangoric-srd/feats/Amateur Investigator|Amateur Investigator]] or [[rangoric-srd/classes/Investigator#^investigator-inspiration|inspiration]] class feature.
+- **Prerequisites** [[rangoric-srd/feats/Amateur Investigator|Amateur Investigator]] or [[rangoric-srd/classes/Investigator#^investigator-inspiration|inspiration]] class feature
+
+You are more able to draw upon inspiration than most.
 
 **Benefit**: You gain three extra uses per day of inspiration in your inspiration pool.
 

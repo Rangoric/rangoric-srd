@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [metamagic]
+kind: "Metamagic feat"
+summary: "Prerequisite: Extend Spell."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Persistent Spell
+
+_Metamagic feat_
 
 Prerequisite: [[rangoric-srd/feats/Extend Spell|Extend Spell]].
 

@@ -4,6 +4,9 @@ section: "Feats"
 prerequisites: "Aura of courage class feature, caster level 8th."
 status: draft
 pi-review: 2026-11-08
+kind: "Feat"
+summary: "When fighting dragons, your aura of courage expands to a 20-foot-radius emanation, and allies in the aura gain a morale bonus on defenses against dragon breath equal to your aura of courage’s bonus against fear effects."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: dragonbane-aura
     name: "Dragonbane Aura"
@@ -21,9 +24,11 @@ cards:
 
 # Dragonbane Aura
 
-Those within your dragonbane aura gain the same protection that you do.
+_Feat_
 
-**Prerequisites**: [[rangoric-srd/classes/Paladin#^paladin-aura-of-courage|Aura of courage]] class feature, caster level 8th.
+- **Prerequisites** [[rangoric-srd/classes/Paladin#^paladin-aura-of-courage|Aura of courage]] class feature, caster level 8th
+
+Those within your dragonbane aura gain the same protection that you do.
 
 **Benefit**: When fighting dragons, your aura of courage expands to a 20-foot-radius emanation, and allies in the aura gain a morale bonus on defenses against dragon breath equal to your aura of courage’s bonus against fear effects.
 

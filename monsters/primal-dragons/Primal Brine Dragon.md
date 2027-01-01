@@ -107,6 +107,6 @@ Brine dragons speak Aquan, Common, and Draconic; adult and older brine dragons a
 
 **Desiccating Bite (Su)**: An ancient brine dragon's bite causes weakness, dealing 1d2 points of Strength drain in addition to its normal damage. A great wyrm's bite deals 1d4 points of Strength drain. The bite attacks Fortitude (with the dragon's breath weapon attack bonus), and a miss negates the Strength drain.
 
-**Painful Strikes (Su)**: A great wyrm brine dragon's natural attacks are so laden with salt and acidic crystals that every time it strikes a creature with one of these attacks, the attack also attacks the target's Fortitude (with the dragon's breath weapon attack bonus), and on a hit the target is [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]] for a round from the pain.
+**Painful Strikes (Su)**: A great wyrm brine dragon's natural attacks are so laden with salt and acidic crystals that every time it strikes a creature with one of these attacks, the attack also attacks the target's Fortitude (with the dragon's breath weapon attack bonus), and on a hit the target is [[rangoric-srd/rules/conditions/Stunned (Condition)|stunned]] for a round from the pain.
 
 **Spell-like Abilities (Sp)**: A brine dragon gains the following spell-like abilities, usable at will (unless indicated otherwise) at the listed age. Very young—speak with animals (fish only); Young—obscuring mist; Juvenile—water breathing; Adult—control water; Ancient—horrid wilting (3/day); Great wyrm—tsunami (3/day).

@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [metapsionic]
+kind: "Metapsionic feat"
+summary: "You can manifest powers that arc to hit other targets in addition to the primary target."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Chain Power
+
+_Metapsionic feat_
 
 You can manifest powers that arc to hit other targets in addition to the primary target.
 

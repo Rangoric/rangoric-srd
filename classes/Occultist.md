@@ -10,6 +10,9 @@ will: good
 skill-points: "4 + Int modifier"
 status: draft
 pi-review: 2026-11-17
+kind: "Class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: occultist-spellcasting-level
     name: "Spellcasting"
@@ -893,9 +896,17 @@ cards:
       - count-cards-by-tags: mental-focus-pool
 ---
 
-## Character Classes
+# Occultist
 
-### Occultist
+_Class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d8
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 3/4
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Fortitude, Will
+- **Skill Points** 4 + Int
+- **Alignment** Any
 
 The occultist focuses on the world around him, grounded in the powers that flow throughout his environment. He studies the magic that infuses everything, from psychic resonances left in everyday items to powerful incantations that fuel the mightiest spells.
 
@@ -903,19 +914,9 @@ The occultist channels his [[rangoric-srd/spells/Magic Overview#Psychic Magic|ps
 
 **Role**: Occultists are always eager to travel in the company of adventurers, explorers, and archaeologists, as those three groups of people have a knack for finding items with rich histories and great significance.
 
-**Alignment**: Any.
-
-**Hit Die**: d8.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Medium (3/4 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Fortitude and Will, poor Reflex.
-
-###### Class Skills
+## Class Skills
 
 The occultist’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Acrobatics|Acrobatics]] (Dex), [[rangoric-srd/skills/Arcana|Arcana]] (Int), [[rangoric-srd/skills/Emulation|Emulation]] (Cha), [[rangoric-srd/skills/Engineering|Engineering]] (Int), [[rangoric-srd/skills/Imitation|Imitation]] (Cha), [[rangoric-srd/skills/Investigation|Investigation]] (Int), [[rangoric-srd/skills/Mysticism|Mysticism]] (Int), [[rangoric-srd/skills/Perception|Perception]] (Wis), [[rangoric-srd/skills/Persuasion|Persuasion]] (Cha), [[rangoric-srd/skills/Sense Motive|Sense Motive]] (Wis), [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] (Dex), [[rangoric-srd/skills/Society|Society]] (Int), and [[rangoric-srd/skills/Theology|Theology]] (Int).
-
-**Skill Points at Each Level**: 4 + Int modifier.
 
 **Table: The Occultist** ^table-the-occultist
 
@@ -942,7 +943,7 @@ The occultist’s class skills (and the key ability for each skill) are [[rangor
 | 19th  | Focus power                                      | 5                   | 5                   | 5                   | 5                   | 5                   | 4                   |
 | 20th  | Implement mastery, outside contact 4             | 5                   | 5                   | 5                   | 5                   | 5                   | 5                   |
 
-###### Class Features
+## Class Features
 
 All of the following are class features of the occultist.
 

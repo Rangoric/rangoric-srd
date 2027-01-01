@@ -5,13 +5,18 @@ prerequisites: "Base attack bonus +1."
 status: draft
 pi-review: 2026-11-24
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "You gain a +1 shield bonus to AC when lashed into a horn harness."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Horn Rider
 
-You can defend yourself using the horn or tusk of a creature you're lashed to.
+_Fighter bonus feat_
 
-**Prerequisites**: Base attack bonus +1.
+- **Prerequisites** Base attack bonus +1
+
+You can defend yourself using the horn or tusk of a creature you're lashed to.
 
 **Benefit**: You gain a +1 shield bonus to AC when lashed into a [[rangoric-srd/equipment/gear/Horn Harness|horn harness]].
 

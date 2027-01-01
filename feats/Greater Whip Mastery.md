@@ -5,13 +5,18 @@ prerequisites: "Improved Whip Mastery, Weapon Focus (whip), Whip Mastery, base a
 status: draft
 pi-review: 2026-11-06
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "You never drop your whip because of a failed disarm or trip attempt. You can also grapple with your whip, using the normal grapple rules with these changes:"
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Greater Whip Mastery
 
-You can use a whip to make combat maneuvers with ease.
+_Fighter bonus feat_
 
-**Prerequisites**: [[rangoric-srd/feats/Improved Whip Mastery|Improved Whip Mastery]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (whip), [[rangoric-srd/feats/Whip Mastery|Whip Mastery]], base attack bonus +8.
+- **Prerequisites** [[rangoric-srd/feats/Improved Whip Mastery|Improved Whip Mastery]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (whip), [[rangoric-srd/feats/Whip Mastery|Whip Mastery]], base attack bonus +8
+
+You can use a whip to make combat maneuvers with ease.
 
 **Benefit**: You never drop your whip because of a failed disarm or trip attempt. You can also [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]] with your whip, using the normal grapple rules with these changes:
 

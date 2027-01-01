@@ -43,7 +43,7 @@ _Enchantment (Compulsion) \[Mind-Affecting\]_
 - **Defense**: None
 - **Spell Resistance**: Yes
 
-You utter a single word of power that causes a creature to become [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]], whether the creature can hear the word or not. The duration of the spell depends on the target’s current hit point total. Any creature that currently has 201 or more hit points is unaffected.
+You utter a single word of power that causes a creature to become [[rangoric-srd/rules/conditions/Blinded (Condition)|blinded]], whether the creature can hear the word or not. The duration of the spell depends on the target’s current hit point total. Any creature that currently has 201 or more hit points is unaffected.
 
 | Hit Points | Duration      |
 | ---------- | ------------- |

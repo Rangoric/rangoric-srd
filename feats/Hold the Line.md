@@ -3,9 +3,14 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "Prerequisites: Combat Reflexes, base attack bonus +2."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Hold the Line
+
+_Feat_
 
 Prerequisites: [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], base attack bonus +2.
 

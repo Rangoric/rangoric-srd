@@ -40,8 +40,8 @@ _Necromancy_
 - **Defense**: Fortitude
 - **Spell Resistance**: Yes
 
-Imbuing you with negative energy, this spell allows you to [[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed|paralyze]] a single living humanoid for the duration of the spell with a successful melee touch attack.
+Imbuing you with negative energy, this spell allows you to [[rangoric-srd/rules/conditions/Paralyzed (Condition)|paralyze]] a single living humanoid for the duration of the spell with a successful melee touch attack.
 
-A paralyzed subject exudes a carrion stench that causes all living creatures (except you) in a 10-foot-radius spread to become [[rangoric-srd/rules/Special Abilities and Conditions#^sickened|sickened]] (vs Fortitude). A neutralize poison spell removes the effect from a sickened creature, and creatures immune to poison are unaffected by the stench. This is a poison effect.
+A paralyzed subject exudes a carrion stench that causes all living creatures (except you) in a 10-foot-radius spread to become [[rangoric-srd/rules/conditions/Sickened (Condition)|sickened]] (vs Fortitude). A neutralize poison spell removes the effect from a sickened creature, and creatures immune to poison are unaffected by the stench. This is a poison effect.
 
 _Material Component_: A small scrap of cloth taken from clothing worn by a ghoul, or a pinch of earth from a ghoul’s lair.

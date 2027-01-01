@@ -5,13 +5,18 @@ prerequisites: "Catfolk."
 status: draft
 pi-review: 2026-11-12
 tags: [ancestry-feat]
+kind: "Ancestry feat"
+summary: "Once per day as an immediate action, when you are hit by a melee attack, you can force the opponent who made the attack to reroll it with a –4 penalty. The opponent must take the result of the second attack roll."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Black Cat
 
-Bad luck befalls those who dare to cross you.
+_Ancestry feat_
 
-**Prerequisites**: [[rangoric-srd/ancestries/Catfolk|Catfolk]].
+- **Prerequisites** [[rangoric-srd/ancestries/Catfolk|Catfolk]]
+
+Bad luck befalls those who dare to cross you.
 
 **Benefit**: Once per day as an immediate action, when you are hit by a melee attack, you can force the opponent who made the attack to reroll it with a –4 penalty. The opponent must take the result of the second attack roll. This is a supernatural ability.
 

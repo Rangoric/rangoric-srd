@@ -85,7 +85,7 @@ Typical Spells Prepared (6/7/7/5/5/4; attack bonus +6 + spell level): 0—_[[ran
 
 **Aura of Evil (Ex)**: The secret eater's aura of evil (see the _[[rangoric-srd/spells/Detect Evil|detect evil]]_ spell) is equal to that of a 10th-level cleric.
 
-**Mind Trap (Su)**: Anyone attempting to read the mind of a secret eater with a mind-affecting divination is flooded by lost ideas and information, both false and real. The secret eater attacks the mind reader's Will at +9; on a hit, he or she becomes [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]] for 1d6 rounds, remembering nothing of the information afterwards. If the attack misses, the reader manages to break off contact before being harmed, but still does not divine any information. The attack bonus is Intelligence-based.
+**Mind Trap (Su)**: Anyone attempting to read the mind of a secret eater with a mind-affecting divination is flooded by lost ideas and information, both false and real. The secret eater attacks the mind reader's Will at +9; on a hit, he or she becomes [[rangoric-srd/rules/conditions/Stunned (Condition)|stunned]] for 1d6 rounds, remembering nothing of the information afterwards. If the attack misses, the reader manages to break off contact before being harmed, but still does not divine any information. The attack bonus is Intelligence-based.
 
 ### Campaign
 

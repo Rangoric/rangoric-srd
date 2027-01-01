@@ -12,6 +12,9 @@ will: good
 skill-points: "4 + Int modifier"
 status: draft
 pi-review: 2026-11-17
+kind: "Class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: spiritualist-spellcasting-level
     name: "Spellcasting"
@@ -1184,27 +1187,25 @@ cards:
       - spend: spent
 ---
 
-## Character Classes
+# Spiritualist
 
-### Spiritualist
+_Class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d8
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 3/4
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Fortitude, Will
+- **Skill Points** 4 + Int
+- **Alignment** Any
 
 Becoming a spiritualist is not a calling—it’s a phenomenon. When a creature dies, its spirit flees its body and begins the next stage of its existence. Debilitating emotional attachments during life and other psychic corruptions cause some spirits to drift into the Ethereal Plane and descend toward the Negative Energy Plane. Some of these spirits are able to escape the pull of undeath and make their way back to the Material Plane, seeking refuge in a psychically attuned mind. Such a fusing of consciousnesses creates a spiritualist—the master of a single powerful phantom whom the spiritualist can manifest to do her bidding. Spiritualists cast [[rangoric-srd/spells/Magic Overview#Psychic Magic|psychic magic]].
 
 **Role**: The spiritualist seeks the occult and esoteric truth about life, death, and the passage beyond, using her phantom as a guide and tool. The connection with her phantom allows her to harness the powers of life and death, thought and nightmare, shadow and revelation.
 
-**Alignment**: Any.
-
-**Hit Die**: d8.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Medium (3/4 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Fortitude and Will, poor Reflex.
-
-###### Class Skills
+## Class Skills
 
 The spiritualist’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Acrobatics|Acrobatics]] (Dex), [[rangoric-srd/skills/Deception|Deception]] (Cha), [[rangoric-srd/skills/Emulation|Emulation]] (Cha), [[rangoric-srd/skills/Engineering|Engineering]] (Int), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] (Wis), [[rangoric-srd/skills/Intimidation|Intimidation]] (Cha), all [[rangoric-srd/skills/Knowledge|Knowledge skills]] (Int), [[rangoric-srd/skills/Medicine|Medicine]] (Wis), [[rangoric-srd/skills/Mysticism|Mysticism]] (Int), and [[rangoric-srd/skills/Sense Motive|Sense Motive]] (Wis).
-
-**Skill Points at Each Level**: 4 + Int modifier.
 
 **Table: The Spiritualist** ^table-the-spiritualist
 
@@ -1256,7 +1257,7 @@ The spiritualist’s class skills (and the key ability for each skill) are [[ran
 | 19th  | 6               | 6                 | 6                 | 6                 | 5                 | 5                 | 4                 |
 | 20th  | 6               | 6                 | 6                 | 6                 | 6                 | 5                 | 5                 |
 
-###### Class Features
+## Class Features
 
 All of the following are class features of the spiritualist.
 
@@ -1305,7 +1306,7 @@ When a spiritualist uses this ability, she must choose either ectoplasmic or inc
 - **Ectoplasmic Bonded Manifestation**: When a spiritualist uses this ability and chooses ectoplasmic form, she gains an ectoplasmic shield that protects her without restricting her movement or actions. She gains a +4 shield bonus to Armor Class; this bonus applies to incorporeal touch attacks. The ectoplasmic shield has no armor check penalty or arcane spell failure chance. At 8th level, the spiritualist also sprouts a pair of ectoplasmic tendrils from her body. Once per round as either a swift or a standard action (spiritualist’s choice), the spiritualist can use one or both tendrils to attack creatures within her melee reach (using the attack bonus and damage dice of her ectoplasmic manifested phantom) or to manipulate objects. She can even use that action to have one tendril make an attack and the other manipulate an object, as long as that object can be manipulated with one hand. At 13th level, the phantom’s ectoplasm clings to the spiritualist like a suit of armor. This grants the spiritualist a +6 armor bonus to AC without imposing an armor check penalty, an arcane spell failure chance, or any reduction in speed. At 18th level, the spiritualist can take a full action to attack all creatures within her melee reach with her tendrils (using the attack bonus and damage dice of her ectoplasmic manifested phantom). When she does, she [[rangoric-srd/rules/Basics#Fortune and Misfortune|rolls the attack roll twice, takes the better of the two results]], and uses that as her attack roll result against all creatures within her melee reach. If the better attack roll threatens a critical hit, the spiritualist chooses one target that she hit to confirm the critical hit against. The other attacks that hit are considered normal hits rather than critical threats.
 - **Incorporeal Bonded Manifestation**: When a spiritualist uses this ability and chooses incorporeal form, she becomes shrouded in a haze of insubstantial mist, granting her [[rangoric-srd/combat/Combat Modifiers#Concealment|concealment]] against ranged attacks. At 8th level, the spiritualist can better affect incorporeal creatures with melee attacks; her unarmed strikes and melee weapon attacks are treated as if they had the [[rangoric-srd/magic-items/weapon-abilities/Ghost Touch (Weapon Special Ability)|ghost touch]] magic weapon special ability. At 13th level, the spiritualist can take a standard action to become [[rangoric-srd/rules/conditions/Invisibility (Condition)|invisible]] (as the _[[rangoric-srd/spells/Invisibility|invisibility]]_ spell) until the start of her next turn. At 18th level, the spiritualist gains the [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^incorporeal|incorporeal subtype]] and a fly speed of 30 feet (good) while using this form of bonded manifestation.
 
-**Spiritual Interference (Ex or Su)**: At 4th level, whenever a spiritualist is within the reach of her ectoplasmic manifested phantom, she gains a +2 shield bonus to her Armor Class and a +2 circumstance bonus on her defenses. She doesn’t gain these bonuses when the ectoplasmic manifested phantom is [[rangoric-srd/rules/conditions/Grappled (Condition)|grappled]], [[rangoric-srd/rules/Special Abilities and Conditions#^helpless|helpless]], or [[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]]. A spiritualist within 30 feet of her incorporeally manifested phantom receives a +2 circumstance bonus on defenses against mind-affecting effects. This bonus is a supernatural ability and does not apply if the phantom is unconscious. ^spiritualist-spiritual-interference
+**Spiritual Interference (Ex or Su)**: At 4th level, whenever a spiritualist is within the reach of her ectoplasmic manifested phantom, she gains a +2 shield bonus to her Armor Class and a +2 circumstance bonus on her defenses. She doesn’t gain these bonuses when the ectoplasmic manifested phantom is [[rangoric-srd/rules/conditions/Grappled (Condition)|grappled]], [[rangoric-srd/rules/conditions/Helpless (Condition)|helpless]], or [[rangoric-srd/rules/conditions/Unconscious (Condition)|unconscious]]. A spiritualist within 30 feet of her incorporeally manifested phantom receives a +2 circumstance bonus on defenses against mind-affecting effects. This bonus is a supernatural ability and does not apply if the phantom is unconscious. ^spiritualist-spiritual-interference
 
 **Detect Undead (Sp)**: At 5th level, a spiritualist’s connection with the Ethereal Plane becomes so strong that she can use _[[rangoric-srd/spells/Detect Undead|detect undead]]_ at will as a spell-like ability with a caster level equal to her spiritualist level. ^spiritualist-detect-undead
 
@@ -1335,7 +1336,7 @@ The spiritualist can use this ability once per day at 6th level, plus one additi
 
 ![[rangoric-srd/class-options/archetypes/Archetypes Index.base#Spiritualist]]
 
-###### Phantoms
+### Phantoms
 
 A phantom was once a sentient, living creature that experienced great turmoil in life or during death. The power of its emotional trauma ripped it from the flow of spirits rushing toward the Astral Plane and the fates beyond, pulling it through the Ethereal Plane and toward the Negative Energy Plane. During the descent to nothingness and undeath, the spirit was able to break free, and made its way back to the Material Plane to find shelter within the consciousness of a powerful psychic spellcaster. That fusion created a spiritualist. ^spiritualist-phantoms
 

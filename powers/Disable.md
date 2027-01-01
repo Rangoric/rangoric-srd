@@ -33,7 +33,7 @@ Defense: Will
 Power Resistance: Yes  
 Power Points: 1
 
-You broadcast a mental compulsion that convinces one or more creatures of 4 Hit Dice or less that they are [[rangoric-srd/rules/Special Abilities and Conditions#^disabled|disabled]]. Creatures with the fewest HD are affected first. Among creatures with equal Hit Dice, those who are closest to the power’s point of origin are affected first. Hit Dice that are not sufficient to affect a creature are wasted. Creatures that are rendered [[rangoric-srd/rules/Special Abilities and Conditions#^helpless|helpless]] or are destroyed when they reach 0 hit points cannot be affected.
+You broadcast a mental compulsion that convinces one or more creatures of 4 Hit Dice or less that they are [[rangoric-srd/rules/conditions/Disabled (Condition)|disabled]]. Creatures with the fewest HD are affected first. Among creatures with equal Hit Dice, those who are closest to the power’s point of origin are affected first. Hit Dice that are not sufficient to affect a creature are wasted. Creatures that are rendered [[rangoric-srd/rules/conditions/Helpless (Condition)|helpless]] or are destroyed when they reach 0 hit points cannot be affected.
 
 Creatures affected by this power believe that they have somehow been brought to the brink of unconsciousness and must act accordingly. While it’s possible for an important nonplayer character to attempt some sort of “heroic” action, common NPCs and creatures under the effect of this power typically cower or retreat.
 

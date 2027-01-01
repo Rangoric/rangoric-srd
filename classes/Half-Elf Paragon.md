@@ -11,6 +11,9 @@ skill-points: "4 + Int modifier"
 ancestry: "[[rangoric-srd/ancestries/Half-Elf|half-elves]]"
 status: draft
 pi-review: 2026-11-09
+kind: "Ancestry class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: half-elf-paragon-features
     name: "Class Features"
@@ -148,9 +151,17 @@ cards:
             value: 0
 ---
 
-## Character Classes
+# Half-Elf Paragon
 
-### Half-Elf Paragon
+_Ancestry class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d8
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 3/4
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Reflex
+- **Skill Points** 4 + Int
+- **Alignment** Any
 
 **Ancestry**: only [[rangoric-srd/ancestries/Half-Elf|half-elves]] can take levels in this class. It is a [[rangoric-srd/unearthed-arcana/Ancestry Paragon|ancestry paragon]] class; the rules all paragon classes share are there.
 
@@ -170,7 +181,7 @@ Although their mixed heritage rarely leaves half-elves embittered, many can find
 
 **Other Classes:** Half-elf paragons are among the most open minded adventurers to be found. They value the skills of other classes equally, although their elven heritage gives them a slight preference for wizards and rangers. Because half-elf paragons often multiclass as [[rangoric-srd/classes/Rogue|rogues]] and [[rangoric-srd/classes/Ranger|rangers]], they share some of the predilections of those classes, valuing less subtle companions when battle is joined but occasionally finding them a nuisance when stealth is called for. ^half-elf-paragon-other-classes
 
-##### Game Rule Information
+## Game Rule Information
 
 **Table: The Half-Elf Paragon**
 
@@ -186,19 +197,11 @@ Half-elf paragons have the following game statistics.
 
 **Alignment:** Any.
 
-**Hit Die:** d8.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Medium (3/4 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Reflex, poor Fortitude and Will.
-
-###### Class Skills
+## Class Skills
 
 The half-elf paragon's class skills (and the key ability for each skill) are [[rangoric-srd/skills/Athletics|Athletics]] (Str), [[rangoric-srd/skills/Deception|Deception]] (Cha), [[rangoric-srd/skills/Mysticism|Mysticism]] (Int), [[rangoric-srd/skills/Perception|Perception]] (Wis), [[rangoric-srd/skills/Persuasion|Persuasion]] (Cha), and [[rangoric-srd/skills/Stealth|Stealth]] (Dex).
 
-**Skill Points at Each Level:** 4 + Int modifier.
-
-###### Class Features
+## Class Features
 
 All of the following are class features of the half-elf paragon class.
 

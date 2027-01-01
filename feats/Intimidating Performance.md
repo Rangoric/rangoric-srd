@@ -5,13 +5,18 @@ prerequisites: "Ability to start a performance (or raging song) as a move action
 status: draft
 pi-review: 2026-11-08
 shared_core_supported: false
+kind: "Feat"
+summary: "When you start a bardic performance (or a raging song) as a move or swift action, you can use a standard action to demoralize a foe, attempting a Performance check appropriate to your performance in place of the Intimidation check."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Intimidating Performance
 
-Your performance strikes fear in the hearts of foes.
+_Feat_
 
-**Prerequisites**: Ability to start a performance (or raging song) as a move action, [[rangoric-srd/classes/Bard#^bardic-music|bardic performance]] or [[rangoric-srd/classes/Skald#^skald-raging-song|raging song]] class feature.
+- **Prerequisites** Ability to start a performance (or raging song) as a move action, [[rangoric-srd/classes/Bard#^bardic-music|bardic performance]] or [[rangoric-srd/classes/Skald#^skald-raging-song|raging song]] class feature
+
+Your performance strikes fear in the hearts of foes.
 
 **Benefit**: When you start a bardic performance (or a [[rangoric-srd/classes/Skald#^skald-raging-song|raging song]]) as a move or swift action, you can use a standard action to [[rangoric-srd/skills/Intimidation|demoralize]] a foe, attempting a [[rangoric-srd/skills/Performance|Performance]] check appropriate to your performance in place of the Intimidation check. Your performance must be one with an audible component.
 

@@ -5,6 +5,9 @@ prerequisites: "Shield Focus, base attack bonus +6."
 status: draft
 pi-review: 2026-12-07
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "You reduce the armor check penalty of any shield you are using by 1. You also use your character level in place of your base attack bonus for the purpose of shield mastery feat prerequisites."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: improved-shield-focus
     name: "Improved Shield Focus"
@@ -25,8 +28,10 @@ cards:
 
 # Improved Shield Focus
 
-Your mastery makes the most of your shield.
+_Fighter bonus feat_
 
-**Prerequisites**: [[rangoric-srd/feats/Shield Focus|Shield Focus]], base attack bonus +6.
+- **Prerequisites** [[rangoric-srd/feats/Shield Focus|Shield Focus]], base attack bonus +6
+
+Your mastery makes the most of your shield.
 
 **Benefit**: You reduce the armor check penalty of any shield you are using by 1. You also use your character level in place of your base attack bonus for the purpose of [[rangoric-srd/feats/Feats Overview#^shield-mastery-feats|shield mastery feat]] prerequisites.

@@ -10,4 +10,4 @@ home: ["[[rangoric-srd/equipment/weapons/Net|Net]]"]
 
 # entangles
 
-A weapon, or one of its attacks, whose hit leaves the target [[rangoric-srd/rules/Special Abilities and Conditions#^entangled|entangled]] (a net, lasso, snag net or a dueling cloak's throw). `query-weapon-entangles` reads it, and the weapon's own escape numbers go on the Entangled card it leaves.
+A weapon, or one of its attacks, whose hit leaves the target [[rangoric-srd/rules/conditions/Entangled (Condition)|entangled]] (a net, lasso, snag net or a dueling cloak's throw). `query-weapon-entangles` reads it, and the weapon's own escape numbers go on the Entangled card it leaves.

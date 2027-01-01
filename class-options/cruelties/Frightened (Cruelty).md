@@ -23,6 +23,6 @@ cards:
 
 _A [[rangoric-srd/classes/Antipaladin#^antipaladin-cruelty|cruelty]], available from 9th level._
 
-The target is [[rangoric-srd/rules/Special Abilities and Conditions#^frightened|frightened]] for 1 round per two levels of the antipaladin.
+The target is [[rangoric-srd/rules/conditions/Frightened (Condition)|frightened]] for 1 round per two levels of the antipaladin.
 
 The antipaladin must have the [[rangoric-srd/class-options/cruelties/Shaken (Cruelty)|shaken]] cruelty before selecting this cruelty.

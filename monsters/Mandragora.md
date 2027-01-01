@@ -72,6 +72,6 @@ Mandragoras speak Abyssal and Common.
 
 **[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: [[rangoric-srd/rules/afflictions/Mandragora Venom|Mandragora Venom]]: Slam—injury; _attack_ +5 vs Fortitude; _frequency_ 1/round for 4 rounds; _effect_ confusion and fatigue; _cure_ not by misses, but an “act normally” result on the confusion behavior table ends the effect.
 
-**[[rangoric-srd/monsters/abilities/Shriek (Mandragora)|Shriek]] (Su)**: Once per day as a standard action, a mandragora can give voice to an unsettling shriek. All creatures within a 30-foot spread of a shrieking mandragora are attacked at +5 vs Will, and on a hit become [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]] for 1d4 rounds. This is a sonic, mind-affecting ability. The attack bonus is Constitution-based.
+**[[rangoric-srd/monsters/abilities/Shriek (Mandragora)|Shriek]] (Su)**: Once per day as a standard action, a mandragora can give voice to an unsettling shriek. All creatures within a 30-foot spread of a shrieking mandragora are attacked at +5 vs Will, and on a hit become [[rangoric-srd/rules/conditions/Nauseated (Condition)|nauseated]] for 1d4 rounds. This is a sonic, mind-affecting ability. The attack bonus is Constitution-based.
 
 **[[rangoric-srd/monsters/abilities/Vulnerable to Supernatural Darkness|Vulnerable to Supernatural Darkness]] (Ex)**: In areas of supernatural darkness (such as those created by deeper darkness, but not by darkness), a mandragora is slowed, as the slow spell.

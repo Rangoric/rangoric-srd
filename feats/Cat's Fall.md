@@ -5,13 +5,18 @@ prerequisites: "Dex 13, Acrobatics 1 rank."
 status: draft
 pi-review: 2026-11-06
 shared_core_supported: false
+kind: "Feat"
+summary: "When you succeed at the DC 15 Acrobatics check to treat a fall as shorter, treat it as 20 feet shorter, and the damage from the next 10 feet of the fall is nonlethal."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Cat's Fall
 
-Much like a cat, you can instantly shift your balance when you fall and roll with the impact, avoiding serious injury and landing on your feet.
+_Feat_
 
-**Prerequisites**: Dex 13, [[rangoric-srd/skills/Acrobatics|Acrobatics]] 1 rank.
+- **Prerequisites** Dex 13, [[rangoric-srd/skills/Acrobatics|Acrobatics]] 1 rank
+
+Much like a cat, you can instantly shift your balance when you fall and roll with the impact, avoiding serious injury and landing on your feet.
 
 **Benefit**: When you succeed at the DC 15 Acrobatics check to treat a fall as shorter, treat it as 20 feet shorter, and the damage from the next 10 feet of the fall is nonlethal. You land on your feet as long as you take less than 20 points of damage from the fall.
 

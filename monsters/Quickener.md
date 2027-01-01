@@ -82,7 +82,7 @@ The following spells are likely to be known by an average quickener: At will—_
 
 **Arcane Sight (Su)**: A quickener senses all magic within 120 feet as if using _[[rangoric-srd/spells/Arcane Sight, Greater|greater arcane sight]]_.
 
-**Blindsight (Ex)**: The quickener senses creatures with a range of 120 feet. Beyond that range, it is considered [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]]. A quickener is invulnerable to gaze attacks, visual effects of spells such as illusions, and other attack forms that rely on sight.
+**Blindsight (Ex)**: The quickener senses creatures with a range of 120 feet. Beyond that range, it is considered [[rangoric-srd/rules/conditions/Blinded (Condition)|blinded]]. A quickener is invulnerable to gaze attacks, visual effects of spells such as illusions, and other attack forms that rely on sight.
 
 **Immunities (Ex)**: A quickener is a being made of pure magic, and is therefore not subject to critical hits, flanking, nonlethal damage, or death from massive damage. It is immune to death effects, disease, poison, paralysis, sleep effects, and stunning.
 

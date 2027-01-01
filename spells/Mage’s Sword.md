@@ -41,7 +41,7 @@ _Evocation \[Force\]_
 - **Defense**: None
 - **Spell Resistance**: Yes
 
-This spell brings into being a shimmering, swordlike plane of force. The sword strikes at any opponent within its range, as you desire, starting in the round that you cast the spell. The sword attacks its designated target once each round on your turn. Its attack bonus is equal to your caster level + your Intelligence bonus or your Charisma bonus (for wizards or sorcerers, respectively) with an additional +3 enhancement bonus. As a force effect, it can strike ethereal and [[rangoric-srd/rules/Special Abilities and Conditions#^incorporeal|incorporeal]] creatures. It deals 4d6+3 points of force damage, with a threat range of 19–20 and a critical multiplier of ×2.
+This spell brings into being a shimmering, swordlike plane of force. The sword strikes at any opponent within its range, as you desire, starting in the round that you cast the spell. The sword attacks its designated target once each round on your turn. Its attack bonus is equal to your caster level + your Intelligence bonus or your Charisma bonus (for wizards or sorcerers, respectively) with an additional +3 enhancement bonus. As a force effect, it can strike ethereal and [[rangoric-srd/rules/conditions/Incorporeal (Condition)|incorporeal]] creatures. It deals 4d6+3 points of force damage, with a threat range of 19–20 and a critical multiplier of ×2.
 
 The sword always strikes from your direction. It does not get a bonus for flanking or help a combatant get one. If the sword goes beyond the spell range from you, goes out of your sight, or you are not directing it, it returns to you and hovers.
 

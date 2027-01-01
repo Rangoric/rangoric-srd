@@ -72,6 +72,6 @@ Omoxes speak Abyssal, Celestial and Draconic.
 
 **Liquid Leap (Sp)**: As long as an omox is in contact with liquid, it can use dimension door as a swift action (CL 12th); its starting and ending points must be connected by a contiguous mass of liquid.
 
-**[[rangoric-srd/monsters/abilities/Slime|Slime]] (Su)**: An omox's nauseating body is composed of sticky, acidic slime. As an attack action, it can hurl a glob of slime (range increment 20 feet). Any creature that is struck by the glob is attacked at +13 vs Reflex, and on a hit becomes [[rangoric-srd/rules/Special Abilities and Conditions#^entangled|entangled]] for 1d6 rounds. The attack bonus is Constitution-based.
+**[[rangoric-srd/monsters/abilities/Slime|Slime]] (Su)**: An omox's nauseating body is composed of sticky, acidic slime. As an attack action, it can hurl a glob of slime (range increment 20 feet). Any creature that is struck by the glob is attacked at +13 vs Reflex, and on a hit becomes [[rangoric-srd/rules/conditions/Entangled (Condition)|entangled]] for 1d6 rounds. The attack bonus is Constitution-based.
 
 **[[rangoric-srd/monsters/abilities/Smothering|Smothering]] (Ex)**: An omox can use its grab ability against a creature of any size. When it grabs a foe, it attempts to flow over and into the victim's mouth and nose to smother it. Each round the omox maintains its grapple, its victim cannot breathe or speak. See the rules for [[rangoric-srd/rules/Wilderness, Weather, and Environment#Suffocation|suffocation]] for how long a victim can hold its breath and the consequences of suffocation.

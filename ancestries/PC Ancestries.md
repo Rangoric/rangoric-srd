@@ -464,7 +464,7 @@ Members of an ancestry often favor some classes and distrust others, but these a
 
 ##### Defensive Training
 
-An ancestry with defensive training gets a +4 dodge bonus to Armor Class against monsters of the giant type. Any time a creature loses its Dexterity bonus (if any) to Armor Class, such as when it’s caught [[rangoric-srd/rules/Special Abilities and Conditions#^flat-footed|flat-footed]], it loses its dodge bonus, too. ^defensive-training
+An ancestry with defensive training gets a +4 dodge bonus to Armor Class against monsters of the giant type. Any time a creature loses its Dexterity bonus (if any) to Armor Class, such as when it’s caught [[rangoric-srd/rules/conditions/Flat-Footed (Condition)|flat-footed]], it loses its dodge bonus, too. ^defensive-training
 
 ##### Level Adjustment
 

@@ -12,6 +12,6 @@ tags: [item, weapon-ability]
 
 # Stunning
 
-When scoring a critical hit against an opponent, a _stunning_ weapon [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stuns]] him for one round, causing him to drop any held items. Creatures immune to critical hits or stunning take no effect from this enhancement.
+When scoring a critical hit against an opponent, a _stunning_ weapon [[rangoric-srd/rules/conditions/Stunned (Condition)|stuns]] him for one round, causing him to drop any held items. Creatures immune to critical hits or stunning take no effect from this enhancement.
 
 Moderate transmutation; CL 7th; [[rangoric-srd/feats/Craft Magic Arms and Armor|Craft Magic Arms and Armor]], _[[rangoric-srd/spells/Shout|shout]]_; Price +1 bonus.

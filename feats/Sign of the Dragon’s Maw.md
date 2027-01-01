@@ -5,9 +5,14 @@ feat-type: "General"
 status: draft
 pi-review: 2026-11-10
 tags: [sign]
+kind: "Sign feat"
+summary: "Before you make an attack roll, you can loose the Dragon’s Maw: you gain a +2 bonus on that attack roll and take a −2 penalty to AC, as on a charge."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Sign of the Dragon’s Maw
+
+_Sign feat_
 
 The Dragon’s Maw stood over your birth, and its fury is in your blood.
 

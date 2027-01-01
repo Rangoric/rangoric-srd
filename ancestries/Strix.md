@@ -3,6 +3,12 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+kind: "Humanoid (strix)"
+ability-scores: "+2 Dex, –2 Cha"
+size: "Medium"
+speed: "30 ft., fly 60 ft. (average)"
+image: "[[rangoric-art/pictures/ancestry-default.png]]"
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: strix
     name: "Strix"
@@ -117,35 +123,29 @@ cards:
         cards: [language-strix]
 ---
 
-## Strix
+# Strix
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^strix|strix]])
-Size: Medium
-Base Speed: 30ft, fly 60ft (average)
-Ability Scores: +2 Dexterity, -2 Charisma
-Ancestry Traits:
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^strix|strix]])_
 
-- Senses: Strix have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]] and can see in the dark up to 60 feet (see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]]).
-- Suspicious: Strix receive a +2 ancestry bonus on defenses against illusion spells and effects.
-- Hatred: Strix receive a +1 ancestry bonus on attack rolls against humanoid creatures with the [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^human|human subtype]] because of their special training against these hated foes.
-- Fly Speed: Strix have a fly speed of 60 feet (average maneuverability), which works as described under [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|movement modes]], with flying as a use of [[rangoric-srd/skills/Acrobatics#Flying|Acrobatics]].
-- Nocturnal: Strix gain a +2 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Stealth|Stealth]] checks in dim light or darkness.
+![[rangoric-art/pictures/ancestry-default.png|300]]
 
-Languages:
+- **Ability Scores** +2 Dex, –2 Cha
+- **Size** Medium
+- **Speed** 30 ft., fly 60 ft. (average)
 
-- Strix
+## Ancestry Traits
 
-Bonus Languages:
+- **Senses**: Strix have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]] and can see in the dark up to 60 feet (see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]]).
+- **Suspicious**: Strix receive a +2 ancestry bonus on defenses against illusion spells and effects.
+- **Hatred**: Strix receive a +1 ancestry bonus on attack rolls against humanoid creatures with the [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^human|human subtype]] because of their special training against these hated foes.
+- **Fly Speed**: Strix have a fly speed of 60 feet (average maneuverability), which works as described under [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|movement modes]], with flying as a use of [[rangoric-srd/skills/Acrobatics#Flying|Acrobatics]].
+- **Nocturnal**: Strix gain a +2 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Stealth|Stealth]] checks in dim light or darkness.
 
-- Auran
-- [[rangoric-srd/languages/Common|Common]]
-- Draconic
-- [[rangoric-srd/languages/Giant|Giant]]
-- [[rangoric-srd/languages/Gnome|Gnome]]
-- [[rangoric-srd/languages/Goblin|Goblin]]
-- Infernal
+**Languages**: Strix
 
-### Age, Height and Weight
+**Bonus Languages**: Auran, [[rangoric-srd/languages/Common|Common]], Draconic, [[rangoric-srd/languages/Giant|Giant]], [[rangoric-srd/languages/Gnome|Gnome]], [[rangoric-srd/languages/Goblin|Goblin]], Infernal
+
+## Age, Height and Weight
 
 How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#Vital Statistics|Vital Statistics]]. Starting age dice are by [[rangoric-srd/rules/Alignment and Description#^starting-age-groups|class group]]; each age category brings the [[rangoric-srd/rules/Alignment and Description#^aging-effects|aging effects]].
 
@@ -162,11 +162,11 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 | Male   | 5 ft. 4 in. | +2d8            | 125 lb.     | × 5 lb.         |
 | Female | 5 ft. 2 in. | +2d8            | 115 lb.     | × 5 lb.         |
 
-### Description
+## Description
 
 Human neighbors tell horrific tales of slaughter woven with frightened suspicion when speaking of strix. Strix, however, tell a tale of encroachment and a struggle for land and resources. For ages, humans invaded strix lands fighting bloody battles against the fierce, black-skinned creatures they thought to be winged devils. Over time, strix have developed a hatred for humankind and now fiercely protect their dwindling numbers.
 
-### Alternate Ancestry Traits
+## Alternate Ancestry Traits
 
 A strix can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
@@ -178,13 +178,13 @@ A strix can take any of these in place of the traits they replace (see [[rangori
 | [[rangoric-srd/ancestries/ancestry-traits/Tough\|Tough]]               | Suspicious              |
 | [[rangoric-srd/ancestries/ancestry-traits/Wing-Clipped\|Wing-Clipped]] | Modifies: the fly speed |
 
-### Class Bonuses
+## Class Bonuses
 
 A strix gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonuses]] for each level in the class each one names.
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Strix]]
 
-### Ancestry Archetypes
+## Ancestry Archetypes
 
 The [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetypes]] available to members of this ancestry.
 

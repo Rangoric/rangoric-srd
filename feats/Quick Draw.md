@@ -5,6 +5,9 @@ prerequisites: "Base attack bonus +1."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "You can draw a weapon as a free action instead of as a move action. You can draw a hidden weapon (see the Sleight of Hand skill) as a move action."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: quick-draw
     name: "Quick Draw"
@@ -25,7 +28,9 @@ cards:
 
 # Quick Draw
 
-**Prerequisite**: Base attack bonus +1.
+_Fighter bonus feat_
+
+- **Prerequisites** Base attack bonus +1
 
 **Benefit**: You can draw a weapon as a free action instead of as a move action. You can draw a hidden weapon (see the Sleight of Hand skill) as a move action.
 

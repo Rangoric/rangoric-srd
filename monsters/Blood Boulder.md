@@ -66,17 +66,17 @@ Blood boulders reproduce asexually. A group of blood boulder young appears as li
 
 Blood boulders are found in packs, and they use this to their advantage. A blood boulder attacks by rolling into its victims and knocking them to the ground. The rest of the pack then rolls onto the victim to drain his blood, leaving little more than an empty husk. The blood boulder's tough outer hide makes it difficult to injure, and its body is covered with small mouths lined with sharp teeth for gripping its victims and sucking their blood.
 
-Unless the party sees past the blood boulder's camouflage, its first attack is from surprise. A blood boulder typically charges and tries to [[rangoric-srd/combat/Combat Maneuvers#Overrun|overrun]] its nearest opponent as its first action. If it knocks its opponent [[rangoric-srd/rules/Special Abilities and Conditions#^prone|prone]], it stays in that opponent's space and tries to drain blood; otherwise, the blood boulder tries again, or uses its slam attack.
+Unless the party sees past the blood boulder's camouflage, its first attack is from surprise. A blood boulder typically charges and tries to [[rangoric-srd/combat/Combat Maneuvers#Overrun|overrun]] its nearest opponent as its first action. If it knocks its opponent [[rangoric-srd/rules/conditions/Prone (Condition)|prone]], it stays in that opponent's space and tries to drain blood; otherwise, the blood boulder tries again, or uses its slam attack.
 
 When the blood boulders have all drunk their fill, they retreat back into hiding.
 
-**Blood Drain (Ex)**: A blood boulder can drink the blood of a grabbed creature with a successful [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]] check, dealing 1d4 points of Constitution [[rangoric-srd/rules/Special Abilities and Conditions#^ability-damaged|damage]]. Once a blood boulder inflicts 4 points of Constitution damage, it rolls away to digest its meal.
+**Blood Drain (Ex)**: A blood boulder can drink the blood of a grabbed creature with a successful [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]] check, dealing 1d4 points of Constitution [[rangoric-srd/rules/conditions/Ability Damaged (Condition)|damage]]. Once a blood boulder inflicts 4 points of Constitution damage, it rolls away to digest its meal.
 
 **Improved Grab (Ex)**: To use this ability, a blood boulder must hit a prone creature with its slam attack. It can then attempt to start a [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]] as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can drain blood in the following round.
 
 **Overrun (Ex)**: A typical blood boulder has CMB +10 to [[rangoric-srd/combat/Combat Maneuvers#Overrun|overrun]] opponents, including a +4 ancestry bonus. If a blood boulder fails to knock an opponent prone, the opponent may not react to knock down the blood boulder.
 
-**Blindsight (Ex)**: Blood boulders have no eyes, but they are able to perceive their environment to a range of 50 feet due to a special layer of tissue and sensory organs beneath their tough outer skin. Beyond that range, they are considered [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]]. Blood boulders are invulnerable to gaze attacks, visual effects of spells such as illusions, and other attack forms that rely on sight.
+**Blindsight (Ex)**: Blood boulders have no eyes, but they are able to perceive their environment to a range of 50 feet due to a special layer of tissue and sensory organs beneath their tough outer skin. Beyond that range, they are considered [[rangoric-srd/rules/conditions/Blinded (Condition)|blinded]]. Blood boulders are invulnerable to gaze attacks, visual effects of spells such as illusions, and other attack forms that rely on sight.
 
 **Camouflage (Ex)**: From a distance, a blood boulder's outer skin makes it appear like a small boulder. An observer must make a successful DC 20 [[rangoric-srd/skills/Perception|Perception]] or [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] check to notice that a still blood boulder is actually a living creature.
 

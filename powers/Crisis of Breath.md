@@ -39,7 +39,7 @@ If crisis of breath misses the target’s Will when it is manifested, the target
 
 An affected creature can attempt to take actions normally (instead of consciously controlling its breathing), but each round it does so, beginning in the round when the power hit its Will, the subject risks blacking out from lack of oxygen. The power attacks its Fortitude at the end of any of its turns in which it did not consciously take a breath. This attack bonus increases by 1 in every consecutive round after the first one that goes by without a breath; it drops back to its original value if the subject spends an action to take a breath.
 
-If the power hits a subject’s Fortitude, it is [[rangoric-srd/rules/Special Abilities and Conditions#^disabled|disabled]] (0 hp). In the following round, it drops to -1 hit points and is [[rangoric-srd/rules/Special Abilities and Conditions#^dying|dying]]. Curing powers or spells can revive a dying subject normally, so long as this power’s duration has expired; if the power is still in effect, a revived creature is still subject to attacks against its Fortitude in each round when it does not consciously breathe.
+If the power hits a subject’s Fortitude, it is [[rangoric-srd/rules/conditions/Disabled (Condition)|disabled]] (0 hp). In the following round, it drops to -1 hit points and is [[rangoric-srd/rules/conditions/Dying (Condition)|dying]]. Curing powers or spells can revive a dying subject normally, so long as this power’s duration has expired; if the power is still in effect, a revived creature is still subject to attacks against its Fortitude in each round when it does not consciously breathe.
 
 Augment: You can augment this power in one or more of the following ways.
 

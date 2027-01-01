@@ -4,6 +4,9 @@ section: "Feats"
 prerequisites: "Three or more natural attacks."
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "The creature’s secondary attacks with natural weapons take only a –2 penalty."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: multiattack
     name: "Multiattack"
@@ -26,7 +29,9 @@ cards:
 
 # Multiattack
 
-**Prerequisite**: Three or more natural attacks.
+_Feat_
+
+- **Prerequisites** Three or more natural attacks
 
 **Benefit**: The creature’s secondary attacks with natural weapons take only a –2 penalty.
 

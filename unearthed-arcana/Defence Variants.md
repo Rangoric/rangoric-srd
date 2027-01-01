@@ -249,7 +249,7 @@ Defense represents how easy or difficult it is to hit a creature. The shield bon
 
 **Losing Dexterity Bonus to Defense**: Situations or effects that would cause you to lose your Dexterity bonus to AC instead cause you to lose your Dexterity bonus to Defense. Also, whenever you lose your Dexterity bonus to Defense, you also lose any shield bonus to Defense, since when you lose your Dexterity bonus to AC, you also lose the ability to properly respond to attacks with your shield.
 
-**Flat-Footed Defense**: You do not gain your Dexterity or shield bonus to your Defense if you are [[rangoric-srd/rules/Special Abilities and Conditions#^flat-footed|flat-footed]] or lose your Dexterity bonus to Defense; thus, your Flat-Footed Defense is equal to your Defense minus your Dexterity bonus and shield bonus.
+**Flat-Footed Defense**: You do not gain your Dexterity or shield bonus to your Defense if you are [[rangoric-srd/rules/conditions/Flat-Footed (Condition)|flat-footed]] or lose your Dexterity bonus to Defense; thus, your Flat-Footed Defense is equal to your Defense minus your Dexterity bonus and shield bonus.
 
 **Defense and Using a Shield without Proficiency**: When a creature uses a shield it is not proficient with, it takes that shield's armor check penalty as a penalty to the shield bonus, along with the other penalties for using a shield without proficiency. Furthermore, it also takes this penalty to its Flat-Footed Defense, as the shield actually gets in the way instead of defending against incoming attacks.
 

@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [psionic]
+kind: "Psionic feat"
+summary: "You can endow your manifestations with more concentrated focus."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Psionic Endowment
+
+_Psionic feat_
 
 You can endow your manifestations with more concentrated focus.
 

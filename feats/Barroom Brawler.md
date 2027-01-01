@@ -5,13 +5,18 @@ prerequisites: "Base attack bonus +4."
 status: draft
 pi-review: 2026-11-06
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "Once per day as a move action, you can gain the benefit of a combat feat you don’t have for 1 minute. You must otherwise meet the feat’s prerequisites."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Barroom Brawler
 
-You have learned how to mimic the combat tricks and forms of others.
+_Fighter bonus feat_
 
-**Prerequisites**: Base attack bonus +4.
+- **Prerequisites** Base attack bonus +4
+
+You have learned how to mimic the combat tricks and forms of others.
 
 **Benefit**: Once per day as a move action, you can gain the benefit of a combat feat you don’t have for 1 minute. You must otherwise meet the feat’s prerequisites.
 

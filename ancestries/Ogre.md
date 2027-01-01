@@ -3,6 +3,11 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+kind: "Humanoid (giant)"
+size: "Medium until Ogre 2"
+speed: "40 ft."
+image: "[[rangoric-art/pictures/ancestry-default.png]]"
+cssclasses: [srd-card, srd-ancestry]
 decks:
   - id: ogre-features
     name: "Ogre Features"
@@ -148,7 +153,14 @@ cards:
         cards: [language-giant]
 ---
 
-## Ogres
+# Ogre
+
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^giant|giant]])_
+
+![[rangoric-art/pictures/ancestry-default.png|300]]
+
+- **Size** Medium until Ogre 2
+- **Speed** 40 ft.
 
 Only a character with no ancestry can take Ogre 1. The Ogre levels take the place of an ancestry.
 
@@ -163,6 +175,6 @@ Hit Die d8. Medium [[rangoric-srd/rules/Base Attack Bonus|base attack bonus]] (3
 | Ogre 3 | +2 Str                                                                                                                                                                                                            | +4                    |
 | Ogre 4 | [[rangoric-srd/monsters/Monsters as Ancestries#^monster-class-levels\|Level adjustment]] –1                                                                                                                       | +5                    |
 
-### Description
+## Description
 
 The ogre is described no further; what ogres are like, and their size, is in the monster [[rangoric-srd/monsters/ogres/Ogre|Ogre]] entry.

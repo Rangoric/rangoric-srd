@@ -28,13 +28,13 @@ Even among mystical practitioners, the animist has a strange perspective and eve
 
 The animist can attempt a [[rangoric-srd/skills/Persuasion|Persuasion]] check to persuade the condition's spirit to leave. Conditions the animist can affect are ranked from minor to dire, with each category having an accompanying Persuasion DC (see below). The animist cannot take 10 or 20 on the check or receive aid from any creature except another shaman. Failure by 5 or less means the condition spirit is willing to leave the target and transfer to the animist for the rest of the duration or until cured; this happens only if the animist is willing. Failure by 10 or more means that not only is the target inflicted with the condition, but the animist is as well (whether or not he is willing) for the remaining duration or until cured.
 
-**Minor Conditions**: (DC 15): [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|Fatigued]], [[rangoric-srd/rules/Special Abilities and Conditions#^shaken|shaken]], and [[rangoric-srd/rules/Special Abilities and Conditions#^sickened|sickened]].
+**Minor Conditions**: (DC 15): [[rangoric-srd/rules/conditions/Fatigued (Condition)|Fatigued]], [[rangoric-srd/rules/conditions/Shaken (Condition)|shaken]], and [[rangoric-srd/rules/conditions/Sickened (Condition)|sickened]].
 
-**Major Conditions**: (DC 20): [[rangoric-srd/rules/Special Abilities and Conditions#^dazed|Dazed]] and [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]].
+**Major Conditions**: (DC 20): [[rangoric-srd/rules/conditions/Dazed (Condition)|Dazed]] and [[rangoric-srd/rules/conditions/Staggered (Condition)|staggered]].
 
-**Severe Conditions**: (DC 25): [[rangoric-srd/rules/Special Abilities and Conditions#^exhausted|Exhausted]], [[rangoric-srd/rules/Special Abilities and Conditions#^frightened|frightened]], and [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]].
+**Severe Conditions**: (DC 25): [[rangoric-srd/rules/conditions/Exhausted (Condition)|Exhausted]], [[rangoric-srd/rules/conditions/Frightened (Condition)|frightened]], and [[rangoric-srd/rules/conditions/Nauseated (Condition)|nauseated]].
 
-**Dire Conditions**: (DC 30): [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|Blinded]], [[rangoric-srd/rules/Special Abilities and Conditions#^deafened|deafened]], [[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed|paralyzed]], and [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]].
+**Dire Conditions**: (DC 30): [[rangoric-srd/rules/conditions/Blinded (Condition)|Blinded]], [[rangoric-srd/rules/conditions/Deafened (Condition)|deafened]], [[rangoric-srd/rules/conditions/Paralyzed (Condition)|paralyzed]], and [[rangoric-srd/rules/conditions/Stunned (Condition)|stunned]].
 
 The animist can use this ability a number of times per day equal to 1/2 his shaman level + his Wisdom modifier. Using this ability is a standard action that requires no contact or shared language with the target, but it includes verbal and somatic components. If a target is afflicted with multiple conditions, the animist targets one condition at a time (of her choosing). The animist cannot use this ability on himself.
 

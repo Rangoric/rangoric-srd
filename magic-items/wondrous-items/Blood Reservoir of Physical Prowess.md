@@ -13,7 +13,7 @@ tags: [item, wondrous-item, slotless]
 
 # Blood Reservoir of Physical Prowess
 
-This blown-glass vial has a chain for attaching it to the handle of a weapon. When filled with the wearer's blood, it gains powerful magic. Filling the reservoir takes a full minute, deals 4 points of [[rangoric-srd/rules/Special Abilities and Conditions#^ability-damaged|Constitution damage]] (which can be healed normally), and imbues the reservoir with 4 charges. Charging the reservoir changes the blood to magical fluid, which does not clot or decay with time.
+This blown-glass vial has a chain for attaching it to the handle of a weapon. When filled with the wearer's blood, it gains powerful magic. Filling the reservoir takes a full minute, deals 4 points of [[rangoric-srd/rules/conditions/Ability Damaged (Condition)|Constitution damage]] (which can be healed normally), and imbues the reservoir with 4 charges. Charging the reservoir changes the blood to magical fluid, which does not clot or decay with time.
 
 The wearer can speak the first command word to draw 1 or more charges from the reservoir, curing 1 point of physical ability score damage per charge used.
 

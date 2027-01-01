@@ -5,13 +5,18 @@ prerequisites: "Int 13, Combat Expertise, Improved Trip, base attack bonus +9."
 status: draft
 pi-review: 2026-11-02
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "Whenever you score a critical hit with a melee attack, you can also move your opponent, on top of the attack’s normal damage. If your confirmation roll beats the opponent’s CMD, you move it as if with the reposition combat maneuver."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Repositioning Strike
 
-Your critical hits can move your foes where you wish.
+_Fighter bonus feat_
 
-**Prerequisites**: Int 13, [[rangoric-srd/feats/Combat Expertise|Combat Expertise]], [[rangoric-srd/feats/Improved Trip|Improved Trip]], base attack bonus +9.
+- **Prerequisites** Int 13, [[rangoric-srd/feats/Combat Expertise|Combat Expertise]], [[rangoric-srd/feats/Improved Trip|Improved Trip]], base attack bonus +9
+
+Your critical hits can move your foes where you wish.
 
 **Benefit**: Whenever you score a critical hit with a melee attack, you can also move your opponent, on top of the attack’s normal damage. If your confirmation roll beats the opponent’s [[rangoric-srd/combat/Combat Maneuvers#Combat Maneuver Defense|CMD]], you move it as if with the [[rangoric-srd/combat/Combat Maneuvers#Reposition|reposition]] combat maneuver. This doesn’t provoke an attack of opportunity.
 

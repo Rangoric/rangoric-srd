@@ -71,4 +71,4 @@ Voidworms speak Common and Protean.
 
 **[[rangoric-srd/monsters/abilities/Spell-Like Abilities|Spell-Like Abilities]]** (CL 6th; concentration +7): Constant—_[[rangoric-srd/spells/Detect Law|detect law]]_; At will—_[[rangoric-srd/spells/Dancing Lights|dancing lights]]_, _[[rangoric-srd/spells/Ghost Sound|ghost sound]]_ (+1 vs Will), _[[rangoric-srd/spells/Prestidigitation|prestidigitation]]_; 3/day—_[[rangoric-srd/spells/Blur|blur]]_ (self only), _[[rangoric-srd/spells/Obscuring Mist|obscuring mist]]_; 1/week—_[[rangoric-srd/spells/Commune|commune]]_ (CL 12th, 6 questions).
 
-**Confusion (Su)**: A creature struck by a voidworm's tail slap is attacked at +2 vs Will, and on a hit becomes [[rangoric-srd/rules/Special Abilities and Conditions#^confused|confused]] for 1 round. This is a mind-affecting effect. The attack bonus is Charisma-based.
+**Confusion (Su)**: A creature struck by a voidworm's tail slap is attacked at +2 vs Will, and on a hit becomes [[rangoric-srd/rules/conditions/Confused (Condition)|confused]] for 1 round. This is a mind-affecting effect. The attack bonus is Charisma-based.

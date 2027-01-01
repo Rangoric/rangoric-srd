@@ -10,4 +10,4 @@ home: ["[[rangoric-srd/rules/Carrying, Movement, and Exploration|Carrying, Movem
 
 # half-speed
 
-A card that makes the character move at half speed, such as [[rangoric-srd/rules/Special Abilities and Conditions#^entangled|Entangled]]. `query-speed-divisor` reads it, so the character's speed is halved, rounded down, however many such cards it has.
+A card that makes the character move at half speed, such as [[rangoric-srd/rules/conditions/Entangled (Condition)|Entangled]]. `query-speed-divisor` reads it, so the character's speed is halved, rounded down, however many such cards it has.

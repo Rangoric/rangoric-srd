@@ -4,6 +4,12 @@ section: "Ancestries"
 ancestry-points: 8
 status: draft
 pi-review: 2026-11-15
+image: "[[rangoric-art/pictures/fighter-half-orc.png]]"
+kind: "Humanoid (human, orc)"
+ability-scores: "+2 to one, chosen at creation"
+size: "Medium"
+speed: "30 ft."
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: half-orc
     name: "Half-Orc"
@@ -207,36 +213,31 @@ cards:
       - cards-by-tags: counts-as-ancestry/half-orc
 ---
 
-## Half-Orcs
+# Half-Orc
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^human|human]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^orc|orc]])
-Size: Medium
-Base Speed: 30ft
-Ability Scores: +2 to one ability score of the player's choice, chosen at character creation.
-Ancestry Traits:
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^human|human]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^orc|orc]])_
 
-- Darkvision: Half-orcs (and orcs) can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works. ^half-orc-darkvision
-- Orc Ferocity: Once per day, when a half-orc is brought below 0 hit points but not [[rangoric-srd/combat/Injury and Death#^death|killed]], he can fight on for one more round as if [[rangoric-srd/rules/Special Abilities and Conditions#^disabled|disabled]]. At the end of his next turn, unless brought to above 0 hit points, he immediately falls [[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]] and begins [[rangoric-srd/rules/Special Abilities and Conditions#^dying|dying]]. ^half-orc-orc-ferocity
-- Weapon Familiarity: Half-orcs are proficient with greataxes and falchions and treat any weapon with the word “orc” in its name as a martial weapon.
-- Intimidating: +2 ancestry bonus on [[rangoric-srd/skills/Intimidation|Intimidation]] checks.
-- Orc Blood: For all effects related to ancestry, a half-orc is considered both a [[rangoric-srd/ancestries/Human|human]] and an [[rangoric-srd/ancestries/Orc|orc]]. ^half-orc-orc-blood
+![[rangoric-art/pictures/fighter-half-orc.png|300]]
 
-Languages:
+- **Ability Scores** +2 to one, chosen at creation
+- **Size** Medium
+- **Speed** 30 ft.
 
-- [[rangoric-srd/languages/Common|Common]]
-- [[rangoric-srd/languages/Orc|Orc]]
+## Ancestry Traits
 
-Bonus Languages:
+- **Darkvision**: Half-orcs (and orcs) can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works. ^half-orc-darkvision
+- **Orc Ferocity**: Once per day, when a half-orc is brought below 0 hit points but not [[rangoric-srd/combat/Injury and Death#^death|killed]], he can fight on for one more round as if [[rangoric-srd/rules/conditions/Disabled (Condition)|disabled]]. At the end of his next turn, unless brought to above 0 hit points, he immediately falls [[rangoric-srd/rules/conditions/Unconscious (Condition)|unconscious]] and begins [[rangoric-srd/rules/conditions/Dying (Condition)|dying]]. ^half-orc-orc-ferocity
+- **Weapon Familiarity**: Half-orcs are proficient with greataxes and falchions and treat any weapon with the word “orc” in its name as a martial weapon.
+- **Intimidating**: +2 ancestry bonus on [[rangoric-srd/skills/Intimidation|Intimidation]] checks.
+- **Orc Blood**: For all effects related to ancestry, a half-orc is considered both a [[rangoric-srd/ancestries/Human|human]] and an [[rangoric-srd/ancestries/Orc|orc]]. ^half-orc-orc-blood
 
-- Draconic
-- [[rangoric-srd/languages/Giant|Giant]]
-- Gnoll
-- [[rangoric-srd/languages/Goblin|Goblin]]
-- Abyssal
+**Languages**: [[rangoric-srd/languages/Common|Common]], [[rangoric-srd/languages/Orc|Orc]]
 
-Paragon Class: [[rangoric-srd/classes/Half-Orc Paragon|Half-Orc Paragon]]; after a level of it, [[rangoric-srd/classes/Orc Paragon|Orc Paragon]] or [[rangoric-srd/classes/Human Paragon|Human Paragon]] (divided ancestry)
+**Bonus Languages**: Draconic, [[rangoric-srd/languages/Giant|Giant]], Gnoll, [[rangoric-srd/languages/Goblin|Goblin]], Abyssal
 
-### Age, Height and Weight
+**Paragon Class**: [[rangoric-srd/classes/Half-Orc Paragon|Half-Orc Paragon]]; after a level of it, [[rangoric-srd/classes/Orc Paragon|Orc Paragon]] or [[rangoric-srd/classes/Human Paragon|Human Paragon]] (divided ancestry)
+
+## Age, Height and Weight
 
 How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#Vital Statistics|Vital Statistics]]. Starting age dice are by [[rangoric-srd/rules/Alignment and Description#^starting-age-groups|class group]]; each age category brings the [[rangoric-srd/rules/Alignment and Description#^aging-effects|aging effects]].
 
@@ -253,7 +254,7 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 | Male   | 4 ft. 10 in. | +2d12           | 150 lb.     | × 7 lb.         |
 | Female | 4 ft. 5 in.  | +2d12           | 110 lb.     | × 7 lb.         |
 
-### Description
+## Description
 
 As seen by civilized ancestries, half-orcs are monstrosities, the result of perversion and violence—whether or not this is actually true. Half-orcs are rarely the result of loving unions, and as such are usually forced to grow up hard and fast, constantly fighting for protection or to make names for themselves. Half-orcs as a whole resent this treatment, and rather than play the part of the victim, they tend to lash out, unknowingly confirming the biases of those around them. A few feared, distrusted, and spat-upon half-orcs manage to surprise their detractors with great deeds and unexpected wisdom—though sometimes it's easier just to crack a few skulls. Some half-orcs spend their entire lives proving to full-blooded orcs that they are just as fierce. Others opt for trying to blend into human society, constantly demonstrating that they aren't monsters. Their need to always prove themselves worthy encourages half-orcs to strive for power and greatness within the society around them.
 
@@ -307,7 +308,7 @@ In human societies, half-orcs have a few more options. Many find it easy to take
 - [[rangoric-srd/classes/Witch|Witch]]: Orc society is deeply superstitious, and many half-orcs inherit this trait. Half-orc witches in human society sometimes use their bestial features to add to their air of intimidating otherness. Even more than other witches, they are regarded with fear and distrust by those who would seek their power, and many take to the road in pursuit of their own mysterious ends.
 - [[rangoric-srd/classes/Wizard|Wizard]]: Wizards are extremely rare in orc society, which has little access to or interest in books and arcane study, but half-orc wizards are sometimes found in human societies, studying hard in pursuit of a power that could win them the respect and position they so desperately want.
 
-### Alternate Ancestry Traits
+## Alternate Ancestry Traits
 
 A half-orc can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]). Some half-orcs try to show they are different from their brutish orc kin, while others embrace their monstrous heritage; how a half-orc lives with that heritage can give them other ancestry traits.
 
@@ -330,11 +331,11 @@ A half-orc can take any of these in place of the traits they replace (see [[rang
 | [[rangoric-srd/ancestries/ancestry-traits/Squalid\|Squalid]]                              | Orc ferocity                  |
 | [[rangoric-srd/ancestries/ancestry-traits/Toothy\|Toothy]]                                | Orc ferocity                  |
 
-### Ancestral Traits
+## Ancestral Traits
 
 Only half-orcs can select these [[rangoric-srd/traits/Character Traits#Ancestral Traits|ancestral traits]]: [[rangoric-srd/traits/ancestral-traits/Almost Human|Almost Human]], [[rangoric-srd/traits/ancestral-traits/Brute|Brute]], [[rangoric-srd/traits/ancestral-traits/Outcast|Outcast]] and [[rangoric-srd/traits/ancestral-traits/Scrapper|Scrapper]]. Any ancestry can select a [[rangoric-srd/traits/Character Traits#Bloodline Ancestral Traits|bloodline ancestral trait]].
 
-### Subtypes
+## Subtypes
 
 Bundles of alternate traits for half-orcs of a particular background.
 
@@ -352,13 +353,13 @@ Bundles of alternate traits for half-orcs of a particular background.
 - **Desert Half-Orc**: Lean and hardy rather than muscular, and more socially adept than most half-orcs. +2 Constitution, −2 Intelligence, and +2 to one ability score. [[rangoric-srd/ancestries/ancestry-traits/Heat Endurance|Heat Endurance]]. Low-light vision in place of darkvision. [[rangoric-srd/feats/Run|Run]] as an ancestry bonus feat.
 - **Jungle Half-Orc**: Born where jungle orcs meet humans. Low-light vision in place of darkvision. +2 ancestry bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks.
 
-### Class Bonuses
+## Class Bonuses
 
 A half-orc gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonuses]] for each level in the class each one names.
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Half-Orc]]
 
-### Ancestry Archetypes
+## Ancestry Archetypes
 
 The [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetypes]] available to members of this ancestry.
 

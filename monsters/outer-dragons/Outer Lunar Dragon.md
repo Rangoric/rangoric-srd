@@ -106,10 +106,10 @@ Lunar dragons speak Aklo, Auran, Common, and Draconic; adult and older lunar dra
 
 **Alien Presence (Su)**: A lunar dragon's alien presence affects opponents it hits as touch of idiocy (or as feeblemind for creatures with 4 or fewer Hit Dice) for 5d6 rounds. This is a mind-affecting compulsion effect.
 
-**Bewildering Breath (Su)**: A creature a lunar dragon's breath weapon hits emits light (as faerie fire) and is [[rangoric-srd/rules/Special Abilities and Conditions#^dazzled|dazzled]] for 1d4 rounds. If the lunar dragon is adult or older, the creature is also [[rangoric-srd/rules/Special Abilities and Conditions#^confused|confused]] for 1d4 rounds.
+**Bewildering Breath (Su)**: A creature a lunar dragon's breath weapon hits emits light (as faerie fire) and is [[rangoric-srd/rules/conditions/Dazzled (Condition)|dazzled]] for 1d4 rounds. If the lunar dragon is adult or older, the creature is also [[rangoric-srd/rules/conditions/Confused (Condition)|confused]] for 1d4 rounds.
 
 **Moonsilver (Ex)**: A lunar dragon's natural weapons are treated as silver for the purpose of overcoming damage reduction.
 
 **Reflect Rays (Su)**: Rays and ranged touch effects that strike an ancient or older lunar dragon but fail to overcome its spell resistance are reflected back at their source, using the original attack roll to determine whether they hit.
 
-**Reflected Light (Ex)**: A very young or older lunar dragon can't be [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]] or [[rangoric-srd/rules/Special Abilities and Conditions#^dazzled|dazzled]] by bright light or patterns.
+**Reflected Light (Ex)**: A very young or older lunar dragon can't be [[rangoric-srd/rules/conditions/Blinded (Condition)|blinded]] or [[rangoric-srd/rules/conditions/Dazzled (Condition)|dazzled]] by bright light or patterns.

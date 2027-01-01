@@ -89,7 +89,7 @@ Penanggalens speak Common, Draconic, Gnoll and Infernal.
 
 **Defensive Abilities**: A penanggalen gains [[rangoric-srd/monsters/abilities/Channel Resistance|channel resistance]] +4, [[rangoric-srd/monsters/abilities/Damage Reduction|DR]] 5/silver and slashing, resistance to cold 10 and fire 10, and all of the defensive abilities granted by the undead type. A penanggalen also gains [[rangoric-srd/monsters/abilities/Fast Healing|fast healing]] 5.
 
-**Weaknesses**: A penanggalen gains [[rangoric-srd/monsters/abilities/Light Sensitivity|light sensitivity]]. In addition, a penanggalen is [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] while outside of her human body and exposed to direct sunlight.
+**Weaknesses**: A penanggalen gains [[rangoric-srd/monsters/abilities/Light Sensitivity|light sensitivity]]. In addition, a penanggalen is [[rangoric-srd/rules/conditions/Staggered (Condition)|staggered]] while outside of her human body and exposed to direct sunlight.
 
 **Speed**: When a penanggalen is attached to her body, she retains the same base speed as the base creature. When a penanggalen is separated from her body, she has only a fly speed of 60 feet with good maneuverability.
 

@@ -25,7 +25,7 @@ _Conjuration (Healing)_
 - **Level**: Clr 9
 - **Casting Time**: 10 minutes
 
-This spell functions like [[rangoric-srd/spells/Raise Dead|raise dead]], except that you can resurrect a creature that has been [[rangoric-srd/rules/Special Abilities and Conditions#^dead|dead]] for as long as 10 years per caster level. This spell can even bring back creatures whose bodies have been destroyed, provided that you unambiguously identify the deceased in some fashion (reciting the deceased’s time and place of birth or death is the most common method).
+This spell functions like [[rangoric-srd/spells/Raise Dead|raise dead]], except that you can resurrect a creature that has been [[rangoric-srd/rules/conditions/Dead (Condition)|dead]] for as long as 10 years per caster level. This spell can even bring back creatures whose bodies have been destroyed, provided that you unambiguously identify the deceased in some fashion (reciting the deceased’s time and place of birth or death is the most common method).
 
 Upon completion of the spell, the creature is immediately restored to full hit points, vigor, and health, with no [[rangoric-srd/rules/Special Abilities and Conditions#^negative-levels|negative levels]] (or loss of Constitution points) and all of the prepared spells possessed by the creature when it died.
 

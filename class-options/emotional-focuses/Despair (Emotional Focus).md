@@ -22,7 +22,7 @@ _Skills_: The phantom gains a number of ranks in [[rangoric-srd/skills/Intimidat
 
 _Good Saves_: Fortitude and Will.
 
-**Power from Despair**: The phantom gains a +2 bonus on attack and damage rolls against creatures that are [[rangoric-srd/rules/Special Abilities and Conditions#^shaken|shaken]], [[rangoric-srd/rules/Special Abilities and Conditions#^frightened|frightened]], [[rangoric-srd/rules/Special Abilities and Conditions#^panicked|panicked]], [[rangoric-srd/rules/Special Abilities and Conditions#^cowering|cowering]], or subject to effects such as [[rangoric-srd/classes/Antipaladin#^antipaladin-aura-of-despair|aura of despair]] or _[[rangoric-srd/spells/Crushing Despair|crushing despair]]_.
+**Power from Despair**: The phantom gains a +2 bonus on attack and damage rolls against creatures that are [[rangoric-srd/rules/conditions/Shaken (Condition)|shaken]], [[rangoric-srd/rules/conditions/Frightened (Condition)|frightened]], [[rangoric-srd/rules/conditions/Panicked (Condition)|panicked]], [[rangoric-srd/rules/conditions/Cowering (Condition)|cowering]], or subject to effects such as [[rangoric-srd/classes/Antipaladin#^antipaladin-aura-of-despair|aura of despair]] or _[[rangoric-srd/spells/Crushing Despair|crushing despair]]_.
 
 **Miserable Strike (Su)**: If the phantom hits a creature with a slam attack, the strike also attacks that creature’s Will at 1/2 the phantom’s Hit Dice + the phantom’s Charisma modifier, and on a hit it takes a –2 penalty on attack and damage rolls for 1 round. This is a mind-affecting fear and [[rangoric-srd/spells/Magic Overview#^emotion-component|emotion]] effect. Penalties from multiple hits don’t stack with themselves.
 

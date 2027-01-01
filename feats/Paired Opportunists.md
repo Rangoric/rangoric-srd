@@ -4,6 +4,9 @@ section: "Feats"
 status: draft
 pi-review: 2026-11-09
 tags: [fighter-bonus, teamwork]
+kind: "Fighter bonus, teamwork feat"
+summary: "Whenever you are adjacent to an ally who also has this feat, you receive a +4 circumstance bonus on attacks of opportunity against creatures that you both threaten."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: paired-opportunists
     name: "Paired Opportunists"
@@ -11,6 +14,8 @@ cards:
 ---
 
 # Paired Opportunists
+
+_Fighter bonus, teamwork feat_
 
 You know how to make an enemy pay for lax defenses.
 

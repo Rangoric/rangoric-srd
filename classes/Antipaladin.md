@@ -10,6 +10,9 @@ will: good
 skill-points: "2 + Int modifier"
 status: draft
 pi-review: 2026-11-08
+kind: "Class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: antipaladin-spellcasting-level
     name: "Spellcasting"
@@ -1038,9 +1041,17 @@ cards:
         of-cast: cast
 ---
 
-## Character Classes
+# Antipaladin
 
-### Antipaladin
+_Class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d10
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** Full
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Fortitude, Will
+- **Skill Points** 2 + Int
+- **Alignment** Chaotic evil
 
 Although it is a rare occurrence, paladins do sometimes stray from the path of righteousness. Most of these wayward holy warriors seek out redemption and forgiveness for their misdeeds, regaining their powers through piety, charity, and powerful magic. Yet there are others, the dark and disturbed few, who turn actively to evil, courting the dark powers they once railed against in order to take vengeance on their former brothers. It’s said that those who climb the farthest have the farthest to fall, and antipaladins are living proof of this fact, their pride and hatred blinding them to the glory of their forsaken patrons.
 
@@ -1050,19 +1061,9 @@ The antipaladin is an alternate class of the [[rangoric-srd/classes/Paladin|pala
 
 **Role**: Antipaladins are villains at their most dangerous. They care nothing for the lives of others and actively seek to bring death and destruction to ordered society. They rarely travel with those that they do not subjugate, unless as part of a ruse to bring ruin from within.
 
-**Alignment**: Chaotic evil.
-
-**Hit Die**: d10.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Full (1 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Fortitude and Will, poor Reflex.
-
-###### Class Skills
+## Class Skills
 
 The antipaladin’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Arcana|Arcana]] (Int), [[rangoric-srd/skills/Deception|Deception]] (Cha), [[rangoric-srd/skills/Imitation|Imitation]] (Cha), [[rangoric-srd/skills/Intimidation|Intimidation]] (Cha), [[rangoric-srd/skills/Mysticism|Mysticism]] (Int), [[rangoric-srd/skills/Sense Motive|Sense Motive]] (Wis), [[rangoric-srd/skills/Stealth|Stealth]] (Dex), and [[rangoric-srd/skills/Theology|Theology]] (Int).
-
-**Skill Points at Each Level**: 2 + Int modifier.
 
 **Table: The Antipaladin** ^table-the-antipaladin
 
@@ -1089,7 +1090,7 @@ The antipaladin’s class skills (and the key ability for each skill) are [[rang
 | 19th  | Smite good 7/day                            | 4                   | 3                   | 3                   | 2                   |
 | 20th  | Unholy champion                             | 4                   | 4                   | 3                   | 3                   |
 
-###### Class Features
+## Class Features
 
 All of the following are class features of the antipaladin.
 
@@ -1111,7 +1112,7 @@ The smite good effect remains until the target of the smite is dead or the next 
 
 Alternatively, an antipaladin can use this power to heal undead creatures, restoring 1d6 hit points for every two levels the antipaladin possesses. This ability is modified by any feat, spell, or effect that specifically works with the paladin’s [[rangoric-srd/classes/Paladin#^paladin-lay-on-hands|lay on hands]] class feature. For example, the [[rangoric-srd/feats/Extra Lay On Hands|Extra Lay On Hands]] feat grants an antipaladin 2 additional uses of touch of corruption.
 
-**Aura of Cowardice (Su)**: At 3rd level, an antipaladin radiates a palpably daunting aura that causes all enemies within 10 feet to take a –4 penalty on defenses against fear effects. Creatures that are normally immune to fear lose that immunity while within 10 feet of an antipaladin with this ability. This ability functions only while the antipaladin remains conscious, not if he is [[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]] or [[rangoric-srd/rules/Special Abilities and Conditions#^dead|dead]]. ^antipaladin-aura-of-cowardice
+**Aura of Cowardice (Su)**: At 3rd level, an antipaladin radiates a palpably daunting aura that causes all enemies within 10 feet to take a –4 penalty on defenses against fear effects. Creatures that are normally immune to fear lose that immunity while within 10 feet of an antipaladin with this ability. This ability functions only while the antipaladin remains conscious, not if he is [[rangoric-srd/rules/conditions/Unconscious (Condition)|unconscious]] or [[rangoric-srd/rules/conditions/Dead (Condition)|dead]]. ^antipaladin-aura-of-cowardice
 
 **Plague Bringer (Ex)**: At 3rd level, the powers of darkness make an antipaladin a beacon of corruption and disease. An antipaladin does not take any damage or take any penalty from diseases. He can still contract diseases and spread them to others, but he is otherwise immune to their effects. ^antipaladin-plague-bringer
 
@@ -1169,11 +1170,11 @@ Should the antipaladin’s fiendish servant die or be banished, the antipaladin 
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Antipaladin]]
 
-###### Ex-Antipaladins
+### Ex-Antipaladins
 
 An antipaladin who ceases to be chaotic evil, who willfully commits a good act, or who violates the code of conduct loses all antipaladin spells and class features (including the fiendish boon, but not weapon, armor, and shield proficiencies). He may not progress any further in levels as an antipaladin. He regains his abilities and advancement potential if he atones for his violations (see the _[[rangoric-srd/spells/Atonement|atonement]]_ spell), as appropriate.
 
-###### Fallen Paladins
+### Fallen Paladins
 
 Not all paladins that fall become antipaladins. In fact, the transformation is quite rare. Most paladins spend months or even years regaining their paladinhood, but they never stray so far from the path as to become irredeemable. Rarely, a paladin turns from the light and seeks instead to make a pact with the dark powers. Often this is through temptation or some sort of ruse, but once the deal is struck, the paladin finds himself on the path to damnation.
 

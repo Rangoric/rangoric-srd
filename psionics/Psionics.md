@@ -64,7 +64,7 @@ Bonus Types: Many powers give creatures bonuses to ability scores, Armor Class, 
 
 Bringing Back the Dead: Various psionic powers, such as [[rangoric-srd/powers/Reality Revision|reality revision]] and [[rangoric-srd/powers/Psionic Revivify|psionic revivify]], have the ability to restore slain characters to life. When a living creature dies, its soul departs the body, leaves the Material Plane, travels through the Astral Plane, and goes to abide on the plane where the creature’s deity resides. If the creature did not worship a deity, its soul departs to the plane corresponding to its alignment. Bringing someone back from the dead means retrieving his or her soul and returning it to his or her body.
 
-Negative Levels: The passage from life to death and back again is a wrenching journey for a being’s soul. Consequently, any creature brought back to life usually gains one or more [[rangoric-srd/rules/Special Abilities and Conditions#^permanent-negative-levels|permanent negative levels]]. These levels apply a penalty to most rolls until removed through spells or powers such as _[[rangoric-srd/spells/Restoration|restoration]]_ or [[rangoric-srd/powers/Restoration, Psionic|psionic restoration]]. If the character was 1st level at the time of death, he or she takes 2 points of [[rangoric-srd/rules/Special Abilities and Conditions#^ability-drained|Constitution drain]] instead of gaining a negative level.
+Negative Levels: The passage from life to death and back again is a wrenching journey for a being’s soul. Consequently, any creature brought back to life usually gains one or more [[rangoric-srd/rules/Special Abilities and Conditions#^permanent-negative-levels|permanent negative levels]]. These levels apply a penalty to most rolls until removed through spells or powers such as _[[rangoric-srd/spells/Restoration|restoration]]_ or [[rangoric-srd/powers/Restoration, Psionic|psionic restoration]]. If the character was 1st level at the time of death, he or she takes 2 points of [[rangoric-srd/rules/conditions/Ability Drained (Condition)|Constitution drain]] instead of gaining a negative level.
 
 Preventing Revivification: Enemies can take steps to make it more difficult for a character to be returned from the dead. Keeping the body prevents others from using a single manifestation of [[rangoric-srd/powers/Reality Revision|reality revision]] to restore the slain character to life.
 
@@ -149,7 +149,7 @@ Supernatural Abilities: Some creatures have psionic abilities that are considere
 
 ### Psionic Maladies
 
-Ability Burn: This is a special form of [[rangoric-srd/rules/Special Abilities and Conditions#^ability-damaged|ability damage]] that cannot be magically or psionically healed. It is caused by the use of certain psionic feats and powers. It returns only through natural healing.
+Ability Burn: This is a special form of [[rangoric-srd/rules/conditions/Ability Damaged (Condition)|ability damage]] that cannot be magically or psionically healed. It is caused by the use of certain psionic feats and powers. It returns only through natural healing.
 
 Disease, [[rangoric-srd/rules/afflictions/Cascade Flu|Cascade Flu]]: Spread by brain moles and other vermin. [[rangoric-srd/rules/Afflictions#Disease|Disease]], injury; _attack_ +3 vs Fortitude; _onset_ 1 day; _frequency_ 1/day; _effect_ psionic cascade; _cure_ 2 consecutive misses.
 
@@ -161,7 +161,7 @@ Disease, [[rangoric-srd/rules/afflictions/Cerebral Parasites|Cerebral Parasites]
 
 Cerebral parasites are tiny organisms, undetectable to normal sight. An afflicted character may not even know he carries the parasites - until he discovers he has fewer power points for the day than expected. Psionic creatures with cerebral parasites are limited to using each of their known powers only once per day (instead of freely manifesting them). See the note about diseases under Cascade Flu, above.
 
-Negative Levels: Psionic characters can gain [[rangoric-srd/rules/Special Abilities and Conditions#^energy-drained|negative levels]] just like members of other character classes. Like spellcasters, a psionic character doesn’t lose access to powers or lose power points as a result of negative levels; each negative level makes him one level lower for level-dependent variables, such as his manifester level.
+Negative Levels: Psionic characters can gain [[rangoric-srd/rules/conditions/Energy Drained (Condition)|negative levels]] just like members of other character classes. Like spellcasters, a psionic character doesn’t lose access to powers or lose power points as a result of negative levels; each negative level makes him one level lower for level-dependent variables, such as his manifester level.
 
 ### Psionic Spells
 
@@ -297,7 +297,7 @@ Duration: Instantaneous
 Defense: Fortitude partial; see text  
 Spell Resistance: Yes
 
-You utter shrieks of nonsense and gibberish that thinking creatures find distracting and confusing. The spell affects only creatures with Intelligence scores of 3 or higher. The spell attacks the Fortitude of any such creatures within its area, and those it hits are [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]] for 1 round (if they have Intelligence scores of 20 or higher), [[rangoric-srd/rules/Special Abilities and Conditions#^dazed|dazed]] for 1 round (if they have Intelligence scores between 10 and 19), or [[rangoric-srd/rules/Special Abilities and Conditions#^shaken|shaken]] for 1 round (if they have Intelligence scores between 3 and 9). In addition, a creature within the spell’s area loses any psionic focus it might have had and takes a -4 penalty on [[rangoric-srd/psionics/Psionics#Concentration|Concentration]] checks for 1 round. These effects happen whether the spell hit or missed the creature.
+You utter shrieks of nonsense and gibberish that thinking creatures find distracting and confusing. The spell affects only creatures with Intelligence scores of 3 or higher. The spell attacks the Fortitude of any such creatures within its area, and those it hits are [[rangoric-srd/rules/conditions/Stunned (Condition)|stunned]] for 1 round (if they have Intelligence scores of 20 or higher), [[rangoric-srd/rules/conditions/Dazed (Condition)|dazed]] for 1 round (if they have Intelligence scores between 10 and 19), or [[rangoric-srd/rules/conditions/Shaken (Condition)|shaken]] for 1 round (if they have Intelligence scores between 3 and 9). In addition, a creature within the spell’s area loses any psionic focus it might have had and takes a -4 penalty on [[rangoric-srd/psionics/Psionics#Concentration|Concentration]] checks for 1 round. These effects happen whether the spell hit or missed the creature.
 
 ###### Mental Pinnacle
 
@@ -313,11 +313,11 @@ For a brief time, you achieve the mental dominance of a powerful psion, able to 
 
 - [[rangoric-srd/powers/Mind Thrust|Mind Thrust (A)]]: Deal 1d10 damage.
 
-- [[rangoric-srd/powers/Ego Whip|Ego Whip (A)]]: Deal 1d4 Cha damage and [[rangoric-srd/rules/Special Abilities and Conditions#^dazed|daze]] for 1 round.
+- [[rangoric-srd/powers/Ego Whip|Ego Whip (A)]]: Deal 1d4 Cha damage and [[rangoric-srd/rules/conditions/Dazed (Condition)|daze]] for 1 round.
 
 - [[rangoric-srd/powers/Psionic Blast|Psionic Blast (A)]]: Stun creatures in 30-ft. cone for 1 round.
 
-- [[rangoric-srd/powers/Id Insinuation|Id Insinuation:]] Swift tendrils of thought disrupt and [[rangoric-srd/rules/Special Abilities and Conditions#^confused|confuse]] your target.
+- [[rangoric-srd/powers/Id Insinuation|Id Insinuation:]] Swift tendrils of thought disrupt and [[rangoric-srd/rules/conditions/Confused (Condition)|confuse]] your target.
 
 - [[rangoric-srd/powers/Psychic Crush|Psychic Crush (A)]]: Brutally crush subject’s mental essence, reducing subject to -1 hit points.
 

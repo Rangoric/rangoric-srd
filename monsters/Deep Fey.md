@@ -72,7 +72,7 @@ Deep fey prefer to attack in darkness, and use their spells to counter opponents
 
 **See in Darkness (Su)**: Deep fey can see perfectly in darkness of any kind, even that created by a _[[rangoric-srd/spells/Deeper Darkness|deeper darkness]]_ spell.
 
-**Vulnerability to Light (Ex)**: Deep fey gain their sustenance from darkness, and are adversely affected by light. If exposed to a strong light source (anything brighter than a torch), a deep fey is [[rangoric-srd/rules/Special Abilities and Conditions#^dazzled|dazzled]]. If exposed to sunlight or a _[[rangoric-srd/spells/Daylight|daylight]]_ spell, a deep fey takes 1 point of damage each round and is [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]]. Deep fey near the surface world sometimes manufacture special protective eyewear to counter these penalties.
+**Vulnerability to Light (Ex)**: Deep fey gain their sustenance from darkness, and are adversely affected by light. If exposed to a strong light source (anything brighter than a torch), a deep fey is [[rangoric-srd/rules/conditions/Dazzled (Condition)|dazzled]]. If exposed to sunlight or a _[[rangoric-srd/spells/Daylight|daylight]]_ spell, a deep fey takes 1 point of damage each round and is [[rangoric-srd/rules/conditions/Blinded (Condition)|blinded]]. Deep fey near the surface world sometimes manufacture special protective eyewear to counter these penalties.
 
 ### Deep Fey as Characters
 

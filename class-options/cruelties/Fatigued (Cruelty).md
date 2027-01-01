@@ -17,4 +17,4 @@ cards:
 
 _A [[rangoric-srd/classes/Antipaladin#^antipaladin-cruelty|cruelty]], available from 3rd level._
 
-The target is [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]].
+The target is [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigued]].

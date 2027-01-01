@@ -23,4 +23,4 @@ cards:
 
 _A [[rangoric-srd/classes/Paladin#^paladin-mercy|mercy]], available from 9th level._
 
-The target is no longer [[rangoric-srd/rules/Special Abilities and Conditions#^exhausted|exhausted]]. The paladin must have the [[rangoric-srd/class-options/mercies/Fatigued (Mercy)|fatigued mercy]] before selecting this mercy.
+The target is no longer [[rangoric-srd/rules/conditions/Exhausted (Condition)|exhausted]]. The paladin must have the [[rangoric-srd/class-options/mercies/Fatigued (Mercy)|fatigued mercy]] before selecting this mercy.

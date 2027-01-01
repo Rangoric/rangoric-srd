@@ -3,6 +3,12 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+kind: "Outsider (native)"
+ability-scores: "+2 Dex, +2 Cha, –2 Wis"
+size: "Medium"
+speed: "30 ft."
+image: "[[rangoric-art/pictures/ancestry-default.png]]"
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: ifrit
     name: "Ifrit"
@@ -107,35 +113,28 @@ cards:
         cards: [language-common, language-ignan]
 ---
 
-## Ifrits
+# Ifrit
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^native|native]])
-Size: Medium
-Base Speed: 30ft
-Ability Scores: +2 Dexterity, +2 Charisma, -2 Wisdom
-Ancestry Traits:
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^native|native]])_
 
-- Darkvision: Ifrits can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
-- Energy Resistance: Ifrits have fire resistance 5 (see [[rangoric-srd/rules/Special Abilities and Conditions#Resistance to Energy|resistance to energy]]).
-- Spell-Like Ability: _[[rangoric-srd/spells/Burning Hands|Burning hands]]_ 1/day (caster level equal to the ifrit's character level).
-- Fire Affinity: Ifrit [[rangoric-srd/classes/Sorcerer|sorcerers]] with the [[rangoric-srd/class-options/bloodlines/Elemental Bloodline|elemental (fire) bloodline]] treat their Charisma score as 2 points higher for all sorcerer spells and class abilities. Ifrit spellcasters with the [[rangoric-srd/class-options/domains/Fire Domain|Fire domain]] use their domain powers and spells at +1 caster level.
+![[rangoric-art/pictures/ancestry-default.png|300]]
 
-Languages:
+- **Ability Scores** +2 Dex, +2 Cha, –2 Wis
+- **Size** Medium
+- **Speed** 30 ft.
 
-- [[rangoric-srd/languages/Common|Common]]
-- Ignan
+## Ancestry Traits
 
-Bonus Languages:
+- **Darkvision**: Ifrits can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
+- **Energy Resistance**: Ifrits have fire resistance 5 (see [[rangoric-srd/rules/Special Abilities and Conditions#Resistance to Energy|resistance to energy]]).
+- **Spell-Like Ability**: _[[rangoric-srd/spells/Burning Hands|Burning hands]]_ 1/day (caster level equal to the ifrit's character level).
+- **Fire Affinity**: Ifrit [[rangoric-srd/classes/Sorcerer|sorcerers]] with the [[rangoric-srd/class-options/bloodlines/Elemental Bloodline|elemental (fire) bloodline]] treat their Charisma score as 2 points higher for all sorcerer spells and class abilities. Ifrit spellcasters with the [[rangoric-srd/class-options/domains/Fire Domain|Fire domain]] use their domain powers and spells at +1 caster level.
 
-- Aquan
-- Auran
-- [[rangoric-srd/languages/Dwarven|Dwarven]]
-- Elven
-- [[rangoric-srd/languages/Gnome|Gnome]]
-- Halfling
-- [[rangoric-srd/languages/Terran|Terran]]
+**Languages**: [[rangoric-srd/languages/Common|Common]], Ignan
 
-### Age, Height and Weight
+**Bonus Languages**: Aquan, Auran, [[rangoric-srd/languages/Dwarven|Dwarven]], Elven, [[rangoric-srd/languages/Gnome|Gnome]], Halfling, [[rangoric-srd/languages/Terran|Terran]]
+
+## Age, Height and Weight
 
 How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#Vital Statistics|Vital Statistics]]. Starting age dice are by [[rangoric-srd/rules/Alignment and Description#^starting-age-groups|class group]]; each age category brings the [[rangoric-srd/rules/Alignment and Description#^aging-effects|aging effects]].
 
@@ -152,7 +151,7 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 | Male   | 5 ft. 2 in. | +2d8            | 110 lb.     | × 5 lb.         |
 | Female | 5 ft. 0 in. | +2d8            | 90 lb.      | × 5 lb.         |
 
-### Description
+## Description
 
 Humans whose ancestry includes beings of elemental fire such as efreet, ifrits are a passionate and fickle ancestry. No ifrit is satisfied with a sedentary life; like a wildfire, ifrits must keep moving or burn away into nothingness. Ifrits not only adore flames, but personify multiple aspects of them as well, embodying both fire's dynamic, ever-changing energy and its destructive, pitiless nature.
 
@@ -166,7 +165,7 @@ Humans whose ancestry includes beings of elemental fire such as efreet, ifrits a
 
 **Adventurers**: Ifrits adventure for the sheer thrill of it and for the chance to test their skill against worthy foes, but most of all they adventure in search of power. Once ifrits dedicate themselves to a task, they pursue it unflinchingly, never stopping to consider the dangers ahead of them. When this brashness finally catches up with them, ifrits often rely on sorcery or bardic magic to combat their resulting troubles.
 
-### Alternate Ancestry Traits
+## Alternate Ancestry Traits
 
 An ifrit can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
@@ -181,13 +180,13 @@ An ifrit can take any of these in place of the traits they replace (see [[rangor
 | [[rangoric-srd/ancestries/ancestry-traits/Hypnotic\|Hypnotic]]                    | Fire affinity      |
 | [[rangoric-srd/ancestries/ancestry-traits/Wildfire Heart\|Wildfire Heart]]        | Energy resistance  |
 
-### Class Bonuses
+## Class Bonuses
 
 An ifrit gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonuses]] for each level in the class each one names.
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Ifrit]]
 
-### Ancestry Archetypes
+## Ancestry Archetypes
 
 The [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetypes]] available to members of this ancestry.
 

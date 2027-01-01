@@ -11,6 +11,6 @@ tags: [item, armor-ability]
 
 # Enduring
 
-The wearer of _enduring_ armor can go without sleep for up to a week. It can become [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]], but no magical or mundane effect can make it [[rangoric-srd/rules/Special Abilities and Conditions#^exhausted|exhausted]].
+The wearer of _enduring_ armor can go without sleep for up to a week. It can become [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigued]], but no magical or mundane effect can make it [[rangoric-srd/rules/conditions/Exhausted (Condition)|exhausted]].
 
 CL 13th; [[rangoric-srd/feats/Craft Magic Arms and Armor|Craft Magic Arms and Armor]], _[[rangoric-srd/rules/star magic/stars/Star of Life|Star of Life]]_, _[[rangoric-srd/rules/star magic/constellations/The Drum|The Drum]]_; Price +1 bonus.

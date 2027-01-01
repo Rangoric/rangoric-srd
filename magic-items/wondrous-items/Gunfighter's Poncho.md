@@ -14,6 +14,6 @@ tags: [item, wondrous-item, shoulders]
 
 # Gunfighter's Poncho
 
-The abjurations woven into this woolen poncho not only defend against gunfire, but also insulate the wearer from dangerous magic. The wearer gains a +2 luck bonus to touch AC. Once per day as an immediate action, the wearer can negate a single ranged touched attack targeted at him, but cannot use this ability if the attack is a confirmed critical hit. When the wearer uses this ability, he must fall [[rangoric-srd/rules/Special Abilities and Conditions#^prone|prone]].
+The abjurations woven into this woolen poncho not only defend against gunfire, but also insulate the wearer from dangerous magic. The wearer gains a +2 luck bonus to touch AC. Once per day as an immediate action, the wearer can negate a single ranged touched attack targeted at him, but cannot use this ability if the attack is a confirmed critical hit. When the wearer uses this ability, he must fall [[rangoric-srd/rules/conditions/Prone (Condition)|prone]].
 
 Moderate abjuration; CL 6th; [[rangoric-srd/feats/Craft Wondrous Item|Craft Wondrous Item]], _[[rangoric-srd/spells/Bullet Shield|bullet shield]]_; Price 14,000 gp; Cost 7,000 gp; Weight 1 lb.

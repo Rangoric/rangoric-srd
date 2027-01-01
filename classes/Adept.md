@@ -9,6 +9,9 @@ will: good
 skill-points: "2 + Int modifier"
 status: draft
 pi-review: 2026-11-01
+kind: "NPC class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: adept-spellcasting-level
     name: "Spellcasting"
@@ -867,17 +870,18 @@ cards:
 
 # Adept
 
-**Hit Die**: d6.
+_NPC class_
 
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Weak (1/2 per level).
+![[rangoric-art/pictures/class-default.png|300]]
 
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Will, poor Fortitude and Reflex.
+- **Hit Die** d6
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 1/2
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Will
+- **Skill Points** 2 + Int
 
 ## Class Skills
 
 The adept’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] (Wis), all [[rangoric-srd/skills/Knowledge|Knowledge skills]] (Int), [[rangoric-srd/skills/Medicine|Medicine]] (Int), and [[rangoric-srd/skills/Mysticism|Mysticism]] (Int).
-
-**Skill Points at Each Level**: 2 + Int modifier.
 
 **Table: The Adept**
 

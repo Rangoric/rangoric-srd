@@ -62,11 +62,11 @@ Carrion golems are made from the partially decayed parts of numerous dead creatu
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Foul Stench|Foul Stench]] (Ex)**: This functions as the stench ability, but causes affected creatures to be [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]] rather than [[rangoric-srd/rules/Special Abilities and Conditions#^sickened|sickened]].
+**[[rangoric-srd/monsters/abilities/Foul Stench|Foul Stench]] (Ex)**: This functions as the stench ability, but causes affected creatures to be [[rangoric-srd/rules/conditions/Nauseated (Condition)|nauseated]] rather than [[rangoric-srd/rules/conditions/Sickened (Condition)|sickened]].
 
 **Immune to Magic (Ex)**: A carrion golem is immune to any spell or spell-like ability that allows spell resistance. In addition, certain spells and effects function differently against the creature, as noted below.
 
-- _[[rangoric-srd/spells/Gentle Repose|Gentle repose]]_ causes a carrion golem to become stiff and [[rangoric-srd/rules/Special Abilities and Conditions#^helpless|helpless]] for 1d4 rounds if the spell hits its Will.
+- _[[rangoric-srd/spells/Gentle Repose|Gentle repose]]_ causes a carrion golem to become stiff and [[rangoric-srd/rules/conditions/Helpless (Condition)|helpless]] for 1d4 rounds if the spell hits its Will.
 - _[[rangoric-srd/spells/Animate Dead|Animate dead]]_ causes the various parts of the golem's body to shudder and tear, dealing 1d6 points of damage per caster level to the golem (no attack against a defense).
 - Any magical attack that deals cold or fire damage slows a carrion golem (as the _[[rangoric-srd/spells/Slow|slow]]_ spell) for 2d6 rounds (no attack against a defense).
 - Any magical attack that deals electricity damage hastes a carrion golem (as the _[[rangoric-srd/spells/Haste|haste]]_ spell) for 2d6 rounds.

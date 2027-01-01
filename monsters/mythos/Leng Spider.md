@@ -59,7 +59,7 @@ pi-review: 2026-11-24
 - **Advancement**: —
 - **Level Adjustment**: —
 
-A Leng spider's venom causes flesh to blister and rot away and the mind to experience vivid and horrific hallucinations—these visions cause the poisoned creature to react in an unpredictable manner, as if [[rangoric-srd/rules/Special Abilities and Conditions#^confused|confused]]. The hallucination element of this poison is mind-affecting.
+A Leng spider's venom causes flesh to blister and rot away and the mind to experience vivid and horrific hallucinations—these visions cause the poisoned creature to react in an unpredictable manner, as if [[rangoric-srd/rules/conditions/Confused (Condition)|confused]]. The hallucination element of this poison is mind-affecting.
 
 The spiders of Leng have long warred with that realm's more humanoid [[rangoric-srd/monsters/mythos/Denizen of Leng|denizens]], yet this does not make the spiders allies of sane life. These spiders see themselves as deserving of true positions of power, and the only creatures they suffer to live apart from their kin are their magically controlled slaves. Fortunately, the spiders have no intrinsic way to travel to the Material Plane, and must use portals or other methods to visit this world. Artistic trap builders, Leng spiders construct lairs of dangerous and haunting beauty made of webs and other materials found nearby.
 

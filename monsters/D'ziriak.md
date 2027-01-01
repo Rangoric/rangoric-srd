@@ -71,6 +71,6 @@ D'ziriaks speak D'ziriak.
 
 **[[rangoric-srd/monsters/abilities/Spell-Like Abilities|Spell-Like Abilities]]** (CL 3rd; concentration +6): 1/day—_[[rangoric-srd/spells/Plane Shift|plane shift]]_ (self only, to Plane of Shadows only).
 
-**[[rangoric-srd/monsters/abilities/Dazzling Burst|Dazzling Burst]] (Su)**: Once per day, a d'ziriak can cause its body to flare with intense, colorful light as a swift action. Non-d'ziriaks within a 20-foot radius are attacked at +3 vs Fortitude, and on a hit are [[rangoric-srd/rules/Special Abilities and Conditions#^dazzled|dazzled]] for 1 minute. After using this ability, the d'ziriak's brilliant glow is extinguished for 24 hours. This ability is a light effect, and creatures that cannot see are immune to it. The attack bonus is Constitution-based.
+**[[rangoric-srd/monsters/abilities/Dazzling Burst|Dazzling Burst]] (Su)**: Once per day, a d'ziriak can cause its body to flare with intense, colorful light as a swift action. Non-d'ziriaks within a 20-foot radius are attacked at +3 vs Fortitude, and on a hit are [[rangoric-srd/rules/conditions/Dazzled (Condition)|dazzled]] for 1 minute. After using this ability, the d'ziriak's brilliant glow is extinguished for 24 hours. This ability is a light effect, and creatures that cannot see are immune to it. The attack bonus is Constitution-based.
 
 **[[rangoric-srd/monsters/abilities/Glow|Glow]] (Ex)**: The colorful runes that decorate a d'ziriak's body create dim light in a 20-foot radius from its body.

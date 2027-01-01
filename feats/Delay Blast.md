@@ -4,13 +4,18 @@ section: "Feats"
 prerequisites: "Base attack bonus +3, kinetic blast class feature."
 status: draft
 pi-review: 2026-11-16
+kind: "Feat"
+summary: "When you use a kinetic blast, you can specify a number of rounds between 1 and 5. When that number of rounds has passed, the kinetic blast takes effect at the beginning of your turn."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Delay Blast
 
-You can delay your kinetic blasts.
+_Feat_
 
-**Prerequisites**: Base attack bonus +3, [[rangoric-srd/classes/Kineticist#^kineticist-kinetic-blast|kinetic blast]] class feature.
+- **Prerequisites** Base attack bonus +3, [[rangoric-srd/classes/Kineticist#^kineticist-kinetic-blast|kinetic blast]] class feature
+
+You can delay your kinetic blasts.
 
 **Benefit**: When you use a kinetic blast, you can specify a number of rounds between 1 and 5. When that number of rounds has passed, the kinetic blast takes effect at the beginning of your turn. In the interim, you can take a standard action that provokes [[rangoric-srd/combat/Combat Initiative and Attacks of Opportunity#Attacks of Opportunity|attacks of opportunity]] to cause the blast to take effect earlier than you initially selected. If you delay another blast while you already have a delayed blast pending, the previous delayed blast dissipates harmlessly.
 

@@ -4,13 +4,18 @@ section: "Feats"
 prerequisites: "Cha 15, Skill Focus (Persuasion or Intimidation), Persuasion 5 ranks."
 status: draft
 pi-review: 2026-11-06
+kind: "Feat"
+summary: "In combat, as a 1-round action (like a spell with a 1-round casting time), you can call for a truce with any creatures that have Intelligence 4 or higher and understand you."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Call Truce
 
-You can passionately entreat your enemies with the aim of making combat unnecessary.
+_Feat_
 
-**Prerequisites**: Cha 15, [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Persuasion or Intimidation), [[rangoric-srd/skills/Persuasion|Persuasion]] 5 ranks.
+- **Prerequisites** Cha 15, [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Persuasion or Intimidation), [[rangoric-srd/skills/Persuasion|Persuasion]] 5 ranks
+
+You can passionately entreat your enemies with the aim of making combat unnecessary.
 
 **Benefit**: In combat, as a 1-round action (like a spell with a 1-round casting time), you can call for a truce with any creatures that have Intelligence 4 or higher and understand you. You can’t be wielding a weapon or anything they might find threatening, such as a charged spell or a wand, and you must be in plain sight of most of them.
 

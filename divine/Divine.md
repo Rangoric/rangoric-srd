@@ -72,14 +72,14 @@ Checks: A deity gets its divine rank as a divine bonus on all skill checks, abil
 
 Immunities: Deities have the following immunities. Individual deities may have more immunities. Unless otherwise indicated, these immunities do not apply if the attacker is a deity of equal or higher rank.
 
-Transmutation: A deity is immune to [[rangoric-srd/spells/Baleful Polymorph|polymorphing]], [[rangoric-srd/rules/Special Abilities and Conditions#^petrified|petrification]], or any other attack that alters its form. Any shape-altering powers the deity might have work normally on itself.
+Transmutation: A deity is immune to [[rangoric-srd/spells/Baleful Polymorph|polymorphing]], [[rangoric-srd/rules/conditions/Petrified (Condition)|petrification]], or any other attack that alters its form. Any shape-altering powers the deity might have work normally on itself.
 
-Energy Drain, Ability Drain, Ability Damage: A deity is not subject to [[rangoric-srd/rules/Special Abilities and Conditions#^energy-drained|energy drain]], [[rangoric-srd/rules/Special Abilities and Conditions#^ability-drained|ability drain]], or [[rangoric-srd/rules/Special Abilities and Conditions#^ability-damaged|ability damage]].
+Energy Drain, Ability Drain, Ability Damage: A deity is not subject to [[rangoric-srd/rules/conditions/Energy Drained (Condition)|energy drain]], [[rangoric-srd/rules/conditions/Ability Drained (Condition)|ability drain]], or [[rangoric-srd/rules/conditions/Ability Damaged (Condition)|ability damage]].
 
 Mind-Affecting Effects: A deity is immune to mind-affecting effects (charms, compulsions, phantasms, patterns, and morale effects).
 
 Energy Immunity: Deities of rank 1 or higher are immune to electricity, cold, and acid, even if the attacker is a deity of higher divine rank. Some deities have additional energy immunities.  
-Deities of rank 1 or higher are immune to [[rangoric-srd/rules/Afflictions#Disease|disease]] and [[rangoric-srd/rules/Afflictions#Poison|poison]], [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunning]], sleep, [[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed|paralysis]], and death effects, and disintegration.  
+Deities of rank 1 or higher are immune to [[rangoric-srd/rules/Afflictions#Disease|disease]] and [[rangoric-srd/rules/Afflictions#Poison|poison]], [[rangoric-srd/rules/conditions/Stunned (Condition)|stunning]], sleep, [[rangoric-srd/rules/conditions/Paralyzed (Condition)|paralysis]], and death effects, and disintegration.  
 Deities of rank 6 or higher are immune to effects that imprison or banish them. Such effects include [[rangoric-srd/spells/Banishment|banishment]], [[rangoric-srd/spells/Binding|binding]], [[rangoric-srd/spells/Dimensional Anchor|dimensional anchor]], [[rangoric-srd/spells/Dismissal|dismissal]], [[rangoric-srd/spells/Imprisonment|imprisonment]], [[rangoric-srd/spells/Repulsion|repulsion]], [[rangoric-srd/spells/Soul Bind|soul bind]], [[rangoric-srd/spells/Temporal Stasis|temporal stasis]], [[rangoric-srd/spells/Trap the Soul|trap the soul]], and [[rangoric-srd/combat/Combat Special Attacks#^channel-energy|turning and commanding]].
 
 Damage Reduction: A deity has [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] as shown below
@@ -161,7 +161,7 @@ The deity can make its own worshipers, beings of its alignment, or both types of
 
 Daze: Affected beings just stare at the deity in fascination. They can defend themselves normally but can take no actions.
 
-Fright: Affected beings become [[rangoric-srd/rules/Special Abilities and Conditions#^shaken|shaken]] and suffer a -2 morale penalty on attack rolls, defenses, and checks. The merest glance or gesture from the deity makes them [[rangoric-srd/rules/Special Abilities and Conditions#^frightened|frightened]], and they flee as quickly as they can, although they can choose the path of their flight.
+Fright: Affected beings become [[rangoric-srd/rules/conditions/Shaken (Condition)|shaken]] and suffer a -2 morale penalty on attack rolls, defenses, and checks. The merest glance or gesture from the deity makes them [[rangoric-srd/rules/conditions/Frightened (Condition)|frightened]], and they flee as quickly as they can, although they can choose the path of their flight.
 
 Resolve: The deity’s allies receive a +4 morale bonus on attack rolls, defenses, and checks, while the deity’s foes receive a -4 morale penalty on attack rolls, defenses, and checks.
 

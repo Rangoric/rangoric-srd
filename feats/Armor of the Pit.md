@@ -5,13 +5,18 @@ prerequisites: "Tiefling."
 status: draft
 pi-review: 2026-11-12
 tags: [ancestry-feat]
+kind: "Ancestry feat"
+summary: "You gain a +2 natural armor bonus."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Armor of the Pit
 
-Your fiendish traits take the form of a protective scaly skin.
+_Ancestry feat_
 
-**Prerequisites**: [[rangoric-srd/ancestries/Tiefling|Tiefling]].
+- **Prerequisites** [[rangoric-srd/ancestries/Tiefling|Tiefling]]
+
+Your fiendish traits take the form of a protective scaly skin.
 
 **Benefit**: You gain a +2 natural armor bonus.
 

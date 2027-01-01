@@ -44,6 +44,6 @@ _Conjuration (Healing)_
 - **Defense**: Fortitude (harmless)
 - **Spell Resistance**: Yes (harmless)
 
-Remove blindness/deafness cures [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blindness]] or [[rangoric-srd/rules/Special Abilities and Conditions#^deafened|deafness]] (your choice), whether the effect is normal or magical in nature. The spell does not restore ears or eyes that have been lost, but it repairs them if they are damaged.
+Remove blindness/deafness cures [[rangoric-srd/rules/conditions/Blinded (Condition)|blindness]] or [[rangoric-srd/rules/conditions/Deafened (Condition)|deafness]] (your choice), whether the effect is normal or magical in nature. The spell does not restore ears or eyes that have been lost, but it repairs them if they are damaged.
 
 Remove blindness/deafness counters and dispels blindness/deafness.

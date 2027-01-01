@@ -29,7 +29,7 @@ tags: [item, affliction-type/poison]
 - **Type**: poison, ingested
 - **Attack**: +5 vs Fortitude
 - **Frequency**: 1/minute for 2 minutes
-- **Effect**: [[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed|paralyzed]] for 1d2 hours/1d2 Con damage and 1d4 Str damage
+- **Effect**: [[rangoric-srd/rules/conditions/Paralyzed (Condition)|paralyzed]] for 1d2 hours/1d2 Con damage and 1d4 Str damage
 
 A malodorous scent defines hemlock before you see the erect plant with a smooth woody stalk and feathery brush-like leaves and tiny white flowers. Commoners use this plant’s juices, highly diluted in salves or mixed in wine, as an analgesic and sedative, knowing full well that its full-strength juice is an intense poison. Esoteric uses for the herb fall under the darker magics, as befits its virulence.
 

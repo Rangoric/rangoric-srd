@@ -3,9 +3,14 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "Prerequisite: Three or more natural weapons, Multiattack"
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Improved Multiattack
+
+_Feat_
 
 Prerequisite: Three or more natural weapons, Multiattack
 

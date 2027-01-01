@@ -10,6 +10,9 @@ will: poor
 skill-points: "4 + Int modifier"
 status: draft
 pi-review: 2026-11-09
+kind: "Class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: swashbuckler-features
     name: "Class Features"
@@ -507,9 +510,17 @@ cards:
     for-query: query-weapon-light-or-one-handed-piercing-melee
 ---
 
-## Character Classes
+# Swashbuckler
 
-### Swashbuckler
+_Class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d10
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** Full
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Reflex
+- **Skill Points** 4 + Int
+- **Alignment** Any
 
 Whereas many warriors brave battle encased in suits of armor and wielding large and powerful weapons, swashbucklers rely on speed, agility, and panache. Swashbucklers dart in and out of the fray, wearing down opponents with lunges and feints, all while foiling the powerful attacks against them with a flick of the wrist and a flash of the blade. Their deft parries and fatal ripostes are carnage elevated to an art form. Some may be arrogant and devil-may-care, but behind this veneer lie people deeply dedicated to their craft. Those of smaller ancestries are particularly driven to prove that the right mix of discipline and daring is the perfect counter to size and strength, and enjoy nothing more than taking down lumbering brutes and bullies.
 
@@ -517,19 +528,9 @@ Whereas many warriors brave battle encased in suits of armor and wielding large 
 
 **Parent Classes**: [[rangoric-srd/classes/Fighter|Fighter]] and [[rangoric-srd/classes/Gunslinger|gunslinger]].
 
-**Alignment**: Any.
-
-**Hit Die**: d10.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Full (1 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Reflex, poor Fortitude and Will.
-
-###### Class Skills
+## Class Skills
 
 The swashbuckler’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Acrobatics|Acrobatics]] (Dex), [[rangoric-srd/skills/Athletics|Athletics]] (Str), [[rangoric-srd/skills/Deception|Deception]] (Cha), [[rangoric-srd/skills/Escape Artist|Escape Artist]] (Dex), [[rangoric-srd/skills/Intimidation|Intimidation]] (Cha), [[rangoric-srd/skills/Investigation|Investigation]] (Int), [[rangoric-srd/skills/Perception|Perception]] (Wis), [[rangoric-srd/skills/Persuasion|Persuasion]] (Cha), [[rangoric-srd/skills/Sense Motive|Sense Motive]] (Wis), [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] (Dex), and [[rangoric-srd/skills/Society|Society]] (Int).
-
-**Skill Points at Each Level**: 4 + Int modifier.
 
 **Table: The Swashbuckler** ^table-the-swashbuckler
 
@@ -556,7 +557,7 @@ The swashbuckler’s class skills (and the key ability for each skill) are [[ran
 | 19th  | Deeds, nimble +5                        |
 | 20th  | Bonus feat, swashbuckler weapon mastery |
 
-###### Class Features
+## Class Features
 
 All of the following are class features of the swashbuckler.
 

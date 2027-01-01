@@ -5,11 +5,14 @@ trait-type: "benefit and drawback"
 tags: [trait-type/benefit-and-drawback]
 status: draft
 pi-review: 2026-11-24
+kind: "Benefit-and-drawback trait, an optional rule"
+summary: "You gain a +1 bonus on Reputation checks (see Reputation)."
+cssclasses: [srd-card, srd-trait]
 ---
 
 # Distinctive
 
-**Category**: [[rangoric-srd/unearthed-arcana/Traits|benefit-and-drawback trait]], an optional rule.
+_[[rangoric-srd/unearthed-arcana/Traits|Benefit-and-drawback trait]], an optional rule_
 
 You have some distinctive physical feature such as a scar, a prominent nose, a limp, or some similar characteristic that is hard to disguise or conceal.
 

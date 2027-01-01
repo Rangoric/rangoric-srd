@@ -5,13 +5,18 @@ prerequisites: "Cha 13, Wis 13, Greater Drow Nobility, character level 13th, dro
 status: draft
 pi-review: 2026-11-12
 tags: [ancestry-feat]
+kind: "Ancestry feat"
+summary: "Your spell resistance is equal to 11 + your character level."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Noble Spell Resistance
 
-Your ascension is complete; you have the spell resistance approaching that of a demon.
+_Ancestry feat_
 
-**Prerequisites**: Cha 13, Wis 13, [[rangoric-srd/feats/Greater Drow Nobility|Greater Drow Nobility]], character level 13th, [[rangoric-srd/ancestries/Drow|drow]].
+- **Prerequisites** Cha 13, Wis 13, [[rangoric-srd/feats/Greater Drow Nobility|Greater Drow Nobility]], character level 13th, [[rangoric-srd/ancestries/Drow|drow]]
+
+Your ascension is complete; you have the spell resistance approaching that of a demon.
 
 **Benefit**: Your [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] is equal to 11 + your character level.
 

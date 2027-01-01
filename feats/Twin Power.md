@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [metapsionic]
+kind: "Metapsionic feat"
+summary: "You can manifest a power simultaneously with another power just like it."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Twin Power
+
+_Metapsionic feat_
 
 You can manifest a power simultaneously with another power just like it.
 

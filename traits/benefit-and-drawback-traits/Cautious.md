@@ -5,11 +5,14 @@ trait-type: "benefit and drawback"
 tags: [trait-type/benefit-and-drawback]
 status: draft
 pi-review: 2026-11-24
+kind: "Benefit-and-drawback trait, an optional rule"
+summary: "You gain an additional +1 dodge bonus to Armor Class whenever you fight defensively or take the total defense action."
+cssclasses: [srd-card, srd-trait]
 ---
 
 # Cautious
 
-**Category**: [[rangoric-srd/unearthed-arcana/Traits|benefit-and-drawback trait]], an optional rule.
+_[[rangoric-srd/unearthed-arcana/Traits|Benefit-and-drawback trait]], an optional rule_
 
 You are cautious in combat, even a bit cowardly, and you take more care to defend yourself than others. However, this caution renders you susceptible to fear effects.
 

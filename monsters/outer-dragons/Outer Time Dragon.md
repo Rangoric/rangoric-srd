@@ -104,11 +104,11 @@ Time dragons speak Common, Draconic, and Elven; adult and older time dragons als
 
 **Immortal (Ex)**: Time dragons age, but don't die from old age.
 
-**Read the Threads (Su)**: A time dragon gains an ancestry bonus on initiative checks equal to its age category. In addition, a time dragon is immune to the [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] condition.
+**Read the Threads (Su)**: A time dragon gains an ancestry bonus on initiative checks equal to its age category. In addition, a time dragon is immune to the [[rangoric-srd/rules/conditions/Staggered (Condition)|staggered]] condition.
 
-**Alien Presence (Su)**: A creature a time dragon's alien presence hits is [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] for 5d6 rounds (or [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]] if it has 4 Hit Dice or fewer).
+**Alien Presence (Su)**: A creature a time dragon's alien presence hits is [[rangoric-srd/rules/conditions/Staggered (Condition)|staggered]] for 5d6 rounds (or [[rangoric-srd/rules/conditions/Stunned (Condition)|stunned]] if it has 4 Hit Dice or fewer).
 
-**Shifting Breath (Su)**: Instead of a cone of electricity, an old or older time dragon can use its breath weapon to displace creatures in time. The breath attacks the Will of each creature in the cone (with the breath weapon's attack bonus), and a creature it hits is shifted forward in time a number of rounds equal to 1/2 the dragon's age category. For an affected creature, it's as if no time passed. Creatures it misses are [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] for 1 round.
+**Shifting Breath (Su)**: Instead of a cone of electricity, an old or older time dragon can use its breath weapon to displace creatures in time. The breath attacks the Will of each creature in the cone (with the breath weapon's attack bonus), and a creature it hits is shifted forward in time a number of rounds equal to 1/2 the dragon's age category. For an affected creature, it's as if no time passed. Creatures it misses are [[rangoric-srd/rules/conditions/Staggered (Condition)|staggered]] for 1 round.
 
 **Second Chance (Su)**: Three times per day as an immediate action, an ancient or older time dragon can force a creature (including itself) to reroll any d20 roll. The target must use the result of the second roll.
 

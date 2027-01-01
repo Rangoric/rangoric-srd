@@ -4,11 +4,16 @@ section: "Feats"
 prerequisites: "Dex 13, three or more hands."
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "Penalties for fighting with multiple weapons are reduced by 2 with the primary hand and reduced by 6 with off hands."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Multiweapon Fighting
 
-**Prerequisites**: Dex 13, three or more hands.
+_Feat_
+
+- **Prerequisites** Dex 13, three or more hands
 
 **Benefit**: Penalties for fighting with multiple weapons are reduced by 2 with the primary hand and reduced by 6 with off hands.
 

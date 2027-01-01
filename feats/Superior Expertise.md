@@ -3,9 +3,14 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "Prerequisites: Int 13, Combat Expertise, base attack bonus +6."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Superior Expertise
+
+_Feat_
 
 Prerequisites: Int 13, [[rangoric-srd/feats/Combat Expertise|Combat Expertise]], base attack bonus +6.
 

@@ -46,4 +46,4 @@ _Necromancy_
 - **Defense**: Fortitude
 - **Spell Resistance**: Yes
 
-You call upon the powers of unlife to render the subject [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]] or [[rangoric-srd/rules/Special Abilities and Conditions#^deafened|deafened]], as you choose.
+You call upon the powers of unlife to render the subject [[rangoric-srd/rules/conditions/Blinded (Condition)|blinded]] or [[rangoric-srd/rules/conditions/Deafened (Condition)|deafened]], as you choose.

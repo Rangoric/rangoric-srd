@@ -4,6 +4,9 @@ section: "Feats"
 prerequisites: "Mesmerist trick class feature."
 status: draft
 pi-review: 2026-11-17
+kind: "Feat"
+summary: "You can implant two additional mesmerist tricks per day."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: extra-mesmerist-tricks
     name: "Extra Mesmerist Tricks"
@@ -21,9 +24,11 @@ cards:
 
 # Extra Mesmerist Tricks
 
-You can use your mesmerist tricks more often.
+_Feat_
 
-**Prerequisites**: [[rangoric-srd/classes/Mesmerist#^mesmerist-tricks|mesmerist trick]] class feature.
+- **Prerequisites** [[rangoric-srd/classes/Mesmerist#^mesmerist-tricks|mesmerist trick]] class feature
+
+You can use your mesmerist tricks more often.
 
 **Benefit**: You can implant two additional mesmerist tricks per day.
 

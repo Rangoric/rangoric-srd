@@ -42,7 +42,7 @@ _Conjuration (Summoning)_
 - **Defense**: See text
 - **Spell Resistance**: Yes
 
-This spell creates an enormous black storm cloud. Lightning and crashing claps of thunder appear within the storm. The storm attacks the Fortitude of each creature beneath the cloud, and on a hit it is [[rangoric-srd/rules/Special Abilities and Conditions#^deafened|deafened]] for 1d4x10 minutes.
+This spell creates an enormous black storm cloud. Lightning and crashing claps of thunder appear within the storm. The storm attacks the Fortitude of each creature beneath the cloud, and on a hit it is [[rangoric-srd/rules/conditions/Deafened (Condition)|deafened]] for 1d4x10 minutes.
 
 If you do not maintain concentration on the spell after casting it, the spell ends. If you continue to concentrate, the spell generates additional effects in each following round, as noted below. Each effect occurs during your turn.
 

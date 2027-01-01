@@ -5,13 +5,18 @@ prerequisites: "Amateur Swashbuckler or panache class feature."
 status: draft
 pi-review: 2026-11-09
 shared_core_supported: false
+kind: "Feat"
+summary: "You gain two more panache points at the start of each day, and your maximum panache increases by two."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Extra Panache
 
-You have more panache than the ordinary swashbuckler.
+_Feat_
 
-**Prerequisites**: [[rangoric-srd/feats/Amateur Swashbuckler|Amateur Swashbuckler]] or [[rangoric-srd/classes/Swashbuckler#^swashbuckler-panache|panache]] class feature.
+- **Prerequisites** [[rangoric-srd/feats/Amateur Swashbuckler|Amateur Swashbuckler]] or [[rangoric-srd/classes/Swashbuckler#^swashbuckler-panache|panache]] class feature
+
+You have more panache than the ordinary swashbuckler.
 
 **Benefit**: You gain two more panache points at the start of each day, and your maximum panache increases by two.
 

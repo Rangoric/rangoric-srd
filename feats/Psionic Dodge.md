@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [psionic]
+kind: "Psionic feat"
+summary: "You are proficient at dodging blows."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Psionic Dodge
+
+_Psionic feat_
 
 You are proficient at dodging blows.
 

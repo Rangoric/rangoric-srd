@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [psionic]
+kind: "Psionic feat"
+summary: "You can run on walls for brief distances."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Up the Walls
+
+_Psionic feat_
 
 You can run on walls for brief distances.
 

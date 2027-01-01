@@ -45,6 +45,6 @@ _Evocation \[Sonic\]_
 - **Defense**: Fortitude partial or Reflex (object); see text
 - **Spell Resistance**: Yes (object)
 
-You emit an ear-splitting yell that deafens and damages creatures in its path. Any creature within the area is [[rangoric-srd/rules/Special Abilities and Conditions#^deafened|deafened]] for 2d6 rounds and takes 5d6 points of sonic damage. The spell attacks Fortitude, and a miss negates the deafness and reduces the damage by half. Any exposed brittle or crystalline object or crystalline creature takes 1d6 points of sonic damage per caster level (maximum 15d6). The spell attacks an affected creature’s Fortitude, and a miss reduces the damage by half, and a miss against the Reflex of a creature holding fragile objects negates damage to them.
+You emit an ear-splitting yell that deafens and damages creatures in its path. Any creature within the area is [[rangoric-srd/rules/conditions/Deafened (Condition)|deafened]] for 2d6 rounds and takes 5d6 points of sonic damage. The spell attacks Fortitude, and a miss negates the deafness and reduces the damage by half. Any exposed brittle or crystalline object or crystalline creature takes 1d6 points of sonic damage per caster level (maximum 15d6). The spell attacks an affected creature’s Fortitude, and a miss reduces the damage by half, and a miss against the Reflex of a creature holding fragile objects negates damage to them.
 
 A shout spell cannot penetrate a silence spell.

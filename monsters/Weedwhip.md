@@ -71,6 +71,6 @@ In rocky areas lacking suitable soil, a weedwhip can root itself in a corpse, le
 
 **[[rangoric-srd/monsters/abilities/Languid Whips|Languid Whips]] (Ex)**: A weedwhip's tentacles don't threaten any squares, and doesn't make attacks of opportunity.
 
-**[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: Tentacle—contact; attack +2 vs Fortitude; frequency 1/round for 6 rounds; effect [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]] 1 round; cure 2 consecutive misses. The attack bonus is Constitution-based.
+**[[rangoric-srd/monsters/abilities/Poison|Poison]] (Ex)**: Tentacle—contact; attack +2 vs Fortitude; frequency 1/round for 6 rounds; effect [[rangoric-srd/rules/conditions/Nauseated (Condition)|nauseated]] 1 round; cure 2 consecutive misses. The attack bonus is Constitution-based.
 
 **[[rangoric-srd/monsters/abilities/Poisonous|Poisonous]] (Ex)**: Any creature that attacks a weedwhip with a natural piercing or slashing weapon is exposed to its poison.

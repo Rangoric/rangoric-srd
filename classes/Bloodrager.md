@@ -10,6 +10,9 @@ will: poor
 skill-points: "4 + Int modifier"
 status: draft
 pi-review: 2026-11-09
+kind: "Class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: bloodrager-spellcasting-level
     name: "Spellcasting"
@@ -1075,9 +1078,17 @@ cards:
       - spend: spent
 ---
 
-## Character Classes
+# Bloodrager
 
-### Bloodrager
+_Class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d10
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** Full
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Fortitude
+- **Skill Points** 4 + Int
+- **Alignment** Any
 
 While many ferocious combatants can tap into a deep reservoir of buried rage, bloodragers have an intrinsic power that seethes within. Like sorcerers, bloodragers' veins surge with arcane power. While sorcerers use this power for spellcasting, bloodragers enter an altered state in which their bloodline becomes manifest, where the echoes of their strange ancestry lash out with devastating power. In these states, bloodragers can cast some arcane spells instinctively. The bloodrager’s magic is as fast, violent, and seemingly unstoppable as their physical prowess.
 
@@ -1085,19 +1096,9 @@ While many ferocious combatants can tap into a deep reservoir of buried rage, bl
 
 **Parent Classes**: [[rangoric-srd/classes/Barbarian|Barbarian]] and [[rangoric-srd/classes/Sorcerer|Sorcerer]].
 
-**Alignment**: Any.
-
-**Hit Die**: d10.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Full (1 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Fortitude, poor Reflex and Will.
-
-###### Class Skills
+## Class Skills
 
 The bloodrager’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Acrobatics|Acrobatics]] (Dex), [[rangoric-srd/skills/Arcana|Arcana]] (Int), [[rangoric-srd/skills/Athletics|Athletics]] (Str), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] (Wis), [[rangoric-srd/skills/Intimidation|Intimidation]] (Cha), [[rangoric-srd/skills/Investigation|Investigation]] (Int), [[rangoric-srd/skills/Mysticism|Mysticism]] (Int), and [[rangoric-srd/skills/Perception|Perception]] (Wis).
-
-**Skill Points at Each Level**: 4 + Int modifier.
 
 **Table: The Bloodrager** ^table-the-bloodrager
 
@@ -1149,7 +1150,7 @@ The bloodrager’s class skills (and the key ability for each skill) are [[rango
 | 19th  | 6   | 6   | 6   | 5   |
 | 20th  | 6   | 6   | 6   | 5   |
 
-###### Class Features
+## Class Features
 
 All of the following are class features of the bloodrager.
 
@@ -1169,7 +1170,7 @@ If the bloodrager takes levels in another class that grants a bloodline (such as
 
 The bloodlines are in [[rangoric-srd/class-options/bloodrager-bloodlines/Bloodrager Bloodlines|Bloodrager Bloodlines]]: [[rangoric-srd/class-options/bloodrager-bloodlines/Aberrant Bloodline (Bloodrager)|aberrant]], [[rangoric-srd/class-options/bloodrager-bloodlines/Abyssal Bloodline (Bloodrager)|abyssal]], [[rangoric-srd/class-options/bloodrager-bloodlines/Arcane Bloodline (Bloodrager)|arcane]], [[rangoric-srd/class-options/bloodrager-bloodlines/Celestial Bloodline (Bloodrager)|celestial]], [[rangoric-srd/class-options/bloodrager-bloodlines/Destined Bloodline (Bloodrager)|destined]], [[rangoric-srd/class-options/bloodrager-bloodlines/Draconic Bloodline (Bloodrager)|draconic]], [[rangoric-srd/class-options/bloodrager-bloodlines/Elemental Bloodline (Bloodrager)|elemental]], [[rangoric-srd/class-options/bloodrager-bloodlines/Fey Bloodline (Bloodrager)|fey]], [[rangoric-srd/class-options/bloodrager-bloodlines/Infernal Bloodline (Bloodrager)|infernal]], [[rangoric-srd/class-options/bloodrager-bloodlines/Undead Bloodline (Bloodrager)|undead]].
 
-**Bloodrage (Su)**: The bloodrager’s source of internal power grants him the ability to bloodrage. Bloodrage works as the barbarian’s [[rangoric-srd/classes/Barbarian#^barbarian-rage|rage]], with bloodrager levels counting as barbarian levels: it lasts the same number of rounds per day, gives the same bonuses and penalty, carries the same limits while it lasts, and leaves him [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]] afterward in the same way. It differs from rage in these ways: ^bloodrager-bloodrage
+**Bloodrage (Su)**: The bloodrager’s source of internal power grants him the ability to bloodrage. Bloodrage works as the barbarian’s [[rangoric-srd/classes/Barbarian#^barbarian-rage|rage]], with bloodrager levels counting as barbarian levels: it lasts the same number of rounds per day, gives the same bonuses and penalty, carries the same limits while it lasts, and leaves him [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigued]] afterward in the same way. It differs from rage in these ways: ^bloodrager-bloodrage
 
 - It is a supernatural ability, not an extraordinary one.
 - It wakes his bloodline: his [[rangoric-srd/classes/Bloodrager#^bloodrager-bloodline|bloodline powers]] work only while he bloodrages, unless a power says otherwise.
@@ -1179,7 +1180,7 @@ Bloodrage counts as the barbarian’s rage class feature for the purpose of feat
 
 **Fast Movement (Ex)**: A bloodrager’s land speed is faster than is normal for his ancestry by 10 feet. This benefit applies only when he is wearing no armor, light armor, or medium armor, and not carrying a heavy load. Apply this bonus before modifying the bloodrager’s speed due to any armor worn or load carried. This bonus stacks with any other bonuses to the bloodrager’s land speed. ^bloodrager-fast-movement
 
-**Uncanny Dodge (Ex)**: At 2nd level, a bloodrager can react to danger before his senses would normally allow him to do so. He cannot be caught [[rangoric-srd/rules/Special Abilities and Conditions#^flat-footed|flat-footed]], nor does he lose his Dexterity bonus to AC if the attacker is [[rangoric-srd/rules/conditions/Invisibility (Condition)|invisible]]. He still loses his Dexterity bonus to AC if immobilized. A bloodrager with this ability can still lose his Dexterity bonus to AC if an opponent successfully uses the feint action against him. ^bloodrager-uncanny-dodge
+**Uncanny Dodge (Ex)**: At 2nd level, a bloodrager can react to danger before his senses would normally allow him to do so. He cannot be caught [[rangoric-srd/rules/conditions/Flat-Footed (Condition)|flat-footed]], nor does he lose his Dexterity bonus to AC if the attacker is [[rangoric-srd/rules/conditions/Invisibility (Condition)|invisible]]. He still loses his Dexterity bonus to AC if immobilized. A bloodrager with this ability can still lose his Dexterity bonus to AC if an opponent successfully uses the feint action against him. ^bloodrager-uncanny-dodge
 
 If a bloodrager already possesses uncanny dodge from a different class, he automatically gains [[rangoric-srd/classes/Bloodrager#^bloodrager-improved-uncanny-dodge|improved uncanny dodge]] instead.
 
@@ -1209,7 +1210,7 @@ Greater bloodrage counts as the barbarian’s greater rage ability for the purpo
 
 **Indomitable Will (Ex)**: At 14th level, a bloodrager gains a +4 bonus on Will Defense against enchantment spells while bloodraging. This bonus stacks with all other modifiers, including the morale bonus on Will Defense he also receives during his bloodrage. ^bloodrager-indomitable-will
 
-**Tireless Bloodrage (Su)**: At 17th level, a bloodrager’s bloodrage works as the barbarian’s [[rangoric-srd/classes/Barbarian#^barbarian-tireless-rage|tireless rage]]: he no longer becomes [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]] at the end of his bloodrage. ^bloodrager-tireless-bloodrage
+**Tireless Bloodrage (Su)**: At 17th level, a bloodrager’s bloodrage works as the barbarian’s [[rangoric-srd/classes/Barbarian#^barbarian-tireless-rage|tireless rage]]: he no longer becomes [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigued]] at the end of his bloodrage. ^bloodrager-tireless-bloodrage
 
 **Mighty Bloodrage (Su)**: At 20th level, a bloodrager’s bloodrage gains the bonuses of the barbarian’s [[rangoric-srd/classes/Barbarian#^barbarian-mighty-rage|mighty rage]]. Furthermore, the spell he can apply to himself at the beginning of a bloodrage due to the [[rangoric-srd/classes/Bloodrager#^bloodrager-greater-bloodrage|greater bloodrage]] class feature is not limited to only spells of 2nd level or lower. ^bloodrager-mighty-bloodrage
 

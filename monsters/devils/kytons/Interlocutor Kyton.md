@@ -74,4 +74,4 @@ Interlocutor kytons speak Common and Infernal.
 
 **[[rangoric-srd/monsters/abilities/Surgical Strikes|Surgical Strikes]] (Ex)**: An interlocutor's claws threaten a critical hit on a roll of 19–20. On a successful critical hit, that claw deals 2d6 bleed damage rather than 1d6.
 
-**[[rangoric-srd/monsters/abilities/Unnerving Gaze (Interlocutor Kyton)|Unnerving Gaze]] (Ex)**: A creature that succumbs to an interlocutor's unnerving gaze becomes [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] for 1 round as it becomes convinced that it recognizes some of its own body parts entangled in the interlocutor's body.
+**[[rangoric-srd/monsters/abilities/Unnerving Gaze (Interlocutor Kyton)|Unnerving Gaze]] (Ex)**: A creature that succumbs to an interlocutor's unnerving gaze becomes [[rangoric-srd/rules/conditions/Staggered (Condition)|staggered]] for 1 round as it becomes convinced that it recognizes some of its own body parts entangled in the interlocutor's body.

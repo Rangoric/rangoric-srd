@@ -11,6 +11,9 @@ skill-points: "2 + Int modifier"
 ancestry: "[[rangoric-srd/ancestries/Dwarf|dwarves]]"
 status: draft
 pi-review: 2026-11-09
+kind: "Ancestry class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: dwarf-paragon-features
     name: "Class Features"
@@ -136,9 +139,17 @@ cards:
       - cards-by-template: duergar
 ---
 
-## Character Classes
+# Dwarf Paragon
 
-### Dwarf Paragon
+_Ancestry class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d10
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** Full
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Fortitude
+- **Skill Points** 2 + Int
+- **Alignment** Any
 
 **Ancestry**: only [[rangoric-srd/ancestries/Dwarf|dwarves]] can take levels in this class. It is a [[rangoric-srd/unearthed-arcana/Ancestry Paragon|ancestry paragon]] class; the rules all paragon classes share are there.
 
@@ -162,7 +173,7 @@ Dwarf paragons, like other members of their ancestry, consider the building of t
 
 **Other Classes:** In general, the reactions of a dwarf paragon are governed more by how an individual or ancestry interacts with the dwarven community than by class or personal training but some general attitudes are common to most dwarf paragons. Dwarf paragons generally get along well with dwarf fighters, paladins, and clerics, although they appreciate anyone who is willing to work in the best interests of the dwarven people. Dwarf paragons see wizards and sorcerers as important allies in the defense and promotion of the dwarven people, but powerful spellcasters of any kind can pose a threat to an entire community, making dwarf paragons wary of their power. ^dwarf-paragon-other-classes
 
-##### Game Rule Information
+## Game Rule Information
 
 **Table: The Dwarf Paragon**
 
@@ -178,19 +189,11 @@ Dwarf paragons have the following game statistics.
 
 **Alignment:** Any.
 
-**Hit Die:** d10.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Full (1 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Fortitude, poor Reflex and Will.
-
-###### Class Skills
+## Class Skills
 
 The dwarf paragon's class skills (and the key ability for each skill) are [[rangoric-srd/skills/Athletics|Athletics]] (Str), [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] (Int), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] (Wis), [[rangoric-srd/skills/Intimidation|Intimidation]] (Cha), and [[rangoric-srd/skills/Sense Motive|Sense Motive]] (Wis).
 
-**Skill Points at Each Level:** 2 + Int modifier.
-
-###### Class Features
+## Class Features
 
 All of the following are class features of the dwarf paragon class.
 

@@ -22,5 +22,5 @@ A poison; how afflictions work, and what each line means, is in [[rangoric-srd/r
 - **Attack**: +6 vs Fortitude
 - **Onset**: 1 hour
 - **Frequency**: 1/hour
-- **Effect**: 2d4 Dex damage and 1d4 Con damage, and [[rangoric-srd/rules/Special Abilities and Conditions#^sickened|sickened]] until the damage is healed/1 Con damage
+- **Effect**: 2d4 Dex damage and 1d4 Con damage, and [[rangoric-srd/rules/conditions/Sickened (Condition)|sickened]] until the damage is healed/1 Con damage
 - **Cure**: 1 miss

@@ -4,6 +4,9 @@ section: "Feats"
 prerequisites: "Base attack bonus +7, ability to cast 2nd-level bloodrager spells, bloodrage class feature."
 status: draft
 pi-review: 2026-11-09
+kind: "Feat"
+summary: "While you are bloodraging, at the end of a charge you can expend a bloodrager spell slot as a swift action to imbue your charge attack with extra power. You deal an additional 1d6 points of damage per level of the spell slot expended."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: blasting-charge
     name: "Blasting Charge"
@@ -27,9 +30,11 @@ cards:
 
 # Blasting Charge
 
-You funnel the power of your bloodrage into a strike capable of erupting with arcane power.
+_Feat_
 
-**Prerequisites**: Base attack bonus +7, ability to cast 2nd-level [[rangoric-srd/classes/Bloodrager#^bloodrager-spells|bloodrager spells]], [[rangoric-srd/classes/Bloodrager#^bloodrager-bloodrage|bloodrage]] class feature.
+- **Prerequisites** Base attack bonus +7, ability to cast 2nd-level [[rangoric-srd/classes/Bloodrager#^bloodrager-spells|bloodrager spells]], [[rangoric-srd/classes/Bloodrager#^bloodrager-bloodrage|bloodrage]] class feature
+
+You funnel the power of your bloodrage into a strike capable of erupting with arcane power.
 
 **Benefit**: While you are [[rangoric-srd/classes/Bloodrager#^bloodrager-bloodrage|bloodraging]], at the end of a [[rangoric-srd/combat/Combat Special Attacks#Charge|charge]] you can expend a bloodrager spell slot as a swift action to imbue your charge attack with extra power. You deal an additional 1d6 points of damage per level of the spell slot expended. This extra damage is force damage, and it’s not multiplied in the case of a critical hit.
 

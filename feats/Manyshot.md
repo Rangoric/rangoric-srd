@@ -5,6 +5,9 @@ prerequisites: "Dex 17, Point Blank Shot, Rapid Shot, base attack bonus +6"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "As a standard action, you may fire two arrows at a single opponent within 30 feet. Both arrows use the same attack roll (with a –4 penalty) to determine success and deal damage normally (but see Special)."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: manyshot
     name: "Manyshot"
@@ -127,7 +130,9 @@ cards:
 
 # Manyshot
 
-**Prerequisites**: Dex 17, Point Blank Shot, Rapid Shot, base attack bonus +6
+_Fighter bonus feat_
+
+- **Prerequisites** Dex 17, Point Blank Shot, Rapid Shot, base attack bonus +6
 
 **Benefit**: As a standard action, you may fire two arrows at a single opponent within 30 feet. Both arrows use the same attack roll (with a –4 penalty) to determine success and deal damage normally (but see Special).
 

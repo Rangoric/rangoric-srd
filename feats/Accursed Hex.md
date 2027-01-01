@@ -5,13 +5,18 @@ prerequisites: "Hex class feature."
 status: draft
 pi-review: 2026-11-08
 shared_core_supported: false
+kind: "Feat"
+summary: "When you target a creature with a hex that cannot target the same creature more than once per day, and the hex misses that creature, you can target the creature with the same hex a second time before the end of your next turn."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Accursed Hex
 
-You can make a second attempt at failed hexes.
+_Feat_
 
-**Prerequisites**: [[rangoric-srd/class-options/hexes/Hexes|Hex]] class feature.
+- **Prerequisites** [[rangoric-srd/class-options/hexes/Hexes|Hex]] class feature
+
+You can make a second attempt at failed hexes.
 
 **Benefit**: When you target a creature with a hex that cannot target the same creature more than once per day, and the hex misses that creature, you can target the creature with the same hex a second time before the end of your next turn. If the second attempt fails, you can make no further attempts to target that creature with the same hex for 1 day.
 

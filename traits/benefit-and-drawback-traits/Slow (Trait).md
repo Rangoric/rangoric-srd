@@ -5,11 +5,14 @@ trait-type: "benefit and drawback"
 tags: [trait-type/benefit-and-drawback]
 status: draft
 pi-review: 2026-11-24
+kind: "Benefit-and-drawback trait, an optional rule"
+summary: "Add +1 to your hit points gained at each level."
+cssclasses: [srd-card, srd-trait]
 ---
 
 # Slow
 
-**Category**: [[rangoric-srd/unearthed-arcana/Traits|benefit-and-drawback trait]], an optional rule.
+_[[rangoric-srd/unearthed-arcana/Traits|Benefit-and-drawback trait]], an optional rule_
 
 You are slow, but sturdier than average members of your ancestry.
 

@@ -65,7 +65,7 @@ Its creator usually shapes this golem to serve as a guardian, and it is often pl
 
 The mirror fiend is a dangerous combatant. Its bewildering manifestation is enough to leave most opponents more than a little intimidated. The fiend's typical strategy is to focus on offense, letting its resilient frame bear the brunt of any resistance. It tends to stay close to its mirror though, in order to protect it. A mirror fiend focuses on one foe at a time, attacking those closest first.
 
-**Frightful Presence (Ex)**: When a mirror fiend exits its mirror, it does so suddenly, leaving witnesses [[rangoric-srd/rules/Special Abilities and Conditions#^shaken|shaken]]. The mirror fiend attacks at +4 the Will of each creature that witnesses its appearance and has fewer Hit Dice than the mirror fiend; on a hit, the creature becomes shaken for 2d6 rounds. An opponent the attack misses is immune to that mirror fiend's frightful presence for 24 hours. The attack bonus is Charisma-based.
+**Frightful Presence (Ex)**: When a mirror fiend exits its mirror, it does so suddenly, leaving witnesses [[rangoric-srd/rules/conditions/Shaken (Condition)|shaken]]. The mirror fiend attacks at +4 the Will of each creature that witnesses its appearance and has fewer Hit Dice than the mirror fiend; on a hit, the creature becomes shaken for 2d6 rounds. An opponent the attack misses is immune to that mirror fiend's frightful presence for 24 hours. The attack bonus is Charisma-based.
 
 **Fast Healing (Ex)**: The mirror fiend enjoys the benefits of fast healing 10 while it is merged with its mirror. Outside of its mirror, the fiend lacks this ability.
 

@@ -5,6 +5,9 @@ prerequisites: "Weapon Specialization with selected ranged weapon."
 status: draft
 pi-review: 2026-11-06
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "Choose one type of ranged weapon. You don’t provoke attacks of opportunity when you fire it while threatened."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: point-blank-master
     name: "Point Blank Master"
@@ -40,7 +43,9 @@ cards:
 
 # Point Blank Master
 
-**Prerequisites**: [[rangoric-srd/feats/Weapon Specialization|Weapon Specialization]] with the selected ranged weapon.
+_Fighter bonus feat_
+
+- **Prerequisites** [[rangoric-srd/feats/Weapon Specialization|Weapon Specialization]] with the selected ranged weapon
 
 **Benefit**: Choose one type of ranged weapon. You don’t provoke attacks of opportunity when you fire it while threatened.
 

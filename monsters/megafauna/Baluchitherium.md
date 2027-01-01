@@ -59,6 +59,6 @@ pi-review: 2026-11-22
 - **Advancement**: —
 - **Level Adjustment**: —
 
-The immense baluchitherium stands nearly 18 feet high at the shoulder, measures 30 feet from end to end, and weighs 40,000 pounds. Despite its size, it lives a peaceful life pulling leaves from the tops of trees unless startled into action. When [[rangoric-srd/rules/Special Abilities and Conditions#^panicked|panicked]], a baluchitherium tramples any obstacle in its path. If confronted, it smashes its tormentors with its elephantine feet.
+The immense baluchitherium stands nearly 18 feet high at the shoulder, measures 30 feet from end to end, and weighs 40,000 pounds. Despite its size, it lives a peaceful life pulling leaves from the tops of trees unless startled into action. When [[rangoric-srd/rules/conditions/Panicked (Condition)|panicked]], a baluchitherium tramples any obstacle in its path. If confronted, it smashes its tormentors with its elephantine feet.
 
 A properly trained baluchitherium makes a capable mount for ettins, ogres, smaller giants, or other Large humanoids, and is one of the few mammals other than an elephant able to fill that role. Its relatively ponderous pace limits its usefulness to some extent, but its strength often more than makes up for this shortcoming.

@@ -4,6 +4,9 @@ section: "Feats"
 prerequisites: "Ki pool class feature."
 status: draft
 pi-review: 2026-11-08
+kind: "Feat"
+summary: "Your ki pool increases by 2."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: extra-ki
     name: "Extra Ki"
@@ -19,9 +22,11 @@ cards:
 
 # Extra Ki
 
-You can use your ki pool more times per day than most.
+_Feat_
 
-**Prerequisites**: [[rangoric-srd/rules/Ki Pool|Ki pool]] class feature.
+- **Prerequisites** [[rangoric-srd/rules/Ki Pool|Ki pool]] class feature
+
+You can use your ki pool more times per day than most.
 
 **Benefit**: Your ki pool increases by 2.
 

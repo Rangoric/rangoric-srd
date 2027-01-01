@@ -66,7 +66,7 @@ The greater jabberwock is a ferocious creature and attacks any creature it encou
 
 **Breath Weapon (Su)**: A greater jabberwock possesses the ability to breathe a cone of fire dealing 12d8 points of fire damage. It attacks victims at +15 vs Reflex, and a miss halves this damage. This ability is a standard action and once used, cannot be used again for 1d4 rounds.
 
-**Frightful Presence (Ex)**: Any creature that encounters a greater jabberwock is attacked at +10 vs Will, and becomes [[rangoric-srd/rules/Special Abilities and Conditions#^panicked|panicked]] on a hit.
+**Frightful Presence (Ex)**: Any creature that encounters a greater jabberwock is attacked at +10 vs Will, and becomes [[rangoric-srd/rules/conditions/Panicked (Condition)|panicked]] on a hit.
 
 **Improved Grab (Ex)**: To use this ability, the greater jabberwock must hit with one of its claw attacks.
 

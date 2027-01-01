@@ -3,9 +3,14 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "You can shift your focus from defense to offense."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Reckless Offense
+
+_Feat_
 
 You can shift your focus from defense to offense.
 

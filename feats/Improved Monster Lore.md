@@ -4,6 +4,9 @@ section: "Feats"
 prerequisites: "Monster lore class feature."
 status: draft
 pi-review: 2026-11-10
+kind: "Feat"
+summary: "You gain a sacred bonus on all skill checks to identify the abilities and weaknesses of creatures equal to 1/2 your level in classes that grant you the monster lore class feature."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: improved-monster-lore
     name: "Improved Monster Lore"
@@ -69,8 +72,10 @@ cards:
 
 # Improved Monster Lore
 
-You are obsessed with the abilities and weaknesses of monsters.
+_Feat_
 
-**Prerequisites**: [[rangoric-srd/classes/Inquisitor (Class)#^inquisitor-monster-lore|monster lore]] class feature.
+- **Prerequisites** [[rangoric-srd/classes/Inquisitor (Class)#^inquisitor-monster-lore|monster lore]] class feature
+
+You are obsessed with the abilities and weaknesses of monsters.
 
 **Benefit**: You gain a sacred bonus on all skill checks to [[rangoric-srd/skills/Identifying Creatures|identify the abilities and weaknesses of creatures]] equal to 1/2 your level in classes that grant you the monster lore class feature.

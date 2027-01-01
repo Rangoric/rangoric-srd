@@ -3,9 +3,14 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: 2026-11-06
+kind: "Feat"
+summary: "You can use Persuasion or Intimidation to make a creature respond to you with hostility. Either way, it takes a standard action that doesn’t provoke attacks of opportunity, with a DC of 10 + the target’s Hit Dice + its Wisdom modifier."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Antagonize
+
+_Feat_
 
 Whether with biting remarks or hurtful words, you are adept at making creatures angry with you.
 

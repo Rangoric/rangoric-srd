@@ -5,13 +5,18 @@ prerequisites: "Base attack bonus +5, natural weapon ancestry trait, tengu."
 status: draft
 pi-review: 2026-11-12
 tags: [fighter-bonus, ancestry-feat]
+kind: "Fighter bonus, ancestry feat"
+summary: "Increase the damage of your beak (the tengu’s bite) attack to 1d6. Furthermore, when you confirm a critical hit with your beak attack, you also deal 1 point of bleed damage."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Blood Beak
 
-Your bleed attack is bloody and dangerous.
+_Fighter bonus, ancestry feat_
 
-**Prerequisites**: Base attack bonus +5, natural weapon ancestry trait, [[rangoric-srd/ancestries/Tengu|tengu]].
+- **Prerequisites** Base attack bonus +5, natural weapon ancestry trait, [[rangoric-srd/ancestries/Tengu|tengu]]
+
+Your bleed attack is bloody and dangerous.
 
 **Benefit**: Increase the damage of your beak (the tengu’s bite) attack to 1d6. Furthermore, when you confirm a critical hit with your beak attack, you also deal 1 point of bleed damage.
 

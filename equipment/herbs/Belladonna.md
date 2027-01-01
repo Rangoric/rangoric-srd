@@ -29,7 +29,7 @@ tags: [item, affliction-type/poison]
 - **Type**: poison, ingested (its macerated oil also contact or injury)
 - **Attack**: +5 vs Fortitude
 - **Frequency**: 1/minute for 2 minutes
-- **Effect**: [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]] for 1 minute/1d8 damage
+- **Effect**: [[rangoric-srd/rules/conditions/Nauseated (Condition)|nauseated]] for 1 minute/1d8 damage
 
 This plant, the largest of the nightshades, has reddish stalks, bright green leaves with red ribs, and dull purple berries and flowers. Belladonna is highly poisonous and generally only harvested by those creating toxins and poisons. Despite its dangers, belladonna is also used by adepts and some religions in an infusion (either ingested or dropped into the eyes) to aid with visions and auguries in a ritual setting.
 

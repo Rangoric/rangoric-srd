@@ -68,7 +68,7 @@ A sirrush’s natural weapons are treated as epic for the purpose of overcoming 
 
 #### Combat
 
-Stunning Roar (Ex): Every 1d4 rounds, a sirrush can loose a sonic attack of such volume that it [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stuns]] all creatures in a 60-foot spread for 1d4 rounds if it hits their Fortitude (+37, or +41 for a three-headed sirrush). The attack bonus is
+Stunning Roar (Ex): Every 1d4 rounds, a sirrush can loose a sonic attack of such volume that it [[rangoric-srd/rules/conditions/Stunned (Condition)|stuns]] all creatures in a 60-foot spread for 1d4 rounds if it hits their Fortitude (+37, or +41 for a three-headed sirrush). The attack bonus is
 
 Pounce (Ex): If a sirrush charges or leaps upon a foe during its first round of combat, it can make a full attack even if it has already taken a move action.
 

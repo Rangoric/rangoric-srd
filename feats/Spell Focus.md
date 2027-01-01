@@ -3,6 +3,9 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "Add +1 to the attack bonus of all spells from the school of magic you select."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: spell-focus
     name: "Spell Focus"
@@ -80,6 +83,8 @@ cards:
 ---
 
 # Spell Focus
+
+_Feat_
 
 Choose a school of magic.
 

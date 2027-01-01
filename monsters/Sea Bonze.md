@@ -69,4 +69,4 @@ Sea bonzes speak Aquan and Common.
 
 ### Combat
 
-**[[rangoric-srd/monsters/abilities/Dooming Gaze|Dooming Gaze]] (Su)**: Paralyzed with fear for 1 round, 60 feet, +17 vs Will. A creature that is already [[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed|paralyzed]] by this gaze attack and is hit again, paralyzed for 1 more round, gains 1 negative level (+17 vs Fortitude to remove after 24 hours). The paralysis effect of this gaze is a mind-affecting fear effect, but the negative level is not. The attack bonus is Charisma-based.
+**[[rangoric-srd/monsters/abilities/Dooming Gaze|Dooming Gaze]] (Su)**: Paralyzed with fear for 1 round, 60 feet, +17 vs Will. A creature that is already [[rangoric-srd/rules/conditions/Paralyzed (Condition)|paralyzed]] by this gaze attack and is hit again, paralyzed for 1 more round, gains 1 negative level (+17 vs Fortitude to remove after 24 hours). The paralysis effect of this gaze is a mind-affecting fear effect, but the negative level is not. The attack bonus is Charisma-based.

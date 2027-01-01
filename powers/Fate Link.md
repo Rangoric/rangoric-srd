@@ -30,7 +30,7 @@ Clairsentience
 **Power Resistance:** Yes  
 **Power Points:** 5
 
-You temporarily link the fates of any two creatures, if the power hits both. If either linked creature experiences pain, both feel it. When one loses hit points, the other loses the same amount. If one takes nonlethal damage, so does the other. If one creature is subjected to an effect to which it is immune (such as a type of energy damage), the linked creature is not subjected to it either. If one dies, the power immediately attacks the other’s Fortitude with its attack bonus, and on a hit that creature gains two [[rangoric-srd/rules/Special Abilities and Conditions#^energy-drained|negative levels]].
+You temporarily link the fates of any two creatures, if the power hits both. If either linked creature experiences pain, both feel it. When one loses hit points, the other loses the same amount. If one takes nonlethal damage, so does the other. If one creature is subjected to an effect to which it is immune (such as a type of energy damage), the linked creature is not subjected to it either. If one dies, the power immediately attacks the other’s Fortitude with its attack bonus, and on a hit that creature gains two [[rangoric-srd/rules/conditions/Energy Drained (Condition)|negative levels]].
 
 No other effects are transferred by the fate link.
 

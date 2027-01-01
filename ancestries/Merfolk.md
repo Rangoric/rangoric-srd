@@ -3,6 +3,12 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+kind: "Humanoid (aquatic)"
+ability-scores: "+2 Dex, +2 Con, +2 Cha"
+size: "Medium"
+speed: "5 ft., swim 50 ft."
+image: "[[rangoric-art/pictures/ancestry-default.png]]"
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: merfolk
     name: "Merfolk"
@@ -104,36 +110,31 @@ cards:
         cards: [language-common, language-aquan]
 ---
 
-## Merfolk
+# Merfolk
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aquatic|aquatic]])
-Size: Medium
-Base Speed: 5ft, swim 50ft
-Ability Scores: +2 Dexterity, +2 Constitution, +2 Charisma
-Ancestry Traits:
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aquatic|aquatic]])_
 
-- Low-Light Vision: Merfolk have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
-- Armor: Merfolk have a +2 natural armor bonus.
-- Legless: Merfolk have no legs, and cannot be [[rangoric-srd/combat/Combat Maneuvers#Trip|tripped]].
-- Slow Speed: Merfolk have a base speed of 5 feet. They have a swim speed of 50 feet, which works as described under [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|movement modes]].
-- Amphibious: Merfolk are [[rangoric-srd/monsters/abilities/Amphibious|amphibious]], but prefer not to spend long periods out of the water.
+![[rangoric-art/pictures/ancestry-default.png|300]]
 
-Languages:
+- **Ability Scores** +2 Dex, +2 Con, +2 Cha
+- **Size** Medium
+- **Speed** 5 ft., swim 50 ft.
 
-- [[rangoric-srd/languages/Common|Common]]
-- Aquan
+## Ancestry Traits
 
-Bonus Languages:
+- **Low-Light Vision**: Merfolk have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]].
+- **Armor**: Merfolk have a +2 natural armor bonus.
+- **Legless**: Merfolk have no legs, and cannot be [[rangoric-srd/combat/Combat Maneuvers#Trip|tripped]].
+- **Slow Speed**: Merfolk have a base speed of 5 feet. They have a swim speed of 50 feet, which works as described under [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^movement-modes|movement modes]].
+- **Amphibious**: Merfolk are [[rangoric-srd/monsters/abilities/Amphibious|amphibious]], but prefer not to spend long periods out of the water.
 
-- Aboleth
-- Aklo
-- Draconic
-- Elven
-- Sylvan
+**Languages**: [[rangoric-srd/languages/Common|Common]], Aquan
+
+**Bonus Languages**: Aboleth, Aklo, Draconic, Elven, Sylvan
 
 Level Adjustment: +1 (see [[rangoric-srd/monsters/Monsters as Ancestries#^level-adjustment|level adjustment]])
 
-### Age, Height and Weight
+## Age, Height and Weight
 
 How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#Vital Statistics|Vital Statistics]]. Starting age dice are by [[rangoric-srd/rules/Alignment and Description#^starting-age-groups|class group]]; each age category brings the [[rangoric-srd/rules/Alignment and Description#^aging-effects|aging effects]].
 
@@ -150,11 +151,11 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 | Male   | 5 ft. 10 in. | +2d10           | 145 lb.     | × 5 lb.         |
 | Female | 5 ft. 8 in.  | +2d10           | 135 lb.     | × 5 lb.         |
 
-### Description
+## Description
 
 Merfolk have the upper torsos of well-built and attractive humans and lower halves consisting of the tail and fins of a great fish. Their hair and scales span a wide range of hues, with merfolk in a given region closely resembling each other. Merfolk can breathe air freely but move on dry land only with difficulty, and rarely spend long periods out of water. As an ancestry, merfolk are insular and distrustful of strangers, but individuals, especially adventuring merfolk, break the mold and can be quite garrulous. Merfolk concern themselves more with nature and the arts than with morality and ethical debates, and have a strong inclination toward neutral alignments.
 
-### Alternate Ancestry Traits
+## Alternate Ancestry Traits
 
 A merfolk can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
@@ -164,13 +165,13 @@ A merfolk can take any of these in place of the traits they replace (see [[rango
 | [[rangoric-srd/ancestries/ancestry-traits/Seasinger\|Seasinger]]                    | Low-light vision |
 | [[rangoric-srd/ancestries/ancestry-traits/Strongtail\|Strongtail]]                  | Slow speed       |
 
-### Class Bonuses
+## Class Bonuses
 
 A merfolk gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonuses]] for each level in the class each one names.
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Merfolk]]
 
-### Ancestry Archetypes
+## Ancestry Archetypes
 
 The [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetypes]] available to members of this ancestry.
 

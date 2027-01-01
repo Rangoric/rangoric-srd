@@ -5,6 +5,9 @@ prerequisites: "Shield Proficiency."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "When you perform a shield bash, you may still apply the shield’s shield bonus to your AC."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: improved-shield-bash
     name: "Improved Shield Bash"
@@ -36,7 +39,9 @@ cards:
 
 # Improved Shield Bash
 
-**Prerequisite**: Shield Proficiency.
+_Fighter bonus feat_
+
+- **Prerequisites** Shield Proficiency
 
 **Benefit**: When you perform a shield bash, you may still apply the shield’s shield bonus to your AC.
 

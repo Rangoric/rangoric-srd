@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [metapsionic]
+kind: "Metapsionic feat"
+summary: "You can manifest a power with a moment’s thought."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Quicken Power
+
+_Metapsionic feat_
 
 You can manifest a power with a moment’s thought.
 

@@ -4,13 +4,18 @@ section: "Feats"
 prerequisites: "Fieldcraft 2 ranks."
 status: draft
 pi-review: 2026-11-17
+kind: "Feat"
+summary: "Select one ranger trap. You may use this trap a number of times per day equal to your Wisdom bonus (minimum 1)."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Learn Ranger Trap
 
-You learn how to create one kind of ranger trap.
+_Feat_
 
-**Prerequisites**: [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] 2 ranks.
+- **Prerequisites** [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] 2 ranks
+
+You learn how to create one kind of ranger trap.
 
 **Benefit**: Select one [[rangoric-srd/class-options/ranger-traps/Ranger Traps|ranger trap]]. You may use this trap a number of times per day equal to your Wisdom bonus (minimum 1). The DC for your trap is equal to 10 + 1/2 your character's level + your Wisdom bonus, and it lasts 1 day per two character levels.
 

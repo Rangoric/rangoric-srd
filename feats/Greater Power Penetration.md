@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [psionic]
+kind: "Psionic feat"
+summary: "Your powers are especially potent at breaking through power resistance."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Greater Power Penetration
+
+_Psionic feat_
 
 Your powers are especially potent at breaking through power resistance.
 

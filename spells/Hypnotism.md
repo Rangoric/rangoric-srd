@@ -47,7 +47,7 @@ _Enchantment (Compulsion) \[Mind-Affecting\]_
 - **Defense**: Will
 - **Spell Resistance**: Yes
 
-Your gestures and droning incantation fascinate nearby creatures, causing them to stop and stare blankly at you. In addition, you can use their rapt attention to make your suggestions and requests seem more plausible. Roll 2d4 to see how many total Hit Dice of creatures you affect. Creatures with fewer HD are affected before creatures with more HD. Only creatures that can see or hear you are affected, but they do not need to understand you to be [[rangoric-srd/rules/Special Abilities and Conditions#^fascinated|fascinated]].
+Your gestures and droning incantation fascinate nearby creatures, causing them to stop and stare blankly at you. In addition, you can use their rapt attention to make your suggestions and requests seem more plausible. Roll 2d4 to see how many total Hit Dice of creatures you affect. Creatures with fewer HD are affected before creatures with more HD. Only creatures that can see or hear you are affected, but they do not need to understand you to be [[rangoric-srd/rules/conditions/Fascinated (Condition)|fascinated]].
 
 If you use this spell in combat, each target gains a +2 bonus to its Will Defense against it. If the spell affects only a single creature not in combat at the time, the creature takes a –2 penalty to its Will Defense against it.
 

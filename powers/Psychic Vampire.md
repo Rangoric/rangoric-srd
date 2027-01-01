@@ -37,4 +37,4 @@ If you manifest this power to affect your hand, the next successful melee touch 
 
 If you manifest this power to affect a natural weapon you possess, you must make a successful melee attack with the weapon to gain the power’s benefit.
 
-Against a psionic being that has no power points or a nonpsionic foe, your attack instead deals 2 points of Intelligence, Wisdom, or Charisma [[rangoric-srd/rules/Special Abilities and Conditions#^ability-damaged|damage]] (your choice).
+Against a psionic being that has no power points or a nonpsionic foe, your attack instead deals 2 points of Intelligence, Wisdom, or Charisma [[rangoric-srd/rules/conditions/Ability Damaged (Condition)|damage]] (your choice).

@@ -5,13 +5,18 @@ prerequisites: "Exposure to alter self spell."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [spelltouched]
+kind: "Spelltouched feat"
+summary: "Choose one specific form that you've turned yourself into with the alter self spell. Once per day, you can use alter self as a spell-like ability to turn yourself into this form for 1 minute."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Momentary Alteration
 
-You can briefly transform yourself into a second form, acquiring its physical qualities.
+_Spelltouched feat_
 
-**Prerequisite:** Exposure to [[rangoric-srd/spells/Alter Self|alter self]] spell.
+- **Prerequisites** Exposure to [[rangoric-srd/spells/Alter Self|alter self]] spell
+
+You can briefly transform yourself into a second form, acquiring its physical qualities.
 
 **Benefit:** Choose one specific form that you've turned yourself into with the [[rangoric-srd/spells/Alter Self|alter self]] spell. Once per day, you can use alter self as a spell-like ability to turn yourself into this form for 1 minute.
 

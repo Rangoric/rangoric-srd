@@ -419,7 +419,7 @@ When your negative hit point total is equal to or greater than your Constitution
 
 ##### Disabled (0 Hit Points)
 
-When your current hit points drop to exactly 0, you’re disabled. You gain the [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] condition and can only take a single move or standard action each turn (but not both, nor can you take full actions). You can take move actions without further injuring yourself, but if you perform any standard action (or any other strenuous action) you take 1 point of damage after completing the act. Unless your activity increased your hit points, you are now at –1 hit points, and you’re dying. ^disabled
+When your current hit points drop to exactly 0, you’re disabled. You gain the [[rangoric-srd/rules/conditions/Staggered (Condition)|staggered]] condition and can only take a single move or standard action each turn (but not both, nor can you take full actions). You can take move actions without further injuring yourself, but if you perform any standard action (or any other strenuous action) you take 1 point of damage after completing the act. Unless your activity increased your hit points, you are now at –1 hit points, and you’re dying. ^disabled
 
 Healing that raises your hit points above 0 makes you fully functional again, just as if you’d never been reduced to 0 or fewer hit points.
 
@@ -445,7 +445,7 @@ The Dead At, Dead, Dying, Stable, Disabled and Healthy queries follow these rule
 
 On the character’s next turn after being reduced to negative hit points (but not dead), and on all later turns, he must make a DC 10 Constitution check to become stable. He takes a penalty on this roll equal to his negative hit point total. A natural 20 on this check is an automatic success. A character who is stable doesn’t need to make this check. If he fails it, he loses 1 hit point. (A character who’s unconscious or dying can’t use any special action that changes the initiative count on which his action occurs.) ^stabilizing
 
-Characters taking continuous damage, such as from an _[[rangoric-srd/spells/Acid Arrow|acid arrow]]_ or a [[rangoric-srd/rules/Special Abilities and Conditions#^bleed|bleed]] effect, automatically fail all Constitution checks made to stabilize. Such characters lose 1 hit point per round in addition to the continuous damage.
+Characters taking continuous damage, such as from an _[[rangoric-srd/spells/Acid Arrow|acid arrow]]_ or a [[rangoric-srd/rules/conditions/Bleed (Condition)|bleed]] effect, automatically fail all Constitution checks made to stabilize. Such characters lose 1 hit point per round in addition to the continuous damage.
 
 You can keep a dying character from losing any more hit points and make him stable with the [[rangoric-srd/actions/Stabilize (Action)|Stabilize]] action, a [[rangoric-srd/actions/First Aid|First Aid]] action.
 

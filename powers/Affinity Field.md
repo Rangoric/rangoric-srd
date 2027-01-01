@@ -30,6 +30,6 @@ Defense: Fortitude (potentially harmless)
 Power Resistance: Yes  
 Power Points: 17
 
-You create an affinity feedback loop with all creatures within the area. While the duration lasts, affected creatures take all damage (including [[rangoric-srd/rules/Special Abilities and Conditions#^ability-damaged|ability damage]]) as you do and heal all wounds as you do. Hit points gained or lost persist after this power ends.
+You create an affinity feedback loop with all creatures within the area. While the duration lasts, affected creatures take all damage (including [[rangoric-srd/rules/conditions/Ability Damaged (Condition)|ability damage]]) as you do and heal all wounds as you do. Hit points gained or lost persist after this power ends.
 
 Creatures in range are also subject to magical and psionic effects of 3rd level or lower. Each new power transferred through the affinity field attacks the defenses of creatures that have an affinity to you as if the power were manifested upon them normally. All magical and psionic effects transferred to subjects fade at the end of this power’s duration, although instantaneous effects remain. If you suddenly become immune to a particular effect or power, the effect or power to which you are immune cannot be transferred to creatures that have affinity to you.

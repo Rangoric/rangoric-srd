@@ -21,7 +21,7 @@ This shining, jewel-like scale is usually worn on the forehead between the eyebr
 
 **Spirit naga**: Once per minute, the wearer can attempt to charm a single creature within 30 feet, as the spell _[[rangoric-srd/spells/Charm Person|charm person]]_ (+9 vs Will). _Poison effect_: 1d4 Con damage.
 
-**[[rangoric-srd/monsters/nagas/Lunar Naga|Lunar naga]]**: Once per day, the wearer can spend a standard action to [[rangoric-srd/rules/Special Abilities and Conditions#^fascinated|fascinate]] all creatures within 30 feet, as per the spell _[[rangoric-srd/spells/Hypnotism|hypnotism]]_ (+9 vs Will). _Poison effect_: 1d3 Con and 1 Wis.
+**[[rangoric-srd/monsters/nagas/Lunar Naga|Lunar naga]]**: Once per day, the wearer can spend a standard action to [[rangoric-srd/rules/conditions/Fascinated (Condition)|fascinate]] all creatures within 30 feet, as per the spell _[[rangoric-srd/spells/Hypnotism|hypnotism]]_ (+9 vs Will). _Poison effect_: 1d3 Con and 1 Wis.
 
 **[[rangoric-srd/monsters/nagas/Royal Naga|Royal naga]]**: Once per day, the wearer can attempt to blind or deafen a single creature within 30 feet, as the spell _[[rangoric-srd/spells/Blindness-Deafness|blindness/deafness]]_ (+9 vs Will). _Poison effect_: 1d6 [[rangoric-srd/rules/conditions/Bleed (Condition)|bleed]].
 

@@ -11,6 +11,9 @@ skill-points: "4 + Int modifier"
 ancestry: "[[rangoric-srd/ancestries/Tiefling|tieflings]]"
 status: draft
 pi-review: 2026-11-09
+kind: "Ancestry class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: tiefling-paragon-features
     name: "Class Features"
@@ -126,9 +129,17 @@ cards:
     magnitude: 2
 ---
 
-## Character Classes
+# Tiefling Paragon
 
-### Tiefling Paragon
+_Ancestry class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d8
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 3/4
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** All
+- **Skill Points** 4 + Int
+- **Alignment** Any
 
 **Ancestry**: only [[rangoric-srd/ancestries/Tiefling|tieflings]] can take levels in this class. It is a [[rangoric-srd/unearthed-arcana/Ancestry Paragon|ancestry paragon]] class; the rules all paragon classes share are there.
 
@@ -150,7 +161,7 @@ Tiefling paragons do not see themselves as fellows or champions of their ancestr
 
 **Other Classes:** Tiefling paragons are happy to work with members of other classes, provided that the tiefling can manipulate events to her own ends, make off with choice treasure at opportune moments, or gather information for later use. Evil tieflings, naturally, avoid the company of [[rangoric-srd/classes/Paladin|paladins]], but those tieflings who have dedicated themselves to good actually prefer the company of holy warriors, knowing that a paladin's word will go a long way toward assuring others that the tiefling can be trusted. ^tiefling-paragon-other-classes
 
-##### Game Rule Information
+## Game Rule Information
 
 **Table: The Tiefling Paragon**
 
@@ -166,19 +177,11 @@ Tiefling paragons have the following game statistics.
 
 **Alignment:** Any.
 
-**Hit Die:** d8.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Medium (3/4 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: All good.
-
-###### Class Skills
+## Class Skills
 
 The tiefling paragon's class skills (and the key ability for each skill) are [[rangoric-srd/skills/Deception|Deception]] (Cha), [[rangoric-srd/skills/Imitation|Imitation]] (Int), [[rangoric-srd/skills/Perception|Perception]] (Wis), [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] (Dex), [[rangoric-srd/skills/Stealth|Stealth]] (Dex), and [[rangoric-srd/skills/Theology|Theology]] (Int).
 
-**Skill Points at Each Level:** 4 + Int modifier.
-
-###### Class Features
+## Class Features
 
 All of the following are class features of the tiefling paragon class.
 

@@ -3,6 +3,9 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "You get a +4 bonus on Concentration checks made to cast a spell or use a spell-like ability while on the defensive or while you are grappling or pinned."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: combat-casting
     name: "Combat Casting"
@@ -14,5 +17,7 @@ cards:
 ---
 
 # Combat Casting
+
+_Feat_
 
 **Benefit**: You get a +4 bonus on Concentration checks made to cast a spell or use a spell-like ability while on the defensive or while you are grappling or pinned.

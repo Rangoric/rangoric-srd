@@ -1,6 +1,11 @@
 filters:
   and:
     - file.inFolder("rangoric-srd/traits")
+formulas:
+  Trait: kind
+properties:
+  note.summary:
+    displayName: Summary
 views:
   - type: table
     name: "All notes"
@@ -150,3 +155,16 @@ views:
     sort:
       - property: file.name
         direction: ASC
+  - type: cards
+    name: "Cards"
+    filters:
+      and:
+        - note["srd-type"] == "trait"
+    order:
+      - file.name
+      - formula.Trait
+      - note.summary
+    sort:
+      - property: file.name
+        direction: ASC
+    cardSize: 260

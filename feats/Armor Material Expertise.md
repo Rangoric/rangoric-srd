@@ -5,6 +5,9 @@ prerequisites: "Base attack bonus +6 or fighter level 4th, armor training class 
 status: draft
 pi-review: 2026-12-07
 tags: [fighter-bonus, armor-mastery]
+kind: "Fighter bonus, armor mastery feat"
+summary: "When wearing armor made of one of the materials listed below, you can use the listed ability twice per day."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: armor-material-expertise
     name: "Armor Material Expertise"
@@ -23,9 +26,11 @@ cards:
 
 # Armor Material Expertise
 
-You tap into the potential of your armor’s special material.
+_Fighter bonus, armor mastery feat_
 
-**Prerequisites**: Base attack bonus +6 or fighter level 4th, [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] class feature.
+- **Prerequisites** Base attack bonus +6 or fighter level 4th, [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] class feature
+
+You tap into the potential of your armor’s special material.
 
 **Benefit**: When wearing armor made of one of the [[rangoric-srd/equipment/Special Materials|materials]] listed below, you can use the listed ability twice per day.
 

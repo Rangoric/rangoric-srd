@@ -68,7 +68,7 @@ Quickgrass cannot move. Instead it attacks by causing its prey to slide toward i
 
 **Improved Grab (Ex)**: To use this ability, a quickgrass must hit a smaller opponent with its bite attack. It can then attempt to start a [[rangoric-srd/combat/Combat Maneuvers#Grapple|grapple]] as a free action without provoking an attack of opportunity. If it wins the grapple check, it establishes a hold and can try to swallow its foe in the following round.
 
-**Slick (Ex)**: If the quickgrass detects prey, it can rapidly fold its blades flat towards its center, creating a slick one-way surface that causes all creatures within a 30-foot radius to begin sliding toward its maw. The quickgrass attacks the Reflex of anyone in the area at +9 (higher if on a steep slope); on a hit, the target slides 25 feet toward the quickgrass (provoking an attack of opportunity from the quickgrass upon entering its threatened area), landing [[rangoric-srd/rules/Special Abilities and Conditions#^prone|prone]]. The shrubbery hiding the creature's body is retracted at this point to prevent creatures from grabbing onto it. The attack bonus is Strength-based.
+**Slick (Ex)**: If the quickgrass detects prey, it can rapidly fold its blades flat towards its center, creating a slick one-way surface that causes all creatures within a 30-foot radius to begin sliding toward its maw. The quickgrass attacks the Reflex of anyone in the area at +9 (higher if on a steep slope); on a hit, the target slides 25 feet toward the quickgrass (provoking an attack of opportunity from the quickgrass upon entering its threatened area), landing [[rangoric-srd/rules/conditions/Prone (Condition)|prone]]. The shrubbery hiding the creature's body is retracted at this point to prevent creatures from grabbing onto it. The attack bonus is Strength-based.
 
 Creatures it misses must succeed on DC 15 [[rangoric-srd/skills/Acrobatics|Acrobatics]] checks each round to move in the slick area. Falling causes a creature to slide 25 feet toward the quickgrass, as above.
 
@@ -78,7 +78,7 @@ As the quickgrass's body is buried in the earth, a swallowed creature cannot cut
 
 A Huge quickgrass's gullet can hold 2 Large, 8 Medium or Small, 32 Tiny, 128 Diminutive, or 512 Fine or smaller opponents.
 
-**Blind (Ex)**: Quickgrass is considered [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]] beyond the range of its tremorsense, but is invulnerable to gaze attacks, visual effects of spells such as illusions, and other attack forms that rely on sight.
+**Blind (Ex)**: Quickgrass is considered [[rangoric-srd/rules/conditions/Blinded (Condition)|blinded]] beyond the range of its tremorsense, but is invulnerable to gaze attacks, visual effects of spells such as illusions, and other attack forms that rely on sight.
 
 **Camouflage (Ex)**: Quickgrass looks like normal shrubbery when at rest. A character can recognize it for what it is with a DC 20 [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] or [[rangoric-srd/skills/Nature|Nature]] check.
 

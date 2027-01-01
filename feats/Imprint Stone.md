@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item-creation, psionic-item-creation]
+kind: "Item creation, psionic item creation feat"
+summary: "You can create power stones to store psionic powers."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Imprint Stone
+
+_Item creation, psionic item creation feat_
 
 You can create power stones to store psionic powers.
 

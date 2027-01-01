@@ -21,7 +21,7 @@ Your driving notes make your opponents' hearts race unnaturally.
 
 **Cost**: A feat or a 3rd-level bard spell known.
 
-**Effect**: You create a tempo that first matches your enemies' heartbeats, then quickens them to dangerous levels. When you complete the performance, it attacks the Will of every enemy within 30 feet that can hear it. On a hit, the enemy takes 1d6 points of [[rangoric-srd/rules/Special Abilities and Conditions#^bleed|bleed]] damage as its pounding heart makes it sweat blood. Creatures immune to critical hits are unaffected.
+**Effect**: You create a tempo that first matches your enemies' heartbeats, then quickens them to dangerous levels. When you complete the performance, it attacks the Will of every enemy within 30 feet that can hear it. On a hit, the enemy takes 1d6 points of [[rangoric-srd/rules/conditions/Bleed (Condition)|bleed]] damage as its pounding heart makes it sweat blood. Creatures immune to critical hits are unaffected.
 
 Each round you keep the performance going adds another round to the bleed. Abilities that extend the duration of a bardic performance (such as [[rangoric-srd/feats/Lingering Performance|Lingering Performance]]) affect this masterpiece.
 

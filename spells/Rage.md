@@ -48,4 +48,4 @@ _Enchantment (Compulsion) \[Mind-Affecting\]_
 - **Defense**: None
 - **Spell Resistance**: Yes
 
-Each affected creature gains a +2 morale bonus to Strength and Constitution, a +1 morale bonus on Will Defense, and a –2 penalty to AC. The effect is otherwise identical with a barbarian’s rage except that the subjects aren’t [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]] at the end of the rage.
+Each affected creature gains a +2 morale bonus to Strength and Constitution, a +1 morale bonus on Will Defense, and a –2 penalty to AC. The effect is otherwise identical with a barbarian’s rage except that the subjects aren’t [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigued]] at the end of the rage.

@@ -53,7 +53,7 @@ _Illusion (Phantasm) \[Mind-Affecting, Evil\]_
 
 You send a hideous and unsettling phantasmal vision to a specific creature that you name or otherwise specifically designate.
 
-The nightmare prevents restful sleep and causes 1d10 points of damage. The nightmare leaves the subject [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]] and unable to regain arcane spells for the next 24 hours.
+The nightmare prevents restful sleep and causes 1d10 points of damage. The nightmare leaves the subject [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigued]] and unable to regain arcane spells for the next 24 hours.
 
 The subject’s Will Defense modifier depends on how well you know the subject and what sort of physical connection (if any) you have to that creature.
 
@@ -72,7 +72,7 @@ The subject’s Will Defense modifier depends on how well you know the subject a
 | Possession or garment                      | –4                    |
 | Body part, lock of hair, bit of nail, etc. | –10                   |
 
-Dispel evil cast on the subject while you are casting the spell dispels the nightmare and causes you to be [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]] for 10 minutes per caster level of the dispel evil.
+Dispel evil cast on the subject while you are casting the spell dispels the nightmare and causes you to be [[rangoric-srd/rules/conditions/Stunned (Condition)|stunned]] for 10 minutes per caster level of the dispel evil.
 
 If the recipient is awake when the spell begins, you can choose to cease casting (ending the spell) or to enter a trance until the recipient goes to sleep, whereupon you become alert again and complete the casting. If you are disturbed during the trance, you must succeed on a [[rangoric-srd/spells/Magic Overview#Concentration|Concentration]] check as if you were in the midst of casting a spell or the spell ends.
 

@@ -33,6 +33,6 @@ Telepathy \[Mind-Affecting\]
 **Power Resistance:** Yes  
 **Power Points:** 9
 
-Your will abruptly and brutally crushes the mental essence of any one creature, debilitating its acumen. It attacks the target’s Will, which gets a +4 bonus against it, and on a hit the target collapses [[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]] and [[rangoric-srd/rules/Special Abilities and Conditions#^dying|dying]] at -1 hit points. If it misses, the target takes 3d6 points of damage.
+Your will abruptly and brutally crushes the mental essence of any one creature, debilitating its acumen. It attacks the target’s Will, which gets a +4 bonus against it, and on a hit the target collapses [[rangoric-srd/rules/conditions/Unconscious (Condition)|unconscious]] and [[rangoric-srd/rules/conditions/Dying (Condition)|dying]] at -1 hit points. If it misses, the target takes 3d6 points of damage.
 
 **Augment:** For every 2 additional power points you spend, this power’s damage increases by 1d6 points.

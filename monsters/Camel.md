@@ -70,4 +70,4 @@ The two-humped, or Bactrian, camel is suited to cooler, rocky areas. It is stock
 
 ### Combat
 
-**Spit (Ex)**: Once per hour, a camel can regurgitate the contents of its stomach, spitting the foul material at a single target within 10 feet. The spit attacks the target at +3 vs Fortitude, and on a hit it is [[rangoric-srd/rules/Special Abilities and Conditions#^sickened|sickened]] for 1d4 rounds. The attack bonus is Constitution-based.
+**Spit (Ex)**: Once per hour, a camel can regurgitate the contents of its stomach, spitting the foul material at a single target within 10 feet. The spit attacks the target at +3 vs Fortitude, and on a hit it is [[rangoric-srd/rules/conditions/Sickened (Condition)|sickened]] for 1d4 rounds. The attack bonus is Constitution-based.

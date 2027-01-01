@@ -5,13 +5,18 @@ prerequisites: "Marksman’s Utility, base attack bonus +7, weapon training clas
 status: draft
 pi-review: 2026-12-07
 tags: [fighter-bonus, weapon-mastery]
+kind: "Fighter bonus, weapon mastery feat"
+summary: "In addition to the options allowed by the utility shot gunslinger deed, you gain access to the following utility shots."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Finesse Shot
 
-You can use ranged attacks to perform actions that require finesse.
+_Fighter bonus, weapon mastery feat_
 
-**Prerequisites**: [[rangoric-srd/feats/Marksman’s Utility|Marksman’s Utility]], base attack bonus +7, [[rangoric-srd/classes/Fighter#^fighter-weapon-training|weapon training]] class feature with a ranged weapon.
+- **Prerequisites** [[rangoric-srd/feats/Marksman’s Utility|Marksman’s Utility]], base attack bonus +7, [[rangoric-srd/classes/Fighter#^fighter-weapon-training|weapon training]] class feature with a ranged weapon
+
+You can use ranged attacks to perform actions that require finesse.
 
 **Benefit**: In addition to the options allowed by the [[rangoric-srd/class-options/deeds/Utility Shot (Deed)|utility shot]] [[rangoric-srd/classes/Gunslinger|gunslinger]] deed, you gain access to the following utility shots.
 

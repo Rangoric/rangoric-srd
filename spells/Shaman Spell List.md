@@ -120,7 +120,7 @@ The spells a [[rangoric-srd/classes/Shaman#^shaman-spells|shaman]] can prepare. 
 | [[rangoric-srd/spells/Owl’s Wisdom\|Owl’s Wisdom]]:                             | Subject gains +4 to Wis for 1 min./level.                                                                                                                     |
 | [[rangoric-srd/spells/Remove Paralysis\|Remove Paralysis]]:                     | Frees one or more creatures from paralysis or slow effect.                                                                                                    |
 | [[rangoric-srd/spells/Resist Energy\|Resist Energy]]:                           | Ignores 10 (or more) points of damage/attack from specified energy type.                                                                                      |
-| [[rangoric-srd/spells/Restoration, Lesser\|Restoration, Lesser]]:               | Dispels magical ability penalty or repairs 1d4 [[rangoric-srd/rules/Special Abilities and Conditions#^ability-damaged\|ability damage]].                      |
+| [[rangoric-srd/spells/Restoration, Lesser\|Restoration, Lesser]]:               | Dispels magical ability penalty or repairs 1d4 [[rangoric-srd/rules/conditions/Ability Damaged (Condition)\|ability damage]].                                 |
 | [[rangoric-srd/spells/Scare\|Scare]]:                                           | Panics creatures of less than 6 HD.                                                                                                                           |
 | [[rangoric-srd/spells/Shield Companion\|Shield Companion]]:                     | As shield other, but affecting your companion creature.                                                                                                       |
 | [[rangoric-srd/spells/Sickening Entanglement\|Sickening Entanglement]]:         | As entangle, but plants have sickening sap.                                                                                                                   |
@@ -207,9 +207,9 @@ The spells a [[rangoric-srd/classes/Shaman#^shaman-spells|shaman]] can prepare. 
 | [[rangoric-srd/spells/Planar Ally, Lesser\|Planar Ally, Lesser]] (X):       | Exchange services with a 6 HD extraplanar creature.                                                                                                              |
 | [[rangoric-srd/spells/Poison\|Poison]]:                                     | Touch deals 1d10 Con damage, repeats in 1 min.                                                                                                                   |
 | [[rangoric-srd/spells/Rain of Frogs\|Rain of Frogs]] (M):                   | Summon a swarm of poisonous frogs.                                                                                                                               |
-| [[rangoric-srd/spells/Reincarnate\|Reincarnate]]:                           | Brings [[rangoric-srd/rules/Special Abilities and Conditions#^dead\|dead]] subject back in a random body.                                                        |
+| [[rangoric-srd/spells/Reincarnate\|Reincarnate]]:                           | Brings [[rangoric-srd/rules/conditions/Dead (Condition)\|dead]] subject back in a random body.                                                                   |
 | [[rangoric-srd/spells/Repel Vermin\|Repel Vermin]]:                         | Insects, spiders, and other vermin stay 10 ft. away.                                                                                                             |
-| [[rangoric-srd/spells/Restoration\|Restoration]] (M):                       | Removes negative levels and ability [[rangoric-srd/rules/Special Abilities and Conditions#^ability-drained\|drain]].                                             |
+| [[rangoric-srd/spells/Restoration\|Restoration]] (M):                       | Removes negative levels and ability [[rangoric-srd/rules/conditions/Ability Drained (Condition)\|drain]].                                                        |
 | [[rangoric-srd/spells/Ride the Waves\|Ride the Waves]]:                     | Target can breathe water and swim.                                                                                                                               |
 | [[rangoric-srd/spells/Sands of Time\|Sands of Time]]:                       | Target temporarily ages.                                                                                                                                         |
 | [[rangoric-srd/spells/Scrying\|Scrying]] (F):                               | Spies on subject from a distance.                                                                                                                                |
@@ -256,92 +256,92 @@ The spells a [[rangoric-srd/classes/Shaman#^shaman-spells|shaman]] can prepare. 
 
 ##### 6th-Level Shaman Spells
 
-| Spell Name                                                                            | Brief Description                                                                                |
-| ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
-| [[rangoric-srd/spells/Antilife Shell\|Antilife Shell]]:                               | 10-ft. field hedges out living creatures.                                                        |
-| [[rangoric-srd/spells/Awaken\|Awaken]] (X):                                           | Animal or tree gains human intellect.                                                            |
-| [[rangoric-srd/spells/Banishment\|Banishment]]:                                       | Banishes 2 HD/level of extraplanar creatures.                                                    |
-| [[rangoric-srd/spells/Bear’s Endurance, Mass\|Bear’s Endurance, Mass]]:               | As bear’s endurance, affects one subject/ level.                                                 |
-| [[rangoric-srd/spells/Bull’s Strength, Mass\|Bull’s Strength, Mass]]:                 | As bull’s strength, affects one subject/level.                                                   |
-| [[rangoric-srd/spells/Cone of Cold\|Cone of Cold]]:                                   | 1d6/level cold damage.                                                                           |
-| [[rangoric-srd/spells/Create Undead\|Create Undead]]:                                 | Create ghouls, ghasts, mummies, or mohrgs.                                                       |
-| [[rangoric-srd/spells/Cure Moderate Wounds, Mass\|Cure Moderate Wounds, Mass]]:       | Cures 2d8 damage +1/level for many creatures.                                                    |
-| [[rangoric-srd/spells/Dispel Magic, Greater\|Dispel Magic, Greater]]:                 | As dispel magic, but ends more spells and can dispel an area.                                    |
-| [[rangoric-srd/spells/Eagle’s Splendor, Mass\|Eagle’s Splendor, Mass]]:               | As eagle’s splendor, affects one subject/level.                                                  |
-| [[rangoric-srd/spells/Find the Path\|Find the Path]]:                                 | Shows most direct way to a location.                                                             |
-| [[rangoric-srd/spells/Fire Seeds\|Fire Seeds]]:                                       | Acorns and berries become grenades and bombs.                                                    |
-| [[rangoric-srd/spells/Flesh to Stone\|Flesh to Stone]]:                               | Turns subject creature into statue.                                                              |
-| [[rangoric-srd/spells/Inflict Moderate Wounds, Mass\|Inflict Moderate Wounds, Mass]]: | Deals 2d8 damage +1/level to many creatures.                                                     |
-| [[rangoric-srd/spells/Owl’s Wisdom, Mass\|Owl’s Wisdom, Mass]]:                       | As owl’s wisdom, affects one subject/level.                                                      |
-| [[rangoric-srd/spells/Planar Ally\|Planar Ally]]:                                     | As lesser planar ally, but up to 12 HD.                                                          |
-| [[rangoric-srd/spells/Raise Dead\|Raise Dead]] (M):                                   | Restores life to subject who died as long as one day/level ago.                                  |
-| [[rangoric-srd/spells/Slay Living\|Slay Living]]:                                     | Touch attack deals 12d6 damage + 1/level.                                                        |
-| [[rangoric-srd/spells/Snake Staff\|Snake Staff]] (M):                                 | Transforms wood into snakes to fight for you.                                                    |
-| [[rangoric-srd/spells/Stone to Flesh\|Stone to Flesh]]:                               | Restores [[rangoric-srd/rules/Special Abilities and Conditions#^petrified\|petrified]] creature. |
-| [[rangoric-srd/spells/Wall of Stone\|Wall of Stone]]:                                 | Creates a stone wall that can be shaped.                                                         |
+| Spell Name                                                                            | Brief Description                                                                     |
+| ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------- |
+| [[rangoric-srd/spells/Antilife Shell\|Antilife Shell]]:                               | 10-ft. field hedges out living creatures.                                             |
+| [[rangoric-srd/spells/Awaken\|Awaken]] (X):                                           | Animal or tree gains human intellect.                                                 |
+| [[rangoric-srd/spells/Banishment\|Banishment]]:                                       | Banishes 2 HD/level of extraplanar creatures.                                         |
+| [[rangoric-srd/spells/Bear’s Endurance, Mass\|Bear’s Endurance, Mass]]:               | As bear’s endurance, affects one subject/ level.                                      |
+| [[rangoric-srd/spells/Bull’s Strength, Mass\|Bull’s Strength, Mass]]:                 | As bull’s strength, affects one subject/level.                                        |
+| [[rangoric-srd/spells/Cone of Cold\|Cone of Cold]]:                                   | 1d6/level cold damage.                                                                |
+| [[rangoric-srd/spells/Create Undead\|Create Undead]]:                                 | Create ghouls, ghasts, mummies, or mohrgs.                                            |
+| [[rangoric-srd/spells/Cure Moderate Wounds, Mass\|Cure Moderate Wounds, Mass]]:       | Cures 2d8 damage +1/level for many creatures.                                         |
+| [[rangoric-srd/spells/Dispel Magic, Greater\|Dispel Magic, Greater]]:                 | As dispel magic, but ends more spells and can dispel an area.                         |
+| [[rangoric-srd/spells/Eagle’s Splendor, Mass\|Eagle’s Splendor, Mass]]:               | As eagle’s splendor, affects one subject/level.                                       |
+| [[rangoric-srd/spells/Find the Path\|Find the Path]]:                                 | Shows most direct way to a location.                                                  |
+| [[rangoric-srd/spells/Fire Seeds\|Fire Seeds]]:                                       | Acorns and berries become grenades and bombs.                                         |
+| [[rangoric-srd/spells/Flesh to Stone\|Flesh to Stone]]:                               | Turns subject creature into statue.                                                   |
+| [[rangoric-srd/spells/Inflict Moderate Wounds, Mass\|Inflict Moderate Wounds, Mass]]: | Deals 2d8 damage +1/level to many creatures.                                          |
+| [[rangoric-srd/spells/Owl’s Wisdom, Mass\|Owl’s Wisdom, Mass]]:                       | As owl’s wisdom, affects one subject/level.                                           |
+| [[rangoric-srd/spells/Planar Ally\|Planar Ally]]:                                     | As lesser planar ally, but up to 12 HD.                                               |
+| [[rangoric-srd/spells/Raise Dead\|Raise Dead]] (M):                                   | Restores life to subject who died as long as one day/level ago.                       |
+| [[rangoric-srd/spells/Slay Living\|Slay Living]]:                                     | Touch attack deals 12d6 damage + 1/level.                                             |
+| [[rangoric-srd/spells/Snake Staff\|Snake Staff]] (M):                                 | Transforms wood into snakes to fight for you.                                         |
+| [[rangoric-srd/spells/Stone to Flesh\|Stone to Flesh]]:                               | Restores [[rangoric-srd/rules/conditions/Petrified (Condition)\|petrified]] creature. |
+| [[rangoric-srd/spells/Wall of Stone\|Wall of Stone]]:                                 | Creates a stone wall that can be shaped.                                              |
 
 ##### 7th-Level Shaman Spells
 
-| Spell Name                                                                          | Brief Description                                                                                   |
-| ----------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------- |
-| [[rangoric-srd/spells/Animate Plants\|Animate Plants]]:                             | One or more plants animate and fight for you.                                                       |
-| [[rangoric-srd/spells/Cloak of Dreams\|Cloak of Dreams]] (M):                       | Causes living creatures within 5 ft. to fall asleep.                                                |
-| [[rangoric-srd/spells/Control Weather\|Control Weather]]:                           | Changes weather in local area.                                                                      |
-| [[rangoric-srd/spells/Creeping Doom\|Creeping Doom]]:                               | Four insect swarms attack at your command.                                                          |
-| [[rangoric-srd/spells/Cure Serious Wounds, Mass\|Cure Serious Wounds, Mass]]:       | Cures 3d8 damage +1/level for many creatures.                                                       |
-| [[rangoric-srd/spells/Fairy Ring Retreat\|Fairy Ring Retreat]]:                     | Toadstool circle leads to an extradimensional meadow.                                               |
-| [[rangoric-srd/spells/Harm\|Harm]]:                                                 | Deals 10 points/level damage to target.                                                             |
-| [[rangoric-srd/spells/Heal (Spell)\|Heal]]:                                         | Cures 10 points/level of damage, all diseases and mental conditions.                                |
-| [[rangoric-srd/spells/Ice Body\|Ice Body]]:                                         | Your body becomes living ice.                                                                       |
-| [[rangoric-srd/spells/Inflict Serious Wounds, Mass\|Inflict Serious Wounds, Mass]]: | Deals 3d8 damage +1/level to many creatures.                                                        |
-| [[rangoric-srd/spells/Liveoak\|Liveoak]]:                                           | Oak becomes treant guardian.                                                                        |
-| [[rangoric-srd/spells/Plane Shift\|Plane Shift]] (F):                               | As many as eight subjects travel to another plane.                                                  |
-| [[rangoric-srd/spells/Regenerate\|Regenerate]]:                                     | Subject’s severed limbs grow back, cures 4d8 damage +1/level (max +35).                             |
-| [[rangoric-srd/spells/Restoration, Greater\|Restoration, Greater]] (M):             | As restoration, plus removes all negative levels and restores all ability scores.                   |
-| [[rangoric-srd/spells/Scrying, Greater\|Scrying, Greater]]:                         | As scrying, but faster and longer.                                                                  |
-| [[rangoric-srd/spells/Stone Tell\|Stone Tell]]:                                     | Talk to natural or worked stone.                                                                    |
-| [[rangoric-srd/spells/Sunbeam\|Sunbeam]]:                                           | Beam [[rangoric-srd/rules/Special Abilities and Conditions#^blinded\|blinds]] and deals 4d6 damage. |
-| [[rangoric-srd/spells/Transport via Plants\|Transport via Plants]]:                 | Move instantly from one plant to another of the same kind.                                          |
-| [[rangoric-srd/spells/Vision\|Vision]] (M X):                                       | As legend lore, but quicker and strenuous.                                                          |
-| [[rangoric-srd/spells/Vortex\|Vortex]] (M):                                         | Creates a whirlpool in water.                                                                       |
-| [[rangoric-srd/spells/Wind Walk\|Wind Walk]]:                                       | You and your allies turn vaporous and travel fast.                                                  |
+| Spell Name                                                                          | Brief Description                                                                        |
+| ----------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------- |
+| [[rangoric-srd/spells/Animate Plants\|Animate Plants]]:                             | One or more plants animate and fight for you.                                            |
+| [[rangoric-srd/spells/Cloak of Dreams\|Cloak of Dreams]] (M):                       | Causes living creatures within 5 ft. to fall asleep.                                     |
+| [[rangoric-srd/spells/Control Weather\|Control Weather]]:                           | Changes weather in local area.                                                           |
+| [[rangoric-srd/spells/Creeping Doom\|Creeping Doom]]:                               | Four insect swarms attack at your command.                                               |
+| [[rangoric-srd/spells/Cure Serious Wounds, Mass\|Cure Serious Wounds, Mass]]:       | Cures 3d8 damage +1/level for many creatures.                                            |
+| [[rangoric-srd/spells/Fairy Ring Retreat\|Fairy Ring Retreat]]:                     | Toadstool circle leads to an extradimensional meadow.                                    |
+| [[rangoric-srd/spells/Harm\|Harm]]:                                                 | Deals 10 points/level damage to target.                                                  |
+| [[rangoric-srd/spells/Heal (Spell)\|Heal]]:                                         | Cures 10 points/level of damage, all diseases and mental conditions.                     |
+| [[rangoric-srd/spells/Ice Body\|Ice Body]]:                                         | Your body becomes living ice.                                                            |
+| [[rangoric-srd/spells/Inflict Serious Wounds, Mass\|Inflict Serious Wounds, Mass]]: | Deals 3d8 damage +1/level to many creatures.                                             |
+| [[rangoric-srd/spells/Liveoak\|Liveoak]]:                                           | Oak becomes treant guardian.                                                             |
+| [[rangoric-srd/spells/Plane Shift\|Plane Shift]] (F):                               | As many as eight subjects travel to another plane.                                       |
+| [[rangoric-srd/spells/Regenerate\|Regenerate]]:                                     | Subject’s severed limbs grow back, cures 4d8 damage +1/level (max +35).                  |
+| [[rangoric-srd/spells/Restoration, Greater\|Restoration, Greater]] (M):             | As restoration, plus removes all negative levels and restores all ability scores.        |
+| [[rangoric-srd/spells/Scrying, Greater\|Scrying, Greater]]:                         | As scrying, but faster and longer.                                                       |
+| [[rangoric-srd/spells/Stone Tell\|Stone Tell]]:                                     | Talk to natural or worked stone.                                                         |
+| [[rangoric-srd/spells/Sunbeam\|Sunbeam]]:                                           | Beam [[rangoric-srd/rules/conditions/Blinded (Condition)\|blinds]] and deals 4d6 damage. |
+| [[rangoric-srd/spells/Transport via Plants\|Transport via Plants]]:                 | Move instantly from one plant to another of the same kind.                               |
+| [[rangoric-srd/spells/Vision\|Vision]] (M X):                                       | As legend lore, but quicker and strenuous.                                               |
+| [[rangoric-srd/spells/Vortex\|Vortex]] (M):                                         | Creates a whirlpool in water.                                                            |
+| [[rangoric-srd/spells/Wind Walk\|Wind Walk]]:                                       | You and your allies turn vaporous and travel fast.                                       |
 
 ##### 8th-Level Shaman Spells
 
-| Spell Name                                                                            | Brief Description                                                                                             |
-| ------------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
-| [[rangoric-srd/spells/Animal Shapes\|Animal Shapes]]:                                 | One ally/level polymorphs into chosen animal.                                                                 |
-| [[rangoric-srd/spells/Blood Mist\|Blood Mist]] (M):                                   | Mist causes Wisdom damage and rage.                                                                           |
-| [[rangoric-srd/spells/Circle of Clarity\|Circle of Clarity]] (F):                     | Emanation hampers illusions and stealth.                                                                      |
-| [[rangoric-srd/spells/Create Greater Undead\|Create Greater Undead]] (M):             | Create shadows, wraiths, spectres, or devourers.                                                              |
-| [[rangoric-srd/spells/Cure Critical Wounds, Mass\|Cure Critical Wounds, Mass]]:       | Cures 4d8 damage +1/level for many creatures.                                                                 |
-| [[rangoric-srd/spells/Destruction\|Destruction]] (F):                                 | Kills subject and destroys remains.                                                                           |
-| [[rangoric-srd/spells/Discern Location\|Discern Location]]:                           | Reveals exact location of creature or object.                                                                 |
-| [[rangoric-srd/spells/Earthquake\|Earthquake]]:                                       | Intense tremor shakes 5-ft./level radius.                                                                     |
-| [[rangoric-srd/spells/Fire Storm\|Fire Storm]]:                                       | Deals 1d6/level fire damage.                                                                                  |
-| [[rangoric-srd/spells/Horrid Wilting\|Horrid Wilting]]:                               | Deals 1d6/level damage within 30 ft.                                                                          |
-| [[rangoric-srd/spells/Inflict Critical Wounds, Mass\|Inflict Critical Wounds, Mass]]: | Deals 4d8 damage +1/level to many creatures.                                                                  |
-| [[rangoric-srd/spells/Irresistible Dance\|Irresistible Dance]]:                       | Forces subject to dance.                                                                                      |
-| [[rangoric-srd/spells/Planar Ally, Greater\|Planar Ally, Greater]]:                   | As lesser planar ally, but up to 18 HD.                                                                       |
-| [[rangoric-srd/spells/Resurrection\|Resurrection]] (M):                               | Fully restore [[rangoric-srd/rules/Special Abilities and Conditions#^dead\|dead]] subject.                    |
-| [[rangoric-srd/spells/Stormbolts\|Stormbolts]] (M):                                   | 1d8 damage/level (max 20d8) to targets.                                                                       |
-| [[rangoric-srd/spells/Sunburst\|Sunburst]]:                                           | [[rangoric-srd/rules/Special Abilities and Conditions#^blinded\|Blinds]] all within 10 ft., deals 6d6 damage. |
-| [[rangoric-srd/spells/Whirlwind\|Whirlwind]]:                                         | Cyclone deals damage and can pick up creatures.                                                               |
+| Spell Name                                                                            | Brief Description                                                                                  |
+| ------------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| [[rangoric-srd/spells/Animal Shapes\|Animal Shapes]]:                                 | One ally/level polymorphs into chosen animal.                                                      |
+| [[rangoric-srd/spells/Blood Mist\|Blood Mist]] (M):                                   | Mist causes Wisdom damage and rage.                                                                |
+| [[rangoric-srd/spells/Circle of Clarity\|Circle of Clarity]] (F):                     | Emanation hampers illusions and stealth.                                                           |
+| [[rangoric-srd/spells/Create Greater Undead\|Create Greater Undead]] (M):             | Create shadows, wraiths, spectres, or devourers.                                                   |
+| [[rangoric-srd/spells/Cure Critical Wounds, Mass\|Cure Critical Wounds, Mass]]:       | Cures 4d8 damage +1/level for many creatures.                                                      |
+| [[rangoric-srd/spells/Destruction\|Destruction]] (F):                                 | Kills subject and destroys remains.                                                                |
+| [[rangoric-srd/spells/Discern Location\|Discern Location]]:                           | Reveals exact location of creature or object.                                                      |
+| [[rangoric-srd/spells/Earthquake\|Earthquake]]:                                       | Intense tremor shakes 5-ft./level radius.                                                          |
+| [[rangoric-srd/spells/Fire Storm\|Fire Storm]]:                                       | Deals 1d6/level fire damage.                                                                       |
+| [[rangoric-srd/spells/Horrid Wilting\|Horrid Wilting]]:                               | Deals 1d6/level damage within 30 ft.                                                               |
+| [[rangoric-srd/spells/Inflict Critical Wounds, Mass\|Inflict Critical Wounds, Mass]]: | Deals 4d8 damage +1/level to many creatures.                                                       |
+| [[rangoric-srd/spells/Irresistible Dance\|Irresistible Dance]]:                       | Forces subject to dance.                                                                           |
+| [[rangoric-srd/spells/Planar Ally, Greater\|Planar Ally, Greater]]:                   | As lesser planar ally, but up to 18 HD.                                                            |
+| [[rangoric-srd/spells/Resurrection\|Resurrection]] (M):                               | Fully restore [[rangoric-srd/rules/conditions/Dead (Condition)\|dead]] subject.                    |
+| [[rangoric-srd/spells/Stormbolts\|Stormbolts]] (M):                                   | 1d8 damage/level (max 20d8) to targets.                                                            |
+| [[rangoric-srd/spells/Sunburst\|Sunburst]]:                                           | [[rangoric-srd/rules/conditions/Blinded (Condition)\|Blinds]] all within 10 ft., deals 6d6 damage. |
+| [[rangoric-srd/spells/Whirlwind\|Whirlwind]]:                                         | Cyclone deals damage and can pick up creatures.                                                    |
 
 ##### 9th-Level Shaman Spells
 
-| Spell Name                                                        | Brief Description                                                                                             |
-| ----------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------- |
-| [[rangoric-srd/spells/Elemental Swarm\|Elemental Swarm]]:         | Summons multiple elementals.                                                                                  |
-| [[rangoric-srd/spells/Energy Drain\|Energy Drain]]:               | Subject gains 2d4 negative levels.                                                                            |
-| [[rangoric-srd/spells/Etherealness\|Etherealness]]:               | Travel to Ethereal Plane with companions.                                                                     |
-| [[rangoric-srd/spells/Foresight\|Foresight]]:                     | “Sixth sense” warns of impending danger.                                                                      |
-| [[rangoric-srd/spells/Heal, Mass\|Heal, Mass]]:                   | As heal, but with several subjects.                                                                           |
-| [[rangoric-srd/spells/Polar Midnight\|Polar Midnight]]:           | Cold darkness paralyzes and deals damage.                                                                     |
-| [[rangoric-srd/spells/Shambler\|Shambler]]:                       | Summons 1d4+2 shambling mounds to fight for you.                                                              |
-| [[rangoric-srd/spells/Shapechange\|Shapechange]] (F):             | Transforms you into certain creatures, and lets you change forms once per round.                              |
-| [[rangoric-srd/spells/Soul Bind\|Soul Bind]] (F):                 | Traps newly [[rangoric-srd/rules/Special Abilities and Conditions#^dead\|dead]] soul to prevent resurrection. |
-| [[rangoric-srd/spells/Storm of Vengeance\|Storm of Vengeance]]:   | Storm rains acid, lightning, and hail.                                                                        |
-| [[rangoric-srd/spells/Tsunami\|Tsunami]]:                         | Huge wave damages and sweeps up all in its path.                                                              |
-| [[rangoric-srd/spells/Wail of the Banshee\|Wail of the Banshee]]: | Kills one creature/level.                                                                                     |
-| [[rangoric-srd/spells/Winds of Vengeance\|Winds of Vengeance]]:   | Gives you the ability to fly and attack with wind.                                                            |
+| Spell Name                                                        | Brief Description                                                                                  |
+| ----------------------------------------------------------------- | -------------------------------------------------------------------------------------------------- |
+| [[rangoric-srd/spells/Elemental Swarm\|Elemental Swarm]]:         | Summons multiple elementals.                                                                       |
+| [[rangoric-srd/spells/Energy Drain\|Energy Drain]]:               | Subject gains 2d4 negative levels.                                                                 |
+| [[rangoric-srd/spells/Etherealness\|Etherealness]]:               | Travel to Ethereal Plane with companions.                                                          |
+| [[rangoric-srd/spells/Foresight\|Foresight]]:                     | “Sixth sense” warns of impending danger.                                                           |
+| [[rangoric-srd/spells/Heal, Mass\|Heal, Mass]]:                   | As heal, but with several subjects.                                                                |
+| [[rangoric-srd/spells/Polar Midnight\|Polar Midnight]]:           | Cold darkness paralyzes and deals damage.                                                          |
+| [[rangoric-srd/spells/Shambler\|Shambler]]:                       | Summons 1d4+2 shambling mounds to fight for you.                                                   |
+| [[rangoric-srd/spells/Shapechange\|Shapechange]] (F):             | Transforms you into certain creatures, and lets you change forms once per round.                   |
+| [[rangoric-srd/spells/Soul Bind\|Soul Bind]] (F):                 | Traps newly [[rangoric-srd/rules/conditions/Dead (Condition)\|dead]] soul to prevent resurrection. |
+| [[rangoric-srd/spells/Storm of Vengeance\|Storm of Vengeance]]:   | Storm rains acid, lightning, and hail.                                                             |
+| [[rangoric-srd/spells/Tsunami\|Tsunami]]:                         | Huge wave damages and sweeps up all in its path.                                                   |
+| [[rangoric-srd/spells/Wail of the Banshee\|Wail of the Banshee]]: | Kills one creature/level.                                                                          |
+| [[rangoric-srd/spells/Winds of Vengeance\|Winds of Vengeance]]:   | Gives you the ability to fly and attack with wind.                                                 |

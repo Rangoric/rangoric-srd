@@ -17,4 +17,4 @@ cards:
 
 _A [[rangoric-srd/classes/Antipaladin#^antipaladin-cruelty|cruelty]], available from 6th level._
 
-The target is [[rangoric-srd/rules/Special Abilities and Conditions#^dazed|dazed]] for 1 round.
+The target is [[rangoric-srd/rules/conditions/Dazed (Condition)|dazed]] for 1 round.

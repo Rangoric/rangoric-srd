@@ -66,7 +66,7 @@ A phthisic speaks the primary language of the mind that birthed it, usually Comm
 
 #### Combat
 
-Mind Feed (Ex): A phthisic that hits with its bite attack deals 1d4 points of Intelligence [[rangoric-srd/rules/Special Abilities and Conditions#^ability-damaged|damage]]. If this effect reduces the opponent’s Intelligence score to 0, the ability damage becomes [[rangoric-srd/rules/Special Abilities and Conditions#^ability-drained|ability drain]].
+Mind Feed (Ex): A phthisic that hits with its bite attack deals 1d4 points of Intelligence [[rangoric-srd/rules/conditions/Ability Damaged (Condition)|damage]]. If this effect reduces the opponent’s Intelligence score to 0, the ability damage becomes [[rangoric-srd/rules/conditions/Ability Drained (Condition)|ability drain]].
 
 Psi-Like **Abilities:** 3/day - [[rangoric-srd/powers/Brain Lock|brain lock]] (affects animals, fey, Giants, Humanoids, Magical Beasts, and monstrous Humanoids, +5 vs Will\*), [[rangoric-srd/powers/Dimension Slide|dimension slide]], [[rangoric-srd/powers/Ego Whip|ego whip]] (1d4, +5 vs Will\*), [[rangoric-srd/powers/Mental Barrier|mental barrier]], [[rangoric-srd/powers/Mind Thrust|mind thrust]] (ML 4th, 4d10, +5 vs Will\*), [[rangoric-srd/powers/Skate|skate]]; 1/day - [[rangoric-srd/powers/Body Adjustment|body adjustment]] (heal 1d12\*), [[rangoric-srd/powers/Catapsi|catapsi]] (+8 vs Will). Manifester level 6th. The attack bonuses are Charisma-based.
 

@@ -66,7 +66,7 @@ Thought slayers do not speak.
 
 A thought slayer can spend a maximum of 10 continuous minutes on the Material Plane before its wispy flesh finally dissipates and it falls dead. If badly wounded, it escapes to the Ethereal Plane rather than continuing the fight.
 
-Mind-Consuming Gaze (Su): Instantly kill (by draining the mind away), range 30 feet, +9 vs Fortitude. The attack bonus is Charisma-based. This is considered a mind-affecting death effect. If a thought slayer’s gaze is met indirectly (such as through a mirror or a reflection in water), the opponent does not die on a hit but instead is [[rangoric-srd/rules/Special Abilities and Conditions#^dazed|dazed]] for 14 rounds. This otherwise is a [[rangoric-srd/monsters/abilities/Gaze|gaze]] effect.
+Mind-Consuming Gaze (Su): Instantly kill (by draining the mind away), range 30 feet, +9 vs Fortitude. The attack bonus is Charisma-based. This is considered a mind-affecting death effect. If a thought slayer’s gaze is met indirectly (such as through a mirror or a reflection in water), the opponent does not die on a hit but instead is [[rangoric-srd/rules/conditions/Dazed (Condition)|dazed]] for 14 rounds. This otherwise is a [[rangoric-srd/monsters/abilities/Gaze|gaze]] effect.
 
 The gaze cannot affect creatures on the Material Plane while the thought slayer remains ethereal, but it can affect ethereal creatures while the thought slayer is on the Material Plane.
 

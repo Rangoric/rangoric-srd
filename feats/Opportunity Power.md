@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [metapsionic]
+kind: "Metapsionic feat"
+summary: "You can make power-enhanced attacks of opportunity."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Opportunity Power
+
+_Metapsionic feat_
 
 You can make power-enhanced attacks of opportunity.
 

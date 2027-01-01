@@ -5,6 +5,9 @@ prerequisites: "Goblin."
 status: draft
 pi-review: 2026-11-24
 tags: [fighter-bonus, ancestry-feat]
+kind: "Fighter bonus, ancestry feat"
+summary: "You can wield Medium firearms without taking the penalty for an inappropriately sized weapon."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: goblin-gunslinger
     name: "Goblin Gunslinger"
@@ -31,9 +34,11 @@ cards:
 
 # Goblin Gunslinger
 
-You have learned how to fire the big guns.
+_Fighter bonus, ancestry feat_
 
-**Prerequisites**: [[rangoric-srd/ancestries/Goblin|Goblin]].
+- **Prerequisites** [[rangoric-srd/ancestries/Goblin|Goblin]]
+
+You have learned how to fire the big guns.
 
 **Benefit**: You can wield Medium [[rangoric-srd/equipment/Firearms|firearms]] without taking the penalty for an inappropriately sized weapon.
 

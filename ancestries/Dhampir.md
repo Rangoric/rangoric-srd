@@ -3,6 +3,12 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+kind: "Humanoid (dhampir)"
+ability-scores: "+2 Dex, +2 Cha, –2 Con"
+size: "Medium"
+speed: "30 ft."
+image: "[[rangoric-art/pictures/ancestry-default.png]]"
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: dhampir
     name: "Dhampir"
@@ -103,31 +109,31 @@ cards:
         cards: [language-common]
 ---
 
-## Dhampirs
+# Dhampir
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dhampir|dhampir]])
-Size: Medium
-Base Speed: 30ft
-Ability Scores: +2 Dexterity, +2 Charisma, -2 Constitution
-Ancestry Traits:
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^dhampir|dhampir]])_
 
-- Senses: Dhampirs have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]] and can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
-- Light Sensitivity: Dhampirs have [[rangoric-srd/rules/Special Abilities and Conditions#Light Sensitivity|light sensitivity]].
-- Undead Resistance: +2 ancestry bonus on defenses against disease and mind-affecting effects.
-- Negative Energy Affinity: Though a living creature, a dhampir has [[rangoric-srd/monsters/abilities/Negative Energy Affinity|negative energy affinity]].
-- Resist Level Drain: A dhampir takes no penalties from [[rangoric-srd/rules/Special Abilities and Conditions#Energy Drain and Negative Levels|energy drain]] effects, though he can still be killed if he accrues more negative levels than he has Hit Dice. After 24 hours, any negative levels a dhampir takes are removed without another attack.
-- Manipulative: +2 ancestry bonus on [[rangoric-srd/skills/Deception|Deception]] and [[rangoric-srd/skills/Perception|Perception]] checks.
-- Spell-Like Ability: Dhampirs can use _[[rangoric-srd/spells/Detect Undead|detect undead]]_ three times per day as a spell-like ability (caster level equal to the dhampir's character level).
+![[rangoric-art/pictures/ancestry-default.png|300]]
 
-Languages:
+- **Ability Scores** +2 Dex, +2 Cha, –2 Con
+- **Size** Medium
+- **Speed** 30 ft.
 
-- [[rangoric-srd/languages/Common|Common]]
+## Ancestry Traits
 
-Bonus Languages:
+- **Senses**: Dhampirs have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]] and can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
+- **Light Sensitivity**: Dhampirs have [[rangoric-srd/rules/Special Abilities and Conditions#Light Sensitivity|light sensitivity]].
+- **Undead Resistance**: +2 ancestry bonus on defenses against disease and mind-affecting effects.
+- **Negative Energy Affinity**: Though a living creature, a dhampir has [[rangoric-srd/monsters/abilities/Negative Energy Affinity|negative energy affinity]].
+- **Resist Level Drain**: A dhampir takes no penalties from [[rangoric-srd/rules/Special Abilities and Conditions#Energy Drain and Negative Levels|energy drain]] effects, though he can still be killed if he accrues more negative levels than he has Hit Dice. After 24 hours, any negative levels a dhampir takes are removed without another attack.
+- **Manipulative**: +2 ancestry bonus on [[rangoric-srd/skills/Deception|Deception]] and [[rangoric-srd/skills/Perception|Perception]] checks.
+- **Spell-Like Ability**: Dhampirs can use _[[rangoric-srd/spells/Detect Undead|detect undead]]_ three times per day as a spell-like ability (caster level equal to the dhampir's character level).
 
-- Any (other than secret languages, such as Druidic)
+**Languages**: [[rangoric-srd/languages/Common|Common]]
 
-### Age, Height and Weight
+**Bonus Languages**: Any (other than secret languages, such as Druidic)
+
+## Age, Height and Weight
 
 How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#Vital Statistics|Vital Statistics]]. Starting age dice are by [[rangoric-srd/rules/Alignment and Description#^starting-age-groups|class group]]; each age category brings the [[rangoric-srd/rules/Alignment and Description#^aging-effects|aging effects]].
 
@@ -144,7 +150,7 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 | Male   | 4 ft. 10 in. | +2d10           | 120 lb.     | × 5 lb.         |
 | Female | 4 ft. 5 in.  | +2d10           | 85 lb.      | × 5 lb.         |
 
-### Description
+## Description
 
 The half-living children of vampires birthed by human females, dhampirs are progenies of both horror and tragedy. The circumstances of a dhampir's conception are often called into question but scarcely understood, as few mortal mothers survive the childbirth. Those who do often abandon their monstrous children and refuse to speak of the matter. While some speculate that dhampirs result when mortal women couple with vampires, others claim that they form when a pregnant woman suffers a vampire bite. Some particularly zealous scholars even contest dhampirs' status as a unique ancestry, instead viewing them as humans suffering from an unholy affliction. Indeed, this hypothesis is strengthened by dhampirs' seeming inability to reproduce, their offspring inevitably humans (usually [[rangoric-srd/classes/Sorcerer|sorcerers]] with the undead bloodline). Regardless, they live and die just like any other mortal creatures, despite possessing a supernatural longevity akin to that of elves.
 
@@ -170,7 +176,7 @@ Almost universally, those inclined toward magic pursue the field of necromancy, 
 
 **Names**: Lacking a culture and unified traditions, dhampirs share humans' predilection for a diversity of names, and most keep their human birth names. Many dhampirs take their mother's surname, while others take the surname of the towns or regions in which they were born, or use a surname derived from a significant event.
 
-### Alternate Ancestry Traits
+## Alternate Ancestry Traits
 
 A dhampir can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
@@ -180,13 +186,13 @@ A dhampir can take any of these in place of the traits they replace (see [[rango
 | [[rangoric-srd/ancestries/ancestry-traits/Fangs\|Fangs]]                       | Spell-like ability |
 | [[rangoric-srd/ancestries/ancestry-traits/Vampiric Empathy\|Vampiric Empathy]] | Manipulative       |
 
-### Class Bonuses
+## Class Bonuses
 
 A dhampir gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonuses]] for each level in the class each one names.
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Dhampir]]
 
-### Ancestry Archetypes
+## Ancestry Archetypes
 
 The [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetypes]] available to members of this ancestry.
 

@@ -3,6 +3,12 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+kind: "Humanoid (ratfolk)"
+ability-scores: "+2 Dex, +2 Int, –2 Str"
+size: "Small"
+speed: "20 ft."
+image: "[[rangoric-art/pictures/ancestry-default.png]]"
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: ratfolk
     name: "Ratfolk"
@@ -142,36 +148,28 @@ cards:
       - multiply-query: query-has-tail
 ---
 
-## Ratfolk
+# Ratfolk
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ratfolk|ratfolk]])
-Size: [[rangoric-srd/ancestries/PC Ancestries#Small Characters|Small]]
-Base Speed: 20ft
-Ability Scores: +2 Dexterity, +2 Intelligence, -2 Strength
-Ancestry Traits:
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ratfolk|ratfolk]])_
 
-- Darkvision: Ratfolk can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
-- Swarming: Ratfolk are used to living and fighting communally, and are adept at swarming foes for their own gain and their foes' detriment. Up to two ratfolk can share the same square at the same time. If two ratfolk in the same square attack the same foe, they are considered to be [[rangoric-srd/combat/Combat Modifiers#Flanking|flanking]] that foe as if they were in two opposite squares.
-- Tinker: +2 ancestry bonus on [[rangoric-srd/skills/Alchemy|Alchemy]], [[rangoric-srd/skills/Perception|Perception]], and [[rangoric-srd/skills/Emulation|Emulation]] checks.
-- Rodent Empathy: +4 ancestry bonus on [[rangoric-srd/skills/Animal Handling|Animal Handling]] checks made to influence rodents.
+![[rangoric-art/pictures/ancestry-default.png|300]]
 
-Languages:
+- **Ability Scores** +2 Dex, +2 Int, –2 Str
+- **Size** [[rangoric-srd/ancestries/PC Ancestries#Small Characters|Small]]
+- **Speed** 20 ft.
 
-- [[rangoric-srd/languages/Common|Common]]
+## Ancestry Traits
 
-Bonus Languages:
+- **Darkvision**: Ratfolk can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
+- **Swarming**: Ratfolk are used to living and fighting communally, and are adept at swarming foes for their own gain and their foes' detriment. Up to two ratfolk can share the same square at the same time. If two ratfolk in the same square attack the same foe, they are considered to be [[rangoric-srd/combat/Combat Modifiers#Flanking|flanking]] that foe as if they were in two opposite squares.
+- **Tinker**: +2 ancestry bonus on [[rangoric-srd/skills/Alchemy|Alchemy]], [[rangoric-srd/skills/Perception|Perception]], and [[rangoric-srd/skills/Emulation|Emulation]] checks.
+- **Rodent Empathy**: +4 ancestry bonus on [[rangoric-srd/skills/Animal Handling|Animal Handling]] checks made to influence rodents.
 
-- Aklo
-- Draconic
-- [[rangoric-srd/languages/Dwarven|Dwarven]]
-- Gnoll
-- [[rangoric-srd/languages/Gnome|Gnome]]
-- [[rangoric-srd/languages/Goblin|Goblin]]
-- Halfling
-- [[rangoric-srd/languages/Orc|Orc]]
-- [[rangoric-srd/languages/Undercommon|Undercommon]]
+**Languages**: [[rangoric-srd/languages/Common|Common]]
 
-### Age, Height and Weight
+**Bonus Languages**: Aklo, Draconic, [[rangoric-srd/languages/Dwarven|Dwarven]], Gnoll, [[rangoric-srd/languages/Gnome|Gnome]], [[rangoric-srd/languages/Goblin|Goblin]], Halfling, [[rangoric-srd/languages/Orc|Orc]], [[rangoric-srd/languages/Undercommon|Undercommon]]
+
+## Age, Height and Weight
 
 How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#Vital Statistics|Vital Statistics]]. Starting age dice are by [[rangoric-srd/rules/Alignment and Description#^starting-age-groups|class group]]; each age category brings the [[rangoric-srd/rules/Alignment and Description#^aging-effects|aging effects]].
 
@@ -188,7 +186,7 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 | Male   | 3 ft. 7 in. | +2d4            | 65 lb.      | × 3 lb.         |
 | Female | 3 ft. 4 in. | +2d4            | 50 lb.      | × 3 lb.         |
 
-### Description
+## Description
 
 Ratfolk are small, rodentlike humanoids; originally native to subterranean areas in dry deserts and plains, they are now more often found in nomadic trading caravans. Much like the pack rats they resemble, ratfolk are tinkerers and hoarders by nature, and as a whole are masters of commerce, especially when it comes to acquiring and repairing mechanical or magical devices. Though some are shrewd merchants who carefully navigate the shifting alliances of black markets and bazaars, many ratfolk love their stockpiles of interesting items far more than money, and would rather trade for more such prizes to add to their hoards over mere coins. It's common to see a successful crew of ratfolk traders rolling out of town with an even larger bundle than they entered with, the whole mess piled precariously high on a cart drawn by giant rats.
 
@@ -204,7 +202,7 @@ When a specific ratfolk warren grows overcrowded and the surrounding environment
 
 **Adventurers**: Ratfolk are often driven by a desire to seek out new opportunities for trade, both for themselves and for their warrens. Ratfolk adventurers may seek potential markets for their clan's goods, keep an eye out for sources of new commodities, or just wander about in hopes of unearthing enough treasure to fund less dangerous business ventures. Ratfolk battles are often decided by cunning traps, ambushes, or sabotage of enemy positions, and accordingly young ratfolk heroes often take up classes such as [[rangoric-srd/classes/Alchemist|alchemist]], [[rangoric-srd/classes/Gunslinger|gunslinger]], and [[rangoric-srd/classes/Rogue|rogue]].
 
-### Alternate Ancestry Traits
+## Alternate Ancestry Traits
 
 A ratfolk can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
@@ -219,13 +217,13 @@ A ratfolk can take any of these in place of the traits they replace (see [[rango
 | [[rangoric-srd/ancestries/ancestry-traits/Surface Sprinter\|Surface Sprinter]] | Darkvision and the base speed of 20 feet |
 | [[rangoric-srd/ancestries/ancestry-traits/Unnatural\|Unnatural]]               | Rodent empathy                           |
 
-### Class Bonuses
+## Class Bonuses
 
 A ratfolk gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonuses]] for each level in the class each one names.
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Ratfolk]]
 
-### Ancestry Archetypes
+## Ancestry Archetypes
 
 The [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetypes]] available to members of this ancestry.
 

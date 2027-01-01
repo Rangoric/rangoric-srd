@@ -52,7 +52,7 @@ You can call on rudimentary or instinctive knowledge of the subject creature, bu
 
 Supernatural abilities that require a certain body part may be unavailable in your new form.
 
-If either body is killed while the power is in effect, the other participant also dies when the power ends. If one participant’s body becomes [[rangoric-srd/rules/Special Abilities and Conditions#^petrified|petrified]], imprisoned by [[rangoric-srd/spells/Temporal Stasis|temporal stasis]] or [[rangoric-srd/spells/Imprisonment|imprisonment]], or incapacitated in some other way, the other participant will be incapacitated in that way when the power ends.
+If either body is killed while the power is in effect, the other participant also dies when the power ends. If one participant’s body becomes [[rangoric-srd/rules/conditions/Petrified (Condition)|petrified]], imprisoned by [[rangoric-srd/spells/Temporal Stasis|temporal stasis]] or [[rangoric-srd/spells/Imprisonment|imprisonment]], or incapacitated in some other way, the other participant will be incapacitated in that way when the power ends.
 
 A targeted [[rangoric-srd/powers/Dispel Psionics|dispel psionics]] (or similar spells or effects) successfully manifested on either participant causes both minds to return to their original bodies.
 

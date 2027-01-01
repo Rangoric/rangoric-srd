@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [psionic]
+kind: "Psionic feat"
+summary: "You can strike your foe with a ranged weapon as if making a touch attack."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Fell Shot
+
+_Psionic feat_
 
 You can strike your foe with a ranged weapon as if making a touch attack.
 

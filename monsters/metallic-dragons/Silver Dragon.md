@@ -119,13 +119,13 @@ Silver dragons are not violent and avoid combat except when faced with highly ev
 
 **Graceful Flight (Ex)**: A young or older silver dragon's aerial maneuverability is one step better than normal.
 
-**Paralyzing Breath (Su)**: Instead of a cone of cold, a silver dragon can breathe a cone of paralyzing gas. The breath attacks the Fortitude of creatures within the cone, and those it hits are [[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed|paralyzed]] for 1d6 rounds plus 1 round per age category of the dragon.
+**Paralyzing Breath (Su)**: Instead of a cone of cold, a silver dragon can breathe a cone of paralyzing gas. The breath attacks the Fortitude of creatures within the cone, and those it hits are [[rangoric-srd/rules/conditions/Paralyzed (Condition)|paralyzed]] for 1d6 rounds plus 1 round per age category of the dragon.
 
 **Reflective Scales (Su)**: Any spell that targets an ancient or older silver dragon but fails to penetrate the silver dragon's spell resistance might be reflected. If the caster level check to penetrate the dragon's spell resistance is failed by 5 or more, the spell is reflected. If the check fails by 4 or less, the spell is merely wasted. This otherwise functions as spell turning.
 
 **[[rangoric-srd/monsters/abilities/Spell-Like Abilities|Spell-Like Abilities]] (Sp)**: A silver dragon gains the following spell-like abilities, usable at will upon reaching the listed age category. Very young—_[[rangoric-srd/spells/Detect Evil|detect evil]]_; Juvenile—_[[rangoric-srd/spells/Feather Fall|feather fall]]_; Adult—_[[rangoric-srd/spells/Fog Cloud|fog cloud]]_; Old—_[[rangoric-srd/spells/Control Winds|control winds]]_; Ancient—_[[rangoric-srd/spells/Control Weather|control weather]]_; Great wyrm—_[[rangoric-srd/spells/Reverse Gravity|reverse gravity]]_.
 
-**True Courage (Ex)**: A great wyrm silver dragon can fight on through pain and death. When reduced to below 0 hit points, it remains conscious, automatically stabilizes, and can continue to act (although it is [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]]). If it takes damage or is the target of a spell that causes its death, it remains alive for 1 round and can act normally (it is not staggered for this final round).
+**True Courage (Ex)**: A great wyrm silver dragon can fight on through pain and death. When reduced to below 0 hit points, it remains conscious, automatically stabilizes, and can continue to act (although it is [[rangoric-srd/rules/conditions/Staggered (Condition)|staggered]]). If it takes damage or is the target of a spell that causes its death, it remains alive for 1 round and can act normally (it is not staggered for this final round).
 
 **Typical Spells Known**: A silver dragon casts [[rangoric-srd/monsters/Dragon, True#Combat|spells]] at the caster level for its age (above). Young, adult and ancient silver dragons typically know these:
 

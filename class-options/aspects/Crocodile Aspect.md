@@ -32,6 +32,6 @@ This bonus increases to +4 at 8th level and +6 at 15th level.
 
 At 8th level, once per minute as a free action, you can increase your land speed by 20 feet for 1 round.
 
-At 15th level, you gain [[rangoric-srd/feats/Improved Natural Attack|Improved Natural Attack]] with your bite attack, and when you successfully grapple a foe, you can knock your grappled foe [[rangoric-srd/rules/Special Abilities and Conditions#^prone|prone]].
+At 15th level, you gain [[rangoric-srd/feats/Improved Natural Attack|Improved Natural Attack]] with your bite attack, and when you successfully grapple a foe, you can knock your grappled foe [[rangoric-srd/rules/conditions/Prone (Condition)|prone]].
 
 **Alternate Natural Attacks**: Bite (B, P, S), tail slap (B)

@@ -17,4 +17,4 @@ cards:
 
 _A [[rangoric-srd/class-options/rage-powers/Rage Powers|rage power]] (Ex) of the [[rangoric-srd/classes/Barbarian#^barbarian-rage-powers|barbarian]] and the [[rangoric-srd/classes/Skald#^skald-rage-powers|skald]]._
 
-While raging, the barbarian is immune to the [[rangoric-srd/rules/Special Abilities and Conditions#^shaken|shaken]] and [[rangoric-srd/rules/Special Abilities and Conditions#^frightened|frightened]] conditions. A barbarian must be at least 12th level before selecting this rage power.
+While raging, the barbarian is immune to the [[rangoric-srd/rules/conditions/Shaken (Condition)|shaken]] and [[rangoric-srd/rules/conditions/Frightened (Condition)|frightened]] conditions. A barbarian must be at least 12th level before selecting this rage power.

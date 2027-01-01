@@ -46,7 +46,7 @@ _Illusion (Pattern) \[Mind-Affecting\]_
 - **Defense**: Will
 - **Spell Resistance**: Yes
 
-A vivid cone of clashing colors springs forth from your hand, causing creatures to become [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]], perhaps also [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]], and possibly knocking them [[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]].
+A vivid cone of clashing colors springs forth from your hand, causing creatures to become [[rangoric-srd/rules/conditions/Stunned (Condition)|stunned]], perhaps also [[rangoric-srd/rules/conditions/Blinded (Condition)|blinded]], and possibly knocking them [[rangoric-srd/rules/conditions/Unconscious (Condition)|unconscious]].
 
 Each creature within the cone is affected according to its Hit Dice.
 

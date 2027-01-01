@@ -5,13 +5,18 @@ prerequisites: "Catfolk."
 status: draft
 pi-review: 2026-11-12
 tags: [ancestry-feat]
+kind: "Ancestry feat"
+summary: "You can take the Aspect of the Beast feat even if you do not meet the normal prerequisites. Furthermore, your catlike nature manifests in one of the following ways."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Catfolk Exemplar
 
-Your feline traits are more defined and prominent than those of other members of your ancestry.
+_Ancestry feat_
 
-**Prerequisites**: [[rangoric-srd/ancestries/Catfolk|Catfolk]].
+- **Prerequisites** [[rangoric-srd/ancestries/Catfolk|Catfolk]]
+
+Your feline traits are more defined and prominent than those of other members of your ancestry.
 
 **Benefit**: You can take the [[rangoric-srd/feats/Aspect of the Beast|Aspect of the Beast]] feat even if you do not meet the normal prerequisites. Furthermore, your catlike nature manifests in one of the following ways. You choose the manifestation when you take this feat, and cannot change it later.
 

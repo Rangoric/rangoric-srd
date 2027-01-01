@@ -4,6 +4,12 @@ section: "Ancestries"
 ancestry-points: 10
 status: draft
 pi-review: 2026-11-15
+kind: "Humanoid (gnome)"
+ability-scores: "+2 Con, +2 Cha, –2 Str"
+size: "Small"
+speed: "20 ft."
+image: "[[rangoric-art/pictures/ancestry-default.png]]"
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: gnome
     name: "Gnome"
@@ -254,41 +260,34 @@ cards:
       - cards-by-tags: counts-as-ancestry/gnome
 ---
 
-## Gnomes
+# Gnome
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^gnome|gnome]])
-Size: [[rangoric-srd/ancestries/PC Ancestries#Small Characters|Small]]
-Base Speed: 20ft
-Ability Scores: +2 Constitution, +2 Charisma, -2 Strength
-Ancestry Traits:
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^gnome|gnome]])_
 
-- Low-Light Vision: Gnomes have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]]. ^gnome-low-light-vision
-- Defensive Training: Gnomes have [[rangoric-srd/ancestries/PC Ancestries#^defensive-training|defensive training]].
-- Illusion Resistance: +2 ancestry bonus on defenses against illusions.
-- Hatred: +1 ancestry bonus on attack rolls against reptilian humanoids (such as kobolds) and goblinoids.
-- Weapon Familiarity: Gnomes treat any weapon with the word “gnome” in its name as a martial weapon.
-- Keen Senses: +2 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] checks.
-- Obsessive: +2 ancestry bonus on one craft or profession [[rangoric-srd/skills/Background|Background]] of the gnome’s choice.
-- Gnome Magic: Add +1 to the attack bonus of all illusion spells cast by gnomes. This adjustment stacks with those from similar effects. A gnome with a Charisma score of 11 or higher also has the following spell-like abilities: 1/day—_[[rangoric-srd/spells/Dancing Lights|dancing lights]]_, _[[rangoric-srd/spells/Ghost Sound|ghost sound]]_, _[[rangoric-srd/spells/Prestidigitation|prestidigitation]]_, and _[[rangoric-srd/spells/Speak with Animals|speak with animals]]_. The caster level for these effects is equal to the gnome’s level; attack bonus the spell’s level + the gnome’s Cha modifier.
+![[rangoric-art/pictures/ancestry-default.png|300]]
 
-Languages:
+- **Ability Scores** +2 Con, +2 Cha, –2 Str
+- **Size** [[rangoric-srd/ancestries/PC Ancestries#Small Characters|Small]]
+- **Speed** 20 ft.
 
-- [[rangoric-srd/languages/Common|Common]]
-- [[rangoric-srd/languages/Gnome|Gnome]]
-- Sylvan
+## Ancestry Traits
 
-Bonus Languages:
+- **Low-Light Vision**: Gnomes have [[rangoric-srd/rules/Special Abilities and Conditions#Low-Light Vision|low-light vision]]. ^gnome-low-light-vision
+- **Defensive Training**: Gnomes have [[rangoric-srd/ancestries/PC Ancestries#^defensive-training|defensive training]].
+- **Illusion Resistance**: +2 ancestry bonus on defenses against illusions.
+- **Hatred**: +1 ancestry bonus on attack rolls against reptilian humanoids (such as kobolds) and goblinoids.
+- **Weapon Familiarity**: Gnomes treat any weapon with the word “gnome” in its name as a martial weapon.
+- **Keen Senses**: +2 ancestry bonus on [[rangoric-srd/skills/Perception|Perception]] checks.
+- **Obsessive**: +2 ancestry bonus on one craft or profession [[rangoric-srd/skills/Background|Background]] of the gnome’s choice.
+- **Gnome Magic**: Add +1 to the attack bonus of all illusion spells cast by gnomes. This adjustment stacks with those from similar effects. A gnome with a Charisma score of 11 or higher also has the following spell-like abilities: 1/day—_[[rangoric-srd/spells/Dancing Lights|dancing lights]]_, _[[rangoric-srd/spells/Ghost Sound|ghost sound]]_, _[[rangoric-srd/spells/Prestidigitation|prestidigitation]]_, and _[[rangoric-srd/spells/Speak with Animals|speak with animals]]_. The caster level for these effects is equal to the gnome’s level; attack bonus the spell’s level + the gnome’s Cha modifier.
 
-- Draconic
-- [[rangoric-srd/languages/Dwarven|Dwarven]]
-- Elven
-- [[rangoric-srd/languages/Giant|Giant]]
-- [[rangoric-srd/languages/Goblin|Goblin]]
-- [[rangoric-srd/languages/Orc|Orc]]
+**Languages**: [[rangoric-srd/languages/Common|Common]], [[rangoric-srd/languages/Gnome|Gnome]], Sylvan
 
-Paragon Class: [[rangoric-srd/classes/Gnome Paragon|Gnome Paragon]]
+**Bonus Languages**: Draconic, [[rangoric-srd/languages/Dwarven|Dwarven]], Elven, [[rangoric-srd/languages/Giant|Giant]], [[rangoric-srd/languages/Goblin|Goblin]], [[rangoric-srd/languages/Orc|Orc]]
 
-### Age, Height and Weight
+**Paragon Class**: [[rangoric-srd/classes/Gnome Paragon|Gnome Paragon]]
+
+## Age, Height and Weight
 
 How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#Vital Statistics|Vital Statistics]]. Starting age dice are by [[rangoric-srd/rules/Alignment and Description#^starting-age-groups|class group]]; each age category brings the [[rangoric-srd/rules/Alignment and Description#^aging-effects|aging effects]].
 
@@ -305,7 +304,7 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 | Male   | 3 ft. 0 in.  | +2d4            | 35 lb.      | × 1 lb.         |
 | Female | 2 ft. 10 in. | +2d4            | 30 lb.      | × 1 lb.         |
 
-### Description
+## Description
 
 Gnomes are distant relatives of the fey, and their history tells of a time when they lived in the fey's mysterious realm, a place where colors are brighter, the wildlands wilder, and emotions more primal. Unknown forces drove the ancient gnomes from that realm long ago, forcing them to seek refuge in this world; despite this, the gnomes have never completely abandoned their fey roots or adapted to mortal culture. Though gnomes are no longer truly fey, their fey heritage can be seen in their innate magic powers, their oft-capricious natures, and their outlooks on life and the world.
 
@@ -357,7 +356,7 @@ Gnomes are physically weak compared to many ancestries, and see this as a simple
 - [[rangoric-srd/classes/Witch|Witch]]: Eagerly embracing weird and ancient powers, gnomes make deceptively capable witches. Most adopt strange or exotic familiars well suited to their personalities.
 - [[rangoric-srd/classes/Wizard|Wizard]]: Gnomes have an expansive magical tradition, specializing in illusion and elemental magic. They are much respected as historians, researchers and academics committed to pushing the boundaries of magic, often by unprecedented leaps.
 
-### Alternate Ancestry Traits
+## Alternate Ancestry Traits
 
 A gnome can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]). Many gnomes love the wild places where their fey cousins gather, but more and more of them leave these places for cities, drawn by curiosity and a love of creation to commerce, trade and workshops where they can follow the latest discoveries. Such gnomes may have other ancestry traits.
 
@@ -376,11 +375,11 @@ A gnome can take any of these in place of the traits they replace (see [[rangori
 | [[rangoric-srd/ancestries/ancestry-traits/Pyromaniac\|Pyromaniac]]                  | Gnome magic and illusion resistance |
 | [[rangoric-srd/ancestries/ancestry-traits/Warden of Nature\|Warden of Nature]]      | Defensive training and hatred       |
 
-### Ancestral Traits
+## Ancestral Traits
 
 Only gnomes can select these [[rangoric-srd/traits/Character Traits#Ancestral Traits|ancestral traits]]: [[rangoric-srd/traits/ancestral-traits/Animal Friend|Animal Friend]] and [[rangoric-srd/traits/ancestral-traits/Rapscallion|Rapscallion]]. Any ancestry can select a [[rangoric-srd/traits/Character Traits#Bloodline Ancestral Traits|bloodline ancestral trait]].
 
-### Subtypes
+## Subtypes
 
 Bundles of alternate traits for gnomes of a particular background.
 
@@ -401,13 +400,13 @@ Bundles of alternate traits for gnomes of a particular background.
 
 - **Forest Gnome**: The smallest gnomes, 2 to 2½ feet tall, with bark-colored or gray-green skin and brown, green or blue eyes; very long-lived, about 500 years on average. Pass without Trace (Su): a forest gnome can use _[[rangoric-srd/spells/Pass without Trace|pass without trace]]_ on itself only, as a free action, with a caster level equal to its level. Hatred also covers orcs. +4 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks, which improves to +8 in a wooded area. Languages: Common, Gnome, Elven and Sylvan, with Draconic, Dwarven, Giant, Goblin and Orc as bonus languages; a forest gnome can also speak with forest animals on a very basic level, in place of gnome magic's _speak with animals_.
 
-### Class Bonuses
+## Class Bonuses
 
 A gnome gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonuses]] for each level in the class each one names.
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Gnome]]
 
-### Ancestry Archetypes
+## Ancestry Archetypes
 
 The [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetypes]] available to members of this ancestry.
 

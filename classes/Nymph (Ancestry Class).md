@@ -11,6 +11,9 @@ progression: per-hit-die
 ancestry: "[[rangoric-srd/ancestries/Nymph|nymphs]]"
 status: draft
 pi-review: 2026-11-10
+kind: "Ancestry class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: nymph-features
     name: "Class Features"
@@ -371,15 +374,22 @@ cards:
     name: "Unearthly Beauty"
 ---
 
-## Character Classes
+# Nymph (Ancestry Class)
 
-### Nymph (Ancestry Class)
+_Ancestry class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d6
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 1/2
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Reflex, Will
+- **Alignment** Always chaotic good
 
 **Ancestry**: only [[rangoric-srd/ancestries/Nymph|nymphs]] can take levels in this class. A nymph who takes it has level adjustment +1 (see the ancestry).
 
 **Ancestry classes**: as a rule of thumb, any monster can be played as a PC if the appropriate level adjustment can be determined (see [[rangoric-srd/monsters/Monsters as Ancestries|Monsters as Ancestries]]). That isn’t the only approach: a monster can also be broken down as if it were a class or prestige class, without the special abilities it gained through Hit Dice advancement, so that a character grows into the full monster level by level. The nymph ancestry class is built that way from the monster [[rangoric-srd/monsters/nymphs/Nymph|nymph]]. ^racial-class
 
-##### Game Rule Information
+## Game Rule Information
 
 **Table: The Nymph Ancestry Class**
 
@@ -409,8 +419,6 @@ cards:
 \* Spellcasting ability only. Use the druid’s spell list to determine spells.
 \*\* Unearthly beauty can be used once per day for up to 10 minutes.
 
-**Alignment:** Always chaotic good.
-
 **Hit Die:** d6. The Hit Dice column gives the nymph’s total Hit Dice: she gains her Hit Dice at the levels where the column changes (1d6 at 1st level, 9d6 by 20th).
 
 **[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Weak (1/2 per Hit Die), only at levels that give a Hit Die (see the Hit Dice column).
@@ -419,11 +427,9 @@ cards:
 
 **Class Skills:** None are given for the ancestry class, so it has the skills of the monster [[rangoric-srd/monsters/nymphs/Nymph|nymph]]: [[rangoric-srd/skills/Athletics|Athletics]], [[rangoric-srd/skills/Escape Artist|Escape Artist]], [[rangoric-srd/skills/Fieldcraft|Fieldcraft]], [[rangoric-srd/skills/Mysticism|Mysticism]], [[rangoric-srd/skills/Perception|Perception]], [[rangoric-srd/skills/Persuasion|Persuasion]], [[rangoric-srd/skills/Sense Motive|Sense Motive]], [[rangoric-srd/skills/Stealth|Stealth]].
 
-**Skill Points at Each Level:** 6 + Int modifier, as the [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^fey|fey type]].
-
 **Proficiencies:** None are given for the ancestry class.
 
-###### Class Features
+## Class Features
 
 **Spellcasting:** A nymph casts divine spells as a druid of the level the table shows (spellcasting ability only), from the [[rangoric-srd/classes/Druid|druid]]’s spell list, with the spells per day in the table. ^nymph-spellcasting
 
@@ -433,7 +439,7 @@ cards:
 
 **Unearthly Beauty (Su):** At 15th level, a nymph’s beauty can kill: its beauty attacks the Will of a person who sees it at +7, and on a hit that person dies, an effect that resembles _[[rangoric-srd/spells/Finger of Death|finger of death]]_. She can use it once per day, for up to 10 minutes. ^nymph-unearthly-beauty
 
-##### How the Nymph Was Broken Down
+### How the Nymph Was Broken Down
 
 A worked example, for breaking down other monsters the same way.
 

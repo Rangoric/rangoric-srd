@@ -23,6 +23,6 @@ A poison; how afflictions work, and what each line means, is in [[rangoric-srd/r
 - **Attack**: +2 vs Fortitude
 - **Onset**: 1 round
 - **Frequency**: 1/round for 4 rounds
-- **Effect**: 1 Con damage, 1 Wis damage, and [[rangoric-srd/rules/Special Abilities and Conditions#^confused|confused]] for 1 round
+- **Effect**: 1 Con damage, 1 Wis damage, and [[rangoric-srd/rules/conditions/Confused (Condition)|confused]] for 1 round
 - **Cure**: 1 miss
 - **Price**: 100 gp

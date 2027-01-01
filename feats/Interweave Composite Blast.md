@@ -5,6 +5,9 @@ prerequisites: "Kinetic blast class feature."
 status: draft
 pi-review: 2026-11-16
 tags: [fighter-bonus, teamwork]
+kind: "Fighter bonus, teamwork feat"
+summary: "Whenever you are within 15 feet of another character who has this feat, you can ready an action to activate a simple blast of your choice."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: interweave-composite-blast
     name: "Interweave Composite Blast"
@@ -19,9 +22,11 @@ cards:
 
 # Interweave Composite Blast
 
-You can combine your blasts with those of another kineticist.
+_Fighter bonus, teamwork feat_
 
-**Prerequisites**: [[rangoric-srd/classes/Kineticist#^kineticist-kinetic-blast|Kinetic blast]] class feature.
+- **Prerequisites** [[rangoric-srd/classes/Kineticist#^kineticist-kinetic-blast|Kinetic blast]] class feature
+
+You can combine your blasts with those of another kineticist.
 
 **Benefit**: Whenever you are within 15 feet of another character who has this feat, you can ready an action to activate a [[rangoric-srd/class-options/wild-talents/Wild Talents#^simple-blasts|simple blast]] of your choice. When that character unleashes a simple blast, yours is triggered, creating a [[rangoric-srd/class-options/wild-talents/Wild Talents#^composite-blasts|composite blast]] for which the two simple blasts meet the prerequisites. The composite blast’s caster level is equal to the average of the caster levels of both participants and deals damage as the appropriate composite blast created by a kineticist of that level (for example, if a 10th-level pyrokineticist and a 6th-level hydrokineticist worked together to create a steam blast, its base damage would be 4d6+4 points of fire damage and 4d6+4 points of bludgeoning damage).
 

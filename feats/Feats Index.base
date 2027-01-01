@@ -1,6 +1,13 @@
 filters:
   and:
     - file.inFolder("rangoric-srd/feats")
+formulas:
+  Feat: kind
+properties:
+  note.prerequisites:
+    displayName: Prerequisites
+  note.summary:
+    displayName: Summary
 views:
   - type: table
     name: All feats
@@ -197,3 +204,17 @@ views:
     sort:
       - property: file.name
         direction: ASC
+  - type: cards
+    name: "Cards"
+    filters:
+      and:
+        - note["srd-type"] == "feat"
+    order:
+      - file.name
+      - formula.Feat
+      - note.prerequisites
+      - note.summary
+    sort:
+      - property: file.name
+        direction: ASC
+    cardSize: 260

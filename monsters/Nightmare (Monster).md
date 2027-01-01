@@ -71,7 +71,7 @@ A nightmare can fight while carrying a rider, but the rider cannot also fight un
 
 **[[rangoric-srd/monsters/abilities/Spell-Like Abilities|Spell-Like Abilities]]** (CL 6th): 1/day—_[[rangoric-srd/spells/Plane Shift|plane shift]]_ (self plus 1 rider only).
 
-**Smoke (Su)**: In battle, a nightmare exhales smoke that chokes and blinds foes, filling a 15-foot cone each round as a free action. Anyone in the cone is attacked at +6 vs Fortitude, and on a hit becomes [[rangoric-srd/rules/Special Abilities and Conditions#^sickened|sickened]] until 1d6 minutes after leaving the area. This smoke acts as _[[rangoric-srd/spells/Obscuring Mist|obscuring mist]]_ for the purposes of concealment. The smoke persists for 1 round. The attack bonus is Constitution-based.
+**Smoke (Su)**: In battle, a nightmare exhales smoke that chokes and blinds foes, filling a 15-foot cone each round as a free action. Anyone in the cone is attacked at +6 vs Fortitude, and on a hit becomes [[rangoric-srd/rules/conditions/Sickened (Condition)|sickened]] until 1d6 minutes after leaving the area. This smoke acts as _[[rangoric-srd/spells/Obscuring Mist|obscuring mist]]_ for the purposes of concealment. The smoke persists for 1 round. The attack bonus is Constitution-based.
 
 **Flaming Hooves (Su)**: A blow from a nightmare’s hooves sets combustible materials alight.
 

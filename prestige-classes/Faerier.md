@@ -90,7 +90,7 @@ _Nixie Breath_: Three times per day, you may cast _[[rangoric-srd/spells/Water B
 
 _Bogan’s Fog_: Three times per day as a full action, you may cause a cloud of fog to form. The fog is centered on your location when the ability is activated and extends to a 40-foot radius, providing total concealment to everything inside the cloud. The fog dissipates in 2d4 minutes.
 
-_Hob Lick_: Once per day as a full action, you may lick an edged weapon to coat it with fey poison. A successful hit with that weapon exposes the target to the [[rangoric-srd/rules/Afflictions#Poison|poison]]: injury; _attack_ +3 + faerier level vs Fortitude; _frequency_ 1/minute for 2 minutes; _effect_ 1d4 Con [[rangoric-srd/rules/Special Abilities and Conditions#^ability-damaged|damage]]. The fey poison lasts for 5 minutes or until an attack using the weapon causes damage.
+_Hob Lick_: Once per day as a full action, you may lick an edged weapon to coat it with fey poison. A successful hit with that weapon exposes the target to the [[rangoric-srd/rules/Afflictions#Poison|poison]]: injury; _attack_ +3 + faerier level vs Fortitude; _frequency_ 1/minute for 2 minutes; _effect_ 1d4 Con [[rangoric-srd/rules/conditions/Ability Damaged (Condition)|damage]]. The fey poison lasts for 5 minutes or until an attack using the weapon causes damage.
 
 _Pixie Invisibility_: Three times per day, you may become [[rangoric-srd/rules/conditions/Invisibility (Condition)|invisible]] for up to 10 minutes. You remain invisible even while casting spells or attacking but become visible if you are successfully attacked or otherwise suffer damage.
 

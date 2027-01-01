@@ -5,11 +5,14 @@ trait-type: "benefit and drawback"
 tags: [trait-type/benefit-and-drawback]
 status: draft
 pi-review: 2026-11-24
+kind: "Benefit-and-drawback trait, an optional rule"
+summary: "Choose a skill that allows complex skill checks. You gain a +1 bonus on simple skill checks made using the chosen skill."
+cssclasses: [srd-card, srd-trait]
 ---
 
 # Inattentive
 
-**Category**: [[rangoric-srd/unearthed-arcana/Traits|benefit-and-drawback trait]], an optional rule.
+_[[rangoric-srd/unearthed-arcana/Traits|Benefit-and-drawback trait]], an optional rule_
 
 You are skilled at finishing simple tasks quickly, but you have a difficult time dealing with longer, more complex tasks.
 

@@ -5,9 +5,14 @@ replaced-by: "[[rangoric-srd/feats/Quickened Focus|Quickened Focus]]"
 status: replaced
 pi-review: scanned 2026-10-15
 tags: [psionic]
+kind: "Psionic feat"
+summary: "You can focus your mind faster than normal, even under duress."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Psionic Meditation
+
+_Psionic feat_
 
 > [!note] Replaced by [[rangoric-srd/feats/Quickened Focus|Quickened Focus]]
 > Psionic Meditation was renamed Quickened Focus, with a manifester level prerequisite instead of Concentration ranks (2026-10-22; see [[Working Folder/Done/plans/Skill List Rework|Skill List Rework]]). The original text is kept below for reference.

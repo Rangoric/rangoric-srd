@@ -5,12 +5,17 @@ prerequisites: "Con 15, Wis 15, Shaitan Style, Elemental Fist, Improved Unarmed 
 status: draft
 pi-review: 2026-11-06
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "You gain one more Elemental Fist attempt per day. While using Shaitan Style, you gain acid resistance equal to your base attack bonus, or your monk level plus any base attack bonus from other classes, whichever is higher."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Shaitan Skin
 
+_Fighter bonus feat_
+
+- **Prerequisites** Con 15, Wis 15, [[rangoric-srd/feats/Shaitan Style|Shaitan Style]], [[rangoric-srd/feats/Elemental Fist|Elemental Fist]], [[rangoric-srd/feats/Improved Unarmed Strike|Improved Unarmed Strike]], base attack bonus +11 or monk level 9th
+
 You can manipulate acid to shield yourself and disable your enemies.
 
-**Prerequisites**: Con 15, Wis 15, [[rangoric-srd/feats/Shaitan Style|Shaitan Style]], [[rangoric-srd/feats/Elemental Fist|Elemental Fist]], [[rangoric-srd/feats/Improved Unarmed Strike|Improved Unarmed Strike]], base attack bonus +11 or monk level 9th.
-
-**Benefit**: You gain one more Elemental Fist attempt per day. While using Shaitan Style, you gain acid resistance equal to your base attack bonus, or your monk level plus any base attack bonus from other classes, whichever is higher. While you are denied your Dexterity bonus to AC, you are denied this resistance too. Creatures that take acid damage from your Elemental Fist are also attacked against their Reflex, the attack bonus 1/2 your character level + your Wisdom modifier, and on a hit are [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] for 1 round.
+**Benefit**: You gain one more Elemental Fist attempt per day. While using Shaitan Style, you gain acid resistance equal to your base attack bonus, or your monk level plus any base attack bonus from other classes, whichever is higher. While you are denied your Dexterity bonus to AC, you are denied this resistance too. Creatures that take acid damage from your Elemental Fist are also attacked against their Reflex, the attack bonus 1/2 your character level + your Wisdom modifier, and on a hit are [[rangoric-srd/rules/conditions/Staggered (Condition)|staggered]] for 1 round.

@@ -75,6 +75,6 @@ Arbiters speak truespeech.
 
 **[[rangoric-srd/monsters/abilities/Constant Vigilance|Constant Vigilance]] (Su)**: An arbiter gains a +4 bonus to recognize and disbelieve illusions created by creatures with the chaotic subtype or possessing the chaotic descriptor.
 
-**[[rangoric-srd/monsters/abilities/Electrical Burst|Electrical Burst]] (Ex)**: An arbiter can release electrical energy from its body in a 10-foot-radius burst that deals 3d6 electricity damage (+3 vs Reflex; a miss halves). Immediately following such a burst, the arbiter becomes [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]] for 24 hours. The attack bonus is Constitution-based.
+**[[rangoric-srd/monsters/abilities/Electrical Burst|Electrical Burst]] (Ex)**: An arbiter can release electrical energy from its body in a 10-foot-radius burst that deals 3d6 electricity damage (+3 vs Reflex; a miss halves). Immediately following such a burst, the arbiter becomes [[rangoric-srd/rules/conditions/Stunned (Condition)|stunned]] for 24 hours. The attack bonus is Constitution-based.
 
 **[[rangoric-srd/monsters/abilities/Locate Inevitable|Locate Inevitable]] (Su)**: An arbiter can always sense the direction of the nearest non-arbiter inevitable on the plane, the better to help it report back to its superiors. It cannot sense the range to this inevitable.

@@ -62,7 +62,7 @@ pi-review: 2026-11-21
 
 Sewer trolls are close relations to both common [[rangoric-srd/monsters/trolls/Troll|trolls]] and scrags. They are much smaller, however, only weighing around 200 pounds and reaching up to 6 feet tall. Like normal trolls, sewer trolls possess regenerative powers that allow them to recover from almost any wound and even regrow limbs, though these powers can be thwarted by fire or acid. Their regeneration is significantly slower than a normal troll's, however.
 
-Unlike the eyes of normal trolls, sewer trolls' eyes are so sensitive to light that they are momentarily [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]] by bright lights. Their eyes absorb ambient light, which damages the slimy membrane that covers them. As the membrane regenerates, a strange reaction causes the eyes to glow orange.
+Unlike the eyes of normal trolls, sewer trolls' eyes are so sensitive to light that they are momentarily [[rangoric-srd/rules/conditions/Blinded (Condition)|blinded]] by bright lights. Their eyes absorb ambient light, which damages the slimy membrane that covers them. As the membrane regenerates, a strange reaction causes the eyes to glow orange.
 
 In addition to being smaller than normal trolls, sewer trolls are incredibly flexible and can squeeze through small spaces with ease. When the terrain is favorable, they hunt by ambushing prey from small spaces that don't appear capable of harboring a threat.
 

@@ -4,6 +4,9 @@ section: "Feats"
 prerequisites: "Acrobatics 5 ranks or slow fall ki power."
 status: draft
 pi-review: 2026-11-08
+kind: "Feat"
+summary: "When you are within arm’s reach of a wall, you can slow your descent, as long as you are not in heavy armor. You take damage as if the fall were 10 feet shorter than it actually is. This ability stacks with the slow fall ki power."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: slow-faller
     name: "Slow Faller"
@@ -36,9 +39,11 @@ cards:
 
 # Slow Faller
 
-You can reduce the amount of falling damage you take when you are close to a wall.
+_Feat_
 
-**Prerequisites**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] 5 ranks or [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]] ki power.
+- **Prerequisites** [[rangoric-srd/skills/Acrobatics|Acrobatics]] 5 ranks or [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]] ki power
+
+You can reduce the amount of falling damage you take when you are close to a wall.
 
 **Benefit**: When you are within arm’s reach of a wall, you can slow your descent, as long as you are not in heavy armor. You take damage as if the fall were 10 feet shorter than it actually is. This ability stacks with the [[rangoric-srd/class-options/ki-powers/Slow Fall (Ki Power)|slow fall]] ki power.
 

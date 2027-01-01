@@ -5,13 +5,18 @@ prerequisites: "Str 13, Improved Bull Rush, Power Attack, base attack bonus +9."
 status: draft
 pi-review: 2026-11-02
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "Whenever you score a critical hit with a melee attack, you can also push your opponent back, on top of the attack’s normal damage."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Bull Rush Strike
 
-Your critical hits can push back your foes.
+_Fighter bonus feat_
 
-**Prerequisites**: Str 13, [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Power Attack|Power Attack]], base attack bonus +9.
+- **Prerequisites** Str 13, [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Power Attack|Power Attack]], base attack bonus +9
+
+Your critical hits can push back your foes.
 
 **Benefit**: Whenever you score a critical hit with a melee attack, you can also push your opponent back, on top of the attack’s normal damage. If your confirmation roll beats the opponent’s [[rangoric-srd/combat/Combat Maneuvers#Combat Maneuver Defense|CMD]], you push it back (you don’t have to move with it) as if with the [[rangoric-srd/combat/Combat Maneuvers#Bull Rush|bull rush]] combat maneuver. This doesn’t provoke an attack of opportunity.
 

@@ -3,6 +3,9 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: 2026-11-24
+kind: "Feat"
+summary: "You gain two character traits of your choice (see Character Traits). These traits must be chosen from different lists, and cannot be chosen from lists from which you have already selected a character trait."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: additional-traits
     name: "Additional Traits"
@@ -13,6 +16,8 @@ cards:
 ---
 
 # Additional Traits
+
+_Feat_
 
 You have more traits than normal.
 

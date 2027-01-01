@@ -17,6 +17,6 @@ These gloves are made of pale gray silk; each is adorned with an embroidered sil
 
 - The wearer can see all undead within 60 feet clearly, including ethereal undead and incorporeal undead hiding in objects or walls to a depth of 5 feet.
 - If the wearer has the [[rangoric-srd/combat/Combat Special Attacks#Channel Energy|channel positive energy]] class ability, she may expend one use of channeled positive energy to make a ranged touch attack against one undead creature within channel range. If the ranged touch attack hits, she rolls channel energy damage against that target (affecting no other creatures), except she rolls d12s instead of d6s.
-- While the gloves are active, constructs and living opponents treat the wearer as [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blind]].
+- While the gloves are active, constructs and living opponents treat the wearer as [[rangoric-srd/rules/conditions/Blinded (Condition)|blind]].
 
 Faint divination and evocation; CL 5th; [[rangoric-srd/feats/Craft Wondrous Item|Craft Wondrous Item]], _[[rangoric-srd/spells/Detect Undead|detect undead]]_, _[[rangoric-srd/spells/Searing Light|searing light]]_, [[rangoric-srd/combat/Combat Special Attacks#Channel Energy|channel positive energy]] class ability; Price 4,000 gp; Cost 2,000 gp.

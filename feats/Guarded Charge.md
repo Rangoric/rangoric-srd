@@ -5,6 +5,9 @@ prerequisites: "Shield Focus, base attack bonus +6 or fighter level 4th."
 status: draft
 pi-review: 2026-12-07
 tags: [fighter-bonus, shield-mastery]
+kind: "Fighter bonus, shield mastery feat"
+summary: "When performing a bull rush or overrun combat maneuver as part of a charge, you don’t provoke an attack of opportunity for that maneuver."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: guarded-charge
     name: "Guarded Charge"
@@ -23,9 +26,11 @@ cards:
 
 # Guarded Charge
 
-Your raised shield protects you as you charge forward.
+_Fighter bonus, shield mastery feat_
 
-**Prerequisites**: [[rangoric-srd/feats/Shield Focus|Shield Focus]], base attack bonus +6 or fighter level 4th.
+- **Prerequisites** [[rangoric-srd/feats/Shield Focus|Shield Focus]], base attack bonus +6 or fighter level 4th
+
+Your raised shield protects you as you charge forward.
 
 **Benefit**: When performing a [[rangoric-srd/combat/Combat Maneuvers#Bull Rush|bull rush]] or [[rangoric-srd/combat/Combat Maneuvers#Overrun|overrun]] combat maneuver as part of a charge, you don’t provoke an attack of opportunity for that maneuver. If you already have the [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]] or [[rangoric-srd/feats/Improved Overrun|Improved Overrun]] feats, you gain an additional +2 bonus on your combat maneuver check when attempting the respective maneuver.
 

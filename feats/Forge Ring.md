@@ -5,6 +5,9 @@ prerequisites: "Caster level 12th."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item-creation]
+kind: "Item creation feat"
+summary: "You can create any ring whose prerequisites you meet. To craft a ring, you must spend 1/25 of its base price in XP and use up raw materials costing one-half of its base price."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: forge-ring
     name: "Forge Ring"
@@ -17,7 +20,9 @@ cards:
 
 # Forge Ring
 
-**Prerequisite**: Caster level 12th.
+_Item creation feat_
+
+- **Prerequisites** Caster level 12th
 
 **Benefit**: You can create any ring whose prerequisites you meet. To craft a ring, you must spend 1/25 of its base price in XP and use up raw materials costing one-half of its base price.
 

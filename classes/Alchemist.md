@@ -10,6 +10,9 @@ will: poor
 skill-points: "4 + Int modifier"
 status: draft
 pi-review: 2026-11-15
+kind: "Class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: alchemist-spellcasting-level
     name: "Spellcasting"
@@ -1084,27 +1087,25 @@ cards:
       - at-most: 1
 ---
 
-## Character Classes
+# Alchemist
 
-### Alchemist
+_Class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d8
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 3/4
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Fortitude, Reflex
+- **Skill Points** 4 + Int
+- **Alignment** Any
 
 Whether secreted away in a smoky basement laboratory or gleefully experimenting in a well-respected school of magic, the alchemist is often regarded as being just as unstable, unpredictable, and dangerous as the concoctions he brews. While some creators of alchemical items content themselves with sedentary lives as merchants, providing tindertwigs and smokesticks, the true alchemist answers a deeper calling. Rather than cast magic like a spellcaster, the alchemist captures his own magic potential within liquids and extracts he creates, infusing his chemicals with virulent power to grant him impressive skill with poisons, explosives, and all manner of self-transformative magic.
 
 **Role**: The alchemist's reputation is not softened by his exuberance (some would say dangerous recklessness) in perfecting his magical extracts and potion-like creations, infusing these substances with magic siphoned from his aura and using his own body as experimental stock. Nor is it mollified by the alchemist's almost gleeful passion for building explosive bombs and discovering strange new poisons and methods for their use. These traits, while making him a liability and risk for most civilized organizations and institutions of higher learning, seem to fit quite well with most adventuring groups.
 
-**Alignment**: Any.
-
-**Hit Die**: d8.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Medium (3/4 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Fortitude and Reflex, poor Will.
-
-###### Class Skills
+## Class Skills
 
 The alchemist’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Acrobatics|Acrobatics]] (Dex), [[rangoric-srd/skills/Alchemy|Alchemy]] (Int), [[rangoric-srd/skills/Arcana|Arcana]] (Int), [[rangoric-srd/skills/Emulation|Emulation]] (Cha), [[rangoric-srd/skills/Engineering|Engineering]] (Int), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] (Wis), [[rangoric-srd/skills/Investigation|Investigation]] (Int), [[rangoric-srd/skills/Medicine|Medicine]] (Int), [[rangoric-srd/skills/Mysticism|Mysticism]] (Int), [[rangoric-srd/skills/Nature|Nature]] (Int), [[rangoric-srd/skills/Perception|Perception]] (Wis), and [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] (Dex).
-
-**Skill Points at Each Level**: 4 + Int modifier.
 
 **Table: The Alchemist** ^table-the-alchemist
 
@@ -1131,7 +1132,7 @@ The alchemist’s class skills (and the key ability for each skill) are [[rangor
 | 19th  | Bomb 10d6                                               | 5                     | 5                     | 5                     | 5                     | 5                     | 4                     |
 | 20th  | Grand discovery                                         | 5                     | 5                     | 5                     | 5                     | 5                     | 5                     |
 
-###### Class Features
+## Class Features
 
 All of the following are class features of the alchemist.
 
@@ -1169,7 +1170,7 @@ Alchemists can learn new types of bombs as discoveries (see the [[rangoric-srd/c
 
 When an alchemist brews a mutagen, he selects one physical ability score—either Strength, Dexterity, or Constitution. It’s a standard action to drink a mutagen. Upon being imbibed, the mutagen causes the alchemist to grow bulkier and more bestial, granting him a +2 natural armor bonus and a +4 alchemical bonus to the selected ability score for 10 minutes per alchemist level. In addition, while the mutagen is in effect, the alchemist takes a –2 penalty to one of his mental ability scores. If the mutagen enhances his Strength, it applies a penalty to his Intelligence. If it enhances his Dexterity, it applies a penalty to his Wisdom. If it enhances his Constitution, it applies a penalty to his Charisma. ^alchemist-mutagen-2
 
-A mutagen attacks the Fortitude of a non-alchemist who drinks it, its attack bonus 1/2 the alchemist’s level + the alchemist’s Intelligence modifier, and on a hit the drinker becomes [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]] for 1 hour—a non-alchemist can never gain the benefit of a mutagen, but an alchemist can gain the effects of another alchemist’s mutagen if he drinks it. (Although if the other alchemist creates a different mutagen, the effects of the “stolen” mutagen immediately cease.) The effects of a mutagen do not stack. Whenever an alchemist drinks a mutagen, the effects of any previous mutagen immediately end. ^alchemist-mutagen-3
+A mutagen attacks the Fortitude of a non-alchemist who drinks it, its attack bonus 1/2 the alchemist’s level + the alchemist’s Intelligence modifier, and on a hit the drinker becomes [[rangoric-srd/rules/conditions/Nauseated (Condition)|nauseated]] for 1 hour—a non-alchemist can never gain the benefit of a mutagen, but an alchemist can gain the effects of another alchemist’s mutagen if he drinks it. (Although if the other alchemist creates a different mutagen, the effects of the “stolen” mutagen immediately cease.) The effects of a mutagen do not stack. Whenever an alchemist drinks a mutagen, the effects of any previous mutagen immediately end. ^alchemist-mutagen-3
 
 **Throw Anything (Ex)**: All alchemists gain the [[rangoric-srd/feats/Throw Anything|Throw Anything]] feat as a bonus feat at 1st level. An alchemist adds his Intelligence modifier to damage done with splash weapons, including the splash damage if any. This bonus damage is already included in the bomb class feature. ^alchemist-throw-anything
 

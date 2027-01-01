@@ -69,7 +69,7 @@ Forged from thousands of gears, the clockwork golem is a precision creation. In 
 **Immunity to Magic (Ex)**: A clockwork golem is immune to any spell or spell-like ability that allows spell resistance. In addition, certain spells and effects function differently against a clockwork golem, as noted below.
 
 - A _[[rangoric-srd/spells/Grease|grease]]_ spell cast on the golem causes it to move quickly for 1d6 rounds, as if under the effects of _[[rangoric-srd/spells/Haste|haste]]_.
-- A _[[rangoric-srd/spells/Rusting Grasp|rusting grasp]]_ spell deals damage to a clockwork golem normally, and makes the golem [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] for 1d6 rounds (no attack against a defense).
+- A _[[rangoric-srd/spells/Rusting Grasp|rusting grasp]]_ spell deals damage to a clockwork golem normally, and makes the golem [[rangoric-srd/rules/conditions/Staggered (Condition)|staggered]] for 1d6 rounds (no attack against a defense).
 
 **[[rangoric-srd/monsters/abilities/Wall of Gears|Wall of Gears]] (Su)**: As a standard action, a clockwork golem can fold into a whirling wall of grinding gears measuring 10 feet by 10 feet or 5 feet by 20 feet. Anyone passing through the wall takes 15d6 points of slashing damage. If the wall appears in a creature's space, the wall attacks that creature at +8 vs Reflex, and on a miss the creature leaps to one side and avoids the damage entirely. The clockwork golem can take no actions while in this form except to resume its normal form as a move action. A clockwork golem's AC and immunities remain the same while it is in this form.
 

@@ -52,18 +52,18 @@ In place of the powers above, you can [[rangoric-srd/class-options/domains/Domai
 
 Where a level has two spells, the cleric prepares [[rangoric-srd/class-options/domains/Domains#^domains-two-spells|either one]] in the domain spell slot.
 
-| Level | Spell                                                        | Brief Description                                                                                    |
-| ----- | ------------------------------------------------------------ | ---------------------------------------------------------------------------------------------------- |
-| 1st   | [[rangoric-srd/spells/Disrupt Undead\|Disrupt Undead]]       | Deals 1d6 damage to one undead.                                                                      |
-| 1st   | [[rangoric-srd/spells/Shield of Faith\|Shield of Faith]] (M) | Aura grants +2 or higher deflection bonus.                                                           |
-| 2nd   | [[rangoric-srd/spells/Bless Weapon\|Bless Weapon]]           | Weapon strikes true against evil foes.                                                               |
-| 3rd   | [[rangoric-srd/spells/Searing Light\|Searing Light]]         | Ray deals 1d8/two levels damage, more against undead.                                                |
-| 4th   | [[rangoric-srd/spells/Holy Smite\|Holy Smite]]               | Damages and [[rangoric-srd/rules/Special Abilities and Conditions#^blinded\|blinds]] evil creatures. |
-| 5th   | [[rangoric-srd/spells/Holy Sword\|Holy Sword]]               | Weapon becomes +5, deals +2d6 damage against evil.                                                   |
-| 5th   | [[rangoric-srd/spells/Righteous Might\|Righteous Might]]     | Your size increases, and you gain combat bonuses.                                                    |
-| 6th   | [[rangoric-srd/spells/Bolt Of Glory\|Bolt of Glory]]         | Fires a magical bolt that deal damage according to the target's type and origin.                     |
-| 6th   | [[rangoric-srd/spells/Undeath to Death\|Undeath to Death]]   | Destroys 1d4 HD/level undead (max 20d4).                                                             |
-| 7th   | [[rangoric-srd/spells/Sunbeam\|Sunbeam]]                     | Beam [[rangoric-srd/rules/Special Abilities and Conditions#^blinded\|blinds]] and deals 4d6 damage.  |
-| 8th   | [[rangoric-srd/spells/Crown Of Glory\|Crown of Glory]]       | The caster is imbued with an aura of celestial authority, inspiring awe in all lesser creatures.     |
-| 8th   | [[rangoric-srd/spells/Holy Aura\|Holy Aura]] (F)             | +4 to AC, +4 resistance, and SR 25 against evil spells.                                              |
-| 9th   | [[rangoric-srd/spells/Gate\|Gate]]                           | Connects two planes for travel or summoning.                                                         |
+| Level | Spell                                                        | Brief Description                                                                                |
+| ----- | ------------------------------------------------------------ | ------------------------------------------------------------------------------------------------ |
+| 1st   | [[rangoric-srd/spells/Disrupt Undead\|Disrupt Undead]]       | Deals 1d6 damage to one undead.                                                                  |
+| 1st   | [[rangoric-srd/spells/Shield of Faith\|Shield of Faith]] (M) | Aura grants +2 or higher deflection bonus.                                                       |
+| 2nd   | [[rangoric-srd/spells/Bless Weapon\|Bless Weapon]]           | Weapon strikes true against evil foes.                                                           |
+| 3rd   | [[rangoric-srd/spells/Searing Light\|Searing Light]]         | Ray deals 1d8/two levels damage, more against undead.                                            |
+| 4th   | [[rangoric-srd/spells/Holy Smite\|Holy Smite]]               | Damages and [[rangoric-srd/rules/conditions/Blinded (Condition)\|blinds]] evil creatures.        |
+| 5th   | [[rangoric-srd/spells/Holy Sword\|Holy Sword]]               | Weapon becomes +5, deals +2d6 damage against evil.                                               |
+| 5th   | [[rangoric-srd/spells/Righteous Might\|Righteous Might]]     | Your size increases, and you gain combat bonuses.                                                |
+| 6th   | [[rangoric-srd/spells/Bolt Of Glory\|Bolt of Glory]]         | Fires a magical bolt that deal damage according to the target's type and origin.                 |
+| 6th   | [[rangoric-srd/spells/Undeath to Death\|Undeath to Death]]   | Destroys 1d4 HD/level undead (max 20d4).                                                         |
+| 7th   | [[rangoric-srd/spells/Sunbeam\|Sunbeam]]                     | Beam [[rangoric-srd/rules/conditions/Blinded (Condition)\|blinds]] and deals 4d6 damage.         |
+| 8th   | [[rangoric-srd/spells/Crown Of Glory\|Crown of Glory]]       | The caster is imbued with an aura of celestial authority, inspiring awe in all lesser creatures. |
+| 8th   | [[rangoric-srd/spells/Holy Aura\|Holy Aura]] (F)             | +4 to AC, +4 resistance, and SR 25 against evil spells.                                          |
+| 9th   | [[rangoric-srd/spells/Gate\|Gate]]                           | Connects two planes for travel or summoning.                                                     |

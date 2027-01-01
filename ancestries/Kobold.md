@@ -4,6 +4,12 @@ section: "Ancestries"
 ancestry-points: 5
 status: draft
 pi-review: 2026-11-10
+kind: "Humanoid (reptilian)"
+ability-scores: "+2 Dex, –4 Str, –2 Con"
+size: "Small"
+speed: "30 ft."
+image: "[[rangoric-art/pictures/ancestry-default.png]]"
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: kobold
     name: "Kobold"
@@ -212,33 +218,30 @@ cards:
       - cards-by-tags: counts-as-ancestry/kobold
 ---
 
-## Kobolds
+# Kobold
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^reptilian|reptilian]])
-Size: [[rangoric-srd/ancestries/PC Ancestries#Small Characters|Small]]
-Base Speed: 30ft
-Ability Scores: +2 Dexterity, -4 Strength, -2 Constitution
-Ancestry Traits:
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^reptilian|reptilian]])_
 
-- Darkvision: Kobolds can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
-- Light Sensitivity: Kobolds have [[rangoric-srd/rules/Special Abilities and Conditions#Light Sensitivity|light sensitivity]].
-- Armor: Kobolds have a +1 natural armor bonus.
-- Crafty: +2 ancestry bonus on [[rangoric-srd/skills/Background|Background]] (trapmaking), [[rangoric-srd/skills/Investigation|Investigation]], [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Background|Background]] (miner) checks. [[rangoric-srd/skills/Stealth|Stealth]] is always a class skill for a kobold.
+![[rangoric-art/pictures/ancestry-default.png|300]]
 
-Languages:
+- **Ability Scores** +2 Dex, –4 Str, –2 Con
+- **Size** [[rangoric-srd/ancestries/PC Ancestries#Small Characters|Small]]
+- **Speed** 30 ft.
 
-- Draconic
+## Ancestry Traits
 
-Bonus Languages:
+- **Darkvision**: Kobolds can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
+- **Light Sensitivity**: Kobolds have [[rangoric-srd/rules/Special Abilities and Conditions#Light Sensitivity|light sensitivity]].
+- **Armor**: Kobolds have a +1 natural armor bonus.
+- **Crafty**: +2 ancestry bonus on [[rangoric-srd/skills/Background|Background]] (trapmaking), [[rangoric-srd/skills/Investigation|Investigation]], [[rangoric-srd/skills/Perception|Perception]] and [[rangoric-srd/skills/Background|Background]] (miner) checks. [[rangoric-srd/skills/Stealth|Stealth]] is always a class skill for a kobold.
 
-- [[rangoric-srd/languages/Common|Common]]
-- [[rangoric-srd/languages/Dwarven|Dwarven]]
-- [[rangoric-srd/languages/Gnome|Gnome]]
-- [[rangoric-srd/languages/Undercommon|Undercommon]]
+**Languages**: Draconic
+
+**Bonus Languages**: [[rangoric-srd/languages/Common|Common]], [[rangoric-srd/languages/Dwarven|Dwarven]], [[rangoric-srd/languages/Gnome|Gnome]], [[rangoric-srd/languages/Undercommon|Undercommon]]
 
 Sorcerer Bloodline: kobold [[rangoric-srd/classes/Sorcerer|sorcerers]] can take the [[rangoric-srd/class-options/bloodlines/Kobold Bloodline|kobold bloodline]].
 
-### Age, Height and Weight
+## Age, Height and Weight
 
 How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#Vital Statistics|Vital Statistics]]. Starting age dice are by [[rangoric-srd/rules/Alignment and Description#^starting-age-groups|class group]]; each age category brings the [[rangoric-srd/rules/Alignment and Description#^aging-effects|aging effects]].
 
@@ -255,7 +258,7 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 | Male   | 2 ft. 6 in. | +2d4            | 25 lb.      | × 1 lb.         |
 | Female | 2 ft. 4 in. | +2d4            | 20 lb.      | × 1 lb.         |
 
-### Description
+## Description
 
 Kobolds are weak, craven, and seethe with a festering resentment for the rest of the world, especially members of ancestries that seem stronger, smarter, or superior to them in any way. They proudly claim kinship to dragons, but beneath all the bluster, the comparison to their glorious cousins leaves kobolds with a profound sense of inadequacy. Though they are hardworking, clever, and blessed with a natural talent for mechanical devices and mining, they spend their days nursing grudges and hatreds instead of celebrating their own gifts. Kobold tactics specialize in traps and ambushes, but kobolds enjoy anything that allows them to harm others without putting themselves at risk. Often, they seek to capture rather than to kill, taking out their frustrations on the helpless victims they drag back to their claustrophobic lairs.
 
@@ -271,7 +274,7 @@ They consider both dwarves and elves to be deadly rivals. Kobolds fear the brute
 
 **Adventurers**: Kobolds rarely leave their cozy warrens by their own choice. Most of those who set out on adventures are the last of their tribe, and such individuals often settle down again as soon as they find another kobold community willing to take them in. Kobolds who cannot rein in, or at least conceal, their spiteful and malicious natures have great difficulty surviving in the larger world.
 
-### Alternate Ancestry Traits
+## Alternate Ancestry Traits
 
 A kobold can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
@@ -282,7 +285,7 @@ A kobold can take any of these in place of the traits they replace (see [[rangor
 | [[rangoric-srd/ancestries/ancestry-traits/Gliding Wings\|Gliding Wings]] | Crafty   |
 | [[rangoric-srd/ancestries/ancestry-traits/Jester\|Jester]]               | Crafty   |
 
-### Subtypes
+## Subtypes
 
 **Ancestry variants.** A variant's ability scores take the place of the kobold's.
 
@@ -292,13 +295,13 @@ A kobold can take any of these in place of the traits they replace (see [[rangor
 - **Desert Kobold**: Scavengers who hide in the forgotten corners of oasis settlements and trading posts. [[rangoric-srd/ancestries/ancestry-traits/Heat Endurance|Heat Endurance]]. −4 Strength, +2 Dexterity, −2 Wisdom: hardier than other kobolds, but weak-willed. No light sensitivity. +2 ancestry bonus on [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] checks. Crafty gives no bonus on Background (miner) checks: desert kobolds don't mine.
 - **Jungle Kobold**: Calmer, more generous kobolds living in ancient ruins on clouded mountain peaks. −4 Strength, +2 Dexterity, −2 Intelligence. Altitude Adaptation: jungle kobolds don't suffer altitude sickness and are always considered [[rangoric-srd/rules/Wilderness, Weather, and Environment#Mountain Travel|acclimated]] to high altitudes. +2 ancestry bonus on [[rangoric-srd/skills/Athletics|Athletics]] checks to climb, adding their Dexterity modifier instead of their Strength modifier. Crafty gives no bonus on Background (trapmaking) or Background (miner) checks.
 
-### Class Bonuses
+## Class Bonuses
 
 A kobold gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonuses]] for each level in the class each one names.
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Kobold]]
 
-### Ancestry Archetypes
+## Ancestry Archetypes
 
 The [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetypes]] available to members of this ancestry.
 

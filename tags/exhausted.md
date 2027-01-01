@@ -10,4 +10,4 @@ home: ["[[rangoric-srd/rules/Special Abilities and Conditions|Special Abilities 
 
 # exhausted
 
-A card that leaves the character [[rangoric-srd/rules/Special Abilities and Conditions#^exhausted|exhausted]]. `query-exhausted` counts them, so a card can refuse an exhausted character.
+A card that leaves the character [[rangoric-srd/rules/conditions/Exhausted (Condition)|exhausted]]. `query-exhausted` counts them, so a card can refuse an exhausted character.

@@ -34,7 +34,7 @@ You make any skill checks involving senses, such as [[rangoric-srd/skills/Percep
 
 Once sense link is manifested, the link persists even if the subject moves out of the range of the original manifestation (but the link does not work across planes). You do not control the subject, nor can you communicate with it by means of this power.
 
-The strength of the subject’s linked sense could be enhanced by other powers or items, allowing you the same enhanced sense. You are subject to any gaze attack affecting the subject creature (if you linked vision). If you are [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]] or [[rangoric-srd/rules/Special Abilities and Conditions#^deafened|deafened]], or suffer some other sensory deprivation, the linked creature functions as an independent sensory organ, and provides you the benefit of the linked sense from its perspective while this power’s duration lasts.
+The strength of the subject’s linked sense could be enhanced by other powers or items, allowing you the same enhanced sense. You are subject to any gaze attack affecting the subject creature (if you linked vision). If you are [[rangoric-srd/rules/conditions/Blinded (Condition)|blinded]] or [[rangoric-srd/rules/conditions/Deafened (Condition)|deafened]], or suffer some other sensory deprivation, the linked creature functions as an independent sensory organ, and provides you the benefit of the linked sense from its perspective while this power’s duration lasts.
 
 **Augment:** You can augment this power in one or both of the following ways.
 

@@ -48,6 +48,6 @@ _Enchantment (Compulsion) \[Mind-Affecting, Sonic\]_
 - **Defense**: Will; see text
 - **Spell Resistance**: Yes
 
-Your swaying motions and music (or singing, or chanting) compel animals and magical beasts to do nothing but watch you. Only a creature with an Intelligence score of 1 or 2 can be [[rangoric-srd/rules/Special Abilities and Conditions#^fascinated|fascinated]] by this spell. Roll 2d6 to determine the total number of HD worth of creatures that you fascinate. The closest targets are selected first until no more targets within range can be affected.
+Your swaying motions and music (or singing, or chanting) compel animals and magical beasts to do nothing but watch you. Only a creature with an Intelligence score of 1 or 2 can be [[rangoric-srd/rules/conditions/Fascinated (Condition)|fascinated]] by this spell. Roll 2d6 to determine the total number of HD worth of creatures that you fascinate. The closest targets are selected first until no more targets within range can be affected.
 
 A magical beast, a dire animal, or an animal trained to attack or guard is attacked against Will; an animal not trained to attack or guard is hit automatically.

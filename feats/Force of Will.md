@@ -3,9 +3,14 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "You are able to resist psionic attacks with extreme force of will."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Force of Will
+
+_Feat_
 
 You are able to resist psionic attacks with extreme force of will.
 

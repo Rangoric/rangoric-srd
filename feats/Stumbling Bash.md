@@ -5,6 +5,9 @@ prerequisites: "Improved Shield Bash, Shield Focus, base attack bonus +6 or figh
 status: draft
 pi-review: 2026-12-07
 tags: [fighter-bonus, shield-mastery]
+kind: "Fighter bonus, shield mastery feat"
+summary: "Creatures struck by your shield bash take a –2 penalty to their AC until the end of your next turn."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: stumbling-bash
     name: "Stumbling Bash"
@@ -40,8 +43,10 @@ cards:
 
 # Stumbling Bash
 
-Your shield bash causes your enemies to falter.
+_Fighter bonus, shield mastery feat_
 
-**Prerequisites**: [[rangoric-srd/feats/Improved Shield Bash|Improved Shield Bash]], [[rangoric-srd/feats/Shield Focus|Shield Focus]], base attack bonus +6 or fighter level 4th.
+- **Prerequisites** [[rangoric-srd/feats/Improved Shield Bash|Improved Shield Bash]], [[rangoric-srd/feats/Shield Focus|Shield Focus]], base attack bonus +6 or fighter level 4th
+
+Your shield bash causes your enemies to falter.
 
 **Benefit**: Creatures struck by your shield bash take a –2 penalty to their AC until the end of your next turn.

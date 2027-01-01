@@ -10,6 +10,9 @@ will: poor
 skill-points: "4 + Int modifier"
 status: draft
 pi-review: 2026-11-10
+kind: "Class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: shifter-features
     name: "Class Features"
@@ -873,9 +876,17 @@ cards:
     applies-when-query: query-no-forbidden-armor
 ---
 
-## Character Classes
+# Shifter
 
-### Shifter
+_Class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d10
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** Full
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Fortitude, Reflex
+- **Skill Points** 4 + Int
+- **Alignment** Any neutral
 
 Whether riding on the wind as a falcon or hiding in some fetid bog waiting to strike, the shifter is a true master of the wild. Both a devoted defender of druidic circles and a fierce predator, the shifter can take on the forms of nature and even fuse them together with devastating effect and unbridled savagery. By way of the druidic discipline of [[rangoric-srd/classes/Shifter#^shifter-wild-shape|wild shape]], they become living aspects of the wild. At first, they are able to assume only a minor aspect, but with time and practice they can fully transform into ever more powerful forms.
 
@@ -887,19 +898,9 @@ For those leaning toward the causes of law and good, the path of the shifter is 
 
 **Role**: The shifter is so attuned to nature and the wild beasts of the world that she can call upon those powers to mystically fortify her being. Fluid in form and function, she can shape herself to overcome hardships and support those she befriends or serves.
 
-**Alignment**: Any neutral.
-
-**Hit Die**: d10.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Full (1 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Fortitude and Reflex, poor Will.
-
-###### Class Skills
+## Class Skills
 
 The shifter’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Acrobatics|Acrobatics]] (Dex), [[rangoric-srd/skills/Athletics|Athletics]] (Str), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] (Wis), [[rangoric-srd/skills/Investigation|Investigation]] (Int), [[rangoric-srd/skills/Nature|Nature]] (Int), [[rangoric-srd/skills/Perception|Perception]] (Wis), and [[rangoric-srd/skills/Stealth|Stealth]] (Dex).
-
-**Skill Points at Each Level**: 4 + Int modifier.
 
 **Table: The Shifter** ^table-the-shifter
 
@@ -926,7 +927,7 @@ The shifter’s class skills (and the key ability for each skill) are [[rangoric
 | 19th  | —                                           |
 | 20th  | Final aspect                                |
 
-###### Class Features
+## Class Features
 
 All of the following are class features of the shifter.
 
@@ -1012,7 +1013,7 @@ A shifter speaks Druidic, a secret language known only to druids, shifters, and 
 
 **Defensive Instinct (Ex)**: At 2nd level, when unarmored, not using a shield, unencumbered, and conscious, the shifter adds her Wisdom bonus (if any) to her AC and [[rangoric-srd/combat/Combat Maneuvers#Combat Maneuver Defense|CMD]]. If she is wearing nonmetal armor or using a nonmetal shield, she instead adds half her Wisdom bonus to her AC (minimum 0). In addition, the shifter gains a +1 bonus to her AC and CMD at 4th level. This bonus increases by 1 for every 4 shifter levels thereafter (up to a maximum of +5 at 20th level). ^shifter-defensive-instinct
 
-These bonuses to AC apply even against touch attacks and when the shifter is [[rangoric-srd/rules/Special Abilities and Conditions#^flat-footed|flat-footed]]. She loses these bonuses when she is immobilized or [[rangoric-srd/rules/Special Abilities and Conditions#^helpless|helpless]]. These bonuses do not stack with the [[rangoric-srd/classes/Monk#^monk-ac-bonus|monk AC bonus]] class feature.
+These bonuses to AC apply even against touch attacks and when the shifter is [[rangoric-srd/rules/conditions/Flat-Footed (Condition)|flat-footed]]. She loses these bonuses when she is immobilized or [[rangoric-srd/rules/conditions/Helpless (Condition)|helpless]]. These bonuses do not stack with the [[rangoric-srd/classes/Monk#^monk-ac-bonus|monk AC bonus]] class feature.
 
 **Track (Ex)**: At 2nd level, a shifter gains [[rangoric-srd/feats/Track|Track]] as a bonus feat, and adds half her shifter level (minimum 1) to [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] checks made to follow tracks. ^shifter-track
 

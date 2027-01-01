@@ -4,6 +4,9 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "You can use a shield and take only the standard penalties."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: shield-proficiency
     name: "Shields"
@@ -32,6 +35,8 @@ cards:
 ---
 
 # Shield Proficiency
+
+_Fighter bonus feat_
 
 **Benefit**: You can use a shield and take only the standard penalties.
 

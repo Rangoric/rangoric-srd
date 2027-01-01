@@ -5,13 +5,18 @@ prerequisites: "Ability to cast summon monster or summon nature’s ally spells,
 status: draft
 pi-review: 2026-11-24
 tags: [ancestry-feat]
+kind: "Ancestry feat"
+summary: "When casting either a summon monster spell or a summon nature’s ally spell, your options increase. Depending on the level of the spell, you can summon the spiders listed below."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Spider Summoner
 
-You gain the ability to summon powerful spiders.
+_Ancestry feat_
 
-**Prerequisites**: Ability to cast _summon monster_ or _summon nature’s ally_ spells, [[rangoric-srd/ancestries/Drow|drow]].
+- **Prerequisites** Ability to cast _summon monster_ or _summon nature’s ally_ spells, [[rangoric-srd/ancestries/Drow|drow]]
+
+You gain the ability to summon powerful spiders.
 
 **Benefit**: When casting either a _summon monster_ spell or a _summon nature’s ally_ spell, your options increase. Depending on the level of the spell, you can summon the spiders listed below.
 

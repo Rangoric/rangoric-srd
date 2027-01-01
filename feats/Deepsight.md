@@ -4,13 +4,18 @@ section: "Feats"
 prerequisites: "Darkvision 60 feet."
 status: draft
 pi-review: 2026-11-06
+kind: "Feat"
+summary: "Your darkvision has a range of 120 feet."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Deepsight
 
-Your senses are especially keen in the utter darkness.
+_Feat_
 
-**Prerequisites**: Darkvision 60 feet.
+- **Prerequisites** Darkvision 60 feet
+
+Your senses are especially keen in the utter darkness.
 
 **Benefit**: Your darkvision has a range of 120 feet.
 

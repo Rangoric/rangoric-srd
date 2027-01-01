@@ -5,6 +5,9 @@ prerequisites: "Shield Focus, Shield Proficiency, base attack bonus +1, fighter 
 status: draft
 pi-review: 2026-11-02
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "The AC bonus from any shield you are using increases by 1 more. This stacks with Shield Focus."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: greater-shield-focus
     name: "Greater Shield Focus"
@@ -34,8 +37,10 @@ cards:
 
 # Greater Shield Focus
 
-You are skilled at deflecting blows with your shield.
+_Fighter bonus feat_
 
-**Prerequisites**: [[rangoric-srd/feats/Shield Focus|Shield Focus]], [[rangoric-srd/feats/Shield Proficiency|Shield Proficiency]], base attack bonus +1, fighter level 8th.
+- **Prerequisites** [[rangoric-srd/feats/Shield Focus|Shield Focus]], [[rangoric-srd/feats/Shield Proficiency|Shield Proficiency]], base attack bonus +1, fighter level 8th
+
+You are skilled at deflecting blows with your shield.
 
 **Benefit**: The AC bonus from any shield you are using increases by 1 more. This stacks with Shield Focus.

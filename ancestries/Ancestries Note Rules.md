@@ -38,13 +38,21 @@ Headings, in order:
 
 ## ancestry
 
-| Key               | Required | Values       |
-| ----------------- | -------- | ------------ |
-| `srd-type`        | yes      | `ancestry`   |
-| `section`         | yes      | `Ancestries` |
-| `ancestry-points` | no       | `number`     |
+| Key               | Required | Values                             |
+| ----------------- | -------- | ---------------------------------- |
+| `srd-type`        | yes      | `ancestry`                         |
+| `section`         | yes      | `Ancestries`                       |
+| `ancestry-points` | no       | `number`                           |
+| `kind`            | yes      | `text`                             |
+| `ability-scores`  | no       | `text`                             |
+| `size`            | no       | `text`                             |
+| `speed`           | no       | `text`                             |
+| `image`           | yes      | `text`                             |
+| `cssclasses`      | yes      | list of `srd-card`, `srd-ancestry` |
 
-An ancestry note's lines under its `## <Ancestry>` heading, in order: Type, Size, Base Speed, then Ability Scores (one line, the ancestry's modifiers joined with commas, when it has any), then `Ancestry Traits:` and its list. The list is ordered by the [ancestry builder's](ancestry%20builder/Ancestry%20Builder%20Traits.md) trait categories: senses, defense, offense, movement, feat and skill, magical, other. A drawback sits with what it affects (light sensitivity with the senses, negative energy affinity with defense), not in a list of its own. Then Languages and Bonus Languages. There is no `Perks:` list.
+The note is laid out as a card: under its name, its creature type in italics, its picture, and its facts as a list, in order: Ability Scores (the ancestry's modifiers joined with commas, when it has any), Size, Speed. The vault's card style shows it that way in Obsidian and on the website, for the `cssclasses` named here. `kind`, `ability-scores`, `size` and `speed` repeat those for the Cards view of the index, written by a script from the note. An ancestry with no picture of its own names `ancestry-default.png`.
+
+Then comes `## Ancestry Traits` and its list. The list is ordered by the [ancestry builder's](ancestry%20builder/Ancestry%20Builder%20Traits.md) trait categories: senses, defense, offense, movement, feat and skill, magical, other. A drawback sits with what it affects (light sensitivity with the senses, negative energy affinity with defense), not in a list of its own. Then Languages and Bonus Languages. There is no `Perks:` list.
 
 An ancestry note that describes class levels, as [Ogre](Ogre.md) does, has instead who can take them, what a character needs to know before the first one, and the table of what each level gives.
 

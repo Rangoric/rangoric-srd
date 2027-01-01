@@ -71,4 +71,4 @@ Ice yais speak Common and Giant.
 
 **Icy Missile (Su)**: As a swift action, the ice yai can fire a dart of ice from its third eye. This dart is a ranged touch attack (+20 attack bonus), dealing 4d6 points of cold damage on a hit. This attack has a range of 180 feet with no range increment.
 
-**[[rangoric-srd/monsters/abilities/Staggering Strikes|Staggering Strikes]] (Ex)**: An ice yai can strike twice per round with its two slam attacks. A creature struck by more than two of these slam attacks in a round is attacked at +17 vs Fortitude, and on a hit is [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] for 1 round. The attack bonus is Strength-based.
+**[[rangoric-srd/monsters/abilities/Staggering Strikes|Staggering Strikes]] (Ex)**: An ice yai can strike twice per round with its two slam attacks. A creature struck by more than two of these slam attacks in a round is attacked at +17 vs Fortitude, and on a hit is [[rangoric-srd/rules/conditions/Staggered (Condition)|staggered]] for 1 round. The attack bonus is Strength-based.

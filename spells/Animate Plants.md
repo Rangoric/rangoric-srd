@@ -44,4 +44,4 @@ Use the statistics for animated objects, except that plants smaller than Large d
 
 Animate plants cannot affect plant creatures, nor does it affect nonliving vegetable material.
 
-_Entangle_: Alternatively, you may imbue all plants within range with a degree of mobility, which allows them to entwine around creatures in the area. This usage of the spell duplicates the effect of an entangle spell. Spell resistance does not keep creatures from being [[rangoric-srd/rules/Special Abilities and Conditions#^entangled|entangled]]. This effect lasts 1 hour per caster level.
+_Entangle_: Alternatively, you may imbue all plants within range with a degree of mobility, which allows them to entwine around creatures in the area. This usage of the spell duplicates the effect of an entangle spell. Spell resistance does not keep creatures from being [[rangoric-srd/rules/conditions/Entangled (Condition)|entangled]]. This effect lasts 1 hour per caster level.

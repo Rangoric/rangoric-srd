@@ -74,4 +74,4 @@ Jubjub birds stand about 20 feet tall and weigh roughly 6,000 pounds.
 
 **[[rangoric-srd/monsters/abilities/Planar Acclimation|Planar Acclimation]] (Ex)**: A jubjub bird is always considered to be on its home plane, regardless of what plane it finds itself upon. It never gains the extraplanar subtype.
 
-**[[rangoric-srd/monsters/abilities/Shriek|Shriek]] (Ex)**: Once every 1d6 rounds as a standard action, a jubjub bird can voice a piercing screech. All creatures (other than jubjub birds) within a 60-foot-radius spread are attacked at +16 vs Fortitude, and on a hit are [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]] for 1d4 rounds. This is a sonic effect. The attack bonus is Constitution-based.
+**[[rangoric-srd/monsters/abilities/Shriek|Shriek]] (Ex)**: Once every 1d6 rounds as a standard action, a jubjub bird can voice a piercing screech. All creatures (other than jubjub birds) within a 60-foot-radius spread are attacked at +16 vs Fortitude, and on a hit are [[rangoric-srd/rules/conditions/Stunned (Condition)|stunned]] for 1d4 rounds. This is a sonic effect. The attack bonus is Constitution-based.

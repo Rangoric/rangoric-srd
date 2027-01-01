@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [metamagic]
+kind: "Metamagic feat"
+summary: "Prerequisites: Any other metamagic feat."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Repeat Spell
+
+_Metamagic feat_
 
 Prerequisites: Any other metamagic feat.
 

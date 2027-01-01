@@ -19,7 +19,7 @@ _Awaken_: The rod wakes all sleeping creatures in a 40-foot-radius burst centere
 
 _Exchange_: The wielder changes one of his prepared alchemical [[rangoric-srd/classes/Alchemist#^alchemist-alchemy|extracts]] into an extract of another formula of the same or lower level in his formula book.
 
-_Mercy_: Every [[rangoric-srd/rules/Special Abilities and Conditions#^dying|dying]] creature (at –1 or fewer hit points) in a 40-foot-radius burst centered on the wielder dies. It attacks each one’s Fortitude at +9, and a creature it misses instead takes 1d6 points of negative energy damage. This is a death effect.
+_Mercy_: Every [[rangoric-srd/rules/conditions/Dying (Condition)|dying]] creature (at –1 or fewer hit points) in a 40-foot-radius burst centered on the wielder dies. It attacks each one’s Fortitude at +9, and a creature it misses instead takes 1d6 points of negative energy damage. This is a death effect.
 
 _Revive_: The wielder targets a creature within 40 feet with an [[rangoric-srd/feats/Empower Spell|empowered]] _[[rangoric-srd/spells/Breath of Life|breath of life]]_.
 

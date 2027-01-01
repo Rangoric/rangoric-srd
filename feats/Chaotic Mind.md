@@ -3,9 +3,14 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "The turbulence of your thoughts prevents others from gaining insight into your actions."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Chaotic Mind
+
+_Feat_
 
 The turbulence of your thoughts prevents others from gaining insight into your actions.
 

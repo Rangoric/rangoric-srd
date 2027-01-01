@@ -63,7 +63,7 @@ Heat stalkers are quick and vicious arctic predators. They spend their lives sta
 
 Heat stalkers follow blizzards around the blasted arctic landscape, hoping to prey off of those creatures caught within. Heat stalkers attack like [[rangoric-srd/monsters/Wolf|wolves]], harassing their prey as they pass, one bite at a time. A heat stalker hides in the storm, just a few feet from its prey, out of sight and range due to the conditions. On its attack, it rushes in with [[rangoric-srd/feats/Spring Attack|Spring Attack]] and strikes with its bite, then rushes away again, disappearing into the storm. If the melee does not occur during a storm, the heat stalker still uses these tactics, just not as effectively.
 
-**Blindsight (Ex)**: A heat stalker has no eyes; instead it has special sensory organs that allow it to sense creatures up to 200 feet away. Beyond that range, it is considered [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]]. A heat stalker is invulnerable to gaze attacks, visual effects of spells such as illusions, and other attack forms that rely on sight.
+**Blindsight (Ex)**: A heat stalker has no eyes; instead it has special sensory organs that allow it to sense creatures up to 200 feet away. Beyond that range, it is considered [[rangoric-srd/rules/conditions/Blinded (Condition)|blinded]]. A heat stalker is invulnerable to gaze attacks, visual effects of spells such as illusions, and other attack forms that rely on sight.
 
 **Skills**: Due to their coloration, heat stalkers have a +10 ancestry bonus on [[rangoric-srd/skills/Stealth|Stealth]] checks when hiding in snow or ice (marked \*).
 

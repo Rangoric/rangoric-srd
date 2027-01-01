@@ -5,6 +5,9 @@ prerequisites: "Proficiency with selected weapon, Weapon Focus with selected wea
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "You gain a +2 bonus on all damage rolls you make using the selected weapon."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: weapon-specialization
     name: "Weapon Specialization"
@@ -42,9 +45,11 @@ cards:
 
 # Weapon Specialization
 
-Choose one type of weapon for which you have already selected the Weapon Focus feat. You can also choose unarmed strike or grapple as your weapon for purposes of this feat. You deal extra damage when using this weapon.
+_Fighter bonus feat_
 
-**Prerequisites**: Proficiency with selected weapon, Weapon Focus with selected weapon, fighter level 4th.
+- **Prerequisites** Proficiency with selected weapon, Weapon Focus with selected weapon, fighter level 4th
+
+Choose one type of weapon for which you have already selected the Weapon Focus feat. You can also choose unarmed strike or grapple as your weapon for purposes of this feat. You deal extra damage when using this weapon.
 
 **Benefit**: You gain a +2 bonus on all damage rolls you make using the selected weapon.
 

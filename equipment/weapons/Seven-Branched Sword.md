@@ -56,6 +56,6 @@ _Exotic two-handed melee weapon (disarm, monk)_
 
 ^stats
 
-This unusual sword has a straight 2-foot-long blade with six shorter L-shaped blades protruding, three on each side in a staggered pattern. The shorter blades can be used to snag opponents' clothing or armor, or can target weapons in order to [[rangoric-srd/combat/Combat Maneuvers#Disarm|disarm]] them. To snag armor or clothing, the attacker makes a [[rangoric-srd/combat/Combat Maneuvers#Trip|trip]] attempt. If successful, the victim doesn't fall prone, but instead is snagged and stumbles forward, leaving the victim [[rangoric-srd/rules/Special Abilities and Conditions#^flat-footed|flat-footed]] for the remainder of the round.
+This unusual sword has a straight 2-foot-long blade with six shorter L-shaped blades protruding, three on each side in a staggered pattern. The shorter blades can be used to snag opponents' clothing or armor, or can target weapons in order to [[rangoric-srd/combat/Combat Maneuvers#Disarm|disarm]] them. To snag armor or clothing, the attacker makes a [[rangoric-srd/combat/Combat Maneuvers#Trip|trip]] attempt. If successful, the victim doesn't fall prone, but instead is snagged and stumbles forward, leaving the victim [[rangoric-srd/rules/conditions/Flat-Footed (Condition)|flat-footed]] for the remainder of the round.
 
 A seven-branched sword is a [[rangoric-srd/equipment/Equipment Weapons#^weapon-disarm|disarm]] weapon. A seven-branched sword is a special [[rangoric-srd/classes/Monk|monk]] weapon.

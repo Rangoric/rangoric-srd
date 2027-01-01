@@ -12,4 +12,4 @@ pi-review: 2026-11-23
 
 _[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^special-abilities|Supernatural]] (Su). In a stat block_: “pus burst”, on the Special Attacks line.
 
-When damaged by a piercing or slashing melee weapon, a spray of vile pus attacks the attacker at +5 vs Reflex and strikes it on a hit. Weapons that provide reach protect the attacker completely from a pus burst. Creatures struck by pus become [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]] for 1d3 rounds and take 2d6 points of negative energy damage. The attack bonus is Charisma-based. The [[rangoric-srd/monsters/Giant Crawling Hand|giant crawling hand]] has it.
+When damaged by a piercing or slashing melee weapon, a spray of vile pus attacks the attacker at +5 vs Reflex and strikes it on a hit. Weapons that provide reach protect the attacker completely from a pus burst. Creatures struck by pus become [[rangoric-srd/rules/conditions/Nauseated (Condition)|nauseated]] for 1d3 rounds and take 2d6 points of negative energy damage. The attack bonus is Charisma-based. The [[rangoric-srd/monsters/Giant Crawling Hand|giant crawling hand]] has it.

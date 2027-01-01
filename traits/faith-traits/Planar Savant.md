@@ -5,6 +5,9 @@ trait-type: "faith"
 tags: [trait-type/faith]
 status: draft
 pi-review: 2026-11-24
+kind: "Faith trait"
+summary: "You have always had an innate sense of the workings of the planes and their denizens. You may use your Charisma modifier when making Theology checks instead of your Intelligence modifier."
+cssclasses: [srd-card, srd-trait]
 cards:
   - id: trait-planar-savant
     name: "Planar Savant"
@@ -20,6 +23,6 @@ cards:
 
 # Planar Savant
 
-**Category**: [[rangoric-srd/traits/Character Traits#Faith Traits|faith trait]].
+_[[rangoric-srd/traits/Character Traits#Faith Traits|Faith trait]]_
 
 You have always had an innate sense of the workings of the planes and their denizens. You may use your Charisma modifier when making [[rangoric-srd/skills/Theology|Theology]] checks instead of your Intelligence modifier.

@@ -10,4 +10,4 @@ home: ["[[rangoric-srd/rules/Special Abilities and Conditions|Special Abilities 
 
 # fatigued
 
-A card that leaves the character [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]], such as Fatigued or the fatigue after a rage. `query-fatigued` counts them, so a card can refuse a fatigued character.
+A card that leaves the character [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigued]], such as Fatigued or the fatigue after a rage. `query-fatigued` counts them, so a card can refuse a fatigued character.

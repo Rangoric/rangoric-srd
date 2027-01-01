@@ -49,7 +49,7 @@ Instead of the normal [[rangoric-srd/classes/Magus#^magus-arcane-pool|arcane poo
 
 **Languages and Skills**: A _black blade_ starts with Common as a language. As the _black blade_ increases in Intelligence, it manifests knowledge of languages and arcane lore. Upon reaching an Intelligence of 12, it gains a bonus language of the GM's choice, and gains 1 rank in [[rangoric-srd/skills/Arcana|Arcana]]. Each time the sword gains a bonus to Intelligence, it gains another language and another rank in [[rangoric-srd/skills/Arcana|Arcana]].
 
-**Senses**: A _black blade_ is aware of everything around it like a creature that can see and hear. It can be [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]] and [[rangoric-srd/rules/Special Abilities and Conditions#^deafened|deafened]] as if it were a creature. It uses the defenses of its magus, even if the magus is not currently wielding the _black blade_.
+**Senses**: A _black blade_ is aware of everything around it like a creature that can see and hear. It can be [[rangoric-srd/rules/conditions/Blinded (Condition)|blinded]] and [[rangoric-srd/rules/conditions/Deafened (Condition)|deafened]] as if it were a creature. It uses the defenses of its magus, even if the magus is not currently wielding the _black blade_.
 
 **Black Blade Arcane Pool**: A _black blade_ has an arcane pool with a number of points equal to 1 + its Intelligence bonus.
 
@@ -61,13 +61,13 @@ Instead of the normal [[rangoric-srd/classes/Magus#^magus-arcane-pool|arcane poo
 
 **Telepathy (Su)**: While a magus is wielding or carrying his _black blade_, he can communicate telepathically with the blade in a language that the magus and the _black blade_ share.
 
-**Unbreakable (Ex)**: As long as it has at least 1 point in its arcane pool, a _black blade_ is immune to the [[rangoric-srd/rules/Special Abilities and Conditions#^broken|broken]] condition. If broken, the _black blade_ is unconscious and powerless until repaired. If destroyed, the _black blade_ can be reforged 1 week later through a special ritual that costs 200 gp per magus level. The ritual takes 24 hours to complete.
+**Unbreakable (Ex)**: As long as it has at least 1 point in its arcane pool, a _black blade_ is immune to the [[rangoric-srd/rules/conditions/Broken (Condition)|broken]] condition. If broken, the _black blade_ is unconscious and powerless until repaired. If destroyed, the _black blade_ can be reforged 1 week later through a special ritual that costs 200 gp per magus level. The ritual takes 24 hours to complete.
 
 **Energy Attunement (Su)**: At 5th level, as a free action, a magus can spend a point of his _black blade_'s arcane pool to have it deal one of the following types of damage instead of weapon damage: cold, electricity, or fire. He can spend 2 points from the _black blade_'s arcane pool to deal sonic or force damage instead of weapon damage. This effect lasts until the start of the magus's next turn.
 
 **Teleport Blade (Sp)**: As a standard action, a magus of 9th level or higher can expend an arcane point from his or his _black blade_'s arcane pool, and can call his _black blade_ from as far as 1 mile away, causing it to instantaneously teleport to his hand.
 
-**Transfer Arcana (Su)**: At 13th level, once per day, a magus can attempt to siphon points from his _black blade_'s arcane pool into his own arcane pool. Doing so takes a full action, and the GM rolls an attack against the magus's Will Defense with an attack bonus of the _black blade_'s ego − 10. On a miss, he regains 1 point to his arcane pool for every 2 points he saps from his _black blade_. On a hit, the magus becomes [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]] (but can try again). If he is fatigued, he becomes [[rangoric-srd/rules/Special Abilities and Conditions#^exhausted|exhausted]] instead. He cannot use this ability if he is exhausted.
+**Transfer Arcana (Su)**: At 13th level, once per day, a magus can attempt to siphon points from his _black blade_'s arcane pool into his own arcane pool. Doing so takes a full action, and the GM rolls an attack against the magus's Will Defense with an attack bonus of the _black blade_'s ego − 10. On a miss, he regains 1 point to his arcane pool for every 2 points he saps from his _black blade_. On a hit, the magus becomes [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigued]] (but can try again). If he is fatigued, he becomes [[rangoric-srd/rules/conditions/Exhausted (Condition)|exhausted]] instead. He cannot use this ability if he is exhausted.
 
 **Spell Defense (Sp)**: A magus of 17th level or higher can expend an arcane point from his weapon's arcane pool as a free action; he then gains [[rangoric-srd/rules/Special Abilities and Conditions#Spell Resistance|SR]] equal to his _black blade_'s ego until the start of his next turn.
 

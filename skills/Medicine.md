@@ -113,7 +113,7 @@ You apply esoteric principles to temporarily suspend or remove curses, diseases 
 
 **Check**: You can use faith healing once per day. The DC and effect of the Medicine check depend on the task you attempt. You can’t use faith healing on yourself.
 
-_Restore Vitality_: You suppress [[rangoric-srd/rules/Special Abilities and Conditions#^ability-damaged|ability damage]]. You perform a 1-hour ceremony, then attempt a Medicine check against the DC of the effect that caused the ability damage. If you succeed, you suppress 1 point of ability damage for 1 hour, plus 1 more point and 1 more hour for every 5 by which your result exceeds the DC. A creature can benefit from this treatment no more than once per day.
+_Restore Vitality_: You suppress [[rangoric-srd/rules/conditions/Ability Damaged (Condition)|ability damage]]. You perform a 1-hour ceremony, then attempt a Medicine check against the DC of the effect that caused the ability damage. If you succeed, you suppress 1 point of ability damage for 1 hour, plus 1 more point and 1 more hour for every 5 by which your result exceeds the DC. A creature can benefit from this treatment no more than once per day.
 
 _Suspend Affliction_: You treat one [[rangoric-srd/rules/Afflictions#Curse|curse]], [[rangoric-srd/rules/Afflictions#Disease|disease]] or [[rangoric-srd/rules/Afflictions#Poison|poison]] affecting a creature. You enter a deep trance for 1 hour while you treat the subject, then attempt your Medicine check. If you succeed, you suspend the affliction’s effects for 1 hour, plus 1 hour for every 5 by which you exceed the DC. This time doesn’t count against the effect’s duration (if any). The affliction can still be cured by other means while it’s suspended.
 

@@ -25,7 +25,7 @@ To those who know how to manipulate it, the blood of a dhampir can be a powerful
 
 > _Focused Infusion:_ When the cruoromancer uses this infusion, he adds +1 to the DC of the infused necromancy spell.
 >
-> _Sickening Infusion_: When the cruoromancer uses this infusion, any creature damaged by the infused necromancy spell becomes [[rangoric-srd/rules/Special Abilities and Conditions#^sickened|sickened]] for 1 round.
+> _Sickening Infusion_: When the cruoromancer uses this infusion, any creature damaged by the infused necromancy spell becomes [[rangoric-srd/rules/conditions/Sickened (Condition)|sickened]] for 1 round.
 
 This ability replaces [[rangoric-srd/classes/Wizard#^wizard-arcane-bond|arcane bond]].
 

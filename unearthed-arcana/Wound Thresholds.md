@@ -17,7 +17,7 @@ To prevent the need to divide on the fly, start out by calculating 3/4, 1/2, and
 
 ## Thresholds and Conditions
 
-This rules variant uses three special conditions that apply automatically when a character reaches the corresponding wound thresholds: grazed, wounded, and critical. These conditions are not cumulative—only the most severe one applies at a given time. The [[rangoric-srd/rules/Special Abilities and Conditions#^disabled|disabled]] and [[rangoric-srd/rules/Special Abilities and Conditions#^staggered|staggered]] conditions have the same effects as in the core rules, but apply to a wider range of hit point totals, as described below. Unlike grazed, wounded, and critical, the disabled and staggered conditions stack, so a character who is disabled or staggered is still critical as well.
+This rules variant uses three special conditions that apply automatically when a character reaches the corresponding wound thresholds: grazed, wounded, and critical. These conditions are not cumulative—only the most severe one applies at a given time. The [[rangoric-srd/rules/conditions/Disabled (Condition)|disabled]] and [[rangoric-srd/rules/conditions/Staggered (Condition)|staggered]] conditions have the same effects as in the core rules, but apply to a wider range of hit point totals, as described below. Unlike grazed, wounded, and critical, the disabled and staggered conditions stack, so a character who is disabled or staggered is still critical as well.
 
 ### Healthy
 

@@ -34,7 +34,7 @@ While seemingly harmless to most, wizards (and politicians) fear this toxin as i
 - **Type**: poison, inhaled
 - **Attack**: +8 vs Fortitude
 - **Frequency**: 1/minute for 2 minutes
-- **Effect**: unable to speak or use vocal abilities for 1d3 hours/[[rangoric-srd/rules/Special Abilities and Conditions#^unconscious|unconscious]] for 1d12 minutes
+- **Effect**: unable to speak or use vocal abilities for 1d3 hours/[[rangoric-srd/rules/conditions/Unconscious (Condition)|unconscious]] for 1d12 minutes
 
 **Construction**: No aura; CL 4th; [[rangoric-srd/feats/Craft Toxins|Craft Toxins]]; DC: 18; Price: 265 gp/ oz.
 

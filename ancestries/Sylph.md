@@ -3,6 +3,12 @@ srd-type: "ancestry"
 section: "Ancestries"
 status: draft
 pi-review: 2026-11-10
+kind: "Outsider (native)"
+ability-scores: "+2 Dex, +2 Int, –2 Con"
+size: "Medium"
+speed: "30 ft."
+image: "[[rangoric-art/pictures/ancestry-default.png]]"
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: sylph
     name: "Sylph"
@@ -107,35 +113,28 @@ cards:
         cards: [language-common, language-auran]
 ---
 
-## Sylphs
+# Sylph
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^native|native]])
-Size: Medium
-Base Speed: 30ft
-Ability Scores: +2 Dexterity, +2 Intelligence, -2 Constitution
-Ancestry Traits:
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^native|native]])_
 
-- Darkvision: Sylphs can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
-- Energy Resistance: Sylphs have electricity resistance 5 (see [[rangoric-srd/rules/Special Abilities and Conditions#Resistance to Energy|resistance to energy]]).
-- Spell-Like Ability: _[[rangoric-srd/spells/Feather Fall|Feather fall]]_ 1/day (caster level equal to the sylph's character level).
-- Air Affinity: Sylph [[rangoric-srd/classes/Sorcerer|sorcerers]] with the [[rangoric-srd/class-options/bloodlines/Elemental Bloodline|elemental (air) bloodline]] treat their Charisma score as 2 points higher for all sorcerer spells and class abilities. Sylph spellcasters with the [[rangoric-srd/class-options/domains/Air Domain|Air domain]] use their domain powers and spells at +1 caster level.
+![[rangoric-art/pictures/ancestry-default.png|300]]
 
-Languages:
+- **Ability Scores** +2 Dex, +2 Int, –2 Con
+- **Size** Medium
+- **Speed** 30 ft.
 
-- [[rangoric-srd/languages/Common|Common]]
-- Auran
+## Ancestry Traits
 
-Bonus Languages:
+- **Darkvision**: Sylphs can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
+- **Energy Resistance**: Sylphs have electricity resistance 5 (see [[rangoric-srd/rules/Special Abilities and Conditions#Resistance to Energy|resistance to energy]]).
+- **Spell-Like Ability**: _[[rangoric-srd/spells/Feather Fall|Feather fall]]_ 1/day (caster level equal to the sylph's character level).
+- **Air Affinity**: Sylph [[rangoric-srd/classes/Sorcerer|sorcerers]] with the [[rangoric-srd/class-options/bloodlines/Elemental Bloodline|elemental (air) bloodline]] treat their Charisma score as 2 points higher for all sorcerer spells and class abilities. Sylph spellcasters with the [[rangoric-srd/class-options/domains/Air Domain|Air domain]] use their domain powers and spells at +1 caster level.
 
-- Aquan
-- [[rangoric-srd/languages/Dwarven|Dwarven]]
-- Elven
-- [[rangoric-srd/languages/Gnome|Gnome]]
-- Halfling
-- Ignan
-- [[rangoric-srd/languages/Terran|Terran]]
+**Languages**: [[rangoric-srd/languages/Common|Common]], Auran
 
-### Age, Height and Weight
+**Bonus Languages**: Aquan, [[rangoric-srd/languages/Dwarven|Dwarven]], Elven, [[rangoric-srd/languages/Gnome|Gnome]], Halfling, Ignan, [[rangoric-srd/languages/Terran|Terran]]
+
+## Age, Height and Weight
 
 How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#Vital Statistics|Vital Statistics]]. Starting age dice are by [[rangoric-srd/rules/Alignment and Description#^starting-age-groups|class group]]; each age category brings the [[rangoric-srd/rules/Alignment and Description#^aging-effects|aging effects]].
 
@@ -152,7 +151,7 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 | Male   | 5 ft. 2 in. | +2d8            | 110 lb.     | × 5 lb.         |
 | Female | 5 ft. 0 in. | +2d8            | 90 lb.      | × 5 lb.         |
 
-### Description
+## Description
 
 Born from the descendants of humans and beings of elemental air such as djinn, sylphs are a shy and reclusive ancestry consumed by intense curiosity. Sylphs spend their lives blending into the crowd, remaining unnoticed as they spy and eavesdrop on the people around them. They call this hobby "listening to the wind," and for many sylphs it becomes an obsession. Sylphs rely on their capable, calculating intellects and on knowledge gleaned from eavesdropping to deliver them from danger.
 
@@ -166,7 +165,7 @@ Born from the descendants of humans and beings of elemental air such as djinn, s
 
 **Adventurers**: An inborn urge to get to the bottom of things drives many sylphs to the adventuring life. A sylph who runs across the trail of a mystery will never be satisfied until she has uncovered every thread of evidence, followed up on every lead, and found the very heart of the trouble. Such sylphs make plenty of enemies by poking around into other peoples' affairs, and usually turn to their roguish talents or wizardry to defend themselves.
 
-### Alternate Ancestry Traits
+## Alternate Ancestry Traits
 
 A sylph can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
@@ -181,13 +180,13 @@ A sylph can take any of these in place of the traits they replace (see [[rangori
 | [[rangoric-srd/ancestries/ancestry-traits/Weather Savvy\|Weather Savvy]]                      | Spell-like ability |
 | [[rangoric-srd/ancestries/ancestry-traits/Whispering Wind (Ancestry Trait)\|Whispering Wind]] | Spell-like ability |
 
-### Class Bonuses
+## Class Bonuses
 
 A sylph gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonuses]] for each level in the class each one names.
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Sylph]]
 
-### Ancestry Archetypes
+## Ancestry Archetypes
 
 The [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetypes]] available to members of this ancestry.
 

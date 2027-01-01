@@ -72,4 +72,4 @@ Thalassic behemoths understand Aklo but can't speak.
 
 **[[rangoric-srd/monsters/abilities/Spell-Like Abilities|Spell-Like Abilities]]** (CL 20th; concentration +22): 3/day—_[[rangoric-srd/spells/Tsunami|tsunami]]_ (+11).
 
-**Water Jet (Su)**: A thalassic behemoth can blast water from its blowhole with surprising force and accuracy. This water jet has a range of 240 feet with no range increments. A target hit by the water jet is subject to the behemoth's push ability and is attacked at +24 vs Fortitude, and on a hit is [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]] for 1d4+1 rounds. The attack bonus is Constitution-based.
+**Water Jet (Su)**: A thalassic behemoth can blast water from its blowhole with surprising force and accuracy. This water jet has a range of 240 feet with no range increments. A target hit by the water jet is subject to the behemoth's push ability and is attacked at +24 vs Fortitude, and on a hit is [[rangoric-srd/rules/conditions/Stunned (Condition)|stunned]] for 1d4+1 rounds. The attack bonus is Constitution-based.

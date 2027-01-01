@@ -4,6 +4,9 @@ section: "Feats"
 prerequisites: "Discovery class feature."
 status: draft
 pi-review: 2026-11-10
+kind: "Feat"
+summary: "You gain one additional discovery. You must meet all of the prerequisites for this discovery."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: extra-discovery
     name: "Extra Discovery"
@@ -38,9 +41,11 @@ cards:
 
 # Extra Discovery
 
-You have made a new alchemical discovery.
+_Feat_
 
-**Prerequisites**: [[rangoric-srd/classes/Alchemist#^alchemist-discovery|Discovery]] class feature.
+- **Prerequisites** [[rangoric-srd/classes/Alchemist#^alchemist-discovery|Discovery]] class feature
+
+You have made a new alchemical discovery.
 
 **Benefit**: You gain one additional [[rangoric-srd/classes/Alchemist#^alchemist-discovery|discovery]]. You must meet all of the prerequisites for this discovery.
 

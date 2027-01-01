@@ -5,9 +5,14 @@ status: draft
 pi-review: 2026-11-02
 tags: [metamagic]
 shared_core_supported: false
+kind: "Metamagic feat"
+summary: "An intensified spell’s maximum number of damage dice is 5 levels higher. You must have the caster levels to go past the normal maximum to benefit."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Intensified Spell
+
+_Metamagic feat_
 
 Your spells can go beyond several normal limitations.
 

@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [psionic]
+kind: "Psionic feat"
+summary: "You learn another power."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Expanded Knowledge
+
+_Psionic feat_
 
 You learn another power.
 

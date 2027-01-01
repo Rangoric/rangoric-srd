@@ -4,13 +4,18 @@ section: "Feats"
 prerequisites: "Discern lies class feature."
 status: draft
 pi-review: 2026-11-10
+kind: "Feat"
+summary: "Once per day as a free action, you can think back about a single statement you heard in the last day and determine if it was a lie."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Thoughtful Discernment
 
-Thinking back, you discover a lie in what you once thought to be words of truth.
+_Feat_
 
-**Prerequisites**: [[rangoric-srd/classes/Inquisitor (Class)#^inquisitor-discern-lies|discern lies]] class feature.
+- **Prerequisites** [[rangoric-srd/classes/Inquisitor (Class)#^inquisitor-discern-lies|discern lies]] class feature
+
+Thinking back, you discover a lie in what you once thought to be words of truth.
 
 **Benefit**: Once per day as a free action, you can think back about a single statement you heard in the last day and determine if it was a lie. This acts like the _[[rangoric-srd/spells/Discern Lies|discern lies]]_ spell, but instead of affecting a creature, it affects a single statement a creature has made.
 

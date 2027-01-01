@@ -10,6 +10,9 @@ will: poor
 skill-points: "4 + Int modifier"
 status: draft
 pi-review: 2026-11-06
+image: "[[rangoric-art/pictures/fighter-human-wild-hair.png]]"
+kind: "Class"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: barbarian-features
     name: "Class Features"
@@ -663,27 +666,25 @@ cards:
         conditional-when-tags: raging
 ---
 
-## Character Classes
+# Barbarian
 
-### Barbarian
+_Class_
+
+![[rangoric-art/pictures/fighter-human-wild-hair.png|300]]
+
+- **Hit Die** d12
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** Full
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Fortitude
+- **Skill Points** 4 + Int
+- **Alignment** Any nonlawful
 
 For some, there is only rage. In the ways of their people, in the fury of their passion, in the howl of battle, conflict is all these brutal souls know. Savages, hired muscle, masters of vicious martial techniques, they are not soldiers or professional warriors—they are the battle possessed, creatures of slaughter and spirits of war. Known as barbarians, these warmongers know little of training, preparation, or the rules of warfare; for them, only the moment exists, with the foes that stand before them and the knowledge that the next moment might hold their death. They possess a sixth sense in regard to danger and the endurance to weather all that might entail. These brutal warriors might rise from all walks of life, both civilized and savage, though whole societies embracing such philosophies roam the wild places of the world. Within barbarians storms the primal spirit of battle, and woe to those who face their rage.
 
 **Role**: Barbarians excel in combat, possessing the martial prowess and fortitude to take on foes seemingly far superior to themselves. With rage granting them boldness and daring beyond that of most other warriors, barbarians charge furiously into battle and ruin all who would stand in their way.
 
-**Alignment**: Any nonlawful.
-
-**Hit Die**: d12.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Full (1 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Fortitude, poor Reflex and Will.
-
-###### Class Skills
+## Class Skills
 
 The barbarian’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Acrobatics|Acrobatics]] (Dex), [[rangoric-srd/skills/Athletics|Athletics]] (Str), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] (Wis), [[rangoric-srd/skills/Intimidation|Intimidation]] (Cha), [[rangoric-srd/skills/Investigation|Investigation]] (Int), [[rangoric-srd/skills/Nature|Nature]] (Int), and [[rangoric-srd/skills/Perception|Perception]] (Wis).
-
-**Skill Points at Each Level**: 4 + Int modifier.
 
 **Table: The Barbarian** ^table-the-barbarian
 
@@ -710,7 +711,7 @@ The barbarian’s class skills (and the key ability for each skill) are [[rangor
 | 19th  | Damage reduction 5/—             |
 | 20th  | Mighty rage, rage power          |
 
-###### Class Features
+## Class Features
 
 All of the following are class features of the barbarian.
 
@@ -722,7 +723,7 @@ All of the following are class features of the barbarian.
 
 While in rage, a barbarian gains a +4 morale bonus to his Strength and Constitution, as well as a +2 morale bonus on Will Defense. In addition, he takes a –2 penalty to Armor Class. The increase to Constitution grants the barbarian 2 hit points per Hit Dice, but these disappear when the rage ends and are not lost first like temporary hit points. While raging, a barbarian cannot use any Charisma-, Dexterity-, or Intelligence-based skills (except for [[rangoric-srd/skills/Acrobatics|Acrobatics]], [[rangoric-srd/skills/Escape Artist|Escape Artist]], [[rangoric-srd/skills/Intimidation|Intimidation]], and [[rangoric-srd/skills/Animal Handling|Animal Handling]]), [[rangoric-srd/rules/Concentration (Check)|concentration]] or [[rangoric-srd/skills/Meditation|Meditation]] checks, or any abilities that require patience or concentration, nor can he cast spells or activate magic items that require a command word, a spell trigger (such as a wand), or spell completion (such as a scroll) to function. He can use any feat he has except [[rangoric-srd/feats/Combat Expertise|Combat Expertise]], [[rangoric-srd/feats/Feats Item Creation|item creation feats]], and [[rangoric-srd/feats/Feats Metamagic|metamagic feats]].
 
-A barbarian can end his rage as a free action and is [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]] after rage for a number of rounds equal to 2 times the number of rounds spent in the rage. A barbarian cannot enter a new rage while fatigued or [[rangoric-srd/rules/Special Abilities and Conditions#^exhausted|exhausted]] but can otherwise enter rage multiple times during a single encounter or combat. If a barbarian falls unconscious, his rage immediately ends, placing his in peril of death.
+A barbarian can end his rage as a free action and is [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigued]] after rage for a number of rounds equal to 2 times the number of rounds spent in the rage. A barbarian cannot enter a new rage while fatigued or [[rangoric-srd/rules/conditions/Exhausted (Condition)|exhausted]] but can otherwise enter rage multiple times during a single encounter or combat. If a barbarian falls unconscious, his rage immediately ends, placing his in peril of death.
 
 **Rage per day in older rules**: where a rule (such as an epic feat’s prerequisite) asks for rage a number of times per day, it means rage from a barbarian of the level that gave that many uses under the older rage-per-day rule: 1/day at 1st level, 2/day at 4th, 3/day at 8th, 4/day at 12th, 5/day at 16th, and 6/day at 20th. Levels from other classes that grant rage count toward this. ^barbarian-rage-per-day
 
@@ -730,7 +731,7 @@ A barbarian can end his rage as a free action and is [[rangoric-srd/rules/Specia
 
 The rage powers are listed in [[rangoric-srd/class-options/rage-powers/Rage Powers|Rage Powers]], one note each, grouped by minimum barbarian level.
 
-**Uncanny Dodge (Ex)**: At 2nd level, a barbarian retains his Dexterity bonus to AC (if any) even if he is caught [[rangoric-srd/rules/Special Abilities and Conditions#^flat-footed|flat-footed]] or struck by an [[rangoric-srd/rules/conditions/Invisibility (Condition)|invisible]] attacker. However, he still loses his Dexterity bonus to AC if immobilized. If a barbarian already has uncanny dodge from a different class, he automatically gains improved uncanny dodge (see below) instead. ^barbarian-uncanny-dodge
+**Uncanny Dodge (Ex)**: At 2nd level, a barbarian retains his Dexterity bonus to AC (if any) even if he is caught [[rangoric-srd/rules/conditions/Flat-Footed (Condition)|flat-footed]] or struck by an [[rangoric-srd/rules/conditions/Invisibility (Condition)|invisible]] attacker. However, he still loses his Dexterity bonus to AC if immobilized. If a barbarian already has uncanny dodge from a different class, he automatically gains improved uncanny dodge (see below) instead. ^barbarian-uncanny-dodge
 
 **Trap Sense (Ex)**: Starting at 3rd level, a barbarian gains a +1 bonus on Reflex Defense against traps and a +1 dodge bonus to AC against attacks made by traps. These bonuses rise by +1 every three barbarian levels thereafter (6th, 9th, 12th, 15th, and 18th level). Trap sense bonuses gained from multiple classes stack. ^barbarian-trap-sense
 
@@ -742,7 +743,7 @@ The rage powers are listed in [[rangoric-srd/class-options/rage-powers/Rage Powe
 
 **Indomitable Will (Ex)**: While in a rage, a barbarian of 14th level or higher gains a +4 bonus on Will Defense against enchantment spells. This bonus stacks with all other modifiers, including the morale bonus on Will Defense he also receives during his rage. ^barbarian-indomitable-will
 
-**Tireless Rage (Ex)**: At 17th level and higher, a barbarian no longer becomes [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]] at the end of his rage. ^barbarian-tireless-rage
+**Tireless Rage (Ex)**: At 17th level and higher, a barbarian no longer becomes [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigued]] at the end of his rage. ^barbarian-tireless-rage
 
 **Mighty Rage (Ex)**: At 20th level, a barbarian’s bonuses to Strength and Constitution during his rage each increase to +8, and his morale bonus on Will Defense increases to +4. The penalty to AC remains at –2. ^barbarian-mighty-rage
 
@@ -754,6 +755,6 @@ The rage powers are listed in [[rangoric-srd/class-options/rage-powers/Rage Powe
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Barbarian]]
 
-###### Ex-Barbarians
+### Ex-Barbarians
 
 A barbarian who becomes lawful loses the ability to rage and cannot gain more levels as a barbarian. He retains all the other benefits of the class (damage reduction, fast movement, trap sense, and uncanny dodge), but not rage powers, which need rage.

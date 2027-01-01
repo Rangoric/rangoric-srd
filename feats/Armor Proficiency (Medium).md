@@ -5,6 +5,9 @@ prerequisites: "Armor Proficiency (light)."
 status: draft
 pi-review: 2026-11-15
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "See Armor Proficiency (light)."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: armor-proficiency-medium
     name: "Medium Armor"
@@ -34,7 +37,9 @@ cards:
 
 # Armor Proficiency (Medium)
 
-**Prerequisite**: [[rangoric-srd/feats/Armor Proficiency (Light)|Armor Proficiency (light)]].
+_Fighter bonus feat_
+
+- **Prerequisites** [[rangoric-srd/feats/Armor Proficiency (Light)|Armor Proficiency (light)]]
 
 **Benefit**: See [[rangoric-srd/feats/Armor Proficiency (Light)|Armor Proficiency (light)]].
 

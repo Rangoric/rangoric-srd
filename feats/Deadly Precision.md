@@ -3,9 +3,14 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
+kind: "Feat"
+summary: "You empty your mind of all distracting emotion, becoming an instrument of deadly precision."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Deadly Precision
+
+_Feat_
 
 You empty your mind of all distracting emotion, becoming an instrument of deadly precision.
 

@@ -5,13 +5,18 @@ prerequisites: "Ferocity or orc ferocity ancestry trait, half-orc or orc, rage c
 status: draft
 pi-review: 2026-11-14
 tags: [fighter-bonus, ancestry-feat]
+kind: "Fighter bonus, ancestry feat"
+summary: "Once per day when raging, if you are hit by an attack that would deal enough hit points of damage to kill you, as an immediate action you may expend 1 or more rounds of rage to negate some of this damage and keep yourself alive."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Ferocious Tenacity
 
-You spit in the face of death.
+_Fighter bonus, ancestry feat_
 
-**Prerequisites**: [[rangoric-srd/ancestries/Orc#^orc-ferocity|Ferocity]] or [[rangoric-srd/ancestries/Half-Orc#^half-orc-orc-ferocity|orc ferocity]] ancestry trait, [[rangoric-srd/ancestries/Half-Orc|half-orc]] or [[rangoric-srd/ancestries/Orc|orc]], [[rangoric-srd/classes/Barbarian#^barbarian-rage|rage]] class feature.
+- **Prerequisites** [[rangoric-srd/ancestries/Orc#^orc-ferocity|Ferocity]] or [[rangoric-srd/ancestries/Half-Orc#^half-orc-orc-ferocity|orc ferocity]] ancestry trait, [[rangoric-srd/ancestries/Half-Orc|half-orc]] or [[rangoric-srd/ancestries/Orc|orc]], [[rangoric-srd/classes/Barbarian#^barbarian-rage|rage]] class feature
+
+You spit in the face of death.
 
 **Benefit**: Once per day when raging, if you are hit by an attack that would deal enough hit points of damage to [[rangoric-srd/combat/Injury and Death#^death|kill you]], as an immediate action you may expend 1 or more rounds of rage to negate some of this damage and keep yourself alive. Each round of rage you spend reduces the attack’s damage by 1 point, but cannot reduce the damage taken below 1 hit point.
 

@@ -10,6 +10,9 @@ will: good
 skill-points: "2 + Int modifier"
 status: draft
 pi-review: 2026-11-07
+kind: "Class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: wizard-spellcasting-level
     name: "Spellcasting"
@@ -1528,27 +1531,25 @@ cards:
         of-cast: cast
 ---
 
-## Character Classes
+# Wizard
 
-### Wizard
+_Class_
+
+![[rangoric-art/pictures/class-default.png|300]]
+
+- **Hit Die** d6
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 1/2
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Will
+- **Skill Points** 2 + Int
+- **Alignment** Any
 
 Beyond the veil of the mundane hide the secrets of absolute power. The works of beings beyond mortals, the legends of realms where gods and spirits tread, the lore of creations both wondrous and terrible—such mysteries call to those with the ambition and the intellect to rise above the common folk to grasp true might. Such is the path of the wizard. These shrewd magic-users seek, collect, and covet esoteric knowledge, drawing on cultic arts to work wonders beyond the abilities of mere mortals. While some might choose a particular field of magical study and become masters of such powers, others embrace versatility, reveling in the unbounded wonders of all magic. In either case, wizards prove a cunning and potent lot, capable of smiting their foes, empowering their allies, and shaping the world to their every desire.
 
 **Role**: While universalist wizards might study to prepare themselves for any manner of danger, specialist wizards research schools of magic that make them exceptionally skilled within a specific focus. Yet no matter their specialty, all wizards are masters of the impossible and can aid their allies in overcoming any danger.
 
-**Alignment**: Any.
-
-**Hit Die**: d6.
-
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Weak (1/2 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Will, poor Fortitude and Reflex.
-
-###### Class Skills
+## Class Skills
 
 The wizard’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Acrobatics|Acrobatics]] (Dex), [[rangoric-srd/skills/Alchemy|Alchemy]] (Int), [[rangoric-srd/skills/Engineering|Engineering]] (Int), all [[rangoric-srd/skills/Knowledge|Knowledge skills]] (Int), and [[rangoric-srd/skills/Mysticism|Mysticism]] (Int).
-
-**Skill Points at Each Level**: 2 + Int modifier.
 
 **Table: Wizard** ^table-the-wizard
 
@@ -1575,7 +1576,7 @@ The wizard’s class skills (and the key ability for each skill) are [[rangoric-
 | 19th  | —                                                   | 4                 | 4                   | 4                   | 4                   | 4                   | 4                   | 4                   | 4                   | 3                   | 3                   |
 | 20th  | Bonus feat                                          | 4                 | 4                   | 4                   | 4                   | 4                   | 4                   | 4                   | 4                   | 4                   | 4                   |
 
-###### Class Features
+## Class Features
 
 All of the following are class features of the wizard.
 
@@ -1625,7 +1626,7 @@ A wizard begins play with a spellbook containing all 0-level wizard spells plus 
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Wizard]]
 
-##### Arcane School
+### Arcane School
 
 A wizard can choose to specialize in one school of magic, gaining additional spells and powers based on that school. This choice must be made at 1st level, and once made, it cannot be changed. A wizard that does not select a school receives the universalist school instead. ^wizard-arcane-school
 
@@ -1647,7 +1648,7 @@ Star magic is also an arcane school, with its own rules for universalists and sp
 
 **Focused Schools**: A wizard who specializes in a school can instead choose a focused school of it: it works like that school, except that it replaces one or more of the school’s powers with its own, as each focused school notes. Opposition schools are chosen as normal. ^wizard-focused-schools
 
-##### Arcane Spells and Armor
+### Arcane Spells and Armor
 
 Wizards and sorcerers do not know how to wear armor effectively. If desired, they can wear armor anyway (though they’ll be clumsy in it), or they can gain training in the proper use of armor (with the various Armor Proficiency feats—light, medium, and heavy—and the Shield Proficiency feat), or they can multiclass to add a class that grants them armor proficiency. Even if a wizard or sorcerer is wearing armor with which he or she is proficient, however, it might still interfere with spellcasting.
 

@@ -66,10 +66,15 @@ Headings, in order:
 
 ## condition
 
-| Key        | Required | Values       |
-| ---------- | -------- | ------------ |
-| `srd-type` | yes      | `condition`  |
-| `section`  | yes      | `Conditions` |
+| Key          | Required | Values                              |
+| ------------ | -------- | ----------------------------------- |
+| `srd-type`   | yes      | `condition`                         |
+| `section`    | yes      | `Conditions`                        |
+| `effects`    | yes      | `text`                              |
+| `kind`       | yes      | `text`                              |
+| `cssclasses` | yes      | list of `srd-card`, `srd-condition` |
+
+Each condition has a note of its own, which [[rangoric-srd/rules/Special Abilities and Conditions|Special Abilities and Conditions]] shows; links go to the note. `effects` is what it does in short, each effect as `what: how much`, with `·` between them. The note is laid out as a card: its kind in italics under its name, those effects as a list, which a script writes, then the text. The vault's card style shows it that way in Obsidian and on the website, for the `cssclasses` named here.
 
 Headings, in order:
 

@@ -71,4 +71,4 @@ A typical nyogoth is 5 feet in diameter and weighs 260 pounds, although they are
 
 **[[rangoric-srd/monsters/abilities/Acid Spray|Acid Spray]] (Su)**: A nyogoth's body is full of highly corrosive digestive fluid. Every time a nyogoth is damaged by a piercing or slashing weapon, all creatures adjacent to the nyogoth take 1d6 points of acid damage (2d6 acid damage if the attack is a critical hit).
 
-**[[rangoric-srd/monsters/abilities/Horrific Appearance|Horrific Appearance]] (Su)**: Creatures that succumb to a nyogoth's horrific appearance become [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]] for 1d8 rounds.
+**[[rangoric-srd/monsters/abilities/Horrific Appearance|Horrific Appearance]] (Su)**: Creatures that succumb to a nyogoth's horrific appearance become [[rangoric-srd/rules/conditions/Nauseated (Condition)|nauseated]] for 1d8 rounds.

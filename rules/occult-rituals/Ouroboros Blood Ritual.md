@@ -23,7 +23,7 @@ _Conjuration (Healing); [[rangoric-srd/rules/occult-rituals/Occult Rituals|occul
 - **Duration**: instantaneous
 - **Defense**: none
 - **Spell Resistance**: no
-- **Backlash**: The caster and secondary casters become [[rangoric-srd/rules/Special Abilities and Conditions#^exhausted|exhausted]].
+- **Backlash**: The caster and secondary casters become [[rangoric-srd/rules/conditions/Exhausted (Condition)|exhausted]].
 - **Failure**: All casters are affected by the ouroboros’s ruinous blood special attack. The dead body can’t be the target of this ritual in the future.
 
 The caster uses the ouroboros blood to paint complex mathematical equations on the ground around a dead body (or, lacking a body, where the creature was slain). When the ritual is complete, the body is restored to life, as _[[rangoric-srd/spells/True Resurrection|true resurrection]]_. Unlike that spell, there is no limit on how long the creature can have been dead, but a creature whose soul has been judged and sent on to the afterlife (GM’s discretion) can’t be restored this way. A creature can be restored to life by this ritual only once.

@@ -66,7 +66,7 @@ Thought eaters do not speak.
 
 A thought eater can spend a maximum of 10 continuous rounds on the Material Plane before its wispy flesh finally dissipates and it falls dead. If badly wounded, it escapes to the Ethereal Plane rather than continuing the fight.
 
-Eat Thoughts (Su): A thought eater can drain psionic power points with a successful melee touch attack. Each touch drains 6 power points from the opponent (or fewer, if the opponent has fewer than 6 points remaining). Against a nonpsionic creature or a psionic creature that currently has no power points, this touch attack instead deals 1 point of Intelligence [[rangoric-srd/rules/Special Abilities and Conditions#^ability-damaged|damage]], which provides nourishment equivalent to 6 power points.
+Eat Thoughts (Su): A thought eater can drain psionic power points with a successful melee touch attack. Each touch drains 6 power points from the opponent (or fewer, if the opponent has fewer than 6 points remaining). Against a nonpsionic creature or a psionic creature that currently has no power points, this touch attack instead deals 1 point of Intelligence [[rangoric-srd/rules/conditions/Ability Damaged (Condition)|damage]], which provides nourishment equivalent to 6 power points.
 
 A thought eater requires 12 power points per day to survive but will gorge itself on weak prey.
 

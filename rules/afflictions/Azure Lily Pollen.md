@@ -21,6 +21,6 @@ A poison; how afflictions work, and what each line means, is in [[rangoric-srd/r
 - **Type**: poison, inhaled
 - **Attack**: +5 vs Fortitude
 - **Frequency**: 1/minute for 2 minutes
-- **Effect**: [[rangoric-srd/rules/Special Abilities and Conditions#^nauseated|nauseated]] for 1 minute/[[rangoric-srd/rules/Special Abilities and Conditions#^paralyzed|paralyzed]] for 2d4 hours
+- **Effect**: [[rangoric-srd/rules/conditions/Nauseated (Condition)|nauseated]] for 1 minute/[[rangoric-srd/rules/conditions/Paralyzed (Condition)|paralyzed]] for 2d4 hours
 - **Cure**: 1 miss
 - **Price**: 1,500 gp

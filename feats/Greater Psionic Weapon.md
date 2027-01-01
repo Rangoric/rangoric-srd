@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [psionic]
+kind: "Psionic feat"
+summary: "You can charge your melee weapon with additional damage potential."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Greater Psionic Weapon
+
+_Psionic feat_
 
 You can charge your melee weapon with additional damage potential.
 

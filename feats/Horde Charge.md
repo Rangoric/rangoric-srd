@@ -5,6 +5,9 @@ prerequisites: "Base attack bonus +1, half-orc or orc."
 status: draft
 pi-review: 2026-11-10
 tags: [teamwork, ancestry-feat]
+kind: "Ancestry, teamwork feat"
+summary: "When charging during the same round as an ally with this feat, you gain a +2 bonus on attack and damage rolls in addition to the normal bonus for charging."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: horde-charge
     name: "Horde Charge"
@@ -27,8 +30,10 @@ cards:
 
 # Horde Charge
 
-When you charge with an ally, you are more deadly.
+_Ancestry, teamwork feat_
 
-**Prerequisites**: Base attack bonus +1, [[rangoric-srd/ancestries/Half-Orc|half-orc]] or orc.
+- **Prerequisites** Base attack bonus +1, [[rangoric-srd/ancestries/Half-Orc|half-orc]] or orc
+
+When you charge with an ally, you are more deadly.
 
 **Benefit**: When [[rangoric-srd/combat/Combat Special Attacks#Charge|charging]] during the same round as an ally with this feat, you gain a +2 bonus on attack and damage rolls in addition to the normal bonus for charging. If you can make multiple attacks on a charge, this bonus only applies to the first attack.

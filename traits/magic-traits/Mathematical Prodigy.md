@@ -5,6 +5,9 @@ trait-type: "magic"
 tags: [trait-type/magic]
 status: draft
 pi-review: 2026-11-24
+kind: "Magic trait"
+summary: "You gain a +1 bonus on Arcana and Engineering checks, and one of these skills (your choice) is always a class skill for you."
+cssclasses: [srd-card, srd-trait]
 cards:
   - id: trait-mathematical-prodigy
     name: "Mathematical Prodigy"
@@ -24,6 +27,6 @@ cards:
 
 # Mathematical Prodigy
 
-**Category**: [[rangoric-srd/traits/Character Traits#Magic Traits|magic trait]].
+_[[rangoric-srd/traits/Character Traits#Magic Traits|Magic trait]]_
 
 Mathematics has always come easily for you, and you have always been able to "see the math" in the physical and magical world. You gain a +1 bonus on [[rangoric-srd/skills/Arcana|Arcana]] and [[rangoric-srd/skills/Engineering|Engineering]] checks, and one of these skills (your choice) is always a class skill for you.

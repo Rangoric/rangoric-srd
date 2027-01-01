@@ -5,13 +5,18 @@ prerequisites: "Base attack bonus +7, weapon training class feature with a melee
 status: draft
 pi-review: 2026-12-07
 tags: [fighter-bonus, weapon-mastery]
+kind: "Fighter bonus, weapon mastery feat"
+summary: "While wielding an appropriate melee weapon, you gain the following special abilities, based on which special material the weapon is primarily constructed of (if any)."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Weapon Material Mastery
 
-You can perform impressive deeds with weapons made from peculiar materials.
+_Fighter bonus, weapon mastery feat_
 
-**Prerequisites**: Base attack bonus +7, [[rangoric-srd/classes/Fighter#^fighter-weapon-training|weapon training]] class feature with a melee weapon.
+- **Prerequisites** Base attack bonus +7, [[rangoric-srd/classes/Fighter#^fighter-weapon-training|weapon training]] class feature with a melee weapon
+
+You can perform impressive deeds with weapons made from peculiar materials.
 
 **Benefit**: While wielding an [[rangoric-srd/feats/Feats Overview#^weapon-mastery-feats|appropriate]] melee weapon, you gain the following special abilities, based on which [[rangoric-srd/equipment/Special Materials|special material]] the weapon is primarily constructed of (if any).
 

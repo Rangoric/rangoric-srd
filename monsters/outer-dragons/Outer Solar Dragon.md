@@ -103,7 +103,7 @@ Solar dragons speak Celestial, Common, and Draconic; adult and older solar drago
 
 **Breath Weapon (Su)**: A solar dragon has a line-shaped breath weapon that deals 2d10 points of fire damage per age category (see the [[rangoric-srd/monsters/Dragon, True#Combat|rules for true dragons]]).
 
-**Alien Presence (Su)**: A creature a solar dragon's alien presence hits is [[rangoric-srd/rules/Special Abilities and Conditions#^blinded|blinded]] for 5d6 rounds (or permanently if it has 4 Hit Dice or fewer).
+**Alien Presence (Su)**: A creature a solar dragon's alien presence hits is [[rangoric-srd/rules/conditions/Blinded (Condition)|blinded]] for 5d6 rounds (or permanently if it has 4 Hit Dice or fewer).
 
 **Beam of Light (Su)**: A great wyrm solar dragon can transform itself into a beam of pure light and travel to any location it can see as a move action. This travel must be in a straight line, but otherwise the dragon can travel anywhere that light can enter.
 

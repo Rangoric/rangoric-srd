@@ -4,9 +4,14 @@ section: "Feats"
 status: draft
 pi-review: 2026-11-02
 tags: [metamagic]
+kind: "Metamagic feat"
+summary: "When you cast a studied spell, choose one target it affects and make the Knowledge check for that creature’s type (see Identifying Creatures), DC 20 + the creature’s CR from its ancestry alone (not class levels or templates; a creature defined by its class levels counts as CR 0)."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Studied Spell
+
+_Metamagic feat_
 
 You use your knowledge about the target to bypass its resistances and damage reduction.
 

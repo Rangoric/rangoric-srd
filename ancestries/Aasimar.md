@@ -4,6 +4,12 @@ section: "Ancestries"
 ancestry-points: 15
 status: draft
 pi-review: 2026-11-10
+kind: "Outsider (native)"
+ability-scores: "+2 Wis, +2 Cha"
+size: "Medium"
+speed: "30 ft."
+image: "[[rangoric-art/pictures/ancestry-default.png]]"
+cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: aasimar
     name: "Aasimar"
@@ -113,36 +119,30 @@ cards:
         cards: [language-common, language-celestial]
 ---
 
-## Aasimars
+# Aasimar
 
-Type: [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^native|native]])
-Size: Medium
-Base Speed: 30ft
-Ability Scores: +2 Wisdom, +2 Charisma
-Ancestry Traits:
+_[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^outsider|Outsider]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^native|native]])_
 
-- Darkvision: Aasimars can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
-- Celestial Resistance: Aasimars have acid resistance 5, cold resistance 5, and electricity resistance 5 (see [[rangoric-srd/rules/Special Abilities and Conditions#Resistance to Energy|resistance to energy]]).
-- Skilled: +2 ancestry bonus on [[rangoric-srd/skills/Persuasion|Persuasion]] and [[rangoric-srd/skills/Perception|Perception]] checks.
-- Spell-Like Ability: Aasimars can use _[[rangoric-srd/spells/Daylight|daylight]]_ once per day as a spell-like ability (caster level equal to the aasimar's character level).
+![[rangoric-art/pictures/ancestry-default.png|300]]
 
-Languages:
+- **Ability Scores** +2 Wis, +2 Cha
+- **Size** Medium
+- **Speed** 30 ft.
 
-- [[rangoric-srd/languages/Common|Common]]
-- Celestial
+## Ancestry Traits
 
-Bonus Languages:
+- **Darkvision**: Aasimars can see in the dark up to 60 feet; see [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] for how it works.
+- **Celestial Resistance**: Aasimars have acid resistance 5, cold resistance 5, and electricity resistance 5 (see [[rangoric-srd/rules/Special Abilities and Conditions#Resistance to Energy|resistance to energy]]).
+- **Skilled**: +2 ancestry bonus on [[rangoric-srd/skills/Persuasion|Persuasion]] and [[rangoric-srd/skills/Perception|Perception]] checks.
+- **Spell-Like Ability**: Aasimars can use _[[rangoric-srd/spells/Daylight|daylight]]_ once per day as a spell-like ability (caster level equal to the aasimar's character level).
 
-- Draconic
-- [[rangoric-srd/languages/Dwarven|Dwarven]]
-- Elven
-- [[rangoric-srd/languages/Gnome|Gnome]]
-- Halfling
-- Sylvan
+**Languages**: [[rangoric-srd/languages/Common|Common]], Celestial
+
+**Bonus Languages**: Draconic, [[rangoric-srd/languages/Dwarven|Dwarven]], Elven, [[rangoric-srd/languages/Gnome|Gnome]], Halfling, Sylvan
 
 Level Adjustment: +1 (see [[rangoric-srd/monsters/Monsters as Ancestries#^level-adjustment|level adjustment]])
 
-### Age, Height and Weight
+## Age, Height and Weight
 
 How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#Vital Statistics|Vital Statistics]]. Starting age dice are by [[rangoric-srd/rules/Alignment and Description#^starting-age-groups|class group]]; each age category brings the [[rangoric-srd/rules/Alignment and Description#^aging-effects|aging effects]].
 
@@ -159,7 +159,7 @@ How these numbers are used is in [[rangoric-srd/rules/Alignment and Description#
 | Male   | 5 ft. 2 in. | +2d8            | 110 lb.     | × 5 lb.         |
 | Female | 5 ft. 0 in. | +2d8            | 90 lb.      | × 5 lb.         |
 
-### Description
+## Description
 
 Aasimars are humans with a significant amount of celestial or other good outsider blood in their ancestry. While not always benevolent, aasimars are more inclined toward acts of kindness rather than evil, and they gravitate toward faiths or organizations associated with celestials. Aasimar heritage can lie dormant for generations, only to appear suddenly in the child of two apparently human parents. Most societies interpret aasimar births as good omens, though it must be acknowledged that some aasimars take advantage of the reputation of their kind, brutally subverting the expectations of others with acts of terrifying cruelty or abject venality. “It's always the one you least suspect” is the axiom these evil aasimars live by, and they often lead double lives as upstanding citizens or false heroes, keeping their corruption well hidden. Thankfully, these few are the exception and not the rule.
 
@@ -175,7 +175,7 @@ However, even if they generally tend toward human societies, aasimars can become
 
 **Adventurers**: Aasimars frequently become adventurers, as they often do not quite feel at home in human society and feel the pull of some greater destiny. [[rangoric-srd/classes/Cleric|Clerics]], [[rangoric-srd/classes/Oracle|oracles]], and [[rangoric-srd/classes/Paladin|paladins]] are most plentiful in their ranks, though [[rangoric-srd/classes/Bard|bards]], [[rangoric-srd/classes/Sorcerer|sorcerers]], and [[rangoric-srd/classes/Summoner|summoners]] are not uncommon among those with a fondness for arcane magic. Aasimar [[rangoric-srd/classes/Barbarian|barbarians]] are rare, but when born into such tribes they often rise to leadership and encourage their clans to embrace celestial totems.
 
-### Alternate Ancestry Traits
+## Alternate Ancestry Traits
 
 An aasimar can take any of these in place of the traits they replace (see [[rangoric-srd/ancestries/PC Ancestries#Alternate Ancestry Traits|alternate ancestry traits]]).
 
@@ -191,13 +191,13 @@ An aasimar can take any of these in place of the traits they replace (see [[rang
 | [[rangoric-srd/ancestries/ancestry-traits/Scion of Humanity\|Scion of Humanity]]   | The Celestial language, and alters the native subtype |
 | [[rangoric-srd/ancestries/ancestry-traits/Truespeaker\|Truespeaker]]               | Skilled                                               |
 
-### Class Bonuses
+## Class Bonuses
 
 An aasimar gains these [[rangoric-srd/ancestries/PC Ancestries#^class-bonuses|class bonuses]] for each level in the class each one names.
 
 ![[rangoric-srd/ancestries/class-bonuses/Class Bonuses.base#Aasimar]]
 
-### Ancestry Archetypes
+## Ancestry Archetypes
 
 The [[rangoric-srd/class-options/archetypes/Archetypes#Ancestry Archetypes|ancestry archetypes]] available to members of this ancestry.
 

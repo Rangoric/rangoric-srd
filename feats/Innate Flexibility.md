@@ -6,13 +6,18 @@ status: draft
 pi-review: 2026-11-21
 tags: [ancestry-feat]
 shared_core_supported: false
+kind: "Ancestry feat"
+summary: "You gain a number of additional uses of your once per day ancestry spell-like abilities equal to the number of such abilities you have. You can expend these additional uses in any combination."
+cssclasses: [srd-card, srd-feat]
 ---
 
 # Innate Flexibility
 
-Your innate magic is flexible.
+_Ancestry feat_
 
-**Prerequisites**: [[rangoric-srd/ancestries/Duergar|Duergar]], two ancestry spell-like abilities usable once per day.
+- **Prerequisites** [[rangoric-srd/ancestries/Duergar|Duergar]], two ancestry spell-like abilities usable once per day
+
+Your innate magic is flexible.
 
 **Benefit**: You gain a number of additional uses of your once per day ancestry spell-like abilities equal to the number of such abilities you have. You can expend these additional uses in any combination. Normal duergar spell-like abilities and those granted by duergar ancestry traits both count for the purpose of this feat.
 

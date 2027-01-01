@@ -33,17 +33,17 @@ Granted Power: The character can boost his or her Charisma by 4 points once per 
 
 ###### Charm Domain Spells
 
-| Spell Name                                                   | Brief Description                                                                                        |
-| ------------------------------------------------------------ | -------------------------------------------------------------------------------------------------------- |
-| 1 [[rangoric-srd/spells/Charm Person\|Charm Person]]         | Makes one person your friend.                                                                            |
-| 2 [[rangoric-srd/spells/Calm Emotions\|Calm Emotions]]       | Calms creatures, negating emotion effects.                                                               |
-| 3 [[rangoric-srd/spells/Suggestion\|Suggestion]]             | Compels subject to follow stated course of action.                                                       |
-| 4 [[rangoric-srd/spells/Heroism\|Heroism]]                   | Gives +2 on attack rolls, defenses, skill checks.                                                        |
-| 5 [[rangoric-srd/spells/Charm Monster\|Charm Monster]]       | Makes monster believe it is your ally.                                                                   |
-| 6 [[rangoric-srd/spells/Geas-Quest\|Geas/Quest]]             | As lesser geas, plus it affects any creature.                                                            |
-| 7 [[rangoric-srd/spells/Insanity (Spell)\|Insanity]]         | Subject suffers continuous [[rangoric-srd/rules/Special Abilities and Conditions#^confused\|confusion]]. |
-| 8 [[rangoric-srd/spells/Demand\|Demand]]                     | As sending, plus you can send suggestion.                                                                |
-| 9 [[rangoric-srd/spells/Dominate Monster\|Dominate Monster]] | As dominate person, but any creature.                                                                    |
+| Spell Name                                                   | Brief Description                                                                             |
+| ------------------------------------------------------------ | --------------------------------------------------------------------------------------------- |
+| 1 [[rangoric-srd/spells/Charm Person\|Charm Person]]         | Makes one person your friend.                                                                 |
+| 2 [[rangoric-srd/spells/Calm Emotions\|Calm Emotions]]       | Calms creatures, negating emotion effects.                                                    |
+| 3 [[rangoric-srd/spells/Suggestion\|Suggestion]]             | Compels subject to follow stated course of action.                                            |
+| 4 [[rangoric-srd/spells/Heroism\|Heroism]]                   | Gives +2 on attack rolls, defenses, skill checks.                                             |
+| 5 [[rangoric-srd/spells/Charm Monster\|Charm Monster]]       | Makes monster believe it is your ally.                                                        |
+| 6 [[rangoric-srd/spells/Geas-Quest\|Geas/Quest]]             | As lesser geas, plus it affects any creature.                                                 |
+| 7 [[rangoric-srd/spells/Insanity (Spell)\|Insanity]]         | Subject suffers continuous [[rangoric-srd/rules/conditions/Confused (Condition)\|confusion]]. |
+| 8 [[rangoric-srd/spells/Demand\|Demand]]                     | As sending, plus you can send suggestion.                                                     |
+| 9 [[rangoric-srd/spells/Dominate Monster\|Dominate Monster]] | As dominate person, but any creature.                                                         |
 
 ##### Community Domain
 
@@ -87,17 +87,17 @@ Granted Power: Free Blind-Fight feat.
 
 ###### Darkness Domain Spells
 
-| Spell Name                                                     | Brief Description                                                                                      |
-| -------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------ |
-| 1 [[rangoric-srd/spells/Obscuring Mist\|Obscuring Mist]]       | Fog surrounds you.                                                                                     |
-| 2 [[rangoric-srd/spells/Spells A to B\|Blindness]]             | Makes subject [[rangoric-srd/rules/Special Abilities and Conditions#^blinded\|blinded.]]               |
-| 3 [[rangoric-srd/spells/Blacklight\|Blacklight]]               | Creats magical darkness that the caster can see through.                                               |
-| 4 [[rangoric-srd/spells/Armor Of Darkness\|Armor of Darkness]] | Shroud obscures caster and grants darkvison and deflection bonus to AC.                                |
-| 5 [[rangoric-srd/spells/Summon Monster V\|Summon monster V*]]  | Calls extraplanar creature to fight for you.                                                           |
-| 6 [[rangoric-srd/spells/Prying Eyes\|Prying Eyes]]             | 1d4 +1/level floating eyes scout for you.                                                              |
-| 7 [[rangoric-srd/spells/Nightmare (Spell)\|Nightmare]]         | Sends vision dealing 1d10 damage, fatigue.                                                             |
-| 8 [[rangoric-srd/spells/Power Word Blind\|Power Word, Blind]]  | [[rangoric-srd/rules/Special Abilities and Conditions#^blinded\|Blinds]] creature with 200 hp or less. |
-| 9 [[rangoric-srd/spells/Power Word Kill\|Power Word, Kill]]    | Kills one creature with 100 hp or less.                                                                |
+| Spell Name                                                     | Brief Description                                                                           |
+| -------------------------------------------------------------- | ------------------------------------------------------------------------------------------- |
+| 1 [[rangoric-srd/spells/Obscuring Mist\|Obscuring Mist]]       | Fog surrounds you.                                                                          |
+| 2 [[rangoric-srd/spells/Spells A to B\|Blindness]]             | Makes subject [[rangoric-srd/rules/conditions/Blinded (Condition)\|blinded.]]               |
+| 3 [[rangoric-srd/spells/Blacklight\|Blacklight]]               | Creats magical darkness that the caster can see through.                                    |
+| 4 [[rangoric-srd/spells/Armor Of Darkness\|Armor of Darkness]] | Shroud obscures caster and grants darkvison and deflection bonus to AC.                     |
+| 5 [[rangoric-srd/spells/Summon Monster V\|Summon monster V*]]  | Calls extraplanar creature to fight for you.                                                |
+| 6 [[rangoric-srd/spells/Prying Eyes\|Prying Eyes]]             | 1d4 +1/level floating eyes scout for you.                                                   |
+| 7 [[rangoric-srd/spells/Nightmare (Spell)\|Nightmare]]         | Sends vision dealing 1d10 damage, fatigue.                                                  |
+| 8 [[rangoric-srd/spells/Power Word Blind\|Power Word, Blind]]  | [[rangoric-srd/rules/conditions/Blinded (Condition)\|Blinds]] creature with 200 hp or less. |
+| 9 [[rangoric-srd/spells/Power Word Kill\|Power Word, Kill]]    | Kills one creature with 100 hp or less.                                                     |
 
 \*only summons 1d3 shadows
 
@@ -107,17 +107,17 @@ Granted Power: Free Blind-Fight feat.
 
 ###### Glory Domain Spells
 
-| Spell Name                                               | Brief Description                                                                                    |
-| -------------------------------------------------------- | ---------------------------------------------------------------------------------------------------- |
-| 1 [[rangoric-srd/spells/Disrupt Undead\|Disrupt Undead]] | Deals 1d6 damage to one undead.                                                                      |
-| 2 [[rangoric-srd/spells/Bless Weapon\|Bless Weapon]]     | Weapon strikes true against evil foes.                                                               |
-| 3 [[rangoric-srd/spells/Searing Light\|Searing Light]]   | Ray deals 1d8/two levels damage, more against undead.                                                |
-| 4 [[rangoric-srd/spells/Holy Smite\|Holy Smite]]         | Damages and [[rangoric-srd/rules/Special Abilities and Conditions#^blinded\|blinds]] evil creatures. |
-| 5 [[rangoric-srd/spells/Holy Sword\|Holy Sword]]         | Weapon becomes +5, deals +2d6 damage against evil.                                                   |
-| 6 [[rangoric-srd/spells/Bolt Of Glory\|Bolt of Glory]]   | Fires a magical bolt that deal damage according to the target's type and origin.                     |
-| 7 [[rangoric-srd/spells/Sunbeam\|Sunbeam]]               | Beam [[rangoric-srd/rules/Special Abilities and Conditions#^blinded\|blinds]] and deals 4d6 damage.  |
-| 8 [[rangoric-srd/spells/Crown Of Glory\|Crown of Glory]] | The caster is imbued with an aura of celestial authority, inspiring awe in all lesser creatures.     |
-| 9 [[rangoric-srd/spells/Gate\|Gate]]                     | Connects two planes for travel or summoning.                                                         |
+| Spell Name                                               | Brief Description                                                                                |
+| -------------------------------------------------------- | ------------------------------------------------------------------------------------------------ |
+| 1 [[rangoric-srd/spells/Disrupt Undead\|Disrupt Undead]] | Deals 1d6 damage to one undead.                                                                  |
+| 2 [[rangoric-srd/spells/Bless Weapon\|Bless Weapon]]     | Weapon strikes true against evil foes.                                                           |
+| 3 [[rangoric-srd/spells/Searing Light\|Searing Light]]   | Ray deals 1d8/two levels damage, more against undead.                                            |
+| 4 [[rangoric-srd/spells/Holy Smite\|Holy Smite]]         | Damages and [[rangoric-srd/rules/conditions/Blinded (Condition)\|blinds]] evil creatures.        |
+| 5 [[rangoric-srd/spells/Holy Sword\|Holy Sword]]         | Weapon becomes +5, deals +2d6 damage against evil.                                               |
+| 6 [[rangoric-srd/spells/Bolt Of Glory\|Bolt of Glory]]   | Fires a magical bolt that deal damage according to the target's type and origin.                 |
+| 7 [[rangoric-srd/spells/Sunbeam\|Sunbeam]]               | Beam [[rangoric-srd/rules/conditions/Blinded (Condition)\|blinds]] and deals 4d6 damage.         |
+| 8 [[rangoric-srd/spells/Crown Of Glory\|Crown of Glory]] | The caster is imbued with an aura of celestial authority, inspiring awe in all lesser creatures. |
+| 9 [[rangoric-srd/spells/Gate\|Gate]]                     | Connects two planes for travel or summoning.                                                     |
 
 ##### Liberation Domain
 
@@ -145,17 +145,17 @@ Once per day, the character can see and act with the clarity of true madness. Us
 
 ###### Madness Domain Spells
 
-| Spell Name                                                           | Brief Description                                                                                                                      |
-| -------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------- |
-| 1 [[rangoric-srd/spells/Confusion, Lesser\|Confusion, Lesser]]       | One creature acts randomly for one round.                                                                                              |
-| 2 [[rangoric-srd/spells/Touch Of Madness\|Touch of Madness]]         | [[rangoric-srd/rules/Special Abilities and Conditions#^dazed\|Dazes]] touched target for 1 round per caster level.                     |
-| 3 [[rangoric-srd/divine/Divine Spells (new)\|Rage]]                  | Blood frenzy grants target +4 Str, +4 Con and +2 on Will Defense.                                                                      |
-| 4 [[rangoric-srd/spells/Confusion\|Confusion]]                       | Subjects behave oddly for 1 round/level.                                                                                               |
-| 5 [[rangoric-srd/spells/Bolts Of Bedevilment\|Bolts of Bedevilment]] | One ray attack per round. Affected creatures are [[rangoric-srd/rules/Special Abilities and Conditions#^dazed\|dazed]] for 1d3 rounds. |
-| 6 [[rangoric-srd/spells/Phantasmal Killer\|Phantasmal Killer]]       | Fearsome illusion kills subject or deals 3d6 damage.                                                                                   |
-| 7 [[rangoric-srd/spells/Insanity (Spell)\|Insanity]]                 | Subject suffers continuous confusion.                                                                                                  |
-| 8 [[rangoric-srd/spells/Maddening Scream\|Maddening Scream]]         | Makes subject race about caterwauling.                                                                                                 |
-| 9 [[rangoric-srd/spells/Weird\|Weird]]                               | As phantasmal killer, but affects all within 30 ft.                                                                                    |
+| Spell Name                                                           | Brief Description                                                                                                           |
+| -------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------- |
+| 1 [[rangoric-srd/spells/Confusion, Lesser\|Confusion, Lesser]]       | One creature acts randomly for one round.                                                                                   |
+| 2 [[rangoric-srd/spells/Touch Of Madness\|Touch of Madness]]         | [[rangoric-srd/rules/conditions/Dazed (Condition)\|Dazes]] touched target for 1 round per caster level.                     |
+| 3 [[rangoric-srd/divine/Divine Spells (new)\|Rage]]                  | Blood frenzy grants target +4 Str, +4 Con and +2 on Will Defense.                                                           |
+| 4 [[rangoric-srd/spells/Confusion\|Confusion]]                       | Subjects behave oddly for 1 round/level.                                                                                    |
+| 5 [[rangoric-srd/spells/Bolts Of Bedevilment\|Bolts of Bedevilment]] | One ray attack per round. Affected creatures are [[rangoric-srd/rules/conditions/Dazed (Condition)\|dazed]] for 1d3 rounds. |
+| 6 [[rangoric-srd/spells/Phantasmal Killer\|Phantasmal Killer]]       | Fearsome illusion kills subject or deals 3d6 damage.                                                                        |
+| 7 [[rangoric-srd/spells/Insanity (Spell)\|Insanity]]                 | Subject suffers continuous confusion.                                                                                       |
+| 8 [[rangoric-srd/spells/Maddening Scream\|Maddening Scream]]         | Makes subject race about caterwauling.                                                                                      |
+| 9 [[rangoric-srd/spells/Weird\|Weird]]                               | As phantasmal killer, but affects all within 30 ft.                                                                         |
 
 ##### Nobility Domain
 
@@ -220,17 +220,17 @@ Use this ability a total number of times per day equal to 3 + Charisma modifier.
 
 ###### Skalykind Domain Spells
 
-| Spell Name                                                        | Brief Description                                                                                                                                                                      |
-| ----------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 1 [[rangoric-srd/spells/Magic Fang\|Magic Fang]]                  | One natural weapon or unarmed strike of subject creature gets +1 on attack and damage rolls.                                                                                           |
-| 2 [[rangoric-srd/spells/Animal Trance\|Animal Trance†]]           | Fascinates 2d6 HD of animals.                                                                                                                                                          |
-| 3 [[rangoric-srd/spells/Magic Fang, Greater\|Greater Magic Fang]] | One natural weapon of subject creature gets +1/four levels on attack and damage rolls (max +5).                                                                                        |
-| 4 [[rangoric-srd/spells/Poison\|Poison]]                          | Touch deals 1d10 Con damage, repeats in 1 min.                                                                                                                                         |
-| 5 [[rangoric-srd/spells/Animal Growth\|Animal Growth†]]           | One animal/two levels doubles in size.                                                                                                                                                 |
-| 6 [[rangoric-srd/spells/Eyebite\|Eyebite]]                        | Target becomes [[rangoric-srd/rules/Special Abilities and Conditions#^panicked\|panicked]], [[rangoric-srd/rules/Special Abilities and Conditions#^sickened\|sickened]], and comatose. |
-| 7 [[rangoric-srd/spells/Creeping Doom\|Creeping Doom*]]           | Four insect swarms attack at your command.                                                                                                                                             |
-| 8 [[rangoric-srd/spells/Animal Shapes\|Animal Shapes†]]           | One ally/level polymorphs into chosen animal.                                                                                                                                          |
-| 9 [[rangoric-srd/spells/Shapechange\|Shapechange]]                | Transforms you into certain creatures, and lets you change forms once per round.                                                                                                       |
+| Spell Name                                                        | Brief Description                                                                                                                                                |
+| ----------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 1 [[rangoric-srd/spells/Magic Fang\|Magic Fang]]                  | One natural weapon or unarmed strike of subject creature gets +1 on attack and damage rolls.                                                                     |
+| 2 [[rangoric-srd/spells/Animal Trance\|Animal Trance†]]           | Fascinates 2d6 HD of animals.                                                                                                                                    |
+| 3 [[rangoric-srd/spells/Magic Fang, Greater\|Greater Magic Fang]] | One natural weapon of subject creature gets +1/four levels on attack and damage rolls (max +5).                                                                  |
+| 4 [[rangoric-srd/spells/Poison\|Poison]]                          | Touch deals 1d10 Con damage, repeats in 1 min.                                                                                                                   |
+| 5 [[rangoric-srd/spells/Animal Growth\|Animal Growth†]]           | One animal/two levels doubles in size.                                                                                                                           |
+| 6 [[rangoric-srd/spells/Eyebite\|Eyebite]]                        | Target becomes [[rangoric-srd/rules/conditions/Panicked (Condition)\|panicked]], [[rangoric-srd/rules/conditions/Sickened (Condition)\|sickened]], and comatose. |
+| 7 [[rangoric-srd/spells/Creeping Doom\|Creeping Doom*]]           | Four insect swarms attack at your command.                                                                                                                       |
+| 8 [[rangoric-srd/spells/Animal Shapes\|Animal Shapes†]]           | One ally/level polymorphs into chosen animal.                                                                                                                    |
+| 9 [[rangoric-srd/spells/Shapechange\|Shapechange]]                | Transforms you into certain creatures, and lets you change forms once per round.                                                                                 |
 
 †Affects ophidian or reptilian creatures only.
 

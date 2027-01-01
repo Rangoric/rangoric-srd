@@ -22,5 +22,5 @@ A disease; how afflictions work, and what each line means, is in [[rangoric-srd/
 - **Attack**: +7 vs Fortitude
 - **Onset**: 1 day
 - **Frequency**: 1/day
-- **Effect**: 1d4 Con damage and 1 Cha damage and the target is [[rangoric-srd/rules/Special Abilities and Conditions#^fatigued|fatigued]]
+- **Effect**: 1d4 Con damage and 1 Cha damage and the target is [[rangoric-srd/rules/conditions/Fatigued (Condition)|fatigued]]
 - **Cure**: 2 consecutive misses

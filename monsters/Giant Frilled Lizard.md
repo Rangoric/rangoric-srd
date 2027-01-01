@@ -62,4 +62,4 @@ This lizard is a true behemoth—an apex predator found in tropical regions. Man
 
 ### Combat
 
-**Intimidating Charge (Ex)**: When a giant frilled lizard charges, it hisses ferociously, extends its neck frills, and darts forward on its hind legs, increasing its base speed to 50 feet for that round. In addition to the normal effects of a charge, the lizard attacks the creature charged at +3 vs Will, and on a hit it is [[rangoric-srd/rules/Special Abilities and Conditions#^shaken|shaken]] for 1d6 rounds. This is a fear effect. The attack bonus is Charisma-based.
+**Intimidating Charge (Ex)**: When a giant frilled lizard charges, it hisses ferociously, extends its neck frills, and darts forward on its hind legs, increasing its base speed to 50 feet for that round. In addition to the normal effects of a charge, the lizard attacks the creature charged at +3 vs Will, and on a hit it is [[rangoric-srd/rules/conditions/Shaken (Condition)|shaken]] for 1d6 rounds. This is a fear effect. The attack bonus is Charisma-based.

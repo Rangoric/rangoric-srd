@@ -10,6 +10,9 @@ will: poor
 skill-points: "6 + Int modifier"
 status: draft
 pi-review: 2026-11-02
+kind: "Class"
+image: "[[rangoric-art/pictures/class-default.png]]"
+cssclasses: [srd-card, srd-class]
 decks:
   - id: ranger-spellcasting-level
     name: "Spellcasting"
@@ -1334,23 +1337,21 @@ cards:
         of-cast: cast
 ---
 
-## Character Classes
+# Ranger
 
-### Ranger
+_Class_
 
-**Alignment**: Any.
+![[rangoric-art/pictures/class-default.png|300]]
 
-**Hit Die**: d10.
+- **Hit Die** d10
+- **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** Full
+- **[[rangoric-srd/rules/Saving Throws|Good Saves]]** Fortitude, Reflex
+- **Skill Points** 6 + Int
+- **Alignment** Any
 
-**[[rangoric-srd/rules/Base Attack Bonus|Base Attack Bonus]]**: Full (1 per level).
-
-**[[rangoric-srd/rules/Saving Throws|Saving Throws]]**: Good Fortitude and Reflex, poor Will.
-
-###### Class Skills
+## Class Skills
 
 The ranger’s class skills (and the key ability for each skill) are [[rangoric-srd/skills/Arcana|Arcana]] (Int), [[rangoric-srd/skills/Athletics|Athletics]] (Str), [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] (Int), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] (Wis), [[rangoric-srd/skills/Intimidation|Intimidation]] (Cha), [[rangoric-srd/skills/Investigation|Investigation]] (Int), [[rangoric-srd/skills/Medicine|Medicine]] (Int), [[rangoric-srd/skills/Mysticism|Mysticism]] (Int), [[rangoric-srd/skills/Nature|Nature]] (Int), [[rangoric-srd/skills/Perception|Perception]] (Wis), [[rangoric-srd/skills/Society|Society]] (Int), [[rangoric-srd/skills/Stealth|Stealth]] (Dex), and [[rangoric-srd/skills/Tactics|Tactics]] (Int).
-
-**Skill Points at Each Level**: 6 + Int modifier.
 
 **Table: The Ranger** ^table-the-ranger
 
@@ -1377,7 +1378,7 @@ The ranger’s class skills (and the key ability for each skill) are [[rangoric-
 | 19th  | Improved quarry                        | 4                   | 3                   | 3                   | 2                   |
 | 20th  | 5th favored enemy, master hunter       | 4                   | 4                   | 3                   | 3                   |
 
-###### Class Features
+## Class Features
 
 All of the following are class features of the ranger.
 
@@ -1454,7 +1455,7 @@ While his ranger [[rangoric-srd/spells/Magic Overview#^spellcasting-level|spellc
 
 **Swift Tracker (Ex)**: Beginning at 8th level, a ranger can move at his normal speed while following tracks without taking the normal –5 penalty. He takes only a –10 penalty (instead of the normal –20) when moving at up to twice normal speed while tracking. ^ranger-swift-tracker
 
-**Evasion (Ex)**: At 9th level, a ranger can avoid even magical and unusual attacks with great agility. If an attack against his Reflex Defense that normally deals half damage on a miss misses him, he instead takes no damage. Evasion can be used only if the ranger is wearing light armor, medium armor, or no armor. A [[rangoric-srd/rules/Special Abilities and Conditions#^helpless|helpless]] ranger does not gain the benefit of evasion. ^ranger-evasion
+**Evasion (Ex)**: At 9th level, a ranger can avoid even magical and unusual attacks with great agility. If an attack against his Reflex Defense that normally deals half damage on a miss misses him, he instead takes no damage. Evasion can be used only if the ranger is wearing light armor, medium armor, or no armor. A [[rangoric-srd/rules/conditions/Helpless (Condition)|helpless]] ranger does not gain the benefit of evasion. ^ranger-evasion
 
 **Quarry (Ex)**: At 11th level, a ranger can, as a standard action, denote one target within his line of sight as his quarry. Whenever he is following the tracks of his quarry, a ranger can take 10 on his Fieldcraft checks while moving at normal speed, without penalty. In addition, he receives a +2 insight bonus on attack rolls made against his quarry, and all critical threats are automatically confirmed. A ranger can have no more than one quarry at a time and the creature’s type must correspond to one of his favored enemy types. He can dismiss this effect at any time as a free action, but he cannot select a new quarry for 24 hours. If the ranger sees proof that his quarry is dead, he can select a new quarry after waiting 1 hour. ^ranger-quarry
 

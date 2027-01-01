@@ -5,6 +5,9 @@ prerequisites: "Weapon Proficiency (crossbow type chosen) or Exotic Weapon Profi
 status: draft
 pi-review: 2026-11-10
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "The time required for you to reload your chosen type of weapon is reduced to a free action (for a hand or light crossbow), a move action (for heavy crossbow or one-handed firearm), or a standard action (two-handed firearm)."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: rapid-reload
     name: "Rapid Reload"
@@ -24,9 +27,11 @@ cards:
 
 # Rapid Reload
 
-Choose a type of crossbow (hand, light, or heavy) or a type of one-handed or two-handed firearm.
+_Fighter bonus feat_
 
-**Prerequisites**: Weapon Proficiency (crossbow type chosen) or [[rangoric-srd/feats/Exotic Weapon Proficiency|Exotic Weapon Proficiency]] (firearms).
+- **Prerequisites** Weapon Proficiency (crossbow type chosen) or [[rangoric-srd/feats/Exotic Weapon Proficiency|Exotic Weapon Proficiency]] (firearms)
+
+Choose a type of crossbow (hand, light, or heavy) or a type of one-handed or two-handed firearm.
 
 **Benefit**: The time required for you to reload your chosen type of weapon is reduced to a free action (for a hand or light crossbow), a move action (for heavy crossbow or one-handed [[rangoric-srd/equipment/Firearms|firearm]]), or a standard action (two-handed firearm). Reloading a crossbow or firearm still provokes attacks of opportunity.
 

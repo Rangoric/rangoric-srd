@@ -3,6 +3,9 @@ srd-type: "feat"
 section: "Feats"
 status: draft
 pi-review: 2026-10-31
+kind: "Feat"
+summary: "Choose a skill. You get the benefit of Skill Focus in that skill, and you gain its unlocks as your ranks reach each tier. If you choose Background or Performance, the unlocks apply to one category only, such as Background (bowmaking)."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: signature-skill
     name: "Signature Skill"
@@ -39,6 +42,8 @@ cards:
 ---
 
 # Signature Skill
+
+_Feat_
 
 Your ability with one skill is the stuff of legends, and you can do things with it that others cannot.
 

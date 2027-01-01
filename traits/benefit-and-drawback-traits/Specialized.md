@@ -5,11 +5,14 @@ trait-type: "benefit and drawback"
 tags: [trait-type/benefit-and-drawback]
 status: draft
 pi-review: 2026-11-24
+kind: "Benefit-and-drawback trait, an optional rule"
+summary: "Choose one specific craft or profession Background, or one Knowledge skill. You gain a +1 bonus on checks using the specified skill."
+cssclasses: [srd-card, srd-trait]
 ---
 
 # Specialized
 
-**Category**: [[rangoric-srd/unearthed-arcana/Traits|benefit-and-drawback trait]], an optional rule.
+_[[rangoric-srd/unearthed-arcana/Traits|Benefit-and-drawback trait]], an optional rule_
 
 You have a knack for one kind of work or study, but other tasks are harder for you to accomplish.
 

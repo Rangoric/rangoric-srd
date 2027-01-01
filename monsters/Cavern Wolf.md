@@ -68,7 +68,7 @@ Cavern wolves move in packs through the underground, looking for suitable prey. 
 
 If the cavern wolves take heavy losses or the alpha male is killed, other pack members join in with their shriek attacks. If this still doesn't help, the pack attempts to slink back into the darkness of the caves, taking what meat they can with them. A solitary cavern wolf uses the same tactics, shrieking at the beginning of an encounter and then biting a nearby creature.
 
-**Shriek (Ex)**: Once per hour, a cavern wolf can emit an intense, high-pitched howl that stuns its prey. The cavern wolf attacks the Fortitude of each non-cavern wolf hearing the shriek within 100 feet at +4; on a hit, the creature is [[rangoric-srd/rules/Special Abilities and Conditions#^stunned|stunned]] and [[rangoric-srd/rules/Special Abilities and Conditions#^deafened|deafened]] for 1d3 rounds. The attack bonus is Constitution-based.
+**Shriek (Ex)**: Once per hour, a cavern wolf can emit an intense, high-pitched howl that stuns its prey. The cavern wolf attacks the Fortitude of each non-cavern wolf hearing the shriek within 100 feet at +4; on a hit, the creature is [[rangoric-srd/rules/conditions/Stunned (Condition)|stunned]] and [[rangoric-srd/rules/conditions/Deafened (Condition)|deafened]] for 1d3 rounds. The attack bonus is Constitution-based.
 
 **Trip (Ex)**: A cavern wolf that hits with a bite attack can attempt to [[rangoric-srd/combat/Combat Maneuvers#Trip|trip]] its opponent as a free action without making a touch attack or provoking an attack of opportunity. If the attempt fails, the opponent cannot react to trip the wolf.
 

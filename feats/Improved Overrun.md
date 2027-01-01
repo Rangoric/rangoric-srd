@@ -5,6 +5,9 @@ prerequisites: "Str 13, Power Attack, base attack bonus +1."
 status: draft
 pi-review: scanned 2026-10-15
 tags: [fighter-bonus]
+kind: "Fighter bonus feat"
+summary: "You don’t provoke an attack of opportunity when you attempt a overrun. You gain a +2 bonus on checks to overrun a foe, and a +2 bonus to your CMD when an opponent tries to overrun you. Targets of your overrun can’t choose to avoid you."
+cssclasses: [srd-card, srd-feat]
 cards:
   - id: improved-overrun
     name: "Improved Overrun"
@@ -41,7 +44,9 @@ cards:
 
 # Improved Overrun
 
-**Prerequisites**: Str 13, [[rangoric-srd/feats/Power Attack|Power Attack]], base attack bonus +1.
+_Fighter bonus feat_
+
+- **Prerequisites** Str 13, [[rangoric-srd/feats/Power Attack|Power Attack]], base attack bonus +1
 
 **Benefit**: You don’t provoke an attack of opportunity when you attempt a [[rangoric-srd/combat/Combat Maneuvers#Overrun|overrun]]. You gain a +2 bonus on checks to overrun a foe, and a +2 bonus to your [[rangoric-srd/combat/Combat Maneuvers#Combat Maneuver Defense|CMD]] when an opponent tries to overrun you. Targets of your overrun can’t choose to avoid you.
 
