@@ -7,7 +7,7 @@ kind: "Humanoid (tengu)"
 ability-scores: "+2 Dex, +2 Wis, –2 Con"
 size: "Medium"
 speed: "30 ft."
-image: "[[rangoric-art/pictures/ancestry-default.png]]"
+image: "[[rangoric-art/pictures/ancestry-tengu.png]]"
 cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: tengu
@@ -165,7 +165,7 @@ cards:
 
 _[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^tengu|tengu]])_
 
-![[rangoric-art/pictures/ancestry-default.png|300]]
+![[rangoric-art/pictures/ancestry-tengu.png|300]]
 
 - **Ability Scores** +2 Dex, +2 Wis, –2 Con
 - **Size** Medium

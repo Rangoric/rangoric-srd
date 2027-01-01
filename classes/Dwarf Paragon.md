@@ -12,7 +12,7 @@ ancestry: "[[rangoric-srd/ancestries/Dwarf|dwarves]]"
 status: draft
 pi-review: 2026-11-09
 kind: "Ancestry class"
-image: "[[rangoric-art/pictures/class-default.png]]"
+image: "[[rangoric-art/pictures/fighter-dwarf-beard.png]]"
 cssclasses: [srd-card, srd-class]
 decks:
   - id: dwarf-paragon-features
@@ -143,7 +143,7 @@ cards:
 
 _Ancestry class_
 
-![[rangoric-art/pictures/class-default.png|300]]
+![[rangoric-art/pictures/fighter-dwarf-beard.png|300]]
 
 - **Hit Die** d10
 - **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** Full

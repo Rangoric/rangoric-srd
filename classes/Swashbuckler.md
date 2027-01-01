@@ -11,7 +11,7 @@ skill-points: "4 + Int modifier"
 status: draft
 pi-review: 2026-11-09
 kind: "Class"
-image: "[[rangoric-art/pictures/class-default.png]]"
+image: "[[rangoric-art/pictures/class-swashbuckler.png]]"
 cssclasses: [srd-card, srd-class]
 decks:
   - id: swashbuckler-features
@@ -514,7 +514,7 @@ cards:
 
 _Class_
 
-![[rangoric-art/pictures/class-default.png|300]]
+![[rangoric-art/pictures/class-swashbuckler.png|300]]
 
 - **Hit Die** d10
 - **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** Full

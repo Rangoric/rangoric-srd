@@ -12,7 +12,7 @@ ancestry: "[[rangoric-srd/ancestries/Gnome|gnomes]]"
 status: draft
 pi-review: 2026-11-09
 kind: "Ancestry class"
-image: "[[rangoric-art/pictures/class-default.png]]"
+image: "[[rangoric-art/pictures/ancestry-gnome.png]]"
 cssclasses: [srd-card, srd-class]
 decks:
   - id: gnome-paragon-features
@@ -132,7 +132,7 @@ cards:
 
 _Ancestry class_
 
-![[rangoric-art/pictures/class-default.png|300]]
+![[rangoric-art/pictures/ancestry-gnome.png|300]]
 
 - **Hit Die** d6
 - **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 3/4

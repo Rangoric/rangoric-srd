@@ -7,7 +7,7 @@ kind: "Humanoid (aquatic)"
 ability-scores: "+2 Dex, +2 Con, +2 Cha"
 size: "Medium"
 speed: "5 ft., swim 50 ft."
-image: "[[rangoric-art/pictures/ancestry-default.png]]"
+image: "[[rangoric-art/pictures/ancestry-merfolk.png]]"
 cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: merfolk
@@ -114,7 +114,7 @@ cards:
 
 _[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aquatic|aquatic]])_
 
-![[rangoric-art/pictures/ancestry-default.png|300]]
+![[rangoric-art/pictures/ancestry-merfolk.png|300]]
 
 - **Ability Scores** +2 Dex, +2 Con, +2 Cha
 - **Size** Medium

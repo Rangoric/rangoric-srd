@@ -7,7 +7,7 @@ kind: "Humanoid (aquatic)"
 ability-scores: "+2 Con, +2 Cha, –2 Wis"
 size: "Medium"
 speed: "30 ft., swim 30 ft."
-image: "[[rangoric-art/pictures/ancestry-default.png]]"
+image: "[[rangoric-art/pictures/ancestry-gillman.png]]"
 cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: gillman
@@ -105,7 +105,7 @@ cards:
 
 _[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^aquatic|aquatic]])_
 
-![[rangoric-art/pictures/ancestry-default.png|300]]
+![[rangoric-art/pictures/ancestry-gillman.png|300]]
 
 - **Ability Scores** +2 Con, +2 Cha, –2 Wis
 - **Size** Medium
