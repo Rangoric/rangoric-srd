@@ -12,7 +12,7 @@ ancestry: "[[rangoric-srd/monsters/half-dragons/Half-Dragon|half-dragons]]"
 status: draft
 pi-review: 2026-11-09
 kind: "Ancestry class"
-image: "[[rangoric-art/pictures/class-default.png]]"
+image: "[[rangoric-art/pictures/class-half-dragon-paragon.png]]"
 cssclasses: [srd-card, srd-class]
 decks:
   - id: half-dragon-paragon-features
@@ -291,7 +291,7 @@ cards:
 
 _Ancestry class_
 
-![[rangoric-art/pictures/class-default.png|300]]
+![[rangoric-art/pictures/class-half-dragon-paragon.png|300]]
 
 - **Hit Die** d12
 - **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** Full

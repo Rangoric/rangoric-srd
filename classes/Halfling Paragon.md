@@ -12,7 +12,7 @@ ancestry: "[[rangoric-srd/ancestries/Halfling|halflings]]"
 status: draft
 pi-review: 2026-11-09
 kind: "Ancestry class"
-image: "[[rangoric-art/pictures/class-default.png]]"
+image: "[[rangoric-art/pictures/fighter-halfling-hood.png]]"
 cssclasses: [srd-card, srd-class]
 decks:
   - id: halfling-paragon-features
@@ -152,7 +152,7 @@ cards:
 
 _Ancestry class_
 
-![[rangoric-art/pictures/class-default.png|300]]
+![[rangoric-art/pictures/fighter-halfling-hood.png|300]]
 
 - **Hit Die** d6
 - **[[rangoric-srd/rules/Base Attack Bonus|Attack Bonus]]** 3/4

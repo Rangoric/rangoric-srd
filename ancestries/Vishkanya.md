@@ -7,7 +7,7 @@ kind: "Humanoid (vishkanya)"
 ability-scores: "+2 Dex, +2 Cha, –2 Wis"
 size: "Medium"
 speed: "30 ft."
-image: "[[rangoric-art/pictures/ancestry-default.png]]"
+image: "[[rangoric-art/pictures/ancestry-vishkanya.png]]"
 cssclasses: [srd-card, srd-ancestry]
 cards:
   - id: vishkanya
@@ -145,7 +145,7 @@ cards:
 
 _[[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] ([[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^vishkanya|vishkanya]])_
 
-![[rangoric-art/pictures/ancestry-default.png|300]]
+![[rangoric-art/pictures/ancestry-vishkanya.png|300]]
 
 - **Ability Scores** +2 Dex, +2 Cha, –2 Wis
 - **Size** Medium
