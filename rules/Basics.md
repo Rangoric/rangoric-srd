@@ -40,7 +40,7 @@ cards:
             value: 6
       - id: defenses
         name: "Defenses"
-        cards: [base-armor-class, carrying-load]
+        cards: [base-armor-class, carrying-load, sneak-attack] # sneak-attack is no defense: it is here with what every character has from the start
       - id: gear
         name: "Gear"
         capacity:

@@ -54,6 +54,9 @@ cards:
   - id: aberrant-bloodline-aberrant-form
     name: "Aberrant Form"
     tags: [sorcerer-bloodline-power/20]
+    on: Immune To Sneak Attacks
+    type: base
+    magnitude: 1
     prerequisites:
       - query: query-card-by-id
         query-params:

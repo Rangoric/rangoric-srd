@@ -59,6 +59,9 @@ cards:
   - id: elemental-bloodline-elemental-body
     name: "Elemental Body"
     tags: [sorcerer-bloodline-power/20]
+    on: Immune To Sneak Attacks
+    type: base
+    magnitude: 1
     prerequisites:
       - query: query-card-by-id
         query-params:

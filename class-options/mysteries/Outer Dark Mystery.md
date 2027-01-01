@@ -22,6 +22,9 @@ cards:
   - id: outer-dark-final-revelation
     name: "Final Revelation (Outer Dark)"
     tags: [oracle-final-revelation/outer-dark]
+    on: Immune To Sneak Attacks
+    type: base
+    magnitude: 1
 ---
 
 # Outer Dark Mystery
