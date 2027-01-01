@@ -92,7 +92,7 @@ cards:
       - add-query: query-defensive-instinct
       - add-query: query-defensive-instinct-nonmetal-ac
       - subtract-query: query-helpless-against-melee
-  - id: query-loses-dexterity-bonus # 1 while the character can't use his Dexterity bonus to AC: a loses-dexterity-bonus card, flat-footed without uncanny dodge, overloaded, running without Run, or helpless
+  - id: query-loses-dexterity-bonus # 1 while the character can't use his Dexterity bonus to AC: a loses-dexterity-bonus card, flat-footed without uncanny dodge, overloaded, running without Run, helpless, or an effect on Loses Dexterity Bonus (a feint, against the feinter's next melee attack)
     name: "Loses Dexterity Bonus"
     tags: [query]
     steps:
@@ -101,7 +101,17 @@ cards:
       - add-query: query-overloaded
       - add-query: query-running-loses-dexterity-bonus
       - add-query: query-is-helpless
+      - add-value: Loses Dexterity Bonus
+        best-of: [base]
       - at-most: 1
+  - id: query-weapon-melee-not-maneuver # 1 for a melee attack that isn't a combat maneuver: what a feint helps, and what uses it up (combat/Combat Special Attacks)
+    name: "Melee Attack, Not a Combat Maneuver"
+    tags: [query]
+    steps:
+      - count-subject-tags: combat-maneuver
+      - multiply: -1
+      - count-subject-tags: melee
+      - at-least: 0
   - id: query-ac-lost-dexterity-and-dodge # what losing the Dexterity bonus takes off AC: the bonus as AC's caps leave it, and every dodge bonus
     name: "Lost Dexterity Bonus and Dodge"
     tags: [query]

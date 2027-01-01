@@ -77,6 +77,11 @@ cards:
             about: hit
             minimum: 1
       - kill: death
+      - remove-card: feinted # a feint is used up by the next melee attack at the target, hit or miss (combat/Combat Special Attacks, Feint)
+        prerequisites:
+          - query: query-weapon-melee-not-maneuver
+            about: hit
+            minimum: 1
   - id: query-open-to-coup-de-grace # 1 for a target a coup de grace can be delivered to: helpless, and not immune to critical hits
     name: "Open to a Coup de Grace"
     tags: [query]
@@ -147,7 +152,7 @@ cards:
     name: "Foe Denied His Dexterity Bonus"
     tags: [query]
     steps:
-      - add-opponent-query: query-loses-dexterity-bonus
+      - count-subject-tags: foe-loses-dexterity # asked of the foe once, when the attack is worked out
   - id: query-weapon-can-sneak-attack # 1 for a melee attack with dice of its own, not turned nonlethal, by one who can see. Ranged attacks wait for distance (within 30 feet)
     name: "Can Sneak Attack With It"
     tags: [query]

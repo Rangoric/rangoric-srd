@@ -70,6 +70,11 @@ cards:
           - query: query-weapon-entangles
             about: hit
             minimum: 1
+      - remove-card: feinted # a feint is used up by the next melee attack at the target, hit or miss (combat/Combat Special Attacks, Feint)
+        prerequisites:
+          - query: query-weapon-melee-not-maneuver
+            about: hit
+            minimum: 1
     recoil:
       - count-down: quantity
         of-ammunition: hit # one round per damage roll of the ammunition the attack was fired with; the last removes the stack (a loaded round is 1)

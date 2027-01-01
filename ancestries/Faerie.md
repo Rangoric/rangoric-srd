@@ -343,6 +343,11 @@ cards:
             query-params:
               id: faerie-fangs-poisoned
             maximum: 0
+      - remove-card: feinted # a feint is used up by the next melee attack at the target, hit or miss (combat/Combat Special Attacks, Feint)
+        prerequisites:
+          - query: query-weapon-melee-not-maneuver
+            about: hit
+            minimum: 1
   - id: faerie-bite-poisoned-attack-of-opportunity
     base: action-natural-attack-of-opportunity
     do:
@@ -391,6 +396,11 @@ cards:
             query-params:
               id: faerie-fangs-poisoned
             maximum: 0
+      - remove-card: feinted # a feint is used up by the next melee attack at the target, hit or miss (combat/Combat Special Attacks, Feint)
+        prerequisites:
+          - query: query-weapon-melee-not-maneuver
+            about: hit
+            minimum: 1
   - id: faerie-fangs-poison # on the one it poisoned: frequency 1/minute for 2 minutes, 1d4 Str and 1d3 Wis damage, cure 1 miss; the game takes its attack for him at the start of his turn
     name: "Faerie Fang Poison"
     tags: [action, taken-at-turn-start, penalty, affliction-type/poison, unique]
