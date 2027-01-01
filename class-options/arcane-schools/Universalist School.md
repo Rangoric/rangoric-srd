@@ -22,7 +22,7 @@ cards:
             value: query-wizard-school-power-8
   - id: universalist-hand-of-the-apprentice
     name: "Hand of the Apprentice"
-    tags: [arcane-school-power, action]
+    tags: [arcane-school-power, action, first-attack]
     action-type: standard
     scalars:
       - id: uses-spent

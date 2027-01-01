@@ -223,7 +223,7 @@ cards:
             maximum: 0
   - id: action-attack
     base: action-attack-steps
-    tags: [starts-full-attack, full-attack, iterative-attack] # its attack can be a full attack's first, or the full-bonus attack after an off-hand first (the game offers each card once)
+    tags: [starts-full-attack, first-attack, full-attack, iterative-attack] # its attack can be a full attack's first, or the full-bonus attack after an off-hand first (the game offers each card once)
     action-type: standard
   - id: action-full-attack-second # a later attack of a full attack, from base attack bonus +6, five lower than the one before
     base: action-attack-steps
