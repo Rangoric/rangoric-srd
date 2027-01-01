@@ -13,7 +13,7 @@ damage-type: "Slashing"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/light-blades]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/kukri.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: kukri
@@ -43,7 +43,7 @@ cards:
 
 _Martial light melee weapon_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/kukri.png|300]]
 
 - **Damage** 1d4 (Small 1d3)
 - **Critical** 18–20/x2

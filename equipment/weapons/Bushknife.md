@@ -13,7 +13,7 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/light-blades]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/bushknife.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: bushknife
@@ -43,7 +43,7 @@ cards:
 
 _Martial light melee weapon_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/bushknife.png|300]]
 
 - **Damage** 1d6
 - **Critical** 19–20/x2

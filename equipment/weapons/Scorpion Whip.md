@@ -14,7 +14,7 @@ special: ["performance"]
 status: draft
 pi-review: 2026-11-21
 tags: [item, weapon-group/flails]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/scorpion-whip.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: scorpion-whip
@@ -42,7 +42,7 @@ cards:
 
 _Exotic light melee weapon (performance)_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/scorpion-whip.png|300]]
 
 - **Damage** 1d4 (Small 1d3)
 - **Critical** x2

@@ -13,7 +13,7 @@ damage-type: "Slashing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, weapon-group/heavy-blades]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/war-cleaver.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: war-cleaver
@@ -61,7 +61,7 @@ cards:
 
 _Exotic two-handed melee weapon_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/war-cleaver.png|300]]
 
 - **Damage** 2d4 (Small 2d3)
 - **Critical** 19–20/x2

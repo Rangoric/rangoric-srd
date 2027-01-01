@@ -13,7 +13,7 @@ damage-type: "Bludgeoning and piercing"
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/hammers]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/wolf-teeth-club.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: wolf-teeth-club
@@ -44,7 +44,7 @@ cards:
 
 _Martial two-handed melee weapon_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/wolf-teeth-club.png|300]]
 
 - **Damage** 1d8 (Small 1d6)
 - **Critical** x3

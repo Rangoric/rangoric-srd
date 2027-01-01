@@ -14,7 +14,7 @@ special: ["reach"]
 status: draft
 pi-review: 2026-11-11
 tags: [item, eastern, weapon-group/spears]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/wolf-spear.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: wolf-spear
@@ -46,7 +46,7 @@ cards:
 
 _Martial two-handed melee weapon (reach)_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/wolf-spear.png|300]]
 
 - **Damage** 1d8 (Small 1d6)
 - **Critical** x3

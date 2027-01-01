@@ -9,7 +9,7 @@ quantity: 20
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/arrows.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: arrows
@@ -28,7 +28,7 @@ cards:
 
 _Ammunition (20)_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/arrows.png|300]]
 
 - **Cost** 1 gp
 - **Weight** 3 lb.

@@ -13,7 +13,7 @@ damage-type: "Piercing"
 status: draft
 pi-review: scanned 2026-10-15
 tags: [item, weapon-group/axes]
-image: "[[rangoric-art/pictures/weapon-default.png]]"
+image: "[[rangoric-art/pictures/heavy-pick.png]]"
 cssclasses: [srd-card, srd-weapon]
 cards:
   - id: heavy-pick
@@ -61,7 +61,7 @@ cards:
 
 _Martial one-handed melee weapon_
 
-![[rangoric-art/pictures/weapon-default.png|300]]
+![[rangoric-art/pictures/heavy-pick.png|300]]
 
 - **Damage** 1d6 (Small 1d4)
 - **Critical** x4
