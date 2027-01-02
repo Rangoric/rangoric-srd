@@ -18,7 +18,7 @@ special-attacks: "+1 on attack rolls against goblinoid and reptilian humanoids"
 special-qualities: "Low-light vision, bravery +1, defensive training (+4 dodge bonus to AC vs. giants)"
 defenses: "Fort 15, Ref 12, Will 10 (+2 vs. illusions, +1 vs. fear)"
 abilities: "Str 12, Dex 15, Con 14, Int 13, Wis 10, Cha 10"
-skills: "Acrobatics +3, Athletics +0 (–4 jumping), Intimidation +4, Perception +2, Society +2, Stealth +7"
+skills: "Acrobatics +3, Athletics +0 (–6 jumping), Intimidation +4, Perception +2, Society +2, Stealth +7"
 skill-ranks: "Acrobatics 1, Athletics 0, Intimidation 1, Perception 2, Society 1, Stealth 1"
 feats: "Dodge, Mobility, Weapon Finesse"
 environment: "Temperate hills"
@@ -49,7 +49,7 @@ pi-review: 2026-11-24
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/classes/Fighter#^fighter-bravery|bravery]] +1, [[rangoric-srd/ancestries/PC Ancestries#^defensive-training|defensive training]] (+4 dodge bonus to AC vs. giants)
 - **Defenses**: Fort 15, Ref 12, Will 10 (+2 vs. illusions, +1 vs. fear)
 - **Abilities**: Str 12, Dex 15, Con 14, Int 13, Wis 10, Cha 10
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +3, [[rangoric-srd/skills/Athletics|Athletics]] +0 (–4 jumping), [[rangoric-srd/skills/Intimidation|Intimidation]] +4, [[rangoric-srd/skills/Perception|Perception]] +2, [[rangoric-srd/skills/Society|Society]] +2, [[rangoric-srd/skills/Stealth|Stealth]] +7
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +3, [[rangoric-srd/skills/Athletics|Athletics]] +0 (–6 jumping), [[rangoric-srd/skills/Intimidation|Intimidation]] +4, [[rangoric-srd/skills/Perception|Perception]] +2, [[rangoric-srd/skills/Society|Society]] +2, [[rangoric-srd/skills/Stealth|Stealth]] +7
 - **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Temperate hills

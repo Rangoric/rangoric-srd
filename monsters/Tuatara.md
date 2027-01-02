@@ -17,7 +17,7 @@ special-attacks: "—"
 special-qualities: "Darkvision 60 ft., low-light vision"
 defenses: "Fort 13, Ref 13, Will 10"
 abilities: "Str 2, Dex 13, Con 12, Int 1, Wis 10, Cha 5"
-skills: "Acrobatics +5, Athletics +9 (+5 jumping), Fieldcraft +4, Perception +4"
+skills: "Acrobatics +5, Athletics +9 (+3 jumping), Fieldcraft +4, Perception +4"
 skill-ranks: "Acrobatics 1, Athletics 10, Fieldcraft 0, Perception 0"
 feats: "Weapon Finesse"
 environment: "Temperate islands"
@@ -47,7 +47,7 @@ pi-review: 2026-11-22
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]]
 - **Defenses**: Fort 13, Ref 13, Will 10
 - **Abilities**: Str 2, Dex 13, Con 12, Int 1, Wis 10, Cha 5
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +5, [[rangoric-srd/skills/Athletics|Athletics]] +9 (+5 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +4, [[rangoric-srd/skills/Perception|Perception]] +4
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +5, [[rangoric-srd/skills/Athletics|Athletics]] +9 (+3 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +4, [[rangoric-srd/skills/Perception|Perception]] +4
 - **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Temperate islands

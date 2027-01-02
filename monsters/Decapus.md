@@ -17,7 +17,7 @@ special-attacks: "Constrict (2d4+4), spell-like abilities"
 special-qualities: "Darkvision 60 ft., sound mimicry (voices), tentacles"
 defenses: "Fort 14, Ref 13, Will 15"
 abilities: "Str 16, Dex 13, Con 15, Int 10, Wis 11, Cha 12"
-skills: "Acrobatics +7, Athletics +8 (+16 climbing, +0 jumping), Deception +7, Escape Artist +5, Intimidation +7, Mysticism +6, Perception +11, Stealth +9"
+skills: "Acrobatics +7, Athletics +8 (+16 climbing, –4 jumping), Deception +7, Escape Artist +5, Intimidation +7, Mysticism +6, Perception +11, Stealth +9"
 skill-ranks: "Acrobatics 3, Athletics 2, Deception 3, Escape Artist 1, Intimidation 3, Mysticism 3, Perception 4, Stealth 5"
 feats: "Skill Focus (Deception), Toughness, Weapon Focus (tentacles)"
 environment: "Temperate forests or underground"
@@ -47,7 +47,7 @@ pi-review: 2026-11-22
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Sound Mimicry|sound mimicry]] (voices), [[rangoric-srd/monsters/abilities/Tentacles (Decapus)|tentacles]]
 - **Defenses**: Fort 14, Ref 13, Will 15
 - **Abilities**: Str 16, Dex 13, Con 15, Int 10, Wis 11, Cha 12
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +7, [[rangoric-srd/skills/Athletics|Athletics]] +8 (+16 climbing, +0 jumping), [[rangoric-srd/skills/Deception|Deception]] +7, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +5, [[rangoric-srd/skills/Intimidation|Intimidation]] +7, [[rangoric-srd/skills/Mysticism|Mysticism]] +6, [[rangoric-srd/skills/Perception|Perception]] +11, [[rangoric-srd/skills/Stealth|Stealth]] +9
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +7, [[rangoric-srd/skills/Athletics|Athletics]] +8 (+16 climbing, –4 jumping), [[rangoric-srd/skills/Deception|Deception]] +7, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +5, [[rangoric-srd/skills/Intimidation|Intimidation]] +7, [[rangoric-srd/skills/Mysticism|Mysticism]] +6, [[rangoric-srd/skills/Perception|Perception]] +11, [[rangoric-srd/skills/Stealth|Stealth]] +9
 - **Unassigned Flavor Skill Points**: 6
 - **Feats**: [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Deception), [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (tentacles)
 - **Environment**: Temperate forests or underground

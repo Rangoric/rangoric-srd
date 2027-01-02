@@ -18,7 +18,7 @@ special-attacks: "Stygian breath"
 special-qualities: "Darkvision 60 ft., low-light vision, shadow blend, speed surge, immunity to cold, paralysis and sleep, light sensitivity, vulnerable to fire"
 defenses: "Fort 14, Ref 18, Will 14"
 abilities: "Str 9, Dex 20, Con 12, Int 11, Wis 12, Cha 16"
-skills: "Acrobatics +23, Athletics –1 (–20 jumping), Engineering +8, Perception +7, Sleight of Hand +8, Stealth +19"
+skills: "Acrobatics +23, Athletics –1 (–7 jumping), Engineering +8, Perception +7, Sleight of Hand +8, Stealth +19"
 skill-ranks: "Acrobatics 11, Athletics 0, Engineering 3, Perception 3, Sleight of Hand 3, Stealth 3"
 feats: "Flyby Attack, Weapon Finesse"
 environment: "Any"
@@ -49,7 +49,7 @@ pi-review: 2026-11-23
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Shadow Blend|shadow blend]], [[rangoric-srd/monsters/abilities/Speed Surge|speed surge]], immunity to cold, [[rangoric-srd/monsters/abilities/Paralysis|paralysis]] and sleep, [[rangoric-srd/monsters/abilities/Light Sensitivity|light sensitivity]], vulnerable to fire
 - **Defenses**: Fort 14, Ref 18, Will 14
 - **Abilities**: Str 9, Dex 20, Con 12, Int 11, Wis 12, Cha 16
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +23, [[rangoric-srd/skills/Athletics|Athletics]] –1 (–20 jumping), [[rangoric-srd/skills/Engineering|Engineering]] +8, [[rangoric-srd/skills/Perception|Perception]] +7, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +8, [[rangoric-srd/skills/Stealth|Stealth]] +19
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +23, [[rangoric-srd/skills/Athletics|Athletics]] –1 (–7 jumping), [[rangoric-srd/skills/Engineering|Engineering]] +8, [[rangoric-srd/skills/Perception|Perception]] +7, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +8, [[rangoric-srd/skills/Stealth|Stealth]] +19
 - **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Flyby Attack|Flyby Attack]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Any

@@ -18,7 +18,7 @@ special-attacks: "It was meant to be (1/day)"
 special-qualities: "Fated +3, bloodline arcana (gains a luck bonus to defenses when casting personal-range spells), immunity to fire (120 points)"
 defenses: "Fort 19, Ref 21, Will 20 (+2 vs. fear)"
 abilities: "Str 6, Dex 16, Con 12, Int 13, Wis 10, Cha 21"
-skills: "Acrobatics +9, Arcana +9, Athletics +0 (–8 jumping), Deception +13, Mysticism +10, Perception +13, Society +9"
+skills: "Acrobatics +9, Arcana +9, Athletics +0 (–6 jumping), Deception +13, Mysticism +10, Perception +13, Society +9"
 skill-ranks: "Acrobatics 1, Arcana 5, Athletics 2, Deception 5, Mysticism 6, Perception 10, Society 5"
 feats: "Combat Casting, Combat Expertise, Defensive Combat Training, Dodge, Eschew Materials, Great Fortitude, Lightning Reflexes, Mobility"
 environment: "Warm plains"
@@ -49,7 +49,7 @@ pi-review: 2026-11-24
 - **Special Qualities**: [[rangoric-srd/class-options/bloodlines/Destined Bloodline|Fated]] +3, [[rangoric-srd/class-options/bloodlines/Destined Bloodline|bloodline arcana]] (gains a luck bonus to defenses when casting personal-range spells), [[rangoric-srd/monsters/abilities/Immunity|immunity]] to fire (120 points)
 - **Defenses**: Fort 19, Ref 21, Will 20 (+2 vs. fear)
 - **Abilities**: Str 6, Dex 16, Con 12, Int 13, Wis 10, Cha 21
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +9, [[rangoric-srd/skills/Arcana|Arcana]] +9, [[rangoric-srd/skills/Athletics|Athletics]] +0 (–8 jumping), [[rangoric-srd/skills/Deception|Deception]] +13, [[rangoric-srd/skills/Mysticism|Mysticism]] +10, [[rangoric-srd/skills/Perception|Perception]] +13, [[rangoric-srd/skills/Society|Society]] +9
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +9, [[rangoric-srd/skills/Arcana|Arcana]] +9, [[rangoric-srd/skills/Athletics|Athletics]] +0 (–6 jumping), [[rangoric-srd/skills/Deception|Deception]] +13, [[rangoric-srd/skills/Mysticism|Mysticism]] +10, [[rangoric-srd/skills/Perception|Perception]] +13, [[rangoric-srd/skills/Society|Society]] +9
 - **Unassigned Flavor Skill Points**: 11
 - **Feats**: [[rangoric-srd/feats/Combat Casting|Combat Casting]], [[rangoric-srd/feats/Combat Expertise|Combat Expertise]], [[rangoric-srd/feats/Defensive Combat Training|Defensive Combat Training]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Eschew Materials|Eschew Materials]], [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Mobility|Mobility]]
 - **Environment**: Warm plains

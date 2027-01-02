@@ -17,7 +17,7 @@ special-attacks: "Enslave, improved grab, constrict 4d10+30"
 special-qualities: "Blindsight 200 ft., fast healing 50, ooze traits"
 defenses: "Fort 53, Ref 31, Will 40"
 abilities: "Str 50, Dex 6, Con 50, Int -, Wis 24, Cha 26"
-skills: "Athletics +96 (+78 jumping)"
+skills: "Athletics +96 (+84 jumping)"
 skill-ranks: "Athletics 70"
 environment: "Any"
 organization: "Solitary"
@@ -46,7 +46,7 @@ Special Attacks: [[rangoric-srd/spells/Enslave (Ritual)|Enslave]], [[rangoric-sr
 Special Qualities: [[rangoric-srd/monsters/abilities/Blindsight|Blindsight]] 200 ft., [[rangoric-srd/monsters/abilities/Fast Healing|fast healing]] 50, [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^ooze|ooze traits]]      
 Defenses: Fort 53, Ref 31, Will 40      
 Abilities: Str 50, Dex 6, Con 50, Int -, Wis 24, Cha 26      
-Skills: [[rangoric-srd/skills/Athletics|Athletics]] +96 (+78 jumping)     
+Skills: [[rangoric-srd/skills/Athletics|Athletics]] +96 (+84 jumping)     
 Climate/Terrain: Any      
 Organization: Solitary      
 Challenge Rating: 30      
