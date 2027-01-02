@@ -13,6 +13,11 @@ cards:
   - id: rogue-talent-weapon-training
     name: "Weapon Training"
     tags: [option-type/rogue-talent, slayer-rogue-talent, option-type/ninja-trick, unique]
+    decks:
+      - id: rogue-talent-weapon-training-feat
+        name: "Bonus Feat"
+        granted: true
+        cards: [weapon-focus]
 ---
 
 # Weapon Training
