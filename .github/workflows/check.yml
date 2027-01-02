@@ -49,6 +49,15 @@ jobs:
             : > "$RUNNER_TEMP/added.txt"
           fi
       - run: python3 .github/scripts/check_notes.py . --changed "$RUNNER_TEMP/changed.txt" --added "$RUNNER_TEMP/added.txt"
+      - name: Whether this change touches any card
+        if: ${{ !cancelled() && github.event_name == 'pull_request' }}
+        # For information: a change meant as text only must say "No card changed"; one that changes cards is fine too
+        run: |
+          said=0
+          python3 .github/scripts/check_cards_unchanged.py --base "origin/${{ github.base_ref }}" --head HEAD > "$RUNNER_TEMP/cards.txt" || said=$?
+          cat "$RUNNER_TEMP/cards.txt"
+          if [ "$said" -gt 1 ]; then exit "$said"; fi
+          echo "::notice title=Cards::$(tail -1 "$RUNNER_TEMP/cards.txt")"
       - uses: actions/setup-node@v5
         with:
           node-version: "22"
