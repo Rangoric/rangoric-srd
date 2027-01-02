@@ -45,7 +45,7 @@ cards:
                 for: tailblade
       - id: actions
         name: "Actions"
-        cards: [action-natural-attack, action-natural-attack-of-opportunity]
+        cards: [action-natural-attack, action-natural-attack-of-opportunity, action-natural-charge, action-natural-restricted-charge]
   - id: weapon-proficiency-tailblade
     name: "Weapon Proficiency (Tailblade)"
     short-name: "Tailblade"

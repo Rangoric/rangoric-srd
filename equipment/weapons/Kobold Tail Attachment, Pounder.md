@@ -38,7 +38,7 @@ cards:
             damage-types: [bludgeoning]
       - id: actions
         name: "Actions"
-        cards: [action-natural-attack, action-natural-attack-of-opportunity]
+        cards: [action-natural-attack, action-natural-attack-of-opportunity, action-natural-charge, action-natural-restricted-charge]
   - id: weapon-proficiency-kobold-tail-attachment-pounder
     name: "Weapon Proficiency (Kobold Tail Attachment, Pounder)"
     tags: [proficiency, weapon-proficiency/exotic]
