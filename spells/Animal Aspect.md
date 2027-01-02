@@ -48,7 +48,7 @@ _Transmutation (Polymorph)_
 
 You gain some of the beneficial qualities of an animal. Your base form is largely unchanged and your size is unaltered, but some of your body parts are altered. Armor or gear you are wearing adjusts to your new shape for the duration of the spell. When you cast _animal aspect_, choose one of the following animals to gain the associated benefits. You can only have one _animal aspect_ or _[[rangoric-srd/spells/Animal Aspect, Greater|greater animal aspect]]_ spell active on you at a time.
 
-_Frog_: Your legs become elongated and muscular. You gain a +4 competence bonus on Acrobatics checks, and you always jump as if you had a running start.
+_Frog_: Your legs become elongated and muscular. You gain a +4 competence bonus on Acrobatics checks and on Athletics checks to jump, and you always jump as if you had a running start.
 
 _Gorilla_: Your arms become long, flexible, and strong like those of a great ape. Your unarmed damage die type increases by one step, and you gain a +4 competence bonus on combat maneuver checks when making the grapple or reposition combat maneuver.
 

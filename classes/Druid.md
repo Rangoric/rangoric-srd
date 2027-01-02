@@ -1464,9 +1464,9 @@ Like other spellcasters, a druid can cast only a certain number of spells of eac
 
 A druid prepares and casts spells the way a cleric does, though she cannot lose a prepared spell to cast a cure spell in its place (but see Spontaneous Casting, below). A druid may prepare and cast any spell on the druid spell list, provided that she can cast spells of that level, but she must choose which spells to prepare during her daily meditation.
 
-**Spontaneous Casting**: A druid can channel stored spell energy into summoning spells that she hasn’t prepared ahead of time. She can “lose” a prepared spell in order to cast any _[[rangoric-srd/spells/Summon Nature’s Ally I|summon nature’s ally]]_ spell of the same level or lower.
+**Spontaneous Casting**: A druid can channel stored spell energy into summoning spells that she hasn’t prepared ahead of time. She can “lose” a prepared spell in order to cast any _[[rangoric-srd/spells/Summon Nature’s Ally I|summon nature’s ally]]_ spell of the same level or lower. ^druid-spontaneous-casting
 
-**Chaotic, Evil, Good, and Lawful Spells**: A druid can’t cast spells of an alignment opposed to her own or her deity’s (if she has one). Spells associated with particular alignments are indicated by the chaotic, evil, good, and lawful descriptors in their spell descriptions. ^druid-spontaneous-casting
+**Chaotic, Evil, Good, and Lawful Spells**: A druid can’t cast spells of an alignment opposed to her own or her deity’s (if she has one). Spells associated with particular alignments are indicated by the chaotic, evil, good, and lawful descriptors in their spell descriptions. ^druid-chaotic-evil-good-and-lawful-spells
 
 **Orisons**: Druids can prepare a number of orisons, or 0-level spells, each day, as noted on Table: The Druid under “Spells per Day.” These spells are cast like any other spell, but they are not expended when cast and may be used again. ^druid-orisons
 
