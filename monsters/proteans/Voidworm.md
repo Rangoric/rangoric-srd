@@ -18,7 +18,7 @@ special-attacks: "Spell-like abilities"
 special-qualities: "Blindsense 30 ft., darkvision 30 ft., detect law, fast healing 2, amorphous anatomy, freedom of movement, change shape (2 forms, both of which must be Tiny animals; beast shape II), immunity to acid, resistance to electricity 10 and sonic 10"
 defenses: "Fort 11, Ref 16, Will 12"
 abilities: "Str 7, Dex 17, Con 10, Int 8, Wis 8, Cha 13"
-skills: "Acrobatics +19, Arcana +5, Athletics –2 (–16 jumping), Deception +7, Escape Artist +7, Perception +8, Stealth +15"
+skills: "Acrobatics +19, Arcana +5, Athletics –2 (–8 jumping), Deception +7, Escape Artist +7, Perception +8, Stealth +15"
 skill-ranks: "Acrobatics 9, Arcana 3, Athletics 0, Deception 3, Escape Artist 1, Perception 6, Stealth 1"
 feats: "Skill Focus (Perception), Weapon Finesse"
 environment: "Any (a chaotic neutral-aligned plane: Limbo)"
@@ -48,7 +48,7 @@ pi-review: 2026-11-23
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsense|Blindsense]] 30 ft., [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] 30 ft., detect law, [[rangoric-srd/monsters/abilities/Fast Healing|fast healing]] 2, [[rangoric-srd/monsters/abilities/Amorphous|amorphous]] anatomy, freedom of movement, [[rangoric-srd/monsters/abilities/Change Shape|change shape]] (2 forms, both of which must be Tiny animals; beast shape II), [[rangoric-srd/monsters/abilities/Immunity|immunity]] to acid, [[rangoric-srd/monsters/abilities/Resistance|resistance]] to electricity 10 and sonic 10
 - **Defenses**: Fort 11, Ref 16, Will 12
 - **Abilities**: Str 7, Dex 17, Con 10, Int 8, Wis 8, Cha 13
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +19, [[rangoric-srd/skills/Arcana|Arcana]] +5, [[rangoric-srd/skills/Athletics|Athletics]] –2 (–16 jumping), [[rangoric-srd/skills/Deception|Deception]] +7, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +7, [[rangoric-srd/skills/Perception|Perception]] +8, [[rangoric-srd/skills/Stealth|Stealth]] +15
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +19, [[rangoric-srd/skills/Arcana|Arcana]] +5, [[rangoric-srd/skills/Athletics|Athletics]] –2 (–8 jumping), [[rangoric-srd/skills/Deception|Deception]] +7, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +7, [[rangoric-srd/skills/Perception|Perception]] +8, [[rangoric-srd/skills/Stealth|Stealth]] +15
 - **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Any (a chaotic neutral-aligned plane: [[rangoric-srd/rules/planes/Limbo|Limbo]])

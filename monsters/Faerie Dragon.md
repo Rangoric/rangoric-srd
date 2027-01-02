@@ -17,7 +17,7 @@ special-attacks: "Breath weapon (5-ft. cone, euphoria, +2 vs Fortitude, usable e
 special-qualities: "Darkvision 60 ft., low-light vision, telepathy 100 ft., immunity to paralysis and sleep, spell resistance 13"
 defenses: "Fort 14, Ref 16, Will 15"
 abilities: "Str 9, Dex 17, Con 13, Int 16, Wis 14, Cha 16"
-skills: "Acrobatics +24, Athletics +17 (+0 jumping), Deception +9, Emulation +9, Perception +8, Persuasion +9, Sense Motive +8, Stealth +17"
+skills: "Acrobatics +24, Athletics +17 (–3 jumping), Deception +9, Emulation +9, Perception +8, Persuasion +9, Sense Motive +8, Stealth +17"
 skill-ranks: "Acrobatics 13, Athletics 15, Deception 3, Emulation 3, Perception 3, Persuasion 3, Sense Motive 3, Stealth 3"
 feats: "Dodge, Skill Focus (Acrobatics)"
 environment: "Temperate or warm forests"
@@ -47,7 +47,7 @@ pi-review: 2026-11-17
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Telepathy|telepathy]] 100 ft., immunity to [[rangoric-srd/monsters/abilities/Paralysis|paralysis]] and sleep, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 13
 - **Defenses**: Fort 14, Ref 16, Will 15
 - **Abilities**: Str 9, Dex 17, Con 13, Int 16, Wis 14, Cha 16
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +24, [[rangoric-srd/skills/Athletics|Athletics]] +17 (+0 jumping), [[rangoric-srd/skills/Deception|Deception]] +9, [[rangoric-srd/skills/Emulation|Emulation]] +9, [[rangoric-srd/skills/Perception|Perception]] +8, [[rangoric-srd/skills/Persuasion|Persuasion]] +9, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +8, [[rangoric-srd/skills/Stealth|Stealth]] +17
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +24, [[rangoric-srd/skills/Athletics|Athletics]] +17 (–3 jumping), [[rangoric-srd/skills/Deception|Deception]] +9, [[rangoric-srd/skills/Emulation|Emulation]] +9, [[rangoric-srd/skills/Perception|Perception]] +8, [[rangoric-srd/skills/Persuasion|Persuasion]] +9, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +8, [[rangoric-srd/skills/Stealth|Stealth]] +17
 - **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Acrobatics)
 - **Environment**: Temperate or warm forests

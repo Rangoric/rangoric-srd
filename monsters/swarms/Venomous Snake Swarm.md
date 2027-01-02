@@ -18,7 +18,7 @@ special-attacks: "Distraction (+5 vs Fortitude), poison"
 special-qualities: "Low-light vision, scent, swarm traits"
 defenses: "Fort 17, Ref 19, Will 12"
 abilities: "Str 9, Dex 16, Con 17, Int 1, Wis 12, Cha 2"
-skills: "Acrobatics +7, Athletics +15 (+11 jumping), Perception +13, Stealth +19"
+skills: "Acrobatics +7, Athletics +15 (+9 jumping), Perception +13, Stealth +19"
 skill-ranks: "Acrobatics 1, Athletics 13, Perception 5, Stealth 1"
 feats: "Improved Initiative, Lightning Reflexes, Skill Focus (Perception)"
 environment: "Any"
@@ -49,7 +49,7 @@ pi-review: 2026-11-22
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/monsters/abilities/Scent|scent]], [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^swarm|swarm traits]]
 - **Defenses**: Fort 17, Ref 19, Will 12
 - **Abilities**: Str 9, Dex 16, Con 17, Int 1, Wis 12, Cha 2
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +7, [[rangoric-srd/skills/Athletics|Athletics]] +15 (+11 jumping), [[rangoric-srd/skills/Perception|Perception]] +13, [[rangoric-srd/skills/Stealth|Stealth]] +19
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +7, [[rangoric-srd/skills/Athletics|Athletics]] +15 (+9 jumping), [[rangoric-srd/skills/Perception|Perception]] +13, [[rangoric-srd/skills/Stealth|Stealth]] +19
 - **Unassigned Flavor Skill Points**: 5
 - **Feats**: [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception)
 - **Environment**: Any

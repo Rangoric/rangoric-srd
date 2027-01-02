@@ -18,7 +18,7 @@ special-attacks: "Death throes, paralysis (1d3 rounds, +1 vs Fortitude), pliers,
 special-qualities: "Darkvision 60 ft., low-light vision, damage reduction 2/cold iron"
 defenses: "Fort 9, Ref 15, Will 15"
 abilities: "Str 5, Dex 14, Con 9, Int 8, Wis 15, Cha 14"
-skills: "Acrobatics +16, Athletics –3 (–16 jumping), Escape Artist +7, Perception +7, Sense Motive +7, Stealth +19"
+skills: "Acrobatics +16, Athletics –3 (–9 jumping), Escape Artist +7, Perception +7, Sense Motive +7, Stealth +19"
 skill-ranks: "Acrobatics 5, Athletics 0, Escape Artist 2, Perception 2, Sense Motive 2, Stealth 2"
 feats: "Weapon Finesse, Improved Steal, Greater Steal"
 environment: "Any urban or plains"
@@ -48,7 +48,7 @@ pi-review: 2026-11-22
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 2/cold iron
 - **Defenses**: Fort 9, Ref 15, Will 15
 - **Abilities**: Str 5, Dex 14, Con 9, Int 8, Wis 15, Cha 14
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +16, [[rangoric-srd/skills/Athletics|Athletics]] –3 (–16 jumping), [[rangoric-srd/skills/Escape Artist|Escape Artist]] +7, [[rangoric-srd/skills/Perception|Perception]] +7, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +7, [[rangoric-srd/skills/Stealth|Stealth]] +19
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +16, [[rangoric-srd/skills/Athletics|Athletics]] –3 (–9 jumping), [[rangoric-srd/skills/Escape Artist|Escape Artist]] +7, [[rangoric-srd/skills/Perception|Perception]] +7, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +7, [[rangoric-srd/skills/Stealth|Stealth]] +19
 - **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]], [[rangoric-srd/feats/Improved Steal|Improved Steal]], [[rangoric-srd/feats/Greater Steal|Greater Steal]]
 - **Environment**: Any urban or plains

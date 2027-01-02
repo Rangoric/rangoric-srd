@@ -18,7 +18,7 @@ special-attacks: "Combat style (archery), favored enemy (reptilian humanoids +2)
 special-qualities: "Darkvision 60 ft., low-light vision, favored terrain (swamp +2), hold breath, swamp stride, track +1, wild empathy +2"
 defenses: "Fort 20, Ref 16, Will 14"
 abilities: "Str 19, Dex 13, Con 16, Int 8, Wis 13, Cha 8"
-skills: "Acrobatics +5, Athletics +12 (+28 jumping), Fieldcraft +8, Nature +5, Perception +14, Stealth +8 (+16 in swamps)"
+skills: "Acrobatics +5, Athletics +12 (+22 jumping), Fieldcraft +8, Nature +5, Perception +14, Stealth +8 (+16 in swamps)"
 skill-ranks: "Acrobatics 1, Athletics 5, Fieldcraft 4, Nature 3, Perception 10, Stealth 4"
 feats: "Endurance, Point Blank Shot, Precise Shot, Toughness, Track, Weapon Focus (composite longbow)"
 environment: "Temperate marshes"
@@ -49,7 +49,7 @@ pi-review: 2026-11-21
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/classes/Ranger#^ranger-favored-terrain|favored terrain]] (swamp +2), [[rangoric-srd/monsters/abilities/Hold Breath|hold breath]], [[rangoric-srd/monsters/boggards/Boggard#^swamp-stride|swamp stride]], [[rangoric-srd/classes/Ranger#^ranger-track|track]] +1, [[rangoric-srd/classes/Ranger#^ranger-wild-empathy|wild empathy]] +2
 - **Defenses**: Fort 20, Ref 16, Will 14
 - **Abilities**: Str 19, Dex 13, Con 16, Int 8, Wis 13, Cha 8
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +5, [[rangoric-srd/skills/Athletics|Athletics]] +12 (+28 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +8, [[rangoric-srd/skills/Nature|Nature]] +5, [[rangoric-srd/skills/Perception|Perception]] +14, [[rangoric-srd/skills/Stealth|Stealth]] +8 (+16 in swamps)
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +5, [[rangoric-srd/skills/Athletics|Athletics]] +12 (+22 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +8, [[rangoric-srd/skills/Nature|Nature]] +5, [[rangoric-srd/skills/Perception|Perception]] +14, [[rangoric-srd/skills/Stealth|Stealth]] +8 (+16 in swamps)
 - **Unassigned Flavor Skill Points**: 6
 - **Feats**: [[rangoric-srd/feats/Endurance|Endurance]], [[rangoric-srd/feats/Point Blank Shot|Point Blank Shot]], [[rangoric-srd/feats/Precise Shot|Precise Shot]], [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Track|Track]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (composite longbow)
 - **Environment**: Temperate marshes

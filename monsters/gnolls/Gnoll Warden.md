@@ -18,7 +18,7 @@ special-attacks: "Combat style (archery), favored enemy (dwarves +2, humans +4),
 special-qualities: "Darkvision 60 ft., evasion, favored terrain (desert +4, jungle +2), hunter's bond (companions), swift tracker, track +4, wild empathy +7, woodland stride"
 defenses: "Fort 23, Ref 21, Will 16"
 abilities: "Str 18, Dex 17, Con 15, Int 10, Wis 13, Cha 6"
-skills: "Acrobatics +11, Athletics +15 (+11 jumping), Fieldcraft +15, Medicine +7, Perception +15, Stealth +14"
+skills: "Acrobatics +11, Athletics +15 (+9 jumping), Fieldcraft +15, Medicine +7, Perception +15, Stealth +14"
 skill-ranks: "Acrobatics 5, Athletics 8, Fieldcraft 11, Medicine 3, Perception 11, Stealth 8"
 feats: "Dodge, Endurance, Manyshot, Mobility, Point Blank Shot, Precise Shot, Rapid Shot, Shot on the Run, Track, Weapon Focus (longbow)"
 environment: "Warm plains or desert"
@@ -49,7 +49,7 @@ pi-review: 2026-11-16
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/classes/Ranger#^ranger-evasion|evasion]], [[rangoric-srd/classes/Ranger#^ranger-favored-terrain|favored terrain]] (desert +4, jungle +2), [[rangoric-srd/classes/Ranger#^ranger-hunters-bond|hunter's bond]] (companions), [[rangoric-srd/classes/Ranger#^ranger-swift-tracker|swift tracker]], [[rangoric-srd/classes/Ranger|track]] +4, [[rangoric-srd/classes/Ranger|wild empathy]] +7, [[rangoric-srd/classes/Ranger#^ranger-woodland-stride|woodland stride]]
 - **Defenses**: Fort 23, Ref 21, Will 16
 - **Abilities**: Str 18, Dex 17, Con 15, Int 10, Wis 13, Cha 6
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +11, [[rangoric-srd/skills/Athletics|Athletics]] +15 (+11 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +15, [[rangoric-srd/skills/Medicine|Medicine]] +7, [[rangoric-srd/skills/Perception|Perception]] +15, [[rangoric-srd/skills/Stealth|Stealth]] +14
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +11, [[rangoric-srd/skills/Athletics|Athletics]] +15 (+9 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +15, [[rangoric-srd/skills/Medicine|Medicine]] +7, [[rangoric-srd/skills/Perception|Perception]] +15, [[rangoric-srd/skills/Stealth|Stealth]] +14
 - **Unassigned Flavor Skill Points**: 11
 - **Feats**: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Endurance|Endurance]], [[rangoric-srd/feats/Manyshot|Manyshot]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Point Blank Shot|Point Blank Shot]], [[rangoric-srd/feats/Precise Shot|Precise Shot]], [[rangoric-srd/feats/Rapid Shot|Rapid Shot]], [[rangoric-srd/feats/Shot on the Run|Shot on the Run]], [[rangoric-srd/feats/Track|Track]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (longbow)
 - **Environment**: Warm plains or desert

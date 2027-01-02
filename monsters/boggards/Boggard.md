@@ -18,7 +18,7 @@ special-attacks: "Terrifying croak"
 special-qualities: "Darkvision 60 ft., low-light vision, hold breath, swamp stride"
 defenses: "Fort 15, Ref 10, Will 11"
 abilities: "Str 15, Dex 9, Con 14, Int 8, Wis 11, Cha 10"
-skills: "Acrobatics +2, Athletics +10 (+22 jumping), Stealth –1 (+7 in swamps)"
+skills: "Acrobatics +2, Athletics +10 (+20 jumping), Stealth –1 (+7 in swamps)"
 skill-ranks: "Acrobatics 3, Athletics 5, Stealth 0"
 feats: "Toughness, Weapon Focus (morningstar)"
 environment: "Temperate marshes"
@@ -48,7 +48,7 @@ pi-review: 2026-11-21
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Hold Breath|hold breath]], swamp stride
 - **Defenses**: Fort 15, Ref 10, Will 11
 - **Abilities**: Str 15, Dex 9, Con 14, Int 8, Wis 11, Cha 10
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +2, [[rangoric-srd/skills/Athletics|Athletics]] +10 (+22 jumping), [[rangoric-srd/skills/Stealth|Stealth]] –1 (+7 in swamps)
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +2, [[rangoric-srd/skills/Athletics|Athletics]] +10 (+20 jumping), [[rangoric-srd/skills/Stealth|Stealth]] –1 (+7 in swamps)
 - **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (morningstar)
 - **Environment**: Temperate marshes

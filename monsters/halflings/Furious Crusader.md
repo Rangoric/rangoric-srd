@@ -6,7 +6,7 @@ creature-type: "Humanoid"
 subtypes: ["Halfling"]
 hit-dice: "18d10+36 (216 hp)"
 initiative: "+1"
-speed: "30 ft. (6 squares)"
+speed: "20 ft. (4 squares)"
 armor-class: "30 (+13 armor, +3 deflection, +1 Dex, +2 natural, +1 size), touch 15, flat-footed 29"
 base-attack: "+18"
 cmb: "+21"
@@ -18,7 +18,7 @@ special-attacks: "Channel positive energy (+12 vs Will, 9d6), smite evil 6/day (
 special-qualities: "Aura of courage (10 ft.), aura of faith (10 ft.), aura of justice (10 ft.), aura of resolve (10 ft.), aura of righteousness (10 ft.), aura, code of conduct, divine bond (weapon +5, 4/day), lay on hands (9d6, 12/day), mercies (blinded, cursed, diseased, paralyzed, sickened, stunned), damage reduction 5/evil, immunity to charm, compulsion, disease and fear"
 defenses: "Fort 28, Ref 22, Will 27 (+2 vs. fear)"
 abilities: "Str 18, Dex 12, Con 14, Int 8, Wis 12, Cha 16"
-skills: "Acrobatics –2, Athletics +4 (+5 jumping), Medicine +9, Perception +13, Persuasion +11, Society +4, Theology +7"
+skills: "Acrobatics –2, Athletics +4 (+3 jumping), Medicine +9, Perception +13, Persuasion +11, Society +4, Theology +7"
 skill-ranks: "Acrobatics 0, Athletics 0, Medicine 5, Perception 9, Persuasion 5, Society 2, Theology 5"
 feats: "Cleave, Combat Reflexes, Greater Vital Strike, Improved Vital Strike, Lunge, Power Attack, Stand Still, Vital Strike, Weapon Focus (longspear)"
 environment: "Warm plains"
@@ -39,7 +39,7 @@ pi-review: 2026-11-24
 - Small [[rangoric-srd/monsters/Monster Types, Sybtypes, and Special Abilities#^humanoid|Humanoid]] (Halfling)
 - **Hit Dice**: 18d10+36 (216 hp)
 - **Initiative**: +1
-- **Speed**: 30 ft. (6 squares)
+- **Speed**: 20 ft. (4 squares)
 - **Armor Class**: 30 (+13 armor, +3 deflection, +1 Dex, +2 natural, +1 size), touch 15, flat-footed 29
 - **Base Attack**: +18; **CMB**: +21; **CMD**: 35
 - **Attack**: +3 flaming longspear +27 melee (1d6+9/×3 plus 1d6 fire) or +1 [[rangoric-srd/equipment/weapons/Sling|sling]] +22 ranged (1d3+5)
@@ -49,7 +49,7 @@ pi-review: 2026-11-24
 - **Special Qualities**: [[rangoric-srd/classes/Paladin#^paladin-aura-of-courage|Aura of courage]] (10 ft.), [[rangoric-srd/classes/Paladin#^paladin-aura-of-faith|aura of faith]] (10 ft.), [[rangoric-srd/classes/Paladin#^paladin-aura-of-justice|aura of justice]] (10 ft.), [[rangoric-srd/classes/Paladin#^paladin-aura-of-resolve|aura of resolve]] (10 ft.), [[rangoric-srd/classes/Paladin#^paladin-aura-of-righteousness|aura of righteousness]] (10 ft.), [[rangoric-srd/classes/Paladin|aura]], [[rangoric-srd/classes/Paladin#^paladin-code-of-conudct|code of conduct]], [[rangoric-srd/classes/Paladin#^paladin-divine-bond|divine bond]] (weapon +5, 4/day), [[rangoric-srd/classes/Paladin#^paladin-lay-on-hands|lay on hands]] (9d6, 12/day), [[rangoric-srd/classes/Paladin#^paladin-mercy|mercies]] ([[rangoric-srd/class-options/mercies/Blinded (Mercy)|blinded]], [[rangoric-srd/class-options/mercies/Cursed (Mercy)|cursed]], [[rangoric-srd/class-options/mercies/Diseased (Mercy)|diseased]], [[rangoric-srd/class-options/mercies/Paralyzed (Mercy)|paralyzed]], [[rangoric-srd/class-options/mercies/Sickened (Mercy)|sickened]], [[rangoric-srd/class-options/mercies/Stunned (Mercy)|stunned]]), [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 5/evil, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to charm, compulsion, disease and fear
 - **Defenses**: Fort 28, Ref 22, Will 27 (+2 vs. fear)
 - **Abilities**: Str 18, Dex 12, Con 14, Int 8, Wis 12, Cha 16
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] –2, [[rangoric-srd/skills/Athletics|Athletics]] +4 (+5 jumping), [[rangoric-srd/skills/Medicine|Medicine]] +9, [[rangoric-srd/skills/Perception|Perception]] +13, [[rangoric-srd/skills/Persuasion|Persuasion]] +11, [[rangoric-srd/skills/Society|Society]] +4, [[rangoric-srd/skills/Theology|Theology]] +7
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] –2, [[rangoric-srd/skills/Athletics|Athletics]] +4 (+3 jumping), [[rangoric-srd/skills/Medicine|Medicine]] +9, [[rangoric-srd/skills/Perception|Perception]] +13, [[rangoric-srd/skills/Persuasion|Persuasion]] +11, [[rangoric-srd/skills/Society|Society]] +4, [[rangoric-srd/skills/Theology|Theology]] +7
 - **Unassigned Flavor Skill Points**: 18
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Greater Vital Strike|Greater Vital Strike]], [[rangoric-srd/feats/Improved Vital Strike|Improved Vital Strike]], [[rangoric-srd/feats/Lunge|Lunge]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Stand Still|Stand Still]], [[rangoric-srd/feats/Vital Strike|Vital Strike]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (longspear)
 - **Environment**: Warm plains

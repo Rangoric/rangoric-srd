@@ -18,7 +18,7 @@ special-attacks: "Weapon training (thrown +2, light blades +1)"
 special-qualities: "Bravery +2, armor training 2"
 defenses: "Fort 21, Ref 21, Will 19 (+4 vs. fear)"
 abilities: "Str 16, Dex 20, Con 14, Int 8, Wis 12, Cha 12"
-skills: "Acrobatics +7, Animal Handling +17, Athletics +5 (+1 jumping), Fieldcraft +15, Perception +5"
+skills: "Acrobatics +7, Animal Handling +17, Athletics +5 (–1 jumping), Fieldcraft +15, Perception +5"
 skill-ranks: "Acrobatics 2, Animal Handling 9, Athletics 2, Fieldcraft 11, Perception 1"
 feats: "Deadly Aim, Greater Weapon Focus (halfling sling staff), Improved Critical (halfling sling staff), Iron Will, Mounted Combat, Point Blank Shot, Precise Shot, Vital Strike, Weapon Focus (halfling sling staff), Weapon Specialization (halfling sling staff)"
 environment: "Warm plains"
@@ -49,7 +49,7 @@ pi-review: 2026-11-24
 - **Special Qualities**: [[rangoric-srd/classes/Fighter#^fighter-bravery|Bravery]] +2, [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] 2
 - **Defenses**: Fort 21, Ref 21, Will 19 (+4 vs. fear)
 - **Abilities**: Str 16, Dex 20, Con 14, Int 8, Wis 12, Cha 12
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +7, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +17, [[rangoric-srd/skills/Athletics|Athletics]] +5 (+1 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +15, [[rangoric-srd/skills/Perception|Perception]] +5
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +7, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +17, [[rangoric-srd/skills/Athletics|Athletics]] +5 (–1 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +15, [[rangoric-srd/skills/Perception|Perception]] +5
 - **Unassigned Flavor Skill Points**: 9
 - **Feats**: [[rangoric-srd/feats/Deadly Aim|Deadly Aim]], [[rangoric-srd/feats/Greater Weapon Focus|Greater Weapon Focus]] (halfling sling staff), [[rangoric-srd/feats/Improved Critical|Improved Critical]] (halfling sling staff), [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Mounted Combat|Mounted Combat]], [[rangoric-srd/feats/Point Blank Shot|Point Blank Shot]], [[rangoric-srd/feats/Precise Shot|Precise Shot]], [[rangoric-srd/feats/Vital Strike|Vital Strike]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (halfling sling staff), [[rangoric-srd/feats/Weapon Specialization|Weapon Specialization]] (halfling sling staff)
 - **Environment**: Warm plains
@@ -70,4 +70,4 @@ A halfling slinger speaks Common and Halfling.
 
 **During Combat**: If fighting elves, the fighter stays back from the fight, wielding his sling staff until he's out of elf-bane bullets. Otherwise, he rides into the fray, bashing foes and hurling bulletswith his sling staff while using Deadly Aim and Vital Strike.
 
-**Base Statistics**: Without bull's strength and heroism, the fighter's statistics are **Senses** Perception +3; **Fort** +9; **Ref** +9; **Will** +7; **Melee** +1 halfling sling staff +14/+9 (1d4+6/19-20) or short sword +12/+7 (1d4+2/19-20); **Ranged** +1 halfling sling staff +21 (1d6+6/19-20/×3); **Str** 12; **CMB** +9; **CMD** 24; **Skills** Acrobatics +5, Animal Handling +15, Athletics +1 (–3 jumping), Fieldcraft +13, Perception +3.
+**Base Statistics**: Without bull's strength and heroism, the fighter's statistics are **Senses** Perception +3; **Fort** +9; **Ref** +9; **Will** +7; **Melee** +1 halfling sling staff +14/+9 (1d4+6/19-20) or short sword +12/+7 (1d4+2/19-20); **Ranged** +1 halfling sling staff +21 (1d6+6/19-20/×3); **Str** 12; **CMB** +9; **CMD** 24; **Skills** Acrobatics +5, Animal Handling +15, Athletics +1 (–5 jumping), Fieldcraft +13, Perception +3.
