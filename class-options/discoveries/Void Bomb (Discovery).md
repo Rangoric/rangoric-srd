@@ -4,6 +4,7 @@ section: "Class Options"
 option-type: "discovery"
 class: ["Alchemist"]
 bomb: true
+level: 6
 ancestry: "Drow"
 tags: [option-type/discovery]
 status: draft

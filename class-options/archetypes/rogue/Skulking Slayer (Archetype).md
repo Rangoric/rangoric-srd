@@ -37,7 +37,7 @@ Pushed into a life of crime by the society around them, half-orcs gravitate towa
 
 **Shifty (Ex)**: At 6th level, a skulking slayer gains a bonus on [[rangoric-srd/skills/Deception|Deception]] checks to [[rangoric-srd/combat/Combat Special Attacks#Feint|feint]] equal to half her level. This ability replaces [[rangoric-srd/classes/Rogue#^rogue-trap-sense|danger sense]] +2.
 
-**Unexpected Charge (Ex)**: At 9th level, a skulking slayer can make a [[rangoric-srd/skills/Deception|Deception]] check to feint as a swift action before a charge. This ability replaces [[rangoric-srd/classes/Rogue#^rogue-trap-sense|danger sense]] +3.
+**Unexpected Charge (Ex)**: At 9th level, a skulking slayer can make a [[rangoric-srd/skills/Deception|Deception]] check to feint as a swift action before a charge. She can feint the target of the charge this way even if she isn’t in melee with it. This ability replaces [[rangoric-srd/classes/Rogue#^rogue-trap-sense|danger sense]] +3.
 
 **Rogue Talents**: The following [[rangoric-srd/classes/Rogue#^rogue-talents|rogue talents]] complement the skulking slayer archetype: [[rangoric-srd/class-options/rogue-talents/Combat Trick (Rogue Talent)|combat trick]], [[rangoric-srd/class-options/rogue-talents/Surprise Attack (Rogue Talent)|surprise attack]], [[rangoric-srd/class-options/rogue-talents/Combat Swipe (Rogue Talent)|combat swipe]], [[rangoric-srd/class-options/rogue-talents/Powerful Sneak (Rogue Talent)|powerful sneak]], and [[rangoric-srd/class-options/rogue-talents/Terrain Mastery (Rogue Talent)|terrain mastery]].
 

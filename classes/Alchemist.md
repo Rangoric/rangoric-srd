@@ -1176,7 +1176,7 @@ A mutagen attacks the Fortitude of a non-alchemist who drinks it, its attack bon
 
 **Discovery (Su)**: At 2nd level, and then again every 2 levels thereafter (up to 18th level), an alchemist makes an incredible alchemical discovery. Unless otherwise noted, an alchemist cannot select an individual discovery more than once. Some discoveries can only be made if the alchemist has met certain prerequisites first, such as uncovering other discoveries. Discoveries that modify bombs that are marked with an asterisk (\*) do not stack. Only one such discovery can be applied to an individual bomb. The attack bonus of any attack against a defense called for by a discovery is 1/2 the alchemist’s level + the alchemist’s Intelligence modifier. ^alchemist-discovery
 
-The discoveries are listed in [[rangoric-srd/class-options/discoveries/Discoveries|Discoveries]], one note each: 83, grouped by minimum level, 23 of them marked \* as bomb discoveries that don’t stack. A few are open only to one ancestry’s alchemists.
+The discoveries are listed in [[rangoric-srd/class-options/discoveries/Discoveries|Discoveries]], one note each, grouped by minimum level. Those marked \* are bomb discoveries that don’t stack. A few are open only to one ancestry’s alchemists.
 
 **Poison Resistance (Ex)**: At 2nd level, an alchemist gains a +2 bonus on all defenses against [[rangoric-srd/rules/Afflictions#Poison|poison]]. This bonus increases to +4 at 5th level, and then again to +6 at 8th level. At 10th level, an alchemist becomes completely immune to poison. ^alchemist-poison-resistance
 
