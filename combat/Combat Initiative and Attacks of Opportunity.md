@@ -119,6 +119,22 @@ cards:
       - add-value: Defensive Casting Provokes
         best-of: [base]
       - at-most: 1
+  - id: halted # Stand Still: no more move actions this round; until the turn of the one halted ends, whoever made it
+    name: "Halted"
+    tags: [penalty, unique]
+    counts-by: holder
+    scalars:
+      - id: duration-remaining
+    each-round:
+      - count-down: duration-remaining
+    ends-at: turn-end
+  - id: query-halted # 1 while halted; the game asks it after each attack of opportunity a move provoked
+    name: "Halted"
+    tags: [query]
+    steps:
+      - add-query: query-card-by-id
+        query-params:
+          id: halted
 ---
 
 ## Combat
