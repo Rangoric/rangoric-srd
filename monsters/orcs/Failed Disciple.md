@@ -18,7 +18,7 @@ special-attacks: "Stunning fist (5/day, +11 vs Fortitude), weapon training (natu
 special-qualities: "Darkvision 60 ft., bravery +5, orc ferocity, armor training 4, orc blood, weapon familiarity"
 defenses: "Fort 29, Ref 27, Will 26 (+5 vs. fear)"
 abilities: "Str 22, Dex 16, Con 14, Int 10, Wis 14, Cha 8"
-skills: "Acrobatics +23, Athletics +6 (+15 jumping), Intimidation +24"
+skills: "Acrobatics +23, Athletics +8 (+17 jumping), Intimidation +24"
 skill-ranks: "Acrobatics 17, Athletics 0, Intimidation 22"
 feats: "Deflect Arrows, Dodge, Greater Grapple, Greater Penetrating Strike, Greater Weapon Focus (unarmed strike), Greater Weapon Specialization (unarmed strike), Improved Grapple, Improved Iron Will, Improved Unarmed Strike, Iron Will, Lightning Reflexes, Mobility, Nimble Moves, Penetrating Strike, Power Attack, Stunning Fist, Toughness, Weapon Focus (unarmed strike), Weapon Specialization (unarmed strike)"
 environment: "Temperate hills, mountains, or underground"
@@ -49,7 +49,7 @@ pi-review: 2026-11-24
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/classes/Fighter#^fighter-bravery|bravery]] +5, [[rangoric-srd/ancestries/Half-Orc#^half-orc-orc-ferocity|orc ferocity]], [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] 4, [[rangoric-srd/ancestries/Half-Orc#^half-orc-orc-blood|orc blood]], [[rangoric-srd/ancestries/Half-Orc|weapon familiarity]]
 - **Defenses**: Fort 29, Ref 27, Will 26 (+5 vs. fear)
 - **Abilities**: Str 22, Dex 16, Con 14, Int 10, Wis 14, Cha 8
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +23, [[rangoric-srd/skills/Athletics|Athletics]] +6 (+15 jumping), [[rangoric-srd/skills/Intimidation|Intimidation]] +24
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +23, [[rangoric-srd/skills/Athletics|Athletics]] +8 (+17 jumping), [[rangoric-srd/skills/Intimidation|Intimidation]] +24
 - **Unassigned Flavor Skill Points**: 18
 - **Feats**: [[rangoric-srd/feats/Deflect Arrows|Deflect Arrows]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Greater Grapple|Greater Grapple]], [[rangoric-srd/feats/Greater Penetrating Strike|Greater Penetrating Strike]], [[rangoric-srd/feats/Greater Weapon Focus|Greater Weapon Focus]] (unarmed strike), [[rangoric-srd/feats/Greater Weapon Specialization|Greater Weapon Specialization]] (unarmed strike), [[rangoric-srd/feats/Improved Grapple|Improved Grapple]], [[rangoric-srd/feats/Improved Iron Will|Improved Iron Will]], [[rangoric-srd/feats/Improved Unarmed Strike|Improved Unarmed Strike]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Nimble Moves|Nimble Moves]], [[rangoric-srd/feats/Penetrating Strike|Penetrating Strike]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Stunning Fist|Stunning Fist]], [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (unarmed strike), [[rangoric-srd/feats/Weapon Specialization|Weapon Specialization]] (unarmed strike)
 - **Environment**: Temperate hills, mountains, or underground
@@ -70,4 +70,4 @@ A failed disciple speaks Common and Orc.
 
 **During Combat**: The fighter prefers to grapple, pin, and then bind his foes. He fights defensively when he can, abandoning that tactic against enemies with high armor classes.
 
-**Base Statistics**: Without barkskin, greater magic fang, and heroism, the fighter's statistics are **Senses** Perception +2; **AC** 20, touch 16, flat-footed 16; **Fort** +17; **Ref** +15; **Will** +14; **Melee** unarmed strike +30/+25/+20/+15 (1d8+14 plus 2d6) or masterwork ranseur +27/+22/+17/+12 (2d4+11/×3); **Ranged** +1 returning javelin +25 (1d6+10); **CMB** +24 (+28 grapple); **Skills** Acrobatics +21 (+30 when jumping), Intimidation +22.
+**Base Statistics**: Without barkskin, greater magic fang, and heroism, the fighter's statistics are **Senses** Perception +2; **AC** 20, touch 16, flat-footed 16; **Fort** +17; **Ref** +15; **Will** +14; **Melee** unarmed strike +30/+25/+20/+15 (1d8+14 plus 2d6) or masterwork ranseur +27/+22/+17/+12 (2d4+11/×3); **Ranged** +1 returning javelin +25 (1d6+10); **CMB** +24 (+28 grapple); **Skills** Acrobatics +21, Athletics +6 (+15 jumping), Intimidation +22.
