@@ -1,9 +1,9 @@
 # rangoric-srd
 
-The Rangoric SRD. Changes come through the skills in the private `Rangoric/rangoric-workshop` repo: a sprint's
-plans (its `sprint` skill: a text plan changes notes and their cards with `srd-work`'s steps, a code plan changes
-cards and code with the `work` skill in the private `Rangoric/rangoric-shared-core` repo), `import` (bringing source
-entries in), `scout` (Section 15 entries only) and `edit` (Wilson's own edits). Follow the one that fits, and its rules.
+The Rangoric SRD. Changes come by the rules and skills in the private `Rangoric/rangoric-workshop` repo: its `Continuous
+Development Rules.md` and `cd-` skills for planned work (a change to cards is its `core` pipeline's, and text, pictures or
+links with no card change its `light` one's), `import` (bringing source entries in), `scout` (Section 15 entries only) and
+`edit` (Wilson's own edits). Follow the one that fits, and its rules.
 
 This repository is public: no session or project links, open questions, source text or private notes in commits, PRs
 or issues; a PR body is a short summary. Commits are authored as `Wilson <rangoric+srd@gmail.com>`.
