@@ -17,7 +17,7 @@ special-attacks: "Swallow whole (1d4 bludgeoning, AC 12, 3 hp)"
 special-qualities: "Low-light vision, scent, poison skin"
 defenses: "Fort 16, Ref 16, Will 10"
 abilities: "Str 19, Dex 13, Con 16, Int 1, Wis 8, Cha 6"
-skills: "Acrobatics +5, Athletics +12 (+16 jumping), Perception +8, Stealth +5"
+skills: "Acrobatics +5, Athletics +12 (+8 jumping), Perception +8, Stealth +5"
 skill-ranks: "Acrobatics 0, Athletics 5, Perception 6, Stealth 1"
 feats: "Lightning Reflexes, Skill Focus (Perception)"
 environment: "Temperate forests, plains, or swamps"
@@ -47,7 +47,7 @@ pi-review: 2026-11-22
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/monsters/abilities/Scent|scent]], [[rangoric-srd/monsters/abilities/Poison Skin|poison skin]]
 - **Defenses**: Fort 16, Ref 16, Will 10
 - **Abilities**: Str 19, Dex 13, Con 16, Int 1, Wis 8, Cha 6
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +5, [[rangoric-srd/skills/Athletics|Athletics]] +12 (+16 jumping), [[rangoric-srd/skills/Perception|Perception]] +8, [[rangoric-srd/skills/Stealth|Stealth]] +5
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +5, [[rangoric-srd/skills/Athletics|Athletics]] +12 (+8 jumping), [[rangoric-srd/skills/Perception|Perception]] +8, [[rangoric-srd/skills/Stealth|Stealth]] +5
 - **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception)
 - **Environment**: Temperate forests, plains, or swamps

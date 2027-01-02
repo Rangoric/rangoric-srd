@@ -17,7 +17,7 @@ special-attacks: "Impaling bite, thunderous stomp (+18 vs Reflex), trample (2d6+
 special-qualities: "Darkvision 120 ft., scent, aquatic elusion, hold breath, damage reduction 10/magic, spell resistance 27"
 defenses: "Fort 30, Ref 26, Will 22"
 abilities: "Str 36, Dex 19, Con 26, Int 15, Wis 20, Cha 15"
-skills: "Acrobatics +15, Athletics +45 (+49 jumping), Deception +4, Intimidation +12, Perception +28, Sense Motive +13, Stealth +10"
+skills: "Acrobatics +15, Athletics +45 (+41 jumping), Deception +4, Intimidation +12, Perception +28, Sense Motive +13, Stealth +10"
 skill-ranks: "Acrobatics 8, Athletics 29, Deception 2, Intimidation 7, Perception 20, Sense Motive 5, Stealth 15"
 feats: "Awesome Blow, Bleeding Critical, Cleave, Critical Focus, Dodge, Improved Bull Rush, Improved Critical (bite), Mobility, Multiattack, Power Attack, Spring Attack"
 environment: "Warm lakes and rivers"
@@ -47,7 +47,7 @@ pi-review: 2026-11-22
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 120 ft., [[rangoric-srd/monsters/abilities/Scent|scent]], [[rangoric-srd/monsters/abilities/Aquatic Elusion|aquatic elusion]], [[rangoric-srd/monsters/abilities/Hold Breath|hold breath]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/magic, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 27
 - **Defenses**: Fort 30, Ref 26, Will 22
 - **Abilities**: Str 36, Dex 19, Con 26, Int 15, Wis 20, Cha 15
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +15, [[rangoric-srd/skills/Athletics|Athletics]] +45 (+49 jumping), [[rangoric-srd/skills/Deception|Deception]] +4, [[rangoric-srd/skills/Intimidation|Intimidation]] +12, [[rangoric-srd/skills/Perception|Perception]] +28, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +13, [[rangoric-srd/skills/Stealth|Stealth]] +10
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +15, [[rangoric-srd/skills/Athletics|Athletics]] +45 (+41 jumping), [[rangoric-srd/skills/Deception|Deception]] +4, [[rangoric-srd/skills/Intimidation|Intimidation]] +12, [[rangoric-srd/skills/Perception|Perception]] +28, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +13, [[rangoric-srd/skills/Stealth|Stealth]] +10
 - **Unassigned Flavor Skill Points**: 21
 - **Feats**: [[rangoric-srd/feats/Awesome Blow|Awesome Blow]], [[rangoric-srd/feats/Bleeding Critical|Bleeding Critical]], [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Critical Focus|Critical Focus]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (bite), [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Spring Attack|Spring Attack]]
 - **Environment**: Warm lakes and rivers

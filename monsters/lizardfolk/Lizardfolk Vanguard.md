@@ -18,7 +18,7 @@ special-attacks: "Rage (6 rounds/day)"
 special-qualities: "Fast movement, hold breath"
 defenses: "Fort 19, Ref 12, Will 13"
 abilities: "Str 21, Dex 14, Con 19, Int 9, Wis 12, Cha 8"
-skills: "Acrobatics +10, Athletics +18 (+22 jumping), Fieldcraft +5, Perception +6"
+skills: "Acrobatics +10, Athletics +18 (+14 jumping), Fieldcraft +5, Perception +6"
 skill-ranks: "Acrobatics 5, Athletics 10, Fieldcraft 1, Perception 2"
 feats: "Multiattack, Power Attack"
 environment: "Temperate swamps"
@@ -49,7 +49,7 @@ pi-review: 2026-11-16
 - **Special Qualities**: [[rangoric-srd/classes/Barbarian#^barbarian-fast-movement|Fast movement]], [[rangoric-srd/monsters/abilities/Hold Breath|hold breath]]
 - **Defenses**: Fort 19, Ref 12, Will 13
 - **Abilities**: Str 21, Dex 14, Con 19, Int 9, Wis 12, Cha 8
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +10, [[rangoric-srd/skills/Athletics|Athletics]] +18 (+22 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +5, [[rangoric-srd/skills/Perception|Perception]] +6
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +10, [[rangoric-srd/skills/Athletics|Athletics]] +18 (+14 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +5, [[rangoric-srd/skills/Perception|Perception]] +6
 - **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Power Attack|Power Attack]]
 - **Environment**: Temperate swamps

@@ -18,7 +18,7 @@ special-attacks: "Rage (10 rounds/day), rage powers (no escape), terrifying croa
 special-qualities: "Darkvision 60 ft., low-light vision, uncanny dodge, fast movement, hold breath, swamp stride"
 defenses: "Fort 22, Ref 13, Will 14"
 abilities: "Str 23, Dex 11, Con 22, Int 8, Wis 13, Cha 8"
-skills: "Acrobatics +6, Athletics +19 (+35 jumping), Intimidation +4, Perception +10, Stealth +0 (+8 in swamps)"
+skills: "Acrobatics +6, Athletics +19 (+27 jumping), Intimidation +4, Perception +10, Stealth +0 (+8 in swamps)"
 skill-ranks: "Acrobatics 3, Athletics 10, Intimidation 2, Perception 6, Stealth 0"
 feats: "Lightning Reflexes, Power Attack, Weapon Focus (greatclub)"
 environment: "Temperate marshes"
@@ -49,7 +49,7 @@ pi-review: 2026-11-21
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/classes/Barbarian#^barbarian-uncanny-dodge|uncanny dodge]], [[rangoric-srd/classes/Barbarian#^barbarian-fast-movement|fast movement]], [[rangoric-srd/monsters/abilities/Hold Breath|hold breath]], [[rangoric-srd/monsters/boggards/Boggard#^swamp-stride|swamp stride]]
 - **Defenses**: Fort 22, Ref 13, Will 14
 - **Abilities**: Str 23, Dex 11, Con 22, Int 8, Wis 13, Cha 8
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +6, [[rangoric-srd/skills/Athletics|Athletics]] +19 (+35 jumping), [[rangoric-srd/skills/Intimidation|Intimidation]] +4, [[rangoric-srd/skills/Perception|Perception]] +10, [[rangoric-srd/skills/Stealth|Stealth]] +0 (+8 in swamps)
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +6, [[rangoric-srd/skills/Athletics|Athletics]] +19 (+27 jumping), [[rangoric-srd/skills/Intimidation|Intimidation]] +4, [[rangoric-srd/skills/Perception|Perception]] +10, [[rangoric-srd/skills/Stealth|Stealth]] +0 (+8 in swamps)
 - **Unassigned Flavor Skill Points**: 5
 - **Feats**: [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (greatclub)
 - **Environment**: Temperate marshes

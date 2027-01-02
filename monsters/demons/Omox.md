@@ -18,7 +18,7 @@ special-attacks: "Smothering, spell-like abilities"
 special-qualities: "Darkvision 120 ft., telepathy 100 ft., amorphous, amphibious, compression, damage reduction 10/good, immunity to acid, critical hits, disease, electricity, paralysis, poison, polymorph, sleep effects and stunning, resistance to cold 10 and fire 10, spell resistance 23"
 defenses: "Fort 25, Ref 23, Will 22"
 abilities: "Str 26, Dex 25, Con 24, Int 15, Wis 19, Cha 18"
-skills: "Acrobatics +23, Athletics +32 (+36 jumping), Dungeoneering +18, Escape Artist +23, Perception +28, Sense Motive +20, Stealth +23 (+33 when submerged), Theology +18"
+skills: "Acrobatics +23, Athletics +32 (+28 jumping), Dungeoneering +18, Escape Artist +23, Perception +28, Sense Motive +20, Stealth +23 (+33 when submerged), Theology +18"
 skill-ranks: "Acrobatics 13, Athletics 21, Dungeoneering 13, Escape Artist 0, Perception 13, Sense Motive 13, Stealth 13, Theology 13"
 feats: "Combat Reflexes, Dodge, Improved Initiative, Lightning Reflexes, Mobility, Spring Attack, Vital Strike"
 environment: "Any (a chaotic evil-aligned plane: the Abyss)"
@@ -49,7 +49,7 @@ pi-review: 2026-11-23
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 120 ft., [[rangoric-srd/monsters/abilities/Telepathy|telepathy]] 100 ft., [[rangoric-srd/monsters/abilities/Amorphous|amorphous]], [[rangoric-srd/monsters/abilities/Amphibious|amphibious]], [[rangoric-srd/monsters/abilities/Compression|compression]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/good, immunity to acid, critical hits, disease, electricity, [[rangoric-srd/monsters/abilities/Paralysis|paralysis]], poison, polymorph, sleep effects and stunning, [[rangoric-srd/monsters/abilities/Resistance|resistance]] to cold 10 and fire 10, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 23
 - **Defenses**: Fort 25, Ref 23, Will 22
 - **Abilities**: Str 26, Dex 25, Con 24, Int 15, Wis 19, Cha 18
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +23, [[rangoric-srd/skills/Athletics|Athletics]] +32 (+36 jumping), [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +18, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +23, [[rangoric-srd/skills/Perception|Perception]] +28, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +20, [[rangoric-srd/skills/Stealth|Stealth]] +23 (+33 when submerged), [[rangoric-srd/skills/Theology|Theology]] +18
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +23, [[rangoric-srd/skills/Athletics|Athletics]] +32 (+28 jumping), [[rangoric-srd/skills/Dungeoneering|Dungeoneering]] +18, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +23, [[rangoric-srd/skills/Perception|Perception]] +28, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +20, [[rangoric-srd/skills/Stealth|Stealth]] +23 (+33 when submerged), [[rangoric-srd/skills/Theology|Theology]] +18
 - **Unassigned Flavor Skill Points**: 13
 - **Feats**: [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Spring Attack|Spring Attack]], [[rangoric-srd/feats/Vital Strike|Vital Strike]]
 - **Environment**: Any (a chaotic evil-aligned plane: the Abyss)
