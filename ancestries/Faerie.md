@@ -310,7 +310,7 @@ cards:
     decks:
       - id: actions
         name: "Actions"
-        cards: [faerie-bite-poisoned-attack, faerie-bite-poisoned-attack-of-opportunity]
+        cards: [faerie-bite-poisoned-attack, faerie-bite-poisoned-attack-of-opportunity, faerie-bite-poisoned-charge, faerie-bite-poisoned-restricted-charge]
   - id: faerie-bite-poisoned-attack
     base: action-natural-attack
     do:
@@ -407,6 +407,54 @@ cards:
           - query: query-weapon-melee-not-maneuver
             about: hit
             minimum: 1
+  - id: faerie-bite-poisoned-charge
+    base: action-natural-charge
+    do:
+      - id: hit
+        attack: holder
+        threat-query: query-weapon-threat
+        multiplier-query: query-weapon-multiplier
+        confirm-query: query-weapon-automatic-confirmation
+        hands-query: query-weapon-hands
+        nonlethal-query: query-weapon-nonlethal
+      - id: poison # an injury poison: only once the bite has dealt damage, which adds nothing to it
+        attack-defense: query-fortitude
+        damage-of: hit
+        adds-damage: false
+        attack-query: query-faerie-fangs-poison-attack
+    apply:
+      - damage: hit
+      - add-card: faerie-fangs-poison-dose # one more dose, in the poison he has already; without it, nothing
+        of: faerie-fangs-poison
+        deck: doses
+        on-hit: poison
+        prerequisites:
+          - query: query-immune-to-poison
+            maximum: 0
+          - query: query-card-by-id # immune to her own poison
+            query-params:
+              id: faerie-fangs-poisoned
+            maximum: 0
+      - add-card: faerie-fangs-poison # unique: nothing to one who has it
+        deck: penalties
+        on-hit: poison
+        prerequisites:
+          - query: query-immune-to-poison
+            maximum: 0
+          - query: query-card-by-id
+            query-params:
+              id: faerie-fangs-poisoned
+            maximum: 0
+      - remove-card: feinted # a feint is used up by the next melee attack at the target, hit or miss (combat/Combat Special Attacks, Feint)
+        prerequisites:
+          - query: query-weapon-melee-not-maneuver
+            about: hit
+            minimum: 1
+  - id: faerie-bite-poisoned-restricted-charge
+    base: faerie-bite-poisoned-charge
+    name: "Charge (Restricted, Natural Attack)"
+    action-type: standard
+    moves: query-sprinting-speed
   - id: faerie-fangs-poison # on the one it poisoned: frequency 1/minute for 2 minutes, 1d4 Str and 1d3 Wis damage, cure 1 miss; the game takes its attack for him at the start of his turn
     name: "Faerie Fang Poison"
     tags: [action, taken-at-turn-start, penalty, affliction-type/poison, unique]

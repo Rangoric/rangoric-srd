@@ -42,13 +42,13 @@ cards:
         magnitude: -5
         for: self
         for-query: query-weapon-natural-secondary
-  - id: natural-weapon # with the two actions of nearly every one
+  - id: natural-weapon # with the actions of nearly every one
     base: natural-weapon-with-own-actions
     tags: [abstract]
     decks:
       - id: actions
         name: "Actions"
-        cards: [action-natural-attack, action-natural-attack-of-opportunity]
+        cards: [action-natural-attack, action-natural-attack-of-opportunity, action-natural-charge, action-natural-restricted-charge]
   - id: bite
     base: natural-weapon
     name: "Bite"
@@ -193,6 +193,45 @@ cards:
           - query: query-weapon-made-with-claw-hand
             about: hit
             minimum: 1
+  - id: action-natural-charge # the natural weapon's Charge (combat/Combat Special Attacks)
+    base: action-charge
+    name: "Charge (Natural Attack)"
+    effects:
+      - on: Natural Attack On Turn
+        type: base
+        magnitude: 1
+        for: self
+    do:
+      - id: hit
+        attack: holder
+        threat-query: query-weapon-threat
+        multiplier-query: query-weapon-multiplier
+        confirm-query: query-weapon-automatic-confirmation
+        hands-query: query-weapon-hands
+        nonlethal-query: query-weapon-nonlethal
+    recoil: # in place of the Charge's: what it shares with the Natural Attack's, but for what a later attack this turn reads
+      - remove-card: shifter-claws-extending # an attack with a natural weapon ends the time to turn a claw
+      - add-card: claw-struck # and after a claw's, claws extended later this turn can't be turned either
+        deck: buffs
+        prerequisites:
+          - query: query-weapon-made-with-claw-hand
+            about: hit
+            minimum: 1
+      - add-card: charging # a charge's attack, hit or miss: -2 to AC until the charger's next turn
+        deck: penalties
+        prerequisites:
+          - query: query-weapon-charging
+            about: hit
+            minimum: 1
+          - query: query-card-by-id
+            query-params:
+              id: charging
+            maximum: 0
+  - id: action-natural-restricted-charge # as Charge (Restricted) is built on Charge
+    base: action-natural-charge
+    name: "Charge (Restricted, Natural Attack)"
+    action-type: standard
+    moves: query-sprinting-speed
   - id: action-natural-attack-of-opportunity
     base: action-attack-of-opportunity
     name: "Attack of Opportunity (Natural Attack)"

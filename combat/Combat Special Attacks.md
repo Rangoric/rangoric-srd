@@ -477,6 +477,70 @@ cards:
       - subtract-query: query-wisdom-modifier
       - at-least: 0
       - multiply-query: query-skill-sense-motive-trained
+  - id: action-charge # straight at a foe and one melee attack; whom he can charge, and how far he goes, an encounter with positions says
+    base: action-attack-steps
+    name: "Charge"
+    tags: [charge, first-attack] # a round's only attack: no later one follows, and nothing that needs a full attack goes with it
+    action-type: full
+    moves: query-charge-distance
+    # At least 10 feet, straight toward the foe, to the closest space he can attack from. A clear path with nothing that
+    # blocks or slows him, line of sight when his turn starts and no 5-foot step that round are the game's. So is the
+    # order: it moves him, settles what the move provokes, then takes this action (Card Frontmatter, Actions).
+    effects:
+      - on: Attack
+        type: untyped
+        magnitude: 2
+        for: self
+      - on: Attack Barred # "a single melee attack"
+        type: base
+        magnitude: 1
+        for: self
+        for-query: query-weapon-not-melee
+      - on: Charging # this attack is a charge's (query-weapon-charging)
+        type: base
+        magnitude: 1
+        for: self
+    actor-prerequisites:
+      - query: query-can-charge
+        minimum: 1
+  - id: action-restricted-charge
+    base: action-charge
+    name: "Charge (Restricted)"
+    action-type: standard
+    moves: query-sprinting-speed
+    # For a turn limited to a single action (staggered, disabled, a surprise round), the game's to know: up to the
+    # character's sprinting speed, never beside a normal turn's standard action, and with no weapon drawn on the way but
+    # by Quick Draw's own action.
+  - id: charging # left by a charge's attack, hit or miss, until the charger's next turn: -2 to AC
+    name: "Charging"
+    tags: [penalty, unique]
+    on: AC
+    type: penalty
+    magnitude: -2
+    scalars:
+      - id: duration-remaining
+        start: 1
+    each-round:
+      - count-down: duration-remaining
+  - id: query-charge-distance # "up to double your speed"
+    name: "Charge Distance"
+    tags: [query]
+    steps:
+      - add-query: query-sprinting-speed
+      - multiply: 2
+  - id: query-can-charge # 0 while a card says the character can't run (fatigued, exhausted, entangled, blinded, prone, resting after a run) or he is overloaded, else 1
+    name: "Can Charge"
+    tags: [query]
+    steps:
+      - add-query: query-can-run
+      - multiply-query: query-not-overloaded
+  - id: query-weapon-charging # 1 for an attack made as part of a charge
+    name: "Charging"
+    tags: [query]
+    steps:
+      - add-value: Charging
+        best-of: [base]
+      - at-most: 1
 ---
 
 ## Combat

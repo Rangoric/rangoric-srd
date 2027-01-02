@@ -47,7 +47,7 @@ cards:
                 for-tags: natural-weapon/gore
       - id: actions
         name: "Actions"
-        cards: [action-natural-attack, action-natural-attack-of-opportunity]
+        cards: [action-natural-attack, action-natural-attack-of-opportunity, action-natural-charge, action-natural-restricted-charge]
   - id: query-horncaps-size # the size their dice are read at: 1d10 for a wearer up to Large, a step more for each size above
     name: "Horncaps Size"
     tags: [query]
