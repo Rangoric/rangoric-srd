@@ -18,7 +18,7 @@ special-attacks: "Terrifying croak (+3 vs Will)"
 special-qualities: "Darkvision 60 ft., low-light vision, hold breath, swamp stride"
 defenses: "Fort 18, Ref 12, Will 12"
 abilities: "Str 19, Dex 13, Con 16, Int 6, Wis 13, Cha 10"
-skills: "Acrobatics +4, Athletics +12 (+28 jumping), Intimidation +9, Perception +5, Stealth +0 (+8 in swamps)"
+skills: "Acrobatics +4, Athletics +12 (+22 jumping), Intimidation +9, Perception +5, Stealth +0 (+8 in swamps)"
 skill-ranks: "Acrobatics 3, Athletics 5, Intimidation 6, Perception 1, Stealth 0"
 feats: "Intimidating Prowess, Toughness, Weapon Focus (morningstar)"
 environment: "Temperate marshes"
@@ -49,7 +49,7 @@ pi-review: 2026-11-21
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Hold Breath|hold breath]], [[rangoric-srd/monsters/boggards/Boggard#^swamp-stride|swamp stride]]
 - **Defenses**: Fort 18, Ref 12, Will 12
 - **Abilities**: Str 19, Dex 13, Con 16, Int 6, Wis 13, Cha 10
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +4, [[rangoric-srd/skills/Athletics|Athletics]] +12 (+28 jumping), [[rangoric-srd/skills/Intimidation|Intimidation]] +9, [[rangoric-srd/skills/Perception|Perception]] +5, [[rangoric-srd/skills/Stealth|Stealth]] +0 (+8 in swamps)
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +4, [[rangoric-srd/skills/Athletics|Athletics]] +12 (+22 jumping), [[rangoric-srd/skills/Intimidation|Intimidation]] +9, [[rangoric-srd/skills/Perception|Perception]] +5, [[rangoric-srd/skills/Stealth|Stealth]] +0 (+8 in swamps)
 - **Unassigned Flavor Skill Points**: 4
 - **Feats**: [[rangoric-srd/feats/Intimidating Prowess|Intimidating Prowess]], [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (morningstar)
 - **Environment**: Temperate marshes

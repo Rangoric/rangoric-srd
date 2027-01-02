@@ -17,7 +17,7 @@ special-attacks: "—"
 special-qualities: "Low-light vision, glide"
 defenses: "Fort 11, Ref 14, Will 11"
 abilities: "Str 3, Dex 15, Con 8, Int 1, Wis 12, Cha 6"
-skills: "Acrobatics +17, Athletics +10 (+5 jumping)"
+skills: "Acrobatics +17, Athletics +10 (+4 jumping)"
 skill-ranks: "Acrobatics 2, Athletics 3"
 feats: "Weapon Finesse, Skill Focus (Acrobatics)"
 environment: "Temperate forests"
@@ -47,7 +47,7 @@ pi-review: 2026-11-22
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/monsters/abilities/Glide|glide]]
 - **Defenses**: Fort 11, Ref 14, Will 11
 - **Abilities**: Str 3, Dex 15, Con 8, Int 1, Wis 12, Cha 6
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +17, [[rangoric-srd/skills/Athletics|Athletics]] +10 (+5 jumping)
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +17, [[rangoric-srd/skills/Athletics|Athletics]] +10 (+4 jumping)
 - **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Acrobatics)
 - **Environment**: Temperate forests

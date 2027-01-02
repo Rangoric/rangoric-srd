@@ -18,7 +18,7 @@ special-attacks: "Grit (2), swarming"
 special-qualities: "Darkvision 60 ft., nimble +1, deeds (deadeye, gunslinger initiative, gunslinger's dodge, pistol-whip, quick clear, utility shot), gunsmith"
 defenses: "Fort 14, Ref 16, Will 13"
 abilities: "Str 11, Dex 17, Con 12, Int 12, Wis 14, Cha 8"
-skills: "Acrobatics +9, Alchemy +9, Athletics +5 (+1 jumping), Perception +10, Sleight of Hand +9, Society +6"
+skills: "Acrobatics +9, Alchemy +9, Athletics +5 (–1 jumping), Perception +10, Sleight of Hand +9, Society +6"
 skill-ranks: "Acrobatics 3, Alchemy 5, Athletics 2, Perception 5, Sleight of Hand 3, Society 2"
 feats: "Gunsmithing, Point Blank Shot, Rapid Reload (musket)"
 environment: "Warm deserts or urban"
@@ -49,7 +49,7 @@ pi-review: 2026-11-23
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/classes/Gunslinger#^gunslinger-nimble|nimble]] +1, [[rangoric-srd/classes/Gunslinger#^gunslinger-deeds|deeds]] (deadeye, gunslinger initiative, gunslinger's dodge, pistol-whip, quick clear, utility shot), [[rangoric-srd/classes/Gunslinger#^gunslinger-gunsmith|gunsmith]]
 - **Defenses**: Fort 14, Ref 16, Will 13
 - **Abilities**: Str 11, Dex 17, Con 12, Int 12, Wis 14, Cha 8
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +9, [[rangoric-srd/skills/Alchemy|Alchemy]] +9, [[rangoric-srd/skills/Athletics|Athletics]] +5 (+1 jumping), [[rangoric-srd/skills/Perception|Perception]] +10, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +9, [[rangoric-srd/skills/Society|Society]] +6
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +9, [[rangoric-srd/skills/Alchemy|Alchemy]] +9, [[rangoric-srd/skills/Athletics|Athletics]] +5 (–1 jumping), [[rangoric-srd/skills/Perception|Perception]] +10, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +9, [[rangoric-srd/skills/Society|Society]] +6
 - **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Gunsmithing|Gunsmithing]], [[rangoric-srd/feats/Point Blank Shot|Point Blank Shot]], [[rangoric-srd/feats/Rapid Reload|Rapid Reload]] (musket)
 - **Environment**: Warm deserts or urban

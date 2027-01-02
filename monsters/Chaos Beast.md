@@ -18,7 +18,7 @@ special-attacks: "—"
 special-qualities: "Darkvision 60 ft., amorphous, resistant to transformation, spell resistance 18"
 defenses: "Fort 19, Ref 18, Will 14"
 abilities: "Str 17, Dex 15, Con 16, Int 10, Wis 12, Cha 11"
-skills: "Acrobatics +14, Athletics +15 (+11 jumping), Escape Artist +14, Perception +13, Stealth +14"
+skills: "Acrobatics +14, Athletics +15 (+9 jumping), Escape Artist +14, Perception +13, Stealth +14"
 skill-ranks: "Acrobatics 9, Athletics 9, Escape Artist 9, Perception 9, Stealth 9"
 feats: "Dodge, Improved Initiative, Mobility, Toughness, Weapon Focus (claw)"
 environment: "Any"
@@ -48,7 +48,7 @@ pi-review: 2026-11-17
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Amorphous|amorphous]], resistant to transformation, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 18
 - **Defenses**: Fort 19, Ref 18, Will 14
 - **Abilities**: Str 17, Dex 15, Con 16, Int 10, Wis 12, Cha 11
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +14, [[rangoric-srd/skills/Athletics|Athletics]] +15 (+11 jumping), [[rangoric-srd/skills/Escape Artist|Escape Artist]] +14, [[rangoric-srd/skills/Perception|Perception]] +13, [[rangoric-srd/skills/Stealth|Stealth]] +14
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +14, [[rangoric-srd/skills/Athletics|Athletics]] +15 (+9 jumping), [[rangoric-srd/skills/Escape Artist|Escape Artist]] +14, [[rangoric-srd/skills/Perception|Perception]] +13, [[rangoric-srd/skills/Stealth|Stealth]] +14
 - **Unassigned Flavor Skill Points**: 9
 - **Feats**: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (claw)
 - **Environment**: Any

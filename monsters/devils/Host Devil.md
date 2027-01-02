@@ -18,7 +18,7 @@ special-attacks: "Noxious breath, rend (2 claws, 1d6+6 plus 2 bleed), spell-like
 special-qualities: "Darkvision 60 ft., detect magic, see in darkness, telepathy 100 ft., master grappler, shared senses, damage reduction 5/good, immunity to fire and poison, resistance to acid 10 and cold 10, spell resistance 17"
 defenses: "Fort 18, Ref 19, Will 13"
 abilities: "Str 18, Dex 19, Con 16, Int 10, Wis 12, Cha 11"
-skills: "Acrobatics +14, Athletics +4 (+0 jumping), Escape Artist +14, Intimidation +10, Perception +11, Stealth +14"
+skills: "Acrobatics +14, Athletics +4 (–2 jumping), Escape Artist +14, Intimidation +10, Perception +11, Stealth +14"
 skill-ranks: "Acrobatics 7, Athletics 0, Escape Artist 7, Intimidation 7, Perception 7, Stealth 7"
 feats: "Combat Reflexes, Dodge, Hover, Mobility"
 environment: "Any (a lawful evil-aligned plane: Hell)"
@@ -49,7 +49,7 @@ pi-review: 2026-11-23
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., detect magic, [[rangoric-srd/monsters/abilities/See in Darkness|see in darkness]], [[rangoric-srd/monsters/abilities/Telepathy|telepathy]] 100 ft., [[rangoric-srd/monsters/abilities/Master Grappler|master grappler]], [[rangoric-srd/monsters/abilities/Shared Senses|shared senses]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 5/good, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to fire and poison, [[rangoric-srd/monsters/abilities/Resistance|resistance]] to acid 10 and cold 10, [[rangoric-srd/monsters/abilities/Spell Resistance|spell resistance]] 17
 - **Defenses**: Fort 18, Ref 19, Will 13
 - **Abilities**: Str 18, Dex 19, Con 16, Int 10, Wis 12, Cha 11
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +14, [[rangoric-srd/skills/Athletics|Athletics]] +4 (+0 jumping), [[rangoric-srd/skills/Escape Artist|Escape Artist]] +14, [[rangoric-srd/skills/Intimidation|Intimidation]] +10, [[rangoric-srd/skills/Perception|Perception]] +11, [[rangoric-srd/skills/Stealth|Stealth]] +14
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +14, [[rangoric-srd/skills/Athletics|Athletics]] +4 (–2 jumping), [[rangoric-srd/skills/Escape Artist|Escape Artist]] +14, [[rangoric-srd/skills/Intimidation|Intimidation]] +10, [[rangoric-srd/skills/Perception|Perception]] +11, [[rangoric-srd/skills/Stealth|Stealth]] +14
 - **Unassigned Flavor Skill Points**: 7
 - **Feats**: [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Hover|Hover]], [[rangoric-srd/feats/Mobility|Mobility]]
 - **Environment**: Any (a lawful evil-aligned plane: Hell)

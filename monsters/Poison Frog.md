@@ -17,7 +17,7 @@ special-attacks: "Poison"
 special-qualities: "Low-light vision"
 defenses: "Fort 12, Ref 13, Will 9"
 abilities: "Str 2, Dex 12, Con 11, Int 1, Wis 9, Cha 10"
-skills: "Acrobatics +5, Athletics –4 (–8 jumping), Perception +3, Stealth +13"
+skills: "Acrobatics +5, Athletics –4 (–12 jumping), Perception +3, Stealth +13"
 skill-ranks: "Acrobatics 0, Athletics 0, Perception 1, Stealth 0"
 feats: "Weapon Finesse"
 environment: "Warm marshes and aquatic"
@@ -47,7 +47,7 @@ pi-review: 2026-11-21
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]]
 - **Defenses**: Fort 12, Ref 13, Will 9
 - **Abilities**: Str 2, Dex 12, Con 11, Int 1, Wis 9, Cha 10
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +5, [[rangoric-srd/skills/Athletics|Athletics]] –4 (–8 jumping), [[rangoric-srd/skills/Perception|Perception]] +3, [[rangoric-srd/skills/Stealth|Stealth]] +13
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +5, [[rangoric-srd/skills/Athletics|Athletics]] –4 (–12 jumping), [[rangoric-srd/skills/Perception|Perception]] +3, [[rangoric-srd/skills/Stealth|Stealth]] +13
 - **Unassigned Flavor Skill Points**: 1
 - **Feats**: [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Warm marshes and aquatic

@@ -17,7 +17,7 @@ special-attacks: "Sneak attack +1d6, spell-like abilities"
 special-qualities: "Low-light vision, damage reduction 2/cold iron"
 defenses: "Fort 11, Ref 16, Will 15"
 abilities: "Str 6, Dex 17, Con 13, Int 11, Wis 14, Cha 18"
-skills: "Acrobatics +18, Athletics –2 (–16 jumping), Deception +9, Escape Artist +7, Perception +7, Sense Motive +6, Stealth +20"
+skills: "Acrobatics +18, Athletics –2 (–8 jumping), Deception +9, Escape Artist +7, Perception +7, Sense Motive +6, Stealth +20"
 skill-ranks: "Acrobatics 6, Athletics 0, Deception 2, Escape Artist 1, Perception 2, Sense Motive 1, Stealth 2"
 feats: "Improved Initiative, Weapon Finesse"
 environment: "Any temperate"
@@ -47,7 +47,7 @@ pi-review: 2026-11-22
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 2/cold iron
 - **Defenses**: Fort 11, Ref 16, Will 15
 - **Abilities**: Str 6, Dex 17, Con 13, Int 11, Wis 14, Cha 18
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +18, [[rangoric-srd/skills/Athletics|Athletics]] –2 (–16 jumping), [[rangoric-srd/skills/Deception|Deception]] +9, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +7, [[rangoric-srd/skills/Perception|Perception]] +7, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +6, [[rangoric-srd/skills/Stealth|Stealth]] +20
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +18, [[rangoric-srd/skills/Athletics|Athletics]] –2 (–8 jumping), [[rangoric-srd/skills/Deception|Deception]] +9, [[rangoric-srd/skills/Escape Artist|Escape Artist]] +7, [[rangoric-srd/skills/Perception|Perception]] +7, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +6, [[rangoric-srd/skills/Stealth|Stealth]] +20
 - **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Any temperate

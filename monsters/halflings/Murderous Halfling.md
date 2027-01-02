@@ -18,7 +18,7 @@ special-attacks: "—"
 special-qualities: "Bravery +1, armor training 1"
 defenses: "Fort 16, Ref —, Will —"
 abilities: "Str 12, Dex 18, Con 12, Int 13, Wis 10, Cha 10"
-skills: "Acrobatics +10, Athletics +3 (–1 jumping), Deception +4, Perception +6, Sleight of Hand +5, Stealth +13"
+skills: "Acrobatics +10, Athletics +3 (–3 jumping), Deception +4, Perception +6, Sleight of Hand +5, Stealth +13"
 skill-ranks: "Acrobatics 3, Athletics 2, Deception 1, Perception 3, Sleight of Hand 1, Stealth 3"
 feats: "Deadly Aim, Two-Weapon Fighting, Weapon Finesse, Weapon Focus (dagger), Weapon Specialization (dagger)"
 environment: "Warm plains"
@@ -49,7 +49,7 @@ pi-review: 2026-11-24
 - **Special Qualities**: [[rangoric-srd/classes/Fighter#^fighter-bravery|Bravery]] +1, [[rangoric-srd/classes/Fighter#^fighter-armor-training|armor training]] 1
 - **Defenses**: Fort 16, Ref —, Will —
 - **Abilities**: Str 12, Dex 18, Con 12, Int 13, Wis 10, Cha 10
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +10, [[rangoric-srd/skills/Athletics|Athletics]] +3 (–1 jumping), [[rangoric-srd/skills/Deception|Deception]] +4, [[rangoric-srd/skills/Perception|Perception]] +6, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +5, [[rangoric-srd/skills/Stealth|Stealth]] +13
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +10, [[rangoric-srd/skills/Athletics|Athletics]] +3 (–3 jumping), [[rangoric-srd/skills/Deception|Deception]] +4, [[rangoric-srd/skills/Perception|Perception]] +6, [[rangoric-srd/skills/Sleight of Hand|Sleight of Hand]] +5, [[rangoric-srd/skills/Stealth|Stealth]] +13
 - **Unassigned Flavor Skill Points**: 4
 - **Feats**: [[rangoric-srd/feats/Deadly Aim|Deadly Aim]], [[rangoric-srd/feats/Two-Weapon Fighting|Two-Weapon Fighting]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (dagger), [[rangoric-srd/feats/Weapon Specialization|Weapon Specialization]] (dagger)
 - **Environment**: Warm plains
