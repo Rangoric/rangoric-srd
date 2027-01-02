@@ -17,7 +17,7 @@ special-attacks: "Poison, rend (2 claws, 3d6+16), spell-like abilities"
 special-qualities: "Darkvision 60 ft., low-light vision, scent, change shape (Small or Medium humanoid; alter self), sound mimicry (sounds and voices), damage reduction 15/cold iron and slashing"
 defenses: "Fort 25, Ref 29, Will 29"
 abilities: "Str 33, Dex 21, Con 24, Int 12, Wis 20, Cha 25"
-skills: "Acrobatics +21, Athletics +19 (+27 jumping), Deception +22, Intimidation +32, Nature +29, Perception +33, Sense Motive +33, Society +29, Stealth +25 (+33 in forests)"
+skills: "Acrobatics +21, Athletics +19 (+19 jumping), Deception +22, Intimidation +32, Nature +29, Perception +33, Sense Motive +33, Society +29, Stealth +25 (+33 in forests)"
 skill-ranks: "Acrobatics 13, Athletics 5, Deception 12, Intimidation 22, Nature 25, Perception 25, Sense Motive 25, Society 25, Stealth 25"
 feats: "Awesome Blow, Blind-Fight, Cleave, Combat Reflexes, Great Cleave, Improved Bull Rush, Improved Critical (bite), Improved Initiative, Improved Vital Strike, Power Attack, Vital Strike, Weapon Focus (bite), Weapon Focus (claw)"
 environment: "Warm forests"
@@ -47,7 +47,7 @@ pi-review: 2026-11-22
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Scent|scent]], [[rangoric-srd/monsters/abilities/Change Shape|change shape]] (Small or Medium humanoid; alter self), [[rangoric-srd/monsters/abilities/Sound Mimicry|sound mimicry]] (sounds and voices), [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 15/cold iron and slashing
 - **Defenses**: Fort 25, Ref 29, Will 29
 - **Abilities**: Str 33, Dex 21, Con 24, Int 12, Wis 20, Cha 25
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +21, [[rangoric-srd/skills/Athletics|Athletics]] +19 (+27 jumping), [[rangoric-srd/skills/Deception|Deception]] +22, [[rangoric-srd/skills/Intimidation|Intimidation]] +32, [[rangoric-srd/skills/Nature|Nature]] +29, [[rangoric-srd/skills/Perception|Perception]] +33, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +33, [[rangoric-srd/skills/Society|Society]] +29, [[rangoric-srd/skills/Stealth|Stealth]] +25 (+33 in forests)
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +21, [[rangoric-srd/skills/Athletics|Athletics]] +19 (+19 jumping), [[rangoric-srd/skills/Deception|Deception]] +22, [[rangoric-srd/skills/Intimidation|Intimidation]] +32, [[rangoric-srd/skills/Nature|Nature]] +29, [[rangoric-srd/skills/Perception|Perception]] +33, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +33, [[rangoric-srd/skills/Society|Society]] +29, [[rangoric-srd/skills/Stealth|Stealth]] +25 (+33 in forests)
 - **Unassigned Flavor Skill Points**: 25
 - **Feats**: [[rangoric-srd/feats/Awesome Blow|Awesome Blow]], [[rangoric-srd/feats/Blind-Fight|Blind-Fight]], [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Great Cleave|Great Cleave]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (bite), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Improved Vital Strike|Improved Vital Strike]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Vital Strike|Vital Strike]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (bite), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (claw)
 - **Environment**: Warm forests

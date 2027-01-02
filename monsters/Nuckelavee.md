@@ -18,7 +18,7 @@ special-attacks: "Breath weapon (30-ft. cone, 10d6 damage plus disease, +11 vs R
 special-qualities: "Low-light vision, frightful presence (30 ft., +10 vs Will), amphibious, undersized weapons, damage reduction 10/cold iron, immunity to disease and poison"
 defenses: "Fort 19, Ref 26, Will 20"
 abilities: "Str 22, Dex 24, Con 22, Int 13, Wis 17, Cha 21"
-skills: "Acrobatics +21, Athletics +28 (+36 jumping), Escape Artist +21, Intimidation +16, Nature +15, Perception +17, Stealth +17"
+skills: "Acrobatics +21, Athletics +28 (+28 jumping), Escape Artist +21, Intimidation +16, Nature +15, Perception +17, Stealth +17"
 skill-ranks: "Acrobatics 11, Athletics 19, Escape Artist 11, Intimidation 8, Nature 11, Perception 11, Stealth 11"
 feats: "Dodge, Lightning Reflexes, Lightning Stance, Mobility, Spring Attack, Wind Stance"
 environment: "Cold swamps or coastlines"
@@ -48,7 +48,7 @@ pi-review: 2026-11-22
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/monsters/abilities/Frightful Presence|frightful presence]] (30 ft., +10 vs Will), [[rangoric-srd/monsters/abilities/Amphibious|amphibious]], [[rangoric-srd/monsters/abilities/Undersized Weapons|undersized weapons]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/cold iron, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease and poison
 - **Defenses**: Fort 19, Ref 26, Will 20
 - **Abilities**: Str 22, Dex 24, Con 22, Int 13, Wis 17, Cha 21
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +21, [[rangoric-srd/skills/Athletics|Athletics]] +28 (+36 jumping), [[rangoric-srd/skills/Escape Artist|Escape Artist]] +21, [[rangoric-srd/skills/Intimidation|Intimidation]] +16, [[rangoric-srd/skills/Nature|Nature]] +15, [[rangoric-srd/skills/Perception|Perception]] +17, [[rangoric-srd/skills/Stealth|Stealth]] +17
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +21, [[rangoric-srd/skills/Athletics|Athletics]] +28 (+28 jumping), [[rangoric-srd/skills/Escape Artist|Escape Artist]] +21, [[rangoric-srd/skills/Intimidation|Intimidation]] +16, [[rangoric-srd/skills/Nature|Nature]] +15, [[rangoric-srd/skills/Perception|Perception]] +17, [[rangoric-srd/skills/Stealth|Stealth]] +17
 - **Unassigned Flavor Skill Points**: 11
 - **Feats**: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Lightning Stance|Lightning Stance]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Spring Attack|Spring Attack]], [[rangoric-srd/feats/Wind Stance|Wind Stance]]
 - **Environment**: Cold swamps or coastlines

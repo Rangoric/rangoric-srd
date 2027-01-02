@@ -17,7 +17,7 @@ special-attacks: "Abduct, roar"
 special-qualities: "Darkvision 60 ft., low-light vision, scent, ferocity"
 defenses: "Fort 20, Ref 20, Will 21"
 abilities: "Str 31, Dex 15, Con 18, Int 7, Wis 12, Cha 6"
-skills: "Acrobatics +3, Athletics +18 (+26 jumping), Fieldcraft +6, Perception +15, Stealth +17"
+skills: "Acrobatics +3, Athletics +18 (+18 jumping), Fieldcraft +6, Perception +15, Stealth +17"
 skill-ranks: "Acrobatics 0, Athletics 5, Fieldcraft 2, Perception 11, Stealth 16"
 feats: "Great Fortitude, Improved Initiative, Iron Will, Lunge, Mobility, Power Attack, Skill Focus (Stealth)"
 environment: "Temperate forests"
@@ -47,7 +47,7 @@ pi-review: 2026-11-22
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Scent|scent]], [[rangoric-srd/monsters/abilities/Ferocity|ferocity]]
 - **Defenses**: Fort 20, Ref 20, Will 21
 - **Abilities**: Str 31, Dex 15, Con 18, Int 7, Wis 12, Cha 6
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +3, [[rangoric-srd/skills/Athletics|Athletics]] +18 (+26 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +6, [[rangoric-srd/skills/Perception|Perception]] +15, [[rangoric-srd/skills/Stealth|Stealth]] +17
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +3, [[rangoric-srd/skills/Athletics|Athletics]] +18 (+18 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +6, [[rangoric-srd/skills/Perception|Perception]] +15, [[rangoric-srd/skills/Stealth|Stealth]] +17
 - **Unassigned Flavor Skill Points**: 12
 - **Feats**: [[rangoric-srd/feats/Great Fortitude|Great Fortitude]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Lunge|Lunge]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Stealth)
 - **Environment**: Temperate forests

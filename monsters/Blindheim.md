@@ -17,7 +17,7 @@ special-attacks: "Blinding gaze"
 special-qualities: "Darkvision 60 ft., low-light vision, immunity to blindness"
 defenses: "Fort 15, Ref 15, Will 12"
 abilities: "Str 13, Dex 15, Con 15, Int 2, Wis 12, Cha 6"
-skills: "Acrobatics +6, Athletics +9 (+13 jumping), Perception +9"
+skills: "Acrobatics +6, Athletics +9 (+5 jumping), Perception +9"
 skill-ranks: "Acrobatics 1, Athletics 5, Perception 5"
 feats: "Dodge, Skill Focus (Perception)"
 environment: "Any underground"
@@ -47,7 +47,7 @@ pi-review: 2026-11-22
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to blindness
 - **Defenses**: Fort 15, Ref 15, Will 12
 - **Abilities**: Str 13, Dex 15, Con 15, Int 2, Wis 12, Cha 6
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +6, [[rangoric-srd/skills/Athletics|Athletics]] +9 (+13 jumping), [[rangoric-srd/skills/Perception|Perception]] +9
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +6, [[rangoric-srd/skills/Athletics|Athletics]] +9 (+5 jumping), [[rangoric-srd/skills/Perception|Perception]] +9
 - **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception)
 - **Environment**: Any underground

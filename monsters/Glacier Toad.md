@@ -18,7 +18,7 @@ special-attacks: "Swallow whole (1d4 bludgeoning and 1d6 cold, AC 14, 10 hp)"
 special-qualities: "Low-light vision, scent, bitter cold (20 ft.), immunity to cold, vulnerable to fire"
 defenses: "Fort 20, Ref 18, Will 13"
 abilities: "Str 23, Dex 13, Con 20, Int 5, Wis 12, Cha 6"
-skills: "Acrobatics +9, Athletics +14 (+18 jumping), Perception +11, Stealth +6 (+14 in snow)"
+skills: "Acrobatics +9, Athletics +14 (+10 jumping), Perception +11, Stealth +6 (+14 in snow)"
 skill-ranks: "Acrobatics 1, Athletics 5, Perception 7, Stealth 2"
 feats: "Lightning Reflexes, Power Attack, Skill Focus (Perception), Weapon Focus (bite)"
 environment: "Cold hills or glaciers"
@@ -48,7 +48,7 @@ pi-review: 2026-11-22
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/monsters/abilities/Scent|scent]], [[rangoric-srd/monsters/abilities/Bitter Cold|bitter cold]] (20 ft.), [[rangoric-srd/monsters/abilities/Immunity|immunity]] to cold, vulnerable to fire
 - **Defenses**: Fort 20, Ref 18, Will 13
 - **Abilities**: Str 23, Dex 13, Con 20, Int 5, Wis 12, Cha 6
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +9, [[rangoric-srd/skills/Athletics|Athletics]] +14 (+18 jumping), [[rangoric-srd/skills/Perception|Perception]] +11, [[rangoric-srd/skills/Stealth|Stealth]] +6 (+14 in snow)
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +9, [[rangoric-srd/skills/Athletics|Athletics]] +14 (+10 jumping), [[rangoric-srd/skills/Perception|Perception]] +11, [[rangoric-srd/skills/Stealth|Stealth]] +6 (+14 in snow)
 - **Unassigned Flavor Skill Points**: 7
 - **Feats**: [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Perception), [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (bite)
 - **Environment**: Cold hills or glaciers

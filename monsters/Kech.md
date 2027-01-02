@@ -17,7 +17,7 @@ special-attacks: "Rend (2 claws 1d4 +1), spell-like abilities"
 special-qualities: "Darkvision 60 ft., low-light vision"
 defenses: "Fort 12, Ref 16, Will 15"
 abilities: "Str 13, Dex 15, Con 12, Int 10, Wis 12, Cha 11"
-skills: "Acrobatics +6, Athletics +16 (+20 jumping), Perception +10, Stealth +13 (+19 in forests and jungles)"
+skills: "Acrobatics +6, Athletics +16 (+12 jumping), Perception +10, Stealth +13 (+19 in forests and jungles)"
 skill-ranks: "Acrobatics 1, Athletics 12, Perception 4, Stealth 4"
 feats: "Dodge, Mobility"
 environment: "Warm forests"
@@ -47,7 +47,7 @@ pi-review: 2026-11-22
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]]
 - **Defenses**: Fort 12, Ref 16, Will 15
 - **Abilities**: Str 13, Dex 15, Con 12, Int 10, Wis 12, Cha 11
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +6, [[rangoric-srd/skills/Athletics|Athletics]] +16 (+20 jumping), [[rangoric-srd/skills/Perception|Perception]] +10, [[rangoric-srd/skills/Stealth|Stealth]] +13 (+19 in forests and jungles)
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +6, [[rangoric-srd/skills/Athletics|Athletics]] +16 (+12 jumping), [[rangoric-srd/skills/Perception|Perception]] +10, [[rangoric-srd/skills/Stealth|Stealth]] +13 (+19 in forests and jungles)
 - **Unassigned Flavor Skill Points**: 4
 - **Feats**: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Mobility|Mobility]]
 - **Environment**: Warm forests

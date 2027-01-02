@@ -18,7 +18,7 @@ special-attacks: "Crush (+11 vs Reflex, 2d8+13), pull (tongue, 5 ft.), swallow w
 special-qualities: "Darkvision 60 ft., low-light vision, regeneration 5 (acid, cold, or fire), amphibious, swamp stride"
 defenses: "Fort 23, Ref 20, Will 18"
 abilities: "Str 28, Dex 15, Con 21, Int 6, Wis 15, Cha 16"
-skills: "Acrobatics +9, Athletics +17 (+25 jumping), Perception +19, Stealth +0 (+8 in swamps)"
+skills: "Acrobatics +9, Athletics +17 (+17 jumping), Perception +19, Stealth +0 (+8 in swamps)"
 skill-ranks: "Acrobatics 4, Athletics 5, Perception 6, Stealth 3"
 feats: "Awesome Blow, Cleave, Combat Reflexes, Improved Bull Rush, Improved Overrun, Iron Will, Power Attack"
 environment: "Temperate swamps"
@@ -48,7 +48,7 @@ pi-review: 2026-11-22
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Regeneration|regeneration]] 5 (acid, cold, or fire), [[rangoric-srd/monsters/abilities/Amphibious|amphibious]], [[rangoric-srd/monsters/abilities/Swamp Stride|swamp stride]]
 - **Defenses**: Fort 23, Ref 20, Will 18
 - **Abilities**: Str 28, Dex 15, Con 21, Int 6, Wis 15, Cha 16
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +9, [[rangoric-srd/skills/Athletics|Athletics]] +17 (+25 jumping), [[rangoric-srd/skills/Perception|Perception]] +19, [[rangoric-srd/skills/Stealth|Stealth]] +0 (+8 in swamps)
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +9, [[rangoric-srd/skills/Athletics|Athletics]] +17 (+17 jumping), [[rangoric-srd/skills/Perception|Perception]] +19, [[rangoric-srd/skills/Stealth|Stealth]] +0 (+8 in swamps)
 - **Unassigned Flavor Skill Points**: 13
 - **Feats**: [[rangoric-srd/feats/Awesome Blow|Awesome Blow]], [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Improved Bull Rush|Improved Bull Rush]], [[rangoric-srd/feats/Improved Overrun|Improved Overrun]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Power Attack|Power Attack]]
 - **Environment**: Temperate swamps

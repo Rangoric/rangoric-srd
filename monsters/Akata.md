@@ -17,7 +17,7 @@ special-attacks: "—"
 special-qualities: "Darkvision 120 ft., scent, no breath, hibernation, immunity to cold, disease and poison, resistance to fire 30, deaf, vulnerable to salt water"
 defenses: "Fort 13, Ref 12, Will 14"
 abilities: "Str 12, Dex 15, Con 16, Int 3, Wis 12, Cha 11"
-skills: "Acrobatics +6, Athletics +9 (+13 jumping), Stealth +10"
+skills: "Acrobatics +6, Athletics +9 (+5 jumping), Stealth +10"
 skill-ranks: "Acrobatics 1, Athletics 5, Stealth 1"
 feats: "Improved Initiative"
 environment: "Any"
@@ -47,7 +47,7 @@ pi-review: 2026-11-22
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 120 ft., [[rangoric-srd/monsters/abilities/Scent|scent]], [[rangoric-srd/monsters/abilities/No Breath|no breath]], [[rangoric-srd/monsters/abilities/Hibernation|hibernation]], [[rangoric-srd/monsters/abilities/Immunity|immunity]] to cold, disease and poison, [[rangoric-srd/monsters/abilities/Resistance|resistance]] to fire 30, [[rangoric-srd/monsters/abilities/Deaf|deaf]], [[rangoric-srd/monsters/abilities/Vulnerable to Salt|vulnerable to salt]] water
 - **Defenses**: Fort 13, Ref 12, Will 14
 - **Abilities**: Str 12, Dex 15, Con 16, Int 3, Wis 12, Cha 11
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +6, [[rangoric-srd/skills/Athletics|Athletics]] +9 (+13 jumping), [[rangoric-srd/skills/Stealth|Stealth]] +10
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +6, [[rangoric-srd/skills/Athletics|Athletics]] +9 (+5 jumping), [[rangoric-srd/skills/Stealth|Stealth]] +10
 - **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Improved Initiative|Improved Initiative]]
 - **Environment**: Any

@@ -18,7 +18,7 @@ special-attacks: "Channel negative energy (+5 vs Will, 4d6), smite good 3/day (+
 special-qualities: "Darkvision 60 ft., low-light vision, aura of cowardice (10 ft.), cruelties (sickened, staggered), fiendish boon (weapon +1, 1/day), hold breath, swamp stride, touch of corruption 5/day (3d6), immunity to disease"
 defenses: "Fort 24, Ref 16, Will 18"
 abilities: "Str 20, Dex 11, Con 16, Int 8, Wis 9, Cha 14"
-skills: "Acrobatics +0, Athletics +10 (+20 jumping), Deception +6, Intimidation +8, Perception +3, Sense Motive +4, Stealth +0 (+8 in swamps), Theology +3"
+skills: "Acrobatics +0, Athletics +10 (+12 jumping), Deception +6, Intimidation +8, Perception +3, Sense Motive +4, Stealth +0 (+8 in swamps), Theology +3"
 skill-ranks: "Acrobatics 0, Athletics 2, Deception 1, Intimidation 3, Perception 1, Sense Motive 2, Stealth 0, Theology 1"
 feats: "Improved Critical (greataxe), Improved Initiative, Power Attack, Toughness, Weapon Focus (greataxe)"
 environment: "Temperate marshes"
@@ -49,7 +49,7 @@ pi-review: 2026-11-21
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/classes/Antipaladin#^antipaladin-aura-of-cowardice|aura of cowardice]] (10 ft.), [[rangoric-srd/classes/Antipaladin#^antipaladin-cruelty|cruelties]] ([[rangoric-srd/class-options/cruelties/Sickened (Cruelty)|sickened]], [[rangoric-srd/class-options/cruelties/Staggered (Cruelty)|staggered]]), [[rangoric-srd/classes/Antipaladin#^antipaladin-fiendish-boon|fiendish boon]] (weapon +1, 1/day), [[rangoric-srd/monsters/abilities/Hold Breath|hold breath]], [[rangoric-srd/monsters/boggards/Boggard#^swamp-stride|swamp stride]], [[rangoric-srd/classes/Antipaladin#^antipaladin-touch-of-corruption|touch of corruption]] 5/day (3d6), [[rangoric-srd/monsters/abilities/Immunity|immunity]] to disease
 - **Defenses**: Fort 24, Ref 16, Will 18
 - **Abilities**: Str 20, Dex 11, Con 16, Int 8, Wis 9, Cha 14
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +0, [[rangoric-srd/skills/Athletics|Athletics]] +10 (+20 jumping), [[rangoric-srd/skills/Deception|Deception]] +6, [[rangoric-srd/skills/Intimidation|Intimidation]] +8, [[rangoric-srd/skills/Perception|Perception]] +3, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +4, [[rangoric-srd/skills/Stealth|Stealth]] +0 (+8 in swamps), [[rangoric-srd/skills/Theology|Theology]] +3
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +0, [[rangoric-srd/skills/Athletics|Athletics]] +10 (+12 jumping), [[rangoric-srd/skills/Deception|Deception]] +6, [[rangoric-srd/skills/Intimidation|Intimidation]] +8, [[rangoric-srd/skills/Perception|Perception]] +3, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +4, [[rangoric-srd/skills/Stealth|Stealth]] +0 (+8 in swamps), [[rangoric-srd/skills/Theology|Theology]] +3
 - **Unassigned Flavor Skill Points**: 10
 - **Feats**: [[rangoric-srd/feats/Improved Critical|Improved Critical]] (greataxe), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (greataxe)
 - **Environment**: Temperate marshes

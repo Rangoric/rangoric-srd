@@ -18,7 +18,7 @@ special-attacks: "Favored enemy (evil outsiders +6, giants +2, undead +2), pounc
 special-qualities: "Low-light vision, scent, evasion, change shape (leopard; shapechange), favored terrain (jungle +4, plains +2), hunter's bond (leopard), swift tracker, track +5, wild empathy +12, woodland stride, damage reduction 10/silver"
 defenses: "Fort 23, Ref 24, Will 17"
 abilities: "Str 20, Dex 24, Con 22, Int 12, Wis 18, Cha 14"
-skills: "Acrobatics +17, Animal Handling +15, Athletics +26 (+31 jumping), Fieldcraft +17, Nature +14, Perception +17, Sense Motive +14, Stealth +20 (+24 in undergrowth)"
+skills: "Acrobatics +17, Animal Handling +15, Athletics +26 (+23 jumping), Fieldcraft +17, Nature +14, Perception +17, Sense Motive +14, Stealth +20 (+24 in undergrowth)"
 skill-ranks: "Acrobatics 7, Animal Handling 10, Athletics 18, Fieldcraft 10, Nature 10, Perception 10, Sense Motive 7, Stealth 10"
 feats: "Agile Maneuvers, Deadly Aim, Dodge, Endurance, Point Blank Shot, Precise Shot, Rapid Shot, Shot on the Run, Toughness, Vital Strike"
 environment: "Warm jungles"
@@ -48,7 +48,7 @@ pi-review: 2026-11-24
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/monsters/abilities/Scent|scent]], [[rangoric-srd/classes/Ranger#^ranger-evasion|evasion]], [[rangoric-srd/monsters/abilities/Change Shape|change shape]] (leopard; shapechange), [[rangoric-srd/classes/Ranger#^ranger-favored-terrain|favored terrain]] (jungle +4, plains +2), [[rangoric-srd/classes/Ranger#^ranger-hunters-bond|hunter's bond]] (leopard), [[rangoric-srd/classes/Ranger#^ranger-swift-tracker|swift tracker]], [[rangoric-srd/classes/Ranger#^ranger-track|track]] +5, [[rangoric-srd/classes/Ranger#^ranger-wild-empathy|wild empathy]] +12, [[rangoric-srd/monsters/abilities/Woodland Stride|woodland stride]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/silver
 - **Defenses**: Fort 23, Ref 24, Will 17
 - **Abilities**: Str 20, Dex 24, Con 22, Int 12, Wis 18, Cha 14
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +17, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +15, [[rangoric-srd/skills/Athletics|Athletics]] +26 (+31 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +17, [[rangoric-srd/skills/Nature|Nature]] +14, [[rangoric-srd/skills/Perception|Perception]] +17, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +14, [[rangoric-srd/skills/Stealth|Stealth]] +20 (+24 in undergrowth)
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +17, [[rangoric-srd/skills/Animal Handling|Animal Handling]] +15, [[rangoric-srd/skills/Athletics|Athletics]] +26 (+23 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +17, [[rangoric-srd/skills/Nature|Nature]] +14, [[rangoric-srd/skills/Perception|Perception]] +17, [[rangoric-srd/skills/Sense Motive|Sense Motive]] +14, [[rangoric-srd/skills/Stealth|Stealth]] +20 (+24 in undergrowth)
 - **Unassigned Flavor Skill Points**: 10
 - **Feats**: [[rangoric-srd/feats/Agile Maneuvers|Agile Maneuvers]], [[rangoric-srd/feats/Deadly Aim|Deadly Aim]], [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Endurance|Endurance]], [[rangoric-srd/feats/Point Blank Shot|Point Blank Shot]], [[rangoric-srd/feats/Precise Shot|Precise Shot]], [[rangoric-srd/feats/Rapid Shot|Rapid Shot]], [[rangoric-srd/feats/Shot on the Run|Shot on the Run]], [[rangoric-srd/feats/Toughness|Toughness]], [[rangoric-srd/feats/Vital Strike|Vital Strike]]
 - **Environment**: Warm jungles
