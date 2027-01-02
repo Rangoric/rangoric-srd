@@ -88,7 +88,7 @@ The spells an [[rangoric-srd/classes/Occultist#^occultist-spells|occultist]] can
 | [[rangoric-srd/spells/Hex Ward\|Hex Ward]]:                 | Target gains +4 on defenses against witch hexes.                                                                                  |
 | [[rangoric-srd/spells/Hold Portal\|Hold Portal]]:           | Holds door shut.                                                                                                                  |
 | [[rangoric-srd/spells/Peacebond\|Peacebond]]:               | Locks a weapon in place on the target's body.                                                                                     |
-| [[rangoric-srd/spells/Shield\|Shield]]:                     | Invisible disc gives +4 to AC, blocks magic missiles.                                                                             |
+| [[rangoric-srd/spells/Shield\|Shield]]:                     | Invisible shield gives +4 to AC, blocks magic missiles.                                                                           |
 | [[rangoric-srd/spells/Shock Shield\|Shock Shield]]:         | A shield of force protects you until you dismiss it in an explosion of electricity.                                               |
 | [[rangoric-srd/spells/Warding Weapon\|Warding Weapon]] (F): | The weapon you use for the focus of this spell defends you, allowing you to cast spells without provoking attacks of opportunity. |
 

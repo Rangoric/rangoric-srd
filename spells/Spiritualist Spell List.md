@@ -76,7 +76,7 @@ The spells a [[rangoric-srd/classes/Spiritualist (Class)#^spiritualist-spells|sp
 | [[rangoric-srd/spells/Remove Sickness\|Remove Sickness]]:                               | Suppress disease, nausea, and the sickened condition.                                            |
 | [[rangoric-srd/spells/Sanctify Corpse\|Sanctify Corpse]] (M):                           | Prevent a corpse from becoming an undead.                                                        |
 | [[rangoric-srd/spells/Sanctuary\|Sanctuary]]:                                           | Opponents can’t attack you, and you can’t attack.                                                |
-| [[rangoric-srd/spells/Shield\|Shield]]:                                                 | Invisible disc gives +4 to AC, blocks magic missiles.                                            |
+| [[rangoric-srd/spells/Shield\|Shield]]:                                                 | Invisible shield gives +4 to AC, blocks magic missiles.                                          |
 | [[rangoric-srd/spells/Summon Monster I\|Summon Monster I]]:                             | Calls extraplanar creature to fight for you.                                                     |
 | [[rangoric-srd/spells/Telempathic Projection (Spell)\|Telempathic Projection (Spell)]]: | Alter the target’s attitude or give bonuses to those interacting with the target.                |
 | [[rangoric-srd/spells/Touch of Gracelessness\|Touch of Gracelessness]]:                 | Subject loses 1d6 + 1 Dex/two levels and is prone to falling down.                               |
