@@ -137,7 +137,7 @@ cards:
 
 # Linguistics
 
-Linguistics covers languages: speaking them, reading them, and working out writing in a language you don’t know or in an old or incomplete form. It joins Decipher Script and Speak Language.
+Linguistics covers languages: speaking them, reading them, reading lips, and working out writing in a language you don’t know or in an old or incomplete form. It joins Decipher Script and Speak Language.
 
 ## Deciphering Scripts
 
@@ -158,6 +158,25 @@ The character can decipher magic scrolls.
 | Task                                                                                   | DC                       |
 | -------------------------------------------------------------------------------------- | ------------------------ |
 | Decipher a written spell (such as a scroll) without using read magic. One try per day. | 50 + 5 times spell level |
+
+## Reading Lips
+
+**Check**: To understand what someone is saying by reading lips, you must be within 30 feet of the speaker, be able to see him or her speak, and understand the speaker’s language. The base DC is 15, but it increases for complex speech or an inarticulate speaker. You must maintain a line of sight to the lips being read.
+
+If the check succeeds, you can understand the general content of a minute’s worth of speaking, but you usually still miss certain details. If the check fails by 4 or less, you can’t read the speaker’s lips. If the check fails by 5 or more, you draw some incorrect conclusion about the speech. The check is rolled secretly, so that you don’t know whether you succeeded or missed by 5.
+
+**Action**: You must concentrate for a full minute before making the check, and you can’t perform any other action (other than moving at up to half speed) during this minute.
+
+**Try Again**: Yes. You can attempt to read lips once per minute.
+
+### Advanced Uses
+
+| Task                                       | DC Modifier |
+| ------------------------------------------ | ----------- |
+| Read lips while moving at up to full speed | +20         |
+| Pronounce unfamiliar language              | +20         |
+
+_Pronounce Unfamiliar Language_: This use of the skill allows a character to repeat the speech of an observed creature, potentially allowing a comrade to translate the speech. It doesn’t grant the character any ability to understand the language spoken.
 
 ## Languages
 

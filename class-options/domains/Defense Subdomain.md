@@ -41,6 +41,6 @@ Each spell takes the place of the domain’s spells at its level (both, where it
 
 | Level | Spell                                              | Brief Description                                                  |
 | ----- | -------------------------------------------------- | ------------------------------------------------------------------ |
-| 1st   | [[rangoric-srd/spells/Shield\|Shield]]             | Invisible disc gives +4 to AC, blocks magic missiles.              |
+| 1st   | [[rangoric-srd/spells/Shield\|Shield]]             | Invisible shield gives +4 to AC, blocks magic missiles.            |
 | 2nd   | [[rangoric-srd/spells/Barkskin\|Barkskin]]         | Grants +2 (or higher) enhancement to natural armor.                |
 | 7th   | [[rangoric-srd/spells/Deflection\|Deflection]] (M) | Attacks that miss are redirected back to the source of the attack. |

@@ -137,7 +137,7 @@ Perception replaces Spot and Listen: it covers noticing things by sight, by hear
 
 Perception can also make you aware of an [[rangoric-srd/rules/conditions/Invisibility (Condition)|invisible]] creature near you, though you can’t actually see it.
 
-Perception is also used to detect someone in disguise (see the [[rangoric-srd/skills/Imitation|Imitation]] skill), and to read lips when you can’t hear or understand what someone is saying.
+Perception is also used to detect someone in disguise (see the [[rangoric-srd/skills/Imitation|Imitation]] skill). To read lips, see [[rangoric-srd/skills/Linguistics#Reading Lips|Linguistics]].
 
 Perception checks may be called for to determine the distance at which an encounter begins.
 
@@ -170,13 +170,9 @@ _Modifiers_: These apply to every Perception check, by sight, by hearing or by s
 | Through a stone wall (hearing)   | –15     |
 | Asleep (hearing)                 | –10     |
 
-_Read Lips_: To understand what someone is saying by reading lips, you must be within 30 feet of the speaker, be able to see him or her speak, and understand the speaker’s language. (This use of the skill is language-dependent.) The base DC is 15, but it increases for complex speech or an inarticulate speaker. You must maintain a line of sight to the lips being read.
+**Action**: Varies. Every time you have a chance to notice something in a reactive manner (such as when someone makes a noise or you move into a new area), you make a [[rangoric-srd/skills/Skills Overview#^passive-checks|passive]] Perception check without using an action. Trying to notice something you failed to see or hear previously is a move action, and you roll.
 
-If your Perception check succeeds, you can understand the general content of a minute’s worth of speaking, but you usually still miss certain details. If the check fails by 4 or less, you can’t read the speaker’s lips. If the check fails by 5 or more, you draw some incorrect conclusion about the speech. The check is rolled secretly in this case, so that you don’t know whether you succeeded or missed by 5.
-
-**Action**: Varies. Every time you have a chance to notice something in a reactive manner (such as when someone makes a noise or you move into a new area), you make a [[rangoric-srd/skills/Skills Overview#^passive-checks|passive]] Perception check without using an action. Trying to notice something you failed to see or hear previously is a move action, and you roll. To read lips, you must concentrate for a full minute before making a Perception check, and you can’t perform any other action (other than moving at up to half speed) during this minute.
-
-**Try Again**: Yes. You can try to notice something that you failed to see or hear previously at no penalty. You can attempt to read lips once per minute.
+**Try Again**: Yes. You can try to notice something that you failed to see or hear previously at no penalty.
 
 **Special**: When several characters are listening to the same thing, a single 1d20 roll can be used for all the individuals’ Perception checks.
 
@@ -201,15 +197,6 @@ The character can pinpoint the location of an invisible creature, or detect an i
 _Invisible Creatures_: A high enough Perception check can reveal an [[rangoric-srd/rules/conditions/Invisibility (Condition)|invisible]] creature and even pinpoint where it is; the DCs are with invisibility.
 
 _Defeat Illusion_: The character can automatically detect any illusion with a visual or auditory component for what it truly is. It needs no attack against the character’s Will, and the character doesn’t have to interact with the illusion (but he or she must be able to see it or hear its auditory component).
-
-_Using Perception to Read Lips_
-
-| Task                                       | DC Modifier |
-| ------------------------------------------ | ----------- |
-| Read lips while moving at up to full speed | +20         |
-| Pronounce unfamiliar language              | +20         |
-
-_Pronounce Unfamiliar Language_: This use of the skill allows a character to repeat the speech of an observed creature, potentially allowing a comrade to translate the speech. It doesn’t grant the character any ability to understand the language spoken.
 
 ## Unlocks
 
