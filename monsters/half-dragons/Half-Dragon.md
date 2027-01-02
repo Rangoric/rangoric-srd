@@ -352,7 +352,7 @@ A half-dragon uses all the base creature’s statistics and special abilities ex
 | Dragon Variety | Breath Weapon                        |
 | -------------- | ------------------------------------ |
 | Black          | 60-foot line of acid                 |
-| Blue           | 60-foot ine of lightning             |
+| Blue           | 60-foot line of lightning            |
 | Green          | 30-foot cone of corrosive (acid) gas |
 | Red            | 30-foot cone of fire                 |
 | White          | 30-foot cone of cold                 |

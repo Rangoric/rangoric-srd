@@ -1332,8 +1332,6 @@ A magus can only enhance one weapon in this way at one time. If he uses this abi
 
 ![[rangoric-srd/class-options/magus-arcana/Arcane Redoubt (Magus Arcana)]]
 
-![[rangoric-srd/class-options/magus-arcana/Arcane Redoubt, Greater (Magus Arcana)]]
-
 ![[rangoric-srd/class-options/magus-arcana/Close Range (Magus Arcana)]]
 
 ![[rangoric-srd/class-options/magus-arcana/Concentrate (Magus Arcana)]]
@@ -1397,6 +1395,8 @@ A magus can only enhance one weapon in this way at one time. If he uses this abi
 ![[rangoric-srd/class-options/magus-arcana/Spellbreaker (Magus Arcana)]]
 
 **From 12th level**
+
+![[rangoric-srd/class-options/magus-arcana/Arcane Redoubt, Greater (Magus Arcana)]]
 
 ![[rangoric-srd/class-options/magus-arcana/Critical Strike (Magus Arcana)]]
 

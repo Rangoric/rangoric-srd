@@ -641,7 +641,7 @@ Characters with trapfinding can use the Engineering skill to disarm magic traps.
 
 A character with trapfinding who beats a trap’s DC by 10 or more with an Engineering check can study a trap, figure out how it works, and bypass it (with her party) without disarming it.
 
-A rogue also adds 1/2 her level (minimum +1) to [[rangoric-srd/skills/Investigation|Investigation]] checks made to locate traps and to [[rangoric-srd/skills/Engineering|Engineering]] checks made to disarm them.
+A rogue also adds 1/2 her level (minimum +1) to [[rangoric-srd/skills/Investigation|Investigation]] checks made to locate traps and to [[rangoric-srd/skills/Engineering|Engineering]] checks made to disarm them. If more than one class gives a character the rogue’s trapfinding with this bonus, the levels of those classes add together for it: a 6th-level rogue who is also a 4th-level slayer with the trapfinding talent adds +5.
 
 **Evasion (Ex)**: At 2nd level and higher, a rogue can avoid even magical and unusual attacks with great agility. If an attack against her Reflex Defense that normally deals half damage on a miss misses her, she instead takes no damage. Evasion can be used only if the rogue is wearing light armor or no armor. A [[rangoric-srd/rules/conditions/Helpless (Condition)|helpless]] rogue does not gain the benefit of evasion. ^rogue-evasion
 
@@ -649,7 +649,7 @@ A rogue also adds 1/2 her level (minimum +1) to [[rangoric-srd/skills/Investigat
 
 Talents that add effects to a rogue's sneak attack (their notes say so, and have `sneak-attack: true`). Only one of these talents can be applied to an individual attack and the decision must be made before the attack roll is made.
 
-The talents are listed in [[rangoric-srd/class-options/rogue-talents/Rogue Talents|Rogue Talents]], one note each: 64 rogue talents, 31 advanced talents, and 6 talents only catfolk can take. A rogue can take a feat she qualifies for in place of a rogue talent.
+The talents are listed in [[rangoric-srd/class-options/rogue-talents/Rogue Talents|Rogue Talents]], one note each: rogue talents, advanced talents, and talents only catfolk can take. A rogue can take a feat she qualifies for in place of a rogue talent.
 
 **Danger Sense (Ex)**: At 3rd level, a rogue gains a +1 bonus on Reflex Defense against traps and a +1 dodge bonus to AC against attacks made by traps. In addition, she gains a +1 bonus on [[rangoric-srd/skills/Perception|Perception]] checks to avoid being surprised by a foe. These bonuses increase by 1 every 3 rogue levels thereafter (to a maximum of +6 at 18th level). This ability counts as trap sense for the purpose of any feat or class prerequisite, and can be replaced by any archetype class feature that replaces trap sense. The bonuses gained from this ability stack with those gained from trap sense (from another class). ^rogue-trap-sense
 
