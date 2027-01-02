@@ -36,7 +36,7 @@ cards:
         best-of: [base]
       - at-least: 0
       - at-most: 1
-  - id: action-bleed # the game takes it for a bleeding character at the start of each of his turns, ahead of his Check to Stabilize (rules/Basics lists it first): the damage comes "at the beginning of its turn"
+  - id: action-bleed # the game takes it for a bleeding character at the start of each of his turns, ahead of what he takes while dying (rules/Basics lists it first): the damage comes "at the beginning of its turn"
     name: "Bleed"
     tags: [action, taken-at-turn-start]
     target: self
