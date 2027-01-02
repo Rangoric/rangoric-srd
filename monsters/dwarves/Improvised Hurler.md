@@ -68,4 +68,4 @@ An improvised hurler is a [[rangoric-srd/monsters/dwarves/Dwarf|dwarf]] with 15 
 
 **During Combat**: This monk prefers to use improvised weapons like ladders, tankards, and chisels. If he happens upon a particularly effective and sturdy improvised weapon, he applies oil of greater magic weapon before rejoining the fray. In familiar terrain, he tries to stun or trip a foe as a standard action and then uses his abundant step ability to seek cover where he can hide. The dwarf then pelts his adversaries with anything on hand.
 
-**Base Statistics**: Without barkskin and cat's grace, the monk's statistics are **Init** +5; **AC** 24, touch 20, flat-footed 22; **Ref** +13; **Ranged** improvised thrown weapon +13 (1d8+4/19-20); **Dex** 13; **CMD** 35 (39 vs. bull rush, 41 vs. trip); **Skills** Acrobatics +14 (+45 when jumping), Stealth +9.
+**Base Statistics**: Without barkskin and cat's grace, the monk's statistics are **Init** +5; **AC** 24, touch 20, flat-footed 22; **Ref** +13; **Ranged** improvised thrown weapon +13 (1d8+4/19-20); **Dex** 13; **CMD** 35 (39 vs. bull rush, 41 vs. trip); **Skills** Acrobatics +14, Stealth +9.

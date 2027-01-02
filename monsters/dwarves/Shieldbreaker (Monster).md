@@ -70,4 +70,4 @@ A shieldbreaker (monster) speaks Common, Dwarven, and Terran.
 
 **During Combat**: The fighter gets many foes within reach, then makes a Whirlwind Attack to hit them all, using Lunge if he can get a few more. He tries to sunder shields to get a free attack with Greater Sunder.
 
-**Base Statistics**: Without bear's endurance and cat's grace, the fighter's statistics are **Init** +0; **AC** 22, touch 12, flat-footed 20; **hp** 110; **Fort** +12; **Ref** +6; **Ranged** javelin +13 (1d6+5); **Dex** 13; **Con** 16; **CMB** +16 (+20 sunder); **CMD** 28 (32 vs. bull rush, sunder, or trip); **Skills** Acrobatics +0 (+5 when jumping).
+**Base Statistics**: Without bear's endurance and cat's grace, the fighter's statistics are **Init** +0; **AC** 22, touch 12, flat-footed 20; **hp** 110; **Fort** +12; **Ref** +6; **Ranged** javelin +13 (1d6+5); **Dex** 13; **Con** 16; **CMB** +16 (+20 sunder); **CMD** 28 (32 vs. bull rush, sunder, or trip); **Skills** Acrobatics +0.
