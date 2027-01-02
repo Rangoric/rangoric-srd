@@ -380,6 +380,8 @@ cards:
     steps:
       - count-subject-tags: tailblade-attack # secondary only as part of a full attack, not as an attack of opportunity
       - multiply-query: query-weapon-natural-attack-on-turn
+      - subtract-query: query-weapon-charging # nor as a charge's attack, which is never part of a full attack
+      - at-least: 0
       - count-subject-tags: secondary-attack
       - subtract-query: query-weapon-attachment-turned-slap # an aspect's slap is primary, with an attachment on too (classes/Shifter)
       - at-least: 0
