@@ -13,6 +13,19 @@ cards:
   - id: rogue-talent-stand-up
     name: "Stand Up"
     tags: [option-type/rogue-talent, investigator-rogue-talent, unique]
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [action-stand-up-free]
+  - id: action-stand-up-free # beside the move action, which every prone character has; it provokes as that does
+    base: action-stand-up
+    name: "Stand Up (Free Action)"
+    action-type: free
+    actor-prerequisites: # she holds it standing too
+      - query: query-card-by-id
+        query-params:
+          id: prone
+        minimum: 1
 ---
 
 # Stand Up

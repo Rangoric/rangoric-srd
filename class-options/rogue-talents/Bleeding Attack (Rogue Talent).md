@@ -13,6 +13,49 @@ cards:
   - id: rogue-talent-bleeding-attack
     name: "Bleeding Attack"
     tags: [option-type/rogue-talent, slayer-rogue-talent, option-type/ninja-trick, unique]
+    decks:
+      - id: actions
+        name: "Actions"
+        cards: [form-bleeding-attack]
+  - id: form-bleeding-attack # named with any attack, before its roll; a hit that is no sneak attack does nothing more
+    name: "Bleeding Attack"
+    tags: [attack-form]
+    form-group: sneak-attack-talent # "Only one of these talents can be applied to an individual attack" (classes/Rogue)
+    apply:
+      - remove-card: bleeding # bleeding doesn't stack: the one he has makes way for one as bad or worse
+        made-by: anyone
+        when: damaged
+        prerequisites:
+          - query: query-weapon-sneak-attack
+            about: attack
+            minimum: 1
+          - query: query-sneak-attack-dice # a slayer can have the talent before his first die
+            about: attack
+            minimum: 1
+          - query: query-living
+            minimum: 1
+          - query: query-immune-to-bleed
+            maximum: 0
+          - query: query-bleed-damage # a worse bleed stays
+            maximum-query: query-sneak-attack-dice
+      - add-card: bleeding # rules/conditions/Bleed (Condition)
+        deck: penalties
+        when: damaged
+        scalars:
+          bleed: query-sneak-attack-dice
+        prerequisites:
+          - query: query-weapon-sneak-attack
+            about: attack
+            minimum: 1
+          - query: query-sneak-attack-dice # a slayer can have the talent before his first die
+            about: attack
+            minimum: 1
+          - query: query-living
+            minimum: 1
+          - query: query-immune-to-bleed
+            maximum: 0
+          - query: query-bleed-damage # a worse bleed stays
+            maximum-query: query-sneak-attack-dice
 ---
 
 # Bleeding Attack

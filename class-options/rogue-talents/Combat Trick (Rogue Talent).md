@@ -13,6 +13,12 @@ cards:
   - id: rogue-talent-combat-trick
     name: "Combat Trick"
     tags: [option-type/rogue-talent, slayer-rogue-talent, option-type/ninja-trick, unique]
+    decks:
+      - id: rogue-talent-combat-trick-feat
+        name: "Combat Feat"
+        capacity:
+          - tag: fighter-bonus
+            value: 1
 ---
 
 # Combat Trick

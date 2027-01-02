@@ -40,6 +40,9 @@ cards:
     name: "Manifestation (Life)"
     short-name: "Life"
     tags: [shaman-spirit-power/manifestation, unique]
+    on: Bleed Immunity # query-immune-to-bleed, rules/conditions/Bleed (Condition)
+    type: base
+    magnitude: 1
     prerequisites:
       - query: query-card-by-id
         query-params:

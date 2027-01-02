@@ -77,6 +77,8 @@ cards:
         minimum: 1
       - query: query-stabilizes-automatically
         maximum: 0
+      - query: query-bleed-damage # one who bleeds fails every such check: action-fail-to-stabilize in its place
+        maximum: 0
     do:
       - id: stabilize
         check: query-stabilize-check
@@ -88,6 +90,18 @@ cards:
         on-success: stabilize
       - lose-hit-points: 1
         on-failure: stabilize
+  - id: action-fail-to-stabilize # in place of the check for one who bleeds: "automatically fail all Constitution checks made to stabilize", and the hit point a failure costs is "in addition to the continuous damage"
+    name: "Fail to Stabilize"
+    tags: [action, taken-at-turn-start]
+    actor-prerequisites:
+      - query: query-is-dying
+        minimum: 1
+      - query: query-stabilizes-automatically
+        maximum: 0
+      - query: query-bleed-damage
+        minimum: 1
+    recoil:
+      - lose-hit-points: 1
   - id: action-stabilize-automatically # in place of the check for one who needs none
     name: "Stabilize Automatically"
     tags: [action, taken-at-turn-start]
@@ -187,6 +201,11 @@ cards:
       - cards-by-template: stable
       - cards-by-template: stable-conscious
       - cards-by-template: diehard-acting-disabled
+  - id: query-any-healing-ends # the cards any healing ends, however little it cures, even on one already whole: bleeding stops with "any effect that heals hit point damage" (rules/conditions/Bleed (Condition))
+    name: "Ended by Any Healing"
+    tags: [query]
+    find:
+      - cards-by-tags: bleed
   - id: query-nonlethal-damage
     name: "Nonlethal Damage"
     tags: [query]
