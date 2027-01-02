@@ -22,6 +22,9 @@ cards:
   - id: life-final-revelation
     name: "Final Revelation (Life)"
     tags: [oracle-final-revelation/life]
+    on: Bleed Immunity # query-immune-to-bleed, rules/conditions/Bleed (Condition)
+    type: base
+    magnitude: 1
 ---
 
 # Life Mystery

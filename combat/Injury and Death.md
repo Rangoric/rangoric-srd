@@ -187,6 +187,11 @@ cards:
       - cards-by-template: stable
       - cards-by-template: stable-conscious
       - cards-by-template: diehard-acting-disabled
+  - id: query-any-healing-ends # the cards any healing ends, however little it cures, even on one already whole: bleeding stops with "any effect that heals hit point damage" (rules/conditions/Bleed (Condition))
+    name: "Ended by Any Healing"
+    tags: [query]
+    find:
+      - cards-by-tags: bleed
   - id: query-nonlethal-damage
     name: "Nonlethal Damage"
     tags: [query]

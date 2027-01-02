@@ -12,6 +12,21 @@ cards:
       - subtract-query: query-skill-fieldcraft
       - at-least: 0
       - add-query: query-skill-fieldcraft
+  - id: action-stop-bleeding # "Bleeding can be stopped by a DC 15 Fieldcraft or Medicine check" (rules/conditions/Bleed (Condition))
+    name: "Stop Bleeding"
+    tags: [action, provokes]
+    action-type: standard
+    target-prerequisites:
+      - query: query-bleed-damage
+        minimum: 1
+    do:
+      - id: first-aid
+        check: query-first-aid
+        dc: 15
+    apply:
+      - remove-card: bleeding
+        made-by: anyone
+        on-success: first-aid
 ---
 
 # First Aid
