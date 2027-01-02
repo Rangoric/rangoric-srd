@@ -310,7 +310,7 @@ cards:
     decks:
       - id: actions
         name: "Actions"
-        cards: [faerie-bite-poisoned-attack, faerie-bite-poisoned-attack-of-opportunity, faerie-bite-poisoned-charge, faerie-bite-poisoned-restricted-charge]
+        cards: [faerie-bite-poisoned-attack, faerie-bite-poisoned-attack-of-opportunity, action-natural-stand-still, faerie-bite-poisoned-charge, faerie-bite-poisoned-restricted-charge]
   - id: faerie-bite-poisoned-attack
     base: action-natural-attack
     do:

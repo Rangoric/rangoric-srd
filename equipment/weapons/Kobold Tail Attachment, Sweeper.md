@@ -41,7 +41,7 @@ cards:
             damage-types: [bludgeoning]
       - id: actions
         name: "Actions"
-        cards: [action-natural-attack, action-natural-attack-of-opportunity, action-natural-charge, action-natural-restricted-charge]
+        cards: [action-natural-attack, action-natural-attack-of-opportunity, action-natural-stand-still, action-natural-charge, action-natural-restricted-charge]
   - id: weapon-proficiency-kobold-tail-attachment-sweeper
     name: "Weapon Proficiency (Kobold Tail Attachment, Sweeper)"
     tags: [proficiency, weapon-proficiency/exotic]

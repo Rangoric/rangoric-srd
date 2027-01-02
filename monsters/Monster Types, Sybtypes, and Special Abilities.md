@@ -48,7 +48,7 @@ cards:
     decks:
       - id: actions
         name: "Actions"
-        cards: [action-natural-attack, action-natural-attack-of-opportunity, action-natural-charge, action-natural-restricted-charge]
+        cards: [action-natural-attack, action-natural-attack-of-opportunity, action-natural-stand-still, action-natural-charge, action-natural-restricted-charge]
   - id: bite
     base: natural-weapon
     name: "Bite"
@@ -243,6 +243,33 @@ cards:
         confirm-query: query-weapon-automatic-confirmation
         hands-query: query-weapon-hands
         nonlethal-query: query-weapon-nonlethal
+  - id: action-natural-stand-still # Stand Still with a natural weapon, whose actions are its own
+    base: action-stand-still
+    name: "Stand Still (Natural Attack)"
+    do:
+      - id: hit
+        attack: holder
+        threat-query: query-weapon-threat
+        multiplier-query: query-weapon-multiplier
+        confirm-query: query-weapon-automatic-confirmation
+        hands-query: query-weapon-hands
+        nonlethal-query: query-weapon-nonlethal
+      - id: stop
+        attack-defense: query-reflex
+        damage-rolled-of: hit
+    actor-prerequisites: # the feat, then Attack of Opportunity's own, which this list replaces
+      - query: query-card-by-id
+        query-params:
+          id: stand-still
+        minimum: 1
+      - query: query-flat-footed-no-attacks-of-opportunity
+        maximum: 0
+      - query: query-no-attacks-of-opportunity
+        maximum: 0
+      - query: query-nauseated
+        maximum: 0
+      - query: query-panicked
+        maximum: 0
   - id: attack-form-weapons-and-natural
     name: "Attack with Weapons Too"
     tags: [attack-form]
