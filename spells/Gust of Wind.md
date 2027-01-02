@@ -44,7 +44,7 @@ _Evocation \[Air\]_
 - **Defense**: Fortitude
 - **Spell Resistance**: Yes
 
-This spell creates a severe blast of air (approximately 50 mph) that originates from you, affecting all creatures in its path. All flying creatures in this area take a –4 penalty on [[rangoric-srd/skills/Acrobatics#Flying|Acrobatics]] checks to fly. Tiny or smaller flying creatures must make a DC 25 Acrobatics check to fly or be blown back 2d6 × 10 feet and take 2d6 points of damage. Small or smaller flying creatures must succeed at a DC 20 Acrobatics check to fly against the force of the wind.
+This spell creates a severe blast of air (approximately 50 mph) that originates from you, affecting all creatures in its path. All flying creatures in this area take a –4 penalty on [[rangoric-srd/skills/Acrobatics#Flying|Acrobatics]] checks to fly. Tiny or smaller flying creatures must make a DC 25 Acrobatics check to fly or be blown back 2d6 × 10 feet and take 2d6 points of nonlethal damage. Small or smaller flying creatures must succeed at a DC 20 Acrobatics check to fly against the force of the wind.
 
 A Tiny or smaller creature on the ground is [[rangoric-srd/rules/conditions/Knocked Down (Condition)|knocked down]] and rolled 1d4x10 feet, taking 1d4 points of nonlethal damage per 10 feet.
 
