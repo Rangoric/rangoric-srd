@@ -17,7 +17,7 @@ special-attacks: "Leap, poison"
 special-qualities: "Darkvision 60 ft., plant defenses, immunity to mind-affecting effects, paralysis, poison, polymorph effects, sleep and stunning"
 defenses: "Fort 13, Ref 16, Will 15"
 abilities: "Str 14, Dex 20, Con 15, Int 2, Wis 13, Cha 7"
-skills: "Acrobatics +10, Athletics +10 (+12 jumping), Perception +6"
+skills: "Acrobatics +10, Athletics +10 (+4 jumping), Perception +6"
 skill-ranks: "Acrobatics 2, Athletics 5, Perception 2"
 feats: "Improved Initiative, Step Up"
 environment: "Any underground"
@@ -47,7 +47,7 @@ pi-review: 2026-11-22
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Plant Defenses|plant defenses]], immunity to mind-affecting effects, [[rangoric-srd/monsters/abilities/Paralysis|paralysis]], poison, polymorph effects, sleep and stunning
 - **Defenses**: Fort 13, Ref 16, Will 15
 - **Abilities**: Str 14, Dex 20, Con 15, Int 2, Wis 13, Cha 7
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +10, [[rangoric-srd/skills/Athletics|Athletics]] +10 (+12 jumping), [[rangoric-srd/skills/Perception|Perception]] +6
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +10, [[rangoric-srd/skills/Athletics|Athletics]] +10 (+4 jumping), [[rangoric-srd/skills/Perception|Perception]] +6
 - **Unassigned Flavor Skill Points**: 4
 - **Feats**: [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Step Up|Step Up]]
 - **Environment**: Any underground

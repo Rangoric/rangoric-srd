@@ -18,7 +18,7 @@ special-attacks: "Rage (12 rounds/day), rage powers (scent, knockdown)"
 special-qualities: "Trap sense +1, uncanny dodge, fast movement, hold breath"
 defenses: "Fort 21, Ref 13, Will 14"
 abilities: "Str 22, Dex 14, Con 19, Int 9, Wis 12, Cha 8"
-skills: "Acrobatics +12, Athletics +21 (+25 jumping), Fieldcraft +7, Perception +10"
+skills: "Acrobatics +12, Athletics +21 (+17 jumping), Fieldcraft +7, Perception +10"
 skill-ranks: "Acrobatics 7, Athletics 12, Fieldcraft 3, Perception 6"
 feats: "Cleave, Multiattack, Weapon Focus (morningstar)"
 environment: "Temperate swamps"
@@ -49,7 +49,7 @@ pi-review: 2026-11-16
 - **Special Qualities**: [[rangoric-srd/classes/Barbarian#^barbarian-trap-sense|Trap sense]] +1, [[rangoric-srd/classes/Barbarian#^barbarian-uncanny-dodge|uncanny dodge]], [[rangoric-srd/classes/Barbarian#^barbarian-fast-movement|fast movement]], [[rangoric-srd/monsters/abilities/Hold Breath|hold breath]]
 - **Defenses**: Fort 21, Ref 13, Will 14
 - **Abilities**: Str 22, Dex 14, Con 19, Int 9, Wis 12, Cha 8
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +12, [[rangoric-srd/skills/Athletics|Athletics]] +21 (+25 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +7, [[rangoric-srd/skills/Perception|Perception]] +10
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +12, [[rangoric-srd/skills/Athletics|Athletics]] +21 (+17 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +7, [[rangoric-srd/skills/Perception|Perception]] +10
 - **Unassigned Flavor Skill Points**: 6
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Multiattack|Multiattack]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (morningstar)
 - **Environment**: Temperate swamps

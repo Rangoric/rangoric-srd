@@ -18,7 +18,7 @@ special-attacks: "Web (+8 ranged, DC 14, hp 5), poison"
 special-qualities: "Darkvision 60 ft., low-light vision, change shape (humanoid; alter self)"
 defenses: "Fort 16, Ref 17, Will 14"
 abilities: "Str 11, Dex 17, Con 14, Int 14, Wis 13, Cha 16"
-skills: "Acrobatics +9, Arcana +7, Athletics +14 (+22 jumping), Escape Artist +8, Perception +9, Stealth +9"
+skills: "Acrobatics +9, Arcana +7, Athletics +14 (+14 jumping), Escape Artist +8, Perception +9, Stealth +9"
 skill-ranks: "Acrobatics 1, Arcana 2, Athletics 11, Escape Artist 2, Perception 3, Stealth 3"
 feats: "Eschew Materials, Improved Initiative, Iron Will, Weapon Finesse"
 environment: "Tropical forests; temperate forests"
@@ -48,7 +48,7 @@ pi-review: 2026-11-15
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Change Shape|change shape]] (humanoid; alter self)
 - **Defenses**: Fort 16, Ref 17, Will 14
 - **Abilities**: Str 11, Dex 17, Con 14, Int 14, Wis 13, Cha 16
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +9, [[rangoric-srd/skills/Arcana|Arcana]] +7, [[rangoric-srd/skills/Athletics|Athletics]] +14 (+22 jumping), [[rangoric-srd/skills/Escape Artist|Escape Artist]] +8, [[rangoric-srd/skills/Perception|Perception]] +9, [[rangoric-srd/skills/Stealth|Stealth]] +9
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +9, [[rangoric-srd/skills/Arcana|Arcana]] +7, [[rangoric-srd/skills/Athletics|Athletics]] +14 (+14 jumping), [[rangoric-srd/skills/Escape Artist|Escape Artist]] +8, [[rangoric-srd/skills/Perception|Perception]] +9, [[rangoric-srd/skills/Stealth|Stealth]] +9
 - **Unassigned Flavor Skill Points**: 5
 - **Feats**: [[rangoric-srd/feats/Eschew Materials|Eschew Materials]], [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Tropical forests; temperate forests

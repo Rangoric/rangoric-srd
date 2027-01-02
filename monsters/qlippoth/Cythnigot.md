@@ -18,7 +18,7 @@ special-attacks: "Horrific appearance (10 feet, −1 vs Will), spell-like abilit
 special-qualities: "Darkvision 60 ft., detect law, detect magic, telepathy touch, damage reduction 5/cold iron or lawful, immunity to cold, poison and mind-affecting effects, resistance to acid 10, electricity 10 and fire 10"
 defenses: "Fort 11, Ref 16, Will 12"
 abilities: "Str 12, Dex 12, Con 11, Int 11, Wis 8, Cha 7"
-skills: "Acrobatics +15, Athletics +1 (–3 jumping), Nature +6, Perception +5, Stealth +15, Theology +6"
+skills: "Acrobatics +15, Athletics +1 (+5 jumping), Nature +6, Perception +5, Stealth +15, Theology +6"
 skill-ranks: "Acrobatics 7, Athletics 0, Nature 3, Perception 3, Stealth 3, Theology 3"
 feats: "Lightning Reflexes, Weapon Finesse"
 environment: "Any (a chaotic evil-aligned plane: the Abyss)"
@@ -48,7 +48,7 @@ pi-review: 2026-11-23
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., detect law, detect magic, [[rangoric-srd/monsters/abilities/Telepathy|telepathy]] touch, [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 5/cold iron or lawful, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to cold, poison and mind-affecting effects, [[rangoric-srd/monsters/abilities/Resistance|resistance]] to acid 10, electricity 10 and fire 10
 - **Defenses**: Fort 11, Ref 16, Will 12
 - **Abilities**: Str 12, Dex 12, Con 11, Int 11, Wis 8, Cha 7
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +15, [[rangoric-srd/skills/Athletics|Athletics]] +1 (–3 jumping), [[rangoric-srd/skills/Nature|Nature]] +6, [[rangoric-srd/skills/Perception|Perception]] +5, [[rangoric-srd/skills/Stealth|Stealth]] +15, [[rangoric-srd/skills/Theology|Theology]] +6
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +15, [[rangoric-srd/skills/Athletics|Athletics]] +1 (+5 jumping), [[rangoric-srd/skills/Nature|Nature]] +6, [[rangoric-srd/skills/Perception|Perception]] +5, [[rangoric-srd/skills/Stealth|Stealth]] +15, [[rangoric-srd/skills/Theology|Theology]] +6
 - **Unassigned Flavor Skill Points**: 3
 - **Feats**: [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]]
 - **Environment**: Any (a chaotic evil-aligned plane: the [[rangoric-srd/rules/planes/The Abyss|Abyss]])

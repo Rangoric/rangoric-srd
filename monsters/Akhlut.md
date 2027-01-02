@@ -18,7 +18,7 @@ special-attacks: "Savage bite, shore storming, swallow whole (2d8+15 bludgeoning
 special-qualities: "Darkvision 60 ft., low-light vision, scent, snow vision, change shape (orca; beast shape III), hold breath, snow walking, damage reduction 15/magic, immunity to cold, vulnerability to fire"
 defenses: "Fort 26, Ref 23, Will 20"
 abilities: "Str 31, Dex 15, Con 20, Int 4, Wis 15, Cha 6"
-skills: "Acrobatics +2, Athletics +18 (+22 jumping), Perception +14, Stealth +16 (+28 in snow)"
+skills: "Acrobatics +2, Athletics +18 (+14 jumping), Perception +14, Stealth +16 (+28 in snow)"
 skill-ranks: "Acrobatics 0, Athletics 5, Perception 5, Stealth 19"
 feats: "Dodge, Improved Critical (bite), Improved Initiative, Improved Vital Strike, Iron Will, Power Attack, Skill Focus (Stealth), Vital Strike, Weapon Focus (bite)"
 environment: "Cold lakes, plains, or oceans"
@@ -48,7 +48,7 @@ pi-review: 2026-11-22
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Scent|scent]], [[rangoric-srd/monsters/abilities/Snow Vision|snow vision]], [[rangoric-srd/monsters/abilities/Change Shape|change shape]] (orca; beast shape III), [[rangoric-srd/monsters/abilities/Hold Breath|hold breath]], [[rangoric-srd/monsters/abilities/Snow Walking|snow walking]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 15/magic, [[rangoric-srd/monsters/abilities/Immunity|immunity]] to cold, vulnerability to fire
 - **Defenses**: Fort 26, Ref 23, Will 20
 - **Abilities**: Str 31, Dex 15, Con 20, Int 4, Wis 15, Cha 6
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +2, [[rangoric-srd/skills/Athletics|Athletics]] +18 (+22 jumping), [[rangoric-srd/skills/Perception|Perception]] +14, [[rangoric-srd/skills/Stealth|Stealth]] +16 (+28 in snow)
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +2, [[rangoric-srd/skills/Athletics|Athletics]] +18 (+14 jumping), [[rangoric-srd/skills/Perception|Perception]] +14, [[rangoric-srd/skills/Stealth|Stealth]] +16 (+28 in snow)
 - **Unassigned Flavor Skill Points**: 18
 - **Feats**: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (bite), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Improved Vital Strike|Improved Vital Strike]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Stealth), [[rangoric-srd/feats/Vital Strike|Vital Strike]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (bite)
 - **Environment**: Cold lakes, plains, or oceans

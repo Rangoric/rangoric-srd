@@ -18,7 +18,7 @@ special-attacks: "Greater rage (42 rounds/day), rage powers (clear mind, intimid
 special-qualities: "Darkvision 60 ft., blink, improved uncanny dodge, indomitable will, orc ferocity, trap sense +6, fast movement, orc blood, tireless rage, weapon familiarity, damage reduction 5/—"
 defenses: "Fort 30, Ref 22, Will 23 (+6 vs. spells and spell-like or supernatural abilities, +4 vs. enchantments)"
 abilities: "Str 30, Dex 14, Con 20, Int 8, Wis 10, Cha 12"
-skills: "Acrobatics +15, Athletics +14 (+14 jumping), Fieldcraft +5, Intimidation +40, Perception +27"
+skills: "Acrobatics +15, Athletics +14 (+18 jumping), Fieldcraft +5, Intimidation +40, Perception +27"
 skill-ranks: "Acrobatics 10, Athletics 1, Fieldcraft 2, Intimidation 36, Perception 24"
 feats: "Cleave, Dazzling Display, Flyby Attack, Great Cleave, Improved Critical (scythe), Intimidating Prowess, Lunge, Power Attack, Shatter Defenses, Weapon Focus (scythe)"
 environment: "Temperate hills, mountains, or underground"
@@ -49,7 +49,7 @@ pi-review: 2026-11-24
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., _[[rangoric-srd/spells/Blink|blink]]_, [[rangoric-srd/classes/Barbarian#^barbarian-improved-uncanny-dodge|improved uncanny dodge]], [[rangoric-srd/classes/Barbarian#^barbarian-indomitable-will|indomitable will]], [[rangoric-srd/ancestries/Half-Orc#^half-orc-orc-ferocity|orc ferocity]], [[rangoric-srd/classes/Barbarian#^barbarian-trap-sense|trap sense]] +6, [[rangoric-srd/classes/Barbarian#^barbarian-fast-movement|fast movement]], [[rangoric-srd/ancestries/Half-Orc#^half-orc-orc-blood|orc blood]], [[rangoric-srd/classes/Barbarian#^barbarian-tireless-rage|tireless rage]], [[rangoric-srd/ancestries/Half-Orc|weapon familiarity]], [[rangoric-srd/classes/Barbarian#^barbarian-damage-reduction|damage reduction]] 5/—
 - **Defenses**: Fort 30, Ref 22, Will 23 (+6 vs. spells and spell-like or supernatural abilities, +4 vs. enchantments)
 - **Abilities**: Str 30, Dex 14, Con 20, Int 8, Wis 10, Cha 12
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +15, [[rangoric-srd/skills/Athletics|Athletics]] +14 (+14 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +5, [[rangoric-srd/skills/Intimidation|Intimidation]] +40, [[rangoric-srd/skills/Perception|Perception]] +27
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +15, [[rangoric-srd/skills/Athletics|Athletics]] +14 (+18 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +5, [[rangoric-srd/skills/Intimidation|Intimidation]] +40, [[rangoric-srd/skills/Perception|Perception]] +27
 - **Unassigned Flavor Skill Points**: 19
 - **Feats**: [[rangoric-srd/feats/Cleave|Cleave]], [[rangoric-srd/feats/Dazzling Display|Dazzling Display]], [[rangoric-srd/feats/Flyby Attack|Flyby Attack]], [[rangoric-srd/feats/Great Cleave|Great Cleave]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (scythe), [[rangoric-srd/feats/Intimidating Prowess|Intimidating Prowess]], [[rangoric-srd/feats/Lunge|Lunge]], [[rangoric-srd/feats/Power Attack|Power Attack]], [[rangoric-srd/feats/Shatter Defenses|Shatter Defenses]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (scythe)
 - **Environment**: Temperate hills, mountains, or underground

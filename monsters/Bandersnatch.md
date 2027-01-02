@@ -17,7 +17,7 @@ special-attacks: "Bounding charge, brutal tail, gaze, lash out, pounce, rake (4 
 special-qualities: "Blindsense 120 ft., darkvision 120 ft., low-light vision, scent, fast healing 10, quick recovery, quill defense, planar acclimation, relentless tracker, immunity to fear, paralysis, poison and sleep"
 defenses: "Fort 31, Ref 30, Will 21"
 abilities: "Str 36, Dex 25, Con 27, Int 2, Wis 15, Cha 18"
-skills: "Acrobatics +19, Athletics +21 (+33 jumping), Fieldcraft +3 (+23 tracking), Perception +26, Stealth +18 (+26 forests)"
+skills: "Acrobatics +19, Athletics +21 (+25 jumping), Fieldcraft +3 (+23 tracking), Perception +26, Stealth +18 (+26 forests)"
 skill-ranks: "Acrobatics 1, Athletics 5, Fieldcraft 1, Perception 11, Stealth 16"
 feats: "Bleeding Critical, Combat Reflexes, Critical Focus, Critical Mastery, Exhausting Critical, Improved Critical (claws), Improved Critical (quills), Improved Initiative, Improved Iron Will, Iron Will, Skill Focus (Stealth), Tiring Critical"
 environment: "Any forests"
@@ -47,7 +47,7 @@ pi-review: 2026-11-22
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Blindsense|Blindsense]] 120 ft., [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|darkvision]] 120 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Scent|scent]], [[rangoric-srd/monsters/abilities/Fast Healing|fast healing]] 10, [[rangoric-srd/monsters/abilities/Quick Recovery|quick recovery]], [[rangoric-srd/monsters/abilities/Quill Defense|quill defense]], [[rangoric-srd/monsters/abilities/Planar Acclimation|planar acclimation]], [[rangoric-srd/monsters/abilities/Relentless Tracker|relentless tracker]], immunity to fear, [[rangoric-srd/monsters/abilities/Paralysis|paralysis]], poison and sleep
 - **Defenses**: Fort 31, Ref 30, Will 21
 - **Abilities**: Str 36, Dex 25, Con 27, Int 2, Wis 15, Cha 18
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +19, [[rangoric-srd/skills/Athletics|Athletics]] +21 (+33 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +3 (+23 tracking), [[rangoric-srd/skills/Perception|Perception]] +26, [[rangoric-srd/skills/Stealth|Stealth]] +18 (+26 forests)
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +19, [[rangoric-srd/skills/Athletics|Athletics]] +21 (+25 jumping), [[rangoric-srd/skills/Fieldcraft|Fieldcraft]] +3 (+23 tracking), [[rangoric-srd/skills/Perception|Perception]] +26, [[rangoric-srd/skills/Stealth|Stealth]] +18 (+26 forests)
 - **Unassigned Flavor Skill Points**: 23
 - **Feats**: [[rangoric-srd/feats/Bleeding Critical|Bleeding Critical]], [[rangoric-srd/feats/Combat Reflexes|Combat Reflexes]], [[rangoric-srd/feats/Critical Focus|Critical Focus]], [[rangoric-srd/feats/Critical Mastery|Critical Mastery]], [[rangoric-srd/feats/Exhausting Critical|Exhausting Critical]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (claws), [[rangoric-srd/feats/Improved Critical|Improved Critical]] (quills), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Improved Iron Will|Improved Iron Will]], [[rangoric-srd/feats/Iron Will|Iron Will]], [[rangoric-srd/feats/Skill Focus|Skill Focus]] (Stealth), [[rangoric-srd/feats/Tiring Critical|Tiring Critical]]
 - **Environment**: Any forests

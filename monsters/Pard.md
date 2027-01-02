@@ -17,7 +17,7 @@ special-attacks: "Phasing attack"
 special-qualities: "Darkvision 60 ft., low-light vision, scent, telepathy empathy) 60 ft., evasion, improved uncanny dodge, uncanny dodge, damage reduction 5/magic, resistance to electricity 10 and fire 10"
 defenses: "Fort 15, Ref 21, Will 12"
 abilities: "Str 15, Dex 24, Con 12, Int 4, Wis 13, Cha 11"
-skills: "Acrobatics +15, Athletics +2 (+14 jumping), Perception +6, Stealth +15"
+skills: "Acrobatics +15, Athletics +2 (+38 jumping), Perception +6, Stealth +15"
 skill-ranks: "Acrobatics 1, Athletics 0, Perception 2, Stealth 1"
 feats: "Dodge, Mobility, Spring Attack, Weapon Finesse, Wind Stance"
 environment: "Temperate or warm forests or plains"
@@ -47,7 +47,7 @@ pi-review: 2026-11-22
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/Low-Light Vision|low-light vision]], [[rangoric-srd/monsters/abilities/Scent|scent]], [[rangoric-srd/monsters/abilities/Telepathy|telepathy]] empathy) 60 ft., evasion, improved uncanny dodge, uncanny dodge, [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 5/magic, [[rangoric-srd/monsters/abilities/Resistance|resistance]] to electricity 10 and fire 10
 - **Defenses**: Fort 15, Ref 21, Will 12
 - **Abilities**: Str 15, Dex 24, Con 12, Int 4, Wis 13, Cha 11
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +15, [[rangoric-srd/skills/Athletics|Athletics]] +2 (+14 jumping), [[rangoric-srd/skills/Perception|Perception]] +6, [[rangoric-srd/skills/Stealth|Stealth]] +15
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +15, [[rangoric-srd/skills/Athletics|Athletics]] +2 (+38 jumping), [[rangoric-srd/skills/Perception|Perception]] +6, [[rangoric-srd/skills/Stealth|Stealth]] +15
 - **Unassigned Flavor Skill Points**: 4
 - **Feats**: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Mobility|Mobility]], [[rangoric-srd/feats/Spring Attack|Spring Attack]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]], [[rangoric-srd/feats/Wind Stance|Wind Stance]]
 - **Environment**: Temperate or warm forests or plains

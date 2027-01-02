@@ -18,7 +18,7 @@ special-attacks: "Find target, soul drain"
 special-qualities: "Darkvision 60 ft., all-around vision, caster link, damage reduction 10/magic, immunity to critical hits, paralysis, poison, sleep and stunning"
 defenses: "Fort 15, Ref 23, Will 17"
 abilities: "Str 13, Dex 22, Con 14, Int 12, Wis 11, Cha 11"
-skills: "Acrobatics +28, Athletics +1 (–19 jumping), Escape Artist +20, Intimidation +14, Investigation +5, Perception +14, Stealth +20 (+28 darkness or smoke), Theology +15"
+skills: "Acrobatics +28, Athletics +1 (+1 jumping), Escape Artist +20, Intimidation +14, Investigation +5, Perception +14, Stealth +20 (+28 darkness or smoke), Theology +15"
 skill-ranks: "Acrobatics 19, Athletics 0, Escape Artist 11, Intimidation 11, Perception 11, Stealth 11, Theology 11"
 feats: "Dodge, Flyby Attack, Improved Critical (claw), Improved Initiative, Weapon Finesse, Weapon Focus (claw)"
 environment: "Any Outer Plane (a neutral evil-aligned plane: Abaddon)"
@@ -48,7 +48,7 @@ pi-review: 2026-11-24
 - **Special Qualities**: [[rangoric-srd/rules/Special Abilities and Conditions#Darkvision|Darkvision]] 60 ft., [[rangoric-srd/monsters/abilities/All-Around Vision|all-around vision]], [[rangoric-srd/monsters/abilities/Caster Link|caster link]], [[rangoric-srd/monsters/abilities/Damage Reduction|damage reduction]] 10/magic, immunity to critical hits, [[rangoric-srd/monsters/abilities/Paralysis|paralysis]], poison, sleep and stunning
 - **Defenses**: Fort 15, Ref 23, Will 17
 - **Abilities**: Str 13, Dex 22, Con 14, Int 12, Wis 11, Cha 11
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +28, [[rangoric-srd/skills/Athletics|Athletics]] +1 (–19 jumping), [[rangoric-srd/skills/Escape Artist|Escape Artist]] +20, [[rangoric-srd/skills/Intimidation|Intimidation]] +14, [[rangoric-srd/skills/Investigation|Investigation]] +5, [[rangoric-srd/skills/Perception|Perception]] +14, [[rangoric-srd/skills/Stealth|Stealth]] +20 (+28 darkness or smoke), [[rangoric-srd/skills/Theology|Theology]] +15
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +28, [[rangoric-srd/skills/Athletics|Athletics]] +1 (+1 jumping), [[rangoric-srd/skills/Escape Artist|Escape Artist]] +20, [[rangoric-srd/skills/Intimidation|Intimidation]] +14, [[rangoric-srd/skills/Investigation|Investigation]] +5, [[rangoric-srd/skills/Perception|Perception]] +14, [[rangoric-srd/skills/Stealth|Stealth]] +20 (+28 darkness or smoke), [[rangoric-srd/skills/Theology|Theology]] +15
 - **Unassigned Flavor Skill Points**: 11
 - **Feats**: [[rangoric-srd/feats/Dodge|Dodge]], [[rangoric-srd/feats/Flyby Attack|Flyby Attack]], [[rangoric-srd/feats/Improved Critical|Improved Critical]] (claw), [[rangoric-srd/feats/Improved Initiative|Improved Initiative]], [[rangoric-srd/feats/Weapon Finesse|Weapon Finesse]], [[rangoric-srd/feats/Weapon Focus|Weapon Focus]] (claw)
 - **Environment**: Any Outer Plane (a neutral evil-aligned plane: [[rangoric-srd/rules/planes/Abaddon|Abaddon]])

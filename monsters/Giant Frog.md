@@ -17,7 +17,7 @@ special-attacks: "Pull (tongue, 5 feet), swallow whole (1d4 bludgeoning damage, 
 special-qualities: "Low-light vision, scent"
 defenses: "Fort 16, Ref 16, Will 9"
 abilities: "Str 15, Dex 13, Con 16, Int 1, Wis 8, Cha 6"
-skills: "Acrobatics +9, Athletics +10 (+14 jumping), Perception +3, Stealth +5"
+skills: "Acrobatics +9, Athletics +10 (+6 jumping), Perception +3, Stealth +5"
 skill-ranks: "Acrobatics 1, Athletics 5, Perception 1, Stealth 0"
 feats: "Lightning Reflexes"
 environment: "Temperate or warm marshes and aquatic"
@@ -47,7 +47,7 @@ pi-review: 2026-11-21
 - **Special Qualities**: [[rangoric-srd/monsters/abilities/Low-Light Vision|Low-light vision]], [[rangoric-srd/monsters/abilities/Scent|scent]]
 - **Defenses**: Fort 16, Ref 16, Will 9
 - **Abilities**: Str 15, Dex 13, Con 16, Int 1, Wis 8, Cha 6
-- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +9, [[rangoric-srd/skills/Athletics|Athletics]] +10 (+14 jumping), [[rangoric-srd/skills/Perception|Perception]] +3, [[rangoric-srd/skills/Stealth|Stealth]] +5
+- **Skills**: [[rangoric-srd/skills/Acrobatics|Acrobatics]] +9, [[rangoric-srd/skills/Athletics|Athletics]] +10 (+6 jumping), [[rangoric-srd/skills/Perception|Perception]] +3, [[rangoric-srd/skills/Stealth|Stealth]] +5
 - **Unassigned Flavor Skill Points**: 2
 - **Feats**: [[rangoric-srd/feats/Lightning Reflexes|Lightning Reflexes]]
 - **Environment**: Temperate or warm marshes and aquatic
